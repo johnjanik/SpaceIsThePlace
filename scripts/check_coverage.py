@@ -67,10 +67,19 @@ models.update({f'P{n:02}': f'O02-{n:03}' for n in range(1, 24)})
 models.update({f'D{n:02}': f'O03-{n:03}' for n in range(1, 10)})
 models.update({f'L{n:02}': f'O04-{n:03}' for n in range(1, 23)})
 models.update({f'G{n:02}': f'O05-{n:03}' for n in range(1, 19)})
+models.update({f'I{n:02}': f'O06-{n:03}' for n in range(1, 14)})
+models['I14'] = 'O06-012'
 models['G19'] = 'O05-015'
 models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
 additional_rows = {
+    'I03': ['X10-034'],
+    'I07': ['Q08-005'],
+    'I10': ['X10-035'],
+    'I11': ['Q03-015','X03-005'],
+    'I12': ['Q08-005'],
+    'I13': ['Q03-012','X10-035','X10-036'],
+    'I14': ['Q08-005','X10-010'],
     'G07': ['X08-002'],
     'G08': ['X08-001','Q03-005'],
     'G10': ['Q02-002','X08-021'],
@@ -91,12 +100,12 @@ additional_rows = {
 }
 object_keys = set()
 object_titles = {}
-for path in sorted(docs.glob('OBJECTS_0[12345]_*.md')):
+for path in sorted(docs.glob('OBJECTS_0[123456]_*.md')):
     sections = path.read_text().split('\n## ')[1:]
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'([KPDLG]\d{2})\n\n\*\*(.+?)\*\* · (O0[12345]-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([KPDLGI]\d{2})\n\n\*\*(.+?)\*\* · (O0[123456]-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
@@ -142,7 +151,7 @@ for line in ledger.splitlines():
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[12345]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[123456]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

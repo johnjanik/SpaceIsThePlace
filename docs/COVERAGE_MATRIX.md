@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 234 rows linked to draft records, 561 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 249 rows linked to draft records, 546 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. Together these are 203 records with 379 assignments across 198 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. Together these are 216 records with 403 assignments across 210 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -263,19 +263,25 @@ Finalized: 0 / 13.
 
 ## Affine, projective and conformal
 
+**O07** · [Spaces and atlases](OBJECTS_07_AFFINE.md) · [Cartan and Weyl geometry](OBJECTS_07_CONFORMAL.md) · [CR, twistors and boundaries](OBJECTS_07_BOUNDARIES.md) · [Convexity and integral geometry](OBJECTS_07_CONVEX.md)
+
+All 11 mentions have draft coverage. O07-001 separates real affine and projective model spaces. O07-002 separates the corresponding flat manifold structures. Curved projective connections require a further review. J05 uses the conformal connection convention for Weyl structures. J10 covers valuations on convex sets.
+
+**Reading paths.** Compare J01 → J12 with J02 → J13 to test whether a hyperplane at infinity can be chosen globally. J07 covers the twistor example on the six-dimensional floor Q04-008. J08 links hyperbolic conformal infinity and the boundary of global AdS₅. Q08-033 remains open for the field theory and duality claims. Compare J09 through J11 to see how integrating directional widths gives perimeter while discarding the direction profile.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O07-001 | Affine and projective spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-002 | affine and projective manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-003 | Cartan geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-004 | conformal manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-005 | Weyl structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-006 | CR manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-007 | twistor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-008 | conformal boundaries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-009 | convex sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-010 | valuations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O07-011 | integral geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O07-001 | Affine and projective spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J01](OBJECTS_07_AFFINE.md#j01) 51N10 51A15 · [J12](OBJECTS_07_AFFINE.md#j12) 51A05 51N15 | Not assessed |
+| O07-002 | affine and projective manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J02](OBJECTS_07_AFFINE.md#j02) 53B05 53A15 · [J13](OBJECTS_07_AFFINE.md#j13) 53A20 53B10 | Not assessed |
+| O07-003 | Cartan geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J03](OBJECTS_07_CONFORMAL.md#j03) 53C05 53C10 | Not assessed |
+| O07-004 | conformal manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J04](OBJECTS_07_CONFORMAL.md#j04) 53C18 | Not assessed |
+| O07-005 | Weyl structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J05](OBJECTS_07_CONFORMAL.md#j05) 53C18 53B05 | Not assessed |
+| O07-006 | CR manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J06](OBJECTS_07_BOUNDARIES.md#j06) 32V05 32V15 | Not assessed |
+| O07-007 | twistor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 | Not assessed |
+| O07-008 | conformal boundaries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 | Not assessed |
+| O07-009 | convex sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J09](OBJECTS_07_CONVEX.md#j09) 52A20 | Not assessed |
+| O07-010 | valuations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J10](OBJECTS_07_CONVEX.md#j10) 52B45 53C65 | Not assessed |
+| O07-011 | integral geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J11](OBJECTS_07_CONVEX.md#j11) 53C65 52A22 | Not assessed |
 
 Finalized: 0 / 11.
 
@@ -673,7 +679,7 @@ Finalized: 0 / 15.
 | Q04-005 | 3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-007 | 5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 | Not assessed |
 | Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-011 | 9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -790,7 +796,7 @@ Finalized: 0 / 10.
 | Q08-030 | Mirror symmetry — Symplectic and complex algebraic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-031 | T-duality — Related string backgrounds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-032 | S-duality — Strong/weak coupling regimes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-033 | AdS/CFT — Bulk gravity and boundary conformal theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-033 | AdS/CFT — Bulk gravity and boundary conformal theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 | Not assessed |
 | Q08-034 | Langlands duality — Reductive groups and dual root data | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
 Finalized: 0 / 34.
@@ -1013,7 +1019,7 @@ Finalized: 0 / 17.
 | X08-019 | Podleś sphere | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-020 | Thurston geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-021 | Euclidean geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 | Not assessed |
-| X08-022 | hyperbolic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G17](OBJECTS_05_HOMOGENEOUS.md#g17) 53C35 51M10 | Not assessed |
+| X08-022 | hyperbolic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G17](OBJECTS_05_HOMOGENEOUS.md#g17) 53C35 51M10 · [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 | Not assessed |
 | X08-023 | S² × R | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-024 | H² × R | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-025 | universal cover of SL₂(R) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1089,9 +1095,9 @@ Finalized: 0 / 66.
 | X09-022 | gravity with 1/N corrections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X09-023 | finite-N theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X09-024 | large-N limit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-025 | AdS₅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X09-025 | AdS₅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 | Not assessed |
 | X09-026 | AdS₅ × S⁵ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-027 | boundary conformal manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X09-027 | boundary conformal manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 | Not assessed |
 | X09-028 | Lorentz group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
 | X09-029 | N=4 SYM | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X09-030 | Kapustin–Witten twist | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 125 rows linked to draft records, 670 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 146 rows linked to draft records, 649 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. Together these are 114 records with 205 assignments across 124 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. Together these are 138 records with 251 assignments across 138 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -111,31 +111,37 @@ Finalized: 0 / 21.
 
 ## Topology and point-free
 
+**O02** · [Separation](OBJECTS_02_SEPARATION.md) · [Sobriety and order](OBJECTS_02_ORDER.md) · [Local models](OBJECTS_02_LOCAL.md) · [Compactness and uniformity](OBJECTS_02_COMPACT.md) · [Locales and frames](OBJECTS_02_LOCALES.md)
+
+All 23 mentions have draft coverage. P07 covers the Hausdorff side of O02-002 and the alias T₂ at O02-007. O02-008 splits into sobriety (P08) and spectral spaces (P24). P12 examines the open-subset classifier on S01 and P15 a finite-prefix presentation of C01. Those two pilot rows were already linked. This pass therefore adds 21 newly linked rows.
+
+**Reading paths.** Follow P07 ⇒ P06 ⇒ P05 for separation, with P04 and P12 testing the converses. Compare P11 → P13 → P14 for a local homeomorphism with a non-Hausdorff total space. Follow P01 → P22 → P21 → P08 to track the information retained by opens and recovered by points.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O02-001 | Topological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-002 | Hausdorff and non-Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-003 | indiscrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-004 | cofinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-005 | $T_0$ (Kolmogorov) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-006 | $T_1$ (Fréchet) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-007 | $T_2$ (Hausdorff) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-008 | sober and spectral spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-009 | Alexandrov topologies | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-010 | Scott topology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-011 | locally Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-012 | Sierpiński space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S01](FOUNDATIONS.md) 54D10 | Not assessed |
-| O02-013 | line with two origins | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-014 | étalé spaces of sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-015 | Cantor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C01](FOUNDATIONS.md) 54F45 54D30 | Not assessed |
-| O02-016 | Stone spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-017 | profinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-018 | continua | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-019 | compactifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-020 | uniform spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-021 | locales | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-022 | frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-023 | formal spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O02-001 | Topological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P01](OBJECTS_02_SEPARATION.md#p01) 54A05 18F60 | Not assessed |
+| O02-002 | Hausdorff and non-Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P02](OBJECTS_02_SEPARATION.md#p02) 54D10 · [P07](OBJECTS_02_SEPARATION.md#p07) 54D10 54B10 | Not assessed |
+| O02-003 | indiscrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P03](OBJECTS_02_SEPARATION.md#p03) 54A05 54D10 | Not assessed |
+| O02-004 | cofinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P04](OBJECTS_02_SEPARATION.md#p04) 54A05 54D10 | Not assessed |
+| O02-005 | $T_0$ (Kolmogorov) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P05](OBJECTS_02_SEPARATION.md#p05) 54D10 54F05 | Not assessed |
+| O02-006 | $T_1$ (Fréchet) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P06](OBJECTS_02_SEPARATION.md#p06) 54D10 | Not assessed |
+| O02-007 | $T_2$ (Hausdorff) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P07](OBJECTS_02_SEPARATION.md#p07) 54D10 54B10 | Not assessed |
+| O02-008 | sober and spectral spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P08](OBJECTS_02_ORDER.md#p08) 54A05 18F70 · [P24](OBJECTS_02_ORDER.md#p24) 54A05 14A15 | Not assessed |
+| O02-009 | Alexandrov topologies | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P09](OBJECTS_02_ORDER.md#p09) 54F05 06A06 | Not assessed |
+| O02-010 | Scott topology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P10](OBJECTS_02_ORDER.md#p10) 06B35 54F05 | Not assessed |
+| O02-011 | locally Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P11](OBJECTS_02_LOCAL.md#p11) 54D10 54B05 | Not assessed |
+| O02-012 | Sierpiński space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S01](FOUNDATIONS.md) 54D10 · [P12](OBJECTS_02_LOCAL.md#p12) 54D10 54B30 | Not assessed |
+| O02-013 | line with two origins | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P13](OBJECTS_02_LOCAL.md#p13) 54B17 54D10 | Not assessed |
+| O02-014 | étalé spaces of sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P14](OBJECTS_02_LOCAL.md#p14) 54B40 18F20 | Not assessed |
+| O02-015 | Cantor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C01](FOUNDATIONS.md) 54F45 54D30 · [P15](OBJECTS_02_COMPACT.md#p15) 54B35 54F45 | Not assessed |
+| O02-016 | Stone spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P16](OBJECTS_02_COMPACT.md#p16) 06E15 18F70 | Not assessed |
+| O02-017 | profinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P17](OBJECTS_02_COMPACT.md#p17) 54B35 54D30 | Not assessed |
+| O02-018 | continua | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P18](OBJECTS_02_COMPACT.md#p18) 54F15 54D05 | Not assessed |
+| O02-019 | compactifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P19](OBJECTS_02_COMPACT.md#p19) 54D35 54D15 | Not assessed |
+| O02-020 | uniform spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P20](OBJECTS_02_COMPACT.md#p20) 54E15 54E35 | Not assessed |
+| O02-021 | locales | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P21](OBJECTS_02_LOCALES.md#p21) 18F70 06D22 | Not assessed |
+| O02-022 | frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P22](OBJECTS_02_LOCALES.md#p22) 06D22 18F70 | Not assessed |
+| O02-023 | formal spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P23](OBJECTS_02_LOCALES.md#p23) 18F70 03F65 | Not assessed |
 
 Finalized: 0 / 23.
 

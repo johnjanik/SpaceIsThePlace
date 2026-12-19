@@ -71,6 +71,9 @@ models.update({f'I{n:02}': f'O06-{n:03}' for n in range(1, 14)})
 models.update({f'J{n:02}': f'O07-{n:03}' for n in range(1, 12)})
 models.update({f'N{n:02}': f'O08-{n:03}' for n in range(1, 26)})
 models.update({f'V{n:02}': f'O09-{n:03}' for n in range(1, 7)})
+models.update({f'Y{n:02}': f'O10-{n:03}' for n in range(1, 21)})
+models.update({'Y21': 'O10-001', 'Y22': 'O10-010'})
+models.update({f'Y{n:02}': 'O10-003' for n in range(23, 29)})
 models['N26'] = 'O08-002'
 models['N27'] = 'O08-016'
 models['N28'] = 'O08-024'
@@ -81,6 +84,19 @@ models['G19'] = 'O05-015'
 models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
 additional_rows = {
+    'Y02': ['Q01-008'],
+    'Y04': ['Q01-010'],
+    'Y05': ['Q01-009','Q03-003'],
+    'Y06': ['O11-002'],
+    'Y08': ['O01-016'],
+    'Y11': ['O12-008','Q03-003','X08-003'],
+    'Y17': ['O11-003','O11-004','X08-063','Q04-008'],
+    'Y18': ['Q05-002'],
+    'Y19': ['O12-009','X08-004','Q04-004'],
+    'Y22': ['Q01-014'],
+    'Y24': ['X08-036'],
+    'Y26': ['X08-037'],
+    'Y28': ['X08-040'],
     'V03': ['O04-005'],
     'V04': ['O10-002'],
     'V06': ['O04-013','O15-007','Q05-006'],
@@ -129,12 +145,12 @@ additional_rows = {
 }
 object_keys = set()
 object_titles = {}
-for path in sorted(docs.glob('OBJECTS_0[1-9]_*.md')):
+for path in sorted(docs.glob('OBJECTS_[0-9][0-9]_*.md')):
     sections = path.read_text().split('\n## ')[1:]
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'([KPDLGIJNV]\d{2})\n\n\*\*(.+?)\*\* · (O0[1-9]-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([KPDLGIJNVY]\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
@@ -180,7 +196,7 @@ for line in ledger.splitlines():
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[1-9]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_[0-9]{2}_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

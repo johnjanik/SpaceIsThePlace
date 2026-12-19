@@ -1,0 +1,1479 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{5}
+\usepackage{amsmath,amssymb}
+\setlength{\emergencystretch}{3em}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Space Is the Place: An Atlas of Mathematical Spaces},
+  pdfauthor={Spec(Z) over F1 Project},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Space Is the Place: An Atlas of Mathematical Spaces}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Structure, Symmetry, Dimension, Classification and
+Realization}
+\author{Spec(Z) over F1 Project}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+\section{Motivation and scope}\label{motivation-and-scope}
+
+The mathematical universe of spaces is not a tree of nested sets. It is
+a network of categories connected by functors, dualities,
+correspondences, realization maps, limits and equivalences. Three
+dimensions are a limitation of the display, not of mathematics itself.
+We seek an atlas with a scaffold of planar triptychs of categories and
+their objects, indexed by selected dimensions, and a rotatable family of
+lenses that disclose connections. The Langlands universe should recur at
+suitable levels, not by asserting that every space is automorphic.
+
+Five principles govern the atlas:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Structure:} What data and axioms define an object?
+\item
+  \textbf{Symmetry:} What transformations preserve them?
+\item
+  \textbf{Dimension:} In which sense is size or degree measured?
+\item
+  \textbf{Classification:} Which category, classifying object, or moduli
+  problem parameterizes the objects?
+\item
+  \textbf{Realization:} In what other geometry or coefficient theory do
+  they appear?
+\end{enumerate}
+
+The crown jewel is the adèle class space, with the prospective geometry
+of \(\operatorname{Spec}(\mathbb Z)/\mathbb F_1\) as a research
+frontier. Distinguish established objects, definitions, theorems with
+hypotheses, constructions, partial comparisons, conjectures, analogies
+and physical proposals. No finite canonical inventory of all
+mathematical spaces is known. Extensible, traceable coverage is the
+objective. This manuscript consolidates the corrected project
+assessment, the original \emph{Space is the Place} note and its
+Langlands diagram. It supersedes proposed placements where they conflate
+invariants.
+
+\section{Master taxonomy}\label{master-taxonomy}
+
+The seven original pillars (set-theoretic/combinatorial, topological,
+differential, metric/curvature, complex/symplectic/contact,
+algebraic/arithmetic, group/symmetry) remain useful. Expand them into 45
+overlapping families, not disjoint categories. For each actual category
+specify objects, morphisms, base and site.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Family
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fundamental structure
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+T01 & Set-theoretic geometry & Elements and maps \\
+T02 & Order and lattice geometry & Partial orders, joins and meets \\
+T03 & Combinatorial geometry & Incidence and adjacency \\
+T04 & Topological geometry & Open sets and continuity \\
+T05 & Point-free geometry & Locales and frames \\
+T06 & Homotopy geometry & Homotopy types and higher paths \\
+T07 & Piecewise-linear geometry & Simplices and linear gluing \\
+T08 & Differential geometry & Differentiable structures \\
+T09 & Generalized smooth geometry & Smooth plots, generalized
+functions \\
+T10 & Metric geometry & Distances \\
+T11 & Measure-theoretic geometry & Measures and integration \\
+T12 & Probability geometry & Probability distributions \\
+T13 & Riemannian geometry & Positive-definite metrics \\
+T14 & Pseudo-Riemannian geometry & Nondegenerate indefinite metrics \\
+T15 & Affine and projective geometry & Affine/projective incidence \\
+T16 & Conformal geometry & Metrics up to local scaling \\
+T17 & Complex geometry & Holomorphic structures \\
+T18 & Symplectic geometry & Closed nondegenerate 2-forms \\
+T19 & Contact geometry & Maximally nonintegrable distributions \\
+T20 & Poisson geometry & Poisson brackets \\
+T21 & Generalized and exceptional geometry & Extended tangent
+structures \\
+T22 & Special holonomy geometry & Parallel tensors, reduced holonomy \\
+T23 & Lie and homogeneous geometry & Continuous symmetry \\
+T24 & Convex and integral geometry & Convexity, valuations, integral
+transforms \\
+T25 & Stratified and singular geometry & Geometric strata \\
+T26 & Algebraic geometry & Ringed and polynomial spaces \\
+T27 & Arithmetic geometry & Arithmetic bases and realizations \\
+T28 & Analytic geometry & Convergent functions, analytic rings \\
+T29 & Non-Archimedean geometry & Valuations and ultrametric norms \\
+T30 & Tropical and characteristic-one geometry & Idempotent algebra \\
+T31 & Logarithmic geometry & Boundary and degeneration \\
+T32 & Groupoid and stack geometry & Descent and automorphisms \\
+T33 & Topos geometry & Sheaves on sites \\
+T34 & Higher and derived geometry & Higher morphisms, derived
+intersections \\
+T35 & Condensed and analytic categorical geometry & Sheaf-theoretic
+analytic structure \\
+T36 & Noncommutative geometry & Noncommutative algebras \\
+T37 & Quantum geometry & Quantization, quantum symmetry \\
+T38 & Spectral geometry & Operators and spectral invariants \\
+T39 & Continuous geometry & Modular lattices and real-valued rank \\
+T40 & Information geometry & Statistical models, entropy, divergence \\
+T41 & Dynamical geometry & Flows, actions and evolution \\
+T42 & Infinite-dimensional geometry & Function spaces,
+infinite-dimensional manifolds \\
+T43 & Synthetic geometry & Axiomatic, categorical and internal
+geometry \\
+T44 & Motivic geometry & Cohomological coefficient structures \\
+T45 & Categorical geometry & Categories and functorial reconstruction \\
+\end{longtable}
+
+\subsection{Detailed inventory of objects, structures and
+classifiers}\label{detailed-inventory-of-objects-structures-and-classifiers}
+
+This working inventory preserves the named examples of the audit and
+source note. A family may occur in several territories; a name can
+designate distinct objects according to context. An algebra is not
+automatically a space, a representation is not a moduli stack, and a
+physical theory is not a manifold.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Inventory
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Sets, incidence and orders & Sets, finite sets, discrete spaces, points,
+graphs, abstract simplicial complexes, simplicial sets, cubical sets, CW
+complexes, posets, matroids, quivers, incidence geometries, Coxeter
+complexes, chamber systems, fans of cones, Boolean algebras, Heyting
+algebras, modular lattices, domains, continuous geometries. \\
+Topology and point-free & Topological spaces, Hausdorff and
+non-Hausdorff spaces, indiscrete spaces, cofinite spaces, \(T_0\)
+(Kolmogorov), \(T_1\) (Fréchet), \(T_2\) (Hausdorff), sober and spectral
+spaces, Alexandrov topologies, Scott topology, locally Hausdorff spaces,
+Sierpiński space, line with two origins, étalé spaces of sheaves, Cantor
+spaces, Stone spaces, profinite spaces, continua, compactifications,
+uniform spaces, locales, frames, formal spaces. \\
+Homotopy & Homotopy types, homology, cohomology, Eilenberg--Mac Lane
+spaces, classifying spaces, Postnikov towers, spectra, infinite loop
+spaces, higher groupoids. \\
+Smooth and generalized differential & Topological manifolds, PL
+manifolds, smooth \(C^\infty\) manifolds, non-Hausdorff manifolds,
+branching spaces/manifolds (distinguish definitions), branching
+spacetimes and topology change, diffeological spaces, differential
+spaces, differentiable spaces, supermanifolds, graded manifolds,
+Q-manifolds, orbifolds, foliations, leaves, Reeb foliation of \(S^3\),
+fiber bundles, principal bundles, tangent bundles, cotangent bundles,
+Möbius strips, connections. \\
+Metric and curvature & Metric spaces, metric measure spaces, Alexandrov
+curvature spaces (not Alexandrov topologies), CAT(0) spaces, length
+spaces, Gromov-hyperbolic spaces, ultrametric spaces, fractals,
+\(\mathbb R\)-trees, Riemannian, pseudo-Riemannian, Lorentzian, Finsler,
+sub-Riemannian manifolds, Nil and Heisenberg geometries, geodesics;
+symmetric spaces \(G/K\), homogeneous spaces \(G/H\). \\
+Probability and information & Measure spaces, measure algebras, Gaussian
+spaces, Wiener spaces, spaces of probability measures, Wasserstein
+spaces, information geometry, statistical manifolds, Fisher--Rao
+geometries, entropy spaces, spaces of quantum states, Gibbs states,
+Shannon entropy. \\
+Affine, projective and conformal & Affine and projective spaces, affine
+and projective manifolds, Cartan geometries, conformal manifolds, Weyl
+structures, CR manifolds, twistor spaces, conformal boundaries, convex
+sets, valuations, integral geometry. \\
+Differential structures & Almost complex, complex and real analytic
+manifolds, Riemann surfaces, almost symplectic, symplectic, contact,
+almost Hermitian, Kähler, almost hyper-Hermitian, hyperkähler,
+Calabi--Yau, nearly Kähler, quaternionic-Kähler, Sasakian, 3-Sasakian,
+\(G_2\) and \(\operatorname{Spin}(7)\) manifolds; Poisson, Dirac, Jacobi
+manifolds, symplectic groupoids, coadjoint orbits, Lie algebroids,
+Courant algebroids, generalized complex and generalized Kähler
+manifolds, exceptional generalized geometry. \\
+Singular and stratified & Whitney stratified spaces, pseudomanifolds,
+conical spaces, singular varieties, differentiable stratified spaces,
+cone-point quotients. \\
+Algebraic & Affine and projective varieties, algebraic curves, algebraic
+surfaces (rational, ruled, K3, Enriques, abelian, elliptic, general
+type), abelian varieties, elliptic curves, algebraic groups, linear
+algebraic groups, toric varieties, schemes, affine and projective
+schemes, Dedekind schemes, algebraic spaces, formal schemes,
+ind-schemes, pro-schemes, determinantal varieties, Schubert varieties,
+\(\operatorname{Spec}R\), \(\mathbb A^n\), \(\mathbb P^n\). \\
+Symmetry and quotients & Lie groups, algebraic groups, flag manifolds,
+Grassmannians, parabolic subgroups, \(G/P\), Bruhat--Tits buildings and
+trees, Coxeter and Dynkin diagrams, root systems, Weyl groups,
+representation categories, Langlands dual groups, compact/noncompact
+real forms. \\
+Arithmetic & Arithmetic curves and surfaces, arithmetic threefolds,
+arithmetic schemes, integral models, Arakelov varieties, arithmetic
+quotients, arithmetic sites, \(\operatorname{Spec}\mathbb Z\),
+\(\operatorname{Spec}\mathbb Z[x]\), \(\operatorname{Spec}k\),
+\(\mathbb F_p\), \(\mathbb Q\), \(\mathbb Q_p\), residue fields, generic
+and closed points, Galois coverings. \\
+Analytic & Real and complex analytic spaces, Stein spaces, Berkovich
+spaces and spectra, rigid analytic spaces, adic spaces (Huber),
+perfectoid spaces, diamonds, v-sheaves, v-stacks, Artin v-stacks, period
+domains, Fargues--Fontaine curves. \\
+Degeneration & Tropical varieties, polyhedral complexes, idempotent
+semirings, log schemes, log stacks, Kato fans, cone complexes,
+logarithmic analytic spaces, monoid schemes, blue schemes,
+\(\mathbb F_1\)-schemes. \\
+Stacks and topoi & Groupoids, Lie groupoids, action groupoids,
+differentiable stacks, algebraic stacks, Deligne--Mumford and Artin
+stacks, quotient stacks, weighted projective lines, stacky intervals,
+circles and curves, 3D orbifolds, Seifert fibered stacks, higher
+classifying stacks, gerbes, sheaves, topoi, \(\infty\)-topoi. \\
+Derived and categorical & Derived schemes, derived stacks, spectral
+schemes, spectral algebraic stacks, shifted symplectic stacks, derived
+categories, condensed sets and groups, solid modules, liquid vector
+spaces, analytic stacks, Gestalten, arc-stacks, categories of kernels,
+six-functor formalisms. \\
+Moduli & Moduli spaces and stacks, Hilbert schemes, Quot schemes, Picard
+schemes and stacks, character and representation varieties, Higgs-bundle
+and instanton moduli, \(\mathcal M_g\), \(\mathcal M_{1,1}\),
+\(\mathcal A_g\), moduli stacks of K3 surfaces and fourfolds, higher
+Shimura stacks, \(\operatorname{Bun}_G(X)\),
+\(\operatorname{LocSys}_G(X)\), Hitchin systems. \\
+Arithmetic moduli & Locally symmetric spaces \(\Gamma\backslash G/K\),
+modular curves \(Y_0(N)\), modular curve stacks, Hilbert modular
+surfaces/stacks, Siegel modular varieties/stacks, Shimura varieties and
+towers, Rapoport--Zink spaces, affine Grassmannians, Hecke stacks,
+shtuka moduli. \\
+Noncommutative and quantum & Noncommutative schemes, noncommutative
+circles, quantum 1D chains, Toeplitz algebra, quantum tori,
+noncommutative torus \(A_\alpha\), Moyal planes, quantum Riemann
+surfaces, noncommutative 3-spheres and higher spheres, Connes--Landi
+manifolds and quantum spheres, foliation and groupoid algebras, Penrose
+tilings, crossed products, quantum \(\operatorname{SU}_q(2)\), Podleś
+spheres, quantum \(G_2\) spaces (framework-dependent), noncommutative
+K3/Calabi--Yau geometries (framework-dependent), Landau--Ginzburg
+categories, noncommutative motives, quantum groups, Hopf algebras,
+compact quantum groups, quantum homogeneous spaces. \\
+Operator and spectral & Matrix algebras \(M_n(\mathbb C)\), finite
+quantum spaces, \(C^*\)-algebras, von Neumann algebras and factors,
+spectral triples \((\mathcal A,\mathcal H,D)\), semifinite spectral
+triples, Dirac geometries, isospectral manifolds, measured groupoids,
+Hochschild and cyclic cohomology, Bost--Connes system. \\
+Dynamics and infinity & Flow spaces, suspensions, mapping tori,
+solenoids, symbolic dynamical systems, ergodic systems, Hilbert, Banach,
+Fréchet and convenient manifolds, path, loop \(LM\), mapping spaces,
+Sato Grassmannians, field configuration spaces, ind-objects and
+pro-objects. \\
+Motivic and absolute & Artin, Tate, Chow and mixed motives, motivic
+spectra, categories of Berkovich motives, local and global
+function-field shtukas, candidate absolute shtukas, arithmetic and
+scaling sites, adèle and idèle class spaces, conjectural motivic
+dynamical Gestalt. \\
+\end{longtable}
+
+Names such as quantum K3 need a specified quantization, algebra or
+coefficient category. Likewise geometry of entropy requires a precise
+object and morphism notion.
+
+\section{Classification of
+classifiers}\label{classification-of-classifiers}
+
+Separate at least five entity types: geometric object (K3 surface);
+category (algebraic varieties); classifier (moduli stack
+\(\mathcal M_g\), \(BG\)); structure or coefficient (bundle, local
+system, motive, shtuka); invariant (\(L\)-function, cohomology,
+characteristic class). Add constructions, functors, correspondences,
+theorems and conjectures as distinct entities. A moduli space of
+isomorphism classes and a moduli stack remembering automorphisms differ.
+Under standard paracompactness/numerability assumptions principal
+\(G\)-bundles are classified by homotopy classes \([X,BG]\). In an
+appropriate site,
+\(\operatorname{Bun}_G(X)\simeq\operatorname{Map}(X,BG)\) classifies
+families of principal bundles; this stack is not the topological
+classifying space.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+What is classified
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Classifier (with appropriate hypotheses)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Degree-\(n\) covering spaces & \(BS_n\) \\
+Rank-\(n\) real vector bundles & \(BO(n)\) \\
+Rank-\(n\) complex vector bundles & \(BU(n)\) \\
+Oriented bundles & \(BSO(n)\) \\
+Spin structures & Lifts of oriented frame classifier to
+\(B\operatorname{Spin}(n)\) \\
+Principal \(G\)-bundles & \(BG\) \\
+Ordinary degree-\(n\) cohomology & \(K(A,n)\) for abelian \(A\) \\
+Smooth proper genus-\(g\) curves & \(\mathcal M_g\) \\
+Elliptic curves & \(\mathcal M_{1,1}\) \\
+Principally polarized abelian varieties & \(\mathcal A_g\) \\
+Line bundles & Picard schemes/stacks \\
+Flat connections / local systems & \(\operatorname{LocSys}_G(X)\), with
+Betti, de Rham or étale variant \\
+Higgs bundles & Hitchin moduli, stability and degree specified \\
+Closed subschemes of fixed projective family & Hilbert schemes, chosen
+Hilbert polynomial \\
+Shtukas & Moduli stacks of shtukas, base/group/legs/bounds specified \\
+\end{longtable}
+
+\section{Structural relations and four mathematical
+languages}\label{structural-relations-and-four-mathematical-languages}
+
+Use a typed network. A forgetful functor
+\(\mathbf{Riem}\to\mathbf{Diff}\to\mathbf{TopMan}\to\mathbf{Top}\to\mathbf{Set}\)
+is not literally inclusion: different metrics on a manifold forget to
+one object and smooth maps need not preserve metrics. A compatibility
+fiber product of structures over a base category can model jointly
+specified structures, but integrability requires further equations.
+Equivalence has inverse up to isomorphism or coherent equivalence;
+duality may reverse variance; realization or change of base is a functor
+(complex algebraic variety to analytic space); correspondence is a span
+(e.g.~Hecke); a limit or degeneration has an indexing system or family;
+analogy or conjecture is not a theorem. Products, pullbacks, pushouts,
+boundaries, fibrations, quotient maps, localizations, adjunctions,
+natural transformations and higher coherence are additional typed
+relations.
+
+Gelfand--Naimark duality is
+\[\mathbf{CompHaus}^{\mathrm{op}}\simeq\mathbf{CommC^*Alg}_1.\] For
+locally compact Hausdorff spaces use \(C_0(X)\) and suitable morphisms
+(e.g.~proper maps with pullback into \(C_0\)). Spectral triples include
+a representation and Dirac operator and are not a subclass of bare
+\(C^*\)-algebras. Finite-dimensional \(C^*\)-algebras have
+\(A\cong\bigoplus_i M_{n_i}(\mathbb C)\); the commutative case
+corresponds contravariantly to finite sets.
+
+Use all four languages in parallel until an expanded or common language
+is justified:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Grothendieck--Yoneda (functor of points).} In a category of
+  test spaces \(\mathcal C\),
+  \(h_X(T)=\operatorname{Hom}_{\mathcal C}(T,X)\); in higher geometry
+  use mapping spaces. Yoneda recovers the represented object up to
+  isomorphism/equivalence; sheaves and stacks impose descent. Record
+  site, topology, representability, atlas and diagonals.
+\item
+  \textbf{Tannakian reconstruction.} A neutral Tannakian category
+  \((\mathcal T,\omega)\) over a field \(k\), with exact faithful tensor
+  fiber functor, reconstructs the affine group scheme
+  \(\operatorname{Aut}^{\otimes}(\omega)\), and
+  \(\mathcal T\simeq\operatorname{Rep}_k(G)\) under the Tannakian
+  hypotheses. Changing fiber functors can give torsors; not every tensor
+  category is neutral Tannakian. Record tensor products, duals, fiber
+  functors, Galois/motivic groups and realizations.
+\item
+  \textbf{Connes (operator-algebraic reconstruction).} \(C_0(X)\),
+  groupoid/crossed-product algebras, states, modules, representations,
+  Dirac operators, cyclic cohomology, traces, modular dynamics and
+  spectral triples provide alternatives to point-set description.
+  Reconstruction theorems require specific axioms. For a compact
+  Riemannian spin manifold the canonical spectral triple uses smooth
+  functions, spinors and its Dirac operator.
+\item
+  \textbf{Scholze (categorical geometry).} Coefficient categories and
+  six operations organized functorially on correspondences; condensed
+  mathematics, analytic stacks, arc-stacks, Berkovich motives and
+  Gestalten provide examples. Record
+  \(f^*,f_*,f_!,f^!,\otimes,\underline{\operatorname{Hom}}\), existence
+  hypotheses, base change, projection formula, descent, kernels and
+  higher coherences. No universal reconstruction theorem for all spaces
+  is asserted. See \cite{scholzegest,scholzebm}.
+\end{enumerate}
+
+Klein's Erlangen program, Cartan geometry, Bourbaki's structures, and
+symmetry-of-structure are complementary principles. A language can be
+inapplicable to an object. Lenses may display each language or combine
+them with typed relations; the Langlands incarnations form an additional
+lens/sub-lens, not a universal classifier. Shared language requires
+precise comparison functors, compatibility, essential images and
+faithful/full/equivalence statements where true.
+
+\subsection{Structure groups and
+integrability}\label{structure-groups-and-integrability}
+
+A reduction of the frame bundle of an \(n\)-manifold to
+\(G\subseteq\mathrm{GL}(n,\mathbb R)\) specifies a pointwise
+\(G\)-structure. Torsion, differential equations and holonomy are
+separate. A compatible metric, complex structure \(J\), and symplectic
+structure \(\omega\) give Kähler structure when \(J\) is integrable and
+\(d\omega=0\); arbitrary choices of two do not imply compatibility. For
+the standard forms in \(\mathrm{GL}(2m,\mathbb R)\),
+\[\mathrm U(m)=\mathrm O(2m)\cap\mathrm{Sp}(2m,\mathbb R)\cap\mathrm{GL}(m,\mathbb C).\]
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Group
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pointwise structure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Additional condition
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathrm{GL}^+(n,\mathbb R)\) & Orientation & None \\
+\(\mathrm O(n)\) & Riemannian metric & None \\
+\(\mathrm O(p,q)\) & Pseudo-Riemannian & None \\
+\(\mathrm{GL}(m,\mathbb C)\) & Almost complex & Nijenhuis tensor zero \\
+\(\mathrm{Sp}(2m,\mathbb R)\) & Almost symplectic & \(d\omega=0\) \\
+\(\mathrm U(m)\) & Almost Hermitian & Kähler integrability \\
+\(\mathrm{SU}(m)\) & Special unitary & Torsion-free for holonomy in
+\(\mathrm{SU}(m)\) \\
+\(\mathrm{Sp}(m)\) & Almost hyper-Hermitian & Torsion-free for
+hyperkähler \\
+\(G_2\) & Positive three-form \(\varphi\) &
+\(d\varphi=d{*}\varphi=0\) \\
+\(\operatorname{Spin}(7)\) & Admissible four-form \(\Omega\) &
+\(d\Omega=0\) \\
+\end{longtable}
+
+Berger's restricted holonomy classification for irreducible nonlocally
+symmetric Riemannian manifolds includes generic orthogonal, unitary,
+special unitary, compact symplectic, quaternionic-Kähler
+\(\mathrm{Sp}(m)\mathrm{Sp}(1)\), \(G_2\) and \(\operatorname{Spin}(7)\)
+cases. Locally symmetric and reducible cases require separate treatment.
+The chain
+\(\mathrm{Sp}(2)\subset\mathrm{SU}(4)\subset\operatorname{Spin}(7)\subset\mathrm{SO}(8)\)
+is of groups; holonomy containment under appropriate conditions differs
+from exact holonomy or category inclusion. Smooth Lie groups are
+parallelizable. Not all algebraic groups are affine or projective. A
+paracompact smooth manifold admits a Riemannian metric by partition of
+unity; Nash's embedding theorem is stronger.
+
+\section{Dimension as a typed
+grading}\label{dimension-as-a-typed-grading}
+
+Record a tuple of values with convention, base, hypotheses and source.
+The selectable Z-axis is a projection; undefined is not zero or
+infinity. Real dimension \(2n\) for a smooth complex manifold of complex
+dimension \(n\) is a theorem of realization, not conversion for
+arbitrary schemes.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dimension or grading
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Setting and example
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Cardinality & Sets (not geometric dimension) \\
+Manifold / complex & \(\dim_\mathbb R S^3=3\),
+\(\dim_\mathbb C K3=2\) \\
+Krull / relative & \(\operatorname{Spec}\mathbb Z\) has Krull dimension
+1; a smooth elliptic family has relative dimension 1 \\
+Covering/topological & Cantor space 0 \\
+Hausdorff / Minkowski & Fractals, metric-dependent \\
+Cohomological & Groups, sheaves and Galois groups \\
+Virtual & Derived geometry and obstruction theories \\
+Stack & \(\dim BG=-\dim G\) for smooth algebraic group over a field \\
+Spectral & Growth of a chosen spectral triple \\
+Gelfand--Kirillov & Algebra growth \\
+von Neumann and continuous rank & Modules and projection lattices \\
+Information & Probability distributions \\
+Asymptotic & Large-scale geometry of groups and spaces \\
+Homotopy truncation and cohomological degree & Higher groupoids,
+spectra, derived categories (not geometric dimension) \\
+Hilbert-space & State space or representation \\
+\end{longtable}
+
+For the middle-thirds Cantor set \(C\), \(\dim_{\rm top}C=0\),
+\(\dim_{\rm H}C=\log 2/\log 3\), \(|C|=2^{\aleph_0}\). \(\mathbb Q_p\)
+has covering dimension zero but its analytic affine line has analytic
+dimension one. Elliptic curve \(E/\mathbb Q\) has Krull dimension 1;
+\(E(\mathbb C)\) complex dimension 1 and real dimension 2; a regular
+proper flat integral model has Krull dimension 2; \(H^1_{\rm dR}(E)\)
+and \(H^1_{\rm et}(E_{\overline{\mathbb Q}},\mathbb Q_\ell)\) have rank
+2; \(H^1(E)^{\otimes n}\) has rank \(2^n\). \(\mathcal M_{1,1}\) has
+stack dimension 1 over a field. Related nodes do not equate the numbers.
+
+For a smooth projective connected curve \(X\) of genus \(g\) over an
+algebraically closed field and connected reductive \(G\),
+\[\dim\operatorname{Bun}_G(X)=(g-1)\dim G.\] Locally the dimension
+follows from tangent complex \(R\Gamma(X,\operatorname{ad}P)[1]\) and
+Riemann--Roch. Non-quasi-compactness does not imply infinite dimension.
+For \(G=\mathrm{GL}_2\), \(g=0,1,2,3,10\) gives \(-4,0,4,8,36\) (all
+bases are curves). For suitable smooth actions
+\(\dim[M/G]=\dim M-\dim G\) in the relevant stack theory. A finite étale
+group \(\Gamma\) over a field gives a zero-dimensional algebraic
+\(B\Gamma\); \(B\mathrm{GL}_n\) has dimension \(-n^2\). Topological
+\(BG\) differs, often with infinite-dimensional CW models. Negative
+cohomological grading is not negative spectral dimension.
+
+\subsection{Floor-by-floor catalogue}\label{floor-by-floor-catalogue}
+
+The second column uses real dimensions unless noted; the last gives
+related objects in \textbf{their own} dimension systems (not automatic
+real-dimensional placements). Moduli of \(d\)-folds need not be
+\(d\)-dimensional.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Floor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Classical examples and phenomena
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Stack, arithmetic, spectral or physics connections
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Negative & No nonempty ordinary negative-dimensional manifolds & \(BG\),
+derived/graded NC algebras, negative virtual dimensions (distinct
+grading) \\
+0 & Points, finite/discrete sets, Cantor (covering dim. 0), Sierpiński
+(finite space) & \(\operatorname{Spec}k\), Artinian schemes with
+nilpotents, finite étale schemes, \(B\Gamma\), Artin motives, matrix
+algebras (finite spectral models if specified) \\
+1 & \(\mathbb R\), \(S^1=\mathrm U(1)\), trefoil knot as embedded
+circle, graphs, trees & \(\operatorname{Spec}\mathbb Z\) and algebraic
+curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles
+\([S^1/\mathbb Z_n]\), \(C(S^1)\rtimes\mathbb Z_n\), Toeplitz algebra \\
+2 & \(S^2\), \(T^2\), Riemann and symplectic surfaces, elliptic curves
+over \(\mathbb C\), modular curves, \(\mathbb H^2\) &
+\(\mathcal M_{1,1}\), \(Y_0(N)\), \([T^2/\Gamma]\), weighted projective
+lines, \(A_\alpha\) with 2D spectral triple;
+\(\operatorname{Spec}\mathbb Z[x]\) Krull dim. 2 \\
+3 & \(S^3\), \(\mathbb H^3\), \(\mathrm{SU}(2)\),
+\(\mathrm{SL}_2(\mathbb R)\), knot complements, contact 3-manifolds,
+Thurston geometries & 3D orbifolds, Seifert fibered stacks, foliation
+algebras, quantum \(\mathrm{SU}_q(2)\) and Podleś sphere, arithmetic
+threefolds (Krull 3) \\
+4 & Lorentzian spacetime, \(\mathbb{CP}^2\), K3, abelian and Enriques
+surfaces, gravitational instantons, Hopf and Kodaira--Thurston
+manifolds, exotic \(\mathbb R^4\) & Hilbert modular surfaces/stacks,
+\(\mathcal A_1\times\mathcal A_1\), moduli of K3 (19 complex dimensions
+when polarized), NC K3, quantum 4-tori, \(\mathbb R^4_\theta\), 4D gauge
+theory \\
+5 & Sasakian and contact manifolds, \(\mathrm{AdS}_5\) & Higher moduli
+and character varieties, dimensions specified \\
+6 & Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of
+4-manifolds, flag \(\mathrm{SL}_3/B\) over \(\mathbb C\) &
+\(\mathcal M_2\), \(\mathcal A_2\), Siegel modular threefolds (complex
+3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories \\
+7 & \(G_2\) manifolds, exotic 7-spheres, Berger space
+\(\mathrm{SO}(5)/\mathrm{SO}(3)\) (appropriate embedding) & \([M^7/G]\)
+(stack dimension depends on \(G\)), quantum \(G_2\) spaces, octonionic
+geometry \\
+8 & \(\mathrm{Spin}(7)\), hyperkähler fourfolds, Calabi--Yau fourfolds,
+\(\mathrm{SU}(3)\) real Lie group & Moduli stacks of fourfolds, higher
+Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres \\
+9 & \(\mathrm U(3)\), odd-dimensional contact/homogeneous spaces &
+Higher varieties with explicit dimensions \\
+10 & Superstring target dimension, \(\mathrm{AdS}_5\times S^5\),
+\(\mathrm{Sp}(2)\) & Complex algebraic fivefolds under smooth complex
+realization \\
+11 & M-theory spacetime & Higher gauge fields \\
+12 & Quaternionic projective space \(\mathbb{HP}^3\) & Elliptic
+fibrations in F-theory (not literal 12D spacetime) \\
+14 & Compact \(G_2\) Lie group & Exceptional algebraic group \\
+16 & Cayley/octonionic projective plane \(\mathbb{OP}^2\) & Exceptional
+homogeneous varieties \\
+24 & Leech lattice ambient geometry & Niemeier lattices and associated
+moduli \\
+26 & Critical bosonic string target dimension & No universal arithmetic
+counterpart \\
+52, 78, 133, 248 & Compact \(F_4,E_6,E_7,E_8\) Lie groups &
+Corresponding exceptional algebraic groups (dimension over base
+field) \\
+196 & No distinguished model asserted & Original moduli ambient
+dimension placeholder: requires specific construction \\
+Arbitrary \(n\) & Spheres \(S^n\), tori \(T^n\), Euclidean spaces,
+homogeneous spaces & Schemes, varieties, moduli and classifiers \\
+Infinite & Hilbert, Banach, Fréchet, loop and mapping manifolds, field
+configurations & Genuinely infinite-dimensional moduli and ind-objects
+where justified \\
+\end{longtable}
+
+For compact classical Lie groups \(\dim\mathrm{SO}(n)=n(n-1)/2\),
+\(\dim\mathrm U(n)=n^2\), \(\dim\mathrm{SU}(n)=n^2-1\),
+\(\dim\mathrm{Sp}(n)=n(2n+1)\). Exceptional compact groups have
+dimensions 14, 52, 78, 133, 248 for \(G_2,F_4,E_6,E_7,E_8\). Distinguish
+\(G_2\) as group from its seven-dimensional manifolds, \(E_8\) as group
+from four-dimensional \(E_8\) intersection-form manifold, group from
+representation dimension. Notable dimensions arise from
+\(\mathbb R,\mathbb C,\mathbb H,\mathbb O\), vector cross products in 3
+and 7, octonionic triality, Bott periodicity (period 8 in real
+K-theory), exotic spheres, Cayley plane, Leech lattice and physical
+critical dimensions. Kähler geometry occurs in even real dimension;
+hyperkähler requires divisibility by 4. Siegel upper half-space
+\(\mathfrak H_g\) and Siegel modular variety have complex dimension
+\(g(g+1)/2\).
+
+\subsection{Low-dimensional
+corrections}\label{low-dimensional-corrections}
+
+\begin{itemize}
+\tightlist
+\item
+  In dimensions 0--3 classical topological manifolds (standard
+  hypotheses) admit compatible PL and smooth structures, unique up to
+  suitable equivalence. Radó concerns surfaces, Moise dimension 3.
+  Categories do not become identical (different morphisms).
+\item
+  Dimension 4 separates topological and PL/smooth phenomena (Freedman,
+  Donaldson; nonsmoothable topological \(E_8\) manifold, exotic
+  \(\mathbb R^4\)). In higher dimensions obstruction theory governs PL
+  structures and smoothings. PL manifolds of dimension at most 7 admit
+  smoothings; uniqueness can fail in 7. Milnor's exotic spheres
+  demonstrate nonuniqueness, not nonsmoothability of PL 7-manifolds.
+\item
+  On oriented surfaces conformal and complex structures correspond, and
+  compatible positive area forms yield Kähler data. Symplectic, complex
+  and Kähler categories do not coincide. Compact connected Riemann
+  surfaces correspond by analytification to smooth proper connected
+  algebraic curves over \(\mathbb C\); unrestricted noncompact Riemann
+  surfaces need not be algebraic.
+\item
+  A compact Kähler manifold with appropriate vanishing first Chern class
+  admits Ricci-flat Kähler metrics (Calabi--Yau theorem); conventions
+  vary from \(c_1=0\) to exact \(\mathrm{SU}(n)\) holonomy. Genus-one
+  curves with origins are elliptic curves; flat metrics and elliptic
+  curve structures are distinct data. K3 and complex two-tori admit
+  hyperkähler metrics; an abelian surface is a projective complex torus.
+  Holonomy containment differs from exact holonomy. Hopf surfaces
+  \(S^1\times S^3\) admit no symplectic structure since \(H^2=0\);
+  Kodaira--Thurston admits a complex structure (primary Kodaira surface)
+  and symplectic structure but is not Kähler. Other symplectic manifolds
+  do not admit complex structures. Rigid Calabi--Yau threefold means no
+  complex-structure deformations in usual smooth compact setting
+  (\(h^{2,1}=0\)).
+\item
+  Thurston--Perelman geometrization: after prime and torus
+  decompositions suitable pieces of orientable compact 3-manifolds carry
+  one of
+  \(S^3,\mathbb E^3,\mathbb H^3,S^2\times\mathbb R,\mathbb H^2\times\mathbb R,\widetilde{\mathrm{SL}_2(\mathbb R)},\mathrm{Nil},\mathrm{Sol}\).
+  Not a disjoint partition of all 3-manifolds. The modular unit tangent
+  quotient
+  \(\mathrm{SL}_2(\mathbb Z)\backslash\mathrm{SL}_2(\mathbb R)\) relates
+  to the trefoil complement (central-group convention). Separate knot,
+  ambient, complement dimensions and Dehn surgery.
+\end{itemize}
+
+\section{Quotients, points and the
+triptych}\label{quotients-points-and-the-triptych}
+
+Six territories make the three-wing scaffold richer: classical geometry
+(topology, manifolds, metrics), algebraic and arithmetic geometry
+(schemes, valuations, analytic spaces), higher and categorical geometry
+(groupoids, stacks, topoi, homotopy, derived), noncommutative and
+quantum geometry (operators, spectral triples, symmetry), continuous and
+statistical geometry (ranks, probability, entropy), and motivic and
+absolute geometry (realizations, arithmetic dynamics, shtukas). The
+triptych remains a useful view: left, points with symmetries and
+categorical classifiers; center, classical and algebraic bases; right,
+algebras and spectral data. The six territories overlap all three
+panels. The Langlands/deformation/duality/cohomology/homotopy/physics
+connections traverse them. A panel's membership is a classification
+assertion; placement is a display convention, not intrinsic coordinates.
+
+\subsection{What replaces the point?}\label{what-replaces-the-point}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Framework
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Point or alternative
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Set; topological space & Element; element with neighborhoods \\
+Scheme & Prime ideal, or functorial point \\
+Berkovich space; adic space & Multiplicative seminorm; continuous
+valuation class \\
+Locale & Frame; points may not suffice \\
+Topos & Geometric morphism from a point topos, where available \\
+Groupoid; stack & Object and invertible arrows; test-space objects with
+descent and automorphisms \\
+Higher stack & Objects with higher morphisms \\
+Noncommutative space & States, representations, modules (framework
+dependent) \\
+Continuous geometry & Lattice elements with dimension \\
+Motivic geometry & Cohomological coefficient objects, not literally
+points \\
+Gestalt & Categorified geometry associated to suitable coefficient
+formalisms \\
+\end{longtable}
+
+The implications \(T_2\Rightarrow T_1\Rightarrow T_0\) do not place all
+\(T_0\) or \(T_1\) spaces in the non-Hausdorff part. All Hausdorff
+spaces are sober, but sobriety is a different property, not a rung
+between \(T_0\) and \(T_2\). Sierpiński space is \(T_0\), not \(T_1\);
+infinite cofinite spaces are \(T_1\) but not Hausdorff. Locally
+Hausdorff spaces can fail globally (line with two origins); étalé spaces
+need not be Hausdorff; general foliation leaf spaces need not be locally
+Euclidean. Distinguish proper actions, separated schemes and their
+topological properties. Schemes are sober and \(T_0\);
+positive-dimensional affine spectra are not \(T_1\). Zariski topology on
+closed points of a variety over an algebraically closed field is a
+different space. Zero-dimensional spectra need not be discrete. Finite
+\(T_0\) spaces and finite posets correspond via specialization order
+with a consistent convention. Alexandrov spaces allow arbitrary
+intersections of opens, while Alexandrov metric spaces concern
+curvature. Scott topology and domain theory model partial information.
+Berkovich affinoid spectra are Hausdorff; general analytic spaces need
+separation hypotheses. Adic spectra retain additional valuations.
+
+For irreducible closed \(Z\) of a scheme \(X\), the generic point
+\(\eta\) has \(\overline{\{\eta\}}=Z\). On
+\(\operatorname{Spec}\mathbb Z\) the generic point \((0)\) has residue
+field \(\mathbb Q\) and closed points \((p)\) have residue fields
+\(\mathbb F_p\). Under finite presentation and relevant
+openness/spreading-out hypotheses, properties at the generic fiber hold
+on an open complement of finitely many primes. The arithmetic curve
+analogy informs cohomology, intersection theory and Galois covers; it is
+not identification with a real or complex curve.
+
+For a free proper smooth action, a quotient may be a manifold,
+e.g.~\(\mathbb R/\mathbb Z=S^1\). The scaling action of
+\(\mathbb R^\times\) on \(\mathbb R\) has two orbits and a Sierpiński
+quotient; the origin has stabilizer \(\mathbb R^\times\) whereas a
+nonzero point has trivial stabilizer. Irrational rotation
+\(\mathbb Z\curvearrowright S^1\) gives dense orbits and an indiscrete
+orbit space. An action groupoid \(G\ltimes M\) has objects \(M\) and
+arrows \(G\times M\), retaining stabilizers \(G_x=\{g:g x=x\}\). Its
+quotient stack \([M/G]\) is presented by this groupoid;
+Morita-equivalent groupoids present equivalent stacks. The associated
+groupoid/crossed-product algebra provides a further encoding of relevant
+quotient data, e.g.
+\[A_\alpha=C(S^1)\rtimes_\alpha\mathbb Z,\qquad UV=e^{2\pi i\alpha}VU\]
+(up to conventions). Foliations and Penrose tilings supply other
+groupoid \(C^*\)-algebras. These are typed constructions, not universal
+inverse equivalences. Differential orbifolds and differentiable stacks
+are separate from algebraic Deligne--Mumford and Artin stacks; the
+latter are defined relative to algebraic sites/atlases, and not all are
+nonseparated. Zero-dimensional DM stacks are not all classifying stacks
+of finite groups; there can be multiple components, residue fields,
+nontrivial gerbes and scheme structure.
+
+\section{Langlands universe at every
+level}\label{langlands-universe-at-every-level}
+
+The attached diagram has four worlds: motivic (motives, algebraic
+varieties and cohomological realizations), Galois (Galois/Weil--Deligne
+representations and local systems), automorphic (automorphic
+forms/representations, Hecke eigensystems), and analytic
+(\(L\)-functions, zeta functions, trace formulas). Preserve every
+labeled edge: explicit constructions from automorphic data to
+\(L\)-functions; converse theorems in the reverse direction subject to
+analytic hypotheses; Hasse--Weil \(L\)-functions from motives; étale
+cohomology from motivic to Galois; modularity from Galois to automorphic
+under hypotheses; congruences from automorphic to Galois (not a single
+canonical functor); Shimura varieties bridging the motivic and
+automorphic worlds; functoriality within the automorphic world,
+Tannakian formalism within the motivic world, Schur functors and
+deformation of Galois representations, convolution of \(L\)-function
+data (e.g.~Rankin--Selberg when defined). Each of these is a different
+edge type with scope and status. Shimura varieties are major bridges,
+not universal realizations of all automorphic representations.
+
+\subsection{Expanded arithmetic and geometric
+components}\label{expanded-arithmetic-and-geometric-components}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Component
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Role
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Global function-field shtukas & Drinfeld--Lafforgue geometry and global
+correspondences over function fields \\
+Local \(p\)-adic shtukas & Local Frobenius modifications \\
+Shimura varieties/towers & Arithmetic cohomology and automorphic
+realization \\
+Rapoport--Zink spaces & Local deformation and uniformization \\
+Fargues--Fontaine curve & Geometric base for local theory \\
+Affine Grassmannian & Parameterizes \(G\)-bundle modifications \\
+Geometric Satake & Hecke geometry and dual-group representations \\
+Hecke stacks & Geometric correspondences between bundles \\
+\(\operatorname{Bun}_G\) & Automorphic moduli geometry \\
+\(\operatorname{LocSys}_{\check G}\) & Derived spectral moduli
+geometry \\
+Hitchin fibration & Integrable system and duality \\
+Character varieties & Monodromy and representation geometry \\
+Eigenvarieties & \(p\)-adic automorphic eigensystem families \\
+Galois deformation spaces & Families of arithmetic representations \\
+\(L\)-parameter stacks & Local spectral parameters \\
+Endoscopy & Transfer between groups \\
+Trace formulas & Spectral/geometric comparison \\
+\(p\)-adic \(L\)-functions & Arithmetic interpolation \\
+Periods and regulators & Motivic realizations and special values \\
+Prismatic cohomology & Integral \(p\)-adic realizations and Frobenius \\
+Absolute shtukas & Conjectural synthesis \\
+\end{longtable}
+
+Classical Shimura varieties arise from Shimura data \((G,X)\) with
+Hermitian symmetric domains and levels \(K\subset G(\mathbb A_f)\).
+Complex points have form
+\(G(\mathbb Q)\backslash(X\times G(\mathbb A_f)/K)\); this is not
+identical to an arbitrary adelic quotient. Modular curves
+\(\Gamma\backslash\mathbb H^2\) parameterize elliptic curves with
+appropriate level structure; Siegel modular varieties
+\(\operatorname{Sp}_{2g}(\mathbb Z)\backslash\mathfrak H_g\) use
+symplectic groups (algebraic notation \(\operatorname{Sp}_{2g}\) versus
+compact Lie group \(\operatorname{Sp}(g)\)). Hilbert modular surfaces
+are another bridge. The Shimura--Taniyama--Weil modularity theorem for
+elliptic curves over \(\mathbb Q\) connects geometry, modular forms and
+2D Galois representations. Higher-rank/dimension correspondences do not
+follow merely by increasing the dimension of a variety.
+
+\subsection{Incarnations}\label{incarnations}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Incarnation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Base
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bridge
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Abelian arithmetic & Number fields & Class field theory \\
+Global arithmetic & Number fields & Automorphic and Galois
+representations \\
+Global function-field & Curves over finite fields & Drinfeld--Lafforgue
+shtukas \\
+Local arithmetic & Non-Archimedean local fields & Local Langlands
+correspondence \\
+Local geometric & Fargues--Fontaine curve & Fargues--Scholze program \\
+Global geometric & Smooth algebraic curves & Bundle stacks and local
+systems \\
+Analytic geometric & Curves over local fields & Hecke operators and
+spectral theory \\
+Quantum geometric & Deformed coefficient categories & Quantum geometric
+Langlands \\
+Physical & Gauge theories & Electric-magnetic duality \\
+Absolute & Speculative absolute arithmetic geometry & Shtukas over
+\(\operatorname{Spec}\mathbb Z\) \\
+\end{longtable}
+
+The incarnation lens filters which theorem statements and bases are
+meaningful; it should be one of several lenses, not a replacement for
+other perspectives. The geometric Langlands program is not necessarily
+at infinite dimension. In the characteristic-zero de Rham setting, the
+appropriate categorical statement (including twisting conventions and
+derived local systems) is
+\[\mathrm{DMod}_{1/2}(\operatorname{Bun}_G(X))\simeq
+\operatorname{IndCoh}_{\rm Nilp}(\operatorname{LocSys}_{\check G}(X)).\]
+Nilpotent singular support is essential, not unrestricted
+\(\operatorname{IndCoh}\). The Gaitsgory--Raskin proof series
+establishes the characteristic-zero conjecture in its specified
+settings, not every form of Langlands \cite{glc1,glc5}. Fargues--Scholze
+\cite{fs} constructs local geometric Satake, a spectral action and
+semisimple parameters for irreducible smooth representations in its
+local setting; do not identify it with a blanket equivalence for all
+representations. Distinguish Betti, de Rham, étale, \(\ell\)-adic,
+prismatic and crystalline realizations.
+
+\subsection{Zero-dimensional Langlands: a baseline
+test}\label{zero-dimensional-langlands-a-baseline-test}
+
+Artin motives arise from finite étale varieties and correspond to
+finite-image representations (with the appropriate rational
+coefficients). Rank-one finite characters have a class-field-theoretic
+automorphic version. For \(X=\operatorname{Spec}\mathbb Q(i)\), the
+quadratic Galois group is \(C_2\). The nontrivial character has
+\[\chi_{-4}(p)=
+\begin{cases}1&p\equiv1\pmod4,\\-1&p\equiv3\pmod4,\\0&p=2.\end{cases}\]
+Here 0 at the ramified prime refers to the Dirichlet character, not an
+invertible Frobenius operator. For \(\operatorname{Re}s>1\),
+\[L(s,\chi_{-4})=\sum_{n\ge0}\frac{(-1)^n}{(2n+1)^s}.\] This Dirichlet
+beta function, the quadratic Artin motive, its Galois character and
+corresponding idele class character populate all four worlds at Krull
+dimension zero. The finite covering monodromy of Connes--Consani is a
+particularly useful test \cite{ccknots}. At higher dimensions use
+elliptic curves and their motives rather than equating geometric
+dimension, cohomological degree and representation rank.
+
+\section{Mathematical physics}\label{mathematical-physics}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Theory
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Underlying spaces and structures
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Newtonian mechanics & Configuration spaces, tangent bundles \\
+Hamiltonian mechanics & Cotangent bundles, symplectic and Poisson
+manifolds \\
+Classical field theory & Jet bundles, covariant phase spaces \\
+Thermodynamics & Contact geometry, convex spaces \\
+Statistical mechanics & Probability spaces, Gibbs states, information
+geometry \\
+Special relativity & Minkowski spacetime, Lorentz groups \\
+General relativity & Lorentzian manifolds, spin structures \\
+Electromagnetism & \(U(1)\)-bundles, connections \\
+Yang--Mills & Principal bundles, gauge orbit stacks \\
+Quantum mechanics & Hilbert and projective Hilbert spaces, operator
+algebras \\
+Quantum information & Density-operator spaces, tensor categories \\
+Quantum field theory & Operator algebra nets, configuration spaces,
+factorization algebras \\
+Conformal field theory & Riemann surfaces, vertex operator algebras,
+conformal nets, modular tensor categories \\
+Topological field theory & Bordism categories, higher categories \\
+BV quantization & Derived spaces, shifted symplectic structures \\
+String theory & Worldsheet, target spaces, moduli of curves \\
+Mirror symmetry & Symplectic and algebraic geometry, Fukaya
+categories \\
+M-theory & 11-dimensional Lorentzian geometry, higher gauge fields \\
+Quantum gravity & Model-dependent noncommutative, discrete and
+categorical geometries \\
+Holography & Bulk geometry, boundary theories, operator algebras \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Duality or bridge
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Connects
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Position--momentum Fourier & Representations in position and momentum \\
+Pontryagin & Locally compact abelian groups \\
+Gelfand & Commutative algebras and suitable spaces \\
+Poincaré & Homology and cohomology with orientation hypotheses \\
+Serre & Algebraic/complex cohomology \\
+Verdier & Sheaf categories \\
+Tannakian & Tensor category and affine group scheme \\
+Hodge theory & Forms, topology and harmonic analysis \\
+Koszul & Related algebraic/categorical structures \\
+Mirror symmetry & Symplectic and complex algebraic geometry \\
+T-duality & Related string backgrounds \\
+S-duality & Strong/weak coupling regimes \\
+AdS/CFT & Bulk gravity and boundary conformal theory \\
+Langlands duality & Reductive groups and dual root data \\
+\end{longtable}
+
+Specify domain, inverses and proven cases; physical dualities are not
+unrestricted mathematical equivalences. Kapustin--Witten relate 4D
+\(\mathcal N=4\) supersymmetric Yang--Mills and geometric Langlands by
+twisting, compactification on a Riemann surface and electric-magnetic
+duality \cite{kw}. The 6D \((2,0)\) theory on a torus \(T^2\) motivates
+the duality of gauge groups; exchanging torus cycles is not a proof of
+every Langlands statement.
+
+M-theory's low-energy description is 11D supergravity;
+\(M^{1,3}\times X^7\) with suitable torsion-free \(G_2\) holonomy can
+yield minimal 4D supersymmetry under suitable assumptions. The 3-form
+\(C_3\) is treated with higher differential cohomology and gerbes.
+Compactification on \(\operatorname{Spin}(7)\) 8-manifolds relates to 3D
+models. Calabi--Yau threefolds give 6D internal geometry for certain 10D
+strings; elliptically fibered Calabi--Yau fourfolds arise in F-theory,
+not literal 12D Lorentzian spacetime. Circle reduction relates M-theory
+to type IIA string theory; it does not enforce a Calabi--Yau threefold.
+BFSS matrix model offers a conjectural large-\(N\) description in its
+regime.
+
+AdS/CFT links a \((d+1)\)-dimensional Anti-de Sitter factor to a
+\(d\)-dimensional boundary conformal theory.
+\(\operatorname{AdS}_{d+1}\) is Lorentzian with homogeneous description
+\(\mathrm{SO}(d,2)/\mathrm{SO}(d,1)\) up to covers; its boundary has
+conformal structure. \(\operatorname{AdS}_5\times S^5\) is a 10D
+product, not a constant-negative-curvature 10-manifold. The boundary
+\(\mathcal N=4\) SYM involves gauge bundles, connections, moduli and
+observables. Track base, compactification, field-configuration and state
+dimensions separately. Render compactification, boundary, and proposed
+duality as different edge types.
+
+\subsection{Algebraic quantum field theory and the crossed
+product}\label{algebraic-quantum-field-theory-and-the-crossed-product}
+
+Vertex operator algebras (VOAs) are graded algebraic structures encoding
+chiral fields through vertex operators \(Y(a,z)\) and operator product
+expansions (Virasoro and affine Kac--Moody examples). Haag--Kastler nets
+assign observable \(C^*\)- or von Neumann algebras to regions; conformal
+nets are related to suitable VOAs under extra hypotheses, not a
+universal completion. A \(C^*\)-algebra is norm-complete; a von Neumann
+algebra is weak-operator closed in a representation,
+e.g.~\(\mathcal M=\pi(\mathcal A)''\) for a GNS representation. State
+selection matters. Type I/II/III classify factors, not geometric
+dimensions:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Factor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Property
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathrm I_n,\mathrm I_\infty\) & Minimal projections;
+\(B(\mathcal H)\) with usual trace \\
+\(\mathrm{II}_1\) & No minimal projections; normalized finite faithful
+trace \\
+\(\mathrm{II}_\infty\) & No minimal projections; faithful normal
+semifinite trace with infinite unit trace \\
+\(\mathrm{III}_0,\mathrm{III}_\lambda,\mathrm{III}_1\) & No nonzero
+normal semifinite trace; type subdivision by modular invariants,
+\(0<\lambda<1\) \\
+\end{longtable}
+
+Continuum QFT can produce type III factors without any gravitational
+horizon; ordinary quantum mechanics has type I global operator algebras
+and density operators. The Tomita--Takesaki modular flow \(\sigma^\phi\)
+depends on a faithful normal state or weight. For a type
+\(\mathrm{III}_1\) factor the continuous core
+\(\mathcal M\rtimes_{\sigma^\phi}\mathbb R\) is type
+\(\mathrm{II}_\infty\) under standard hypotheses; Takesaki duality and
+the canonical semifinite trace are mathematically meaningful. Witten,
+Leutheusser--Liu and related work apply these constructions to
+particular large-\(N\) and perturbative gravity settings \cite{witten}.
+Distinguish finite-\(N\) global algebras from local algebras, strict
+\(N=\infty\) limits, ADM energy, \(1/N\) and \(G_N\) corrections. The
+generalized entropy formula
+\(S_{\rm gen}=\operatorname{Area}/(4G_N)+S_{\rm bulk}\) is a physics
+relation in specified regimes, with regularization and possible additive
+constants; it does not define an unconditional trace of area or prove
+emergent horizons for every type III factor. Type \(\mathrm{II}_1\)
+examples in de Sitter static patch/closed-universe proposals are
+likewise model-dependent.
+
+\section{Continuous geometry and arithmetic Gaussian
+geometry}\label{continuous-geometry-and-arithmetic-gaussian-geometry}
+
+Von Neumann's continuous geometry generalizes projective geometry
+through modular lattices and real-valued rank. For a type
+\(\mathrm{II}_1\) factor with trace \(\tau\), a projection \(P\) has
+normalized dimension \(d(P)=\tau(P)\in[0,1]\). Related objects include
+finite-dimensional subspace lattices, measure algebras, statistical
+models, entropy and arithmetic lattice indices. Ordinary von Neumann
+factors have no single geometric dimension.
+
+The project manuscript \cite{gaussian} studies a finite-dimensional
+filtered vector space \(D\) of rank \(r\) with split filtration degrees
+(multiplicities normalized by \(r\)). If their mean is \(\mu\) and
+variance \(\sigma^2>0\), tensor powers encode sums of independent
+variables with this discrete distribution. With descending filtration
+and suitable rounding,
+\[\lim_{n\to\infty}\frac{\dim\operatorname{Fil}^{n\mu+\sqrt n\,a}(D^{\otimes n})}{r^n}
+=\frac{1}{\sqrt{2\pi}\sigma}\int_a^\infty e^{-u^2/(2\sigma^2)}\,du.\]
+For rank two with weights 0 and 1 equally likely the normalized rank
+profile is binomial with mean \(n/2\), variance \(n/4\), and tends after
+centering and scaling to the standard normal. The project note also
+treats simultaneously split filtrations, rank ultraproducts,
+entropy-calibrated blocks and finite entropy-corrected product
+inequalities under hypotheses, plus restrictions by local saturation
+indices. These are numerical/asymptotic realizations, not an increase in
+ordinary geometric dimension. The Ulam.ai reconstruction \cite{ulam}
+records weighted chains of partitions, Shannon entropy, Gaussian
+covariance, rational vector spaces with real rank, local \(\mathbb Z_p\)
+lattices, a global product inequality, reduction modulo \(p\) and
+Frobenius invariance. The reconstruction reports claims from a formal
+source, not proof here of abc, RH for Dedekind zeta functions or Artin
+holomorphy. Full lifting, coherence and uniformity remain research
+obligations.
+
+\section{The adèle class space: crown
+jewel}\label{the-aduxe8le-class-space-crown-jewel}
+
+Distinguish the adèle ring, idèle class group, abelian adèle class
+space, and Riemann sector: \begin{align*}
+\mathbb A_{\mathbb Q}&=\mathbb R\times\mathbb A_f
+ =\mathbb R\times\prod_p'\mathbb Q_p,\quad
+ \mathbb A_f=\widehat{\mathbb Z}\otimes_{\mathbb Z}\mathbb Q,\\
+ C_{\mathbb Q}&=\mathbb Q^\times\backslash\mathbb A_{\mathbb Q}^\times,\\
+ X_{\mathbb Q}^{\rm ab}&=\mathbb Q^\times\backslash\mathbb A_{\mathbb Q},\\
+ X_{\mathbb Q}&=\mathbb Q^\times\backslash\mathbb A_{\mathbb Q}/\widehat{\mathbb Z}^{\times}.
+\end{align*}
+
+Here \(\widehat{\mathbb Z}^\times=\prod_p\mathbb Z_p^\times\);
+conventions may absorb the sign at infinity. The adelic group quotient
+\[\mathcal X_G=[G(\mathbb Q)\backslash G(\mathbb A_{\mathbb Q})/K]\]
+uses both left rational and right level actions, with the precise
+quotient stack defined in a chosen geometric site when appropriate. For
+\(G=\mathrm{GL}_1\), \(G(\mathbb A)=\mathbb A^\times\ne\mathbb A\). For
+trivial level the group quotient is the idèle class group, not the whole
+adèle class space (which includes noninvertible adeles). Higher-rank
+extensions preserving singular strata require an additional
+construction, e.g.~suitable compactifications/monoids, not a mere
+substitution for \(G\). Shimura data impose further conditions, and an
+\(\mathbb R_{>0}^{\times}\) scaling action on arbitrary \(G\) requires
+an explicitly specified action, not a universal Frobenius.
+
+In arithmetic and scaling site geometry \cite{ccscale,ccknots}, the
+prime \(p\) yields a periodic orbit in the Riemann sector
+\[C_p=\mathbb R_{>0}^{\times}/p^{\mathbb Z}\simeq\mathbb R/(\log p)\mathbb Z.\]
+This depends on taking the finite-unit quotient; do not assert that the
+same raw orbit holds in the unquotiented abelian adèle class space.
+Abelian covers of the sector can recover unramified Frobenius monodromy.
+The arithmetic site uses \(\widehat{\mathbb N^\times}\) with the
+appropriate idempotent semiring (e.g.~tropical \(\mathbb Z_{\max}\));
+the scaling site introduces positive real scaling. The Boolean semifield
+\(\mathbb B=\{0,1\}\) and \(\mathbb R_{\max}\) appear in
+characteristic-one algebra, but no unique canonical field below
+\(\mathbb Z\) giving all required properties is established. The
+self-product
+\(\operatorname{Spec}\mathbb Z\times_{\mathbb F_1}\operatorname{Spec}\mathbb Z\)
+is a motivating problem, not a classical scheme fiber product over a
+known field. Arithmetic-site Riemann--Roch results do not establish the
+sought absolute shtuka definition.
+
+\subsection{Period versus monodromy}\label{period-versus-monodromy}
+
+If \(V\) is a coefficient space and \(A_p\) an invertible
+transformation, its mapping torus over \(C_p\) is
+\[ (\mathbb R\times V)/((t+\log p,v)\sim(t,A_pv)).\] With a consistent
+choice of geometric or arithmetic Frobenius and corresponding convention
+for Euler factors, the base period \(\ell_p=\log p\) and the action
+\(A_p=\operatorname{Frob}_p\) on inertia invariants give
+\[L_p(M,s)=\det(1-e^{-s\ell_p}A_p\mid V^{I_p})^{-1}.\] This expression
+presupposes the appropriate coefficient representation,
+inertia/decomposition group and Frobenius; lengths alone cannot specify
+matrix monodromy. Include ramified primes, Weil--Deligne data where
+relevant, Archimedean gamma factors, integral lattices and comparison
+isomorphisms. Abelian covering theory is a concrete proven bridge;
+arbitrary motivic coefficients and nonabelian arithmetic Frobenius need
+a broader geometry.
+
+\subsection{Spectral and dynamical
+comparisons}\label{spectral-and-dynamical-comparisons}
+
+Connes' trace-formula interpretation \cite{connestrace} relates scale
+dynamics, arithmetic explicit formulas, absorption at critical zeros and
+possible off-critical resonances. On additive adelic functions the
+dilation action by a positive real scalar at infinity, with appropriate
+Haar-measure normalization, has illustrative unitary formula
+\(U(\lambda)f(x)=\lambda^{1/2}f(\lambda x)\) at the real coordinate; on
+a suitable domain Stone's theorem gives infinitesimal generator
+\(D=-i(x\,\partial_x+1/2)\) for that direction. This is not by itself a
+self-adjoint operator whose eigenvalues are all nontrivial zeta zeros.
+Distinguish the Berry--Keating \(xp\) analogy, quotient/weighted spaces,
+test functions, explicit formula and trace positivity criterion for RH
+under specified formulation. The continuous space \(L^2(C_{\mathbb Q})\)
+and theta/evaluation map
+\[E(f)(g)=|g|^{1/2}\sum_{q\in\mathbb Q^\times}f(qg)\] motivate comparing
+an image with a spectral quotient; precise topology, weight, domain and
+completion matter. An unweighted naive orthogonal complement should not
+be claimed to realize every zero. Bost--Connes is an arithmetic quantum
+statistical-mechanical \(C^*\)-dynamical system with KMS states and
+modular relations under suitable states; its type \(\mathrm{III}_1\)
+phenomenon must be qualified by representation/temperature. Modular
+time, scaling flow and arithmetic Frobenius are not synonymous.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Setting
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Space
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Spectral structures
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathrm{GL}_1\) & \(X_{\mathbb Q}^{\rm ab}\) and Riemann sector &
+Scaling/dilation, explicit formulas, zeta and \(L\)-functions \\
+\(\mathrm{GL}_2\) & \(\mathrm{SL}_2(\mathbb Z)\backslash\mathbb H^2\) &
+Hyperbolic Laplacian, Maass forms (\(\lambda=1/4+r^2\)), Hecke operators
+with normalization, Satake parameters, Selberg trace formula \\
+General \(G\) & \(G(\mathbb Q)\backslash G(\mathbb A)/K\) & Invariant
+differential/Casimir operators, Hecke algebra \(\mathcal H(G,K)\),
+automorphic representations and \(L\)-parameters \\
+Analytic geometric Langlands & \(\operatorname{Bun}_G(X)\) / suitable
+open loci & Half-densities, integral Hecke operators, quantum Hitchin
+Hamiltonians, opers, spectral questions \\
+\end{longtable}
+
+Selberg's trace formula connects geodesic lengths on a hyperbolic
+quotient with Laplacian spectral data, with parabolic and elliptic
+contributions where appropriate. Weil's explicit formula connects primes
+and zeros; the analogy to closed geodesics is structural, not equality
+of trace formulas at all ranks. Hecke operators may be adjoint under
+inversion and normalizations; do not assert all are commuting
+self-adjoint on arbitrary spaces. Etingof--Frenkel--Kazhdan analytic
+Langlands \cite{efk} studies half-densities (e.g.~very stable bundles in
+suitable settings), integral operators associated with Hecke
+correspondences, commuting quantum Hitchin Hamiltonians and spectral
+predictions involving dual-group opers and reality conditions on
+monodromy. Compactness, normality, completeness and spectral
+identifications are hypotheses/theorems/conjectures in specific regimes,
+not a settled universal spectrum. Baxter \(Q\)-operators and
+quantization of integrable systems are additional related structures,
+not identifications in all ranks. The adèle class geometry connects
+number theory, non-Hausdorff topology, groupoids, topoi, tropical
+geometry, dynamics, class field theory, spectral geometry, crossed
+products, statistical mechanics, knot theory/arithmetic topology,
+Langlands, motives and prospective shtukas. That connectivity, not
+infinite geometric dimension, justifies crowning it.
+
+\section{Towards the absolute arithmetic
+geometry}\label{towards-the-absolute-arithmetic-geometry}
+
+Classical Drinfeld shtukas over a curve over \(\mathbb F_q\) use bundles
+with Frobenius modifications, with legs and bounds; local
+mixed-characteristic shtukas and diamonds in Scholze--Weinstein's and
+Fargues--Scholze's geometry use local \(p\)-adic data, Fargues--Fontaine
+curves and period spaces \cite{sw,fs}. Prismatic cohomology supplies
+another integral Frobenius-bearing framework. Neither the adelic
+quotient nor a continuous scaling flow has been proved to provide the
+absolute Frobenius or glue all local shtukas across infinity. Scholze's
+motivating proposal that motives should be examples of shtukas over
+\(\operatorname{Spec}\mathbb Z\) is a criterion, not a construction.
+
+The \emph{Three Shadows} note \cite{shadows} proposes a \textbf{motivic
+dynamical Gestalt} as a conjectural common refinement, with the
+following provisional specification:
+\[\mathcal X_{\rm abs}=(\mathcal X,\mathcal O_{\mathcal X},\Theta,\mathcal C_{\rm mot},\mathcal L,L_{\mathcal X}).\]
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Component & Intended role \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathcal X\) & Absolute arithmetic base \\
+\(\mathcal O_{\mathcal X}\) & Integral, analytic and period
+structures \\
+\(\Theta\) & Arithmetic rescaling \\
+\(\mathcal C_{\rm mot}\) & Tensor category of motivic coefficients \\
+\(\mathcal L\) & Integral lattices, norms and degrees \\
+\(L_{\mathcal X}\) & Cotangent and differential theory \\
+\end{longtable}
+
+Three prospective shadows are (i) dynamical, the Connes--Consani adèle
+class/scaling geometry and prime periods, covering monodromy and
+spectral data; (ii) motivic, local \(\operatorname{Sht}_{G,\mu}\),
+\(X_{\rm FF}\), period spaces, prismatic and other cohomological
+realizations; (iii) numerical, continuous ranks \(d(S)\in\mathbb R\),
+entropy \(H(\pi)\) and Gaussian fluctuations \(\mathcal N(0,\Sigma)\).
+These are not currently proved realizations of one common object.
+Scholze's Berkovich motives and Gestalt of a six-functor formalism are
+significant examples of categorical reconstruction
+\cite{scholzegest,scholzebm}. The project would test comparisons at
+finite Artin motives (particularly \(\mathbb Q(i)\)), then Tate objects
+and elliptic cohomology; preserve tensor compatibility, inertia and
+Frobenius, integral models and lattice inequalities, and the Archimedean
+realization. A successful definition must localize to the appropriate
+local shtukas at each prime, contain hoped-for motives, give
+independently checkable theorems, and be usable by others. An arithmetic
+flow and tensor-power fluctuation scaling are distinct. Inverse
+Tannakian reconstruction may be a useful strategy subject to its
+hypotheses. No absolute shtuka definition or RH proof is claimed here.
+
+\section{Synthesis and guardrails}\label{synthesis-and-guardrails}
+
+The scaffold is a network projection with switchable dimension systems:
+geometric (real, complex, Krull and relative, analytic), categorical
+(stack, virtual, homotopy grading), spectral and continuous (spectral
+growth, continuous rank, von Neumann dimension), and
+infinite-dimensional (specified model). Keep the three horizontal panels
+and overlap of six territories as choices. The crown is a thematic
+anchor, not an infinity floor. Retain reusable Langlands circuits
+beginning with Artin motives at dimension zero and recur for curves and
+other actual dimension-bearing objects. A user should be able to inspect
+classification from each of the four languages; rotate through functors,
+dualities, correspondences, realizations, limits and equivalences, plus
+Langlands incarnations, invariants and physics. Not every lens applies
+to every entity.
+
+A dimension-specific collapse in object existence is not equality of
+categories. A smooth complex variety is not its Zariski space, and a
+manifold is not its ring of functions. Points may be generalized or
+absent; classifiers have their own dimensions. No absolute geometry,
+general equivalence between the four languages, or universal taxonomy is
+asserted. The next stage classifies classifiers themselves: sets,
+structured sets, categories, groupoids/stacks, higher categories and
+topoi, categorified geometries; the arrows indicate conceptual
+developments rather than an inclusion chain. Each record should carry a
+source, precise hypotheses, mathematical status and review state. The
+companion work plan and coverage ledger establish the process for
+finalizing these records.
+
+\section{References and reading
+foundations}\label{references-and-reading-foundations}
+
+The references are a research starting point; precise theorem, edition
+and section citations will be attached to individual catalogue entries
+in the next stage.
+
+\begin{thebibliography}{99}
+\bibitem{klein} F. Klein, \emph{The Erlangen Program}, 1872.
+\bibitem{cartan} E. Cartan, \emph{Geometry of Riemannian Spaces}.
+\bibitem{bourbaki} N. Bourbaki, \emph{Theory of Sets}.
+\bibitem{maclane} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., 1998.
+\bibitem{ega} A. Grothendieck and J. Dieudonné, \emph{Éléments de géométrie algébrique}, 1960--1967.
+\bibitem{sga4} M. Artin, A. Grothendieck and J.-L. Verdier, \emph{Théorie des topos et cohomologie étale des schémas (SGA 4)}, 1972--1973.
+\bibitem{stacks} The Stacks Project, \url{https://stacks.math.columbia.edu/}.
+\bibitem{johnstone} P. T. Johnstone, \emph{Sketches of an Elephant: A Topos Theory Compendium}, 2002.
+\bibitem{lurie} J. Lurie, \emph{Higher Topos Theory}, 2009.
+\bibitem{vng} J. von Neumann, \emph{Continuous Geometry}, 1960.
+\bibitem{connes} A. Connes, \emph{Noncommutative Geometry}, 1994.
+\bibitem{gromov} M. Gromov, \emph{Metric Structures for Riemannian and Non-Riemannian Spaces}, 1999.
+\bibitem{joyce} D. Joyce, \emph{Compact Manifolds with Special Holonomy}, 2000.
+\bibitem{hitchin} N. Hitchin, The self-duality equations on a Riemann surface, \emph{Proc. London Math. Soc.} 55 (1987), 59--126.
+\bibitem{dm} P. Deligne and J. S. Milne, Tannakian Categories, in \emph{Hodge Cycles, Motives, and Shimura Varieties}, LNM 900, 1982.
+\bibitem{kw} A. Kapustin and E. Witten, Electric-Magnetic Duality and the Geometric Langlands Program, \url{https://arxiv.org/abs/hep-th/0604151}.
+\bibitem{sw} P. Scholze and J. Weinstein, \emph{Berkeley Lectures on p-adic Geometry}, 2020.
+\bibitem{fs} L. Fargues and P. Scholze, Geometrization of the Local Langlands Correspondence, \url{https://arxiv.org/abs/2102.13459}.
+\bibitem{glc1} D. Gaitsgory and S. Raskin, Proof of the geometric Langlands conjecture I: construction of the functor, \url{https://arxiv.org/abs/2405.03599}.
+\bibitem{glc5} D. Gaitsgory and S. Raskin, Proof of the geometric Langlands conjecture V: the multiplicity one theorem, \url{https://arxiv.org/abs/2409.09856}.
+\bibitem{efk} P. Etingof, E. Frenkel and D. Kazhdan, An analytic version of the Langlands correspondence for complex curves, \url{https://arxiv.org/abs/1908.09677}.
+\bibitem{ccscale} A. Connes and C. Consani, Geometry of the Scaling Site, \url{https://arxiv.org/abs/1603.03191}.
+\bibitem{ccknots} A. Connes and C. Consani, Knots, Primes and Class Field Theory, \url{https://arxiv.org/abs/2501.06560}.
+\bibitem{connestrace} A. Connes, Trace formula in noncommutative geometry and the zeros of the Riemann zeta function, \url{https://arxiv.org/abs/math/9811068}.
+\bibitem{scholzegest} P. Scholze, Geometry and Higher Category Theory (lecture notes), \url{https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf}.
+\bibitem{scholzebm} P. Scholze, Berkovich Motives, \url{https://people.mpim-bonn.mpg.de/scholze/BerkovichMotives.pdf}.
+\bibitem{witten} E. Witten, Gravity and the Crossed Product, \url{https://arxiv.org/abs/2112.12828}.
+\bibitem{ulam} Ulam.ai, \emph{Shtukas over Spec Z: Definition, Calculus and Use}, project source note (reconstruction of the Alpoëge--Anonymous--Claude Lean development; not independently verified here).
+\bibitem{gaussian} Spec(Z) over F1 Project, \emph{Deriving Arithmetic Gaussian Geometry from the Asymptotic Tensor Geometry of Motivic Shtukas}, project source note.
+\bibitem{shadows} Spec(Z) over F1 Project, \emph{Three Shadows of Absolute Arithmetic Geometry: Towards a Motivic Dynamical Gestalt}, project source note.
+\bibitem{space} Spec(Z) over F1 Project, \emph{Space is the Place}, initial Markdown notes and accompanying Langlands universe diagram, December 2026.
+\end{thebibliography}
+
+\end{document}

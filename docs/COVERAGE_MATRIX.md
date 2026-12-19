@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 158 rows linked to draft records, 637 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 185 rows linked to draft records, 610 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. Together these are 147 records with 269 assignments across 148 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. Together these are 170 records with 313 assignments across 171 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -169,30 +169,36 @@ Finalized: 0 / 9.
 
 ## Smooth and generalized differential
 
+**O04** · [Manifolds and branching](OBJECTS_04_MANIFOLDS.md) · [Generalized smooth models](OBJECTS_04_SMOOTH.md) · [Orbifolds and foliations](OBJECTS_04_FOLIATIONS.md) · [Bundles and connections](OBJECTS_04_BUNDLES.md)
+
+All 22 mentions have draft models. O04-006 separates a branching spacetime (L06) from topology change through a smooth cobordism (L23). L05 models a stratified branching space. Further definitions of branched manifolds remain open. Q01-006 retains B01 and gains the principal bundle model. Q01-012 covers flat Betti data only. Q08-001, Q08-002, Q08-008 and Q08-009 link the underlying geometry. Dynamics, gauge stacks and field equations remain outside this pass.
+
+**Reading paths.** Compare L07 → L08 → L07 on the curve-generated plane to test whether scalar functions recover all plots. Compare L13 and L16 to see which symmetries and return maps are lost on passing to a quotient. Follow L03 → L19 → L20 for the change of variance between derivatives and pullback of covectors.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O04-001 | Topological manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-002 | PL manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-003 | smooth $C^\infty$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-004 | non-Hausdorff manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-005 | branching spaces/manifolds (distinguish definitions) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-006 | branching spacetimes and topology change | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-007 | diffeological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-008 | differential spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-009 | differentiable spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-010 | supermanifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-011 | graded manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-012 | Q-manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-013 | orbifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-014 | foliations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-015 | leaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-016 | Reeb foliation of $S^3$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-017 | fiber bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-018 | principal bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-019 | tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-020 | cotangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-021 | Möbius strips | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O04-022 | connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O04-001 | Topological manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L01](OBJECTS_04_MANIFOLDS.md#l01) 57N16 54D10 | Not assessed |
+| O04-002 | PL manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L02](OBJECTS_04_MANIFOLDS.md#l02) 57Q25 57Q15 | Not assessed |
+| O04-003 | smooth $C^\infty$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L03](OBJECTS_04_MANIFOLDS.md#l03) 58A05 58C25 | Not assessed |
+| O04-004 | non-Hausdorff manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L04](OBJECTS_04_MANIFOLDS.md#l04) 54D10 58A05 | Not assessed |
+| O04-005 | branching spaces/manifolds (distinguish definitions) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L05](OBJECTS_04_MANIFOLDS.md#l05) 57P05 58A35 | Not assessed |
+| O04-006 | branching spacetimes and topology change | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L06](OBJECTS_04_MANIFOLDS.md#l06) 53C50 54D10 · [L23](OBJECTS_04_MANIFOLDS.md#l23) 57R70 57Z05 | Not assessed |
+| O04-007 | diffeological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L07](OBJECTS_04_SMOOTH.md#l07) 58A40 18F20 | Not assessed |
+| O04-008 | differential spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L08](OBJECTS_04_SMOOTH.md#l08) 58A40 | Not assessed |
+| O04-009 | differentiable spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L09](OBJECTS_04_SMOOTH.md#l09) 58A40 18F20 | Not assessed |
+| O04-010 | supermanifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L10](OBJECTS_04_SMOOTH.md#l10) 58A50 | Not assessed |
+| O04-011 | graded manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L11](OBJECTS_04_SMOOTH.md#l11) 58A50 58C50 | Not assessed |
+| O04-012 | Q-manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L12](OBJECTS_04_SMOOTH.md#l12) 58A50 58A12 | Not assessed |
+| O04-013 | orbifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L13](OBJECTS_04_FOLIATIONS.md#l13) 57R18 58H05 | Not assessed |
+| O04-014 | foliations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L14](OBJECTS_04_FOLIATIONS.md#l14) 57R30 53C12 | Not assessed |
+| O04-015 | leaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L15](OBJECTS_04_FOLIATIONS.md#l15) 57R30 57N35 | Not assessed |
+| O04-016 | Reeb foliation of $S^3$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L16](OBJECTS_04_FOLIATIONS.md#l16) 57R30 57K30 | Not assessed |
+| O04-017 | fiber bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L17](OBJECTS_04_BUNDLES.md#l17) 55R10 55R15 | Not assessed |
+| O04-018 | principal bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 | Not assessed |
+| O04-019 | tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L19](OBJECTS_04_BUNDLES.md#l19) 58A32 57R22 | Not assessed |
+| O04-020 | cotangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 | Not assessed |
+| O04-021 | Möbius strips | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L21](OBJECTS_04_BUNDLES.md#l21) 57R22 57R20 | Not assessed |
+| O04-022 | connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
 
 Finalized: 0 / 22.
 
@@ -590,13 +596,13 @@ Finalized: 0 / 10.
 | Q01-003 | Rank-$n$ complex vector bundles — $BU(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-005 | Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 | Not assessed |
+| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 · [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 | Not assessed |
 | Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 · [D03](OBJECTS_03_INVARIANTS.md#d03) 55N10 55N45 | Not assessed |
 | Q01-008 | Smooth proper genus-$g$ curves — $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E04](DIMENSIONS.md) 14D23 14H52 | Not assessed |
 | Q01-010 | Principally polarized abelian varieties — $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-011 | Line bundles — Picard schemes/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-012 | Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q01-012 | Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
 | Q01-013 | Higgs bundles — Hitchin moduli, stability and degree specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-014 | Closed subschemes of fixed projective family — Hilbert schemes, chosen Hilbert polynomial | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-015 | Shtukas — Moduli stacks of shtukas, base/group/legs/bounds specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -738,15 +744,15 @@ Finalized: 0 / 10.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| Q08-001 | Newtonian mechanics — Configuration spaces, tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-002 | Hamiltonian mechanics — Cotangent bundles, symplectic and Poisson manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-001 | Newtonian mechanics — Configuration spaces, tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L19](OBJECTS_04_BUNDLES.md#l19) 58A32 57R22 | Not assessed |
+| Q08-002 | Hamiltonian mechanics — Cotangent bundles, symplectic and Poisson manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 | Not assessed |
 | Q08-003 | Classical field theory — Jet bundles, covariant phase spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-004 | Thermodynamics — Contact geometry, convex spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-005 | Statistical mechanics — Probability spaces, Gibbs states, information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-006 | Special relativity — Minkowski spacetime, Lorentz groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-007 | General relativity — Lorentzian manifolds, spin structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-008 | Electromagnetism — $U(1)$-bundles, connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-009 | Yang--Mills — Principal bundles, gauge orbit stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-008 | Electromagnetism — $U(1)$-bundles, connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
+| Q08-009 | Yang--Mills — Principal bundles, gauge orbit stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
 | Q08-010 | Quantum mechanics — Hilbert and projective Hilbert spaces, operator algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-011 | Quantum information — Density-operator spaces, tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-012 | Quantum field theory — Operator algebra nets, configuration spaces, factorization algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

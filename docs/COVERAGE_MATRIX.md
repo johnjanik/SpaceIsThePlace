@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 249 rows linked to draft records, 546 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 289 rows linked to draft records, 506 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. Together these are 216 records with 403 assignments across 210 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. Together these are 244 records with 459 assignments across 225 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -287,33 +287,39 @@ Finalized: 0 / 11.
 
 ## Differential structures
 
+**O08** · [Complex charts and forms](OBJECTS_08_INTEGRABILITY.md) · [Hermitian structures](OBJECTS_08_HERMITIAN.md) · [Cones and holonomy](OBJECTS_08_HOLONOMY.md) · [Poisson geometry](OBJECTS_08_POISSON.md) · [Generalized geometry](OBJECTS_08_GENERALIZED.md)
+
+All 25 mentions have draft coverage. O08-002 separates complex and real analytic charts. O08-016 retains H02 and H04 alongside the form tests N16 and N27. O08-024 separates generalized complex and generalized Kähler data. N11 permits proper holonomy containment. N13 uses real dimension at least eight. N23 uses the untwisted exact model and N25 a local seven-dimensional splitting.
+
+**Reading paths.** Follow N01 → N02 and N04 → N05 to test integrability and closure. N07 → N08 requires both. Compare N09 → N10 with N13 to distinguish a parallel triple from a parallel span. Compare N17 → N18 → N23 for the graph of a Poisson bivector. The Q04 and Q08 links cover individual geometric aspects only. Quantization, field theories and exceptional gauge patching remain separate tasks.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O08-001 | Almost complex | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-002 | complex and real analytic manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-003 | Riemann surfaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-004 | almost symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-005 | symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-006 | contact | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-007 | almost Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-008 | Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-009 | almost hyper-Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-010 | hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-011 | Calabi--Yau | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-012 | nearly Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-013 | quaternionic-Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-014 | Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-015 | 3-Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [H04](DIMENSIONS.md) 53C29 | Not assessed |
-| O08-017 | Poisson | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-018 | Dirac | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-019 | Jacobi manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-020 | symplectic groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-021 | coadjoint orbits | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-022 | Lie algebroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-023 | Courant algebroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-024 | generalized complex and generalized Kähler manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-025 | exceptional generalized geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O08-001 | Almost complex | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 | Not assessed |
+| O08-002 | complex and real analytic manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 · [N26](OBJECTS_08_INTEGRABILITY.md#n26) 58A07 32C05 | Not assessed |
+| O08-003 | Riemann surfaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 | Not assessed |
+| O08-004 | almost symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 | Not assessed |
+| O08-005 | symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 | Not assessed |
+| O08-006 | contact | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N06](OBJECTS_08_INTEGRABILITY.md#n06) 53D10 53D05 | Not assessed |
+| O08-007 | almost Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 | Not assessed |
+| O08-008 | Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 | Not assessed |
+| O08-009 | almost hyper-Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 | Not assessed |
+| O08-010 | hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
+| O08-011 | Calabi--Yau | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
+| O08-012 | nearly Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 | Not assessed |
+| O08-013 | quaternionic-Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
+| O08-014 | Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N14](OBJECTS_08_HOLONOMY.md#n14) 53C25 53D10 | Not assessed |
+| O08-015 | 3-Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N15](OBJECTS_08_HOLONOMY.md#n15) 53C25 53C26 | Not assessed |
+| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [H04](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
+| O08-017 | Poisson | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N17](OBJECTS_08_POISSON.md#n17) 53D17 17B63 | Not assessed |
+| O08-018 | Dirac | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N18](OBJECTS_08_POISSON.md#n18) 53D17 53D18 | Not assessed |
+| O08-019 | Jacobi manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N19](OBJECTS_08_POISSON.md#n19) 53D17 53D10 | Not assessed |
+| O08-020 | symplectic groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N20](OBJECTS_08_POISSON.md#n20) 53D17 58H05 | Not assessed |
+| O08-021 | coadjoint orbits | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N21](OBJECTS_08_POISSON.md#n21) 53D20 53D05 | Not assessed |
+| O08-022 | Lie algebroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N22](OBJECTS_08_POISSON.md#n22) 53D17 58H05 | Not assessed |
+| O08-023 | Courant algebroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N23](OBJECTS_08_GENERALIZED.md#n23) 53D18 53D17 | Not assessed |
+| O08-024 | generalized complex and generalized Kähler manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N24](OBJECTS_08_GENERALIZED.md#n24) 53D18 32Q60 · [N28](OBJECTS_08_GENERALIZED.md#n28) 53D18 32Q15 | Not assessed |
+| O08-025 | exceptional generalized geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N25](OBJECTS_08_GENERALIZED.md#n25) 53D18 83E50 | Not assessed |
 
 Finalized: 0 / 25.
 
@@ -636,13 +642,13 @@ Finalized: 0 / 15.
 | Q02-001 | $\mathrm{GL}^+(n,\mathbb R)$ — Orientation — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q02-002 | $\mathrm O(n)$ — Riemannian metric — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 | Not assessed |
 | Q02-003 | $\mathrm O(p,q)$ — Pseudo-Riemannian — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G11](OBJECTS_05_TENSORS.md#g11) 53B30 53C50 | Not assessed |
-| Q02-004 | $\mathrm{GL}(m,\mathbb C)$ — Almost complex — Nijenhuis tensor zero | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-005 | $\mathrm{Sp}(2m,\mathbb R)$ — Almost symplectic — $d\omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-006 | $\mathrm U(m)$ — Almost Hermitian — Kähler integrability | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-007 | $\mathrm{SU}(m)$ — Special unitary — Torsion-free for holonomy in $\mathrm{SU}(m)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-008 | $\mathrm{Sp}(m)$ — Almost hyper-Hermitian — Torsion-free for hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 | Not assessed |
-| Q02-010 | $\operatorname{Spin}(7)$ — Admissible four-form $\Omega$ — $d\Omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q02-004 | $\mathrm{GL}(m,\mathbb C)$ — Almost complex — Nijenhuis tensor zero | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 · [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 | Not assessed |
+| Q02-005 | $\mathrm{Sp}(2m,\mathbb R)$ — Almost symplectic — $d\omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 | Not assessed |
+| Q02-006 | $\mathrm U(m)$ — Almost Hermitian — Kähler integrability | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 · [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 | Not assessed |
+| Q02-007 | $\mathrm{SU}(m)$ — Special unitary — Torsion-free for holonomy in $\mathrm{SU}(m)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
+| Q02-008 | $\mathrm{Sp}(m)$ — Almost hyper-Hermitian — Torsion-free for hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 · [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
+| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
+| Q02-010 | $\operatorname{Spin}(7)$ — Admissible four-form $\Omega$ — $d\Omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
 
 Finalized: 0 / 10.
 
@@ -675,17 +681,17 @@ Finalized: 0 / 15.
 | Q04-001 | Negative — No nonempty ordinary negative-dimensional manifolds — $BG$, derived/graded NC algebras, negative virtual dimensions (distinct grading) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-002 | 0 — Points, finite/discrete sets, Cantor (covering dim. 0), Sierpiński (finite space) — $\operatorname{Spec}k$, Artinian schemes with nilpotents, finite étale schemes, $B\Gamma$, Artin motives, matrix algebras (finite spectral models if specified) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F03](FOUNDATIONS.md) 14F20 11R32 · [M01](ARITHMETIC.md) 11R11 14F20 | Not assessed |
 | Q04-003 | 1 — $\mathbb R$, $S^1=\mathrm U(1)$, trefoil knot as embedded circle, graphs, trees — $\operatorname{Spec}\mathbb Z$ and algebraic curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles $[S^1/\mathbb Z_n]$, $C(S^1)\rtimes\mathbb Z_n$, Toeplitz algebra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E02](DIMENSIONS.md) 14H52 | Not assessed |
+| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E02](DIMENSIONS.md) 14H52 · [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 | Not assessed |
 | Q04-005 | 3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-007 | 5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 | Not assessed |
-| Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 | Not assessed |
+| Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
+| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
 | Q04-011 | 9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-012 | 10 — Superstring target dimension, $\mathrm{AdS}_5\times S^5$, $\mathrm{Sp}(2)$ — Complex algebraic fivefolds under smooth complex realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-013 | 11 — M-theory spacetime — Higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-014 | 12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-014 | 12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
 | Q04-015 | 14 — Compact $G_2$ Lie group — Exceptional algebraic group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 | Not assessed |
 | Q04-016 | 16 — Cayley/octonionic projective plane $\mathbb{OP}^2$ — Exceptional homogeneous varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-017 | 24 — Leech lattice ambient geometry — Niemeier lattices and associated moduli | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -765,7 +771,7 @@ Finalized: 0 / 10.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | Q08-001 | Newtonian mechanics — Configuration spaces, tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L19](OBJECTS_04_BUNDLES.md#l19) 58A32 57R22 | Not assessed |
-| Q08-002 | Hamiltonian mechanics — Cotangent bundles, symplectic and Poisson manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 | Not assessed |
+| Q08-002 | Hamiltonian mechanics — Cotangent bundles, symplectic and Poisson manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [N17](OBJECTS_08_POISSON.md#n17) 53D17 17B63 | Not assessed |
 | Q08-003 | Classical field theory — Jet bundles, covariant phase spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-004 | Thermodynamics — Contact geometry, convex spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-005 | Statistical mechanics — Probability spaces, Gibbs states, information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I07](OBJECTS_06_INFORMATION.md#i07) 62B11 62B10 · [I12](OBJECTS_06_STATES.md#i12) 82B05 94A17 · [I14](OBJECTS_06_STATES.md#i14) 82B10 46L55 | Not assessed |
@@ -776,12 +782,12 @@ Finalized: 0 / 10.
 | Q08-010 | Quantum mechanics — Hilbert and projective Hilbert spaces, operator algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-011 | Quantum information — Density-operator spaces, tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-012 | Quantum field theory — Operator algebra nets, configuration spaces, factorization algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-013 | Conformal field theory — Riemann surfaces, vertex operator algebras, conformal nets, modular tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-013 | Conformal field theory — Riemann surfaces, vertex operator algebras, conformal nets, modular tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 | Not assessed |
 | Q08-014 | Topological field theory — Bordism categories, higher categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-015 | BV quantization — Derived spaces, shifted symplectic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-016 | String theory — Worldsheet, target spaces, moduli of curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-017 | Mirror symmetry — Symplectic and algebraic geometry, Fukaya categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-018 | M-theory — 11-dimensional Lorentzian geometry, higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-018 | M-theory — 11-dimensional Lorentzian geometry, higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N25](OBJECTS_08_GENERALIZED.md#n25) 53D18 83E50 | Not assessed |
 | Q08-019 | Quantum gravity — Model-dependent noncommutative, discrete and categorical geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-020 | Holography — Bulk geometry, boundary theories, operator algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-021 | Position--momentum Fourier — Representations in position and momentum | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1035,18 +1041,18 @@ Finalized: 0 / 17.
 | X08-035 | primary Kodaira surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-036 | K3 surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-037 | abelian surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-038 | Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-038 | Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
 | X08-039 | rigid Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-040 | quintic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-040 | quintic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
+| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
+| X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
 | X08-043 | Berger space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 | Not assessed |
-| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 | Not assessed |
+| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
+| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
 | X08-046 | Leech lattice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-047 | Niemeier lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-048 | Cayley projective plane | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-049 | quaternionic projective space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-049 | quaternionic projective space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
 | X08-050 | Bott periodicity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-051 | triality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-052 | real complex quaternion octonion division algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

@@ -1,4 +1,4 @@
-"""Check M1 Markdown registers and their reverse links. Requires Poppler."""
+"""Check family and M1 Markdown registers and their reverse links. Requires Poppler."""
 from collections import defaultdict
 from pathlib import Path
 import re
@@ -29,6 +29,32 @@ for name in ('FOUNDATIONS', 'DIMENSIONS', 'ARITHMETIC'):
         assignments += len(tags.split())
 
 ledger = (docs / 'COVERAGE_MATRIX.md').read_text()
+family_names = {}
+for first in (1, 16, 31):
+    name = f'FAMILIES_{first:02}_{first+14:02}'
+    parts = (docs / (name + '.md')).read_text().split('\n## ')[1:]
+    if len(parts) != 15:
+        raise ValueError((name, 'expected 15 family sections'))
+    for number, part in enumerate(parts, first):
+        key = f'T{number:02}'
+        match = re.match(rf'{key}\n\n\*\*(.+?)\*\* · MSC2020 (.+)\n', part)
+        if not match or key in records:
+            raise ValueError((name, key, 'missing, duplicate or out of order'))
+        title, tags = match.groups()
+        values = tags.split()
+        if not values or len(values) != len(set(values)) or not set(values) <= codes:
+            raise ValueError((key, tags, set(values) - codes))
+        principles = re.findall(r'^\| (\w+) \| [^|\n]+ \|$', part, re.M)
+        if principles != ['Principle', 'Structure', 'Symmetry', 'Dimension', 'Classification', 'Realization']:
+            raise ValueError((key, principles))
+        if re.findall(r'\*\*(G|T|Cn|Sch)\*\* [^\s*]', part) != ['G', 'T', 'Cn', 'Sch']:
+            raise ValueError((key, 'language assessment missing'))
+        family_names[key] = title
+        records.add(key)
+        used.update(values)
+        assignments += len(values)
+        links[key].append(f'[{key}]({name}.md#{key.lower()}) {tags}')
+
 seen = set()
 for line in ledger.splitlines():
     if not re.match(r'^\| [TOQX]\d', line):
@@ -36,12 +62,14 @@ for line in ledger.splitlines():
     row = line.split('|')[1].strip()
     if row in seen:
         raise ValueError(row)
+    if row in family_names and line.split('|')[2].strip().split(' — ')[0] != family_names[row]:
+        raise ValueError((row, 'family title mismatch'))
     seen.add(row)
     if row in links:
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif '](FOUNDATIONS.md)' in line or '](DIMENSIONS.md)' in line or '](ARITHMETIC.md)' in line:
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

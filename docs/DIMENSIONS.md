@@ -12,7 +12,7 @@
 | B03 | X08-006 | 14D23 14D20 | BGL₂ over k, instance of B02 | Frame changes GL₂ | Stack −4 | Rank-two bundles with isomorphisms | Frame torsor and associated bundle are inverse constructions |
 | B04 | X08-009 O17-012 Q06-009 | 14D20 14D23 | Bun_GL₂ on smooth projective geometrically connected curve X/k of genus g | Aut(E) at bundle E | Stack 4(g−1) | Rank-two bundles on X×T in families over T | Mapping stack from X to B03 |
 
-| **Check.** GL₂ is open in affine four-space. On the curve, deformations and infinitesimal automorphisms contribute h¹(End E)−h⁰(End E). There is no H² obstruction. Riemann–Roch gives −χ=4(g−1) since End E has degree zero. At genus one dimension zero still allows scalar automorphisms. See [The stacks Bunₙ and Hecke](https://math.berkeley.edu/ | fengt/2Stacks.pdf). |
+**Check.** GL₂ is open in affine four-space. On the curve, deformations and infinitesimal automorphisms contribute h¹(End E)−h⁰(End E). There is no H² obstruction. Riemann–Roch gives −χ=4(g−1) since End E has degree zero. At genus one dimension zero still allows scalar automorphisms. See [The stacks Bunₙ and Hecke](https://math.berkeley.edu/~fengt/2Stacks.pdf).
 
 **G** torsor groupoids glue by descent. **T** the forgetful fiber functor on finite-dimensional algebraic representations of GL₂ recovers GL₂ by tensor automorphisms. **Cn** no analytic completion chosen for these algebraic stacks. **Sch** pullback along the universal evaluation X×B04 → B03 is a candidate operation, with coefficient formalism pending.
 

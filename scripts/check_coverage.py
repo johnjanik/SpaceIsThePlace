@@ -80,6 +80,10 @@ models.update({'W14': 'O11-007', 'W15': 'O11-008', 'W16': 'O11-009',
 models.update({f'U{n:02}': f'O12-{n:03}' for n in range(1, 17)})
 models.update({'U17': 'O12-001', 'U18': 'O12-015', 'U19': 'O12-007',
                'U20': 'O12-016', 'U21': 'O12-006'})
+models.update({f'Z{n:02}': f'O13-{n:03}' for n in range(1, 13)})
+models.update({'Z13': 'O13-001', 'Z14': 'O13-003', 'Z15': 'O13-006',
+               'Z16': 'O13-011', 'Z17': 'O13-012', 'Z18': 'O13-012',
+               'Z19': 'O13-010', 'Z20': 'O13-012'})
 models['N26'] = 'O08-002'
 models['N27'] = 'O08-016'
 models['N28'] = 'O08-024'
@@ -90,6 +94,19 @@ models['G19'] = 'O05-015'
 models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
 additional_rows = {
+    'Z01': ['O08-002'],
+    'Z13': ['O08-002', 'Q04-002'],
+    'Z14': ['Q05-003'],
+    'Z05': ['Q05-003'],
+    'Z08': ['O15-015'],
+    'Z09': ['O15-007', 'Q05-006'],
+    'Z10': ['Q05-006'],
+    'Z19': ['Q06-009', 'Q07-005'],
+    'Z11': ['Q08-028', 'Q01-010', 'Q01-009', 'O18-002', 'Q04-004'],
+    'Z12': ['Q06-005', 'Q07-005', 'X10-029'],
+    'Z17': ['Q06-005', 'X10-029'],
+    'Z18': ['Q06-006', 'Q06-008', 'O18-008', 'O18-009'],
+    'Z20': ['Q06-002', 'Q01-015', 'X10-027', 'O18-010'],
     'U02': ['Q04-005'],
     'U04': ['X08-005'],
     'U06': ['O04-013', 'O18-002', 'O18-003', 'Q04-004', 'Q10-002'],
@@ -184,7 +201,7 @@ for path in sorted(docs.glob('OBJECTS_[0-9][0-9]_*.md')):
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'([KPDLGIJNVYWU]\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([KPDLGIJNVYWUZ]\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()

@@ -1,16 +1,16 @@
-# Mathematical taxonomy coverage matrix — master families and pilots
+# Mathematical taxonomy coverage matrix — families, pilots and object reviews
 
 **Baseline:** 19 December 2026. Source: [SpaceIsThePlace.tex](SpaceIsThePlace.tex); process: [WORK_PLAN.md](WORK_PLAN.md).
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 105 rows linked to draft records, 690 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 125 rows linked to draft records, 670 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. Together these are 93 records with 167 assignments across 103 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. Together these are 114 records with 205 assignments across 124 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -79,29 +79,33 @@ Finalized: 0 / 45.
 
 ## Sets, incidence and orders
 
+**O01** · [Sets and graphs](OBJECTS_01_SETS.md) · [Cellular models](OBJECTS_01_CELLS.md) · [Incidence and fans](OBJECTS_01_INCIDENCE.md) · [Orders and lattices](OBJECTS_01_ORDER.md)
+
+All 21 mentions have draft models. This adds 20 newly linked rows because F01 already covered nonempty finite sets. K02 includes the empty set. These labels describe model scope and do not resolve all meanings of “point”, “graph” or “domain”.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O01-001 | Sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-002 | finite sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F01](FOUNDATIONS.md) 03E20 | Not assessed |
-| O01-003 | discrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-004 | points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-005 | graphs | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-006 | abstract simplicial complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-007 | simplicial sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-008 | cubical sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-009 | CW complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-010 | posets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-011 | matroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-012 | quivers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-013 | incidence geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-014 | Coxeter complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-015 | chamber systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-016 | fans of cones | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-017 | Boolean algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-018 | Heyting algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-019 | modular lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-020 | domains | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O01-001 | Sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K01](OBJECTS_01_SETS.md#k01) 18B05 03E20 | Not assessed |
+| O01-002 | finite sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F01](FOUNDATIONS.md) 03E20 · [K02](OBJECTS_01_SETS.md#k02) 18B05 03E20 | Not assessed |
+| O01-003 | discrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K03](OBJECTS_01_SETS.md#k03) 54A05 54F45 | Not assessed |
+| O01-004 | points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K04](OBJECTS_01_SETS.md#k04) 54A05 18B05 | Not assessed |
+| O01-005 | graphs | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K05](OBJECTS_01_SETS.md#k05) 05C60 05C50 | Not assessed |
+| O01-006 | abstract simplicial complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K06](OBJECTS_01_CELLS.md#k06) 05E45 55U10 | Not assessed |
+| O01-007 | simplicial sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K07](OBJECTS_01_CELLS.md#k07) 18N50 55U10 | Not assessed |
+| O01-008 | cubical sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K08](OBJECTS_01_CELLS.md#k08) 55U35 18F20 | Not assessed |
+| O01-009 | CW complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K09](OBJECTS_01_CELLS.md#k09) 57Q05 55P15 | Not assessed |
+| O01-010 | posets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K10](OBJECTS_01_INCIDENCE.md#k10) 06A06 18B35 | Not assessed |
+| O01-011 | matroids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K11](OBJECTS_01_INCIDENCE.md#k11) 05B35 | Not assessed |
+| O01-012 | quivers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K12](OBJECTS_01_INCIDENCE.md#k12) 18A10 16G20 | Not assessed |
+| O01-013 | incidence geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K13](OBJECTS_01_INCIDENCE.md#k13) 51E30 05B30 | Not assessed |
+| O01-014 | Coxeter complexes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K14](OBJECTS_01_INCIDENCE.md#k14) 51E24 20F55 | Not assessed |
+| O01-015 | chamber systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K15](OBJECTS_01_INCIDENCE.md#k15) 51E24 | Not assessed |
+| O01-016 | fans of cones | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K16](OBJECTS_01_INCIDENCE.md#k16) 14M25 | Not assessed |
+| O01-017 | Boolean algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K17](OBJECTS_01_ORDER.md#k17) 06E05 06E15 | Not assessed |
+| O01-018 | Heyting algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K18](OBJECTS_01_ORDER.md#k18) 06D20 03G25 | Not assessed |
+| O01-019 | modular lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K19](OBJECTS_01_ORDER.md#k19) 06C05 | Not assessed |
+| O01-020 | domains | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K20](OBJECTS_01_ORDER.md#k20) 06B35 68Q55 | Not assessed |
+| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K21](OBJECTS_01_ORDER.md#k21) 06C20 46L10 | Not assessed |
 
 Finalized: 0 / 21.
 

@@ -1,10 +1,16 @@
-# Mathematical taxonomy coverage matrix — initial intake
+# Mathematical taxonomy coverage matrix — pilot review
 
 **Baseline:** 19 December 2026. Source: [SpaceIsThePlace.tex](SpaceIsThePlace.tex); process: [WORK_PLAN.md](WORK_PLAN.md).
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. The ID is stable for this ledger, not yet a canonical ontology ID. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, all unreviewed. Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 60 rows linked to draft records, 735 still at intake.
+
+[Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
+
+The eight M1 cases have 48 draft records with 82 MSC2020 assignments across 38 distinct codes. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+
+Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
 | Mark | Meaning |
 |---|---|
@@ -74,7 +80,7 @@ Finalized: 0 / 45.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O01-001 | Sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O01-002 | finite sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O01-002 | finite sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F01](FOUNDATIONS.md) 03E20 | Not assessed |
 | O01-003 | discrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O01-004 | points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O01-005 | graphs | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -112,10 +118,10 @@ Finalized: 0 / 21.
 | O02-009 | Alexandrov topologies | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O02-010 | Scott topology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O02-011 | locally Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-012 | Sierpiński space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O02-012 | Sierpiński space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S01](FOUNDATIONS.md) 54D10 | Not assessed |
 | O02-013 | line with two origins | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O02-014 | étalé spaces of sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O02-015 | Cantor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O02-015 | Cantor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C01](FOUNDATIONS.md) 54F45 54D30 | Not assessed |
 | O02-016 | Stone spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O02-017 | profinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O02-018 | continua | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -254,7 +260,7 @@ Finalized: 0 / 11.
 | O08-013 | quaternionic-Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O08-014 | Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O08-015 | 3-Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [H04](DIMENSIONS.md) 53C29 | Not assessed |
 | O08-017 | Poisson | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O08-018 | Dirac | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O08-019 | Jacobi manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -288,7 +294,7 @@ Finalized: 0 / 6.
 | O10-002 | algebraic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O10-003 | algebraic surfaces (rational, ruled, K3, Enriques, abelian, elliptic, general type) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O10-004 | abelian varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O10-005 | elliptic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O10-005 | elliptic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E01](DIMENSIONS.md) 11G05 14H52 | Not assessed |
 | O10-006 | algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O10-007 | linear algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O10-008 | toric varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -311,7 +317,7 @@ Finalized: 0 / 20.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O11-001 | Lie groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O11-001 | Lie groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H03](DIMENSIONS.md) 22E15 22C05 | Not assessed |
 | O11-002 | algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O11-003 | flag manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O11-004 | Grassmannians | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -393,11 +399,11 @@ Finalized: 0 / 11.
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O15-001 | Groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O15-002 | Lie groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O15-003 | action groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O15-003 | action groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S02](FOUNDATIONS.md) 22A22 · [R02](FOUNDATIONS.md) 22A22 37B05 | Not assessed |
 | O15-004 | differentiable stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O15-005 | algebraic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O15-006 | Deligne--Mumford and Artin stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O15-007 | quotient stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O15-007 | quotient stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S03](FOUNDATIONS.md) 18F20 22A22 · [R03](FOUNDATIONS.md) 18F20 22A22 | Not assessed |
 | O15-008 | weighted projective lines | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O15-009 | stacky intervals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O15-010 | circles and curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -447,7 +453,7 @@ Finalized: 0 / 14.
 | O17-009 | $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O17-010 | moduli stacks of K3 surfaces and fourfolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O17-011 | higher Shimura stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-012 | $\operatorname{Bun}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O17-012 | $\operatorname{Bun}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 | Not assessed |
 | O17-013 | $\operatorname{LocSys}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O17-014 | Hitchin systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
@@ -486,7 +492,7 @@ Finalized: 0 / 10.
 | O19-010 | Connes--Landi manifolds and quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O19-011 | foliation and groupoid algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O19-012 | Penrose tilings | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O19-013 | crossed products | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O19-013 | crossed products | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S04](FOUNDATIONS.md) 46L55 46L05 · [R04](FOUNDATIONS.md) 46L55 58B34 | Not assessed |
 | O19-014 | quantum $\operatorname{SU}_q(2)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O19-015 | Podleś spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O19-016 | quantum $G_2$ spaces (framework-dependent) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -506,7 +512,7 @@ Finalized: 0 / 23.
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O20-001 | Matrix algebras $M_n(\mathbb C)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O20-002 | finite quantum spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O20-003 | $C^*$-algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O20-003 | $C^*$-algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F02](FOUNDATIONS.md) 46L05 | Not assessed |
 | O20-004 | von Neumann algebras and factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O20-005 | spectral triples $(\mathcal A,\mathcal H,D)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O20-006 | semifinite spectral triples | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -544,15 +550,15 @@ Finalized: 0 / 15.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O22-001 | Artin | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O22-001 | Artin | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M03](ARITHMETIC.md) 14C15 11R11 | Not assessed |
 | O22-002 | Tate | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O22-003 | Chow and mixed motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O22-004 | motivic spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O22-005 | categories of Berkovich motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O22-006 | local and global function-field shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O22-007 | candidate absolute shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O22-007 | candidate absolute shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A12](ARITHMETIC.md) 14G25 14C15 | Not assessed |
 | O22-008 | arithmetic and scaling sites | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O22-009 | adèle and idèle class spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O22-009 | adèle and idèle class spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A04](ARITHMETIC.md) 11R56 11R37 · [A05](ARITHMETIC.md) 11R56 58B34 | Not assessed |
 | O22-010 | conjectural motivic dynamical Gestalt | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
 Finalized: 0 / 10.
@@ -566,10 +572,10 @@ Finalized: 0 / 10.
 | Q01-003 | Rank-$n$ complex vector bundles — $BU(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-005 | Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 | Not assessed |
 | Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-008 | Smooth proper genus-$g$ curves — $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E04](DIMENSIONS.md) 14D23 14H52 | Not assessed |
 | Q01-010 | Principally polarized abelian varieties — $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-011 | Line bundles — Picard schemes/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-012 | Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -591,7 +597,7 @@ Finalized: 0 / 15.
 | Q02-006 | $\mathrm U(m)$ — Almost Hermitian — Kähler integrability | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q02-007 | $\mathrm{SU}(m)$ — Special unitary — Torsion-free for holonomy in $\mathrm{SU}(m)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q02-008 | $\mathrm{Sp}(m)$ — Almost hyper-Hermitian — Torsion-free for hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 | Not assessed |
 | Q02-010 | $\operatorname{Spin}(7)$ — Admissible four-form $\Omega$ — $d\Omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
 Finalized: 0 / 10.
@@ -603,11 +609,11 @@ Finalized: 0 / 10.
 | Q03-001 | Cardinality — Sets (not geometric dimension) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-002 | Manifold / complex — $\dim_{\mathbb R} S^3=3$, $\dim_{\mathbb C} K3=2$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-003 | Krull / relative — $\operatorname{Spec}\mathbb Z$ has Krull dimension 1; a smooth elliptic family has relative dimension 1 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q03-004 | Covering/topological — Cantor space 0 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q03-004 | Covering/topological — Cantor space 0 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C01](FOUNDATIONS.md) 54F45 54D30 | Not assessed |
 | Q03-005 | Hausdorff / Minkowski — Fractals, metric-dependent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-006 | Cohomological — Groups, sheaves and Galois groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-007 | Virtual — Derived geometry and obstruction theories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q03-008 | Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q03-008 | Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B02](DIMENSIONS.md) 14D23 14A20 | Not assessed |
 | Q03-009 | Spectral — Growth of a chosen spectral triple | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-010 | Gelfand--Kirillov — Algebra growth | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-011 | von Neumann and continuous rank — Modules and projection lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -623,9 +629,9 @@ Finalized: 0 / 15.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | Q04-001 | Negative — No nonempty ordinary negative-dimensional manifolds — $BG$, derived/graded NC algebras, negative virtual dimensions (distinct grading) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-002 | 0 — Points, finite/discrete sets, Cantor (covering dim. 0), Sierpiński (finite space) — $\operatorname{Spec}k$, Artinian schemes with nilpotents, finite étale schemes, $B\Gamma$, Artin motives, matrix algebras (finite spectral models if specified) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-002 | 0 — Points, finite/discrete sets, Cantor (covering dim. 0), Sierpiński (finite space) — $\operatorname{Spec}k$, Artinian schemes with nilpotents, finite étale schemes, $B\Gamma$, Artin motives, matrix algebras (finite spectral models if specified) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F03](FOUNDATIONS.md) 14F20 11R32 · [M01](ARITHMETIC.md) 11R11 14F20 | Not assessed |
 | Q04-003 | 1 — $\mathbb R$, $S^1=\mathrm U(1)$, trefoil knot as embedded circle, graphs, trees — $\operatorname{Spec}\mathbb Z$ and algebraic curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles $[S^1/\mathbb Z_n]$, $C(S^1)\rtimes\mathbb Z_n$, Toeplitz algebra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E02](DIMENSIONS.md) 14H52 | Not assessed |
 | Q04-005 | 3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-007 | 5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -636,7 +642,7 @@ Finalized: 0 / 15.
 | Q04-012 | 10 — Superstring target dimension, $\mathrm{AdS}_5\times S^5$, $\mathrm{Sp}(2)$ — Complex algebraic fivefolds under smooth complex realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-013 | 11 — M-theory spacetime — Higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-014 | 12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-015 | 14 — Compact $G_2$ Lie group — Exceptional algebraic group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-015 | 14 — Compact $G_2$ Lie group — Exceptional algebraic group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 | Not assessed |
 | Q04-016 | 16 — Cayley/octonionic projective plane $\mathbb{OP}^2$ — Exceptional homogeneous varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-017 | 24 — Leech lattice ambient geometry — Niemeier lattices and associated moduli | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-018 | 26 — Critical bosonic string target dimension — No universal arithmetic counterpart | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -677,7 +683,7 @@ Finalized: 0 / 11.
 | Q06-006 | Affine Grassmannian — Parameterizes $G$-bundle modifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-007 | Geometric Satake — Hecke geometry and dual-group representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-008 | Hecke stacks — Geometric correspondences between bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q06-009 | $\operatorname{Bun}_G$ — Automorphic moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q06-009 | $\operatorname{Bun}_G$ — Automorphic moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 | Not assessed |
 | Q06-010 | $\operatorname{LocSys}_{\check G}$ — Derived spectral moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-011 | Hitchin fibration — Integrable system and duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-012 | Character varieties — Monodromy and representation geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -689,7 +695,7 @@ Finalized: 0 / 11.
 | Q06-018 | $p$-adic $L$-functions — Arithmetic interpolation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-019 | Periods and regulators — Motivic realizations and special values | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-020 | Prismatic cohomology — Integral $p$-adic realizations and Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q06-021 | Absolute shtukas — Conjectural synthesis | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q06-021 | Absolute shtukas — Conjectural synthesis | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A12](ARITHMETIC.md) 14G25 14C15 | Not assessed |
 
 Finalized: 0 / 21.
 
@@ -736,7 +742,7 @@ Finalized: 0 / 10.
 | Q08-020 | Holography — Bulk geometry, boundary theories, operator algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-021 | Position--momentum Fourier — Representations in position and momentum | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-022 | Pontryagin — Locally compact abelian groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-023 | Gelfand — Commutative algebras and suitable spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-023 | Gelfand — Commutative algebras and suitable spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F02](FOUNDATIONS.md) 46L05 | Not assessed |
 | Q08-024 | Poincaré — Homology and cohomology with orientation hypotheses | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-025 | Serre — Algebraic/complex cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-026 | Verdier — Sheaf categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -871,7 +877,7 @@ Finalized: 0 / 9.
 | X05-020 | pullback | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X05-021 | pushout | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X05-022 | action | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-023 | quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-023 | quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [R01](FOUNDATIONS.md) 54D10 37B05 | Not assessed |
 | X05-024 | fibration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X05-025 | boundary | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X05-026 | compactification | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -916,7 +922,7 @@ Finalized: 0 / 30.
 | X06-028 | Selberg trace formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-029 | Weil explicit formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-030 | spectral action | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X06-031 | arithmetic and geometric Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X06-031 | arithmetic and geometric Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A10](ARITHMETIC.md) 11R37 11R32 | Not assessed |
 
 Finalized: 0 / 31.
 
@@ -924,20 +930,20 @@ Finalized: 0 / 31.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| X07-001 | Artin motive Spec Q(i) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-002 | C₂ Galois group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-003 | χ₋₄ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-004 | Dirichlet beta function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-005 | idèle class character | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X07-001 | Artin motive Spec Q(i) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M01](ARITHMETIC.md) 11R11 14F20 · [M03](ARITHMETIC.md) 14C15 11R11 · [M04](ARITHMETIC.md) 14C15 18M25 | Not assessed |
+| X07-002 | C₂ Galois group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M02](ARITHMETIC.md) 11R32 | Not assessed |
+| X07-003 | χ₋₄ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M05](ARITHMETIC.md) 11R32 11R37 · [M06](ARITHMETIC.md) 11M06 11R11 | Not assessed |
+| X07-004 | Dirichlet beta function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M08](ARITHMETIC.md) 11M06 11R42 | Not assessed |
+| X07-005 | idèle class character | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M07](ARITHMETIC.md) 11R37 11F70 | Not assessed |
 | X07-006 | Tate motive | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-007 | elliptic curve over Q | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-008 | H¹ de Rham | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-009 | H¹ étale | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X07-007 | elliptic curve over Q | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E01](DIMENSIONS.md) 11G05 14H52 | Not assessed |
+| X07-008 | H¹ de Rham | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E05](DIMENSIONS.md) 14F40 | Not assessed |
+| X07-009 | H¹ étale | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E06](DIMENSIONS.md) 14F20 11G05 | Not assessed |
 | X07-010 | tensor powers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-011 | inertia invariants | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-012 | local Euler factor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X07-011 | inertia invariants | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M09](ARITHMETIC.md) 11S40 11S15 | Not assessed |
+| X07-012 | local Euler factor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M09](ARITHMETIC.md) 11S40 11S15 | Not assessed |
 | X07-013 | Archimedean gamma factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X07-014 | ramified primes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X07-014 | ramified primes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M09](ARITHMETIC.md) 11S40 11S15 | Not assessed |
 | X07-015 | Weil–Deligne data | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X07-016 | period comparison | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X07-017 | integral lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -948,15 +954,15 @@ Finalized: 0 / 17.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| X08-001 | middle-thirds Cantor set | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-001 | middle-thirds Cantor set | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C02](FOUNDATIONS.md) 28A80 54F45 | Not assessed |
 | X08-002 | Qₚ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-003 | Spec Z | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-004 | Spec Z[x] | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-005 | regular proper flat integral model | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-006 | BGLₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-007 | BG topological | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-008 | algebraic BG | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-009 | Bun_GL₂ genus formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-005 | regular proper flat integral model | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E03](DIMENSIONS.md) 14G40 | Not assessed |
+| X08-006 | BGLₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B03](DIMENSIONS.md) 14D23 14D20 | Not assessed |
+| X08-007 | BG topological | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 | Not assessed |
+| X08-008 | algebraic BG | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B02](DIMENSIONS.md) 14D23 14A20 | Not assessed |
+| X08-009 | Bun_GL₂ genus formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 | Not assessed |
 | X08-010 | finite group BΓ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-011 | BSO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-012 | BO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -964,7 +970,7 @@ Finalized: 0 / 17.
 | X08-014 | BSₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-015 | BSpin(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-016 | K(A,n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-017 | H¹(E) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-017 | H¹(E) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E05](DIMENSIONS.md) 14F40 · [E06](DIMENSIONS.md) 14F20 11G05 | Not assessed |
 | X08-018 | weighted projective line | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-019 | Podleś sphere | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-020 | Thurston geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -991,8 +997,8 @@ Finalized: 0 / 17.
 | X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-043 | Berger space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 | Not assessed |
+| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 | Not assessed |
 | X08-046 | Leech lattice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-047 | Niemeier lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-048 | Cayley projective plane | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1005,7 +1011,7 @@ Finalized: 0 / 17.
 | X08-055 | SU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-056 | Sp(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-057 | SL₂(R) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-058 | compact G₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-058 | compact G₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 | Not assessed |
 | X08-059 | F₄ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-060 | E₆ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-061 | E₇ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1069,14 +1075,14 @@ Finalized: 0 / 41.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| X10-001 | adèle ring | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-002 | finite adèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-003 | idèle group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-004 | idèle class group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-005 | abelian adèle class space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-006 | Riemann sector | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-007 | maximal compact unit idèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-008 | general G-adelic double-coset quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-001 | adèle ring | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A02](ARITHMETIC.md) 11R56 | Not assessed |
+| X10-002 | finite adèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A01](ARITHMETIC.md) 11R56 | Not assessed |
+| X10-003 | idèle group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A03](ARITHMETIC.md) 11R56 | Not assessed |
+| X10-004 | idèle class group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A04](ARITHMETIC.md) 11R56 11R37 | Not assessed |
+| X10-005 | abelian adèle class space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A05](ARITHMETIC.md) 11R56 58B34 | Not assessed |
+| X10-006 | Riemann sector | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A07](ARITHMETIC.md) 11R56 11M55 | Not assessed |
+| X10-007 | maximal compact unit idèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A06](ARITHMETIC.md) 11R56 22C05 | Not assessed |
+| X10-008 | general G-adelic double-coset quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A11](ARITHMETIC.md) 22E55 11R56 | Not assessed |
 | X10-009 | Bost–Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-010 | KMS states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-011 | arithmetic site | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1084,10 +1090,10 @@ Finalized: 0 / 41.
 | X10-013 | Boolean semifield | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-014 | tropical semifield | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-015 | Spec(Z) over F₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-016 | periodic prime orbit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-017 | log p | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-016 | periodic prime orbit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A08](ARITHMETIC.md) 37C27 11R56 | Not assessed |
+| X10-017 | log p | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A09](ARITHMETIC.md) 37C27 11M55 | Not assessed |
 | X10-018 | mapping torus | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-019 | Frobenius monodromy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-019 | Frobenius monodromy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A10](ARITHMETIC.md) 11R37 11R32 | Not assessed |
 | X10-020 | theta/evaluation map | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-021 | continuous spectrum | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-022 | absorption spectrum | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1098,7 +1104,7 @@ Finalized: 0 / 41.
 | X10-027 | local shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-028 | function-field shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-029 | Fargues–Fontaine curve | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-030 | candidate absolute shtuka | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-030 | candidate absolute shtuka | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A12](ARITHMETIC.md) 14G25 14C15 | Not assessed |
 | X10-031 | motivic dynamical Gestalt | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-032 | arithmetic Gaussian geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-033 | normalized tensor rank | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

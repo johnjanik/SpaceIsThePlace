@@ -54,7 +54,7 @@ Smooth action groupoid G ⋉ M · [T32](FAMILIES_31_45.md#t32) · [T23](FAMILIES
 | Classification | An equivariant diffeomorphism induces an isomorphism of the corresponding presentations for fixed G. |
 | Realization | Passing to the orbit set forgets isotropy. Compare the scaling and irrational rotation models [S02 and R02](FOUNDATIONS.md). |
 
-**G** A smooth test can record both x and a group-valued change of representative. **T** The stabilizer acts on the fiber of every equivariant vector bundle. **Cn** For locally compact G acting on M the full transformation groupoid C*-algebra identifies with the full crossed product of C₀(M) by G. **Sch** Equivariant sheaves include a cocycle on composable pairs.
+**G** A smooth test can record both x and a group-valued change of representative. **T** The stabilizer acts on the fiber of every equivariant vector bundle. **Cn** For a Lie group G acting smoothly on M the full transformation groupoid C∗-algebra identifies with the full crossed product of C₀(M) by G. **Sch** Equivariant sheaves include a cocycle on composable pairs.
 
 **Check.** For S¹ rotating ℂ, zero has isotropy S¹ and every other point has trivial isotropy. The orbit space is the closed half-line via the radius. The action groupoid still has every loop at zero.
 
@@ -72,8 +72,8 @@ Differentiable stack presented by a Lie groupoid · [T32](FAMILIES_31_45.md#t32)
 | Classification | Morita-equivalent Lie groupoids present equivalent differentiable stacks. |
 | Realization | An atlas U → X gives arrows U ×_X U using the 2-fiber product. |
 
-**G** For [M/G] a test T carries a right principal G-bundle P → T with map f to M satisfying f(pg)=g⁻¹f(p). **T** Associated bundles turn representations into vector bundles on the classifying stack. **Cn** Under the usual locally compact Hausdorff and Haar hypotheses equivalent groupoids give Morita-equivalent full groupoid C*-algebras. **Sch** Pullback along the atlas and the cocycle on its overlaps describe descent of vector bundles.
+**G** For [M/G] a test T carries a right principal G-bundle P → T with map f to M satisfying f(pg)=g⁻¹f(p). **T** Associated bundles turn representations into vector bundles on the classifying stack. **Cn** Under the usual locally compact Hausdorff and Haar hypotheses equivalent groupoids give Morita-equivalent full groupoid C∗-algebras. **Sch** Pullback along the atlas and the cocycle on its overlaps describe descent of vector bundles.
 
 **Check.** The free Hopf circle action on S³ presents S². The identity test of S² uses the nontrivial Hopf bundle. A global lift to S³ would trivialize that bundle. The presentation gives stack dimension 3−1=2.
 
-**References.** Behrend and Xu, [Differentiable Stacks and Gerbes](https://arxiv.org/abs/math/0605694), Moerdijk and Mrčun, *Introduction to Foliations and Lie Groupoids*, and Muhly, Renault and Williams, *Equivalence and Isomorphism for Groupoid C*-Algebras*. ST01 uses ordinary categorical equivalence. ST04 uses smooth presentations and descent.
+**References.** Behrend and Xu, [Differentiable Stacks and Gerbes](https://arxiv.org/abs/math/0605694), Moerdijk and Mrčun, *Introduction to Foliations and Lie Groupoids*, and Muhly, Renault and Williams, *Equivalence and Isomorphism for Groupoid C∗-Algebras*. ST01 uses ordinary categorical equivalence. ST04 uses smooth presentations and descent.

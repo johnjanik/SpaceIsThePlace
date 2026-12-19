@@ -40,4 +40,4 @@ Schubert varieties for a fixed complete flag F in kⁿ · [T26](FAMILIES_16_30.m
 
 **Check.** In Gr(2,4), indices (2,4) impose meeting F₂ in at least a line. On the chart of graphs from F₂ to a complement the condition is exactly the determinant equation of Y16. At F₂ the three-dimensional Schubert divisor is singular.
 
-**Scope and evidence.** These flags are finite-dimensional. Affine Grassmannians require a separate loop-group model. See Bruns and Vetter, *Determinantal Rings*, chapter 2, and [Brion, Lectures on the geometry of flag varieties](https://arxiv.org/abs/math/0607752), §1.
+**Scope and evidence.** These flags are finite-dimensional. Affine Grassmannians require a separate loop-group model. See Bruns and Vetter, *Determinantal Rings*, chapter 2, and [Brion, Lectures on the geometry of flag varieties](https://arxiv.org/abs/math/0410240), §1.

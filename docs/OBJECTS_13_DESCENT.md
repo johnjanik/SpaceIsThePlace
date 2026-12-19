@@ -76,7 +76,7 @@ Artin v-stack in the sense of Fargues and Scholze · [T32](FAMILIES_31_45.md#t32
 
 **G** Pull back the atlas to a test object and compare its lifts over overlaps. **T** An atlas alone does not supply a Tannakian fiber functor. **Cn** An analytic groupoid realization would require extra data. **Sch** Cohomological smoothness controls extraordinary pullback by an invertible dualizing twist in the applicable formalism.
 
-**Check.** For a finite constant H the trivial torsor gives a finite étale surjective atlas of BH. Its self-intersection is H. The relative dimension is zero although inertia can be nontrivial.
+**Check.** Over a fixed perfectoid point S, the trivial torsor gives a finite étale surjective atlas S → S × BH for finite constant H. Its self-intersection is S × H. The relative dimension is zero although inertia can be nontrivial.
 
 ## Z19
 
@@ -96,4 +96,4 @@ The bundle stack on the relative Fargues–Fontaine curve · [T32](FAMILIES_31_4
 
 **Check.** For GL₁, geometric line bundles are indexed by integral degree. Multiplication by ℚ_p× acts on each line, so the integer degree alone cannot describe the stack.
 
-**References.** Scholze, [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §§8–12 and 15, and Fargues–Scholze, [Geometrization of the Local Langlands Correspondence](https://arxiv.org/abs/2102.13459), Definition IV.1.1 and chapter III. Z19 concerns the local bundle stack. The global function-field bundle stack uses a different base.
+**References.** Scholze, [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §§8–12 and 15, and Fargues–Scholze, [Geometrization of the Local Langlands Correspondence](https://arxiv.org/abs/2102.13459), Definition IV.1.1 and chapters III–V. Z19 concerns the local bundle stack. The global function-field bundle stack uses a different base.

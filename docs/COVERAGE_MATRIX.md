@@ -1,14 +1,16 @@
-# Mathematical taxonomy coverage matrix — pilot review
+# Mathematical taxonomy coverage matrix — master families and pilots
 
 **Baseline:** 19 December 2026. Source: [SpaceIsThePlace.tex](SpaceIsThePlace.tex); process: [WORK_PLAN.md](WORK_PLAN.md).
 
-This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. The ID is stable for this ledger, not yet a canonical ontology ID. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
+This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 60 rows linked to draft records, 735 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 105 rows linked to draft records, 690 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
-The eight M1 cases have 48 draft records with 82 MSC2020 assignments across 38 distinct codes. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+**Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
+
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. Together these are 93 records with 167 assignments across 103 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -27,51 +29,51 @@ S = structure, Sy = symmetry, D = typed dimension, C = classification, R = reali
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| T01 | Set-theoretic geometry — Elements and maps | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T02 | Order and lattice geometry — Partial orders, joins and meets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T03 | Combinatorial geometry — Incidence and adjacency | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T04 | Topological geometry — Open sets and continuity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T05 | Point-free geometry — Locales and frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T06 | Homotopy geometry — Homotopy types and higher paths | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T07 | Piecewise-linear geometry — Simplices and linear gluing | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T08 | Differential geometry — Differentiable structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T09 | Generalized smooth geometry — Smooth plots, generalized functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T10 | Metric geometry — Distances | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T11 | Measure-theoretic geometry — Measures and integration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T12 | Probability geometry — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T13 | Riemannian geometry — Positive-definite metrics | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T14 | Pseudo-Riemannian geometry — Nondegenerate indefinite metrics | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T15 | Affine and projective geometry — Affine/projective incidence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T16 | Conformal geometry — Metrics up to local scaling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T17 | Complex geometry — Holomorphic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T18 | Symplectic geometry — Closed nondegenerate 2-forms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T19 | Contact geometry — Maximally nonintegrable distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T20 | Poisson geometry — Poisson brackets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T21 | Generalized and exceptional geometry — Extended tangent structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T22 | Special holonomy geometry — Parallel tensors, reduced holonomy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T23 | Lie and homogeneous geometry — Continuous symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T24 | Convex and integral geometry — Convexity, valuations, integral transforms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T25 | Stratified and singular geometry — Geometric strata | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T26 | Algebraic geometry — Ringed and polynomial spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T27 | Arithmetic geometry — Arithmetic bases and realizations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T28 | Analytic geometry — Convergent functions, analytic rings | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T29 | Non-Archimedean geometry — Valuations and ultrametric norms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T30 | Tropical and characteristic-one geometry — Idempotent algebra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T31 | Logarithmic geometry — Boundary and degeneration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T32 | Groupoid and stack geometry — Descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T33 | Topos geometry — Sheaves on sites | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T34 | Higher and derived geometry — Higher morphisms, derived intersections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T35 | Condensed and analytic categorical geometry — Sheaf-theoretic analytic structure | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T36 | Noncommutative geometry — Noncommutative algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T37 | Quantum geometry — Quantization, quantum symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T38 | Spectral geometry — Operators and spectral invariants | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T39 | Continuous geometry — Modular lattices and real-valued rank | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T40 | Information geometry — Statistical models, entropy, divergence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T41 | Dynamical geometry — Flows, actions and evolution | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T42 | Infinite-dimensional geometry — Function spaces, infinite-dimensional manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T43 | Synthetic geometry — Axiomatic, categorical and internal geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T44 | Motivic geometry — Cohomological coefficient structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| T45 | Categorical geometry — Categories and functorial reconstruction | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| T01 | Set-theoretic geometry — Elements and maps | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T01](FAMILIES_01_15.md#t01) 18B05 03E20 | Not assessed |
+| T02 | Order and lattice geometry — Partial orders, joins and meets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T02](FAMILIES_01_15.md#t02) 06A06 06B05 | Not assessed |
+| T03 | Combinatorial geometry — Incidence and adjacency | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T03](FAMILIES_01_15.md#t03) 05C60 51A05 | Not assessed |
+| T04 | Topological geometry — Open sets and continuity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T04](FAMILIES_01_15.md#t04) 54A05 54D10 | Not assessed |
+| T05 | Point-free geometry — Locales and frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T05](FAMILIES_01_15.md#t05) 18F70 06D22 | Not assessed |
+| T06 | Homotopy geometry — Homotopy types and higher paths | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T06](FAMILIES_01_15.md#t06) 55P15 18N60 | Not assessed |
+| T07 | Piecewise-linear geometry — Simplices and linear gluing | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T07](FAMILIES_01_15.md#t07) 57Q05 57R05 | Not assessed |
+| T08 | Differential geometry — Differentiable structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T08](FAMILIES_01_15.md#t08) 58A05 58C25 | Not assessed |
+| T09 | Generalized smooth geometry — Smooth plots, generalized functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T09](FAMILIES_01_15.md#t09) 58A05 18F20 | Not assessed |
+| T10 | Metric geometry — Distances | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T10](FAMILIES_01_15.md#t10) 54E35 51F30 | Not assessed |
+| T11 | Measure-theoretic geometry — Measures and integration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T11](FAMILIES_01_15.md#t11) 28A12 28A25 | Not assessed |
+| T12 | Probability geometry — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T12](FAMILIES_01_15.md#t12) 60A10 60A05 | Not assessed |
+| T13 | Riemannian geometry — Positive-definite metrics | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T13](FAMILIES_01_15.md#t13) 53C20 53B20 | Not assessed |
+| T14 | Pseudo-Riemannian geometry — Nondegenerate indefinite metrics | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T14](FAMILIES_01_15.md#t14) 53C50 53B30 | Not assessed |
+| T15 | Affine and projective geometry — Affine/projective incidence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T15](FAMILIES_01_15.md#t15) 51A05 51A15 | Not assessed |
+| T16 | Conformal geometry — Metrics up to local scaling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T16](FAMILIES_16_30.md#t16) 53C18 | Not assessed |
+| T17 | Complex geometry — Holomorphic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T17](FAMILIES_16_30.md#t17) 32Q57 32C15 | Not assessed |
+| T18 | Symplectic geometry — Closed nondegenerate 2-forms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T18](FAMILIES_16_30.md#t18) 53D05 | Not assessed |
+| T19 | Contact geometry — Maximally nonintegrable distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T19](FAMILIES_16_30.md#t19) 53D10 | Not assessed |
+| T20 | Poisson geometry — Poisson brackets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T20](FAMILIES_16_30.md#t20) 53D17 | Not assessed |
+| T21 | Generalized and exceptional geometry — Extended tangent structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T21](FAMILIES_16_30.md#t21) 53D18 53C15 | Not assessed |
+| T22 | Special holonomy geometry — Parallel tensors, reduced holonomy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T22](FAMILIES_16_30.md#t22) 53C29 53C10 | Not assessed |
+| T23 | Lie and homogeneous geometry — Continuous symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T23](FAMILIES_16_30.md#t23) 22F30 22E15 | Not assessed |
+| T24 | Convex and integral geometry — Convexity, valuations, integral transforms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T24](FAMILIES_16_30.md#t24) 52A20 53C65 | Not assessed |
+| T25 | Stratified and singular geometry — Geometric strata | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T25](FAMILIES_16_30.md#t25) 58A35 32S60 | Not assessed |
+| T26 | Algebraic geometry — Ringed and polynomial spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T26](FAMILIES_16_30.md#t26) 14A15 | Not assessed |
+| T27 | Arithmetic geometry — Arithmetic bases and realizations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T27](FAMILIES_16_30.md#t27) 14G40 14G25 | Not assessed |
+| T28 | Analytic geometry — Convergent functions, analytic rings | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T28](FAMILIES_16_30.md#t28) 32C15 32A10 | Not assessed |
+| T29 | Non-Archimedean geometry — Valuations and ultrametric norms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T29](FAMILIES_16_30.md#t29) 14G22 12J25 | Not assessed |
+| T30 | Tropical and characteristic-one geometry — Idempotent algebra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T30](FAMILIES_16_30.md#t30) 14T10 15A80 | Not assessed |
+| T31 | Logarithmic geometry — Boundary and degeneration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T31](FAMILIES_31_45.md#t31) 14A21 14D06 | Not assessed |
+| T32 | Groupoid and stack geometry — Descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T32](FAMILIES_31_45.md#t32) 14D23 22A22 | Not assessed |
+| T33 | Topos geometry — Sheaves on sites | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T33](FAMILIES_31_45.md#t33) 18F10 18B25 | Not assessed |
+| T34 | Higher and derived geometry — Higher morphisms, derived intersections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T34](FAMILIES_31_45.md#t34) 14A30 18N60 | Not assessed |
+| T35 | Condensed and analytic categorical geometry — Sheaf-theoretic analytic structure | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T35](FAMILIES_31_45.md#t35) 18F20 46M15 | Not assessed |
+| T36 | Noncommutative geometry — Noncommutative algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T36](FAMILIES_31_45.md#t36) 58B34 46L05 | Not assessed |
+| T37 | Quantum geometry — Quantization, quantum symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T37](FAMILIES_31_45.md#t37) 46L67 53D50 | Not assessed |
+| T38 | Spectral geometry — Operators and spectral invariants | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T38](FAMILIES_31_45.md#t38) 58J50 58J53 | Not assessed |
+| T39 | Continuous geometry — Modular lattices and real-valued rank | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T39](FAMILIES_31_45.md#t39) 06C20 46L10 | Not assessed |
+| T40 | Information geometry — Statistical models, entropy, divergence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T40](FAMILIES_31_45.md#t40) 53B12 62B11 | Not assessed |
+| T41 | Dynamical geometry — Flows, actions and evolution | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T41](FAMILIES_31_45.md#t41) 37B02 37C27 | Not assessed |
+| T42 | Infinite-dimensional geometry — Function spaces, infinite-dimensional manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T42](FAMILIES_31_45.md#t42) 58B10 58B05 | Not assessed |
+| T43 | Synthetic geometry — Axiomatic, categorical and internal geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T43](FAMILIES_31_45.md#t43) 18F40 51K10 | Not assessed |
+| T44 | Motivic geometry — Cohomological coefficient structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T44](FAMILIES_31_45.md#t44) 14C15 18M25 | Not assessed |
+| T45 | Categorical geometry — Categories and functorial reconstruction | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T45](FAMILIES_31_45.md#t45) 18A25 18M25 | Not assessed |
 
 Finalized: 0 / 45.
 

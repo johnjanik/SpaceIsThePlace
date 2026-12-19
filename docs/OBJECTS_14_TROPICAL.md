@@ -68,7 +68,7 @@ Commutative unital idempotent semiring · [T30](FAMILIES_16_30.md#t30) · [T02](
 
 | Principle | Model under review |
 |---|---|
-| Structure | Addition is associative and commutative with zero, satisfies a+a=a, and distributes through multiplication in the sense a(b+c)=ab+ac. Zero absorbs products. |
+| Structure | Addition and multiplication are commutative monoids with identities 0 and 1 respectively. Addition satisfies a+a=a. Multiplication distributes over addition and zero absorbs products. |
 | Symmetry | Automorphisms preserve the canonical order a ≤ b when a+b=b. |
 | Dimension | The order and its height are distinct from the dimension of a tropical variety. |
 | Classification | Compare by maps preserving both operations and the two identities. |

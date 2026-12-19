@@ -30,6 +30,8 @@ for name in ('FOUNDATIONS', 'DIMENSIONS', 'ARITHMETIC'):
 
 ledger = (docs / 'COVERAGE_MATRIX.md').read_text()
 def check_fields(key, part):
+    if not re.search(r'(?m)^\| Principle \| [^|\n]+ \|\n\|---\|---\|\n(?:\| [^\n]+ \|\n){5}', part):
+        raise ValueError((key, 'broken principle table'))
     principles = re.findall(r'^\| (\w+) \| [^|\n]+ \|$', part, re.M)
     if principles != ['Principle', 'Structure', 'Symmetry', 'Dimension', 'Classification', 'Realization']:
         raise ValueError((key, principles))
@@ -59,18 +61,24 @@ for first in (1, 16, 31):
         assignments += len(values)
         links[key].append(f'[{key}]({name}.md#{key.lower()}) {tags}')
 
-# O01 objects retain distinct record IDs even when a pilot shares the intake row.
+# A compound intake label may have multiple models. Some models serve two labels.
+models = {f'K{n:02}': f'O01-{n:03}' for n in range(1, 22)}
+models.update({f'P{n:02}': f'O02-{n:03}' for n in range(1, 24)})
+models['P24'] = 'O02-008'
+additional_rows = {'P07': ['O02-002']}
+object_keys = set()
 object_titles = {}
-for path in sorted(docs.glob('OBJECTS_01_*.md')):
+for path in sorted(docs.glob('OBJECTS_0[12]_*.md')):
     sections = path.read_text().split('\n## ')[1:]
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'(K\d{2})\n\n\*\*(.+?)\*\* · (O01-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([KP]\d{2})\n\n\*\*(.+?)\*\* · (O0[12]-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
-        if key in records or row in object_titles or row != 'O01-0' + key[1:]:
+        if (key in records or models.get(key) != row or object_titles.get(row, title) != title
+                or not path.name.startswith(f'OBJECTS_{row[1:3]}_')):
             raise ValueError((key, row, 'duplicate or mismatched object'))
         values = tags.split()
         if len(set(values)) != len(values) or not set(values) <= codes:
@@ -85,13 +93,15 @@ for path in sorted(docs.glob('OBJECTS_01_*.md')):
             if parent not in family_names or not links[parent][0].startswith(f'[{parent}]({target}) '):
                 raise ValueError((key, parent, target))
         records.add(key)
+        object_keys.add(key)
         object_titles[row] = title
         used.update(values)
         assignments += len(values)
-        links[row].append(f'[{key}]({path.name}#{key.lower()}) {tags}')
+        for target_row in [row, *additional_rows.get(key, [])]:
+            links[target_row].append(f'[{key}]({path.name}#{key.lower()}) {tags}')
 
-if set(object_titles) != {f'O01-{n:03}' for n in range(1, 22)}:
-    raise ValueError('incomplete O01 review')
+if object_keys != models.keys():
+    raise ValueError(('missing objects', models.keys() - object_keys))
 
 seen = set()
 for line in ledger.splitlines():
@@ -109,7 +119,7 @@ for line in ledger.splitlines():
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_01_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[12]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

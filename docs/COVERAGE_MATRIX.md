@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 146 rows linked to draft records, 649 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 158 rows linked to draft records, 637 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. Together these are 138 records with 251 assignments across 138 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. Together these are 147 records with 269 assignments across 148 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -147,17 +147,23 @@ Finalized: 0 / 23.
 
 ## Homotopy
 
+**O03** · [Types and invariants](OBJECTS_03_INVARIANTS.md) · [Classifiers and towers](OBJECTS_03_CLASSIFIERS.md) · [Spectra and higher groupoids](OBJECTS_03_STABLE.md)
+
+All nine O03 mentions have draft models. Q01-007 and X08-016 link the cohomology functor to its representing spaces. Q03-014 has partial coverage for truncation and stable degrees. Its derived-category component remains pending. D05 specializes [B01](DIMENSIONS.md) to discrete groups.
+
+**Reading paths.** Compare D02 and D03 on the same pair of spaces to see the effect of retaining products. Follow D04 → D06 to see how Eilenberg–Mac Lane spaces supply the fibers of the Postnikov tower. Follow D07 → D08 to see why recovering a spectrum from its infinite loop space requires connectivity and the coherent operations.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O03-001 | Homotopy types | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-002 | homology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-003 | cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-004 | Eilenberg--Mac Lane spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-005 | classifying spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-006 | Postnikov towers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-007 | spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-008 | infinite loop spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O03-009 | higher groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O03-001 | Homotopy types | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D01](OBJECTS_03_INVARIANTS.md#d01) 55P15 55P10 | Not assessed |
+| O03-002 | homology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D02](OBJECTS_03_INVARIANTS.md#d02) 55N10 55U15 | Not assessed |
+| O03-003 | cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D03](OBJECTS_03_INVARIANTS.md#d03) 55N10 55N45 | Not assessed |
+| O03-004 | Eilenberg--Mac Lane spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 | Not assessed |
+| O03-005 | classifying spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D05](OBJECTS_03_CLASSIFIERS.md#d05) 55R35 55P20 | Not assessed |
+| O03-006 | Postnikov towers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D06](OBJECTS_03_CLASSIFIERS.md#d06) 55S45 55P20 | Not assessed |
+| O03-007 | spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D07](OBJECTS_03_STABLE.md#d07) 55P42 55N20 | Not assessed |
+| O03-008 | infinite loop spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D08](OBJECTS_03_STABLE.md#d08) 55P47 55P48 | Not assessed |
+| O03-009 | higher groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D09](OBJECTS_03_STABLE.md#d09) 18N60 18N50 | Not assessed |
 
 Finalized: 0 / 9.
 
@@ -585,7 +591,7 @@ Finalized: 0 / 10.
 | Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-005 | Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 | Not assessed |
-| Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 · [D03](OBJECTS_03_INVARIANTS.md#d03) 55N10 55N45 | Not assessed |
 | Q01-008 | Smooth proper genus-$g$ curves — $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E04](DIMENSIONS.md) 14D23 14H52 | Not assessed |
 | Q01-010 | Principally polarized abelian varieties — $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -631,7 +637,7 @@ Finalized: 0 / 10.
 | Q03-011 | von Neumann and continuous rank — Modules and projection lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-012 | Information — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-013 | Asymptotic — Large-scale geometry of groups and spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q03-014 | Homotopy truncation and cohomological degree — Higher groupoids, spectra, derived categories (not geometric dimension) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q03-014 | Homotopy truncation and cohomological degree — Higher groupoids, spectra, derived categories (not geometric dimension) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D06](OBJECTS_03_CLASSIFIERS.md#d06) 55S45 55P20 · [D07](OBJECTS_03_STABLE.md#d07) 55P42 55N20 · [D09](OBJECTS_03_STABLE.md#d09) 18N60 18N50 | Not assessed |
 | Q03-015 | Hilbert-space — State space or representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
 Finalized: 0 / 15.
@@ -981,7 +987,7 @@ Finalized: 0 / 17.
 | X08-013 | BU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-014 | BSₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-015 | BSpin(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-016 | K(A,n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-016 | K(A,n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 | Not assessed |
 | X08-017 | H¹(E) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E05](DIMENSIONS.md) 14F40 · [E06](DIMENSIONS.md) 14F20 11G05 | Not assessed |
 | X08-018 | weighted projective line | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-019 | Podleś sphere | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

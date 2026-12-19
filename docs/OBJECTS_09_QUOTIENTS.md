@@ -20,9 +20,9 @@ Effective cyclic rotation quotient of the plane · [T25](FAMILIES_16_30.md#t25) 
 
 **G** Over a test manifold U a stack object is a principal cyclic bundle with an equivariant map to ℂ. Over a point lying above zero its automorphisms form the cyclic group. **T** The stabilizer acts on the tangent plane by its rotation representation. **Cn** Invariant continuous functions descend to the orbit space. The transformation groupoid also admits a crossed-product algebra retaining action data. **Sch** Equivariant sheaves can carry nontrivial representations on the stalk at zero.
 
-**Check.** At quotient distance r from the tip the circle has circumference 2πr/m since the group acts freely on the lifted circle by m equal rotations. For m=2 and m=3 the same topological disk has angles π and 2π/3. A small metric circle measures the difference.
+**Check.** At quotient distance r from the tip the circle has circumference 2πr/m since the group acts freely on the lifted circle by m equal rotations. For m=2 and m=3 the same topological disk has angles π and 2π/3. A small metric circle measures the difference. Its circumference here means its intrinsic arc length in the quotient metric.
 
-## What each comparison retains
+### What each comparison retains
 
 The quotient distance between two orbits is the minimum Euclidean distance from one representative to the m rotations of the other. The power map is a topological coordinate. It raises radius r to rᵐ, so it does not realize this distance as the ordinary plane metric.
 

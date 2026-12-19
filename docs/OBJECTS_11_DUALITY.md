@@ -1,0 +1,61 @@
+# Tensor reconstruction, Langlands duality and geometric Satake
+
+[Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
+
+W-IDs distinguish models of O11 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Each comparison states the data it uses.
+
+## W11
+
+**representation categories** · O11-011 · MSC2020 18M25 20G05
+
+Finite-dimensional rational representations of a complex reductive group G · [T45](FAMILIES_31_45.md#t45) · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30.md#t23)
+
+| Principle | Model under review |
+|---|---|
+| Structure | Rep(G) with intertwiners, symmetric tensor product, duals, unit and exact faithful complex-linear forgetful fiber functor ω is neutral Tannakian. |
+| Symmetry | Tensor automorphisms of ω recover G as a group functor. |
+| Dimension | Individual dimensions are dim ω(V). The category has no single manifold dimension. |
+| Classification | Equivalences respecting the symmetric tensor structure and fiber functor recover isomorphic groups. |
+| Realization | For a chosen Borel and torus the simples are indexed by dominant characters. |
+
+**G** On a complex algebra R take tensor automorphisms after extending ω to R. **T** Naturality and compatibility with unit and tensor product encode the reconstruction. **Cn** Restriction to a maximal compact subgroup permits invariant Hermitian forms, an additional analytic choice. **Sch** Finite-rank vector bundles on BG model these representations by descent.
+
+**Check.** The standard two-dimensional SL₂ representation does not descend to PGL₂ since −I acts by −1. Its symmetric square descends, illustrating the information in the weight lattice.
+
+## W12
+
+**Langlands dual groups** · O11-012 · MSC2020 20G07 11F70
+
+Connected complex dual group of a split connected reductive group · [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
+
+| Principle | Model under review |
+|---|---|
+| Structure | Swap X with Y and roots with coroots in the based root datum [W16](OBJECTS_11_ROOTS.md#w16). |
+| Symmetry | The Weyl groups identify via corresponding reflections. A pinning fixes representatives of diagram actions. |
+| Dimension | Rank and root count are preserved, hence so is algebraic dimension. |
+| Classification | The dual datum determines the complex dual group up to isomorphism. Dualizing twice restores the datum. |
+| Realization | The full L-group additionally involves a Galois or Weil group with specified action, trivial on the dual group in the split convention here. |
+
+**G** Dual torus points over ℂ are homomorphisms from Y to ℂ×. **T** Dominant cocharacters of G label irreducible representations of its dual. **Cn** Spherical convolution gives an analytic route to dual-group characters under the unramified Satake isomorphism. **Sch** W17 provides a geometric tensor category whose fiber functor reconstructs the dual.
+
+**Check.** SL₂ and PGL₂ exchange places. GL_n is self-dual up to isomorphism. For n ≥ 3 types B_n and C_n interchange, with the isogeny type fixed by the lattices.
+
+## W17
+
+**Langlands dual groups** · O11-012 · MSC2020 14D24 20G05 32S60
+
+Classical geometric Satake for complex connected reductive G · [T45](FAMILIES_31_45.md#t45) · [T26](FAMILIES_16_30.md#t26) · [T34](FAMILIES_31_45.md#t34)
+
+| Principle | Model under review |
+|---|---|
+| Structure | Use the affine Grassmannian Gr_G = G(ℂ((t)))/G(ℂ[[t]]) on complex points and its ind-scheme model. Take positive-loop-equivariant perverse sheaves with complex coefficients and finite-dimensional support. |
+| Symmetry | Positive-loop orbits are indexed by dominant cocharacters λ. |
+| Dimension | Orbit dimension is ⟨2ρ,λ⟩ over ℂ for 2ρ the sum of positive roots. There is no uniform finite bound for semisimple groups of positive rank. |
+| Classification | Geometric Satake identifies this convolution category with Rep of the complex dual group. Orbit closure intersection complexes correspond to irreducibles. |
+| Realization | A point describes a G-bundle on the formal disc with a trivialization on the punctured disc, hence a local modification. |
+
+**G** On test algebras use the fpqc sheaf quotient of loops by positive loops. **T** Total cohomology with the parity-adjusted symmetric constraint gives the ordinary tensor fiber functor. **Cn** The sheaf equivalence by itself supplies no canonical C*-norm. **Sch** Convolution uses successive modifications. Fusion supplies the commutativity constraint.
+
+**Check.** For PGL₂ the fundamental coweight has pairing one with the positive root. The minuscule orbit is a closed ℙ¹. Its shifted constant sheaf has total cohomology of dimension two and corresponds to the standard module of dual SL₂. Compare the finite flag [W06](OBJECTS_11_FLAGS.md#w06).
+
+**References.** Deligne and Milne, *Tannakian Categories*, Theorem 2.11, Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf), and Mirković and Vilonen, [Geometric Langlands duality and representations of algebraic groups over commutative rings](https://arxiv.org/abs/math/0401222). W17 uses characteristic-zero coefficients. This example concerns local modifications and supplies no global arithmetic shtuka construction.

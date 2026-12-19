@@ -65,8 +65,14 @@ for first in (1, 16, 31):
 models = {f'K{n:02}': f'O01-{n:03}' for n in range(1, 22)}
 models.update({f'P{n:02}': f'O02-{n:03}' for n in range(1, 24)})
 models.update({f'D{n:02}': f'O03-{n:03}' for n in range(1, 10)})
+models.update({f'L{n:02}': f'O04-{n:03}' for n in range(1, 23)})
+models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
 additional_rows = {
+    'L18': ['Q01-006','Q08-009'],
+    'L19': ['Q08-001'],
+    'L20': ['Q08-002'],
+    'L22': ['Q01-012','Q08-008','Q08-009'],
     'P07': ['O02-002'],
     'D03': ['Q01-007'],
     'D04': ['Q01-007', 'X08-016'],
@@ -76,12 +82,12 @@ additional_rows = {
 }
 object_keys = set()
 object_titles = {}
-for path in sorted(docs.glob('OBJECTS_0[123]_*.md')):
+for path in sorted(docs.glob('OBJECTS_0[1234]_*.md')):
     sections = path.read_text().split('\n## ')[1:]
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'([KPD]\d{2})\n\n\*\*(.+?)\*\* · (O0[123]-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([KPDL]\d{2})\n\n\*\*(.+?)\*\* · (O0[1234]-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
@@ -127,7 +133,7 @@ for line in ledger.splitlines():
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[123]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_0[1234]_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

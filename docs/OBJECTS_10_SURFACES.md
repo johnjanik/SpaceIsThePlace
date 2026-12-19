@@ -20,7 +20,7 @@ Rational surfaces · [T26](FAMILIES_16_30.md#t26)
 | Classification | Function field ℂ(u,v) detects rationality in this scope |
 | Realization | Blowing up a smooth point preserves birational type |
 
-**G** Exceptional curves test the contraction. **T** Tensor powers of K give plurigenera. **Cn** Compact complex topology records Betti numbers. **Sch** Divisor classes distinguish models.
+**G** Exceptional curves test the contraction. **T** The H² Hodge structure alone misses the positions of blown-up points. **Cn** Compact complex topology records Betti numbers. **Sch** Divisor classes distinguish models.
 
 **Check.** Blowing up one point of ℙ² raises the Picard rank from one to two. The surfaces are birational and cannot be isomorphic.
 
@@ -38,7 +38,7 @@ Ruled surfaces · [T26](FAMILIES_16_30.md#t26)
 | Classification | The base curve determines the birational type. Distinguish isomorphism of a marked bundle from this coarser relation |
 | Realization | Projection yields the ruling |
 
-**G** Sections correspond to quotient line bundles in the quotient convention. **T** Twisting E by a line bundle preserves its projectivization. **Cn** Product topology does not specify an algebraic ruling. **Sch** Direct image of 𝒪 for the bundle recovers 𝒪 on C.
+**G** Sections correspond to quotient line bundles in the quotient convention. **T** Twisting E by a line bundle preserves its projectivization, so the ruling alone cannot recover E. **Cn** Product topology does not specify an algebraic ruling. **Sch** Direct image of 𝒪 for the bundle recovers 𝒪 on C.
 
 **Check.** ℙ¹ × ℙ¹ has an affine plane chart and two projections. It belongs to Y03 and Y23. For a positive-genus base the irregularity q equals its genus and rules out rationality.
 
@@ -56,7 +56,7 @@ K3 surfaces · [T26](FAMILIES_16_30.md#t26) · [T22](FAMILIES_16_30.md#t22)
 | Classification | A primitive polarization of fixed degree defines a finer moduli problem |
 | Realization | Each Kähler class admits a Ricci-flat representative. Compare [N10](OBJECTS_08_HERMITIAN.md#n10) |
 
-**G** Smooth hypersurface families test deformations. **T** A holomorphic volume form trivializes K. **Cn** A Laplacian requires a metric choice. **Sch** The holomorphic two-form spans H⁰(K).
+**G** Smooth hypersurface families test deformations. **T** H² with its rational Hodge tensors yields a Mumford–Tate group, losing the integral marking. **Cn** A Laplacian requires a metric choice. **Sch** The holomorphic two-form spans H⁰(K).
 
 **Check.** A smooth quartic in ℙ³ has K=𝒪 by adjunction. The hypersurface exact sequence and line-bundle cohomology give H¹(𝒪)=0.
 
@@ -74,7 +74,7 @@ Enriques surfaces · [T26](FAMILIES_16_30.md#t26)
 | Classification | The canonical bundle separates this class from K3 surfaces |
 | Realization | The canonical étale double cover is a K3 surface |
 
-**G** Pullback to the cover trivializes K. **T** The square of K loses its nontrivial torsion class. **Cn** Continuous functions alone do not specify K. **Sch** The cover uses the algebra 𝒪 ⊕ K with a trivialization of K squared.
+**G** Pullback to the cover trivializes K. **T** The sign character of the double cover detects the order-two canonical bundle. **Cn** Continuous functions alone do not specify K. **Sch** The cover uses the algebra 𝒪 ⊕ K with a trivialization of K squared.
 
 **Check.** A nonzero section of K would square to a nonzero constant on the connected projective surface. It would trivialize K. Thus H⁰(K)=0 although H⁰(K²) has dimension one.
 
@@ -92,7 +92,7 @@ Abelian surfaces · [T26](FAMILIES_16_30.md#t26)
 | Classification | A principal polarization gives an object of 𝒜₂. Unpolarized or isogeny classification asks a different question |
 | Realization | Analytically a projective complex torus of dimension two |
 
-**G** Pairs of elliptic curves give product families. **T** Exterior powers of invariant differentials trivialize K. **Cn** Scalar functions on the compact torus omit the polarization. **Sch** H¹ carries a rank-four integral lattice in the Betti realization.
+**G** Pairs of elliptic curves give product families. **T** H¹ generates a rational Hodge tensor category with Betti fiber functor. **Cn** Scalar functions on the compact torus omit the polarization. **Sch** H¹ carries a rank-four integral lattice in the Betti realization.
 
 **Check.** For E × F the two independent invariant one-forms distinguish it from a K3. Projection onto F with the zero section gives an elliptic fibration.
 
@@ -110,7 +110,7 @@ Elliptic surfaces with section · [T26](FAMILIES_16_30.md#t26)
 | Classification | The fibration and zero section are extra data. A genus-one fibration can lack a section |
 | Realization | Restriction to the generic point gives an elliptic curve over a function field |
 
-**G** Pullback to closed points can reveal singular fibers. **T** First cohomology on the smooth locus carries monodromy. **Cn** No distinguished metric on the total space. **Sch** Higher direct images can change at degenerate fibers.
+**G** Pullback to closed points can reveal singular fibers. **T** The tensor category generated by the smooth fibers’ H¹ local system with evaluation at a base point recovers the algebraic monodromy group. **Cn** No distinguished metric on the total space. **Sch** Higher direct images can change at degenerate fibers.
 
 **Check.** The projection E × ℙ¹ onto ℙ¹ has all fibers E and a section. Its other projection exhibits a ruling over E. Thus Y23 and Y27 can describe the same surface.
 
@@ -128,7 +128,7 @@ Surfaces of general type · [T26](FAMILIES_16_30.md#t26)
 | Classification | The canonical model is determined by the pluricanonical ring. Blowups can change the smooth model |
 | Realization | Pluricanonical maps record asymptotic growth |
 
-**G** Families of smooth degree-d hypersurfaces in ℙ³ supply examples for d≥5. **T** Tensor powers of K form the graded pieces. **Cn** Complex topology does not specify the canonical ring. **Sch** Pluricanonical sections multiply by tensor product.
+**G** Families of smooth degree-d hypersurfaces in ℙ³ supply examples for d≥5. **T** The automorphism action on H⁰(X,K^⊗m) for all m gives representations on the graded pieces. Tannaka reconstruction of the image requires the generated tensor category and a fiber functor. **Cn** Complex topology does not specify the canonical ring. **Sch** Pluricanonical sections multiply by tensor product.
 
 **Check.** For a smooth quintic in ℙ³ adjunction gives K=𝒪(1), which is ample. A smooth quintic in ℙ⁴ instead has dimension three and trivial K. Ambient dimension matters.
 

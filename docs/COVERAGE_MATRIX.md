@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 213 rows linked to draft records, 582 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 234 rows linked to draft records, 561 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. Together these are 189 records with 351 assignments across 184 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. Together these are 203 records with 379 assignments across 198 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -235,21 +235,29 @@ Finalized: 0 / 18.
 
 ## Probability and information
 
+**O06** · [Measures and paths](OBJECTS_06_MEASURES.md) · [Laws and transport](OBJECTS_06_TRANSPORT.md) · [Information geometry and entropy](OBJECTS_06_INFORMATION.md) · [Quantum and Gibbs states](OBJECTS_06_STATES.md)
+
+All 13 mentions have draft models. O06-012 separates classical Gibbs laws (I12) and quantum equilibrium in a finite matrix algebra (I14). I10 interprets entropy spaces using variation of information on finite partitions. I13 treats Shannon entropy as an invariant. Gaussian and Wiener examples use a finite-dimensional centered law and classical real Brownian paths respectively.
+
+**Cross-references.** Q03-012 concerns information dimension under quantization. Q03-015 distinguishes Hilbert dimension from state-space dimension. X10-034 through X10-036 cover ordinary covariance, partition refinements and entropy only. The arithmetic Gaussian framework and the classification of Bost–Connes KMS states (X10-010) remain pending. X03-005 covers matrix states here.
+
+**Reading paths.** Compare weak convergence (I05) with moment control (I06). On the Bernoulli interval compare Wasserstein and Fisher–Rao distances (I06 and I09). Follow a classical probability law from diagonal observables in I11 to the two equilibrium models in I12 and I14.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O06-001 | Measure spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-002 | measure algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-003 | Gaussian spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-004 | Wiener spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-005 | spaces of probability measures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-006 | Wasserstein spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-007 | information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-008 | statistical manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-009 | Fisher--Rao geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-010 | entropy spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-011 | spaces of quantum states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-012 | Gibbs states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O06-013 | Shannon entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O06-001 | Measure spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I01](OBJECTS_06_MEASURES.md#i01) 28A12 60A10 | Not assessed |
+| O06-002 | measure algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I02](OBJECTS_06_MEASURES.md#i02) 28A60 06E05 | Not assessed |
+| O06-003 | Gaussian spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I03](OBJECTS_06_MEASURES.md#i03) 60G15 60E05 | Not assessed |
+| O06-004 | Wiener spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I04](OBJECTS_06_MEASURES.md#i04) 60J65 60G15 | Not assessed |
+| O06-005 | spaces of probability measures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I05](OBJECTS_06_TRANSPORT.md#i05) 60B05 60B10 | Not assessed |
+| O06-006 | Wasserstein spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I06](OBJECTS_06_TRANSPORT.md#i06) 49Q22 60B10 | Not assessed |
+| O06-007 | information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I07](OBJECTS_06_INFORMATION.md#i07) 62B11 62B10 | Not assessed |
+| O06-008 | statistical manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I08](OBJECTS_06_INFORMATION.md#i08) 53B12 62B11 | Not assessed |
+| O06-009 | Fisher--Rao geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I09](OBJECTS_06_INFORMATION.md#i09) 53B12 62B11 | Not assessed |
+| O06-010 | entropy spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I10](OBJECTS_06_INFORMATION.md#i10) 94A17 62H30 | Not assessed |
+| O06-011 | spaces of quantum states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I11](OBJECTS_06_STATES.md#i11) 81P16 46L30 | Not assessed |
+| O06-012 | Gibbs states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I12](OBJECTS_06_STATES.md#i12) 82B05 94A17 · [I14](OBJECTS_06_STATES.md#i14) 82B10 46L55 | Not assessed |
+| O06-013 | Shannon entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I13](OBJECTS_06_INFORMATION.md#i13) 94A17 62B10 | Not assessed |
 
 Finalized: 0 / 13.
 
@@ -647,10 +655,10 @@ Finalized: 0 / 10.
 | Q03-009 | Spectral — Growth of a chosen spectral triple | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-010 | Gelfand--Kirillov — Algebra growth | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-011 | von Neumann and continuous rank — Modules and projection lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q03-012 | Information — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q03-012 | Information — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I13](OBJECTS_06_INFORMATION.md#i13) 94A17 62B10 | Not assessed |
 | Q03-013 | Asymptotic — Large-scale geometry of groups and spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-014 | Homotopy truncation and cohomological degree — Higher groupoids, spectra, derived categories (not geometric dimension) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D06](OBJECTS_03_CLASSIFIERS.md#d06) 55S45 55P20 · [D07](OBJECTS_03_STABLE.md#d07) 55P42 55N20 · [D09](OBJECTS_03_STABLE.md#d09) 18N60 18N50 | Not assessed |
-| Q03-015 | Hilbert-space — State space or representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q03-015 | Hilbert-space — State space or representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I11](OBJECTS_06_STATES.md#i11) 81P16 46L30 | Not assessed |
 
 Finalized: 0 / 15.
 
@@ -754,7 +762,7 @@ Finalized: 0 / 10.
 | Q08-002 | Hamiltonian mechanics — Cotangent bundles, symplectic and Poisson manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 | Not assessed |
 | Q08-003 | Classical field theory — Jet bundles, covariant phase spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-004 | Thermodynamics — Contact geometry, convex spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q08-005 | Statistical mechanics — Probability spaces, Gibbs states, information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-005 | Statistical mechanics — Probability spaces, Gibbs states, information geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I07](OBJECTS_06_INFORMATION.md#i07) 62B11 62B10 · [I12](OBJECTS_06_STATES.md#i12) 82B05 94A17 · [I14](OBJECTS_06_STATES.md#i14) 82B10 46L55 | Not assessed |
 | Q08-006 | Special relativity — Minkowski spacetime, Lorentz groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
 | Q08-007 | General relativity — Lorentzian manifolds, spin structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
 | Q08-008 | Electromagnetism — $U(1)$-bundles, connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
@@ -856,7 +864,7 @@ Finalized: 0 / 5.
 | X03-002 | C₀(X) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X03-003 | C(X) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X03-004 | groupoid crossed products | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X03-005 | states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X03-005 | states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I11](OBJECTS_06_STATES.md#i11) 81P16 46L30 | Not assessed |
 | X03-006 | representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X03-007 | modules | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X03-008 | Dirac operator | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1114,7 +1122,7 @@ Finalized: 0 / 41.
 | X10-007 | maximal compact unit idèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A06](ARITHMETIC.md) 11R56 22C05 | Not assessed |
 | X10-008 | general G-adelic double-coset quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A11](ARITHMETIC.md) 22E55 11R56 | Not assessed |
 | X10-009 | Bost–Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-010 | KMS states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-010 | KMS states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I14](OBJECTS_06_STATES.md#i14) 82B10 46L55 | Not assessed |
 | X10-011 | arithmetic site | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-012 | scaling site | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-013 | Boolean semifield | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1138,9 +1146,9 @@ Finalized: 0 / 41.
 | X10-031 | motivic dynamical Gestalt | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-032 | arithmetic Gaussian geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-033 | normalized tensor rank | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-034 | Gaussian covariance | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-035 | weighted chains of partitions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-036 | Shannon entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-034 | Gaussian covariance | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I03](OBJECTS_06_MEASURES.md#i03) 60G15 60E05 | Not assessed |
+| X10-035 | weighted chains of partitions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I10](OBJECTS_06_INFORMATION.md#i10) 94A17 62H30 · [I13](OBJECTS_06_INFORMATION.md#i13) 94A17 62B10 | Not assessed |
+| X10-036 | Shannon entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I13](OBJECTS_06_INFORMATION.md#i13) 94A17 62B10 | Not assessed |
 | X10-037 | rank ultraproduct | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-038 | reduction defects | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X10-039 | local saturation index | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |

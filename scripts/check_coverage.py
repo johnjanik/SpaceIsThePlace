@@ -84,6 +84,9 @@ models.update({f'Z{n:02}': f'O13-{n:03}' for n in range(1, 13)})
 models.update({'Z13': 'O13-001', 'Z14': 'O13-003', 'Z15': 'O13-006',
                'Z16': 'O13-011', 'Z17': 'O13-012', 'Z18': 'O13-012',
                'Z19': 'O13-010', 'Z20': 'O13-012'})
+models.update({f'DG{n:02}': f'O14-{n:03}' for n in range(1, 12)})
+models.update({'DG12': 'O14-001', 'DG13': 'O14-003', 'DG14': 'O14-004',
+               'DG15': 'O14-005', 'DG16': 'O14-008', 'DG17': 'O14-011'})
 models['N26'] = 'O08-002'
 models['N27'] = 'O08-016'
 models['N28'] = 'O08-024'
@@ -94,6 +97,19 @@ models['G19'] = 'O05-015'
 models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
 additional_rows = {
+    'DG02': ['O01-010'],
+    'DG04': ['X05-025'],
+    'DG05': ['O15-005', 'O15-007', 'Q05-006'],
+    'DG07': ['O01-016', 'X05-018'],
+    'DG09': ['X05-014', 'O12-009'],
+    'DG10': ['X05-011'],
+    'DG11': ['O10-008', 'O12-008', 'X05-011', 'X10-015'],
+    'DG12': ['O13-003', 'Q05-003'],
+    'DG13': ['X10-013', 'X10-014', 'O22-008'],
+    'DG14': ['O09-004', 'X05-018'],
+    'DG15': ['O15-005', 'O15-007', 'Q05-006', 'Q03-008'],
+    'DG16': ['X05-010', 'X05-025'],
+    'DG17': ['O12-008', 'O12-009', 'X10-015'],
     'Z01': ['O08-002'],
     'Z13': ['O08-002', 'Q04-002'],
     'Z14': ['Q05-003'],
@@ -201,7 +217,7 @@ for path in sorted(docs.glob('OBJECTS_[0-9][0-9]_*.md')):
     if not sections:
         raise ValueError((path, 'no object sections'))
     for part in sections:
-        match = re.match(r'([KPDLGIJNVYWUZ]\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([A-Z]+\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()

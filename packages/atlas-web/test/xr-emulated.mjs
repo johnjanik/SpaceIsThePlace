@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+/* S4 XR suite: drives the app's XR adapter end to end under IWER's emulated
+   Meta Quest 3 (work plan: emulator acceptance before real-device acceptance).
+   The page is opened with #xrtest, which makes main.ts install the emulated
+   runtime (window.XRTEST.device) before its capability check runs; this
+   script then enters a session and operates the controllers programmatically:
+   trigger select, squeeze-drag reposition, right-stick lens wheel, exit.
+   Usage: node test/xr-emulated.mjs [--url=http://host:port]
+   Without --url it serves the built dist/ itself on port 8098. */
+import { spawn } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = join(here, '..');
+const args = Object.fromEntries(process.argv.slice(2).map((a) => {
+  const m = a.match(/^--([^=]+)=(.*)$/);
+  return m ? [m[1], m[2]] : [a.replace(/^--/, ''), true];
+}));
+let url = args.url;
+
+let passes = 0, fails = 0;
+const ok = (cond, name, detail = '') => {
+  if (cond) { passes++; console.log('ok - ' + name); }
+  else { fails++; console.log('not ok - ' + name + (detail ? ' :: ' + detail : '')); }
+};
+
+if (!existsSync(join(root, 'dist', 'assets'))) {
+  console.error('dist/ missing: run `npm run build` first');
+  process.exit(2);
+}
+
+let server = null;
+if (!url) {
+  server = spawn('npx', ['vite', 'preview', '--port', '8098', '--strictPort'], { cwd: root, stdio: 'ignore' });
+  url = 'http://localhost:8098/';
+  await new Promise((r) => setTimeout(r, 2500));
+}
+
+const pw = await import('playwright');
+let browser;
+try {
+  browser = await pw.chromium.launch();
+} catch {
+  const fallback = process.env.PW_EXECUTABLE || '/opt/pw-browsers/chromium';
+  browser = await pw.chromium.launch({ executablePath: fallback, args: ['--no-sandbox'] });
+}
+const ctx = await browser.newContext({ viewport: { width: 1600, height: 950 } });
+const page = await ctx.newPage();
+const pageErrors = [];
+page.on('pageerror', (e) => pageErrors.push(e.message));
+
+await page.goto(url + '#xrtest', { timeout: 15000 });
+await page.waitForFunction(() => window.ATLAS_APP && window.ATLAS_APP.ready, null, { timeout: 30000 });
+
+ok(await page.evaluate(() => !!(window.XRTEST && window.XRTEST.device)), 'IWER device installed under #xrtest');
+const mode = await page.evaluate(() => ATLAS_APP.xrMode);
+ok(mode === 'immersive-ar', 'capability selection picks passthrough on a Quest 3 profile', mode);
+
+// enter the session programmatically (world.launchXR routes through IWSDK)
+await page.evaluate(() => ATLAS_APP.launchXR());
+await page.waitForFunction(() => ATLAS_APP.xrPresenting(), null, { timeout: 15000 });
+ok(true, 'immersive session presents');
+
+// let the XR frame loop settle so controller poses propagate
+await page.waitForTimeout(600);
+
+// trigger select: park the right controller just in front of a known tile,
+// aiming straight down -Z (the emulated controller's default orientation)
+const selected = await page.evaluate(async () => {
+  const dev = window.XRTEST.device;
+  const ctl = dev.controllers.right;
+  const t = ATLAS_APP.tilePos('A05');
+  if (!t) return 'tile missing';
+  ctl.position.set(t[0], t[1], t[2] + 0.18);
+  ctl.quaternion.set(0, 0, 0, 1);
+  await new Promise((r) => setTimeout(r, 300));
+  ctl.updateButtonValue('trigger', 1);
+  await new Promise((r) => setTimeout(r, 200));
+  ctl.updateButtonValue('trigger', 0);
+  await new Promise((r) => setTimeout(r, 300));
+  return ATLAS_APP.state().sel;
+});
+ok(selected === 'A05', 'controller trigger selects the aimed record', String(selected));
+
+// squeeze-drag: grab with the right grip, move 0.3 m in +x, release;
+// the model group (and so every tile's world position) must follow
+const moved = await page.evaluate(async () => {
+  const dev = window.XRTEST.device;
+  const ctl = dev.controllers.right;
+  const before = ATLAS_APP.tilePos('A05');
+  ctl.updateButtonValue('squeeze', 1);
+  await new Promise((r) => setTimeout(r, 200));
+  const x0 = ctl.position.x;
+  for (let i = 1; i <= 6; i++) {
+    ctl.position.x = x0 + (0.3 * i) / 6;
+    await new Promise((r) => setTimeout(r, 60));
+  }
+  await new Promise((r) => setTimeout(r, 200));
+  ctl.updateButtonValue('squeeze', 0);
+  const after = ATLAS_APP.tilePos('A05');
+  return after[0] - before[0];
+});
+ok(Math.abs(moved - 0.3) < 0.03, 'squeeze-drag moves the model 0.3 m in x', moved.toFixed(4));
+
+// right-stick lens wheel: in the wheel view the x axis nudges theta
+const dTheta = await page.evaluate(async () => {
+  ATLAS_APP.setView('wheel');
+  ATLAS_APP.setTheta(0);
+  await new Promise((r) => setTimeout(r, 300));
+  const t0 = ATLAS_APP.wheel().theta;
+  const ctl = window.XRTEST.device.controllers.right;
+  ctl.updateAxes('thumbstick', 0.9, 0);
+  await new Promise((r) => setTimeout(r, 500));
+  ctl.updateAxes('thumbstick', 0, 0);
+  return ATLAS_APP.wheel().theta - t0;
+});
+ok(dTheta > 0.05, 'right stick advances the lens wheel', dTheta.toFixed(4));
+
+// exit and recover
+await page.evaluate(() => ATLAS_APP.exitXR());
+await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });
+ok(true, 'session ends cleanly');
+const floors = await page.evaluate(() => ATLAS_APP.floors());
+ok(Array.isArray(floors) && floors.length === 8, 'app state intact after exit');
+
+ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
+
+await browser.close();
+if (server) server.kill();
+console.log(`# xr-emulated: ${passes} passed, ${fails} failed`);
+process.exit(fails ? 1 : 0);

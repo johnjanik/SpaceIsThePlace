@@ -11,7 +11,8 @@
     "build": "npm run core && tsc --noEmit && vite build",
     "preview": "vite preview --port 8082",
     "dev:lan": "npm run core && vite --port 8082 --host",
-    "test:integration": "node test/integration.mjs"
+    "test:integration": "node test/integration.mjs",
+    "test:xr": "node test/xr-emulated.mjs"
   },
   "dependencies": {
     "@atlas/core": "file:../atlas-core",
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@iwsdk/vite-plugin-dev": "1.1.0",
     "@types/node": "^26.6.12",
+    "iwer": "^2.9.2",
     "typescript": "^5.6.0",
     "vite": "^7.0.0"
   }

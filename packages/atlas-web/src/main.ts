@@ -2,7 +2,7 @@
    All mathematics comes from @atlas/core over data/ (bundled at build by Vite
    glob imports); this file only draws and routes the four semantic commands.
    The model group moves and scales; the camera and the data never do. */
-import { World } from '@iwsdk/core';
+import { SessionMode, World } from '@iwsdk/core';
 import {
   AmbientLight,
   Box3,
@@ -421,7 +421,33 @@ function updateXrPanel(title: string, body: string): void {
 }
 
 /* ---------- boot ---------- */
-World.create(container, { features: { grabbing: false, locomotion: false } }).then((world) => {
+(async () => {
+  /* S4 test harness: #xrtest installs IWER's emulated Quest 3 before the
+     capability check below, so CI can drive XR input through window.XRTEST.
+     forceInstall overrides the stub navigator.xr that headless Chromium
+     exposes with no device behind it. Lazy import: the chunk never loads in
+     ordinary use. */
+  if (location.hash.includes('xrtest')) {
+    const { XRDevice, metaQuest3 } = await import('iwer');
+    const device = new XRDevice(metaQuest3);
+    device.installRuntime({ forceInstall: true });
+    (window as unknown as { XRTEST: object }).XRTEST = { device };
+    console.info('[atlas-web] IWER emulated Quest 3 installed (#xrtest)');
+  }
+  /* Passthrough where the headset offers it (Quest 3 class), VR otherwise.
+     The probe must settle before World.create so the offered session mode
+     matches the device. */
+  let arSupported = false;
+  try {
+    arSupported = (await navigator.xr?.isSessionSupported('immersive-ar')) ?? false;
+  } catch {
+    arSupported = false;
+  }
+  const xrMode = arSupported ? SessionMode.ImmersiveAR : SessionMode.ImmersiveVR;
+  const world = await World.create(container, {
+    xr: { sessionMode: xrMode },
+    features: { grabbing: false, locomotion: false },
+  });
   worldRef = world;
   world.scene.add(new AmbientLight(0xffffff, 0.55));
   const sun = new DirectionalLight(0xffffff, 1.3);
@@ -690,7 +716,13 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     },
     resetView: () => resetView(),
     xrPresenting: () => !!worldRef && worldRef.renderer.xr.isPresenting,
+    xrMode: xrMode as string,
+    launchXR: () => world.launchXR(),
     exitXR: () => worldRef?.renderer.xr.getSession()?.end(),
+    tilePos: (id: string) => {
+      const t = tiles.get(id);
+      return t ? t.getWorldPosition(new Vector3()).toArray() : null;
+    },
     resetOrientation: () => {
       wheelView?.resetOrientation();
       updateWheelHud();
@@ -714,7 +746,7 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
       syncLane();
     },
   };
-});
+})().catch((err) => reportFatal('boot', err));
 
 /* ---------- HUD wiring ---------- */
 function syncLane(): void {

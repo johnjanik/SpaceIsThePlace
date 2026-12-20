@@ -18,6 +18,23 @@ The S2 web MVP: the dimension scaffold in true 3D on [@atlas/core](../atlas-core
 
 Planned housekeeping: consolidate the packages under npm workspaces so one root install covers everything.
 
+## Meta Quest over the LAN
+
+The headset needs HTTPS: the Quest Browser renders the flat app over plain `http://<ip>:8082`, but WebXR only exists in a secure context, so no Enter XR is offered there. Serve with the dev plugin's HTTPS instead (Linux/Fedora box; the plugin is refused on FreeBSD):
+
+    ATLAS_IWSDK_PLUGIN=1 npm run dev:lan
+
+or, faster on the headset, serve the production build:
+
+    npm run build
+    ATLAS_IWSDK_PLUGIN=1 npx vite preview --port 8082 --host
+
+Then browse `https://<server-ip>:8082` in the Quest Browser and accept the self-signed-certificate warning once (Advanced → proceed). The IWER emulator never injects on the headset (its activation is localhost-only and it excludes the Oculus browser), so the session is the real runtime. The app requests passthrough (`immersive-ar`) when the device reports support and falls back to `immersive-vr` otherwise.
+
 ## Integration suite
 
 After `npm run build`: `npm run test:integration` (Chromium). For the WebKit pass on macOS: `npx playwright install webkit`, then `node test/integration.mjs --browser=webkit`. The suite serves `dist/` itself, checks the frozen validation counts, all four views against the accepted contract, search, and a bundle budget guard on the eager chunk.
+
+## XR suite
+
+After `npm run build`: `npm run test:xr`. Opening the app with `#xrtest` makes it install [IWER](https://github.com/meta-quest/immersive-web-emulation-runtime)'s emulated Quest 3 (lazy-loaded; never part of the ordinary path) before the session-mode capability check, exposed as `window.XRTEST.device`. The suite enters the immersive session through `ATLAS_APP.launchXR()` and drives the controllers programmatically: trigger select on an aimed record, squeeze-drag reposition, right-stick lens wheel, clean exit. It also asserts that capability selection picks `immersive-ar` on the Quest 3 profile.

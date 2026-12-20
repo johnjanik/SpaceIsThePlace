@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 686 rows linked to draft records, 109 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 687 rows linked to draft records, 108 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Together these are 609 records with 1374 assignments across 434 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Q05 adds 17 records and 28 assignments. Together these are 626 records with 1402 assignments across 436 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -85,7 +85,7 @@ All 21 mentions have draft models. This adds 20 newly linked rows because F01 al
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O01-001 | Sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K01](OBJECTS_01_SETS.md#k01) 18B05 03E20 · [ZD01](CLASSIFIERS_03_SPACES.md#zd01) 03E10 54F45 | Not assessed |
+| O01-001 | Sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K01](OBJECTS_01_SETS.md#k01) 18B05 03E20 · [ZD01](CLASSIFIERS_03_SPACES.md#zd01) 03E10 54F45 · [PR01](CLASSIFIERS_05_TESTS.md#pr01) 03E20 | Not assessed |
 | O01-002 | finite sets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F01](FOUNDATIONS.md) 03E20 · [K02](OBJECTS_01_SETS.md#k02) 18B05 03E20 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 54F45 | Not assessed |
 | O01-003 | discrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K03](OBJECTS_01_SETS.md#k03) 54A05 54F45 | Not assessed |
 | O01-004 | points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K04](OBJECTS_01_SETS.md#k04) 54A05 18B05 | Not assessed |
@@ -105,7 +105,7 @@ All 21 mentions have draft models. This adds 20 newly linked rows because F01 al
 | O01-018 | Heyting algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K18](OBJECTS_01_ORDER.md#k18) 06D20 03G25 | Not assessed |
 | O01-019 | modular lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K19](OBJECTS_01_ORDER.md#k19) 06C05 | Not assessed |
 | O01-020 | domains | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K20](OBJECTS_01_ORDER.md#k20) 06B35 68Q55 | Not assessed |
-| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K21](OBJECTS_01_ORDER.md#k21) 06C20 46L10 | Not assessed |
+| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K21](OBJECTS_01_ORDER.md#k21) 06C20 46L10 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 | Not assessed |
 
 Finalized: 0 / 21.
 
@@ -119,9 +119,9 @@ All 23 mentions have draft coverage. P07 covers the Hausdorff side of O02-002 an
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O02-001 | Topological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P01](OBJECTS_02_SEPARATION.md#p01) 54A05 18F60 | Not assessed |
+| O02-001 | Topological spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P01](OBJECTS_02_SEPARATION.md#p01) 54A05 18F60 · [PR02](CLASSIFIERS_05_TESTS.md#pr02) 54A05 | Not assessed |
 | O02-002 | Hausdorff and non-Hausdorff spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P02](OBJECTS_02_SEPARATION.md#p02) 54D10 · [P07](OBJECTS_02_SEPARATION.md#p07) 54D10 54B10 | Not assessed |
-| O02-003 | indiscrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P03](OBJECTS_02_SEPARATION.md#p03) 54A05 54D10 | Not assessed |
+| O02-003 | indiscrete spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P03](OBJECTS_02_SEPARATION.md#p03) 54A05 54D10 · [PR02](CLASSIFIERS_05_TESTS.md#pr02) 54A05 | Not assessed |
 | O02-004 | cofinite spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P04](OBJECTS_02_SEPARATION.md#p04) 54A05 54D10 | Not assessed |
 | O02-005 | $T_0$ (Kolmogorov) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P05](OBJECTS_02_SEPARATION.md#p05) 54D10 54F05 | Not assessed |
 | O02-006 | $T_1$ (Fréchet) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P06](OBJECTS_02_SEPARATION.md#p06) 54D10 | Not assessed |
@@ -139,7 +139,7 @@ All 23 mentions have draft coverage. P07 covers the Hausdorff side of O02-002 an
 | O02-018 | continua | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P18](OBJECTS_02_COMPACT.md#p18) 54F15 54D05 · [DY04](OBJECTS_21_SYSTEMS.md#dy04) 22C05 22D35 54F15 | Not assessed |
 | O02-019 | compactifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P19](OBJECTS_02_COMPACT.md#p19) 54D35 54D15 | Not assessed |
 | O02-020 | uniform spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P20](OBJECTS_02_COMPACT.md#p20) 54E15 54E35 | Not assessed |
-| O02-021 | locales | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P21](OBJECTS_02_LOCALES.md#p21) 18F70 06D22 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 | Not assessed |
+| O02-021 | locales | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P21](OBJECTS_02_LOCALES.md#p21) 18F70 06D22 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [PR07](CLASSIFIERS_05_DESCENT.md#pr07) 06D22 | Not assessed |
 | O02-022 | frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P22](OBJECTS_02_LOCALES.md#p22) 06D22 18F70 | Not assessed |
 | O02-023 | formal spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [P23](OBJECTS_02_LOCALES.md#p23) 18F70 03F65 | Not assessed |
 
@@ -356,7 +356,7 @@ O10 covers [schemes](OBJECTS_10_SCHEMES.md), [varieties and curves](OBJECTS_10_V
 | O10-006 | algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y06](OBJECTS_10_GROUPS.md#y06) 14L15 14L10 | Not assessed |
 | O10-007 | linear algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y07](OBJECTS_10_GROUPS.md#y07) 14L17 20G05 | Not assessed |
 | O10-008 | toric varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y08](OBJECTS_10_GROUPS.md#y08) 14M25 14L30 · [DG11](OBJECTS_14_ABSOLUTE.md#dg11) 14A23 14M25 | Not assessed |
-| O10-009 | schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y09](OBJECTS_10_SCHEMES.md#y09) 14A15 · [ZD03](CLASSIFIERS_03_MODULI.md#zd03) 13C15 14A15 | Not assessed |
+| O10-009 | schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y09](OBJECTS_10_SCHEMES.md#y09) 14A15 · [ZD03](CLASSIFIERS_03_MODULI.md#zd03) 13C15 14A15 · [PR03](CLASSIFIERS_05_TESTS.md#pr03) 14A15 | Not assessed |
 | O10-010 | affine and projective schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y10](OBJECTS_10_SCHEMES.md#y10) 14A15 14A05 · [Y22](OBJECTS_10_SCHEMES.md#y22) 14A15 14N05 · [FL21](CLASSIFIERS_04_GENERAL.md#fl21) 14A15 | Not assessed |
 | O10-011 | Dedekind schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y11](OBJECTS_10_LIMITS.md#y11) 14G40 13F05 | Not assessed |
 | O10-012 | algebraic spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y12](OBJECTS_10_LIMITS.md#y12) 14A20 18F20 | Not assessed |
@@ -432,9 +432,9 @@ O13 covers [classical analytic spaces](OBJECTS_13_CLASSICAL.md), [affinoid compa
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O13-001 | Real and complex analytic spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z01](OBJECTS_13_CLASSICAL.md#z01) 32C05 32C07 · [Z13](OBJECTS_13_CLASSICAL.md#z13) 32C15 32B05 | Not assessed |
 | O13-002 | Stein spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z02](OBJECTS_13_CLASSICAL.md#z02) 32E10 32C35 | Not assessed |
-| O13-003 | Berkovich spaces and spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z14](OBJECTS_13_AFFINOIDS.md#z14) 14G22 46S10 · [Z03](OBJECTS_13_AFFINOIDS.md#z03) 14G22 12J25 · [DG12](OBJECTS_14_TROPICAL.md#dg12) 14T20 14G22 | Not assessed |
+| O13-003 | Berkovich spaces and spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z14](OBJECTS_13_AFFINOIDS.md#z14) 14G22 46S10 · [Z03](OBJECTS_13_AFFINOIDS.md#z03) 14G22 12J25 · [DG12](OBJECTS_14_TROPICAL.md#dg12) 14T20 14G22 · [PR05](CLASSIFIERS_05_TESTS.md#pr05) 14G22 12J25 | Not assessed |
 | O13-004 | rigid analytic spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z04](OBJECTS_13_AFFINOIDS.md#z04) 14G22 14G20 | Not assessed |
-| O13-005 | adic spaces (Huber) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z05](OBJECTS_13_AFFINOIDS.md#z05) 14G22 12J25 | Not assessed |
+| O13-005 | adic spaces (Huber) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z05](OBJECTS_13_AFFINOIDS.md#z05) 14G22 12J25 · [PR06](CLASSIFIERS_05_TESTS.md#pr06) 14G22 12J25 | Not assessed |
 | O13-006 | perfectoid spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z06](OBJECTS_13_PERFECTOID.md#z06) 14G45 14G22 · [Z15](OBJECTS_13_PERFECTOID.md#z15) 14G45 14F20 · [AM17](OBJECTS_18_SHIMURA.md#am17) 14G45 14G35 | Not assessed |
 | O13-007 | diamonds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z07](OBJECTS_13_DESCENT.md#z07) 14G45 18F20 | Not assessed |
 | O13-008 | v-sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z08](OBJECTS_13_DESCENT.md#z08) 18F20 14G45 | Not assessed |
@@ -475,23 +475,23 @@ O15 covers [groupoids and smooth stacks](OBJECTS_15_GROUPOIDS.md), [algebraic st
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O15-001 | Groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 | Not assessed |
+| O15-001 | Groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 · [PR09](CLASSIFIERS_05_DESCENT.md#pr09) 18B40 | Not assessed |
 | O15-002 | Lie groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST02](OBJECTS_15_GROUPOIDS.md#st02) 58H05 22A22 | Not assessed |
-| O15-003 | action groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S02](FOUNDATIONS.md) 22A22 · [R02](FOUNDATIONS.md) 22A22 37B05 · [ST03](OBJECTS_15_GROUPOIDS.md#st03) 22A22 46L55 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [DY20](OBJECTS_21_MAPPINGS.md#dy20) 53C07 58D19 70S15 | Not assessed |
+| O15-003 | action groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S02](FOUNDATIONS.md) 22A22 · [R02](FOUNDATIONS.md) 22A22 37B05 · [ST03](OBJECTS_15_GROUPOIDS.md#st03) 22A22 46L55 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [DY20](OBJECTS_21_MAPPINGS.md#dy20) 53C07 58D19 70S15 · [PR09](CLASSIFIERS_05_DESCENT.md#pr09) 18B40 | Not assessed |
 | O15-004 | differentiable stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 | Not assessed |
-| O15-005 | algebraic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [ZD08](CLASSIFIERS_03_MODULI.md#zd08) 14D23 14D22 | Not assessed |
+| O15-005 | algebraic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [ZD08](CLASSIFIERS_03_MODULI.md#zd08) 14D23 14D22 · [PR10](CLASSIFIERS_05_DESCENT.md#pr10) 14D23 18F20 | Not assessed |
 | O15-006 | Deligne--Mumford and Artin stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 · [ST18](OBJECTS_15_ALGEBRAIC.md#st18) 14D23 14A20 · [DC04](OBJECTS_16_SPECTRAL.md#dc04) 14A30 14D23 · [CL08](CLASSIFIERS_01_MODULI.md#cl08) 14H10 14D23 | Not assessed |
-| O15-007 | quotient stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S03](FOUNDATIONS.md) 18F20 22A22 · [R03](FOUNDATIONS.md) 18F20 22A22 · [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [W06](OBJECTS_11_FLAGS.md#w06) 14M17 14L30 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [ZD08](CLASSIFIERS_03_MODULI.md#zd08) 14D23 14D22 · [ZD21](CLASSIFIERS_03_MODULI.md#zd21) 14D22 14D23 | Not assessed |
+| O15-007 | quotient stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S03](FOUNDATIONS.md) 18F20 22A22 · [R03](FOUNDATIONS.md) 18F20 22A22 · [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [W06](OBJECTS_11_FLAGS.md#w06) 14M17 14L30 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [ZD08](CLASSIFIERS_03_MODULI.md#zd08) 14D23 14D22 · [ZD21](CLASSIFIERS_03_MODULI.md#zd21) 14D22 14D23 · [PR10](CLASSIFIERS_05_DESCENT.md#pr10) 14D23 18F20 | Not assessed |
 | O15-008 | weighted projective lines | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST08](OBJECTS_15_ORBIFOLDS.md#st08) 14D23 14M25 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 · [FL04](CLASSIFIERS_04_LOW.md#fl04) 14D23 | Not assessed |
 | O15-009 | stacky intervals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST09](OBJECTS_15_ORBIFOLDS.md#st09) 57R18 57S17 | Not assessed |
 | O15-010 | circles and curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST10](OBJECTS_15_ORBIFOLDS.md#st10) 57R18 57S17 · [ST19](OBJECTS_15_ORBIFOLDS.md#st19) 14D23 14H30 | Not assessed |
 | O15-011 | 3D orbifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST11](OBJECTS_15_ORBIFOLDS.md#st11) 57R18 57M60 · [FL05](CLASSIFIERS_04_LOW.md#fl05) 57K35 | Not assessed |
 | O15-012 | Seifert fibered stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST12](OBJECTS_15_ORBIFOLDS.md#st12) 57K35 57S15 57R18 · [FL05](CLASSIFIERS_04_LOW.md#fl05) 55R10 | Not assessed |
-| O15-013 | higher classifying stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 | Not assessed |
+| O15-013 | higher classifying stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [PR11](CLASSIFIERS_05_DESCENT.md#pr11) 18N60 55P20 | Not assessed |
 | O15-014 | gerbes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST14](OBJECTS_15_GERBES.md#st14) 18F20 14F20 · [CL11](CLASSIFIERS_01_MODULI.md#cl11) 14K30 14D23 | Not assessed |
 | O15-015 | sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z08](OBJECTS_13_DESCENT.md#z08) 18F20 14G45 · [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [DC07](OBJECTS_16_CONDENSED.md#dc07) 18F20 18F60 · [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) 55N30 18F20 18G20 | Not assessed |
-| O15-016 | topoi | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [ST20](OBJECTS_15_TOPOI.md#st20) 18B25 03G30 · [MA08](OBJECTS_22_SITES.md#ma08) 14A23 18B25 12K10 · [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) 55N30 18F20 18G20 | Not assessed |
-| O15-017 | $\infty$-topoi | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 | Not assessed |
+| O15-016 | topoi | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [ST20](OBJECTS_15_TOPOI.md#st20) 18B25 03G30 · [MA08](OBJECTS_22_SITES.md#ma08) 14A23 18B25 12K10 · [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) 55N30 18F20 18G20 · [PR08](CLASSIFIERS_05_DESCENT.md#pr08) 18F10 18B25 | Not assessed |
+| O15-017 | $\infty$-topoi | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [PR11](CLASSIFIERS_05_DESCENT.md#pr11) 18N60 55P20 | Not assessed |
 
 Finalized: 0 / 17.
 
@@ -513,7 +513,7 @@ O16 covers [derived geometry](OBJECTS_16_DERIVED.md), [spectral geometry](OBJECT
 | O16-008 | solid modules | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC08](OBJECTS_16_CONDENSED.md#dc08) 46M18 18F20 | Not assessed |
 | O16-009 | liquid vector spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC09](OBJECTS_16_CONDENSED.md#dc09) 46M15 46M18 | Not assessed |
 | O16-010 | analytic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC10](OBJECTS_16_ANALYTIC.md#dc10) 18F20 46M15 18N60 | Not assessed |
-| O16-011 | Gestalten | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 · [MA10](OBJECTS_22_ABSOLUTE.md#ma10) 14A23 14C15 18M25 · [MA04](OBJECTS_22_MOTIVES.md#ma04) 14F42 55P42 | Not assessed |
+| O16-011 | Gestalten | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 · [MA10](OBJECTS_22_ABSOLUTE.md#ma10) 14A23 14C15 18M25 · [MA04](OBJECTS_22_MOTIVES.md#ma04) 14F42 55P42 · [PR17](CLASSIFIERS_05_REPRESENTATIONS.md#pr17) 18N65 18M05 | Not assessed |
 | O16-012 | arc-stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 · [MA05](OBJECTS_22_MOTIVES.md#ma05) 14F42 18F10 18G80 | Not assessed |
 | O16-013 | categories of kernels | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC13](OBJECTS_16_OPERATIONS.md#dc13) 18N65 18M05 14F08 · [DC18](OBJECTS_16_OPERATIONS.md#dc18) 18M05 18D20 | Not assessed |
 | O16-014 | six-functor formalisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC14](OBJECTS_16_OPERATIONS.md#dc14) 14F08 18D15 18A40 | Not assessed |
@@ -615,7 +615,7 @@ Finalized: 0 / 23.
 | O20-001 | Matrix algebras $M_n(\mathbb C)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [NQ03](OBJECTS_19_DYNAMICS.md#nq03) 82B10 46L06 46L55 · [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS10](OBJECTS_20_COHOMOLOGY.md#os10) 16E40 19D55 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 46L05 | Not assessed |
 | O20-002 | finite quantum spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS02](OBJECTS_20_ALGEBRAS.md#os02) 46L35 46L05 · [OS21](OBJECTS_20_SPECTRAL.md#os21) 58B34 46L85 | Not assessed |
 | O20-003 | $C^*$-algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F02](FOUNDATIONS.md) 46L05 · [NQ04](OBJECTS_19_DYNAMICS.md#nq04) 47L80 46L80 · [NQ13](OBJECTS_19_DYNAMICS.md#nq13) 46L55 46L05 · [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 | Not assessed |
-| O20-004 | von Neumann algebras and factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 | Not assessed |
+| O20-004 | von Neumann algebras and factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 | Not assessed |
 | O20-005 | spectral triples $(\mathcal A,\mathcal H,D)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) 46L55 58B34 46L80 · [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) 53D55 58B34 81T75 · [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) 58B34 46L87 · [OS05](OBJECTS_20_SPECTRAL.md#os05) 58B34 46L87 · [OS21](OBJECTS_20_SPECTRAL.md#os21) 58B34 46L85 · [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) 58B34 46L87 | Not assessed |
 | O20-006 | semifinite spectral triples | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 · [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) 58B34 46L87 | Not assessed |
 | O20-007 | Dirac geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) 58B34 46L87 · [OS07](OBJECTS_20_SPECTRAL.md#os07) 53C27 58J50 58B34 | Not assessed |
@@ -666,7 +666,7 @@ Finalized: 0 / 15.
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O22-001 | Artin | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [M03](ARITHMETIC.md) 14C15 11R11 · [MA24](OBJECTS_22_ABSOLUTE.md#ma24) 14C15 11R37 11S40 · [MA01](OBJECTS_22_MOTIVES.md#ma01) 14C15 11R32 18M25 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 14C15 | Not assessed |
 | O22-002 | Tate | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA02](OBJECTS_22_MOTIVES.md#ma02) 14C15 14F20 14F40 · [MA03](OBJECTS_22_MOTIVES.md#ma03) 14C15 19E15 · [MA11](OBJECTS_22_MOTIVES.md#ma11) 14F42 19E15 18G80 | Not assessed |
-| O22-003 | Chow and mixed motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA03](OBJECTS_22_MOTIVES.md#ma03) 14C15 19E15 · [MA11](OBJECTS_22_MOTIVES.md#ma11) 14F42 19E15 18G80 · [MA12](OBJECTS_22_MOTIVES.md#ma12) 14C15 11G05 14F40 | Not assessed |
+| O22-003 | Chow and mixed motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA03](OBJECTS_22_MOTIVES.md#ma03) 14C15 19E15 · [MA11](OBJECTS_22_MOTIVES.md#ma11) 14F42 19E15 18G80 · [MA12](OBJECTS_22_MOTIVES.md#ma12) 14C15 11G05 14F40 · [PR16](CLASSIFIERS_05_REPRESENTATIONS.md#pr16) 14F42 14C15 | Not assessed |
 | O22-004 | motivic spectra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 · [MA11](OBJECTS_22_MOTIVES.md#ma11) 14F42 19E15 18G80 · [MA04](OBJECTS_22_MOTIVES.md#ma04) 14F42 55P42 | Not assessed |
 | O22-005 | categories of Berkovich motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 · [MA05](OBJECTS_22_MOTIVES.md#ma05) 14F42 18F10 18G80 | Not assessed |
 | O22-006 | local and global function-field shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [AM10](OBJECTS_18_SHTUKAS.md#am10) 11G09 14G15 14D23 · [AM15](OBJECTS_18_SHTUKAS.md#am15) 14G15 11G09 · [MA06](OBJECTS_22_SHTUKAS.md#ma06) 11G09 14G15 14D23 · [MA13](OBJECTS_22_SHTUKAS.md#ma13) 14G15 11G09 · [CL15](CLASSIFIERS_01_SHTUKAS.md#cl15) 11G09 14G15 14D23 · [CL20](CLASSIFIERS_01_SHTUKAS.md#cl20) 14G15 11G09 | Not assessed |
@@ -820,19 +820,23 @@ Finalized: 0 / 22.
 
 ## Points and representations
 
+[Elements, schemes and valuations](CLASSIFIERS_05_TESTS.md) · [Locales, topoi and descent](CLASSIFIERS_05_DESCENT.md) · [States, representations and coefficients](CLASSIFIERS_05_REPRESENTATIONS.md)
+
+All 11 source rows have dedicated draft reviews. Each PR record identifies the test, how to compare answers and what information a specified passage loses. Preserve these distinctions when linking objects across lenses. For instance, PR12–PR14 track a state, a representation with or without its cyclic vector, and an algebraic module. PR16–PR17 distinguish a geometric point from a coefficient object and a categorical test.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| Q05-001 | Set; topological space — Element; element with neighborhoods | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q05-002 | Scheme — Prime ideal, or functorial point | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y18](OBJECTS_10_SCHEMES.md#y18) 14A15 13B30 · [U10](OBJECTS_12_POINTS.md#u10) 14A15 14F20 · [U14](OBJECTS_12_POINTS.md#u14) 13A15 14A15 · [U15](OBJECTS_12_POINTS.md#u15) 14A15 13C15 · [U18](OBJECTS_12_POINTS.md#u18) 14G15 14A15 | Not assessed |
-| Q05-003 | Berkovich space; adic space — Multiplicative seminorm; continuous valuation class | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z14](OBJECTS_13_AFFINOIDS.md#z14) 14G22 46S10 · [Z05](OBJECTS_13_AFFINOIDS.md#z05) 14G22 12J25 · [DG12](OBJECTS_14_TROPICAL.md#dg12) 14T20 14G22 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 | Not assessed |
-| Q05-004 | Locale — Frame; points may not suffice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 | Not assessed |
-| Q05-005 | Topos — Geometric morphism from a point topos, where available | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U07](OBJECTS_12_QUOTIENTS.md#u07) 14A23 18F10 58B34 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 | Not assessed |
-| Q05-006 | Groupoid; stack — Object and invertible arrows; test-space objects with descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [Z10](OBJECTS_13_DESCENT.md#z10) 14G45 14D23 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST14](OBJECTS_15_GERBES.md#st14) 18F20 14F20 · [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 | Not assessed |
-| Q05-007 | Higher stack — Objects with higher morphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
-| Q05-008 | Noncommutative space — States, representations, modules (framework dependent) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [OS02](OBJECTS_20_ALGEBRAS.md#os02) 46L35 46L05 · [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 | Not assessed |
-| Q05-009 | Continuous geometry — Lattice elements with dimension | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [MA21](OBJECTS_22_GAUSSIAN.md#ma21) 06C05 06C20 15A03 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [ZD22](CLASSIFIERS_03_RANKS.md#zd22) 06C20 15A03 | Not assessed |
-| Q05-010 | Motivic geometry — Cohomological coefficient objects, not literally points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 | Not assessed |
-| Q05-011 | Gestalt — Categorified geometry associated to suitable coefficient formalisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 | Not assessed |
+| Q05-001 | Set; topological space — Element; element with neighborhoods | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PR01](CLASSIFIERS_05_TESTS.md#pr01) 03E20 · [PR02](CLASSIFIERS_05_TESTS.md#pr02) 54A05 | Not assessed |
+| Q05-002 | Scheme — Prime ideal, or functorial point | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y18](OBJECTS_10_SCHEMES.md#y18) 14A15 13B30 · [U10](OBJECTS_12_POINTS.md#u10) 14A15 14F20 · [U14](OBJECTS_12_POINTS.md#u14) 13A15 14A15 · [U15](OBJECTS_12_POINTS.md#u15) 14A15 13C15 · [U18](OBJECTS_12_POINTS.md#u18) 14G15 14A15 · [PR03](CLASSIFIERS_05_TESTS.md#pr03) 14A15 · [PR04](CLASSIFIERS_05_TESTS.md#pr04) 14A15 18A25 | Not assessed |
+| Q05-003 | Berkovich space; adic space — Multiplicative seminorm; continuous valuation class | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z14](OBJECTS_13_AFFINOIDS.md#z14) 14G22 46S10 · [Z05](OBJECTS_13_AFFINOIDS.md#z05) 14G22 12J25 · [DG12](OBJECTS_14_TROPICAL.md#dg12) 14T20 14G22 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [PR05](CLASSIFIERS_05_TESTS.md#pr05) 14G22 12J25 · [PR06](CLASSIFIERS_05_TESTS.md#pr06) 14G22 12J25 | Not assessed |
+| Q05-004 | Locale — Frame; points may not suffice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [PR07](CLASSIFIERS_05_DESCENT.md#pr07) 06D22 | Not assessed |
+| Q05-005 | Topos — Geometric morphism from a point topos, where available | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U07](OBJECTS_12_QUOTIENTS.md#u07) 14A23 18F10 58B34 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [PR08](CLASSIFIERS_05_DESCENT.md#pr08) 18F10 18B25 | Not assessed |
+| Q05-006 | Groupoid; stack — Object and invertible arrows; test-space objects with descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [Z10](OBJECTS_13_DESCENT.md#z10) 14G45 14D23 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST14](OBJECTS_15_GERBES.md#st14) 18F20 14F20 · [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [PR09](CLASSIFIERS_05_DESCENT.md#pr09) 18B40 · [PR10](CLASSIFIERS_05_DESCENT.md#pr10) 14D23 18F20 | Not assessed |
+| Q05-007 | Higher stack — Objects with higher morphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 · [PR11](CLASSIFIERS_05_DESCENT.md#pr11) 18N60 55P20 | Not assessed |
+| Q05-008 | Noncommutative space — States, representations, modules (framework dependent) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [OS02](OBJECTS_20_ALGEBRAS.md#os02) 46L35 46L05 · [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 · [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) 46L30 · [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) 46L05 46L30 · [PR14](CLASSIFIERS_05_REPRESENTATIONS.md#pr14) 16D90 16D10 | Not assessed |
+| Q05-009 | Continuous geometry — Lattice elements with dimension | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [MA21](OBJECTS_22_GAUSSIAN.md#ma21) 06C05 06C20 15A03 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [ZD22](CLASSIFIERS_03_RANKS.md#zd22) 06C20 15A03 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 | Not assessed |
+| Q05-010 | Motivic geometry — Cohomological coefficient objects, not literally points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 · [PR16](CLASSIFIERS_05_REPRESENTATIONS.md#pr16) 14F42 14C15 | Not assessed |
+| Q05-011 | Gestalt — Categorified geometry associated to suitable coefficient formalisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 · [PR17](CLASSIFIERS_05_REPRESENTATIONS.md#pr17) 18N65 18M05 | Not assessed |
 
 Finalized: 0 / 11.
 
@@ -961,11 +965,11 @@ Finalized: 0 / 6.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| X01-001 | functor of points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
-| X01-002 | Yoneda | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
-| X01-003 | representable functors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 · [CL14](CLASSIFIERS_01_MODULI.md#cl14) 14C05 14D22 | Not assessed |
+| X01-001 | functor of points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 · [PR04](CLASSIFIERS_05_TESTS.md#pr04) 14A15 18A25 | Not assessed |
+| X01-002 | Yoneda | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [PR04](CLASSIFIERS_05_TESTS.md#pr04) 14A15 18A25 | Not assessed |
+| X01-003 | representable functors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 · [CL14](CLASSIFIERS_01_MODULI.md#cl14) 14C05 14D22 · [PR04](CLASSIFIERS_05_TESTS.md#pr04) 14A15 18A25 | Not assessed |
 | X01-004 | sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 | Not assessed |
-| X01-005 | descent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST02](OBJECTS_15_GROUPOIDS.md#st02) 58H05 22A22 · [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
+| X01-005 | descent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST02](OBJECTS_15_GROUPOIDS.md#st02) 58H05 22A22 · [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [PR10](CLASSIFIERS_05_DESCENT.md#pr10) 14D23 18F20 | Not assessed |
 | X01-006 | test spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC07](OBJECTS_16_CONDENSED.md#dc07) 18F20 18F60 | Not assessed |
 | X01-007 | atlases and diagonals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 · [DC04](OBJECTS_16_SPECTRAL.md#dc04) 14A30 14D23 | Not assessed |
 
@@ -991,9 +995,9 @@ Finalized: 0 / 5.
 | X03-002 | C₀(X) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 | Not assessed |
 | X03-003 | C(X) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 | Not assessed |
 | X03-004 | groupoid crossed products | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST03](OBJECTS_15_GROUPOIDS.md#st03) 22A22 46L55 · [NQ11](OBJECTS_19_DYNAMICS.md#nq11) 57R30 46L55 · [NQ12](OBJECTS_19_DYNAMICS.md#nq12) 52C23 46L55 · [NQ13](OBJECTS_19_DYNAMICS.md#nq13) 46L55 46L05 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 | Not assessed |
-| X03-005 | states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I11](OBJECTS_06_STATES.md#i11) 81P16 46L30 · [NQ22](OBJECTS_19_QUANTUM.md#nq22) 46L67 18M25 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 | Not assessed |
-| X03-006 | representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ21](OBJECTS_19_QUANTUM.md#nq21) 16T05 18M05 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 | Not assessed |
-| X03-007 | modules | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 | Not assessed |
+| X03-005 | states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I11](OBJECTS_06_STATES.md#i11) 81P16 46L30 · [NQ22](OBJECTS_19_QUANTUM.md#nq22) 46L67 18M25 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) 46L30 | Not assessed |
+| X03-006 | representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ21](OBJECTS_19_QUANTUM.md#nq21) 16T05 18M05 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) 46L05 46L30 | Not assessed |
+| X03-007 | modules | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [PR14](CLASSIFIERS_05_REPRESENTATIONS.md#pr14) 16D90 16D10 | Not assessed |
 | X03-008 | Dirac operator | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) 53D55 58B34 81T75 · [OS07](OBJECTS_20_SPECTRAL.md#os07) 53C27 58J50 58B34 | Not assessed |
 | X03-009 | spectral triples | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) 46L55 58B34 46L80 · [OS05](OBJECTS_20_SPECTRAL.md#os05) 58B34 46L87 · [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 · [OS07](OBJECTS_20_SPECTRAL.md#os07) 53C27 58J50 58B34 · [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) 58B34 46L87 | Not assessed |
 | X03-010 | cyclic cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS18](OBJECTS_20_COHOMOLOGY.md#os18) 19D55 46L80 58B34 | Not assessed |
@@ -1008,7 +1012,7 @@ Finalized: 0 / 10.
 | X04-002 | analytic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC10](OBJECTS_16_ANALYTIC.md#dc10) 18F20 46M15 18N60 | Not assessed |
 | X04-003 | arc-stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [MA05](OBJECTS_22_MOTIVES.md#ma05) 14F42 18F10 18G80 | Not assessed |
 | X04-004 | Berkovich motives | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 · [MA05](OBJECTS_22_MOTIVES.md#ma05) 14F42 18F10 18G80 | Not assessed |
-| X04-005 | Gestalten | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 | Not assessed |
+| X04-005 | Gestalten | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC11](OBJECTS_16_OPERATIONS.md#dc11) 18N65 18M05 · [DC19](OBJECTS_16_OPERATIONS.md#dc19) 14F42 18N65 14C15 · [PR17](CLASSIFIERS_05_REPRESENTATIONS.md#pr17) 18N65 18M05 | Not assessed |
 | X04-006 | six-functor formalism | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC17](OBJECTS_16_ANALYTIC.md#dc17) 14F42 14C15 18G80 · [DC14](OBJECTS_16_OPERATIONS.md#dc14) 14F08 18D15 18A40 | Not assessed |
 | X04-007 | kernels | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC13](OBJECTS_16_OPERATIONS.md#dc13) 18N65 18M05 14F08 · [DC18](OBJECTS_16_OPERATIONS.md#dc18) 18M05 18D20 | Not assessed |
 | X04-008 | base change | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC14](OBJECTS_16_OPERATIONS.md#dc14) 14F08 18D15 18A40 | Not assessed |
@@ -1197,7 +1201,7 @@ Finalized: 0 / 66.
 | X09-003 | affine Kac–Moody algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X09-004 | Haag–Kastler nets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X09-005 | conformal nets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-006 | GNS representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 | Not assessed |
+| X09-006 | GNS representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 · [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) 46L05 46L30 | Not assessed |
 | X09-007 | type I_n | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 | Not assessed |
 | X09-008 | type I_∞ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 | Not assessed |
 | X09-009 | type II₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 | Not assessed |

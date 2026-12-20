@@ -68,8 +68,13 @@ export function createRouteView(data: AtlasData): RouteView {
       cone.lookAt(p1);
       cone.rotateX(Math.PI / 2);
       group.add(cone);
-      const lab = labelSprite(lk.label, 28, active ? '#ffffff' : '#d8a090', 0.036);
-      lab.position.copy(p0.clone().add(p1).multiplyScalar(0.5)).add(new Vector3(0, 0.018, 0.008));
+      const mid = p0.clone().add(p1).multiplyScalar(0.5);
+      const dirv = p1.clone().sub(p0).normalize();
+      const perp = new Vector3(-dirv.y, dirv.x, 0).normalize();
+      if (perp.y < 0) perp.multiplyScalar(-1);
+      const side = i % 2 ? -1 : 1;
+      const lab = labelSprite(lk.label, 26, active ? '#ffffff' : '#d8a090', 0.03);
+      lab.position.copy(mid).add(perp.multiplyScalar(0.052 * side)).add(new Vector3(0, 0, 0.01));
       group.add(lab);
     });
     for (const [nid, n] of Object.entries(route.nodes)) {

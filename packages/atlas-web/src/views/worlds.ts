@@ -79,10 +79,13 @@ export function createWorldsView(data: AtlasData): WorldsView {
       };
       tip(p1, c);
       if (e.both) tip(p0, c);
-      const t = 0.38 + 0.2 * (edgeIdx % 3) * 0.5 + (edgeIdx % 2) * 0.1;
-      const mid = curve.getPoint(Math.min(0.62, t));
-      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 34, '#d8a090', 0.036);
-      lab.position.copy(mid).add(new Vector3(0, edgeIdx % 2 ? 0.024 : -0.024, 0.012));
+      const t = edgeIdx % 2 ? 0.62 : 0.38;
+      const mid = curve.getPoint(t);
+      const tan = curve.getTangent(t);
+      const perp = new Vector3(-tan.y, tan.x, 0).normalize();
+      const side = edgeIdx % 4 < 2 ? 1 : -1;
+      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 32, '#d8a090', 0.034);
+      lab.position.copy(mid).add(perp.multiplyScalar(0.055 * side)).add(new Vector3(0, 0, 0.012));
       group.add(lab);
       edgeIdx++;
     }

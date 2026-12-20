@@ -418,8 +418,13 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     const dx = e.clientX - drag.x;
     const dy = e.clientY - drag.y;
     drag.moved += Math.hypot(dx, dy);
-    model.rotation.y += dx * 0.006;
-    model.rotation.x = Math.max(-0.7, Math.min(0.7, model.rotation.x + dy * 0.004));
+    if (viewId === 'wheel' && wheelView && !e.shiftKey) {
+      wheelView.dragRotate(dx, dy);
+    } else {
+      const g = currentGroup();
+      g.rotation.y += dx * 0.006;
+      g.rotation.x = Math.max(-0.7, Math.min(0.7, g.rotation.x + dy * 0.004));
+    }
     drag.x = e.clientX;
     drag.y = e.clientY;
   });
@@ -511,6 +516,14 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     },
     stepTitle: () => (routeView ? data.route.steps[routeView.step()].title : ''),
     wheel: () => (wheelView ? wheelView.hud() : null),
+    wheelDrag: (dx: number, dy: number) => {
+      wheelView?.dragRotate(dx, dy);
+      updateWheelHud();
+    },
+    resetOrientation: () => {
+      wheelView?.resetOrientation();
+      updateWheelHud();
+    },
     setTheta: (t: number) => {
       wheelView?.setTheta(t);
       updateWheelHud();
@@ -644,6 +657,10 @@ function buildWheelHud(): void {
   document.getElementById('wMinus')?.addEventListener('click', () => wheelView?.click(-1));
   document.getElementById('wPlus')?.addEventListener('click', () => wheelView?.click(1));
   document.getElementById('wSnapBtn')?.addEventListener('click', () => wheelView?.snap());
+  document.getElementById('wReset')?.addEventListener('click', () => {
+    wheelView?.resetOrientation();
+    updateWheelHud();
+  });
   (document.getElementById('wConj') as HTMLInputElement | null)?.addEventListener('change', (e) => {
     wheelView?.setEvidence((e.target as HTMLInputElement).checked);
     updateWheelHud();

@@ -48,6 +48,8 @@ Use two counterexamples as permanent tests.
 
 Review the consequences together for the SN12 example, DS5, LN-S01, LN-R02, the collision wording in the design freeze and the [principles and shadows note](../principles_lenses_shadows.md). In particular, faithfulness and conservativity do not in general form successive levels of a logical hierarchy. If a display score survives, document the editorial ordering and the separate proofs. Prepare a dated amendment with the counterexamples, affected files, tests and decision. Until then, mark affected inferences as pending. Other cataloging can proceed.
 
+> **Decided (20 December 2026).** The proposed correction is accepted by the project owner and landed: decision packet in [docs/review/AMENDMENT_2026-12-20_SAMENESS_PROPERTIES.md](review/AMENDMENT_2026-12-20_SAMENESS_PROPERTIES.md), freeze amendment appended, DATA_STRUCTURE §3 and DS5 corrected with the counterexamples fixed in place, LN-S01 confirmed intact, LN-R02 labeled an editorial ordering, and the claim predicate vocabulary for functor properties fixed in SCHEMA.md. Affected inferences are no longer pending.
+
 ## 3. Work packages and commit order
 
 Each package produces reviewable evidence. Suggested file names below are proposals. Keep editorial logs under `docs/review/` and mathematical content in `data/` under the schema protocol. Do not create a second authoritative graph in a spreadsheet or in prototype HTML.

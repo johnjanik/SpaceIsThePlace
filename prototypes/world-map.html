@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Langlands world map</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="claude:search" content="Interactive curated chart of the Langlands worlds for the Space Is the Place mathematical atlas: automorphic, motivic, Galois representations, L-functions, and a dynamical extension world, drawn as a hand-authored diagram with established and conjectural edges, scope chips, operations drawers, and evidence cards on click. A selectable mathematical identity (the quadratic sign motive or the elliptic curve motive) lights up its constellation of manifestations across the worlds. Double-click a world to zoom into its interior shadow columns. A dark 2D pan-and-zoom diagram with an inspector sidebar.">
+<meta name="claude:search" content="Interactive atlas of the Langlands incarnations for the Space Is the Place project: ten curated world charts (global arithmetic, abelian class field, function field, local arithmetic, local geometric, global geometric, analytic, quantum, physical, prospective absolute), each a hand-authored diagram of worlds and comparison functors with established and conjectural edges, scope chips and evidence cards. Selectable identities light up constellations across worlds. A route view walks the prime-to-adele-class-space tour step by step with traversal diffs answering what stayed the same, what was forgotten, and what choice goes back. Dark 2D pan-and-zoom diagrams with an inspector sidebar.">
 <style>
 :root{
   /* layout: fixed header, 2D chart canvas left, inspector sidebar right; stacks on phones */
@@ -23,27 +23,39 @@ header .sub{color:var(--muted);font-size:12.5px}
 #app{flex:1;display:flex;min-height:0}
 #stage{flex:1;position:relative;min-width:0;min-height:0}
 #chart{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
-#side{width:342px;flex:none;border-left:1px solid var(--line);background:var(--panel);
+#side{width:352px;flex:none;border-left:1px solid var(--line);background:var(--panel);
   overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:14px}
 @media (max-width:760px){
   #app{flex-direction:column}
-  #stage{min-height:52vh}
+  #stage{min-height:50vh}
   #side{width:auto;border-left:none;border-top:1px solid var(--line)}
 }
 h2{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .group{display:flex;flex-direction:column;gap:6px}
-label.opt{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.35;cursor:pointer}
+label.opt{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.35;cursor:pointer}
 label.opt input{margin-top:2px;accent-color:var(--accent)}
-select{font:inherit;font-size:13px;color:var(--ink);background:#1c2330;border:1px solid var(--line);border-radius:7px;padding:5px 8px}
+select{font:inherit;font-size:13px;color:var(--ink);background:#1c2330;border:1px solid var(--line);border-radius:7px;padding:5px 8px;max-width:100%}
 .note{font-size:12px;color:var(--muted);line-height:1.45;border-left:2px solid var(--line);padding-left:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
 button{font:inherit;font-size:13px;color:var(--ink);background:#20273270;border:1px solid var(--line);border-radius:7px;padding:6px 12px;cursor:pointer}
 button:hover{border-color:var(--accent)}
+button.on{border-color:var(--accent);background:#20304a}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #insp{font-size:12.5px;line-height:1.5;min-height:60px}
 #insp .iname{font-weight:600;margin-bottom:4px}
 #insp .kind{color:var(--muted);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
 #insp .body{margin-top:4px}
 #insp .src{color:var(--muted);font-size:11.5px;margin-top:6px;font-family:var(--font-mono)}
+.qa{margin-top:8px}
+.qa .q{color:var(--accent);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+.qa .a{margin:2px 0 8px}
+.chips{display:flex;flex-direction:column;gap:3px;margin-top:8px}
+.chip5{display:grid;grid-template-columns:96px 54px 1fr;gap:6px;font-size:11.5px;align-items:baseline}
+.chip5 .st{font-family:var(--font-mono);font-size:10.5px;border-radius:4px;padding:1px 5px;text-align:center}
+.st.kept{background:#1b2a20;color:#7fd49c}
+.st.changed{background:#2a2616;color:#e0c56e}
+.st.lost{background:#2a1a1e;color:#e08a97}
+.st.gained{background:#1a2333;color:#8fb3ff}
 .legend{font-size:12px;color:var(--muted);line-height:1.8}
 .legend .sw{display:inline-block;width:34px;text-align:center;font-family:var(--font-mono);color:var(--ink)}
 details{font-size:12.5px;line-height:1.5}
@@ -56,48 +68,53 @@ details li{margin-bottom:4px}
 <body>
 <header>
   <h1>Langlands world map</h1>
-  <span class="sub">curated chart in the atlas grammar · one identity's constellation rides on top · click anything for evidence</span>
+  <span class="sub">ten curated incarnation charts · constellations · the prime-to-ad&egrave;le route with traversal diffs</span>
 </header>
 <div id="app">
   <div id="stage"><canvas id="chart"></canvas></div>
   <div id="side">
     <div class="group">
-      <h2>Identity (constellation)</h2>
-      <label class="opt"><input type="radio" name="ident" value="m04" checked> M04 · quadratic sign motive &nbsp;(abelian: every comparison established)</label>
-      <label class="opt"><input type="radio" name="ident" value="h1e"> h&sup1;(E) · elliptic curve E/&#8474; &nbsp;(modularity holds in scope; some records at intake)</label>
-      <label class="opt"><input type="radio" name="ident" value="none"> none</label>
+      <h2>View</h2>
+      <div class="row">
+        <button id="btnChart" class="on">World chart</button>
+        <button id="btnRoute">Route: prime &rarr; ad&egrave;le class space</button>
+      </div>
     </div>
 
-    <div class="group">
+    <div class="group" id="grpInc">
       <h2>Incarnation lens</h2>
-      <select id="selInc" aria-label="incarnation chart">
-        <option>Global arithmetic over &#8474; · curated</option>
-        <option disabled>Abelian / class field · not yet curated</option>
-        <option disabled>Global function-field · not yet curated</option>
-        <option disabled>Local arithmetic · not yet curated</option>
-        <option disabled>Geometric · not yet curated</option>
-        <option disabled>Analytic geometric · not yet curated</option>
-        <option disabled>Quantum geometric · not yet curated</option>
-        <option disabled>Physical · not yet curated</option>
-        <option disabled>Prospective absolute · not yet curated</option>
-      </select>
-      <div class="note">The lens command selects among curated charts here. One chart exists; the greyed entries are the incarnation family of the work plan.</div>
+      <select id="selInc" aria-label="incarnation chart"></select>
+      <div class="note" id="incNote"></div>
+    </div>
+
+    <div class="group" id="grpIdent">
+      <h2>Identity (constellation)</h2>
+      <div id="identBox"></div>
+    </div>
+
+    <div class="group" id="grpRoute" style="display:none">
+      <h2>Route step</h2>
+      <div class="row">
+        <button id="btnPrev">&larr; Prev</button>
+        <button id="btnNext">Next &rarr;</button>
+      </div>
+      <div class="note" id="routePos"></div>
     </div>
 
     <div class="group">
-      <h2>Inspector</h2>
-      <div id="insp">Click a world, an arrow, an operations ring, or a constellation dot.</div>
+      <h2 id="inspTitle">Inspector</h2>
+      <div id="insp"></div>
     </div>
 
     <div class="group">
       <h2>Legend</h2>
       <div class="legend">
         <span class="sw">&#9472;&#9472;</span> established (within the card's scope)<br>
-        <span class="sw">&#9548;&#9548;</span> conjectural / program<br>
-        <span class="sw">[s]</span> scope chip: theorem with declared scope, card has it<br>
-        <span class="sw">&#10227;n</span> operations drawer (endo-operations of the world)<br>
-        <span class="sw">&#9679;</span> registered record &nbsp;&nbsp;<span style="color:#e8b25a">&#9675;</span> intake pending &nbsp;&nbsp;<span>&#9676;</span> no reviewed manifestation<br>
-        <span class="sw">&#9645;</span> invariant receptacle &nbsp;&nbsp;<span class="sw">&#11053;</span> world
+        <span class="sw">&#9548;&#9548;</span> conjectural / program / proposal<br>
+        <span class="sw">[s]</span> scope chip: theorem with declared scope<br>
+        <span class="sw">&#10227;n</span> operations drawer<br>
+        <span class="sw">&#9679;</span> registered &nbsp;<span style="color:#e8b25a">&#9675;</span> intake pending &nbsp;<span>&#9676;</span> none reviewed<br>
+        <span class="sw">&#9645;</span> invariant receptacle &nbsp;<span class="sw">&#11053;</span> world &nbsp;&middot;&nbsp; dashed border = ghost
       </div>
     </div>
 
@@ -105,10 +122,9 @@ details li{margin-bottom:4px}
       <details>
         <summary>Calibration against the source image</summary>
         <ul>
-          <li>All four nodes present. L-functions keeps its rectangle (invariant receptacle, a different kind). Galois representations is regularized from diamond to ellipse: it is a world like the others; the source shape taxonomy was inconsistent.</li>
-          <li>All seven inter-world arrows kept with their original labels and line patterns; Shimura varieties and congruences stay dashed.</li>
-          <li>Of the five source loops: convolution, functoriality and Schur functors remain as operations drawers. Tannakian formalism is re-homed to the Motivic world's language channel (it is the T assessment, not an endofunctor). Deformation is re-homed to the Galois world's classification channel (universal deformation rings are classifiers).</li>
-          <li>Added beyond the source: scope chips with evidence cards, the Dynamical extension world with one established construction and one conjectural comparison, the constellation layer, and world interiors on double-click.</li>
+          <li>The global arithmetic chart keeps all four source nodes and all seven arrows with their labels and line patterns; Shimura varieties and congruences stay dashed. Galois representations is regularized from diamond to ellipse; L-functions keeps its rectangle (invariant receptacle).</li>
+          <li>Of the five source loops: convolution, functoriality and Schur functors remain operations drawers; Tannakian formalism is re-homed to the Motivic language channel; deformation to the Galois classification channel.</li>
+          <li>Added beyond the source: scope chips and evidence cards, nine further incarnation charts, the Dynamical extension, constellations, world interiors, and the route view with traversal diffs.</li>
         </ul>
       </details>
     </div>
@@ -116,8 +132,7 @@ details li{margin-bottom:4px}
     <div class="group">
       <h2>Controls</h2>
       <div class="help">
-        <b>Pan</b>: drag. <b>Zoom</b>: scroll or pinch. <b>Lens</b>: the incarnation selector above. <b>Select</b>: click. <b>Interior</b>: double-click a world (Motivic and Galois are curated); double-click again to close.<br>
-        In XR this chart becomes a desk-scale panel; the same four commands apply.
+        <b>Pan</b>: drag. <b>Zoom</b>: scroll or pinch. <b>Lens</b>: the incarnation selector. <b>Select</b>: click. <b>Interior</b>: double-click a world where curated. In route view, &larr; &rarr; step the tour. In XR these become desk-scale panels; the same commands apply.
       </div>
     </div>
   </div>
@@ -125,223 +140,452 @@ details li{margin-bottom:4px}
 
 <script>
 'use strict';
-/* ---------- curated chart data ---------- */
-const WORLDS={
- auto:{x:250,y:430,rx:155,ry:78,shape:'ellipse',name:'Automorphic world',fill:'#2a2616',stroke:'#cdb45e',
-   card:{kind:'world',title:'Automorphic world',body:'Automorphic representations and forms across reductive groups over \u211A. Scope of this chart: global arithmetic, classical coefficients.',
+/* =============== chart data: ten incarnations =============== */
+const ROLE={auto:{fill:'#2a2616',stroke:'#cdb45e'},gal:{fill:'#2a1a1e',stroke:'#e08a97'},
+  mot:{fill:'#18241a',stroke:'#6fbf85'},lf:{fill:'#161e2e',stroke:'#7aa2ff'},
+  dyn:{fill:'#1d1d2b',stroke:'#9b8fd4'},ghost:{fill:'#14171d',stroke:'#8a93a5'}};
+function W(x,y,rx,ry,role,name,card,opts){return Object.assign({x,y,rx,ry,shape:'ellipse',name,
+  fill:ROLE[role].fill,stroke:ROLE[role].stroke,card,ops:[]},opts||{});}
+const CHARTS={
+/* ---------- 1 · global arithmetic (the calibration chart) ---------- */
+global:{name:'Global arithmetic over \u211A',note:'The calibration chart: the source image re-rendered, with the dynamical extension. Modularity and converse theorems carry scope chips.',
+ worlds:{
+  auto:W(250,430,155,78,'auto','Automorphic world',{kind:'world',title:'Automorphic world',
+   body:'Automorphic representations and forms across reductive groups over \u211A. Scope of this chart: global arithmetic, classical coefficients.',
    extra:'Operations drawer: functoriality (transfers along L-homomorphisms; established cases include cyclic base change; general case conjectural).'},
-   ops:[{label:'functoriality',text:'Transfers of automorphic representations along L-homomorphisms. Established in important cases (cyclic base change, automorphic induction in cases); the general principle is conjectural (Langlands).'}]},
- lfun:{x:620,y:135,rx:120,ry:42,shape:'rect',name:'L-functions',fill:'#161e2e',stroke:'#7aa2ff',
-   card:{kind:'invariant receptacle',title:'L-functions',body:'Euler products and Dirichlet series with analytic structure. A receptacle of analytic invariants rather than a category of geometric objects; drawn as a rectangle for that reason.',
+   {ops:[{label:'functoriality',text:'Transfers of automorphic representations along L-homomorphisms. Established in important cases (cyclic base change, automorphic induction in cases); the general principle is conjectural (Langlands).'}]}),
+  lfun:W(620,135,120,42,'lf','L-functions',{kind:'invariant receptacle',title:'L-functions',
+   body:'Euler products and Dirichlet series with analytic structure. A receptacle of analytic invariants rather than a category of geometric objects.',
    extra:'Operations drawer: Rankin\u2013Selberg convolution.'},
-   ops:[{label:'convolution',text:'Rankin\u2013Selberg convolution L(s, \u03C0 \u00D7 \u03C0\u2032). Established for GL(n) \u00D7 GL(m) (Jacquet, Piatetski-Shapiro, Shalika).'}]},
- mot:{x:1000,y:430,rx:145,ry:78,shape:'ellipse',name:'Motivic world',fill:'#18241a',stroke:'#6fbf85',
-   card:{kind:'world',title:'Motivic world',body:'Motives as the proposed common source of the cohomological realizations. Interior (double-click): Chow motives and DM are constructed; the abelian category MM of mixed motives is a ghost, conjectural.',
+   {shape:'rect',ops:[{label:'convolution',text:'Rankin\u2013Selberg convolution L(s, \u03C0 \u00D7 \u03C0\u2032). Established for GL(n) \u00D7 GL(m).'}]}),
+  mot:W(1000,430,145,78,'mot','Motivic world',{kind:'world',title:'Motivic world',
+   body:'Motives as the proposed common source of the cohomological realizations. Interior (double-click): Chow motives and DM are constructed; MM is a ghost, conjectural.',
    extra:'Language channel note: Tannakian formalism lives here as the T assessment (motivic Galois group, conditional on a fiber functor), re-homed from the source image\u2019s self-loop.'},
-   ops:[],
-   interior:{w:360,h:210,cols:[
-     {id:'chow',label:'Chow motives',ghost:false},
-     {id:'dm',label:'DM (triangulated)',ghost:false},
-     {id:'mm',label:'MM (mixed, abelian)',ghost:true}]}},
- gal:{x:620,y:665,rx:165,ry:72,shape:'ellipse',name:'Galois representations',fill:'#2a1a1e',stroke:'#e08a97',
-   card:{kind:'world',title:'Galois representations',body:'Continuous representations of Gal(\u211A\u0304/\u211A) and their p-adic Hodge-theoretic refinements. Regularized from the source image\u2019s diamond to an ellipse: it is a world. Interior (double-click): \u2113-adic, crystalline, prismatic, rigid columns.',
-   extra:'Classification channel note: deformation is re-homed here from the source image\u2019s self-loop; universal deformation rings (Mazur 1989) are classifiers, so deformation data belongs to the classification principle.'},
-   ops:[{label:'Schur functors',text:'Tensor operations (symmetric and exterior powers, Schur functors) on representation categories. Established.'}],
-   interior:{w:380,h:200,cols:[
-     {id:'ladic',label:'\u2113-adic (each \u2113)',ghost:false},
-     {id:'crys',label:'crystalline (good p)',ghost:false},
-     {id:'prism',label:'prismatic',ghost:false},
-     {id:'rigid',label:'rigid',ghost:false}]}},
- dyn:{x:1055,y:705,rx:130,ry:62,shape:'ellipse',name:'Dynamical world',fill:'#1d1d2b',stroke:'#9b8fd4',tag:'extension',
-   card:{kind:'world (extension)',title:'Dynamical world',body:'Flows, periodic orbits and return maps; the scaling flows of the adelic crown live here. Not in the source image: added because the register holds an established construction into it (A10 via DY16) and a conjectural comparison (MA10).',
-   extra:'See LESSONS_LEARNED \u00A74: follow a prime to the ad\u00E8le class space.'},
-   ops:[]}
-};
-const EDGES=[
- {id:'explicit',from:'auto',to:'lfun',p0:[330,352],c:[340,170],p1:[498,152],label:'explicit constructions',dashed:false,
-  card:{title:'explicit constructions',dir:'Automorphic \u2192 L-functions',status:'Established.',
-  body:'Standard and automorphic L-functions attached to automorphic representations (Godement\u2013Jacquet and the Langlands\u2013Shahidi and Rankin\u2013Selberg methods).'}},
- {id:'converse',from:'lfun',to:'auto',p0:[545,180],c:[470,280],p1:[345,375],label:'converse theorems',dashed:false,scope:true,
-  card:{title:'converse theorems',dir:'L-functions \u2192 Automorphic',status:'Established with scope.',
-  body:'Hecke and Weil for GL(2) (twists required), Cogdell\u2013Piatetski-Shapiro for GL(n). The scope chip marks that the hypotheses (which twisted L-functions must be nice) are part of each theorem.'}},
- {id:'hasseweil',from:'mot',to:'lfun',p0:[955,360],c:[930,165],p1:[742,142],label:'Hasse\u2013Weil L-functions',dashed:false,scope:true,
-  card:{title:'Hasse\u2013Weil L-functions',dir:'Motivic \u2192 L-functions',status:'Construction established; analytic continuation conjectural in general.',
-  body:'Euler products from Frobenius on \u2113-adic cohomology, convergent for Re(s) large. Continuation and functional equation are theorems in scope (for example elliptic curves over \u211A, via modularity) and conjectural in general.'}},
- {id:'etale',from:'mot',to:'gal',p0:[945,495],c:[870,640],p1:[772,665],label:'\u00E9tale cohomology',dashed:false,
-  card:{title:'\u00E9tale cohomology',dir:'Motivic \u2192 Galois representations',status:'Established (construction).',
-  body:'The \u2113-adic realization functor (Grothendieck et al., SGA). Object-level witness in the register: E01 \u21A6 E06. It forgets the Hodge filtration that de Rham retains; the information-loss lens quantifies this on traversal.'}},
- {id:'modularity',from:'gal',to:'auto',p0:[468,648],c:[300,620],p1:[262,505],label:'modularity',dashed:false,scope:true,
-  card:{title:'modularity',dir:'Galois representations \u2192 Automorphic',status:'Theorem within declared scope; conjectural in general.',
-  body:'For elliptic curves over \u211A: Wiles 1995, Taylor\u2013Wiles, Breuil\u2013Conrad\u2013Diamond\u2013Taylor 2001. General odd 2-dimensional cases: Khare\u2013Wintenberger. The general correspondence (Fontaine\u2013Mazur plus Langlands) remains conjectural. The source image drew this solid without a scope; the chip carries what the line cannot.'}},
- {id:'shimura',from:'auto',to:'mot',p0:[405,428],c:[620,415],p1:[855,428],label:'Shimura varieties',dashed:true,both:true,
-  card:{title:'Shimura varieties',dir:'Automorphic \u2194 Motivic',status:'Program; established in important cases, conjectural as a correspondence.',
-  body:'Cohomology of Shimura varieties realizes automorphic representations motivically in many cases; the general automorphic-to-motivic dictionary is a program, so the line stays dashed.'}},
- {id:'congruences',from:'auto',to:'gal',p0:[345,495],c:[430,600],p1:[478,640],label:'congruences',dashed:true,
-  card:{title:'congruences',dir:'Automorphic \u2192 Galois representations',status:'Dashed in the source image; established in major cases.',
-  body:'Galois representations attached to modular and automorphic forms (Eichler\u2013Shimura, Deligne, Deligne\u2013Serre; p-adic congruence methods). The register will refine this edge into established instances with scopes.'}},
- {id:'flow',from:'gal',to:'dyn',p0:[770,690],c:[850,715],p1:[935,710],label:'flow gluing',dashed:false,scope:true,
-  card:{title:'flow gluing',dir:'Galois representations \u2192 Dynamical',status:'Established construction within scope.',
-  body:'Glue by \u03C1(Frob_p) over the circle of length log p (register: DY16, A10). Scope: the reviewed finite-image, unramified setting of the arithmetic pilot. A period alone supplies no coefficients: the pilot\u2019s order-three example over \uD835\uDD3D\u2088 separates arithmetic from geometric Frobenius.'}},
- {id:'gestalt',from:'mot',to:'dyn',p0:[1020,505],c:[1060,585],p1:[1055,645],label:'Gestalt (MA10)',dashed:true,
-  card:{title:'Gestalt comparison',dir:'Motivic \u21E2 Dynamical',status:'Conjectural; research requirements recorded.',
-  body:'The proposed common origin of the motivic and dynamical shadows (register MA10) with six requirement slots Q11-001 to Q11-006. The check in O22 bounds what any reconstruction from normalized weight laws alone can distinguish.'}}
-];
-/* ---------- identities (constellations) ---------- */
-const IDENTITIES={
- m04:{name:'M04 · quadratic sign motive',
-  dots:{mot:{id:'M04',reg:true,col:'chow',text:'Sign summand of the rational Artin motive of Spec \u211A(i). Rank 1, weight (0,0).',src:'docs/ARITHMETIC.md'},
-        gal:{id:'M05',reg:true,col:'ladic',text:'Quadratic Galois character through Gal(\u211A(i)/\u211A); Frobenius at odd p acts by \u03C7\u208B\u2084(p).',src:'docs/ARITHMETIC.md'},
-        auto:{id:'M07',reg:true,text:'Hecke character of the id\u00E8le class group corresponding to M05 by class field reciprocity.',src:'docs/ARITHMETIC.md'},
-        lfun:{id:'M08',reg:true,text:'Dirichlet beta function L(s, \u03C7\u208B\u2084); local factors M09, trivial at the ramified prime 2.',src:'docs/ARITHMETIC.md'},
-        dyn:{id:'A10',reg:true,text:'Frobenius monodromy with M05 coefficients on the orbit of period log p; at p = 3 the sign line returns by \u22121.',src:'docs/ARITHMETIC.md'}},
-  edges:[
-   {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'M04 \u21A6 M05: the \u2113-adic realization of the sign motive. Established.'},
-   {over:'modularity',a:'gal',b:'auto',dashed:false,label:'Artin reciprocity',text:'M05 \u21A6 M07 by class field theory: the abelian case of the correspondence, fully established. It rides over the modularity edge, whose general case is conjectural; the instance outranks the program here.'},
-   {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'Hecke L-function',text:'M07 \u21A6 M08: the Hecke L-function of the character equals the Dirichlet L-function. Established.'},
-   {over:'hasseweil',a:'mot',b:'lfun',dashed:false,label:'motivic L-function',text:'M04 \u21A6 M08 directly: the motivic and automorphic routes give the same Euler product, a commuting triangle made visible.'},
-   {over:'flow',a:'gal',b:'dyn',dashed:false,label:'flow gluing',text:'M05 \u21A6 A10: glue the sign line over circles of length log p. Established construction in the reviewed scope.'}]},
- h1e:{name:'h\u00B9(E) · elliptic curve E/\u211A',
-  dots:{mot:{id:'h\u00B9(E)',reg:false,col:'chow',text:'The weight-one Chow motive of E (register intake pending; the curve itself is E01).',src:'docs/DIMENSIONS.md'},
-        gal:{id:'E06',reg:true,col:'ladic',text:'First \u2113-adic \u00E9tale cohomology of geometric E01; rank 2 with absolute Galois action; image open for non-CM E (Serre).',src:'docs/DIMENSIONS.md'},
-        auto:{id:'f_E',reg:false,text:'The weight-2 newform attached to E by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
-        lfun:{id:'L(E,s)',reg:false,text:'The Hasse\u2013Weil L-function of E, equal to L(f_E, s) by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
-        dyn:null},
-  edges:[
-   {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'h\u00B9(E) \u21A6 E06. Established construction; register witness E01 \u21A6 E06.'},
-   {over:'modularity',a:'gal',b:'auto',dashed:false,scope:true,label:'modularity (E/\u211A)',text:'E06 \u21A6 f_E: a theorem for elliptic curves over \u211A (Wiles; Breuil\u2013Conrad\u2013Diamond\u2013Taylor). Solid at this object because the scope covers it.'},
-   {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'automorphic L-function',text:'f_E \u21A6 L(f_E, s). Established; gives the analytic continuation of L(E, s).'},
-   {over:'hasseweil',a:'mot',b:'lfun',dashed:false,scope:true,label:'Hasse\u2013Weil',text:'h\u00B9(E) \u21A6 L(E, s): Euler product established; continuation known via the automorphic route, the commuting triangle again, this time theorem-dependent.'}]}
-};
-/* ---------- state ---------- */
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const st={cx:640,cy:430,scale:0.9,ident:'m04',sel:null,expanded:{}};
-/* ---------- persistence ---------- */
+   {interior:{w:360,h:210,cols:[{id:'chow',label:'Chow motives',ghost:false},{id:'dm',label:'DM (triangulated)',ghost:false},{id:'mm',label:'MM (mixed, abelian)',ghost:true}]}}),
+  gal:W(620,665,165,72,'gal','Galois representations',{kind:'world',title:'Galois representations',
+   body:'Continuous representations of Gal(\u211A\u0304/\u211A) and their p-adic Hodge refinements. Regularized from the source diamond to an ellipse. Interior (double-click): \u2113-adic, crystalline, prismatic, rigid.',
+   extra:'Classification channel note: deformation re-homed here from the source loop; universal deformation rings (Mazur 1989) are classifiers.'},
+   {ops:[{label:'Schur functors',text:'Tensor operations on representation categories. Established.'}],
+    interior:{w:380,h:200,cols:[{id:'ladic',label:'\u2113-adic (each \u2113)',ghost:false},{id:'crys',label:'crystalline (good p)',ghost:false},{id:'prism',label:'prismatic',ghost:false},{id:'rigid',label:'rigid',ghost:false}]}}),
+  dyn:W(1055,705,130,62,'dyn','Dynamical world',{kind:'world (extension)',title:'Dynamical world',
+   body:'Flows, periodic orbits and return maps; the scaling flows of the adelic crown. Added because the register holds an established construction into it (A10 via DY16) and a conjectural comparison (MA10).',
+   extra:'See the route view for the full tour.'},{tag:'extension'})},
+ edges:[
+  {id:'explicit',from:'auto',to:'lfun',p0:[330,352],c:[340,170],p1:[498,152],label:'explicit constructions',dashed:false,
+   card:{title:'explicit constructions',dir:'Automorphic \u2192 L-functions',status:'Established.',body:'Standard and automorphic L-functions (Godement\u2013Jacquet; Langlands\u2013Shahidi; Rankin\u2013Selberg).'}},
+  {id:'converse',from:'lfun',to:'auto',p0:[545,180],c:[470,280],p1:[345,375],label:'converse theorems',dashed:false,scope:true,
+   card:{title:'converse theorems',dir:'L-functions \u2192 Automorphic',status:'Established with scope.',body:'Hecke and Weil for GL(2) (twists required), Cogdell\u2013Piatetski-Shapiro for GL(n). The hypotheses on twisted L-functions are part of each theorem.'}},
+  {id:'hasseweil',from:'mot',to:'lfun',p0:[955,360],c:[930,165],p1:[742,142],label:'Hasse\u2013Weil L-functions',dashed:false,scope:true,
+   card:{title:'Hasse\u2013Weil L-functions',dir:'Motivic \u2192 L-functions',status:'Construction established; continuation conjectural in general.',body:'Euler products from Frobenius on \u2113-adic cohomology. Continuation is a theorem in scope (elliptic curves over \u211A via modularity), conjectural in general. Coarsening law: this route identifies isogeny classes (Faltings); see DATA_STRUCTURE.md.'}},
+  {id:'etale',from:'mot',to:'gal',p0:[945,495],c:[870,640],p1:[772,665],label:'\u00E9tale cohomology',dashed:false,
+   card:{title:'\u00E9tale cohomology',dir:'Motivic \u2192 Galois representations',status:'Established (construction).',body:'The \u2113-adic realization functor (Grothendieck et al., SGA). Register witness: E01 \u21A6 E06. Forgets the Hodge filtration that de Rham retains.'}},
+  {id:'modularity',from:'gal',to:'auto',p0:[468,648],c:[300,620],p1:[262,505],label:'modularity',dashed:false,scope:true,
+   card:{title:'modularity',dir:'Galois representations \u2192 Automorphic',status:'Theorem within declared scope; conjectural in general.',body:'Elliptic curves over \u211A: Wiles 1995, Breuil\u2013Conrad\u2013Diamond\u2013Taylor 2001. Odd 2-dimensional: Khare\u2013Wintenberger. The general correspondence (Fontaine\u2013Mazur plus Langlands) remains conjectural. The source image drew this solid without a scope; the chip carries what the line cannot.'}},
+  {id:'shimura',from:'auto',to:'mot',p0:[405,428],c:[620,415],p1:[855,428],label:'Shimura varieties',dashed:true,both:true,
+   card:{title:'Shimura varieties',dir:'Automorphic \u2194 Motivic',status:'Program; established in important cases.',body:'Cohomology of Shimura varieties realizes automorphic representations motivically in many cases; the general dictionary is a program, so the line stays dashed.'}},
+  {id:'congruences',from:'auto',to:'gal',p0:[345,495],c:[430,600],p1:[478,640],label:'congruences',dashed:true,
+   card:{title:'congruences',dir:'Automorphic \u2192 Galois representations',status:'Dashed in the source image; established in major cases.',body:'Galois representations attached to modular and automorphic forms (Eichler\u2013Shimura, Deligne, Deligne\u2013Serre). The register will refine this edge into established instances with scopes.'}},
+  {id:'flow',from:'gal',to:'dyn',p0:[770,690],c:[850,715],p1:[935,710],label:'flow gluing',dashed:false,scope:true,
+   card:{title:'flow gluing',dir:'Galois representations \u2192 Dynamical',status:'Established construction within scope.',body:'Glue by \u03C1(Frob_p) over the circle of length log p (register: DY16, A10). Scope: the reviewed finite-image, unramified setting. A period alone supplies no coefficients: the order-three example over \uD835\uDD3D\u2088 separates arithmetic from geometric Frobenius.'}},
+  {id:'gestalt',from:'mot',to:'dyn',p0:[1020,505],c:[1060,585],p1:[1055,645],label:'Gestalt (MA10)',dashed:true,
+   card:{title:'Gestalt comparison',dir:'Motivic \u21E2 Dynamical',status:'Conjectural; research requirements recorded.',body:'The proposed common origin of the motivic and dynamical shadows (register MA10), six requirement slots Q11-001 to Q11-006.'}}],
+ identities:{
+  m04:{name:'M04 · quadratic sign motive',blurb:'abelian case: every comparison established',
+   dots:{mot:{id:'M04',reg:true,col:'chow',text:'Sign summand of the rational Artin motive of Spec \u211A(i). Rank 1, weight (0,0).',src:'docs/ARITHMETIC.md'},
+         gal:{id:'M05',reg:true,col:'ladic',text:'Quadratic Galois character; Frobenius at odd p acts by \u03C7\u208B\u2084(p).',src:'docs/ARITHMETIC.md'},
+         auto:{id:'M07',reg:true,text:'Hecke character corresponding to M05 by class field reciprocity.',src:'docs/ARITHMETIC.md'},
+         lfun:{id:'M08',reg:true,text:'Dirichlet beta function; local factors M09, trivial at the ramified prime 2.',src:'docs/ARITHMETIC.md'},
+         dyn:{id:'A10',reg:true,text:'Frobenius monodromy with M05 coefficients on the orbit of period log p; at p = 3 the sign line returns by \u22121.',src:'docs/ARITHMETIC.md'}},
+   edges:[
+    {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'M04 \u21A6 M05. Established.'},
+    {over:'modularity',a:'gal',b:'auto',dashed:false,label:'Artin reciprocity',text:'M05 \u21A6 M07 by class field theory: the abelian case, fully established; the instance outranks the program it rides over.'},
+    {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'Hecke L-function',text:'M07 \u21A6 M08. Established.'},
+    {over:'hasseweil',a:'mot',b:'lfun',dashed:false,label:'motivic L-function',text:'M04 \u21A6 M08 directly: the motivic and automorphic routes agree, a commuting triangle made visible.'},
+    {over:'flow',a:'gal',b:'dyn',dashed:false,label:'flow gluing',text:'M05 \u21A6 A10 over circles of length log p. Established in the reviewed scope.'}]},
+  h1e:{name:'h\u00B9(E) · elliptic curve E/\u211A',blurb:'scoped modularity; some records at intake',
+   dots:{mot:{id:'h\u00B9(E)',reg:false,col:'chow',text:'The weight-one Chow motive of E (intake pending; the curve is E01).',src:'docs/DIMENSIONS.md'},
+         gal:{id:'E06',reg:true,col:'ladic',text:'First \u2113-adic cohomology of geometric E01; rank 2; image open for non-CM E (Serre).',src:'docs/DIMENSIONS.md'},
+         auto:{id:'f_E',reg:false,text:'The weight-2 newform attached to E by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
+         lfun:{id:'L(E,s)',reg:false,text:'The Hasse\u2013Weil L-function, equal to L(f_E, s) by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
+         dyn:null},
+   edges:[
+    {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'h\u00B9(E) \u21A6 E06. Established; register witness E01 \u21A6 E06.'},
+    {over:'modularity',a:'gal',b:'auto',dashed:false,label:'modularity (E/\u211A)',text:'E06 \u21A6 f_E: a theorem for elliptic curves over \u211A. Solid at this object because the scope covers it.'},
+    {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'automorphic L-function',text:'f_E \u21A6 L(f_E, s). Established; gives the continuation of L(E, s).'},
+    {over:'hasseweil',a:'mot',b:'lfun',dashed:false,label:'Hasse\u2013Weil',text:'h\u00B9(E) \u21A6 L(E, s): the commuting triangle again, theorem-dependent this time.'}]}}},
+/* ---------- 2 · abelian / class field ---------- */
+abelian:{name:'Abelian / class field (GL\u2081)',note:'The fully proven incarnation: Artin reciprocity makes the central bridge an isomorphism, Tate\u2019s thesis the analytic backbone, and the register\u2019s A-series lives here.',
+ worlds:{
+  hecke:W(250,430,150,75,'auto','Hecke characters',{kind:'world',title:'Hecke characters',
+   body:'Continuous characters of the id\u00E8le class group A04. The GL\u2081 automorphic world.',extra:'Register: M07 and the A-series.'}),
+  galchar:W(620,665,160,70,'gal','Abelian Galois characters',{kind:'world',title:'Abelian Galois characters',
+   body:'Characters of Gal(\u211A\u0304/\u211A)\u1D43\u1D47. Register: M05.',extra:''}),
+  motive:W(1000,430,145,75,'mot','Rank-one motives',{kind:'world',title:'Rank-one motives',
+   body:'Artin and Tate twists of rank one; Dirichlet motives. Register: M03, M04.',extra:''}),
+  lfun:W(620,135,130,42,'lf','Dirichlet & Hecke L-functions',{kind:'invariant receptacle',title:'Dirichlet and Hecke L-functions',
+   body:'Entire continuations and functional equations are theorems here (Hecke; Tate\u2019s thesis). Register: M06, M08, M09.',extra:''},{shape:'rect'}),
+  dyn:W(1030,700,135,62,'dyn','Adelic dynamics',{kind:'world',title:'Adelic dynamics',
+   body:'The scaling flows on the ad\u00E8le class space A05 and the Riemann sector A07; periodic orbits of length log p. This is the home chart of the route view.',extra:''})},
+ edges:[
+  {id:'reciprocity',from:'hecke',to:'galchar',p0:[340,490],c:[450,610],p1:[475,650],label:'Artin reciprocity',dashed:false,both:true,
+   card:{title:'Artin reciprocity',dir:'Hecke characters \u2194 Abelian Galois characters',status:'Established: the central theorem of class field theory.',body:'The reciprocity map identifies the two sides (Artin; id\u00E8lic form Chevalley). The only incarnation chart whose central bridge is solid in both directions without scope.'}},
+  {id:'real',from:'motive',to:'galchar',p0:[945,495],c:[870,640],p1:[768,665],label:'\u2113-adic realization',dashed:false,
+   card:{title:'\u2113-adic realization',dir:'Rank-one motives \u2192 Galois characters',status:'Established.',body:'M04 \u21A6 M05 is the register witness.'}},
+  {id:'heckeL',from:'hecke',to:'lfun',p0:[330,355],c:[340,170],p1:[488,150],label:'Tate\u2019s thesis',dashed:false,
+   card:{title:'Tate\u2019s thesis',dir:'Hecke characters \u2192 L-functions',status:'Established.',body:'Continuation and functional equation by harmonic analysis on the ad\u00E8les (Tate 1950).'}},
+  {id:'motL',from:'motive',to:'lfun',p0:[955,360],c:[930,165],p1:[755,140],label:'motivic L-functions',dashed:false,
+   card:{title:'motivic L-functions',dir:'Rank-one motives \u2192 L-functions',status:'Established.',body:'For rank-one motives the Hasse\u2013Weil L-function is a Dirichlet or Hecke L-function; continuation is Hecke\u2019s theorem.'}},
+  {id:'flow',from:'galchar',to:'dyn',p0:[770,690],c:[850,715],p1:[905,708],label:'flow gluing',dashed:false,scope:true,
+   card:{title:'flow gluing',dir:'Galois characters \u2192 Adelic dynamics',status:'Established construction within scope.',body:'Register DY16, A10: glue by the character value at Frobenius over circles of length log p.'}},
+  {id:'trace',from:'dyn',to:'lfun',p0:[1035,640],c:[1180,330],p1:[748,128],label:'trace formula / explicit formulas',dashed:false,scope:true,
+   card:{title:'trace formula and explicit formulas',dir:'Adelic dynamics \u2192 L-functions',status:'Established as a reformulation; the Riemann hypothesis itself remains open.',body:'Connes\u2019 trace-formula interpretation of the Weil explicit formulas on the ad\u00E8le class space. The chip marks that what is established is the dictionary, not the estimate.'}}],
+ identities:{
+  m04:{name:'M04 · quadratic sign motive',blurb:'fully at home in this chart',
+   dots:{motive:{id:'M04',reg:true,text:'Sign summand of the Artin motive of Spec \u211A(i).',src:'docs/ARITHMETIC.md'},
+         galchar:{id:'M05',reg:true,text:'The quadratic character through Gal(\u211A(i)/\u211A).',src:'docs/ARITHMETIC.md'},
+         hecke:{id:'M07',reg:true,text:'The corresponding Hecke character of A04.',src:'docs/ARITHMETIC.md'},
+         lfun:{id:'M08',reg:true,text:'Dirichlet beta; Euler factors M09.',src:'docs/ARITHMETIC.md'},
+         dyn:{id:'A10',reg:true,text:'Sign-line monodromy over orbits of period log p.',src:'docs/ARITHMETIC.md'}},
+   edges:[
+    {over:'real',a:'motive',b:'galchar',dashed:false,label:'realization',text:'M04 \u21A6 M05. Established.'},
+    {over:'reciprocity',a:'galchar',b:'hecke',dashed:false,label:'reciprocity',text:'M05 \u21A6 M07: here the instance rides over an established bridge.'},
+    {over:'heckeL',a:'hecke',b:'lfun',dashed:false,label:'Hecke L',text:'M07 \u21A6 M08.'},
+    {over:'flow',a:'galchar',b:'dyn',dashed:false,label:'flow gluing',text:'M05 \u21A6 A10.'}]}}},
+/* ---------- 3 · global function-field ---------- */
+funcfield:{name:'Global function-field',note:'The theorem-rich incarnation: Drinfeld and L. Lafforgue proved the GL(n) correspondence, V. Lafforgue the general automorphic-to-Galois direction, and the Riemann hypothesis is Deligne\u2019s theorem.',
+ worlds:{
+  auto:W(250,430,160,78,'auto','Automorphic over \uD835\uDD3D_q(X)',{kind:'world',title:'Automorphic over a function field',
+   body:'Automorphic forms for reductive groups over the function field of a curve X over \uD835\uDD3D_q.',extra:''}),
+  gal:W(620,665,170,72,'gal','Galois representations',{kind:'world',title:'Galois representations (function field)',
+   body:'\u2113-adic representations of Gal(F\u0304/F), F = \uD835\uDD3D_q(X), unramified almost everywhere.',extra:''}),
+  shtuka:W(1000,430,150,78,'mot','Drinfeld shtukas',{kind:'world',title:'Drinfeld shtukas and motives',
+   body:'Moduli of shtukas: the function-field motives whose cohomology realizes the correspondence. Register territory: OBJECTS_18 and OBJECTS_22 shtuka files.',extra:''}),
+  lfun:W(620,135,130,42,'lf','L-functions over \uD835\uDD3D_q',{kind:'invariant receptacle',title:'L-functions over function fields',
+   body:'Rational functions in q\u207B\u02E2 by Grothendieck\u2019s cohomological expression; the Riemann hypothesis here is a theorem (Weil conjectures; Deligne 1974).',extra:''},{shape:'rect'})},
+ edges:[
+  {id:'gln',from:'auto',to:'gal',p0:[345,495],c:[430,600],p1:[468,645],label:'Langlands for GL(n)',dashed:false,both:true,scope:true,
+   card:{title:'Langlands correspondence for GL(n)',dir:'Automorphic \u2194 Galois',status:'Theorem (scope: GL(n)).',body:'GL(2): Drinfeld. GL(n): L. Lafforgue 2002, via the cohomology of shtuka moduli.'}},
+  {id:'excursion',from:'auto',to:'gal',p0:[390,480],c:[520,560],p1:[545,620],label:'excursion operators',dashed:false,scope:true,
+   card:{title:'excursion operators',dir:'Automorphic \u2192 Galois (general G)',status:'Theorem (one direction).',body:'V. Lafforgue 2018: parameters for all reductive G via excursion operators. The converse direction for general G (full Arthur-style description) remains open, hence no reverse arrow.'}},
+  {id:'shtukacoh',from:'shtuka',to:'gal',p0:[945,495],c:[870,640],p1:[778,665],label:'shtuka cohomology',dashed:false,
+   card:{title:'shtuka cohomology',dir:'Shtukas \u2192 Galois',status:'Established.',body:'Galois representations realized in the \u2113-adic cohomology of moduli of shtukas with legs.'}},
+  {id:'grothL',from:'shtuka',to:'lfun',p0:[955,360],c:[930,165],p1:[752,140],label:'Grothendieck L-functions',dashed:false,
+   card:{title:'cohomological L-functions',dir:'Shtukas \u2192 L-functions',status:'Established.',body:'Rationality by the Grothendieck\u2013Lefschetz trace formula; purity and the function-field Riemann hypothesis by Deligne.'}},
+  {id:'stdL',from:'auto',to:'lfun',p0:[330,355],c:[340,170],p1:[488,150],label:'standard L-functions',dashed:false,
+   card:{title:'standard L-functions',dir:'Automorphic \u2192 L-functions',status:'Established.',body:'Godement\u2013Jacquet over function fields.'}}],
+ identities:{}},
+/* ---------- 4 · local arithmetic ---------- */
+localarith:{name:'Local arithmetic (p-adic)',note:'Local Langlands is a theorem for GL(n); Fargues\u2013Scholze geometrize the whole correspondence on the Fargues\u2013Fontaine curve. Register links: Z19, Z20.',
+ worlds:{
+  smooth:W(250,430,165,78,'auto','Smooth representations of G(\u211A_p)',{kind:'world',title:'Smooth representations',
+   body:'Smooth admissible representations of p-adic groups: the local automorphic world.',extra:''}),
+  wd:W(620,665,175,72,'gal','Weil\u2013Deligne representations',{kind:'world',title:'Weil\u2013Deligne representations',
+   body:'Representations of the Weil group with monodromy operator: the local Galois side.',extra:''}),
+  ff:W(1000,430,160,78,'mot','Fargues\u2013Fontaine geometry',{kind:'world',title:'Fargues\u2013Fontaine geometry',
+   body:'Bun_G on the Fargues\u2013Fontaine curve; one-leg local shtukas. Register: the bundle stack Z19 and the one-leg shtuka Z20, kept separate from Bun_G on an ordinary curve per LESSONS_LEARNED.',extra:''}),
+  eps:W(620,135,120,42,'lf','Local factors (L, \u03B5)',{kind:'invariant receptacle',title:'Local factors',
+   body:'Local L- and \u03B5-factors. Register: M09 is the GL\u2081 example, including the inertia subtlety at the ramified prime.',extra:''},{shape:'rect'})},
+ edges:[
+  {id:'llc',from:'smooth',to:'wd',p0:[345,495],c:[430,600],p1:[468,645],label:'local Langlands (GL(n))',dashed:false,both:true,scope:true,
+   card:{title:'local Langlands for GL(n)',dir:'Smooth representations \u2194 Weil\u2013Deligne',status:'Theorem (scope: GL(n)).',body:'Harris\u2013Taylor 2001; Henniart. Characterized by local factors of pairs.'}},
+  {id:'fsparam',from:'smooth',to:'wd',p0:[390,480],c:[520,560],p1:[548,622],label:'Fargues\u2013Scholze parameters',dashed:false,scope:true,
+   card:{title:'Fargues\u2013Scholze parameters',dir:'Smooth representations \u2192 Weil\u2013Deligne (general G)',status:'Established construction; full correspondence open.',body:'Semisimplified parameters for all G via geometrization (2021). The full categorical local Langlands remains partly conjectural.'}},
+  {id:'geomize',from:'ff',to:'smooth',p0:[850,460],c:[600,460],p1:[415,445],label:'geometrization',dashed:false,scope:true,
+   card:{title:'geometrization',dir:'Fargues\u2013Fontaine geometry \u2192 Smooth representations',status:'Established framework.',body:'Smooth representations realized in sheaves on Bun_G of the Fargues\u2013Fontaine curve. The route view\u2019s final comparison opens the one-leg shtuka Z20 from this world.'}},
+  {id:'wdeps',from:'wd',to:'eps',p0:[600,595],c:[560,370],p1:[590,178],label:'\u03B5-factors',dashed:false,
+   card:{title:'local \u03B5-factors',dir:'Weil\u2013Deligne \u2192 Local factors',status:'Established.',body:'Deligne\u2013Langlands local constants.'}},
+  {id:'smeps',from:'smooth',to:'eps',p0:[330,355],c:[340,170],p1:[498,148],label:'local factors',dashed:false,
+   card:{title:'local factors of representations',dir:'Smooth representations \u2192 Local factors',status:'Established for GL(n).',body:'Jacquet\u2013Piatetski-Shapiro\u2013Shalika theory of local factors.'}}],
+ identities:{}},
+/* ---------- 5 · local geometric ---------- */
+localgeom:{name:'Local geometric',note:'The loop-group incarnation: established at the critical level through the Feigin\u2013Frenkel center; the full local program is conjectural.',
+ worlds:{
+  loop:W(360,420,185,85,'auto','Representations of the loop algebra \u011D_\u03BA',{kind:'world',title:'Loop algebra representations',
+   body:'Representations of the affine Kac\u2013Moody algebra at level \u03BA; categories of modules over the loop group.',extra:''}),
+  opers:W(930,420,185,85,'gal','Local systems on the punctured disc',{kind:'world',title:'Local systems and opers',
+   body:'\u011C-local systems on the formal punctured disc; opers as distinguished points.',extra:''})},
+ edges:[
+  {id:'ffcenter',from:'loop',to:'opers',p0:[545,395],c:[645,330],p1:[745,395],label:'Feigin\u2013Frenkel center (critical level)',dashed:false,scope:true,
+   card:{title:'Feigin\u2013Frenkel center',dir:'Loop representations \u2192 Opers',status:'Theorem (scope: critical level).',body:'The center of the enveloping algebra at critical level is identified with functions on opers; the basis of Frenkel\u2013Gaitsgory\u2019s local program.'}},
+  {id:'locprog',from:'loop',to:'opers',p0:[545,470],c:[645,540],p1:[745,470],label:'local geometric Langlands',dashed:true,both:true,
+   card:{title:'local geometric Langlands',dir:'Loop representations \u2194 Local systems',status:'Conjectural program.',body:'Frenkel\u2013Gaitsgory: categories of representations at level \u03BA over local systems; established slices at critical level, open in general.'}}],
+ identities:{}},
+/* ---------- 6 · global geometric ---------- */
+globalgeom:{name:'Global geometric',note:'Over a complex curve: the equivalence conjectured by Beilinson\u2013Drinfeld was proved in 2024 (Gaitsgory\u2013Raskin and collaborators) in the de Rham, unramified setting; independent review continues.',
+ worlds:{
+  dmod:W(360,420,185,85,'auto','D-modules on Bun_G(X)',{kind:'world',title:'D-modules on Bun_G',
+   body:'The automorphic side: D-modules on the stack of G-bundles on a smooth projective curve X. Register: B04 is Bun_GL\u2082, stack dimension 4(g\u22121).',extra:'Operations drawer: Hecke functors.'},
+   {ops:[{label:'Hecke functors',text:'Integral transforms indexed by points of X and representations of \u011C; the eigensheaf condition is stated through them. Established constructions.'}]}),
+  locsys:W(930,420,195,85,'mot','Ind-coherent sheaves on LocSys_\u011C(X)',{kind:'world',title:'Spectral side',
+   body:'Ind-coherent sheaves with nilpotent singular support on the stack of \u011C-local systems on X.',extra:''})},
+ edges:[
+  {id:'gle',from:'dmod',to:'locsys',p0:[545,400],c:[645,330],p1:[735,400],label:'geometric Langlands equivalence',dashed:false,both:true,scope:true,
+   card:{title:'geometric Langlands equivalence',dir:'D-modules \u2194 Ind-coherent sheaves',status:'Proved 2024 (de Rham, unramified); independent review continuing. Draft status in this register.',body:'Conjectured by Beilinson\u2013Drinfeld; proof by Gaitsgory\u2013Raskin with Arinkin, Beraldo, Chen, F\u00E6rgeman, Lin, Rozenblyum. The scope chip carries the setting (D-modules over a complex curve, unramified); other settings (Betti, restricted, positive characteristic) have their own statements and statuses.'}},
+  {id:'eigen',from:'locsys',to:'dmod',p0:[735,460],c:[645,530],p1:[545,460],label:'Hecke eigensheaves',dashed:false,scope:true,
+   card:{title:'Hecke eigensheaves',dir:'Local systems \u2192 D-modules',status:'Established in landmark cases before the general proof.',body:'Beilinson\u2013Drinfeld quantization via opers; Frenkel\u2013Gaitsgory\u2013Vilonen for GL(n) in cases.'}}],
+ identities:{}},
+/* ---------- 7 · analytic geometric ---------- */
+analytic:{name:'Analytic geometric',note:'The analytic Langlands program of Etingof\u2013Frenkel\u2013Kazhdan: Hecke operators as actual commuting self-adjoint operators on a Hilbert space.',
+ worlds:{
+  hilb:W(360,420,190,85,'auto','Hilbert space on Bun_G',{kind:'world',title:'Analytic automorphic side',
+   body:'An L\u00B2-space of half-densities on Bun_G over \u2102 or \u211D with commuting self-adjoint Hecke operators.',extra:''}),
+  realopers:W(930,420,185,85,'gal','Opers with real monodromy',{kind:'world',title:'Spectrum: real opers',
+   body:'The conjectural joint spectrum: \u011C-opers with real monodromy.',extra:''})},
+ edges:[
+  {id:'efk',from:'hilb',to:'realopers',p0:[550,400],c:[645,330],p1:[740,400],label:'analytic Langlands',dashed:true,both:true,scope:true,
+   card:{title:'analytic Langlands correspondence',dir:'Hilbert space \u2194 Real opers',status:'Program; established cases.',body:'Etingof\u2013Frenkel\u2013Kazhdan: spectral decomposition conjectures, proved in genus-zero cases with parabolic points for PGL(2). The chip marks established cases inside a dashed program.'}}],
+ identities:{}},
+/* ---------- 8 · quantum geometric ---------- */
+quantum:{name:'Quantum geometric',note:'A one-parameter deformation: twisted D-modules at level \u03BA against the dual twist at \u22121/\u03BA. The W-algebra duality underneath is a theorem.',
+ worlds:{
+  tk:W(360,420,190,85,'auto','Twisted D-modules at level \u03BA',{kind:'world',title:'Level \u03BA side',
+   body:'\u03BA-twisted D-modules on Bun_G.',extra:''}),
+  tdual:W(930,420,200,85,'mot','Twisted D-modules at \u22121/\u03BA for \u011C',{kind:'world',title:'Dual level side',
+   body:'The Langlands dual group at the reciprocal twist.',extra:''})},
+ edges:[
+  {id:'qgl',from:'tk',to:'tdual',p0:[550,400],c:[645,330],p1:[730,400],label:'quantum geometric Langlands',dashed:true,both:true,
+   card:{title:'quantum geometric Langlands',dir:'Level \u03BA \u2194 Level \u22121/\u03BA',status:'Conjectural.',body:'The Feigin\u2013Frenkel\u2013Gaitsgory deformation of the geometric correspondence; it degenerates to the proven case as \u03BA approaches the critical level on one side.'}},
+  {id:'walg',from:'tk',to:'tdual',p0:[550,470],c:[645,545],p1:[730,470],label:'Feigin\u2013Frenkel W-algebra duality',dashed:false,scope:true,
+   card:{title:'W-algebra duality',dir:'Level \u03BA \u2192 Dual level',status:'Theorem (scope: W-algebras).',body:'W(\uD835\uDD24, \u03BA) \u2245 W(\u011D, \u03BA\u030C): the established shadow of the quantum conjecture.'}}],
+ identities:{}},
+/* ---------- 9 · physical ---------- */
+physical:{name:'Physical',note:'Kapustin\u2013Witten: the correspondence as S-duality of twisted N=4 super Yang\u2013Mills. Status vocabulary matters here: physical proposal, with proven mathematical shadows.',
+ worlds:{
+  el:W(300,380,185,85,'auto','N=4 SYM, group G (electric)',{kind:'physical theory',title:'Electric theory',
+   body:'Twisted N=4 super Yang\u2013Mills with gauge group G. Kind: physical theory, per the ontology\u2019s status vocabulary.',extra:''}),
+  mag:W(990,380,195,85,'mot','N=4 SYM, group \u011C (magnetic)',{kind:'physical theory',title:'Magnetic theory',
+   body:'The S-dual description with the Langlands dual gauge group.',extra:''}),
+  hitchin:W(645,675,190,72,'gal','Hitchin moduli (sigma-model target)',{kind:'world',title:'Hitchin moduli',
+   body:'Compactification on the curve lands both theories on sigma-models into Hitchin moduli spaces; mirror symmetry statements live here, some proven (topological mirror symmetry: Groechenig\u2013Wyss\u2013Ziegler).',extra:''})},
+ edges:[
+  {id:'sdual',from:'el',to:'mag',p0:[490,370],c:[645,310],p1:[790,370],label:'Montonen\u2013Olive S-duality',dashed:true,both:true,
+   card:{title:'S-duality',dir:'Electric \u2194 Magnetic',status:'Physical proposal.',body:'Electric-magnetic duality exchanging G and \u011C and inverting the coupling. Not a mathematical theorem; the register keeps physical proposals outside theorem paths while recording their proven shadows.'}},
+  {id:'kwa',from:'el',to:'hitchin',p0:[395,460],c:[480,600],p1:[540,660],label:'Kapustin\u2013Witten twist',dashed:false,scope:true,
+   card:{title:'Kapustin\u2013Witten twist (electric)',dir:'Electric theory \u2192 Hitchin sigma-model',status:'Construction at the physical level; selected consequences proven.',body:'Compactification identifies boundary categories with the A-model on Hitchin moduli.'}},
+  {id:'kwb',from:'mag',to:'hitchin',p0:[905,460],c:[820,600],p1:[752,662],label:'dual twist',dashed:false,scope:true,
+   card:{title:'Kapustin\u2013Witten twist (magnetic)',dir:'Magnetic theory \u2192 Hitchin sigma-model',status:'Construction at the physical level.',body:'The B-model on the dual Hitchin space; S-duality becomes mirror symmetry of Hitchin systems.'}}],
+ identities:{}},
+/* ---------- 10 · prospective absolute ---------- */
+absolute:{name:'Prospective absolute',note:'The crown chart, drawn honestly: the GL\u2081 dynamics are established; the Gestalt and the shtukas over Spec \u2124 are ghosts with named requirements.',
+ worlds:{
+  autoQ:W(260,400,160,78,'auto','Automorphic over \u211A',{kind:'world',title:'Automorphic over \u211A',
+   body:'The established global theory; its GL\u2081 core feeds the dynamics directly.',extra:''}),
+  dynA:W(640,660,175,72,'dyn','Adelic dynamics (A05, A07)',{kind:'world',title:'Adelic dynamics',
+   body:'The ad\u00E8le class space and its Riemann sector with the scaling flow; periodic orbits of length log p. Established objects; register A02 to A10. The route view walks this world.',extra:''}),
+  gestalt:W(1010,400,165,80,'ghost','Motivic\u2013dynamical Gestalt (MA10)',{kind:'ghost world (conjectural)',title:'The Gestalt',
+   body:'The proposed common origin of dynamical, motivic and Gaussian shadows. No assigned dimension; existence and uniqueness unresolved. Six requirement slots Q11-001 to Q11-006 in the register.',extra:''},{ghost:true}),
+  shtukaZ:W(660,135,170,55,'ghost','Shtukas over Spec \u2124 (A12)',{kind:'ghost world (proposal)',title:'Shtukas over Spec \u2124',
+   body:'\u201CNo accepted moduli problem here\u201D (register A12). Comparison with A05 and with local shtukas remains conjectural.',extra:''},{ghost:true}),
+  f1:W(230,135,140,55,'mot','\uD835\uDD3D\u2081 models (DG11)',{kind:'world',title:'Models over \uD835\uDD3D\u2081',
+   body:'Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.',extra:''})},
+ edges:[
+  {id:'gl1flow',from:'autoQ',to:'dynA',p0:[350,465],c:[450,610],p1:[495,650],label:'GL\u2081 id\u00E8le class flow',dashed:false,
+   card:{title:'id\u00E8le class flow',dir:'Automorphic \u2192 Adelic dynamics',status:'Established.',body:'The Hecke-character world acts on the ad\u00E8le class space; the scaling flow and its orbit periods log p are theorems of the register\u2019s A-series.'}},
+  {id:'toGestalt',from:'dynA',to:'gestalt',p0:[800,625],c:[930,540],p1:[975,478],label:'proposed common origin',dashed:true,
+   card:{title:'proposed common origin',dir:'Adelic dynamics \u21E2 Gestalt',status:'Conjectural.',body:'MA10: the dynamical shadow as one projection of a conjectural absolute geometry.'}},
+  {id:'gestaltSh',from:'gestalt',to:'shtukaZ',p0:[960,335],c:[900,220],p1:[832,160],label:'would supply coefficients',dashed:true,
+   card:{title:'coefficients for a global object',dir:'Gestalt \u21E2 Shtukas over Spec \u2124',status:'Conjectural.',body:'A global shtuka needs motivic coefficients, rescaling and a cotangent theory: three of the six requirement slots.'}},
+  {id:'f1Sh',from:'f1',to:'shtukaZ',p0:[372,140],c:[470,125],p1:[572,132],label:'candidate base',dashed:true,
+   card:{title:'candidate base',dir:'\uD835\uDD3D\u2081 models \u21E2 Shtukas over Spec \u2124',status:'Conjectural.',body:'Either model would serve as the base of the proposed moduli problem; neither comparison is established.'}},
+  {id:'periods',from:'dynA',to:'shtukaZ',p0:[640,585],c:[620,360],p1:[650,195],label:'what a period cannot supply',dashed:true,scope:true,
+   card:{title:'what a period cannot supply',dir:'Adelic dynamics \u21E2 Shtukas over Spec \u2124',status:'The gap, stated as a claim.',body:'A one-leg local shtuka (register Z20) carries a marked untilt, an integral bundle and a meromorphic Frobenius. An orbit period supplies none of those choices. The route view ends on exactly this comparison.'}}],
+ identities:{}}};
+const CHART_ORDER=['global','abelian','funcfield','localarith','localgeom','globalgeom','analytic','quantum','physical','absolute'];
+/* =============== route data: a prime to the adele class space =============== */
+const ROUTE={
+ nodes:{
+  a02:{x:110,y:330,label:'A02 ad\u00E8le ring'},
+  a03:{x:330,y:180,label:'A03 id\u00E8les'},
+  a04:{x:560,y:120,label:'A04 id\u00E8le classes'},
+  a05:{x:360,y:470,label:'A05 ad\u00E8le class space'},
+  a07:{x:580,y:470,label:'A07 Riemann sector'},
+  a08:{x:790,y:470,label:'A08 marked orbit'},
+  a09:{x:990,y:470,label:'A09 period log p'},
+  a10:{x:1190,y:470,label:'A10 Frobenius monodromy'},
+  z20:{x:1190,y:250,label:'Z20 one-leg local shtuka'},
+  dg11:{x:960,y:150,label:'DG11 \uD835\uDD3D\u2081 models'},
+  a12:{x:1260,y:120,label:'A12 shtukas over Spec \u2124',ghost:true}},
+ links:[
+  {a:'a02',b:'a03',label:'units'},{a:'a03',b:'a04',label:'/ \u211A\u00D7'},
+  {a:'a02',b:'a05',label:'/ \u211A\u00D7 (keeping zeros)'},{a:'a05',b:'a07',label:'/ A06'},
+  {a:'a07',b:'a08',label:'mark p-zero ad\u00E8le'},{a:'a08',b:'a09',label:'return time'},
+  {a:'a09',b:'a10',label:'add coefficients (M05)'},
+  {a:'a10',b:'z20',label:'compare',dashed:true},
+  {a:'dg11',b:'a12',label:'candidate base',dashed:true},
+  {a:'z20',b:'a12',label:'global proposal',dashed:true}],
+ steps:[
+  {title:'Start: the ad\u00E8le ring A02',nodes:['a02'],
+   text:'The restricted product \u211D \u00D7 \u220F\u2032 \u211A_p: one ring holding every completion at once, components integral almost everywhere.',
+   same:'Everything; this is the starting record.',forgot:'Nothing yet.',back:'\u2014',
+   chips:[['S','kept','topological ring'],['Sy','kept','id\u00E8les act by multiplication'],['D','kept','no dimension selected (register)'],['C','kept','restricted-product condition'],['R','kept','finite and infinite places together']],
+   refs:'docs/ARITHMETIC.md · A02'},
+  {title:'Restrict to units: A03, the id\u00E8les',nodes:['a02','a03'],link:0,
+   text:'Keep only invertible ad\u00E8les, with the finer id\u00E8le topology, which uses inversion as well as multiplication.',
+   same:'Multiplicative structure; almost-everywhere integrality.',
+   forgot:'The additive structure, and every ad\u00E8le with a zero coordinate.',
+   back:'Re-embed the units; the inclusion is continuous only for the id\u00E8le topology, which is the extra choice.',
+   chips:[['S','changed','ring \u2192 topological group; topology refined'],['Sy','kept','multiplication'],['D','kept','\u2014'],['C','changed','units condition'],['R','lost','the zero locus']],
+   refs:'docs/ARITHMETIC.md · A03'},
+  {title:'Quotient by \u211A\u00D7: A04, the id\u00E8le classes',nodes:['a03','a04'],link:1,
+   text:'Divide by diagonal rational rescaling: the id\u00E8le class group, the home of Hecke characters (M07).',
+   same:'A locally compact abelian group; the norm map survives.',
+   forgot:'Which id\u00E8le represented each class.',
+   back:'Choose a fundamental domain or a section of the quotient.',
+   chips:[['S','kept','locally compact abelian group'],['Sy','changed','\u211A\u00D7 action used up as the equivalence'],['D','kept','\u2014'],['C','changed','classes are the orbits'],['R','kept','carries M07']],
+   refs:'docs/ARITHMETIC.md · A04'},
+  {title:'The other route: A05, the ad\u00E8le class space',nodes:['a02','a05'],link:2,
+   text:'Quotient all of A02 by \u211A\u00D7, zeros included. A coordinate equal to zero is exactly what distinguishes this route from the id\u00E8le route.',
+   same:'The zero locus survives; A04 acts on the result.',
+   forgot:'Hausdorff separation: orbits are dense, the quotient topology is pathological, and the operator-algebraic reading takes over.',
+   back:'Discard the zero locus again: the id\u00E8le classes embed.',
+   chips:[['S','lost','Hausdorff separation'],['Sy','gained','A04 action on the space'],['D','lost','covering dimension undefined (parked in LANES.md)'],['C','changed','orbits including degenerate ones'],['R','kept','the zeros the other route discards']],
+   refs:'docs/ARITHMETIC.md · A05 · LANES.md fixture'},
+  {title:'Divide by finite units: A07, the Riemann sector',nodes:['a05','a07'],link:3,
+   text:'Quotient by the compact group A06 of finite unit id\u00E8les: what remains is the sector where the positive real scaling flow lives.',
+   same:'The scaling flow; rational orbit structure.',
+   forgot:'The finite-unit directions, compact and now collapsed.',
+   back:'Choose unit coordinates at every finite place.',
+   chips:[['S','kept','quotient flow space'],['Sy','changed','residual symmetry is \u211D\u208A scaling'],['D','changed','one-parameter flow directions'],['C','changed','double orbits (register)'],['R','kept','hosts the marked orbits']],
+   refs:'docs/ARITHMETIC.md · A06, A07'},
+  {title:'Mark an orbit: A08',nodes:['a07','a08'],link:4,
+   text:'Mark the ad\u00E8le with p-coordinate zero and all other coordinates one, and follow its scaling orbit.',
+   same:'The ambient sector and flow.',
+   forgot:'Nothing; this step adds a choice instead.',
+   back:'Forget the marked point.',
+   chips:[['S','kept','homogeneous orbit \u211D\u208A/p^\u2124'],['Sy','gained','stabilizer p^\u2124 becomes visible'],['D','changed','orbit parameter modulo log p'],['C','changed','one orbit singled out'],['R','kept','\u2014']],
+   refs:'docs/ARITHMETIC.md · A08'},
+  {title:'Take the return time: A09, the period log p',nodes:['a08','a09'],link:5,
+   text:'The least positive logarithmic return time of the marked orbit is log p: the prime is recovered from pure dynamics.',
+   same:'The period, and through it the prime p = e^{log p}.',
+   forgot:'Everything else: the point, the orbit, the ambient space; only a positive real number remains.',
+   back:'Choose a base point on the orbit again.',
+   chips:[['S','lost','all structure but a positive real'],['Sy','lost','stabilizer no longer acts on anything'],['D','changed','the value is a period, not a dimension (register)'],['C','changed','a real number classifies the orbit'],['R','lost','no coefficients yet']],
+   refs:'docs/ARITHMETIC.md · A09'},
+  {title:'Add coefficients: A10, Frobenius monodromy',nodes:['a09','a10'],link:6,
+   text:'Glue the M05 sign line over the circle of length log p by the value of arithmetic Frobenius. At p = 3 the constant line returns by +1 and the sign line by \u22121: same period, different monodromy.',
+   same:'The period log p.',
+   forgot:'Nothing; a coefficient system is an added choice, and it is exactly what the bare period lacked.',
+   back:'Forget the local system; only the circle remains.',
+   chips:[['S','gained','flat line bundle over the circle'],['Sy','gained','monodromy \u00B11 distinguishes the two lines'],['D','kept','period unchanged'],['C','changed','rank-one systems over the circle'],['R','gained','MA24: at 2, take inertia invariants before the local factor; U11 over \uD835\uDD3D\u2088 separates arithmetic from geometric Frobenius']],
+   refs:'docs/ARITHMETIC.md · A10 · OBJECTS_22_ABSOLUTE.md MA24 · OBJECTS_12_FIELDS.md U11'},
+  {title:'The comparison: Z20, and the gap',nodes:['a10','z20','dg11','a12'],link:7,
+   text:'Open the one-leg local shtuka Z20 beside A10. It carries a marked untilt, an integral bundle and a meromorphic Frobenius. A period supplies none of those choices. The two \uD835\uDD3D\u2081 models (DG11) stay individually named; the global proposal A12 has, in the register\u2019s words, no accepted moduli problem here.',
+   same:'A Frobenius acting somewhere, in both pictures.',
+   forgot:'\u2014 (this is a comparison, not a traversal).',
+   back:'Return to the last established comparison: step 7. A successful tour exposes the gap: what a candidate construction must still supply are the requirement slots Q11-001 to Q11-006.',
+   chips:[['S','changed','shtuka data vs orbit data: not matched'],['Sy','changed','meromorphic Frobenius vs return map: not matched'],['D','changed','cohomological conventions differ (register Z19/Z20 note)'],['C','lost','no moduli problem accepted for A12'],['R','lost','comparison functors are the open requirements']],
+   refs:'docs/OBJECTS_13_CURVES.md Z20 · docs/OBJECTS_14_ABSOLUTE.md DG11 · docs/ARITHMETIC.md A12 · LESSONS_LEARNED \u00A74'}]};
+/* =============== state =============== */
+const st={view:'chart',chart:'global',ident:'m04',sel:null,step:0,expanded:{},cx:640,cy:430,scale:0.85,rcx:690,rcy:300,rscale:0.72};
 const hot=self.claude&&self.claude.hot;
-if(hot&&hot.snapshot)hot.snapshot(()=>({cx:st.cx,cy:st.cy,scale:st.scale,ident:st.ident,sel:st.sel,expanded:st.expanded}));
+if(hot&&hot.snapshot)hot.snapshot(()=>JSON.parse(JSON.stringify(st)));
 function boot(data){
   if(data&&typeof data==='object'){
-    for(const k of ['cx','cy','scale'])if(typeof data[k]==='number')st[k]=data[k];
-    if(IDENTITIES[data.ident]||data.ident==='none')st.ident=data.ident;
+    for(const k of ['cx','cy','scale','rcx','rcy','rscale'])if(typeof data[k]==='number')st[k]=data[k];
+    if(CHARTS[data.chart])st.chart=data.chart;
+    if(data.view==='route'||data.view==='chart')st.view=data.view;
+    if(typeof data.step==='number')st.step=Math.max(0,Math.min(ROUTE.steps.length-1,data.step));
+    if(typeof data.ident==='string')st.ident=data.ident;
     if(typeof data.sel==='string'||data.sel===null)st.sel=data.sel||null;
     if(data.expanded&&typeof data.expanded==='object')st.expanded=data.expanded;
   }
   init();
 }
-/* ---------- canvas & camera ---------- */
+const CC=()=>CHARTS[st.chart];
+function curIdent(){const ids=CC().identities;return ids&&ids[st.ident]?ids[st.ident]:null;}
+function currentDots(){const I=curIdent();return I?I.dots:{};}
+function currentEdges(){const I=curIdent();return I?I.edges:[];}
+/* =============== canvas =============== */
 const cv=document.getElementById('chart');
 const ctx=cv.getContext('2d');
-let W=0,H=0,DPR=1;
-function resize(){
-  DPR=window.devicePixelRatio||1;
-  const r=cv.getBoundingClientRect();
-  W=Math.max(80,r.width);H=Math.max(80,r.height);
-  cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);
-}
+let W_=0,H_=0,DPR=1;
+function resize(){DPR=window.devicePixelRatio||1;const r=cv.getBoundingClientRect();
+  W_=Math.max(80,r.width);H_=Math.max(80,r.height);
+  cv.width=Math.round(W_*DPR);cv.height=Math.round(H_*DPR);}
 addEventListener('resize',resize);
-function toScreen(x,y){return [ (x-st.cx)*st.scale + W/2, (y-st.cy)*st.scale + H/2 ];}
-function toWorld(px,py){return [ (px-W/2)/st.scale + st.cx, (py-H/2)/st.scale + st.cy ];}
-/* ---------- geometry helpers ---------- */
-function bez(p0,c,p1,t){const u=1-t;return [u*u*p0[0]+2*u*t*c[0]+t*t*p1[0], u*u*p0[1]+2*u*t*c[1]+t*t*p1[1]];}
-function bezTan(p0,c,p1,t){return [2*(1-t)*(c[0]-p0[0])+2*t*(p1[0]-c[0]), 2*(1-t)*(c[1]-p0[1])+2*t*(p1[1]-c[1])];}
-function offsetEdge(e,off){
-  const dx=e.p1[0]-e.p0[0],dy=e.p1[1]-e.p0[1],L=Math.hypot(dx,dy)||1;
+function cam(){return st.view==='route'?{cx:st.rcx,cy:st.rcy,s:st.rscale}:{cx:st.cx,cy:st.cy,s:st.scale};}
+function toScreen(x,y){const c=cam();return [(x-c.cx)*c.s+W_/2,(y-c.cy)*c.s+H_/2];}
+function toWorld(px,py){const c=cam();return [(px-W_/2)/c.s+c.cx,(py-H_/2)/c.s+c.cy];}
+function bez(p0,c,p1,t){const u=1-t;return [u*u*p0[0]+2*u*t*c[0]+t*t*p1[0],u*u*p0[1]+2*u*t*c[1]+t*t*p1[1]];}
+function bezTan(p0,c,p1,t){return [2*(1-t)*(c[0]-p0[0])+2*t*(p1[0]-c[0]),2*(1-t)*(c[1]-p0[1])+2*t*(p1[1]-c[1])];}
+function offsetEdge(e,off){const dx=e.p1[0]-e.p0[0],dy=e.p1[1]-e.p0[1],L=Math.hypot(dx,dy)||1;
   const nx=-dy/L*off,ny=dx/L*off;
-  return {p0:[e.p0[0]+nx,e.p0[1]+ny],c:[e.c[0]+nx,e.c[1]+ny],p1:[e.p1[0]+nx,e.p1[1]+ny]};
-}
+  return {p0:[e.p0[0]+nx,e.p0[1]+ny],c:[e.c[0]+nx,e.c[1]+ny],p1:[e.p1[0]+nx,e.p1[1]+ny]};}
+function exKey(id){return st.chart+':'+id;}
 function dotPos(wid){
-  const w=WORLDS[wid];
-  const d=currentDots()[wid];
-  if(st.expanded[wid]&&w.interior&&d&&d.col){
-    const cols=w.interior.cols;
-    const idx=cols.findIndex(c=>c.id===d.col);
+  const w=CC().worlds[wid],d=currentDots()[wid];
+  if(st.expanded[exKey(wid)]&&w.interior&&d&&d.col){
+    const cols=w.interior.cols,idx=Math.max(0,cols.findIndex(c=>c.id===d.col));
     const cw=w.interior.w/cols.length;
-    return [w.x-w.interior.w/2+cw*(idx+0.5), w.y+w.interior.h/2-38];
+    return [w.x-w.interior.w/2+cw*(idx+0.5),w.y+w.interior.h/2-38];
   }
-  return [w.x,w.y+ (w.shape==='rect'? w.ry-16 : w.ry-26)];
+  return [w.x,w.y+(w.shape==='rect'?w.ry-16:w.ry-26)];
 }
-function currentDots(){return st.ident!=='none'&&IDENTITIES[st.ident]?IDENTITIES[st.ident].dots:{};}
-function currentEdges(){return st.ident!=='none'&&IDENTITIES[st.ident]?IDENTITIES[st.ident].edges:[];}
-/* ---------- drawing ---------- */
 const BODY=()=>getComputedStyle(document.body).getPropertyValue('--font-body');
-function drawArrowhead(x,y,tx,ty,color){
-  const L=Math.hypot(tx,ty)||1;const ux=tx/L,uy=ty/L;
-  ctx.fillStyle=color;
-  ctx.beginPath();
-  ctx.moveTo(x,y);
-  ctx.lineTo(x-11*ux+5*uy,y-11*uy-5*ux);
-  ctx.lineTo(x-11*ux-5*uy,y-11*uy+5*ux);
-  ctx.closePath();ctx.fill();
-}
+function drawArrowhead(x,y,tx,ty,color){const L=Math.hypot(tx,ty)||1,ux=tx/L,uy=ty/L;
+  ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x,y);
+  ctx.lineTo(x-11*ux+5*uy,y-11*uy-5*ux);ctx.lineTo(x-11*ux-5*uy,y-11*uy+5*ux);ctx.closePath();ctx.fill();}
 function drawEdge(e,selected){
-  const s0=toScreen(...e.p0),sc=toScreen(...e.c),s1=toScreen(...e.p1);
+  const sc=cam().s;
+  const s0=toScreen(...e.p0),scp=toScreen(...e.c),s1=toScreen(...e.p1);
   ctx.strokeStyle=selected?'#ffffff':'#b8503f';
-  ctx.lineWidth=(selected?3:2.2)*Math.min(1.4,st.scale+0.4);
+  ctx.lineWidth=(selected?3:2.2)*Math.min(1.4,sc+0.4);
   if(e.dashed)ctx.setLineDash([8,6]);
-  ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.quadraticCurveTo(sc[0],sc[1],s1[0],s1[1]);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.quadraticCurveTo(scp[0],scp[1],s1[0],s1[1]);ctx.stroke();
   ctx.setLineDash([]);
   const col=selected?'#ffffff':'#b8503f';
-  const t1=bezTan(e.p0,e.c,e.p1,1);
-  drawArrowhead(s1[0],s1[1],t1[0]*st.scale,t1[1]*st.scale,col);
-  if(e.both){const t0=bezTan(e.p0,e.c,e.p1,0);drawArrowhead(s0[0],s0[1],-t0[0]*st.scale,-t0[1]*st.scale,col);}
+  const t1=bezTan(e.p0,e.c,e.p1,1);drawArrowhead(s1[0],s1[1],t1[0],t1[1],col);
+  if(e.both){const t0=bezTan(e.p0,e.c,e.p1,0);drawArrowhead(s0[0],s0[1],-t0[0],-t0[1],col);}
   const m=bez(e.p0,e.c,e.p1,0.5),ms=toScreen(m[0],m[1]);
-  ctx.font='12px '+BODY();
-  ctx.lineWidth=3.5;ctx.strokeStyle='rgba(10,13,18,0.9)';ctx.fillStyle=selected?'#fff':'#d8a090';
-  ctx.textAlign='center';
+  ctx.font='12px '+BODY();ctx.lineWidth=3.5;ctx.strokeStyle='rgba(10,13,18,0.9)';
+  ctx.fillStyle=selected?'#fff':'#d8a090';ctx.textAlign='center';
   ctx.strokeText(e.label,ms[0],ms[1]-7);ctx.fillText(e.label,ms[0],ms[1]-7);
   if(e.scope){
-    ctx.font='9.5px '+BODY();
-    const w=34;
-    ctx.fillStyle='rgba(122,162,255,0.16)';
-    ctx.strokeStyle='rgba(122,162,255,0.7)';ctx.lineWidth=1;
+    ctx.font='9.5px '+BODY();const w=34;
+    ctx.fillStyle='rgba(122,162,255,0.16)';ctx.strokeStyle='rgba(122,162,255,0.7)';ctx.lineWidth=1;
     ctx.beginPath();ctx.roundRect(ms[0]-w/2,ms[1]-2,w,14,4);ctx.fill();ctx.stroke();
     ctx.fillStyle='#9db9ff';ctx.fillText('scope',ms[0],ms[1]+8.5);
   }
   ctx.textAlign='left';
 }
 function drawObjEdge(oe,selected){
-  const base=EDGES.find(e=>e.id===oe.over);if(!base)return;
-  const off=offsetEdge(base,14);
-  const A=dotPos(oe.a),B=dotPos(oe.b);
-  const s0=toScreen(...A),sc=toScreen(...off.c),s1=toScreen(...B);
-  ctx.strokeStyle=selected?'#ffe2ac':'#e8b25a';
-  ctx.globalAlpha=0.9;
+  const base=CC().edges.find(e=>e.id===oe.over);if(!base)return;
+  const off=offsetEdge(base,14),A=dotPos(oe.a),B=dotPos(oe.b);
+  const s0=toScreen(...A),scp=toScreen(...off.c),s1=toScreen(...B);
+  ctx.strokeStyle=selected?'#ffe2ac':'#e8b25a';ctx.globalAlpha=0.9;
   ctx.lineWidth=selected?2.4:1.6;
   if(oe.dashed)ctx.setLineDash([5,5]);
-  ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.quadraticCurveTo(sc[0],sc[1],s1[0],s1[1]);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.quadraticCurveTo(scp[0],scp[1],s1[0],s1[1]);ctx.stroke();
   ctx.setLineDash([]);
-  const t=[s1[0]-sc[0],s1[1]-sc[1]];
-  drawArrowhead(s1[0],s1[1],t[0],t[1],selected?'#ffe2ac':'#e8b25a');
-  if(selected||st.scale>1.15){
-    const m=bez([A[0],A[1]],off.c,[B[0],B[1]],0.5),ms=toScreen(m[0],m[1]);
-    ctx.font='10.5px '+BODY();
-    ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';ctx.fillStyle='#f3d9a0';
-    ctx.textAlign='center';
-    ctx.strokeText(oe.label,ms[0],ms[1]+14);ctx.fillText(oe.label,ms[0],ms[1]+14);
-    ctx.textAlign='left';
+  drawArrowhead(s1[0],s1[1],s1[0]-scp[0],s1[1]-scp[1],selected?'#ffe2ac':'#e8b25a');
+  if(selected||cam().s>1.15){
+    const m=bez(A,off.c,B,0.5),ms=toScreen(m[0],m[1]);
+    ctx.font='10.5px '+BODY();ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';ctx.fillStyle='#f3d9a0';
+    ctx.textAlign='center';ctx.strokeText(oe.label,ms[0],ms[1]+14);ctx.fillText(oe.label,ms[0],ms[1]+14);ctx.textAlign='left';
   }
   ctx.globalAlpha=1;
 }
 function drawWorld(id,selected){
-  const w=WORLDS[id];
+  const w=CC().worlds[id],sc=cam().s;
   const [sx,sy]=toScreen(w.x,w.y);
-  const expanded=st.expanded[id]&&w.interior;
+  const expanded=st.expanded[exKey(id)]&&w.interior;
   ctx.lineWidth=selected?2.6:1.8;
   ctx.strokeStyle=selected?'#ffffff':w.stroke;
   ctx.fillStyle=w.fill;
+  if(w.ghost)ctx.setLineDash([7,6]);
   if(expanded){
-    const hw=w.interior.w/2*st.scale,hh=w.interior.h/2*st.scale;
-    ctx.beginPath();ctx.roundRect(sx-hw,sy-hh,2*hw,2*hh,12*st.scale);ctx.fill();ctx.stroke();
-    const cols=w.interior.cols,cw=(w.interior.w/cols.length);
+    const hw=w.interior.w/2*sc,hh=w.interior.h/2*sc;
+    ctx.beginPath();ctx.roundRect(sx-hw,sy-hh,2*hw,2*hh,12*sc);ctx.fill();ctx.stroke();ctx.setLineDash([]);
+    const cols=w.interior.cols,cw=w.interior.w/cols.length;
     for(let i=0;i<cols.length;i++){
       const cxw=w.x-w.interior.w/2+cw*(i+0.5);
       const [csx,csy]=toScreen(cxw,w.y+6);
-      const bw=(cw-14)*st.scale,bh=(w.interior.h-74)*st.scale;
+      const bw=(cw-14)*sc,bh=(w.interior.h-74)*sc;
       ctx.lineWidth=1.2;
       ctx.strokeStyle=cols[i].ghost?'rgba(232,234,240,0.55)':'rgba(152,162,179,0.8)';
       if(cols[i].ghost)ctx.setLineDash([5,4]);
-      ctx.beginPath();ctx.roundRect(csx-bw/2,csy-bh/2,bw,bh,6);ctx.stroke();
-      ctx.setLineDash([]);
-      ctx.font=(10.5*Math.min(1.3,st.scale))+'px '+BODY();
+      ctx.beginPath();ctx.roundRect(csx-bw/2,csy-bh/2,bw,bh,6);ctx.stroke();ctx.setLineDash([]);
+      ctx.font=(10.5*Math.min(1.3,sc))+'px '+BODY();
       ctx.fillStyle=cols[i].ghost?'rgba(232,234,240,0.6)':'#c9d2e0';
       ctx.textAlign='center';
       ctx.fillText(cols[i].label,csx,csy-bh/2-6);
@@ -349,44 +593,36 @@ function drawWorld(id,selected){
       ctx.textAlign='left';
     }
   }else if(w.shape==='rect'){
-    const hw=w.rx*st.scale,hh=w.ry*st.scale;
-    ctx.beginPath();ctx.roundRect(sx-hw,sy-hh,2*hw,2*hh,8*st.scale);ctx.fill();ctx.stroke();
+    const hw=w.rx*sc,hh=w.ry*sc;
+    ctx.beginPath();ctx.roundRect(sx-hw,sy-hh,2*hw,2*hh,8*sc);ctx.fill();ctx.stroke();ctx.setLineDash([]);
   }else{
-    ctx.beginPath();ctx.ellipse(sx,sy,w.rx*st.scale,w.ry*st.scale,0,0,2*Math.PI);ctx.fill();ctx.stroke();
+    ctx.beginPath();ctx.ellipse(sx,sy,w.rx*sc,w.ry*sc,0,0,2*Math.PI);ctx.fill();ctx.stroke();ctx.setLineDash([]);
   }
-  ctx.font='600 '+(15*Math.min(1.25,Math.max(0.75,st.scale)))+'px '+BODY();
-  ctx.fillStyle=selected?'#ffffff':'#e8eaf0';
+  ctx.font='600 '+(14.5*Math.min(1.25,Math.max(0.72,sc)))+'px '+BODY();
+  ctx.fillStyle=selected?'#ffffff':(w.ghost?'rgba(232,234,240,0.75)':'#e8eaf0');
   ctx.textAlign='center';
-  ctx.fillText(w.name,sx,sy-(expanded?(w.interior.h/2-22)*st.scale:4));
-  if(w.tag){
-    ctx.font='10px '+BODY();ctx.fillStyle='rgba(155,143,212,0.9)';
-    ctx.fillText('· '+w.tag+' ·',sx,sy+(expanded?-(w.interior.h/2-36)*st.scale:13*st.scale));
-  }
+  ctx.fillText(w.name,sx,sy-(expanded?(w.interior.h/2-22)*sc:4));
+  if(w.tag){ctx.font='10px '+BODY();ctx.fillStyle='rgba(155,143,212,0.9)';
+    ctx.fillText('· '+w.tag+' ·',sx,sy+13*sc);}
+  if(w.ghost){ctx.font='10px '+BODY();ctx.fillStyle='rgba(138,147,165,0.9)';
+    ctx.fillText('· ghost ·',sx,sy+14*sc);}
   ctx.textAlign='left';
-  /* operations drawer badge */
   if(w.ops.length){
-    const bx=sx+( (expanded?w.interior.w/2:w.rx)-12 )*st.scale, by=sy-((expanded?w.interior.h/2:w.ry)-6)*st.scale;
-    const r=12*Math.min(1.2,Math.max(0.7,st.scale));
+    const bx=sx+((expanded?w.interior.w/2:w.rx)-12)*sc,by=sy-((expanded?w.interior.h/2:w.ry)-6)*sc;
+    const r=12*Math.min(1.2,Math.max(0.7,sc));
     ctx.fillStyle='rgba(83,196,122,0.15)';ctx.strokeStyle='#53c47a';ctx.lineWidth=1.4;
     ctx.beginPath();ctx.arc(bx,by,r,0,2*Math.PI);ctx.fill();ctx.stroke();
-    ctx.fillStyle='#53c47a';ctx.font=(11*Math.min(1.2,st.scale))+'px '+BODY();
+    ctx.fillStyle='#53c47a';ctx.font=(11*Math.min(1.2,sc))+'px '+BODY();
     ctx.textAlign='center';ctx.fillText('\u27F3'+w.ops.length,bx,by+4);ctx.textAlign='left';
     w._badge=[bx,by,r+4];
   }else w._badge=null;
 }
 function drawDot(wid,selected){
   const d=currentDots()[wid];
-  const w=WORLDS[wid];
-  const [x,y]=dotPos(wid);
-  const [sx,sy]=toScreen(x,y);
-  if(d===null||d===undefined){
-    if(st.ident==='none')return;
-    /* empty socket, only for worlds the identity declares as absent (null) */
-    if(d===undefined)return;
-  }
+  if(d===undefined)return;
+  const [x,y]=dotPos(wid),[sx,sy]=toScreen(x,y);
   if(d===null){
-    ctx.setLineDash([3,3]);
-    ctx.strokeStyle='rgba(152,162,179,0.8)';ctx.lineWidth=1.4;
+    ctx.setLineDash([3,3]);ctx.strokeStyle='rgba(152,162,179,0.8)';ctx.lineWidth=1.4;
     ctx.beginPath();ctx.arc(sx,sy,7,0,2*Math.PI);ctx.stroke();ctx.setLineDash([]);
     ctx.font='10px '+BODY();ctx.fillStyle='rgba(152,162,179,0.85)';
     ctx.textAlign='center';ctx.fillText('no reviewed manifestation',sx,sy+19);ctx.textAlign='left';
@@ -396,51 +632,98 @@ function drawDot(wid,selected){
   ctx.beginPath();ctx.arc(sx,sy,selected?8:6.5,0,2*Math.PI);
   if(d.reg)ctx.fill();else ctx.stroke();
   if(selected){ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(sx,sy,11,0,2*Math.PI);ctx.stroke();}
-  ctx.font='600 11px '+BODY();
-  ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';ctx.fillStyle='#f3d9a0';
-  ctx.textAlign='center';
-  ctx.strokeText(d.id,sx,sy+21);ctx.fillText(d.id,sx,sy+21);
-  ctx.textAlign='left';
+  ctx.font='600 11px '+BODY();ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';ctx.fillStyle='#f3d9a0';
+  ctx.textAlign='center';ctx.strokeText(d.id,sx,sy+21);ctx.fillText(d.id,sx,sy+21);ctx.textAlign='left';
 }
+/* ---------- route drawing ---------- */
+function drawRoute(){
+  const stepObj=ROUTE.steps[st.step];
+  const traversed=new Set();
+  for(let i=1;i<=st.step;i++)if(ROUTE.steps[i].link!==undefined)traversed.add(ROUTE.steps[i].link);
+  ROUTE.links.forEach((lk,i)=>{
+    const A=ROUTE.nodes[lk.a],B=ROUTE.nodes[lk.b];
+    const s0=toScreen(A.x,A.y),s1=toScreen(B.x,B.y);
+    const active=stepObj.link===i,past=traversed.has(i)&&!active;
+    ctx.strokeStyle=active?'#ffffff':past?'#e8b25a':'rgba(152,162,179,0.5)';
+    ctx.lineWidth=active?3:past?2.2:1.5;
+    if(lk.dashed)ctx.setLineDash([7,6]);
+    ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.lineTo(s1[0],s1[1]);ctx.stroke();ctx.setLineDash([]);
+    drawArrowhead(s1[0],s1[1],s1[0]-s0[0],s1[1]-s0[1],active?'#fff':past?'#e8b25a':'rgba(152,162,179,0.6)');
+    const mx=(s0[0]+s1[0])/2,my=(s0[1]+s1[1])/2;
+    ctx.font='11px '+BODY();ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';
+    ctx.fillStyle=active?'#fff':'rgba(216,160,144,0.95)';
+    ctx.textAlign='center';ctx.strokeText(lk.label,mx,my-7);ctx.fillText(lk.label,mx,my-7);ctx.textAlign='left';
+  });
+  for(const id in ROUTE.nodes){
+    const n=ROUTE.nodes[id];
+    const [sx,sy]=toScreen(n.x,n.y);
+    const hl=stepObj.nodes.includes(id);
+    const sc=cam().s;
+    const w=78*sc,h=26*sc;
+    ctx.fillStyle=n.ghost?'#14171d':'#1c2330';
+    ctx.strokeStyle=hl?'#ffffff':n.ghost?'#8a93a5':'#55637d';
+    ctx.lineWidth=hl?2.4:1.4;
+    if(n.ghost)ctx.setLineDash([6,5]);
+    ctx.beginPath();ctx.roundRect(sx-w,sy-h,2*w,2*h,8);ctx.fill();ctx.stroke();ctx.setLineDash([]);
+    ctx.font=(hl?'600 ':'')+(12*Math.min(1.2,Math.max(0.8,sc)))+'px '+BODY();
+    ctx.fillStyle=hl?'#ffffff':n.ghost?'rgba(232,234,240,0.7)':'#d7deea';
+    ctx.textAlign='center';
+    const parts=n.label.split(' ');
+    const head=parts[0],rest=parts.slice(1).join(' ');
+    ctx.fillText(head,sx,sy-3);
+    ctx.font=(10.5*Math.min(1.2,Math.max(0.8,sc)))+'px '+BODY();
+    ctx.fillStyle='rgba(152,162,179,0.95)';
+    ctx.fillText(rest,sx,sy+13);
+    ctx.textAlign='left';
+  }
+  ctx.font='12px '+BODY();ctx.fillStyle='rgba(152,162,179,0.75)';
+  ctx.fillText('Route: a prime to the ad\u00E8le class space · LESSONS_LEARNED \u00A74 · step '+(st.step+1)+' / '+ROUTE.steps.length,12,22);
+}
+/* ---------- main draw ---------- */
 function draw(){
   ctx.setTransform(DPR,0,0,DPR,0,0);
-  ctx.clearRect(0,0,W,H);
-  ctx.fillStyle='#0e1116';ctx.fillRect(0,0,W,H);
-  for(const e of EDGES)drawEdge(e,st.sel==='edge:'+e.id);
-  for(const oe of currentEdges())drawObjEdge(oe,st.sel==='oedge:'+oe.over);
-  for(const id in WORLDS)drawWorld(id,st.sel==='world:'+id);
-  for(const id in WORLDS)drawDot(id,st.sel==='dot:'+id);
-  /* scope line */
-  ctx.font='12px '+BODY();ctx.fillStyle='rgba(152,162,179,0.75)';
-  ctx.fillText('Chart scope: global arithmetic Langlands over \u211A · curated layout, graph-checked · draft',12,22);
-  const idn=st.ident!=='none'?IDENTITIES[st.ident].name:'none';
-  ctx.fillText('Identity: '+idn,12,40);
+  ctx.clearRect(0,0,W_,H_);
+  ctx.fillStyle='#0e1116';ctx.fillRect(0,0,W_,H_);
+  if(st.view==='route'){drawRoute();}
+  else{
+    for(const e of CC().edges)drawEdge(e,st.sel==='edge:'+e.id);
+    for(const oe of currentEdges())drawObjEdge(oe,st.sel==='oedge:'+oe.over);
+    for(const id in CC().worlds)drawWorld(id,st.sel==='world:'+id);
+    for(const id in CC().worlds)drawDot(id,st.sel==='dot:'+id);
+    ctx.font='12px '+BODY();ctx.fillStyle='rgba(152,162,179,0.75)';
+    ctx.fillText('Chart: '+CC().name+' · curated layout, graph-checked · draft',12,22);
+    const I=curIdent();
+    ctx.fillText('Identity: '+(I?I.name:'none'),12,40);
+  }
   ctx.textAlign='right';
   ctx.fillStyle='rgba(152,162,179,0.55)';ctx.font='11px '+BODY();
-  ctx.fillText('drag: pan · scroll/pinch: zoom · click: inspect · double-click a world: interior',W-12,H-12);
+  ctx.fillText(st.view==='route'?'drag: pan · scroll/pinch: zoom · \u2190 \u2192: step · click: inspect'
+    :'drag: pan · scroll/pinch: zoom · click: inspect · double-click a world: interior',W_-12,H_-12);
   ctx.textAlign='left';
   requestAnimationFrame(draw);
 }
 /* ---------- hit testing ---------- */
 function hitTest(px,py){
   const [wx,wy]=toWorld(px,py);
-  /* dots first */
-  for(const id in WORLDS){
-    const d=currentDots()[id];
-    if(!d)continue;
-    const [x,y]=dotPos(id);
-    const [sx,sy]=toScreen(x,y);
+  if(st.view==='route'){
+    for(const id in ROUTE.nodes){
+      const n=ROUTE.nodes[id];
+      if(Math.abs(wx-n.x)<80&&Math.abs(wy-n.y)<28)return 'rnode:'+id;
+    }
+    return null;
+  }
+  for(const id in CC().worlds){
+    const d=currentDots()[id];if(!d)continue;
+    const [x,y]=dotPos(id),[sx,sy]=toScreen(x,y);
     if(Math.hypot(sx-px,sy-py)<13)return 'dot:'+id;
   }
-  /* operation badges */
-  for(const id in WORLDS){
-    const b=WORLDS[id]._badge;
+  for(const id in CC().worlds){
+    const b=CC().worlds[id]._badge;
     if(b&&Math.hypot(b[0]-px,b[1]-py)<b[2]+3)return 'ops:'+id;
   }
-  /* object edges then world edges by sampled distance */
   let best=null,bd=9;
   for(const oe of currentEdges()){
-    const base=EDGES.find(e=>e.id===oe.over);if(!base)continue;
+    const base=CC().edges.find(e=>e.id===oe.over);if(!base)continue;
     const off=offsetEdge(base,14),A=dotPos(oe.a),B=dotPos(oe.b);
     for(let i=0;i<=24;i++){
       const p=bez(A,off.c,B,i/24),s=toScreen(p[0],p[1]);
@@ -450,7 +733,7 @@ function hitTest(px,py){
   }
   if(best)return best;
   bd=9;
-  for(const e of EDGES){
+  for(const e of CC().edges){
     for(let i=0;i<=30;i++){
       const p=bez(e.p0,e.c,e.p1,i/30),s=toScreen(p[0],p[1]);
       const dd=Math.hypot(s[0]-px,s[1]-py);
@@ -458,70 +741,139 @@ function hitTest(px,py){
     }
   }
   if(best)return best;
-  /* worlds */
-  for(const id in WORLDS){
-    const w=WORLDS[id];
-    if(st.expanded[id]&&w.interior){
+  for(const id in CC().worlds){
+    const w=CC().worlds[id];
+    if(st.expanded[exKey(id)]&&w.interior){
       if(Math.abs(wx-w.x)<w.interior.w/2&&Math.abs(wy-w.y)<w.interior.h/2)return 'world:'+id;
     }else if(w.shape==='rect'){
       if(Math.abs(wx-w.x)<w.rx&&Math.abs(wy-w.y)<w.ry)return 'world:'+id;
     }else{
-      const q=((wx-w.x)/w.rx)**2+((wy-w.y)/w.ry)**2;
-      if(q<1)return 'world:'+id;
+      if(((wx-w.x)/w.rx)**2+((wy-w.y)/w.ry)**2<1)return 'world:'+id;
     }
   }
   return null;
 }
 /* ---------- inspector ---------- */
 const inspEl=document.getElementById('insp');
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+const inspTitle=document.getElementById('inspTitle');
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function renderInspector(){
+  if(st.view==='route'){renderStep();return;}
+  inspTitle.textContent='Inspector';
   const s=st.sel;
   if(!s){inspEl.textContent='Click a world, an arrow, an operations ring, or a constellation dot.';return;}
   const [kind,id]=s.split(':');
   let h='';
   if(kind==='world'){
-    const c=WORLDS[id].card;
+    const w=CC().worlds[id];if(!w){inspEl.textContent='';return;}
+    const c=w.card;
     h='<div class="kind">'+esc(c.kind)+'</div><div class="iname">'+esc(c.title)+'</div>'+
       '<div class="body">'+esc(c.body)+'</div>'+(c.extra?'<div class="body" style="color:var(--muted)">'+esc(c.extra)+'</div>':'');
-    if(WORLDS[id].interior)h+='<div class="src">double-click to '+(st.expanded[id]?'close':'open')+' the interior</div>';
+    if(w.interior)h+='<div class="src">double-click to '+(st.expanded[exKey(id)]?'close':'open')+' the interior</div>';
   }else if(kind==='edge'){
-    const e=EDGES.find(x=>x.id===id).card;
-    h='<div class="kind">comparison · '+esc(e.dir)+'</div><div class="iname">'+esc(e.title)+'</div>'+
-      '<div class="body"><b>Status:</b> '+esc(e.status)+'</div><div class="body">'+esc(e.body)+'</div>'+
+    const e=CC().edges.find(x=>x.id===id);if(!e){inspEl.textContent='';return;}
+    h='<div class="kind">comparison · '+esc(e.card.dir)+'</div><div class="iname">'+esc(e.card.title)+'</div>'+
+      '<div class="body"><b>Status:</b> '+esc(e.card.status)+'</div><div class="body">'+esc(e.card.body)+'</div>'+
       '<div class="src">reified edge record · evidence locators pending intake</div>';
   }else if(kind==='oedge'){
-    const oe=currentEdges().find(x=>x.over===id);
+    const oe=currentEdges().find(x=>x.over===id);if(!oe){inspEl.textContent='';return;}
     h='<div class="kind">object-level comparison (rides over: '+esc(id)+')</div><div class="iname">'+esc(oe.label)+'</div>'+
       '<div class="body">'+esc(oe.text)+'</div>';
   }else if(kind==='ops'){
-    const ops=WORLDS[id].ops;
-    h='<div class="kind">operations drawer · '+esc(WORLDS[id].name)+'</div>';
-    for(const o of ops)h+='<div class="iname">'+esc(o.label)+'</div><div class="body">'+esc(o.text)+'</div>';
+    const w=CC().worlds[id];if(!w){inspEl.textContent='';return;}
+    h='<div class="kind">operations drawer · '+esc(w.name)+'</div>';
+    for(const o of w.ops)h+='<div class="iname">'+esc(o.label)+'</div><div class="body">'+esc(o.text)+'</div>';
   }else if(kind==='dot'){
-    const d=currentDots()[id];
-    h='<div class="kind">manifestation in '+esc(WORLDS[id].name)+' · '+(d.reg?'registered record':'intake pending')+'</div>'+
-      '<div class="iname">'+esc(d.id)+'</div><div class="body">'+esc(d.text)+'</div>'+
-      '<div class="src">'+esc(d.src)+'</div>';
+    const d=currentDots()[id];if(!d){inspEl.textContent='';return;}
+    h='<div class="kind">manifestation in '+esc(CC().worlds[id].name)+' · '+(d.reg?'registered record':'intake pending')+'</div>'+
+      '<div class="iname">'+esc(d.id)+'</div><div class="body">'+esc(d.text)+'</div><div class="src">'+esc(d.src)+'</div>';
+  }else if(kind==='rnode'){
+    const n=ROUTE.nodes[id];
+    h='<div class="kind">route record'+(n.ghost?' · ghost':'')+'</div><div class="iname">'+esc(n.label)+'</div>'+
+      '<div class="body">See docs/ARITHMETIC.md and the step cards for this record\u2019s role in the tour.</div>';
   }
   inspEl.innerHTML=h;
 }
-/* ---------- input (semantic commands: PAN, ZOOM, SELECT; LENS = incarnation selector) ---------- */
-let ctrlPhys=false;
-addEventListener('keydown',e=>{if(e.key==='Control')ctrlPhys=true;});
-addEventListener('keyup',e=>{if(e.key==='Control')ctrlPhys=false;});
-addEventListener('blur',()=>{ctrlPhys=false;});
+function renderStep(){
+  inspTitle.textContent='Traversal diff';
+  const s=ROUTE.steps[st.step];
+  document.getElementById('routePos').textContent='Step '+(st.step+1)+' of '+ROUTE.steps.length;
+  let h='<div class="iname">'+esc(s.title)+'</div><div class="body">'+esc(s.text)+'</div>'+
+    '<div class="qa"><div class="q">What stayed the same?</div><div class="a">'+esc(s.same)+'</div>'+
+    '<div class="q">What was forgotten?</div><div class="a">'+esc(s.forgot)+'</div>'+
+    '<div class="q">What extra choice would let me go back?</div><div class="a">'+esc(s.back)+'</div></div>';
+  const COLORS={S:'#5b8dd9',Sy:'#ee6677',D:'#53c47a',C:'#ccbb44',R:'#c06bd4'};
+  const NAMES={S:'Structure',Sy:'Symmetry',D:'Dimension',C:'Classification',R:'Realization'};
+  h+='<div class="chips">';
+  for(const [p,kind,note] of s.chips){
+    h+='<div class="chip5"><span style="color:'+COLORS[p]+'">'+NAMES[p]+'</span>'+
+       '<span class="st '+kind+'">'+kind+'</span><span>'+esc(note)+'</span></div>';
+  }
+  h+='</div><div class="src">'+esc(s.refs)+'</div>';
+  inspEl.innerHTML=h;
+}
+/* ---------- controls wiring ---------- */
+const selInc=document.getElementById('selInc');
+for(const id of CHART_ORDER){
+  const o=document.createElement('option');o.value=id;o.textContent=CHARTS[id].name+' · curated';
+  selInc.appendChild(o);
+}
+selInc.addEventListener('change',()=>{setChart(selInc.value);});
+function setChart(id){
+  st.chart=id;st.sel=null;
+  const ids=Object.keys(CC().identities);
+  if(!ids.includes(st.ident))st.ident=ids[0]||'none';
+  buildIdentBox();syncControls();renderInspector();
+}
+function buildIdentBox(){
+  const box=document.getElementById('identBox');
+  box.innerHTML='';
+  const ids=CC().identities;
+  const keys=Object.keys(ids);
+  if(!keys.length){
+    const n=document.createElement('div');n.className='note';
+    n.textContent='No constellation curated for this chart yet; identities follow as intake reaches these worlds.';
+    box.appendChild(n);
+  }
+  for(const k of keys.concat(['none'])){
+    const lab=document.createElement('label');lab.className='opt';
+    const inp=document.createElement('input');inp.type='radio';inp.name='ident';inp.value=k;
+    inp.checked=(st.ident===k);
+    inp.addEventListener('change',()=>{st.ident=k;if(st.sel&&(st.sel.startsWith('dot:')||st.sel.startsWith('oedge:')))st.sel=null;renderInspector();});
+    lab.appendChild(inp);
+    const span=document.createElement('span');
+    span.textContent=k==='none'?'none':ids[k].name+'  ('+ids[k].blurb+')';
+    lab.appendChild(span);
+    box.appendChild(lab);
+  }
+  document.getElementById('incNote').textContent=CC().note;
+}
+function setView(v){
+  st.view=v;st.sel=null;
+  document.getElementById('btnChart').className=v==='chart'?'on':'';
+  document.getElementById('btnRoute').className=v==='route'?'on':'';
+  document.getElementById('grpInc').style.display=v==='chart'?'':'none';
+  document.getElementById('grpIdent').style.display=v==='chart'?'':'none';
+  document.getElementById('grpRoute').style.display=v==='route'?'':'none';
+  renderInspector();
+}
+document.getElementById('btnChart').addEventListener('click',()=>setView('chart'));
+document.getElementById('btnRoute').addEventListener('click',()=>setView('route'));
+document.getElementById('btnPrev').addEventListener('click',()=>{st.step=Math.max(0,st.step-1);renderStep();});
+document.getElementById('btnNext').addEventListener('click',()=>{st.step=Math.min(ROUTE.steps.length-1,st.step+1);renderStep();});
+function syncControls(){selInc.value=st.chart;}
+/* ---------- input ---------- */
 let drag=null,lastClick=0;
 cv.addEventListener('pointerdown',e=>{
   cv.setPointerCapture(e.pointerId);
-  drag={x:e.clientX,y:e.clientY,moved:0};
-  cv.style.cursor='grabbing';
+  drag={x:e.clientX,y:e.clientY,moved:0};cv.style.cursor='grabbing';
 });
 cv.addEventListener('pointermove',e=>{
   if(!drag)return;
   drag.moved+=Math.hypot(e.clientX-drag.x,e.clientY-drag.y);
-  st.cx-=(e.clientX-drag.x)/st.scale;
-  st.cy-=(e.clientY-drag.y)/st.scale;
+  const c=cam();
+  if(st.view==='route'){st.rcx-=(e.clientX-drag.x)/c.s;st.rcy-=(e.clientY-drag.y)/c.s;}
+  else{st.cx-=(e.clientX-drag.x)/c.s;st.cy-=(e.clientY-drag.y)/c.s;}
   drag.x=e.clientX;drag.y=e.clientY;
 });
 cv.addEventListener('pointerup',e=>{
@@ -529,81 +881,91 @@ cv.addEventListener('pointerup',e=>{
   if(drag&&drag.moved<6){
     const now=performance.now();
     const hit=hitTest(px,py);
-    if(now-lastClick<350&&hit&&hit.startsWith('world:')){
+    if(st.view==='chart'&&now-lastClick<350&&hit&&hit.startsWith('world:')){
       const id=hit.slice(6);
-      if(WORLDS[id].interior){st.expanded[id]=!st.expanded[id];}
-    }else{
-      st.sel=hit;renderInspector();
-    }
+      if(CC().worlds[id].interior)st.expanded[exKey(id)]=!st.expanded[exKey(id)];
+    }else{st.sel=hit;renderInspector();}
     lastClick=now;
   }
   drag=null;cv.style.cursor='grab';
 });
 cv.addEventListener('pointercancel',()=>{drag=null;cv.style.cursor='grab';});
-function doZoom(dy,px,py){
-  const [wx,wy]=toWorld(px,py);
-  st.scale=Math.max(0.3,Math.min(4,st.scale*Math.exp(-dy*0.0014)));
-  const [nx,ny]=toWorld(px,py);
-  st.cx+=wx-nx;st.cy+=wy-ny;
-}
+let ctrlPhys=false;
+addEventListener('keydown',e=>{
+  if(e.key==='Control')ctrlPhys=true;
+  if(st.view==='route'&&!/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement&&document.activeElement.tagName)){
+    if(e.key==='ArrowRight'){st.step=Math.min(ROUTE.steps.length-1,st.step+1);renderStep();}
+    if(e.key==='ArrowLeft'){st.step=Math.max(0,st.step-1);renderStep();}
+  }
+});
+addEventListener('keyup',e=>{if(e.key==='Control')ctrlPhys=false;});
+addEventListener('blur',()=>{ctrlPhys=false;});
 cv.addEventListener('wheel',e=>{
   e.preventDefault();
   const r=cv.getBoundingClientRect();
+  const px=e.clientX-r.left,py=e.clientY-r.top;
   const dy=e.deltaMode===1?e.deltaY*18:e.deltaY;
-  doZoom(dy,e.clientX-r.left,e.clientY-r.top);
+  const [wx,wy]=toWorld(px,py);
+  if(st.view==='route'){
+    st.rscale=Math.max(0.3,Math.min(4,st.rscale*Math.exp(-dy*0.0014)));
+    const [nx,ny]=toWorld(px,py);st.rcx+=wx-nx;st.rcy+=wy-ny;
+  }else{
+    st.scale=Math.max(0.3,Math.min(4,st.scale*Math.exp(-dy*0.0014)));
+    const [nx,ny]=toWorld(px,py);st.cx+=wx-nx;st.cy+=wy-ny;
+  }
 },{passive:false});
 let gest=null;
 cv.addEventListener('gesturestart',e=>{e.preventDefault();gest={s:e.scale};});
 cv.addEventListener('gesturechange',e=>{
   e.preventDefault();if(!gest)return;
   if(gest.s>0&&e.scale>0){
-    st.scale=Math.max(0.3,Math.min(4,st.scale*(e.scale/gest.s)));
+    const f=e.scale/gest.s;
+    if(st.view==='route')st.rscale=Math.max(0.3,Math.min(4,st.rscale*f));
+    else st.scale=Math.max(0.3,Math.min(4,st.scale*f));
   }
   gest={s:e.scale};
 });
 cv.addEventListener('gestureend',e=>{e.preventDefault();gest=null;});
-for(const r of document.querySelectorAll('input[name=ident]'))
-  r.addEventListener('change',()=>{st.ident=r.value;if(st.sel&&(st.sel.startsWith('dot:')||st.sel.startsWith('oedge:')))st.sel=null;renderInspector();});
-function syncControls(){
-  const el=document.querySelector('input[name=ident][value='+st.ident+']');
-  if(el)el.checked=true;
-}
 /* ---------- self-checks ---------- */
 function runChecks(){
-  const out={worlds:Object.keys(WORLDS).length,edges:EDGES.length};
-  let refsOk=true;
-  for(const e of EDGES)if(!WORLDS[e.from]||!WORLDS[e.to])refsOk=false;
-  for(const k in IDENTITIES){
-    const I=IDENTITIES[k];
-    for(const wid in I.dots)if(!WORLDS[wid])refsOk=false;
-    for(const oe of I.edges){
-      if(!EDGES.find(e=>e.id===oe.over))refsOk=false;
-      if(!I.dots[oe.a]||!I.dots[oe.b])refsOk=false;
+  const out={charts:CHART_ORDER.length,routeSteps:ROUTE.steps.length};
+  let ok=true;const perChart={};
+  for(const cid of CHART_ORDER){
+    const c=CHARTS[cid];
+    for(const e of c.edges)if(!c.worlds[e.from]||!c.worlds[e.to])ok=false;
+    for(const k in c.identities){
+      const I=c.identities[k];
+      for(const wid in I.dots)if(!c.worlds[wid])ok=false;
+      for(const oe of I.edges){
+        if(!c.edges.find(e=>e.id===oe.over))ok=false;
+        if(!I.dots[oe.a]||!I.dots[oe.b])ok=false;
+      }
     }
+    perChart[cid]={worlds:Object.keys(c.worlds).length,edges:c.edges.length,
+      dashed:c.edges.filter(e=>e.dashed).length,scoped:c.edges.filter(e=>e.scope).length,
+      ghosts:Object.values(c.worlds).filter(w=>w.ghost).length,
+      identities:Object.keys(c.identities).length};
   }
-  out.referentialIntegrity=refsOk;
-  out.dashedEdges=EDGES.filter(e=>e.dashed).map(e=>e.id);
-  out.scopeChips=EDGES.filter(e=>e.scope).map(e=>e.id);
-  out.operationsKept=Object.values(WORLDS).reduce((n,w)=>n+w.ops.length,0);
-  out.m04Dots=Object.values(IDENTITIES.m04.dots).filter(d=>d).length;
-  out.h1eDots=Object.values(IDENTITIES.h1e.dots).filter(d=>d).length;
-  out.h1eEmptySockets=Object.values(IDENTITIES.h1e.dots).filter(d=>d===null).length;
-  out.interiors=Object.keys(WORLDS).filter(k=>WORLDS[k].interior);
-  out.ghostColumns=Object.values(WORLDS).flatMap(w=>w.interior?w.interior.cols.filter(c=>c.ghost).map(c=>c.label):[]);
+  out.perChart=perChart;
+  for(const lk of ROUTE.links)if(!ROUTE.nodes[lk.a]||!ROUTE.nodes[lk.b])ok=false;
+  let chipsOk=true;
+  for(const s of ROUTE.steps){
+    for(const n of s.nodes)if(!ROUTE.nodes[n])ok=false;
+    if(s.link!==undefined&&!ROUTE.links[s.link])ok=false;
+    if(s.chips.length!==5)chipsOk=false;
+  }
+  out.referentialIntegrity=ok;
+  out.allStepsHaveFiveChips=chipsOk;
   return out;
 }
-window.DEMO={
-  runChecks,
-  hitTest,
-  set(p){Object.assign(st,p);syncControls();renderInspector();},
-  get state(){return JSON.parse(JSON.stringify(st));}
-};
+window.DEMO={runChecks,hitTest,
+  set(p){Object.assign(st,p);if(p.chart)setChart(p.chart);if(p.view)setView(p.view);
+    syncControls();buildIdentBox();renderInspector();},
+  get state(){return JSON.parse(JSON.stringify(st));}};
 /* ---------- boot ---------- */
 function init(){
-  syncControls();
-  renderInspector();
-  resize();
-  requestAnimationFrame(draw);
+  syncControls();buildIdentBox();setView(st.view);
+  resize();requestAnimationFrame(draw);
 }
 if(hot&&hot.ready)hot.ready(boot);else boot(null);
 </script>

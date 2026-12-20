@@ -1,0 +1,77 @@
+# Q07 · Local, global and analytic geometry
+
+[Coverage](COVERAGE_MATRIX.md#langlands-incarnations) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
+
+The shared word Hecke can denote a functor on a sheaf category or an integral operator on a Hilbert space. Read the domain and codomain before transferring any spectral assertion. See [Q06 Hecke geometry](CLASSIFIERS_06_GEOMETRY.md) for the common correspondence.
+
+The first MSC2020 code is primary. G tracks families, T tensor reconstruction, Cn operator models and Sch categorical coefficients. Status applies to the stated comparison only.
+
+## LI05
+
+**Local geometric — Fargues--Fontaine curve — Fargues--Scholze program** · Q07-005 · MSC2020 14G45 14D24 11S37
+
+Fargues–Scholze spectral action for split reductive G over a p-adic field F · [T29](FAMILIES_16_30.md#t29) · [T32](FAMILIES_31_45.md#t32) · [T45](FAMILIES_31_45.md#t45)
+
+| Principle | Langlands incarnation |
+|---|---|
+| Structure | Use the relative Fargues–Fontaine curve and ℓ-adic coefficients with ℓ distinct from p |
+| Symmetry | Bundle strata encode groups of automorphisms including G(F) at the trivial bundle |
+| Dimension | The dimension of the schematic curve does not grade the entire sheaf category |
+| Classification | Separate the stack of Weil parameters from its semisimple points |
+| Realization | Use perfect complexes on the parameter stack acting on the lisse derived category on Bun_G |
+
+**G** Test bundles on relative curves. **T** Geometric Satake supplies dual-group coefficients. **Cn** Smooth representations occur through bundle strata. **Sch** Perfect complexes give endofunctors by the spectral action.
+
+**Bridge.** Theorem. The Fargues–Scholze construction includes a monoidal action and attaches semisimple parameters to irreducible smooth representations. See [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05) and [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15).
+
+**Loss.** An action alone does not establish an equivalence of the acting and receiving categories. Semisimplification can lose monodromy as in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04).
+
+**Check.** The unit perfect complex acts by the identity. For a split torus the trivial character and its tensor product with itself must therefore induce the same unit operation.
+
+## LI06
+
+**Global geometric — Smooth algebraic curves — Bundle stacks and local systems** · Q07-006 · MSC2020 14D24 14F10 14A30
+
+Unramified de Rham geometric Langlands over ℂ for connected reductive G and smooth connected projective curve X · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45.md#t32) · [T34](FAMILIES_31_45.md#t34) · [T45](FAMILIES_31_45.md#t45)
+
+| Principle | Langlands incarnation |
+|---|---|
+| Structure | Fix the half-twisting convention on Bun_G and the derived stack of dual-group de Rham local systems |
+| Symmetry | Hecke functors match dual-group operations |
+| Dimension | The base curve, the bundle stack and the tangent complex have separate dimensions |
+| Classification | Compare categories rather than isomorphism classes of their underlying moduli points |
+| Realization | Use nilpotent singular support on the spectral side |
+
+**G** Families retain bundle and connection automorphisms. **T** Satake makes tensor compatibility visible. **Cn** An operator on half-densities needs an analytic realization. **Sch** Retain derived directions in the spectral category.
+
+**Bridge.** Theorem. The characteristic-zero proof series gives $\mathrm{DMod}_{1/2}(\mathrm{Bun}_G(X))\simeq\mathrm{IndCoh}_{\mathrm{Nilp}}(\mathrm{LocSys}^{\mathrm{dR}}_{\check G}(X))$ in this setting. See [LC09–LC10](CLASSIFIERS_06_GEOMETRY.md#lc09).
+
+**Loss.** Removing the singular-support condition changes the assertion. This theorem alone gives no analytic spectrum on a Hilbert space.
+
+**Check.** For Gₘ the nilpotent cone in the dual Lie algebra consists only of zero. The support condition becomes zero singular support even though the derived stack can have obstruction directions.
+
+## LI07
+
+**Analytic geometric — Curves over local fields — Hecke operators and spectral theory** · Q07-007 · MSC2020 22E57 47B07
+
+Etingof–Frenkel–Kazhdan parabolic PGL₂ model on the complex projective line · [T28](FAMILIES_16_30.md#t28) · [T38](FAMILIES_31_45.md#t38) · [T32](FAMILIES_31_45.md#t32)
+
+| Principle | Langlands incarnation |
+|---|---|
+| Structure | Fix four distinct marked points and use the paper’s Hilbert space of square-integrable half-densities on the stable parabolic moduli locus |
+| Symmetry | Normalized Hecke operators at unmarked points commute |
+| Dimension | The Hilbert space can be infinite-dimensional while joint eigenspaces are finite-dimensional |
+| Classification | Record joint eigenvalue functions and their multiplicities |
+| Realization | A Hecke modification defines an integral operator with the prescribed measure normalization |
+
+**G** Keep the moving modification point separate from the marked set. **T** The modification type is discrete data. **Cn** Compactness and self-adjointness are analytic theorems in this example. **Sch** A sheaf kernel by itself does not specify a Hilbert completion.
+
+**Bridge.** Theorem. In this genus-zero model the commuting compact self-adjoint Hecke operators admit an orthogonal joint eigenspace decomposition. See Proposition 3.11 and Theorem 3.17 of the parabolic study.
+
+**Loss.** One operator can have coincident eigenvalues on different joint eigenspaces. Compactness in this example cannot be assumed on arbitrary moduli spaces.
+
+**Check.** For a joint eigenvalue function β choose x with β(x) nonzero, possible by Theorem 3.17. The joint space lies inside a nonzero-eigenvalue eigenspace of the compact Hₓ and is therefore finite-dimensional.
+
+### Sources and related records
+
+[Fargues–Scholze](https://arxiv.org/abs/2102.13459) · [Geometric Langlands I](https://arxiv.org/abs/2405.03599) and [V](https://arxiv.org/abs/2409.09856) · [Analytic Hecke operators](https://arxiv.org/abs/2103.01509) · [Parabolic PGL₂ study](https://arxiv.org/abs/2106.05243).

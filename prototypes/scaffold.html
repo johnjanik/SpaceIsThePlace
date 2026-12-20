@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dimension scaffold</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="Dimension scaffold prototype for the Space Is the Place mathematical atlas: a side elevation of floors stacked by typed dimension, each floor a triptych of classifiers, bases and observables holding pilot records as chips. A lane selector switches the dimension convention (kind defaults, real, complex, Krull, stack, Hausdorff, spectral) and records move or park in the gutter with reasons; floor spacing toggles between rank and metric; interdimensional edges link records across floors; small circuit badges mark floors where the Langlands diagram recurs; the adele class space crown is reachable from every floor. A dark 2D pan-and-zoom diagram with an inspector sidebar.">
+<style>
+:root{
+  /* layout: fixed header, 2D elevation canvas left, inspector sidebar right; stacks on phones */
+  --bg:#0e1116; --panel:#161b23; --ink:#e8eaf0; --muted:#98a2b3;
+  --line:#2a3140; --accent:#7aa2ff; --pt:#e8b25a;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);display:flex;flex-direction:column}
+header{display:flex;align-items:baseline;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:16px;margin:0;font-weight:600;letter-spacing:.2px}
+header .sub{color:var(--muted);font-size:12.5px}
+#app{flex:1;display:flex;min-height:0}
+#stage{flex:1;position:relative;min-width:0;min-height:0}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#side{width:340px;flex:none;border-left:1px solid var(--line);background:var(--panel);
+  overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:14px}
+@media (max-width:760px){
+  #app{flex-direction:column}
+  #stage{min-height:52vh}
+  #side{width:auto;border-left:none;border-top:1px solid var(--line)}
+}
+h2{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.group{display:flex;flex-direction:column;gap:6px}
+label.opt{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.35;cursor:pointer}
+label.opt input{margin-top:2px;accent-color:var(--accent)}
+select{font:inherit;font-size:13px;color:var(--ink);background:#1c2330;border:1px solid var(--line);border-radius:7px;padding:5px 8px;max-width:100%}
+.note{font-size:12px;color:var(--muted);line-height:1.45;border-left:2px solid var(--line);padding-left:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:13px;color:var(--ink);background:#20273270;border:1px solid var(--line);border-radius:7px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.on{border-color:var(--accent);background:#20304a}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#insp{font-size:12.5px;line-height:1.5;min-height:60px}
+#insp .iname{font-weight:600;margin-bottom:4px}
+#insp .kind{color:var(--muted);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+#insp .body{margin-top:4px}
+#insp .src{color:var(--muted);font-size:11.5px;margin-top:6px;font-family:var(--font-mono)}
+.legend{font-size:12px;color:var(--muted);line-height:1.8}
+.legend .sw{display:inline-block;width:30px;text-align:center;font-family:var(--font-mono);color:var(--ink)}
+.help{font-size:12px;color:var(--muted);line-height:1.55}
+</style>
+</head>
+<body>
+<header>
+  <h1>Dimension scaffold</h1>
+  <span class="sub">floors by typed dimension · triptych panels as the coarse shadow zoom · lanes, gutters and the crown</span>
+</header>
+<div id="app">
+  <div id="stage"><canvas id="cv"></canvas></div>
+  <div id="side">
+    <div class="group">
+      <h2>Dimension lane (this screen's lens)</h2>
+      <select id="selLane" aria-label="dimension lane"></select>
+      <div class="note" id="laneNote"></div>
+    </div>
+
+    <div class="group">
+      <h2>Floor spacing</h2>
+      <div class="row">
+        <button id="btnRank" class="on">Rank</button>
+        <button id="btnMetric">Metric</button>
+      </div>
+      <div class="note">Rank spacing places floors at equal steps with values labeled; metric spacing is proportional. The toggle shows that spacing is presentation, never a claim.</div>
+    </div>
+
+    <div class="group">
+      <h2>Inspector</h2>
+      <div id="insp">Click a chip, an interdimensional edge, a circuit badge, the crown, or a gutter entry.</div>
+    </div>
+
+    <div class="group">
+      <h2>Legend</h2>
+      <div class="legend">
+        <span class="sw">&#9645;</span> record chip, in its floor's triptych panel<br>
+        <span class="sw">&#9548;</span> dashed chip = ghost (conjectural identity)<br>
+        <span class="sw">&#9672;</span> circuit badge: the four-world diagram recurs at this floor<br>
+        <span class="sw">&#8597;</span> interdimensional edge (moduli, base change, holonomy, gluing)<br>
+        Panels per floor: classifiers &amp; coefficients · bases · observables &amp; spectra<br>
+        Gutter: parked with reasons; never silently at zero
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Controls</h2>
+      <div class="help">
+        <b>Pan</b>: drag. <b>Zoom</b>: scroll or pinch. <b>Lens</b>: the lane selector. <b>Select</b>: click.<br>
+        The crown banner is persistent: thematic prominence, never an infinity floor. In the cockpit this screen becomes the Ontology panel.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+/* =============== lanes =============== */
+const LANES=[
+ {id:'kinddef',name:'Kind defaults (scaffold default)',note:'Each record is placed by the default lane of its kind, per the LANES.md table: manifolds by real dimension, schemes by Krull, stacks by stack dimension, metric records by Hausdorff, operator records by spectral.'},
+ {id:'real',name:'Real geometric · LN-D01/D06',note:'Real and covering dimension. Records without a real value park in the gutter with the reason.'},
+ {id:'complex',name:'Complex · LN-D02',note:'Complex analytic dimension; halves the real value on smooth complex points (identification LN-I02).'},
+ {id:'krull',name:'Krull · LN-D03',note:'Ring-theoretic dimension of schemes and their bases.'},
+ {id:'stack',name:'Stack · LN-D05',note:'Stack dimension; negative values are honest (automorphisms subtract).'},
+ {id:'haus',name:'Hausdorff · LN-D07',note:'Metric-dependent; survives isometry, not homeomorphism (see DATA_STRUCTURE.md invariance).'},
+ {id:'spec',name:'Spectral · LN-D08',note:'Metric dimension of spectral triples; agrees with real dimension on commutative spin manifolds (LN-I05).'}];
+/* =============== records =============== */
+/* panel: cls | base | obs. dims: lane -> value. kindLane: the default lane of its kind. */
+const RECS=[
+ {id:'B03',name:'BGL\u2082',panel:'cls',dims:{stack:-4},kindLane:'stack',
+  card:{kind:'classifier · stack',text:'Classifying stack of rank-two bundles; stack dimension \u22124: the automorphisms GL\u2082 subtract. A floor below zero is honest, not decorative.',src:'docs/DIMENSIONS.md'}},
+ {id:'F01',name:'finite set (n=3)',panel:'base',dims:{real:0},kindLane:'real',
+  card:{kind:'object · set',text:'Three elements; dimension 0 in the covering sense; symmetric group of order 6.',src:'docs/FOUNDATIONS.md'}},
+ {id:'F03',name:'finite \u00E9tale scheme',panel:'base',dims:{krull:0},kindLane:'krull',
+  card:{kind:'object · scheme',text:'Nonempty finite \u00E9tale over k; Krull 0, degree n; a Galois set over a nonclosed field.',src:'docs/FOUNDATIONS.md'}},
+ {id:'F02',name:'finite C*-algebra',panel:'obs',dims:{spec:0},kindLane:'spec',
+  card:{kind:'object · operator',text:'Commutative finite-dimensional C*-algebra: the dual shadow of the finite set by Gelfand duality.',src:'docs/FOUNDATIONS.md'}},
+ {id:'M04',name:'sign motive',panel:'cls',dims:{krull:0},kindLane:'krull',
+  card:{kind:'coefficient object',text:'Sign summand of the Artin motive of Spec \u211A(i); rank 1, weight (0,0); the register\u2019s widest reviewed constellation.',src:'docs/ARITHMETIC.md'}},
+ {id:'C01',name:'Cantor space',panel:'base',dims:{real:0},kindLane:'real',
+  card:{kind:'object · topological',text:'Covering dimension 0; the metric sibling C02 carries the fractional Hausdorff value.',src:'docs/FOUNDATIONS.md'}},
+ {id:'C02',name:'middle-thirds Cantor',panel:'base',dims:{haus:0.6309,real:0},kindLane:'haus',
+  card:{kind:'object · metric',text:'Hausdorff dimension log 2 / log 3 \u2248 0.631 for the inherited metric; switch lanes and watch it move to 0: one identity, two measurements.',src:'docs/FOUNDATIONS.md'}},
+ {id:'E01',name:'elliptic curve E/\u211A',panel:'base',dims:{krull:1},kindLane:'krull',
+  card:{kind:'object · scheme',text:'Krull 1 over \u211A; the pilot whose typed dimensions span four lanes across its siblings E02 and E03.',src:'docs/DIMENSIONS.md'}},
+ {id:'E04',name:'M\u2081,\u2081',panel:'cls',dims:{stack:1},kindLane:'stack',
+  card:{kind:'classifier · stack',text:'Moduli stack of elliptic curves, stack dimension 1; classifies E01 and its kin; the coarse j-line forgets inertia.',src:'docs/DIMENSIONS.md'}},
+ {id:'A08',name:'Riemann-sector orbit',panel:'obs',dims:{real:1},kindLane:'real',
+  card:{kind:'object · dynamical',text:'The marked orbit in A07 with p-coordinate zero: real orbit parameter modulo log p; the route view walks to it.',src:'docs/ARITHMETIC.md'}},
+ {id:'E02',name:'complex torus E(\u2102)',panel:'base',dims:{complex:1,real:2},kindLane:'real',
+  card:{kind:'object · complex manifold',text:'Complex 1, real 2: switch between the complex and real lanes and watch the same identity change floors by the LN-I02 identification.',src:'docs/DIMENSIONS.md'}},
+ {id:'E03',name:'integral model of E',panel:'base',dims:{krull:2},kindLane:'krull',
+  card:{kind:'object · arithmetic scheme',text:'Regular proper flat model over Spec \u2124: Krull 2 = 1 relative + 1 base; the generic fiber forgets the special fibers.',src:'docs/DIMENSIONS.md'}},
+ {id:'R04',name:'rotation algebra A\u03B8',panel:'obs',dims:{spec:2},kindLane:'spec',
+  card:{kind:'object · operator',text:'Spectral dimension 2 for the canonical triple; moduli dimension 1 in \u03B8 (Rieffel; Pimsner\u2013Voiculescu).',src:'docs/FOUNDATIONS.md'}},
+ {id:'B04',name:'Bun_GL\u2082 (g=2)',panel:'cls',dims:{stack:4},kindLane:'stack',
+  card:{kind:'classifier · stack',text:'Stack dimension 4(g\u22121) = 4 at genus two; the mapping stack from the curve into BGL\u2082.',src:'docs/DIMENSIONS.md'}},
+ {id:'H02',name:'G\u2082-manifold',panel:'base',dims:{real:7},kindLane:'real',
+  card:{kind:'object · Riemannian',text:'Compact 7-manifold with full holonomy G\u2082; no continuous isometries; moduli of dimension b\u00B3(M) (Joyce).',src:'docs/DIMENSIONS.md'}},
+ {id:'H01',name:'compact G\u2082',panel:'base',dims:{real:14},kindLane:'real',
+  card:{kind:'object · Lie group',text:'The 14-dimensional exceptional group; stabilizer of a positive three-form on \u211D\u2077.',src:'docs/DIMENSIONS.md'}}];
+/* always parked, with reasons */
+const PARKED=[
+ {id:'A05',name:'ad\u00E8le class space',panel:'obs',reason:'undefined: non-Hausdorff quotient; operator lanes not selected (register)',
+  card:{kind:'object · crown',text:'\u211A\u00D7 \u2216 A02 with the zero orbits kept; covering dimension undefined on the pathological quotient; the periods log p are labelled data at A09, not dimensions.',src:'docs/ARITHMETIC.md · LANES.md fixture'}},
+ {id:'A09',name:'period log p',panel:'obs',reason:'a period is labelled data, not a dimension (register)',
+  card:{kind:'labelled datum',text:'The least positive return time of the marked orbit. The register keeps rank, degree, cardinality and period as separately labelled data; placing this on a dimension floor would be a category error.',src:'docs/ARITHMETIC.md · ONTOLOGY.md'}},
+ {id:'MA10',name:'Gestalt',panel:'cls',ghost:true,reason:'ghost: the proposed base has no assigned dimension',
+  card:{kind:'ghost · research proposal',text:'The conjectural motivic dynamical Gestalt: no assigned dimension by design; period, weight, rank and normalized rank belong to different constructions. Six requirement slots Q11-001 to Q11-006.',src:'docs/OBJECTS_22_ABSOLUTE.md MA10'}}];
+/* interdimensional edges */
+const EDGES=[
+ {id:'mapstack',a:'B03',b:'B04',label:'mapping stack from a genus-2 curve',
+  card:{dir:'BGL\u2082 \u2192 Bun_GL\u2082',status:'Established.',text:'The classifier route of LESSONS_LEARNED \u00A74: passing to maps from the curve jumps the floor from \u22124 to 4(g\u22121) = 4, because deformations add h\u00B9(End E) and infinitesimal automorphisms subtract h\u2070. A dimension switch alone cannot produce this: it is a new classifier.',src:'docs/DIMENSIONS.md · LESSONS_LEARNED \u00A74'}},
+ {id:'intmodel',a:'E01',b:'E03',label:'integral model',
+  card:{dir:'E01 \u2192 E03',status:'Established (choices recorded).',text:'Spreading out over Spec \u2124 adds the one-dimensional base: Krull 1 \u2192 2, relative dimension 1. The generic fiber forgets the special fibers.',src:'docs/DIMENSIONS.md'}},
+ {id:'analytify',a:'E01',b:'E02',label:'analytification',
+  card:{dir:'E01 \u2192 E02',status:'Established.',text:'Base change to \u2102 and analytification. The floor jump depends on the lane: in the complex lane 1 \u2192 1, in the real lane 1 \u2192 2; the identification LN-I02 is the chart change between the two readings.',src:'docs/DIMENSIONS.md · LANES.md'}},
+ {id:'holonomy',a:'H01',b:'H02',label:'holonomy',
+  card:{dir:'G\u2082 \u2192 G\u2082-manifold',status:'Established (reduction, not membership).',text:'The group at floor 14 constrains the manifold at floor 7 through its holonomy reduction: two different questions answered by the same number 14 (LN-SY01 of the group, LN-SY04 of the manifold).',src:'docs/DIMENSIONS.md'}},
+ {id:'flowglue',a:'M04',b:'A08',label:'flow gluing',
+  card:{dir:'M04 \u2192 orbit',status:'Established construction within scope.',text:'Glue the sign line over the orbit of period log p by Frobenius (A10, DY16): coefficients added to pure dynamics, the step where the sign and trivial lines separate.',src:'docs/ARITHMETIC.md'}},
+ {id:'classif',a:'E04',b:'E01',label:'classifies',
+  card:{dir:'M\u2081,\u2081 \u2192 E01',status:'Established.',text:'The classifier tether: E01 is a point of M\u2081,\u2081. Same floor in the default lanes, different panels: classification is a horizontal relation here, not a vertical one.',src:'docs/DIMENSIONS.md'}}];
+/* circuit badges: floors where the four-world diagram recurs */
+const BADGES=[
+ {floorValue:0,lanes:['kinddef','krull'],
+  card:{title:'Circuit at floor 0',text:'The Q(i) Artin pilot realizes all four Langlands worlds at Krull dimension 0 (work plan M1). In the cockpit this badge opens the world map scoped to this floor.',src:'docs/WORK_PLAN.md · docs/ARITHMETIC.md'}},
+ {floorValue:1,lanes:['kinddef','krull'],
+  card:{title:'Circuit at floor 1',text:'The elliptic curve floor: motivic h\u00B9, \u2113-adic E06, the newform and L(E,s). The circuit recurs; absent relationships stay grey rather than fabricated.',src:'docs/WORK_PLAN.md'}}];
+/* =============== state =============== */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const st={lane:'kinddef',spacing:'rank',sel:null,cx:790,cy:440,scale:0.74};
+const hot=self.claude&&self.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>JSON.parse(JSON.stringify(st)));
+function boot(data){
+  if(data&&typeof data==='object'){
+    for(const k of ['cx','cy','scale'])if(typeof data[k]==='number')st[k]=data[k];
+    if(LANES.some(l=>l.id===data.lane))st.lane=data.lane;
+    if(data.spacing==='rank'||data.spacing==='metric')st.spacing=data.spacing;
+    if(typeof data.sel==='string'||data.sel===null)st.sel=data.sel||null;
+  }
+  init();
+}
+/* =============== placement =============== */
+function valueIn(rec,lane){
+  if(lane==='kinddef')return rec.dims[rec.kindLane];
+  return rec.dims[lane];
+}
+function placed(){
+  const out=[];
+  for(const r of RECS){
+    const v=valueIn(r,st.lane);
+    if(v!==undefined)out.push({rec:r,v});
+  }
+  return out;
+}
+function parkedNow(){
+  const out=PARKED.map(p=>({rec:p,reason:p.reason}));
+  for(const r of RECS){
+    if(valueIn(r,st.lane)===undefined)
+      out.push({rec:r,reason:'no value recorded in this lane'});
+  }
+  return out;
+}
+function floors(){
+  const vs=[...new Set(placed().map(p=>p.v))].sort((a,b)=>a-b);
+  return vs;
+}
+/* y position of a floor value */
+const TOP=60,BOT=820;
+function yFor(v){
+  const fs=floors();
+  if(st.spacing==='rank'){
+    const i=fs.indexOf(v);
+    return BOT-(i+0.5)*(BOT-TOP)/fs.length;
+  }
+  const lo=Math.min(...fs),hi=Math.max(...fs);
+  const t=(v-lo)/Math.max(1e-9,hi-lo);
+  return BOT-60-t*(BOT-TOP-120);
+}
+/* chip layout: world coordinates, with easing toward targets */
+const PANX={cls:[150,500],base:[520,930],obs:[950,1310]};
+const pos={};  /* id -> {x,y} current animated */
+function targets(){
+  const t={};
+  const byFloorPanel={};
+  for(const p of placed()){
+    const key=p.v+'|'+p.rec.panel;
+    (byFloorPanel[key]=byFloorPanel[key]||[]).push(p);
+  }
+  for(const key in byFloorPanel){
+    const list=byFloorPanel[key];
+    const [v,panel]=key.split('|');
+    const y=yFor(parseFloat(v))-16;
+    const [x0,x1]=PANX[panel];
+    list.forEach((p,i)=>{
+      const w=chipW(p.rec);
+      const gap=10;
+      let x=x0+14;
+      for(let j=0;j<i;j++)x+=chipW(list[j].rec)+gap;
+      t[p.rec.id]={x:Math.min(x,x1-w-6),y};
+    });
+  }
+  /* gutter */
+  let gy=TOP+40;
+  for(const g of parkedNow()){
+    t[g.rec.id]={x:1345,y:gy};gy+=58;
+  }
+  return t;
+}
+function chipW(rec){return 30+8.2*(rec.id.length+1)+6.4*Math.min(rec.name.length,18);}
+/* =============== canvas =============== */
+const cv=document.getElementById('cv');
+const ctx=cv.getContext('2d');
+let W_=0,H_=0,DPR=1;
+function resize(){DPR=window.devicePixelRatio||1;const r=cv.getBoundingClientRect();
+  W_=Math.max(80,r.width);H_=Math.max(80,r.height);
+  cv.width=Math.round(W_*DPR);cv.height=Math.round(H_*DPR);}
+addEventListener('resize',resize);
+function toScreen(x,y){return [(x-st.cx)*st.scale+W_/2,(y-st.cy)*st.scale+H_/2];}
+function toWorld(px,py){return [(px-W_/2)/st.scale+st.cx,(py-H_/2)/st.scale+st.cy];}
+const BODY=()=>getComputedStyle(document.body).getPropertyValue('--font-body');
+const MONO=()=>getComputedStyle(document.body).getPropertyValue('--font-mono');
+let crownBox=null;
+function draw(){
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  ctx.clearRect(0,0,W_,H_);
+  ctx.fillStyle='#0e1116';ctx.fillRect(0,0,W_,H_);
+  const tg=targets();
+  const ease=RM?1:0.16;
+  for(const id in tg){
+    if(!pos[id])pos[id]={x:tg[id].x,y:tg[id].y+(RM?0:30)};
+    pos[id].x+=(tg[id].x-pos[id].x)*ease;
+    pos[id].y+=(tg[id].y-pos[id].y)*ease;
+  }
+  const fs=floors();
+  /* floor slabs */
+  for(const v of fs){
+    const [sx0,sy]=toScreen(130,yFor(v));
+    const [sx1]=toScreen(1330,0);
+    ctx.fillStyle='rgba(42,49,64,0.22)';
+    ctx.fillRect(sx0,sy-30*st.scale,sx1-sx0,44*st.scale);
+    ctx.strokeStyle='rgba(85,99,125,0.8)';ctx.lineWidth=1.3;
+    ctx.beginPath();ctx.moveTo(sx0,sy+14*st.scale);ctx.lineTo(sx1,sy+14*st.scale);ctx.stroke();
+    /* panel separators */
+    for(const x of [510,940]){
+      const [px]=toScreen(x,0);
+      ctx.strokeStyle='rgba(85,99,125,0.3)';ctx.setLineDash([3,5]);
+      ctx.beginPath();ctx.moveTo(px,sy-30*st.scale);ctx.lineTo(px,sy+14*st.scale);ctx.stroke();ctx.setLineDash([]);
+    }
+    ctx.font=(12*Math.min(1.2,st.scale+0.3))+'px '+MONO();
+    ctx.fillStyle='rgba(232,234,240,0.85)';
+    ctx.textAlign='right';
+    ctx.fillText('dim '+(Number.isInteger(v)?v:v.toFixed(3)),sx0-10,sy+4);
+    ctx.textAlign='left';
+    if(v===0){
+      ctx.strokeStyle='rgba(122,162,255,0.35)';ctx.lineWidth=1;
+      ctx.beginPath();ctx.moveTo(sx0,sy+15.5*st.scale);ctx.lineTo(sx1,sy+15.5*st.scale);ctx.stroke();
+    }
+    /* circuit badges */
+    for(const b of BADGES){
+      if(b.floorValue===v&&b.lanes.includes(st.lane)){
+        const [bx,by]=toScreen(1310,yFor(v)-8);
+        const r=11*Math.min(1.2,Math.max(0.7,st.scale));
+        const selB=st.sel==='badge:'+v;
+        ctx.strokeStyle=selB?'#ffffff':'#b8503f';ctx.lineWidth=1.6;
+        ctx.save();ctx.translate(bx,by);ctx.rotate(Math.PI/4);
+        ctx.strokeRect(-r*0.7,-r*0.7,r*1.4,r*1.4);ctx.restore();
+        for(const [dx,dy] of [[0,-r*0.95],[0,r*0.95],[-r*0.95,0],[r*0.95,0]]){
+          ctx.fillStyle=selB?'#fff':'#d8a090';
+          ctx.beginPath();ctx.arc(bx+dx,by+dy,2.3,0,2*Math.PI);ctx.fill();
+        }
+        b._hit=[bx,by,r+8];
+      }
+    }
+  }
+  /* panel titles above the top floor */
+  if(fs.length){
+    const yTopFloor=yFor(fs[fs.length-1]);
+    const [,tys]=toScreen(0,yTopFloor-62);
+    ctx.font='11px '+BODY();ctx.fillStyle='rgba(152,162,179,0.9)';
+    const titles=[['Classifiers & coefficients',150],['Bases',520],['Observables & spectra',950]];
+    for(const [t,x] of titles){
+      const [sx]=toScreen(x,0);
+      ctx.fillText(t.toUpperCase(),sx+14,tys);
+    }
+    const [gx]=toScreen(1345,0);
+    ctx.fillText('GUTTER',gx,tys);
+  }
+  /* edges between chips */
+  for(const e of EDGES){
+    const A=pos[e.a],B=pos[e.b];if(!A||!B)continue;
+    const inGutterA=parkedNow().some(g=>g.rec.id===e.a),inGutterB=parkedNow().some(g=>g.rec.id===e.b);
+    if(inGutterA||inGutterB)continue;
+    const wa=chipW(RECS.find(r=>r.id===e.a)),wb=chipW(RECS.find(r=>r.id===e.b));
+    const s0=toScreen(A.x+wa/2,A.y),s1=toScreen(B.x+wb/2,B.y);
+    const sel=st.sel==='edge:'+e.id;
+    const mx=(s0[0]+s1[0])/2+40*st.scale,my=(s0[1]+s1[1])/2;
+    ctx.strokeStyle=sel?'#ffffff':'rgba(184,80,63,0.85)';
+    ctx.lineWidth=sel?2.6:1.8;
+    ctx.beginPath();ctx.moveTo(s0[0],s0[1]);ctx.quadraticCurveTo(mx,my,s1[0],s1[1]);ctx.stroke();
+    const tx=s1[0]-mx,tyv=s1[1]-my,L=Math.hypot(tx,tyv)||1;
+    ctx.fillStyle=sel?'#fff':'rgba(184,80,63,0.95)';
+    ctx.beginPath();ctx.moveTo(s1[0],s1[1]);
+    ctx.lineTo(s1[0]-10*tx/L+4*tyv/L,s1[1]-10*tyv/L-4*tx/L);
+    ctx.lineTo(s1[0]-10*tx/L-4*tyv/L,s1[1]-10*tyv/L+4*tx/L);
+    ctx.closePath();ctx.fill();
+    if(sel||st.scale>1.0){
+      ctx.font='10.5px '+BODY();ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.9)';
+      ctx.fillStyle=sel?'#fff':'#d8a090';ctx.textAlign='center';
+      const bq=[(s0[0]+2*mx+s1[0])/4,(s0[1]+2*my+s1[1])/4];
+      ctx.strokeText(e.label,bq[0],bq[1]-6);ctx.fillText(e.label,bq[0],bq[1]-6);
+      ctx.textAlign='left';
+    }
+    e._path=[s0,[mx,my],s1];
+  }
+  /* chips */
+  const drawChip=(rec,ghost,inGutter,reason)=>{
+    const P=pos[rec.id];if(!P)return;
+    const [sx,sy]=toScreen(P.x,P.y);
+    const w=chipW(rec)*st.scale,h=26*st.scale;
+    const sel=st.sel==='rec:'+rec.id;
+    ctx.fillStyle=inGutter?'#141821':'#1c2330';
+    ctx.strokeStyle=sel?'#ffffff':ghost?'#8a93a5':(rec.panel==='cls'?'#cdb45e':rec.panel==='obs'?'#9b8fd4':'#6fbf85');
+    ctx.lineWidth=sel?2.2:1.3;
+    if(ghost)ctx.setLineDash([5,4]);
+    ctx.beginPath();ctx.roundRect(sx,sy,w,h,7);ctx.fill();ctx.stroke();ctx.setLineDash([]);
+    ctx.font='600 '+(11.5*Math.min(1.15,Math.max(0.8,st.scale)))+'px '+BODY();
+    ctx.fillStyle='#e8b25a';
+    ctx.fillText(rec.id,sx+8*st.scale,sy+h*0.66);
+    ctx.font=(10.5*Math.min(1.15,Math.max(0.8,st.scale)))+'px '+BODY();
+    ctx.fillStyle='rgba(222,228,238,0.92)';
+    ctx.fillText(rec.name.slice(0,20),sx+(12+8.0*rec.id.length)*st.scale,sy+h*0.66);
+    if(inGutter&&reason){
+      ctx.font='9.5px '+BODY();ctx.fillStyle='rgba(152,162,179,0.85)';
+      ctx.fillText(reason.slice(0,46),sx+2,sy+h+12*st.scale);
+    }
+    rec._box=[sx,sy,w,h];
+  };
+  for(const p of placed())drawChip(p.rec,false,false);
+  for(const g of parkedNow())drawChip(g.rec,!!g.rec.ghost,true,g.reason);
+  /* header, crown banner */
+  ctx.font='12px '+BODY();ctx.fillStyle='rgba(152,162,179,0.75)';
+  const ln=LANES.find(l=>l.id===st.lane);
+  ctx.fillText('Scaffold · lane: '+ln.name+' · spacing: '+st.spacing+' · floors carry the triptych as the coarse shadow zoom · draft',12,22);
+  const ctext='\u2655 Crown: A05 ad\u00E8le class space · thematic, reachable from every floor · opens the route view in the cockpit';
+  ctx.font='12px '+BODY();
+  const cw=ctx.measureText(ctext).width+24;
+  const cx0=12,cy0=H_-38;
+  ctx.fillStyle='rgba(29,29,43,0.95)';ctx.strokeStyle=st.sel==='crown'?'#ffffff':'#9b8fd4';ctx.lineWidth=1.4;
+  ctx.beginPath();ctx.roundRect(cx0,cy0,cw,26,13);ctx.fill();ctx.stroke();
+  ctx.fillStyle='#c9c3e8';ctx.fillText(ctext,cx0+12,cy0+17);
+  crownBox=[cx0,cy0,cw,26];
+  ctx.textAlign='right';
+  ctx.fillStyle='rgba(152,162,179,0.55)';ctx.font='11px '+BODY();
+  ctx.fillText('drag: pan · scroll/pinch: zoom · click: inspect · lane selector: lens',W_-12,H_-12);
+  ctx.textAlign='left';
+  requestAnimationFrame(draw);
+}
+/* =============== hit testing =============== */
+function hitTest(px,py){
+  if(crownBox&&px>=crownBox[0]&&px<=crownBox[0]+crownBox[2]&&py>=crownBox[1]&&py<=crownBox[1]+crownBox[3])return 'crown';
+  for(const r of RECS.concat(PARKED)){
+    const b=r._box;
+    if(b&&px>=b[0]&&px<=b[0]+b[2]&&py>=b[1]-2&&py<=b[1]+b[3]+2)return 'rec:'+r.id;
+  }
+  for(const b of BADGES){
+    if(b._hit&&Math.hypot(px-b._hit[0],py-b._hit[1])<b._hit[2])return 'badge:'+b.floorValue;
+  }
+  let best=null,bd=8;
+  for(const e of EDGES){
+    if(!e._path)continue;
+    const [s0,c,s1]=e._path;
+    for(let i=0;i<=24;i++){
+      const t=i/24,u=1-t;
+      const x=u*u*s0[0]+2*u*t*c[0]+t*t*s1[0],y=u*u*s0[1]+2*u*t*c[1]+t*t*s1[1];
+      const d=Math.hypot(x-px,y-py);
+      if(d<bd){bd=d;best='edge:'+e.id;}
+    }
+  }
+  return best;
+}
+/* =============== inspector =============== */
+const inspEl=document.getElementById('insp');
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function renderInspector(){
+  const s=st.sel;
+  if(!s){inspEl.textContent='Click a chip, an interdimensional edge, a circuit badge, the crown, or a gutter entry.';return;}
+  let h='';
+  if(s==='crown'){
+    h='<div class="kind">crown · thematic prominence</div><div class="iname">A05 · ad\u00E8le class space</div>'+
+      '<div class="body">Reachable from every floor, placed on none: its covering dimension is undefined and its prominence is thematic, never an infinity floor (work plan rule). In the cockpit this banner opens the route view at step 4.</div>'+
+      '<div class="src">docs/WORK_PLAN.md · docs/ARITHMETIC.md</div>';
+  }else if(s.startsWith('rec:')){
+    const id=s.slice(4);
+    const r=RECS.find(x=>x.id===id)||PARKED.find(x=>x.id===id);
+    const v=r.dims?valueIn(r,st.lane):undefined;
+    h='<div class="kind">'+esc(r.card.kind)+(r.ghost?' · ghost':'')+'</div><div class="iname">'+esc(r.id)+' · '+esc(r.name)+'</div>'+
+      '<div class="body">'+esc(r.card.text)+'</div>';
+    if(r.dims){
+      const all=Object.entries(r.dims).map(([l,x])=>LANES.find(q=>q.id===l).name.split(' ·')[0]+': '+x).join(' · ');
+      h+='<div class="body" style="color:var(--muted)">Typed dimensions: '+esc(all)+(v===undefined?' · parked in this lane':'')+'</div>';
+    }
+    h+='<div class="src">'+esc(r.card.src)+'</div>';
+  }else if(s.startsWith('edge:')){
+    const e=EDGES.find(x=>x.id===s.slice(5));
+    h='<div class="kind">interdimensional edge · '+esc(e.card.dir)+'</div><div class="iname">'+esc(e.label)+'</div>'+
+      '<div class="body"><b>Status:</b> '+esc(e.card.status)+'</div><div class="body">'+esc(e.card.text)+'</div>'+
+      '<div class="src">'+esc(e.card.src)+'</div>';
+  }else if(s.startsWith('badge:')){
+    const b=BADGES.find(x=>String(x.floorValue)===s.slice(6));
+    h='<div class="kind">circuit badge</div><div class="iname">'+esc(b.card.title)+'</div>'+
+      '<div class="body">'+esc(b.card.text)+'</div><div class="src">'+esc(b.card.src)+'</div>';
+  }
+  inspEl.innerHTML=h;
+}
+/* =============== controls =============== */
+const selLane=document.getElementById('selLane');
+for(const l of LANES){const o=document.createElement('option');o.value=l.id;o.textContent=l.name;selLane.appendChild(o);}
+selLane.addEventListener('change',()=>{st.lane=selLane.value;document.getElementById('laneNote').textContent=LANES.find(l=>l.id===st.lane).note;});
+document.getElementById('btnRank').addEventListener('click',()=>{st.spacing='rank';syncButtons();});
+document.getElementById('btnMetric').addEventListener('click',()=>{st.spacing='metric';syncButtons();});
+function syncButtons(){
+  document.getElementById('btnRank').className=st.spacing==='rank'?'on':'';
+  document.getElementById('btnMetric').className=st.spacing==='metric'?'on':'';
+}
+function syncControls(){selLane.value=st.lane;
+  document.getElementById('laneNote').textContent=LANES.find(l=>l.id===st.lane).note;syncButtons();}
+/* input */
+let drag=null;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);
+  drag={x:e.clientX,y:e.clientY,moved:0};cv.style.cursor='grabbing';});
+cv.addEventListener('pointermove',e=>{
+  if(!drag)return;
+  drag.moved+=Math.hypot(e.clientX-drag.x,e.clientY-drag.y);
+  st.cx-=(e.clientX-drag.x)/st.scale;st.cy-=(e.clientY-drag.y)/st.scale;
+  drag.x=e.clientX;drag.y=e.clientY;});
+cv.addEventListener('pointerup',e=>{
+  if(drag&&drag.moved<6){
+    const r=cv.getBoundingClientRect();
+    st.sel=hitTest(e.clientX-r.left,e.clientY-r.top);
+    renderInspector();
+  }
+  drag=null;cv.style.cursor='grab';});
+cv.addEventListener('pointercancel',()=>{drag=null;cv.style.cursor='grab';});
+cv.addEventListener('wheel',e=>{
+  e.preventDefault();
+  const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+  const dy=e.deltaMode===1?e.deltaY*18:e.deltaY;
+  const [wx,wy]=toWorld(px,py);
+  st.scale=Math.max(0.3,Math.min(4,st.scale*Math.exp(-dy*0.0014)));
+  const [nx,ny]=toWorld(px,py);
+  st.cx+=wx-nx;st.cy+=wy-ny;
+},{passive:false});
+let gest=null;
+cv.addEventListener('gesturestart',e=>{e.preventDefault();gest={s:e.scale};});
+cv.addEventListener('gesturechange',e=>{e.preventDefault();if(!gest)return;
+  if(gest.s>0&&e.scale>0)st.scale=Math.max(0.3,Math.min(4,st.scale*(e.scale/gest.s)));
+  gest={s:e.scale};});
+cv.addEventListener('gestureend',e=>{e.preventDefault();gest=null;});
+/* =============== self-checks =============== */
+function runChecks(){
+  const out={};
+  let ok=true;
+  for(const e of EDGES)if(!RECS.find(r=>r.id===e.a)&&!PARKED.find(r=>r.id===e.a))ok=false;
+  for(const e of EDGES)if(!RECS.find(r=>r.id===e.b)&&!PARKED.find(r=>r.id===e.b))ok=false;
+  out.referentialIntegrity=ok;
+  const save=st.lane;
+  st.lane='kinddef';out.kinddefFloors=floors();out.kinddefParked=parkedNow().length;
+  st.lane='haus';out.hausPlaced=placed().map(p=>p.rec.id);out.hausParked=parkedNow().length;
+  st.lane='complex';out.complexPlaced=placed().map(p=>p.rec.id);
+  st.lane='stack';out.stackFloors=floors();
+  st.lane='real';const e02r=placed().find(p=>p.rec.id==='E02');
+  st.lane='complex';const e02c=placed().find(p=>p.rec.id==='E02');
+  out.e02MovesBetweenLanes=!!(e02r&&e02c&&e02r.v!==e02c.v);
+  st.lane=save;
+  out.alwaysParked=PARKED.length;
+  out.badges=BADGES.length;
+  return out;
+}
+window.DEMO={runChecks,hitTest,
+  set(p){Object.assign(st,p);syncControls();renderInspector();},
+  get state(){return JSON.parse(JSON.stringify(st));}};
+/* =============== boot =============== */
+function init(){syncControls();renderInspector();resize();requestAnimationFrame(draw);}
+if(hot&&hot.ready)hot.ready(boot);else boot(null);
+</script>
+</body>
+</html>

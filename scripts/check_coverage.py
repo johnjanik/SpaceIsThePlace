@@ -395,7 +395,39 @@ factors = {
     'FT11': ('Q09-003', 'Entropy comparison'),
 }
 models.update({key: row for key, (row, _) in factors.items()})
+# Keep spectral assertions attached to the operator and domain in each record.
+spectral_models = {
+    'SC01': ('Q10-001', 'Continuous'),
+    'SC02': ('Q10-001', 'Discrete'),
+    'SC03': ('Q10-001', 'Absorption'),
+    'SC04': ('Q10-001', 'Conditional'),
+    'SC05': ('Q10-001', 'Distributional'),
+    'SC06': ('Q10-002', 'Mixed'),
+    'SC07': ('Q10-002', 'Spherical'),
+    'SC08': ('Q10-002', 'Regularized'),
+    'SC09': ('Q10-003', 'Automorphic'),
+    'SC10': ('Q10-003', 'Local'),
+    'SC11': ('Q10-003', 'Local'),
+    'SC12': ('Q10-004', 'Compact family'),
+    'SC13': ('Q10-004', 'Scoped result'),
+    'SC14': ('Q10-004', 'Comparison'),
+}
+models.update({key: row for key, (row, _) in spectral_models.items()})
 additional_rows = {
+    'SC01': ['X10-024', 'X10-025', 'X10-026', 'X10-021'],
+    'SC02': ['X10-016', 'X10-017', 'X10-006'],
+    'SC03': ['X10-020', 'X10-022'],
+    'SC04': ['X10-023'],
+    'SC05': ['X06-029', 'X06-004'],
+    'SC06': ['X06-027'],
+    'SC07': ['X06-020', 'X06-021'],
+    'SC08': ['X06-028'],
+    'SC09': ['X10-008', 'X06-003'],
+    'SC10': ['X06-016'],
+    'SC11': ['X06-017', 'X06-014', 'X06-012'],
+    'SC12': ['X06-025', 'X06-026'],
+    'SC13': ['X06-024', 'O17-014'],
+    'SC14': ['X06-026'],
     'FT01': ['X09-007', 'O20-001'],
     'FT02': ['X09-008'],
     'FT03': ['X09-009', 'O01-021'],
@@ -867,6 +899,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q10-'):
+            spectra = re.findall(r'^\*\*Spectrum\.\*\* (.+)$', part, re.M)
+            if len(spectra) != 1 or not re.match(re.escape(spectral_models[key][1]) + r'\. \S', spectra[0]):
+                raise ValueError((key, 'missing or inconsistent spectral comparison'))
         if row.startswith('Q09-'):
             criteria = re.findall(r'^\*\*Criterion\.\*\* (.+)$', part, re.M)
             if len(criteria) != 1 or not re.match(re.escape(factors[key][1]) + r'\. \S', criteria[0]):

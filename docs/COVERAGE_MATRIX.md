@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 503 rows linked to draft records, 292 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 525 rows linked to draft records, 270 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. Together these are 396 records with 777 assignments across 317 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. Together these are 418 records with 830 assignments across 331 distinct codes. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -350,9 +350,9 @@ O10 covers [schemes](OBJECTS_10_SCHEMES.md), [varieties and curves](OBJECTS_10_V
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O10-001 | Affine and projective varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y01](OBJECTS_10_VARIETIES.md#y01) 14A10 14R05 · [Y21](OBJECTS_10_VARIETIES.md#y21) 14A10 14N05 | Not assessed |
 | O10-002 | algebraic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [V04](OBJECTS_09_SINGULARITIES.md#v04) 14B05 14H20 · [Y02](OBJECTS_10_VARIETIES.md#y02) 14H05 14H10 | Not assessed |
-| O10-003 | algebraic surfaces (rational, ruled, K3, Enriques, abelian, elliptic, general type) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y03](OBJECTS_10_SURFACES.md#y03) 14J26 14E08 · [Y23](OBJECTS_10_SURFACES.md#y23) 14J26 14H60 · [Y24](OBJECTS_10_SURFACES.md#y24) 14J28 14J42 · [Y25](OBJECTS_10_SURFACES.md#y25) 14J28 · [Y26](OBJECTS_10_SURFACES.md#y26) 14K05 14K10 · [Y27](OBJECTS_10_SURFACES.md#y27) 14J27 14H52 · [Y28](OBJECTS_10_SURFACES.md#y28) 14J29 14J70 | Not assessed |
-| O10-004 | abelian varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y04](OBJECTS_10_GROUPS.md#y04) 14K05 14K10 | Not assessed |
-| O10-005 | elliptic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E01](DIMENSIONS.md) 11G05 14H52 · [Y05](OBJECTS_10_GROUPS.md#y05) 14H52 14H10 | Not assessed |
+| O10-003 | algebraic surfaces (rational, ruled, K3, Enriques, abelian, elliptic, general type) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y03](OBJECTS_10_SURFACES.md#y03) 14J26 14E08 · [Y23](OBJECTS_10_SURFACES.md#y23) 14J26 14H60 · [Y24](OBJECTS_10_SURFACES.md#y24) 14J28 14J42 · [Y25](OBJECTS_10_SURFACES.md#y25) 14J28 · [Y26](OBJECTS_10_SURFACES.md#y26) 14K05 14K10 · [Y27](OBJECTS_10_SURFACES.md#y27) 14J27 14H52 · [Y28](OBJECTS_10_SURFACES.md#y28) 14J29 14J70 · [MD10](OBJECTS_17_POLARIZED.md#md10) 14J28 14J10 | Not assessed |
+| O10-004 | abelian varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y04](OBJECTS_10_GROUPS.md#y04) 14K05 14K10 · [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 | Not assessed |
+| O10-005 | elliptic curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E01](DIMENSIONS.md) 11G05 14H52 · [Y05](OBJECTS_10_GROUPS.md#y05) 14H52 14H10 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
 | O10-006 | algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y06](OBJECTS_10_GROUPS.md#y06) 14L15 14L10 | Not assessed |
 | O10-007 | linear algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y07](OBJECTS_10_GROUPS.md#y07) 14L17 20G05 | Not assessed |
 | O10-008 | toric varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y08](OBJECTS_10_GROUPS.md#y08) 14M25 14L30 · [DG11](OBJECTS_14_ABSOLUTE.md#dg11) 14A23 14M25 | Not assessed |
@@ -382,7 +382,7 @@ O11 covers [groups and real forms](OBJECTS_11_GROUPS.md), [flags and quotients](
 | O11-001 | Lie groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H03](DIMENSIONS.md) 22E15 22C05 · [W01](OBJECTS_11_GROUPS.md#w01) 22E15 17B05 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | O11-002 | algebraic groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y06](OBJECTS_10_GROUPS.md#y06) 14L15 14L10 · [W02](OBJECTS_11_GROUPS.md#w02) 20G07 14L17 | Not assessed |
 | O11-003 | flag manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W03](OBJECTS_11_FLAGS.md#w03) 14M15 14M17 | Not assessed |
-| O11-004 | Grassmannians | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W04](OBJECTS_11_FLAGS.md#w04) 14M15 14M17 | Not assessed |
+| O11-004 | Grassmannians | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W04](OBJECTS_11_FLAGS.md#w04) 14M15 14M17 · [MD03](OBJECTS_17_FUNCTORS.md#md03) 14D20 14C05 | Not assessed |
 | O11-005 | parabolic subgroups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W05](OBJECTS_11_FLAGS.md#w05) 20G07 14M17 | Not assessed |
 | O11-006 | $G/P$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W06](OBJECTS_11_FLAGS.md#w06) 14M17 14L30 | Not assessed |
 | O11-007 | Bruhat--Tits buildings and trees | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W07](OBJECTS_11_BUILDINGS.md#w07) 51E24 20G25 · [W14](OBJECTS_11_BUILDINGS.md#w14) 51E24 22E50 | Not assessed |
@@ -413,7 +413,7 @@ O12 covers [integral models and Arakelov data](OBJECTS_12_MODELS.md), [points an
 | O12-008 | $\operatorname{Spec}\mathbb Z$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y11](OBJECTS_10_LIMITS.md#y11) 14G40 13F05 · [U08](OBJECTS_12_POINTS.md#u08) 14G40 13F05 · [DG11](OBJECTS_14_ABSOLUTE.md#dg11) 14A23 14M25 · [DG17](OBJECTS_14_ABSOLUTE.md#dg17) 14A23 13A35 · [DC03](OBJECTS_16_SPECTRAL.md#dc03) 14A30 55P43 | Not assessed |
 | O12-009 | $\operatorname{Spec}\mathbb Z[x]$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y19](OBJECTS_10_SCHEMES.md#y19) 14A15 14R10 · [U09](OBJECTS_12_POINTS.md#u09) 14A15 13C15 · [DG09](OBJECTS_14_ABSOLUTE.md#dg09) 14A23 20M14 · [DG17](OBJECTS_14_ABSOLUTE.md#dg17) 14A23 13A35 | Not assessed |
 | O12-010 | $\operatorname{Spec}k$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U10](OBJECTS_12_POINTS.md#u10) 14A15 14F20 | Not assessed |
-| O12-011 | $\mathbb F_p$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 | Not assessed |
+| O12-011 | $\mathbb F_p$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 · [MD20](OBJECTS_17_SYSTEMS.md#md20) 14F20 14F35 | Not assessed |
 | O12-012 | $\mathbb Q$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U12](OBJECTS_12_FIELDS.md#u12) 14G25 11R56 | Not assessed |
 | O12-013 | $\mathbb Q_p$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U13](OBJECTS_12_FIELDS.md#u13) 12J25 14G20 | Not assessed |
 | O12-014 | residue fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U14](OBJECTS_12_POINTS.md#u14) 13A15 14A15 | Not assessed |
@@ -482,7 +482,7 @@ O15 covers [groupoids and smooth stacks](OBJECTS_15_GROUPOIDS.md), [algebraic st
 | O15-005 | algebraic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 | Not assessed |
 | O15-006 | Deligne--Mumford and Artin stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 · [ST18](OBJECTS_15_ALGEBRAIC.md#st18) 14D23 14A20 · [DC04](OBJECTS_16_SPECTRAL.md#dc04) 14A30 14D23 | Not assessed |
 | O15-007 | quotient stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [S03](FOUNDATIONS.md) 18F20 22A22 · [R03](FOUNDATIONS.md) 18F20 22A22 · [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [W06](OBJECTS_11_FLAGS.md#w06) 14M17 14L30 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 | Not assessed |
-| O15-008 | weighted projective lines | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST08](OBJECTS_15_ORBIFOLDS.md#st08) 14D23 14M25 | Not assessed |
+| O15-008 | weighted projective lines | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST08](OBJECTS_15_ORBIFOLDS.md#st08) 14D23 14M25 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
 | O15-009 | stacky intervals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST09](OBJECTS_15_ORBIFOLDS.md#st09) 57R18 57S17 | Not assessed |
 | O15-010 | circles and curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST10](OBJECTS_15_ORBIFOLDS.md#st10) 57R18 57S17 · [ST19](OBJECTS_15_ORBIFOLDS.md#st19) 14D23 14H30 | Not assessed |
 | O15-011 | 3D orbifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST11](OBJECTS_15_ORBIFOLDS.md#st11) 57R18 57M60 | Not assessed |
@@ -504,7 +504,7 @@ O16 covers [derived geometry](OBJECTS_16_DERIVED.md), [spectral geometry](OBJECT
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O16-001 | Derived schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 | Not assessed |
-| O16-002 | derived stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
+| O16-002 | derived stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 · [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 | Not assessed |
 | O16-003 | spectral schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC03](OBJECTS_16_SPECTRAL.md#dc03) 14A30 55P43 | Not assessed |
 | O16-004 | spectral algebraic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC04](OBJECTS_16_SPECTRAL.md#dc04) 14A30 14D23 | Not assessed |
 | O16-005 | shifted symplectic stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC05](OBJECTS_16_DERIVED.md#dc05) 14A30 53D05 · [DC16](OBJECTS_16_DERIVED.md#dc16) 14A30 53D05 | Not assessed |
@@ -522,22 +522,26 @@ Finalized: 0 / 14.
 
 ## Moduli
 
+O17 covers [moduli functors and schemes](OBJECTS_17_FUNCTORS.md), [curves and bundles](OBJECTS_17_CURVES.md), [polarized varieties and a Shimura example](OBJECTS_17_POLARIZED.md), [representations and local systems](OBJECTS_17_SYSTEMS.md), and [Higgs bundles, instantons and Hitchin systems](OBJECTS_17_GAUGE.md). Cross-links cover the named examples only. Q04-010 distinguishes real dimension eight of the fourfold fibers in MD16–MD17 from real dimension eight of the classifier in MD11. MD20 uses fixed finite coefficients. MD21 fixes the round four-sphere.
+
+**Follow rank one on a genus-two complex curve.** [MD04](OBJECTS_17_FUNCTORS.md#md04) gives a two-dimensional Picard scheme in degree zero. [MD06](OBJECTS_17_GAUGE.md#md06) adds a two-dimensional space of Higgs fields. Its four-dimensional coarse moduli space corresponds by nonabelian Hodge theory to the character torus in [MD18](OBJECTS_17_SYSTEMS.md#md18). [MD13](OBJECTS_17_SYSTEMS.md#md13) restores scalar stabilizers, giving classical stack dimension three. [MD19](OBJECTS_17_SYSTEMS.md#md19) gives virtual dimension two for the derived de Rham problem. The two occurrences of dimension two measure different things.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O17-001 | Moduli spaces and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 | Not assessed |
-| O17-002 | Hilbert schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-003 | Quot schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-004 | Picard schemes and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 | Not assessed |
-| O17-005 | character and representation varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-006 | Higgs-bundle and instanton moduli | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-007 | $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 | Not assessed |
-| O17-008 | $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-009 | $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-010 | moduli stacks of K3 surfaces and fourfolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-011 | higher Shimura stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-012 | $\operatorname{Bun}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 | Not assessed |
-| O17-013 | $\operatorname{LocSys}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O17-014 | Hitchin systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O17-001 | Moduli spaces and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
+| O17-002 | Hilbert schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD02](OBJECTS_17_FUNCTORS.md#md02) 14C05 14D22 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 | Not assessed |
+| O17-003 | Quot schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD03](OBJECTS_17_FUNCTORS.md#md03) 14D20 14C05 | Not assessed |
+| O17-004 | Picard schemes and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [MD04](OBJECTS_17_FUNCTORS.md#md04) 14K30 14H40 · [MD15](OBJECTS_17_FUNCTORS.md#md15) 14K30 14D23 · [MD22](OBJECTS_17_GAUGE.md#md22) 14H60 14H70 14K30 | Not assessed |
+| O17-005 | character and representation varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD05](OBJECTS_17_SYSTEMS.md#md05) 14D20 14L30 · [MD18](OBJECTS_17_SYSTEMS.md#md18) 14L24 14D22 | Not assessed |
+| O17-006 | Higgs-bundle and instanton moduli | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD06](OBJECTS_17_GAUGE.md#md06) 14H60 14D20 53D30 · [MD21](OBJECTS_17_GAUGE.md#md21) 53C07 58E15 14D21 | Not assessed |
+| O17-007 | $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 · [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 | Not assessed |
+| O17-008 | $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
+| O17-009 | $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 | Not assessed |
+| O17-010 | moduli stacks of K3 surfaces and fourfolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD10](OBJECTS_17_POLARIZED.md#md10) 14J28 14J10 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 | Not assessed |
+| O17-011 | higher Shimura stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
+| O17-012 | $\operatorname{Bun}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 · [MD15](OBJECTS_17_FUNCTORS.md#md15) 14K30 14D23 | Not assessed |
+| O17-013 | $\operatorname{LocSys}_G(X)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD13](OBJECTS_17_SYSTEMS.md#md13) 14D23 14F35 · [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 · [MD20](OBJECTS_17_SYSTEMS.md#md20) 14F20 14F35 | Not assessed |
+| O17-014 | Hitchin systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD14](OBJECTS_17_GAUGE.md#md14) 14H70 37J35 53D30 · [MD22](OBJECTS_17_GAUGE.md#md22) 14H60 14H70 14K30 | Not assessed |
 
 Finalized: 0 / 14.
 
@@ -547,10 +551,10 @@ Finalized: 0 / 14.
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | O18-001 | Locally symmetric spaces $\Gamma\backslash G/K$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O18-002 | modular curves $Y_0(N)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U06](OBJECTS_12_QUOTIENTS.md#u06) 11F06 14G35 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 | Not assessed |
-| O18-003 | modular curve stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U06](OBJECTS_12_QUOTIENTS.md#u06) 11F06 14G35 | Not assessed |
+| O18-003 | modular curve stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U06](OBJECTS_12_QUOTIENTS.md#u06) 11F06 14G35 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
 | O18-004 | Hilbert modular surfaces/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O18-005 | Siegel modular varieties/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| O18-006 | Shimura varieties and towers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| O18-005 | Siegel modular varieties/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 · [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
+| O18-006 | Shimura varieties and towers | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
 | O18-007 | Rapoport--Zink spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | O18-008 | affine Grassmannians | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W17](OBJECTS_11_DUALITY.md#w17) 14D24 20G05 32S60 · [Z18](OBJECTS_13_CURVES.md#z18) 14H60 14G45 14D20 | Not assessed |
 | O18-009 | Hecke stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z18](OBJECTS_13_CURVES.md#z18) 14H60 14G45 14D20 | Not assessed |
@@ -654,15 +658,15 @@ Finalized: 0 / 10.
 | Q01-003 | Rank-$n$ complex vector bundles — $BU(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q01-005 | Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 · [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 | Not assessed |
+| Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 · [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 | Not assessed |
 | Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 · [D03](OBJECTS_03_INVARIANTS.md#d03) 55N10 55N45 · [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 | Not assessed |
-| Q01-008 | Smooth proper genus-$g$ curves — $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y02](OBJECTS_10_VARIETIES.md#y02) 14H05 14H10 · [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 | Not assessed |
-| Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E04](DIMENSIONS.md) 14D23 14H52 · [Y05](OBJECTS_10_GROUPS.md#y05) 14H52 14H10 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 | Not assessed |
-| Q01-010 | Principally polarized abelian varieties — $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y04](OBJECTS_10_GROUPS.md#y04) 14K05 14K10 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 | Not assessed |
-| Q01-011 | Line bundles — Picard schemes/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 | Not assessed |
-| Q01-012 | Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
-| Q01-013 | Higgs bundles — Hitchin moduli, stability and degree specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q01-014 | Closed subschemes of fixed projective family — Hilbert schemes, chosen Hilbert polynomial | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y22](OBJECTS_10_SCHEMES.md#y22) 14A15 14N05 | Not assessed |
+| Q01-008 | Smooth proper genus-$g$ curves — $\mathcal M_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y02](OBJECTS_10_VARIETIES.md#y02) 14H05 14H10 · [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 · [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 | Not assessed |
+| Q01-009 | Elliptic curves — $\mathcal M_{1,1}$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E04](DIMENSIONS.md) 14D23 14H52 · [Y05](OBJECTS_10_GROUPS.md#y05) 14H52 14H10 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
+| Q01-010 | Principally polarized abelian varieties — $\mathcal A_g$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y04](OBJECTS_10_GROUPS.md#y04) 14K05 14K10 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 · [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 | Not assessed |
+| Q01-011 | Line bundles — Picard schemes/stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [MD04](OBJECTS_17_FUNCTORS.md#md04) 14K30 14H40 · [MD15](OBJECTS_17_FUNCTORS.md#md15) 14K30 14D23 | Not assessed |
+| Q01-012 | Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 · [MD13](OBJECTS_17_SYSTEMS.md#md13) 14D23 14F35 · [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 · [MD20](OBJECTS_17_SYSTEMS.md#md20) 14F20 14F35 | Not assessed |
+| Q01-013 | Higgs bundles — Hitchin moduli, stability and degree specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD06](OBJECTS_17_GAUGE.md#md06) 14H60 14D20 53D30 · [MD14](OBJECTS_17_GAUGE.md#md14) 14H70 37J35 53D30 | Not assessed |
+| Q01-014 | Closed subschemes of fixed projective family — Hilbert schemes, chosen Hilbert polynomial | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y22](OBJECTS_10_SCHEMES.md#y22) 14A15 14N05 · [MD02](OBJECTS_17_FUNCTORS.md#md02) 14C05 14D22 · [MD03](OBJECTS_17_FUNCTORS.md#md03) 14D20 14C05 | Not assessed |
 | Q01-015 | Shtukas — Moduli stacks of shtukas, base/group/legs/bounds specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z20](OBJECTS_13_CURVES.md#z20) 14G45 14F30 | Not assessed |
 
 Finalized: 0 / 15.
@@ -694,7 +698,7 @@ Finalized: 0 / 10.
 | Q03-004 | Covering/topological — Cantor space 0 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [C01](FOUNDATIONS.md) 54F45 54D30 | Not assessed |
 | Q03-005 | Hausdorff / Minkowski — Fractals, metric-dependent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G08](OBJECTS_05_METRICS.md#g08) 28A80 28A78 | Not assessed |
 | Q03-006 | Cohomological — Groups, sheaves and Galois groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 | Not assessed |
-| Q03-007 | Virtual — Derived geometry and obstruction theories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 · [DC16](OBJECTS_16_DERIVED.md#dc16) 14A30 53D05 | Not assessed |
+| Q03-007 | Virtual — Derived geometry and obstruction theories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 · [DC16](OBJECTS_16_DERIVED.md#dc16) 14A30 53D05 · [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 | Not assessed |
 | Q03-008 | Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B02](DIMENSIONS.md) 14D23 14A20 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [ST18](OBJECTS_15_ALGEBRAIC.md#st18) 14D23 14A20 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
 | Q03-009 | Spectral — Growth of a chosen spectral triple | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q03-010 | Gelfand--Kirillov — Algebra growth | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -713,13 +717,13 @@ Finalized: 0 / 15.
 | Q04-001 | Negative — No nonempty ordinary negative-dimensional manifolds — $BG$, derived/graded NC algebras, negative virtual dimensions (distinct grading) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 | Not assessed |
 | Q04-002 | 0 — Points, finite/discrete sets, Cantor (covering dim. 0), Sierpiński (finite space) — $\operatorname{Spec}k$, Artinian schemes with nilpotents, finite étale schemes, $B\Gamma$, Artin motives, matrix algebras (finite spectral models if specified) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F03](FOUNDATIONS.md) 14F20 11R32 · [M01](ARITHMETIC.md) 11R11 14F20 · [U16](OBJECTS_12_COVERS.md#u16) 14F35 14F20 · [U10](OBJECTS_12_POINTS.md#u10) 14A15 14F20 · [Z13](OBJECTS_13_CLASSICAL.md#z13) 32C15 32B05 · [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 | Not assessed |
 | Q04-003 | 1 — $\mathbb R$, $S^1=\mathrm U(1)$, trefoil knot as embedded circle, graphs, trees — $\operatorname{Spec}\mathbb Z$ and algebraic curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles $[S^1/\mathbb Z_n]$, $C(S^1)\rtimes\mathbb Z_n$, Toeplitz algebra | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W14](OBJECTS_11_BUILDINGS.md#w14) 51E24 22E50 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [U08](OBJECTS_12_POINTS.md#u08) 14G40 13F05 · [ST09](OBJECTS_15_ORBIFOLDS.md#st09) 57R18 57S17 · [ST10](OBJECTS_15_ORBIFOLDS.md#st10) 57R18 57S17 | Not assessed |
-| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E02](DIMENSIONS.md) 14H52 · [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [Y19](OBJECTS_10_SCHEMES.md#y19) 14A15 14R10 · [U09](OBJECTS_12_POINTS.md#u09) 14A15 13C15 · [U06](OBJECTS_12_QUOTIENTS.md#u06) 11F06 14G35 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 · [ST08](OBJECTS_15_ORBIFOLDS.md#st08) 14D23 14M25 · [ST19](OBJECTS_15_ORBIFOLDS.md#st19) 14D23 14H30 | Not assessed |
+| Q04-004 | 2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E02](DIMENSIONS.md) 14H52 · [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [Y19](OBJECTS_10_SCHEMES.md#y19) 14A15 14R10 · [U09](OBJECTS_12_POINTS.md#u09) 14A15 13C15 · [U06](OBJECTS_12_QUOTIENTS.md#u06) 11F06 14G35 · [Z11](OBJECTS_13_PERIODS.md#z11) 32G20 14D07 · [ST08](OBJECTS_15_ORBIFOLDS.md#st08) 14D23 14M25 · [ST19](OBJECTS_15_ORBIFOLDS.md#st19) 14D23 14H30 · [MD08](OBJECTS_17_CURVES.md#md08) 14H52 14H10 14D23 | Not assessed |
 | Q04-005 | 3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W13](OBJECTS_11_GROUPS.md#w13) 22E15 20G20 · [U02](OBJECTS_12_MODELS.md#u02) 14G40 14J20 · [ST11](OBJECTS_15_ORBIFOLDS.md#st11) 57R18 57M60 · [ST12](OBJECTS_15_ORBIFOLDS.md#st12) 57K35 57S15 57R18 | Not assessed |
-| Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD21](OBJECTS_17_GAUGE.md#md21) 53C07 58E15 14D21 · [MD10](OBJECTS_17_POLARIZED.md#md10) 14J28 14J10 | Not assessed |
 | Q04-007 | 5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 · [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W03](OBJECTS_11_FLAGS.md#w03) 14M15 14M17 | Not assessed |
+| Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 · [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W03](OBJECTS_11_FLAGS.md#w03) 14M15 14M17 · [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 · [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 | Not assessed |
 | Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
-| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
+| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 · [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
 | Q04-011 | 9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | Q04-012 | 10 — Superstring target dimension, $\mathrm{AdS}_5\times S^5$, $\mathrm{Sp}(2)$ — Complex algebraic fivefolds under smooth complex realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | Q04-013 | 11 — M-theory spacetime — Higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -744,7 +748,7 @@ Finalized: 0 / 22.
 | Q05-003 | Berkovich space; adic space — Multiplicative seminorm; continuous valuation class | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z14](OBJECTS_13_AFFINOIDS.md#z14) 14G22 46S10 · [Z05](OBJECTS_13_AFFINOIDS.md#z05) 14G22 12J25 · [DG12](OBJECTS_14_TROPICAL.md#dg12) 14T20 14G22 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 | Not assessed |
 | Q05-004 | Locale — Frame; points may not suffice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 | Not assessed |
 | Q05-005 | Topos — Geometric morphism from a point topos, where available | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U07](OBJECTS_12_QUOTIENTS.md#u07) 14A23 18F10 58B34 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 | Not assessed |
-| Q05-006 | Groupoid; stack — Object and invertible arrows; test-space objects with descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [Z10](OBJECTS_13_DESCENT.md#z10) 14G45 14D23 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST14](OBJECTS_15_GERBES.md#st14) 18F20 14F20 · [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 | Not assessed |
+| Q05-006 | Groupoid; stack — Object and invertible arrows; test-space objects with descent and automorphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [V06](OBJECTS_09_QUOTIENTS.md#v06) 57R18 54B15 · [Z09](OBJECTS_13_DESCENT.md#z09) 14D23 18F20 · [Z10](OBJECTS_13_DESCENT.md#z10) 14G45 14D23 · [DG15](OBJECTS_14_CONES.md#dg15) 14A21 14D23 14M25 · [DG05](OBJECTS_14_LOG.md#dg05) 14A21 14D23 · [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST14](OBJECTS_15_GERBES.md#st14) 18F20 14F20 · [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
 | Q05-007 | Higher stack — Objects with higher morphisms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
 | Q05-008 | Noncommutative space — States, representations, modules (framework dependent) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q05-009 | Continuous geometry — Lattice elements with dimension | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -759,16 +763,16 @@ Finalized: 0 / 11.
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | Q06-001 | Global function-field shtukas — Drinfeld--Lafforgue geometry and global correspondences over function fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-002 | Local $p$-adic shtukas — Local Frobenius modifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z20](OBJECTS_13_CURVES.md#z20) 14G45 14F30 | Not assessed |
-| Q06-003 | Shimura varieties/towers — Arithmetic cohomology and automorphic realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q06-003 | Shimura varieties/towers — Arithmetic cohomology and automorphic realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
 | Q06-004 | Rapoport--Zink spaces — Local deformation and uniformization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-005 | Fargues--Fontaine curve — Geometric base for local theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z12](OBJECTS_13_CURVES.md#z12) 14G45 14H60 · [Z17](OBJECTS_13_CURVES.md#z17) 14G45 14G22 | Not assessed |
 | Q06-006 | Affine Grassmannian — Parameterizes $G$-bundle modifications | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W17](OBJECTS_11_DUALITY.md#w17) 14D24 20G05 32S60 · [Z18](OBJECTS_13_CURVES.md#z18) 14H60 14G45 14D20 | Not assessed |
 | Q06-007 | Geometric Satake — Hecke geometry and dual-group representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W17](OBJECTS_11_DUALITY.md#w17) 14D24 20G05 32S60 | Not assessed |
 | Q06-008 | Hecke stacks — Geometric correspondences between bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z18](OBJECTS_13_CURVES.md#z18) 14H60 14G45 14D20 | Not assessed |
-| Q06-009 | $\operatorname{Bun}_G$ — Automorphic moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [Z19](OBJECTS_13_DESCENT.md#z19) 14D20 14G45 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 | Not assessed |
-| Q06-010 | $\operatorname{LocSys}_{\check G}$ — Derived spectral moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q06-011 | Hitchin fibration — Integrable system and duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q06-012 | Character varieties — Monodromy and representation geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q06-009 | $\operatorname{Bun}_G$ — Automorphic moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [Z19](OBJECTS_13_DESCENT.md#z19) 14D20 14G45 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 | Not assessed |
+| Q06-010 | $\operatorname{LocSys}_{\check G}$ — Derived spectral moduli geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 | Not assessed |
+| Q06-011 | Hitchin fibration — Integrable system and duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD14](OBJECTS_17_GAUGE.md#md14) 14H70 37J35 53D30 · [MD22](OBJECTS_17_GAUGE.md#md22) 14H60 14H70 14K30 | Not assessed |
+| Q06-012 | Character varieties — Monodromy and representation geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD06](OBJECTS_17_GAUGE.md#md06) 14H60 14D20 53D30 · [MD05](OBJECTS_17_SYSTEMS.md#md05) 14D20 14L30 · [MD18](OBJECTS_17_SYSTEMS.md#md18) 14L24 14D22 · [MD13](OBJECTS_17_SYSTEMS.md#md13) 14D23 14F35 | Not assessed |
 | Q06-013 | Eigenvarieties — $p$-adic automorphic eigensystem families | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-014 | Galois deformation spaces — Families of arithmetic representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q06-015 | $L$-parameter stacks — Local spectral parameters | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -790,7 +794,7 @@ Finalized: 0 / 21.
 | Q07-003 | Global function-field — Curves over finite fields — Drinfeld--Lafforgue shtukas | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q07-004 | Local arithmetic — Non-Archimedean local fields — Local Langlands correspondence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U13](OBJECTS_12_FIELDS.md#u13) 12J25 14G20 | Not assessed |
 | Q07-005 | Local geometric — Fargues--Fontaine curve — Fargues--Scholze program | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Z12](OBJECTS_13_CURVES.md#z12) 14G45 14H60 · [Z19](OBJECTS_13_DESCENT.md#z19) 14D20 14G45 14D23 | Not assessed |
-| Q07-006 | Global geometric — Smooth algebraic curves — Bundle stacks and local systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 | Not assessed |
+| Q07-006 | Global geometric — Smooth algebraic curves — Bundle stacks and local systems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 · [MD13](OBJECTS_17_SYSTEMS.md#md13) 14D23 14F35 · [MD19](OBJECTS_17_SYSTEMS.md#md19) 14D24 14F10 14A30 | Not assessed |
 | Q07-007 | Analytic geometric — Curves over local fields — Hecke operators and spectral theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q07-008 | Quantum geometric — Deformed coefficient categories — Quantum geometric Langlands | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q07-009 | Physical — Gauge theories — Electric-magnetic duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -810,14 +814,14 @@ Finalized: 0 / 10.
 | Q08-006 | Special relativity — Minkowski spacetime, Lorentz groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
 | Q08-007 | General relativity — Lorentzian manifolds, spin structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
 | Q08-008 | Electromagnetism — $U(1)$-bundles, connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
-| Q08-009 | Yang--Mills — Principal bundles, gauge orbit stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 | Not assessed |
+| Q08-009 | Yang--Mills — Principal bundles, gauge orbit stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 · [MD21](OBJECTS_17_GAUGE.md#md21) 53C07 58E15 14D21 | Not assessed |
 | Q08-010 | Quantum mechanics — Hilbert and projective Hilbert spaces, operator algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-011 | Quantum information — Density-operator spaces, tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-012 | Quantum field theory — Operator algebra nets, configuration spaces, factorization algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-013 | Conformal field theory — Riemann surfaces, vertex operator algebras, conformal nets, modular tensor categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 | Not assessed |
 | Q08-014 | Topological field theory — Bordism categories, higher categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-015 | BV quantization — Derived spaces, shifted symplectic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC16](OBJECTS_16_DERIVED.md#dc16) 14A30 53D05 | Not assessed |
-| Q08-016 | String theory — Worldsheet, target spaces, moduli of curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| Q08-016 | String theory — Worldsheet, target spaces, moduli of curves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 | Not assessed |
 | Q08-017 | Mirror symmetry — Symplectic and algebraic geometry, Fukaya categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q08-018 | M-theory — 11-dimensional Lorentzian geometry, higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N25](OBJECTS_08_GENERALIZED.md#n25) 53D18 83E50 | Not assessed |
 | Q08-019 | Quantum gravity — Model-dependent noncommutative, discrete and categorical geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -879,10 +883,10 @@ Finalized: 0 / 6.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | X01-001 | functor of points | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
-| X01-002 | Yoneda | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 | Not assessed |
+| X01-002 | Yoneda | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
 | X01-003 | representable functors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 | Not assessed |
 | X01-004 | sheaves | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 | Not assessed |
-| X01-005 | descent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST02](OBJECTS_15_GROUPOIDS.md#st02) 58H05 22A22 · [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 | Not assessed |
+| X01-005 | descent | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST02](OBJECTS_15_GROUPOIDS.md#st02) 58H05 22A22 · [ST15](OBJECTS_15_TOPOI.md#st15) 18F20 18F10 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [DC12](OBJECTS_16_ANALYTIC.md#dc12) 18F10 14G22 18N60 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
 | X01-006 | test spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC07](OBJECTS_16_CONDENSED.md#dc07) 18F20 18F60 | Not assessed |
 | X01-007 | atlases and diagonals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 · [DC04](OBJECTS_16_SPECTRAL.md#dc04) 14A30 14D23 | Not assessed |
 
@@ -893,9 +897,9 @@ Finalized: 0 / 7.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | X02-001 | neutral Tannakian category | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W11](OBJECTS_11_DUALITY.md#w11) 18M25 20G05 | Not assessed |
-| X02-002 | fiber functor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X02-002 | fiber functor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD13](OBJECTS_17_SYSTEMS.md#md13) 14D23 14F35 | Not assessed |
 | X02-003 | tensor automorphism group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X02-004 | torsors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 | Not assessed |
+| X02-004 | torsors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 | Not assessed |
 | X02-005 | motivic Galois groups | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 
 Finalized: 0 / 5.
@@ -984,11 +988,11 @@ Finalized: 0 / 30.
 | X06-008 | étale cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-009 | modularity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-010 | congruences | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X06-011 | Shimura varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X06-011 | Shimura varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
 | X06-012 | functoriality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-013 | Tannakian formalism | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W11](OBJECTS_11_DUALITY.md#w11) 18M25 20G05 | Not assessed |
 | X06-014 | Schur functors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X06-015 | deformation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X06-015 | deformation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD02](OBJECTS_17_FUNCTORS.md#md02) 14C05 14D22 · [MD05](OBJECTS_17_SYSTEMS.md#md05) 14D20 14L30 | Not assessed |
 | X06-016 | convolution | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-017 | Rankin–Selberg | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-018 | Weil–Deligne representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1004,7 +1008,7 @@ Finalized: 0 / 30.
 | X06-028 | Selberg trace formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-029 | Weil explicit formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X06-030 | spectral action | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X06-031 | arithmetic and geometric Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A10](ARITHMETIC.md) 11R37 11R32 · [U20](OBJECTS_12_COVERS.md#u20) 11R32 11S15 · [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 | Not assessed |
+| X06-031 | arithmetic and geometric Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A10](ARITHMETIC.md) 11R37 11R32 · [U20](OBJECTS_12_COVERS.md#u20) 11R32 11S15 · [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 · [MD20](OBJECTS_17_SYSTEMS.md#md20) 14F20 14F35 | Not assessed |
 
 Finalized: 0 / 31.
 
@@ -1044,7 +1048,7 @@ Finalized: 0 / 17.
 | X08-006 | BGLₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B03](DIMENSIONS.md) 14D23 14D20 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [DC02](OBJECTS_16_DERIVED.md#dc02) 14A30 18N60 | Not assessed |
 | X08-007 | BG topological | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 | Not assessed |
 | X08-008 | algebraic BG | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B02](DIMENSIONS.md) 14D23 14A20 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [DC05](OBJECTS_16_DERIVED.md#dc05) 14A30 53D05 | Not assessed |
-| X08-009 | Bun_GL₂ genus formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 | Not assessed |
+| X08-009 | Bun_GL₂ genus formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 | Not assessed |
 | X08-010 | finite group BΓ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 | Not assessed |
 | X08-011 | BSO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-012 | BO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1071,13 +1075,13 @@ Finalized: 0 / 17.
 | X08-033 | Hopf surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-034 | Kodaira–Thurston | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-035 | primary Kodaira surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-036 | K3 surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y24](OBJECTS_10_SURFACES.md#y24) 14J28 14J42 | Not assessed |
+| X08-036 | K3 surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y24](OBJECTS_10_SURFACES.md#y24) 14J28 14J42 · [MD10](OBJECTS_17_POLARIZED.md#md10) 14J28 14J10 | Not assessed |
 | X08-037 | abelian surface | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y26](OBJECTS_10_SURFACES.md#y26) 14K05 14K10 | Not assessed |
 | X08-038 | Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
 | X08-039 | rigid Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-040 | quintic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [Y28](OBJECTS_10_SURFACES.md#y28) 14J29 14J70 | Not assessed |
-| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
-| X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
+| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 | Not assessed |
+| X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 | Not assessed |
 | X08-043 | Berger space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
 | X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |

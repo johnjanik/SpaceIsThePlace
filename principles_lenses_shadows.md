@@ -78,9 +78,7 @@ Even simultaneous realizations require compatibility data. Whether suitable coll
 
 This suggests that **the comparison maps between shadows deserve as much visual prominence as the shadows themselves.**
 
-## 4. What I would change in your table
-
-I would separate the motivic category from its realizations and expand the table.
+## 4. Separate the motivic category from its realizations and expand the table.
 
 | Shadow | Principal information retained |
 |---|---|
@@ -95,7 +93,7 @@ I would separate the motivic category from its realizations and expand the table
 | Operator-algebraic | Observables, representations and spectral invariants |
 | Arithmetic Gaussian | Normalized ranks, covariance and reduction defects |
 
-The last three require carefully specified realization constructions when applied to motives. Their proposed common origin belongs to our research program.
+The last three require carefully specified realization constructions when applied to motives. Their proposed common origin belongs to a research program.
 
 The motivic category occupies a different role. It is the proposed common source of the classical motivic realizations. The precise relationship between triangulated motives \(\mathbf{DM}\) and a general abelian category of mixed motives \(\mathbf{MM}\) must remain qualified.
 

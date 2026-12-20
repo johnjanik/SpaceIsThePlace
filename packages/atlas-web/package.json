@@ -9,7 +9,8 @@
     "dev": "npm run core && vite --port 8082",
     "typecheck": "tsc --noEmit",
     "build": "npm run core && tsc --noEmit && vite build",
-    "preview": "vite preview --port 8082"
+    "preview": "vite preview --port 8082",
+    "dev:lan": "npm run core && vite --port 8082 --host"
   },
   "dependencies": {
     "@atlas/core": "file:../atlas-core",

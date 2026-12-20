@@ -10,6 +10,23 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[First crosswalk](review/CROSSWALK.md)** · [66 components](../data/review/crosswalk.jsonl) across 38 intake rows reach 34/34 live IDs. 15 mappings resolved, 51 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
+<!-- first-pilots -->
+### [First two pilot packets](review/PILOTS_01_02.md)
+
+Each cell lists [claim numbers](../data/claims/claims.jsonl) and their editorial states. A ready assertion does not finalize a record. MSC2020 codes follow [Foundations](FOUNDATIONS.md).
+
+| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
+|---|---|---|---|---|---|---|
+| F01 | 03E20 | 0001 reviewer-ready | 0002 reviewer-ready | 0003 reviewer-ready | 0004 reviewer-ready | 0005 reviewer-ready |
+| F02 | 46L05 | 0006 reviewer-ready | 0007 reviewer-ready | 0008 reviewer-ready, 0011 blocked | 0009 reviewer-ready | 0010 reviewer-ready |
+| F03 | 14F20 11R32 | 0012 reviewer-ready | 0013 reviewer-ready | 0014 reviewer-ready | 0015 reviewer-ready | 0016 reviewer-ready |
+| C01 | 54F45 54D30 | 0017 reviewer-ready | 0018 reviewer-ready | 0019 reviewer-ready, 0022 reviewer-ready | 0020 reviewer-ready | 0021 reviewer-ready |
+| C02 | 28A80 54F45 | 0023 reviewer-ready | 0024 reviewer-ready | 0025 reviewer-ready, 0026 reviewer-ready | 0027 reviewer-ready | 0028 reviewer-ready |
+
+Pilot cells · 1 blocked · 27 reviewer-ready. Presentation review remains open.
+
+<!-- /first-pilots -->
+
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)

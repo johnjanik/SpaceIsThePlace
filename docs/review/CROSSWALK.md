@@ -18,7 +18,7 @@ A component is resolved here only in the sense that its scoped referent can be i
 | mapstack | Fix a smooth projective geometrically connected genus-two curve X. Form Map(X,BGL₂). | Preserve X as an input. The change from −4 to 4 uses a new classifier. Do not infer a canonical map by changing dimensions. |
 | intmodel | Choose a regular proper flat model with an identification of the generic fiber. | Supply the actual model or leave the choice existential. Recovering the generic fiber does not invert the choice. |
 | analytify | Base change E/ℚ to ℂ, then analytify. | Correct the card’s “real lane 1 → 2”. The source 1 is Krull, or complex after base change. Complex dimension 1 gives underlying real dimension 2. The real locus is a separate object. |
-| holonomy | A parallel positive three-form implies holonomy contained in compact G₂. | The flat seven-torus admits a constant such form and has trivial holonomy. Park the asserted holonomy dimension 14 unless equality is proved. |
+| holonomy | A parallel positive three-form implies holonomy contained in compact G₂. | The flat seven-torus admits a constant such form and has trivial holonomy. The live H02 explicitly assumes compactness and full holonomy, justifying 14 there. Preserve that restriction when linking to the broader H02 review. |
 | flowglue | Add a coefficient system to the prime orbit using A10. | The bare orbit A08 is the base. Retain an output local system and direction convention. The sign is +1 at 5 and −1 at 3. At 2 use inertia invariants for the local factor. |
 | classif | E04 classifies E01. | Distinguish navigation from the point Spec ℚ → E04 defined by E01. This does not select an object functorially from the stack. |
 

@@ -7,6 +7,10 @@ import {
   AmbientLight,
   Box3,
   BoxGeometry,
+  LinearFilter,
+  Matrix4,
+  Object3D,
+  PlaneGeometry,
   BufferGeometry,
   CanvasTexture,
   Color,
@@ -356,6 +360,56 @@ function selectRecord(id: string | null): void {
   renderInspector();
 }
 
+/* ---------- S4: XR spatial inspector panel ---------- */
+let xrPanelCtx: { c: HTMLCanvasElement; tex: CanvasTexture } | null = null;
+function createXrPanel(): Mesh {
+  const c = document.createElement('canvas');
+  c.width = 1024;
+  c.height = 640;
+  const tex = new CanvasTexture(c);
+  tex.generateMipmaps = false;
+  tex.minFilter = LinearFilter;
+  tex.magFilter = LinearFilter;
+  xrPanelCtx = { c, tex };
+  const mesh = new Mesh(new PlaneGeometry(0.55, 0.344), new MeshStandardMaterial({ map: tex, transparent: true }));
+  mesh.position.set(-0.95, 1.45, -1.1);
+  return mesh;
+}
+function updateXrPanel(title: string, body: string): void {
+  if (!xrPanelCtx) return;
+  const g = xrPanelCtx.c.getContext('2d')!;
+  g.clearRect(0, 0, 1024, 640);
+  g.fillStyle = 'rgba(22,27,35,0.92)';
+  g.strokeStyle = '#2a3140';
+  g.lineWidth = 4;
+  g.beginPath();
+  g.roundRect(4, 4, 1016, 632, 28);
+  g.fill();
+  g.stroke();
+  g.fillStyle = '#e8b25a';
+  g.font = '600 44px system-ui, sans-serif';
+  g.fillText(title.slice(0, 42), 36, 72);
+  g.fillStyle = '#e8eaf0';
+  g.font = '30px system-ui, sans-serif';
+  const words = body.replace(/\s+/g, ' ').trim().split(' ');
+  let line = '';
+  let y = 134;
+  for (const wd of words) {
+    if ((line + ' ' + wd).trim().length > 58) {
+      g.fillText(line, 36, y);
+      y += 42;
+      line = wd;
+      if (y > 600) {
+        g.fillText('\u2026', 36, y);
+        line = '';
+        break;
+      }
+    } else line = (line + ' ' + wd).trim();
+  }
+  if (line && y <= 600) g.fillText(line, 36, y);
+  xrPanelCtx.tex.needsUpdate = true;
+}
+
 /* ---------- boot ---------- */
 World.create(container, { features: { grabbing: false, locomotion: false } }).then((world) => {
   worldRef = world;
@@ -386,9 +440,67 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
   addEventListener('resize', () => frameModel());
   document.getElementById('recenter')?.addEventListener('click', () => frameModel());
 
-  /* render-loop niceties without touching the world loop: lerp on rAF */
+  /* ---------- S4: XR session, controllers, and the shared frame loop ---------- */
+  const renderer = world.renderer;
+  const xrPanel = createXrPanel();
+  xrPanel.visible = false;
+  world.scene.add(xrPanel);
+  const squeezing = new Set<Object3D>();
+  const grabState = { c: null as Object3D | null, start: new Vector3(), gStart: new Vector3(), two: null as { d0: number; s0: number } | null };
+  const tempMat = new Matrix4();
+  const controllers = [0, 1].map((i) => {
+    const c = renderer.xr.getController(i);
+    const rayLine = new Line(
+      new BufferGeometry().setFromPoints([new Vector3(0, 0, 0), new Vector3(0, 0, -1)]),
+      new LineBasicMaterial({ color: 0x7aa2ff, transparent: true, opacity: 0.6 }),
+    );
+    rayLine.scale.z = 2;
+    c.add(rayLine);
+    c.visible = false;
+    world.scene.add(c);
+    c.addEventListener('select', () => {
+      tempMat.identity().extractRotation(c.matrixWorld);
+      ray.ray.origin.setFromMatrixPosition(c.matrixWorld);
+      ray.ray.direction.set(0, 0, -1).applyMatrix4(tempMat);
+      dispatchPick();
+    });
+    c.addEventListener('squeezestart', () => {
+      squeezing.add(c);
+      const g = currentGroup();
+      if (squeezing.size === 2) {
+        const [a, b] = [...squeezing];
+        grabState.two = { d0: a.position.distanceTo(b.position), s0: g.scale.x };
+      } else {
+        grabState.c = c;
+        grabState.start.copy(c.position);
+        grabState.gStart.copy(g.position);
+      }
+    });
+    c.addEventListener('squeezeend', () => {
+      squeezing.delete(c);
+      grabState.two = null;
+      grabState.c = squeezing.size === 1 ? [...squeezing][0] : null;
+      if (grabState.c) {
+        grabState.start.copy(grabState.c.position);
+        grabState.gStart.copy(currentGroup().position);
+      }
+    });
+    return c;
+  });
+  renderer.xr.addEventListener('sessionstart', () => {
+    controllers.forEach((c) => (c.visible = true));
+    xrPanel.visible = true;
+    updateXrPanel('Atlas', 'Select: trigger. Move: squeeze and drag. Scale: both grips. Right stick: lens wheel. A: recenter.');
+  });
+  renderer.xr.addEventListener('sessionend', () => {
+    controllers.forEach((c) => (c.visible = false));
+    xrPanel.visible = false;
+    requestAnimationFrame(() => frameModel());
+  });
+
   let hudCounter = 0;
-  const tick = () => {
+  let aWas = false;
+  const frameTick = () => {
     if (wheelView && viewId === 'wheel') {
       wheelView.tick();
       if (++hudCounter % 6 === 0) updateWheelHud();
@@ -403,9 +515,43 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
       }
     }
     if (moved) updateEdges();
-    requestAnimationFrame(tick);
+    if (renderer.xr.isPresenting) {
+      const g = currentGroup();
+      if (grabState.two && squeezing.size === 2) {
+        const [a, b] = [...squeezing];
+        const d = a.position.distanceTo(b.position);
+        const sc = Math.max(0.35, Math.min(3, (grabState.two.s0 * d) / Math.max(1e-6, grabState.two.d0)));
+        g.scale.setScalar(sc);
+      } else if (grabState.c && squeezing.size === 1) {
+        g.position.copy(grabState.gStart).add(grabState.c.position.clone().sub(grabState.start));
+        g.position.y = Math.max(0.3, Math.min(2.5, g.position.y));
+        g.position.x = Math.max(-3, Math.min(3, g.position.x));
+        g.position.z = Math.max(-3, Math.min(3, g.position.z));
+      }
+      const session = renderer.xr.getSession();
+      if (session) {
+        for (const src of session.inputSources) {
+          const gp = src.gamepad;
+          if (!gp) continue;
+          if (src.handedness === 'right') {
+            const x = gp.axes[2] ?? 0;
+            if (viewId === 'wheel' && wheelView && Math.abs(x) > 0.25) wheelView.nudge(x * 0.03);
+            const aPressed = !!gp.buttons[4]?.pressed;
+            if (aPressed && !aWas) frameModel();
+            aWas = aPressed;
+          }
+        }
+      }
+      xrPanel.lookAt(world.camera.getWorldPosition(new Vector3()));
+    }
   };
-  requestAnimationFrame(tick);
+  const ticker = new Mesh(
+    new BoxGeometry(0.001, 0.001, 0.001),
+    new MeshStandardMaterial({ transparent: true, opacity: 0 }),
+  );
+  ticker.frustumCulled = false;
+  ticker.onBeforeRender = frameTick;
+  world.scene.add(ticker);
 
   /* ---------- semantic commands ---------- */
   const ray = new Raycaster();
@@ -436,7 +582,17 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
         -((e.clientY - rect.top) / rect.height) * 2 + 1,
       );
       ray.setFromCamera(ndc, worldRef.camera);
-      ray.params.Line = { threshold: 0.012 };
+      dispatchPick();
+    }
+    drag = null;
+    cv_unused();
+  });
+  function cv_unused(): void {
+    container.style.cursor = 'grab';
+  }
+  function dispatchPick(): void {
+    ray.params.Line = { threshold: 0.012 };
+    {
       if (viewId === 'scaffold') {
         const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
         if (tileHit) selectRecord(tileHit.object.userData.recordId as string);
@@ -469,8 +625,9 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
         }
       }
     }
-    drag = null;
-  });
+    if (worldRef && worldRef.renderer.xr.isPresenting)
+      updateXrPanel(state.sel ?? 'Atlas', (inspEl.textContent ?? '').slice(0, 700));
+  }
   container.addEventListener(
     'wheel',
     (e) => {
@@ -520,6 +677,8 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
       wheelView?.dragRotate(dx, dy);
       updateWheelHud();
     },
+    xrPresenting: () => !!worldRef && worldRef.renderer.xr.isPresenting,
+    exitXR: () => worldRef?.renderer.xr.getSession()?.end(),
     resetOrientation: () => {
       wheelView?.resetOrientation();
       updateWheelHud();

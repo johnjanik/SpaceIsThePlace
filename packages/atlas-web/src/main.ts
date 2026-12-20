@@ -34,6 +34,14 @@ import {
   validateAtlas,
 } from '@atlas/core';
 
+declare const __ATLAS_BUILD__: string;
+/* The stamp renders even when everything after it fails: it proves which code ran. */
+console.log('[atlas-web] build', __ATLAS_BUILD__);
+{
+  const sub = document.querySelector('header .sub');
+  if (sub) sub.textContent += ' · build ' + __ATLAS_BUILD__;
+}
+
 /* ---------- boot failures are shown, never silent ---------- */
 function reportFatal(context: string, err: unknown): void {
   const msg = context + ': ' + (err instanceof Error ? err.message : String(err));

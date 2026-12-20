@@ -129,7 +129,22 @@ models.update({f'CL{n:02}': f'Q01-{n:03}' for n in range(1, 16)})
 models.update({'CL16': 'Q01-006', 'CL17': 'Q01-011', 'CL18': 'Q01-012',
                'CL19': 'Q01-012', 'CL20': 'Q01-015', 'CL21': 'Q01-015',
                'CL22': 'Q01-013'})
+models.update({f'SG{n:02}': f'Q02-{n:03}' for n in range(1, 11)})
+models.update({'SG11': 'Q02-008', 'SG12': 'Q02-002', 'SG13': 'Q02-010'})
 additional_rows = {
+    'SG01': ['O04-019', 'O04-021', 'Q01-004', 'X08-011'],
+    'SG02': ['O05-010', 'O04-022', 'Q01-002', 'X08-012'],
+    'SG03': ['O05-011', 'O05-012', 'O07-004'],
+    'SG04': ['O08-001', 'O08-002', 'Q02-001'],
+    'SG05': ['O08-004', 'O08-005', 'O08-017', 'Q02-001'],
+    'SG06': ['O08-007', 'O08-008', 'Q02-002', 'Q02-004', 'Q02-005', 'X08-054'],
+    'SG07': ['O08-011', 'Q02-006', 'X08-055'],
+    'SG08': ['O08-009', 'O08-010', 'X08-056'],
+    'SG09': ['O08-016', 'Q04-009', 'Q04-015', 'X08-045', 'X08-058'],
+    'SG10': ['O08-016', 'Q04-010', 'X08-044'],
+    'SG11': ['O08-013', 'X08-049', 'Q04-010'],
+    'SG12': ['O04-022', 'O05-010', 'Q02-001'],
+    'SG13': ['Q02-007', 'Q02-008', 'O08-010', 'O08-011', 'O08-016', 'Q04-010', 'X08-041', 'X08-053'],
     'CL01': ['O03-005', 'X02-004'],
     'CL02': ['O03-005', 'O04-017', 'Q02-002'],
     'CL03': ['O03-005', 'O04-017', 'Q01-007'],
@@ -458,6 +473,8 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q02-') and not re.search(r'^\*\*Condition\.\*\* \S', part, re.M):
+            raise ValueError((key, 'missing differential condition assessment'))
         if row.startswith('Q') and not re.search(r'^\*\*Loss\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing information-loss assessment'))
         if not re.search(r'^\*\*Check\.\*\* \S', part, re.M):

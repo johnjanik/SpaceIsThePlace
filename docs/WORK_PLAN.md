@@ -123,6 +123,7 @@ Proposed layout (not yet created):
       atlas-xr/        # IWSDK scene/session/input, spatial panels, passthrough
     tests/             # fixtures, core tests, browser tests, device checklist
     lean/              # optional Lake project (Part 4)
+    artwork/           # artwork and other shareable assets
 
 Pure TypeScript atlas-core: ingest validated versioned records, resolve aliases, traverse directed and hyperedge relations, compute lens-filtered projections with stable IDs, maintain selection/navigation state, deliver plain render data, serialize local preferences. No renderer types in core. Shared renderer consumes these instructions for normal 3D and XR, as compatible with IWSDK's actual lifecycle. If XR owns rendering, adapt rather than create a second competing render loop. Device adapters map inputs to common semantic commands. Static dataset/app, no account or telemetry by default; user initiates external source links, local preferences clearable. Licensed dependencies and assets; offline cache optional after basic acceptance.
 

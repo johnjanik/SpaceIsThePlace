@@ -10,7 +10,29 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [94 components](../data/review/crosswalk.jsonl) across 59 intake rows reach 34/34 live IDs. 15 mappings resolved, 79 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 6 mapping** · [M01–M09](ARITHMETIC.md#6-the-quadratic-test) · M04, M05, M07 and M08 are registered. The finite source, deck group, permutation motive, Dirichlet character and local factors remain review rows.
+<!-- pilot-06 -->
+### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)
+
+MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). M01–M03, M06 and M09 have review locators only. A dash means no separate claim in this batch.
+
+| ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |
+|---|---|---|---|---|---|---|
+| [M04](review/PILOT_06.md#m04) | 14C15 18M25 | 0093 reviewer-ready | 0096 reviewer-ready | 0094 reviewer-ready, 0095 reviewer-ready | 0097 reviewer-ready, 0098 blocked | 0099 blocked, 0100 reviewer-ready |
+| [M05](review/PILOT_06.md#m05) | 11R32 11R37 | 0101 reviewer-ready | 0102 reviewer-ready, 0103 reviewer-ready | 0105 reviewer-ready | — | 0104 reviewer-ready, 0115 reviewer-ready |
+| [M07](review/PILOT_06.md#m07) | 11R37 11F70 | 0106 reviewer-ready | — | — | 0116 reviewer-ready | 0107 reviewer-ready, 0117 reviewer-ready |
+| [M08](review/PILOT_06.md#m08) | 11M06 11R42 | 0108 reviewer-ready | — | — | 0111 reviewer-ready | 0109 reviewer-ready, 0110 reviewer-ready, 0118 reviewer-ready |
+
+**Orbit and transport** · 0112 reviewer-ready, 0113 reviewer-ready, 0114 reviewer-ready, 0119 reviewer-ready, 0120 reviewer-ready, 0121 reviewer-ready, 0122 reviewer-ready, 0123 reviewer-ready.
+
+| Property on rational C₂ representations | p = 3 | p = 5 |
+|---|---|---|
+| faithful-on | true · 0124 reviewer-ready | true · 0130 reviewer-ready |
+| full-on | true · 0125 reviewer-ready | false · 0131 reviewer-ready |
+| fully-faithful-on | true · 0126 reviewer-ready | false · 0132 reviewer-ready |
+| essentially-injective-on | true · 0127 reviewer-ready | false · 0133 reviewer-ready |
+| essentially-surjective-on | false · 0128 reviewer-ready | false · 0134 reviewer-ready |
+| conservative-on | true · 0129 reviewer-ready | true · 0135 reviewer-ready |
+<!-- /pilot-06 -->
 
 <!-- pilot-05 -->
 ### [Pilot 5 · Elliptic curve](review/PILOT_05.md)

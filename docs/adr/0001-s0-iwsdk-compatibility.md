@@ -35,6 +35,10 @@ Gate S0 passes for the pinned combination `@iwsdk/core@1.1.0` + `three:npm:super
 
 The owner's FreeBSD host confirmed the work plan's flagged risk: `@iwsdk/vite-plugin-dev` embeds playwright-core, whose registry throws `Unsupported platform: freebsd` at module load, killing `vite dev` at config time. Resolution: atlas-web loads the plugin conditionally (skipped on FreeBSD or with `ATLAS_NO_IWSDK_PLUGIN=1`, and any load error is caught), falling back to a flat dev server on plain http, which localhost still treats as a secure context. Both paths build and run; the emulator and development HTTPS require a platform playwright-core supports. A blocked esbuild postinstall under npm allowScripts policies is harmless: the binary arrives via the platform optional dependency.
 
+## Addendum 2, 20 December 2026: macOS dev-plugin finding; plugin now opt-in
+
+On the owner's macOS host, `vite dev` with the plugin served a page whose app module never evaluated (empty controls, no boot stamp) in two browsers, while `ATLAS_NO_IWSDK_PLUGIN=1` behaved perfectly; the same plugin-active dev setup works in the Linux container, and browser-console data from the Mac is still pending, so the root cause is unassigned. Decision: the plugin is now opt-in everywhere (`ATLAS_IWSDK_PLUGIN=1`, still refused on FreeBSD), flat http dev is the uniform default on all platforms, and the macOS plugin path is a named S4 work item to be diagnosed with console output and against plugin 1.2.0.
+
 ## Consequences and risks
 
 - The default feature surface is heavy: the production bundle carries physics (Havok), UIKit and fonts the atlas does not yet use. S2 must code-split (`manualChunks`), enable only needed features in `World.create`, and re-measure against the frame budgets in the work plan. The 6.6 MB chunk is a finding, not a verdict.

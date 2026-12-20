@@ -1,23 +1,25 @@
 import { defineConfig } from 'vite';
 
-/* The IWSDK dev plugin (HTTPS, IWER emulator, managed browser) embeds
-   playwright-core, which refuses some platforms outright (FreeBSD among
-   them: "Unsupported platform"). The plugin is a development convenience,
-   not a requirement: without it the dev server runs the ordinary flat 3D
-   path over plain http on localhost, which the browser still treats as a
-   secure context. Set ATLAS_NO_IWSDK_PLUGIN=1 to skip it anywhere. */
+/* The IWSDK dev plugin (HTTPS, IWER emulator, managed browser) is OPT-IN:
+   set ATLAS_IWSDK_PLUGIN=1 when working on XR. Reasons recorded in ADR 0001:
+   its embedded playwright-core refuses FreeBSD outright, and on macOS the
+   plugin-served page failed to evaluate the app module in two browsers
+   (root cause pending browser console data; revisit at S4). Flat dev over
+   plain http on localhost is the uniform default and localhost remains a
+   secure context. */
 export default defineConfig(async () => {
   const plugins = [];
-  const skip = process.platform === 'freebsd' || process.env.ATLAS_NO_IWSDK_PLUGIN === '1';
-  if (!skip) {
+  const want = process.env.ATLAS_IWSDK_PLUGIN === '1' && process.platform !== 'freebsd';
+  if (want) {
     try {
       const { iwsdkDev } = await import('@iwsdk/vite-plugin-dev');
       plugins.push(iwsdkDev({ emulator: { device: 'metaQuest3' } }));
+      console.warn('[atlas-web] IWSDK dev plugin active: https://localhost:8082 with the IWER emulator');
     } catch (err) {
       console.warn('[atlas-web] IWSDK dev plugin unavailable: ' + (err as Error).message);
     }
   } else {
-    console.warn('[atlas-web] IWSDK dev plugin skipped (' + process.platform + '): flat dev at http://localhost:8082, no emulator/HTTPS');
+    console.warn('[atlas-web] flat dev at http://localhost:8082 (set ATLAS_IWSDK_PLUGIN=1 for the XR emulator/HTTPS path)');
   }
   return {
     define: { __ATLAS_BUILD__: JSON.stringify(new Date().toISOString()) },

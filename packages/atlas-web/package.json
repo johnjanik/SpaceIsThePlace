@@ -5,7 +5,7 @@
   "type": "module",
   "description": "S2 web MVP: the dimension scaffold in true 3D on @atlas/core and the pinned IWSDK stack.",
   "scripts": {
-    "core": "npm --prefix ../atlas-core run build",
+    "core": "npm --prefix ../atlas-core install --no-audit --no-fund && npm --prefix ../atlas-core run build",
     "dev": "npm run core && vite --port 8082",
     "typecheck": "tsc --noEmit",
     "build": "npm run core && tsc --noEmit && vite build",

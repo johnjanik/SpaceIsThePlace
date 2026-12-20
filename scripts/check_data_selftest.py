@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Self-test for scripts/check_data.py (canonicalization plan §8: insert
+deliberately broken copies and confirm the expected error names the offending
+ID). Each case copies data/ to a temp directory, mutates it, runs the validator
+with ATLAS_DATA_DIR pointed there, and checks the outcome. Extend this file
+with a case for every validator added to check_data.py."""
+import json, os, shutil, subprocess, sys, tempfile, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+CHECK = ROOT / "scripts" / "check_data.py"
+PROP = {"kind": "script", "name": "selftest", "date": "2026-12-20"}
+REV = {"name": "selftest-human", "date": "2026-12-20"}
+passes = fails = 0
+
+
+def jread(d, rel):
+    return json.load(open(d / rel, encoding="utf-8"))
+
+
+def jwrite(d, rel, obj):
+    json.dump(obj, open(d / rel, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def jsonl_write(d, rel, rows):
+    with open(d / rel, "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def rebundle(d):
+    """Regenerate bundle.js for a mutated copy (mirror of scripts/build_bundle.py)."""
+    bundle = {}
+    for p in sorted(d.rglob("*.json")):
+        bundle[p.relative_to(d).as_posix()] = json.load(open(p, encoding="utf-8"))
+    (d / "bundle.js").write_text(
+        "/* generated */\nwindow.ATLAS_DATA=" + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n",
+        encoding="utf-8")
+
+
+def dec(event, action, preds, succs, status="accepted", **kw):
+    d = {"event": event, "date": "2026-12-20", "action": action, "predecessors": preds,
+         "successors": succs, "scope": "selftest", "reason": "selftest", "evidence": "docs/selftest",
+         "proposer": PROP, "status": status}
+    if status == "accepted":
+        d["reviewer"] = REV
+    d.update(kw)
+    return d
+
+
+def baseline(d, extra=()):
+    ids = [r["id"] for r in jread(d, "entities/records.json")["records"]] + list(extra)
+    return dec("DEC-0000", "baseline", [], ids)
+
+
+def claim(cid, subject, edit="draft", **kw):
+    c = {"id": cid, "subject": subject, "predicate": "p", "value": "v", "hypotheses": "h",
+         "source": "docs/selftest", "mathStatus": "established", "editStatus": edit,
+         "proposer": PROP, "dependsOn": []}
+    if edit == "accepted":
+        c["reviewer"] = REV
+    c.update(kw)
+    return c
+
+
+def xw(key, maps, resolution="resolved", **kw):
+    c = {"key": key, "parent": key.split("#")[0], "spelling": "x", "locator": "docs/selftest",
+         "maps": maps, "resolution": resolution, "proposer": PROP}
+    c.update(kw)
+    return c
+
+
+def case(name, mutate, expect=None):
+    """expect=None: must pass. expect=str: must fail and print that substring."""
+    global passes, fails
+    with tempfile.TemporaryDirectory() as td:
+        dst = pathlib.Path(td) / "data"
+        shutil.copytree(ROOT / "data", dst)
+        mutate(dst)
+        p = subprocess.run([sys.executable, str(CHECK)], env=dict(os.environ, ATLAS_DATA_DIR=str(dst)),
+                           capture_output=True, text=True)
+        out = p.stdout + p.stderr
+        ok = (p.returncode == 0) if expect is None else (p.returncode != 0 and expect in out)
+        if ok:
+            passes += 1
+            print("ok - " + name)
+        else:
+            fails += 1
+            print(f"not ok - {name} :: rc={p.returncode}\n{out[-900:]}")
+
+
+# -- happy path: a full synthetic flow through every 0.1.1 artifact ----------
+def happy(d):
+    recs = jread(d, "entities/records.json")
+    recs["records"].append({"id": "ZNEW", "name": "selftest instance", "kind": "object · test",
+                            "status": "intake", "panel": "obs", "text": "selftest", "src": "docs/selftest"})
+    jwrite(d, "entities/records.json", recs)
+    ch = jread(d, "charts/global.json")
+    e0 = ch["edges"][0]["id"]
+    ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-T2"]}
+    ch["edges"][1]["support"] = {"kind": "navigation", "note": "selftest"}
+    jwrite(d, "charts/global.json", ch)
+    rebundle(d)
+    jsonl_write(d, "decisions/log.jsonl", [
+        baseline(d, extra=["ZOLD"]),
+        dec("DEC-0001", "merge", ["ZOLD", "A02"], ["A02"]),
+        dec("DEC-0002", "alias", ["A02"], [], spellings=["adele ring", "ring of adeles"]),
+        dec("DEC-0003", "open", ["C01", "C02"], [], status="proposed"),
+        dec("DEC-0004", "specialize", ["B04"], ["ZNEW"]),
+    ])
+    jsonl_write(d, "review/crosswalk.jsonl", [
+        xw("T01#adele-ring", [{"to": "ZOLD", "type": "record", "rel": "defines"},
+                              {"to": "AC05", "type": "review", "rel": "compares"}]),
+        xw("T01#mystery", [], resolution="ambiguous", reason="two readings"),
+    ])
+    jsonl_write(d, "claims/claims.jsonl", [
+        claim("CLM-T1", {"type": "record", "ref": "C01", "lane": "LN-D06"}),
+        claim("CLM-T2", {"type": "edge", "ref": "mapstack"}, edit="accepted"),
+        claim("CLM-T3", {"type": "route-step", "ref": 8}, edit="blocked", reason="selftest"),
+        claim("CLM-T4", {"type": "chart-edge", "chart": "global", "ref": e0}, dependsOn=["CLM-T2"]),
+    ])
+
+
+case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy)
+
+# -- raw uniqueness ----------------------------------------------------------
+def dup_record(d):
+    recs = jread(d, "entities/records.json")
+    recs["records"].append(dict(recs["records"][0]))
+    jwrite(d, "entities/records.json", recs)
+case("duplicate record id", dup_record, "duplicate record id A02")
+
+def dup_event(d):
+    jsonl_write(d, "decisions/log.jsonl", [baseline(d), dec("DEC-0000", "open", ["C01"], [], status="proposed")])
+case("duplicate decision event id", dup_event, "duplicate decision event DEC-0000")
+
+# -- referential integrity (pre-existing check still alive) ------------------
+def dangle_edge(d):
+    eds = jread(d, "relations/edges.json")
+    eds["edges"][0]["a"] = "ZZ99"
+    jwrite(d, "relations/edges.json", eds)
+case("dangling relations edge endpoint", dangle_edge, "endpoint ZZ99 unresolved")
+
+# -- decision log replay ------------------------------------------------------
+case("log without baseline", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [dec("DEC-0001", "alias", ["A02"], [], spellings=["x"])]),
+     "must start with a baseline")
+
+case("retired id still in records.json", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d), dec("DEC-0001", "merge", ["E02", "E01"], ["E01"])]),
+     "retired id E02 still present")
+
+case("retired id reused as predecessor", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZOLD"]), dec("DEC-0001", "merge", ["ZOLD", "A02"], ["A02"]),
+      dec("DEC-0002", "alias", ["ZOLD"], [], spellings=["x"])]),
+     "retired id ZOLD used as predecessor")
+
+case("split with a single successor", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d), dec("DEC-0001", "split", ["C01"], ["C01X"], status="proposed")]),
+     "split needs 1 predecessor and at least 2 successors")
+
+case("accepted decision without reviewer", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d), {**dec("DEC-0001", "alias", ["A02"], [], spellings=["x"]), "reviewer": None}]),
+     "accepted without reviewer")
+
+case("dangling redirect target", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZOLD"]), dec("DEC-0001", "retire", ["ZOLD"], ["ZGONE"])]),
+     "not live")
+
+case("silent deletion (baseline id vanished)", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZPHANTOM"])]),
+     "ZPHANTOM is live per the log but missing")
+
+case("unknown predecessor", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d), dec("DEC-0001", "alias", ["ZTYPO"], [], spellings=["x"])]),
+     "predecessor ZTYPO unknown")
+
+# -- claims -------------------------------------------------------------------
+case("claim accepted without reviewer", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [{**claim("CLM-T1", {"type": "record", "ref": "C01"}, edit="accepted"), "reviewer": None}]),
+     "claim CLM-T1: accepted without reviewer")
+
+case("claim with an unregistered lane", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [claim("CLM-T1", {"type": "record", "ref": "C01", "lane": "LN-D99"})]),
+     "lane LN-D99 not in the LANES.md registry")
+
+case("claim with unresolved subject", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [claim("CLM-T1", {"type": "record", "ref": "ZZ99"})]),
+     "subject record ZZ99 unresolved")
+
+case("claim blocked without reason", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [claim("CLM-T1", {"type": "record", "ref": "C01"}, edit="blocked")]),
+     "editStatus blocked requires a reason")
+
+case("claim with unresolved dependency", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [claim("CLM-T1", {"type": "record", "ref": "C01"}, dependsOn=["CLM-NOPE"])]),
+     "dependsOn CLM-NOPE unresolved")
+
+# -- crosswalk ----------------------------------------------------------------
+case("crosswalk bad resolution vocabulary", lambda d: jsonl_write(d, "review/crosswalk.jsonl",
+     [xw("T01#x", [], resolution="done")]),
+     "bad resolution done")
+
+case("crosswalk unresolved record target", lambda d: jsonl_write(d, "review/crosswalk.jsonl",
+     [xw("T01#x", [{"to": "ZZ99", "type": "record", "rel": "mentions"}])]),
+     "target ZZ99 unresolved")
+
+case("crosswalk unreasoned ambiguity", lambda d: jsonl_write(d, "review/crosswalk.jsonl",
+     [xw("T01#x", [], resolution="ambiguous")]),
+     "resolution ambiguous requires a reason")
+
+# -- chart support ------------------------------------------------------------
+def bad_support(d):
+    ch = jread(d, "charts/global.json")
+    ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-NOPE"]}
+    jwrite(d, "charts/global.json", ch)
+case("chart support referencing a missing claim", bad_support, "support claim CLM-NOPE unresolved")
+
+print(f"# check_data selftest: {passes} passed, {fails} failed")
+sys.exit(1 if fails else 0)

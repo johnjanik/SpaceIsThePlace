@@ -10,7 +10,28 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [70 components](../data/review/crosswalk.jsonl) across 42 intake rows reach 34/34 live IDs. 15 mappings resolved, 55 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 3 mapping** · [Two quotient experiments](FOUNDATIONS.md#3-two-quotient-experiments) · S01–S04 and R01–R04 mapped. R04 alone has a live record. The other seven retain review locators.
+<!-- pilot-03 -->
+### [Pilot 3 · Two quotient experiments](review/PILOT_03.md)
+
+Review IDs use the MSC2020 tags in [Foundations](FOUNDATIONS.md#3-two-quotient-experiments). Only R04 has a live record. The other seven have mathematical reviews pending registration.
+
+| Model | MSC2020 | Component | Scope |
+|---|---|---|---|
+| [S01](review/PILOT_03.md#s01) | 54D10 | `O02-012#sierpinski` | Review only |
+| [R01](review/PILOT_03.md#r01) | 54D10 37B05 | `X05-023#rotation-orbits` | Review only |
+| [S02](review/PILOT_03.md#s02) | 22A22 | `O15-003#actions` | Review only |
+| [R02](review/PILOT_03.md#r02) | 22A22 37B05 | `O15-003#actions` | Review only |
+| [S03](review/PILOT_03.md#s03) | 18F20 22A22 | `O15-007#stacks` | Review only |
+| [R03](review/PILOT_03.md#r03) | 18F20 22A22 | `O15-007#stacks` | Review only |
+| [S04](review/PILOT_03.md#s04) | 46L55 46L05 | `O19-013#r04` | Review only |
+| [R04](review/PILOT_03.md#r04) | 46L55 58B34 | `O19-013#r04` | Live |
+
+| ID | Structure | Symmetry | Dimension | Classification | Realization |
+|---|---|---|---|---|---|
+| R04 | 0029 reviewer-ready | 0030 reviewer-ready, 0036 blocked | 0031 reviewer-ready | 0032 reviewer-ready, 0034 blocked | 0033 reviewer-ready, 0035 blocked |
+
+Numbers refer to [claims](../data/claims/claims.jsonl). The torus subgroup and the full automorphism object have separate claims.
+<!-- /pilot-03 -->
 
 <!-- first-pilots -->
 ### [First two pilot packets](review/PILOTS_01_02.md)

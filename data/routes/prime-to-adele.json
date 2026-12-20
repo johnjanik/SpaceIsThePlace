@@ -1,0 +1,492 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "prime-to-adele",
+ "name": "A prime to the adèle class space",
+ "source": "LESSONS_LEARNED §4",
+ "nodes": {
+  "a02": {
+   "x": 110,
+   "y": 330,
+   "label": "A02 adèle ring",
+   "ref": "A02"
+  },
+  "a03": {
+   "x": 330,
+   "y": 180,
+   "label": "A03 idèles",
+   "ref": "A03"
+  },
+  "a04": {
+   "x": 560,
+   "y": 120,
+   "label": "A04 idèle classes",
+   "ref": "A04"
+  },
+  "a05": {
+   "x": 360,
+   "y": 470,
+   "label": "A05 adèle class space",
+   "ref": "A05"
+  },
+  "a07": {
+   "x": 580,
+   "y": 470,
+   "label": "A07 Riemann sector",
+   "ref": "A07"
+  },
+  "a08": {
+   "x": 790,
+   "y": 470,
+   "label": "A08 marked orbit",
+   "ref": "A08"
+  },
+  "a09": {
+   "x": 990,
+   "y": 470,
+   "label": "A09 period log p",
+   "ref": "A09"
+  },
+  "a10": {
+   "x": 1190,
+   "y": 470,
+   "label": "A10 Frobenius monodromy",
+   "ref": "A10"
+  },
+  "z20": {
+   "x": 1190,
+   "y": 250,
+   "label": "Z20 one-leg local shtuka",
+   "ref": "Z20"
+  },
+  "dg11": {
+   "x": 960,
+   "y": 150,
+   "label": "DG11 𝔽₁ models",
+   "ref": "DG11"
+  },
+  "a12": {
+   "x": 1260,
+   "y": 120,
+   "label": "A12 shtukas over Spec ℤ",
+   "ghost": true,
+   "ref": "A12"
+  }
+ },
+ "links": [
+  {
+   "a": "a02",
+   "b": "a03",
+   "label": "units"
+  },
+  {
+   "a": "a03",
+   "b": "a04",
+   "label": "/ ℚ×"
+  },
+  {
+   "a": "a02",
+   "b": "a05",
+   "label": "/ ℚ× (keeping zeros)"
+  },
+  {
+   "a": "a05",
+   "b": "a07",
+   "label": "/ A06"
+  },
+  {
+   "a": "a07",
+   "b": "a08",
+   "label": "mark p-zero adèle"
+  },
+  {
+   "a": "a08",
+   "b": "a09",
+   "label": "return time"
+  },
+  {
+   "a": "a09",
+   "b": "a10",
+   "label": "add coefficients (M05)"
+  },
+  {
+   "a": "a10",
+   "b": "z20",
+   "label": "compare",
+   "dashed": true
+  },
+  {
+   "a": "dg11",
+   "b": "a12",
+   "label": "candidate base",
+   "dashed": true
+  },
+  {
+   "a": "z20",
+   "b": "a12",
+   "label": "global proposal",
+   "dashed": true
+  }
+ ],
+ "steps": [
+  {
+   "title": "Start: the adèle ring A02",
+   "nodes": [
+    "a02"
+   ],
+   "text": "The restricted product ℝ × ∏′ ℚ_p: one ring holding every completion at once, components integral almost everywhere.",
+   "same": "Everything; this is the starting record.",
+   "forgot": "Nothing yet.",
+   "back": "—",
+   "chips": [
+    [
+     "S",
+     "kept",
+     "topological ring"
+    ],
+    [
+     "Sy",
+     "kept",
+     "idèles act by multiplication"
+    ],
+    [
+     "D",
+     "kept",
+     "no dimension selected (register)"
+    ],
+    [
+     "C",
+     "kept",
+     "restricted-product condition"
+    ],
+    [
+     "R",
+     "kept",
+     "finite and infinite places together"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A02"
+  },
+  {
+   "title": "Restrict to units: A03, the idèles",
+   "nodes": [
+    "a02",
+    "a03"
+   ],
+   "link": 0,
+   "text": "Keep only invertible adèles, with the finer idèle topology, which uses inversion as well as multiplication.",
+   "same": "Multiplicative structure; almost-everywhere integrality.",
+   "forgot": "The additive structure, and every adèle with a zero coordinate.",
+   "back": "Re-embed the units; the inclusion is continuous only for the idèle topology, which is the extra choice.",
+   "chips": [
+    [
+     "S",
+     "changed",
+     "ring → topological group; topology refined"
+    ],
+    [
+     "Sy",
+     "kept",
+     "multiplication"
+    ],
+    [
+     "D",
+     "kept",
+     "—"
+    ],
+    [
+     "C",
+     "changed",
+     "units condition"
+    ],
+    [
+     "R",
+     "lost",
+     "the zero locus"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A03"
+  },
+  {
+   "title": "Quotient by ℚ×: A04, the idèle classes",
+   "nodes": [
+    "a03",
+    "a04"
+   ],
+   "link": 1,
+   "text": "Divide by diagonal rational rescaling: the idèle class group, the home of Hecke characters (M07).",
+   "same": "A locally compact abelian group; the norm map survives.",
+   "forgot": "Which idèle represented each class.",
+   "back": "Choose a fundamental domain or a section of the quotient.",
+   "chips": [
+    [
+     "S",
+     "kept",
+     "locally compact abelian group"
+    ],
+    [
+     "Sy",
+     "changed",
+     "ℚ× action used up as the equivalence"
+    ],
+    [
+     "D",
+     "kept",
+     "—"
+    ],
+    [
+     "C",
+     "changed",
+     "classes are the orbits"
+    ],
+    [
+     "R",
+     "kept",
+     "carries M07"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A04"
+  },
+  {
+   "title": "The other route: A05, the adèle class space",
+   "nodes": [
+    "a02",
+    "a05"
+   ],
+   "link": 2,
+   "text": "Quotient all of A02 by ℚ×, zeros included. A coordinate equal to zero is exactly what distinguishes this route from the idèle route.",
+   "same": "The zero locus survives; A04 acts on the result.",
+   "forgot": "Hausdorff separation: orbits are dense, the quotient topology is pathological, and the operator-algebraic reading takes over.",
+   "back": "Discard the zero locus again: the idèle classes embed.",
+   "chips": [
+    [
+     "S",
+     "lost",
+     "Hausdorff separation"
+    ],
+    [
+     "Sy",
+     "gained",
+     "A04 action on the space"
+    ],
+    [
+     "D",
+     "lost",
+     "covering dimension undefined (parked in LANES.md)"
+    ],
+    [
+     "C",
+     "changed",
+     "orbits including degenerate ones"
+    ],
+    [
+     "R",
+     "kept",
+     "the zeros the other route discards"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A05 · LANES.md fixture"
+  },
+  {
+   "title": "Divide by finite units: A07, the Riemann sector",
+   "nodes": [
+    "a05",
+    "a07"
+   ],
+   "link": 3,
+   "text": "Quotient by the compact group A06 of finite unit idèles: what remains is the sector where the positive real scaling flow lives.",
+   "same": "The scaling flow; rational orbit structure.",
+   "forgot": "The finite-unit directions, compact and now collapsed.",
+   "back": "Choose unit coordinates at every finite place.",
+   "chips": [
+    [
+     "S",
+     "kept",
+     "quotient flow space"
+    ],
+    [
+     "Sy",
+     "changed",
+     "residual symmetry is ℝ₊ scaling"
+    ],
+    [
+     "D",
+     "changed",
+     "one-parameter flow directions"
+    ],
+    [
+     "C",
+     "changed",
+     "double orbits (register)"
+    ],
+    [
+     "R",
+     "kept",
+     "hosts the marked orbits"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A06, A07"
+  },
+  {
+   "title": "Mark an orbit: A08",
+   "nodes": [
+    "a07",
+    "a08"
+   ],
+   "link": 4,
+   "text": "Mark the adèle with p-coordinate zero and all other coordinates one, and follow its scaling orbit.",
+   "same": "The ambient sector and flow.",
+   "forgot": "Nothing; this step adds a choice instead.",
+   "back": "Forget the marked point.",
+   "chips": [
+    [
+     "S",
+     "kept",
+     "homogeneous orbit ℝ₊/p^ℤ"
+    ],
+    [
+     "Sy",
+     "gained",
+     "stabilizer p^ℤ becomes visible"
+    ],
+    [
+     "D",
+     "changed",
+     "orbit parameter modulo log p"
+    ],
+    [
+     "C",
+     "changed",
+     "one orbit singled out"
+    ],
+    [
+     "R",
+     "kept",
+     "—"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A08"
+  },
+  {
+   "title": "Take the return time: A09, the period log p",
+   "nodes": [
+    "a08",
+    "a09"
+   ],
+   "link": 5,
+   "text": "The least positive logarithmic return time of the marked orbit is log p: the prime is recovered from pure dynamics.",
+   "same": "The period, and through it the prime p = e^{log p}.",
+   "forgot": "Everything else: the point, the orbit, the ambient space; only a positive real number remains.",
+   "back": "Choose a base point on the orbit again.",
+   "chips": [
+    [
+     "S",
+     "lost",
+     "all structure but a positive real"
+    ],
+    [
+     "Sy",
+     "lost",
+     "stabilizer no longer acts on anything"
+    ],
+    [
+     "D",
+     "changed",
+     "the value is a period, not a dimension (register)"
+    ],
+    [
+     "C",
+     "changed",
+     "a real number classifies the orbit"
+    ],
+    [
+     "R",
+     "lost",
+     "no coefficients yet"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A09"
+  },
+  {
+   "title": "Add coefficients: A10, Frobenius monodromy",
+   "nodes": [
+    "a09",
+    "a10"
+   ],
+   "link": 6,
+   "text": "Glue the M05 sign line over the circle of length log p by the value of arithmetic Frobenius. At p = 3 the constant line returns by +1 and the sign line by −1: same period, different monodromy.",
+   "same": "The period log p.",
+   "forgot": "Nothing; a coefficient system is an added choice, and it is exactly what the bare period lacked.",
+   "back": "Forget the local system; only the circle remains.",
+   "chips": [
+    [
+     "S",
+     "gained",
+     "flat line bundle over the circle"
+    ],
+    [
+     "Sy",
+     "gained",
+     "monodromy ±1 distinguishes the two lines"
+    ],
+    [
+     "D",
+     "kept",
+     "period unchanged"
+    ],
+    [
+     "C",
+     "changed",
+     "rank-one systems over the circle"
+    ],
+    [
+     "R",
+     "gained",
+     "MA24: at 2, take inertia invariants before the local factor; U11 over 𝔽₈ separates arithmetic from geometric Frobenius"
+    ]
+   ],
+   "refs": "docs/ARITHMETIC.md · A10 · OBJECTS_22_ABSOLUTE.md MA24 · OBJECTS_12_FIELDS.md U11"
+  },
+  {
+   "title": "The comparison: Z20, and the gap",
+   "nodes": [
+    "a10",
+    "z20",
+    "dg11",
+    "a12"
+   ],
+   "link": 7,
+   "text": "Open the one-leg local shtuka Z20 beside A10. It carries a marked untilt, an integral bundle and a meromorphic Frobenius. A period supplies none of those choices. The two 𝔽₁ models (DG11) stay individually named; the global proposal A12 has, in the register’s words, no accepted moduli problem here.",
+   "same": "A Frobenius acting somewhere, in both pictures.",
+   "forgot": "— (this is a comparison, not a traversal).",
+   "back": "Return to the last established comparison: step 7. A successful tour exposes the gap: what a candidate construction must still supply are the requirement slots Q11-001 to Q11-006.",
+   "chips": [
+    [
+     "S",
+     "changed",
+     "shtuka data vs orbit data: not matched"
+    ],
+    [
+     "Sy",
+     "changed",
+     "meromorphic Frobenius vs return map: not matched"
+    ],
+    [
+     "D",
+     "changed",
+     "cohomological conventions differ (register Z19/Z20 note)"
+    ],
+    [
+     "C",
+     "lost",
+     "no moduli problem accepted for A12"
+    ],
+    [
+     "R",
+     "lost",
+     "comparison functors are the open requirements"
+    ]
+   ],
+   "refs": "docs/OBJECTS_13_CURVES.md Z20 · docs/OBJECTS_14_ABSOLUTE.md DG11 · docs/ARITHMETIC.md A12 · LESSONS_LEARNED §4"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "physical",
+ "name": "Physical",
+ "note": "Kapustin–Witten: the correspondence as S-duality of twisted N=4 super Yang–Mills. Status vocabulary matters here: physical proposal, with proven mathematical shadows.",
+ "worlds": {
+  "el": {
+   "x": 300,
+   "y": 380,
+   "rx": 185,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "N=4 SYM, group G (electric)",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "physical theory",
+    "title": "Electric theory",
+    "body": "Twisted N=4 super Yang–Mills with gauge group G. Kind: physical theory, per the ontology’s status vocabulary.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "mag": {
+   "x": 990,
+   "y": 380,
+   "rx": 195,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "N=4 SYM, group Ĝ (magnetic)",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "physical theory",
+    "title": "Magnetic theory",
+    "body": "The S-dual description with the Langlands dual gauge group.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "hitchin": {
+   "x": 645,
+   "y": 675,
+   "rx": 190,
+   "ry": 72,
+   "shape": "ellipse",
+   "name": "Hitchin moduli (sigma-model target)",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Hitchin moduli",
+    "body": "Compactification on the curve lands both theories on sigma-models into Hitchin moduli spaces; mirror symmetry statements live here, some proven (topological mirror symmetry: Groechenig–Wyss–Ziegler).",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "sdual",
+   "from": "el",
+   "to": "mag",
+   "p0": [
+    490,
+    370
+   ],
+   "c": [
+    645,
+    310
+   ],
+   "p1": [
+    790,
+    370
+   ],
+   "label": "Montonen–Olive S-duality",
+   "dashed": true,
+   "both": true,
+   "card": {
+    "title": "S-duality",
+    "dir": "Electric ↔ Magnetic",
+    "status": "Physical proposal.",
+    "body": "Electric-magnetic duality exchanging G and Ĝ and inverting the coupling. Not a mathematical theorem; the register keeps physical proposals outside theorem paths while recording their proven shadows."
+   }
+  },
+  {
+   "id": "kwa",
+   "from": "el",
+   "to": "hitchin",
+   "p0": [
+    395,
+    460
+   ],
+   "c": [
+    480,
+    600
+   ],
+   "p1": [
+    540,
+    660
+   ],
+   "label": "Kapustin–Witten twist",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Kapustin–Witten twist (electric)",
+    "dir": "Electric theory → Hitchin sigma-model",
+    "status": "Construction at the physical level; selected consequences proven.",
+    "body": "Compactification identifies boundary categories with the A-model on Hitchin moduli."
+   }
+  },
+  {
+   "id": "kwb",
+   "from": "mag",
+   "to": "hitchin",
+   "p0": [
+    905,
+    460
+   ],
+   "c": [
+    820,
+    600
+   ],
+   "p1": [
+    752,
+    662
+   ],
+   "label": "dual twist",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Kapustin–Witten twist (magnetic)",
+    "dir": "Magnetic theory → Hitchin sigma-model",
+    "status": "Construction at the physical level.",
+    "body": "The B-model on the dual Hitchin space; S-duality becomes mirror symmetry of Hitchin systems."
+   }
+  }
+ ],
+ "identities": {}
+}

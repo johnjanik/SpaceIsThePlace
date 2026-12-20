@@ -1,0 +1,510 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "global",
+ "name": "Global arithmetic over ℚ",
+ "note": "The calibration chart: the source image re-rendered, with the dynamical extension. Modularity and converse theorems carry scope chips.",
+ "worlds": {
+  "auto": {
+   "x": 250,
+   "y": 430,
+   "rx": 155,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Automorphic world",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Automorphic world",
+    "body": "Automorphic representations and forms across reductive groups over ℚ. Scope of this chart: global arithmetic, classical coefficients.",
+    "extra": "Operations drawer: functoriality (transfers along L-homomorphisms; established cases include cyclic base change; general case conjectural)."
+   },
+   "ops": [
+    {
+     "label": "functoriality",
+     "text": "Transfers of automorphic representations along L-homomorphisms. Established in important cases (cyclic base change, automorphic induction in cases); the general principle is conjectural (Langlands)."
+    }
+   ]
+  },
+  "lfun": {
+   "x": 620,
+   "y": 135,
+   "rx": 120,
+   "ry": 42,
+   "shape": "rect",
+   "name": "L-functions",
+   "fill": "#161e2e",
+   "stroke": "#7aa2ff",
+   "card": {
+    "kind": "invariant receptacle",
+    "title": "L-functions",
+    "body": "Euler products and Dirichlet series with analytic structure. A receptacle of analytic invariants rather than a category of geometric objects.",
+    "extra": "Operations drawer: Rankin–Selberg convolution."
+   },
+   "ops": [
+    {
+     "label": "convolution",
+     "text": "Rankin–Selberg convolution L(s, π × π′). Established for GL(n) × GL(m)."
+    }
+   ]
+  },
+  "mot": {
+   "x": 1000,
+   "y": 430,
+   "rx": 145,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Motivic world",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Motivic world",
+    "body": "Motives as the proposed common source of the cohomological realizations. Interior (double-click): Chow motives and DM are constructed; MM is a ghost, conjectural.",
+    "extra": "Language channel note: Tannakian formalism lives here as the T assessment (motivic Galois group, conditional on a fiber functor), re-homed from the source image’s self-loop."
+   },
+   "ops": [],
+   "interior": {
+    "w": 360,
+    "h": 210,
+    "cols": [
+     {
+      "id": "chow",
+      "label": "Chow motives",
+      "ghost": false
+     },
+     {
+      "id": "dm",
+      "label": "DM (triangulated)",
+      "ghost": false
+     },
+     {
+      "id": "mm",
+      "label": "MM (mixed, abelian)",
+      "ghost": true
+     }
+    ]
+   }
+  },
+  "gal": {
+   "x": 620,
+   "y": 665,
+   "rx": 165,
+   "ry": 72,
+   "shape": "ellipse",
+   "name": "Galois representations",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Galois representations",
+    "body": "Continuous representations of Gal(ℚ̄/ℚ) and their p-adic Hodge refinements. Regularized from the source diamond to an ellipse. Interior (double-click): ℓ-adic, crystalline, prismatic, rigid.",
+    "extra": "Classification channel note: deformation re-homed here from the source loop; universal deformation rings (Mazur 1989) are classifiers."
+   },
+   "ops": [
+    {
+     "label": "Schur functors",
+     "text": "Tensor operations on representation categories. Established."
+    }
+   ],
+   "interior": {
+    "w": 380,
+    "h": 200,
+    "cols": [
+     {
+      "id": "ladic",
+      "label": "ℓ-adic (each ℓ)",
+      "ghost": false
+     },
+     {
+      "id": "crys",
+      "label": "crystalline (good p)",
+      "ghost": false
+     },
+     {
+      "id": "prism",
+      "label": "prismatic",
+      "ghost": false
+     },
+     {
+      "id": "rigid",
+      "label": "rigid",
+      "ghost": false
+     }
+    ]
+   }
+  },
+  "dyn": {
+   "x": 1055,
+   "y": 705,
+   "rx": 130,
+   "ry": 62,
+   "shape": "ellipse",
+   "name": "Dynamical world",
+   "fill": "#1d1d2b",
+   "stroke": "#9b8fd4",
+   "card": {
+    "kind": "world (extension)",
+    "title": "Dynamical world",
+    "body": "Flows, periodic orbits and return maps; the scaling flows of the adelic crown. Added because the register holds an established construction into it (A10 via DY16) and a conjectural comparison (MA10).",
+    "extra": "See the route view for the full tour."
+   },
+   "ops": [],
+   "tag": "extension"
+  }
+ },
+ "edges": [
+  {
+   "id": "explicit",
+   "from": "auto",
+   "to": "lfun",
+   "p0": [
+    330,
+    352
+   ],
+   "c": [
+    340,
+    170
+   ],
+   "p1": [
+    498,
+    152
+   ],
+   "label": "explicit constructions",
+   "dashed": false,
+   "card": {
+    "title": "explicit constructions",
+    "dir": "Automorphic → L-functions",
+    "status": "Established.",
+    "body": "Standard and automorphic L-functions (Godement–Jacquet; Langlands–Shahidi; Rankin–Selberg)."
+   }
+  },
+  {
+   "id": "converse",
+   "from": "lfun",
+   "to": "auto",
+   "p0": [
+    545,
+    180
+   ],
+   "c": [
+    470,
+    280
+   ],
+   "p1": [
+    345,
+    375
+   ],
+   "label": "converse theorems",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "converse theorems",
+    "dir": "L-functions → Automorphic",
+    "status": "Established with scope.",
+    "body": "Hecke and Weil for GL(2) (twists required), Cogdell–Piatetski-Shapiro for GL(n). The hypotheses on twisted L-functions are part of each theorem."
+   }
+  },
+  {
+   "id": "hasseweil",
+   "from": "mot",
+   "to": "lfun",
+   "p0": [
+    955,
+    360
+   ],
+   "c": [
+    930,
+    165
+   ],
+   "p1": [
+    742,
+    142
+   ],
+   "label": "Hasse–Weil L-functions",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Hasse–Weil L-functions",
+    "dir": "Motivic → L-functions",
+    "status": "Construction established; continuation conjectural in general.",
+    "body": "Euler products from Frobenius on ℓ-adic cohomology. Continuation is a theorem in scope (elliptic curves over ℚ via modularity), conjectural in general. Coarsening law: this route identifies isogeny classes (Faltings); see DATA_STRUCTURE.md."
+   }
+  },
+  {
+   "id": "etale",
+   "from": "mot",
+   "to": "gal",
+   "p0": [
+    945,
+    495
+   ],
+   "c": [
+    870,
+    640
+   ],
+   "p1": [
+    772,
+    665
+   ],
+   "label": "étale cohomology",
+   "dashed": false,
+   "card": {
+    "title": "étale cohomology",
+    "dir": "Motivic → Galois representations",
+    "status": "Established (construction).",
+    "body": "The ℓ-adic realization functor (Grothendieck et al., SGA). Register witness: E01 ↦ E06. Forgets the Hodge filtration that de Rham retains."
+   }
+  },
+  {
+   "id": "modularity",
+   "from": "gal",
+   "to": "auto",
+   "p0": [
+    468,
+    648
+   ],
+   "c": [
+    300,
+    620
+   ],
+   "p1": [
+    262,
+    505
+   ],
+   "label": "modularity",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "modularity",
+    "dir": "Galois representations → Automorphic",
+    "status": "Theorem within declared scope; conjectural in general.",
+    "body": "Elliptic curves over ℚ: Wiles 1995, Breuil–Conrad–Diamond–Taylor 2001. Odd 2-dimensional: Khare–Wintenberger. The general correspondence (Fontaine–Mazur plus Langlands) remains conjectural. The source image drew this solid without a scope; the chip carries what the line cannot."
+   }
+  },
+  {
+   "id": "shimura",
+   "from": "auto",
+   "to": "mot",
+   "p0": [
+    405,
+    428
+   ],
+   "c": [
+    620,
+    415
+   ],
+   "p1": [
+    855,
+    428
+   ],
+   "label": "Shimura varieties",
+   "dashed": true,
+   "both": true,
+   "card": {
+    "title": "Shimura varieties",
+    "dir": "Automorphic ↔ Motivic",
+    "status": "Program; established in important cases.",
+    "body": "Cohomology of Shimura varieties realizes automorphic representations motivically in many cases; the general dictionary is a program, so the line stays dashed."
+   }
+  },
+  {
+   "id": "congruences",
+   "from": "auto",
+   "to": "gal",
+   "p0": [
+    345,
+    495
+   ],
+   "c": [
+    430,
+    600
+   ],
+   "p1": [
+    478,
+    640
+   ],
+   "label": "congruences",
+   "dashed": true,
+   "card": {
+    "title": "congruences",
+    "dir": "Automorphic → Galois representations",
+    "status": "Dashed in the source image; established in major cases.",
+    "body": "Galois representations attached to modular and automorphic forms (Eichler–Shimura, Deligne, Deligne–Serre). The register will refine this edge into established instances with scopes."
+   }
+  },
+  {
+   "id": "flow",
+   "from": "gal",
+   "to": "dyn",
+   "p0": [
+    770,
+    690
+   ],
+   "c": [
+    850,
+    715
+   ],
+   "p1": [
+    935,
+    710
+   ],
+   "label": "flow gluing",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "flow gluing",
+    "dir": "Galois representations → Dynamical",
+    "status": "Established construction within scope.",
+    "body": "Glue by ρ(Frob_p) over the circle of length log p (register: DY16, A10). Scope: the reviewed finite-image, unramified setting. A period alone supplies no coefficients: the order-three example over 𝔽₈ separates arithmetic from geometric Frobenius."
+   }
+  },
+  {
+   "id": "gestalt",
+   "from": "mot",
+   "to": "dyn",
+   "p0": [
+    1020,
+    505
+   ],
+   "c": [
+    1060,
+    585
+   ],
+   "p1": [
+    1055,
+    645
+   ],
+   "label": "Gestalt (MA10)",
+   "dashed": true,
+   "card": {
+    "title": "Gestalt comparison",
+    "dir": "Motivic ⇢ Dynamical",
+    "status": "Conjectural; research requirements recorded.",
+    "body": "The proposed common origin of the motivic and dynamical shadows (register MA10), six requirement slots Q11-001 to Q11-006."
+   }
+  }
+ ],
+ "identities": {
+  "m04": {
+   "name": "M04 · quadratic sign motive",
+   "blurb": "abelian case: every comparison established",
+   "dots": {
+    "mot": {
+     "ref": "M04",
+     "col": "chow"
+    },
+    "gal": {
+     "ref": "M05",
+     "col": "ladic"
+    },
+    "auto": {
+     "ref": "M07"
+    },
+    "lfun": {
+     "ref": "M08"
+    },
+    "dyn": {
+     "ref": "A10"
+    }
+   },
+   "edges": [
+    {
+     "over": "etale",
+     "a": "mot",
+     "b": "gal",
+     "dashed": false,
+     "label": "ℓ-adic realization",
+     "text": "M04 ↦ M05. Established."
+    },
+    {
+     "over": "modularity",
+     "a": "gal",
+     "b": "auto",
+     "dashed": false,
+     "label": "Artin reciprocity",
+     "text": "M05 ↦ M07 by class field theory: the abelian case, fully established; the instance outranks the program it rides over."
+    },
+    {
+     "over": "explicit",
+     "a": "auto",
+     "b": "lfun",
+     "dashed": false,
+     "label": "Hecke L-function",
+     "text": "M07 ↦ M08. Established."
+    },
+    {
+     "over": "hasseweil",
+     "a": "mot",
+     "b": "lfun",
+     "dashed": false,
+     "label": "motivic L-function",
+     "text": "M04 ↦ M08 directly: the motivic and automorphic routes agree, a commuting triangle made visible."
+    },
+    {
+     "over": "flow",
+     "a": "gal",
+     "b": "dyn",
+     "dashed": false,
+     "label": "flow gluing",
+     "text": "M05 ↦ A10 over circles of length log p. Established in the reviewed scope."
+    }
+   ]
+  },
+  "h1e": {
+   "name": "h¹(E) · elliptic curve E/ℚ",
+   "blurb": "scoped modularity; some records at intake",
+   "dots": {
+    "mot": {
+     "ref": "h1E",
+     "col": "chow"
+    },
+    "gal": {
+     "ref": "E06",
+     "col": "ladic"
+    },
+    "auto": {
+     "ref": "fE"
+    },
+    "lfun": {
+     "ref": "LEs"
+    },
+    "dyn": null
+   },
+   "edges": [
+    {
+     "over": "etale",
+     "a": "mot",
+     "b": "gal",
+     "dashed": false,
+     "label": "ℓ-adic realization",
+     "text": "h¹(E) ↦ E06. Established; register witness E01 ↦ E06."
+    },
+    {
+     "over": "modularity",
+     "a": "gal",
+     "b": "auto",
+     "dashed": false,
+     "label": "modularity (E/ℚ)",
+     "text": "E06 ↦ f_E: a theorem for elliptic curves over ℚ. Solid at this object because the scope covers it."
+    },
+    {
+     "over": "explicit",
+     "a": "auto",
+     "b": "lfun",
+     "dashed": false,
+     "label": "automorphic L-function",
+     "text": "f_E ↦ L(f_E, s). Established; gives the continuation of L(E, s)."
+    },
+    {
+     "over": "hasseweil",
+     "a": "mot",
+     "b": "lfun",
+     "dashed": false,
+     "label": "Hasse–Weil",
+     "text": "h¹(E) ↦ L(E, s): the commuting triangle again, theorem-dependent this time."
+    }
+   ]
+  }
+ }
+}

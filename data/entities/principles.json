@@ -1,0 +1,45 @@
+{
+ "schemaVersion": "0.1.0",
+ "principles": [
+  {
+   "id": "S",
+   "name": "Structure",
+   "cycleOrder": 1,
+   "color": "#5b8dd9",
+   "defaultLane": "LN-S01",
+   "displayDivisor": 2
+  },
+  {
+   "id": "Sy",
+   "name": "Symmetry",
+   "cycleOrder": 2,
+   "color": "#ee6677",
+   "defaultLane": "LN-SY01",
+   "displayDivisor": 14
+  },
+  {
+   "id": "D",
+   "name": "Dimension",
+   "cycleOrder": 3,
+   "color": "#53c47a",
+   "defaultLane": "defaultDimLane",
+   "displayDivisor": 14
+  },
+  {
+   "id": "C",
+   "name": "Classification",
+   "cycleOrder": 4,
+   "color": "#ccbb44",
+   "defaultLane": "LN-C01",
+   "displayDivisor": 1
+  },
+  {
+   "id": "R",
+   "name": "Realization",
+   "cycleOrder": 5,
+   "color": "#c06bd4",
+   "defaultLane": "LN-R01",
+   "displayDivisor": 5
+  }
+ ]
+}

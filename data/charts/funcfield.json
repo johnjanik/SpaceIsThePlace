@@ -1,0 +1,207 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "funcfield",
+ "name": "Global function-field",
+ "note": "The theorem-rich incarnation: Drinfeld and L. Lafforgue proved the GL(n) correspondence, V. Lafforgue the general automorphic-to-Galois direction, and the Riemann hypothesis is Deligne’s theorem.",
+ "worlds": {
+  "auto": {
+   "x": 250,
+   "y": 430,
+   "rx": 160,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Automorphic over 𝔽_q(X)",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Automorphic over a function field",
+    "body": "Automorphic forms for reductive groups over the function field of a curve X over 𝔽_q.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "gal": {
+   "x": 620,
+   "y": 665,
+   "rx": 170,
+   "ry": 72,
+   "shape": "ellipse",
+   "name": "Galois representations",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Galois representations (function field)",
+    "body": "ℓ-adic representations of Gal(F̄/F), F = 𝔽_q(X), unramified almost everywhere.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "shtuka": {
+   "x": 1000,
+   "y": 430,
+   "rx": 150,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Drinfeld shtukas",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Drinfeld shtukas and motives",
+    "body": "Moduli of shtukas: the function-field motives whose cohomology realizes the correspondence. Register territory: OBJECTS_18 and OBJECTS_22 shtuka files.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "lfun": {
+   "x": 620,
+   "y": 135,
+   "rx": 130,
+   "ry": 42,
+   "shape": "rect",
+   "name": "L-functions over 𝔽_q",
+   "fill": "#161e2e",
+   "stroke": "#7aa2ff",
+   "card": {
+    "kind": "invariant receptacle",
+    "title": "L-functions over function fields",
+    "body": "Rational functions in q⁻ˢ by Grothendieck’s cohomological expression; the Riemann hypothesis here is a theorem (Weil conjectures; Deligne 1974).",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "gln",
+   "from": "auto",
+   "to": "gal",
+   "p0": [
+    345,
+    495
+   ],
+   "c": [
+    430,
+    600
+   ],
+   "p1": [
+    468,
+    645
+   ],
+   "label": "Langlands for GL(n)",
+   "dashed": false,
+   "both": true,
+   "scope": true,
+   "card": {
+    "title": "Langlands correspondence for GL(n)",
+    "dir": "Automorphic ↔ Galois",
+    "status": "Theorem (scope: GL(n)).",
+    "body": "GL(2): Drinfeld. GL(n): L. Lafforgue 2002, via the cohomology of shtuka moduli."
+   }
+  },
+  {
+   "id": "excursion",
+   "from": "auto",
+   "to": "gal",
+   "p0": [
+    390,
+    480
+   ],
+   "c": [
+    520,
+    560
+   ],
+   "p1": [
+    545,
+    620
+   ],
+   "label": "excursion operators",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "excursion operators",
+    "dir": "Automorphic → Galois (general G)",
+    "status": "Theorem (one direction).",
+    "body": "V. Lafforgue 2018: parameters for all reductive G via excursion operators. The converse direction for general G (full Arthur-style description) remains open, hence no reverse arrow."
+   }
+  },
+  {
+   "id": "shtukacoh",
+   "from": "shtuka",
+   "to": "gal",
+   "p0": [
+    945,
+    495
+   ],
+   "c": [
+    870,
+    640
+   ],
+   "p1": [
+    778,
+    665
+   ],
+   "label": "shtuka cohomology",
+   "dashed": false,
+   "card": {
+    "title": "shtuka cohomology",
+    "dir": "Shtukas → Galois",
+    "status": "Established.",
+    "body": "Galois representations realized in the ℓ-adic cohomology of moduli of shtukas with legs."
+   }
+  },
+  {
+   "id": "grothL",
+   "from": "shtuka",
+   "to": "lfun",
+   "p0": [
+    955,
+    360
+   ],
+   "c": [
+    930,
+    165
+   ],
+   "p1": [
+    752,
+    140
+   ],
+   "label": "Grothendieck L-functions",
+   "dashed": false,
+   "card": {
+    "title": "cohomological L-functions",
+    "dir": "Shtukas → L-functions",
+    "status": "Established.",
+    "body": "Rationality by the Grothendieck–Lefschetz trace formula; purity and the function-field Riemann hypothesis by Deligne."
+   }
+  },
+  {
+   "id": "stdL",
+   "from": "auto",
+   "to": "lfun",
+   "p0": [
+    330,
+    355
+   ],
+   "c": [
+    340,
+    170
+   ],
+   "p1": [
+    488,
+    150
+   ],
+   "label": "standard L-functions",
+   "dashed": false,
+   "card": {
+    "title": "standard L-functions",
+    "dir": "Automorphic → L-functions",
+    "status": "Established.",
+    "body": "Godement–Jacquet over function fields."
+   }
+  }
+ ],
+ "identities": {}
+}

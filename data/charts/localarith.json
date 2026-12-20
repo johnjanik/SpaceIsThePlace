@@ -1,0 +1,208 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "localarith",
+ "name": "Local arithmetic (p-adic)",
+ "note": "Local Langlands is a theorem for GL(n); Fargues–Scholze geometrize the whole correspondence on the Fargues–Fontaine curve. Register links: Z19, Z20.",
+ "worlds": {
+  "smooth": {
+   "x": 250,
+   "y": 430,
+   "rx": 165,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Smooth representations of G(ℚ_p)",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Smooth representations",
+    "body": "Smooth admissible representations of p-adic groups: the local automorphic world.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "wd": {
+   "x": 620,
+   "y": 665,
+   "rx": 175,
+   "ry": 72,
+   "shape": "ellipse",
+   "name": "Weil–Deligne representations",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Weil–Deligne representations",
+    "body": "Representations of the Weil group with monodromy operator: the local Galois side.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "ff": {
+   "x": 1000,
+   "y": 430,
+   "rx": 160,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Fargues–Fontaine geometry",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Fargues–Fontaine geometry",
+    "body": "Bun_G on the Fargues–Fontaine curve; one-leg local shtukas. Register: the bundle stack Z19 and the one-leg shtuka Z20, kept separate from Bun_G on an ordinary curve per LESSONS_LEARNED.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "eps": {
+   "x": 620,
+   "y": 135,
+   "rx": 120,
+   "ry": 42,
+   "shape": "rect",
+   "name": "Local factors (L, ε)",
+   "fill": "#161e2e",
+   "stroke": "#7aa2ff",
+   "card": {
+    "kind": "invariant receptacle",
+    "title": "Local factors",
+    "body": "Local L- and ε-factors. Register: M09 is the GL₁ example, including the inertia subtlety at the ramified prime.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "llc",
+   "from": "smooth",
+   "to": "wd",
+   "p0": [
+    345,
+    495
+   ],
+   "c": [
+    430,
+    600
+   ],
+   "p1": [
+    468,
+    645
+   ],
+   "label": "local Langlands (GL(n))",
+   "dashed": false,
+   "both": true,
+   "scope": true,
+   "card": {
+    "title": "local Langlands for GL(n)",
+    "dir": "Smooth representations ↔ Weil–Deligne",
+    "status": "Theorem (scope: GL(n)).",
+    "body": "Harris–Taylor 2001; Henniart. Characterized by local factors of pairs."
+   }
+  },
+  {
+   "id": "fsparam",
+   "from": "smooth",
+   "to": "wd",
+   "p0": [
+    390,
+    480
+   ],
+   "c": [
+    520,
+    560
+   ],
+   "p1": [
+    548,
+    622
+   ],
+   "label": "Fargues–Scholze parameters",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Fargues–Scholze parameters",
+    "dir": "Smooth representations → Weil–Deligne (general G)",
+    "status": "Established construction; full correspondence open.",
+    "body": "Semisimplified parameters for all G via geometrization (2021). The full categorical local Langlands remains partly conjectural."
+   }
+  },
+  {
+   "id": "geomize",
+   "from": "ff",
+   "to": "smooth",
+   "p0": [
+    850,
+    460
+   ],
+   "c": [
+    600,
+    460
+   ],
+   "p1": [
+    415,
+    445
+   ],
+   "label": "geometrization",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "geometrization",
+    "dir": "Fargues–Fontaine geometry → Smooth representations",
+    "status": "Established framework.",
+    "body": "Smooth representations realized in sheaves on Bun_G of the Fargues–Fontaine curve. The route view’s final comparison opens the one-leg shtuka Z20 from this world."
+   }
+  },
+  {
+   "id": "wdeps",
+   "from": "wd",
+   "to": "eps",
+   "p0": [
+    600,
+    595
+   ],
+   "c": [
+    560,
+    370
+   ],
+   "p1": [
+    590,
+    178
+   ],
+   "label": "ε-factors",
+   "dashed": false,
+   "card": {
+    "title": "local ε-factors",
+    "dir": "Weil–Deligne → Local factors",
+    "status": "Established.",
+    "body": "Deligne–Langlands local constants."
+   }
+  },
+  {
+   "id": "smeps",
+   "from": "smooth",
+   "to": "eps",
+   "p0": [
+    330,
+    355
+   ],
+   "c": [
+    340,
+    170
+   ],
+   "p1": [
+    498,
+    148
+   ],
+   "label": "local factors",
+   "dashed": false,
+   "card": {
+    "title": "local factors of representations",
+    "dir": "Smooth representations → Local factors",
+    "status": "Established for GL(n).",
+    "body": "Jacquet–Piatetski-Shapiro–Shalika theory of local factors."
+   }
+  }
+ ],
+ "identities": {}
+}

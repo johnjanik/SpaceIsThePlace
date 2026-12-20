@@ -1,0 +1,15 @@
+{
+ "schemaVersion": "0.1.0",
+ "order": [
+  "global",
+  "abelian",
+  "funcfield",
+  "localarith",
+  "localgeom",
+  "globalgeom",
+  "analytic",
+  "quantum",
+  "physical",
+  "absolute"
+ ]
+}

@@ -215,85 +215,44 @@ function purity(F,i){let m=0;for(let j=0;j<N;j++)m=Math.max(m,Math.abs(F[j][i]))
 function legibility(F){let s=0;for(let i=0;i<N;i++)s+=purity(F,i);return s/N;}
 function visibility(F,i){return Math.hypot(F[0][i],F[1][i],F[2][i]);}
 function matPowP(k){k=mod5(k);let M=idM();for(let i=0;i<k;i++)M=mul(M,Pmat);return M;}
-/* ---------- fixture data (docs/LANES.md section 5, draft) ---------- */
-const AXES=[
-  {name:'1 Structure',    short:'S', color:'#5b8dd9'},
-  {name:'2 Symmetry',     short:'Sy',color:'#ee6677'},
-  {name:'3 Dimension',    short:'D', color:'#53c47a'},
-  {name:'4 Classification',short:'C',color:'#ccbb44'},
-  {name:'5 Realization',  short:'R', color:'#c06bd4'}];
-/* v: display-normalized coordinates (S/2, Sy/14, D/14, C/1, R/5); park: reason string or null */
-const FIX=[
- {id:'F01',name:'F01 · finite set, n = 3 (FOUNDATIONS)',v:[0,0,0,0,0.4],park:[null,null,null,null,null],
-  info:[['S','0 · LN-S01 forgetful depth (base kind)','expected'],
-        ['Sy','0 · LN-SY01; order 6 (LN-SY02: n!)','theorem'],
-        ['D','0 · LN-D06 covering (kind default)','theorem'],
-        ['C','0, rigid · LN-C01; classified by cardinality (LN-C03)','theorem'],
-        ['R','2 recorded · LN-R01 (F02 duality, F03 points)','derived, provisional']]},
- {id:'C01',name:'C01 · Cantor space (FOUNDATIONS)',v:[0.5,0,0,0,0.2],park:[null,null,null,null,null],
-  info:[['S','1 expected · LN-S01 (Top\u2192Set)','expected'],
-        ['Sy','0 · LN-SY01 (basis of open subgroups); \u221E (LN-SY02)','theorem'],
-        ['D','0 · LN-D06; sibling C02 carries log2/log3 (LN-D07)','theorem'],
-        ['C','0, rigid · LN-C01; classified, Brouwer (LN-C03)','theorem'],
-        ['R','1 recorded · LN-R01 (C02)','derived, provisional']]},
- {id:'R04',name:'R04 · irrational rotation algebra (FOUNDATIONS)',v:[0,0.1429,0.1429,1,0.2],
-  park:['derive at release',null,null,null,null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','\u22652 · LN-SY01, canonical torus action','theorem, bound'],
-        ['D','2 · LN-D08 spectral (Connes)','theorem'],
-        ['C','1 · LN-C01 (\u03B8 up to \u00B1\u03B8; Rieffel, Pimsner\u2013Voiculescu)','theorem'],
-        ['R','1 recorded · LN-R01 (R02); contrast R01 coarse collapse','derived, provisional']]},
- {id:'B03',name:'B03 · BGL\u2082 (DIMENSIONS)',v:[0,0.2857,-0.2857,0,0.4],
-  park:['derive at release',null,null,'N/A-as-classifier',null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','4 · LN-SY01, inertia = GL\u2082','theorem'],
-        ['D','\u22124 · LN-D05 stack','theorem'],
-        ['C','parked: N/A-as-classifier (represents rank-2 bundles)','rule'],
-        ['R','2 recorded · LN-R01 (B01, B02 variants)','derived, provisional']]},
- {id:'B04',name:'B04 · Bun_GL\u2082, genus 2 (DIMENSIONS)',v:[0,0.0714,0.2857,0,0.2],
-  park:['derive at release',null,null,'N/A-as-classifier',null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','1 at stable points · LN-SY01 (scalar \uD835\uDD3E\u2098)','theorem, draft'],
-        ['D','4 · LN-D05 (4(g\u22121), g = 2)','theorem'],
-        ['C','parked: N/A-as-classifier','rule'],
-        ['R','1 recorded · LN-R01 (mapping stack to B03)','derived, provisional']]},
- {id:'E01',name:'E01 · elliptic curve E/\u211A (DIMENSIONS)',v:[1,0,0.0714,1,0.6],park:[null,null,null,null,null],
-  info:[['S','2 expected · LN-S01 (scheme\u2192Top\u2192Set)','expected'],
-        ['Sy','0 · LN-SY01; 2 (SY02, j\u22600,1728); 4 non-CM (SY03, Serre)','theorem'],
-        ['D','1 · LN-D03 Krull; real parked, see E02','theorem'],
-        ['C','1 · LN-C01 (M\u2081,\u2081 = E04)','theorem'],
-        ['R','3 recorded · LN-R01 (E02, E05, E06)','derived, provisional']]},
- {id:'H01',name:'H01 · compact G\u2082 (DIMENSIONS)',v:[0,1,1,0,0.2],
-  park:['derive at release',null,null,null,null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','14 · LN-SY01 (Aut = adjoint G\u2082, outer trivial)','theorem'],
-        ['D','14 · LN-D01','theorem'],
-        ['C','0, rigid · LN-C01; classified, Killing\u2013Cartan (LN-C03)','theorem'],
-        ['R','1 recorded · LN-R01 (representation on \u211D\u2077)','derived, provisional']]},
- {id:'H02',name:'H02 · compact G\u2082-manifold (DIMENSIONS)',v:[0,0,0.5,0,0],
-  park:['derive at release',null,null,'instance-dependent: b\u00B3(M), Joyce','pending registry'],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','0 · LN-SY01 (no Killing fields, Joyce); holonomy 14 (LN-SY04)','theorem'],
-        ['D','7 · LN-D01','theorem'],
-        ['C','parked: instance-dependent, b\u00B3(M) (Joyce moduli theorem)','theorem, symbolic'],
-        ['R','parked: pending registry','derived']]},
- {id:'M04',name:'M04 · quadratic sign motive (ARITHMETIC)',v:[0,0,0,0,1],
-  park:['derive at release',null,null,null,null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','0 · LN-SY01; 2 (SY02: C\u2082); 0 (SY03: finite image)','theorem'],
-        ['D','0 · LN-D03 of source; rank 1 labelled','theorem'],
-        ['C','0, rigid · LN-C01; classified, rational C\u2082 reps (LN-C03)','theorem'],
-        ['R','5 recorded · LN-R01 (M05, M06, M07, M08/M09, A10); LN-R02 = 4 on Artin subcategory','derived, provisional']]},
- {id:'A05',name:'A05 · ad\u00E8le class space (ARITHMETIC)',v:[0,0.0714,0,0,0.4],altR:0.8,
-  park:['derive at release',null,'undefined: non-Hausdorff quotient; periods log p labelled at A09','unknown (crown)',null],
-  info:[['S','parked: derive at release (LN-S01)','derived'],
-        ['Sy','1 · LN-SY01 (id\u00E8le-class scaling, A04 \u2245 \u211D\u208A \u00D7 compact)','theorem, draft'],
-        ['D','parked: undefined on the non-Hausdorff quotient; log p at A09','state'],
-        ['C','parked: unknown (crown; distinct from N/A)','state'],
-        ['R','2 established · dashed +2 conjectural (A12 motivic, Gaussian)','derived, provisional']]}
-];
+/* ---------- fixture data: loaded from data/ (schema 0.1.0) ---------- */
+let AXES=[],FIX=[],PRIN=[];
 const PANELS=['Ontology','Principles','Realizations','Relations'];
 const PARK_THRESHOLD=0.30;
+async function fetchData(p){
+  for(const b of ['data/','../data/']){
+    try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
+  }
+  throw new Error('cannot load '+p);
+}
+async function loadData(){
+  const [prin,recs,view]=await Promise.all([
+    fetchData('entities/principles.json'),
+    fetchData('entities/records.json'),
+    fetchData('views/wheel.json')]);
+  PRIN=prin.principles.slice().sort((a,b)=>a.cycleOrder-b.cycleOrder);
+  AXES=PRIN.map(p=>({name:p.cycleOrder+' '+p.name,color:p.color}));
+  const byId={};for(const r of recs.records)byId[r.id]=r;
+  FIX=view.records.map(id=>{
+    const r=byId[id];
+    const v=[],park=[],info=[];let altR;
+    for(const p of PRIN){
+      let lane=view.principleLanes[p.id];
+      if(lane==='defaultDimLane')lane=r.defaultDimLane;
+      const m=lane?(r.measurements||{})[lane]:undefined;
+      const pk=(r.principleParks||{})[p.id]||null;
+      park.push(pk);
+      v.push((pk||m===undefined)?0:m/p.displayDivisor);
+      const pi=(r.principles||{})[p.id]||{text:'',rank:''};
+      info.push([p.id,pi.text,pi.rank]);
+      if(p.id==='R'&&r.conjectural&&lane&&r.conjectural[lane]!==undefined)altR=r.conjectural[lane]/p.displayDivisor;
+    }
+    const o={id,name:(r.label||r.id)+' \u00B7 '+r.name,v,park,info};
+    if(altR!==undefined)o.altR=altR;
+    return o;
+  });
+}
+
 /* ---------- state ---------- */
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const st={theta:0,mode:'logp',stagger:false,snap:true,conj:false,sel:null,yaw:-0.62,pitch:0.34,dist:4.3};
@@ -461,21 +420,23 @@ function drawDial(){
   ctx.textAlign='left';
   ctx.restore();
 }
-/* ---------- HUD (DOM) ---------- */
+/* ---------- HUD (DOM), built after data load ---------- */
 const barsEl=document.getElementById('bars');
 const barFills=[],barVals=[];
-for(let i=0;i<N;i++){
-  const row=document.createElement('div');row.className='bar';
-  const nm=document.createElement('span');nm.textContent=AXES[i].name;nm.style.color=AXES[i].color;
-  const tr=document.createElement('div');tr.className='track';
-  const fl=document.createElement('div');fl.className='fill';fl.style.background=AXES[i].color;tr.appendChild(fl);
-  const vl=document.createElement('span');vl.className='val';
-  row.append(nm,tr,vl);barsEl.appendChild(row);
-  barFills.push(fl);barVals.push(vl);
-}
 const hm=document.getElementById('hm');
 const hmCells=[];
-{
+function buildHud(){
+  barsEl.innerHTML='';barFills.length=0;barVals.length=0;
+  for(let i=0;i<N;i++){
+    const row=document.createElement('div');row.className='bar';
+    const nm=document.createElement('span');nm.textContent=AXES[i].name;nm.style.color=AXES[i].color;
+    const tr=document.createElement('div');tr.className='track';
+    const fl=document.createElement('div');fl.className='fill';fl.style.background=AXES[i].color;tr.appendChild(fl);
+    const vl=document.createElement('span');vl.className='val';
+    row.append(nm,tr,vl);barsEl.appendChild(row);
+    barFills.push(fl);barVals.push(vl);
+  }
+  hm.innerHTML='';hmCells.length=0;
   const head=document.createElement('tr');
   head.appendChild(document.createElement('th'));
   for(let j=0;j<N;j++){const th=document.createElement('th');th.textContent='\u25CF';th.style.color=AXES[j].color;head.appendChild(th);}
@@ -737,12 +698,14 @@ window.DEMO={
 };
 /* ---------- boot ---------- */
 function init(){
+  buildHud();
   syncControls();
   renderInspector();
   resize();
   requestAnimationFrame(tick);
 }
-if(hot&&hot.ready)hot.ready(boot);else boot(null);
+loadData().then(()=>{if(hot&&hot.ready)hot.ready(boot);else boot(null);})
+ .catch(err=>{readoutEl.textContent='Data failed to load: '+err.message+' · serve from the repository root or open the artifact';});
 </script>
 </body>
 </html>

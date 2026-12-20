@@ -1,0 +1,78 @@
+{
+ "schemaVersion": "0.1.0",
+ "source": "docs/DATA_STRUCTURE.md",
+ "notions": [
+  {
+   "id": "SN01",
+   "name": "Identity of record",
+   "domain": "all",
+   "status": "draft"
+  },
+  {
+   "id": "SN02",
+   "name": "Isomorphism in the declared world",
+   "domain": "per world",
+   "status": "draft"
+  },
+  {
+   "id": "SN03",
+   "name": "Homeomorphism",
+   "domain": "topological",
+   "status": "draft"
+  },
+  {
+   "id": "SN04",
+   "name": "Diffeomorphism",
+   "domain": "smooth",
+   "status": "draft"
+  },
+  {
+   "id": "SN05",
+   "name": "Isometry",
+   "domain": "metric",
+   "status": "draft"
+  },
+  {
+   "id": "SN06",
+   "name": "Homotopy equivalence",
+   "domain": "topological",
+   "status": "draft"
+  },
+  {
+   "id": "SN07",
+   "name": "n-truncated equivalence",
+   "domain": "homotopical, per n",
+   "status": "draft"
+  },
+  {
+   "id": "SN08",
+   "name": "Morita equivalence",
+   "domain": "algebras, categories",
+   "status": "draft"
+  },
+  {
+   "id": "SN09",
+   "name": "Derived equivalence",
+   "domain": "schemes, algebras",
+   "status": "draft"
+  },
+  {
+   "id": "SN10",
+   "name": "Birational equivalence",
+   "domain": "varieties",
+   "status": "draft"
+  },
+  {
+   "id": "SN11",
+   "name": "Isogeny",
+   "domain": "abelian varieties",
+   "status": "draft"
+  },
+  {
+   "id": "SN12",
+   "name": "Image-indistinguishability under a realization edge",
+   "domain": "parameterized",
+   "status": "draft"
+  }
+ ]
+}

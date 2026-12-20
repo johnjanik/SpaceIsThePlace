@@ -1,0 +1,48 @@
+{
+ "schemaVersion": "0.1.0",
+ "note": "UI lanes for the scaffold; ln is the LANES.md lane id; kinddef resolves each record’s defaultDimLane.",
+ "lanes": [
+  {
+   "id": "kinddef",
+   "ln": null,
+   "name": "Kind defaults (scaffold default)",
+   "note": "Each record is placed by the default lane of its kind, per the LANES.md table: manifolds by real dimension, schemes by Krull, stacks by stack dimension, metric records by Hausdorff, operator records by spectral."
+  },
+  {
+   "id": "real",
+   "ln": "LN-D01",
+   "name": "Real geometric · LN-D01/D06",
+   "note": "Real and covering dimension. Records without a real value park in the gutter with the reason."
+  },
+  {
+   "id": "complex",
+   "ln": "LN-D02",
+   "name": "Complex · LN-D02",
+   "note": "Complex analytic dimension; halves the real value on smooth complex points (identification LN-I02)."
+  },
+  {
+   "id": "krull",
+   "ln": "LN-D03",
+   "name": "Krull · LN-D03",
+   "note": "Ring-theoretic dimension of schemes and their bases."
+  },
+  {
+   "id": "stack",
+   "ln": "LN-D05",
+   "name": "Stack · LN-D05",
+   "note": "Stack dimension; negative values are honest (automorphisms subtract)."
+  },
+  {
+   "id": "haus",
+   "ln": "LN-D07",
+   "name": "Hausdorff · LN-D07",
+   "note": "Metric-dependent; survives isometry, not homeomorphism (see DATA_STRUCTURE.md invariance)."
+  },
+  {
+   "id": "spec",
+   "ln": "LN-D08",
+   "name": "Spectral · LN-D08",
+   "note": "Metric dimension of spectral triples; agrees with real dimension on commutative spin manifolds (LN-I05)."
+  }
+ ]
+}

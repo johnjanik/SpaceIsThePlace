@@ -130,3 +130,19 @@ if fails:
         print(" -", m)
     sys.exit(1)
 print("OK: data validates against schema 0.1.0")
+
+# bundle freshness
+bundle_path = DATA / "bundle.js"
+if bundle_path.exists():
+    txt = bundle_path.read_text(encoding="utf-8")
+    payload = txt[txt.index("window.ATLAS_DATA=") + len("window.ATLAS_DATA="):].rstrip().rstrip(";")
+    bundled = json.loads(payload)
+    fresh = {}
+    for p in sorted(DATA.rglob("*.json")):
+        fresh[p.relative_to(DATA).as_posix()] = json.load(open(p, encoding="utf-8"))
+    if bundled != fresh:
+        print("FAIL: data/bundle.js is stale; run scripts/build_bundle.py")
+        sys.exit(1)
+    print("OK: bundle.js matches data/*.json")
+else:
+    print("note: no data/bundle.js (offline fallback absent)")

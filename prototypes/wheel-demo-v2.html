@@ -68,6 +68,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 #hm tr:nth-child(3) td{border-bottom:2px solid #55637d}
 .help{font-size:12px;color:var(--muted);line-height:1.55}
 .formula{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);line-height:1.6;word-break:break-word}
+body.embed header,body.embed #side{display:none}
 </style>
 </head>
 <body>
@@ -148,6 +149,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
   </div>
 </div>
 
+<script src="data/bundle.js"></script>
+<script src="../data/bundle.js"></script>
 <script>
 'use strict';
 /* ---------- 5x5 matrix helpers ---------- */
@@ -223,6 +226,7 @@ async function fetchData(p){
   for(const b of ['data/','../data/']){
     try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
   }
+  if(self.ATLAS_DATA&&self.ATLAS_DATA[p])return JSON.parse(JSON.stringify(self.ATLAS_DATA[p]));
   throw new Error('cannot load '+p);
 }
 async function loadData(){
@@ -231,7 +235,7 @@ async function loadData(){
     fetchData('entities/records.json'),
     fetchData('views/wheel.json')]);
   PRIN=prin.principles.slice().sort((a,b)=>a.cycleOrder-b.cycleOrder);
-  AXES=PRIN.map(p=>({name:p.cycleOrder+' '+p.name,color:p.color}));
+  AXES=PRIN.map(p=>({name:p.cycleOrder+' '+p.name,short:p.id,color:p.color}));
   const byId={};for(const r of recs.records)byId[r.id]=r;
   FIX=view.records.map(id=>{
     const r=byId[id];
@@ -476,7 +480,7 @@ function updateShelf(F){
   for(const p of parked){
     const chip=document.createElement('button');chip.className='chip';chip.type='button';
     chip.innerHTML='<b>'+p.rec.id+'</b> · '+AXES[p.pa].short+': '+p.rec.park[p.pa];
-    chip.addEventListener('click',()=>{st.sel=p.rec.id;renderInspector();});
+    chip.addEventListener('click',()=>{st.sel=p.rec.id;renderInspector();emitSel(p.rec.id);});
     shelfEl.appendChild(chip);
   }
 }
@@ -578,7 +582,7 @@ function endDrag(e){
     const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
     let best=null,bd=16;
     for(const p of ptsDrawn){const d=Math.hypot(p.x-px,p.y-py);if(d<bd){bd=d;best=p.id;}}
-    st.sel=best;renderInspector();
+    st.sel=best;renderInspector();emitSel(best);
   }
   if(drag&&drag.kind==='dial'&&st.snap&&hasDetents()){
     const nd=Math.round(st.theta);
@@ -696,8 +700,23 @@ window.DEMO={
   set(p){Object.assign(st,p);syncControls();renderInspector();},
   get state(){return Object.assign({},st);}
 };
+/* ---------- cockpit bus ---------- */
+let busApplying=false;
+function emitSel(id){if(!busApplying&&id&&window.parent!==window)parent.postMessage({atlas:1,sel:id},'*');}
+addEventListener('message',e=>{
+  const d=e.data;if(!d||!d.atlas)return;
+  busApplying=true;
+  try{
+    if(d.cmd&&window.DEMO)DEMO.set(d.cmd);
+    if(d.sel!==undefined)applyBusSel(d.sel);
+  }finally{busApplying=false;}
+});
+function applyBusSel(id){
+  st.sel=FIX.some(f=>f.id===id)?id:null;renderInspector();
+}
 /* ---------- boot ---------- */
 function init(){
+  if(location.hash.indexOf('#embed')===0)document.body.classList.add('embed');
   buildHud();
   syncControls();
   renderInspector();

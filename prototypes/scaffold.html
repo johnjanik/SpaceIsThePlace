@@ -49,6 +49,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .legend{font-size:12px;color:var(--muted);line-height:1.8}
 .legend .sw{display:inline-block;width:30px;text-align:center;font-family:var(--font-mono);color:var(--ink)}
 .help{font-size:12px;color:var(--muted);line-height:1.55}
+body.embed header,body.embed #side{display:none}
 </style>
 </head>
 <body>
@@ -101,6 +102,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
   </div>
 </div>
 
+<script src="data/bundle.js"></script>
+<script src="../data/bundle.js"></script>
 <script>
 'use strict';
 /* =============== data: loaded from data/ (schema 0.1.0) =============== */
@@ -110,6 +113,7 @@ async function fetchData(p){
   for(const b of ['data/','../data/']){
     try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
   }
+  if(self.ATLAS_DATA&&self.ATLAS_DATA[p])return JSON.parse(JSON.stringify(self.ATLAS_DATA[p]));
   throw new Error('cannot load '+p);
 }
 async function loadData(){
@@ -446,6 +450,7 @@ cv.addEventListener('pointerup',e=>{
     const r=cv.getBoundingClientRect();
     st.sel=hitTest(e.clientX-r.left,e.clientY-r.top);
     renderInspector();
+    if(st.sel&&st.sel.indexOf('rec:')===0)emitSel(st.sel.slice(4));
   }
   drag=null;cv.style.cursor='grab';});
 cv.addEventListener('pointercancel',()=>{drag=null;cv.style.cursor='grab';});
@@ -487,8 +492,23 @@ function runChecks(){
 window.DEMO={runChecks,hitTest,
   set(p){Object.assign(st,p);syncControls();renderInspector();},
   get state(){return JSON.parse(JSON.stringify(st));}};
+/* ---------- cockpit bus ---------- */
+let busApplying=false;
+function emitSel(id){if(!busApplying&&id&&window.parent!==window)parent.postMessage({atlas:1,sel:id},'*');}
+addEventListener('message',e=>{
+  const d=e.data;if(!d||!d.atlas)return;
+  busApplying=true;
+  try{
+    if(d.cmd&&window.DEMO)DEMO.set(d.cmd);
+    if(d.sel!==undefined)applyBusSel(d.sel);
+  }finally{busApplying=false;}
+});
+function applyBusSel(id){
+  const ex=RECS.concat(PARKED).some(r=>r.id===id);
+  st.sel=ex?'rec:'+id:null;renderInspector();
+}
 /* =============== boot =============== */
-function init(){buildLaneSelect();syncControls();renderInspector();resize();requestAnimationFrame(draw);}
+function init(){if(location.hash.indexOf('#embed')===0)document.body.classList.add('embed');buildLaneSelect();syncControls();renderInspector();resize();requestAnimationFrame(draw);}
 loadData().then(()=>{if(hot&&hot.ready)hot.ready(boot);else boot(null);})
  .catch(err=>{inspEl.textContent='Data failed to load: '+err.message+' · serve from the repository root or open the artifact';});
 </script>

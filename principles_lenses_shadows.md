@@ -40,9 +40,9 @@ For an elliptic curve \(E/\mathbb Q\), consider \(M=h^1(E)\).
 | **Classification** | Hodge structures³ | Filtered spaces | Representation category | Isocrystals with additional data |
 | **Realization** | Complex periods | Differential forms | Arithmetic representations | \(p\)-adic comparison |
 
-At a prime of good reduction.  
-The filtration requires the appropriate comparison with de Rham cohomology.  
-When the Betti realization is enriched with Hodge structure.
+¹At a prime of good reduction.  
+²The filtration requires the appropriate comparison with de Rham cohomology.  
+³When the Betti realization is enriched with Hodge structure.
 
 NOTE: **each column is a shadow, while each row is a principle**.
 

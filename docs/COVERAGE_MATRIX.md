@@ -4,15 +4,26 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 773 rows linked to draft records, 22 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 795 rows linked to draft records, 0 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Q09 adds 11 records and 30 assignments. Q10 adds 14 records and 39 assignments. Q11 adds 12 records and 36 assignments. Together these are 736 records with 1674 assignments across 508 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Q09 adds 11 records and 30 assignments. Q10 adds 14 records and 39 assignments. Q11 adds 12 records and 36 assignments. Direct supplemental reviews add 22 records and 48 assignments. Together these are 758 records with 1722 assignments across 522 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
-Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
+## Supplemental review index
+
+The first pass covers all 795 manuscript mentions. One record can address several mentions, and a compound mention can require several records. Keep aliases visible until canonical identities have been checked.
+
+| Supplement | Direct reviews | Focus |
+|---|---:|---|
+| [X05 · Relations](SUPPLEMENTAL_05_RELATIONS.md) | 11 | Edge meanings, directions and universal properties |
+| [X06 · Langlands diagram](SUPPLEMENTAL_06_AUTOMORPHIC.md) | 3 | Construction, converse and residual congruence for Δ |
+| [X08 · Dimension and examples](SUPPLEMENTAL_08_TOPOLOGY.md) | 5 | Classifying spaces, stable periodicity and real division algebras |
+| [X10 · Arithmetic claims](SUPPLEMENTAL_10_CONJECTURES.md) | 3 | Artin holomorphy, abc and Dedekind zeta RH, all unverified here |
+
+### Review key
 
 | Mark | Meaning |
 |---|---|
@@ -984,7 +995,7 @@ Finalized: 0 / 4.
 
 All six source components have dedicated reviews. Evidence labels apply to the stated comparison. The common absolute geometry remains conjectural. In particular, keep the arithmetic return direction in [AC04](CLASSIFIERS_11_BASE.md#ac04) with the character test. The [finite Artin comparison](CLASSIFIERS_11_COEFFICIENTS.md) detects equivariance at an inert prime but loses it at a split prime.
 
-Run `python3 scripts/check_absolute_candidate.py` for six finite checks and `python3 scripts/check_coverage.py` for the register audit. Neither command verifies a global localization or descent theorem. All 152 Q01–Q11 source rows have draft links. The remaining intake rows are supplemental X entries.
+Run `python3 scripts/check_absolute_candidate.py` for six finite checks and `python3 scripts/check_coverage.py` for the register audit. Neither command verifies a global localization or descent theorem. All 152 Q01–Q11 source rows have draft links. All 264 supplemental X rows also have draft links.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
@@ -1060,15 +1071,15 @@ Finalized: 0 / 9.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| X05-001 | membership | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-002 | instance-of | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-003 | inclusion | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-004 | forgetful functor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-001 | membership | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX01](SUPPLEMENTAL_05_RELATIONS.md#sx01) 03E20 | Not assessed |
+| X05-002 | instance-of | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX02](SUPPLEMENTAL_05_RELATIONS.md#sx02) 18A05 18B05 | Not assessed |
+| X05-003 | inclusion | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX03](SUPPLEMENTAL_05_RELATIONS.md#sx03) 03E20 18A20 | Not assessed |
+| X05-004 | forgetful functor | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX04](SUPPLEMENTAL_05_RELATIONS.md#sx04) 18A22 18B05 | Not assessed |
 | X05-005 | fully faithful embedding | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC09](OBJECTS_16_CONDENSED.md#dc09) 46M15 46M18 | Not assessed |
 | X05-006 | equivalence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST01](OBJECTS_15_GROUPOIDS.md#st01) 18B40 55U10 | Not assessed |
-| X05-007 | anti-equivalence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-008 | isomorphism | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X05-009 | duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-007 | anti-equivalence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX05](SUPPLEMENTAL_05_RELATIONS.md#sx05) 18A22 46L05 | Not assessed |
+| X05-008 | isomorphism | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX06](SUPPLEMENTAL_05_RELATIONS.md#sx06) 18A20 | Not assessed |
+| X05-009 | duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX07](SUPPLEMENTAL_05_RELATIONS.md#sx07) 18M10 15A03 | Not assessed |
 | X05-010 | realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG16](OBJECTS_14_LOG.md#dg16) 14A21 14F25 | Not assessed |
 | X05-011 | base change | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG10](OBJECTS_14_ABSOLUTE.md#dg10) 14A23 16Y60 · [DG11](OBJECTS_14_ABSOLUTE.md#dg11) 14A23 14M25 · [DC14](OBJECTS_16_OPERATIONS.md#dc14) 14F08 18D15 18A40 | Not assessed |
 | X05-012 | correspondence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC13](OBJECTS_16_OPERATIONS.md#dc13) 18N65 18M05 14F08 · [AM14](OBJECTS_18_HECKE.md#am14) 11F32 14K02 · [AM11](OBJECTS_18_SHIMURA.md#am11) 14G35 22E55 | Not assessed |
@@ -1078,17 +1089,17 @@ Finalized: 0 / 9.
 | X05-016 | limit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC15](OBJECTS_16_CONDENSED.md#dc15) 18F20 46M15 · [DY21](OBJECTS_21_LIMITS.md#dy21) 18A30 18A35 · [DY09](OBJECTS_21_MANIFOLDS.md#dy09) 46A04 46E10 58B10 · [DY04](OBJECTS_21_SYSTEMS.md#dy04) 22C05 22D35 54F15 · [DY05](OBJECTS_21_SYSTEMS.md#dy05) 37B10 37B40 | Not assessed |
 | X05-017 | colimit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DY15](OBJECTS_21_LIMITS.md#dy15) 18A30 18C35 | Not assessed |
 | X05-018 | degeneration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG07](OBJECTS_14_CONES.md#dg07) 14T15 14A21 · [DG14](OBJECTS_14_LOG.md#dg14) 14D06 14A21 14B05 | Not assessed |
-| X05-019 | product | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-019 | product | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX08](SUPPLEMENTAL_05_RELATIONS.md#sx08) 18A30 18B05 | Not assessed |
 | X05-020 | pullback | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DC01](OBJECTS_16_DERIVED.md#dc01) 14A30 13D07 · [DC14](OBJECTS_16_OPERATIONS.md#dc14) 14F08 18D15 18A40 · [DY10](OBJECTS_21_MAPPINGS.md#dy10) 54C35 55R05 · [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) 55R37 57R15 55R40 | Not assessed |
-| X05-021 | pushout | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-021 | pushout | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX09](SUPPLEMENTAL_05_RELATIONS.md#sx09) 18A30 18B05 | Not assessed |
 | X05-022 | action | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST03](OBJECTS_15_GROUPOIDS.md#st03) 22A22 46L55 · [DY01](OBJECTS_21_FLOWS.md#dy01) 37C10 37C27 · [DY11](OBJECTS_21_MAPPINGS.md#dy11) 58D15 55P35 | Not assessed |
 | X05-023 | quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [R01](FOUNDATIONS.md) 54D10 37B05 · [ST07](OBJECTS_15_ALGEBRAIC.md#st07) 14L30 14D23 · [DY20](OBJECTS_21_MAPPINGS.md#dy20) 53C07 58D19 70S15 · [ZD21](CLASSIFIERS_03_MODULI.md#zd21) 14D22 14D23 | Not assessed |
 | X05-024 | fibration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DY10](OBJECTS_21_MAPPINGS.md#dy10) 54C35 55R05 · [DY18](OBJECTS_21_MAPPINGS.md#dy18) 55P35 55Q05 | Not assessed |
 | X05-025 | boundary | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [DG04](OBJECTS_14_LOG.md#dg04) 14A21 14D06 · [DG16](OBJECTS_14_LOG.md#dg16) 14A21 14F25 | Not assessed |
-| X05-026 | compactification | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-026 | compactification | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX10](SUPPLEMENTAL_05_RELATIONS.md#sx10) 54D35 54C25 | Not assessed |
 | X05-027 | naturality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [AC06](CLASSIFIERS_11_COEFFICIENTS.md#ac06) 18A25 18M25 11R37 | Not assessed |
 | X05-028 | higher coherence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST17](OBJECTS_15_TOPOI.md#st17) 18N60 18F10 · [DC13](OBJECTS_16_OPERATIONS.md#dc13) 18N65 18M05 14F08 | Not assessed |
-| X05-029 | analogy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X05-029 | analogy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX11](SUPPLEMENTAL_05_RELATIONS.md#sx11) 11M55 11F72 | Not assessed |
 | X05-030 | conjectural comparison | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [AC12](CLASSIFIERS_11_DIFFERENTIAL.md#ac12) 14A23 14C15 18M25 | Not assessed |
 
 Finalized: 0 / 30.
@@ -1101,12 +1112,12 @@ Finalized: 0 / 30.
 | X06-002 | Galois representations | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LC14](CLASSIFIERS_06_SPECTRAL.md#lc14) 11F80 14D15 | Not assessed |
 | X06-003 | automorphic world | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) 22E55 11F70 11F72 | Not assessed |
 | X06-004 | L-functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LC18](CLASSIFIERS_06_REALIZATIONS.md#lc18) 11R42 11R23 · [SC05](CLASSIFIERS_10_SCALING.md#sc05) 11M06 11M26 11M55 | Not assessed |
-| X06-005 | explicit constructions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X06-006 | converse theorems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X06-005 | explicit constructions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX12](SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) 11F11 11F66 11F30 | Not assessed |
+| X06-006 | converse theorems | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX13](SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) 11F66 11F11 | Not assessed |
 | X06-007 | Hasse–Weil L-functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) 11G05 11F11 11F80 | Not assessed |
 | X06-008 | étale cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [AC02](CLASSIFIERS_11_BASE.md#ac02) 14F30 14G45 14F20 | Not assessed |
 | X06-009 | modularity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) 11G05 11F11 11F80 | Not assessed |
-| X06-010 | congruences | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X06-010 | congruences | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX14](SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14) 11F33 11F80 | Not assessed |
 | X06-011 | Shimura varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 · [AM06](OBJECTS_18_SHIMURA.md#am06) 14G35 11G18 · [AM11](OBJECTS_18_SHIMURA.md#am11) 14G35 22E55 · [LC03](CLASSIFIERS_06_ARITHMETIC.md#lc03) 14G35 11G18 | Not assessed |
 | X06-012 | functoriality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC11](CLASSIFIERS_10_AUTOMORPHIC.md#sc11) 11F66 11F70 20G05 | Not assessed |
 | X06-013 | Tannakian formalism | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W11](OBJECTS_11_DUALITY.md#w11) 18M25 20G05 · [MA01](OBJECTS_22_MOTIVES.md#ma01) 14C15 11R32 18M25 | Not assessed |
@@ -1171,9 +1182,9 @@ Finalized: 0 / 17.
 | X08-010 | finite group BΓ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 · [ZD08](CLASSIFIERS_03_MODULI.md#zd08) 14D23 14D22 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 14D23 | Not assessed |
 | X08-011 | BSO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
 | X08-012 | BO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 | Not assessed |
-| X08-013 | BU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-014 | BSₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-015 | BSpin(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-013 | BU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX15](SUPPLEMENTAL_08_TOPOLOGY.md#sx15) 55R35 55R25 55R40 | Not assessed |
+| X08-014 | BSₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX16](SUPPLEMENTAL_08_TOPOLOGY.md#sx16) 55R35 55R15 20B30 | Not assessed |
+| X08-015 | BSpin(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX17](SUPPLEMENTAL_08_TOPOLOGY.md#sx17) 55R35 57R15 57R20 | Not assessed |
 | X08-016 | K(A,n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 · [ZD14](CLASSIFIERS_03_DEGREES.md#zd14) 55P20 18N60 | Not assessed |
 | X08-017 | H¹(E) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [E05](DIMENSIONS.md) 14F40 · [E06](DIMENSIONS.md) 14F20 11G05 · [ZD25](CLASSIFIERS_03_MODULI.md#zd25) 11G05 14F40 14G40 | Not assessed |
 | X08-018 | weighted projective line | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL04](CLASSIFIERS_04_LOW.md#fl04) 14D23 | Not assessed |
@@ -1208,9 +1219,9 @@ Finalized: 0 / 17.
 | X08-047 | Niemeier lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL17](CLASSIFIERS_04_EXCEPTIONAL.md#fl17) 11H55 | Not assessed |
 | X08-048 | Cayley projective plane | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL16](CLASSIFIERS_04_EXCEPTIONAL.md#fl16) 53C35 | Not assessed |
 | X08-049 | quaternionic projective space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 · [SG11](CLASSIFIERS_02_HOLONOMY.md#sg11) 53C26 53C29 · [FL14](CLASSIFIERS_04_PHYSICS.md#fl14) 53C35 | Not assessed |
-| X08-050 | Bott periodicity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-050 | Bott periodicity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX18](SUPPLEMENTAL_08_TOPOLOGY.md#sx18) 55R45 55N15 | Not assessed |
 | X08-051 | triality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W15](OBJECTS_11_ROOTS.md#w15) 17B22 20F55 | Not assessed |
-| X08-052 | real complex quaternion octonion division algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-052 | real complex quaternion octonion division algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19) 17A75 17A35 | Not assessed |
 | X08-053 | compact SO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
 | X08-054 | U(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 · [FL11](CLASSIFIERS_04_PHYSICS.md#fl11) 22E15 | Not assessed |
 | X08-055 | SU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) 53C10 53C29 32Q25 · [FL10](CLASSIFIERS_04_MIDDLE.md#fl10) 22E15 | Not assessed |
@@ -1325,9 +1336,9 @@ Finalized: 0 / 41.
 | X10-043 | tensor category of motivic coefficients | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA10](OBJECTS_22_ABSOLUTE.md#ma10) 14A23 14C15 18M25 · [MA24](OBJECTS_22_ABSOLUTE.md#ma24) 14C15 11R37 11S40 · [AC05](CLASSIFIERS_11_COEFFICIENTS.md#ac05) 14C15 18M25 11R11 | Not assessed |
 | X10-044 | local lattice index | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA22](OBJECTS_22_GAUSSIAN.md#ma22) 11C20 11H06 15A03 · [MA23](OBJECTS_22_GAUSSIAN.md#ma23) 14G40 11C20 94A17 · [AC08](CLASSIFIERS_11_COEFFICIENTS.md#ac08) 11R33 11C20 14G40 | Not assessed |
 | X10-045 | cotangent theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MA10](OBJECTS_22_ABSOLUTE.md#ma10) 14A23 14C15 18M25 · [MA25](OBJECTS_22_ABSOLUTE.md#ma25) 14B10 13D03 14F10 · [AC10](CLASSIFIERS_11_DIFFERENTIAL.md#ac10) 14B10 13D03 14F10 | Not assessed |
-| X10-046 | Artin holomorphy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-047 | abc | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X10-048 | Dedekind zeta RH | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X10-046 | Artin holomorphy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX20](SUPPLEMENTAL_10_CONJECTURES.md#sx20) 11R42 11R39 11R32 | Not assessed |
+| X10-047 | abc | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX21](SUPPLEMENTAL_10_CONJECTURES.md#sx21) 11J25 11D75 14G40 | Not assessed |
+| X10-048 | Dedekind zeta RH | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SX22](SUPPLEMENTAL_10_CONJECTURES.md#sx22) 11R42 11M26 | Not assessed |
 
 Finalized: 0 / 48.
 

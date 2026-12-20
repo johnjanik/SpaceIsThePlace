@@ -21,3 +21,15 @@ Real Quest Browser (passthrough `immersive-ar` session mode via `WorldOptions.xr
 ## Decision
 
 The adapter pattern stands: all XR input funnels into the same four semantic commands and the same pick dispatch as desktop, with no mathematics in the XR layer. Next S4 steps: programmatic controller tests through IWER's API, passthrough session mode behind a capability check, and spatial panels.
+
+---
+
+## Addendum 1 (20 December 2026): passthrough capability selection and the programmatic XR suite
+
+**Session mode.** Boot now probes `navigator.xr.isSessionSupported('immersive-ar')` before `World.create` and passes `xr: { sessionMode }` accordingly: passthrough (`SessionMode.ImmersiveAR`) where the device reports it (Quest 3 class), `ImmersiveVR` otherwise; the flat desktop path is unchanged (the probe simply fails closed). The scene sets no background and IWSDK's dome/environment features stay off, so passthrough has nothing to occlude it; confirming real-world blending remains a real-device acceptance item.
+
+**Programmatic XR suite (`npm run test:xr`, committed as `test/xr-emulated.mjs`).** The app gained a hash-gated harness: opened with `#xrtest`, `main.ts` lazy-imports `iwer` (now a direct devDependency; the chunk never loads otherwise), installs an emulated Quest 3 with `forceInstall: true` (headless Chromium ships a stub `navigator.xr` that would otherwise make `installRuntime` skip), and exposes `window.XRTEST.device`. New `ATLAS_APP` hooks: `xrMode`, `launchXR()` (routes through IWSDK's `world.launchXR`), `tilePos(id)`. The suite serves `dist/` itself (port 8098) and asserts nine checks: harness installed; capability selection picked `immersive-ar` under the Quest 3 profile; `launchXR` presents; a trigger press on a controller parked 0.18 m in front of record A05 (default −Z aim) selects exactly A05 through the shared pick dispatch; a squeeze-drag of 0.3 m moves the model 0.3 m (tile world positions follow); the right stick advances the lens wheel θ; `session.end()` recovers with state intact; zero page errors. All nine passed in-container, alongside the unchanged 14-check flat suite. XR interactions are now CI-testable without the dev plugin.
+
+**Quest over the LAN.** The user confirmed the app loads in the Quest Browser over plain-http LAN, which is the flat path only: WebXR needs a secure context off-localhost. The README now documents the headset path: `ATLAS_IWSDK_PLUGIN=1 npm run dev:lan` (or `vite preview --host` on a build) for the plugin's self-signed HTTPS, accepted once in the headset; IWER never injects there (localhost activation + Oculus-browser exclusion), so the real runtime serves the session.
+
+**Still open.** Real-device acceptance (passthrough blending, comfort, haptics, hand tracking, 72 Hz), spatial UIKit panels, macOS dev-plugin diagnosis.

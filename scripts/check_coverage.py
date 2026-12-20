@@ -136,6 +136,170 @@ models.update({'ZD16': 'Q03-005', 'ZD17': 'Q03-003', 'ZD18': 'Q03-006',
                'ZD19': 'Q03-006', 'ZD20': 'Q03-008', 'ZD21': 'Q03-008',
                'ZD22': 'Q03-011', 'ZD23': 'Q03-014', 'ZD24': 'Q03-012',
                'ZD25': 'Q03-003'})
+models.update({f'FL{n:02}': f'Q04-{n:03}' for n in range(1, 23)})
+# Scope reverse links to the example each row indexes.
+floor_links = {
+    'FL01': {
+        'Q03-008': '14D23',
+        'X08-008': '14D23',
+        'Q03-007': '14A30',
+        'Q03-014': '18G80',
+    },
+    'FL02': {
+        'O01-002': '54F45',
+        'O02-015': '54F45',
+        'X08-001': '54F45',
+        'O02-012': '54D10',
+        'X08-010': '14D23',
+        'O22-001': '14C15',
+        'O20-001': '46L05',
+    },
+    'FL03': {
+        'X08-028': '57K10',
+        'O11-007': '20E42',
+        'X08-003': '13C15',
+        'O19-002': '46L55',
+        'O19-004': '47L80',
+    },
+    'FL04': {
+        'O08-003': '57K20',
+        'O10-005': '14H52',
+        'O18-002': '14G35',
+        'O15-008': '14D23',
+        'X08-018': '14D23',
+        'O17-008': '14D23',
+        'O19-006': '58B34',
+        'X08-019': '58B32',
+        'O19-015': '58B32',
+        'X08-004': '13C15',
+    },
+    'FL05': {
+        'X08-020': '57K35',
+        'X08-021': '57K35',
+        'X08-022': '57K35',
+        'X08-023': '57K35',
+        'X08-024': '57K35',
+        'X08-025': '57K35',
+        'X08-026': '57K35',
+        'X08-027': '57K35',
+        'O15-011': '57K35',
+        'X08-057': '22E15',
+        'X08-028': '57K10',
+        'X08-029': '57K30',
+        'O08-006': '53D10',
+        'O15-012': '55R10',
+        'O19-011': '57R30',
+        'X08-019': '58B32',
+        'O19-014': '58B32',
+        'O19-015': '58B32',
+        'O12-002': '14G40',
+    },
+    'FL06': {
+        'O05-012': '53C50',
+        'Q08-009': '81T13',
+        'X08-036': '14J28',
+        'X08-037': '14K05',
+        'X08-033': '32J15',
+        'X08-035': '32J15',
+        'X08-034': '53D05',
+        'X08-030': '57R55',
+        'X08-031': '57K40',
+        'O18-004': '14G35',
+        'X08-064': '14K10',
+        'O17-010': '14J10',
+        'O19-017': '14F08',
+        'O19-005': '58B34',
+        'O19-007': '53D55',
+    },
+    'FL07': {
+        'O08-006': '53D10',
+        'O08-014': '53C25',
+        'X09-025': '53C50',
+        'O17-005': '14D22',
+        'Q06-012': '14D22',
+    },
+    'FL08': {
+        'X08-038': '14J32',
+        'X08-039': '14J32',
+        'X08-040': '14J70',
+        'O08-012': '53C15',
+        'O07-007': '53C28',
+        'X08-063': '14M15',
+        'O11-003': '14M15',
+        'X08-065': '14H10',
+        'O17-007': '14H10',
+        'X08-066': '14K10',
+        'O17-009': '14K10',
+        'O18-005': '14G35',
+        'O19-018': '14F08',
+    },
+    'FL09': {
+        'X08-045': '53C29',
+        'O08-016': '53C29',
+        'X08-032': '57R60',
+        'X08-043': '57T15',
+        'O19-016': '46L67',
+    },
+    'FL10': {
+        'X08-044': '53C29',
+        'O08-016': '53C29',
+        'X08-041': '53C26',
+        'X08-042': '14J32',
+        'X08-055': '22E15',
+        'O17-011': '14G35',
+        'O19-010': '58B34',
+    },
+    'FL11': {
+        'X08-054': '22E15',
+        'O08-006': '53D10',
+    },
+    'FL12': {
+        'Q08-016': '81T30',
+        'X09-026': '83E50',
+        'Q08-033': '83E50',
+        'X08-056': '22E15',
+    },
+    'FL13': {
+        'X09-032': '83E50',
+        'X09-036': '83E50',
+        'Q08-018': '83E50',
+    },
+    'FL14': {
+        'X08-049': '53C35',
+        'X09-033': '14J27',
+    },
+    'FL15': {
+        'X08-058': '22E15',
+    },
+    'FL16': {
+        'X08-048': '53C35',
+    },
+    'FL17': {
+        'X08-046': '11H31',
+        'X08-047': '11H55',
+    },
+    'FL18': {
+        'Q08-016': '81T30',
+    },
+    'FL19': {
+        'X08-059': '20G41',
+        'X08-060': '20G41',
+        'X08-061': '20G41',
+        'X08-062': '20G41',
+    },
+    'FL21': {
+        'O10-010': '14A15',
+    },
+    'FL22': {
+        'O21-007': '46C05',
+        'O21-008': '46E15',
+        'O21-009': '46A04',
+        'O21-011': '58D15',
+        'O21-012': '58D15',
+        'O21-014': '70S20',
+        'O21-015': '18A30',
+    },
+}
 additional_rows = {
     'ZD01': ['O01-001', 'O02-015', 'X08-001'],
     'ZD02': ['O04-003', 'O10-003', 'X08-036', 'Q04-005', 'Q04-006'],
@@ -481,6 +645,29 @@ additional_rows = {
     'D07': ['Q03-014'],
     'D09': ['Q03-014'],
 }
+def check_floor(key, part, values):
+    header = '| Example | MSC2020 | Convention | Placement or qualification |\n|---|---|---|---|\n'
+    if part.count(header) != 1:
+        raise ValueError((key, 'missing or repeated example table'))
+    rows = part.split(header)[1].split('\n\n', 1)[0].splitlines()
+    assigned = []
+    for line in rows:
+        fields = [cell.strip() for cell in line.strip('|').split('|')]
+        if len(fields) != 4 or not all(fields):
+            raise ValueError((key, line))
+        tags = fields[1].split()
+        if len(tags) != len(set(tags)) or not set(tags) <= codes:
+            raise ValueError((key, tags))
+        if (fields[2] == 'Unassigned') != (key == 'FL20'):
+            raise ValueError((key, 'unexpected placement status'))
+        for ref in fields[2].split():
+            if ref.startswith('ZD') and ref not in models:
+                raise ValueError((key, ref))
+        assigned.extend(tags)
+    if list(dict.fromkeys(assigned)) != values:
+        raise ValueError((key, 'example codes disagree with heading', assigned))
+
+
 model_keys = set()
 model_titles = {}
 registers = {'O': 'OBJECTS', 'Q': 'CLASSIFIERS'}
@@ -502,7 +689,9 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
-        if row.startswith('Q03-') and not re.search(r'^\*\*Placement\.\*\* \S', part, re.M):
+        if row.startswith('Q04-'):
+            check_floor(key, part, values)
+        if row.startswith(('Q03-', 'Q04-')) and not re.search(r'^\*\*Placement\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing dimension placement rule'))
         if row.startswith('Q02-') and not re.search(r'^\*\*Condition\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing differential condition assessment'))
@@ -523,6 +712,11 @@ for path in paths:
         assignments += len(values)
         for target_row in [row, *additional_rows.get(key, [])]:
             links[target_row].append(f'[{key}]({path.name}#{key.lower()}) {tags}')
+
+        for target_row, code in floor_links.get(key, {}).items():
+            if code not in values:
+                raise ValueError((key, target_row, 'unrelated floor code'))
+            links[target_row].append(f'[{key}]({path.name}#{key.lower()}) {code}')
 
 if model_keys != models.keys():
     raise ValueError(('missing models', models.keys() - model_keys))

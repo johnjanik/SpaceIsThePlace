@@ -147,7 +147,7 @@ export function createWheelView(data: AtlasData): WheelView {
       (axisLines[i].material as LineBasicMaterial).opacity = 0.3 + 0.7 * mag;
       axisTips[i].position.copy(tip);
       axisTips[i].scale.setScalar(0.5 + mag);
-      axisLabels[i].position.copy(tip).add(new Vector3(0.03, 0.03, 0));
+      axisLabels[i].position.copy(tip).multiplyScalar(1.16).add(new Vector3(0, 0.022, 0));
       axisLabels[i].material.opacity = 0.2 + 0.8 * mag;
     });
     parkedNow = [];
@@ -171,7 +171,8 @@ export function createWheelView(data: AtlasData): WheelView {
       mesh.visible = true;
       mesh.position.copy(pos);
       lab.visible = true;
-      lab.position.copy(pos).add(new Vector3(0.028, -0.028, 0));
+      const side = entries.indexOf(e) % 2 ? 1 : -1;
+      lab.position.copy(pos).add(new Vector3(0.034 * side, -0.03, 0.01));
       ring.position.copy(pos);
       ring.visible = selected === e.id || (evidence && !!e.alt);
       (ring.material as MeshStandardMaterial).opacity = selected === e.id ? 0.7 : 0.35;

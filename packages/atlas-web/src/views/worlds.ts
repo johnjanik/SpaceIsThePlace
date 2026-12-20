@@ -55,6 +55,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
     group.clear();
     picks = [];
     /* edges first (behind nodes) */
+    let edgeIdx = 0;
     for (const e of chart.edges) {
       const p0 = toLocal(e.p0[0], e.p0[1], 0.004);
       const c = toLocal(e.c[0], e.c[1], 0.004);
@@ -78,10 +79,12 @@ export function createWorldsView(data: AtlasData): WorldsView {
       };
       tip(p1, c);
       if (e.both) tip(p0, c);
-      const mid = curve.getPoint(0.5);
-      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 34, '#d8a090', 0.042);
-      lab.position.copy(mid).add(new Vector3(0, 0.02, 0.01));
+      const t = 0.38 + 0.2 * (edgeIdx % 3) * 0.5 + (edgeIdx % 2) * 0.1;
+      const mid = curve.getPoint(Math.min(0.62, t));
+      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 34, '#d8a090', 0.036);
+      lab.position.copy(mid).add(new Vector3(0, edgeIdx % 2 ? 0.024 : -0.024, 0.012));
       group.add(lab);
+      edgeIdx++;
     }
     /* worlds */
     for (const [wid, w] of Object.entries(chart.worlds)) {

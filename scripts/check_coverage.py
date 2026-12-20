@@ -319,7 +319,29 @@ models.update({
     'PR16': 'Q05-010',
     'PR17': 'Q05-011',
 })
+models.update({f'LC{n:02}': f'Q06-{n:03}' for n in range(1, 20)})
+models.update({'LC20': 'Q06-019', 'LC21': 'Q06-020', 'LC22': 'Q06-021'})
 additional_rows = {
+    'LC01': ['O18-010', 'X10-028', 'Q07-003'],
+    'LC02': ['X10-027'],
+    'LC03': ['O18-006', 'X06-011'],
+    'LC04': ['O18-007'],
+    'LC05': ['O13-012', 'X10-029', 'Q07-005'],
+    'LC06': ['O18-008'],
+    'LC07': ['X06-019', 'O11-012'],
+    'LC08': ['O18-009'],
+    'LC09': ['O17-012', 'X06-022'],
+    'LC10': ['O17-013', 'X06-023'],
+    'LC11': ['O17-014', 'O17-006'],
+    'LC12': ['O17-005'],
+    'LC13': ['X06-020'],
+    'LC14': ['X06-015', 'X06-002'],
+    'LC15': ['X06-030', 'Q07-004'],
+    'LC17': ['X06-028'],
+    'LC18': ['X06-004'],
+    'LC19': ['X07-016'],
+    'LC21': ['X10-041'],
+    'LC22': ['O22-007', 'X10-030', 'Q07-010'],
     'PR01': ['O01-001'],
     'PR02': ['O02-001', 'O02-003'],
     'PR03': ['O10-009'],
@@ -725,6 +747,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q06-'):
+            statuses = re.findall(r'^\*\*Comparison\.\*\* (Construction|Theorem|Proposal)\. \S', part, re.M)
+            if len(statuses) != 1 or (statuses[0] == 'Proposal') != (row == 'Q06-021'):
+                raise ValueError((key, 'missing or inconsistent Langlands comparison status'))
         if row.startswith('Q05-') and not re.search(r'^\*\*Probe\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing probe or comparison rule'))
         if row.startswith('Q04-'):

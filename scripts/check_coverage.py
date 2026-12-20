@@ -380,7 +380,33 @@ physics = {
     'PH34': ('Q08-034', 'Theorem'),
 }
 models.update({key: row for key, (row, _) in physics.items()})
+# Seven factor types plus the core theorem and three model-specific applications.
+factors = {
+    'FT01': ('Q09-001', 'Iₙ'),
+    'FT02': ('Q09-001', 'I∞'),
+    'FT03': ('Q09-002', 'II₁'),
+    'FT04': ('Q09-003', 'II∞'),
+    'FT05': ('Q09-004', 'III₀'),
+    'FT06': ('Q09-004', 'IIIλ'),
+    'FT07': ('Q09-004', 'III₁'),
+    'FT08': ('Q09-003', 'Core theorem'),
+    'FT09': ('Q09-002', 'Observer model'),
+    'FT10': ('Q09-003', 'Large-N model'),
+    'FT11': ('Q09-003', 'Entropy comparison'),
+}
+models.update({key: row for key, (row, _) in factors.items()})
 additional_rows = {
+    'FT01': ['X09-007', 'O20-001'],
+    'FT02': ['X09-008'],
+    'FT03': ['X09-009', 'O01-021'],
+    'FT04': ['X09-010', 'O20-004'],
+    'FT05': ['X09-011'],
+    'FT06': ['X09-012'],
+    'FT07': ['X09-013', 'O20-011', 'X10-009'],
+    'FT08': ['X09-014', 'X09-015', 'X09-016', 'X09-017'],
+    'FT09': ['X09-020'],
+    'FT10': ['X09-021', 'X09-022', 'X09-024'],
+    'FT11': ['X09-018', 'X09-019'],
     'PH01': ['O04-019'],
     'PH02': ['O04-020', 'O08-005'],
     'PH35': ['O08-017'],
@@ -841,6 +867,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q09-'):
+            criteria = re.findall(r'^\*\*Criterion\.\*\* (.+)$', part, re.M)
+            if len(criteria) != 1 or not re.match(re.escape(factors[key][1]) + r'\. \S', criteria[0]):
+                raise ValueError((key, 'missing or inconsistent factor criterion'))
         if row.startswith('Q08-'):
             scopes = re.findall(r'^\*\*Scope\.\*\* (.+)$', part, re.M)
             if len(scopes) != 1 or not re.match(re.escape(physics[key][1]) + r'\. \S', scopes[0]):

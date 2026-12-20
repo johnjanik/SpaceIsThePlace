@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "global",
  "name": "Global arithmetic over ℚ",
  "note": "The calibration chart: the source image re-rendered, with the dynamical extension. Modularity and converse theorems carry scope chips.",
@@ -177,6 +177,13 @@
     "dir": "Automorphic → L-functions",
     "status": "Established.",
     "body": "Standard and automorphic L-functions (Godement–Jacquet; Langlands–Shahidi; Rankin–Selberg)."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0080",
+     "CLM-0117"
+    ]
    }
   },
   {
@@ -229,6 +236,13 @@
     "dir": "Motivic → L-functions",
     "status": "Construction established; continuation conjectural in general.",
     "body": "Euler products from Frobenius on ℓ-adic cohomology. Continuation is a theorem in scope (elliptic curves over ℚ via modularity), conjectural in general. Coarsening law: this route identifies isogeny classes (Faltings); see DATA_STRUCTURE.md."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0081",
+     "CLM-0118"
+    ]
    }
   },
   {
@@ -254,6 +268,13 @@
     "dir": "Motivic → Galois representations",
     "status": "Established (construction).",
     "body": "The ℓ-adic realization functor (Grothendieck et al., SGA). Register witness: E01 ↦ E06. Forgets the Hodge filtration that de Rham retains."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0078",
+     "CLM-0115"
+    ]
    }
   },
   {
@@ -280,6 +301,13 @@
     "dir": "Galois representations → Automorphic",
     "status": "Theorem within declared scope; conjectural in general.",
     "body": "Elliptic curves over ℚ: Wiles 1995, Breuil–Conrad–Diamond–Taylor 2001. Odd 2-dimensional: Khare–Wintenberger. The general correspondence (Fontaine–Mazur plus Langlands) remains conjectural. The source image drew this solid without a scope; the chip carries what the line cannot."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0079",
+     "CLM-0116"
+    ]
    }
   },
   {
@@ -357,6 +385,24 @@
     "dir": "Galois representations → Dynamical",
     "status": "Established construction within scope.",
     "body": "Glue by ρ(Frob_p) over the circle of length log p (register: DY16, A10). Scope: the reviewed finite-image, unramified setting. A period alone supplies no coefficients: the order-three example over 𝔽₈ separates arithmetic from geometric Frobenius."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0119",
+     "CLM-0124",
+     "CLM-0125",
+     "CLM-0126",
+     "CLM-0127",
+     "CLM-0128",
+     "CLM-0129",
+     "CLM-0130",
+     "CLM-0131",
+     "CLM-0132",
+     "CLM-0133",
+     "CLM-0134",
+     "CLM-0135"
+    ]
    }
   },
   {

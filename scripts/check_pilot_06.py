@@ -137,11 +137,29 @@ def report():
     check(route['links'][route['steps'][8]['link']]['dashed'], 'absolute comparison gap')
     props = ['faithful-on','full-on','fully-faithful-on','essentially-injective-on',
              'essentially-surjective-on','conservative-on']
-    for p, first, values in [(3,124,[1,1,1,1,0,1]), (5,130,[1,0,0,0,0,1])]:
-        for n, (pred, val) in enumerate(zip(props, values), first):
-            c = claim(n)
-            check(c['subject'] == claim(119)['subject'] and c['predicate'] == pred and
-                  f'p = {p},' in c['hypotheses'] and c['value'] == str(bool(val)).lower(), c['id'])
+    # Follow the chart links and select by domain, independent of claim order and ID ranges.
+    refs = {e['id']: e.get('support', {}).get('refs', []) for e in chart['edges']}
+    for n in (78,79,80,81,115,116,117,118,119):
+        c = claim(n)
+        check(c['id'] in refs[c['subject']['ref']] and
+              c['domain']['identity'] == ('h1e' if n < 100 else 'm04'), c['id'])
+    for n in (104,107,109,114,119,120):
+        check(claim(n)['domain']['primeClass'] == 'odd', claim(n)['id'])
+    for n in (105,110,123):
+        check(claim(n)['domain']['prime'] == (3 if n == 123 else 2), claim(n)['id'])
+    scoped = {}
+    for ref in refs['flow']:
+        c = claims[ref]
+        if c['predicate'] not in props or c['domain']['identity'] != 'm04':
+            continue
+        key = (c['domain']['prime'], c['predicate'])
+        check(key not in scoped, ref)
+        scoped[key] = c
+    for p, values in [(3,[1,1,1,1,0,1]), (5,[1,0,0,0,0,1])]:
+        for pred, val in zip(props, values):
+            check((p, pred) in scoped, f'missing flow {pred} at {p}')
+            c = scoped[p, pred]
+            check(c['subject'] == claim(119)['subject'] and c['value'] == str(bool(val)).lower(), c['id'])
     lines = [start, '### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)', '',
              'MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). '
              'M01–M03, M06 and M09 have review locators only. A dash means no separate claim in this batch.', '',
@@ -154,9 +172,18 @@ def report():
         lines.append(f'| [{rid}](review/PILOT_06.md#{rid.lower()}) | {models[rid]} | '+' | '.join(fields)+' |')
     lines += ['', '**Orbit and transport** · '+', '.join(cell(n) for n in [112,113,114,119,120,121,122,123])+'.','',
               '| Property on rational C₂ representations | p = 3 | p = 5 |','|---|---|---|']
-    for i, pred in enumerate(props):
-        parts = [claim(n)['value']+' · '+cell(n) for n in [124+i,130+i]]
+    for pred in props:
+        parts = [c['value']+' · '+c['id'][4:]+' '+c['editStatus'] for c in (scoped[p, pred] for p in (3,5))]
         lines.append('| '+pred+' | '+' | '.join(parts)+' |')
+    lines += ['', '#### Global chart evidence · Pilots 5 and 6', '',
+              'Claim IDs grouped by chart identity. References include negative assertions and do not imply acceptance.', '',
+              '| Edge | h1e | m04 |', '|---|---|---|']
+    for edge, targets in refs.items():
+        if not targets:
+            continue
+        cells = [', '.join(ref[4:] for ref in targets if claims[ref].get('domain', {}).get('identity') == name)
+                 or '—' for name in ('h1e', 'm04')]
+        lines.append('| '+edge+' | '+' | '.join(cells)+' |')
     return '\n'.join(lines+[end])
 
 

@@ -95,8 +95,11 @@ def happy(d):
                             "status": "intake", "panel": "obs", "text": "selftest", "src": "docs/selftest"})
     jwrite(d, "entities/records.json", recs)
     ch = jread(d, "charts/global.json")
+    # This fixture replaces the entire claims stream, including its reverse links.
+    for edge in ch["edges"]:
+        edge.pop("support", None)
     e0 = ch["edges"][0]["id"]
-    ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-T2"]}
+    ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-T4"]}
     ch["edges"][1]["support"] = {"kind": "navigation", "note": "selftest"}
     jwrite(d, "charts/global.json", ch)
     rebundle(d)
@@ -214,6 +217,50 @@ def bad_support(d):
     ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-NOPE"]}
     jwrite(d, "charts/global.json", ch)
 case("chart support referencing a missing claim", bad_support, "support claim CLM-NOPE unresolved")
+
+def mutate_support(d, refs):
+    chart = jread(d, "charts/global.json")
+    flow = next(e for e in chart["edges"] if e["id"] == "flow")
+    if refs is None:
+        flow.pop("support")
+    else:
+        flow["support"]["refs"] = refs
+    jwrite(d, "charts/global.json", chart)
+    rebundle(d)
+
+
+case("claim on wrong chart edge", lambda d: mutate_support(d, ["CLM-0115"]),
+     "edge flow: support claim CLM-0115 targets a different subject")
+case("record claim on chart edge", lambda d: mutate_support(d, ["CLM-0093"]),
+     "edge flow: support claim CLM-0093 targets a different subject")
+case("duplicate support", lambda d: mutate_support(d, ["CLM-0119"]*2),
+     "duplicate chart global edge flow support claim CLM-0119")
+case("malformed refs", lambda d: mutate_support(d, "CLM-0119"),
+     "edge flow: support requires a nonempty list")
+case("missing support", lambda d: mutate_support(d, None), "missing support for CLM-0119")
+case("partial support", lambda d: mutate_support(d, ["CLM-0119"]), "missing support for CLM-0124")
+
+
+def change_domain(d, cid, domain):
+    path = "claims/claims.jsonl"
+    rows = [json.loads(line) for line in (d / path).read_text().splitlines() if line.strip()]
+    row = next(r for r in rows if r["id"] == cid)
+    if domain is None:
+        row.pop("domain")
+    else:
+        row["domain"] = domain
+    jsonl_write(d, path, rows)
+
+
+case("missing point", lambda d: change_domain(d, "CLM-0044", None), "CLM-0044: repeated symmetry requires domain")
+case("nested domain", lambda d: change_domain(d, "CLM-0124", {"prime": [3]}), "CLM-0124: domain must be a flat object")
+case("nonprime", lambda d: change_domain(d, "CLM-0124", {"prime": 9}), "CLM-0124: invalid domain.prime")
+case("conflicting prime scopes", lambda d: change_domain(d, "CLM-0110", {"prime": 2, "primeClass": "odd"}),
+     "CLM-0110: invalid or conflicting primeClass")
+case("duplicate prime scope", lambda d: change_domain(d, "CLM-0130", {"prime": 3, "identity": "m04"}),
+     "CLM-0130: duplicate domain for faithful-on with CLM-0124")
+case("wrong identity", lambda d: change_domain(d, "CLM-0119", {"identity": "h1e"}),
+     "CLM-0119: identity h1e does not use global/flow")
 
 print(f"# check_data selftest: {passes} passed, {fails} failed")
 sys.exit(1 if fails else 0)

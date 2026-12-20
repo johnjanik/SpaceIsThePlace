@@ -5,6 +5,7 @@ Honors ATLAS_DATA_DIR so the self-test (scripts/check_data_selftest.py) can run
 this validator against deliberately broken copies of the data.
 """
 import json, os, re, sys, pathlib
+from math import isqrt
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = pathlib.Path(os.environ.get("ATLAS_DATA_DIR", ROOT / "data"))
@@ -267,6 +268,8 @@ MATH_STATUS = {"established", "conjectural", "contested", "unknown"}
 EDIT_STATUS = {"draft", "evidence-pending", "reviewer-ready", "accepted", "na", "blocked", "superseded"}
 dup_check([c.get("id") for c in claims], "claim id")
 claim_ids = {c.get("id") for c in claims}
+domains = {}
+edge_claims = {}
 known_ln = {l["ln"] for l in lanes if l.get("ln")}
 # the lane registry of record is docs/LANES.md; claims may cite any registered lane
 lanes_md = ROOT / "docs" / "LANES.md"
@@ -279,6 +282,19 @@ for c in claims:
     sub = c.get("subject") or {}
     st = sub.get("type")
     ref = sub.get("ref")
+    domain = c.get("domain", {})
+    if not isinstance(domain, dict) or any(not k.strip() or
+            not (type(v) is int or isinstance(v, str) and v.strip()) for k, v in domain.items()):
+        fail(f"{ctx}: domain must be a flat object of integers or nonempty strings")
+        domain = {}
+    if "prime" in domain:
+        p = domain["prime"]
+        if type(p) is not int or p < 2 or any(p % i == 0 for i in range(2, isqrt(p)+1)):
+            fail(f"{ctx}: invalid domain.prime {p}")
+    if "primeClass" in domain and (domain["primeClass"] != "odd" or "prime" in domain):
+        fail(f"{ctx}: invalid or conflicting primeClass")
+    key = (st, sub.get("chart"), ref, sub.get("lane"), c.get("predicate"))
+    domains.setdefault(key, []).append((cid, domain))
     if st == "record":
         if ref not in records:
             fail(f"{ctx}: subject record {ref} unresolved")
@@ -297,6 +313,13 @@ for c in claims:
             fail(f"{ctx}: subject chart {chart} unresolved")
         elif ref not in {e["id"] for e in charts[chart]["edges"]}:
             fail(f"{ctx}: subject chart edge {ref} unresolved in {chart}")
+        else:
+            identity = domain.get("identity")
+            if identity is not None:
+                instance = charts[chart].get("identities", {}).get(identity, {})
+                if not any(link["over"] == ref for link in instance.get("edges", [])):
+                    fail(f"{ctx}: identity {identity} does not use {chart}/{ref}")
+            edge_claims.setdefault((chart, ref), set()).add(cid)
     elif st == "route-step":
         if not isinstance(ref, int) or not (0 <= ref < len(route["steps"])):
             fail(f"{ctx}: subject route step {ref} out of range")
@@ -317,6 +340,18 @@ for c in claims:
         if dep not in claim_ids:
             fail(f"{ctx}: dependsOn {dep} unresolved")
 
+for key, rows in domains.items():
+    if len(rows) < 2:
+        continue
+    seen = {}
+    for claim_id, domain in rows:
+        if not domain:
+            fail(f"claim {claim_id}: repeated {key[-1]} requires domain")
+        token = tuple(sorted(domain.items()))
+        if token in seen:
+            fail(f"claim {claim_id}: duplicate domain for {key[-1]} with {seen[token]}")
+        seen[token] = claim_id
+
 # ---------- charts ----------
 for cid, ch in charts.items():
     worlds = ch["worlds"]
@@ -327,16 +362,25 @@ for cid, ch in charts.items():
         if e["from"] not in worlds or e["to"] not in worlds:
             fail(f"chart {cid} edge {e['id']}: endpoint missing")
         sup = e.get("support")
+        ctx = f"chart {cid} edge {e['id']}"
+        expected = edge_claims.get((cid, e["id"]), set())
+        refs = []
         if sup is not None:
-            if sup.get("kind") == "claims":
-                refs = sup.get("refs") or []
-                if not refs:
-                    fail(f"chart {cid} edge {e['id']}: support kind claims with no refs")
+            if not isinstance(sup, dict) or sup.get("kind") not in ("claims", "navigation"):
+                fail(f"{ctx}: bad support kind")
+            elif sup["kind"] == "claims":
+                refs = sup.get("refs")
+                if not isinstance(refs, list) or not refs or not all(isinstance(r, str) for r in refs):
+                    fail(f"{ctx}: support requires a nonempty list of claim IDs")
+                    refs = []
+                dup_check(refs, f"{ctx} support claim")
                 for ref in refs:
                     if ref not in claim_ids:
-                        fail(f"chart {cid} edge {e['id']}: support claim {ref} unresolved")
-            elif sup.get("kind") != "navigation":
-                fail(f"chart {cid} edge {e['id']}: bad support kind {sup.get('kind')}")
+                        fail(f"{ctx}: support claim {ref} unresolved")
+                    elif ref not in expected:
+                        fail(f"{ctx}: support claim {ref} targets a different subject")
+        for missing in sorted(expected.difference(refs)):
+            fail(f"{ctx}: missing support for {missing}")
     for k, ident in ch.get("identities", {}).items():
         for wid, dot in ident["dots"].items():
             if wid not in worlds:

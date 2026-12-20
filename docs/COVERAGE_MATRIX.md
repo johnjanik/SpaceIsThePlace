@@ -32,6 +32,18 @@ MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify 
 | essentially-injective-on | true · 0127 reviewer-ready | false · 0133 reviewer-ready |
 | essentially-surjective-on | false · 0128 reviewer-ready | false · 0134 reviewer-ready |
 | conservative-on | true · 0129 reviewer-ready | true · 0135 reviewer-ready |
+
+#### Global chart evidence · Pilots 5 and 6
+
+Claim IDs grouped by chart identity. References include negative assertions and do not imply acceptance.
+
+| Edge | h1e | m04 |
+|---|---|---|
+| explicit | 0080 | 0117 |
+| hasseweil | 0081 | 0118 |
+| etale | 0078 | 0115 |
+| modularity | 0079 | 0116 |
+| flow | — | 0119, 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131, 0132, 0133, 0134, 0135 |
 <!-- /pilot-06 -->
 
 <!-- pilot-05 -->

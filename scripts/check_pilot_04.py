@@ -77,7 +77,8 @@ def report():
     check('genus-two' in claims['CLM-0046']['hypotheses'], 'B04 genus binding')
     for sy, deform, scope, h0 in [(44, 52, 'slope-stable', 1), (45, 53, 'O_X ⊕ O_X', 4)]:
         for c in [claim(sy, 'B04', 'symmetry', 'LN-SY01'), claim(deform, 'B04', 'deformation-dimension')]:
-            check(scope in c['hypotheses'], c['id']+' point scope')
+            check(c['domain']['point'] == ('stable' if h0 == 1 else 'trivial-split') and
+                  scope in c['hypotheses'], c['id']+' point scope')
         check(value(sy) == h0 and value(deform)-h0 == value(46), f'CLM-{sy:04d} inertia and deformations')
     check('stable' in records['B04']['principles']['Sy']['text'], 'B04 stable qualifier')
     claim(49, 'mapstack', 'construction')

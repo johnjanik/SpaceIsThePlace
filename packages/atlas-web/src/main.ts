@@ -5,6 +5,7 @@
 import { World } from '@iwsdk/core';
 import {
   AmbientLight,
+  Box3,
   BoxGeometry,
   BufferGeometry,
   CanvasTexture,
@@ -33,13 +34,34 @@ import {
   validateAtlas,
 } from '@atlas/core';
 
+/* ---------- boot failures are shown, never silent ---------- */
+function reportFatal(context: string, err: unknown): void {
+  const msg = context + ': ' + (err instanceof Error ? err.message : String(err));
+  const el = document.getElementById('insp');
+  if (el)
+    el.innerHTML =
+      '<div class="kind">boot failure</div><div class="iname">' +
+      msg.replace(/</g, '&lt;') +
+      '</div><div class="src">see the browser console; the app renders nothing on failure</div>';
+  console.error('[atlas-web]', context, err);
+}
+window.addEventListener('error', (e) => reportFatal('runtime error', (e as ErrorEvent).error ?? (e as ErrorEvent).message));
+window.addEventListener('unhandledrejection', (e) => reportFatal('unhandled rejection', (e as PromiseRejectionEvent).reason));
+
 /* ---------- data: single source, bundled from the repository data/ ---------- */
 const rawModules = import.meta.glob('../../../data/**/*.json', { eager: true, import: 'default' });
 const raw: RawDataFiles = {};
 for (const [path, mod] of Object.entries(rawModules)) {
   raw[path.replace('../../../data/', '')] = mod;
 }
-const data: AtlasData = assembleAtlas(raw);
+let dataTmp: AtlasData;
+try {
+  dataTmp = assembleAtlas(raw);
+} catch (err) {
+  reportFatal('data assembly', err);
+  throw err;
+}
+const data: AtlasData = dataTmp;
 const validation = validateAtlas(data);
 if (!validation.ok) {
   // Render nothing on invalid data; honesty before pixels.
@@ -235,6 +257,27 @@ function updateEdges(): void {
   }
 }
 
+function frameModel(): void {
+  if (!worldRef) return;
+  const cam = worldRef.camera;
+  cam.updateMatrixWorld();
+  const fwd = new Vector3();
+  cam.getWorldDirection(fwd);
+  const camPos = new Vector3();
+  cam.getWorldPosition(camPos);
+  const right = new Vector3().crossVectors(fwd, new Vector3(0, 1, 0)).normalize();
+  const dist = 1.7;
+  const rect = container.getBoundingClientRect();
+  const side = document.getElementById('side');
+  const sideW = side ? side.getBoundingClientRect().width : 0;
+  const viewW = 2 * dist * Math.tan((cam.fov * Math.PI) / 360) * cam.aspect;
+  const offsetX = -((sideW / 2) / Math.max(1, rect.width)) * viewW;
+  const target = camPos.clone().add(fwd.multiplyScalar(dist)).add(right.multiplyScalar(offsetX));
+  const box = new Box3().setFromObject(model);
+  const center = box.getCenter(new Vector3());
+  model.position.add(target.sub(center));
+}
+
 function selectRecord(id: string | null): void {
   state.sel = id;
   if (selRing) {
@@ -265,6 +308,9 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
   world.scene.add(model);
   buildStatic();
   updateEdges();
+  requestAnimationFrame(() => frameModel());
+  addEventListener('resize', () => frameModel());
+  document.getElementById('recenter')?.addEventListener('click', () => frameModel());
 
   /* render-loop niceties without touching the world loop: lerp on rAF */
   const tick = () => {
@@ -335,6 +381,7 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     parked: () => layout.parked.map((p) => p.id),
     select: (id: string) => selectRecord(id),
     state: () => ({ ...state }),
+    recenter: () => frameModel(),
     setLane: (id: string) => {
       state.lane = id;
       laneSel.value = id;
@@ -366,6 +413,7 @@ addEventListener('keydown', (e) => {
     e.preventDefault();
     searchEl.focus();
   } else if (e.key === 'Escape') selectRecord(null);
+  else if (e.key === 'r') frameModel();
   else if (e.key === '[' || e.key === ']') {
     const ids = data.lanes.map((l) => l.id);
     const i = ids.indexOf(state.lane);

@@ -10,9 +10,8 @@ The S2 web MVP: the dimension scaffold in true 3D on [@atlas/core](../atlas-core
 
 `npm run dev` first installs and builds `../atlas-core` (a `file:` dependency; npm does not install a linked package's devDependencies, so the script does), then starts Vite on port 8082.
 
-- **macOS / Linux**: the IWSDK dev plugin is active: open **https**://localhost:8082 and accept the self-signed certificate; the IWER Quest emulator is injected on localhost.
-- **FreeBSD**: the dev plugin is skipped automatically (its embedded playwright-core refuses the platform; see the ADR addendum): open **http**://localhost:8082 for the flat 3D path. Emulator and dev HTTPS need a supported platform; the production build is unaffected.
-- `ATLAS_NO_IWSDK_PLUGIN=1 npm run dev` forces the flat path anywhere.
+- Default on every platform: the flat 3D path at **http**://localhost:8082.
+- XR work: `ATLAS_IWSDK_PLUGIN=1 npm run dev` enables the IWSDK dev plugin (HTTPS at **https**://localhost:8082, accept the self-signed certificate; IWER Quest emulator on localhost). Known limits per the ADR 0001 addenda: refused on FreeBSD by its embedded playwright-core; on macOS the plugin path currently blanks the app in dev (root cause pending, revisit at S4).
 
 `npm run build` produces `dist/`; data from `data/` is bundled at build time, so the output is self-contained.
 

@@ -26,22 +26,13 @@ Conjectural motivic dynamical Gestalt · [T27](FAMILIES_16_30.md#t27) · [T44](F
 
 **Six components under review**
 
-
-
 | Matrix | Proposed component | Evidence required before promotion |
-
 |---|---|---|
-
 | Q11-001 | Absolute base | Define test objects, coverings and comparison with Spec ℤ. |
-
 | Q11-002 | Integral, analytic and period structures | Give local rings or categorical replacements and comparison maps after changing coefficients. |
-
 | Q11-003 | Arithmetic rescaling | Specify the action and how it lifts to coefficients. Record the sign of the logarithmic parameter. |
-
 | Q11-004 | Motivic coefficients | Give tensor, duality, descent and realization functors. Test the unit and sign line. |
-
 | Q11-005 | Lattices and norms | Check preservation of lattices, defects of reduction and positivity hypotheses. |
-
 | Q11-006 | Cotangent theory | Specify square-zero extensions and a representing object as in MA25. |
 
 ## MA24
@@ -64,19 +55,13 @@ Finite Artin comparison with a ramification test · [T27](FAMILIES_16_30.md#t27)
 
 **Local audit.** Use T=p^(−s) and the inverse determinant on inertia invariants for the quadratic sign line. The raw Hodge weight distribution of both lines is a point mass at zero. No nondegenerate Gaussian arises by centering these tensor powers.
 
-
-
 | p | Arithmetic data | Sign factor | Unit factor |
-
 |---|---|---|---|
-
 | 2 | Ramified, no sign invariants | 1 | 1/(1−T) |
-
 | 3 | Inert, sign −1 | 1/(1+T) | 1/(1−T) |
-
 | 5 | Split, sign +1 | 1/(1−T) | 1/(1−T) |
 
-**Orientation check.** Extend the test to complex coefficients and the cyclotomic field ℚ(ζ₅). Use the order-four character χ of (ℤ/5)× determined by χ(2)=i. At p=2 arithmetic Frobenius raises ζ₅ to its second power. The inverse raises it to its third power. Their character values are i and −i, respectively. For the positive-time lift of MA16 the raw unit 1/2 is 3 modulo 5. To use arithmetic transport with this choice of coordinates, evaluate χ on the inverse unit. Reversing both travel and character would hide a second sign change.
+**Orientation check.** Extend the test to complex coefficients and the cyclotomic field ℚ(ζ₅). Use the order-four character χ of (ℤ/5)× determined by χ(2)=i. At p=2 arithmetic Frobenius raises ζ₅ to its second power. The inverse raises it to its third power since 2·3 ≡ 1 modulo 5. Their character values are i and −i, respectively. For the positive-time lift of MA16 the raw unit 1/2 is 3 modulo 5. To use arithmetic transport with this choice of coordinates, evaluate χ on the inverse unit. Reversing both travel and character would hide a second sign change.
 
 **Scope.** The finite construction uses an already known representation and the abelian orbit comparison. It does not solve Problem 7.2 of the project note for all abelian Artin motives inside a new absolute geometry.
 

@@ -129,9 +129,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
     <div class="group">
       <h2>Controls</h2>
       <div class="help">
-        Drag the scene to orbit the camera (camera moves, mathematics does not).<br>
-        Drag the dial, or scroll on the scene, to turn the lens wheel.<br>
-        Shift+scroll zooms. Keys: &larr; &rarr; fine turn, [ ] one click, s snap.
+        Four semantic commands, each with device bindings; an XR adapter maps controllers to the same four.<br>
+        <b>Orbit</b>: drag the scene (camera moves, mathematics does not).<br>
+        <b>Zoom</b>: scroll, or pinch on a trackpad; room for detail and Z-levels.<br>
+        <b>Lens</b>: drag the dial; Ctrl or &#8984; + scroll; two-finger rotate on Apple trackpads; keys &larr; &rarr; fine, [ ] one click, s snap.<br>
+        <b>Select</b>: click a point or shelf chip.
       </div>
     </div>
 
@@ -576,7 +578,7 @@ function tick(now){
   ctx.fillStyle='rgba(152,162,179,0.55)';
   ctx.font='11px '+getComputedStyle(document.body).getPropertyValue('--font-body');
   ctx.textAlign='right';
-  ctx.fillText('drag: orbit camera · scroll: turn wheel · shift+scroll: zoom · click: inspect',W-12,H-12);
+  ctx.fillText('drag: orbit · scroll/pinch: zoom · ctrl+scroll or rotate gesture: lens · click: inspect',W-12,H-12);
   ctx.textAlign='left';
   drawDial();
   updateHUD(F0);
@@ -625,11 +627,50 @@ function endDrag(e){
 }
 cv.addEventListener('pointerup',endDrag);
 cv.addEventListener('pointercancel',()=>{drag=null;cv.style.cursor='grab';});
+/* Semantic input commands: ORBIT (drag), ZOOM (scroll, pinch), LENS (dial, ctrl/cmd+scroll,
+   two-finger rotate, [ ] keys), SELECT (click). An XR adapter maps controller input to the
+   same four commands; nothing below is referenced from the math layer. */
+let ctrlPhys=false;
+addEventListener('keydown',e=>{if(e.key==='Control')ctrlPhys=true;});
+addEventListener('keyup',e=>{if(e.key==='Control')ctrlPhys=false;});
+addEventListener('blur',()=>{ctrlPhys=false;});
+let wheelSnapT=0;
+function scheduleWheelSnap(){
+  clearTimeout(wheelSnapT);
+  wheelSnapT=setTimeout(()=>{
+    if(st.snap&&hasDetents()){
+      const nd=Math.round(st.theta);
+      if(Math.abs(st.theta-nd)<0.22)animateTheta(nd);
+    }
+  },350);
+}
+function doZoom(dy){st.dist=Math.max(1.3,Math.min(26,st.dist*Math.exp(dy*0.0014)));}
+function doLens(dy){tween=null;st.theta=Math.max(-360,Math.min(360,st.theta+dy*0.0012));scheduleWheelSnap();}
 cv.addEventListener('wheel',e=>{
   e.preventDefault();
-  if(e.shiftKey){st.dist=Math.max(2.4,Math.min(9,st.dist+e.deltaY*0.004));}
-  else{tween=null;st.theta=Math.max(-360,Math.min(360,st.theta+e.deltaY*0.0016));}
+  const dy=e.deltaMode===1?e.deltaY*18:e.deltaY;
+  /* A trackpad pinch arrives as ctrl+wheel without a physical Ctrl press: that is ZOOM.
+     A held Ctrl or Cmd with the wheel is the deliberate LENS turn. */
+  if((e.ctrlKey&&ctrlPhys)||e.metaKey)doLens(dy);
+  else doZoom(dy);
 },{passive:false});
+/* Safari trackpad gestures: two-finger rotate turns the lens, pinch zooms. */
+let gest=null;
+cv.addEventListener('gesturestart',e=>{e.preventDefault();gest={r:e.rotation,s:e.scale};});
+cv.addEventListener('gesturechange',e=>{
+  e.preventDefault();if(!gest)return;
+  const dr=e.rotation-gest.r;
+  if(Math.abs(dr)>0.01){tween=null;st.theta=Math.max(-360,Math.min(360,st.theta+dr/360));}
+  if(gest.s>0&&e.scale>0)st.dist=Math.max(1.3,Math.min(26,st.dist*(gest.s/e.scale)));
+  gest={r:e.rotation,s:e.scale};
+});
+cv.addEventListener('gestureend',e=>{
+  e.preventDefault();gest=null;
+  if(st.snap&&hasDetents()){
+    const nd=Math.round(st.theta);
+    if(Math.abs(st.theta-nd)<0.22)animateTheta(nd);
+  }
+});
 addEventListener('keydown',e=>{
   if(/^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(document.activeElement&&document.activeElement.tagName))return;
   if(e.key==='ArrowRight'){tween=null;st.theta+=0.02;}

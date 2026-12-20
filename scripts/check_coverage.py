@@ -413,7 +413,35 @@ spectral_models = {
     'SC14': ('Q10-004', 'Comparison'),
 }
 models.update({key: row for key, (row, _) in spectral_models.items()})
+# A local theorem or finite calculation does not establish the absolute candidate.
+absolute_components = {
+    'AC01': ('Q11-001', 'Open requirement'),
+    'AC02': ('Q11-002', 'Local theorem'),
+    'AC03': ('Q11-002', 'Benchmark'),
+    'AC04': ('Q11-003', 'Cover theorem'),
+    'AC05': ('Q11-004', 'Finite comparison'),
+    'AC06': ('Q11-004', 'Finite comparison'),
+    'AC07': ('Q11-004', 'Benchmark'),
+    'AC08': ('Q11-005', 'Finite calculation'),
+    'AC09': ('Q11-005', 'Restricted result'),
+    'AC10': ('Q11-006', 'Open requirement'),
+    'AC11': ('Q11-006', 'Finite calculation'),
+    'AC12': ('Q11-001', 'Conjectural comparison'),
+}
+models.update({key: row for key, (row, _) in absolute_components.items()})
 additional_rows = {
+    'AC01': ['X10-031', 'O22-010'],
+    'AC02': ['X10-041', 'X06-008'],
+    'AC03': ['X07-006', 'X07-008', 'X07-016'],
+    'AC04': ['X10-042', 'X10-019', 'X06-031'],
+    'AC05': ['X10-043', 'X02-005', 'X06-001', 'X07-001'],
+    'AC06': ['X05-015', 'X05-027'],
+    'AC07': ['X07-011', 'X07-012', 'X07-013', 'X07-014'],
+    'AC08': ['X10-044', 'X10-039', 'X10-038', 'X07-017'],
+    'AC09': ['X10-033', 'X10-034', 'X10-040'],
+    'AC10': ['X10-045'],
+    'AC11': ['X07-014'],
+    'AC12': ['X05-030', 'O22-007'],
     'SC01': ['X10-024', 'X10-025', 'X10-026', 'X10-021'],
     'SC02': ['X10-016', 'X10-017', 'X10-006'],
     'SC03': ['X10-020', 'X10-022'],
@@ -899,6 +927,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q11-'):
+            evidence = re.findall(r'^\*\*Evidence\.\*\* (.+)$', part, re.M)
+            if len(evidence) != 1 or not re.match(re.escape(absolute_components[key][1]) + r'\. \S', evidence[0]):
+                raise ValueError((key, 'missing or inconsistent absolute candidate evidence'))
         if row.startswith('Q10-'):
             spectra = re.findall(r'^\*\*Spectrum\.\*\* (.+)$', part, re.M)
             if len(spectra) != 1 or not re.match(re.escape(spectral_models[key][1]) + r'\. \S', spectra[0]):

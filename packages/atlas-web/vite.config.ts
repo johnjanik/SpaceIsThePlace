@@ -20,6 +20,7 @@ export default defineConfig(async () => {
     console.warn('[atlas-web] IWSDK dev plugin skipped (' + process.platform + '): flat dev at http://localhost:8082, no emulator/HTTPS');
   }
   return {
+    define: { __ATLAS_BUILD__: JSON.stringify(new Date().toISOString()) },
     server: { port: 8082, fs: { allow: ['../..'] } },
     plugins,
     build: {

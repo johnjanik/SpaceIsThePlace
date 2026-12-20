@@ -33,6 +33,9 @@ import {
   type ScaffoldResult,
   validateAtlas,
 } from '@atlas/core';
+import { labelSprite } from './cards';
+import { createWorldsView, type WorldsView } from './views/worlds';
+import { createRouteView, type RouteView } from './views/route';
 
 declare const __ATLAS_BUILD__: string;
 /* The stamp renders even when everything after it fails: it proves which code ran. */
@@ -159,23 +162,6 @@ let layout: ScaffoldResult = scaffold(data, state.lane);
 let worldRef: Awaited<ReturnType<typeof World.create>> | null = null;
 let selRing: Mesh | null = null;
 
-function labelSprite(text: string): Sprite {
-  const c = document.createElement('canvas');
-  c.width = 256;
-  c.height = 96;
-  const g = c.getContext('2d')!;
-  g.font = '600 44px system-ui, sans-serif';
-  g.textAlign = 'center';
-  g.lineWidth = 10;
-  g.strokeStyle = 'rgba(10,13,18,0.9)';
-  g.fillStyle = '#f3d9a0';
-  g.strokeText(text, 128, 60);
-  g.fillText(text, 128, 60);
-  const sp = new Sprite(new SpriteMaterial({ map: new CanvasTexture(c), transparent: true, depthWrite: false }));
-  sp.scale.set(0.14, 0.0525, 1);
-  return sp;
-}
-
 function floorY(value: number, floors: number[]): number {
   const i = floors.indexOf(value);
   return 0.12 + i * 0.13;
@@ -192,6 +178,7 @@ function buildStatic(): void {
     );
     tile.userData.recordId = id;
     const sp = labelSprite(id);
+    sp.scale.set(0.14, 0.035, 1);
     sp.position.set(0, 0.045, 0);
     tile.add(sp);
     tiles.set(id, tile);
@@ -226,6 +213,7 @@ function rebuildFloors(): void {
     plane.position.set(0, floorY(v, layout.floors) - 0.03, 0);
     plane.userData.floorValue = v;
     const sp = labelSprite('dim ' + (Number.isInteger(v) ? v : v.toFixed(3)));
+    sp.scale.set(0.17, 0.0425, 1);
     sp.position.set(-0.62, 0.02, 0);
     plane.add(sp);
     model.add(plane);
@@ -265,6 +253,42 @@ function updateEdges(): void {
   }
 }
 
+type ViewId = 'scaffold' | 'worlds' | 'route';
+let viewId: ViewId = 'scaffold';
+let worldsView: WorldsView | null = null;
+let routeView: RouteView | null = null;
+function currentGroup(): Group {
+  if (viewId === 'worlds' && worldsView) return worldsView.group;
+  if (viewId === 'route' && routeView) return routeView.group;
+  return model;
+}
+function setInspectorHTML(h: string): void {
+  inspEl.innerHTML = h;
+}
+function setView(v: ViewId): void {
+  viewId = v;
+  model.visible = v === 'scaffold';
+  if (worldsView) worldsView.group.visible = v === 'worlds';
+  if (routeView) routeView.group.visible = v === 'route';
+  (
+    [
+      ['viewScaffold', 'scaffold'],
+      ['viewWorlds', 'worlds'],
+      ['viewRoute', 'route'],
+    ] as const
+  ).forEach(([id, vv]) => document.getElementById(id)?.classList.toggle('on', vv === v));
+  const sec = (id: string, show: boolean) => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = show ? '' : 'none';
+  };
+  sec('secScaffold', v === 'scaffold');
+  sec('secWorlds', v === 'worlds');
+  sec('secRoute', v === 'route');
+  if (v === 'route' && routeView) setInspectorHTML(routeView.stepHTML());
+  else renderInspector();
+  requestAnimationFrame(() => frameModel());
+}
+
 function frameModel(): void {
   if (!worldRef) return;
   const cam = worldRef.camera;
@@ -281,9 +305,10 @@ function frameModel(): void {
   const viewW = 2 * dist * Math.tan((cam.fov * Math.PI) / 360) * cam.aspect;
   const offsetX = -((sideW / 2) / Math.max(1, rect.width)) * viewW;
   const target = camPos.clone().add(fwd.multiplyScalar(dist)).add(right.multiplyScalar(offsetX));
-  const box = new Box3().setFromObject(model);
+  const g = currentGroup();
+  const box = new Box3().setFromObject(g);
   const center = box.getCenter(new Vector3());
-  model.position.add(target.sub(center));
+  g.position.add(target.sub(center));
 }
 
 function selectRecord(id: string | null): void {
@@ -316,6 +341,15 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
   world.scene.add(model);
   buildStatic();
   updateEdges();
+  worldsView = createWorldsView(data);
+  worldsView.group.position.set(0, 1.15, -1.35);
+  worldsView.group.visible = false;
+  world.scene.add(worldsView.group);
+  routeView = createRouteView(data);
+  routeView.group.position.set(0, 1.15, -1.35);
+  routeView.group.visible = false;
+  world.scene.add(routeView.group);
+  buildWorldsHud();
   requestAnimationFrame(() => frameModel());
   addEventListener('resize', () => frameModel());
   document.getElementById('recenter')?.addEventListener('click', () => frameModel());
@@ -360,14 +394,25 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
         -((e.clientY - rect.top) / rect.height) * 2 + 1,
       );
       ray.setFromCamera(ndc, worldRef.camera);
-      const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
-      if (tileHit) selectRecord(tileHit.object.userData.recordId as string);
-      else {
-        const floorHit = ray.intersectObjects([...floorMeshes.values()], false)[0];
-        if (floorHit) {
-          state.sel = 'floor:' + floorHit.object.userData.floorValue;
-          renderInspector();
-        } else selectRecord(null);
+      ray.params.Line = { threshold: 0.012 };
+      if (viewId === 'scaffold') {
+        const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
+        if (tileHit) selectRecord(tileHit.object.userData.recordId as string);
+        else {
+          const floorHit = ray.intersectObjects([...floorMeshes.values()], false)[0];
+          if (floorHit) {
+            state.sel = 'floor:' + floorHit.object.userData.floorValue;
+            renderInspector();
+          } else selectRecord(null);
+        }
+      } else {
+        const v = viewId === 'worlds' ? worldsView : routeView;
+        const hit = v ? ray.intersectObjects(v.pickables(), false)[0] : undefined;
+        if (hit && v) {
+          const res = v.handlePick(hit.object);
+          setInspectorHTML(res.html);
+          if (res.ref) state.sel = res.ref;
+        }
       }
     }
     drag = null;
@@ -390,6 +435,26 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     select: (id: string) => selectRecord(id),
     state: () => ({ ...state }),
     recenter: () => frameModel(),
+    view: () => viewId,
+    setView: (v: ViewId) => setView(v),
+    worlds: () =>
+      worldsView && {
+        chart: worldsView.chartId(),
+        ident: worldsView.identKey(),
+        worlds: worldsView.worldCount(),
+        dots: worldsView.dotRefs(),
+      },
+    setChart: (id: string) => {
+      worldsView?.setChart(id);
+      buildIdentRadios();
+      noteChart();
+    },
+    routeStep: (n: number) => {
+      if (!routeView) return;
+      routeView.setStep(n);
+      stepRoute(0);
+    },
+    stepTitle: () => (routeView ? data.route.steps[routeView.step()].title : ''),
     setLane: (id: string) => {
       state.lane = id;
       laneSel.value = id;
@@ -422,6 +487,11 @@ addEventListener('keydown', (e) => {
     searchEl.focus();
   } else if (e.key === 'Escape') selectRecord(null);
   else if (e.key === 'r') frameModel();
+  else if (e.key === '1') setView('scaffold');
+  else if (e.key === '2') setView('worlds');
+  else if (e.key === '3') setView('route');
+  else if (viewId === 'route' && e.key === 'ArrowRight') stepRoute(1);
+  else if (viewId === 'route' && e.key === 'ArrowLeft') stepRoute(-1);
   else if (e.key === '[' || e.key === ']') {
     const ids = data.lanes.map((l) => l.id);
     const i = ids.indexOf(state.lane);
@@ -430,6 +500,70 @@ addEventListener('keydown', (e) => {
     syncLane();
   }
 });
+function buildWorldsHud(): void {
+  const chartSel = document.getElementById('chart') as HTMLSelectElement | null;
+  if (!chartSel || !worldsView) return;
+  chartSel.innerHTML = '';
+  for (const id of data.chartOrder) {
+    const o = document.createElement('option');
+    o.value = id;
+    o.textContent = data.charts.get(id)!.name;
+    chartSel.appendChild(o);
+  }
+  chartSel.value = worldsView.chartId();
+  chartSel.onchange = () => {
+    worldsView!.setChart(chartSel.value);
+    buildIdentRadios();
+    noteChart();
+    requestAnimationFrame(() => frameModel());
+  };
+  buildIdentRadios();
+  noteChart();
+  document.getElementById('routePrev')?.addEventListener('click', () => stepRoute(-1));
+  document.getElementById('routeNext')?.addEventListener('click', () => stepRoute(1));
+}
+function noteChart(): void {
+  const el = document.getElementById('chartNote');
+  if (el && worldsView) el.textContent = data.charts.get(worldsView.chartId())!.note;
+}
+function buildIdentRadios(): void {
+  const box = document.getElementById('identBox');
+  if (!box || !worldsView) return;
+  box.innerHTML = '';
+  const chart = data.charts.get(worldsView.chartId())!;
+  const keys = Object.keys(chart.identities);
+  if (!keys.length) {
+    const n = document.createElement('div');
+    n.className = 'note';
+    n.textContent = 'No constellation curated for this chart yet.';
+    box.appendChild(n);
+  }
+  for (const k of keys.concat(['none'])) {
+    const lab = document.createElement('label');
+    lab.className = 'opt';
+    const inp = document.createElement('input');
+    inp.type = 'radio';
+    inp.name = 'ident';
+    inp.value = k;
+    inp.checked = k === (worldsView.identKey() ?? 'none');
+    inp.addEventListener('change', () => worldsView!.setIdent(k === 'none' ? null : k));
+    lab.appendChild(inp);
+    const span = document.createElement('span');
+    span.textContent = k === 'none' ? 'none' : chart.identities[k].name;
+    lab.appendChild(span);
+    box.appendChild(lab);
+  }
+}
+function stepRoute(d: number): void {
+  if (!routeView) return;
+  routeView.setStep(routeView.step() + d);
+  const pos = document.getElementById('routePos');
+  if (pos) pos.textContent = 'Step ' + (routeView.step() + 1) + ' of ' + routeView.stepCount();
+  setInspectorHTML(routeView.stepHTML());
+}
+document.getElementById('viewScaffold')?.addEventListener('click', () => setView('scaffold'));
+document.getElementById('viewWorlds')?.addEventListener('click', () => setView('worlds'));
+document.getElementById('viewRoute')?.addEventListener('click', () => setView('route'));
 state.lane = 'kinddef';
 laneSel.value = 'kinddef';
 syncLane();

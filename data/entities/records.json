@@ -62,7 +62,7 @@
     "C": "unknown (crown)"
    },
    "measurements": {
-    "LN-SY01": 0.9996,
+    "LN-SY01": 1,
     "LN-R01": 2
    },
    "conjectural": {
@@ -126,7 +126,7 @@
    "src": "docs/DIMENSIONS.md",
    "measurements": {
     "LN-D05": -4,
-    "LN-SY01": 3.9998,
+    "LN-SY01": 4,
     "LN-R01": 2
    },
    "defaultDimLane": "LN-D05",
@@ -167,7 +167,7 @@
    "src": "docs/DIMENSIONS.md",
    "measurements": {
     "LN-D05": 4,
-    "LN-SY01": 0.9996,
+    "LN-SY01": 1,
     "LN-R01": 1
    },
    "defaultDimLane": "LN-D05",
@@ -590,7 +590,7 @@
    "src": "docs/FOUNDATIONS.md",
    "measurements": {
     "LN-D08": 2,
-    "LN-SY01": 2.0006,
+    "LN-SY01": 2,
     "LN-C01": 1,
     "LN-R01": 1
    },

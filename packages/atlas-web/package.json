@@ -1,0 +1,27 @@
+{
+  "name": "@atlas/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "S2 web MVP: the dimension scaffold in true 3D on @atlas/core and the pinned IWSDK stack.",
+  "scripts": {
+    "core": "npm --prefix ../atlas-core run build",
+    "dev": "npm run core && vite --port 8082",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run core && tsc --noEmit && vite build",
+    "preview": "vite preview --port 8082"
+  },
+  "dependencies": {
+    "@atlas/core": "file:../atlas-core",
+    "@iwsdk/core": "1.1.0",
+    "three": "npm:super-three@0.185.0"
+  },
+  "overrides": {
+    "three": "npm:super-three@0.185.0"
+  },
+  "devDependencies": {
+    "@iwsdk/vite-plugin-dev": "1.1.0",
+    "typescript": "^5.6.0",
+    "vite": "^7.0.0"
+  }
+}

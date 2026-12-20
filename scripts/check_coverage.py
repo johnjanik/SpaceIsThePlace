@@ -321,7 +321,31 @@ models.update({
 })
 models.update({f'LC{n:02}': f'Q06-{n:03}' for n in range(1, 20)})
 models.update({'LC20': 'Q06-019', 'LC21': 'Q06-020', 'LC22': 'Q06-021'})
+# Local and global quantum comparisons share a source row but differ in status.
+incarnations = {
+    'LI01': ('Q07-001', 'Theorem'),
+    'LI02': ('Q07-002', 'Theorem'),
+    'LI03': ('Q07-003', 'Theorem'),
+    'LI04': ('Q07-004', 'Theorem'),
+    'LI05': ('Q07-005', 'Theorem'),
+    'LI06': ('Q07-006', 'Theorem'),
+    'LI07': ('Q07-007', 'Theorem'),
+    'LI08': ('Q07-008', 'Theorem'),
+    'LI09': ('Q07-008', 'Conjecture'),
+    'LI10': ('Q07-009', 'Physical prediction'),
+    'LI11': ('Q07-010', 'Proposal'),
+}
+models.update({key: row for key, (row, _) in incarnations.items()})
 additional_rows = {
+    'LI01': ['X07-005', 'X07-003'],
+    'LI02': ['X06-009', 'X07-007', 'X06-007'],
+    'LI03': ['X10-028', 'X06-021'],
+    'LI04': ['X06-018', 'X07-015'],
+    'LI05': ['X06-030', 'X10-029'],
+    'LI06': ['X06-022', 'X06-023'],
+    'LI07': ['X06-025'],
+    'LI10': ['Q08-032', 'X09-030', 'X09-039'],
+    'LI11': ['O22-007', 'X10-030'],
     'LC01': ['O18-010', 'X10-028', 'Q07-003'],
     'LC02': ['X10-027'],
     'LC03': ['O18-006', 'X06-011'],
@@ -747,6 +771,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q07-'):
+            bridges = re.findall(r'^\*\*Bridge\.\*\* (.+)$', part, re.M)
+            if len(bridges) != 1 or not re.match(re.escape(incarnations[key][1]) + r'\. \S', bridges[0]):
+                raise ValueError((key, 'missing or inconsistent incarnation bridge status'))
         if row.startswith('Q06-'):
             statuses = re.findall(r'^\*\*Comparison\.\*\* (Construction|Theorem|Proposal)\. \S', part, re.M)
             if len(statuses) != 1 or (statuses[0] == 'Proposal') != (row == 'Q06-021'):

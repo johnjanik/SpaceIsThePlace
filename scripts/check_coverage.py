@@ -300,7 +300,43 @@ floor_links = {
         'O21-015': '18A30',
     },
 }
+models.update({
+    'PR01': 'Q05-001',
+    'PR02': 'Q05-001',
+    'PR03': 'Q05-002',
+    'PR04': 'Q05-002',
+    'PR05': 'Q05-003',
+    'PR06': 'Q05-003',
+    'PR07': 'Q05-004',
+    'PR08': 'Q05-005',
+    'PR09': 'Q05-006',
+    'PR10': 'Q05-006',
+    'PR11': 'Q05-007',
+    'PR12': 'Q05-008',
+    'PR13': 'Q05-008',
+    'PR14': 'Q05-008',
+    'PR15': 'Q05-009',
+    'PR16': 'Q05-010',
+    'PR17': 'Q05-011',
+})
 additional_rows = {
+    'PR01': ['O01-001'],
+    'PR02': ['O02-001', 'O02-003'],
+    'PR03': ['O10-009'],
+    'PR04': ['X01-001', 'X01-002', 'X01-003'],
+    'PR05': ['O13-003'],
+    'PR06': ['O13-005'],
+    'PR07': ['O02-021'],
+    'PR08': ['O15-016'],
+    'PR09': ['O15-001', 'O15-003'],
+    'PR10': ['O15-005', 'O15-007', 'X01-005'],
+    'PR11': ['O15-013', 'O15-017'],
+    'PR12': ['X03-005'],
+    'PR13': ['X03-006', 'X09-006'],
+    'PR14': ['X03-007'],
+    'PR15': ['O01-021', 'O20-004'],
+    'PR16': ['O22-003'],
+    'PR17': ['O16-011', 'X04-005'],
     'ZD01': ['O01-001', 'O02-015', 'X08-001'],
     'ZD02': ['O04-003', 'O10-003', 'X08-036', 'Q04-005', 'Q04-006'],
     'ZD03': ['O10-009', 'O12-008', 'O12-009', 'X08-003', 'X08-004'],
@@ -689,6 +725,8 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q05-') and not re.search(r'^\*\*Probe\.\*\* \S', part, re.M):
+            raise ValueError((key, 'missing probe or comparison rule'))
         if row.startswith('Q04-'):
             check_floor(key, part, values)
         if row.startswith(('Q03-', 'Q04-')) and not re.search(r'^\*\*Placement\.\*\* \S', part, re.M):

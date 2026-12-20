@@ -8,6 +8,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 20 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. Proposed 34-ID baseline awaits human review. The accepted §2 amendment governs functor properties. No identity decisions have been applied.
 
+**[First crosswalk](review/CROSSWALK.md)** · [66 components](../data/review/crosswalk.jsonl) across 38 intake rows reach 34/34 live IDs. 15 mappings resolved, 51 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)

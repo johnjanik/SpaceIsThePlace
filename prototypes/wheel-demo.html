@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SO(5) lens wheel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="Interactive demo of a five-dimensional lens wheel for the Space Is the Place mathematical atlas. A jog dial rotates five labeled principle axes (structure, symmetry, dimension, classification, realization) through a 3D viewing window using SO(5) rotations. Compare three generators: log P with exact detents, the original quasi-periodic cyclic generator, and a Givens swap schedule. A dark 3D wireframe scene with five colored axes, a jog dial, visibility bars and a frame-matrix heatmap. Also called the jog wheel demo or principle frame demo.">
+<style>
+:root{
+  /* layout: fixed header, 3D scene fills left, control sidebar right; stacks on phones */
+  --bg:#0e1116; --panel:#161b23; --ink:#e8eaf0; --muted:#98a2b3;
+  --line:#2a3140; --accent:#7aa2ff; --good:#5dd39e;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);display:flex;flex-direction:column}
+header{display:flex;align-items:baseline;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:16px;margin:0;font-weight:600;letter-spacing:.2px}
+header .sub{color:var(--muted);font-size:12.5px}
+#app{flex:1;display:flex;min-height:0}
+#stage{flex:1;position:relative;min-width:0;min-height:0}
+#scene{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#side{width:318px;flex:none;border-left:1px solid var(--line);background:var(--panel);
+  overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:14px}
+@media (max-width:760px){
+  #app{flex-direction:column}
+  #stage{min-height:52vh}
+  #side{width:auto;border-left:none;border-top:1px solid var(--line)}
+}
+h2{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.group{display:flex;flex-direction:column;gap:6px}
+label.opt{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.35;cursor:pointer}
+label.opt input{margin-top:2px;accent-color:var(--accent)}
+.note{font-size:12px;color:var(--muted);line-height:1.45;border-left:2px solid var(--line);padding-left:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:13px;color:var(--ink);background:#20273270;border:1px solid var(--line);
+  border-radius:7px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.readout{font-family:var(--font-mono);font-size:13px;line-height:1.6}
+.readout b{color:var(--accent);font-weight:600}
+.bars{display:flex;flex-direction:column;gap:5px}
+.bar{display:grid;grid-template-columns:118px 1fr 40px;gap:8px;align-items:center;font-size:12.5px}
+.bar .track{height:9px;border-radius:5px;background:#0a0d12;border:1px solid var(--line);overflow:hidden}
+.bar .fill{height:100%;width:0%}
+.bar .val{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);text-align:right}
+#hm{border-collapse:collapse;font-family:var(--font-mono);font-size:10.5px}
+#hm td,#hm th{width:26px;height:22px;text-align:center;border:1px solid #222a37;color:var(--muted);font-weight:400}
+#hm tr.vis th{color:var(--ink)}
+#hm tr.vis td{border-bottom-color:#3a4557}
+#hm tr:nth-child(3) td{border-bottom:2px solid #55637d}
+.help{font-size:12px;color:var(--muted);line-height:1.55}
+.formula{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);line-height:1.6;word-break:break-word}
+</style>
+</head>
+<body>
+<header>
+  <h1>SO(5) lens wheel</h1>
+  <span class="sub">five principle axes, three visible at a time · turn the dial, read at detents</span>
+</header>
+<div id="app">
+  <div id="stage"><canvas id="scene"></canvas></div>
+  <div id="side">
+    <div class="group">
+      <h2>Generator</h2>
+      <label class="opt"><input type="radio" name="mode" value="logp" checked> log P &nbsp;(recommended: exact detents)</label>
+      <label class="opt"><input type="radio" name="mode" value="orig"> P &minus; P&#x1D40; &nbsp;(original cyclic generator)</label>
+      <label class="opt"><input type="radio" name="mode" value="givens"> Givens schedule &nbsp;(one swap per click)</label>
+      <div class="note" id="modeNote"></div>
+    </div>
+
+    <div class="group">
+      <h2>Wheel</h2>
+      <div class="row">
+        <button id="btnMinus" title="[">&#x27F2; &minus;1 click</button>
+        <button id="btnSnap" title="s">Snap</button>
+        <button id="btnPlus" title="]">+1 click &#x27F3;</button>
+      </div>
+      <div class="row">
+        <button id="btnZero">Reset &theta;</button>
+        <button id="btnCam">Reset camera</button>
+      </div>
+      <label class="opt"><input type="checkbox" id="chkSnap" checked> Soft detents (snap on release)</label>
+      <div class="readout" id="readout"></div>
+    </div>
+
+    <div class="group">
+      <h2>Panels</h2>
+      <label class="opt"><input type="checkbox" id="chkStagger"> Stagger the four panels (+1 click each)</label>
+      <div class="note" id="staggerNote">Shared frame: all four conceptual panels would show this same triple, so one view stands for all.</div>
+    </div>
+
+    <div class="group">
+      <h2>Axis visibility &nbsp;<span style="text-transform:none;letter-spacing:0">&#x2016;first 3 coords&#x2016;</span></h2>
+      <div class="bars" id="bars"></div>
+    </div>
+
+    <div class="group">
+      <h2>Frame matrix R(&theta;) &nbsp;<span style="text-transform:none;letter-spacing:0">rows 1&ndash;3 = viewing window</span></h2>
+      <table id="hm" aria-label="frame matrix heatmap"></table>
+    </div>
+
+    <div class="group">
+      <h2>Controls</h2>
+      <div class="help">
+        Drag the scene to orbit the camera (camera moves, mathematics does not).<br>
+        Drag the dial, or scroll on the scene, to turn the lens wheel.<br>
+        Shift+scroll zooms. Keys: &larr; &rarr; fine turn, [ ] one click, s snap.
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Formulas</h2>
+      <div class="formula">
+        R(&theta;) = exp(&theta;&middot;G), one full dial turn = 1 click.<br>
+        log P &asymp; 1.06896&middot;(P&minus;P&#x1D40;) &minus; 0.66065&middot;(P&sup2;&minus;P&sup3;); exp(m&middot;log P) = P&#x1D50;.<br>
+        P&minus;P&#x1D40; has frequencies 2sin72&deg; : 2sin144&deg; = &phi; (golden ratio), so it never realigns.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+/* ---------- 5x5 matrix helpers ---------- */
+const N=5;
+function idM(){const M=[];for(let i=0;i<N;i++){M.push([]);for(let j=0;j<N;j++)M[i].push(i===j?1:0);}return M;}
+function zeroM(){const M=[];for(let i=0;i<N;i++){M.push([0,0,0,0,0]);}return M;}
+function mul(A,B){const C=zeroM();for(let i=0;i<N;i++)for(let k=0;k<N;k++){const a=A[i][k];if(a)for(let j=0;j<N;j++)C[i][j]+=a*B[k][j];}return C;}
+function transpose(A){const C=zeroM();for(let i=0;i<N;i++)for(let j=0;j<N;j++)C[i][j]=A[j][i];return C;}
+function addM(A,B){const C=zeroM();for(let i=0;i<N;i++)for(let j=0;j<N;j++)C[i][j]=A[i][j]+B[i][j];return C;}
+function scaleM(A,s){const C=zeroM();for(let i=0;i<N;i++)for(let j=0;j<N;j++)C[i][j]=A[i][j]*s;return C;}
+function frob(A,B){let s=0;for(let i=0;i<N;i++)for(let j=0;j<N;j++){const d=A[i][j]-(B?B[i][j]:0);s+=d*d;}return Math.sqrt(s);}
+function matExp(M){
+  let norm=0;for(let i=0;i<N;i++){let r=0;for(let j=0;j<N;j++)r+=Math.abs(M[i][j]);norm=Math.max(norm,r);}
+  let k=0;while(norm>0.5){norm/=2;k++;}
+  const S=scaleM(M,1/Math.pow(2,k));
+  let term=idM(),sum=idM();
+  for(let i=1;i<=18;i++){term=scaleM(mul(term,S),1/i);sum=addM(sum,term);}
+  for(let i=0;i<k;i++)sum=mul(sum,sum);
+  return sum;
+}
+/* ---------- generators ---------- */
+const Pmat=(()=>{const M=zeroM();for(let i=0;i<N;i++)M[(i+1)%N][i]=1;return M;})();
+const PT=transpose(Pmat);
+const P2=mul(Pmat,Pmat), P3=mul(P2,Pmat);
+const A1=addM(Pmat,scaleM(PT,-1));              /* P - P^T */
+const A2=addM(P2,scaleM(P3,-1));                /* P^2 - P^3 */
+/* solve for log P = a*A1 + b*A2 : plane-k speeds must be 2*pi*k/5 */
+const s72=Math.sin(Math.PI*72/180), s144=Math.sin(Math.PI*144/180);
+const det=-4*(s72*s72+s144*s144);
+const LA=((2*Math.PI/5)*(-2*s72)-(2*s144)*(4*Math.PI/5))/det;
+const LB=((2*s72)*(4*Math.PI/5)-(2*s144)*(2*Math.PI/5))/det;
+const LOGP=addM(scaleM(A1,LA),scaleM(A2,LB));
+/* original generator, scaled so its fast plane matches log P's fast plane (144 deg/click) */
+const SPEED=(4*Math.PI/5)/(2*s72);
+const AORIG=scaleM(A1,SPEED);
+/* ---------- Givens schedule ---------- */
+const HALFPI=Math.PI/2;
+function rotVH(v,h,ang){const R=idM();const c=Math.cos(ang),s=Math.sin(ang);
+  R[v][v]=c;R[h][h]=c;R[h][v]=s;R[v][h]=-s;return R;}
+function coordOf(D,axis){let bi=0,bv=0;for(let j=0;j<N;j++){const a=Math.abs(D[j][axis]);if(a>bv){bv=a;bi=j;}}return bi;}
+const mod5=m=>((m%5)+5)%5;
+const G={min:0,max:0,D:{0:idM()},step:{}};
+function gForward(){const m=G.max,D=G.D[m];
+  const out=mod5(m),inn=mod5(m+3);
+  const v=coordOf(D,out),h=coordOf(D,inn);
+  const s=Math.sign(D[h][inn])||1,sig=-s;
+  G.step[m]={v,h,sig};
+  G.D[m+1]=mul(rotVH(v,h,sig*HALFPI),D);G.max=m+1;}
+function gBackward(){const m=G.min-1,Dn=G.D[m+1];
+  const out=mod5(m),inn=mod5(m+3);
+  const v=coordOf(Dn,inn),h=coordOf(Dn,out),sig=1;
+  G.step[m]={v,h,sig};
+  G.D[m]=mul(transpose(rotVH(v,h,sig*HALFPI)),Dn);G.min=m;}
+function frameG(th){
+  th=Math.max(-380,Math.min(380,th));
+  const m=Math.floor(th),t=th-m;
+  while(G.max<m+1)gForward();
+  while(G.min>m)gBackward();
+  const st=G.step[m];
+  return mul(rotVH(st.v,st.h,st.sig*t*HALFPI),G.D[m]);
+}
+/* ---------- frames ---------- */
+function frameAt(mode,th){
+  if(mode==='givens')return frameG(th);
+  if(mode==='orig')return matExp(scaleM(AORIG,th));
+  return matExp(scaleM(LOGP,th));
+}
+function purity(F,i){let m=0;for(let j=0;j<N;j++)m=Math.max(m,Math.abs(F[j][i]));return m;}
+function legibility(F){let s=0;for(let i=0;i<N;i++)s+=purity(F,i);return s/N;}
+function visibility(F,i){return Math.hypot(F[0][i],F[1][i],F[2][i]);}
+function matPowP(k){k=mod5(k);let M=idM();for(let i=0;i<k;i++)M=mul(M,Pmat);return M;}
+/* ---------- state ---------- */
+const AXES=[
+  {name:'1 Structure',    color:'#5b8dd9'},
+  {name:'2 Symmetry',     color:'#ee6677'},
+  {name:'3 Dimension',    color:'#53c47a'},
+  {name:'4 Classification',color:'#ccbb44'},
+  {name:'5 Realization',  color:'#c06bd4'}];
+const PANELS=['Ontology','Principles','Realizations','Relations'];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const st={theta:0,mode:'logp',stagger:false,snap:true,yaw:-0.62,pitch:0.34,dist:4.3};
+let tween=null;
+function hasDetents(){return st.mode!=='orig';}
+function animateTheta(target){
+  if(RM){st.theta=target;return;}
+  tween={from:st.theta,to:target,t0:performance.now(),dur:480};
+}
+/* ---------- persistence across republish reloads ---------- */
+const hot=self.claude&&self.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>({theta:st.theta,mode:st.mode,stagger:st.stagger,snap:st.snap,
+  yaw:st.yaw,pitch:st.pitch,dist:st.dist}));
+function boot(data){
+  if(data&&typeof data==='object'){
+    for(const k of ['theta','yaw','pitch','dist'])if(typeof data[k]==='number')st[k]=data[k];
+    if(data.mode==='logp'||data.mode==='orig'||data.mode==='givens')st.mode=data.mode;
+    if(typeof data.stagger==='boolean')st.stagger=data.stagger;
+    if(typeof data.snap==='boolean')st.snap=data.snap;
+  }
+  init();
+}
+/* ---------- canvas ---------- */
+const cv=document.getElementById('scene');
+const ctx=cv.getContext('2d');
+let W=0,H=0,DPR=1;
+function resize(){
+  DPR=window.devicePixelRatio||1;
+  const r=cv.getBoundingClientRect();
+  W=Math.max(80,r.width);H=Math.max(80,r.height);
+  cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);
+}
+addEventListener('resize',resize);
+function project(p,rect){
+  const cy=Math.cos(st.yaw),sy=Math.sin(st.yaw),cp=Math.cos(st.pitch),sp=Math.sin(st.pitch);
+  const x1=cy*p[0]+sy*p[2], z1=-sy*p[0]+cy*p[2];
+  const y2=cp*p[1]-sp*z1,  z2=sp*p[1]+cp*z1;
+  const depth=st.dist+z2;
+  const f=1.45*Math.min(rect.w,rect.h);
+  const s=f/Math.max(0.2,depth);
+  return {x:rect.x+rect.w/2+s*x1, y:rect.y+rect.h/2-s*y2, d:depth, s};
+}
+function drawScene(F,rect,label,single){
+  ctx.save();
+  ctx.beginPath();ctx.rect(rect.x,rect.y,rect.w,rect.h);ctx.clip();
+  /* sphere wireframe */
+  ctx.lineWidth=1;ctx.strokeStyle='rgba(130,150,185,0.14)';
+  for(let c=0;c<3;c++){
+    ctx.beginPath();
+    for(let k=0;k<=48;k++){
+      const a=k/48*2*Math.PI,u=Math.cos(a),v=Math.sin(a);
+      const p=c===0?[u,v,0]:c===1?[0,u,v]:[v,0,u];
+      const q=project(p,rect);
+      if(k===0)ctx.moveTo(q.x,q.y);else ctx.lineTo(q.x,q.y);
+    }
+    ctx.stroke();
+  }
+  /* fixed viewing-window tripod */
+  ctx.strokeStyle='rgba(170,185,210,0.35)';ctx.fillStyle='rgba(170,185,210,0.6)';
+  ctx.font='11px '+getComputedStyle(document.body).getPropertyValue('--font-mono');
+  const names=['x\u2081','x\u2082','x\u2083'];
+  for(let c=0;c<3;c++){
+    const tip=[0,0,0];tip[c]=1.14;
+    const o=project([0,0,0],rect),q=project(tip,rect);
+    ctx.setLineDash([3,4]);ctx.beginPath();ctx.moveTo(o.x,o.y);ctx.lineTo(q.x,q.y);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillText(names[c],q.x+4,q.y-2);
+  }
+  /* principle axes, back to front */
+  const order=[0,1,2,3,4].map(i=>{
+    const tip=[F[0][i],F[1][i],F[2][i]];
+    return {i,tip,mag:Math.hypot(tip[0],tip[1],tip[2]),q:project(tip,rect)};
+  }).sort((a,b)=>b.q.d-a.q.d);
+  const o=project([0,0,0],rect);
+  const hidden=[];
+  for(const ax of order){
+    const {i,mag,q}=ax;
+    if(mag<0.06){hidden.push(i);continue;}
+    const al=0.3+0.7*mag;
+    ctx.strokeStyle=AXES[i].color;ctx.globalAlpha=al;ctx.lineWidth=1.5+2.3*mag;
+    ctx.beginPath();ctx.moveTo(o.x,o.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+    ctx.fillStyle=AXES[i].color;
+    ctx.beginPath();ctx.arc(q.x,q.y,3+3.5*mag,0,2*Math.PI);ctx.fill();
+    ctx.globalAlpha=Math.min(1,al+0.15);
+    ctx.font=(single?12.5:11)+'px '+getComputedStyle(document.body).getPropertyValue('--font-body');
+    ctx.lineWidth=3;ctx.strokeStyle='rgba(10,13,18,0.85)';
+    const lx=q.x+7,ly=q.y-6;
+    ctx.strokeText(AXES[i].name,lx,ly);ctx.fillText(AXES[i].name,lx,ly);
+    ctx.globalAlpha=1;
+  }
+  /* panel label and hidden list */
+  ctx.fillStyle='rgba(232,234,240,0.85)';
+  ctx.font='600 12px '+getComputedStyle(document.body).getPropertyValue('--font-body');
+  ctx.fillText(label,rect.x+10,rect.y+18);
+  if(hidden.length){
+    ctx.fillStyle='rgba(152,162,179,0.8)';
+    ctx.font='11px '+getComputedStyle(document.body).getPropertyValue('--font-body');
+    ctx.fillText('hidden: '+hidden.map(i=>AXES[i].name).join(' · '),rect.x+10,rect.y+36);
+  }
+  if(!single){ctx.strokeStyle='rgba(42,49,64,0.9)';ctx.lineWidth=1;ctx.strokeRect(rect.x+0.5,rect.y+0.5,rect.w-1,rect.h-1);}
+  ctx.restore();
+}
+/* ---------- dial ---------- */
+const dial={r:46,x:0,y:0};
+function drawDial(){
+  dial.x=78;dial.y=H-86;
+  const {x,y,r}=dial;
+  ctx.save();
+  ctx.fillStyle='rgba(22,27,35,0.92)';ctx.strokeStyle='rgba(90,105,130,0.6)';ctx.lineWidth=2;
+  ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill();ctx.stroke();
+  /* detent tick at top */
+  ctx.strokeStyle='rgba(152,162,179,0.9)';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(x,y-r-6);ctx.lineTo(x,y-r+2);ctx.stroke();
+  /* needle: one full turn per click */
+  const a=st.theta*2*Math.PI-Math.PI/2;
+  ctx.strokeStyle='#7aa2ff';ctx.lineWidth=3;ctx.lineCap='round';
+  ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+Math.cos(a)*(r-9),y+Math.sin(a)*(r-9));ctx.stroke();
+  ctx.fillStyle='#7aa2ff';ctx.beginPath();ctx.arc(x,y,3.5,0,2*Math.PI);ctx.fill();
+  ctx.fillStyle='rgba(152,162,179,0.95)';
+  ctx.font='11px '+getComputedStyle(document.body).getPropertyValue('--font-body');
+  ctx.textAlign='center';
+  ctx.fillText('lens wheel',x,y+r+16);
+  ctx.fillText('1 turn = 1 click',x,y+r+30);
+  ctx.textAlign='left';
+  ctx.restore();
+}
+/* ---------- HUD (DOM) ---------- */
+const barsEl=document.getElementById('bars');
+const barFills=[],barVals=[];
+for(let i=0;i<N;i++){
+  const row=document.createElement('div');row.className='bar';
+  const nm=document.createElement('span');nm.textContent=AXES[i].name;nm.style.color=AXES[i].color;
+  const tr=document.createElement('div');tr.className='track';
+  const fl=document.createElement('div');fl.className='fill';fl.style.background=AXES[i].color;tr.appendChild(fl);
+  const vl=document.createElement('span');vl.className='val';
+  row.append(nm,tr,vl);barsEl.appendChild(row);
+  barFills.push(fl);barVals.push(vl);
+}
+const hm=document.getElementById('hm');
+const hmCells=[];
+{
+  const head=document.createElement('tr');
+  head.appendChild(document.createElement('th'));
+  for(let j=0;j<N;j++){const th=document.createElement('th');th.textContent='\u25CF';th.style.color=AXES[j].color;head.appendChild(th);}
+  hm.appendChild(head);
+  for(let i=0;i<N;i++){
+    const tr=document.createElement('tr');if(i<3)tr.className='vis';
+    const th=document.createElement('th');th.textContent='x'+String.fromCharCode(0x2081+i);tr.appendChild(th);
+    const rowC=[];
+    for(let j=0;j<N;j++){const td=document.createElement('td');tr.appendChild(td);rowC.push(td);}
+    hm.appendChild(tr);hmCells.push(rowC);
+  }
+}
+const readoutEl=document.getElementById('readout');
+const modeNoteEl=document.getElementById('modeNote');
+const staggerNoteEl=document.getElementById('staggerNote');
+const NOTES={
+  logp:'R(\u03B8) = exp(\u03B8\u00B7log P). Every integer click is an exact cyclic permutation of the five axes; period 5 clicks. Detents are the reading positions.',
+  orig:'R(\u03B8) = exp(\u03B8\u00B7A), A = P \u2212 P\u1D40, scaled \u00D71.321 for comparable speed. Its two frequencies are in golden ratio, so after leaving \u03B8 = 0 the frame never exactly realigns. Watch the legibility number.',
+  givens:'Piecewise plane rotations: each click rotates exactly one outgoing axis into one incoming axis. Two principles mix mid-click, the other three stay pure. Detents are exact.'
+};
+function updateHUD(F){
+  const leg=legibility(F);
+  const nd=Math.round(st.theta);
+  readoutEl.innerHTML='&theta; = <b>'+st.theta.toFixed(2)+'</b> clicks &middot; nearest detent '+nd+
+    '<br>frame legibility <b>'+(leg*100).toFixed(1)+'%</b>'+(hasDetents()?'':' &middot; no detents in this mode');
+  for(let i=0;i<N;i++){
+    const v=visibility(F,i);
+    barFills[i].style.width=(v*100).toFixed(1)+'%';
+    barVals[i].textContent=v.toFixed(2);
+  }
+  for(let i=0;i<N;i++)for(let j=0;j<N;j++){
+    const v=F[i][j],a=Math.min(1,Math.abs(v));
+    hmCells[i][j].style.background=v>=0?'rgba(122,162,255,'+(a*0.85)+')':'rgba(238,102,119,'+(a*0.85)+')';
+    hmCells[i][j].textContent=Math.abs(v)<0.005?'':(Math.abs(v)>=0.995?(v>0?'1':'-1'):v.toFixed(1).replace('0.','.'));
+    hmCells[i][j].style.color=a>0.55?'#0b0e13':'var(--muted)';
+  }
+  modeNoteEl.textContent=NOTES[st.mode];
+  staggerNoteEl.textContent=st.stagger
+    ?'Each panel sits one click further along the same wheel, so every principle is visible in some panel.'
+    :'Shared frame: all four conceptual panels would show this same triple, so one view stands for all.';
+}
+/* ---------- main loop ---------- */
+function tick(now){
+  if(tween){
+    const u=Math.min(1,(now-tween.t0)/tween.dur);
+    const e=u<0.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+    st.theta=tween.from+(tween.to-tween.from)*e;
+    if(u>=1)tween=null;
+  }
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle='#0e1116';ctx.fillRect(0,0,W,H);
+  const F0=frameAt(st.mode,st.theta);
+  if(st.stagger){
+    const gap=4,w2=(W-gap)/2,h2=(H-gap)/2;
+    const rects=[{x:0,y:0,w:w2,h:h2},{x:w2+gap,y:0,w:w2,h:h2},{x:0,y:h2+gap,w:w2,h:h2},{x:w2+gap,y:h2+gap,w:w2,h:h2}];
+    for(let k=0;k<4;k++){
+      const F=k===0?F0:frameAt(st.mode,st.theta+k);
+      drawScene(F,rects[k],PANELS[k]+' \u00B7 +'+k+' click'+(k===1?'':'s'),false);
+    }
+  }else{
+    drawScene(F0,{x:0,y:0,w:W,h:H},'Shared frame \u00B7 all four panels',true);
+  }
+  ctx.fillStyle='rgba(152,162,179,0.55)';
+  ctx.font='11px '+getComputedStyle(document.body).getPropertyValue('--font-body');
+  ctx.textAlign='right';
+  ctx.fillText('drag: orbit camera · scroll: turn wheel · shift+scroll: zoom',W-12,H-12);
+  ctx.textAlign='left';
+  drawDial();
+  updateHUD(F0);
+  requestAnimationFrame(tick);
+}
+/* ---------- input ---------- */
+let drag=null;
+cv.addEventListener('pointerdown',e=>{
+  cv.setPointerCapture(e.pointerId);
+  const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+  if(Math.hypot(px-dial.x,py-dial.y)<dial.r+14){
+    drag={kind:'dial',last:Math.atan2(py-dial.y,px-dial.x)};
+  }else{
+    drag={kind:'cam',x:e.clientX,y:e.clientY};
+    cv.style.cursor='grabbing';
+  }
+});
+cv.addEventListener('pointermove',e=>{
+  if(!drag)return;
+  if(drag.kind==='dial'){
+    const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+    const a=Math.atan2(py-dial.y,px-dial.x);
+    let d=a-drag.last;
+    if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;
+    drag.last=a;tween=null;
+    st.theta=Math.max(-360,Math.min(360,st.theta+d/(2*Math.PI)));
+  }else{
+    st.yaw+=(e.clientX-drag.x)*0.0085;
+    st.pitch=Math.max(-1.35,Math.min(1.35,st.pitch+(e.clientY-drag.y)*0.0085));
+    drag.x=e.clientX;drag.y=e.clientY;
+  }
+});
+function endDrag(){
+  if(drag&&drag.kind==='dial'&&st.snap&&hasDetents()){
+    const nd=Math.round(st.theta);
+    if(Math.abs(st.theta-nd)<0.22)animateTheta(nd);
+  }
+  drag=null;cv.style.cursor='grab';
+}
+cv.addEventListener('pointerup',endDrag);
+cv.addEventListener('pointercancel',endDrag);
+cv.addEventListener('wheel',e=>{
+  e.preventDefault();
+  if(e.shiftKey){st.dist=Math.max(2.4,Math.min(9,st.dist+e.deltaY*0.004));}
+  else{tween=null;st.theta=Math.max(-360,Math.min(360,st.theta+e.deltaY*0.0016));}
+},{passive:false});
+addEventListener('keydown',e=>{
+  if(/^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(document.activeElement&&document.activeElement.tagName))return;
+  if(e.key==='ArrowRight'){tween=null;st.theta+=0.02;}
+  else if(e.key==='ArrowLeft'){tween=null;st.theta-=0.02;}
+  else if(e.key===']')animateTheta(Math.round(st.theta)+1);
+  else if(e.key==='[')animateTheta(Math.round(st.theta)-1);
+  else if(e.key==='s')animateTheta(Math.round(st.theta));
+});
+document.getElementById('btnPlus').addEventListener('click',()=>animateTheta(Math.round(st.theta)+1));
+document.getElementById('btnMinus').addEventListener('click',()=>animateTheta(Math.round(st.theta)-1));
+document.getElementById('btnSnap').addEventListener('click',()=>animateTheta(Math.round(st.theta)));
+document.getElementById('btnZero').addEventListener('click',()=>animateTheta(0));
+document.getElementById('btnCam').addEventListener('click',()=>{st.yaw=-0.62;st.pitch=0.34;st.dist=4.3;});
+for(const r of document.querySelectorAll('input[name=mode]'))
+  r.addEventListener('change',()=>{st.mode=r.value;});
+document.getElementById('chkStagger').addEventListener('change',e=>{st.stagger=e.target.checked;});
+document.getElementById('chkSnap').addEventListener('change',e=>{st.snap=e.target.checked;});
+function syncControls(){
+  document.querySelector('input[name=mode][value='+st.mode+']').checked=true;
+  document.getElementById('chkStagger').checked=st.stagger;
+  document.getElementById('chkSnap').checked=st.snap;
+}
+/* ---------- self-checks (also used by automated test) ---------- */
+function runChecks(){
+  const out={};
+  let worst=0;
+  for(const mode of ['logp','orig','givens'])
+    for(const th of [0,0.5,1,2.3,5,-1.7,-3.2])
+      worst=Math.max(worst,frob(mul(transpose(frameAt(mode,th)),frameAt(mode,th)),idM()));
+  out.maxOrthogonalityError=worst;
+  let dErr=0;
+  for(let k=-3;k<=8;k++)dErr=Math.max(dErr,frob(frameAt('logp',k),matPowP(k)));
+  out.logpDetentError=dErr;
+  /* closed-form min distance of the original generator to any detent, theta in (0.5, 40] */
+  const w1=2*s72*SPEED,w2=2*s144*SPEED;
+  let best=1e9,bestTh=0;
+  for(let th=0.5;th<=40;th+=0.001)
+    for(let m=0;m<5;m++){
+      const d=Math.sqrt(4*(1-Math.cos(w1*th-m*2*Math.PI/5))+4*(1-Math.cos(w2*th-m*4*Math.PI/5)));
+      if(d<best){best=d;bestTh=th;}
+    }
+  out.origClosestDetentApproach={distance:best,atTheta:bestTh};
+  let gImp=0;
+  for(let m=-7;m<=12;m++){
+    const F=frameAt('givens',m);
+    for(let i=0;i<N;i++)gImp=Math.max(gImp,1-purity(F,i));
+  }
+  out.givensDetentImpurity=gImp;
+  const Fm=frameAt('givens',3.5);
+  let cnt=0;for(let i=0;i<N;i++)if(purity(Fm,i)<1-1e-6)cnt++;
+  out.givensMixingAxesAtHalfClick=cnt;
+  out.givensContinuityAtDetent=Math.max(
+    frob(frameAt('givens',2-1e-6),frameAt('givens',2)),
+    frob(frameAt('givens',-2+1e-6),frameAt('givens',-2)));
+  out.logPCoefficients={a:LA,b:LB};
+  out.goldenRatioCheck=(2*s72)/(2*s144)-(1+Math.sqrt(5))/2;
+  return out;
+}
+window.DEMO={
+  runChecks,
+  frameAt,
+  set(p){Object.assign(st,p);syncControls();},
+  get state(){return Object.assign({},st);}
+};
+/* ---------- boot ---------- */
+function init(){
+  syncControls();
+  resize();
+  requestAnimationFrame(tick);
+}
+if(hot&&hot.ready)hot.ready(boot);else boot(null);
+</script>
+</body>
+</html>

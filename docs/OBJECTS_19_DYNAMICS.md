@@ -8,7 +8,7 @@ NQ-IDs distinguish models of O19 entries. The first MSC2020 code is primary. G d
 
 **noncommutative circles** · O19-002 · MSC2020 46L55 46L85
 
-Finite rotations of a circle · [T36](FNQILIES_31_45.md#t36) · [T41](FNQILIES_31_45.md#t41)
+Finite rotations of a circle · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
 
 | Principle | Model under review |
 |---|---|
@@ -26,7 +26,7 @@ Finite rotations of a circle · [T36](FNQILIES_31_45.md#t36) · [T41](FNQILIES_3
 
 **quantum 1D chains** · O19-003 · MSC2020 82B10 46L06 46L55
 
-Infinite spin chain on ℤ · [T37](FNQILIES_31_45.md#t37) · [T41](FNQILIES_31_45.md#t41)
+Infinite spin chain on ℤ · [T37](FAMILIES_31_45.md#t37) · [T41](FAMILIES_31_45.md#t41)
 
 | Principle | Model under review |
 |---|---|
@@ -44,7 +44,7 @@ Infinite spin chain on ℤ · [T37](FNQILIES_31_45.md#t37) · [T41](FNQILIES_31_
 
 **Toeplitz algebra** · O19-004 · MSC2020 47L80 46L80
 
-Unilateral shift extension · [T36](FNQILIES_31_45.md#t36) · [T38](FNQILIES_31_45.md#t38)
+Unilateral shift extension · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31_45.md#t38)
 
 | Principle | Model under review |
 |---|---|
@@ -62,7 +62,7 @@ Unilateral shift extension · [T36](FNQILIES_31_45.md#t36) · [T38](FNQILIES_31_
 
 **quantum Riemann surfaces** · O19-008 · MSC2020 46L85 47L80
 
-Closed orientable quantum surface from boundary identifications · [T36](FNQILIES_31_45.md#t36)
+Closed orientable quantum surface from boundary identifications · [T36](FAMILIES_31_45.md#t36)
 
 | Principle | Model under review |
 |---|---|
@@ -70,7 +70,7 @@ Closed orientable quantum surface from boundary identifications · [T36](FNQILIE
 | Symmetry | Paired edges must have matching symbols with the specified orientations |
 | Dimension | Two is the topological dimension of the classical surface. The symbol graph is one-dimensional |
 | Classification | Take the inverse image of π* C(graph) under the Toeplitz symbol of NQ04 |
-| Realization | The compact ideal survives and the quotient is the graph algebra of continuous functions |
+| Realization | The compact ideal survives and the quotient is the algebra of continuous functions on the graph |
 
 **G** Characters see the identified boundary. **T** No tensor reconstruction asserted. **Cn** The extension retains the interior compact operators. **Sch** Its six-term sequence tests the attaching word.
 
@@ -80,7 +80,7 @@ Closed orientable quantum surface from boundary identifications · [T36](FNQILIE
 
 **foliation and groupoid algebras** · O19-011 · MSC2020 57R30 46L55
 
-Holonomy algebra of an irrational linear foliation · [T32](FNQILIES_31_45.md#t32) · [T36](FNQILIES_31_45.md#t36) · [T41](FNQILIES_31_45.md#t41)
+Holonomy algebra of an irrational linear foliation · [T32](FAMILIES_31_45.md#t32) · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
 
 | Principle | Model under review |
 |---|---|
@@ -98,7 +98,7 @@ Holonomy algebra of an irrational linear foliation · [T32](FNQILIES_31_45.md#t3
 
 **Penrose tilings** · O19-012 · MSC2020 52C23 46L55
 
-Penrose rhombus translation hull · [T41](FNQILIES_31_45.md#t41) · [T36](FNQILIES_31_45.md#t36)
+Penrose rhombus translation hull · [T41](FAMILIES_31_45.md#t41) · [T36](FAMILIES_31_45.md#t36)
 
 | Principle | Model under review |
 |---|---|
@@ -116,7 +116,7 @@ Penrose rhombus translation hull · [T41](FNQILIES_31_45.md#t41) · [T36](FNQILI
 
 **crossed products** · O19-013 · MSC2020 46L55 46L05
 
-Reduced crossed product for a discrete action · [T36](FNQILIES_31_45.md#t36) · [T41](FNQILIES_31_45.md#t41)
+Reduced crossed product for a discrete action · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
 
 | Principle | Model under review |
 |---|---|

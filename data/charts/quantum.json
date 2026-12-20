@@ -1,0 +1,97 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "quantum",
+ "name": "Quantum geometric",
+ "note": "A one-parameter deformation: twisted D-modules at level κ against the dual twist at −1/κ. The W-algebra duality underneath is a theorem.",
+ "worlds": {
+  "tk": {
+   "x": 360,
+   "y": 420,
+   "rx": 190,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Twisted D-modules at level κ",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Level κ side",
+    "body": "κ-twisted D-modules on Bun_G.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "tdual": {
+   "x": 930,
+   "y": 420,
+   "rx": 200,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Twisted D-modules at −1/κ for Ĝ",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Dual level side",
+    "body": "The Langlands dual group at the reciprocal twist.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "qgl",
+   "from": "tk",
+   "to": "tdual",
+   "p0": [
+    550,
+    400
+   ],
+   "c": [
+    645,
+    330
+   ],
+   "p1": [
+    730,
+    400
+   ],
+   "label": "quantum geometric Langlands",
+   "dashed": true,
+   "both": true,
+   "card": {
+    "title": "quantum geometric Langlands",
+    "dir": "Level κ ↔ Level −1/κ",
+    "status": "Conjectural.",
+    "body": "The Feigin–Frenkel–Gaitsgory deformation of the geometric correspondence; it degenerates to the proven case as κ approaches the critical level on one side."
+   }
+  },
+  {
+   "id": "walg",
+   "from": "tk",
+   "to": "tdual",
+   "p0": [
+    550,
+    470
+   ],
+   "c": [
+    645,
+    545
+   ],
+   "p1": [
+    730,
+    470
+   ],
+   "label": "Feigin–Frenkel W-algebra duality",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "W-algebra duality",
+    "dir": "Level κ → Dual level",
+    "status": "Theorem (scope: W-algebras).",
+    "body": "W(𝔤, κ) ≅ W(ĝ, κ̌): the established shadow of the quantum conjecture."
+   }
+  }
+ ],
+ "identities": {}
+}

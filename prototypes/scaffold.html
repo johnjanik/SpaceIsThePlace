@@ -103,78 +103,33 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 
 <script>
 'use strict';
-/* =============== lanes =============== */
-const LANES=[
- {id:'kinddef',name:'Kind defaults (scaffold default)',note:'Each record is placed by the default lane of its kind, per the LANES.md table: manifolds by real dimension, schemes by Krull, stacks by stack dimension, metric records by Hausdorff, operator records by spectral.'},
- {id:'real',name:'Real geometric · LN-D01/D06',note:'Real and covering dimension. Records without a real value park in the gutter with the reason.'},
- {id:'complex',name:'Complex · LN-D02',note:'Complex analytic dimension; halves the real value on smooth complex points (identification LN-I02).'},
- {id:'krull',name:'Krull · LN-D03',note:'Ring-theoretic dimension of schemes and their bases.'},
- {id:'stack',name:'Stack · LN-D05',note:'Stack dimension; negative values are honest (automorphisms subtract).'},
- {id:'haus',name:'Hausdorff · LN-D07',note:'Metric-dependent; survives isometry, not homeomorphism (see DATA_STRUCTURE.md invariance).'},
- {id:'spec',name:'Spectral · LN-D08',note:'Metric dimension of spectral triples; agrees with real dimension on commutative spin manifolds (LN-I05).'}];
-/* =============== records =============== */
-/* panel: cls | base | obs. dims: lane -> value. kindLane: the default lane of its kind. */
-const RECS=[
- {id:'B03',name:'BGL\u2082',panel:'cls',dims:{stack:-4},kindLane:'stack',
-  card:{kind:'classifier · stack',text:'Classifying stack of rank-two bundles; stack dimension \u22124: the automorphisms GL\u2082 subtract. A floor below zero is honest, not decorative.',src:'docs/DIMENSIONS.md'}},
- {id:'F01',name:'finite set (n=3)',panel:'base',dims:{real:0},kindLane:'real',
-  card:{kind:'object · set',text:'Three elements; dimension 0 in the covering sense; symmetric group of order 6.',src:'docs/FOUNDATIONS.md'}},
- {id:'F03',name:'finite \u00E9tale scheme',panel:'base',dims:{krull:0},kindLane:'krull',
-  card:{kind:'object · scheme',text:'Nonempty finite \u00E9tale over k; Krull 0, degree n; a Galois set over a nonclosed field.',src:'docs/FOUNDATIONS.md'}},
- {id:'F02',name:'finite C*-algebra',panel:'obs',dims:{spec:0},kindLane:'spec',
-  card:{kind:'object · operator',text:'Commutative finite-dimensional C*-algebra: the dual shadow of the finite set by Gelfand duality.',src:'docs/FOUNDATIONS.md'}},
- {id:'M04',name:'sign motive',panel:'cls',dims:{krull:0},kindLane:'krull',
-  card:{kind:'coefficient object',text:'Sign summand of the Artin motive of Spec \u211A(i); rank 1, weight (0,0); the register\u2019s widest reviewed constellation.',src:'docs/ARITHMETIC.md'}},
- {id:'C01',name:'Cantor space',panel:'base',dims:{real:0},kindLane:'real',
-  card:{kind:'object · topological',text:'Covering dimension 0; the metric sibling C02 carries the fractional Hausdorff value.',src:'docs/FOUNDATIONS.md'}},
- {id:'C02',name:'middle-thirds Cantor',panel:'base',dims:{haus:0.6309,real:0},kindLane:'haus',
-  card:{kind:'object · metric',text:'Hausdorff dimension log 2 / log 3 \u2248 0.631 for the inherited metric; switch lanes and watch it move to 0: one identity, two measurements.',src:'docs/FOUNDATIONS.md'}},
- {id:'E01',name:'elliptic curve E/\u211A',panel:'base',dims:{krull:1},kindLane:'krull',
-  card:{kind:'object · scheme',text:'Krull 1 over \u211A; the pilot whose typed dimensions span four lanes across its siblings E02 and E03.',src:'docs/DIMENSIONS.md'}},
- {id:'E04',name:'M\u2081,\u2081',panel:'cls',dims:{stack:1},kindLane:'stack',
-  card:{kind:'classifier · stack',text:'Moduli stack of elliptic curves, stack dimension 1; classifies E01 and its kin; the coarse j-line forgets inertia.',src:'docs/DIMENSIONS.md'}},
- {id:'A08',name:'Riemann-sector orbit',panel:'obs',dims:{real:1},kindLane:'real',
-  card:{kind:'object · dynamical',text:'The marked orbit in A07 with p-coordinate zero: real orbit parameter modulo log p; the route view walks to it.',src:'docs/ARITHMETIC.md'}},
- {id:'E02',name:'complex torus E(\u2102)',panel:'base',dims:{complex:1,real:2},kindLane:'real',
-  card:{kind:'object · complex manifold',text:'Complex 1, real 2: switch between the complex and real lanes and watch the same identity change floors by the LN-I02 identification.',src:'docs/DIMENSIONS.md'}},
- {id:'E03',name:'integral model of E',panel:'base',dims:{krull:2},kindLane:'krull',
-  card:{kind:'object · arithmetic scheme',text:'Regular proper flat model over Spec \u2124: Krull 2 = 1 relative + 1 base; the generic fiber forgets the special fibers.',src:'docs/DIMENSIONS.md'}},
- {id:'R04',name:'rotation algebra A\u03B8',panel:'obs',dims:{spec:2},kindLane:'spec',
-  card:{kind:'object · operator',text:'Spectral dimension 2 for the canonical triple; moduli dimension 1 in \u03B8 (Rieffel; Pimsner\u2013Voiculescu).',src:'docs/FOUNDATIONS.md'}},
- {id:'B04',name:'Bun_GL\u2082 (g=2)',panel:'cls',dims:{stack:4},kindLane:'stack',
-  card:{kind:'classifier · stack',text:'Stack dimension 4(g\u22121) = 4 at genus two; the mapping stack from the curve into BGL\u2082.',src:'docs/DIMENSIONS.md'}},
- {id:'H02',name:'G\u2082-manifold',panel:'base',dims:{real:7},kindLane:'real',
-  card:{kind:'object · Riemannian',text:'Compact 7-manifold with full holonomy G\u2082; no continuous isometries; moduli of dimension b\u00B3(M) (Joyce).',src:'docs/DIMENSIONS.md'}},
- {id:'H01',name:'compact G\u2082',panel:'base',dims:{real:14},kindLane:'real',
-  card:{kind:'object · Lie group',text:'The 14-dimensional exceptional group; stabilizer of a positive three-form on \u211D\u2077.',src:'docs/DIMENSIONS.md'}}];
-/* always parked, with reasons */
-const PARKED=[
- {id:'A05',name:'ad\u00E8le class space',panel:'obs',reason:'undefined: non-Hausdorff quotient; operator lanes not selected (register)',
-  card:{kind:'object · crown',text:'\u211A\u00D7 \u2216 A02 with the zero orbits kept; covering dimension undefined on the pathological quotient; the periods log p are labelled data at A09, not dimensions.',src:'docs/ARITHMETIC.md · LANES.md fixture'}},
- {id:'A09',name:'period log p',panel:'obs',reason:'a period is labelled data, not a dimension (register)',
-  card:{kind:'labelled datum',text:'The least positive return time of the marked orbit. The register keeps rank, degree, cardinality and period as separately labelled data; placing this on a dimension floor would be a category error.',src:'docs/ARITHMETIC.md · ONTOLOGY.md'}},
- {id:'MA10',name:'Gestalt',panel:'cls',ghost:true,reason:'ghost: the proposed base has no assigned dimension',
-  card:{kind:'ghost · research proposal',text:'The conjectural motivic dynamical Gestalt: no assigned dimension by design; period, weight, rank and normalized rank belong to different constructions. Six requirement slots Q11-001 to Q11-006.',src:'docs/OBJECTS_22_ABSOLUTE.md MA10'}}];
-/* interdimensional edges */
-const EDGES=[
- {id:'mapstack',a:'B03',b:'B04',label:'mapping stack from a genus-2 curve',
-  card:{dir:'BGL\u2082 \u2192 Bun_GL\u2082',status:'Established.',text:'The classifier route of LESSONS_LEARNED \u00A74: passing to maps from the curve jumps the floor from \u22124 to 4(g\u22121) = 4, because deformations add h\u00B9(End E) and infinitesimal automorphisms subtract h\u2070. A dimension switch alone cannot produce this: it is a new classifier.',src:'docs/DIMENSIONS.md · LESSONS_LEARNED \u00A74'}},
- {id:'intmodel',a:'E01',b:'E03',label:'integral model',
-  card:{dir:'E01 \u2192 E03',status:'Established (choices recorded).',text:'Spreading out over Spec \u2124 adds the one-dimensional base: Krull 1 \u2192 2, relative dimension 1. The generic fiber forgets the special fibers.',src:'docs/DIMENSIONS.md'}},
- {id:'analytify',a:'E01',b:'E02',label:'analytification',
-  card:{dir:'E01 \u2192 E02',status:'Established.',text:'Base change to \u2102 and analytification. The floor jump depends on the lane: in the complex lane 1 \u2192 1, in the real lane 1 \u2192 2; the identification LN-I02 is the chart change between the two readings.',src:'docs/DIMENSIONS.md · LANES.md'}},
- {id:'holonomy',a:'H01',b:'H02',label:'holonomy',
-  card:{dir:'G\u2082 \u2192 G\u2082-manifold',status:'Established (reduction, not membership).',text:'The group at floor 14 constrains the manifold at floor 7 through its holonomy reduction: two different questions answered by the same number 14 (LN-SY01 of the group, LN-SY04 of the manifold).',src:'docs/DIMENSIONS.md'}},
- {id:'flowglue',a:'M04',b:'A08',label:'flow gluing',
-  card:{dir:'M04 \u2192 orbit',status:'Established construction within scope.',text:'Glue the sign line over the orbit of period log p by Frobenius (A10, DY16): coefficients added to pure dynamics, the step where the sign and trivial lines separate.',src:'docs/ARITHMETIC.md'}},
- {id:'classif',a:'E04',b:'E01',label:'classifies',
-  card:{dir:'M\u2081,\u2081 \u2192 E01',status:'Established.',text:'The classifier tether: E01 is a point of M\u2081,\u2081. Same floor in the default lanes, different panels: classification is a horizontal relation here, not a vertical one.',src:'docs/DIMENSIONS.md'}}];
-/* circuit badges: floors where the four-world diagram recurs */
-const BADGES=[
- {floorValue:0,lanes:['kinddef','krull'],
-  card:{title:'Circuit at floor 0',text:'The Q(i) Artin pilot realizes all four Langlands worlds at Krull dimension 0 (work plan M1). In the cockpit this badge opens the world map scoped to this floor.',src:'docs/WORK_PLAN.md · docs/ARITHMETIC.md'}},
- {floorValue:1,lanes:['kinddef','krull'],
-  card:{title:'Circuit at floor 1',text:'The elliptic curve floor: motivic h\u00B9, \u2113-adic E06, the newform and L(E,s). The circuit recurs; absent relationships stay grey rather than fabricated.',src:'docs/WORK_PLAN.md'}}];
+/* =============== data: loaded from data/ (schema 0.1.0) =============== */
+let LANES=[],RECS=[],PARKED=[],EDGES=[],BADGES=[];
+const LN2UI={'LN-D01':'real','LN-D02':'complex','LN-D03':'krull','LN-D05':'stack','LN-D07':'haus','LN-D08':'spec'};
+async function fetchData(p){
+  for(const b of ['data/','../data/']){
+    try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
+  }
+  throw new Error('cannot load '+p);
+}
+async function loadData(){
+  const [lanes,recs,view,rel]=await Promise.all([
+    fetchData('entities/lanes.json'),
+    fetchData('entities/records.json'),
+    fetchData('views/scaffold.json'),
+    fetchData('relations/edges.json')]);
+  LANES=lanes.lanes.map(l=>({id:l.id,name:l.name,note:l.note}));
+  const byId={};for(const r of recs.records)byId[r.id]=r;
+  const uiDims=r=>{const d={};for(const k in (r.measurements||{}))if(LN2UI[k])d[LN2UI[k]]=r.measurements[k];return d;};
+  RECS=view.placed.map(id=>{const r=byId[id];
+    return {id,name:r.name,panel:r.panel,dims:uiDims(r),kindLane:LN2UI[r.defaultDimLane],
+      card:{kind:r.kind,text:r.text,src:r.src}};});
+  PARKED=view.gutter.map(id=>{const r=byId[id];
+    return {id,name:r.name,panel:r.panel,ghost:r.status==='ghost',reason:r.dimPark||'parked',
+      card:{kind:r.kind,text:r.text,src:r.src}};});
+  EDGES=rel.edges;
+  BADGES=view.badges;
+}
 /* =============== state =============== */
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const st={lane:'kinddef',spacing:'rank',sel:null,cx:790,cy:440,scale:0.74};
@@ -464,7 +419,10 @@ function renderInspector(){
 }
 /* =============== controls =============== */
 const selLane=document.getElementById('selLane');
-for(const l of LANES){const o=document.createElement('option');o.value=l.id;o.textContent=l.name;selLane.appendChild(o);}
+function buildLaneSelect(){
+  selLane.innerHTML='';
+  for(const l of LANES){const o=document.createElement('option');o.value=l.id;o.textContent=l.name;selLane.appendChild(o);}
+}
 selLane.addEventListener('change',()=>{st.lane=selLane.value;document.getElementById('laneNote').textContent=LANES.find(l=>l.id===st.lane).note;});
 document.getElementById('btnRank').addEventListener('click',()=>{st.spacing='rank';syncButtons();});
 document.getElementById('btnMetric').addEventListener('click',()=>{st.spacing='metric';syncButtons();});
@@ -530,8 +488,9 @@ window.DEMO={runChecks,hitTest,
   set(p){Object.assign(st,p);syncControls();renderInspector();},
   get state(){return JSON.parse(JSON.stringify(st));}};
 /* =============== boot =============== */
-function init(){syncControls();renderInspector();resize();requestAnimationFrame(draw);}
-if(hot&&hot.ready)hot.ready(boot);else boot(null);
+function init(){buildLaneSelect();syncControls();renderInspector();resize();requestAnimationFrame(draw);}
+loadData().then(()=>{if(hot&&hot.ready)hot.ready(boot);else boot(null);})
+ .catch(err=>{inspEl.textContent='Data failed to load: '+err.message+' · serve from the repository root or open the artifact';});
 </script>
 </body>
 </html>

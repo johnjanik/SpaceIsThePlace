@@ -1,0 +1,224 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "absolute",
+ "name": "Prospective absolute",
+ "note": "The crown chart, drawn honestly: the GL₁ dynamics are established; the Gestalt and the shtukas over Spec ℤ are ghosts with named requirements.",
+ "worlds": {
+  "autoQ": {
+   "x": 260,
+   "y": 400,
+   "rx": 160,
+   "ry": 78,
+   "shape": "ellipse",
+   "name": "Automorphic over ℚ",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Automorphic over ℚ",
+    "body": "The established global theory; its GL₁ core feeds the dynamics directly.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "dynA": {
+   "x": 640,
+   "y": 660,
+   "rx": 175,
+   "ry": 72,
+   "shape": "ellipse",
+   "name": "Adelic dynamics (A05, A07)",
+   "fill": "#1d1d2b",
+   "stroke": "#9b8fd4",
+   "card": {
+    "kind": "world",
+    "title": "Adelic dynamics",
+    "body": "The adèle class space and its Riemann sector with the scaling flow; periodic orbits of length log p. Established objects; register A02 to A10. The route view walks this world.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "gestalt": {
+   "x": 1010,
+   "y": 400,
+   "rx": 165,
+   "ry": 80,
+   "shape": "ellipse",
+   "name": "Motivic–dynamical Gestalt (MA10)",
+   "fill": "#14171d",
+   "stroke": "#8a93a5",
+   "card": {
+    "kind": "ghost world (conjectural)",
+    "title": "The Gestalt",
+    "body": "The proposed common origin of dynamical, motivic and Gaussian shadows. No assigned dimension; existence and uniqueness unresolved. Six requirement slots Q11-001 to Q11-006 in the register.",
+    "extra": ""
+   },
+   "ops": [],
+   "ghost": true
+  },
+  "shtukaZ": {
+   "x": 660,
+   "y": 135,
+   "rx": 170,
+   "ry": 55,
+   "shape": "ellipse",
+   "name": "Shtukas over Spec ℤ (A12)",
+   "fill": "#14171d",
+   "stroke": "#8a93a5",
+   "card": {
+    "kind": "ghost world (proposal)",
+    "title": "Shtukas over Spec ℤ",
+    "body": "“No accepted moduli problem here” (register A12). Comparison with A05 and with local shtukas remains conjectural.",
+    "extra": ""
+   },
+   "ops": [],
+   "ghost": true
+  },
+  "f1": {
+   "x": 230,
+   "y": 135,
+   "rx": 140,
+   "ry": 55,
+   "shape": "ellipse",
+   "name": "𝔽₁ models (DG11)",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Models over 𝔽₁",
+    "body": "Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "gl1flow",
+   "from": "autoQ",
+   "to": "dynA",
+   "p0": [
+    350,
+    465
+   ],
+   "c": [
+    450,
+    610
+   ],
+   "p1": [
+    495,
+    650
+   ],
+   "label": "GL₁ idèle class flow",
+   "dashed": false,
+   "card": {
+    "title": "idèle class flow",
+    "dir": "Automorphic → Adelic dynamics",
+    "status": "Established.",
+    "body": "The Hecke-character world acts on the adèle class space; the scaling flow and its orbit periods log p are theorems of the register’s A-series."
+   }
+  },
+  {
+   "id": "toGestalt",
+   "from": "dynA",
+   "to": "gestalt",
+   "p0": [
+    800,
+    625
+   ],
+   "c": [
+    930,
+    540
+   ],
+   "p1": [
+    975,
+    478
+   ],
+   "label": "proposed common origin",
+   "dashed": true,
+   "card": {
+    "title": "proposed common origin",
+    "dir": "Adelic dynamics ⇢ Gestalt",
+    "status": "Conjectural.",
+    "body": "MA10: the dynamical shadow as one projection of a conjectural absolute geometry."
+   }
+  },
+  {
+   "id": "gestaltSh",
+   "from": "gestalt",
+   "to": "shtukaZ",
+   "p0": [
+    960,
+    335
+   ],
+   "c": [
+    900,
+    220
+   ],
+   "p1": [
+    832,
+    160
+   ],
+   "label": "would supply coefficients",
+   "dashed": true,
+   "card": {
+    "title": "coefficients for a global object",
+    "dir": "Gestalt ⇢ Shtukas over Spec ℤ",
+    "status": "Conjectural.",
+    "body": "A global shtuka needs motivic coefficients, rescaling and a cotangent theory: three of the six requirement slots."
+   }
+  },
+  {
+   "id": "f1Sh",
+   "from": "f1",
+   "to": "shtukaZ",
+   "p0": [
+    372,
+    140
+   ],
+   "c": [
+    470,
+    125
+   ],
+   "p1": [
+    572,
+    132
+   ],
+   "label": "candidate base",
+   "dashed": true,
+   "card": {
+    "title": "candidate base",
+    "dir": "𝔽₁ models ⇢ Shtukas over Spec ℤ",
+    "status": "Conjectural.",
+    "body": "Either model would serve as the base of the proposed moduli problem; neither comparison is established."
+   }
+  },
+  {
+   "id": "periods",
+   "from": "dynA",
+   "to": "shtukaZ",
+   "p0": [
+    640,
+    585
+   ],
+   "c": [
+    620,
+    360
+   ],
+   "p1": [
+    650,
+    195
+   ],
+   "label": "what a period cannot supply",
+   "dashed": true,
+   "scope": true,
+   "card": {
+    "title": "what a period cannot supply",
+    "dir": "Adelic dynamics ⇢ Shtukas over Spec ℤ",
+    "status": "The gap, stated as a claim.",
+    "body": "A one-leg local shtuka (register Z20) carries a marked untilt, an integral bundle and a meromorphic Frobenius. An orbit period supplies none of those choices. The route view ends on exactly this comparison."
+   }
+  }
+ ],
+ "identities": {}
+}

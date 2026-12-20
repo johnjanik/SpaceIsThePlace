@@ -140,341 +140,37 @@ details li{margin-bottom:4px}
 
 <script>
 'use strict';
-/* =============== chart data: ten incarnations =============== */
-const ROLE={auto:{fill:'#2a2616',stroke:'#cdb45e'},gal:{fill:'#2a1a1e',stroke:'#e08a97'},
-  mot:{fill:'#18241a',stroke:'#6fbf85'},lf:{fill:'#161e2e',stroke:'#7aa2ff'},
-  dyn:{fill:'#1d1d2b',stroke:'#9b8fd4'},ghost:{fill:'#14171d',stroke:'#8a93a5'}};
-function W(x,y,rx,ry,role,name,card,opts){return Object.assign({x,y,rx,ry,shape:'ellipse',name,
-  fill:ROLE[role].fill,stroke:ROLE[role].stroke,card,ops:[]},opts||{});}
-const CHARTS={
-/* ---------- 1 · global arithmetic (the calibration chart) ---------- */
-global:{name:'Global arithmetic over \u211A',note:'The calibration chart: the source image re-rendered, with the dynamical extension. Modularity and converse theorems carry scope chips.',
- worlds:{
-  auto:W(250,430,155,78,'auto','Automorphic world',{kind:'world',title:'Automorphic world',
-   body:'Automorphic representations and forms across reductive groups over \u211A. Scope of this chart: global arithmetic, classical coefficients.',
-   extra:'Operations drawer: functoriality (transfers along L-homomorphisms; established cases include cyclic base change; general case conjectural).'},
-   {ops:[{label:'functoriality',text:'Transfers of automorphic representations along L-homomorphisms. Established in important cases (cyclic base change, automorphic induction in cases); the general principle is conjectural (Langlands).'}]}),
-  lfun:W(620,135,120,42,'lf','L-functions',{kind:'invariant receptacle',title:'L-functions',
-   body:'Euler products and Dirichlet series with analytic structure. A receptacle of analytic invariants rather than a category of geometric objects.',
-   extra:'Operations drawer: Rankin\u2013Selberg convolution.'},
-   {shape:'rect',ops:[{label:'convolution',text:'Rankin\u2013Selberg convolution L(s, \u03C0 \u00D7 \u03C0\u2032). Established for GL(n) \u00D7 GL(m).'}]}),
-  mot:W(1000,430,145,78,'mot','Motivic world',{kind:'world',title:'Motivic world',
-   body:'Motives as the proposed common source of the cohomological realizations. Interior (double-click): Chow motives and DM are constructed; MM is a ghost, conjectural.',
-   extra:'Language channel note: Tannakian formalism lives here as the T assessment (motivic Galois group, conditional on a fiber functor), re-homed from the source image\u2019s self-loop.'},
-   {interior:{w:360,h:210,cols:[{id:'chow',label:'Chow motives',ghost:false},{id:'dm',label:'DM (triangulated)',ghost:false},{id:'mm',label:'MM (mixed, abelian)',ghost:true}]}}),
-  gal:W(620,665,165,72,'gal','Galois representations',{kind:'world',title:'Galois representations',
-   body:'Continuous representations of Gal(\u211A\u0304/\u211A) and their p-adic Hodge refinements. Regularized from the source diamond to an ellipse. Interior (double-click): \u2113-adic, crystalline, prismatic, rigid.',
-   extra:'Classification channel note: deformation re-homed here from the source loop; universal deformation rings (Mazur 1989) are classifiers.'},
-   {ops:[{label:'Schur functors',text:'Tensor operations on representation categories. Established.'}],
-    interior:{w:380,h:200,cols:[{id:'ladic',label:'\u2113-adic (each \u2113)',ghost:false},{id:'crys',label:'crystalline (good p)',ghost:false},{id:'prism',label:'prismatic',ghost:false},{id:'rigid',label:'rigid',ghost:false}]}}),
-  dyn:W(1055,705,130,62,'dyn','Dynamical world',{kind:'world (extension)',title:'Dynamical world',
-   body:'Flows, periodic orbits and return maps; the scaling flows of the adelic crown. Added because the register holds an established construction into it (A10 via DY16) and a conjectural comparison (MA10).',
-   extra:'See the route view for the full tour.'},{tag:'extension'})},
- edges:[
-  {id:'explicit',from:'auto',to:'lfun',p0:[330,352],c:[340,170],p1:[498,152],label:'explicit constructions',dashed:false,
-   card:{title:'explicit constructions',dir:'Automorphic \u2192 L-functions',status:'Established.',body:'Standard and automorphic L-functions (Godement\u2013Jacquet; Langlands\u2013Shahidi; Rankin\u2013Selberg).'}},
-  {id:'converse',from:'lfun',to:'auto',p0:[545,180],c:[470,280],p1:[345,375],label:'converse theorems',dashed:false,scope:true,
-   card:{title:'converse theorems',dir:'L-functions \u2192 Automorphic',status:'Established with scope.',body:'Hecke and Weil for GL(2) (twists required), Cogdell\u2013Piatetski-Shapiro for GL(n). The hypotheses on twisted L-functions are part of each theorem.'}},
-  {id:'hasseweil',from:'mot',to:'lfun',p0:[955,360],c:[930,165],p1:[742,142],label:'Hasse\u2013Weil L-functions',dashed:false,scope:true,
-   card:{title:'Hasse\u2013Weil L-functions',dir:'Motivic \u2192 L-functions',status:'Construction established; continuation conjectural in general.',body:'Euler products from Frobenius on \u2113-adic cohomology. Continuation is a theorem in scope (elliptic curves over \u211A via modularity), conjectural in general. Coarsening law: this route identifies isogeny classes (Faltings); see DATA_STRUCTURE.md.'}},
-  {id:'etale',from:'mot',to:'gal',p0:[945,495],c:[870,640],p1:[772,665],label:'\u00E9tale cohomology',dashed:false,
-   card:{title:'\u00E9tale cohomology',dir:'Motivic \u2192 Galois representations',status:'Established (construction).',body:'The \u2113-adic realization functor (Grothendieck et al., SGA). Register witness: E01 \u21A6 E06. Forgets the Hodge filtration that de Rham retains.'}},
-  {id:'modularity',from:'gal',to:'auto',p0:[468,648],c:[300,620],p1:[262,505],label:'modularity',dashed:false,scope:true,
-   card:{title:'modularity',dir:'Galois representations \u2192 Automorphic',status:'Theorem within declared scope; conjectural in general.',body:'Elliptic curves over \u211A: Wiles 1995, Breuil\u2013Conrad\u2013Diamond\u2013Taylor 2001. Odd 2-dimensional: Khare\u2013Wintenberger. The general correspondence (Fontaine\u2013Mazur plus Langlands) remains conjectural. The source image drew this solid without a scope; the chip carries what the line cannot.'}},
-  {id:'shimura',from:'auto',to:'mot',p0:[405,428],c:[620,415],p1:[855,428],label:'Shimura varieties',dashed:true,both:true,
-   card:{title:'Shimura varieties',dir:'Automorphic \u2194 Motivic',status:'Program; established in important cases.',body:'Cohomology of Shimura varieties realizes automorphic representations motivically in many cases; the general dictionary is a program, so the line stays dashed.'}},
-  {id:'congruences',from:'auto',to:'gal',p0:[345,495],c:[430,600],p1:[478,640],label:'congruences',dashed:true,
-   card:{title:'congruences',dir:'Automorphic \u2192 Galois representations',status:'Dashed in the source image; established in major cases.',body:'Galois representations attached to modular and automorphic forms (Eichler\u2013Shimura, Deligne, Deligne\u2013Serre). The register will refine this edge into established instances with scopes.'}},
-  {id:'flow',from:'gal',to:'dyn',p0:[770,690],c:[850,715],p1:[935,710],label:'flow gluing',dashed:false,scope:true,
-   card:{title:'flow gluing',dir:'Galois representations \u2192 Dynamical',status:'Established construction within scope.',body:'Glue by \u03C1(Frob_p) over the circle of length log p (register: DY16, A10). Scope: the reviewed finite-image, unramified setting. A period alone supplies no coefficients: the order-three example over \uD835\uDD3D\u2088 separates arithmetic from geometric Frobenius.'}},
-  {id:'gestalt',from:'mot',to:'dyn',p0:[1020,505],c:[1060,585],p1:[1055,645],label:'Gestalt (MA10)',dashed:true,
-   card:{title:'Gestalt comparison',dir:'Motivic \u21E2 Dynamical',status:'Conjectural; research requirements recorded.',body:'The proposed common origin of the motivic and dynamical shadows (register MA10), six requirement slots Q11-001 to Q11-006.'}}],
- identities:{
-  m04:{name:'M04 · quadratic sign motive',blurb:'abelian case: every comparison established',
-   dots:{mot:{id:'M04',reg:true,col:'chow',text:'Sign summand of the rational Artin motive of Spec \u211A(i). Rank 1, weight (0,0).',src:'docs/ARITHMETIC.md'},
-         gal:{id:'M05',reg:true,col:'ladic',text:'Quadratic Galois character; Frobenius at odd p acts by \u03C7\u208B\u2084(p).',src:'docs/ARITHMETIC.md'},
-         auto:{id:'M07',reg:true,text:'Hecke character corresponding to M05 by class field reciprocity.',src:'docs/ARITHMETIC.md'},
-         lfun:{id:'M08',reg:true,text:'Dirichlet beta function; local factors M09, trivial at the ramified prime 2.',src:'docs/ARITHMETIC.md'},
-         dyn:{id:'A10',reg:true,text:'Frobenius monodromy with M05 coefficients on the orbit of period log p; at p = 3 the sign line returns by \u22121.',src:'docs/ARITHMETIC.md'}},
-   edges:[
-    {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'M04 \u21A6 M05. Established.'},
-    {over:'modularity',a:'gal',b:'auto',dashed:false,label:'Artin reciprocity',text:'M05 \u21A6 M07 by class field theory: the abelian case, fully established; the instance outranks the program it rides over.'},
-    {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'Hecke L-function',text:'M07 \u21A6 M08. Established.'},
-    {over:'hasseweil',a:'mot',b:'lfun',dashed:false,label:'motivic L-function',text:'M04 \u21A6 M08 directly: the motivic and automorphic routes agree, a commuting triangle made visible.'},
-    {over:'flow',a:'gal',b:'dyn',dashed:false,label:'flow gluing',text:'M05 \u21A6 A10 over circles of length log p. Established in the reviewed scope.'}]},
-  h1e:{name:'h\u00B9(E) · elliptic curve E/\u211A',blurb:'scoped modularity; some records at intake',
-   dots:{mot:{id:'h\u00B9(E)',reg:false,col:'chow',text:'The weight-one Chow motive of E (intake pending; the curve is E01).',src:'docs/DIMENSIONS.md'},
-         gal:{id:'E06',reg:true,col:'ladic',text:'First \u2113-adic cohomology of geometric E01; rank 2; image open for non-CM E (Serre).',src:'docs/DIMENSIONS.md'},
-         auto:{id:'f_E',reg:false,text:'The weight-2 newform attached to E by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
-         lfun:{id:'L(E,s)',reg:false,text:'The Hasse\u2013Weil L-function, equal to L(f_E, s) by modularity (intake pending).',src:'docs/WORK_PLAN.md'},
-         dyn:null},
-   edges:[
-    {over:'etale',a:'mot',b:'gal',dashed:false,label:'\u2113-adic realization',text:'h\u00B9(E) \u21A6 E06. Established; register witness E01 \u21A6 E06.'},
-    {over:'modularity',a:'gal',b:'auto',dashed:false,label:'modularity (E/\u211A)',text:'E06 \u21A6 f_E: a theorem for elliptic curves over \u211A. Solid at this object because the scope covers it.'},
-    {over:'explicit',a:'auto',b:'lfun',dashed:false,label:'automorphic L-function',text:'f_E \u21A6 L(f_E, s). Established; gives the continuation of L(E, s).'},
-    {over:'hasseweil',a:'mot',b:'lfun',dashed:false,label:'Hasse\u2013Weil',text:'h\u00B9(E) \u21A6 L(E, s): the commuting triangle again, theorem-dependent this time.'}]}}},
-/* ---------- 2 · abelian / class field ---------- */
-abelian:{name:'Abelian / class field (GL\u2081)',note:'The fully proven incarnation: Artin reciprocity makes the central bridge an isomorphism, Tate\u2019s thesis the analytic backbone, and the register\u2019s A-series lives here.',
- worlds:{
-  hecke:W(250,430,150,75,'auto','Hecke characters',{kind:'world',title:'Hecke characters',
-   body:'Continuous characters of the id\u00E8le class group A04. The GL\u2081 automorphic world.',extra:'Register: M07 and the A-series.'}),
-  galchar:W(620,665,160,70,'gal','Abelian Galois characters',{kind:'world',title:'Abelian Galois characters',
-   body:'Characters of Gal(\u211A\u0304/\u211A)\u1D43\u1D47. Register: M05.',extra:''}),
-  motive:W(1000,430,145,75,'mot','Rank-one motives',{kind:'world',title:'Rank-one motives',
-   body:'Artin and Tate twists of rank one; Dirichlet motives. Register: M03, M04.',extra:''}),
-  lfun:W(620,135,130,42,'lf','Dirichlet & Hecke L-functions',{kind:'invariant receptacle',title:'Dirichlet and Hecke L-functions',
-   body:'Entire continuations and functional equations are theorems here (Hecke; Tate\u2019s thesis). Register: M06, M08, M09.',extra:''},{shape:'rect'}),
-  dyn:W(1030,700,135,62,'dyn','Adelic dynamics',{kind:'world',title:'Adelic dynamics',
-   body:'The scaling flows on the ad\u00E8le class space A05 and the Riemann sector A07; periodic orbits of length log p. This is the home chart of the route view.',extra:''})},
- edges:[
-  {id:'reciprocity',from:'hecke',to:'galchar',p0:[340,490],c:[450,610],p1:[475,650],label:'Artin reciprocity',dashed:false,both:true,
-   card:{title:'Artin reciprocity',dir:'Hecke characters \u2194 Abelian Galois characters',status:'Established: the central theorem of class field theory.',body:'The reciprocity map identifies the two sides (Artin; id\u00E8lic form Chevalley). The only incarnation chart whose central bridge is solid in both directions without scope.'}},
-  {id:'real',from:'motive',to:'galchar',p0:[945,495],c:[870,640],p1:[768,665],label:'\u2113-adic realization',dashed:false,
-   card:{title:'\u2113-adic realization',dir:'Rank-one motives \u2192 Galois characters',status:'Established.',body:'M04 \u21A6 M05 is the register witness.'}},
-  {id:'heckeL',from:'hecke',to:'lfun',p0:[330,355],c:[340,170],p1:[488,150],label:'Tate\u2019s thesis',dashed:false,
-   card:{title:'Tate\u2019s thesis',dir:'Hecke characters \u2192 L-functions',status:'Established.',body:'Continuation and functional equation by harmonic analysis on the ad\u00E8les (Tate 1950).'}},
-  {id:'motL',from:'motive',to:'lfun',p0:[955,360],c:[930,165],p1:[755,140],label:'motivic L-functions',dashed:false,
-   card:{title:'motivic L-functions',dir:'Rank-one motives \u2192 L-functions',status:'Established.',body:'For rank-one motives the Hasse\u2013Weil L-function is a Dirichlet or Hecke L-function; continuation is Hecke\u2019s theorem.'}},
-  {id:'flow',from:'galchar',to:'dyn',p0:[770,690],c:[850,715],p1:[905,708],label:'flow gluing',dashed:false,scope:true,
-   card:{title:'flow gluing',dir:'Galois characters \u2192 Adelic dynamics',status:'Established construction within scope.',body:'Register DY16, A10: glue by the character value at Frobenius over circles of length log p.'}},
-  {id:'trace',from:'dyn',to:'lfun',p0:[1035,640],c:[1180,330],p1:[748,128],label:'trace formula / explicit formulas',dashed:false,scope:true,
-   card:{title:'trace formula and explicit formulas',dir:'Adelic dynamics \u2192 L-functions',status:'Established as a reformulation; the Riemann hypothesis itself remains open.',body:'Connes\u2019 trace-formula interpretation of the Weil explicit formulas on the ad\u00E8le class space. The chip marks that what is established is the dictionary, not the estimate.'}}],
- identities:{
-  m04:{name:'M04 · quadratic sign motive',blurb:'fully at home in this chart',
-   dots:{motive:{id:'M04',reg:true,text:'Sign summand of the Artin motive of Spec \u211A(i).',src:'docs/ARITHMETIC.md'},
-         galchar:{id:'M05',reg:true,text:'The quadratic character through Gal(\u211A(i)/\u211A).',src:'docs/ARITHMETIC.md'},
-         hecke:{id:'M07',reg:true,text:'The corresponding Hecke character of A04.',src:'docs/ARITHMETIC.md'},
-         lfun:{id:'M08',reg:true,text:'Dirichlet beta; Euler factors M09.',src:'docs/ARITHMETIC.md'},
-         dyn:{id:'A10',reg:true,text:'Sign-line monodromy over orbits of period log p.',src:'docs/ARITHMETIC.md'}},
-   edges:[
-    {over:'real',a:'motive',b:'galchar',dashed:false,label:'realization',text:'M04 \u21A6 M05. Established.'},
-    {over:'reciprocity',a:'galchar',b:'hecke',dashed:false,label:'reciprocity',text:'M05 \u21A6 M07: here the instance rides over an established bridge.'},
-    {over:'heckeL',a:'hecke',b:'lfun',dashed:false,label:'Hecke L',text:'M07 \u21A6 M08.'},
-    {over:'flow',a:'galchar',b:'dyn',dashed:false,label:'flow gluing',text:'M05 \u21A6 A10.'}]}}},
-/* ---------- 3 · global function-field ---------- */
-funcfield:{name:'Global function-field',note:'The theorem-rich incarnation: Drinfeld and L. Lafforgue proved the GL(n) correspondence, V. Lafforgue the general automorphic-to-Galois direction, and the Riemann hypothesis is Deligne\u2019s theorem.',
- worlds:{
-  auto:W(250,430,160,78,'auto','Automorphic over \uD835\uDD3D_q(X)',{kind:'world',title:'Automorphic over a function field',
-   body:'Automorphic forms for reductive groups over the function field of a curve X over \uD835\uDD3D_q.',extra:''}),
-  gal:W(620,665,170,72,'gal','Galois representations',{kind:'world',title:'Galois representations (function field)',
-   body:'\u2113-adic representations of Gal(F\u0304/F), F = \uD835\uDD3D_q(X), unramified almost everywhere.',extra:''}),
-  shtuka:W(1000,430,150,78,'mot','Drinfeld shtukas',{kind:'world',title:'Drinfeld shtukas and motives',
-   body:'Moduli of shtukas: the function-field motives whose cohomology realizes the correspondence. Register territory: OBJECTS_18 and OBJECTS_22 shtuka files.',extra:''}),
-  lfun:W(620,135,130,42,'lf','L-functions over \uD835\uDD3D_q',{kind:'invariant receptacle',title:'L-functions over function fields',
-   body:'Rational functions in q\u207B\u02E2 by Grothendieck\u2019s cohomological expression; the Riemann hypothesis here is a theorem (Weil conjectures; Deligne 1974).',extra:''},{shape:'rect'})},
- edges:[
-  {id:'gln',from:'auto',to:'gal',p0:[345,495],c:[430,600],p1:[468,645],label:'Langlands for GL(n)',dashed:false,both:true,scope:true,
-   card:{title:'Langlands correspondence for GL(n)',dir:'Automorphic \u2194 Galois',status:'Theorem (scope: GL(n)).',body:'GL(2): Drinfeld. GL(n): L. Lafforgue 2002, via the cohomology of shtuka moduli.'}},
-  {id:'excursion',from:'auto',to:'gal',p0:[390,480],c:[520,560],p1:[545,620],label:'excursion operators',dashed:false,scope:true,
-   card:{title:'excursion operators',dir:'Automorphic \u2192 Galois (general G)',status:'Theorem (one direction).',body:'V. Lafforgue 2018: parameters for all reductive G via excursion operators. The converse direction for general G (full Arthur-style description) remains open, hence no reverse arrow.'}},
-  {id:'shtukacoh',from:'shtuka',to:'gal',p0:[945,495],c:[870,640],p1:[778,665],label:'shtuka cohomology',dashed:false,
-   card:{title:'shtuka cohomology',dir:'Shtukas \u2192 Galois',status:'Established.',body:'Galois representations realized in the \u2113-adic cohomology of moduli of shtukas with legs.'}},
-  {id:'grothL',from:'shtuka',to:'lfun',p0:[955,360],c:[930,165],p1:[752,140],label:'Grothendieck L-functions',dashed:false,
-   card:{title:'cohomological L-functions',dir:'Shtukas \u2192 L-functions',status:'Established.',body:'Rationality by the Grothendieck\u2013Lefschetz trace formula; purity and the function-field Riemann hypothesis by Deligne.'}},
-  {id:'stdL',from:'auto',to:'lfun',p0:[330,355],c:[340,170],p1:[488,150],label:'standard L-functions',dashed:false,
-   card:{title:'standard L-functions',dir:'Automorphic \u2192 L-functions',status:'Established.',body:'Godement\u2013Jacquet over function fields.'}}],
- identities:{}},
-/* ---------- 4 · local arithmetic ---------- */
-localarith:{name:'Local arithmetic (p-adic)',note:'Local Langlands is a theorem for GL(n); Fargues\u2013Scholze geometrize the whole correspondence on the Fargues\u2013Fontaine curve. Register links: Z19, Z20.',
- worlds:{
-  smooth:W(250,430,165,78,'auto','Smooth representations of G(\u211A_p)',{kind:'world',title:'Smooth representations',
-   body:'Smooth admissible representations of p-adic groups: the local automorphic world.',extra:''}),
-  wd:W(620,665,175,72,'gal','Weil\u2013Deligne representations',{kind:'world',title:'Weil\u2013Deligne representations',
-   body:'Representations of the Weil group with monodromy operator: the local Galois side.',extra:''}),
-  ff:W(1000,430,160,78,'mot','Fargues\u2013Fontaine geometry',{kind:'world',title:'Fargues\u2013Fontaine geometry',
-   body:'Bun_G on the Fargues\u2013Fontaine curve; one-leg local shtukas. Register: the bundle stack Z19 and the one-leg shtuka Z20, kept separate from Bun_G on an ordinary curve per LESSONS_LEARNED.',extra:''}),
-  eps:W(620,135,120,42,'lf','Local factors (L, \u03B5)',{kind:'invariant receptacle',title:'Local factors',
-   body:'Local L- and \u03B5-factors. Register: M09 is the GL\u2081 example, including the inertia subtlety at the ramified prime.',extra:''},{shape:'rect'})},
- edges:[
-  {id:'llc',from:'smooth',to:'wd',p0:[345,495],c:[430,600],p1:[468,645],label:'local Langlands (GL(n))',dashed:false,both:true,scope:true,
-   card:{title:'local Langlands for GL(n)',dir:'Smooth representations \u2194 Weil\u2013Deligne',status:'Theorem (scope: GL(n)).',body:'Harris\u2013Taylor 2001; Henniart. Characterized by local factors of pairs.'}},
-  {id:'fsparam',from:'smooth',to:'wd',p0:[390,480],c:[520,560],p1:[548,622],label:'Fargues\u2013Scholze parameters',dashed:false,scope:true,
-   card:{title:'Fargues\u2013Scholze parameters',dir:'Smooth representations \u2192 Weil\u2013Deligne (general G)',status:'Established construction; full correspondence open.',body:'Semisimplified parameters for all G via geometrization (2021). The full categorical local Langlands remains partly conjectural.'}},
-  {id:'geomize',from:'ff',to:'smooth',p0:[850,460],c:[600,460],p1:[415,445],label:'geometrization',dashed:false,scope:true,
-   card:{title:'geometrization',dir:'Fargues\u2013Fontaine geometry \u2192 Smooth representations',status:'Established framework.',body:'Smooth representations realized in sheaves on Bun_G of the Fargues\u2013Fontaine curve. The route view\u2019s final comparison opens the one-leg shtuka Z20 from this world.'}},
-  {id:'wdeps',from:'wd',to:'eps',p0:[600,595],c:[560,370],p1:[590,178],label:'\u03B5-factors',dashed:false,
-   card:{title:'local \u03B5-factors',dir:'Weil\u2013Deligne \u2192 Local factors',status:'Established.',body:'Deligne\u2013Langlands local constants.'}},
-  {id:'smeps',from:'smooth',to:'eps',p0:[330,355],c:[340,170],p1:[498,148],label:'local factors',dashed:false,
-   card:{title:'local factors of representations',dir:'Smooth representations \u2192 Local factors',status:'Established for GL(n).',body:'Jacquet\u2013Piatetski-Shapiro\u2013Shalika theory of local factors.'}}],
- identities:{}},
-/* ---------- 5 · local geometric ---------- */
-localgeom:{name:'Local geometric',note:'The loop-group incarnation: established at the critical level through the Feigin\u2013Frenkel center; the full local program is conjectural.',
- worlds:{
-  loop:W(360,420,185,85,'auto','Representations of the loop algebra \u011D_\u03BA',{kind:'world',title:'Loop algebra representations',
-   body:'Representations of the affine Kac\u2013Moody algebra at level \u03BA; categories of modules over the loop group.',extra:''}),
-  opers:W(930,420,185,85,'gal','Local systems on the punctured disc',{kind:'world',title:'Local systems and opers',
-   body:'\u011C-local systems on the formal punctured disc; opers as distinguished points.',extra:''})},
- edges:[
-  {id:'ffcenter',from:'loop',to:'opers',p0:[545,395],c:[645,330],p1:[745,395],label:'Feigin\u2013Frenkel center (critical level)',dashed:false,scope:true,
-   card:{title:'Feigin\u2013Frenkel center',dir:'Loop representations \u2192 Opers',status:'Theorem (scope: critical level).',body:'The center of the enveloping algebra at critical level is identified with functions on opers; the basis of Frenkel\u2013Gaitsgory\u2019s local program.'}},
-  {id:'locprog',from:'loop',to:'opers',p0:[545,470],c:[645,540],p1:[745,470],label:'local geometric Langlands',dashed:true,both:true,
-   card:{title:'local geometric Langlands',dir:'Loop representations \u2194 Local systems',status:'Conjectural program.',body:'Frenkel\u2013Gaitsgory: categories of representations at level \u03BA over local systems; established slices at critical level, open in general.'}}],
- identities:{}},
-/* ---------- 6 · global geometric ---------- */
-globalgeom:{name:'Global geometric',note:'Over a complex curve: the equivalence conjectured by Beilinson\u2013Drinfeld was proved in 2024 (Gaitsgory\u2013Raskin and collaborators) in the de Rham, unramified setting; independent review continues.',
- worlds:{
-  dmod:W(360,420,185,85,'auto','D-modules on Bun_G(X)',{kind:'world',title:'D-modules on Bun_G',
-   body:'The automorphic side: D-modules on the stack of G-bundles on a smooth projective curve X. Register: B04 is Bun_GL\u2082, stack dimension 4(g\u22121).',extra:'Operations drawer: Hecke functors.'},
-   {ops:[{label:'Hecke functors',text:'Integral transforms indexed by points of X and representations of \u011C; the eigensheaf condition is stated through them. Established constructions.'}]}),
-  locsys:W(930,420,195,85,'mot','Ind-coherent sheaves on LocSys_\u011C(X)',{kind:'world',title:'Spectral side',
-   body:'Ind-coherent sheaves with nilpotent singular support on the stack of \u011C-local systems on X.',extra:''})},
- edges:[
-  {id:'gle',from:'dmod',to:'locsys',p0:[545,400],c:[645,330],p1:[735,400],label:'geometric Langlands equivalence',dashed:false,both:true,scope:true,
-   card:{title:'geometric Langlands equivalence',dir:'D-modules \u2194 Ind-coherent sheaves',status:'Proved 2024 (de Rham, unramified); independent review continuing. Draft status in this register.',body:'Conjectured by Beilinson\u2013Drinfeld; proof by Gaitsgory\u2013Raskin with Arinkin, Beraldo, Chen, F\u00E6rgeman, Lin, Rozenblyum. The scope chip carries the setting (D-modules over a complex curve, unramified); other settings (Betti, restricted, positive characteristic) have their own statements and statuses.'}},
-  {id:'eigen',from:'locsys',to:'dmod',p0:[735,460],c:[645,530],p1:[545,460],label:'Hecke eigensheaves',dashed:false,scope:true,
-   card:{title:'Hecke eigensheaves',dir:'Local systems \u2192 D-modules',status:'Established in landmark cases before the general proof.',body:'Beilinson\u2013Drinfeld quantization via opers; Frenkel\u2013Gaitsgory\u2013Vilonen for GL(n) in cases.'}}],
- identities:{}},
-/* ---------- 7 · analytic geometric ---------- */
-analytic:{name:'Analytic geometric',note:'The analytic Langlands program of Etingof\u2013Frenkel\u2013Kazhdan: Hecke operators as actual commuting self-adjoint operators on a Hilbert space.',
- worlds:{
-  hilb:W(360,420,190,85,'auto','Hilbert space on Bun_G',{kind:'world',title:'Analytic automorphic side',
-   body:'An L\u00B2-space of half-densities on Bun_G over \u2102 or \u211D with commuting self-adjoint Hecke operators.',extra:''}),
-  realopers:W(930,420,185,85,'gal','Opers with real monodromy',{kind:'world',title:'Spectrum: real opers',
-   body:'The conjectural joint spectrum: \u011C-opers with real monodromy.',extra:''})},
- edges:[
-  {id:'efk',from:'hilb',to:'realopers',p0:[550,400],c:[645,330],p1:[740,400],label:'analytic Langlands',dashed:true,both:true,scope:true,
-   card:{title:'analytic Langlands correspondence',dir:'Hilbert space \u2194 Real opers',status:'Program; established cases.',body:'Etingof\u2013Frenkel\u2013Kazhdan: spectral decomposition conjectures, proved in genus-zero cases with parabolic points for PGL(2). The chip marks established cases inside a dashed program.'}}],
- identities:{}},
-/* ---------- 8 · quantum geometric ---------- */
-quantum:{name:'Quantum geometric',note:'A one-parameter deformation: twisted D-modules at level \u03BA against the dual twist at \u22121/\u03BA. The W-algebra duality underneath is a theorem.',
- worlds:{
-  tk:W(360,420,190,85,'auto','Twisted D-modules at level \u03BA',{kind:'world',title:'Level \u03BA side',
-   body:'\u03BA-twisted D-modules on Bun_G.',extra:''}),
-  tdual:W(930,420,200,85,'mot','Twisted D-modules at \u22121/\u03BA for \u011C',{kind:'world',title:'Dual level side',
-   body:'The Langlands dual group at the reciprocal twist.',extra:''})},
- edges:[
-  {id:'qgl',from:'tk',to:'tdual',p0:[550,400],c:[645,330],p1:[730,400],label:'quantum geometric Langlands',dashed:true,both:true,
-   card:{title:'quantum geometric Langlands',dir:'Level \u03BA \u2194 Level \u22121/\u03BA',status:'Conjectural.',body:'The Feigin\u2013Frenkel\u2013Gaitsgory deformation of the geometric correspondence; it degenerates to the proven case as \u03BA approaches the critical level on one side.'}},
-  {id:'walg',from:'tk',to:'tdual',p0:[550,470],c:[645,545],p1:[730,470],label:'Feigin\u2013Frenkel W-algebra duality',dashed:false,scope:true,
-   card:{title:'W-algebra duality',dir:'Level \u03BA \u2192 Dual level',status:'Theorem (scope: W-algebras).',body:'W(\uD835\uDD24, \u03BA) \u2245 W(\u011D, \u03BA\u030C): the established shadow of the quantum conjecture.'}}],
- identities:{}},
-/* ---------- 9 · physical ---------- */
-physical:{name:'Physical',note:'Kapustin\u2013Witten: the correspondence as S-duality of twisted N=4 super Yang\u2013Mills. Status vocabulary matters here: physical proposal, with proven mathematical shadows.',
- worlds:{
-  el:W(300,380,185,85,'auto','N=4 SYM, group G (electric)',{kind:'physical theory',title:'Electric theory',
-   body:'Twisted N=4 super Yang\u2013Mills with gauge group G. Kind: physical theory, per the ontology\u2019s status vocabulary.',extra:''}),
-  mag:W(990,380,195,85,'mot','N=4 SYM, group \u011C (magnetic)',{kind:'physical theory',title:'Magnetic theory',
-   body:'The S-dual description with the Langlands dual gauge group.',extra:''}),
-  hitchin:W(645,675,190,72,'gal','Hitchin moduli (sigma-model target)',{kind:'world',title:'Hitchin moduli',
-   body:'Compactification on the curve lands both theories on sigma-models into Hitchin moduli spaces; mirror symmetry statements live here, some proven (topological mirror symmetry: Groechenig\u2013Wyss\u2013Ziegler).',extra:''})},
- edges:[
-  {id:'sdual',from:'el',to:'mag',p0:[490,370],c:[645,310],p1:[790,370],label:'Montonen\u2013Olive S-duality',dashed:true,both:true,
-   card:{title:'S-duality',dir:'Electric \u2194 Magnetic',status:'Physical proposal.',body:'Electric-magnetic duality exchanging G and \u011C and inverting the coupling. Not a mathematical theorem; the register keeps physical proposals outside theorem paths while recording their proven shadows.'}},
-  {id:'kwa',from:'el',to:'hitchin',p0:[395,460],c:[480,600],p1:[540,660],label:'Kapustin\u2013Witten twist',dashed:false,scope:true,
-   card:{title:'Kapustin\u2013Witten twist (electric)',dir:'Electric theory \u2192 Hitchin sigma-model',status:'Construction at the physical level; selected consequences proven.',body:'Compactification identifies boundary categories with the A-model on Hitchin moduli.'}},
-  {id:'kwb',from:'mag',to:'hitchin',p0:[905,460],c:[820,600],p1:[752,662],label:'dual twist',dashed:false,scope:true,
-   card:{title:'Kapustin\u2013Witten twist (magnetic)',dir:'Magnetic theory \u2192 Hitchin sigma-model',status:'Construction at the physical level.',body:'The B-model on the dual Hitchin space; S-duality becomes mirror symmetry of Hitchin systems.'}}],
- identities:{}},
-/* ---------- 10 · prospective absolute ---------- */
-absolute:{name:'Prospective absolute',note:'The crown chart, drawn honestly: the GL\u2081 dynamics are established; the Gestalt and the shtukas over Spec \u2124 are ghosts with named requirements.',
- worlds:{
-  autoQ:W(260,400,160,78,'auto','Automorphic over \u211A',{kind:'world',title:'Automorphic over \u211A',
-   body:'The established global theory; its GL\u2081 core feeds the dynamics directly.',extra:''}),
-  dynA:W(640,660,175,72,'dyn','Adelic dynamics (A05, A07)',{kind:'world',title:'Adelic dynamics',
-   body:'The ad\u00E8le class space and its Riemann sector with the scaling flow; periodic orbits of length log p. Established objects; register A02 to A10. The route view walks this world.',extra:''}),
-  gestalt:W(1010,400,165,80,'ghost','Motivic\u2013dynamical Gestalt (MA10)',{kind:'ghost world (conjectural)',title:'The Gestalt',
-   body:'The proposed common origin of dynamical, motivic and Gaussian shadows. No assigned dimension; existence and uniqueness unresolved. Six requirement slots Q11-001 to Q11-006 in the register.',extra:''},{ghost:true}),
-  shtukaZ:W(660,135,170,55,'ghost','Shtukas over Spec \u2124 (A12)',{kind:'ghost world (proposal)',title:'Shtukas over Spec \u2124',
-   body:'\u201CNo accepted moduli problem here\u201D (register A12). Comparison with A05 and with local shtukas remains conjectural.',extra:''},{ghost:true}),
-  f1:W(230,135,140,55,'mot','\uD835\uDD3D\u2081 models (DG11)',{kind:'world',title:'Models over \uD835\uDD3D\u2081',
-   body:'Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.',extra:''})},
- edges:[
-  {id:'gl1flow',from:'autoQ',to:'dynA',p0:[350,465],c:[450,610],p1:[495,650],label:'GL\u2081 id\u00E8le class flow',dashed:false,
-   card:{title:'id\u00E8le class flow',dir:'Automorphic \u2192 Adelic dynamics',status:'Established.',body:'The Hecke-character world acts on the ad\u00E8le class space; the scaling flow and its orbit periods log p are theorems of the register\u2019s A-series.'}},
-  {id:'toGestalt',from:'dynA',to:'gestalt',p0:[800,625],c:[930,540],p1:[975,478],label:'proposed common origin',dashed:true,
-   card:{title:'proposed common origin',dir:'Adelic dynamics \u21E2 Gestalt',status:'Conjectural.',body:'MA10: the dynamical shadow as one projection of a conjectural absolute geometry.'}},
-  {id:'gestaltSh',from:'gestalt',to:'shtukaZ',p0:[960,335],c:[900,220],p1:[832,160],label:'would supply coefficients',dashed:true,
-   card:{title:'coefficients for a global object',dir:'Gestalt \u21E2 Shtukas over Spec \u2124',status:'Conjectural.',body:'A global shtuka needs motivic coefficients, rescaling and a cotangent theory: three of the six requirement slots.'}},
-  {id:'f1Sh',from:'f1',to:'shtukaZ',p0:[372,140],c:[470,125],p1:[572,132],label:'candidate base',dashed:true,
-   card:{title:'candidate base',dir:'\uD835\uDD3D\u2081 models \u21E2 Shtukas over Spec \u2124',status:'Conjectural.',body:'Either model would serve as the base of the proposed moduli problem; neither comparison is established.'}},
-  {id:'periods',from:'dynA',to:'shtukaZ',p0:[640,585],c:[620,360],p1:[650,195],label:'what a period cannot supply',dashed:true,scope:true,
-   card:{title:'what a period cannot supply',dir:'Adelic dynamics \u21E2 Shtukas over Spec \u2124',status:'The gap, stated as a claim.',body:'A one-leg local shtuka (register Z20) carries a marked untilt, an integral bundle and a meromorphic Frobenius. An orbit period supplies none of those choices. The route view ends on exactly this comparison.'}}],
- identities:{}}};
-const CHART_ORDER=['global','abelian','funcfield','localarith','localgeom','globalgeom','analytic','quantum','physical','absolute'];
-/* =============== route data: a prime to the adele class space =============== */
-const ROUTE={
- nodes:{
-  a02:{x:110,y:330,label:'A02 ad\u00E8le ring'},
-  a03:{x:330,y:180,label:'A03 id\u00E8les'},
-  a04:{x:560,y:120,label:'A04 id\u00E8le classes'},
-  a05:{x:360,y:470,label:'A05 ad\u00E8le class space'},
-  a07:{x:580,y:470,label:'A07 Riemann sector'},
-  a08:{x:790,y:470,label:'A08 marked orbit'},
-  a09:{x:990,y:470,label:'A09 period log p'},
-  a10:{x:1190,y:470,label:'A10 Frobenius monodromy'},
-  z20:{x:1190,y:250,label:'Z20 one-leg local shtuka'},
-  dg11:{x:960,y:150,label:'DG11 \uD835\uDD3D\u2081 models'},
-  a12:{x:1260,y:120,label:'A12 shtukas over Spec \u2124',ghost:true}},
- links:[
-  {a:'a02',b:'a03',label:'units'},{a:'a03',b:'a04',label:'/ \u211A\u00D7'},
-  {a:'a02',b:'a05',label:'/ \u211A\u00D7 (keeping zeros)'},{a:'a05',b:'a07',label:'/ A06'},
-  {a:'a07',b:'a08',label:'mark p-zero ad\u00E8le'},{a:'a08',b:'a09',label:'return time'},
-  {a:'a09',b:'a10',label:'add coefficients (M05)'},
-  {a:'a10',b:'z20',label:'compare',dashed:true},
-  {a:'dg11',b:'a12',label:'candidate base',dashed:true},
-  {a:'z20',b:'a12',label:'global proposal',dashed:true}],
- steps:[
-  {title:'Start: the ad\u00E8le ring A02',nodes:['a02'],
-   text:'The restricted product \u211D \u00D7 \u220F\u2032 \u211A_p: one ring holding every completion at once, components integral almost everywhere.',
-   same:'Everything; this is the starting record.',forgot:'Nothing yet.',back:'\u2014',
-   chips:[['S','kept','topological ring'],['Sy','kept','id\u00E8les act by multiplication'],['D','kept','no dimension selected (register)'],['C','kept','restricted-product condition'],['R','kept','finite and infinite places together']],
-   refs:'docs/ARITHMETIC.md · A02'},
-  {title:'Restrict to units: A03, the id\u00E8les',nodes:['a02','a03'],link:0,
-   text:'Keep only invertible ad\u00E8les, with the finer id\u00E8le topology, which uses inversion as well as multiplication.',
-   same:'Multiplicative structure; almost-everywhere integrality.',
-   forgot:'The additive structure, and every ad\u00E8le with a zero coordinate.',
-   back:'Re-embed the units; the inclusion is continuous only for the id\u00E8le topology, which is the extra choice.',
-   chips:[['S','changed','ring \u2192 topological group; topology refined'],['Sy','kept','multiplication'],['D','kept','\u2014'],['C','changed','units condition'],['R','lost','the zero locus']],
-   refs:'docs/ARITHMETIC.md · A03'},
-  {title:'Quotient by \u211A\u00D7: A04, the id\u00E8le classes',nodes:['a03','a04'],link:1,
-   text:'Divide by diagonal rational rescaling: the id\u00E8le class group, the home of Hecke characters (M07).',
-   same:'A locally compact abelian group; the norm map survives.',
-   forgot:'Which id\u00E8le represented each class.',
-   back:'Choose a fundamental domain or a section of the quotient.',
-   chips:[['S','kept','locally compact abelian group'],['Sy','changed','\u211A\u00D7 action used up as the equivalence'],['D','kept','\u2014'],['C','changed','classes are the orbits'],['R','kept','carries M07']],
-   refs:'docs/ARITHMETIC.md · A04'},
-  {title:'The other route: A05, the ad\u00E8le class space',nodes:['a02','a05'],link:2,
-   text:'Quotient all of A02 by \u211A\u00D7, zeros included. A coordinate equal to zero is exactly what distinguishes this route from the id\u00E8le route.',
-   same:'The zero locus survives; A04 acts on the result.',
-   forgot:'Hausdorff separation: orbits are dense, the quotient topology is pathological, and the operator-algebraic reading takes over.',
-   back:'Discard the zero locus again: the id\u00E8le classes embed.',
-   chips:[['S','lost','Hausdorff separation'],['Sy','gained','A04 action on the space'],['D','lost','covering dimension undefined (parked in LANES.md)'],['C','changed','orbits including degenerate ones'],['R','kept','the zeros the other route discards']],
-   refs:'docs/ARITHMETIC.md · A05 · LANES.md fixture'},
-  {title:'Divide by finite units: A07, the Riemann sector',nodes:['a05','a07'],link:3,
-   text:'Quotient by the compact group A06 of finite unit id\u00E8les: what remains is the sector where the positive real scaling flow lives.',
-   same:'The scaling flow; rational orbit structure.',
-   forgot:'The finite-unit directions, compact and now collapsed.',
-   back:'Choose unit coordinates at every finite place.',
-   chips:[['S','kept','quotient flow space'],['Sy','changed','residual symmetry is \u211D\u208A scaling'],['D','changed','one-parameter flow directions'],['C','changed','double orbits (register)'],['R','kept','hosts the marked orbits']],
-   refs:'docs/ARITHMETIC.md · A06, A07'},
-  {title:'Mark an orbit: A08',nodes:['a07','a08'],link:4,
-   text:'Mark the ad\u00E8le with p-coordinate zero and all other coordinates one, and follow its scaling orbit.',
-   same:'The ambient sector and flow.',
-   forgot:'Nothing; this step adds a choice instead.',
-   back:'Forget the marked point.',
-   chips:[['S','kept','homogeneous orbit \u211D\u208A/p^\u2124'],['Sy','gained','stabilizer p^\u2124 becomes visible'],['D','changed','orbit parameter modulo log p'],['C','changed','one orbit singled out'],['R','kept','\u2014']],
-   refs:'docs/ARITHMETIC.md · A08'},
-  {title:'Take the return time: A09, the period log p',nodes:['a08','a09'],link:5,
-   text:'The least positive logarithmic return time of the marked orbit is log p: the prime is recovered from pure dynamics.',
-   same:'The period, and through it the prime p = e^{log p}.',
-   forgot:'Everything else: the point, the orbit, the ambient space; only a positive real number remains.',
-   back:'Choose a base point on the orbit again.',
-   chips:[['S','lost','all structure but a positive real'],['Sy','lost','stabilizer no longer acts on anything'],['D','changed','the value is a period, not a dimension (register)'],['C','changed','a real number classifies the orbit'],['R','lost','no coefficients yet']],
-   refs:'docs/ARITHMETIC.md · A09'},
-  {title:'Add coefficients: A10, Frobenius monodromy',nodes:['a09','a10'],link:6,
-   text:'Glue the M05 sign line over the circle of length log p by the value of arithmetic Frobenius. At p = 3 the constant line returns by +1 and the sign line by \u22121: same period, different monodromy.',
-   same:'The period log p.',
-   forgot:'Nothing; a coefficient system is an added choice, and it is exactly what the bare period lacked.',
-   back:'Forget the local system; only the circle remains.',
-   chips:[['S','gained','flat line bundle over the circle'],['Sy','gained','monodromy \u00B11 distinguishes the two lines'],['D','kept','period unchanged'],['C','changed','rank-one systems over the circle'],['R','gained','MA24: at 2, take inertia invariants before the local factor; U11 over \uD835\uDD3D\u2088 separates arithmetic from geometric Frobenius']],
-   refs:'docs/ARITHMETIC.md · A10 · OBJECTS_22_ABSOLUTE.md MA24 · OBJECTS_12_FIELDS.md U11'},
-  {title:'The comparison: Z20, and the gap',nodes:['a10','z20','dg11','a12'],link:7,
-   text:'Open the one-leg local shtuka Z20 beside A10. It carries a marked untilt, an integral bundle and a meromorphic Frobenius. A period supplies none of those choices. The two \uD835\uDD3D\u2081 models (DG11) stay individually named; the global proposal A12 has, in the register\u2019s words, no accepted moduli problem here.',
-   same:'A Frobenius acting somewhere, in both pictures.',
-   forgot:'\u2014 (this is a comparison, not a traversal).',
-   back:'Return to the last established comparison: step 7. A successful tour exposes the gap: what a candidate construction must still supply are the requirement slots Q11-001 to Q11-006.',
-   chips:[['S','changed','shtuka data vs orbit data: not matched'],['Sy','changed','meromorphic Frobenius vs return map: not matched'],['D','changed','cohomological conventions differ (register Z19/Z20 note)'],['C','lost','no moduli problem accepted for A12'],['R','lost','comparison functors are the open requirements']],
-   refs:'docs/OBJECTS_13_CURVES.md Z20 · docs/OBJECTS_14_ABSOLUTE.md DG11 · docs/ARITHMETIC.md A12 · LESSONS_LEARNED \u00A74'}]};
+/* =============== data: loaded from data/ (schema 0.1.0) =============== */
+let CHARTS={},CHART_ORDER=[],ROUTE=null;
+async function fetchData(p){
+  for(const b of ['data/','../data/']){
+    try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
+  }
+  throw new Error('cannot load '+p);
+}
+async function loadData(){
+  const idx=await fetchData('charts/index.json');
+  const loaded=await Promise.all([
+    fetchData('entities/records.json'),
+    fetchData('routes/prime-to-adele.json'),
+    ...idx.order.map(cid=>fetchData('charts/'+cid+'.json'))]);
+  const recs=loaded[0],route=loaded[1],charts=loaded.slice(2);
+  const byId={};for(const r of recs.records)byId[r.id]=r;
+  CHART_ORDER=idx.order;
+  for(const ch of charts){
+    for(const k in ch.identities){
+      const I=ch.identities[k];
+      for(const wid in I.dots){
+        const d=I.dots[wid];
+        if(d===null)continue;
+        const r=byId[d.ref];
+        I.dots[wid]={id:r.label||r.id,reg:r.status==='registered',text:r.text,src:r.src,col:d.col};
+      }
+    }
+    CHARTS[ch.id]=ch;
+  }
+  ROUTE=route;
+}
 /* =============== state =============== */
 const st={view:'chart',chart:'global',ident:'m04',sel:null,step:0,expanded:{},cx:640,cy:430,scale:0.85,rcx:690,rcy:300,rscale:0.72};
 const hot=self.claude&&self.claude.hot;
@@ -814,9 +510,12 @@ function renderStep(){
 }
 /* ---------- controls wiring ---------- */
 const selInc=document.getElementById('selInc');
-for(const id of CHART_ORDER){
-  const o=document.createElement('option');o.value=id;o.textContent=CHARTS[id].name+' · curated';
-  selInc.appendChild(o);
+function buildIncSelect(){
+  selInc.innerHTML='';
+  for(const id of CHART_ORDER){
+    const o=document.createElement('option');o.value=id;o.textContent=CHARTS[id].name+' \u00B7 curated';
+    selInc.appendChild(o);
+  }
 }
 selInc.addEventListener('change',()=>{setChart(selInc.value);});
 function setChart(id){
@@ -964,10 +663,11 @@ window.DEMO={runChecks,hitTest,
   get state(){return JSON.parse(JSON.stringify(st));}};
 /* ---------- boot ---------- */
 function init(){
-  syncControls();buildIdentBox();setView(st.view);
+  buildIncSelect();syncControls();buildIdentBox();setView(st.view);
   resize();requestAnimationFrame(draw);
 }
-if(hot&&hot.ready)hot.ready(boot);else boot(null);
+loadData().then(()=>{if(hot&&hot.ready)hot.ready(boot);else boot(null);})
+ .catch(err=>{inspEl.textContent='Data failed to load: '+err.message+' · serve from the repository root or open the artifact';});
 </script>
 </body>
 </html>

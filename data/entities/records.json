@@ -1,0 +1,651 @@
+{
+ "schemaVersion": "0.1.0",
+ "records": [
+  {
+   "id": "A02",
+   "name": "adèle ring",
+   "kind": "object · adelic",
+   "text": "The restricted product ℝ × ∏′ ℚ_p relative to ℤ_p: all completions in one ring, components integral almost everywhere.",
+   "src": "docs/ARITHMETIC.md",
+   "status": "registered"
+  },
+  {
+   "id": "A03",
+   "name": "idèle group",
+   "kind": "object · adelic",
+   "text": "Invertible adèles with the restricted product topology, which uses inversion as well as multiplication.",
+   "src": "docs/ARITHMETIC.md",
+   "status": "registered"
+  },
+  {
+   "id": "A04",
+   "name": "idèle class group",
+   "kind": "object · adelic",
+   "text": "Idèles modulo diagonal rational rescaling; carries the Hecke character M07 and acts on A05.",
+   "src": "docs/ARITHMETIC.md",
+   "status": "registered"
+  },
+  {
+   "id": "A05",
+   "name": "adèle class space",
+   "kind": "object · crown",
+   "status": "registered",
+   "panel": "obs",
+   "text": "ℚ× ∖ A02 with the zero orbits kept; covering dimension undefined on the pathological quotient; the periods log p are labelled data at A09, not dimensions.",
+   "src": "docs/ARITHMETIC.md · LANES.md fixture",
+   "dimPark": "undefined: non-Hausdorff quotient; operator lanes not selected (register)",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "1 · LN-SY01 (idèle-class scaling, A04 ≅ ℝ₊ × compact)",
+     "rank": "theorem, draft"
+    },
+    "D": {
+     "text": "parked: undefined on the non-Hausdorff quotient; log p at A09",
+     "rank": "state"
+    },
+    "C": {
+     "text": "parked: unknown (crown; distinct from N/A)",
+     "rank": "state"
+    },
+    "R": {
+     "text": "2 established · dashed +2 conjectural (A12 motivic, Gaussian)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release",
+    "D": "undefined: non-Hausdorff quotient; periods log p labelled at A09",
+    "C": "unknown (crown)"
+   },
+   "measurements": {
+    "LN-SY01": 0.9996,
+    "LN-R01": 2
+   },
+   "conjectural": {
+    "LN-R01": 4
+   }
+  },
+  {
+   "id": "A07",
+   "name": "Riemann sector",
+   "kind": "object · dynamical",
+   "text": "A05 divided by the finite unit idèles A06; the sector where the positive real scaling flow lives.",
+   "src": "docs/ARITHMETIC.md",
+   "status": "registered"
+  },
+  {
+   "id": "A08",
+   "name": "Riemann-sector orbit",
+   "kind": "object · dynamical",
+   "status": "registered",
+   "panel": "obs",
+   "text": "The marked orbit in A07 with p-coordinate zero: real orbit parameter modulo log p; the route view walks to it.",
+   "src": "docs/ARITHMETIC.md",
+   "measurements": {
+    "LN-D01": 1
+   },
+   "defaultDimLane": "LN-D01"
+  },
+  {
+   "id": "A09",
+   "name": "period log p",
+   "kind": "labelled datum",
+   "status": "registered",
+   "panel": "obs",
+   "text": "The least positive return time of the marked orbit. The register keeps rank, degree, cardinality and period as separately labelled data; placing this on a dimension floor would be a category error.",
+   "src": "docs/ARITHMETIC.md · ONTOLOGY.md",
+   "dimPark": "a period is labelled data, not a dimension (register)"
+  },
+  {
+   "id": "A10",
+   "name": "A10",
+   "kind": "manifestation record",
+   "status": "registered",
+   "text": "Frobenius monodromy with M05 coefficients on the orbit of period log p; at p = 3 the sign line returns by −1.",
+   "src": "docs/ARITHMETIC.md"
+  },
+  {
+   "id": "A12",
+   "name": "shtukas over Spec ℤ (proposal)",
+   "kind": "proposal · absolute",
+   "text": "No accepted moduli problem here; comparison with A05 and with local shtukas remains conjectural.",
+   "src": "docs/ARITHMETIC.md",
+   "status": "ghost"
+  },
+  {
+   "id": "B03",
+   "name": "BGL₂",
+   "kind": "classifier · stack",
+   "status": "registered",
+   "panel": "cls",
+   "text": "Classifying stack of rank-two bundles; stack dimension −4: the automorphisms GL₂ subtract. A floor below zero is honest, not decorative.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D05": -4,
+    "LN-SY01": 3.9998,
+    "LN-R01": 2
+   },
+   "defaultDimLane": "LN-D05",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "4 · LN-SY01, inertia = GL₂",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "−4 · LN-D05 stack",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "parked: N/A-as-classifier (represents rank-2 bundles)",
+     "rank": "rule"
+    },
+    "R": {
+     "text": "2 recorded · LN-R01 (B01, B02 variants)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release",
+    "C": "N/A-as-classifier"
+   }
+  },
+  {
+   "id": "B04",
+   "name": "Bun_GL₂ (g=2)",
+   "kind": "classifier · stack",
+   "status": "registered",
+   "panel": "cls",
+   "text": "Stack dimension 4(g−1) = 4 at genus two; the mapping stack from the curve into BGL₂.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D05": 4,
+    "LN-SY01": 0.9996,
+    "LN-R01": 1
+   },
+   "defaultDimLane": "LN-D05",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "1 at stable points · LN-SY01 (scalar 𝔾ₘ)",
+     "rank": "theorem, draft"
+    },
+    "D": {
+     "text": "4 · LN-D05 (4(g−1), g = 2)",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "parked: N/A-as-classifier",
+     "rank": "rule"
+    },
+    "R": {
+     "text": "1 recorded · LN-R01 (mapping stack to B03)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release",
+    "C": "N/A-as-classifier"
+   }
+  },
+  {
+   "id": "C01",
+   "name": "Cantor space",
+   "kind": "object · topological",
+   "status": "registered",
+   "panel": "base",
+   "text": "Covering dimension 0; the metric sibling C02 carries the fractional Hausdorff value.",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D01": 0,
+    "LN-S01": 1,
+    "LN-SY01": 0,
+    "LN-C01": 0,
+    "LN-R01": 1
+   },
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "text": "1 expected · LN-S01 (Top→Set)",
+     "rank": "expected"
+    },
+    "Sy": {
+     "text": "0 · LN-SY01 (basis of open subgroups); ∞ (LN-SY02)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "0 · LN-D06; sibling C02 carries log2/log3 (LN-D07)",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "0, rigid · LN-C01; classified, Brouwer (LN-C03)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "1 recorded · LN-R01 (C02)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {}
+  },
+  {
+   "id": "C02",
+   "name": "middle-thirds Cantor",
+   "kind": "object · metric",
+   "status": "registered",
+   "panel": "base",
+   "text": "Hausdorff dimension log 2 / log 3 ≈ 0.631 for the inherited metric; switch lanes and watch it move to 0: one identity, two measurements.",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D07": 0.6309,
+    "LN-D01": 0
+   },
+   "defaultDimLane": "LN-D07"
+  },
+  {
+   "id": "DG11",
+   "name": "𝔽₁ models",
+   "kind": "objects · absolute",
+   "text": "Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.",
+   "src": "docs/OBJECTS_14_ABSOLUTE.md",
+   "status": "registered"
+  },
+  {
+   "id": "E01",
+   "name": "elliptic curve E/ℚ",
+   "kind": "object · scheme",
+   "status": "registered",
+   "panel": "base",
+   "text": "Krull 1 over ℚ; the pilot whose typed dimensions span four lanes across its siblings E02 and E03.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D03": 1,
+    "LN-S01": 2,
+    "LN-SY01": 0,
+    "LN-C01": 1,
+    "LN-R01": 3
+   },
+   "defaultDimLane": "LN-D03",
+   "principles": {
+    "S": {
+     "text": "2 expected · LN-S01 (scheme→Top→Set)",
+     "rank": "expected"
+    },
+    "Sy": {
+     "text": "0 · LN-SY01; 2 (SY02, j≠0,1728); 4 non-CM (SY03, Serre)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "1 · LN-D03 Krull; real parked, see E02",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "1 · LN-C01 (M₁,₁ = E04)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "3 recorded · LN-R01 (E02, E05, E06)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {}
+  },
+  {
+   "id": "E02",
+   "name": "complex torus E(ℂ)",
+   "kind": "object · complex manifold",
+   "status": "registered",
+   "panel": "base",
+   "text": "Complex 1, real 2: switch between the complex and real lanes and watch the same identity change floors by the LN-I02 identification.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D02": 1,
+    "LN-D01": 2
+   },
+   "defaultDimLane": "LN-D01"
+  },
+  {
+   "id": "E03",
+   "name": "integral model of E",
+   "kind": "object · arithmetic scheme",
+   "status": "registered",
+   "panel": "base",
+   "text": "Regular proper flat model over Spec ℤ: Krull 2 = 1 relative + 1 base; the generic fiber forgets the special fibers.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D03": 2
+   },
+   "defaultDimLane": "LN-D03"
+  },
+  {
+   "id": "E04",
+   "name": "M₁,₁",
+   "kind": "classifier · stack",
+   "status": "registered",
+   "panel": "cls",
+   "text": "Moduli stack of elliptic curves, stack dimension 1; classifies E01 and its kin; the coarse j-line forgets inertia.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D05": 1
+   },
+   "defaultDimLane": "LN-D05"
+  },
+  {
+   "id": "E06",
+   "name": "E06",
+   "kind": "manifestation record",
+   "status": "registered",
+   "text": "First ℓ-adic cohomology of geometric E01; rank 2; image open for non-CM E (Serre).",
+   "src": "docs/DIMENSIONS.md"
+  },
+  {
+   "id": "F01",
+   "name": "finite set (n=3)",
+   "kind": "object · set",
+   "status": "registered",
+   "panel": "base",
+   "text": "Three elements; dimension 0 in the covering sense; symmetric group of order 6.",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D01": 0,
+    "LN-S01": 0,
+    "LN-SY01": 0,
+    "LN-C01": 0,
+    "LN-R01": 2
+   },
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "text": "0 · LN-S01 forgetful depth (base kind)",
+     "rank": "expected"
+    },
+    "Sy": {
+     "text": "0 · LN-SY01; order 6 (LN-SY02: n!)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "0 · LN-D06 covering (kind default)",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "0, rigid · LN-C01; classified by cardinality (LN-C03)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "2 recorded · LN-R01 (F02 duality, F03 points)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {}
+  },
+  {
+   "id": "F02",
+   "name": "finite C*-algebra",
+   "kind": "object · operator",
+   "status": "registered",
+   "panel": "obs",
+   "text": "Commutative finite-dimensional C*-algebra: the dual shadow of the finite set by Gelfand duality.",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D08": 0
+   },
+   "defaultDimLane": "LN-D08"
+  },
+  {
+   "id": "F03",
+   "name": "finite étale scheme",
+   "kind": "object · scheme",
+   "status": "registered",
+   "panel": "base",
+   "text": "Nonempty finite étale over k; Krull 0, degree n; a Galois set over a nonclosed field.",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D03": 0
+   },
+   "defaultDimLane": "LN-D03"
+  },
+  {
+   "id": "H01",
+   "name": "compact G₂",
+   "kind": "object · Lie group",
+   "status": "registered",
+   "panel": "base",
+   "text": "The 14-dimensional exceptional group; stabilizer of a positive three-form on ℝ⁷.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D01": 14,
+    "LN-SY01": 14,
+    "LN-C01": 0,
+    "LN-R01": 1
+   },
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "14 · LN-SY01 (Aut = adjoint G₂, outer trivial)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "14 · LN-D01",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "0, rigid · LN-C01; classified, Killing–Cartan (LN-C03)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "1 recorded · LN-R01 (representation on ℝ⁷)",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release"
+   }
+  },
+  {
+   "id": "H02",
+   "name": "G₂-manifold",
+   "kind": "object · Riemannian",
+   "status": "registered",
+   "panel": "base",
+   "text": "Compact 7-manifold with full holonomy G₂; no continuous isometries; moduli of dimension b³(M) (Joyce).",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D01": 7,
+    "LN-SY01": 0
+   },
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "0 · LN-SY01 (no Killing fields, Joyce); holonomy 14 (LN-SY04)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "7 · LN-D01",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "parked: instance-dependent, b³(M) (Joyce moduli theorem)",
+     "rank": "theorem, symbolic"
+    },
+    "R": {
+     "text": "parked: pending registry",
+     "rank": "derived"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release",
+    "C": "instance-dependent: b³(M), Joyce",
+    "R": "pending registry"
+   }
+  },
+  {
+   "id": "LEs",
+   "name": "L(E,s)",
+   "kind": "manifestation record",
+   "status": "intake",
+   "text": "The Hasse–Weil L-function, equal to L(f_E, s) by modularity (intake pending).",
+   "src": "docs/WORK_PLAN.md",
+   "label": "L(E,s)"
+  },
+  {
+   "id": "M04",
+   "name": "sign motive",
+   "kind": "coefficient object",
+   "status": "registered",
+   "panel": "cls",
+   "text": "Sign summand of the Artin motive of Spec ℚ(i); rank 1, weight (0,0); the register’s widest reviewed constellation.",
+   "src": "docs/ARITHMETIC.md",
+   "measurements": {
+    "LN-D03": 0,
+    "LN-SY01": 0,
+    "LN-C01": 0,
+    "LN-R01": 5
+   },
+   "defaultDimLane": "LN-D03",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "0 · LN-SY01; 2 (SY02: C₂); 0 (SY03: finite image)",
+     "rank": "theorem"
+    },
+    "D": {
+     "text": "0 · LN-D03 of source; rank 1 labelled",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "0, rigid · LN-C01; classified, rational C₂ reps (LN-C03)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "5 recorded · LN-R01 (M05, M06, M07, M08/M09, A10); LN-R02 = 4 on Artin subcategory",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release"
+   }
+  },
+  {
+   "id": "M05",
+   "name": "M05",
+   "kind": "manifestation record",
+   "status": "registered",
+   "text": "Quadratic Galois character; Frobenius at odd p acts by χ₋₄(p).",
+   "src": "docs/ARITHMETIC.md"
+  },
+  {
+   "id": "M07",
+   "name": "M07",
+   "kind": "manifestation record",
+   "status": "registered",
+   "text": "Hecke character corresponding to M05 by class field reciprocity.",
+   "src": "docs/ARITHMETIC.md"
+  },
+  {
+   "id": "M08",
+   "name": "M08",
+   "kind": "manifestation record",
+   "status": "registered",
+   "text": "Dirichlet beta function; local factors M09, trivial at the ramified prime 2.",
+   "src": "docs/ARITHMETIC.md"
+  },
+  {
+   "id": "MA10",
+   "name": "Gestalt",
+   "kind": "ghost · research proposal",
+   "status": "ghost",
+   "panel": "cls",
+   "text": "The conjectural motivic dynamical Gestalt: no assigned dimension by design; period, weight, rank and normalized rank belong to different constructions. Six requirement slots Q11-001 to Q11-006.",
+   "src": "docs/OBJECTS_22_ABSOLUTE.md MA10",
+   "dimPark": "ghost: the proposed base has no assigned dimension"
+  },
+  {
+   "id": "R04",
+   "name": "rotation algebra Aθ",
+   "kind": "object · operator",
+   "status": "registered",
+   "panel": "obs",
+   "text": "Spectral dimension 2 for the canonical triple; moduli dimension 1 in θ (Rieffel; Pimsner–Voiculescu).",
+   "src": "docs/FOUNDATIONS.md",
+   "measurements": {
+    "LN-D08": 2,
+    "LN-SY01": 2.0006,
+    "LN-C01": 1,
+    "LN-R01": 1
+   },
+   "defaultDimLane": "LN-D08",
+   "principles": {
+    "S": {
+     "text": "parked: derive at release (LN-S01)",
+     "rank": "derived"
+    },
+    "Sy": {
+     "text": "≥2 · LN-SY01, canonical torus action",
+     "rank": "theorem, bound"
+    },
+    "D": {
+     "text": "2 · LN-D08 spectral (Connes)",
+     "rank": "theorem"
+    },
+    "C": {
+     "text": "1 · LN-C01 (θ up to ±θ; Rieffel, Pimsner–Voiculescu)",
+     "rank": "theorem"
+    },
+    "R": {
+     "text": "1 recorded · LN-R01 (R02); contrast R01 coarse collapse",
+     "rank": "derived, provisional"
+    }
+   },
+   "principleParks": {
+    "S": "derive at release"
+   }
+  },
+  {
+   "id": "Z20",
+   "name": "one-leg local shtuka",
+   "kind": "object · p-adic geometry",
+   "text": "Marked untilt, integral bundle and meromorphic Frobenius on the Fargues–Fontaine side; the comparison that exposes what a period cannot supply.",
+   "src": "docs/OBJECTS_13_CURVES.md",
+   "status": "registered"
+  },
+  {
+   "id": "fE",
+   "name": "f_E",
+   "kind": "manifestation record",
+   "status": "intake",
+   "text": "The weight-2 newform attached to E by modularity (intake pending).",
+   "src": "docs/WORK_PLAN.md",
+   "label": "f_E"
+  },
+  {
+   "id": "h1E",
+   "name": "h¹(E)",
+   "kind": "manifestation record",
+   "status": "intake",
+   "text": "The weight-one Chow motive of E (intake pending; the curve is E01).",
+   "src": "docs/DIMENSIONS.md",
+   "label": "h¹(E)"
+  }
+ ]
+}

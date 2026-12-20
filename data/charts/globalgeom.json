@@ -1,0 +1,103 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "globalgeom",
+ "name": "Global geometric",
+ "note": "Over a complex curve: the equivalence conjectured by Beilinson–Drinfeld was proved in 2024 (Gaitsgory–Raskin and collaborators) in the de Rham, unramified setting; independent review continues.",
+ "worlds": {
+  "dmod": {
+   "x": 360,
+   "y": 420,
+   "rx": 185,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "D-modules on Bun_G(X)",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "D-modules on Bun_G",
+    "body": "The automorphic side: D-modules on the stack of G-bundles on a smooth projective curve X. Register: B04 is Bun_GL₂, stack dimension 4(g−1).",
+    "extra": "Operations drawer: Hecke functors."
+   },
+   "ops": [
+    {
+     "label": "Hecke functors",
+     "text": "Integral transforms indexed by points of X and representations of Ĝ; the eigensheaf condition is stated through them. Established constructions."
+    }
+   ]
+  },
+  "locsys": {
+   "x": 930,
+   "y": 420,
+   "rx": 195,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Ind-coherent sheaves on LocSys_Ĝ(X)",
+   "fill": "#18241a",
+   "stroke": "#6fbf85",
+   "card": {
+    "kind": "world",
+    "title": "Spectral side",
+    "body": "Ind-coherent sheaves with nilpotent singular support on the stack of Ĝ-local systems on X.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "gle",
+   "from": "dmod",
+   "to": "locsys",
+   "p0": [
+    545,
+    400
+   ],
+   "c": [
+    645,
+    330
+   ],
+   "p1": [
+    735,
+    400
+   ],
+   "label": "geometric Langlands equivalence",
+   "dashed": false,
+   "both": true,
+   "scope": true,
+   "card": {
+    "title": "geometric Langlands equivalence",
+    "dir": "D-modules ↔ Ind-coherent sheaves",
+    "status": "Proved 2024 (de Rham, unramified); independent review continuing. Draft status in this register.",
+    "body": "Conjectured by Beilinson–Drinfeld; proof by Gaitsgory–Raskin with Arinkin, Beraldo, Chen, Færgeman, Lin, Rozenblyum. The scope chip carries the setting (D-modules over a complex curve, unramified); other settings (Betti, restricted, positive characteristic) have their own statements and statuses."
+   }
+  },
+  {
+   "id": "eigen",
+   "from": "locsys",
+   "to": "dmod",
+   "p0": [
+    735,
+    460
+   ],
+   "c": [
+    645,
+    530
+   ],
+   "p1": [
+    545,
+    460
+   ],
+   "label": "Hecke eigensheaves",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Hecke eigensheaves",
+    "dir": "Local systems → D-modules",
+    "status": "Established in landmark cases before the general proof.",
+    "body": "Beilinson–Drinfeld quantization via opers; Frenkel–Gaitsgory–Vilonen for GL(n) in cases."
+   }
+  }
+ ],
+ "identities": {}
+}

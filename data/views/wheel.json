@@ -1,0 +1,29 @@
+{
+ "schemaVersion": "0.1.0",
+ "records": [
+  "F01",
+  "C01",
+  "R04",
+  "B03",
+  "B04",
+  "E01",
+  "H01",
+  "H02",
+  "M04",
+  "A05"
+ ],
+ "divisors": {
+  "S": 2,
+  "Sy": 14,
+  "D": 14,
+  "C": 1,
+  "R": 5
+ },
+ "principleLanes": {
+  "S": "LN-S01",
+  "Sy": "LN-SY01",
+  "C": "LN-C01",
+  "R": "LN-R01",
+  "D": "defaultDimLane"
+ }
+}

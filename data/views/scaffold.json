@@ -1,0 +1,57 @@
+{
+ "schemaVersion": "0.1.0",
+ "placed": [
+  "B03",
+  "F01",
+  "F03",
+  "F02",
+  "M04",
+  "C01",
+  "C02",
+  "E01",
+  "E04",
+  "A08",
+  "E02",
+  "E03",
+  "R04",
+  "B04",
+  "H02",
+  "H01"
+ ],
+ "gutter": [
+  "A05",
+  "A09",
+  "MA10"
+ ],
+ "badges": [
+  {
+   "floorValue": 0,
+   "lanes": [
+    "kinddef",
+    "krull"
+   ],
+   "card": {
+    "title": "Circuit at floor 0",
+    "text": "The Q(i) Artin pilot realizes all four Langlands worlds at Krull dimension 0 (work plan M1). In the cockpit this badge opens the world map scoped to this floor.",
+    "src": "docs/WORK_PLAN.md · docs/ARITHMETIC.md"
+   }
+  },
+  {
+   "floorValue": 1,
+   "lanes": [
+    "kinddef",
+    "krull"
+   ],
+   "card": {
+    "title": "Circuit at floor 1",
+    "text": "The elliptic curve floor: motivic h¹, ℓ-adic E06, the newform and L(E,s). The circuit recurs; absent relationships stay grey rather than fabricated.",
+    "src": "docs/WORK_PLAN.md"
+   }
+  }
+ ],
+ "panelTitles": {
+  "cls": "Classifiers & coefficients",
+  "base": "Bases",
+  "obs": "Observables & spectra"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "localgeom",
+ "name": "Local geometric",
+ "note": "The loop-group incarnation: established at the critical level through the Feigin–Frenkel center; the full local program is conjectural.",
+ "worlds": {
+  "loop": {
+   "x": 360,
+   "y": 420,
+   "rx": 185,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Representations of the loop algebra ĝ_κ",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Loop algebra representations",
+    "body": "Representations of the affine Kac–Moody algebra at level κ; categories of modules over the loop group.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "opers": {
+   "x": 930,
+   "y": 420,
+   "rx": 185,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Local systems on the punctured disc",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Local systems and opers",
+    "body": "Ĝ-local systems on the formal punctured disc; opers as distinguished points.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "ffcenter",
+   "from": "loop",
+   "to": "opers",
+   "p0": [
+    545,
+    395
+   ],
+   "c": [
+    645,
+    330
+   ],
+   "p1": [
+    745,
+    395
+   ],
+   "label": "Feigin–Frenkel center (critical level)",
+   "dashed": false,
+   "scope": true,
+   "card": {
+    "title": "Feigin–Frenkel center",
+    "dir": "Loop representations → Opers",
+    "status": "Theorem (scope: critical level).",
+    "body": "The center of the enveloping algebra at critical level is identified with functions on opers; the basis of Frenkel–Gaitsgory’s local program."
+   }
+  },
+  {
+   "id": "locprog",
+   "from": "loop",
+   "to": "opers",
+   "p0": [
+    545,
+    470
+   ],
+   "c": [
+    645,
+    540
+   ],
+   "p1": [
+    745,
+    470
+   ],
+   "label": "local geometric Langlands",
+   "dashed": true,
+   "both": true,
+   "card": {
+    "title": "local geometric Langlands",
+    "dir": "Loop representations ↔ Local systems",
+    "status": "Conjectural program.",
+    "body": "Frenkel–Gaitsgory: categories of representations at level κ over local systems; established slices at critical level, open in general."
+   }
+  }
+ ],
+ "identities": {}
+}

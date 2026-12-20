@@ -1,0 +1,77 @@
+{
+ "schemaVersion": "0.1.0",
+ "edges": [
+  {
+   "id": "mapstack",
+   "a": "B03",
+   "b": "B04",
+   "label": "mapping stack from a genus-2 curve",
+   "card": {
+    "dir": "BGL₂ → Bun_GL₂",
+    "status": "Established.",
+    "text": "The classifier route of LESSONS_LEARNED §4: passing to maps from the curve jumps the floor from −4 to 4(g−1) = 4, because deformations add h¹(End E) and infinitesimal automorphisms subtract h⁰. A dimension switch alone cannot produce this: it is a new classifier.",
+    "src": "docs/DIMENSIONS.md · LESSONS_LEARNED §4"
+   }
+  },
+  {
+   "id": "intmodel",
+   "a": "E01",
+   "b": "E03",
+   "label": "integral model",
+   "card": {
+    "dir": "E01 → E03",
+    "status": "Established (choices recorded).",
+    "text": "Spreading out over Spec ℤ adds the one-dimensional base: Krull 1 → 2, relative dimension 1. The generic fiber forgets the special fibers.",
+    "src": "docs/DIMENSIONS.md"
+   }
+  },
+  {
+   "id": "analytify",
+   "a": "E01",
+   "b": "E02",
+   "label": "analytification",
+   "card": {
+    "dir": "E01 → E02",
+    "status": "Established.",
+    "text": "Base change to ℂ and analytification. The floor jump depends on the lane: in the complex lane 1 → 1, in the real lane 1 → 2; the identification LN-I02 is the chart change between the two readings.",
+    "src": "docs/DIMENSIONS.md · LANES.md"
+   }
+  },
+  {
+   "id": "holonomy",
+   "a": "H01",
+   "b": "H02",
+   "label": "holonomy",
+   "card": {
+    "dir": "G₂ → G₂-manifold",
+    "status": "Established (reduction, not membership).",
+    "text": "The group at floor 14 constrains the manifold at floor 7 through its holonomy reduction: two different questions answered by the same number 14 (LN-SY01 of the group, LN-SY04 of the manifold).",
+    "src": "docs/DIMENSIONS.md"
+   }
+  },
+  {
+   "id": "flowglue",
+   "a": "M04",
+   "b": "A08",
+   "label": "flow gluing",
+   "card": {
+    "dir": "M04 → orbit",
+    "status": "Established construction within scope.",
+    "text": "Glue the sign line over the orbit of period log p by Frobenius (A10, DY16): coefficients added to pure dynamics, the step where the sign and trivial lines separate.",
+    "src": "docs/ARITHMETIC.md"
+   }
+  },
+  {
+   "id": "classif",
+   "a": "E04",
+   "b": "E01",
+   "label": "classifies",
+   "card": {
+    "dir": "M₁,₁ → E01",
+    "status": "Established.",
+    "text": "The classifier tether: E01 is a point of M₁,₁. Same floor in the default lanes, different panels: classification is a horizontal relation here, not a vertical one.",
+    "src": "docs/DIMENSIONS.md"
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "0.1.0",
+ "id": "analytic",
+ "name": "Analytic geometric",
+ "note": "The analytic Langlands program of Etingof–Frenkel–Kazhdan: Hecke operators as actual commuting self-adjoint operators on a Hilbert space.",
+ "worlds": {
+  "hilb": {
+   "x": 360,
+   "y": 420,
+   "rx": 190,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Hilbert space on Bun_G",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "Analytic automorphic side",
+    "body": "An L²-space of half-densities on Bun_G over ℂ or ℝ with commuting self-adjoint Hecke operators.",
+    "extra": ""
+   },
+   "ops": []
+  },
+  "realopers": {
+   "x": 930,
+   "y": 420,
+   "rx": 185,
+   "ry": 85,
+   "shape": "ellipse",
+   "name": "Opers with real monodromy",
+   "fill": "#2a1a1e",
+   "stroke": "#e08a97",
+   "card": {
+    "kind": "world",
+    "title": "Spectrum: real opers",
+    "body": "The conjectural joint spectrum: Ĝ-opers with real monodromy.",
+    "extra": ""
+   },
+   "ops": []
+  }
+ },
+ "edges": [
+  {
+   "id": "efk",
+   "from": "hilb",
+   "to": "realopers",
+   "p0": [
+    550,
+    400
+   ],
+   "c": [
+    645,
+    330
+   ],
+   "p1": [
+    740,
+    400
+   ],
+   "label": "analytic Langlands",
+   "dashed": true,
+   "both": true,
+   "scope": true,
+   "card": {
+    "title": "analytic Langlands correspondence",
+    "dir": "Hilbert space ↔ Real opers",
+    "status": "Program; established cases.",
+    "body": "Etingof–Frenkel–Kazhdan: spectral decomposition conjectures, proved in genus-zero cases with parabolic points for PGL(2). The chip marks established cases inside a dashed program."
+   }
+  }
+ ],
+ "identities": {}
+}

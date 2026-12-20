@@ -10,7 +10,24 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [85 components](../data/review/crosswalk.jsonl) across 53 intake rows reach 34/34 live IDs. 15 mappings resolved, 70 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 5 mapping** · [E01–E06](DIMENSIONS.md#5-one-elliptic-curve-across-bases) · Five registered records, E05 review only, h1E, fE and LEs at intake.
+<!-- pilot-05 -->
+### [Pilot 5 · Elliptic curve](review/PILOT_05.md)
+
+Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020 codes come from [Dimensions](DIMENSIONS.md#5-one-elliptic-curve-across-bases). Rank and geometric dimension are separate measurements.
+
+| ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |
+|---|---|---|---|---|---|---|
+| [E01](review/PILOT_05.md#e01) | 11G05 14H52 | 0054 reviewer-ready | 0055 reviewer-ready, 0082 reviewer-ready | 0056 reviewer-ready, 0087 reviewer-ready | 0057 reviewer-ready | 0058 reviewer-ready, 0059 blocked |
+| [E02](review/PILOT_05.md#e02) | 14H52 | 0060 reviewer-ready | 0083 reviewer-ready | 0061 reviewer-ready, 0062 reviewer-ready, 0063 reviewer-ready | 0084 reviewer-ready | 0076 reviewer-ready |
+| [E03](review/PILOT_05.md#e03) | 14G40 | 0088 reviewer-ready | 0085 reviewer-ready | 0064 reviewer-ready, 0065 reviewer-ready | 0089 reviewer-ready | 0075 reviewer-ready |
+| [E04](review/PILOT_05.md#e04) | 14D23 14H52 | 0066 reviewer-ready | 0090 reviewer-ready | 0067 reviewer-ready | 0068 reviewer-ready | 0091 reviewer-ready, 0077 reviewer-ready |
+| [E05](review/PILOT_05.md#e05) | 14F40 | Review only | Review only | Review only | Review only | Review only |
+| [E06](review/PILOT_05.md#e06) | 14F20 11G05 | 0069 reviewer-ready | 0071 reviewer-ready | 0070 reviewer-ready | 0092 reviewer-ready | 0086 reviewer-ready |
+
+**Intake** · h1E 0072 reviewer-ready, fE 0073 reviewer-ready, LEs 0074 reviewer-ready. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.
+
+**Global chart, h1e only** · etale 0078 reviewer-ready, modularity 0079 reviewer-ready, explicit 0080 reviewer-ready, hasseweil 0081 reviewer-ready.
+<!-- /pilot-05 -->
 
 <!-- pilot-04 -->
 ### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)

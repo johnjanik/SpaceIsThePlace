@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Exercise Pilot 5 and reproduce its coverage block. No application data writes."""
+import argparse
+import json
+from fractions import Fraction
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+data = root / 'data'
+ledger = root / 'docs/COVERAGE_MATRIX.md'
+start, end = '<!-- pilot-05 -->', '<!-- /pilot-05 -->'
+
+
+def check(condition, name):
+    if not condition:
+        raise ValueError(name)
+
+
+def read(path):
+    return path.read_text(encoding='utf8')
+
+
+def stream(path, key):
+    rows = [json.loads(s) for s in read(data / path).splitlines() if s.strip()]
+    result = {r[key]: r for r in rows}
+    check(len(rows) == len(result), path)
+    return result
+
+
+def example(a, p):
+    # Only the two short Weierstrass examples with b = 0 in the review.
+    if (-64*a**3) % p == 0:
+        raise ValueError('singular equation')
+    counts = [sum((y*y-x**3-a*x) % p == 0 for y in range(p)) for x in range(p)]
+    trace = p+1-(sum(counts)+1)
+    return counts, (1, -trace, p)
+
+
+def examples():
+    for a in (-1, -4):
+        try:
+            example(a, 2)
+        except ValueError as err:
+            check(str(err) == 'singular equation', 'bad reduction guard')
+        else:
+            raise ValueError('p=2 accepted')
+        check(example(a, 3) == ([1, 1, 1], (1, 0, 3)), 'trace collision at 3')
+    check(example(-1, 5) == ([1, 1, 2, 2, 1], (1, 2, 5)), 'LI02')
+    check(example(-4, 5) == ([1, 0, 1, 1, 0], (1, -2, 5)), 'twist at 5')
+    # det(1-T F^{-1}) reverses coefficients and divides by det F in rank two.
+    def reverse(poly):
+        return tuple(Fraction(x, poly[-1]) for x in reversed(poly))
+    good = example(-1, 5)[1]
+    check(reverse(good) == (1, Fraction(2, 5), Fraction(1, 5)), 'Frobenius orientation')
+    check(reverse(reverse(good)) == good, 'dual and inverse cancel')
+
+
+def report():
+    cross = stream('review/crosswalk.jsonl', 'key')
+    claims = stream('claims/claims.jsonl', 'id')
+    records = {r['id']: r for r in json.loads(read(data / 'entities/records.json'))['records']}
+    models = {}
+    for line in read(root / 'docs/DIMENSIONS.md').splitlines():
+        if line.startswith('| E0'):
+            fields = [f.strip() for f in line.split('|')]
+            rid = fields[1]
+            models[rid] = fields[3]
+            for parent in fields[2].split():
+                check(any(m['type'] == 'review' and m['to'] == 'docs/DIMENSIONS.md · '+rid
+                          for r in cross.values() if r['parent'] == parent for m in r['maps']), parent+' '+rid)
+    check('E05' not in records, 'E05 registration changed, revisit review-only state')
+    for rid in ['E01', 'E02', 'E03', 'E04', 'E06', 'h1E', 'fE', 'LEs']:
+        check(records[rid]['status'] == ('registered' if rid in models else 'intake'), rid)
+        check(any(m['type'] == 'record' and m['to'] == rid for r in cross.values() for m in r['maps']), rid)
+
+    def claim(n):
+        return claims[f'CLM-{n:04d}']
+
+    def cell(n):
+        return f"{n:04d} {claim(n)['editStatus']}"
+
+    for n, rid, lane, value in [
+            (55,'E01','LN-SY01',0), (56,'E01','LN-D03',1), (57,'E01','LN-C01',1),
+            (61,'E02','LN-D02',1), (62,'E02','LN-D01',2),
+            (64,'E03','LN-D03',2), (65,'E03','LN-D04',1), (67,'E04','LN-D05',1),
+            (71,'E06','LN-SY03',4), (82,'E01','LN-SY02',2), (90,'E04','LN-SY01',0)]:
+        c = claim(n)
+        check(c['subject'] == dict(type='record', ref=rid, lane=lane) and c['value'] == str(value), c['id'])
+        if n in (55, 56, 57, 61, 62, 64, 67):
+            check(records[rid]['measurements'][lane] == value, rid+' '+lane)
+    check('Non-CM' in claim(71)['hypotheses'], 'CLM-0071 non-CM scope')
+    check('1728' in claim(82)['hypotheses'] and 'excluding' in claim(82)['hypotheses'], 'CLM-0082 scope')
+    for n in (63, 70):
+        check(claim(n)['value'] == '2' and 'lane' not in claim(n)['subject'], f'rank {n}')
+    check('Geometric Frobenius' in claim(79)['hypotheses'] and 'p ≠ ℓ' in claim(79)['hypotheses'], 'CLM-0079 direction')
+    edges = {e['id']: (e['a'], e['b']) for e in json.loads(read(data / 'relations/edges.json'))['edges']}
+    for n, name, a, b in [(75,'intmodel','E01','E03'), (76,'analytify','E01','E02'), (77,'classif','E04','E01')]:
+        check(edges[name] == (a, b) and claim(n)['subject'] == dict(type='edge', ref=name), name)
+    chart = json.loads(read(data / 'charts/global.json'))
+    route = chart['identities']['h1e']
+    for world, rid in [('mot','h1E'), ('gal','E06'), ('auto','fE'), ('lfun','LEs')]:
+        check(route['dots'][world]['ref'] == rid, 'h1e '+world)
+    check(route['dots']['dyn'] is None, 'review new dynamical comparison')
+    paths = {e['id']: (e['from'], e['to']) for e in chart['edges']}
+    actual = {e['over']: (e['a'], e['b']) for e in route['edges']}
+    for n, name, a, b in [(78,'etale','mot','gal'), (79,'modularity','gal','auto'),
+                          (80,'explicit','auto','lfun'), (81,'hasseweil','mot','lfun')]:
+        check(paths[name] == actual[name] == (a, b), 'h1e '+name)
+        check(claim(n)['subject'] == dict(type='chart-edge', ref=name, chart='global'), name)
+    lines = [start, '### [Pilot 5 · Elliptic curve](review/PILOT_05.md)', '',
+             'Claim numbers refer to the [review stream](../data/claims/claims.jsonl). '
+             'MSC2020 codes come from [Dimensions](DIMENSIONS.md#5-one-elliptic-curve-across-bases). '
+             'Rank and geometric dimension are separate measurements.', '',
+             '| ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |',
+             '|---|---|---|---|---|---|---|']
+    cells = {'E01': [[54],[55,82],[56,87],[57],[58,59]], 'E02': [[60],[83],[61,62,63],[84],[76]],
+             'E03': [[88],[85],[64,65],[89],[75]], 'E04': [[66],[90],[67],[68],[91,77]],
+             'E05': [[]]*5, 'E06': [[69],[71],[70],[92],[86]]}
+    for rid, columns in cells.items():
+        for col in columns:
+            for n in col:
+                if n not in (75, 76, 77):
+                    check(claim(n)['subject']['ref'] == rid, f'{rid} {n}')
+        values = [', '.join(map(cell, col)) or 'Review only' for col in columns]
+        lines.append(f'| [{rid}](review/PILOT_05.md#{rid.lower()}) | {models[rid]} | '+' | '.join(values)+' |')
+    intake = []
+    for n, rid in [(72,'h1E'), (73,'fE'), (74,'LEs')]:
+        check(claim(n)['subject']['ref'] == rid, rid)
+        intake.append(rid+' '+cell(n))
+    lines += ['', '**Intake** · '+', '.join(intake)+'. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.', '',
+              '**Global chart, h1e only** · '+', '.join(claim(n)['subject']['ref']+' '+cell(n) for n in range(78,82))+'.', end]
+    return '\n'.join(lines)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--write', action='store_true')
+    args = parser.parse_args()
+    examples()
+    text = read(ledger)
+    check(text.count(start) == text.count(end) == 1 and text.index(start) < text.index(end), 'Pilot 5 markers')
+    updated = text[:text.index(start)] + report() + text[text.index(end)+len(end):]
+    if args.write:
+        ledger.write_text(updated, encoding='utf8')
+    else:
+        check(updated == text, 'stale Pilot 5 matrix, rerun with --write')
+    print('OK: elliptic dimensions, ranks, twists, Frobenius, three relations, four chart comparisons and Pilot 5 matrix')

@@ -1,4 +1,4 @@
-"""Check object, family and M1 Markdown registers and their reverse links. Requires Poppler."""
+"""Check classifier, object, family and M1 Markdown registers and their reverse links. Requires Poppler."""
 from collections import defaultdict
 from pathlib import Path
 import re
@@ -125,7 +125,33 @@ models['I14'] = 'O06-012'
 models['G19'] = 'O05-015'
 models['L23'] = 'O04-006'
 models['P24'] = 'O02-008'
+models.update({f'CL{n:02}': f'Q01-{n:03}' for n in range(1, 16)})
+models.update({'CL16': 'Q01-006', 'CL17': 'Q01-011', 'CL18': 'Q01-012',
+               'CL19': 'Q01-012', 'CL20': 'Q01-015', 'CL21': 'Q01-015',
+               'CL22': 'Q01-013'})
 additional_rows = {
+    'CL01': ['O03-005', 'X02-004'],
+    'CL02': ['O03-005', 'O04-017', 'Q02-002'],
+    'CL03': ['O03-005', 'O04-017', 'Q01-007'],
+    'CL04': ['O03-005', 'Q02-001', 'Q01-002'],
+    'CL05': ['Q01-004', 'O03-005', 'X05-020'],
+    'CL06': ['O03-005', 'O04-018', 'X02-004'],
+    'CL07': ['O03-004', 'O03-003', 'Q03-014'],
+    'CL08': ['O17-007', 'O15-006', 'O10-002'],
+    'CL09': ['O17-008', 'O10-005', 'Q03-003'],
+    'CL10': ['O17-009', 'O10-004', 'O18-005'],
+    'CL11': ['O17-004', 'O15-014', 'Q03-008'],
+    'CL12': ['O17-005', 'O17-013', 'Q06-012', 'X02-002'],
+    'CL13': ['O17-006', 'O17-014', 'Q06-011'],
+    'CL14': ['O17-002', 'X01-003'],
+    'CL15': ['O18-010', 'O18-009', 'O22-006', 'Q06-001', 'X10-028'],
+    'CL16': ['O15-005', 'O15-007', 'Q03-008', 'Q05-006', 'X02-004'],
+    'CL17': ['O17-004'],
+    'CL18': ['O04-022', 'O17-013'],
+    'CL19': ['O17-013', 'X02-002'],
+    'CL20': ['O18-010', 'O22-006', 'X10-027', 'X10-028'],
+    'CL21': ['O18-010', 'O18-008', 'Q06-002', 'Q06-006', 'X10-027'],
+    'CL22': ['O17-006', 'O17-014', 'Q06-011', 'Q01-011'],
     'MA01': ['X07-001', 'X07-002', 'X07-003', 'Q04-002', 'X06-013'],
     'MA02': ['X07-006', 'X06-031'],
     'MA03': ['O22-002'],
@@ -411,24 +437,29 @@ additional_rows = {
     'D07': ['Q03-014'],
     'D09': ['Q03-014'],
 }
-object_keys = set()
-object_titles = {}
-for path in sorted(docs.glob('OBJECTS_[0-9][0-9]_*.md')):
+model_keys = set()
+model_titles = {}
+registers = {'O': 'OBJECTS', 'Q': 'CLASSIFIERS'}
+paths = [path for prefix in registers.values()
+         for path in sorted(docs.glob(f'{prefix}_[0-9][0-9]_*.md'))]
+for path in paths:
     sections = path.read_text().split('\n## ')[1:]
     if not sections:
-        raise ValueError((path, 'no object sections'))
+        raise ValueError((path, 'no model sections'))
     for part in sections:
-        match = re.match(r'([A-Z]+\d{2})\n\n\*\*(.+?)\*\* · (O[0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([A-Z]+\d{2})\n\n\*\*(.+?)\*\* · ([OQ][0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
-        if (key in records or models.get(key) != row or object_titles.get(row, title) != title
-                or not path.name.startswith(f'OBJECTS_{row[1:3]}_')):
-            raise ValueError((key, row, 'duplicate or mismatched object'))
+        if (key in records or models.get(key) != row or model_titles.get(row, title) != title
+                or not path.name.startswith(f'{registers[row[0]]}_{row[1:3]}_')):
+            raise ValueError((key, row, 'duplicate or mismatched model'))
         values = tags.split()
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q') and not re.search(r'^\*\*Loss\.\*\* \S', part, re.M):
+            raise ValueError((key, 'missing information-loss assessment'))
         if not re.search(r'^\*\*Check\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing example'))
         parents = re.findall(r'\[(T\d+)\]\(([^)]+)\)', part)
@@ -438,15 +469,15 @@ for path in sorted(docs.glob('OBJECTS_[0-9][0-9]_*.md')):
             if parent not in family_names or not links[parent][0].startswith(f'[{parent}]({target}) '):
                 raise ValueError((key, parent, target))
         records.add(key)
-        object_keys.add(key)
-        object_titles[row] = title
+        model_keys.add(key)
+        model_titles[row] = title
         used.update(values)
         assignments += len(values)
         for target_row in [row, *additional_rows.get(key, [])]:
             links[target_row].append(f'[{key}]({path.name}#{key.lower()}) {tags}')
 
-if object_keys != models.keys():
-    raise ValueError(('missing objects', models.keys() - object_keys))
+if model_keys != models.keys():
+    raise ValueError(('missing models', models.keys() - model_keys))
 
 seen = set()
 for line in ledger.splitlines():
@@ -457,14 +488,14 @@ for line in ledger.splitlines():
         raise ValueError(row)
     if row in family_names and line.split('|')[2].strip().split(' — ')[0] != family_names[row]:
         raise ValueError((row, 'family title mismatch'))
-    if row in object_titles and line.split('|')[2].strip() != object_titles[row]:
-        raise ValueError((row, 'object title mismatch'))
+    if row in model_titles and line.split('|')[2].strip() != model_titles[row]:
+        raise ValueError((row, 'model title mismatch'))
     seen.add(row)
     if row in links:
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|OBJECTS_[0-9]{2}_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
+    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|CLASSIFIERS_[0-9]{2}_[A-Z]+|OBJECTS_[0-9]{2}_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
         raise ValueError(('stale link', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))

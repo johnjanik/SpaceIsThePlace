@@ -79,7 +79,7 @@ The existing typed dimension records of [DIMENSIONS.md](DIMENSIONS.md) and the r
 
 | ID | Lane | Values · scale | Rank | Domain |
 |---|---|---|---|---|
-| LN-S01 | Forgetful depth: number of structure-forgetting steps (faithful, not fully faithful) in a longest reviewed chain of forgetful edges from the record's kind to its base kind; property-forgetting (fully faithful) steps count zero; stuff-forgetting (non-faithful) edges terminate chains. Trichotomy per Baez–Shulman, *Lectures on n-Categories and Cohomology* 🔍 | nonnegative integer · ordinal | graph-derived | all kinds, relative to the reviewed graph release |
+| LN-S01 | Forgetful depth: number of structure-forgetting steps (faithful, not fully faithful) in a longest reviewed chain of forgetful edges from the record's kind to its base kind; property-forgetting (fully faithful) steps count zero; stuff-forgetting (non-faithful) edges terminate chains. Trichotomy per Baez–Shulman, *Lectures on n-Categories and Cohomology* 🔍 Forgetful depth measures Hom behavior only and implies nothing about object collisions: a faithful, structure-forgetting step can merge objects (MA24; amendment 2026-12-20) | nonnegative integer · ordinal | graph-derived | all kinds, relative to the reviewed graph release |
 | LN-S02 | Base depth: Krull dimension of the declared base | extended integer · metric | theorem | records with a declared base |
 
 Classifying each forgetful edge as forgetting properties, structure or stuff is the same review effort the information-loss lens requires; one review feeds both.
@@ -99,7 +99,7 @@ Classifying each forgetful edge as forgetting properties, structure or stuff is 
 | ID | Lane | Values · scale | Rank | Domain |
 |---|---|---|---|---|
 | LN-R01 | Realization breadth: count of registry worlds holding a reviewed established manifestation of this identity; conjectural manifestations counted only under the evidence filter, rendered as a dashed extension, never merged | nonnegative integer · ordinal | graph-derived | all identities; depends on the shadow registry (pending document) |
-| LN-R02 | Reconstruction strength: 0 none / 1 some faithful realization / 2 conservative system / 3 fully faithful system / 4 equivalence; the value carries mathematical status (established / conjectural) separately | ordinal | curated | all identities |
+| LN-R02 | Reconstruction strength: 0 none / 1 some faithful realization / 2 conservative system / 3 fully faithful system / 4 equivalence; the value carries mathematical status (established / conjectural) separately. The ladder is an editorial ordering of evidence kinds, not a chain of implications: a conservative system need not be faithful, and for exact realizations of abelian categories one faithful realization already yields a conservative system. Stored truth is the per-property claims of the system on their stated domains; this ordinal is derived display (amendment 2026-12-20) | ordinal | curated | all identities |
 
 ### Identifications (intra-principle glue)
 

@@ -121,6 +121,7 @@ It would distinguish:
 - Faithful functors
 - Full functors
 - Fully faithful functors
+- Essentially injective functors (no object collisions; a faithful functor can fail this)
 - Conservative functors
 - Equivalences
 - Forgetful functors

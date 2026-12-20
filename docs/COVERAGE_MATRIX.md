@@ -8,7 +8,9 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 20 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. Proposed 34-ID baseline awaits human review. The accepted §2 amendment governs functor properties. No identity decisions have been applied.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [85 components](../data/review/crosswalk.jsonl) across 53 intake rows reach 34/34 live IDs. 15 mappings resolved, 70 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [94 components](../data/review/crosswalk.jsonl) across 59 intake rows reach 34/34 live IDs. 15 mappings resolved, 79 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+
+**Pilot 6 mapping** · [M01–M09](ARITHMETIC.md#6-the-quadratic-test) · M04, M05, M07 and M08 are registered. The finite source, deck group, permutation motive, Dirichlet character and local factors remain review rows.
 
 <!-- pilot-05 -->
 ### [Pilot 5 · Elliptic curve](review/PILOT_05.md)

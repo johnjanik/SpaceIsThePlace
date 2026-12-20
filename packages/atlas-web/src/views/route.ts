@@ -68,7 +68,7 @@ export function createRouteView(data: AtlasData): RouteView {
       cone.lookAt(p1);
       cone.rotateX(Math.PI / 2);
       group.add(cone);
-      const lab = labelSprite(lk.label, 28, active ? '#ffffff' : '#d8a090');
+      const lab = labelSprite(lk.label, 28, active ? '#ffffff' : '#d8a090', 0.036);
       lab.position.copy(p0.clone().add(p1).multiplyScalar(0.5)).add(new Vector3(0, 0.018, 0.008));
       group.add(lab);
     });
@@ -89,7 +89,7 @@ export function createRouteView(data: AtlasData): RouteView {
       group.add(plane);
       picks.push(plane);
     }
-    const cap = labelSprite(route.name + ' · step ' + (stepIdx + 1) + ' / ' + route.steps.length, 32, '#98a2b3');
+    const cap = labelSprite(route.name + ' · step ' + (stepIdx + 1) + ' / ' + route.steps.length, 32, '#98a2b3', 0.05);
     cap.position.copy(toLocal(CX, 60, 0.01));
     group.add(cap);
   }

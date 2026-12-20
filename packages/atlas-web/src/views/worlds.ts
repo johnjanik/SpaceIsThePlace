@@ -79,7 +79,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
       tip(p1, c);
       if (e.both) tip(p0, c);
       const mid = curve.getPoint(0.5);
-      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 34, '#d8a090');
+      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 34, '#d8a090', 0.042);
       lab.position.copy(mid).add(new Vector3(0, 0.02, 0.01));
       group.add(lab);
     }
@@ -110,7 +110,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
         const w = chart.worlds[wid];
         const pos = toLocal(w.x, w.y + w.ry * 0.55, 0.014);
         if (dot === null) {
-          const lab = labelSprite('( no reviewed manifestation )', 26, '#98a2b3');
+          const lab = labelSprite('( no reviewed manifestation )', 26, '#98a2b3', 0.034);
           lab.position.copy(pos);
           group.add(lab);
           continue;
@@ -131,7 +131,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
         sphere.userData = { kind: 'dot', world: wid, ref: dot.ref };
         group.add(sphere);
         picks.push(sphere);
-        const lab = labelSprite(rec.label ?? rec.id, 32);
+        const lab = labelSprite(rec.label ?? rec.id, 32, '#f3d9a0', 0.04);
         lab.position.copy(pos).add(new Vector3(0, -0.035, 0));
         group.add(lab);
       }
@@ -154,7 +154,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
       }
     }
     /* chart caption */
-    const cap = labelSprite(chart.name + ' · draft', 36, '#98a2b3');
+    const cap = labelSprite(chart.name + ' · draft', 36, '#98a2b3', 0.055);
     cap.position.copy(toLocal(CX, 40, 0.01));
     group.add(cap);
   }

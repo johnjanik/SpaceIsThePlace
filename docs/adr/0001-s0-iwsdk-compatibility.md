@@ -31,6 +31,10 @@ Real Quest Browser passthrough and comfort, iPad Safari touch acceptance, hand t
 
 Gate S0 passes for the pinned combination `@iwsdk/core@1.1.0` + `three:npm:super-three@0.185.0` (with overrides) + `@iwsdk/vite-plugin-dev@1.1.0` + Vite 7 (locked 7.3.8). S1 proceeds: atlas-core as pure TypeScript against [schema 0.1.0](../../data/schema/SCHEMA.md) with no renderer imports, the prototype self-checks becoming its regression fixtures. The alias-plus-overrides manifest pattern is mandatory for every future package in the workspace.
 
+## Addendum, 20 December 2026: FreeBSD finding
+
+The owner's FreeBSD host confirmed the work plan's flagged risk: `@iwsdk/vite-plugin-dev` embeds playwright-core, whose registry throws `Unsupported platform: freebsd` at module load, killing `vite dev` at config time. Resolution: atlas-web loads the plugin conditionally (skipped on FreeBSD or with `ATLAS_NO_IWSDK_PLUGIN=1`, and any load error is caught), falling back to a flat dev server on plain http, which localhost still treats as a secure context. Both paths build and run; the emulator and development HTTPS require a platform playwright-core supports. A blocked esbuild postinstall under npm allowScripts policies is harmless: the binary arrives via the platform optional dependency.
+
 ## Consequences and risks
 
 - The default feature surface is heavy: the production bundle carries physics (Havok), UIKit and fonts the atlas does not yet use. S2 must code-split (`manualChunks`), enable only needed features in `World.create`, and re-measure against the frame budgets in the work plan. The 6.6 MB chunk is a finding, not a verdict.

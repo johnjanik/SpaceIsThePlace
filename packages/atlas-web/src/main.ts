@@ -36,6 +36,7 @@ import {
 import { labelSprite } from './cards';
 import { createWorldsView, type WorldsView } from './views/worlds';
 import { createRouteView, type RouteView } from './views/route';
+import { createWheelView, type WheelView, type WheelMode } from './views/wheel';
 
 declare const __ATLAS_BUILD__: string;
 /* The stamp renders even when everything after it fails: it proves which code ran. */
@@ -251,13 +252,19 @@ function updateEdges(): void {
   }
 }
 
-type ViewId = 'scaffold' | 'worlds' | 'route';
+type ViewId = 'scaffold' | 'worlds' | 'route' | 'wheel';
 let viewId: ViewId = 'scaffold';
 let worldsView: WorldsView | null = null;
 let routeView: RouteView | null = null;
+let wheelView: WheelView | null = null;
+let ctrlPhys = false;
+addEventListener('keydown', (e) => { if (e.key === 'Control') ctrlPhys = true; });
+addEventListener('keyup', (e) => { if (e.key === 'Control') ctrlPhys = false; });
+addEventListener('blur', () => { ctrlPhys = false; });
 function currentGroup(): Group {
   if (viewId === 'worlds' && worldsView) return worldsView.group;
   if (viewId === 'route' && routeView) return routeView.group;
+  if (viewId === 'wheel' && wheelView) return wheelView.group;
   return model;
 }
 function setInspectorHTML(h: string): void {
@@ -268,11 +275,13 @@ function setView(v: ViewId): void {
   model.visible = v === 'scaffold';
   if (worldsView) worldsView.group.visible = v === 'worlds';
   if (routeView) routeView.group.visible = v === 'route';
+  if (wheelView) wheelView.group.visible = v === 'wheel';
   (
     [
       ['viewScaffold', 'scaffold'],
       ['viewWorlds', 'worlds'],
       ['viewRoute', 'route'],
+      ['viewWheel', 'wheel'],
     ] as const
   ).forEach(([id, vv]) => document.getElementById(id)?.classList.toggle('on', vv === v));
   const sec = (id: string, show: boolean) => {
@@ -282,6 +291,7 @@ function setView(v: ViewId): void {
   sec('secScaffold', v === 'scaffold');
   sec('secWorlds', v === 'worlds');
   sec('secRoute', v === 'route');
+  sec('secWheel', v === 'wheel');
   if (v === 'route' && routeView) setInspectorHTML(routeView.stepHTML());
   else renderInspector();
   requestAnimationFrame(() => frameModel());
@@ -347,13 +357,23 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
   routeView.group.position.set(0, 1.15, -1.35);
   routeView.group.visible = false;
   world.scene.add(routeView.group);
+  wheelView = createWheelView(data);
+  wheelView.group.position.set(0, 1.15, -1.35);
+  wheelView.group.visible = false;
+  world.scene.add(wheelView.group);
   buildWorldsHud();
+  buildWheelHud();
   requestAnimationFrame(() => frameModel());
   addEventListener('resize', () => frameModel());
   document.getElementById('recenter')?.addEventListener('click', () => frameModel());
 
   /* render-loop niceties without touching the world loop: lerp on rAF */
+  let hudCounter = 0;
   const tick = () => {
+    if (wheelView && viewId === 'wheel') {
+      wheelView.tick();
+      if (++hudCounter % 6 === 0) updateWheelHud();
+    }
     let moved = false;
     for (const [id, t] of tileTargets) {
       const tile = tiles.get(id);
@@ -403,6 +423,13 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
             renderInspector();
           } else selectRecord(null);
         }
+      } else if (viewId === 'wheel') {
+        const hit = wheelView ? ray.intersectObjects(wheelView.pickables(), false)[0] : undefined;
+        if (hit && wheelView) {
+          const res = wheelView.handlePick(hit.object);
+          state.sel = res.ref;
+          renderInspector();
+        }
       } else {
         const v = viewId === 'worlds' ? worldsView : routeView;
         const hit = v ? ray.intersectObjects(v.pickables(), false)[0] : undefined;
@@ -419,8 +446,14 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
     'wheel',
     (e) => {
       e.preventDefault();
-      const s = Math.max(0.35, Math.min(3, model.scale.x * Math.exp(-e.deltaY * 0.0012)));
-      model.scale.setScalar(s);
+      if (viewId === 'wheel' && wheelView && ((e.ctrlKey && ctrlPhys) || e.metaKey)) {
+        wheelView.nudge(e.deltaY * 0.0012);
+        updateWheelHud();
+        return;
+      }
+      const g = currentGroup();
+      const s = Math.max(0.35, Math.min(3, g.scale.x * Math.exp(-e.deltaY * 0.0012)));
+      g.scale.setScalar(s);
     },
     { passive: false },
   );
@@ -453,6 +486,20 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
       stepRoute(0);
     },
     stepTitle: () => (routeView ? data.route.steps[routeView.step()].title : ''),
+    wheel: () => (wheelView ? wheelView.hud() : null),
+    setTheta: (t: number) => {
+      wheelView?.setTheta(t);
+      updateWheelHud();
+    },
+    wheelClick: (d: number) => wheelView?.click(d),
+    setWheelMode: (m: WheelMode) => {
+      wheelView?.setMode(m);
+      updateWheelHud();
+    },
+    setEvidence: (b: boolean) => {
+      wheelView?.setEvidence(b);
+      updateWheelHud();
+    },
     setLane: (id: string) => {
       state.lane = id;
       laneSel.value = id;
@@ -488,15 +535,20 @@ addEventListener('keydown', (e) => {
   else if (e.key === '1') setView('scaffold');
   else if (e.key === '2') setView('worlds');
   else if (e.key === '3') setView('route');
+  else if (e.key === '4') setView('wheel');
   else if (viewId === 'route' && e.key === 'ArrowRight') stepRoute(1);
   else if (viewId === 'route' && e.key === 'ArrowLeft') stepRoute(-1);
   else if (e.key === '[' || e.key === ']') {
-    const ids = data.lanes.map((l) => l.id);
-    const i = ids.indexOf(state.lane);
-    state.lane = ids[(i + (e.key === ']' ? 1 : ids.length - 1)) % ids.length];
-    laneSel.value = state.lane;
-    syncLane();
-  }
+    if (viewId === 'wheel' && wheelView) {
+      wheelView.click(e.key === ']' ? 1 : -1);
+    } else if (viewId === 'scaffold') {
+      const ids = data.lanes.map((l) => l.id);
+      const i = ids.indexOf(state.lane);
+      state.lane = ids[(i + (e.key === ']' ? 1 : ids.length - 1)) % ids.length];
+      laneSel.value = state.lane;
+      syncLane();
+    }
+  } else if (viewId === 'wheel' && e.key === 's') wheelView?.snap();
 });
 function buildWorldsHud(): void {
   const chartSel = document.getElementById('chart') as HTMLSelectElement | null;
@@ -559,9 +611,43 @@ function stepRoute(d: number): void {
   if (pos) pos.textContent = 'Step ' + (routeView.step() + 1) + ' of ' + routeView.stepCount();
   setInspectorHTML(routeView.stepHTML());
 }
+function buildWheelHud(): void {
+  for (const r of document.querySelectorAll<HTMLInputElement>('input[name=gen]'))
+    r.addEventListener('change', () => {
+      wheelView?.setMode(r.value as WheelMode);
+      updateWheelHud();
+    });
+  document.getElementById('wMinus')?.addEventListener('click', () => wheelView?.click(-1));
+  document.getElementById('wPlus')?.addEventListener('click', () => wheelView?.click(1));
+  document.getElementById('wSnapBtn')?.addEventListener('click', () => wheelView?.snap());
+  (document.getElementById('wConj') as HTMLInputElement | null)?.addEventListener('change', (e) => {
+    wheelView?.setEvidence((e.target as HTMLInputElement).checked);
+    updateWheelHud();
+  });
+  updateWheelHud();
+}
+let lastShelfKey = '';
+function updateWheelHud(): void {
+  if (!wheelView) return;
+  const h = wheelView.hud();
+  const ro = document.getElementById('wReadout');
+  if (ro)
+    ro.innerHTML =
+      'θ = <b>' + h.theta.toFixed(2) + '</b> clicks · nearest detent ' + h.nearest +
+      '<br>frame legibility <b>' + (h.legibility * 100).toFixed(1) + '%</b> · parked ' + h.parked.length;
+  const shelf = document.getElementById('wShelf');
+  const key = h.parked.map((p) => p.id + p.principle).join(',');
+  if (shelf && key !== lastShelfKey) {
+    lastShelfKey = key;
+    shelf.innerHTML = h.parked.length
+      ? 'Shelf: ' + h.parked.map((p) => '<b>' + p.id + '</b> (' + p.principle + ': ' + p.reason + ')').join(' · ')
+      : 'Shelf empty: every record has values on the visible axes.';
+  }
+}
 document.getElementById('viewScaffold')?.addEventListener('click', () => setView('scaffold'));
 document.getElementById('viewWorlds')?.addEventListener('click', () => setView('worlds'));
 document.getElementById('viewRoute')?.addEventListener('click', () => setView('route'));
+document.getElementById('viewWheel')?.addEventListener('click', () => setView('wheel'));
 state.lane = 'kinddef';
 laneSel.value = 'kinddef';
 syncLane();

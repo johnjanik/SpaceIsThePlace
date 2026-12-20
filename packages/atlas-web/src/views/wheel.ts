@@ -27,6 +27,7 @@ export interface WheelHud {
   nearest: number;
   legibility: number;
   mode: WheelMode;
+  oriented: boolean;
   parked: { id: string; principle: string; reason: string }[];
 }
 
@@ -41,6 +42,8 @@ export interface WheelView {
   setSoft(b: boolean): void;
   setEvidence(b: boolean): void;
   setSelected(id: string | null): void;
+  dragRotate(dx: number, dy: number): void;
+  resetOrientation(): void;
   hud(): WheelHud;
   pickables(): Object3D[];
   handlePick(obj: Object3D): { ref: string };
@@ -58,6 +61,45 @@ export function createWheelView(data: AtlasData): WheelView {
   let selected: string | null = null;
   let tween: { from: number; to: number; t0: number; dur: number } | null = null;
   let dirty = true;
+  /* Custom window orientation: an SO(3) acting on the visible coordinates.
+     The tripod stays fixed; the axes reorient inside the window. */
+  let L: number[][] = [
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1],
+  ];
+  const mul3 = (A: number[][], B: number[][]): number[][] =>
+    A.map((row, i) => row.map((_, j) => A[i][0] * B[0][j] + A[i][1] * B[1][j] + A[i][2] * B[2][j]));
+  const rotX3 = (a: number): number[][] => [
+    [1, 0, 0],
+    [0, Math.cos(a), -Math.sin(a)],
+    [0, Math.sin(a), Math.cos(a)],
+  ];
+  const rotY3 = (a: number): number[][] => [
+    [Math.cos(a), 0, Math.sin(a)],
+    [0, 1, 0],
+    [-Math.sin(a), 0, Math.cos(a)],
+  ];
+  const isIdentity3 = (): boolean =>
+    Math.abs(L[0][0] - 1) + Math.abs(L[1][1] - 1) + Math.abs(L[2][2] - 1) +
+      Math.abs(L[0][1]) + Math.abs(L[0][2]) + Math.abs(L[1][0]) +
+      Math.abs(L[1][2]) + Math.abs(L[2][0]) + Math.abs(L[2][1]) < 1e-9;
+  const dispCol = (i: number): Vector3 =>
+    new Vector3(
+      L[0][0] * frame[0][i] + L[0][1] * frame[1][i] + L[0][2] * frame[2][i],
+      L[1][0] * frame[0][i] + L[1][1] * frame[1][i] + L[1][2] * frame[2][i],
+      L[2][0] * frame[0][i] + L[2][1] * frame[1][i] + L[2][2] * frame[2][i],
+    );
+  const displayLegibility = (): number => {
+    let s = 0;
+    for (let i = 0; i < n; i++) {
+      const d = dispCol(i);
+      let m = Math.max(Math.abs(d.x), Math.abs(d.y), Math.abs(d.z));
+      for (let r = 3; r < n; r++) m = Math.max(m, Math.abs(frame[r][i]));
+      s += m;
+    }
+    return s / n;
+  };
 
   /* static dressing: wireframe sphere and the viewing-window tripod */
   for (let c = 0; c < 3; c++) {
@@ -141,7 +183,7 @@ export function createWheelView(data: AtlasData): WheelView {
   function refresh(): void {
     frame = engine.frameAt(mode, theta);
     data.principles.forEach((p, i) => {
-      const tip = new Vector3(frame[0][i], frame[1][i], frame[2][i]).multiplyScalar(R);
+      const tip = dispCol(i).multiplyScalar(R);
       const mag = tip.length() / R;
       axisLines[i].geometry.setFromPoints([new Vector3(), tip]);
       (axisLines[i].material as LineBasicMaterial).opacity = 0.3 + 0.7 * mag;
@@ -166,8 +208,7 @@ export function createWheelView(data: AtlasData): WheelView {
       }
       const v = vecOf(e);
       const pos = new Vector3();
-      for (let a = 0; a < v.length; a++)
-        pos.add(new Vector3(frame[0][a], frame[1][a], frame[2][a]).multiplyScalar(v[a] * R));
+      for (let a = 0; a < v.length; a++) pos.add(dispCol(a).multiplyScalar(v[a] * R));
       mesh.visible = true;
       mesh.position.copy(pos);
       lab.visible = true;
@@ -239,10 +280,23 @@ export function createWheelView(data: AtlasData): WheelView {
       return {
         theta,
         nearest: Math.round(theta),
-        legibility: legibility(frame),
+        legibility: isIdentity3() ? legibility(frame) : displayLegibility(),
         mode,
+        oriented: !isIdentity3(),
         parked: parkedNow,
       };
+    },
+    dragRotate(dx: number, dy: number) {
+      L = mul3(rotY3(dx * 0.006), mul3(rotX3(dy * 0.006), L));
+      dirty = true;
+    },
+    resetOrientation() {
+      L = [
+        [1, 0, 0],
+        [0, 1, 0],
+        [0, 0, 1],
+      ];
+      dirty = true;
     },
     pickables: () => [...pointMeshes.values()].filter((m) => m.visible),
     handlePick(obj: Object3D) {

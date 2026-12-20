@@ -10,7 +10,20 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [77 components](../data/review/crosswalk.jsonl) across 48 intake rows reach 34/34 live IDs. 15 mappings resolved, 62 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 4 mapping** · [B01–B04](DIMENSIONS.md#4-classifying-spaces-and-stacks) · Eight parent rows traced. B01 and B02 are review models. The two live IDs specialize to rank two, with genus two fixed for B04.
+<!-- pilot-04 -->
+### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)
+
+B01 (topological) and B02 (algebraic) have review rows only. B03 and B04 have live records. Numbers link by ID to the [claims](../data/claims/claims.jsonl).
+
+| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
+|---|---|---|---|---|---|---|
+| [B01](review/PILOT_04.md#b01) | 55R35 | Review only | Review only | Review only | Review only | Review only |
+| [B02](review/PILOT_04.md#b02) | 14D23 14A20 | Review only | Review only | Review only | Review only | Review only |
+| [B03](review/PILOT_04.md#b03) | 14D23 14D20 | 0037 reviewer-ready | 0038 reviewer-ready | 0039 reviewer-ready | 0040 reviewer-ready | 0041 reviewer-ready, 0042 blocked |
+| [B04](review/PILOT_04.md#b04) | 14D20 14D23 | 0043 reviewer-ready | Stable 0044 reviewer-ready, split 0045 reviewer-ready | 0046 reviewer-ready | 0047 reviewer-ready | 0048 reviewer-ready, 0051 blocked |
+
+**Mapping stack** · construction 0049 reviewer-ready, dimension law 0050 reviewer-ready. **First-order deformations** · stable 0052 reviewer-ready, split 0053 reviewer-ready. The two breadth counts await registry evidence.
+<!-- /pilot-04 -->
 
 <!-- pilot-03 -->
 ### [Pilot 3 · Two quotient experiments](review/PILOT_03.md)

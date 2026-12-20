@@ -8,7 +8,9 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 20 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. Proposed 34-ID baseline awaits human review. The accepted §2 amendment governs functor properties. No identity decisions have been applied.
 
-**[First crosswalk](review/CROSSWALK.md)** · [66 components](../data/review/crosswalk.jsonl) across 38 intake rows reach 34/34 live IDs. 15 mappings resolved, 51 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [70 components](../data/review/crosswalk.jsonl) across 42 intake rows reach 34/34 live IDs. 15 mappings resolved, 55 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+
+**Pilot 3 mapping** · [Two quotient experiments](FOUNDATIONS.md#3-two-quotient-experiments) · S01–S04 and R01–R04 mapped. R04 alone has a live record. The other seven retain review locators.
 
 <!-- first-pilots -->
 ### [First two pilot packets](review/PILOTS_01_02.md)

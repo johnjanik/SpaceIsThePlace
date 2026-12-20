@@ -76,6 +76,6 @@ Convenient calculus on a mapping space · [T42](FAMILIES_31_45.md#t42) · [T09](
 
 **G** Smooth curves are the designated probes. **T** No tensor reconstruction is assumed. **Cn** Evaluation at a fixed argument is continuous linear. **Sch** Currying is natural in the parameter space.
 
-**Check.** For c(t)(x)=exp(tx) joint smoothness gives a smooth curve with derivative x exp(tx). The jointly continuous function given by the absolute value of t−x fails the smooth test on the diagonal.
+**Check.** For c(t)(x)=exp(tx) joint smoothness gives a smooth curve with derivative x exp(tx). The family c(t)(x)=abs(t) consists of smooth functions of x but fails the smooth curve test. Evaluation at x=0 detects the corner at t=0.
 
 **Sources.** Lang, *Fundamentals of Differential Geometry*, Palais, *Foundations of Global Non-Linear Analysis*, and Kriegl and Michor, *The Convenient Setting of Global Analysis*, especially the smooth uniform boundedness principle and exponential law.

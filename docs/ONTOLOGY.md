@@ -1,6 +1,6 @@
 # Mathematical ontology · pilot 1
 
-The [intake matrix](COVERAGE_MATRIX.md) indexes manuscript mentions. The pilot register gives each mathematical referent a permanent short ID. A link means “examines this aspect of the row”. It does not resolve the whole row. Several records can share a source and a record can occur on several floors. Preserve IDs through renaming. Record a redirect for a merger and new IDs for a split.
+The [intake matrix](COVERAGE_MATRIX.md) indexes manuscript mentions. The pilot register gives each mathematical referent a permanent short ID. A link means “examines this aspect of the row”. It does not resolve the whole row. Several records can share a source and a record can occur on several floors. Preserve IDs through renaming. Record a redirect for a merger and new IDs for a split: since schema 0.1.1 these are events in `data/decisions/log.jsonl`, replay-validated by `scripts/check_data.py` (formats in [SCHEMA.md](../data/schema/SCHEMA.md)).
 
 ## Reading the register
 

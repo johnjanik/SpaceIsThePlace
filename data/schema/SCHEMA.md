@@ -1,6 +1,6 @@
-# Data schema · version 0.1.0
+# Data schema · version 0.1.1
 
-**Baseline:** 20 December 2026 · [Lane registry](../../docs/LANES.md) · [Data structure](../../docs/DATA_STRUCTURE.md) · [Work plan](../../docs/WORK_PLAN.md) · This directory is the single source of mathematical content for every prototype; no prototype HTML may carry mathematical data of its own. Validated by `scripts/check_data.py`. Every file carries `schemaVersion`; a breaking change bumps it and is a dated ledger event.
+**Baseline:** 20 December 2026 (0.1.0) · **Amendment 0.1.1:** 20 December 2026, additive canonicalization layer (§ below) · [Lane registry](../../docs/LANES.md) · [Data structure](../../docs/DATA_STRUCTURE.md) · [Work plan](../../docs/WORK_PLAN.md) · [Canonicalization plan](../../docs/CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · This directory is the single source of mathematical content for every prototype; no prototype HTML may carry mathematical data of its own. Validated by `scripts/check_data.py`. Every file carries `schemaVersion`; a breaking change bumps it and is a dated ledger event. 0.1.1 is additive: every valid 0.1.0 file remains valid and keeps its stamp until touched; the new files stamp 0.1.1.
 
 ## Layout
 
@@ -16,6 +16,11 @@
       routes/<route>.json       one guided route with traversal diffs
       views/wheel.json          wheel view config: record list, divisors, principle-to-lane map
       views/scaffold.json       scaffold view config: placed and gutter lists, badges, panel titles
+      decisions/log.jsonl       identity decision log (0.1.1): one event per line, replayable
+      review/crosswalk.jsonl    mention-to-record crosswalk (0.1.1): one component per line
+      claims/claims.jsonl       reviewable assertions (0.1.1): one claim per line
+
+File-format rule: app-facing content is `.json` (eagerly bundled by `scripts/build_bundle.py` and the web app's `data/**/*.json` glob); review artifacts are `.jsonl` (JSON Lines: every non-empty line one object, no comments), which both pipelines ignore by construction. Never add a `.json` file under `data/` that the running app should not load.
 
 ## records.json
 
@@ -53,6 +58,43 @@ A curated chart is an authored artifact (DATA_STRUCTURE.md: layout is semantic).
 
 Prototypes fetch each path first as `data/...` then as `../data/...` (artifact layout first, repository layout second). Opening a prototype as a bare file without a server does not load data; use any static server at the repository root, or the artifact.
 
+## 0.1.1 · The canonicalization layer (additive, 20 December 2026)
+
+Formats for the [canonicalization and consistency review](../../docs/CANONICALIZATION_AND_CONSISTENCY_PLAN.md). Three principles. **Machine-validated data, not prose:** the crosswalk, decision log and claims are data under this schema, validated on every `check_data.py` run; narrative packets stay in `docs/review/`. **Recorded authorship:** every entry carries its `proposer` (`kind`: `human` · `llm` · `script`, plus `name` and `date`); nothing reaches an accepted state without a named human `reviewer` (`{ "name", "date" }`). An LLM or script can propose; only a person accepts. **One source of review truth:** review status lives in these files, never as authored fields inside `records.json`; any in-app status display is derived from them at build time.
+
+### decisions/log.jsonl
+
+One identity decision event per line, append-only, in order. Fields: `event` (unique, `DEC-NNNN`), `date`, `action`, `predecessors` (existing IDs), `successors`, `scope`, `reason`, `evidence` (locator), `proposer`, `status` (`proposed` · `accepted` · `rejected`), `reviewer` (required when accepted), optional `commit`, `mapping` (split only: context → successor), `spellings` (alias only), `reverts` (revert only: an earlier event ID). Actions and their shapes:
+
+| action | predecessors | successors | effect when accepted |
+|---|---|---|---|
+| baseline | 0 | the full id list at the WP0 commit | genesis anchor; must be the first event of a non-empty log, accepted, once |
+| alias | 1 (survivor) | 0 | attaches `spellings` to the survivor; no retirement |
+| merge | ≥2 | 1 (may be a predecessor) | non-survivors retire and redirect to the successor |
+| split | 1 | ≥2 | predecessor retires; resolver returns the successor choices, or follows `mapping` when given |
+| specialize | 1 (the family) | ≥1 new instance IDs | no retirement; the family stays live |
+| retire | 1 | 0 or 1 | predecessor retires; redirects when a successor is given |
+| open | ≥1 | 0 | records an undecided identity question; changes nothing |
+| revert | 0 | 0 | undoes the retirements and redirects of the event named in `reverts` |
+
+Replay invariants, enforced by the validator over accepted events: predecessors must be known (in the baseline or introduced as earlier successors); a retired ID is never reused as a successor and never appears as a later predecessor (except through revert); a retired ID must not remain in `records.json`; an ID the log knows that is neither retired nor present in `records.json` is a silent deletion and fails; every redirect chain terminates at a live record (or, for an unmapped split, at a set of live records); successors of accepted events exist in `records.json` unless retired by a later event. Proposed and rejected events change nothing and are kept for history. IDs the log has never seen (new intake) are outside its jurisdiction.
+
+### review/crosswalk.jsonl
+
+One independently referable manuscript component per line. Fields: `key` (unique, `<parent>#<slug>`), `parent` (intake row ID), `spelling` (as written, LaTeX/Unicode preserved), `locator` (source position), `maps` (list of `{ "to", "type": "record" · "review", "rel": "defines" · "illustrates" · "compares" · "qualifies" · "mentions" }`; `record` targets resolve through the redirect map to live records, `review` targets are document locators), `resolution` (`resolved` · `partial` · `ambiguous` · `missing` · `out-of-scope`; every value but `resolved` requires `reason`), `proposer`, optional `reviewer`.
+
+### claims/claims.jsonl
+
+One independently contestable assertion per line. Fields: `id` (unique, `CLM-NNNN`), `subject` (`{ "type": "record" · "edge" · "chart-edge" · "route-step", "ref", ... }`; `chart-edge` adds `chart`; `record` subjects may add `lane` (an `LN-` id from the LANES.md registry) to address one measurement cell), `predicate`, `value`, `hypotheses`, `source` (locator), `mathStatus` (`established` · `conjectural` · `contested` · `unknown`; the theorem's status), `editStatus` (the work plan's review states: `draft` · `evidence-pending` · `reviewer-ready` · `accepted` · `na` · `blocked` · `superseded`; `na`/`blocked`/`superseded` require `reason`; the atlas's bookkeeping, kept separate from `mathStatus`), `proposer`, `reviewer` (required when accepted), `dependsOn` (claim IDs), optional `notes`.
+
+### charts/*.json edges: `support` (optional, additive)
+
+A chart edge may declare what backs it: `"support": { "kind": "claims", "refs": ["CLM-…"] }` for an assertion-backed edge, or `"support": { "kind": "navigation", "note": "…" }` for a purely navigational connection. Claim refs must resolve. Edges without `support` are unreviewed, which the matrix reports; absence is never treated as assertion-backed.
+
+### The one-commit rule
+
+Current data values are pinned in test fixtures across the repository; the inventory is [docs/review/PINNED_FIXTURES.md](../../docs/review/PINNED_FIXTURES.md). A canonicalization change to any `data/*.json` value lands in one commit together with its decision-log or claim entry, the regenerated `data/bundle.js`, and every fixture update the inventory names for the touched value; frozen-count changes also carry the dated amendment the design freeze §5 requires.
+
 ## Validation contract (scripts/check_data.py)
 
-Referential integrity: every chart edge endpoint is a world of its chart; every dot `ref` and route `ref` resolves to records.json; every view list entry resolves; every relations edge endpoint resolves. Shape: five chips per route step; principles.json cycle orders are 1..n without gaps; wheel records have, for each principle, either a usable measurement or a park reason; |value| ≤ divisor for wheel display. Exit nonzero on any failure; counts printed for the ledger.
+Referential integrity: every chart edge endpoint is a world of its chart; every dot `ref` and route `ref` resolves to records.json; every view list entry resolves; every relations edge endpoint resolves. Shape: five chips per route step; principles.json cycle orders are 1..n without gaps; wheel records have, for each principle, either a usable measurement or a park reason; |value| ≤ divisor for wheel display. Raw uniqueness: duplicate IDs are detected on the raw lists, before any keying into maps, for records, principles, lanes, sameness notions, relation edges, chart edges, decision events, crosswalk keys and claim IDs. 0.1.1: the decision log replays under the invariants above; crosswalk and claim entries check vocabulary, required reasons, reviewer-on-accept and reference resolution (through redirects where stated); chart `support` fields resolve. Exit nonzero on any failure; counts printed for the ledger. `scripts/check_data_selftest.py` runs the validator against deliberately broken copies and confirms each expected error names the offending ID; extend it with every new validator. The validator honors `ATLAS_DATA_DIR` for test copies.

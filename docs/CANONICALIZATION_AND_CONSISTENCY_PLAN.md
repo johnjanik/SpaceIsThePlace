@@ -52,6 +52,8 @@ Review the consequences together for the SN12 example, DS5, LN-S01, LN-R02, the 
 
 Each package produces reviewable evidence. Suggested file names below are proposals. Keep editorial logs under `docs/review/` and mathematical content in `data/` under the schema protocol. Do not create a second authoritative graph in a spreadsheet or in prototype HTML.
 
+> **Groundwork note (20 December 2026).** The machine-validated formats for this phase are now fixed by schema 0.1.1 ([data/schema/SCHEMA.md](../data/schema/SCHEMA.md)): the WP2 decision log is `data/decisions/log.jsonl` (replay-validated; a non-empty log starts with a baseline event), the WP1 crosswalk is `data/review/crosswalk.jsonl`, WP3 assertions are `data/claims/claims.jsonl`, and chart edges take an optional `support` field (claims-backed or navigation). Every entry records its proposer (human, llm or script); accepted states require a named human reviewer. `scripts/check_data.py` validates all of it and `scripts/check_data_selftest.py` proves each validator on deliberately broken copies, per §8. Fixture coupling for data changes is inventoried in [docs/review/PINNED_FIXTURES.md](review/PINNED_FIXTURES.md); review state lives in these files only, never as authored fields inside `records.json`.
+
 ### WP0 · Reproduce the baseline
 
 - [ ] Record the Git SHA, schema version, validator versions, input file hashes and the editions of the source note, manuscript, Langlands image, project papers and MSC2020 PDF. Inventory inaccessible or ambiguous source locators explicitly.

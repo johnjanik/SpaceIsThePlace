@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 645 rows linked to draft records, 150 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 647 rows linked to draft records, 148 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Together these are 549 records with 1149 assignments across 404 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Together these are 562 records with 1182 assignments across 404 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -195,10 +195,10 @@ All 22 mentions have draft models. O04-006 separates a branching spacetime (L06)
 | O04-016 | Reeb foliation of $S^3$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L16](OBJECTS_04_FOLIATIONS.md#l16) 57R30 57K30 | Not assessed |
 | O04-017 | fiber bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L17](OBJECTS_04_BUNDLES.md#l17) 55R10 55R15 · [DY03](OBJECTS_21_FLOWS.md#dy03) 55R10 37C10 · [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 · [CL03](CLASSIFIERS_01_TOPOLOGY.md#cl03) 55R25 55R35 55R40 | Not assessed |
 | O04-018 | principal bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 · [ST12](OBJECTS_15_ORBIFOLDS.md#st12) 57K35 57S15 57R18 · [DY20](OBJECTS_21_MAPPINGS.md#dy20) 53C07 58D19 70S15 · [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06) 55R35 55R15 | Not assessed |
-| O04-019 | tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L19](OBJECTS_04_BUNDLES.md#l19) 58A32 57R22 | Not assessed |
+| O04-019 | tangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L19](OBJECTS_04_BUNDLES.md#l19) 58A32 57R22 · [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
 | O04-020 | cotangent bundles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L20](OBJECTS_04_BUNDLES.md#l20) 58A32 53D05 | Not assessed |
-| O04-021 | Möbius strips | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L21](OBJECTS_04_BUNDLES.md#l21) 57R22 57R20 | Not assessed |
-| O04-022 | connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 · [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) 14D20 14F10 53C05 | Not assessed |
+| O04-021 | Möbius strips | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L21](OBJECTS_04_BUNDLES.md#l21) 57R22 57R20 · [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
+| O04-022 | connections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [L22](OBJECTS_04_BUNDLES.md#l22) 53C05 53C07 · [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) 14D20 14F10 53C05 · [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 · [SG12](CLASSIFIERS_02_FRAMES.md#sg12) 53C29 53C05 | Not assessed |
 
 Finalized: 0 / 22.
 
@@ -221,9 +221,9 @@ All 18 mentions have draft models. G15 and G19 share O05-015 and use the same He
 | O05-007 | ultrametric spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G07](OBJECTS_05_METRICS.md#g07) 54E35 12J25 | Not assessed |
 | O05-008 | fractals | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G08](OBJECTS_05_METRICS.md#g08) 28A80 28A78 | Not assessed |
 | O05-009 | $\mathbb R$-trees | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G09](OBJECTS_05_METRICS.md#g09) 51K05 53C23 · [W14](OBJECTS_11_BUILDINGS.md#w14) 51E24 22E50 | Not assessed |
-| O05-010 | Riemannian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 | Not assessed |
-| O05-011 | pseudo-Riemannian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G11](OBJECTS_05_TENSORS.md#g11) 53B30 53C50 | Not assessed |
-| O05-012 | Lorentzian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 | Not assessed |
+| O05-010 | Riemannian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 · [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 · [SG12](CLASSIFIERS_02_FRAMES.md#sg12) 53C29 53C05 | Not assessed |
+| O05-011 | pseudo-Riemannian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G11](OBJECTS_05_TENSORS.md#g11) 53B30 53C50 · [SG03](CLASSIFIERS_02_FRAMES.md#sg03) 53B30 53C50 53C10 | Not assessed |
+| O05-012 | Lorentzian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G12](OBJECTS_05_TENSORS.md#g12) 53C50 53B30 · [SG03](CLASSIFIERS_02_FRAMES.md#sg03) 53B30 53C50 53C10 | Not assessed |
 | O05-013 | Finsler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G13](OBJECTS_05_TENSORS.md#g13) 53C60 53B40 | Not assessed |
 | O05-014 | sub-Riemannian manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G14](OBJECTS_05_TENSORS.md#g14) 53C17 58A30 | Not assessed |
 | O05-015 | Nil and Heisenberg geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G15](OBJECTS_05_HOMOGENEOUS.md#g15) 57K35 22E25 · [G19](OBJECTS_05_HOMOGENEOUS.md#g19) 53C17 22E25 | Not assessed |
@@ -274,7 +274,7 @@ All 11 mentions have draft coverage. O07-001 separates real affine and projectiv
 | O07-001 | Affine and projective spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J01](OBJECTS_07_AFFINE.md#j01) 51N10 51A15 · [J12](OBJECTS_07_AFFINE.md#j12) 51A05 51N15 | Not assessed |
 | O07-002 | affine and projective manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J02](OBJECTS_07_AFFINE.md#j02) 53B05 53A15 · [J13](OBJECTS_07_AFFINE.md#j13) 53A20 53B10 | Not assessed |
 | O07-003 | Cartan geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J03](OBJECTS_07_CONFORMAL.md#j03) 53C05 53C10 | Not assessed |
-| O07-004 | conformal manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J04](OBJECTS_07_CONFORMAL.md#j04) 53C18 | Not assessed |
+| O07-004 | conformal manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J04](OBJECTS_07_CONFORMAL.md#j04) 53C18 · [SG03](CLASSIFIERS_02_FRAMES.md#sg03) 53B30 53C50 53C10 | Not assessed |
 | O07-005 | Weyl structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J05](OBJECTS_07_CONFORMAL.md#j05) 53C18 53B05 | Not assessed |
 | O07-006 | CR manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J06](OBJECTS_07_BOUNDARIES.md#j06) 32V05 32V15 | Not assessed |
 | O07-007 | twistor spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 | Not assessed |
@@ -295,23 +295,23 @@ All 25 mentions have draft coverage. O08-002 separates complex and real analytic
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O08-001 | Almost complex | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 | Not assessed |
-| O08-002 | complex and real analytic manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 · [N26](OBJECTS_08_INTEGRABILITY.md#n26) 58A07 32C05 · [Z01](OBJECTS_13_CLASSICAL.md#z01) 32C05 32C07 · [Z13](OBJECTS_13_CLASSICAL.md#z13) 32C15 32B05 | Not assessed |
+| O08-001 | Almost complex | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 · [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) 32Q60 53C10 | Not assessed |
+| O08-002 | complex and real analytic manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 · [N26](OBJECTS_08_INTEGRABILITY.md#n26) 58A07 32C05 · [Z01](OBJECTS_13_CLASSICAL.md#z01) 32C05 32C07 · [Z13](OBJECTS_13_CLASSICAL.md#z13) 32C15 32B05 · [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) 32Q60 53C10 | Not assessed |
 | O08-003 | Riemann surfaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N03](OBJECTS_08_INTEGRABILITY.md#n03) 30F20 30F10 | Not assessed |
-| O08-004 | almost symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 | Not assessed |
-| O08-005 | symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [DC05](OBJECTS_16_DERIVED.md#dc05) 14A30 53D05 | Not assessed |
+| O08-004 | almost symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 · [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05) 53D15 53D05 53C10 | Not assessed |
+| O08-005 | symplectic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [DC05](OBJECTS_16_DERIVED.md#dc05) 14A30 53D05 · [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05) 53D15 53D05 53C10 | Not assessed |
 | O08-006 | contact | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N06](OBJECTS_08_INTEGRABILITY.md#n06) 53D10 53D05 | Not assessed |
-| O08-007 | almost Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 | Not assessed |
-| O08-008 | Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 | Not assessed |
-| O08-009 | almost hyper-Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 | Not assessed |
-| O08-010 | hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
-| O08-011 | Calabi--Yau | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
+| O08-007 | almost Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 | Not assessed |
+| O08-008 | Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 | Not assessed |
+| O08-009 | almost hyper-Hermitian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 · [SG08](CLASSIFIERS_02_HOLONOMY.md#sg08) 53C26 53C10 53C29 | Not assessed |
+| O08-010 | hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [SG08](CLASSIFIERS_02_HOLONOMY.md#sg08) 53C26 53C10 53C29 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
+| O08-011 | Calabi--Yau | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) 53C10 53C29 32Q25 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
 | O08-012 | nearly Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 | Not assessed |
-| O08-013 | quaternionic-Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
+| O08-013 | quaternionic-Kähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 · [SG11](CLASSIFIERS_02_HOLONOMY.md#sg11) 53C26 53C29 | Not assessed |
 | O08-014 | Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N14](OBJECTS_08_HOLONOMY.md#n14) 53C25 53D10 | Not assessed |
 | O08-015 | 3-Sasakian | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N15](OBJECTS_08_HOLONOMY.md#n15) 53C25 53C26 | Not assessed |
-| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [H04](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) 58B34 46L87 | Not assessed |
-| O08-017 | Poisson | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N17](OBJECTS_08_POISSON.md#n17) 53D17 17B63 | Not assessed |
+| O08-016 | $G_2$ and $\operatorname{Spin}(7)$ manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [H04](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) 58B34 46L87 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 · [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) 53C10 53C29 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
+| O08-017 | Poisson | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N17](OBJECTS_08_POISSON.md#n17) 53D17 17B63 · [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05) 53D15 53D05 53C10 | Not assessed |
 | O08-018 | Dirac | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N18](OBJECTS_08_POISSON.md#n18) 53D17 53D18 | Not assessed |
 | O08-019 | Jacobi manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N19](OBJECTS_08_POISSON.md#n19) 53D17 53D10 | Not assessed |
 | O08-020 | symplectic groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N20](OBJECTS_08_POISSON.md#n20) 53D17 58H05 | Not assessed |
@@ -696,9 +696,9 @@ Finalized: 0 / 10.
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
 | Q01-001 | Degree-$n$ covering spaces — $BS_n$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL01](CLASSIFIERS_01_TOPOLOGY.md#cl01) 55R15 55R35 | Not assessed |
-| Q01-002 | Rank-$n$ real vector bundles — $BO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 · [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 | Not assessed |
+| Q01-002 | Rank-$n$ real vector bundles — $BO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 · [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 | Not assessed |
 | Q01-003 | Rank-$n$ complex vector bundles — $BU(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL03](CLASSIFIERS_01_TOPOLOGY.md#cl03) 55R25 55R35 55R40 | Not assessed |
-| Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) 55R37 57R15 55R40 | Not assessed |
+| Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) 55R37 57R15 55R40 · [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
 | Q01-005 | Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) 55R37 57R15 55R40 | Not assessed |
 | Q01-006 | Principal $G$-bundles — $BG$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B01](DIMENSIONS.md) 55R35 · [L18](OBJECTS_04_BUNDLES.md#l18) 55R35 55R10 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [ST04](OBJECTS_15_GROUPOIDS.md#st04) 58H05 18F20 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 · [CL16](CLASSIFIERS_01_MODULI.md#cl16) 14D23 18F20 · [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06) 55R35 55R15 | Not assessed |
 | Q01-007 | Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D04](OBJECTS_03_CLASSIFIERS.md#d04) 55P20 55N10 · [D03](OBJECTS_03_INVARIANTS.md#d03) 55N10 55N45 · [ST13](OBJECTS_15_GERBES.md#st13) 18N60 55P20 55N30 · [CL03](CLASSIFIERS_01_TOPOLOGY.md#cl03) 55R25 55R35 55R40 · [CL07](CLASSIFIERS_01_TOPOLOGY.md#cl07) 55P20 55N10 | Not assessed |
@@ -715,18 +715,33 @@ Finalized: 0 / 15.
 
 ## Structure groups
 
+[Frame reductions and signatures](CLASSIFIERS_02_FRAMES.md) · [Complex, symplectic and unitary structures](CLASSIFIERS_02_COMPATIBILITY.md) · [Quaternionic and exceptional holonomy](CLASSIFIERS_02_HOLONOMY.md)
+
+**Placement.** Fix the tangent representation of H before measuring dimensions. For a real n-manifold the choices at one point form GL(n,ℝ)/H of dimension n²−dim H. A smooth section specifies a reduction. A differential condition can single out special sections. A moduli dimension requires a separate equivalence and deformation problem.
+
+**Eight-dimensional comparison.** Read [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) downward for the induced structures. Reversing a step requires a section of the corresponding bundle of choices.
+
+| Group H | dim H | dim GL(8,ℝ)/H | Data carried forward |
+|---|---:|---:|---|
+| Sp(2) | 10 | 54 | Metric and ordered quaternionic triple |
+| SU(4) | 15 | 49 | Compatible Hermitian structure and normalized complex volume |
+| Spin(7) | 21 | 43 | Admissible Cayley form |
+| SO(8) | 28 | 36 | Metric and orientation |
+
+Use [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) for independent integrability tests, [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) for a nonparallel reduction on a flat space and [SG12](CLASSIFIERS_02_FRAMES.md#sg12) for restricted versus full holonomy. The manuscript’s “None” means no further equation to define the listed structure. Global obstructions may remain.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| Q02-001 | $\mathrm{GL}^+(n,\mathbb R)$ — Orientation — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 | Not assessed |
-| Q02-002 | $\mathrm O(n)$ — Riemannian metric — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 · [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 | Not assessed |
-| Q02-003 | $\mathrm O(p,q)$ — Pseudo-Riemannian — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G11](OBJECTS_05_TENSORS.md#g11) 53B30 53C50 | Not assessed |
-| Q02-004 | $\mathrm{GL}(m,\mathbb C)$ — Almost complex — Nijenhuis tensor zero | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 · [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 | Not assessed |
-| Q02-005 | $\mathrm{Sp}(2m,\mathbb R)$ — Almost symplectic — $d\omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 | Not assessed |
-| Q02-006 | $\mathrm U(m)$ — Almost Hermitian — Kähler integrability | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 · [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 | Not assessed |
-| Q02-007 | $\mathrm{SU}(m)$ — Special unitary — Torsion-free for holonomy in $\mathrm{SU}(m)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
-| Q02-008 | $\mathrm{Sp}(m)$ — Almost hyper-Hermitian — Torsion-free for hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 · [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 | Not assessed |
-| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
-| Q02-010 | $\operatorname{Spin}(7)$ — Admissible four-form $\Omega$ — $d\Omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
+| Q02-001 | $\mathrm{GL}^+(n,\mathbb R)$ — Orientation — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) 32Q60 53C10 · [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05) 53D15 53D05 53C10 · [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 · [SG12](CLASSIFIERS_02_FRAMES.md#sg12) 53C29 53C05 | Not assessed |
+| Q02-002 | $\mathrm O(n)$ — Riemannian metric — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G10](OBJECTS_05_TENSORS.md#g10) 53C20 53B20 · [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 · [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 · [SG12](CLASSIFIERS_02_FRAMES.md#sg12) 53C29 53C05 | Not assessed |
+| Q02-003 | $\mathrm O(p,q)$ — Pseudo-Riemannian — None | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [G11](OBJECTS_05_TENSORS.md#g11) 53B30 53C50 · [SG03](CLASSIFIERS_02_FRAMES.md#sg03) 53B30 53C50 53C10 | Not assessed |
+| Q02-004 | $\mathrm{GL}(m,\mathbb C)$ — Almost complex — Nijenhuis tensor zero | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N01](OBJECTS_08_INTEGRABILITY.md#n01) 32Q60 53C10 · [N02](OBJECTS_08_INTEGRABILITY.md#n02) 32Q57 32C15 · [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) 32Q60 53C10 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 | Not assessed |
+| Q02-005 | $\mathrm{Sp}(2m,\mathbb R)$ — Almost symplectic — $d\omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N04](OBJECTS_08_INTEGRABILITY.md#n04) 53D15 53C10 · [N05](OBJECTS_08_INTEGRABILITY.md#n05) 53D05 53D20 · [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05) 53D15 53D05 53C10 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 | Not assessed |
+| Q02-006 | $\mathrm U(m)$ — Almost Hermitian — Kähler integrability | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N07](OBJECTS_08_HERMITIAN.md#n07) 53B35 32Q60 · [N08](OBJECTS_08_HERMITIAN.md#n08) 32Q15 53C55 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 · [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) 53C10 53C29 32Q25 | Not assessed |
+| Q02-007 | $\mathrm{SU}(m)$ — Special unitary — Torsion-free for holonomy in $\mathrm{SU}(m)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) 53C10 53C29 32Q25 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
+| Q02-008 | $\mathrm{Sp}(m)$ — Almost hyper-Hermitian — Torsion-free for hyperkähler | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N09](OBJECTS_08_HERMITIAN.md#n09) 53C26 53C10 · [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [SG08](CLASSIFIERS_02_HOLONOMY.md#sg08) 53C26 53C10 53C29 · [SG11](CLASSIFIERS_02_HOLONOMY.md#sg11) 53C26 53C29 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
+| Q02-009 | $G_2$ — Positive three-form $\varphi$ — $d\varphi=d{*}\varphi=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 | Not assessed |
+| Q02-010 | $\operatorname{Spin}(7)$ — Admissible four-form $\Omega$ — $d\Omega=0$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) 53C10 53C29 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
 
 Finalized: 0 / 10.
 
@@ -764,13 +779,13 @@ Finalized: 0 / 15.
 | Q04-006 | 4 — Lorentzian spacetime, $\mathbb{CP}^2$, K3, abelian and Enriques surfaces, gravitational instantons, Hopf and Kodaira--Thurston manifolds, exotic $\mathbb R^4$ — Hilbert modular surfaces/stacks, $\mathcal A_1\times\mathcal A_1$, moduli of K3 (19 complex dimensions when polarized), NC K3, quantum 4-tori, $\mathbb R^4_\theta$, 4D gauge theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD21](OBJECTS_17_GAUGE.md#md21) 53C07 58E15 14D21 · [MD10](OBJECTS_17_POLARIZED.md#md10) 14J28 14J10 · [AM04](OBJECTS_18_SHIMURA.md#am04) 14G35 11F41 · [NQ17](OBJECTS_19_CATEGORIES.md#nq17) 14F08 14J35 14J28 · [NQ05](OBJECTS_19_DEFORMATIONS.md#nq05) 46L87 58B34 · [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) 53D55 58B34 81T75 | Not assessed |
 | Q04-007 | 5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-008 | 6 — Quintic Calabi--Yau threefold, nearly Kähler, twistor spaces of 4-manifolds, flag $\mathrm{SL}_3/B$ over $\mathbb C$ — $\mathcal M_2$, $\mathcal A_2$, Siegel modular threefolds (complex 3); NC 3-folds, quantum Calabi--Yau/Landau--Ginzburg categories | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J07](OBJECTS_07_BOUNDARIES.md#j07) 53C28 32L25 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N12](OBJECTS_08_HERMITIAN.md#n12) 53C15 53C55 · [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W03](OBJECTS_11_FLAGS.md#w03) 14M15 14M17 · [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 · [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 · [AM05](OBJECTS_18_SHIMURA.md#am05) 14G35 11F46 14K10 · [NQ18](OBJECTS_19_CATEGORIES.md#nq18) 14F08 14B05 18G80 | Not assessed |
-| Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) 58B34 46L87 | Not assessed |
-| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 · [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 | Not assessed |
+| Q04-009 | 7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) 58B34 46L87 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 | Not assessed |
+| Q04-010 | 8 — $\mathrm{Spin}(7)$, hyperkähler fourfolds, Calabi--Yau fourfolds, $\mathrm{SU}(3)$ real Lie group — Moduli stacks of fourfolds, higher Shimura stacks, NC 8-manifolds, Connes--Landi quantum spheres | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 · [MD11](OBJECTS_17_POLARIZED.md#md11) 14G35 14K10 · [SG11](CLASSIFIERS_02_HOLONOMY.md#sg11) 53C26 53C29 · [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) 53C10 53C29 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
 | Q04-011 | 9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | Q04-012 | 10 — Superstring target dimension, $\mathrm{AdS}_5\times S^5$, $\mathrm{Sp}(2)$ — Complex algebraic fivefolds under smooth complex realization | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | Q04-013 | 11 — M-theory spacetime — Higher gauge fields | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-014 | 12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
-| Q04-015 | 14 — Compact $G_2$ Lie group — Exceptional algebraic group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
+| Q04-015 | 14 — Compact $G_2$ Lie group — Exceptional algebraic group | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 | Not assessed |
 | Q04-016 | 16 — Cayley/octonionic projective plane $\mathbb{OP}^2$ — Exceptional homogeneous varieties | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-017 | 24 — Leech lattice ambient geometry — Niemeier lattices and associated moduli | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | Q04-018 | 26 — Critical bosonic string target dimension — No universal arithmetic counterpart | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1092,8 +1107,8 @@ Finalized: 0 / 17.
 | X08-008 | algebraic BG | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B02](DIMENSIONS.md) 14D23 14A20 · [ST21](OBJECTS_15_ALGEBRAIC.md#st21) 14D23 18F20 · [DC05](OBJECTS_16_DERIVED.md#dc05) 14A30 53D05 | Not assessed |
 | X08-009 | Bun_GL₂ genus formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [B04](DIMENSIONS.md) 14D20 14D23 · [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [MD12](OBJECTS_17_CURVES.md#md12) 14D20 14H60 14D23 | Not assessed |
 | X08-010 | finite group BΓ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST06](OBJECTS_15_ALGEBRAIC.md#st06) 14D23 14H10 | Not assessed |
-| X08-011 | BSO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-012 | BO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
+| X08-011 | BSO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
+| X08-012 | BO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 | Not assessed |
 | X08-013 | BU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-014 | BSₙ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-015 | BSpin(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
@@ -1122,24 +1137,24 @@ Finalized: 0 / 17.
 | X08-038 | Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 | Not assessed |
 | X08-039 | rigid Calabi–Yau threefold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-040 | quintic | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [Y28](OBJECTS_10_SURFACES.md#y28) 14J29 14J70 | Not assessed |
-| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 | Not assessed |
+| X08-041 | hyperkähler fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N10](OBJECTS_08_HERMITIAN.md#n10) 53C26 53C29 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
 | X08-042 | Calabi–Yau fourfold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N11](OBJECTS_08_HERMITIAN.md#n11) 32Q25 53C29 · [MD17](OBJECTS_17_POLARIZED.md#md17) 14J32 14J35 14J10 | Not assessed |
 | X08-043 | Berger space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 | Not assessed |
-| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 | Not assessed |
+| X08-044 | Spin(7) manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H04](DIMENSIONS.md) 53C29 · [N27](OBJECTS_08_HOLONOMY.md#n27) 53C29 53C10 · [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) 53C10 53C29 | Not assessed |
+| X08-045 | G₂ manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H02](DIMENSIONS.md) 53C29 · [N16](OBJECTS_08_HOLONOMY.md#n16) 53C29 53C10 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 | Not assessed |
 | X08-046 | Leech lattice | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-047 | Niemeier lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-048 | Cayley projective plane | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-049 | quaternionic projective space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 | Not assessed |
+| X08-049 | quaternionic projective space | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [N13](OBJECTS_08_HOLONOMY.md#n13) 53C26 53C29 · [SG11](CLASSIFIERS_02_HOLONOMY.md#sg11) 53C26 53C29 | Not assessed |
 | X08-050 | Bott periodicity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
 | X08-051 | triality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W15](OBJECTS_11_ROOTS.md#w15) 17B22 20F55 | Not assessed |
 | X08-052 | real complex quaternion octonion division algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X08-053 | compact SO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
-| X08-054 | U(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
-| X08-055 | SU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
-| X08-056 | Sp(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
+| X08-053 | compact SO(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) 53C29 53C26 32Q25 | Not assessed |
+| X08-054 | U(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG06](CLASSIFIERS_02_COMPATIBILITY.md#sg06) 53B35 32Q15 53C55 | Not assessed |
+| X08-055 | SU(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG07](CLASSIFIERS_02_COMPATIBILITY.md#sg07) 53C10 53C29 32Q25 | Not assessed |
+| X08-056 | Sp(n) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG08](CLASSIFIERS_02_HOLONOMY.md#sg08) 53C26 53C10 53C29 | Not assessed |
 | X08-057 | SL₂(R) | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W13](OBJECTS_11_GROUPS.md#w13) 22E15 20G20 | Not assessed |
-| X08-058 | compact G₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
+| X08-058 | compact G₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [H01](DIMENSIONS.md) 22E15 22C05 · [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) 53C10 53C29 | Not assessed |
 | X08-059 | F₄ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | X08-060 | E₆ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |
 | X08-061 | E₇ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 | Not assessed |

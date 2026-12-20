@@ -4,13 +4,13 @@
 
 This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 744 rows linked to draft records, 51 still at intake.
+**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 749 rows linked to draft records, 46 still at intake.
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Together these are 699 records with 1569 assignments across 487 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 44 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 28 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 56 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 53 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 55 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 51 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 55 assignments. Q04 adds 22 records and 137 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Q09 adds 11 records and 30 assignments. Together these are 710 records with 1599 assignments across 493 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 Some rows overlap intentionally. Deduplicate after source matching rather than erasing names.
 
@@ -105,7 +105,7 @@ All 21 mentions have draft models. This adds 20 newly linked rows because F01 al
 | O01-018 | Heyting algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K18](OBJECTS_01_ORDER.md#k18) 06D20 03G25 | Not assessed |
 | O01-019 | modular lattices | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K19](OBJECTS_01_ORDER.md#k19) 06C05 | Not assessed |
 | O01-020 | domains | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K20](OBJECTS_01_ORDER.md#k20) 06B35 68Q55 | Not assessed |
-| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K21](OBJECTS_01_ORDER.md#k21) 06C20 46L10 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 | Not assessed |
+| O01-021 | continuous geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [K21](OBJECTS_01_ORDER.md#k21) 06C20 46L10 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 · [FT03](CLASSIFIERS_09_SEMIFINITE.md#ft03) 46L36 46L10 06C20 | Not assessed |
 
 Finalized: 0 / 21.
 
@@ -612,17 +612,17 @@ Finalized: 0 / 23.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O20-001 | Matrix algebras $M_n(\mathbb C)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [NQ03](OBJECTS_19_DYNAMICS.md#nq03) 82B10 46L06 46L55 · [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS10](OBJECTS_20_COHOMOLOGY.md#os10) 16E40 19D55 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 46L05 | Not assessed |
+| O20-001 | Matrix algebras $M_n(\mathbb C)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ01](OBJECTS_19_CATEGORIES.md#nq01) 14A22 16E45 · [NQ03](OBJECTS_19_DYNAMICS.md#nq03) 82B10 46L06 46L55 · [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS10](OBJECTS_20_COHOMOLOGY.md#os10) 16E40 19D55 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 · [FL02](CLASSIFIERS_04_LOW.md#fl02) 46L05 · [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) 46L36 46L10 | Not assessed |
 | O20-002 | finite quantum spaces | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS02](OBJECTS_20_ALGEBRAS.md#os02) 46L35 46L05 · [OS21](OBJECTS_20_SPECTRAL.md#os21) 58B34 46L85 | Not assessed |
 | O20-003 | $C^*$-algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [F02](FOUNDATIONS.md) 46L05 · [NQ04](OBJECTS_19_DYNAMICS.md#nq04) 47L80 46L80 · [NQ13](OBJECTS_19_DYNAMICS.md#nq13) 46L55 46L05 · [OS03](OBJECTS_20_ALGEBRAS.md#os03) 46L05 46L85 · [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 | Not assessed |
-| O20-004 | von Neumann algebras and factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 | Not assessed |
+| O20-004 | von Neumann algebras and factors | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [PR15](CLASSIFIERS_05_REPRESENTATIONS.md#pr15) 06C20 46L10 · [FT04](CLASSIFIERS_09_SEMIFINITE.md#ft04) 46L36 46L10 46L06 | Not assessed |
 | O20-005 | spectral triples $(\mathcal A,\mathcal H,D)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) 46L55 58B34 46L80 · [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) 53D55 58B34 81T75 · [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) 58B34 46L87 · [OS05](OBJECTS_20_SPECTRAL.md#os05) 58B34 46L87 · [OS21](OBJECTS_20_SPECTRAL.md#os21) 58B34 46L85 · [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) 58B34 46L87 · [PH39](CLASSIFIERS_08_GRAVITY.md#ph39) 83C65 58B34 | Not assessed |
 | O20-006 | semifinite spectral triples | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 · [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) 58B34 46L87 | Not assessed |
 | O20-007 | Dirac geometries | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) 58B34 46L87 · [OS07](OBJECTS_20_SPECTRAL.md#os07) 53C27 58J50 58B34 | Not assessed |
 | O20-008 | isospectral manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS08](OBJECTS_20_SPECTRAL.md#os08) 58J53 11H06 | Not assessed |
 | O20-009 | measured groupoids | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [DY06](OBJECTS_21_SYSTEMS.md#dy06) 37A05 37A30 37A46 | Not assessed |
 | O20-010 | Hochschild and cyclic cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS10](OBJECTS_20_COHOMOLOGY.md#os10) 16E40 19D55 · [OS18](OBJECTS_20_COHOMOLOGY.md#os18) 19D55 46L80 58B34 | Not assessed |
-| O20-011 | Bost--Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS11](OBJECTS_20_ARITHMETIC.md#os11) 46L55 11M55 11R56 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 · [DY16](OBJECTS_21_FLOWS.md#dy16) 37C27 11R37 11M55 · [MA16](OBJECTS_22_SITES.md#ma16) 11R56 11M55 11R37 | Not assessed |
+| O20-011 | Bost--Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS11](OBJECTS_20_ARITHMETIC.md#os11) 46L55 11M55 11R56 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 · [DY16](OBJECTS_21_FLOWS.md#dy16) 37C27 11R37 11M55 · [MA16](OBJECTS_22_SITES.md#ma16) 11R56 11M55 11R37 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
 
 Finalized: 0 / 11.
 
@@ -946,12 +946,18 @@ Finalized: 0 / 34.
 
 ## Factor types
 
+[Semifinite factors](CLASSIFIERS_09_SEMIFINITE.md) · [Modular invariants and arithmetic](CLASSIFIERS_09_MODULAR.md) · [Crossed products and gravity](CLASSIFIERS_09_GRAVITY.md)
+
+FT01–FT07 separate the seven types in the four source rows. First fix the representation and check the center. Test for minimal projections, finite projections and a finite unit. For type III use the modular invariant and the flow of weights. Factor type, projection trace and geometric dimension are independently selectable.
+
+FT08 records the continuous-core theorem. FT09–FT11 apply the distinctions to an observer algebra, asymptotic energy and generalized entropy in specific gravity models. The arithmetic comparison in FT05–FT07 distinguishes the modular period from prime-orbit transport. All 41 supplemental X09 rows now have draft links.
+
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| Q09-001 | $\mathrm I_n,\mathrm I_\infty$ — Minimal projections; $B(\mathcal H)$ with usual trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 | Not assessed |
-| Q09-002 | $\mathrm{II}_1$ — No minimal projections; normalized finite faithful trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 | Not assessed |
-| Q09-003 | $\mathrm{II}_\infty$ — No minimal projections; faithful normal semifinite trace with infinite unit trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| Q09-004 | $\mathrm{III}_0,\mathrm{III}_\lambda,\mathrm{III}_1$ — No nonzero normal semifinite trace; type subdivision by modular invariants, $0<\lambda<1$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 | Not assessed |
+| Q09-001 | $\mathrm I_n,\mathrm I_\infty$ — Minimal projections; $B(\mathcal H)$ with usual trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) 46L36 46L10 · [FT02](CLASSIFIERS_09_SEMIFINITE.md#ft02) 46L36 46L10 | Not assessed |
+| Q09-002 | $\mathrm{II}_1$ — No minimal projections; normalized finite faithful trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT09](CLASSIFIERS_09_GRAVITY.md#ft09) 46L60 81T20 83F05 · [FT03](CLASSIFIERS_09_SEMIFINITE.md#ft03) 46L36 46L10 06C20 | Not assessed |
+| Q09-003 | $\mathrm{II}_\infty$ — No minimal projections; faithful normal semifinite trace with infinite unit trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 · [FT10](CLASSIFIERS_09_GRAVITY.md#ft10) 83C40 81T35 46L60 · [FT11](CLASSIFIERS_09_GRAVITY.md#ft11) 83C57 83C47 46L60 · [FT04](CLASSIFIERS_09_SEMIFINITE.md#ft04) 46L36 46L10 46L06 | Not assessed |
+| Q09-004 | $\mathrm{III}_0,\mathrm{III}_\lambda,\mathrm{III}_1$ — No nonzero normal semifinite trace; type subdivision by modular invariants, $0<\lambda<1$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT05](CLASSIFIERS_09_MODULAR.md#ft05) 46L36 46L55 11R58 · [FT06](CLASSIFIERS_09_MODULAR.md#ft06) 46L36 46L55 11R58 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
 
 Finalized: 0 / 4.
 
@@ -1220,24 +1226,24 @@ Finalized: 0 / 66.
 | X09-004 | Haag–Kastler nets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH12](CLASSIFIERS_08_QUANTUM.md#ph12) 81T05 46L05 | Not assessed |
 | X09-005 | conformal nets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH37](CLASSIFIERS_08_QUANTUM.md#ph37) 81T40 81T05 | Not assessed |
 | X09-006 | GNS representation | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS17](OBJECTS_20_ALGEBRAS.md#os17) 46L30 46L10 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [ZD15](CLASSIFIERS_03_RANKS.md#zd15) 46C05 46L30 · [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) 46L05 46L30 | Not assessed |
-| X09-007 | type I_n | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 | Not assessed |
-| X09-008 | type I_∞ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 | Not assessed |
-| X09-009 | type II₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 | Not assessed |
-| X09-010 | type II_∞ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-011 | type III₀ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 | Not assessed |
-| X09-012 | type III_λ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 | Not assessed |
-| X09-013 | type III₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-014 | Tomita–Takesaki flow | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-015 | Takesaki duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-016 | continuous core | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-017 | crossed product | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ13](OBJECTS_19_DYNAMICS.md#nq13) 46L55 46L05 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 | Not assessed |
-| X09-018 | generalized entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-019 | Bekenstein–Hawking entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-020 | de Sitter static patch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-021 | ADM energy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | Intake | Not assessed |
-| X09-022 | gravity with 1/N corrections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33) 81T35 83E05 81T60 | Not assessed |
+| X09-007 | type I_n | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS01](OBJECTS_20_ALGEBRAS.md#os01) 46L05 46L30 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) 46L36 46L10 | Not assessed |
+| X09-008 | type I_∞ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [FT02](CLASSIFIERS_09_SEMIFINITE.md#ft02) 46L36 46L10 | Not assessed |
+| X09-009 | type II₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS12](OBJECTS_20_FACTORS.md#os12) 46L36 46L10 · [OS09](OBJECTS_20_FACTORS.md#os09) 37A20 46L55 46L10 · [OS06](OBJECTS_20_SPECTRAL.md#os06) 58B34 46L10 58J42 · [FT03](CLASSIFIERS_09_SEMIFINITE.md#ft03) 46L36 46L10 06C20 | Not assessed |
+| X09-010 | type II_∞ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS13](OBJECTS_20_FACTORS.md#os13) 46L36 46L10 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT04](CLASSIFIERS_09_SEMIFINITE.md#ft04) 46L36 46L10 46L06 | Not assessed |
+| X09-011 | type III₀ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [FT05](CLASSIFIERS_09_MODULAR.md#ft05) 46L36 46L55 11R58 | Not assessed |
+| X09-012 | type III_λ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [FT06](CLASSIFIERS_09_MODULAR.md#ft06) 46L36 46L55 11R58 | Not assessed |
+| X09-013 | type III₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
+| X09-014 | Tomita–Takesaki flow | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS15](OBJECTS_20_FACTORS.md#os15) 46L10 46L40 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 | Not assessed |
+| X09-015 | Takesaki duality | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 | Not assessed |
+| X09-016 | continuous core | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 | Not assessed |
+| X09-017 | crossed product | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [NQ13](OBJECTS_19_DYNAMICS.md#nq13) 46L55 46L05 · [OS16](OBJECTS_20_FACTORS.md#os16) 46L55 46L36 · [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 | Not assessed |
+| X09-018 | generalized entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT11](CLASSIFIERS_09_GRAVITY.md#ft11) 83C57 83C47 46L60 | Not assessed |
+| X09-019 | Bekenstein–Hawking entropy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT11](CLASSIFIERS_09_GRAVITY.md#ft11) 83C57 83C47 46L60 | Not assessed |
+| X09-020 | de Sitter static patch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT09](CLASSIFIERS_09_GRAVITY.md#ft09) 46L60 81T20 83F05 | Not assessed |
+| X09-021 | ADM energy | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT10](CLASSIFIERS_09_GRAVITY.md#ft10) 83C40 81T35 46L60 | Not assessed |
+| X09-022 | gravity with 1/N corrections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33) 81T35 83E05 81T60 · [FT10](CLASSIFIERS_09_GRAVITY.md#ft10) 83C40 81T35 46L60 | Not assessed |
 | X09-023 | finite-N theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33) 81T35 83E05 81T60 | Not assessed |
-| X09-024 | large-N limit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH38](CLASSIFIERS_08_GRAVITY.md#ph38) 81T32 83E50 | Not assessed |
+| X09-024 | large-N limit | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH38](CLASSIFIERS_08_GRAVITY.md#ph38) 81T32 83E50 · [FT10](CLASSIFIERS_09_GRAVITY.md#ft10) 83C40 81T35 46L60 | Not assessed |
 | X09-025 | AdS₅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 · [FL07](CLASSIFIERS_04_MIDDLE.md#fl07) 53C50 · [PH20](CLASSIFIERS_08_GRAVITY.md#ph20) 83E05 81T35 | Not assessed |
 | X09-026 | AdS₅ × S⁵ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL12](CLASSIFIERS_04_PHYSICS.md#fl12) 83E50 · [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33) 81T35 83E05 81T60 | Not assessed |
 | X09-027 | boundary conformal manifold | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [J08](OBJECTS_07_BOUNDARIES.md#j08) 53C18 53C50 · [PH20](CLASSIFIERS_08_GRAVITY.md#ph20) 83E05 81T35 | Not assessed |
@@ -1270,7 +1276,7 @@ Finalized: 0 / 41.
 | X10-006 | Riemann sector | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A07](ARITHMETIC.md) 11R56 11M55 · [U07](OBJECTS_12_QUOTIENTS.md#u07) 14A23 18F10 58B34 · [U19](OBJECTS_12_QUOTIENTS.md#u19) 14A23 18F10 11R56 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 · [MA16](OBJECTS_22_SITES.md#ma16) 11R56 11M55 11R37 | Not assessed |
 | X10-007 | maximal compact unit idèles | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A06](ARITHMETIC.md) 11R56 22C05 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 · [MA15](OBJECTS_22_SITES.md#ma15) 11R56 11R37 · [MA16](OBJECTS_22_SITES.md#ma16) 11R56 11M55 11R37 | Not assessed |
 | X10-008 | general G-adelic double-coset quotient | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A11](ARITHMETIC.md) 22E55 11R56 · [U21](OBJECTS_12_QUOTIENTS.md#u21) 22E55 11R56 | Not assessed |
-| X10-009 | Bost–Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS11](OBJECTS_20_ARITHMETIC.md#os11) 46L55 11M55 11R56 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 | Not assessed |
+| X10-009 | Bost–Connes system | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS11](OBJECTS_20_ARITHMETIC.md#os11) 46L55 11M55 11R56 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 · [OS20](OBJECTS_20_ARITHMETIC.md#os20) 11R56 11M55 46L55 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
 | X10-010 | KMS states | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [I14](OBJECTS_06_STATES.md#i14) 82B10 46L55 · [OS19](OBJECTS_20_ARITHMETIC.md#os19) 46L30 46L36 82B26 11M55 | Not assessed |
 | X10-011 | arithmetic site | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U07](OBJECTS_12_QUOTIENTS.md#u07) 14A23 18F10 58B34 · [ST16](OBJECTS_15_TOPOI.md#st16) 18F10 18B25 · [MA08](OBJECTS_22_SITES.md#ma08) 14A23 18B25 12K10 | Not assessed |
 | X10-012 | scaling site | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [U19](OBJECTS_12_QUOTIENTS.md#u19) 14A23 18F10 11R56 · [MA14](OBJECTS_22_SITES.md#ma14) 14A23 18F10 15A80 | Not assessed |

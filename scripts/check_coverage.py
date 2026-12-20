@@ -1,4 +1,4 @@
-"""Check classifier, object, family and M1 Markdown registers and their reverse links. Requires Poppler."""
+"""Check supplemental, classifier, object, family and M1 Markdown registers and their reverse links. Requires Poppler."""
 from collections import defaultdict
 from pathlib import Path
 import re
@@ -429,6 +429,32 @@ absolute_components = {
     'AC12': ('Q11-001', 'Conjectural comparison'),
 }
 models.update({key: row for key, (row, _) in absolute_components.items()})
+# Direct reviews for supplemental mentions without an earlier model.
+supplemental = {
+    'SX01': ('X05-001', 'Definition'),
+    'SX02': ('X05-002', 'Convention'),
+    'SX03': ('X05-003', 'Definition'),
+    'SX04': ('X05-004', 'Example'),
+    'SX05': ('X05-007', 'Theorem'),
+    'SX06': ('X05-008', 'Definition'),
+    'SX07': ('X05-009', 'Theorem'),
+    'SX08': ('X05-019', 'Universal property'),
+    'SX09': ('X05-021', 'Universal property'),
+    'SX10': ('X05-026', 'Example'),
+    'SX11': ('X05-029', 'Analogy'),
+    'SX12': ('X06-005', 'Construction'),
+    'SX13': ('X06-006', 'Theorem'),
+    'SX14': ('X06-010', 'Theorem'),
+    'SX15': ('X08-013', 'Theorem'),
+    'SX16': ('X08-014', 'Theorem'),
+    'SX17': ('X08-015', 'Theorem'),
+    'SX18': ('X08-050', 'Theorem'),
+    'SX19': ('X08-052', 'Theorem'),
+    'SX20': ('X10-046', 'Unverified target'),
+    'SX21': ('X10-047', 'Unverified target'),
+    'SX22': ('X10-048', 'Unverified target'),
+}
+models.update({key: row for key, (row, _) in supplemental.items()})
 additional_rows = {
     'AC01': ['X10-031', 'O22-010'],
     'AC02': ['X10-041', 'X06-008'],
@@ -908,7 +934,7 @@ def check_floor(key, part, values):
 
 model_keys = set()
 model_titles = {}
-registers = {'O': 'OBJECTS', 'Q': 'CLASSIFIERS'}
+registers = {'O': 'OBJECTS', 'Q': 'CLASSIFIERS', 'X': 'SUPPLEMENTAL'}
 paths = [path for prefix in registers.values()
          for path in sorted(docs.glob(f'{prefix}_[0-9][0-9]_*.md'))]
 for path in paths:
@@ -916,7 +942,7 @@ for path in paths:
     if not sections:
         raise ValueError((path, 'no model sections'))
     for part in sections:
-        match = re.match(r'([A-Z]+\d{2})\n\n\*\*(.+?)\*\* · ([OQ][0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
+        match = re.match(r'([A-Z]+\d{2})\n\n\*\*(.+?)\*\* · ([OQX][0-9]{2}-\d{3}) · MSC2020 (.+)\n', part)
         if not match:
             raise ValueError((path, part[:80]))
         key, title, row, tags = match.groups()
@@ -927,6 +953,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('X'):
+            evidence = re.findall(r'^\*\*Evidence\.\*\* (.+)$', part, re.M)
+            if len(evidence) != 1 or not re.match(re.escape(supplemental[key][1]) + r'\. \S', evidence[0]):
+                raise ValueError((key, 'missing or inconsistent supplemental evidence'))
         if row.startswith('Q11-'):
             evidence = re.findall(r'^\*\*Evidence\.\*\* (.+)$', part, re.M)
             if len(evidence) != 1 or not re.match(re.escape(absolute_components[key][1]) + r'\. \S', evidence[0]):
@@ -959,7 +989,7 @@ for path in paths:
             raise ValueError((key, 'missing dimension placement rule'))
         if row.startswith('Q02-') and not re.search(r'^\*\*Condition\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing differential condition assessment'))
-        if row.startswith('Q') and not re.search(r'^\*\*Loss\.\*\* \S', part, re.M):
+        if row.startswith(('Q', 'X')) and not re.search(r'^\*\*Loss\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing information-loss assessment'))
         if not re.search(r'^\*\*Check\.\*\* \S', part, re.M):
             raise ValueError((key, 'missing example'))
@@ -1001,8 +1031,8 @@ for line in ledger.splitlines():
         expected = '🔍 ' + ' · '.join(links[row])
         if line.split('|')[-3].strip() != expected:
             raise ValueError((row, expected))
-    elif re.search(r'\]\((FOUNDATIONS|DIMENSIONS|ARITHMETIC|CLASSIFIERS_[0-9]{2}_[A-Z]+|OBJECTS_[0-9]{2}_[A-Z]+|FAMILIES_\d+_\d+)\.md', line):
-        raise ValueError(('stale link', row))
+    else:
+        raise ValueError(('unlinked intake row', row))
 if links.keys() - seen or len(seen) < 795:
     raise ValueError((links.keys() - seen, len(seen)))
 print(f'{len(records)} records, {assignments} assignments, {len(used)} distinct MSC2020 codes')

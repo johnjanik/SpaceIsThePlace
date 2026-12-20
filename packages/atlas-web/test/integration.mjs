@@ -1,0 +1,123 @@
+#!/usr/bin/env node
+/* S2 integration suite (work plan: Chromium/WebKit).
+   Usage: node test/integration.mjs [--browser=chromium|webkit] [--url=http://host:port]
+   Without --url it serves the built dist/ itself on port 8099.
+   WebKit: run `npx playwright install webkit` once, then --browser=webkit
+   (intended for the macOS/iPad acceptance pass). */
+import { spawn } from 'node:child_process';
+import { readdirSync, statSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = join(here, '..');
+const args = Object.fromEntries(process.argv.slice(2).map((a) => {
+  const m = a.match(/^--([^=]+)=(.*)$/);
+  return m ? [m[1], m[2]] : [a.replace(/^--/, ''), true];
+}));
+const browserName = args.browser || process.env.BROWSER || 'chromium';
+let url = args.url;
+
+let passes = 0, fails = 0;
+const ok = (cond, name, detail = '') => {
+  if (cond) { passes++; console.log('ok - ' + name); }
+  else { fails++; console.log('not ok - ' + name + (detail ? ' :: ' + detail : '')); }
+};
+
+// bundle budget guard (eager entry chunk)
+const assets = join(root, 'dist', 'assets');
+if (!existsSync(assets)) {
+  console.error('dist/ missing: run `npm run build` first');
+  process.exit(2);
+}
+const indexChunk = readdirSync(assets).filter((f) => f.startsWith('index-') && f.endsWith('.js'))
+  .map((f) => ({ f, size: statSync(join(assets, f)).size }))
+  .sort((a, b) => b.size - a.size)[0];
+ok(indexChunk && indexChunk.size < 8_000_000, 'bundle budget: eager index chunk under 8 MB',
+  indexChunk ? indexChunk.f + ' = ' + indexChunk.size : 'missing');
+
+let server = null;
+if (!url) {
+  server = spawn('npx', ['vite', 'preview', '--port', '8099', '--strictPort'], { cwd: root, stdio: 'ignore' });
+  url = 'http://localhost:8099/';
+  await new Promise((r) => setTimeout(r, 2500));
+}
+
+const pw = await import('playwright');
+let browser;
+try {
+  browser = await pw[browserName].launch();
+} catch (err) {
+  /* Version-skewed environments (a project-local playwright without its own
+     browser build) can point at a system Chromium via PW_EXECUTABLE or the
+     conventional /opt/pw-browsers path. */
+  const fallback = process.env.PW_EXECUTABLE || '/opt/pw-browsers/chromium';
+  if (browserName !== 'chromium') throw err;
+  browser = await pw.chromium.launch({ executablePath: fallback, args: ['--no-sandbox'] });
+}
+const ctx = await browser.newContext({ ignoreHTTPSErrors: true, viewport: { width: 1600, height: 950 } });
+const page = await ctx.newPage();
+const pageErrors = [];
+page.on('pageerror', (e) => pageErrors.push(e.message));
+let loaded = false;
+for (const u of [url, url.replace('http://', 'https://')]) {
+  try { await page.goto(u, { timeout: 12000 }); loaded = true; break; } catch (e) { /* try next */ }
+}
+ok(loaded, 'page loads');
+await page.waitForFunction(() => window.ATLAS_APP && window.ATLAS_APP.ready, null, { timeout: 30000 });
+const counts = await page.evaluate(() => ATLAS_APP.validation);
+ok(counts.records === 34 && counts.charts === 10 && counts.routeSteps === 9, 'frozen validation counts', JSON.stringify(counts));
+
+// scaffold
+const floors = await page.evaluate(() => ATLAS_APP.floors());
+ok(JSON.stringify(floors) === JSON.stringify([-4, 0, 0.6309, 1, 2, 4, 7, 14]), 'kind-default floors', JSON.stringify(floors));
+await page.evaluate(() => ATLAS_APP.setLane('haus'));
+await page.waitForTimeout(500);
+ok((await page.evaluate(() => ATLAS_APP.parked())).length === 18, 'Hausdorff lane parks 18');
+await page.evaluate(() => ATLAS_APP.setLane('kinddef'));
+
+// search
+await page.fill('#search', 'cantor');
+await page.waitForTimeout(250);
+const results = await page.evaluate(() => document.querySelectorAll('#results button').length);
+ok(results === 2, 'search finds the Cantor pair', String(results));
+
+// worlds
+await page.evaluate(() => ATLAS_APP.setView('worlds'));
+await page.waitForTimeout(400);
+const w1 = await page.evaluate(() => ATLAS_APP.worlds());
+ok(w1.worlds === 5 && w1.dots.length === 5, 'global chart: 5 worlds, M04 constellation of 5', JSON.stringify(w1));
+await page.evaluate(() => ATLAS_APP.setChart('absolute'));
+await page.waitForTimeout(300);
+const w2 = await page.evaluate(() => ATLAS_APP.worlds());
+ok(w2.worlds === 5 && w2.dots.length === 0, 'absolute chart: ghosts, no constellation');
+await page.evaluate(() => ATLAS_APP.setChart('global'));
+
+// route
+await page.evaluate(() => { ATLAS_APP.setView('route'); ATLAS_APP.routeStep(8); });
+await page.waitForTimeout(400);
+const title = await page.evaluate(() => ATLAS_APP.stepTitle());
+ok(title.includes('Z20'), 'route step 9 is the Z20 comparison', title);
+const chips = await page.evaluate(() => document.querySelectorAll('#insp .chip5').length);
+ok(chips === 5, 'traversal diff carries five principle chips', String(chips));
+
+// wheel
+await page.evaluate(() => { ATLAS_APP.setView('wheel'); ATLAS_APP.setTheta(0); });
+await page.waitForTimeout(400);
+const h0 = await page.evaluate(() => ATLAS_APP.wheel());
+ok(h0.parked.length === 7 && Math.abs(h0.legibility - 1) < 1e-9, 'wheel detent 0: parked 7, legibility 100');
+await page.evaluate(() => ATLAS_APP.setTheta(3));
+await page.waitForTimeout(300);
+const h3 = await page.evaluate(() => ATLAS_APP.wheel());
+ok(h3.parked.length === 4, 'wheel detent 3: parked 4');
+await page.evaluate(() => ATLAS_APP.setTheta(0.5));
+await page.waitForTimeout(300);
+const hh = await page.evaluate(() => ATLAS_APP.wheel());
+ok(Math.abs(hh.legibility - 0.647) < 0.01, 'half-click legibility near 64.7%', String(hh.legibility));
+
+ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
+
+await browser.close();
+if (server) server.kill();
+console.log(`# ${browserName}: ${passes} passed, ${fails} failed`);
+process.exit(fails ? 1 : 0);

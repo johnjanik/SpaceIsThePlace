@@ -17,3 +17,7 @@ The S2 web MVP: the dimension scaffold in true 3D on [@atlas/core](../atlas-core
 `npm run build` produces `dist/`; data from `data/` is bundled at build time, so the output is self-contained.
 
 Planned housekeeping: consolidate the packages under npm workspaces so one root install covers everything.
+
+## Integration suite
+
+After `npm run build`: `npm run test:integration` (Chromium). For the WebKit pass on macOS: `npx playwright install webkit`, then `node test/integration.mjs --browser=webkit`. The suite serves `dist/` itself, checks the frozen validation counts, all four views against the accepted contract, search, and a bundle budget guard on the eager chunk.

@@ -39,6 +39,10 @@ The owner's FreeBSD host confirmed the work plan's flagged risk: `@iwsdk/vite-pl
 
 On the owner's macOS host, `vite dev` with the plugin served a page whose app module never evaluated (empty controls, no boot stamp) in two browsers, while `ATLAS_NO_IWSDK_PLUGIN=1` behaved perfectly; the same plugin-active dev setup works in the Linux container, and browser-console data from the Mac is still pending, so the root cause is unassigned. Decision: the plugin is now opt-in everywhere (`ATLAS_IWSDK_PLUGIN=1`, still refused on FreeBSD), flat http dev is the uniform default on all platforms, and the macOS plugin path is a named S4 work item to be diagnosed with console output and against plugin 1.2.0.
 
+## Addendum 3, 20 December 2026: S2 bundle and browser status
+
+Measured on the S2 app: the eager payload is the entry chunk at 5.6 MB (1.38 MB gzip) plus three at 1.10 MB (335 kB gzip); fonts (about 4 MB across seven families), the MSDF worker and Havok physics (2.1 MB wasm) load lazily and are never fetched by the current views. A manualChunks rule that groups @iwsdk/@pmndrs/uikit modules must not be used: it drags those lazy chunks into the eager bundle. The committed integration suite (packages/atlas-web/test/integration.mjs, Chromium and WebKit via a --browser flag, with an 8 MB eager-chunk budget guard) is the regression fence; deeper pruning of the entry chunk needs upstream feature-level splitting in @iwsdk/core and is deferred to S4 alongside device frame-budget measurements. WebKit and iPad passes run on the owner's macOS hardware (npx playwright install webkit), since this container has no WebKit build.
+
 ## Consequences and risks
 
 - The default feature surface is heavy: the production bundle carries physics (Havok), UIKit and fonts the atlas does not yet use. S2 must code-split (`manualChunks`), enable only needed features in `World.create`, and re-measure against the frame budgets in the work plan. The 6.6 MB chunk is a finding, not a verdict.

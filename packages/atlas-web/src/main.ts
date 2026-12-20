@@ -127,14 +127,33 @@ function renderInspector(): void {
       .join('');
     h += '<table>' + rows + '</table>';
   }
-  if (r.principles) {
-    const rows = Object.entries(r.principles)
-      .map(([p, row]) => '<tr><td class="p">' + esc(p) + '</td><td>' + esc(row.text) + '</td></tr>')
-      .join('');
-    h += '<table>' + rows + '</table>';
-  }
+  h += matrixWallHTML(r);
   h += '<div class="src">' + esc(r.src) + '</div>';
   inspEl.innerHTML = h;
+}
+
+function rankClass(rank: string): string {
+  const r = rank.toLowerCase();
+  if (r.startsWith('theorem') || r.startsWith('rule')) return 'kept';
+  if (r.startsWith('derived')) return 'gained';
+  if (r.startsWith('state')) return 'lost';
+  return 'changed';
+}
+/** The matrix wall: the record's five-principle card with rank chips. */
+function matrixWallHTML(r: RecordEntry): string {
+  if (!r.principles) return '';
+  let h = '<div class="chips">';
+  for (const p of data.principles) {
+    const row = r.principles[p.id];
+    if (!row) continue;
+    const park = r.principleParks?.[p.id];
+    const chip = park ? 'lost' : rankClass(row.rank || 'draft');
+    const word = park ? 'parked' : (row.rank || 'draft').split(',')[0].split(' ')[0];
+    h +=
+      '<div class="chip5"><span style="color:' + p.color + '">' + esc(p.name) + '</span>' +
+      '<span class="st ' + chip + '">' + esc(word) + '</span><span>' + esc(row.text) + '</span></div>';
+  }
+  return h + '</div>';
 }
 
 function renderResults(q: string): void {
@@ -435,8 +454,13 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
         const hit = v ? ray.intersectObjects(v.pickables(), false)[0] : undefined;
         if (hit && v) {
           const res = v.handlePick(hit.object);
-          setInspectorHTML(res.html);
-          if (res.ref) state.sel = res.ref;
+          let html = res.html;
+          if (res.ref) {
+            state.sel = res.ref;
+            const rec = data.records.get(res.ref);
+            if (rec) html += matrixWallHTML(rec);
+          }
+          setInspectorHTML(html);
         }
       }
     }

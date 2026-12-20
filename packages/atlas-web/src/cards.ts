@@ -1,20 +1,36 @@
 /* Canvas-texture helpers for labels and node cards. Presentation only. */
-import { CanvasTexture, Sprite, SpriteMaterial } from 'three';
+import { CanvasTexture, LinearFilter, Sprite, SpriteMaterial } from 'three';
 
-export function labelSprite(text: string, px = 44, color = '#f3d9a0'): Sprite {
+function crisp(tex: CanvasTexture): CanvasTexture {
+  tex.generateMipmaps = false;
+  tex.minFilter = LinearFilter;
+  tex.magFilter = LinearFilter;
+  return tex;
+}
+
+/** Text sprite sized to its text (2x supersampled): h is world height, width follows. */
+export function labelSprite(text: string, px = 44, color = '#f3d9a0', h = 0.07): Sprite {
+  const SS = 2;
+  const font = '600 ' + px * SS + 'px system-ui, sans-serif';
+  const probe = document.createElement('canvas').getContext('2d')!;
+  probe.font = font;
+  const tw = Math.ceil(probe.measureText(text).width);
   const c = document.createElement('canvas');
-  c.width = 512;
-  c.height = 128;
+  c.width = tw + 80;
+  c.height = Math.ceil(px * SS * 1.5);
   const g = c.getContext('2d')!;
-  g.font = '600 ' + px + 'px system-ui, sans-serif';
+  g.font = font;
   g.textAlign = 'center';
+  g.textBaseline = 'middle';
   g.lineWidth = 10;
   g.strokeStyle = 'rgba(10,13,18,0.9)';
   g.fillStyle = color;
-  g.strokeText(text, 256, 78);
-  g.fillText(text, 256, 78);
-  const sp = new Sprite(new SpriteMaterial({ map: new CanvasTexture(c), transparent: true, depthWrite: false }));
-  sp.scale.set(0.28, 0.07, 1);
+  g.strokeText(text, c.width / 2, c.height / 2);
+  g.fillText(text, c.width / 2, c.height / 2);
+  const sp = new Sprite(
+    new SpriteMaterial({ map: crisp(new CanvasTexture(c)), transparent: true, depthWrite: false }),
+  );
+  sp.scale.set((h * c.width) / c.height, h, 1);
   return sp;
 }
 
@@ -33,10 +49,12 @@ export interface NodeCardOptions {
 export function nodeCardTexture(o: NodeCardOptions): CanvasTexture {
   const W = o.wPx ?? 512;
   const H = o.hPx ?? 256;
+  const SS = 2;
   const c = document.createElement('canvas');
-  c.width = W;
-  c.height = H;
+  c.width = W * SS;
+  c.height = H * SS;
   const g = c.getContext('2d')!;
+  g.scale(SS, SS);
   g.lineWidth = 6;
   g.strokeStyle = o.stroke;
   g.fillStyle = o.fill;
@@ -64,7 +82,11 @@ export function nodeCardTexture(o: NodeCardOptions): CanvasTexture {
     g.fillStyle = 'rgba(152,162,179,0.95)';
     g.fillText(o.sub, W / 2, baseY + lines.length * 44 + 2);
   }
-  return new CanvasTexture(c);
+  const tex = new CanvasTexture(c);
+  tex.generateMipmaps = false;
+  tex.minFilter = LinearFilter;
+  tex.magFilter = LinearFilter;
+  return tex;
 }
 
 function wrap(text: string, max: number): string[] {

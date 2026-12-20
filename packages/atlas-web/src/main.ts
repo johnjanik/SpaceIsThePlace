@@ -177,8 +177,7 @@ function buildStatic(): void {
       new MeshStandardMaterial({ color: 0xe8b25a, emissive: new Color(color).multiplyScalar(0.12) }),
     );
     tile.userData.recordId = id;
-    const sp = labelSprite(id);
-    sp.scale.set(0.14, 0.035, 1);
+    const sp = labelSprite(id, 44, '#f3d9a0', 0.035);
     sp.position.set(0, 0.045, 0);
     tile.add(sp);
     tiles.set(id, tile);
@@ -212,8 +211,7 @@ function rebuildFloors(): void {
     );
     plane.position.set(0, floorY(v, layout.floors) - 0.03, 0);
     plane.userData.floorValue = v;
-    const sp = labelSprite('dim ' + (Number.isInteger(v) ? v : v.toFixed(3)));
-    sp.scale.set(0.17, 0.0425, 1);
+    const sp = labelSprite('dim ' + (Number.isInteger(v) ? v : v.toFixed(3)), 44, '#f3d9a0', 0.0425);
     sp.position.set(-0.62, 0.02, 0);
     plane.add(sp);
     model.add(plane);

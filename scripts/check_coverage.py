@@ -336,7 +336,77 @@ incarnations = {
     'LI11': ('Q07-010', 'Proposal'),
 }
 models.update({key: row for key, (row, _) in incarnations.items()})
+# The scope applies to the stated model or comparison, not the entire field.
+physics = {
+    'PH01': ('Q08-001', 'Model'),
+    'PH02': ('Q08-002', 'Model'),
+    'PH35': ('Q08-002', 'Model'),
+    'PH03': ('Q08-003', 'Model'),
+    'PH04': ('Q08-004', 'Model'),
+    'PH05': ('Q08-005', 'Model'),
+    'PH06': ('Q08-006', 'Model'),
+    'PH07': ('Q08-007', 'Model'),
+    'PH08': ('Q08-008', 'Model'),
+    'PH09': ('Q08-009', 'Model'),
+    'PH10': ('Q08-010', 'Model'),
+    'PH11': ('Q08-011', 'Model'),
+    'PH12': ('Q08-012', 'Framework'),
+    'PH36': ('Q08-012', 'Framework'),
+    'PH13': ('Q08-013', 'Framework'),
+    'PH37': ('Q08-013', 'Theorem'),
+    'PH14': ('Q08-014', 'Theorem'),
+    'PH15': ('Q08-015', 'Theorem'),
+    'PH16': ('Q08-016', 'Model'),
+    'PH17': ('Q08-017', 'Framework'),
+    'PH18': ('Q08-018', 'Model'),
+    'PH38': ('Q08-018', 'Conjecture'),
+    'PH19': ('Q08-019', 'Proposal'),
+    'PH39': ('Q08-019', 'Framework'),
+    'PH40': ('Q08-019', 'Theorem'),
+    'PH20': ('Q08-020', 'Model'),
+    'PH21': ('Q08-021', 'Theorem'),
+    'PH22': ('Q08-022', 'Theorem'),
+    'PH23': ('Q08-023', 'Theorem'),
+    'PH24': ('Q08-024', 'Theorem'),
+    'PH25': ('Q08-025', 'Theorem'),
+    'PH26': ('Q08-026', 'Theorem'),
+    'PH27': ('Q08-027', 'Theorem'),
+    'PH28': ('Q08-028', 'Theorem'),
+    'PH29': ('Q08-029', 'Theorem'),
+    'PH30': ('Q08-030', 'Theorem'),
+    'PH31': ('Q08-031', 'Theorem'),
+    'PH32': ('Q08-032', 'Physical prediction'),
+    'PH33': ('Q08-033', 'Conjecture'),
+    'PH34': ('Q08-034', 'Theorem'),
+}
+models.update({key: row for key, (row, _) in physics.items()})
 additional_rows = {
+    'PH01': ['O04-019'],
+    'PH02': ['O04-020', 'O08-005'],
+    'PH35': ['O08-017'],
+    'PH04': ['O08-006'],
+    'PH05': ['O06-012'],
+    'PH06': ['X09-028'],
+    'PH07': ['O05-012'],
+    'PH08': ['O04-022'],
+    'PH09': ['O04-018'],
+    'PH11': ['O06-011'],
+    'PH12': ['X09-004'],
+    'PH13': ['X09-001', 'X09-002', 'X09-003'],
+    'PH37': ['X09-005'],
+    'PH15': ['O16-005'],
+    'PH18': ['X09-032', 'X09-034', 'X09-036', 'X09-037'],
+    'PH38': ['X09-035', 'X09-024'],
+    'PH39': ['O20-005'],
+    'PH20': ['X09-025', 'X09-027'],
+    'PH23': ['X03-001', 'X03-003'],
+    'PH24': ['O03-002', 'O03-003'],
+    'PH27': ['X02-001', 'X02-002', 'X02-003'],
+    'PH30': ['X09-041'],
+    'PH31': ['X09-040'],
+    'PH32': ['X09-039', 'X09-030', 'X09-031'],
+    'PH33': ['X09-026', 'X09-029', 'X09-022', 'X09-023'],
+    'PH34': ['O11-012'],
     'LI01': ['X07-005', 'X07-003'],
     'LI02': ['X06-009', 'X07-007', 'X06-007'],
     'LI03': ['X10-028', 'X06-021'],
@@ -771,6 +841,10 @@ for path in paths:
         if len(set(values)) != len(values) or not set(values) <= codes:
             raise ValueError((key, tags, set(values) - codes))
         check_fields(key, part)
+        if row.startswith('Q08-'):
+            scopes = re.findall(r'^\*\*Scope\.\*\* (.+)$', part, re.M)
+            if len(scopes) != 1 or not re.match(re.escape(physics[key][1]) + r'\. \S', scopes[0]):
+                raise ValueError((key, 'missing or inconsistent physics scope'))
         if row.startswith('Q07-'):
             bridges = re.findall(r'^\*\*Bridge\.\*\* (.+)$', part, re.M)
             if len(bridges) != 1 or not re.match(re.escape(incarnations[key][1]) + r'\. \S', bridges[0]):

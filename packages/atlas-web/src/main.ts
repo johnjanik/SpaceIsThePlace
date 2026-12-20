@@ -290,6 +290,16 @@ function currentGroup(): Group {
   if (viewId === 'wheel' && wheelView) return wheelView.group;
   return model;
 }
+function resetView(): void {
+  const g = currentGroup();
+  g.rotation.set(0, 0, 0);
+  g.scale.setScalar(1);
+  if (viewId === 'wheel' && wheelView) {
+    wheelView.resetOrientation();
+    updateWheelHud();
+  }
+  requestAnimationFrame(() => frameModel());
+}
 function setInspectorHTML(h: string): void {
   inspEl.innerHTML = h;
 }
@@ -439,6 +449,7 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
   requestAnimationFrame(() => frameModel());
   addEventListener('resize', () => frameModel());
   document.getElementById('recenter')?.addEventListener('click', () => frameModel());
+  document.getElementById('resetView')?.addEventListener('click', () => resetView());
 
   /* ---------- S4: XR session, controllers, and the shared frame loop ---------- */
   const renderer = world.renderer;
@@ -677,6 +688,7 @@ World.create(container, { features: { grabbing: false, locomotion: false } }).th
       wheelView?.dragRotate(dx, dy);
       updateWheelHud();
     },
+    resetView: () => resetView(),
     xrPresenting: () => !!worldRef && worldRef.renderer.xr.isPresenting,
     exitXR: () => worldRef?.renderer.xr.getSession()?.end(),
     resetOrientation: () => {
@@ -816,10 +828,6 @@ function buildWheelHud(): void {
   document.getElementById('wMinus')?.addEventListener('click', () => wheelView?.click(-1));
   document.getElementById('wPlus')?.addEventListener('click', () => wheelView?.click(1));
   document.getElementById('wSnapBtn')?.addEventListener('click', () => wheelView?.snap());
-  document.getElementById('wReset')?.addEventListener('click', () => {
-    wheelView?.resetOrientation();
-    updateWheelHud();
-  });
   (document.getElementById('wConj') as HTMLInputElement | null)?.addEventListener('change', (e) => {
     wheelView?.setEvidence((e.target as HTMLInputElement).checked);
     updateWheelHud();

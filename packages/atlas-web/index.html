@@ -105,12 +105,11 @@ label.opt span{flex:1;text-align:left}
         <button id="wMinus" type="button">&#x27F2; &minus;1</button>
         <button id="wSnapBtn" type="button">Snap (s)</button>
         <button id="wPlus" type="button">+1 &#x27F3;</button>
-        <button id="wReset" type="button">Reset orientation</button>
       </div>
       <label class="opt"><input type="checkbox" id="wConj"> Evidence: count conjectural (ring)</label>
       <div class="readout" id="wReadout"></div>
       <div class="note" id="wShelf"></div>
-      <div class="note">Drag grabs the frame: the axes reorient inside the fixed window (the readout marks a custom orientation). Shift+drag orbits the model. Ctrl or &#8984; + scroll turns the wheel; [ ] one click; Reset orientation returns to the window frame; detents are the reading positions.</div>
+      <div class="note">Drag grabs the frame: the axes reorient inside the fixed window (the readout marks a custom orientation). Shift+drag orbits the model. Ctrl or &#8984; + scroll turns the wheel; [ ] one click; Reset view (under Controls) returns to the window frame; detents are the reading positions.</div>
     </div>
     <div class="group" id="secRoute" style="display:none">
       <h2>Route step (&larr; &rarr;)</h2>
@@ -135,7 +134,10 @@ label.opt span{flex:1;text-align:left}
     </div>
     <div class="group">
       <h2>Controls</h2>
-      <button id="recenter" type="button" style="font:inherit;font-size:13px;color:var(--ink);background:#20273270;border:1px solid var(--line);border-radius:7px;padding:6px 12px;cursor:pointer;align-self:flex-start">Recenter (r)</button>
+      <div class="row">
+        <button id="recenter" type="button">Recenter (r)</button>
+        <button id="resetView" type="button">Reset view</button>
+      </div>
       <div class="help">
         <b>Orbit</b>: drag (turns the model, never the mathematics).
         <b>Zoom</b>: scroll or pinch (scales the desk model).

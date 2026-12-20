@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Atlas cockpit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="Four-panel cockpit for the Space Is the Place mathematical atlas: the four conceptual directions on screen together. Ontology is the dimension scaffold, Principles is the SO(5) lens wheel with pilot data, Realizations is the Langlands world map with constellations, Relations is the prime-to-adele route with traversal diffs. Clicking a record in any panel selects it in all of them; a readout bar names the shared selection. Dark four-quadrant dashboard of linked interactive mathematical diagrams.">
+<style>
+:root{
+  /* layout: slim header with shared-selection readout, 2x2 grid of embedded panels */
+  --bg:#0e1116; --panel:#161b23; --ink:#e8eaf0; --muted:#98a2b3;
+  --line:#2a3140; --accent:#7aa2ff; --pt:#e8b25a;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14px;padding:8px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:15px;margin:0;font-weight:600;letter-spacing:.2px}
+#selbar{font-size:12.5px;color:var(--muted)}
+#selbar b{color:var(--pt);font-weight:600}
+header .hint{margin-left:auto;font-size:11.5px;color:var(--muted)}
+#grid{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px;background:var(--line);min-height:0}
+.cell{position:relative;background:var(--bg);min-height:0}
+.cell iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cap{position:absolute;top:6px;left:8px;z-index:2;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink);background:rgba(22,27,35,0.9);border:1px solid var(--line);border-radius:6px;padding:3px 9px;pointer-events:none}
+.cap span{color:var(--muted);text-transform:none;letter-spacing:0}
+@media (max-width:900px){#grid{grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(300px,1fr));overflow-y:auto}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Atlas cockpit</h1>
+  <div id="selbar">Selection: <b>none</b> &middot; click a record in any panel</div>
+  <div class="hint">four directions, one selection · each panel keeps its own lens · integration prototype</div>
+</header>
+<div id="grid">
+  <div class="cell"><div class="cap">Ontology <span>· dimension scaffold</span></div>
+    <iframe src="scaffold.html#embed" title="Ontology panel: dimension scaffold"></iframe></div>
+  <div class="cell"><div class="cap">Principles <span>· SO(5) lens wheel</span></div>
+    <iframe src="wheel-demo-v2.html#embed" title="Principles panel: lens wheel"></iframe></div>
+  <div class="cell"><div class="cap">Realizations <span>· world map</span></div>
+    <iframe src="world-map.html#embed" title="Realizations panel: world map"></iframe></div>
+  <div class="cell"><div class="cap">Relations <span>· prime-to-ad&egrave;le route</span></div>
+    <iframe src="world-map.html#embed-route" title="Relations panel: route"></iframe></div>
+</div>
+<script src="data/bundle.js"></script>
+<script src="../data/bundle.js"></script>
+<script>
+'use strict';
+const frames=[...document.querySelectorAll('iframe')];
+const selbar=document.getElementById('selbar');
+let records={};
+async function fetchData(p){
+  for(const b of ['data/','../data/']){
+    try{const r=await fetch(b+p);if(r.ok)return await r.json();}catch(_){}
+  }
+  if(self.ATLAS_DATA&&self.ATLAS_DATA[p])return JSON.parse(JSON.stringify(self.ATLAS_DATA[p]));
+  throw new Error('cannot load '+p);
+}
+fetchData('entities/records.json').then(j=>{for(const r of j.records)records[r.id]=r;}).catch(()=>{});
+let lastSel=null;
+function updateReadout(id){
+  lastSel=id;
+  const r=records[id];
+  selbar.innerHTML='Selection: <b>'+(id||'none')+'</b>'+(r?' &middot; '+r.name+' <span style="color:var(--muted)">('+r.kind+' &middot; '+r.status+')</span>':'');
+}
+addEventListener('message',e=>{
+  const d=e.data;
+  if(!d||!d.atlas||d.sel===undefined)return;
+  updateReadout(d.sel);
+  for(const f of frames){
+    if(f.contentWindow!==e.source)f.contentWindow.postMessage({atlas:1,sel:d.sel},'*');
+  }
+});
+window.COCKPIT={
+  get selection(){return lastSel;},
+  select(id){updateReadout(id);for(const f of frames)f.contentWindow.postMessage({atlas:1,sel:id},'*');},
+  frames:()=>frames.length
+};
+</script>
+</body>
+</html>

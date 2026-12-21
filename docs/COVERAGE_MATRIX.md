@@ -22,6 +22,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C06 · Local arithmetic (p-adic)](review/charts/chart-06.md)** · llc, wdeps, smeps. Claims 0267–0275 await independent review.
 
+**[C11 · Quantum geometric research](review/charts/chart-11.md)** · Draft only. Global twist, local Whittaker equivalence and principal W duality distinguished. C08 normalization pending. No live quantum support added.
+
 <!-- chart-inventory -->
 **[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (21 with claims, 0 navigation, 19 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->

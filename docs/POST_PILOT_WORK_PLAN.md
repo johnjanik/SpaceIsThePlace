@@ -2,6 +2,19 @@
 
 21 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
+## First dispatch · 21 December 2026
+
+| Packet | Result | Handoff |
+|---|---|---|
+| [R01](review/charts/r-01.md) | Accepted registration history replayed. Split contexts and cycles tested. | R04 retains unresolved measurements. |
+| [R02](review/charts/r-02.md) | All 45 headings indexed. T43 has a proposed comparison only. | R03 and R06 may use the family index. |
+| [C01](review/charts/chart-01.md) | Four abelian edges and all four M04 overlay traversals carry scoped support. | C02 and C03 must preserve the arithmetic convention. |
+| [C04](review/charts/chart-04.md) | Three function-field edges distinguish a bijection from a one-way decomposition. | C05 checks factors with geometric Frobenius. |
+| [C06](review/charts/chart-06.md) | Three local edges bind monodromy, geometric reciprocity and additive character. | C07 must track the loss of monodromy. |
+| [C11](review/charts/chart-11.md) | Research draft with separate level formulas and exact checks. | C08 must settle critical shift, lacing and sign before integration. |
+
+Published packets await independent review. The snapshot below predates these changes. The current [coverage matrix](COVERAGE_MATRIX.md) counts 170 components across 128 parents and 21 supported edges out of 40. At this checkpoint 667 intake parents still lack a crosswalk entry.
+
 ## Scope and starting decision
 
 Start with **C01, the abelian M04 path**. Assign C04, C06 and C11 independently alongside it. They cover different charts and exercise three different problems in the data model. Keep the existing schema until a concrete example demonstrates an unmet need. This is a data and documentation review under the existing design freeze.
@@ -127,6 +140,7 @@ For R05, rerun mapstack, intmodel, analytify, classif, holonomy and flowglue aga
 set -eu
 git rev-parse HEAD
 git status --short
+python3 scripts/build_review_view.py
 python3 scripts/build_bundle.py
 python3 scripts/check_data.py
 python3 scripts/check_chart_inventory.py --write

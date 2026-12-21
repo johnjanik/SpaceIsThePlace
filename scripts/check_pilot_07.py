@@ -92,7 +92,7 @@ def report():
                 check(any(m['type']=='review' and m['to']=='docs/DIMENSIONS.md · '+rid for m in maps), parent+' '+rid)
                 if rid in records:
                     check(any(m['type']=='record' and m['to']==rid for m in maps), parent+' live '+rid)
-    check(set(models) == {'H01','H02','H03','H04'} and set(models).intersection(records) == {'H01','H02'}, 'Pilot 7 roster')
+    check(set(models) == {'H01','H02','H03','H04'} and set(models).intersection(records) == set(models), 'Pilot 7 roster')
     for parent, keys in [('Q02-009',['group','positive','torsion-free']), ('Q02-010',['group','admissible','torsion-free'])]:
         for key in keys:
             check(parent+'#'+key in cross, parent+' '+key)
@@ -138,7 +138,7 @@ def report():
     columns = {'H01': [[136],[138],[137,157,158],[139,141],[140,142]],
                'H02': [[143],[145,146],[144],[147],[148]]}
     for rid in sorted(models):
-        fields = [', '.join(map(cell, col)) for col in columns[rid]] if rid in columns else ['Review only']*5
+        fields = [', '.join(map(cell, col)) for col in columns[rid]] if rid in columns else ['Registered · claims pending']*5
         lines.append(f'| [{rid}](review/PILOT_07.md#{rid.lower()}) | {models[rid]} | '+' | '.join(fields)+' |')
     lines += ['', '**Holonomy relation** · '+', '.join(cell(n) for n in range(149,153))+'.','',
               '| Edge example | Holonomy dimension | Isometry dimension |','|---|---|---|']

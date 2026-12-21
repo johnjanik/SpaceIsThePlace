@@ -38,7 +38,7 @@ def report():
             parts = [p.strip() for p in line.split('|')]
             reviews[parts[1]] = parts[2].split(), parts[3]
     ids = ['B01', 'B02', 'B03', 'B04']
-    check(set(records).intersection(ids) == {'B03', 'B04'}, 'update Pilot 4 live roster')
+    check(set(records).intersection(ids) == set(ids), 'update Pilot 4 live roster')
     for rid in ids:
         for parent in reviews[rid][0]:
             targets = [m for r in cross.values() if r['parent'] == parent for m in r['maps']]
@@ -87,13 +87,13 @@ def report():
         claim(n, rid, 'realization-breadth', 'LN-R01')
 
     lines = [start, '### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)', '',
-             'B01 (topological) and B02 (algebraic) have review rows only. '
-             'B03 and B04 have live records. Numbers link by ID to the [claims](../data/claims/claims.jsonl).', '',
+             'All four have live records; B01 and B02 registered 21 December 2026, '
+             'their claims arrive with a later batch. Numbers link by ID to the [claims](../data/claims/claims.jsonl).', '',
              '| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |',
              '|---|---|---|---|---|---|---|']
     for rid in ids:
-        if rid not in records:
-            fields = ['Review only'] * 5
+        if rid in ('B01', 'B02'):
+            fields = ['Registered · claims pending'] * 5
         else:
             s, c, r, b = (37, 40, 41, 42) if rid == 'B03' else (43, 47, 48, 51)
             for n, pred in [(s, 'structure'), (c, 'classification'), (r, 'realization')]:

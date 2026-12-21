@@ -68,7 +68,7 @@ def report():
             for parent in fields[2].split():
                 check(any(m['type'] == 'review' and m['to'] == 'docs/DIMENSIONS.md · '+rid
                           for r in cross.values() if r['parent'] == parent for m in r['maps']), parent+' '+rid)
-    check('E05' not in records, 'E05 registration changed, revisit review-only state')
+    check(records['E05']['kind'] == 'manifestation record', 'E05 manifestation record')
     for rid in ['E01', 'E02', 'E03', 'E04', 'E06', 'h1E', 'fE', 'LEs']:
         check(records[rid]['status'] == ('registered' if rid in models else 'intake'), rid)
         check(any(m['type'] == 'record' and m['to'] == rid for r in cross.values() for m in r['maps']), rid)
@@ -121,7 +121,7 @@ def report():
             for n in col:
                 if n not in (75, 76, 77):
                     check(claim(n)['subject']['ref'] == rid, f'{rid} {n}')
-        values = [', '.join(map(cell, col)) or 'Review only' for col in columns]
+        values = [', '.join(map(cell, col)) or ('Claims pending' if rid in records else 'Review only') for col in columns]
         lines.append(f'| [{rid}](review/PILOT_05.md#{rid.lower()}) | {models[rid]} | '+' | '.join(values)+' |')
     intake = []
     for n, rid in [(72,'h1E'), (73,'fE'), (74,'LEs')]:

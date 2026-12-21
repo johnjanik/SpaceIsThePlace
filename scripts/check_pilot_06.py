@@ -97,7 +97,7 @@ def report():
                 check(any(m['type'] == 'review' and m['to'] == 'docs/ARITHMETIC.md · '+rid
                           for x in cross.values() if x['parent'] == parent for m in x['maps']), rid+' '+parent)
     check(set(models) == {f'M0{i}' for i in range(1,10)} | {'A08','A09','A10'}, 'Pilot 6 roster')
-    check(set(models) & set(records) == set(group+['A08','A09','A10']), 'revisit live mappings')
+    check(set(models) & set(records) == set(models), 'revisit live mappings')
 
     def claim(n):
         return claims[f'CLM-{n:04d}']
@@ -162,7 +162,7 @@ def report():
             check(c['subject'] == claim(119)['subject'] and c['value'] == str(bool(val)).lower(), c['id'])
     lines = [start, '### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)', '',
              'MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). '
-             'M01–M03, M06 and M09 have review locators only. A dash means no separate claim in this batch.', '',
+             'M01–M03, M06 and M09 are registered (21 December 2026); their separate claims arrive with later batches. A dash means no separate claim in this batch.', '',
              '| ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |',
              '|---|---|---|---|---|---|---|']
     columns = {'M04': [[93],[96],[94,95],[97,98],[99,100]], 'M05': [[101],[102,103],[105],[],[104,115]],

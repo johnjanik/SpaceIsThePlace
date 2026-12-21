@@ -405,6 +405,36 @@ if review_path.exists():
 else:
     fail("views/review.json missing; run scripts/build_review_view.py")
 
+# ---------- Stacks corpus sidecar: citation audit and internal consistency ----------
+corpus_dir = DATA / "corpus/stacks"
+if (corpus_dir / "tags.txt").exists():
+    stacks_tags = set()
+    for line in open(corpus_dir / "tags.txt", encoding="utf-8"):
+        if line.strip() and not line.startswith("#"):
+            stacks_tags.add(line.split(",", 1)[0])
+    tag_re = re.compile(r"stacks\.math\.columbia\.edu/tag/([0-9A-Z]{4})|Tag ([0-9A-Z]{4})")
+    for p in sorted(DATA.rglob("*")):
+        if p.suffix not in (".json", ".jsonl") or "corpus" in p.parts or p.name == "bundle.js":
+            continue
+        for mm in tag_re.finditer(p.read_text(encoding="utf-8", errors="ignore")):
+            cited = mm.group(1) or mm.group(2)
+            if cited not in stacks_tags:
+                fail(f"{p.relative_to(DATA)}: cited Stacks tag {cited} is not in the Stacks tags file")
+    rows = [json.loads(l) for l in open(corpus_dir / "corpus.jsonl", encoding="utf-8") if l.strip()]
+    if not rows or not rows[0].get("meta") or not rows[0].get("upstreamSha"):
+        fail("corpus/stacks/corpus.jsonl: first line must be the meta record with upstreamSha")
+    else:
+        citems = rows[1:]
+        dup_check([c.get("tag") for c in citems], "corpus item tag")
+        have = {c.get("tag") for c in citems}
+        for seed in rows[0].get("seeds") or []:
+            if seed not in have:
+                fail(f"corpus/stacks: seed {seed} has no corpus item")
+        for c in citems:
+            for dep in c.get("dependsOn") or []:
+                if dep not in stacks_tags:
+                    fail(f"corpus/stacks item {c.get('tag')}: dependsOn {dep} not in the Stacks tags file")
+
 # ---------- charts ----------
 for cid, ch in charts.items():
     worlds = ch["worlds"]

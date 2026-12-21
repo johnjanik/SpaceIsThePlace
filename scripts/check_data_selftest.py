@@ -273,6 +273,31 @@ case("crosswalk unreasoned ambiguity", lambda d: jsonl_write(d, "review/crosswal
      [xw("T01#x", [], resolution="ambiguous")]),
      "resolution ambiguous requires a reason")
 
+# -- Stacks corpus sidecar ------------------------------------------------------
+def phantom_citation(d):
+    rows = [json.loads(l) for l in open(d / "claims/claims.jsonl", encoding="utf-8") if l.strip()]
+    rows[0]["source"] += " · Tag ZZ9Z"
+    jsonl_write(d, "claims/claims.jsonl", rows)
+    regen_review(d)
+case("citation of a nonexistent Stacks tag", phantom_citation,
+     "cited Stacks tag ZZ9Z is not in the Stacks tags file")
+
+def corpus_dup(d):
+    rows = [json.loads(l) for l in open(d / "corpus/stacks/corpus.jsonl", encoding="utf-8") if l.strip()]
+    rows.append(rows[1])
+    with open(d / "corpus/stacks/corpus.jsonl", "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+case("duplicate corpus item tag", corpus_dup, "duplicate corpus item tag")
+
+def seed_without_item(d):
+    rows = [json.loads(l) for l in open(d / "corpus/stacks/corpus.jsonl", encoding="utf-8") if l.strip()]
+    rows[0]["seeds"] = rows[0]["seeds"] + ["0ABC"]
+    with open(d / "corpus/stacks/corpus.jsonl", "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+case("corpus seed without an item", seed_without_item, "seed 0ABC has no corpus item")
+
 # -- edge-type registry (0.1.2) ------------------------------------------------
 def bad_family(d):
     eds = jread(d, "relations/edges.json")

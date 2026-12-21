@@ -800,7 +800,7 @@
    "panel": "cls",
    "text": "Topological classifying space of a Lie group G: for CW bases Y, [Y, BG] classifies principal G-bundles up to isomorphism; based loops recover G up to homotopy.",
    "src": "docs/DIMENSIONS.md",
-   "dimPark": "no finite dimension: CW models are infinite-dimensional; the algebraic variant carries the stack dimension (B02)",
+   "dimPark": "No uniform finite CW dimension. B{1} can be a point, while BS¹ requires arbitrarily high cells.",
    "principles": {
     "S": {
      "text": "parked: derive at release (LN-S01)",
@@ -811,7 +811,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "parked: no finite dimension on CW models",
+     "text": "Parked · CW dimension depends on G and the model. BS¹ ≃ ℂP∞.",
      "rank": "theorem"
     },
     "C": {
@@ -824,7 +824,8 @@
     }
    },
    "principleParks": {
-    "S": "derive at release"
+    "S": "derive at release",
+    "D": "No uniform finite CW dimension. B{1} can be a point, while BS¹ requires arbitrarily high cells."
    }
   },
   {
@@ -842,7 +843,7 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "the trivial torsor has automorphism group G",
+     "text": "At the trivial torsor the automorphism group is G, of dimension dim G.",
      "rank": "theorem"
     },
     "D": {
@@ -859,7 +860,8 @@
     }
    },
    "principleParks": {
-    "S": "derive at release"
+    "S": "derive at release",
+    "D": "parameter: −dim G until G is bound (B03 binds GL₂, giving −4)"
    }
   },
   {
@@ -872,9 +874,7 @@
    "src": "docs/DIMENSIONS.md",
    "measurements": {
     "LN-D01": 21,
-    "LN-SY01": 21,
-    "LN-C01": 0,
-    "LN-R01": 1
+    "LN-SY01": 21
    },
    "defaultDimLane": "LN-D01",
    "principles": {
@@ -883,7 +883,7 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "21 · LN-SY01 (inner automorphisms; the center Z/2 is finite)",
+     "text": "21 · LN-SY01. Inner automorphisms form SO(7), with the order-two center removed.",
      "rank": "theorem"
     },
     "D": {
@@ -891,16 +891,17 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "0, rigid · LN-C01; classified, Killing–Cartan type B₃ spin cover (LN-C03)",
-     "rank": "theorem"
+     "text": "Compact simply connected type B₃. Moduli dimension parked until a classifier is specified.",
+     "rank": "theorem, parked"
     },
     "R": {
-     "text": "1 recorded · LN-R01 (real spin representation on ℝ⁸)",
+     "text": "1 displayed example · real spin action on ℝ⁸. Registry breadth pending.",
      "rank": "derived, provisional"
     }
    },
    "principleParks": {
-    "S": "derive at release"
+    "S": "derive at release",
+    "C": "Moduli problem unspecified"
    }
   },
   {
@@ -913,7 +914,8 @@
    "src": "docs/DIMENSIONS.md",
    "measurements": {
     "LN-D01": 8,
-    "LN-SY01": 0
+    "LN-SY01": 0,
+    "LN-SY04": 21
    },
    "defaultDimLane": "LN-D01",
    "principles": {
@@ -930,17 +932,17 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "parked: torsion-free Spin(7) reduction is the test; distinguish reduction, containment and equality (pilot 7)",
-     "rank": "theorem"
+     "text": "Full holonomy is additional to parallelism. Local moduli modulo Diff₀ have dimension 1 + b⁴₋(N).",
+     "rank": "theorem, symbolic"
     },
     "R": {
-     "text": "parked: pending registry",
-     "rank": "derived"
+     "text": "The induced metric is Ricci-flat. Registry count pending.",
+     "rank": "theorem"
     }
    },
    "principleParks": {
     "S": "derive at release",
-    "C": "test-level: reduction vs containment vs equality, pilot 7",
+    "C": "A numeric moduli dimension requires b⁴₋(N).",
     "R": "pending registry"
    }
   }

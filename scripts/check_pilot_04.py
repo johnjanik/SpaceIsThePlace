@@ -87,13 +87,21 @@ def report():
         claim(n, rid, 'realization-breadth', 'LN-R01')
 
     lines = [start, '### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)', '',
-             'All four have live records; B01 and B02 registered 21 December 2026, '
-             'their claims arrive with a later batch. Numbers link by ID to the [claims](../data/claims/claims.jsonl).', '',
+             'B01 and B02 are registered families. '
+             'Numbers link by ID to the [claims](../data/claims/claims.jsonl).', '',
              '| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |',
              '|---|---|---|---|---|---|---|']
+    gutter = json.loads(read(data / 'views/scaffold.json'))['gutter']
+    check('uniform' in claim(227, 'B01', 'cw-dimension')['value'], 'B01 family scope')
+    check(claim(232, 'B02', 'dimension', 'LN-D05')['value'] == '−dim G' and
+          value(39) == -(2**2), 'B02 to B03')
     for rid in ids:
         if rid in ('B01', 'B02'):
-            fields = ['Registered · claims pending'] * 5
+            check(rid in gutter and records[rid]['dimPark'] and not records[rid].get('defaultDimLane'), rid+' park')
+            first = 225 if rid == 'B01' else 230
+            fields = [cell(n) for n in range(first, first+5)]
+            for n in range(first, first+5):
+                check(claims[f'CLM-{n:04d}']['subject']['ref'] == rid, f'{rid} {n}')
         else:
             s, c, r, b = (37, 40, 41, 42) if rid == 'B03' else (43, 47, 48, 51)
             for n, pred in [(s, 'structure'), (c, 'classification'), (r, 'realization')]:

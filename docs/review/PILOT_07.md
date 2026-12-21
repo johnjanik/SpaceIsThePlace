@@ -35,13 +35,17 @@ For full holonomy, the metric moduli space on the fixed smooth manifold modulo d
 
 ## H03
 
-**Compact Spin(7) · 22E15, 22C05 · review only.** The double covering of SO(7) gives dimension $7\cdot6/2=21$. Its seven-dimensional vector representation factors through the covering. The faithful eight-dimensional real spin representation embeds the group into SO(8) as the stabilizer of the Cayley form. These are different representations of the same group. A spin lift of a seven-dimensional frame bundle alone supplies no parallel Cayley form on an eight-manifold.
+**Compact Spin(7) · 22E15, 22C05 · 0235–0243.** The double covering of SO(7) gives dimension $7\cdot6/2=21$. Its seven-dimensional vector representation factors through the covering. The faithful eight-dimensional real spin representation embeds the group into SO(8) as the stabilizer of the Cayley form. These are different representations of the same group. A spin lift of a seven-dimensional frame bundle alone supplies no parallel Cayley form on an eight-manifold.
+
+The Lie algebra is compact simple of type B₃. Its derivations are inner. The simply connected group has center of order two, so its inner automorphism group has dimension 21. The seven-dimensional vector action has that center as kernel. The eight-dimensional spin action is faithful. As in H01, leave the moduli and breadth readings 0242 and 0243 blocked until a classifier and a world registry are specified.
 
 ## H04
 
-**Eight-manifold · 53C29 · review only.** Read the [floor-eight shorthand](../SpaceIsThePlace.tex#L670) as a manifold carrying the indicated structure. The group itself belongs at dimension 21. Use the Cayley model in [Joyce, equation (2)](https://arxiv.org/pdf/math/0406011#page=4). The admissible GL(8,ℝ) orbit has dimension $64-21=43$ in a 70-dimensional space, of codimension 27. With metric and orientation fixed the orbit has dimension $28-21=7$.
+**Eight-manifold · 53C29 · 0244–0250.** Read the [floor-eight shorthand](../SpaceIsThePlace.tex#L670) as a manifold carrying the indicated structure. The group itself belongs at dimension 21. Use the Cayley model in [Joyce, equation (2)](https://arxiv.org/pdf/math/0406011#page=4). The admissible GL(8,ℝ) orbit has dimension $64-21=43$ in a 70-dimensional space, of codimension 27. With metric and orientation fixed the orbit has dimension $28-21=7$.
 
 For an admissible form Ω, closure is equivalent to parallelism by Joyce, Proposition 2.6. Closure alone cannot test admissibility. The zero four-form is closed and has the wrong stabilizer. A constant Cayley form on the flat eight-torus is admissible and parallel with trivial holonomy.
+
+The registered H04 imposes compactness, connectedness, no boundary and full holonomy. The parallel admissible form gives a Ricci-flat metric (Joyce, Proposition 2.6). Bochner then makes every Killing field parallel. The full spin representation fixes no nonzero vector, so the isometry group has dimension zero. The flat torus fails the full-holonomy hypothesis. The local dimension below concerns torsion-free structures modulo diffeomorphisms isotopic to the identity, with scale allowed.
 
 For a connected compact boundaryless torsion-free Spin(7) manifold N, Joyce, Theorem 2.7, gives equality of holonomy with Spin(7) exactly when N is simply connected **and**
 
@@ -82,4 +86,4 @@ The torus has a global parallel frame and all translations preserve the metric. 
 
 Run **python3 scripts/check_pilot_07.py**. The script differentiates the frame action on both model forms, computes ranks by exact rational elimination, and checks the registered lanes, edge cases and coverage table. Add **--write** to regenerate the table. Linear algebra checks stabilizer dimensions. The global criteria require the cited theorems.
 
-No current chart edge represents this relation. The graph edge carries the comparison claims. Keep H03 and H04 as review locators until registration. The wheel and scaffold retain the compact full H02 scope. No application fixtures, approval or Lean status changed.
+No current chart edge represents this relation. The graph edge carries the comparison claims. Keep H03 and H04 separately registered on floors 21 and 8. The wheel and scaffold retain the compact full H02 scope. No approval or Lean status changed.

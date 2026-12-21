@@ -76,6 +76,44 @@ await page.waitForTimeout(500);
 ok((await page.evaluate(() => ATLAS_APP.parked())).length === 25, 'Hausdorff lane parks 25');
 await page.evaluate(() => ATLAS_APP.setLane('kinddef'));
 
+// Wave 1: inspect the actual selected cards and the source-floor convention.
+const wave = await page.evaluate(() => {
+  const result = {};
+  for (const id of ['M01','M02','M03','B01','B02','H03','H04','M06','M09','E05']) {
+    ATLAS_APP.select(id);
+    const inspector = document.querySelector('#insp');
+    result[id] = {
+      name: inspector.querySelector('.iname')?.textContent,
+      chips: [...inspector.querySelectorAll('.chip5 .st')].map(el => el.textContent),
+      parked: ATLAS_APP.parked().includes(id),
+      tile: Boolean(ATLAS_APP.tilePos(id)),
+    };
+  }
+  for (const floor of [0, 8, 21]) {
+    ATLAS_APP.select('floor:' + floor);
+    result[floor] = document.querySelector('#insp').textContent;
+  }
+  ATLAS_APP.select(null);
+  return result;
+});
+for (const [id, floor] of Object.entries({M01:0, M02:0, M03:0, H04:8, H03:21})) {
+  const card = wave[id];
+  ok(card.tile && !card.parked && card.chips.length === 5 && wave[floor].includes(id),
+     id + ' five-principle card on floor ' + floor, JSON.stringify(card));
+}
+ok(['theorem','parked','derived'].every(chip => wave.H03.chips.includes(chip)),
+   'H03 separates theorem, parked and derived readings', JSON.stringify(wave.H03));
+for (const id of ['B01','B02']) {
+  const card = wave[id];
+  ok(card.tile && card.parked && card.chips.length === 5 && card.chips[2] === 'parked',
+     id + ' family dimension parked', JSON.stringify(card));
+}
+for (const id of ['E05','M06','M09']) {
+  const card = wave[id];
+  ok(!card.tile && !card.chips.length && card.name?.startsWith(id + ' · ') &&
+     card.name !== id + ' · ' + id, id + ' named manifestation without a floor', JSON.stringify(card));
+}
+
 // search
 await page.fill('#search', 'cantor');
 await page.waitForTimeout(250);

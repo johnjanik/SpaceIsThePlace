@@ -132,13 +132,33 @@ def report():
             check(claim(n)['value']==str(value), claim(n)['id']+' '+example)
     lines = [start, '### [Pilot 7 · Lie groups and special holonomy](review/PILOT_07.md)', '',
              'MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). '
-             'Numbers identify [claims](../data/claims/claims.jsonl). H02 here requires compactness and full G₂ holonomy.', '',
+             'Numbers identify [claims](../data/claims/claims.jsonl). H02 and H04 require compactness and full holonomy.', '',
              '| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |',
              '|---|---|---|---|---|---|---|']
     columns = {'H01': [[136],[138],[137,157,158],[139,141],[140,142]],
-               'H02': [[143],[145,146],[144],[147],[148]]}
+               'H02': [[143],[145,146],[144],[147],[148]],
+               'H03': [[235],[236],[237,240,241],[238,242],[239,243]],
+               'H04': [[244],[245,246],[247],[248,249],[250]]}
+    for n in range(235,251):
+        rid = 'H03' if n < 244 else 'H04'
+        c = claim(n)
+        check(c['subject']['ref'] == rid, c['id'])
+        if rid == 'H04':
+            check(c['domain']['holonomy'] == 'full-Spin7' and 'full holonomy' in c['hypotheses'], c['id'])
+    for n, value in [(236,spin[2]),(237,spin[2]),(245,0),(246,spin[2]),(247,8)]:
+        c = claim(n)
+        sub = c['subject']
+        check(c['value'] == str(value) and records[sub['ref']]['measurements'][sub['lane']] == value, c['id'])
+    for n, action, value in [(240,'GL8',spin[0]),(241,'SO8',spin[1])]:
+        check(claim(n)['domain']['action'] == action and claim(n)['value'] == str(value), claim(n)['id'])
+    check(claim(249)['domain']['quotient'] == 'Diff0' and
+          claim(249)['value'] == '1+b⁴₋(N)', 'H04 moduli')
+    for n in (242, 243):
+        c = claim(n)
+        check(c['editStatus'] == 'blocked' and c['subject']['lane'] not in records['H03']['measurements'],
+              c['id']+' cannot be rendered as a measured value')
     for rid in sorted(models):
-        fields = [', '.join(map(cell, col)) for col in columns[rid]] if rid in columns else ['Registered · claims pending']*5
+        fields = [', '.join(map(cell, col)) for col in columns[rid]]
         lines.append(f'| [{rid}](review/PILOT_07.md#{rid.lower()}) | {models[rid]} | '+' | '.join(fields)+' |')
     lines += ['', '**Holonomy relation** · '+', '.join(cell(n) for n in range(149,153))+'.','',
               '| Edge example | Holonomy dimension | Isometry dimension |','|---|---|---|']

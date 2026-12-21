@@ -10,6 +10,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 44/44 live IDs through direct record targets. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
+**Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
+
 [Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
 
 <!-- chart-inventory -->
@@ -51,14 +53,14 @@ Route steps 0–8 in order · 0175, 0176, 0177, 0178, 0179, 0121, 0122, 0123, 01
 <!-- pilot-07 -->
 ### [Pilot 7 · Lie groups and special holonomy](review/PILOT_07.md)
 
-MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers identify [claims](../data/claims/claims.jsonl). H02 here requires compactness and full G₂ holonomy.
+MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers identify [claims](../data/claims/claims.jsonl). H02 and H04 require compactness and full holonomy.
 
 | ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
 |---|---|---|---|---|---|---|
 | [H01](review/PILOT_07.md#h01) | 22E15 22C05 | 0136 reviewer-ready | 0138 reviewer-ready | 0137 reviewer-ready, 0157 reviewer-ready, 0158 reviewer-ready | 0139 reviewer-ready, 0141 blocked | 0140 reviewer-ready, 0142 blocked |
 | [H02](review/PILOT_07.md#h02) | 53C29 | 0143 reviewer-ready | 0145 reviewer-ready, 0146 reviewer-ready | 0144 reviewer-ready | 0147 reviewer-ready | 0148 reviewer-ready |
-| [H03](review/PILOT_07.md#h03) | 22E15 22C05 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
-| [H04](review/PILOT_07.md#h04) | 53C29 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
+| [H03](review/PILOT_07.md#h03) | 22E15 22C05 | 0235 reviewer-ready | 0236 reviewer-ready | 0237 reviewer-ready, 0240 reviewer-ready, 0241 reviewer-ready | 0238 reviewer-ready, 0242 blocked | 0239 reviewer-ready, 0243 blocked |
+| [H04](review/PILOT_07.md#h04) | 53C29 | 0244 reviewer-ready | 0245 reviewer-ready, 0246 reviewer-ready | 0247 reviewer-ready | 0248 reviewer-ready, 0249 reviewer-ready | 0250 reviewer-ready |
 
 **Holonomy relation** · 0149 reviewer-ready, 0150 reviewer-ready, 0151 reviewer-ready, 0152 reviewer-ready.
 
@@ -131,12 +133,12 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 <!-- pilot-04 -->
 ### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)
 
-All four have live records; B01 and B02 registered 21 December 2026, their claims arrive with a later batch. Numbers link by ID to the [claims](../data/claims/claims.jsonl).
+B01 and B02 are registered families. Numbers link by ID to the [claims](../data/claims/claims.jsonl).
 
 | ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
 |---|---|---|---|---|---|---|
-| [B01](review/PILOT_04.md#b01) | 55R35 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
-| [B02](review/PILOT_04.md#b02) | 14D23 14A20 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
+| [B01](review/PILOT_04.md#b01) | 55R35 | 0225 reviewer-ready | 0226 reviewer-ready | 0227 reviewer-ready | 0228 reviewer-ready | 0229 reviewer-ready |
+| [B02](review/PILOT_04.md#b02) | 14D23 14A20 | 0230 reviewer-ready | 0231 reviewer-ready | 0232 reviewer-ready | 0233 reviewer-ready | 0234 reviewer-ready |
 | [B03](review/PILOT_04.md#b03) | 14D23 14D20 | 0037 reviewer-ready | 0038 reviewer-ready | 0039 reviewer-ready | 0040 reviewer-ready | 0041 reviewer-ready, 0042 blocked |
 | [B04](review/PILOT_04.md#b04) | 14D20 14D23 | 0043 reviewer-ready | Stable 0044 reviewer-ready, split 0045 reviewer-ready | 0046 reviewer-ready | 0047 reviewer-ready | 0048 reviewer-ready, 0051 blocked |
 

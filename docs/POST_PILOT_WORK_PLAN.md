@@ -79,6 +79,8 @@ Run this track alongside the chart packets. A source row stays with its family c
 
 ### Wave 1 assignments within R01
 
+**Update · 21 December 2026.** The ten records below now have scoped claims and direct crosswalk targets. See [Pilots 4–7 in the matrix](COVERAGE_MATRIX.md). Direct mappings now reach 44/44 IDs, and 42/44 have direct claims. DG11 and Z20 remain outside this batch. CLM-0242 and CLM-0243 park H03 moduli and breadth for R04. CLM-0059 and CLM-0099 now reference registered manifestations but still need registry evidence. The original assignment and counts below describe the starting revision.
+
 The [freeze amendment](DESIGN_FREEZE.md) adds ten registered records after DEC-0000. Direct record targets in the component ledger reach 38/44 live IDs. Assign three independent preparation batches before expanding the roster again. A registration authorizes no mathematical claim.
 
 | Lead | Live IDs | First check |

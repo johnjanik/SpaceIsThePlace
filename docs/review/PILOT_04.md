@@ -6,13 +6,13 @@
 
 ## B01
 
-**Topological classifying space · 55R35 · review only.** For a Lie group G and a CW base Y, pullback of the universal principal bundle EG → BG gives a natural bijection from unbased homotopy classes [Y,BG] to isomorphism classes of principal G-bundles on Y. Use the numerable bundle theorem outside this setting. Contractibility of EG identifies the homotopy fiber of a point over BG with the based loop space, recovering G up to homotopy. This is a statement about topology. No algebraic stack dimension is assigned.
+**Topological classifying space · 55R35 · 0225–0229.** For a Lie group G and a CW base Y, pullback of the universal principal bundle EG → BG gives a natural bijection from unbased homotopy classes [Y,BG] to isomorphism classes of principal G-bundles on Y. Use the numerable bundle theorem outside this setting. Contractibility of EG identifies the homotopy fiber of a point over BG with the based loop space, recovering G up to homotopy. This is a statement about topology. No algebraic stack dimension is assigned.
 
-For example, the circle group has a model BS¹ = ℂP∞, with cells in arbitrarily high even dimensions. Its algebraic counterpart B𝔾ₘ over ℂ has stack dimension −1. The comparison requires specifying complex points and the relevant homotopy construction. Keep separate IDs even where a comparison of homotopy types is available. See [Mitchell, *Notes on principal bundles and classifying spaces*, §7](https://sites.math.washington.edu/~mitchell/Notes/prin.pdf), and [the manuscript](../SpaceIsThePlace.tex#L372-L377).
+The trivial group admits a point as its classifying space. There is no single finite CW dimension across this family. For example, the circle group has a model BS¹ = ℂP∞, with cells in arbitrarily high even dimensions. Its nonzero cohomology in every even degree rules out any finite-dimensional CW replacement. Its algebraic counterpart B𝔾ₘ over ℂ has stack dimension −1. The comparison requires specifying complex points and the relevant homotopy construction. Keep separate IDs even where a comparison of homotopy types is available. See [Mitchell, *Notes on principal bundles and classifying spaces*, §7](https://sites.math.washington.edu/~mitchell/Notes/prin.pdf), and [the manuscript](../SpaceIsThePlace.tex#L372-L377).
 
 ## B02
 
-**Algebraic classifying stack · 14D23, 14A20 · review only.** Let G be smooth affine of finite type over a field k. On a test scheme T, BG(T) is the groupoid of fppf G-torsors and equivariant isomorphisms. The trivial torsor defines a smooth surjective atlas Spec k → BG. Pullback by a torsor gives its sheaf of trivializations, locally a copy of G over the test. Subtracting the relative atlas dimension gives
+**Algebraic classifying stack · 14D23, 14A20 · 0230–0234.** Let G be smooth affine of finite type over a field k. On a test scheme T, BG(T) is the groupoid of fppf G-torsors and equivariant isomorphisms. The trivial torsor defines a smooth surjective atlas Spec k → BG. Pullback by a torsor gives its sheaf of trivializations, locally a copy of G over the test. Subtracting the relative atlas dimension gives
 
 $$
 \dim BG=0-\dim G.
@@ -92,7 +92,7 @@ References include [The stacks Bunₙ and Hecke, Theorem 2.6](https://math.berke
 
 ## Review disposition
 
-- Preserve B01 and B02 as separate review locators. Neither is a live alias of B03. Keep the rank and genus bindings on B03 and B04.
+- Preserve B01 and B02 as separate registered families. Neither is a live alias of B03. Keep the rank and genus bindings on B03 and B04.
 - Scope the B04 symmetry value 1 to stable geometric points in both the wheel and scaffold. Selecting the split point instead gives 4. Always show the point hypothesis alongside the symmetry value.
 - Keep classifier dimension under LN-D05. The classification cells describe what is classified. The parked LN-C01 values concern a further moduli problem for these classifiers.
 - CLM-0042 and CLM-0051 remain blocked. The provisional counts 2 and 1 lack a stamped registry of reviewed manifestations. An ambient family and a construction are insufficient to justify those counts.

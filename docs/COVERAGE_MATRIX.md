@@ -6,9 +6,11 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 795 rows linked to draft records, 0 still at intake.
 
-**Canonicalization · 20 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. Proposed 34-ID baseline awaits human review. The accepted §2 amendment governs functor properties. No identity decisions have been applied.
+**Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. No subsequent identity events are logged.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 34/34 live IDs. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 38/44 live IDs through direct record targets. E05, M01–M03, M06 and M09 still lack direct targets. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+
+[Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
 
 <!-- chart-inventory -->
 **[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (11 with claims, 0 navigation, 29 unreviewed) · 9/13 overlay links with identity-specific evidence.

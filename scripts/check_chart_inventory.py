@@ -31,11 +31,15 @@ def inventory():
         raise SystemExit('Chart index differs from chart files')
     claims = {c['id']: c for c in map(json.loads, read(ROOT / 'data/claims/claims.jsonl').splitlines())}
     summary, worlds, edges, overlays, dots = [], [], [], [], []
+    columns = []
     total = Counter()
     for name in order:
         chart = json.loads(read(CHARTS / (name + '.json')))
         counts = Counter()
         for key, w in chart['worlds'].items():
+            for col in w.get('interior', {}).get('cols', []):
+                columns.append([name, key, col['id'], col['label'],
+                                'Ghost' if col.get('ghost') else 'Visible'])
             ops = [op['label'] for op in w['ops']]
             counts['ops'] += len(ops)
             worlds.append([name, key, w['name'], 'Ghost' if w.get('ghost') else 'World',
@@ -50,7 +54,8 @@ def inventory():
             evidence = ', '.join(r[4:] for r in refs) or support.get('note', '—')
             edges.append([name, e['id'], e['from'] + ' → ' + e['to'],
                           'Dashed' if e.get('dashed') else 'Solid',
-                          e['card']['status'], kind, evidence])
+                          'Both' if e.get('both') else 'Single', e['card']['dir'],
+                          'Yes' if e.get('scope') else '—', e['card']['status'], kind, evidence])
         for identity, obj in chart.get('identities', {}).items():
             for world, dot in obj['dots'].items():
                 dots.append([name, identity, world, dot['ref'] if dot else 'Empty slot'])
@@ -87,7 +92,7 @@ def inventory():
                     'Filled dots', 'Overlay links', 'Scoped links'], summary)
     lines += ['## Edge cards', '', 'Arrows follow stored endpoints. The caption may describe a correspondence '
               'or the opposite reading. Line style and card wording are reported independently of support.', '']
-    lines += table(['Chart', 'Edge', 'Endpoints', 'Style', 'Card status', 'Support', 'Refs or note'], edges)
+    lines += table(['Chart', 'Edge', 'Endpoints', 'Style', 'Ends', 'Card direction', 'Scope chip', 'Card status', 'Support', 'Refs or note'], edges)
     lines += ['## Identity paths', '', 'Scoped links match domain.identity only. Inspect all additional '
               'conditions such as prime before applying any claim. Reverse describes the drawing order.', '']
     lines += table(['Chart', 'Identity', 'Edge', 'Traversal', 'Order', 'Scoped refs'], overlays)
@@ -95,6 +100,8 @@ def inventory():
     lines += table(['Chart', 'Identity', 'World', 'Record'], dots)
     lines += ['## World cards and operations', '']
     lines += table(['Chart', 'Key', 'World', 'Presentation', 'Operations'], worlds)
+    lines += ['## Semantic zoom', '']
+    lines += table(['Chart', 'World', 'Column', 'Label', 'Presentation'], columns)
     return '\n'.join(lines), headline
 
 

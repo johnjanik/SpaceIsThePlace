@@ -127,7 +127,23 @@ def happy(d):
     ])
 
 
-case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy)
+def regen_review(d):
+    import importlib.util as ilu
+    spec = ilu.spec_from_file_location("brv", ROOT / "scripts/build_review_view.py")
+    mod = ilu.module_from_spec(spec); spec.loader.exec_module(mod)
+    out = mod.build(d)
+    (d / "views/review.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+def happy_with_view(d):
+    happy(d)
+    regen_review(d)
+    rebundle(d)
+
+case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy_with_view)
+
+case("stale derived review view", lambda d: jsonl_write(d, "claims/claims.jsonl",
+     [claim("CLM-T1", {"type": "record", "ref": "C01"})]),
+     "views/review.json is stale")
 
 def bad_stamp(d):
     recs = jread(d, "entities/records.json")
@@ -186,6 +202,19 @@ case("silent deletion (baseline id vanished)", lambda d: jsonl_write(d, "decisio
 case("unknown predecessor", lambda d: jsonl_write(d, "decisions/log.jsonl",
      [baseline(d), dec("DEC-0001", "alias", ["ZTYPO"], [], spellings=["x"])]),
      "predecessor ZTYPO unknown")
+
+case("register as the first event", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [dec("DEC-0000", "register", [], ["ZNEW"])]),
+     "register cannot be the first event")
+
+case("register of an already-known id", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d), dec("DEC-0001", "register", [], ["A02"])]),
+     "id A02 is already known to the log")
+
+case("register of a retired id", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZOLD"]), dec("DEC-0001", "merge", ["ZOLD", "A02"], ["A02"]),
+      dec("DEC-0002", "register", [], ["ZOLD"])]),
+     "retired id ZOLD cannot be re-registered")
 
 # -- claims -------------------------------------------------------------------
 case("claim accepted without reviewer", lambda d: jsonl_write(d, "claims/claims.jsonl",

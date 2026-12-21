@@ -104,6 +104,8 @@ export interface ChartEdge {
   dashed: boolean;
   both?: boolean;
   scope?: boolean;
+  /** 0.1.1: what backs the drawn edge; absence means unreviewed, never assumed supported. */
+  support?: { kind: 'claims' | 'navigation'; refs?: string[]; note?: string };
   card: { title: string; dir: string; status: string; body: string };
 }
 

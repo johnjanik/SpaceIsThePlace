@@ -84,7 +84,12 @@ export function createWorldsView(data: AtlasData): WorldsView {
       const tan = curve.getTangent(t);
       const perp = new Vector3(-tan.y, tan.x, 0).normalize();
       const side = edgeIdx % 4 < 2 ? 1 : -1;
-      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : ''), 32, '#d8a090', 0.034);
+      const supMark =
+        e.support?.kind === 'claims' ? '  \u2713' + (e.support.refs?.length ?? 0)
+        : e.support?.kind === 'navigation' ? '  \u00B7nav'
+        : '  \u25CB';
+      const lab = labelSprite(e.label + (e.scope ? '  [scope]' : '') + supMark, 32,
+        e.support ? '#d8a090' : '#9b8578', 0.034);
       lab.position.copy(mid).add(perp.multiplyScalar(0.055 * side)).add(new Vector3(0, 0, 0.012));
       group.add(lab);
       edgeIdx++;
@@ -205,10 +210,16 @@ export function createWorldsView(data: AtlasData): WorldsView {
       }
       if (u.kind === 'edge') {
         const e = edgeById(u.id!)!;
+        const ev =
+          e.support?.kind === 'claims'
+            ? '<div><b>Evidence:</b> ' + (e.support.refs?.length ?? 0) + ' claim(s) · ' + esc((e.support.refs ?? []).join(', ')) + '</div>'
+            : e.support?.kind === 'navigation'
+              ? '<div><b>Evidence:</b> navigational connection; no mathematical assertion' + (e.support.note ? ' · ' + esc(e.support.note) : '') + '</div>'
+              : '<div><b>Evidence:</b> unreviewed; no claims attached yet (\u25CB)</div>';
         return {
           html:
             '<div class="kind">comparison · ' + esc(e.card.dir) + '</div><div class="iname">' + esc(e.card.title) + '</div>' +
-            '<div><b>Status:</b> ' + esc(e.card.status) + '</div><div>' + esc(e.card.body) + '</div>',
+            '<div><b>Status:</b> ' + esc(e.card.status) + '</div>' + ev + '<div>' + esc(e.card.body) + '</div>',
         };
       }
       if (u.kind === 'oedge') {

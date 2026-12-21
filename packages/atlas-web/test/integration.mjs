@@ -153,6 +153,14 @@ await page.waitForTimeout(300);
 const hh = await page.evaluate(() => ATLAS_APP.wheel());
 ok(Math.abs(hh.legibility - 0.647) < 0.01, 'half-click legibility near 64.7%', String(hh.legibility));
 
+// review layer (0.1.1): derived review view + chart-edge support (lower bounds, monotone under review progress)
+const rt = await page.evaluate(() => ATLAS_APP.reviewTotals());
+ok(rt && rt.claims >= 250 && rt.proposed + rt.blocked + rt.accepted === rt.claims, 'derived review totals loaded', JSON.stringify(rt));
+const h03 = await page.evaluate(() => ATLAS_APP.review('H03'));
+ok(h03 && h03.accepted + h03.proposed + h03.blocked >= 5, 'H03 carries direct record claims', JSON.stringify(h03));
+const sup = await page.evaluate(() => ATLAS_APP.edgeSupport('global'));
+ok(sup && sup.total === 9 && sup.supported >= 5, 'global chart edge support surfaced', JSON.stringify(sup));
+
 ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
 
 await browser.close();

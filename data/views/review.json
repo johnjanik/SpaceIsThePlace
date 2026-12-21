@@ -1,0 +1,223 @@
+{
+ "schemaVersion": "0.1.1",
+ "generatedBy": "scripts/build_review_view.py",
+ "note": "Derived display data. The claim stream (data/claims/claims.jsonl) is authoritative for status and scope; never edit this file by hand.",
+ "totals": {
+  "claims": 250,
+  "accepted": 0,
+  "proposed": 227,
+  "blocked": 23
+ },
+ "records": {
+  "A02": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "A03": {
+   "accepted": 0,
+   "proposed": 2,
+   "blocked": 0
+  },
+  "A04": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "A05": {
+   "accepted": 0,
+   "proposed": 4,
+   "blocked": 4
+  },
+  "A07": {
+   "accepted": 0,
+   "proposed": 2,
+   "blocked": 0
+  },
+  "A08": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "A09": {
+   "accepted": 0,
+   "proposed": 2,
+   "blocked": 0
+  },
+  "A10": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "A12": {
+   "accepted": 0,
+   "proposed": 0,
+   "blocked": 1
+  },
+  "B01": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "B02": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "B03": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 1
+  },
+  "B04": {
+   "accepted": 0,
+   "proposed": 8,
+   "blocked": 1
+  },
+  "C01": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "C02": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "E01": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 1
+  },
+  "E02": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "E03": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "E04": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "E05": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "E06": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "F01": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "F02": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 1
+  },
+  "F03": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "H01": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 2
+  },
+  "H02": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "H03": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 2
+  },
+  "H04": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 0
+  },
+  "LEs": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "M01": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "M02": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 0
+  },
+  "M03": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 0
+  },
+  "M04": {
+   "accepted": 0,
+   "proposed": 6,
+   "blocked": 2
+  },
+  "M05": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "M06": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 0
+  },
+  "M07": {
+   "accepted": 0,
+   "proposed": 2,
+   "blocked": 0
+  },
+  "M08": {
+   "accepted": 0,
+   "proposed": 4,
+   "blocked": 0
+  },
+  "M09": {
+   "accepted": 0,
+   "proposed": 7,
+   "blocked": 0
+  },
+  "MA10": {
+   "accepted": 0,
+   "proposed": 0,
+   "blocked": 1
+  },
+  "R04": {
+   "accepted": 0,
+   "proposed": 5,
+   "blocked": 3
+  },
+  "fE": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  },
+  "h1E": {
+   "accepted": 0,
+   "proposed": 1,
+   "blocked": 0
+  }
+ }
+}

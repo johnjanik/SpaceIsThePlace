@@ -65,7 +65,7 @@
    "requires": "named family or compactification (mandatory), relevant points or strata, witness appropriate to the subtype",
    "licenses": "only the specified specialization or boundary statement in that family; specialization is a preorder on the stated space",
    "forbids": "a general order on model choices; automatic reversal; transport of invariants across the boundary without a cited theorem; reuse in a different compactification",
-   "citations": "EGA II, IV; Stacks Tag 01W0, Tag 01KA; Deligne-Mumford; Kollar (KSBA); Alper, Example 4.4.8"
+   "citations": "EGA II, IV; Stacks Tag 01W0, Tag 01KA (valuative criterion of universal closedness), Tag 0060 (specialization preorder); Deligne-Mumford; Kollar (KSBA); Alper, Example 4.4.8"
   },
   {
    "id": "ET06",
@@ -93,7 +93,7 @@
    "requires": "typed input and output roles, auxiliary choices, constraints, defining property; multi-participant applications store binary incidences from an application id to its participants",
    "licenses": "construct the stated output at the stated choices",
    "forbids": "uniqueness, universal property, functoriality or invertibility without their own evidence; inverting a choice from recovery of the input",
-   "citations": "SGA 4; Olsson; Stacks Tag 072J"
+   "citations": "SGA 4; Olsson; Stacks Tag 072K (the moduli stack of elliptic curves)"
   },
   {
    "id": "ET08",

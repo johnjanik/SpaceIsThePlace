@@ -69,12 +69,16 @@ def report():
                 check(any(m['type'] == 'review' and m['to'] == 'docs/DIMENSIONS.md · '+rid
                           for r in cross.values() if r['parent'] == parent for m in r['maps']), parent+' '+rid)
     check(records['E05']['kind'] == 'manifestation record', 'E05 manifestation record')
-    for rid in ['E01', 'E02', 'E03', 'E04', 'E06', 'h1E', 'fE', 'LEs']:
+    for rid in ['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'h1E', 'fE', 'LEs']:
         check(records[rid]['status'] == ('registered' if rid in models else 'intake'), rid)
         check(any(m['type'] == 'record' and m['to'] == rid for r in cross.values() for m in r['maps']), rid)
 
     def claim(n):
         return claims[f'CLM-{n:04d}']
+
+    check(claim(222)['value'] == '2' and 'one-dimensional' in claim(223)['value']
+          and 'ℂ' in claim(224)['value'], 'E05 rank, filtration and comparison')
+    check('no live record' not in claim(59).get('reason', ''), 'CLM-0059 obsolete blocker')
 
     def cell(n):
         return f"{n:04d} {claim(n)['editStatus']}"
@@ -115,7 +119,7 @@ def report():
              '|---|---|---|---|---|---|---|']
     cells = {'E01': [[54],[55,82],[56,87],[57],[58,59]], 'E02': [[60],[83],[61,62,63],[84],[76]],
              'E03': [[88],[85],[64,65],[89],[75]], 'E04': [[66],[90],[67],[68],[91,77]],
-             'E05': [[]]*5, 'E06': [[69],[71],[70],[92],[86]]}
+             'E05': [[220],[221],[222],[223],[224]], 'E06': [[69],[71],[70],[92],[86]]}
     for rid, columns in cells.items():
         for col in columns:
             for n in col:

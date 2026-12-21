@@ -8,7 +8,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. No subsequent identity events are logged.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 38/44 live IDs through direct record targets. E05, M01–M03, M06 and M09 still lack direct targets. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 44/44 live IDs through direct record targets. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
 [Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
 
@@ -71,14 +71,19 @@ MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers 
 <!-- pilot-06 -->
 ### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)
 
-MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). M01–M03, M06 and M09 are registered (21 December 2026); their separate claims arrive with later batches. A dash means no separate claim in this batch.
+MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). M03 and M04 use M01 for source placement. A dash means no separate claim in this batch.
 
 | ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |
 |---|---|---|---|---|---|---|
+| [M01](review/PILOT_06.md#m01) | 11R11 14F20 | 0189 reviewer-ready | 0190 reviewer-ready, 0191 reviewer-ready | 0192 reviewer-ready | 0193 reviewer-ready | 0194 reviewer-ready |
+| [M02](review/PILOT_06.md#m02) | 11R32 | 0195 reviewer-ready | 0196 reviewer-ready, 0197 reviewer-ready | 0198 reviewer-ready | 0199 reviewer-ready | 0200 reviewer-ready |
+| [M03](review/PILOT_06.md#m03) | 14C15 11R11 | 0201 reviewer-ready | 0202 reviewer-ready | 0203 reviewer-ready, 0204 reviewer-ready | 0205 reviewer-ready, 0206 reviewer-ready | 0207 reviewer-ready |
 | [M04](review/PILOT_06.md#m04) | 14C15 18M25 | 0093 reviewer-ready | 0096 reviewer-ready | 0094 reviewer-ready, 0095 reviewer-ready | 0097 reviewer-ready, 0098 blocked | 0099 blocked, 0100 reviewer-ready |
 | [M05](review/PILOT_06.md#m05) | 11R32 11R37 | 0101 reviewer-ready | 0102 reviewer-ready, 0103 reviewer-ready | 0105 reviewer-ready | — | 0104 reviewer-ready, 0115 reviewer-ready |
+| [M06](review/PILOT_06.md#m06) | 11M06 11R11 | 0208 reviewer-ready | 0209 reviewer-ready | 0210 reviewer-ready | 0211 reviewer-ready | 0212 reviewer-ready |
 | [M07](review/PILOT_06.md#m07) | 11R37 11F70 | 0106 reviewer-ready | — | — | 0116 reviewer-ready | 0107 reviewer-ready, 0117 reviewer-ready |
 | [M08](review/PILOT_06.md#m08) | 11M06 11R42 | 0108 reviewer-ready | — | — | 0111 reviewer-ready | 0109 reviewer-ready, 0110 reviewer-ready, 0118 reviewer-ready |
+| [M09](review/PILOT_06.md#m09) | 11S40 11S15 | 0213 reviewer-ready | 0214 reviewer-ready | 0215 reviewer-ready, 0216 reviewer-ready | 0217 reviewer-ready, 0218 reviewer-ready | 0219 reviewer-ready |
 
 **Orbit and transport** · 0112 reviewer-ready, 0113 reviewer-ready, 0114 reviewer-ready, 0119 reviewer-ready, 0120 reviewer-ready, 0121 reviewer-ready, 0122 reviewer-ready, 0123 reviewer-ready.
 
@@ -115,7 +120,7 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 | [E02](review/PILOT_05.md#e02) | 14H52 | 0060 reviewer-ready | 0083 reviewer-ready | 0061 reviewer-ready, 0062 reviewer-ready, 0063 reviewer-ready | 0084 reviewer-ready | 0076 reviewer-ready |
 | [E03](review/PILOT_05.md#e03) | 14G40 | 0088 reviewer-ready | 0085 reviewer-ready | 0064 reviewer-ready, 0065 reviewer-ready | 0089 reviewer-ready | 0075 reviewer-ready |
 | [E04](review/PILOT_05.md#e04) | 14D23 14H52 | 0066 reviewer-ready | 0090 reviewer-ready | 0067 reviewer-ready | 0068 reviewer-ready | 0091 reviewer-ready, 0077 reviewer-ready |
-| [E05](review/PILOT_05.md#e05) | 14F40 | Claims pending | Claims pending | Claims pending | Claims pending | Claims pending |
+| [E05](review/PILOT_05.md#e05) | 14F40 | 0220 reviewer-ready | 0221 reviewer-ready | 0222 reviewer-ready | 0223 reviewer-ready | 0224 reviewer-ready |
 | [E06](review/PILOT_05.md#e06) | 14F20 11G05 | 0069 reviewer-ready | 0071 reviewer-ready | 0070 reviewer-ready | 0092 reviewer-ready | 0086 reviewer-ready |
 
 **Intake** · h1E 0072 reviewer-ready, fE 0073 reviewer-ready, LEs 0074 reviewer-ready. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.

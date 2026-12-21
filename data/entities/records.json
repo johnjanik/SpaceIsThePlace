@@ -657,7 +657,8 @@
    "src": "docs/ARITHMETIC.md",
    "measurements": {
     "LN-D03": 0,
-    "LN-SY01": 0
+    "LN-SY01": 0,
+    "LN-SY02": 2
    },
    "defaultDimLane": "LN-D03",
    "principles": {
@@ -696,7 +697,8 @@
    "src": "docs/ARITHMETIC.md",
    "measurements": {
     "LN-D01": 0,
-    "LN-SY01": 0
+    "LN-SY01": 0,
+    "LN-SY02": 1
    },
    "defaultDimLane": "LN-D01",
    "principles": {
@@ -705,7 +707,7 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "abelian of order 2 (SY02); acts on M01's geometric points by the transposition",
+     "text": "Aut(C₂) is trivial · dimension 0, order 1. C₂ itself has order 2 and acts on the two embeddings.",
      "rank": "theorem"
     },
     "D": {
@@ -735,7 +737,7 @@
    "src": "docs/ARITHMETIC.md",
    "measurements": {
     "LN-D03": 0,
-    "LN-SY01": 0,
+    "LN-SY01": 2,
     "LN-C01": 0
    },
    "defaultDimLane": "LN-D03",
@@ -745,7 +747,7 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "0 · LN-SY01; M02 permutes the basis vectors (SY02: C₂)",
+     "text": "2 · LN-SY01. Independent nonzero scalars act on the two summands. The deck action has order 2.",
      "rank": "theorem"
     },
     "D": {
@@ -753,12 +755,12 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "0, decomposable · LN-C01; trivial ⊕ sign in rational C₂ representations (LN-C03)",
+     "text": "0 · coarse multiplicity classifier at (1,1) for fixed C₂ and rank 2. The unframed stack has dimension −2.",
      "rank": "theorem"
     },
     "R": {
-     "text": "parked: registry count pending (stamped release)",
-     "rank": "derived"
+     "text": "Projectors (1±c)/2 give the trivial line and M04. World count pending.",
+     "rank": "theorem"
     }
    },
    "principleParks": {
@@ -768,7 +770,7 @@
   },
   {
    "id": "M06",
-   "name": "M06",
+   "name": "Dirichlet character χ₋₄",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Primitive Dirichlet character χ₋₄ of conductor 4: 1 on 1 and −1 on 3 modulo 4; extended by zero on even integers.",
@@ -776,15 +778,15 @@
   },
   {
    "id": "M09",
-   "name": "M09",
+   "name": "Local Artin factor of M05",
    "kind": "manifestation record",
    "status": "registered",
-   "text": "Local Artin factor for M05: inverse determinant of 1 − p^{−s}·Frobenius on inertia invariants; invariant rank 1 at odd p, 0 at 2; the Euler product gives M08 for Re s > 1.",
+   "text": "Local Artin factor for M05: inverse determinant of 1 − p^{−s}·arithmetic Frobenius on inertia invariants; invariant rank 1 at odd p, 0 at 2; the Euler product gives M08 for Re s > 1.",
    "src": "docs/ARITHMETIC.md"
   },
   {
    "id": "E05",
-   "name": "E05",
+   "name": "H¹ de Rham of E01",
    "kind": "manifestation record",
    "status": "registered",
    "text": "First algebraic de Rham cohomology of E01: ℚ-dimension 2, filtered by regular differentials of dimension 1; compares over ℂ with singular cohomology.",

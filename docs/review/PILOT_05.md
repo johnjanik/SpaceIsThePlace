@@ -2,7 +2,7 @@
 
 20 December 2026 · [Coverage](../COVERAGE_MATRIX.md) · [E01–E06](../DIMENSIONS.md#5-one-elliptic-curve-across-bases) · [Claims 0054–0092](../../data/claims/claims.jsonl)
 
-Fix a pointed elliptic curve E over ℚ. The origin, base, choice of integral model, coefficient field and Frobenius convention all matter. Select the same E throughout a comparison. Only the relevant hypotheses travel with it. The three global intake records stay at intake and E05 remains a review locator.
+Fix a pointed elliptic curve E over ℚ. The origin, base, choice of integral model, coefficient field and Frobenius convention all matter. Select the same E throughout a comparison. Only the relevant hypotheses travel with it. The three global intake records stay at intake and E05 is a registered manifestation.
 
 ## E01
 
@@ -38,14 +38,14 @@ The coarse j-line also has dimension 1. It forgets inertia and rational forms. L
 
 ## E05
 
-**14F40 · review only.** Algebraic de Rham cohomology in degree one has a line of regular differentials and a one-dimensional quotient $H^1(E,\mathcal O_E)$ by Hodge–de Rham degeneration and genus one. Integration gives the comparison
+**14F40 · CLM-0220–0224.** Algebraic de Rham cohomology in degree one has a line of regular differentials and a one-dimensional quotient $H^1(E,\mathcal O_E)$ by Hodge–de Rham degeneration and genus one. Integration gives the comparison
 
 $$
 H^1_{\mathrm{dR}}(E/\mathbb Q)\otimes_{\mathbb Q}\mathbb C
 \simeq H^1_{\mathrm{sing}}(E(\mathbb C),\mathbb Q)\otimes_{\mathbb Q}\mathbb C.
 $$
 
-The extension to ℂ matters. Neither a choice of periods nor a preferred rational basis follows from rank. CLM-0058 concerns the comparison on E01. No claim points to a nonexistent E05 application record. See [AC03](../CLASSIFIERS_11_BASE.md#ac03) and Grothendieck, *On the de Rham cohomology of algebraic varieties* (1966).
+The extension to ℂ matters. Neither a choice of periods nor a preferred rational basis follows from rank. CLM-0058 concerns the comparison on E01. Pullback preserves regular differentials and acts contravariantly. CLM-0222 measures a vector space, not a geometric floor. See [AC03](../CLASSIFIERS_11_BASE.md#ac03) and Grothendieck, *On the de Rham cohomology of algebraic varieties* (1966).
 
 ## E06
 
@@ -92,4 +92,4 @@ The complex torus and j cannot separate these rational forms. A single trace at 
 | Connes | Continuous complex functions recover the compact Hausdorff space underlying E02. | Recovering a distinguished point, arithmetic descent or a metric requires additional data. |
 | Scholze | Use étale pushforward to the base and take degree one at a geometric point. | A p-adic comparison needs separate hypotheses, coefficients and period data. |
 
-Keep LN-R01 = 3 blocked until the world registry and E05 linkage are reviewed. No graph-derived forgetful depth is certified. The app data, chart support flags, rendered presentation and human acceptance are unchanged. Run **python3 scripts/check_pilot_05.py** to check the typed values, example counts, comparison paths and matrix. Add **--write** to refresh the marked block.
+Keep LN-R01 = 3 blocked until a reviewed registry verifies distinct worlds for E02, E05 and E06. No graph-derived forgetful depth is certified. The app data, chart support flags, rendered presentation and human acceptance are unchanged. Run **python3 scripts/check_pilot_05.py** to check the typed values, example counts, comparison paths and matrix. Add **--write** to refresh the marked block.

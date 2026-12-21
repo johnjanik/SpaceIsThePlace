@@ -11,7 +11,19 @@
 | Automorphic | M07 | Quadratic idèle class character with specified local normalization |
 | Analytic | M08 | Dirichlet beta function with its local factors |
 
-The fifth dot A10 is an additional prime-dependent comparison. M06 is a Dirichlet description and M09 supplies local factors. They are not extra global worlds. M01–M03, M06 and M09 remain review locators. Keep all names and MSC assignments in [Arithmetic](../ARITHMETIC.md). The comparisons below apply to the m04 instance of the [global chart](../../data/charts/global.json), with no general Langlands assertion.
+The fifth dot A10 is an additional prime-dependent comparison. M06 is a Dirichlet description and M09 supplies local factors. They are not extra global worlds. M01–M03 are source cards. M06 and M09 are registered manifestations. Keep all names and MSC assignments in [Arithmetic](../ARITHMETIC.md). The comparisons below apply to the m04 instance of the [global chart](../../data/charts/global.json), with no general Langlands assertion.
+
+## M01
+
+**0189–0194.** A map out of ℚ[t]/(t²+1) selects a root. The irreducible separable quadratic gives a field of degree two, with square class −1. Its deck group has two elements and dimension zero. See the source computation below.
+
+## M02
+
+**0195–0200.** The unique nonidentity element has order two, generates the group and exchanges the two embeddings. Every group automorphism fixes this generator. Thus M02 has order two while Aut(M02) has order one.
+
+## M03
+
+**0201–0207.** Use the rational projector calculation below. In an eigenbasis, commuting with diag(1,−1) forces both off-diagonal entries to vanish. Invertible intertwiners form 𝔾ₘ × 𝔾ₘ, of dimension 2. The deck involution is only a finite subgroup. The coarse rank-two multiplicity pairs (2,0), (1,1), (0,2) are isolated. The unframed component at (1,1) is the classifying stack of that torus, of dimension −2 by [B02](PILOT_04.md#b02). Floor zero records M01's Krull dimension. Neither rank nor classifier dimension determines this placement.
 
 ## M04
 
@@ -40,6 +52,10 @@ The space of framed one-dimensional characters is cut out by $t^2=1$. Its sign p
 **Galois character · 0101–0105.** Restrict the absolute Galois group to ℚ(i) and take its sign. Its kernel fixes exactly ℚ(i). For odd p, arithmetic Frobenius on the residue field acts by $i\mapsto i^p$. The eigenvalue on the sign line equals +1 for p ≡ 1 and −1 for p ≡ 3 modulo 4. This agrees with M06, the primitive character modulo 4. It cannot factor through modulus 2 because it distinguishes 1 from 3.
 
 At 2 the identity $2=-i(1+i)^2$ in ℤ[i] gives total ramification. Inertia surjects onto C₂. The sign has no inertia invariants. The value χ₋₄(2) = 0 extends a Dirichlet character by zero and cannot be an invertible return matrix. The sign squared is trivial, so taking invariants after tensoring gives rank 1, whereas tensoring the two invariant spaces gives rank 0. Keep inertia until the local factor is formed.
+
+## M06
+
+**0208–0212.** The two units modulo 4 form C₂. Sending 3 to −1 defines its nontrivial character. It cannot descend modulo 2 since 1 and 3 then agree, so the conductor is 4. Extend by zero on even inputs. Compare M05 at odd primes and the idèle normalization below.
 
 ## M07
 
@@ -72,6 +88,10 @@ L(s,M04)=L(s,M05)=L(s,M07)=\beta(s)
 $$
 
 These are finite-place products. For completion, odd parity uses $\Gamma_{\mathbb R}(s+1)$ with $\Gamma_{\mathbb R}(s)=\pi^{-s/2}\Gamma(s/2)$ and conductor factor $4^{s/2}$. Keep these separate from every prime orbit.
+
+## M09
+
+**0213–0219.** Apply the M08 determinant calculation prime by prime. On the unramified line the determinant is 1−χ₋₄(p)T. At 2, inertia contains conjugation acting by −1. The invariant subspace is zero and the empty determinant equals 1. There is no zero Frobenius eigenvalue. Absolute convergence for Re s > 1 permits multiplying the geometric series to recover M08.
 
 ## A08
 

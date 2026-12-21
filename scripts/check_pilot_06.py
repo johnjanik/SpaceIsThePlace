@@ -116,6 +116,25 @@ def report():
     check('M01' in claim(95)['hypotheses'] and claim(95)['predicate'] == 'source-placement', 'M04 floor owner')
     check(claim(105)['value'] == '0' and claim(110)['value'] == '1' and 'inertia' in claim(110)['hypotheses'], 'M09 at 2')
     check('Odd prime' in claim(114)['hypotheses'] and 'arithmetic' in claim(114)['hypotheses'], 'A10 scope')
+    for rid in ('M01','M02','M03','M06','M09'):
+        check(any(m['type'] == 'record' and m['to'] == rid for row in cross.values()
+                  for m in row['maps']), rid+' direct mapping')
+    for rid, dim, sy in [('M01',192,190), ('M02',198,196), ('M03',203,202)]:
+        card = records[rid]
+        for n in (dim, sy):
+            lane = claim(n)['subject']['lane']
+            check(card['measurements'][lane] == int(claim(n)['value']), claim(n)['id'])
+        check(card['defaultDimLane'] == claim(dim)['subject']['lane'], rid+' floor')
+    check(claim(203)['predicate'] == 'source-placement' and claim(203)['dependsOn'] == ['CLM-0192'],
+          'M03 source')
+    check(claim(202)['value'] == '2' and claim(204)['value'] == '2' and
+          claim(206)['domain']['classifier'] == 'coarse-multiplicities', 'M03 symmetry, rank and classifier')
+    check(chi(1) != chi(3) and claim(210)['value'] == '4', 'M06 conductor')
+    for rank, factor, pilot, scope, value in [(215,217,109,{'primeClass':'odd'},'1'),
+                                             (216,218,110,{'prime':2},'0')]:
+        check(claim(rank)['domain'] == claim(factor)['domain'] == scope and
+              claim(rank)['value'] == value and claim(factor)['value'] == claim(pilot)['value'],
+              claim(factor)['id']+' M09 scope')
     chart = json.loads(read(data / 'charts/global.json'))
     instance = chart['identities']['m04']
     for world, ref in zip(['mot','gal','auto','lfun','dyn'], group+['A10']):
@@ -162,12 +181,21 @@ def report():
             check(c['subject'] == claim(119)['subject'] and c['value'] == str(bool(val)).lower(), c['id'])
     lines = [start, '### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)', '',
              'MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). '
-             'M01–M03, M06 and M09 are registered (21 December 2026); their separate claims arrive with later batches. A dash means no separate claim in this batch.', '',
+             'M03 and M04 use M01 for source placement. A dash means no separate claim in this batch.', '',
              '| ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |',
              '|---|---|---|---|---|---|---|']
     columns = {'M04': [[93],[96],[94,95],[97,98],[99,100]], 'M05': [[101],[102,103],[105],[],[104,115]],
                'M07': [[106],[],[],[116],[107,117]], 'M08': [[108],[],[],[111],[109,110,118]]}
-    for rid, row in columns.items():
+    columns.update({'M01': [[189],[190,191],[192],[193],[194]],
+                    'M02': [[195],[196,197],[198],[199],[200]],
+                    'M03': [[201],[202],[203,204],[205,206],[207]],
+                    'M06': [[208],[209],[210],[211],[212]],
+                    'M09': [[213],[214],[215,216],[217,218],[219]]})
+    for rid, row in sorted(columns.items()):
+        for ns in row:
+            for n in ns:
+                if claim(n)["subject"]["type"] == "record":
+                    check(claim(n)['subject']['ref'] == rid, claim(n)['id'])
         fields = [', '.join(map(cell, ns)) or '—' for ns in row]
         lines.append(f'| [{rid}](review/PILOT_06.md#{rid.lower()}) | {models[rid]} | '+' | '.join(fields)+' |')
     lines += ['', '**Orbit and transport** · '+', '.join(cell(n) for n in [112,113,114,119,120,121,122,123])+'.','',

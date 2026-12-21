@@ -1,8 +1,8 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "abelian",
  "name": "Abelian / class field (GL₁)",
- "note": "The fully proven incarnation: Artin reciprocity makes the central bridge an isomorphism, Tate’s thesis the analytic backbone, and the register’s A-series lives here.",
+ "note": "Finite-order class field theory over ℚ. The M04 path uses arithmetic Frobenius at odd primes. Other comparisons carry their own hypotheses.",
  "worlds": {
   "hecke": {
    "x": 250,
@@ -16,7 +16,7 @@
    "card": {
     "kind": "world",
     "title": "Hecke characters",
-    "body": "Continuous characters of the idèle class group A04. The GL₁ automorphic world.",
+    "body": "Continuous finite-order complex characters of the idèle class group A04. M07 is the quadratic example.",
     "extra": "Register: M07 and the A-series."
    },
    "ops": []
@@ -33,7 +33,7 @@
    "card": {
     "kind": "world",
     "title": "Abelian Galois characters",
-    "body": "Characters of Gal(ℚ̄/ℚ)ᵃᵇ. Register: M05.",
+    "body": "Continuous finite-order characters of the abelianized absolute Galois group of ℚ. M05 takes rational values ±1.",
     "extra": ""
    },
    "ops": []
@@ -50,7 +50,7 @@
    "card": {
     "kind": "world",
     "title": "Rank-one motives",
-    "body": "Artin and Tate twists of rank one; Dirichlet motives. Register: M03, M04.",
+    "body": "M04 is the rank-one sign summand of the rank-two permutation motive M03.",
     "extra": ""
    },
    "ops": []
@@ -67,7 +67,7 @@
    "card": {
     "kind": "invariant receptacle",
     "title": "Dirichlet and Hecke L-functions",
-    "body": "Entire continuations and functional equations are theorems here (Hecke; Tate’s thesis). Register: M06, M08, M09.",
+    "body": "M08 is the Dirichlet beta function with coefficients M06 and local factors M09. Entireness here uses a nontrivial primitive character.",
     "extra": ""
    },
    "ops": []
@@ -84,7 +84,7 @@
    "card": {
     "kind": "world",
     "title": "Adelic dynamics",
-    "body": "The scaling flows on the adèle class space A05 and the Riemann sector A07; periodic orbits of length log p. This is the home chart of the route view.",
+    "body": "The marked orbit has period log p in A07 after taking finite units. M05 supplies the extra return action on A10 at odd primes.",
     "extra": ""
    },
    "ops": []
@@ -113,8 +113,16 @@
    "card": {
     "title": "Artin reciprocity",
     "dir": "Hecke characters ↔ Abelian Galois characters",
-    "status": "Established: the central theorem of class field theory.",
-    "body": "The reciprocity map identifies the two sides (Artin; idèlic form Chevalley). The only incarnation chart whose central bridge is solid in both directions without scope."
+    "status": "Established for finite-order characters.",
+    "body": "For continuous finite-order complex characters over ℚ, pullback by arithmetic reciprocity sends M05 to M07. Descent reverses this character correspondence."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0252",
+     "CLM-0253",
+     "CLM-0254"
+    ]
    }
   },
   {
@@ -138,8 +146,14 @@
    "card": {
     "title": "ℓ-adic realization",
     "dir": "Rank-one motives → Galois characters",
-    "status": "Established.",
-    "body": "M04 ↦ M05 is the register witness."
+    "status": "Established for the sign summand.",
+    "body": "Extend the rational Artin sign M04 to ℚℓ to obtain M05. Its values ±1 are rational."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0251"
+    ]
    }
   },
   {
@@ -163,8 +177,16 @@
    "card": {
     "title": "Tate’s thesis",
     "dir": "Hecke characters → L-functions",
-    "status": "Established.",
-    "body": "Continuation and functional equation by harmonic analysis on the adèles (Tate 1950)."
+    "status": "Established for the quadratic sign example.",
+    "body": "The finite Euler product of M07 equals M08 for Re s > 1. Its completion is entire and satisfies Λ(s)=Λ(1−s)."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0255",
+     "CLM-0256",
+     "CLM-0257"
+    ]
    }
   },
   {
@@ -214,8 +236,15 @@
    "card": {
     "title": "flow gluing",
     "dir": "Galois characters → Adelic dynamics",
-    "status": "Established construction within scope.",
-    "body": "Register DY16, A10: glue by the character value at Frobenius over circles of length log p."
+    "status": "Established with the stated ramification boundary.",
+    "body": "At odd primes glue the M05 line over the marked A07 circle by arithmetic Frobenius. At 2 its inertia invariants vanish."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0258",
+     "CLM-0259"
+    ]
    }
   },
   {
@@ -297,7 +326,7 @@
      "b": "dyn",
      "dashed": false,
      "label": "flow gluing",
-     "text": "M05 ↦ A10."
+     "text": "M05 ↦ A10 at odd primes, with the arithmetic generator."
     }
    ]
   }

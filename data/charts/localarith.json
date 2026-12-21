@@ -1,8 +1,8 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "localarith",
  "name": "Local arithmetic (p-adic)",
- "note": "Local Langlands is a theorem for GL(n); Fargues–Scholze geometrize the whole correspondence on the Fargues–Fontaine curve. Register links: Z19, Z20.",
+ "note": "The classical GLₙ correspondence uses geometric reciprocity here. Semisimple parameters and Fargues–Fontaine geometry require separate comparisons.",
  "worlds": {
   "smooth": {
    "x": 250,
@@ -16,7 +16,7 @@
    "card": {
     "kind": "world",
     "title": "Smooth representations",
-    "body": "Smooth admissible representations of p-adic groups: the local automorphic world.",
+    "body": "Smooth representations of p-adic groups. The classical GLₙ comparison uses irreducible smooth complex representations.",
     "extra": ""
    },
    "ops": []
@@ -33,7 +33,7 @@
    "card": {
     "kind": "world",
     "title": "Weil–Deligne representations",
-    "body": "Representations of the Weil group with monodromy operator: the local Galois side.",
+    "body": "Classical GLₙ parameters retain a Weil action with semisimple Frobenius and a nilpotent monodromy operator N.",
     "extra": ""
    },
    "ops": []
@@ -67,7 +67,7 @@
    "card": {
     "kind": "invariant receptacle",
     "title": "Local factors",
-    "body": "Local L- and ε-factors. Register: M09 is the GL₁ example, including the inertia subtlety at the ramified prime.",
+    "body": "Local L and ε functions. Fix ψ and its self-dual measure for ε. M09 illustrates the rank-one L-factor with its inertia condition.",
     "extra": ""
    },
    "ops": []
@@ -97,8 +97,15 @@
    "card": {
     "title": "local Langlands for GL(n)",
     "dir": "Smooth representations ↔ Weil–Deligne",
-    "status": "Theorem (scope: GL(n)).",
-    "body": "Harris–Taylor 2001; Henniart. Characterized by local factors of pairs."
+    "status": "Theorem for GLₙ over finite extensions of ℚₚ.",
+    "body": "For GLₙ(F) the correspondence matches irreducible smooth complex representations with Frobenius-semisimple Weil–Deligne parameters on isomorphism classes. Retain N. A character twist via determinant matches a Weil character twist."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0267",
+     "CLM-0268"
+    ]
    }
   },
   {
@@ -174,8 +181,16 @@
    "card": {
     "title": "local ε-factors",
     "dir": "Weil–Deligne → Local factors",
-    "status": "Established.",
-    "body": "Deligne–Langlands local constants."
+    "status": "Established for Weil–Deligne parameters.",
+    "body": "Compute L on inertia invariants in ker N using geometric Frobenius. Deligne ε uses the additive character and self-dual measure. Dropping N can change L."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0269",
+     "CLM-0270",
+     "CLM-0271"
+    ]
    }
   },
   {
@@ -199,8 +214,17 @@
    "card": {
     "title": "local factors of representations",
     "dir": "Smooth representations → Local factors",
-    "status": "Established for GL(n).",
-    "body": "Jacquet–Piatetski-Shapiro–Shalika theory of local factors."
+    "status": "Theorem for GLₙ × GLₘ over p-adic fields.",
+    "body": "Rankin–Selberg L and ε of pairs match the factors of tensor-product parameters. Use the trivial GL₁ partner for standard factors. Changing the additive character can change ε."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0272",
+     "CLM-0273",
+     "CLM-0274",
+     "CLM-0275"
+    ]
    }
   }
  ],

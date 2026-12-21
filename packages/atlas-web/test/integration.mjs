@@ -139,17 +139,20 @@ ok(title.includes('Z20'), 'route step 9 is the Z20 comparison', title);
 const chips = await page.evaluate(() => document.querySelectorAll('#insp .chip5').length);
 ok(chips === 5, 'traversal diff carries five principle chips', String(chips));
 
-// wheel
+// setTheta invalidates the wheel. Read the HUD after the render loop
+// has had a frame to recompute parked entries, even on a software GPU.
+const afterWheelFrame = () => page.evaluate(() => new Promise(resolve =>
+  requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
 await page.evaluate(() => { ATLAS_APP.setView('wheel'); ATLAS_APP.setTheta(0); });
-await page.waitForTimeout(400);
+await afterWheelFrame();
 const h0 = await page.evaluate(() => ATLAS_APP.wheel());
 ok(h0.parked.length === 7 && Math.abs(h0.legibility - 1) < 1e-9, 'wheel detent 0: parked 7, legibility 100');
 await page.evaluate(() => ATLAS_APP.setTheta(3));
-await page.waitForTimeout(300);
+await afterWheelFrame();
 const h3 = await page.evaluate(() => ATLAS_APP.wheel());
 ok(h3.parked.length === 4, 'wheel detent 3: parked 4');
 await page.evaluate(() => ATLAS_APP.setTheta(0.5));
-await page.waitForTimeout(300);
+await afterWheelFrame();
 const hh = await page.evaluate(() => ATLAS_APP.wheel());
 ok(Math.abs(hh.legibility - 0.647) < 0.01, 'half-click legibility near 64.7%', String(hh.legibility));
 
@@ -160,6 +163,17 @@ const h03 = await page.evaluate(() => ATLAS_APP.review('H03'));
 ok(h03 && h03.accepted + h03.proposed + h03.blocked >= 5, 'H03 carries direct record claims', JSON.stringify(h03));
 const sup = await page.evaluate(() => ATLAS_APP.edgeSupport('global'));
 ok(sup && sup.total === 9 && sup.supported >= 5, 'global chart edge support surfaced', JSON.stringify(sup));
+
+await page.evaluate(() => ATLAS_APP.setView('worlds'));
+for (const [name, total, minimum] of [['abelian',6,4], ['funcfield',5,3], ['localarith',5,3]]) {
+  await page.evaluate(key => ATLAS_APP.setChart(key), name);
+  await page.waitForFunction(key => ATLAS_APP.worlds()?.chart === key, name);
+  const result = await page.evaluate(key => ATLAS_APP.edgeSupport(key), name);
+  ok(result?.total === total && result.supported >= minimum &&
+     result.supported + result.navigation + result.unreviewed === total,
+     name + ' evidence in worlds panel', JSON.stringify(result));
+}
+await page.evaluate(() => ATLAS_APP.setChart('global'));
 
 ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
 

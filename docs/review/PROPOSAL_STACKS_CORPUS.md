@@ -53,6 +53,10 @@ One JSONL item per tag: `tag` (permanent ID), `kind` (record-candidate · claim-
 
 Checking our own citations against `tags/tags` found two defects in the adopted ET registry's reference guide, now corrected inline and in `edgetypes.json`: Tag 072J (cited as "elliptic curves over a base") is actually the introduction's preliminary section; the intended tag is **072K**, the moduli stack of elliptic curves. And 01KA's description is properly "valuative criterion of universal closedness", with **Tag 0060** added for the specialization preorder that ET05 relies on. A corpus sidecar makes this audit continuous: every Stacks citation in the atlas becomes a checkable reference against `tags/tags`, and a validator can fail on any citation whose tag does not exist or whose label drifted from the stated description.
 
+## Decision (21 December 2026)
+
+The owner adopted the **depth-capped pilot**: seeds are every cited tag, closure at direct dependencies, with full closure available later if it earns its keep. Implemented the same day: `scripts/build_stacks_corpus.py` (deterministic, pinned to upstream `c3044306` of 2026-12-16), `data/corpus/stacks/` (21 seeds, 30 items, zero unextracted after handling titled environments), the citation audit and corpus consistency checks in `check_data.py`, and three validator self-test cases. The sections below describe the fuller path beyond the pilot.
+
 ## Adoption path
 
 1. Owner direction on scope: full-corpus sidecar, or the dependency closures of tags the atlas already cites (around a few hundred items) as the pilot.

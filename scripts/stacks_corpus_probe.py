@@ -66,7 +66,7 @@ def main():
             print(f"\n{tag}: chapter file {ch}.tex missing"); continue
         src = tex.read_text(encoding="utf-8")
         local = label[len(ch) + 1:]
-        m = re.search(r"\\begin\{(%s)\}\s*\\label\{%s\}(.*?)\\end\{\1\}" % (env, re.escape(local)),
+        m = re.search(r"\\begin\{(%s)\}(?:\[[^\]]*\])?\s*\\label\{%s\}(.*?)\\end\{\1\}" % (env, re.escape(local)),
                       src, re.S) if env != "section" else None
         if env == "section":
             m2 = re.search(r"\\section\{([^}]*)\}\s*\\label\{%s\}" % re.escape(local), src)

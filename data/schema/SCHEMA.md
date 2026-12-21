@@ -19,6 +19,13 @@
       decisions/log.jsonl       identity decision log (0.1.1): one event per line, replayable
       review/crosswalk.jsonl    mention-to-record crosswalk (0.1.1): one component per line
       claims/claims.jsonl       reviewable assertions (0.1.1): one claim per line
+      corpus/stacks/            generated Stacks corpus sidecar (pilot, 21 Dec 2026): corpus.jsonl
+                                (meta line with pinned upstream SHA, then depth-1 items), tags.txt
+                                (upstream tag index), NOTICE.md and COPYING-stacks (GFDL); never
+                                authored, never bundled; regenerate with scripts/build_stacks_corpus.py.
+                                The validator audits every Stacks tag cited under data/ against tags.txt
+                                and checks the corpus's internal consistency. Corpus membership asserts
+                                nothing: promotion goes through crosswalk, register and claims.
 
 File-format rule: app-facing content is `.json` (eagerly bundled by `scripts/build_bundle.py` and the web app's `data/**/*.json` glob); review artifacts are `.jsonl` (JSON Lines: every non-empty line one object, no comments), which both pipelines ignore by construction. Never add a `.json` file under `data/` that the running app should not load.
 

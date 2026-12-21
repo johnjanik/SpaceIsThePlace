@@ -223,9 +223,9 @@ for rid in sorted(known - set(retired)):
     if rid not in records:
         fail(f"decision log: id {rid} is live per the log but missing from records.json (silent deletion)")
 
-def resolve(rid, ctx):
+def resolve(rid, ctx, context=None, trail=()):
     """Follow the redirect map from rid to live record id(s); report breaks."""
-    seen = set()
+    seen = set(trail)
     cur = rid
     while True:
         if cur in seen:
@@ -241,12 +241,15 @@ def resolve(rid, ctx):
         if step[0] == "id":
             cur = step[1]
         else:
+            # Audit every branch without context. A component key may
+            # disambiguate a split, but cannot mask a cycle on a sibling.
+            chosen = (step[2] or {}).get(context)
             out = []
-            for s in step[1]:
-                got = resolve(s, ctx)
+            for s in ([chosen] if chosen else step[1]):
+                got = resolve(s, ctx, context, seen)
                 if got:
                     out.extend(got)
-            return out
+            return list(dict.fromkeys(out))
 
 for rid in list(redirect):
     resolve(rid, f"decision {retired.get(rid, '?')}")
@@ -273,7 +276,9 @@ for c in crosswalk:
             fail(f"{ctx}: map missing target")
         elif m["type"] == "record" and m["to"] not in records:
             if m["to"] in redirect:
-                resolve(m["to"], ctx)
+                options = resolve(m["to"], ctx, key)
+                if options and len(options) > 1 and c.get("resolution") == "resolved":
+                    fail(f"{ctx}: ambiguous split {m['to']} -> {options}")
             else:
                 fail(f"{ctx}: target {m['to']} unresolved")
     res = c.get("resolution")

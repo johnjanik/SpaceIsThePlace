@@ -78,6 +78,8 @@ One identity decision event per line, append-only, in order. Fields: `event` (un
 | open | ≥1 | 0 | records an undecided identity question; changes nothing |
 | revert | 0 | 0 | undoes the retirements and redirects of the event named in `reverts` |
 
+For a crosswalk reference through a split, the context key is the full component key (parent#slug). Multiple surviving choices require an unresolved disposition unless the mapping selects a unique target. The validator checks every redirect branch for cycles independently of contextual selection.
+
 Replay invariants, enforced by the validator over accepted events: predecessors must be known (in the baseline or introduced as earlier successors); a retired ID is never reused as a successor and never appears as a later predecessor (except through revert); a retired ID must not remain in `records.json`; an ID the log knows that is neither retired nor present in `records.json` is a silent deletion and fails; every redirect chain terminates at a live record (or, for an unmapped split, at a set of live records); successors of accepted events exist in `records.json` unless retired by a later event. Proposed and rejected events change nothing and are kept for history. IDs the log has never seen (new intake) are outside its jurisdiction.
 
 ### review/crosswalk.jsonl

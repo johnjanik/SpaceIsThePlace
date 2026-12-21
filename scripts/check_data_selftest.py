@@ -187,6 +187,24 @@ case("split with a single successor", lambda d: jsonl_write(d, "decisions/log.js
      [baseline(d), dec("DEC-0001", "split", ["C01"], ["C01X"], status="proposed")]),
      "split needs 1 predecessor and at least 2 successors")
 
+def split_copy(d, mapping=None, resolution="resolved"):
+    jsonl_write(d, "decisions/log.jsonl", [
+        baseline(d, extra=["ZOLD"]),
+        dec("DEC-0001", "split", ["ZOLD"], ["A02", "A03"], mapping=mapping)])
+    jsonl_write(d, "review/crosswalk.jsonl", [
+        xw("X10-001#old", [{"type": "record", "to": "ZOLD", "rel": "defines"}],
+           resolution=resolution, reason="Specify ring or units")])
+
+
+case("split needs context", split_copy, "ambiguous split ZOLD")
+case("split remains explicitly ambiguous", lambda d: split_copy(d, resolution="ambiguous"))
+case("context selects successor", lambda d: split_copy(d, {"X10-001#old": "A02"}))
+case("split cycle", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZOLD"]), dec("DEC-0001", "split", ["ZOLD"], ["A02", "ZOLD"])]),
+     "redirect cycle at ZOLD")
+case("redirect loop", lambda d: jsonl_write(d, "decisions/log.jsonl",
+     [baseline(d, extra=["ZOLD"]), dec("DEC-0001", "retire", ["ZOLD"], ["ZOLD"])]),
+     "redirect cycle at ZOLD")
 case("accepted decision without reviewer", lambda d: jsonl_write(d, "decisions/log.jsonl",
      [baseline(d), {**dec("DEC-0001", "alias", ["A02"], [], spellings=["x"]), "reviewer": None}]),
      "accepted without reviewer")

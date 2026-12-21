@@ -10,7 +10,37 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 34/34 live IDs. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 8 mapping** · A01–A12 and all six Q11 requirements traced. A01, A06 and A11 remain review-only. Quotient and evidence checks pending.
+<!-- pilot-08 -->
+### [Pilot 8 · The adelic crown](review/PILOT_08.md)
+
+MSC2020 follows [Arithmetic](ARITHMETIC.md#8-which-quotient-carries-the-period). Numbers identify [claims](../data/claims/claims.jsonl). Human review pending.
+
+| Record | MSC2020 | Reviewer-ready | Blocked |
+|---|---|---|---|
+| A01 | 11R56 | Review only | — |
+| A02 | 11R56 | 0159 | — |
+| A03 | 11R56 | 0160, 0161 | — |
+| A04 | 11R56 11R37 | 0162 | — |
+| A05 | 11R56 58B34 | 0163, 0164, 0165, 0170 | 0166, 0167, 0168, 0188 |
+| A06 | 11R56 22C05 | Review only | — |
+| A07 | 11R56 11M55 | 0169, 0171 | — |
+| A08 | 37C27 11R56 | 0112 | — |
+| A09 | 37C27 11M55 | 0113, 0172 | — |
+| A10 | 11R37 11R32 | 0114 | — |
+| A11 | 22E55 11R56 | Review only | — |
+| A12 | 14G25 14C15 | — | 0174 |
+
+Route steps 0–8 in order · 0175, 0176, 0177, 0178, 0179, 0121, 0122, 0123, 0180. MA10 common refinement 0173 remains blocked.
+
+| Chart | Edge | Support | Scope |
+|---|---|---|---|
+| absolute | gl1flow | 0181, 0182 | Established action |
+| absolute | toGestalt | 0183 | Conjectural · blocked |
+| absolute | gestaltSh | 0184 | Conjectural · blocked |
+| absolute | f1Sh | 0185 | Conjectural · blocked |
+| absolute | periods | 0186 | Established gap |
+| global | gestalt | 0187 | Conjectural · blocked |
+<!-- /pilot-08 -->
 
 <!-- pilot-07 -->
 ### [Pilot 7 · Lie groups and special holonomy](review/PILOT_07.md)

@@ -428,6 +428,12 @@
     "dir": "Motivic ⇢ Dynamical",
     "status": "Conjectural; research requirements recorded.",
     "body": "The proposed common origin of the motivic and dynamical shadows (register MA10), six requirement slots Q11-001 to Q11-006."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0187"
+    ]
    }
   }
  ],

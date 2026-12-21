@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "records": [
   {
    "id": "A02",
@@ -31,7 +31,7 @@
    "kind": "object · crown",
    "status": "registered",
    "panel": "obs",
-   "text": "ℚ× ∖ A02 with the zero orbits kept; covering dimension undefined on the pathological quotient; the periods log p are labelled data at A09, not dimensions.",
+   "text": "ℚ× ∖ A02 includes all nonunit orbits. The quotient is non-Hausdorff. The period log p belongs to the marked orbit in A07.",
    "src": "docs/ARITHMETIC.md · LANES.md fixture",
    "dimPark": "undefined: non-Hausdorff quotient; operator lanes not selected (register)",
    "principles": {
@@ -40,11 +40,11 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "1 · LN-SY01 (idèle-class scaling, A04 ≅ ℝ₊ × compact)",
+     "text": "1 for the scaling subgroup only. Full automorphism dimension unresolved.",
      "rank": "theorem, draft"
     },
     "D": {
-     "text": "parked: undefined on the non-Hausdorff quotient; log p at A09",
+     "text": "Covering dimension parked under the atlas separation convention.",
      "rank": "state"
     },
     "C": {
@@ -256,7 +256,7 @@
    "id": "DG11",
    "name": "𝔽₁ models",
    "kind": "objects · absolute",
-   "text": "Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.",
+   "text": "DG11 uses pointed monoid schemes. Compare DG17, Borger’s Λ-geometry in the torsion-free affine case. The two models have distinct base-change data.",
    "src": "docs/OBJECTS_14_ABSOLUTE.md",
    "status": "registered"
   },

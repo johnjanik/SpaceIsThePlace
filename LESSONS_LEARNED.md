@@ -78,10 +78,10 @@ This change creates a new classifier. A dimension switch alone cannot produce it
 
 Make the [arithmetic pilot](docs/ARITHMETIC.md) reachable from every floor. Its prominence is thematic. Do not place it at infinity merely to crown the scaffold.
 
-1. Start from the adèle ring A02. Restriction to units gives the idèles A03. Quotienting those by rational units gives the idèle class group A04. Quotienting **all** adèles by rational units gives A05, the adèle class space. A coordinate equal to zero distinguishes the two routes.
+1. Start from the adèle ring A02. Restriction to units gives the idèles A03. Quotienting those by rational units gives the idèle class group A04. Quotienting **all** adèles by rational units gives A05, the adèle class space. A zero coordinate suffices to exclude an idèle. The everywhere nonzero adèle with real component 1 and finite components q at every prime q also fails the unit test.
 2. Pass from A05 to the finite-unit quotient A07. Mark the adèle with p-coordinate zero and other coordinates one. In this quotient its positive scaling stabilizer is p raised to integral powers, giving least positive logarithmic period log p. Keep the [finite-unit step](docs/OBJECTS_12_QUOTIENTS.md#u19) visible.
 3. Choose p=3. In the cover from ℚ(i), arithmetic Frobenius sends i to −i. The constant line returns by +1 and the sign line by −1. Both have period log 3. At 2 show ramification. To distinguish arithmetic from geometric Frobenius use [the order-three example over 𝔽₈](docs/OBJECTS_12_FIELDS.md#u11), since a sign is its own inverse.
-4. Open the [one-leg local shtuka](docs/OBJECTS_13_CURVES.md#z20) as a comparison. Inspect its marked untilt, integral bundle and meromorphic Frobenius map. A period supplies none of those choices. Keep the two [models over 𝔽₁](docs/OBJECTS_14_ABSOLUTE.md#dg11) individually named. The proposed global object A12 remains open.
+4. Open the [one-leg local shtuka](docs/OBJECTS_13_CURVES.md#z20) as a comparison. Inspect its marked untilt, integral bundle and meromorphic Frobenius map. A period supplies none of those choices. Keep [monoid schemes](docs/OBJECTS_14_ABSOLUTE.md#dg11) and [Λ-geometry](docs/OBJECTS_14_ABSOLUTE.md#dg17) individually named. The proposed global object A12 remains open.
 
 **A successful tour exposes the gap.** The visitor should be able to name exactly what a candidate construction still has to supply and return to the last established comparison.
 

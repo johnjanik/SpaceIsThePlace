@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "prime-to-adele",
  "name": "A prime to the adèle class space",
  "source": "LESSONS_LEARNED §4",
@@ -61,7 +61,7 @@
   "dg11": {
    "x": 960,
    "y": 150,
-   "label": "DG11 𝔽₁ models",
+   "label": "DG11 monoid model",
    "ref": "DG11"
   },
   "a12": {
@@ -175,8 +175,8 @@
    "link": 0,
    "text": "Keep only invertible adèles, with the finer idèle topology, which uses inversion as well as multiplication.",
    "same": "Multiplicative structure; almost-everywhere integrality.",
-   "forgot": "The additive structure, and every adèle with a zero coordinate.",
-   "back": "Re-embed the units; the inclusion is continuous only for the idèle topology, which is the extra choice.",
+   "forgot": "Addition and all nonunits, including the everywhere nonzero adèle with real part 1 and q-component q at each prime.",
+   "back": "Include A03 in A02 continuously. The idèle topology is strictly finer than the subspace topology because it also controls inversion.",
    "chips": [
     [
      "S",
@@ -201,7 +201,7 @@
     [
      "R",
      "lost",
-     "the zero locus"
+     "all nonunits"
     ]
    ],
    "refs": "docs/ARITHMETIC.md · A03"
@@ -216,7 +216,7 @@
    "text": "Divide by diagonal rational rescaling: the idèle class group, the home of Hecke characters (M07).",
    "same": "A locally compact abelian group; the norm map survives.",
    "forgot": "Which idèle represented each class.",
-   "back": "Choose a fundamental domain or a section of the quotient.",
+   "back": "Choose the unique representative with positive real component and unit finite components. The original representative is lost.",
    "chips": [
     [
      "S",
@@ -253,10 +253,10 @@
     "a05"
    ],
    "link": 2,
-   "text": "Quotient all of A02 by ℚ×, zeros included. A coordinate equal to zero is exactly what distinguishes this route from the idèle route.",
+   "text": "Restart at A02. Divide all adèles by diagonal ℚ×, including zero and every other nonunit.",
    "same": "The zero locus survives; A04 acts on the result.",
-   "forgot": "Hausdorff separation: orbits are dense, the quotient topology is pathological, and the operator-algebraic reading takes over.",
-   "back": "Discard the zero locus again: the idèle classes embed.",
+   "forgot": "Hausdorff separation fails. The orbit with real component 1 and finite part zero accumulates at zero, whose own orbit is closed.",
+   "back": "Choose a rational-orbit representative. Restricting to invertible representatives recovers the set of idèle classes, with the idèle topology supplied separately.",
    "chips": [
     [
      "S",
@@ -271,7 +271,7 @@
     [
      "D",
      "lost",
-     "covering dimension undefined (parked in LANES.md)"
+     "covering dimension parked by convention"
     ],
     [
      "C",
@@ -281,7 +281,7 @@
     [
      "R",
      "kept",
-     "the zeros the other route discards"
+     "all nonunit orbits"
     ]
    ],
    "refs": "docs/ARITHMETIC.md · A05 · LANES.md fixture"
@@ -294,9 +294,9 @@
    ],
    "link": 3,
    "text": "Quotient by the compact group A06 of finite unit idèles: what remains is the sector where the positive real scaling flow lives.",
-   "same": "The scaling flow; rational orbit structure.",
+   "same": "Positive real scaling descends through the quotient.",
    "forgot": "The finite-unit directions, compact and now collapsed.",
-   "back": "Choose unit coordinates at every finite place.",
+   "back": "Lift to an A06 orbit in A05. Choosing a representative loses uniqueness and may change the scaling stabilizer.",
    "chips": [
     [
      "S",
@@ -376,7 +376,7 @@
    "text": "The least positive logarithmic return time of the marked orbit is log p: the prime is recovered from pure dynamics.",
    "same": "The period, and through it the prime p = e^{log p}.",
    "forgot": "Everything else: the point, the orbit, the ambient space; only a positive real number remains.",
-   "back": "Choose a base point on the orbit again.",
+   "back": "Recover p by exponentiation in the given clock. Reconstruct the marked orbit only with the A07 model and marking rule.",
    "chips": [
     [
      "S",
@@ -396,7 +396,7 @@
     [
      "C",
      "changed",
-     "a real number classifies the orbit"
+     "period identifies p in this marked family"
     ],
     [
      "R",
@@ -413,10 +413,10 @@
     "a10"
    ],
    "link": 6,
-   "text": "Glue the M05 sign line over the circle of length log p by the value of arithmetic Frobenius. At p = 3 the constant line returns by +1 and the sign line by −1: same period, different monodromy.",
+   "text": "At odd p add the M05 sign line using arithmetic Frobenius. At p = 3 the constant line returns by +1 and the sign line by −1 over the same circle. At 2 the sign line has zero inertia invariants.",
    "same": "The period log p.",
    "forgot": "Nothing; a coefficient system is an added choice, and it is exactly what the bare period lacked.",
-   "back": "Forget the local system; only the circle remains.",
+   "back": "Forget coefficients and take the underlying period.",
    "chips": [
     [
      "S",
@@ -426,7 +426,7 @@
     [
      "Sy",
      "gained",
-     "monodromy ±1 distinguishes the two lines"
+     "at 3 the monodromies differ"
     ],
     [
      "D",
@@ -455,10 +455,10 @@
     "a12"
    ],
    "link": 7,
-   "text": "Open the one-leg local shtuka Z20 beside A10. It carries a marked untilt, an integral bundle and a meromorphic Frobenius. A period supplies none of those choices. The two 𝔽₁ models (DG11) stay individually named; the global proposal A12 has, in the register’s words, no accepted moduli problem here.",
-   "same": "A Frobenius acting somewhere, in both pictures.",
+   "text": "Open the one-leg local shtuka Z20 beside A10. It carries a marked untilt, an integral bundle and a meromorphic Frobenius. A period supplies none of those choices. The two 𝔽₁ models (DG11 and DG17) stay individually named; the global proposal A12 has, in the register’s words, no accepted moduli problem here.",
+   "same": "Each side has extra structure. No identification of the two Frobenius actions is given.",
    "forgot": "— (this is a comparison, not a traversal).",
-   "back": "Return to the last established comparison: step 7. A successful tour exposes the gap: what a candidate construction must still supply are the requirement slots Q11-001 to Q11-006.",
+   "back": "Return to A10. No inverse comparison is available. The global proposal still requires Q11-001 through Q11-006.",
    "chips": [
     [
      "S",

@@ -179,7 +179,7 @@ def report():
               'Claim IDs grouped by chart identity. References include negative assertions and do not imply acceptance.', '',
               '| Edge | h1e | m04 |', '|---|---|---|']
     for edge, targets in refs.items():
-        if not targets:
+        if not any(claims[r].get('domain', {}).get('identity') in ('h1e', 'm04') for r in targets):
             continue
         cells = [', '.join(ref[4:] for ref in targets if claims[ref].get('domain', {}).get('identity') == name)
                  or '—' for name in ('h1e', 'm04')]

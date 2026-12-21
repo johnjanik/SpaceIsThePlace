@@ -94,10 +94,14 @@ def happy(d):
     recs["records"].append({"id": "ZNEW", "name": "selftest instance", "kind": "object · test",
                             "status": "intake", "panel": "obs", "text": "selftest", "src": "docs/selftest"})
     jwrite(d, "entities/records.json", recs)
+    # Replacing the claims stream invalidates reverse links on every chart.
+    for path in (d / "charts").glob("*.json"):
+        chart = jread(d, path)
+        for edge in chart.get("edges", []):
+            if edge.get("support", {}).get("kind") == "claims":
+                edge.pop("support")
+        jwrite(d, path, chart)
     ch = jread(d, "charts/global.json")
-    # This fixture replaces the entire claims stream, including its reverse links.
-    for edge in ch["edges"]:
-        edge.pop("support", None)
     e0 = ch["edges"][0]["id"]
     ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-T4"]}
     ch["edges"][1]["support"] = {"kind": "navigation", "note": "selftest"}

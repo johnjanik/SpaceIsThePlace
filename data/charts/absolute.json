@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "absolute",
  "name": "Prospective absolute",
  "note": "The crown chart, drawn honestly: the GL₁ dynamics are established; the Gestalt and the shtukas over Spec ℤ are ghosts with named requirements.",
@@ -33,7 +33,7 @@
    "card": {
     "kind": "world",
     "title": "Adelic dynamics",
-    "body": "The adèle class space and its Riemann sector with the scaling flow; periodic orbits of length log p. Established objects; register A02 to A10. The route view walks this world.",
+    "body": "Idèle classes act on A05. After dividing by finite units, the marked orbit in A07 has least logarithmic period log p.",
     "extra": ""
    },
    "ops": []
@@ -80,13 +80,13 @@
    "rx": 140,
    "ry": 55,
    "shape": "ellipse",
-   "name": "𝔽₁ models (DG11)",
+   "name": "𝔽₁ models (DG11, DG17)",
    "fill": "#18241a",
    "stroke": "#6fbf85",
    "card": {
     "kind": "world",
     "title": "Models over 𝔽₁",
-    "body": "Two individually named models over the field with one element; the register keeps them separate rather than merging them by aspiration.",
+    "body": "DG11 uses pointed monoid schemes. Compare DG17, Borger’s Λ-geometry in the torsion-free affine case. The two models have distinct base-change data.",
     "extra": ""
    },
    "ops": []
@@ -115,7 +115,14 @@
     "title": "idèle class flow",
     "dir": "Automorphic → Adelic dynamics",
     "status": "Established.",
-    "body": "The Hecke-character world acts on the adèle class space; the scaling flow and its orbit periods log p are theorems of the register’s A-series."
+    "body": "A04 acts on A05 by multiplication. Hecke characters are characters of A04. The marked orbit acquires period log p in A07 after quotienting by finite units."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0181",
+     "CLM-0182"
+    ]
    }
   },
   {
@@ -141,6 +148,12 @@
     "dir": "Adelic dynamics ⇢ Gestalt",
     "status": "Conjectural.",
     "body": "MA10: the dynamical shadow as one projection of a conjectural absolute geometry."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0183"
+    ]
    }
   },
   {
@@ -165,7 +178,13 @@
     "title": "coefficients for a global object",
     "dir": "Gestalt ⇢ Shtukas over Spec ℤ",
     "status": "Conjectural.",
-    "body": "A global shtuka needs motivic coefficients, rescaling and a cotangent theory: three of the six requirement slots."
+    "body": "The proposal asks for a base, integral and period structures, rescaling, motivic coefficients, lattices with norms and degrees, and a cotangent theory. Compatibility remains open."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0184"
+    ]
    }
   },
   {
@@ -190,7 +209,13 @@
     "title": "candidate base",
     "dir": "𝔽₁ models ⇢ Shtukas over Spec ℤ",
     "status": "Conjectural.",
-    "body": "Either model would serve as the base of the proposed moduli problem; neither comparison is established."
+    "body": "Neither DG11 nor DG17 has a specified comparison to the proposed A12 base here."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0185"
+    ]
    }
   },
   {
@@ -217,6 +242,12 @@
     "dir": "Adelic dynamics ⇢ Shtukas over Spec ℤ",
     "status": "The gap, stated as a claim.",
     "body": "A one-leg local shtuka (register Z20) carries a marked untilt, an integral bundle and a meromorphic Frobenius. An orbit period supplies none of those choices. The route view ends on exactly this comparison."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0186"
+    ]
    }
   }
  ],

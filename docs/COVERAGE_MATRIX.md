@@ -51,8 +51,8 @@ MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers 
 |---|---|---|---|---|---|---|
 | [H01](review/PILOT_07.md#h01) | 22E15 22C05 | 0136 reviewer-ready | 0138 reviewer-ready | 0137 reviewer-ready, 0157 reviewer-ready, 0158 reviewer-ready | 0139 reviewer-ready, 0141 blocked | 0140 reviewer-ready, 0142 blocked |
 | [H02](review/PILOT_07.md#h02) | 53C29 | 0143 reviewer-ready | 0145 reviewer-ready, 0146 reviewer-ready | 0144 reviewer-ready | 0147 reviewer-ready | 0148 reviewer-ready |
-| [H03](review/PILOT_07.md#h03) | 22E15 22C05 | Review only | Review only | Review only | Review only | Review only |
-| [H04](review/PILOT_07.md#h04) | 53C29 | Review only | Review only | Review only | Review only | Review only |
+| [H03](review/PILOT_07.md#h03) | 22E15 22C05 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
+| [H04](review/PILOT_07.md#h04) | 53C29 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
 
 **Holonomy relation** · 0149 reviewer-ready, 0150 reviewer-ready, 0151 reviewer-ready, 0152 reviewer-ready.
 
@@ -65,7 +65,7 @@ MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers 
 <!-- pilot-06 -->
 ### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)
 
-MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). M01–M03, M06 and M09 have review locators only. A dash means no separate claim in this batch.
+MSC2020 from [Arithmetic](ARITHMETIC.md#6-the-quadratic-test). Numbers identify [claims](../data/claims/claims.jsonl). M01–M03, M06 and M09 are registered (21 December 2026); their separate claims arrive with later batches. A dash means no separate claim in this batch.
 
 | ID | MSC2020 | Structure | Symmetry | Dimension or rank | Classification | Realization |
 |---|---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 | [E02](review/PILOT_05.md#e02) | 14H52 | 0060 reviewer-ready | 0083 reviewer-ready | 0061 reviewer-ready, 0062 reviewer-ready, 0063 reviewer-ready | 0084 reviewer-ready | 0076 reviewer-ready |
 | [E03](review/PILOT_05.md#e03) | 14G40 | 0088 reviewer-ready | 0085 reviewer-ready | 0064 reviewer-ready, 0065 reviewer-ready | 0089 reviewer-ready | 0075 reviewer-ready |
 | [E04](review/PILOT_05.md#e04) | 14D23 14H52 | 0066 reviewer-ready | 0090 reviewer-ready | 0067 reviewer-ready | 0068 reviewer-ready | 0091 reviewer-ready, 0077 reviewer-ready |
-| [E05](review/PILOT_05.md#e05) | 14F40 | Review only | Review only | Review only | Review only | Review only |
+| [E05](review/PILOT_05.md#e05) | 14F40 | Claims pending | Claims pending | Claims pending | Claims pending | Claims pending |
 | [E06](review/PILOT_05.md#e06) | 14F20 11G05 | 0069 reviewer-ready | 0071 reviewer-ready | 0070 reviewer-ready | 0092 reviewer-ready | 0086 reviewer-ready |
 
 **Intake** · h1E 0072 reviewer-ready, fE 0073 reviewer-ready, LEs 0074 reviewer-ready. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.
@@ -120,12 +120,12 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 <!-- pilot-04 -->
 ### [Pilot 4 · Classifying spaces and bundle stacks](review/PILOT_04.md)
 
-B01 (topological) and B02 (algebraic) have review rows only. B03 and B04 have live records. Numbers link by ID to the [claims](../data/claims/claims.jsonl).
+All four have live records; B01 and B02 registered 21 December 2026, their claims arrive with a later batch. Numbers link by ID to the [claims](../data/claims/claims.jsonl).
 
 | ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
 |---|---|---|---|---|---|---|
-| [B01](review/PILOT_04.md#b01) | 55R35 | Review only | Review only | Review only | Review only | Review only |
-| [B02](review/PILOT_04.md#b02) | 14D23 14A20 | Review only | Review only | Review only | Review only | Review only |
+| [B01](review/PILOT_04.md#b01) | 55R35 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
+| [B02](review/PILOT_04.md#b02) | 14D23 14A20 | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending | Registered · claims pending |
 | [B03](review/PILOT_04.md#b03) | 14D23 14D20 | 0037 reviewer-ready | 0038 reviewer-ready | 0039 reviewer-ready | 0040 reviewer-ready | 0041 reviewer-ready, 0042 blocked |
 | [B04](review/PILOT_04.md#b04) | 14D20 14D23 | 0043 reviewer-ready | Stable 0044 reviewer-ready, split 0045 reviewer-ready | 0046 reviewer-ready | 0047 reviewer-ready | 0048 reviewer-ready, 0051 blocked |
 

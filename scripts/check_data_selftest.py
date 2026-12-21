@@ -129,6 +129,12 @@ def happy(d):
 
 case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy)
 
+def bad_stamp(d):
+    recs = jread(d, "entities/records.json")
+    recs["schemaVersion"] = "0.2.0"
+    jwrite(d, "entities/records.json", recs)
+case("schema stamp outside the 0.1.x family", bad_stamp, "schemaVersion 0.2.0 outside the 0.1.x family")
+
 # -- raw uniqueness ----------------------------------------------------------
 def dup_record(d):
     recs = jread(d, "entities/records.json")

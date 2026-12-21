@@ -20,7 +20,10 @@ function take<T>(raw: RawDataFiles, path: string): T {
   return v as T;
 }
 
-export const SCHEMA_VERSION = '0.1.0';
+export const SCHEMA_VERSION = '0.1.1';
+/* Additive amendments inside 0.1.x keep every older file valid, so core
+   accepts the whole minor family; a 0.2 bump is breaking by protocol. */
+const SCHEMA_FAMILY = /^0\.1\./;
 
 export function assembleAtlas(raw: RawDataFiles): AtlasData {
   const recordsFile = take<{ schemaVersion: string; records: RecordEntry[] }>(raw, 'entities/records.json');
@@ -33,8 +36,8 @@ export function assembleAtlas(raw: RawDataFiles): AtlasData {
   const wheelView = take<WheelView>(raw, 'views/wheel.json');
   const scaffoldView = take<ScaffoldView>(raw, 'views/scaffold.json');
 
-  if (recordsFile.schemaVersion !== SCHEMA_VERSION)
-    throw new Error(`atlas-core: schema ${recordsFile.schemaVersion} != ${SCHEMA_VERSION}`);
+  if (!SCHEMA_FAMILY.test(recordsFile.schemaVersion))
+    throw new Error(`atlas-core: schema ${recordsFile.schemaVersion} outside the 0.1.x family`);
 
   const records = new Map<string, RecordEntry>();
   for (const r of recordsFile.records) records.set(r.id, r);

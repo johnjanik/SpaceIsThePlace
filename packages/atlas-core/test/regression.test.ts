@@ -29,18 +29,18 @@ const data = loadAtlasFromDir(resolve(here, '../../../../data'));
 const n = data.principles.length;
 const engine = createFrameEngine(n);
 
-test('validation: clean against schema 0.1.0 with the frozen counts', () => {
+test('validation: clean against the 0.1.x schema with the frozen counts', () => {
   const v = validateAtlas(data);
   assert.deepEqual(v.failures, []);
   assert.equal(v.ok, true);
-  assert.equal(v.counts.records, 34);
+  assert.equal(v.counts.records, 44);
   assert.equal(v.counts.principles, 5);
   assert.equal(v.counts.charts, 10);
   assert.equal(v.counts.chartEdges, 40);
   assert.equal(v.counts.routeSteps, 9);
   assert.equal(v.counts.wheelRecords, 10);
-  assert.equal(v.counts.scaffoldPlaced, 16);
-  assert.equal(v.counts.scaffoldGutter, 3);
+  assert.equal(v.counts.scaffoldPlaced, 21);
+  assert.equal(v.counts.scaffoldGutter, 5);
 });
 
 test('frame: orthonormal in all modes', () => {
@@ -111,8 +111,8 @@ test('wheel: parking counts and the evidence shift, as accepted', () => {
 
 test('scaffold: floors, lane movement and parking, as accepted', () => {
   const kd = scaffold(data, 'kinddef');
-  assert.deepEqual(kd.floors, [-4, 0, 0.6309, 1, 2, 4, 7, 14]);
-  assert.equal(kd.parked.length, 3);
+  assert.deepEqual(kd.floors, [-4, 0, 0.6309, 1, 2, 4, 7, 8, 14, 21]);
+  assert.equal(kd.parked.length, 5);
   const haus = scaffold(data, 'haus');
   assert.deepEqual(haus.placed.map((p) => p.id), ['C02']);
   const cx = scaffold(data, 'complex');

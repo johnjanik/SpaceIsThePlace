@@ -8,12 +8,12 @@ Frozen-count changes (records, charts, route steps and the other counts in the f
 
 | Test | Pinned values |
 |---|---|
-| validation: frozen counts | records 34 · principles 5 · charts 10 · chart edges 40 · route steps 9 · wheel records 10 · scaffold placed 16 · gutter 3 |
+| validation: frozen counts | records 44 · principles 5 · charts 10 · chart edges 40 · route steps 9 · wheel records 10 · scaffold placed 21 · gutter 5 |
 | log P generator | n=5 circulant coefficients 1.0689593321155952 and −0.6606531998388248; detents exact for n=5 and n=7 |
 | golden-ratio drift | closest detent approach of P−Pᵀ stays > 0.04 on (0.5, 40] |
 | Givens schedule | exactly 2 axes mix mid-click; purity at detents; legibility 1 at detent 2 |
 | wheel parking | 10 entries; parked 7 at detent 0 and 4 at detent 3; A05 value 0.4 with evidence-shift alternative 0.8; vectors within unit range |
-| scaffold | kinddef floors `[-4, 0, 0.6309, 1, 2, 4, 7, 14]` with 3 parked; Hausdorff lane places exactly `[C02]`; complex lane places exactly `[E02]`; E02 changes value between lanes; stack floors `[-4, 1, 4]` |
+| scaffold | kinddef floors `[-4, 0, 0.6309, 1, 2, 4, 7, 8, 14, 21]` with 5 parked; Hausdorff lane places exactly `[C02]`; complex lane places exactly `[E02]`; E02 changes value between lanes; stack floors `[-4, 1, 4]` |
 | charts | abelian 0 dashed; absolute 4 dashed + 2 ghosts; global 9 edges, 3 dashed, 2 identities |
 | constellations | M04 has 5 dots, all registered; h1E keeps its explicit empty socket |
 
@@ -21,8 +21,8 @@ Frozen-count changes (records, charts, route steps and the other counts in the f
 
 | Check | Pinned values |
 |---|---|
-| validation counts | records 34 · charts 10 · route steps 9 |
-| scaffold | kinddef floors as above; Hausdorff lane parks 18 |
+| validation counts | records 44 · charts 10 · route steps 9 |
+| scaffold | kinddef floors as above; Hausdorff lane parks 25 |
 | search | "cantor" finds exactly 2 records |
 | worlds | global chart: 5 worlds, M04 constellation of 5 dots; absolute chart: 5 worlds, 0 dots |
 | route | step 9 title contains "Z20"; traversal diff shows exactly 5 principle chips |
@@ -31,7 +31,7 @@ Frozen-count changes (records, charts, route steps and the other counts in the f
 
 ## packages/atlas-web/test/xr-emulated.mjs (`npm run test:xr` after `npm run build`)
 
-Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 8.
+Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 10.
 
 ## Structural guards (not value pins, but touched by the same changes)
 

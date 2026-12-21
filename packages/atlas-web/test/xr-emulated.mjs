@@ -123,7 +123,7 @@ await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });
 ok(true, 'session ends cleanly');
 const floors = await page.evaluate(() => ATLAS_APP.floors());
-ok(Array.isArray(floors) && floors.length === 8, 'app state intact after exit');
+ok(Array.isArray(floors) && floors.length === 10, 'app state intact after exit');
 
 ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
 

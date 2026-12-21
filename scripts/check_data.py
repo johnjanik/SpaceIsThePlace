@@ -74,6 +74,12 @@ decisions = load_jsonl("decisions/log.jsonl")
 crosswalk = load_jsonl("review/crosswalk.jsonl")
 claims = load_jsonl("claims/claims.jsonl")
 
+# ---------- schema stamps: additive 0.1.x only; 0.2 is a protocol event ----------
+for rel in ("entities/records.json",):
+    stamp = load(rel).get("schemaVersion", "")
+    if not re.match(r"^0\.1\.", stamp):
+        fail(f"{rel}: schemaVersion {stamp} outside the 0.1.x family")
+
 # ---------- records ----------
 STATUSES = {"registered", "intake", "ghost"}
 for rid, r in records.items():

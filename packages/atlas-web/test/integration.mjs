@@ -66,14 +66,14 @@ for (const u of [url, url.replace('http://', 'https://')]) {
 ok(loaded, 'page loads');
 await page.waitForFunction(() => window.ATLAS_APP && window.ATLAS_APP.ready, null, { timeout: 30000 });
 const counts = await page.evaluate(() => ATLAS_APP.validation);
-ok(counts.records === 34 && counts.charts === 10 && counts.routeSteps === 9, 'frozen validation counts', JSON.stringify(counts));
+ok(counts.records === 44 && counts.charts === 10 && counts.routeSteps === 9, 'frozen validation counts', JSON.stringify(counts));
 
 // scaffold
 const floors = await page.evaluate(() => ATLAS_APP.floors());
-ok(JSON.stringify(floors) === JSON.stringify([-4, 0, 0.6309, 1, 2, 4, 7, 14]), 'kind-default floors', JSON.stringify(floors));
+ok(JSON.stringify(floors) === JSON.stringify([-4, 0, 0.6309, 1, 2, 4, 7, 8, 14, 21]), 'kind-default floors', JSON.stringify(floors));
 await page.evaluate(() => ATLAS_APP.setLane('haus'));
 await page.waitForTimeout(500);
-ok((await page.evaluate(() => ATLAS_APP.parked())).length === 18, 'Hausdorff lane parks 18');
+ok((await page.evaluate(() => ATLAS_APP.parked())).length === 25, 'Hausdorff lane parks 25');
 await page.evaluate(() => ATLAS_APP.setLane('kinddef'));
 
 // search

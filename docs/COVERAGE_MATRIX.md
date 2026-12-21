@@ -10,7 +10,25 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [107 components](../data/review/crosswalk.jsonl) across 67 intake rows reach 34/34 live IDs. 17 mappings resolved, 90 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
-**Pilot 7 mapping** · [H01–H04](DIMENSIONS.md#7-symmetry-versus-holonomy) · H01 and H02 are registered. H03 and H04 retain review locators. The group, defining form and differential test have separate component keys.
+<!-- pilot-07 -->
+### [Pilot 7 · Lie groups and special holonomy](review/PILOT_07.md)
+
+MSC2020 follows [Dimensions](DIMENSIONS.md#7-symmetry-versus-holonomy). Numbers identify [claims](../data/claims/claims.jsonl). H02 here requires compactness and full G₂ holonomy.
+
+| ID | MSC2020 | Structure | Symmetry | Dimension | Classification | Realization |
+|---|---|---|---|---|---|---|
+| [H01](review/PILOT_07.md#h01) | 22E15 22C05 | 0136 reviewer-ready | 0138 reviewer-ready | 0137 reviewer-ready, 0157 reviewer-ready, 0158 reviewer-ready | 0139 reviewer-ready, 0141 blocked | 0140 reviewer-ready, 0142 blocked |
+| [H02](review/PILOT_07.md#h02) | 53C29 | 0143 reviewer-ready | 0145 reviewer-ready, 0146 reviewer-ready | 0144 reviewer-ready | 0147 reviewer-ready | 0148 reviewer-ready |
+| [H03](review/PILOT_07.md#h03) | 22E15 22C05 | Review only | Review only | Review only | Review only | Review only |
+| [H04](review/PILOT_07.md#h04) | 53C29 | Review only | Review only | Review only | Review only | Review only |
+
+**Holonomy relation** · 0149 reviewer-ready, 0150 reviewer-ready, 0151 reviewer-ready, 0152 reviewer-ready.
+
+| Edge example | Holonomy dimension | Isometry dimension |
+|---|---|---|
+| flat-T7 | 0 · 0153 reviewer-ready | 7 · 0155 reviewer-ready |
+| full-G2 | 14 · 0154 reviewer-ready | 0 · 0156 reviewer-ready |
+<!-- /pilot-07 -->
 
 <!-- pilot-06 -->
 ### [Pilot 6 · Quadratic Artin motive](review/PILOT_06.md)

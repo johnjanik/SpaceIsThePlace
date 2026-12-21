@@ -8,7 +8,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [170 components](../data/review/crosswalk.jsonl) across 128 intake rows reach 44/44 live IDs through direct record targets. 62 mappings resolved, 108 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [172 components](../data/review/crosswalk.jsonl) across 130 intake rows reach 44/44 live IDs through direct record targets. 62 mappings resolved, 110 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
 
@@ -22,10 +22,12 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C06 · Local arithmetic (p-adic)](review/charts/chart-06.md)** · llc, wdeps, smeps. Claims 0267–0275 await independent review.
 
-**[C11 · Quantum geometric research](review/charts/chart-11.md)** · Draft only. Global twist, local Whittaker equivalence and principal W duality distinguished. C08 normalization pending. No live quantum support added.
+**[C11 · Quantum geometric research](review/charts/chart-11.md)** · Draft only. Global twist, local Whittaker equivalence and principal W duality distinguished. C08 convention documented below. No live quantum support added.
+
+**[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
 
 <!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (21 with claims, 0 navigation, 19 unreviewed) · 13/13 overlay links with identity-specific evidence.
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (23 with claims, 0 navigation, 17 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->
 
 <!-- pilot-08 -->

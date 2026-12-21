@@ -1,8 +1,8 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "localgeom",
  "name": "Local geometric",
- "note": "The loop-group incarnation: established at the critical level through the Feigin–Frenkel center; the full local program is conjectural.",
+ "note": "Formal disc over ℂ. At critical level the center sees dual-group opers. Forgetting an oper reduction can identify distinct opers. The spherical comparison has narrower hypotheses than the local program.",
  "worlds": {
   "loop": {
    "x": 360,
@@ -10,13 +10,13 @@
    "rx": 185,
    "ry": 85,
    "shape": "ellipse",
-   "name": "Representations of the loop algebra ĝ_κ",
+   "name": "Affine Kac–Moody modules",
    "fill": "#2a2616",
    "stroke": "#cdb45e",
    "card": {
     "kind": "world",
-    "title": "Loop algebra representations",
-    "body": "Representations of the affine Kac–Moody algebra at level κ; categories of modules over the loop group.",
+    "title": "Affine Kac–Moody modules",
+    "body": "Smooth modules for the central extension of 𝔤((t)) at level k. Critical means k = −h∨. Spherical modules also integrate the positive loops G[[t]].",
     "extra": ""
    },
    "ops": []
@@ -27,13 +27,13 @@
    "rx": 185,
    "ry": 85,
    "shape": "ellipse",
-   "name": "Local systems on the punctured disc",
+   "name": "Opers and local systems",
    "fill": "#2a1a1e",
    "stroke": "#e08a97",
    "card": {
     "kind": "world",
-    "title": "Local systems and opers",
-    "body": "Ĝ-local systems on the formal punctured disc; opers as distinguished points.",
+    "title": "Opers and local systems",
+    "body": "A dual-group oper adds a transverse Borel reduction to a flat bundle. Its underlying local system on the punctured disc can extend across the origin even when the oper does not.",
     "extra": ""
    },
    "ops": []
@@ -61,9 +61,18 @@
    "scope": true,
    "card": {
     "title": "Feigin–Frenkel center",
-    "dir": "Loop representations → Opers",
-    "status": "Theorem (scope: critical level).",
-    "body": "The center of the enveloping algebra at critical level is identified with functions on opers; the basis of Frenkel–Gaitsgory’s local program."
+    "dir": "Completed center ≅ functions on opers",
+    "status": "Theorem at critical level.",
+    "body": "The completed critical enveloping algebra has center equal to functions on dual-group opers on the punctured disc. The vacuum center uses the whole formal disc. A central character selects an oper."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0276",
+     "CLM-0277",
+     "CLM-0278",
+     "CLM-0279"
+    ]
    }
   },
   {
@@ -87,9 +96,17 @@
    "both": true,
    "card": {
     "title": "local geometric Langlands",
-    "dir": "Loop representations ↔ Local systems",
-    "status": "Conjectural program.",
-    "body": "Frenkel–Gaitsgory: categories of representations at level κ over local systems; established slices at critical level, open in general."
+    "dir": "Critical module categories ↔ spectral data",
+    "status": "Spherical theorem. General transport conjectural.",
+    "body": "Spherical critical modules correspond to quasi-coherent sheaves on opers unramified as local systems. Transport between unrestricted central-character categories along isomorphisms of underlying local systems is a separate proposal."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0280",
+     "CLM-0281",
+     "CLM-0282"
+    ]
    }
   }
  ],

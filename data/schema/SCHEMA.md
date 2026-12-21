@@ -1,4 +1,4 @@
-# Data schema · version 0.1.1
+# Data schema · version 0.1.2
 
 **Baseline:** 20 December 2026 (0.1.0) · **Amendment 0.1.1:** 20 December 2026, additive canonicalization layer (§ below) · [Lane registry](../../docs/LANES.md) · [Data structure](../../docs/DATA_STRUCTURE.md) · [Work plan](../../docs/WORK_PLAN.md) · [Canonicalization plan](../../docs/CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · This directory is the single source of mathematical content for every prototype; no prototype HTML may carry mathematical data of its own. Validated by `scripts/check_data.py`. Every file carries `schemaVersion`; a breaking change bumps it and is a dated ledger event. 0.1.1 is additive: every valid 0.1.0 file remains valid and keeps its stamp until touched; the new files stamp 0.1.1.
 
@@ -101,6 +101,10 @@ A chart edge may declare what backs it: `"support": { "kind": "claims", "refs": 
 ### The one-commit rule
 
 Current data values are pinned in test fixtures across the repository; the inventory is [docs/review/PINNED_FIXTURES.md](../../docs/review/PINNED_FIXTURES.md). A canonicalization change to any `data/*.json` value lands in one commit together with its decision-log or claim entry, the regenerated `data/bundle.js`, and every fixture update the inventory names for the touched value; frozen-count changes also carry the dated amendment the design freeze §5 requires.
+
+## 0.1.2 · The edge-type registry (additive, 21 December 2026)
+
+Adopted from [docs/review/GPT_PROPOSAL_ET_REGISTRY.md](../../docs/review/GPT_PROPOSAL_ET_REGISTRY.md) (owner acceptance of 21 December 2026, superseding the 37b71ee draft). `entities/edgetypes.json` registers twelve edge-type families (ET01 Taxonomy · ET02 Binding · ET03 Functor · ET04 Sameness · ET05 Degeneration · ET06 Observation · ET07 Construction · ET08 Maps and structure · ET09 Relative geometry · ET10 Classification · ET11 Correspondence · ET12 Comparison), each with subtypes, required inputs, licensed and forbidden inferences, and definitional citations. The family alone authorizes no inference; the subtype determines the signature. A relation edge may carry an optional `etypes` list of `{ "family", "subtype", "params"? }` references, validated against the registry; an ET05 reference requires `params.family` (the compactification or ambient family: the Deligne–Mumford versus ambient-Weierstrass cuspidal pair is the permanent reason). The six legacy edges stay untyped until the R05 audit accepts their decompositions; mandatory typing is deferred until that migration passes. A new family or subtype is a dated registry revision under this protocol, never minted in a packet. Multi-participant applications store binary incidences from an application id to named participants; correspondences retain their middle object.
 
 ## Validation contract (scripts/check_data.py)
 

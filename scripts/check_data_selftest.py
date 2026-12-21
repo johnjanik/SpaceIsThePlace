@@ -101,6 +101,11 @@ def happy(d):
             if edge.get("support", {}).get("kind") == "claims":
                 edge.pop("support")
         jwrite(d, path, chart)
+    eds = jread(d, "relations/edges.json")
+    eds["edges"][0]["etypes"] = [{"family": "ET07", "subtype": "mapping-object"},
+                                 {"family": "ET05", "subtype": "degenerates-to",
+                                  "params": {"family": "ambient Weierstrass family"}}]
+    jwrite(d, "relations/edges.json", eds)
     ch = jread(d, "charts/global.json")
     e0 = ch["edges"][0]["id"]
     ch["edges"][0]["support"] = {"kind": "claims", "refs": ["CLM-T4"]}
@@ -267,6 +272,26 @@ case("crosswalk unresolved record target", lambda d: jsonl_write(d, "review/cros
 case("crosswalk unreasoned ambiguity", lambda d: jsonl_write(d, "review/crosswalk.jsonl",
      [xw("T01#x", [], resolution="ambiguous")]),
      "resolution ambiguous requires a reason")
+
+# -- edge-type registry (0.1.2) ------------------------------------------------
+def bad_family(d):
+    eds = jread(d, "relations/edges.json")
+    eds["edges"][0]["etypes"] = [{"family": "ET99", "subtype": "glue"}]
+    jwrite(d, "relations/edges.json", eds)
+case("typed edge with unknown family", bad_family, "unknown family ET99")
+
+def bad_subtype(d):
+    eds = jread(d, "relations/edges.json")
+    eds["edges"][0]["etypes"] = [{"family": "ET07", "subtype": "teleport"}]
+    jwrite(d, "relations/edges.json", eds)
+case("typed edge with unknown subtype", bad_subtype, "unknown subtype teleport for ET07")
+
+def et05_without_family(d):
+    eds = jread(d, "relations/edges.json")
+    eds["edges"][0]["etypes"] = [{"family": "ET05", "subtype": "degenerates-to"}]
+    jwrite(d, "relations/edges.json", eds)
+case("ET05 reference without its compactification parameter", et05_without_family,
+     "ET05 requires params.family")
 
 # -- chart support ------------------------------------------------------------
 def bad_support(d):

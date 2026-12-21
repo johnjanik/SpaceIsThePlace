@@ -1,0 +1,172 @@
+{
+ "schemaVersion": "0.1.2",
+ "note": "The edge-type registry adopted 21 December 2026 (docs/review/GPT_PROPOSAL_ET_REGISTRY.md). The family alone authorizes no inference; the subtype determines the signature. A new family or subtype is a dated registry revision, never minted in a packet.",
+ "families": [
+  {
+   "id": "ET01",
+   "name": "Taxonomy",
+   "subtypes": [
+    "instance-of",
+    "subclass-of",
+    "subcategory-of",
+    "full-subcategory-of"
+   ],
+   "requires": "object or predicate, target predicate, common domain; for categories: objects, morphisms, inclusion",
+   "licenses": "compose predicate implications in the same domain; strictness needs a counterexample to the converse; fullness needs all ambient Hom maps checked or a theorem",
+   "forbids": "essential surjectivity; transport of moduli or measurements without their own invariance claims",
+   "citations": "Stacks Project Tag 001C, Tag 001L; EGA; Hartshorne"
+  },
+  {
+   "id": "ET02",
+   "name": "Binding",
+   "subtypes": [
+    "bind-parameters",
+    "specialize-statement"
+   ],
+   "requires": "family or statement, typed substitution, side conditions",
+   "licenses": "instantiate a cited result when all hypotheses survive the substitution",
+   "forbids": "generalization upward from instance to family; binding g=1,n=1 produces a moduli problem, not an individual curve",
+   "citations": "ONTOLOGY.md: nearest broader scope with the specialization stated"
+  },
+  {
+   "id": "ET03",
+   "name": "Functor",
+   "subtypes": [
+    "functor",
+    "apply-functor",
+    "forget-structure"
+   ],
+   "requires": "categories, variance, action on objects and maps, categorical setting; evaluation names input and result",
+   "licenses": "apply the declared functor and its established laws; properties only through the witnessed claims (faithful-on, full-on, fully-faithful-on, essentially-injective-on, essentially-surjective-on, conservative-on, preserves-SNxx-on); forget-structure classifies per the LN-S01 trichotomy",
+   "forbids": "functoriality from an object assignment alone; any summary tag; collision-freeness from faithfulness (MA24)",
+   "citations": "Sameness amendment 2026-12-20; Stacks Tag 001C; Baez-Shulman (LN-S01)"
+  },
+  {
+   "id": "ET04",
+   "name": "Sameness",
+   "subtypes": [
+    "sameness-witness"
+   ],
+   "requires": "two entities, SN identifier, world, parameters, witness, scope (base change with torsor data where forms are involved)",
+   "licenses": "entry into that notion's equivalence index under its admission rules, witness preserved",
+   "forbids": "transfer to a finer notion; identification under a different notion (a twist is SN02 after base change, an isogeny witnesses SN11)",
+   "citations": "DATA_STRUCTURE sections 1-4; lane invariance field"
+  },
+  {
+   "id": "ET05",
+   "name": "Degeneration",
+   "subtypes": [
+    "specializes-to",
+    "degenerates-to",
+    "boundary-stratum-of",
+    "compactifies",
+    "stabilizes-to"
+   ],
+   "requires": "named family or compactification (mandatory), relevant points or strata, witness appropriate to the subtype",
+   "licenses": "only the specified specialization or boundary statement in that family; specialization is a preorder on the stated space",
+   "forbids": "a general order on model choices; automatic reversal; transport of invariants across the boundary without a cited theorem; reuse in a different compactification",
+   "citations": "EGA II, IV; Stacks Tag 01W0, Tag 01KA; Deligne-Mumford; Kollar (KSBA); Alper, Example 4.4.8"
+  },
+  {
+   "id": "ET06",
+   "name": "Observation",
+   "subtypes": [
+    "invariant-of",
+    "realization-value",
+    "measurement"
+   ],
+   "requires": "input, recipe, target, comparison of outputs, domain, choices, relevant SN",
+   "licenses": "unequal outputs separate inputs under established invariance (invariant-under); equal outputs identify only under an applicable complete-for result",
+   "forbids": "identification from equal outputs without complete-for; any transfer the declared invariance does not cover",
+   "citations": "DATA_STRUCTURE section 2; Silverman III, X; Sutherland (j-invariant, uniformization)"
+  },
+  {
+   "id": "ET07",
+   "name": "Construction",
+   "subtypes": [
+    "mapping-object",
+    "choose-model",
+    "glue",
+    "quotient",
+    "limit"
+   ],
+   "requires": "typed input and output roles, auxiliary choices, constraints, defining property; multi-participant applications store binary incidences from an application id to its participants",
+   "licenses": "construct the stated output at the stated choices",
+   "forbids": "uniqueness, universal property, functoriality or invertibility without their own evidence; inverting a choice from recovery of the input",
+   "citations": "SGA 4; Olsson; Stacks Tag 072J"
+  },
+  {
+   "id": "ET08",
+   "name": "Maps and structure",
+   "subtypes": [
+    "morphism",
+    "embedding",
+    "isogeny",
+    "equips",
+    "reduces-structure"
+   ],
+   "requires": "source, target, ambient world, map or structure data, preserved operations",
+   "licenses": "retain the individual map with its data (kernel, degree); an isogeny may additionally witness SN11",
+   "forbids": "exact holonomy from a reduction alone; preservation of j by an isogeny",
+   "citations": "Silverman III, X; pilot 7 claims for reduction vs containment vs equality"
+  },
+  {
+   "id": "ET09",
+   "name": "Relative geometry",
+   "subtypes": [
+    "lies-over",
+    "section",
+    "base-change",
+    "generic-fiber-of",
+    "special-fiber-of"
+   ],
+   "requires": "structure map, base, point or change of base, resulting maps, required identities",
+   "licenses": "form the specified fiber or pullback",
+   "forbids": "descent or reflection of properties without separate hypotheses",
+   "citations": "EGA II, IV; Stacks Tag 01W0"
+  },
+  {
+   "id": "ET10",
+   "name": "Classification",
+   "subtypes": [
+    "classifying-map",
+    "represents",
+    "corepresents",
+    "universal-family",
+    "rigidifies"
+   ],
+   "requires": "moduli problem, test base, family, equivalences, classifier and map as applicable",
+   "licenses": "recover the classified family under the stated universal property",
+   "forbids": "automorphisms from a coarse point; reading the display direction as the mathematical map",
+   "citations": "Olsson; LMB, Champs algebriques; Alper"
+  },
+  {
+   "id": "ET11",
+   "name": "Correspondence",
+   "subtypes": [
+    "span",
+    "hecke-correspondence",
+    "integral-transform"
+   ],
+   "requires": "left object, middle object, right object, both legs, kernel and coefficients where needed",
+   "licenses": "traverse the span with the middle object retained",
+   "forbids": "a push-pull functor without its own existence and finiteness hypotheses",
+   "citations": "SGA 4; project claim ledger for pilot-specific instances"
+  },
+  {
+   "id": "ET12",
+   "name": "Comparison",
+   "subtypes": [
+    "natural-transformation",
+    "adjunction",
+    "commutes",
+    "cartesian",
+    "reconstructs"
+   ],
+   "requires": "named diagram, paths, comparison data, level of equality, theorem and coherence where required",
+   "licenses": "compare only the declared paths at the declared level",
+   "forbids": "universal property, equivalence or higher coherence from commutativity alone; a cartesian claim without a pullback certificate; a closed polygon as commutativity",
+   "citations": "Stacks Tag 001L; Lurie, HTT 6.1.6; SGA 4"
+  }
+ ]
+}

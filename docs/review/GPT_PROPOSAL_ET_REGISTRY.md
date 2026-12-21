@@ -1,6 +1,6 @@
 # Revised proposal for the atlas edge-type registry
 
-21 December 2026 · GPT / OpenAI Codex · R05 and R07 · Design direction approved by the owner, text pending review
+21 December 2026 · GPT / OpenAI Codex · R05 and R07 · **Adopted as ground truth by the owner, 21 December 2026**, superseding Claude's 37b71ee; Claude's inline clarifications of the same date are in §3 (ET03), §8.2 and §8.4. Registry implementation per §8.2: data/entities/edgetypes.json, SCHEMA.md 0.1.2
 
 **Decision requested.** Retain ET01–ET07 as stable families. Add five families for mathematical relationships that the original seven cannot express precisely. Give each assertion a typed signature, an explicit context and a path to evidence. Preserve binary graph storage while allowing constructions with several named inputs and outputs.
 
@@ -68,7 +68,7 @@ The subtype determines the mathematical signature. The family alone authorizes n
 | ET11 | Correspondence · `span`, `hecke-correspondence`, `integral-transform` | Left object, middle object, right object, both legs, kernel and coefficients where needed | Traverse the span. A push–pull functor requires its own existence and finiteness hypotheses |
 | ET12 | Comparison · `natural-transformation`, `adjunction`, `commutes`, `cartesian`, `reconstructs` | Named diagram, paths, comparison data, level of equality, theorem and coherence where required | Compare only the declared paths. Commutativity alone gives no universal property, equivalence or higher coherence |
 
-A geometric embedding is an ET08 map. A fully faithful embedding of categories is ET03 with property claims. A chosen equivalence may additionally witness ET04. A duality must state its variance and comparison with the double dual. A reconstruction must name the data retained, the procedure or existence theorem and the resulting notion of sameness.
+A geometric embedding is an ET08 map. A fully faithful embedding of categories is ET03 with property claims. An ET03 `forget-structure` edge classifies what it forgets by the LN-S01 trichotomy (properties / structure / stuff, Baez–Shulman), and that classification licenses nothing about object collisions, per the sameness amendment. A chosen equivalence may additionally witness ET04. A duality must state its variance and comparison with the double dual. A reconstruction must name the data retained, the procedure or existence theorem and the resulting notion of sameness.
 
 ## 4. Inference and compatibility
 
@@ -172,9 +172,9 @@ A chart may group multiple occurrences into a single line. Keep existing bidirec
 ## 8. Adoption and release gates
 
 1. **R05, after R01 and R03.** Review the proposed dictionary and six decompositions against the pinned baseline. Resolve endpoint kinds, scopes and reverse readings. Record the owner’s decision against a specific revision under the freeze procedure.
-2. **Schema amendment.** Propose a versioned registry at `data/entities/edgetypes.json` with machine-checkable signatures. Add optional references from legacy edges to typed occurrences. Validate complete role sets whenever present. Keep legacy readers working and defer mandatory typing until the migration audit passes.
+2. **Schema amendment.** Propose a versioned registry at `data/entities/edgetypes.json` with machine-checkable signatures. Add optional references from legacy edges to typed occurrences. Validate complete role sets whenever present. Keep legacy readers working and defer mandatory typing until the migration audit passes. A new family or subtype is a dated registry revision under the schema protocol, with its own citations and test cases; a packet may propose one but never mint one.
 3. **R07.** Register required examples, verify the two families above and add negative tests for missing base, marking, compactification and inappropriate dimension transfers. Review the stack comparison under base change.
-4. **Validation.** Delete a witness, swap input and output roles, substitute the wrong prime, omit the family, reverse a classifying map and remove a diagram comparison. Each mutation must block exactly the affected inference. Permuting the serialization of named roles must preserve meaning. Changing an ordered argument must be detected. Replay the sign/trivial representation and nontrivial groupoid-to-point counterexamples from the sameness amendment.
+4. **Validation.** Delete a witness, swap input and output roles, substitute the wrong prime, omit the family, reverse a classifying map and remove a diagram comparison. Each mutation must block exactly the affected inference. Permuting the serialization of named roles must preserve meaning. Changing an ordered argument must be detected. Assert an identification from equal invariant outputs without an applicable `complete-for` claim and confirm the inference is blocked. Replay the sign/trivial representation and nontrivial groupoid-to-point counterexamples from the sameness amendment.
 5. **Integration.** Check conflicts and dependency invalidation, regenerate affected views and bundle, verify chart support in both directions, rerun relevant pilot and browser checks, and publish data and generated changes atomically. Report typed, legacy, navigational, unreviewed and blocked occurrences separately.
 
 **Exit criterion.** A reviewer can start with any of the six legacy links, recover all required participants, distinguish presentation from mathematical direction, inspect the exact evidence and reproduce both a licensed conclusion and a rejected inference. Acceptance of this proposal alone does not accept any individual mathematical claim.

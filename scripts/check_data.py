@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the data/ directory against data/schema/SCHEMA.md (version 0.1.1).
+"""Validate the data/ directory against data/schema/SCHEMA.md (version 0.1.2).
 
 Honors ATLAS_DATA_DIR so the self-test (scripts/check_data_selftest.py) can run
 this validator against deliberately broken copies of the data.
@@ -65,6 +65,13 @@ sameness = load("entities/sameness.json")["notions"]
 dup_check([s["id"] for s in sameness], "sameness notion id")
 edges = load("relations/edges.json")["edges"]
 dup_check([e["id"] for e in edges], "relations edge id")
+edgetypes = load("entities/edgetypes.json")["families"]
+dup_check([f["id"] for f in edgetypes], "edge-type family id")
+et_subtypes = {}
+for f in edgetypes:
+    if not f.get("subtypes") or not all((f.get(k) or "").strip() for k in ("name", "requires", "licenses", "forbids", "citations")):
+        fail(f"edge-type {f.get('id')}: incomplete registry entry")
+    et_subtypes[f["id"]] = set(f.get("subtypes") or [])
 chart_order = load("charts/index.json")["order"]
 charts = {cid: load(f"charts/{cid}.json") for cid in chart_order}
 route = load("routes/prime-to-adele.json")
@@ -100,6 +107,16 @@ for e in edges:
     for end in (e["a"], e["b"]):
         if end not in records:
             fail(f"relations edge {e['id']}: endpoint {end} unresolved")
+    # 0.1.2: optional typed references (ET registry); legacy untyped edges stay valid
+    for t in e.get("etypes") or []:
+        fam = t.get("family")
+        ctx2 = f"relations edge {e['id']} etype"
+        if fam not in et_subtypes:
+            fail(f"{ctx2}: unknown family {fam}")
+        elif t.get("subtype") not in et_subtypes[fam]:
+            fail(f"{ctx2}: unknown subtype {t.get('subtype')} for {fam}")
+        if fam == "ET05" and not (t.get("params") or {}).get("family"):
+            fail(f"{ctx2}: ET05 requires params.family (the compactification or ambient family)")
 edge_ids = {e["id"] for e in edges}
 
 # ---------- decision log: shape, authorship, replay ----------
@@ -493,7 +510,7 @@ if fails:
     for m in fails:
         print(" -", m)
     sys.exit(1)
-print("OK: data validates against schema 0.1.1")
+print("OK: data validates against schema 0.1.2")
 
 # bundle freshness (app-facing *.json only; .jsonl review artifacts are not bundled)
 bundle_path = DATA / "bundle.js"

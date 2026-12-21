@@ -69,6 +69,7 @@ One identity decision event per line, append-only, in order. Fields: `event` (un
 | action | predecessors | successors | effect when accepted |
 |---|---|---|---|
 | baseline | 0 | the full id list at the WP0 commit | genesis anchor; must be the first event of a non-empty log, accepted, once |
+| register | 0 | the newly registered ids | post-baseline registrations enter the log's jurisdiction (silent-deletion guard covers them; later events may use them as predecessors); never the first event, never a retired or already-known id |
 | alias | 1 (survivor) | 0 | attaches `spellings` to the survivor; no retirement |
 | merge | ≥2 | 1 (may be a predecessor) | non-survivors retire and redirect to the successor |
 | split | 1 | ≥2 | predecessor retires; resolver returns the successor choices, or follows `mapping` when given |

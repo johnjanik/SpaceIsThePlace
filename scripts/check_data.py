@@ -103,7 +103,7 @@ for e in edges:
 edge_ids = {e["id"] for e in edges}
 
 # ---------- decision log: shape, authorship, replay ----------
-DEC_ACTIONS = {"baseline", "alias", "merge", "split", "specialize", "retire", "open", "revert"}
+DEC_ACTIONS = {"baseline", "register", "alias", "merge", "split", "specialize", "retire", "open", "revert"}
 dup_check([d.get("event") for d in decisions], "decision event")
 retired = {}         # id -> event that retired it
 redirect = {}        # id -> ("id", successor) or ("split", successors, mapping-or-None)
@@ -139,6 +139,20 @@ for idx, d in enumerate(decisions):
         if status != "accepted":
             fail(f"{ctx}: baseline must be accepted")
         known.update(succs)
+        continue
+    if action == "register":
+        if idx == 0:
+            fail(f"{ctx}: register cannot be the first event (that is the baseline)")
+        if preds or len(succs) < 1:
+            fail(f"{ctx}: register needs no predecessors and at least 1 successor")
+        if status == "accepted":
+            for s_ in succs:
+                if s_ in retired:
+                    fail(f"{ctx}: retired id {s_} cannot be re-registered")
+                elif s_ in known:
+                    fail(f"{ctx}: id {s_} is already known to the log")
+            known.update(succs)
+            all_accepted_successors.extend((ev, s_) for s_ in succs)
         continue
     if action == "alias" and (len(preds) != 1 or succs or not d.get("spellings")):
         fail(f"{ctx}: alias needs 1 predecessor, 0 successors and spellings")
@@ -357,6 +371,17 @@ for key, rows in domains.items():
         if token in seen:
             fail(f"claim {claim_id}: duplicate domain for {key[-1]} with {seen[token]}")
         seen[token] = claim_id
+
+# ---------- derived review view: generated, never authored ----------
+review_path = DATA / "views/review.json"
+if review_path.exists():
+    import importlib.util as _ilu
+    _spec = _ilu.spec_from_file_location("build_review_view", ROOT / "scripts/build_review_view.py")
+    _mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+    if json.load(open(review_path, encoding="utf-8")) != _mod.build(DATA):
+        fail("views/review.json is stale; run scripts/build_review_view.py (then build_bundle.py)")
+else:
+    fail("views/review.json missing; run scripts/build_review_view.py")
 
 # ---------- charts ----------
 for cid, ch in charts.items():

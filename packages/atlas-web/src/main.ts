@@ -70,6 +70,12 @@ const raw: RawDataFiles = {};
 for (const [path, mod] of Object.entries(rawModules)) {
   raw[path.replace('../../../data/', '')] = mod;
 }
+/* 0.1.1 derived review view: generated from the claim stream by
+   scripts/build_review_view.py; the stream stays authoritative. */
+type ReviewRow = { accepted: number; proposed: number; blocked: number };
+const reviewView = (raw['views/review.json'] as unknown as
+  { totals?: ReviewRow & { claims: number }; records?: Record<string, ReviewRow> } | undefined) ?? {};
+const reviewRows: Record<string, ReviewRow> = reviewView.records ?? {};
 let dataTmp: AtlasData;
 try {
   dataTmp = assembleAtlas(raw);
@@ -157,6 +163,17 @@ function matrixWallHTML(r: RecordEntry): string {
       '<div class="chip5"><span style="color:' + p.color + '">' + esc(p.name) + '</span>' +
       '<span class="st ' + chip + '">' + esc(word) + '</span><span>' + esc(row.text) + '</span></div>';
   }
+  const rv = reviewRows[r.id];
+  h += '<div class="chiprev"><span>review</span>';
+  if (rv) {
+    if (rv.accepted) h += '<span class="st kept">' + rv.accepted + ' accepted</span>';
+    if (rv.proposed) h += '<span class="st gained">' + rv.proposed + ' proposed</span>';
+    if (rv.blocked) h += '<span class="st lost">' + rv.blocked + ' blocked</span>';
+    h += '<span>claim stream · human acceptance pending where not accepted</span>';
+  } else {
+    h += '<span class="st changed">no claims yet</span><span>nothing in the review stream cites this record directly</span>';
+  }
+  h += '</div>';
   return h + '</div>';
 }
 
@@ -719,6 +736,18 @@ function updateXrPanel(title: string, body: string): void {
     xrMode: xrMode as string,
     launchXR: () => world.launchXR(),
     exitXR: () => worldRef?.renderer.xr.getSession()?.end(),
+    review: (id: string) => reviewRows[id] ?? null,
+    reviewTotals: () => reviewView.totals ?? null,
+    edgeSupport: (chartId: string) => {
+      const ch = data.charts.get(chartId);
+      if (!ch) return null;
+      const out = { total: ch.edges.length, supported: 0, navigation: 0, unreviewed: 0 };
+      for (const e of ch.edges)
+        if (e.support?.kind === 'claims') out.supported++;
+        else if (e.support?.kind === 'navigation') out.navigation++;
+        else out.unreviewed++;
+      return out;
+    },
     tilePos: (id: string) => {
       const t = tiles.get(id);
       return t ? t.getWorldPosition(new Vector3()).toArray() : null;

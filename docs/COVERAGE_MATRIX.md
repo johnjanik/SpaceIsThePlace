@@ -10,6 +10,10 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[Component crosswalk](review/CROSSWALK.md)** · [120 components](../data/review/crosswalk.jsonl) across 79 intake rows reach 34/34 live IDs. 17 mappings resolved, 103 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
+<!-- chart-inventory -->
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (11 with claims, 0 navigation, 29 unreviewed) · 9/13 overlay links with identity-specific evidence.
+<!-- /chart-inventory -->
+
 <!-- pilot-08 -->
 ### [Pilot 8 · The adelic crown](review/PILOT_08.md)
 

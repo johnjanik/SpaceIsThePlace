@@ -14,16 +14,16 @@
 
 ## What this is
 
-An open atlas of mathematical objects you can fly through: in a browser, and on a headset over WebXR. An elliptic curve is a tile you can pick up. The Langlands worlds are regions with labeled crossings. And the design rule that governs everything: **every displayed value carries its evidence, its hypotheses, and an honest marker of how well we actually know it.**
+Explore mathematical objects in a browser or a WebXR headset. Our immediate goal is to visualize the current roster of objects and make every displayed relationship traceable to its mathematical meaning, hypotheses and evidence.
 
-Four views over one body of data:
+- **Scaffold.** Choose a dimension convention. An elliptic curve over the complex numbers has complex dimension one and underlying real dimension two. The classifying stack of GL₂ has stack dimension −4.
+- **World charts.** Follow one identity through different mathematical settings. The quadratic sign motive of ℚ(i) is a worked example. Empty positions mark gaps in our coverage.
+- **Route.** Follow a prime to the adèle class space. Inspect what each step preserves, what it forgets and what a return journey would require.
+- **Lens wheel.** Rotate the display among Structure, Symmetry, Dimension, Classification and Realization. These five questions guide exploration. Visual distance carries no mathematical implication.
 
-- **Scaffold.** Objects on floors by typed dimension, under a lane you choose (real, complex, Krull, stack, Hausdorff, spectral). The Cantor set sits at 0 as a topological space and at log 2 / log 3 under its middle-thirds metric; the atlas refuses to average the two. BGL₂ sits at −4, because stack dimension is negative and pretending otherwise would be a lie.
-- **World charts.** Ten curated charts of incarnations. One identity, say the quadratic sign motive of ℚ(i), renders as a constellation: a dot per world where it has a reviewed manifestation, dashed where conjectural, with an explicitly empty socket where nobody has curated the answer yet.
-- **Route.** A guided tour from a single prime to the adèle class space. Every crossing shows a traversal diff: what stayed the same, what was forgotten, and what extra choice would let you go back.
-- **Lens wheel.** Five principle axes (Structure, Symmetry, Dimension, Classification, Realization) span SO(5); a jog wheel rotates which three you see, with exact detents and a live legibility readout.
+Solid and dashed marks distinguish established and conjectural mathematics. A claim count tells you there is evidence to inspect. Human approval is tracked separately.
 
-Epistemic marks are uniform everywhere: established renders solid, conjectures render dashed and never merge with established values, theorems carry scope chips, research proposals render as ghosts, and a missing value parks with a stated reason. Chart edges show their evidence state in place: ✓ with a claim count when supported, `nav` when purely navigational, ○ when unreviewed.
+**Space Is The Place is an independent project. We are not affiliated with or endorsed by the [Stacks Project](https://stacks.math.columbia.edu/).** We aim to support its work by directing readers to the original mathematics, checking references and sharing useful corrections with its authors. We welcome [collaboration and contributions](#how-to-contribute).
 
 ## Run it
 
@@ -41,27 +41,53 @@ ATLAS_IWSDK_PLUGIN=1 npm run dev:lan
 
 and browse `https://<server-ip>:8082` in the headset browser, accepting the self-signed certificate once. Details in [packages/atlas-web/README.md](packages/atlas-web/README.md).
 
-## How it works underneath
+## How the atlas represents mathematics
 
-`data/` is the single source of truth, validated on every change by `scripts/check_data.py` (schema in [data/schema/SCHEMA.md](data/schema/SCHEMA.md), version 0.1.1):
+Consider a pointed elliptic curve $E/\mathbb{Q}$. On screen you can travel from the [moduli stack of elliptic curves](https://stacks.math.columbia.edu/tag/072K) to an example. The classifying morphism goes from the base to the stack,
 
-- **Records, charts, routes, views**: the authored JSON the app renders.
-- **The claim stream** (`data/claims/claims.jsonl`): one independently contestable assertion per line, with subject, hypotheses, source, mathematical status, and editorial status. The theorem's status and the atlas's bookkeeping are separate fields on purpose.
-- **The crosswalk** (`data/review/crosswalk.jsonl`): maps manuscript mentions to records, each with an honest resolution state.
-- **The identity decision log** (`data/decisions/log.jsonl`): replayable events (baseline, register, alias, merge, split, retire, revert). Retired IDs redirect and are never reused; a logged ID that silently vanishes fails validation.
+$$
+\operatorname{Spec}\mathbb{Q} \longrightarrow \mathcal{M}_{1,1}.
+$$
 
-The deep rules live in [docs/DATA_STRUCTURE.md](docs/DATA_STRUCTURE.md) (the typed graph and the sameness tower: **identified** needs a witness path, **distinguished** needs an invariant that descends, everything else reports **open**; no theorem from adjacency, from a cluster, or from an absence of observed merging) and [docs/DESIGN_FREEZE.md](docs/DESIGN_FREEZE.md).
+The stack, the curve, the classifying morphism and the navigation link have different roles. [Pilot 5](docs/review/PILOT_05.md#geometric-relations) explains the distinction. [CLM-0077](data/claims/claims.jsonl#L77) records the specific assertion and its hypotheses.
 
-Current state (21 December 2026): 795 of 795 manuscript intake rows linked, 758 draft review records, 44 live atlas records, 250 claims in the stream (227 proposed, 23 blocked with reasons), 11 of 40 chart edges evidence-backed. The number of claims a human has accepted so far is small and deliberate: review is the open work.
+| Layer | What a reader can inspect |
+|---|---|
+| [Records](data/entities/records.json) and [measurements](docs/LANES.md) | Which object is under discussion, its context, and which dimension or invariant a value measures |
+| [Relations](data/relations/edges.json) and [edge types](data/entities/edgetypes.json) | The difference between membership, a map, a construction, a specialization and a classification, including the roles of the participants |
+| [Claims](data/claims/claims.jsonl) | One assertion per line with a subject, hypotheses, sources, dependencies, mathematical status and editorial status |
+| [Sameness](docs/DATA_STRUCTURE.md) | Which equivalence is being tested. Identification needs a witness, distinction needs a separating invariant, and a missing comparison stays open |
+| [Crosswalk](data/review/crosswalk.jsonl) and [identity log](data/decisions/log.jsonl) | How source mentions map to records and how registration, aliases, merges and splits change their identities |
+| [Charts](docs/review/CHART_INVENTORY.md) and routes | Which claims support a displayed arrow and which links serve only for navigation |
 
-## What needs doing
+The [registry](docs/review/GPT_PROPOSAL_ET_REGISTRY.md) defines twelve families of relations. [Schema 0.1.2](data/schema/SCHEMA.md) validates optional type references, their vocabulary and the required ambient family name for degeneration. The six original relations await the R05 audit. Checking full participant signatures and reviewing the mathematical meaning of each application remain open work.
 
-The work is cut into packets, each sized for one contributor (human, model, or both), in [docs/POST_PILOT_WORK_PLAN.md](docs/POST_PILOT_WORK_PLAN.md):
+**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. Of 40 chart edges, 23 have claim references. The [review summary](data/views/review.json) lists 282 claims, with 258 proposed, 24 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
 
-- **C01 to C13**: review the ten charts edge by edge: what does each drawn arrow actually assert, under which hypotheses, citing what, and what does its reverse reading mean?
-- **R01 to R10**: consistency work: family indexing, classifier foundations, the blocked measurements, inference auditing, and eventually a bounded release.
+## Working with the Stacks Project
 
-Before picking one, read [docs/review/DISPATCH_READINESS.md](docs/review/DISPATCH_READINESS.md): a verified map of which packets are startable today, what each is missing, and which decisions only the project owner can make. Open a GitHub issue claiming a packet, and say whether you bring eyes, proofs, tokens, or GPUs. Mathematicians who only want to attack something are welcome too: try to collapse two records the atlas distinguishes, or separate two it identifies. Either result is a prize.
+We use [permanent Stacks tags](https://stacks.math.columbia.edu/tags) to make definitions and hypotheses easy to check. For example, [dimension at a point of an algebraic stack](https://stacks.math.columbia.edu/tag/0AFN), [dimension of a quotient stack](https://stacks.math.columbia.edu/tag/0AFR) and [relative fiber dimension](https://stacks.math.columbia.edu/tag/0DRG) answer different questions.
+
+The [corpus pilot](docs/review/PROPOSAL_STACKS_CORPUS.md) keeps a pinned reference collection outside the app bundle. Its index contains 21,489 tags. The [extract](data/corpus/stacks/corpus.jsonl) contains 22 cited seeds and nine additional direct references. Sections provide navigation titles. A reference in a statement or proof alone cannot establish a logical dependency. Importing an entry confers no atlas identity or approval.
+
+We hope eventually to offer a visual way to explore the whole Stacks Project. For now, the pilot connects a small selection of source material to the review process while we concentrate on the existing atlas.
+
+## How to contribute
+
+- **Report an atlas error.** [Open an issue](https://github.com/johnjanik/SpaceIsThePlace/issues/new) with the record or claim ID, the problematic statement, the relevant tag or other primary reference, and your proposed correction. A counterexample with the base field and hypotheses specified is particularly useful.
+- **Review mathematics.** Choose a claim in the [chart inventory](docs/review/CHART_INVENTORY.md) or a packet in the [work plan](docs/POST_PILOT_WORK_PLAN.md). Check the direction of the map, the hypotheses and what survives passage to another realization. A written review is welcome without any code.
+- **Contribute code or data.** Start with the [design conventions](docs/DESIGN_FREEZE.md) and [packet guide](docs/review/charts/README.md). Coordinate larger changes in an issue. Open a pull request with a focused example, the evidence and a regression test. Regenerate affected views and the bundle with their source changes.
+- **Help the Stacks Project directly.** For a correction to the upstream text, follow its [official contribution guide](https://stacks.math.columbia.edu/contribute). You can comment on the relevant tag page with a suggested change. Please also tell us if an atlas entry depends on the passage.
+
+Run these checks from the repository root before submitting data changes.
+
+```sh
+python3 scripts/check_data.py
+python3 scripts/check_data_selftest.py
+python3 scripts/check_chart_inventory.py
+```
+
+The [schema](data/schema/SCHEMA.md#stacks-corpus-integrity--22-december-2026) explains how to regenerate the corpus from an upstream checkout. The validator checks references and consistency. A mathematical reviewer determines whether the source actually proves the claim in its stated scope.
 
 ## Contributing with an LLM
 
@@ -70,20 +96,18 @@ This project treats models as first-class proposers and nothing more. The contra
 1. **Every entry records its author.** Claims, crosswalk components and decision events carry `proposer: {kind: human | llm | script, name, date}`. Your model's name goes in the record, permanently.
 2. **A model may propose; only a named human accepts.** Nothing reaches `accepted` status without a `reviewer: {name, date}`. The validator rejects violations before any human reads them.
 3. **Drafts never touch the streams.** Point your model at a packet; it writes one draft file under `docs/review/charts/` (contract in [docs/review/charts/README.md](docs/review/charts/README.md)) using local labels like `c01-a` instead of real claim IDs. A single integrator mints IDs against current main and publishes atomically: claim, exact-edge support reference, card correction, tests, regenerated bundle and inventory, in one commit.
-4. **Malformed output bounces at zero human cost.** `python3 scripts/check_data.py` validates everything; `scripts/check_data_selftest.py` (38 deliberately broken copies) proves the validator itself. Run both before opening a pull request.
-
-So "lending tokens" means literally that: run your model over a packet's sources, have it emit the draft packet with proposed claims, and open a PR. The review stream to date was largely drafted this way, by more than one vendor's model, with every proposal awaiting named human judgment.
+4. **Run the checks above.** Extend the negative fixtures when adding a validation rule. Include any unresolved mathematical question in the review packet.
 
 ## Reviewing and signing off as a human
 
 Humans hold four roles ([docs/CANONICALIZATION_AND_CONSISTENCY_PLAN.md](docs/CANONICALIZATION_AND_CONSISTENCY_PLAN.md) §6): the **curator** drafts, an independent **mathematical reviewer** checks scope and sources, the **maintainer** integrates and tests, and the **owner** accepts against a named revision. To review:
 
-1. Pick a packet file in `docs/review/` and its claims in the stream (each claim's `source` field points to its evidence; `docs/review/PILOT_01` through `_08` show the finished form).
+1. Pick a packet file in `docs/review/` and its claims in the stream (each claim's `source` field points to its evidence; [Pilots 1–2](docs/review/PILOTS_01_02.md) through [Pilot 8](docs/review/PILOT_08.md) show the finished form).
 2. Check the mathematics as stated: the hypotheses, the cited source at the selected parameters, the reverse reading, the counterexample or boundary case. Disagreement is first-class: competing readings get recorded side by side with the test that separates them.
 3. Sign off by having the integrator set `editStatus: accepted` with your name and date in the `reviewer` field, in one commit. Identity decisions (merges, splits, registrations) are the same: an event in the decision log with you as reviewer. The log replays from its baseline on every validation, so history is never silently rewritten.
 4. A rejection is recorded, not discarded, and a blocked claim with its reason is a finished state until the blocking decision is made.
 
-What a reviewer never has to do: trust a model. Every number in the atlas traces to a claim, every claim to a source, and every acceptance to a person.
+Follow the evidence links and flag missing or ambiguous support, even when the validator passes.
 
 ## Repository map
 
@@ -96,4 +120,4 @@ What a reviewer never has to do: trust a model. Every number in the atlas traces
 | `scripts/` | Validators, generators, and the per-pilot regression checks |
 | `prototypes/` | The retired design-phase prototypes, kept for the record |
 
-MIT licensed. The name is borrowed, with love, from Sun Ra. He was right in general; this project just insists on coordinates, and on evidence for every one of them.
+Atlas code is MIT licensed. Extracted Stacks Project material is covered separately by its [notice](data/corpus/stacks/NOTICE.md) and [GNU Free Documentation License](data/corpus/stacks/COPYING-stacks). The name is borrowed, with love, from Sun Ra. He was right in general; this project just insists on coordinates, and on evidence for every one of them.

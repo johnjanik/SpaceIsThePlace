@@ -209,7 +209,13 @@
     "title": "converse theorems",
     "dir": "L-functions → Automorphic",
     "status": "Established with scope.",
-    "body": "Hecke and Weil for GL(2) (twists required), Cogdell–Piatetski-Shapiro for GL(n). The hypotheses on twisted L-functions are part of each theorem."
+    "body": "Booker 1.1, weight ≥ 2. Require Hecke and growth conditions, continuation and functional equations for all primitive twists coprime to N, and the untwisted finite-order condition after clearing poles."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0302"
+    ]
    }
   },
   {
@@ -332,8 +338,14 @@
    "card": {
     "title": "Shimura varieties",
     "dir": "Automorphic ↔ Motivic",
-    "status": "Program; established in important cases.",
-    "body": "Cohomology of Shimura varieties realizes automorphic representations motivically in many cases; the general dictionary is a program, so the line stays dashed."
+    "status": "Established newform case. General program open.",
+    "body": "Scholl constructs motives for modular newforms using Hecke projectors modulo homological equivalence. The reverse traversal gives no general reconstruction."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0303"
+    ]
    }
   },
   {
@@ -357,8 +369,14 @@
    "card": {
     "title": "congruences",
     "dir": "Automorphic → Galois representations",
-    "status": "Dashed in the source image; established in major cases.",
-    "body": "Galois representations attached to modular and automorphic forms (Eichler–Shimura, Deligne, Deligne–Serre). The register will refine this edge into established instances with scopes."
+    "status": "Established at good primes in the newform case.",
+    "body": "Same level, weight and character. Congruent eigenvalues give congruent geometric Frobenius polynomials away from Nℓ. Integral representations need not be identified."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0304"
+    ]
    }
   },
   {

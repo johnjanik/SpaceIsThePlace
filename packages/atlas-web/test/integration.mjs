@@ -162,7 +162,7 @@ ok(rt && rt.claims >= 250 && rt.proposed + rt.blocked + rt.accepted === rt.claim
 const h03 = await page.evaluate(() => ATLAS_APP.review('H03'));
 ok(h03 && h03.accepted + h03.proposed + h03.blocked >= 5, 'H03 carries direct record claims', JSON.stringify(h03));
 const sup = await page.evaluate(() => ATLAS_APP.edgeSupport('global'));
-ok(sup && sup.total === 9 && sup.supported >= 5, 'global chart edge support surfaced', JSON.stringify(sup));
+ok(sup && sup.total === 9 && sup.supported === 9, 'global chart edge support surfaced', JSON.stringify(sup));
 
 await page.evaluate(() => ATLAS_APP.setView('worlds'));
 for (const [name, total, minimum] of [['abelian',6,6], ['funcfield',5,5], ['localarith',5,5], ['localgeom',2,2], ['quantum',2,2]]) {

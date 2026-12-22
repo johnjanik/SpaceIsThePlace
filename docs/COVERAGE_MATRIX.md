@@ -14,6 +14,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 [Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
 
+**[C03 · Automorphic forms](review/charts/chart-03.md)** · One new parent, three partial components, three proposed claims and three newly supported edges. No new blocks. No decisions. Independent review pending.
+
 **[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
 
 **[R03 · Classifier foundations](review/charts/r-03.md)** · 73 intake rows, 99 specialist readings. Preserve 14 existing parents and add scoped mappings for 59. Review pending. No floor or live identity changed.
@@ -37,7 +39,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
 
 <!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 edges (31 with claims, 0 navigation, 9 unreviewed) · 13/13 overlay links with identity-specific evidence.
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 edges (34 with claims, 0 navigation, 6 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->
 
 <!-- pilot-08 -->

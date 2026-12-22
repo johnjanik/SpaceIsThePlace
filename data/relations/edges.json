@@ -33,7 +33,7 @@
    "card": {
     "dir": "E01 → E02",
     "status": "Established.",
-    "text": "Base change to ℂ and analytification. The floor jump depends on the lane: in the complex lane 1 → 1, in the real lane 1 → 2; the identification LN-I02 is the chart change between the two readings.",
+    "text": "Base change to ℂ, then analytification, keeping the origin. E01 is read in the Krull lane, where it is 1. E02 reads complex 1 or real 2, and LN-I02 converts between those two readings of E02.",
     "src": "docs/DIMENSIONS.md · LANES.md"
    }
   },

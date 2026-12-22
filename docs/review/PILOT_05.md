@@ -33,7 +33,7 @@ The coarse j-line also has dimension 1. It forgets inertia and rational forms. L
 | Relation | Supported reading | Limit on traversal |
 |---|---|---|
 | intmodel · 0075 | Choose E03 together with a generic identification. | Record the choice. The edge card alone supplies no particular model. |
-| analytify · 0076 | E01 → base change to ℂ → analytification E02. | Replace “in the real lane 1 → 2” in a future fixture revision. The start is Krull 1. Within E02, LN-I02 converts complex 1 to real 2. |
+| analytify · 0076 | E01 → base change to ℂ → analytification E02. | The card once said “in the real lane 1 → 2”, corrected on 22 December 2026. The start is Krull 1. Within E02, LN-I02 converts complex 1 to real 2. |
 | classif · 0077 | E04 classifies E01. The corresponding mathematical point is Spec ℚ → E04. | Navigation from the classifier to an example is not a universal selection of representatives. |
 
 ## E05

@@ -16,6 +16,8 @@
       routes/<route>.json       one guided route with traversal diffs
       views/wheel.json          wheel view config: record list, divisors, principle-to-lane map
       views/scaffold.json       scaffold view config: placed and gutter lists, badges, panel titles
+      views/review.json         generated review counts per record
+      views/evidence.json       generated evidence projection for proposed applications (preview)
       decisions/log.jsonl       identity decision log (0.1.1): one event per line, replayable
       review/crosswalk.jsonl    mention-to-record crosswalk (0.1.1): one component per line
       claims/claims.jsonl       reviewable assertions (0.1.1): one claim per line
@@ -118,6 +120,23 @@ Adopted from [docs/review/GPT_PROPOSAL_ET_REGISTRY.md](../../docs/review/GPT_PRO
 The pilot requires all four files listed above. The generator and validator use the same citation scanner for data, docs and scripts, excluding the corpus itself and deliberate self-test fixtures. Use permanent tag URLs, `Tag 072K` or compact lists such as `Stacks Project 072S and 0AFN`. Unknown tags fail generation and validation. The source label and URL must agree with the indexed tag. Reviewers still verify that the cited result supports the claim.
 
 Seeds must equal the distinct recognized citations. The item set must equal the seeds plus their recorded direct references. References from nonseed entries need only resolve in the upstream index. Sections supply navigation titles. The extracted references include statement and proof citations and do not establish logical proof dependence. Check extraction against a clean upstream checkout at the recorded revision with `python3 -I scripts/build_stacks_corpus.py /path/to/stacks-project` and inspect the diff. The offline validator checks metadata and internal consistency. Reproduction against upstream is the separate check for omitted references or altered text.
+
+## Evidence projection preview · 22 December 2026
+
+`views/evidence.json` gives the viewer the part of the claim stream that a proposed application needs, and nothing else. `scripts/build_evidence_view.py` generates it from [docs/review/applications/](../../docs/review/applications/), the claims, records, relations, the edge-type registry, [LANES.md](../../docs/LANES.md) and the [R05](../../docs/review/charts/r-05.md) signature table. It is display data under schema 0.1.2. No live record, relation or claim gains a field, and the six relations stay untyped.
+
+| Key | Content |
+|---|---|
+| projection, status | format version 1 · `preview` |
+| signatures | per step type: named roles with participant kinds, output kind and base rule. A list role is an ordered tuple, a named role is unordered |
+| applications | the packet: `display` (navigation direction), `scope`, `participants` (records or local terms), `steps` with `roles`, `out` and `witness`, `answers` (kept, changed, lost, back), `contrast` |
+| measurements | subject and lane with either `value`, `base` and `claim`, or a park `state` (undefined, na, infinite, unreviewed) with `reason` and `source` |
+| lanes | name, rank and domain of the lanes used, copied from LANES.md |
+| claims | every claim cited, plus its prerequisite closure, with hypotheses, source and both statuses |
+
+The generator rejects unresolved IDs, duplicate roles, a tuple out of order, a term used before it is constructed, mismatched bases, a witness about another relation, a claim on the relation that the steps omit, any difference from the R05 row, dependency cycles, a claim that disagrees with `records.json`, and an answer without a claim or source. `check_data.py` fails when the file is stale. `ATLAS_APPLICATIONS_DIR` points the self-test at broken copies.
+
+An application stays in the preview until its `reviewer` is named. Projection membership accepts nothing. Atlas-core licenses a step only when its witnesses and all their prerequisites are established and at least reviewer-ready. After a claim or application change run `build_review_view.py`, `build_evidence_view.py`, `build_bundle.py`, then `check_data.py`.
 
 ## Validation contract (scripts/check_data.py)
 

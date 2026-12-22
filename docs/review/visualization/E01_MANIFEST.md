@@ -35,6 +35,7 @@ The stored arrow is a display link. Signatures are quoted from [R05](../charts/r
 | ID | Relation | Steps | Source | Use |
 | --- | --- | --- | --- | --- |
 | classif | classif | ET10.universal-family then ET10.classifying-map then ET09.base-change then ET04.sameness-witness then ET12.cartesian | [classif.json](../../../docs/review/classif.json) | review fixture only |
+| analytify | analytify | ET09.base-change then ET03.apply-functor | [analytify.json](../../../docs/review/applications/analytify.json) | in the viewer preview |
 
 ## Chart occurrences · global
 

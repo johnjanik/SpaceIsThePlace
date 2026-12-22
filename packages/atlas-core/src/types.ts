@@ -1,4 +1,5 @@
 /* Schema 0.1.0 types. See data/schema/SCHEMA.md; changes here track schemaVersion bumps. */
+import type { EvidenceView } from './evidence.js';
 
 export type RecordStatus = 'registered' | 'intake' | 'ghost';
 export type Panel = 'cls' | 'base' | 'obs';
@@ -201,6 +202,8 @@ export interface AtlasData {
   route: Route;
   wheelView: WheelView;
   scaffoldView: ScaffoldView;
+  /** Derived evidence projection; absent in builds without the preview. */
+  evidence?: EvidenceView;
 }
 
 /** Raw parsed JSON of the data directory, keyed by file path as in SCHEMA.md. */

@@ -69,14 +69,19 @@ def xw(key, maps, resolution="resolved", **kw):
     return c
 
 
-def case(name, mutate, expect=None):
-    """expect=None: must pass. expect=str: must fail and print that substring."""
+def case(name, mutate, expect=None, apps=None):
+    """expect=None: must pass. expect=str: must fail and print that substring.
+    apps mutates a copy of the application packets before the data."""
     global passes, fails
     with tempfile.TemporaryDirectory() as td:
-        dst = pathlib.Path(td) / "data"
+        dst, app_dir = pathlib.Path(td) / "data", pathlib.Path(td) / "applications"
         shutil.copytree(ROOT / "data", dst)
+        shutil.copytree(ROOT / "docs/review/applications", app_dir)
+        if apps:
+            apps(app_dir)
         mutate(dst)
-        p = subprocess.run([sys.executable, str(CHECK)], env=dict(os.environ, ATLAS_DATA_DIR=str(dst)),
+        p = subprocess.run([sys.executable, str(CHECK)],
+                           env=dict(os.environ, ATLAS_DATA_DIR=str(dst), ATLAS_APPLICATIONS_DIR=str(app_dir)),
                            capture_output=True, text=True)
         out = p.stdout + p.stderr
         ok = (p.returncode == 0) if expect is None else (p.returncode != 0 and expect in out)
@@ -139,12 +144,24 @@ def regen_review(d):
     out = mod.build(d)
     (d / "views/review.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
+def regen_evidence(d):
+    import importlib.util as ilu
+    spec = ilu.spec_from_file_location("bev", ROOT / "scripts/build_evidence_view.py")
+    mod = ilu.module_from_spec(spec); spec.loader.exec_module(mod)
+    jwrite(d, "views/evidence.json", mod.build(d, d.parent / "applications"))
+
+def no_apps(a):
+    for f in a.glob("*.json"):
+        f.unlink()
+
 def happy_with_view(d):
     happy(d)
     regen_review(d)
+    regen_evidence(d)
     rebundle(d)
 
-case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy_with_view)
+# The synthetic stream replaces every live claim, so no application can apply.
+case("happy path: baseline, merge redirect, alias, specialize, crosswalk, claims, chart support", happy_with_view, apps=no_apps)
 
 case("stale derived review view", lambda d: jsonl_write(d, "claims/claims.jsonl",
      [claim("CLM-T1", {"type": "record", "ref": "C01"})]),
@@ -351,6 +368,58 @@ for field, value, message in [
     case("invalid corpus item " + field,
          lambda d: corpus_change(d, lambda rows: rows[1].update({field: value})), message)
 
+
+# -- evidence projection (VI00b) -------------------------------------------------
+def app_change(change):
+    def run(a):
+        f = a / "analytify.json"
+        app = json.loads(f.read_text(encoding="utf-8"))
+        change(app)
+        f.write_text(json.dumps(app, ensure_ascii=False), encoding="utf-8")
+    return run
+
+def evidence_case(name, change, expect):
+    case("evidence: " + name, lambda d: None, expect, apps=app_change(change))
+
+def claims_change(change):
+    def run(d):
+        rows = [json.loads(l) for l in open(d / "claims/claims.jsonl", encoding="utf-8") if l.strip()]
+        change({r["id"]: r for r in rows})
+        jsonl_write(d, "claims/claims.jsonl", rows)
+        regen_review(d)
+    return run
+
+def reorder_roles(d):
+    jwrite(d, "views/evidence.json", jread(d, "views/evidence.json"))
+case("evidence: named role and field order carry no meaning", reorder_roles,
+     apps=app_change(lambda a: [st.update(dict(reversed(list(st.items())))) or st.update(roles=dict(reversed(list(st["roles"].items())))) for st in a["steps"]]))
+
+evidence_case("swapped ordered inputs", lambda a: a["steps"][0]["roles"]["change"].reverse(),
+              "Q→C is a base-map where change needs a pointed-curve")
+evidence_case("analytify before extending scalars", lambda a: a["steps"][1]["roles"].update(analytic="E01"),
+              "needs an input over ℂ")
+evidence_case("steps out of order", lambda a: a["steps"].reverse(), "EC is used before it is constructed")
+evidence_case("display reversed into an inverse", lambda a: a["display"].reverse(), "display differs from relation analytify")
+evidence_case("unresolved participant", lambda a: a["steps"][0]["roles"].update(change=["E99", "Q→C"]), "unresolved participant E99")
+evidence_case("unregistered edge type", lambda a: a["steps"][1].update(type="ET03.teleport"), "unknown edge type ET03.teleport")
+evidence_case("witness about another relation", lambda a: a["steps"][0].update(witness=["CLM-0075"]), "differ from the claims on analytify")
+evidence_case("scope widened past R05", lambda a: a["scope"].update(key="pointed/any"), "differs from the R05 signature row")
+evidence_case("loss statement without a source", lambda a: a["answers"]["lost"][0].pop("source"), "answer lost has neither claim nor source")
+evidence_case("park over a recorded value", lambda a: a["parks"][0].update(subject="E02"), "has a value and cannot also park")
+evidence_case("accepted without a reviewer", lambda a: a.update(status="accepted"), "only a named reviewer lifts the preview status")
+
+def duplicate_role(a):
+    f = a / "analytify.json"
+    t = f.read_text(encoding="utf-8")
+    f.write_text(t.replace('"roles": {"analytic": "EC"}', '"roles": {"analytic": "EC", "analytic": "E01"}'), encoding="utf-8")
+case("evidence: duplicate role", lambda d: None, "duplicate role or field analytic", apps=duplicate_role)
+
+case("evidence: stale projection after a claim edit",
+     claims_change(lambda c: c["CLM-0061"].update(hypotheses="changed")), "views/evidence.json is stale")
+case("evidence: dependency cycle",
+     claims_change(lambda c: c["CLM-0054"].update(dependsOn=["CLM-0061"])), "dependency cycle through")
+case("evidence: claim and record disagree",
+     claims_change(lambda c: c["CLM-0062"].update(value="3")), "CLM-0062 says 3, records.json says 2 for E02 LN-D01")
 
 # -- edge-type registry (0.1.2) ------------------------------------------------
 def bad_family(d):

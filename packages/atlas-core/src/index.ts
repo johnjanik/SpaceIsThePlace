@@ -4,4 +4,6 @@ export * from './types.js';
 export { SCHEMA_VERSION, assembleAtlas } from './data.js';
 export * from './frame.js';
 export * from './queries.js';
+export * from './evidence.js';
+export * from './navigation.js';
 export { validateAtlas, type ValidationResult } from './validate.js';

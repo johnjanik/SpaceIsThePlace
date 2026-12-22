@@ -13,6 +13,7 @@ import type {
   UiLane,
   WheelView,
 } from './types.js';
+import type { EvidenceView } from './evidence.js';
 
 function take<T>(raw: RawDataFiles, path: string): T {
   const v = raw[path];
@@ -47,7 +48,10 @@ export function assembleAtlas(raw: RawDataFiles): AtlasData {
 
   const principles = [...principlesFile.principles].sort((a, b) => a.cycleOrder - b.cycleOrder);
 
+  const evidence = raw['views/evidence.json'] as EvidenceView | undefined;
+
   return {
+    ...(evidence ? { evidence } : {}),
     records,
     principles,
     lanes: lanesFile.lanes,

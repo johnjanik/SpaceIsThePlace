@@ -1,0 +1,57 @@
+{
+  "id": "analytify",
+  "edge": "analytify",
+  "display": ["E01", "E02"],
+  "label": "Analytification",
+  "status": "proposed",
+  "signature": "docs/review/charts/r-05.md",
+  "reviewer": null,
+  "proposer": {"kind": "llm", "name": "Claude", "date": "2026-12-22"},
+  "scope": {
+    "key": "pointed/C",
+    "text": "A pointed elliptic curve over ℚ, extended along the chosen inclusion ℚ ⊂ ℂ, with its origin retained throughout."
+  },
+  "participants": {
+    "E01": {"kind": "pointed-curve", "record": "E01", "base": "ℚ"},
+    "Q→C": {"kind": "base-map", "label": "ℚ ⊂ ℂ", "source": "ℚ", "target": "ℂ"},
+    "EC": {"kind": "pointed-curve", "label": "E_ℂ", "base": "ℂ", "text": "The same equation read over ℂ. Still an algebraic curve, with its origin. It has no record and no floor of its own."},
+    "E02": {"kind": "pointed-complex-manifold", "record": "E02", "base": "ℂ"}
+  },
+  "steps": [
+    {
+      "id": "extend", "type": "ET09.base-change", "label": "Extend scalars ℚ ⊂ ℂ", "short": "extend ℚ ⊂ ℂ",
+      "roles": {"change": ["E01", "Q→C"]}, "out": "EC", "witness": ["CLM-0076"],
+      "text": "Pull the curve back along the inclusion. The result is a pointed algebraic curve over ℂ."
+    },
+    {
+      "id": "analytify", "type": "ET03.apply-functor", "label": "Analytify", "short": "analytify",
+      "roles": {"analytic": "EC"}, "out": "E02", "variance": "covariant", "witness": ["CLM-0076"],
+      "text": "Take complex points with their manifold structure. The origin becomes the identity of the torus."
+    }
+  ],
+  "answers": {
+    "kept": [
+      {"text": "The origin. The torus is pointed by the origin of E01.", "claims": ["CLM-0060", "CLM-0076"]}
+    ],
+    "changed": [
+      {"text": "The base, from ℚ to ℂ, and the kind of object, from an algebraic curve to a complex manifold.", "claims": ["CLM-0054", "CLM-0060"]},
+      {"text": "What a dimension counts. The curve has Krull dimension 1. The torus has complex dimension 1 and real dimension 2.", "claims": ["CLM-0056", "CLM-0061", "CLM-0062"]}
+    ],
+    "lost": [
+      {"text": "The rational form. y² = x³ − x and y² = x³ − 4x are not isomorphic over ℚ, yet their tori are isomorphic.", "claims": [], "source": "docs/review/PILOT_05.md#two-tests-for-information-loss"},
+      {"text": "Nothing here picks a preferred basis of periods for the lattice.", "claims": [], "source": "docs/review/charts/r-05.md#six-applications"}
+    ],
+    "back": [
+      {"text": "Supply a curve over ℚ together with an isomorphism to E_ℂ that keeps the origin. The torus alone determines neither.", "claims": [], "source": "docs/review/charts/r-05.md#six-applications"}
+    ]
+  },
+  "parks": [
+    {"subject": "E01", "lane": "LN-D02", "state": "na", "reason": "E01 is a scheme over ℚ. This lane measures complex spaces, so extend scalars and analytify first. The result is E02.", "source": "docs/LANES.md#3-lane-records"},
+    {"subject": "E01", "lane": "LN-D01", "state": "na", "reason": "E01 is a scheme and this lane measures manifolds. Its real points form a separate curve of real dimension 1 with no record, and its complex points are E02 with real dimension 2.", "source": "docs/review/PILOT_05.md#e01"},
+    {"subject": "E02", "lane": "LN-D03", "state": "na", "reason": "E02 is a complex manifold. The Krull reading 1 belongs to the algebraic curve E01.", "source": "docs/LANES.md#3-lane-records"}
+  ],
+  "contrast": [
+    {"claim": "CLM-0063", "label": "Betti rank of E02", "why": "A rank of cohomology. It equals the real dimension here and moves no tile."},
+    {"claim": "CLM-0087", "label": "Real points E(ℝ)", "why": "A different object from E02. It has no record, so it has no floor."}
+  ]
+}

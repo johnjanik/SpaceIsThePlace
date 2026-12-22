@@ -417,6 +417,19 @@ if review_path.exists():
 else:
     fail("views/review.json missing; run scripts/build_review_view.py")
 
+# ---------- derived evidence projection: generated, never authored ----------
+evidence_path = DATA / "views/evidence.json"
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location("build_evidence_view", ROOT / "scripts/build_evidence_view.py")
+_mod = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+try:
+    if not evidence_path.exists():
+        fail("views/evidence.json missing; run scripts/build_evidence_view.py")
+    elif json.load(open(evidence_path, encoding="utf-8")) != _mod.build(DATA):
+        fail("views/evidence.json is stale; run scripts/build_evidence_view.py (then build_bundle.py)")
+except _mod.EvidenceError as e:
+    fail(f"evidence projection: {e}")
+
 # ---------- Stacks corpus sidecar: citation audit and internal consistency ----------
 sys.path.insert(0, str(ROOT / "scripts"))
 from stacks_corpus import check_corpus

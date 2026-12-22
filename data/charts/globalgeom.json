@@ -2,7 +2,7 @@
  "schemaVersion": "0.1.0",
  "id": "globalgeom",
  "name": "Global geometric",
- "note": "Over a complex curve: the equivalence conjectured by Beilinson–Drinfeld was proved in 2024 (Gaitsgory–Raskin and collaborators) in the de Rham, unramified setting; independent review continues.",
+ "note": "Unramified de Rham geometric Langlands over ℂ. Connected reductive G on a smooth connected projective curve. The equivalence and the eigenobject construction have different inputs.",
  "worlds": {
   "dmod": {
    "x": 360,
@@ -15,8 +15,8 @@
    "stroke": "#cdb45e",
    "card": {
     "kind": "world",
-    "title": "D-modules on Bun_G",
-    "body": "The automorphic side: D-modules on the stack of G-bundles on a smooth projective curve X. Register: B04 is Bun_GL₂, stack dimension 4(g−1).",
+    "title": "Half-twisted D-modules on Bun_G",
+    "body": "Half-twisted D-modules on the stack of G-bundles. Fix the convention of Gaitsgory–Raskin I.",
     "extra": "Operations drawer: Hecke functors."
    },
    "ops": [
@@ -38,7 +38,7 @@
    "card": {
     "kind": "world",
     "title": "Spectral side",
-    "body": "Ind-coherent sheaves with nilpotent singular support on the stack of Ĝ-local systems on X.",
+    "body": "Ind-coherent sheaves with nilpotent singular support on the derived stack of dual-group de Rham local systems.",
     "extra": ""
    },
    "ops": []
@@ -68,8 +68,14 @@
    "card": {
     "title": "geometric Langlands equivalence",
     "dir": "D-modules ↔ Ind-coherent sheaves",
-    "status": "Proved 2024 (de Rham, unramified); independent review continuing. Draft status in this register.",
-    "body": "Conjectured by Beilinson–Drinfeld; proof by Gaitsgory–Raskin with Arinkin, Beraldo, Chen, Færgeman, Lin, Rozenblyum. The scope chip carries the setting (D-modules over a complex curve, unramified); other settings (Betti, restricted, positive characteristic) have their own statements and statuses."
+    "status": "Established in the stated scope. Atlas review pending.",
+    "body": "Gaitsgory–Raskin and collaborators, I and V. Equivalence of DG categories with half-twist and nilpotent singular support. No identification of moduli points."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0305"
+    ]
    }
   },
   {
@@ -94,8 +100,14 @@
    "card": {
     "title": "Hecke eigensheaves",
     "dir": "Local systems → D-modules",
-    "status": "Established in landmark cases before the general proof.",
-    "body": "Beilinson–Drinfeld quantization via opers; Frenkel–Gaitsgory–Vilonen for GL(n) in cases."
+    "status": "Established for the indicated construction.",
+    "body": "For an irreducible dual local system, take the normalized shifted line in its Hecke fiber and forget the eigenstructure. This direction is not the inverse functor on a bare point."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0306"
+    ]
    }
   }
  ],

@@ -5,12 +5,13 @@ ID). Each case copies data/ to a temp directory, mutates it, runs the validator
 with ATLAS_DATA_DIR pointed there, and checks the outcome. Extend this file
 with a case for every validator added to check_data.py."""
 import json, os, shutil, subprocess, sys, tempfile, pathlib
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CHECK = ROOT / "scripts" / "check_data.py"
 PROP = {"kind": "script", "name": "selftest", "date": "2026-12-20"}
 REV = {"name": "selftest-human", "date": "2026-12-20"}
-passes = fails = 0
+pending, pool = [], ThreadPoolExecutor(max_workers=os.cpu_count() or 2)
 
 
 def jread(d, rel):
@@ -71,26 +72,44 @@ def xw(key, maps, resolution="resolved", **kw):
 
 def case(name, mutate, expect=None, apps=None):
     """expect=None: must pass. expect=str: must fail and print that substring.
-    apps mutates a copy of the application packets before the data."""
-    global passes, fails
-    with tempfile.TemporaryDirectory() as td:
-        dst, app_dir = pathlib.Path(td) / "data", pathlib.Path(td) / "applications"
+    apps mutates a copy of the application packets before the data.
+    Copies are mutated here, in order; only the validator runs are concurrent."""
+    td = pathlib.Path(tempfile.mkdtemp(prefix="atlas-selftest-"))
+    dst, app_dir = td / "data", td / "applications"
+    try:
         shutil.copytree(ROOT / "data", dst)
         shutil.copytree(ROOT / "docs/review/applications", app_dir)
+        shutil.copytree(ROOT / "docs/review/comparisons", td / "comparisons")
         if apps:
             apps(app_dir)
         mutate(dst)
-        p = subprocess.run([sys.executable, str(CHECK)],
-                           env=dict(os.environ, ATLAS_DATA_DIR=str(dst), ATLAS_APPLICATIONS_DIR=str(app_dir)),
-                           capture_output=True, text=True)
+    except BaseException:
+        shutil.rmtree(td, ignore_errors=True)
+        raise
+    pending.append((name, expect, pool.submit(validate, td, dst, app_dir)))
+
+
+def validate(td, dst, app_dir):
+    try:
+        return subprocess.run([sys.executable, str(CHECK)],
+                              env=dict(os.environ, ATLAS_DATA_DIR=str(dst), ATLAS_APPLICATIONS_DIR=str(app_dir)),
+                              capture_output=True, text=True)
+    finally:
+        shutil.rmtree(td, ignore_errors=True)
+
+
+def report():
+    fails = 0
+    for name, expect, job in pending:
+        p = job.result()
         out = p.stdout + p.stderr
-        ok = (p.returncode == 0) if expect is None else (p.returncode != 0 and expect in out)
-        if ok:
-            passes += 1
+        if (p.returncode == 0) if expect is None else (p.returncode != 0 and expect in out):
             print("ok - " + name)
         else:
             fails += 1
             print(f"not ok - {name} :: rc={p.returncode}\n{out[-900:]}")
+    print(f"# check_data selftest: {len(pending) - fails} passed, {fails} failed")
+    return 1 if fails else 0
 
 
 # -- happy path: a full synthetic flow through every 0.1.1 artifact ----------
@@ -151,7 +170,7 @@ def regen_evidence(d):
     jwrite(d, "views/evidence.json", mod.build(d, d.parent / "applications"))
 
 def no_apps(a):
-    for f in a.glob("*.json"):
+    for f in [*a.glob("*.json"), *(a.parent / "comparisons").glob("*.json")]:
         f.unlink()
 
 def happy_with_view(d):
@@ -370,16 +389,16 @@ for field, value, message in [
 
 
 # -- evidence projection (VI00b) -------------------------------------------------
-def app_change(change):
+def app_change(change, name="analytify.json"):
     def run(a):
-        f = a / "analytify.json"
+        f = a / name
         app = json.loads(f.read_text(encoding="utf-8"))
         change(app)
         f.write_text(json.dumps(app, ensure_ascii=False), encoding="utf-8")
     return run
 
-def evidence_case(name, change, expect):
-    case("evidence: " + name, lambda d: None, expect, apps=app_change(change))
+def evidence_case(name, change, expect, file="analytify.json"):
+    case("evidence: " + name, lambda d: None, expect, apps=app_change(change, file))
 
 def claims_change(change):
     def run(d):
@@ -403,15 +422,46 @@ evidence_case("display reversed into an inverse", lambda a: a["display"].reverse
 evidence_case("unresolved participant", lambda a: a["steps"][0]["roles"].update(change=["E99", "Q→C"]), "unresolved participant E99")
 evidence_case("unregistered edge type", lambda a: a["steps"][1].update(type="ET03.teleport"), "unknown edge type ET03.teleport")
 evidence_case("witness about another relation", lambda a: a["steps"][0].update(witness=["CLM-0075"]), "differ from the claims on analytify")
-evidence_case("scope widened past R05", lambda a: a["scope"].update(key="pointed/any"), "differs from the R05 signature row")
+evidence_case("scope widened past R05", lambda a: a["scope"].update(key="pointed/any"), "differs from its signature row in docs/review/charts/r-05.md")
 evidence_case("loss statement without a source", lambda a: a["answers"]["lost"][0].pop("source"), "answer lost has neither claim nor source")
 evidence_case("park over a recorded value", lambda a: a["parks"][0].update(subject="E02"), "has a value and cannot also park")
 evidence_case("accepted without a reviewer", lambda a: a.update(status="accepted"), "only a named reviewer lifts the preview status")
 
+# The other branches and the comparisons (VI03 to VI05)
+evidence_case("a step that constructs its own start", lambda a: a["steps"][2].update(out="E01"),
+              "a step cannot construct the start E01", "intmodel.json")
+evidence_case("a chosen model that is not the output", lambda a: a["steps"][0]["roles"].update(model="E01"),
+              "E01 is a pointed-curve where model needs a integral-model", "intmodel.json")
+evidence_case("a branch hiding its live relation", lambda a: a.update(edge=None),
+              "a relation between its ends exists and must be named", "intmodel.json")
+evidence_case("a split that does not add up", lambda a: a["split"]["parts"].pop(),
+              "the split does not add up to CLM-0064", "intmodel.json")
+evidence_case("a choice nobody uses", lambda a: a["choices"].append({"id": "basis", "label": "x", "text": "x"}),
+              "differ from those used", "derham.json")
+evidence_case("de Rham made covariant", lambda a: a["steps"][0].update(variance="covariant"),
+              "variance must be contravariant", "derham.json")
+evidence_case("étale cohomology without the algebraic closure", lambda a: a["steps"][1]["roles"].update(curve="E01"),
+              "needs an input over ℚ̄", "ladic.json")
+evidence_case("coefficients over the wrong field", lambda a: a["coefficients"].update(field="ℚ"),
+              "coefficient field differs from the base of E06", "ladic.json")
+evidence_case("coefficients that own a floor", lambda a: a["coefficients"].update(subject="E02", claim="CLM-0063"),
+              "E02 has a floor, so its coefficients cannot stand in for one", "derham.json")
+evidence_case("a rank promoted to a floor", lambda a: a["rows"][8].update(floor=True),
+              "CLM-0063 is not a floor of E02", "../comparisons/e01-dimensions.json")
+evidence_case("a table row with another record's claim", lambda a: a["rows"][0].update(claim="CLM-0061"),
+              "CLM-0061 is not about E01", "../comparisons/e01-dimensions.json")
+evidence_case("a principle answered by another record", lambda a: a["cells"]["E05"].update(S=["CLM-0069"]),
+              "CLM-0069 is not about E05", "../comparisons/e01-principles.json")
+evidence_case("an equal value sold as an isomorphism", lambda a: a["observations"][1].update(notion="SN02"),
+              "equal values are SN12, never an isomorphism", "../comparisons/twist.json")
+evidence_case("a different curve in the comparison", lambda a: a["examples"][1].update(a=-9),
+              "views/evidence.json is stale", "../comparisons/twist.json")
+
 def duplicate_role(a):
     f = a / "analytify.json"
     t = f.read_text(encoding="utf-8")
-    f.write_text(t.replace('"roles": {"analytic": "EC"}', '"roles": {"analytic": "EC", "analytic": "E01"}'), encoding="utf-8")
+    assert '"analytic": "EC"' in t
+    f.write_text(t.replace('"analytic": "EC"', '"analytic": "EC", "analytic": "E01"'), encoding="utf-8")
 case("evidence: duplicate role", lambda d: None, "duplicate role or field analytic", apps=duplicate_role)
 
 case("evidence: stale projection after a claim edit",
@@ -514,5 +564,4 @@ case("duplicate prime scope", lambda d: change_domain(d, "CLM-0130", {"prime": 3
 case("wrong identity", lambda d: change_domain(d, "CLM-0119", {"identity": "h1e"}),
      "CLM-0119: identity h1e does not use global/flow")
 
-print(f"# check_data selftest: {passes} passed, {fails} failed")
-sys.exit(1 if fails else 0)
+sys.exit(report())

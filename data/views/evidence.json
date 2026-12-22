@@ -3,15 +3,55 @@
  "projection": 1,
  "status": "preview",
  "generatedBy": "scripts/build_evidence_view.py",
- "note": "Derived display data for proposed applications. The claim stream decides status; the R05 review decides signatures. Never edit by hand.",
+ "note": "Derived display data for proposed applications. The claim stream decides status; the signature tables wait for review. Never edit by hand.",
  "signatures": {
-  "ET03.apply-functor": {
+  "ET03.apply-functor:analytification": {
    "roles": {
     "analytic": "pointed-curve"
    },
    "out": "pointed-complex-manifold",
-   "base": "same",
-   "at": "ℂ"
+   "at": "ℂ",
+   "to": "ℂ",
+   "variance": "covariant"
+  },
+  "ET03.apply-functor:de-rham-h1": {
+   "roles": {
+    "curve": "pointed-curve"
+   },
+   "out": "filtered-space",
+   "at": "ℚ",
+   "to": "ℚ",
+   "variance": "contravariant"
+  },
+  "ET03.apply-functor:l-adic-h1": {
+   "roles": {
+    "curve": "pointed-curve"
+   },
+   "out": "galois-representation",
+   "at": "ℚ̄",
+   "to": "ℚℓ",
+   "variance": "contravariant"
+  },
+  "ET04.sameness-witness": {
+   "roles": {
+    "comparison": [
+     "curve",
+     "pointed-curve"
+    ]
+   },
+   "out": "isomorphism",
+   "at": "ℚ",
+   "to": "ℚ"
+  },
+  "ET07.choose-model": {
+   "roles": {
+    "curve": "pointed-curve",
+    "model": "integral-model"
+   },
+   "names": "model",
+   "out": "integral-model",
+   "at": "ℚ",
+   "to": "ℤ"
   },
   "ET09.base-change": {
    "roles": {
@@ -22,6 +62,17 @@
    },
    "out": "pointed-curve",
    "base": "extend"
+  },
+  "ET09.generic-fiber-of": {
+   "roles": {
+    "pullback": [
+     "integral-model",
+     "base-point"
+    ]
+   },
+   "out": "curve",
+   "at": "ℤ",
+   "to": "ℚ"
   }
  },
  "lanes": {
@@ -39,11 +90,17 @@
    "name": "Krull",
    "rank": "theorem",
    "domain": "rings, schemes, varieties"
+  },
+  "LN-D04": {
+   "name": "Relative",
+   "rank": "theorem",
+   "domain": "morphisms, families"
   }
  },
  "applications": {
   "analytify": {
    "id": "analytify",
+   "order": 1,
    "edge": "analytify",
    "display": [
     "E01",
@@ -72,7 +129,8 @@
      "kind": "base-map",
      "label": "ℚ ⊂ ℂ",
      "source": "ℚ",
-     "target": "ℂ"
+     "target": "ℂ",
+     "choice": "embedding"
     },
     "EC": {
      "kind": "pointed-curve",
@@ -117,7 +175,8 @@
      "witness": [
       "CLM-0076"
      ],
-     "text": "Take complex points with their manifold structure. The origin becomes the identity of the torus."
+     "text": "Take complex points with their manifold structure. The origin becomes the identity of the torus.",
+     "recipe": "analytification"
     }
    ],
    "answers": {
@@ -201,6 +260,1065 @@
      "label": "Real points of E01",
      "why": "A different object from E02. It has no record, so it has no floor."
     }
+   ],
+   "draw": [
+    {
+     "from": "E01",
+     "via": "EC",
+     "to": "E02",
+     "steps": [
+      "extend",
+      "analytify"
+     ]
+    }
+   ],
+   "choices": [
+    {
+     "id": "embedding",
+     "label": "ℚ ⊂ ℂ",
+     "text": "The complex embedding of ℚ. Without it there are no complex points to take."
+    }
+   ]
+  },
+  "derham": {
+   "id": "derham",
+   "order": 3,
+   "edge": null,
+   "display": [
+    "E01",
+    "E05"
+   ],
+   "label": "De Rham cohomology",
+   "status": "proposed",
+   "signature": "docs/review/visualization/VI03_SIGNATURES.md",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "scope": {
+    "key": "pointed/Q",
+    "text": "First algebraic de Rham cohomology of the pointed curve over ℚ. No embedding, model or period basis enters."
+   },
+   "participants": {
+    "E01": {
+     "kind": "pointed-curve",
+     "record": "E01",
+     "base": "ℚ"
+    },
+    "E05": {
+     "kind": "filtered-space",
+     "record": "E05",
+     "label": "E05",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "derham",
+     "type": "ET03.apply-functor",
+     "recipe": "de-rham-h1",
+     "label": "Take H¹ de Rham",
+     "short": "H¹ de Rham",
+     "roles": {
+      "curve": "E01"
+     },
+     "out": "E05",
+     "variance": "contravariant",
+     "witness": [
+      "CLM-0220"
+     ],
+     "text": "A map of curves pulls classes back, so arrows reverse direction."
+    }
+   ],
+   "draw": [
+    {
+     "from": "E01",
+     "to": "E05",
+     "steps": [
+      "derham"
+     ]
+    }
+   ],
+   "choices": [
+    {
+     "id": "embedding",
+     "label": "ℚ ⊂ ℂ",
+     "text": "The complex embedding of ℚ. E05 does not need it. Its comparison with Betti cohomology does."
+    }
+   ],
+   "coefficients": {
+    "subject": "E05",
+    "park": "E05 is a vector space over ℚ. Its dimension 2 counts coefficients, so it rests on no floor.",
+    "value": 2,
+    "claim": "CLM-0222",
+    "unit": "dimension over ℚ",
+    "field": "ℚ",
+    "symbol": "H¹ de Rham",
+    "cells": [
+     {
+      "label": "F¹",
+      "text": "regular differentials",
+      "claim": "CLM-0223"
+     },
+     {
+      "label": "quotient",
+      "text": "H¹ of the structure sheaf",
+      "source": "docs/review/PILOT_05.md#e05"
+     }
+    ],
+    "action": null
+   },
+   "comparisons": [
+    {
+     "id": "betti",
+     "type": "ET12.natural-transformation",
+     "label": "Compare with Betti cohomology of E02",
+     "symbol": "≅ Betti, over ℂ",
+     "needs": [
+      "embedding"
+     ],
+     "claims": [
+      "CLM-0224",
+      "CLM-0058"
+     ],
+     "text": "After extending both sides to ℂ, integration identifies them. The two rational structures stay different, and the periods measure by how much.",
+     "with": "E02"
+    }
+   ],
+   "answers": {
+    "kept": [
+     {
+      "text": "The regular differentials of the curve, as the line F¹. Automorphisms preserve it.",
+      "claims": [
+       "CLM-0221",
+       "CLM-0223"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "text": "A curve became a vector space over ℚ with a filtration, and maps now run backwards.",
+      "claims": [
+       "CLM-0220",
+       "CLM-0224"
+      ]
+     }
+    ],
+    "lost": [
+     {
+      "text": "Everything that tells curves apart. Any two elliptic curves over ℚ give isomorphic filtered spaces.",
+      "claims": [],
+      "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-filtered-space-keeps"
+     }
+    ],
+    "back": [
+     {
+      "text": "Keep the comparison over ℂ. The integral Betti lattice together with F¹ gives back the torus E02, still without its form over ℚ.",
+      "claims": [],
+      "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-filtered-space-keeps"
+     }
+    ]
+   },
+   "parks": [],
+   "contrast": [
+    {
+     "claim": "CLM-0063",
+     "label": "Betti rank of E02",
+     "why": "Also 2, with a lattice in place of a filtration."
+    }
+   ]
+  },
+  "intmodel": {
+   "id": "intmodel",
+   "order": 2,
+   "edge": "intmodel",
+   "display": [
+    "E01",
+    "E03"
+   ],
+   "label": "Integral model",
+   "status": "proposed",
+   "signature": "docs/review/charts/r-05.md",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "scope": {
+    "key": "SN02/Q",
+    "text": "A regular, integral, proper, flat, finite-type model over Spec ℤ, chosen together with an isomorphism from its generic fiber to E01. No minimality is assumed."
+   },
+   "participants": {
+    "E01": {
+     "kind": "pointed-curve",
+     "record": "E01",
+     "base": "ℚ"
+    },
+    "E03": {
+     "kind": "integral-model",
+     "record": "E03",
+     "base": "ℤ",
+     "choice": "model"
+    },
+    "SpecQ": {
+     "kind": "base-point",
+     "label": "Spec ℚ",
+     "text": "The generic point of Spec ℤ."
+    },
+    "generic": {
+     "kind": "curve",
+     "label": "generic fiber",
+     "base": "ℚ",
+     "text": "The part of the model over the generic point. It has no record and no floor of its own."
+    },
+    "generic≅E01": {
+     "kind": "isomorphism",
+     "label": "≅ E01",
+     "base": "ℚ",
+     "text": "The chosen identification of the generic fiber with the curve we started from."
+    }
+   },
+   "steps": [
+    {
+     "id": "choose",
+     "type": "ET07.choose-model",
+     "label": "Choose a model over ℤ",
+     "short": "choose a model",
+     "roles": {
+      "curve": "E01",
+      "model": "E03"
+     },
+     "out": "E03",
+     "witness": [
+      "CLM-0075"
+     ],
+     "text": "Pick a surface over Spec ℤ that spreads the curve out over all primes. This is a choice, not a function of E01."
+    },
+    {
+     "id": "restrict",
+     "type": "ET09.generic-fiber-of",
+     "label": "Restrict to the generic fiber",
+     "short": "generic fiber",
+     "roles": {
+      "pullback": [
+       "E03",
+       "SpecQ"
+      ]
+     },
+     "out": "generic",
+     "witness": [
+      "CLM-0075"
+     ],
+     "text": "Keep the part over ℚ and forget the fibers over the primes."
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "label": "Use the chosen identification",
+     "short": "≅ E01",
+     "roles": {
+      "comparison": [
+       "generic",
+       "E01"
+      ]
+     },
+     "out": "generic≅E01",
+     "witness": [
+      "CLM-0075"
+     ],
+     "text": "The model came with an isomorphism from this fiber to E01 over ℚ."
+    }
+   ],
+   "draw": [
+    {
+     "from": "E01",
+     "to": "E03",
+     "steps": [
+      "choose"
+     ]
+    },
+    {
+     "from": "E03",
+     "via": "generic",
+     "to": "E01",
+     "steps": [
+      "restrict",
+      "identify"
+     ]
+    }
+   ],
+   "choices": [
+    {
+     "id": "model",
+     "label": "a model over ℤ",
+     "text": "Many models share the same generic fiber, so one has to be picked."
+    }
+   ],
+   "split": {
+    "subject": "E03",
+    "total": "CLM-0064",
+    "text": "Total Krull dimension 2 is 1 along each fiber plus 1 along the base Spec ℤ.",
+    "parts": [
+     {
+      "label": "along the fiber",
+      "value": 1,
+      "claim": "CLM-0065",
+      "map": "E03 → Spec ℤ"
+     },
+     {
+      "label": "along Spec ℤ",
+      "value": 1,
+      "source": "docs/review/PILOT_05.md#e03"
+     }
+    ]
+   },
+   "answers": {
+    "kept": [
+     {
+      "text": "The curve itself, as the generic fiber of the model.",
+      "claims": [
+       "CLM-0075",
+       "CLM-0088"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "text": "The base, from Spec ℚ to Spec ℤ. The surface has total dimension 2, and its map to Spec ℤ still has relative dimension 1.",
+      "claims": [
+       "CLM-0064",
+       "CLM-0065"
+      ]
+     }
+    ],
+    "lost": [
+     {
+      "text": "Nothing about E01. What is gone is uniqueness. Blowing up a point on a special fiber gives another model with the same generic fiber.",
+      "claims": [
+       "CLM-0075",
+       "CLM-0089"
+      ],
+      "source": "docs/review/PILOT_05.md#e03"
+     }
+    ],
+    "back": [
+     {
+      "text": "Steps 2 and 3 do lead back to E01, and they forget which model was chosen. Choosing again may give a different surface.",
+      "claims": [
+       "CLM-0075"
+      ]
+     },
+     {
+      "text": "Reducing modulo a prime needs this model and that prime. A special fiber may be singular.",
+      "claims": [
+       "CLM-0065"
+      ]
+     }
+    ]
+   },
+   "parks": [
+    {
+     "subject": "E03",
+     "lane": "LN-D01",
+     "state": "na",
+     "reason": "E03 is a surface over Spec ℤ and this lane measures manifolds. Its complex points are those of E02.",
+     "source": "docs/LANES.md#3-lane-records"
+    },
+    {
+     "subject": "E03",
+     "lane": "LN-D02",
+     "state": "na",
+     "reason": "E03 is a surface over Spec ℤ and this lane measures complex spaces. Extend its generic fiber to ℂ first.",
+     "source": "docs/LANES.md#3-lane-records"
+    }
+   ],
+   "contrast": []
+  },
+  "ladic": {
+   "id": "ladic",
+   "order": 4,
+   "edge": null,
+   "display": [
+    "E01",
+    "E06"
+   ],
+   "label": "Étale cohomology",
+   "status": "proposed",
+   "signature": "docs/review/visualization/VI03_SIGNATURES.md",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "scope": {
+    "key": "geometric/l",
+    "text": "First étale cohomology of E01 over an algebraic closure, with coefficients in ℚℓ for one fixed prime ℓ."
+   },
+   "participants": {
+    "E01": {
+     "kind": "pointed-curve",
+     "record": "E01",
+     "base": "ℚ"
+    },
+    "Q→Qbar": {
+     "kind": "base-map",
+     "label": "ℚ ⊂ ℚ̄",
+     "source": "ℚ",
+     "target": "ℚ̄"
+    },
+    "EQbar": {
+     "kind": "pointed-curve",
+     "label": "E over ℚ̄",
+     "base": "ℚ̄",
+     "text": "The same curve over an algebraic closure. Galois acts on it through the coefficients. It has no record and no floor of its own."
+    },
+    "E06": {
+     "kind": "galois-representation",
+     "record": "E06",
+     "label": "E06",
+     "base": "ℚℓ"
+    }
+   },
+   "steps": [
+    {
+     "id": "closure",
+     "type": "ET09.base-change",
+     "label": "Pass to ℚ̄",
+     "short": "pass to ℚ̄",
+     "roles": {
+      "change": [
+       "E01",
+       "Q→Qbar"
+      ]
+     },
+     "out": "EQbar",
+     "witness": [
+      "CLM-0069"
+     ],
+     "text": "Extend scalars to an algebraic closure and remember that the Galois group of ℚ still acts."
+    },
+    {
+     "id": "etale",
+     "type": "ET03.apply-functor",
+     "recipe": "l-adic-h1",
+     "label": "Take H¹ étale",
+     "short": "H¹ étale",
+     "roles": {
+      "curve": "EQbar"
+     },
+     "out": "E06",
+     "variance": "contravariant",
+     "witness": [
+      "CLM-0069"
+     ],
+     "text": "The result is a ℚℓ-vector space on which Galois acts. A map of curves pulls classes back."
+    }
+   ],
+   "draw": [
+    {
+     "from": "E01",
+     "via": "EQbar",
+     "to": "E06",
+     "steps": [
+      "closure",
+      "etale"
+     ]
+    }
+   ],
+   "choices": [],
+   "coefficients": {
+    "subject": "E06",
+    "park": "E06 is a vector space over ℚℓ with a Galois action. Its rank 2 counts coefficients, so it rests on no floor.",
+    "value": 2,
+    "claim": "CLM-0070",
+    "unit": "rank over ℚℓ",
+    "field": "ℚℓ",
+    "symbol": "H¹ étale",
+    "cells": [],
+    "action": {
+     "label": "Gal(ℚ̄/ℚ) acts",
+     "claim": "CLM-0069"
+    }
+   },
+   "comparisons": [
+    {
+     "id": "tate",
+     "type": "ET12.natural-transformation",
+     "label": "Read it through the Tate module",
+     "symbol": "dual of the Tate module",
+     "needs": [],
+     "claims": [
+      "CLM-0069",
+      "CLM-0086"
+     ],
+     "text": "E06 is the linear dual of the rational Tate module. At a good prime p ≠ ℓ, geometric Frobenius here matches arithmetic Frobenius there, with polynomial 1 − aₚT + pT²."
+    }
+   ],
+   "answers": {
+    "kept": [
+     {
+      "text": "The Galois action, and with it the curve up to isogeny over ℚ.",
+      "claims": [
+       "CLM-0069",
+       "CLM-0092"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "text": "A curve became a two-dimensional representation over ℚℓ, and maps now run backwards.",
+      "claims": [
+       "CLM-0069",
+       "CLM-0070"
+      ]
+     }
+    ],
+    "lost": [
+     {
+      "text": "The curve up to isomorphism. Isogenous curves give isomorphic representations.",
+      "claims": [],
+      "source": "docs/review/PILOT_05.md#e06"
+     },
+     {
+      "text": "The filtration that de Rham cohomology keeps.",
+      "claims": [],
+      "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-representation-keeps"
+     }
+    ],
+    "back": [
+     {
+      "text": "Isomorphic representations give an isogeny between the curves, by the theorem of Faltings. They do not single one out, and an isogeny is weaker than an isomorphism.",
+      "claims": [
+       "CLM-0092"
+      ]
+     }
+    ]
+   },
+   "parks": [],
+   "contrast": [
+    {
+     "claim": "CLM-0071",
+     "label": "Dimension of the Galois image",
+     "why": "Only for curves without complex multiplication. It measures the image of Galois, not the curve."
+    }
+   ]
+  }
+ },
+ "comparisons": {
+  "e01-dimensions": {
+   "id": "e01-dimensions",
+   "kind": "dimensions",
+   "anchor": "E01",
+   "members": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06"
+   ],
+   "label": "Every dimension near E01",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "reviewer": null,
+   "rows": [
+    {
+     "subject": "E01",
+     "measures": "the curve",
+     "unit": "Krull dimension",
+     "base": "ℚ",
+     "claim": "CLM-0056",
+     "floor": true,
+     "value": 1,
+     "lane": "LN-D03"
+    },
+    {
+     "subject": "E02",
+     "measures": "the torus",
+     "unit": "complex dimension",
+     "base": "ℂ",
+     "claim": "CLM-0061",
+     "floor": true,
+     "value": 1,
+     "lane": "LN-D02"
+    },
+    {
+     "subject": "E02",
+     "measures": "the same torus",
+     "unit": "real dimension",
+     "base": "ℝ",
+     "claim": "CLM-0062",
+     "floor": true,
+     "value": 2,
+     "lane": "LN-D01"
+    },
+    {
+     "subject": "E03",
+     "measures": "the whole surface",
+     "unit": "Krull dimension",
+     "base": "ℤ",
+     "claim": "CLM-0064",
+     "floor": true,
+     "value": 2,
+     "lane": "LN-D03"
+    },
+    {
+     "subject": "E04",
+     "measures": "the moduli stack",
+     "unit": "stack dimension",
+     "base": "ℚ",
+     "claim": "CLM-0067",
+     "floor": true,
+     "value": 1,
+     "lane": "LN-D05"
+    },
+    {
+     "subject": "E03",
+     "measures": "the map to Spec ℤ",
+     "unit": "relative dimension",
+     "base": "ℤ",
+     "claim": "CLM-0065",
+     "value": 1,
+     "lane": "LN-D04"
+    },
+    {
+     "subject": "E01",
+     "measures": "its moduli problem, at this curve",
+     "unit": "moduli dimension",
+     "base": "ℚ",
+     "claim": "CLM-0057",
+     "value": 1,
+     "lane": "LN-C01"
+    },
+    {
+     "subject": "E01",
+     "measures": "its real points",
+     "unit": "real dimension",
+     "base": "ℝ",
+     "claim": "CLM-0087",
+     "value": 1
+    },
+    {
+     "subject": "E02",
+     "measures": "Betti cohomology",
+     "unit": "rank",
+     "base": "ℤ",
+     "claim": "CLM-0063",
+     "value": 2
+    },
+    {
+     "subject": "E05",
+     "measures": "de Rham cohomology",
+     "unit": "vector space dimension",
+     "base": "ℚ",
+     "claim": "CLM-0222",
+     "value": 2
+    },
+    {
+     "subject": "E06",
+     "measures": "étale cohomology",
+     "unit": "rank",
+     "base": "ℚℓ",
+     "claim": "CLM-0070",
+     "value": 2
+    },
+    {
+     "subject": "E01",
+     "measures": "symmetries fixing the origin",
+     "unit": "group dimension",
+     "base": "ℚ̄",
+     "claim": "CLM-0055",
+     "value": 0,
+     "lane": "LN-SY01"
+    },
+    {
+     "subject": "E04",
+     "measures": "stabilizers of the stack",
+     "unit": "group dimension",
+     "base": "ℚ̄",
+     "claim": "CLM-0090",
+     "value": 0,
+     "lane": "LN-SY01"
+    },
+    {
+     "subject": "E01",
+     "measures": "the number of those symmetries",
+     "unit": "order, away from j = 0 and 1728",
+     "base": "ℚ̄",
+     "claim": "CLM-0082",
+     "value": 2,
+     "lane": "LN-SY02"
+    }
+   ],
+   "notes": [
+    {
+     "text": "E01 and E04 share floor 1 for unrelated reasons. One number measures the curve, the other the space of all such curves.",
+     "claims": [
+      "CLM-0056",
+      "CLM-0067"
+     ]
+    },
+    {
+     "text": "The moduli dimension of E01 does agree with E04 for a reason: it is the dimension of that stack at the point E01.",
+     "claims": [
+      "CLM-0057"
+     ]
+    },
+    {
+     "text": "A symmetry group of dimension 0 can still have more than one element. Here it has two.",
+     "claims": [
+      "CLM-0055",
+      "CLM-0082"
+     ]
+    },
+    {
+     "text": "The dimensions of the j-line, of a tangent space or of a virtual problem are further questions. None of these rows answers them.",
+     "claims": [],
+     "source": "docs/review/PILOT_05.md#e04"
+    }
+   ]
+  },
+  "e01-principles": {
+   "id": "e01-principles",
+   "kind": "principles",
+   "anchor": "E01",
+   "label": "One curve, five questions",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "reviewer": null,
+   "source": "docs/COVERAGE_MATRIX.md",
+   "text": "The same claims, grouped by the question each principle asks. Turning the wheel changes the question and leaves every answer as it was.",
+   "cells": {
+    "E01": {
+     "S": [
+      "CLM-0054"
+     ],
+     "Sy": [
+      "CLM-0055",
+      "CLM-0082"
+     ],
+     "D": [
+      "CLM-0056",
+      "CLM-0087"
+     ],
+     "C": [
+      "CLM-0057"
+     ],
+     "R": [
+      "CLM-0058",
+      "CLM-0059"
+     ]
+    },
+    "E02": {
+     "S": [
+      "CLM-0060"
+     ],
+     "Sy": [
+      "CLM-0083"
+     ],
+     "D": [
+      "CLM-0061",
+      "CLM-0062",
+      "CLM-0063"
+     ],
+     "C": [
+      "CLM-0084"
+     ],
+     "R": [
+      "CLM-0076"
+     ]
+    },
+    "E03": {
+     "S": [
+      "CLM-0088"
+     ],
+     "Sy": [
+      "CLM-0085"
+     ],
+     "D": [
+      "CLM-0064",
+      "CLM-0065"
+     ],
+     "C": [
+      "CLM-0089"
+     ],
+     "R": [
+      "CLM-0075"
+     ]
+    },
+    "E04": {
+     "S": [
+      "CLM-0066"
+     ],
+     "Sy": [
+      "CLM-0090"
+     ],
+     "D": [
+      "CLM-0067"
+     ],
+     "C": [
+      "CLM-0068"
+     ],
+     "R": [
+      "CLM-0091",
+      "CLM-0077"
+     ]
+    },
+    "E05": {
+     "S": [
+      "CLM-0220"
+     ],
+     "Sy": [
+      "CLM-0221"
+     ],
+     "D": [
+      "CLM-0222"
+     ],
+     "C": [
+      "CLM-0223"
+     ],
+     "R": [
+      "CLM-0224"
+     ]
+    },
+    "E06": {
+     "S": [
+      "CLM-0069"
+     ],
+     "Sy": [
+      "CLM-0071"
+     ],
+     "D": [
+      "CLM-0070"
+     ],
+     "C": [
+      "CLM-0092"
+     ],
+     "R": [
+      "CLM-0086"
+     ]
+    }
+   }
+  },
+  "twist": {
+   "id": "twist",
+   "kind": "observation",
+   "anchor": "E01",
+   "label": "Two curves, one shadow?",
+   "status": "proposed",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+   },
+   "reviewer": null,
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "check": "scripts/check_pilot_05.py",
+   "text": "Two elliptic curves over ℚ stay fixed on the left. Each observation sends both to a value. Watch when the values meet.",
+   "examples": [
+    {
+     "id": "E",
+     "name": "E",
+     "equation": "y² = x³ − x",
+     "a": -1,
+     "b": 0
+    },
+    {
+     "id": "Et",
+     "name": "E′",
+     "equation": "y² = x³ − 4x",
+     "a": -4,
+     "b": 0
+    }
+   ],
+   "observations": [
+    {
+     "id": "q-iso",
+     "recipe": "isomorphism",
+     "field": "Q",
+     "short": "over ℚ",
+     "label": "Isomorphism over ℚ",
+     "notion": "SN02",
+     "claims": [],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "says": "They are different curves over ℚ. An isomorphism keeping the origin rescales by some u with u⁴ = 4, and 4 is not the fourth power of a rational number.",
+     "limit": "This is the question itself. The other observations are attempts to answer it from less.",
+     "outputs": [
+      {
+       "key": "E",
+       "text": "class of E"
+      },
+      {
+       "key": "Et",
+       "text": "class of E′"
+      }
+     ]
+    },
+    {
+     "id": "j",
+     "recipe": "j",
+     "short": "j",
+     "label": "j-invariant",
+     "notion": "SN12",
+     "claims": [
+      "CLM-0068",
+      "CLM-0091"
+     ],
+     "says": "Both have j = 1728. Equal j means isomorphic over an algebraic closure, so j cannot see a difference that lives over ℚ.",
+     "limit": "The values meet. Over ℚ the curves stay distinct.",
+     "outputs": [
+      {
+       "key": "1728",
+       "text": "j = 1728"
+      },
+      {
+       "key": "1728",
+       "text": "j = 1728"
+      }
+     ]
+    },
+    {
+     "id": "sqrt2",
+     "recipe": "isomorphism",
+     "field": "Q(√2)",
+     "short": "over ℚ(√2)",
+     "label": "Isomorphism over ℚ(√2)",
+     "notion": "SN02",
+     "claims": [],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "says": "With √2 available, u = √2 works: (x, y) ↦ (2x, 2√2 y) carries E to E′ and keeps the origin.",
+     "limit": "The base changed. Over ℚ they are still two curves.",
+     "outputs": [
+      {
+       "key": "E",
+       "text": "≅ by u = √2"
+      },
+      {
+       "key": "E",
+       "text": "≅ by u = √2"
+      }
+     ]
+    },
+    {
+     "id": "trace-3",
+     "recipe": "trace",
+     "prime": 3,
+     "short": "count at 3",
+     "label": "Point count at 3",
+     "notion": "SN12",
+     "claims": [
+      "CLM-0086"
+     ],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "says": "Both have 4 points over 𝔽₃, so both traces are 0.",
+     "limit": "One equal trace identifies nothing. The next prime may differ.",
+     "outputs": [
+      {
+       "key": "0",
+       "text": "4 points, trace 0",
+       "counts": [
+        1,
+        1,
+        1
+       ]
+      },
+      {
+       "key": "0",
+       "text": "4 points, trace 0",
+       "counts": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "id": "trace-5",
+     "recipe": "trace",
+     "prime": 5,
+     "short": "count at 5",
+     "label": "Point count at 5",
+     "notion": "SN12",
+     "claims": [
+      "CLM-0086"
+     ],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "says": "8 points against 4, so the traces are −2 and 2. This prime separates the curves.",
+     "limit": "One good prime with different traces separates two curves. No single prime identifies them.",
+     "outputs": [
+      {
+       "key": "-2",
+       "text": "8 points, trace −2",
+       "counts": [
+        1,
+        1,
+        2,
+        2,
+        1
+       ]
+      },
+      {
+       "key": "2",
+       "text": "4 points, trace 2",
+       "counts": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "trace-2",
+     "recipe": "trace",
+     "prime": 2,
+     "short": "count at 2",
+     "label": "Point count at 2",
+     "notion": "SN12",
+     "claims": [
+      "CLM-0086"
+     ],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "says": "Both equations are singular modulo 2, so the good-prime count does not apply. There is nothing to compare.",
+     "limit": "Two missing readings are not an agreement. No bad factor is inferred from these equations.",
+     "outputs": [
+      {
+       "key": null,
+       "text": "singular modulo 2"
+      },
+      {
+       "key": null,
+       "text": "singular modulo 2"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "Both curves have complex multiplication, so the open image statement recorded on E06 applies to neither.",
+     "claims": [
+      "CLM-0071"
+     ],
+     "source": "docs/review/PILOT_05.md#two-tests-for-information-loss"
+    },
+    {
+     "text": "Equal values say nothing about how maps between the curves behave.",
+     "claims": [],
+     "source": "docs/VISUALIZATION_INTEGRATION_WORK_PLAN.md#vi05--twists-and-information-loss"
+    }
    ]
   }
  },
@@ -246,6 +1364,34 @@
    "state": "na",
    "reason": "E02 is a complex manifold. The Krull reading 1 belongs to the algebraic curve E01.",
    "source": "docs/LANES.md#3-lane-records"
+  },
+  {
+   "subject": "E03",
+   "lane": "LN-D01",
+   "state": "na",
+   "reason": "E03 is a surface over Spec ℤ and this lane measures manifolds. Its complex points are those of E02.",
+   "source": "docs/LANES.md#3-lane-records"
+  },
+  {
+   "subject": "E03",
+   "lane": "LN-D02",
+   "state": "na",
+   "reason": "E03 is a surface over Spec ℤ and this lane measures complex spaces. Extend its generic fiber to ℂ first.",
+   "source": "docs/LANES.md#3-lane-records"
+  },
+  {
+   "subject": "E03",
+   "lane": "LN-D03",
+   "value": 2,
+   "base": "ℤ",
+   "claim": "CLM-0064"
+  },
+  {
+   "subject": "E03",
+   "lane": "LN-D04",
+   "value": 1,
+   "base": "ℤ",
+   "claim": "CLM-0065"
   }
  ],
  "claims": {
@@ -262,6 +1408,22 @@
    "editStatus": "reviewer-ready",
    "dependsOn": []
   },
+  "CLM-0055": {
+   "subject": {
+    "type": "record",
+    "ref": "E01",
+    "lane": "LN-SY01"
+   },
+   "predicate": "symmetry",
+   "value": "0",
+   "hypotheses": "Pointed elliptic curve E over ℚ. Geometric origin-preserving automorphism group dimension.",
+   "source": "docs/review/PILOT_05.md#e01 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0054"
+   ]
+  },
   "CLM-0056": {
    "subject": {
     "type": "record",
@@ -277,6 +1439,52 @@
    "dependsOn": [
     "CLM-0054"
    ]
+  },
+  "CLM-0057": {
+   "subject": {
+    "type": "record",
+    "ref": "E01",
+    "lane": "LN-C01"
+   },
+   "predicate": "classification",
+   "value": "1",
+   "hypotheses": "Pointed elliptic curve E over ℚ. Dimension of the classifier E04 at the corresponding point.",
+   "source": "docs/review/PILOT_05.md#e01 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0067"
+   ]
+  },
+  "CLM-0058": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "realization",
+   "value": "First Betti and algebraic de Rham cohomologies compare after extending scalars to ℂ.",
+   "hypotheses": "Base change E/ℚ to ℂ and analytify, retaining the origin.",
+   "source": "docs/review/PILOT_05.md#e01 · docs/OBJECTS_22_MOTIVES.md#ma12",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0062"
+   ]
+  },
+  "CLM-0059": {
+   "subject": {
+    "type": "record",
+    "ref": "E01",
+    "lane": "LN-R01"
+   },
+   "predicate": "realization-breadth",
+   "value": "3",
+   "hypotheses": "Pointed elliptic curve E over ℚ. Count reviewed registry worlds.",
+   "source": "docs/review/PILOT_05.md#e01 · docs/LANES.md LN-R01",
+   "mathStatus": "unknown",
+   "editStatus": "blocked",
+   "reason": "E05 is registered. E02, E05 and E06 still require a reviewed registry of distinct worlds.",
+   "dependsOn": []
   },
   "CLM-0060": {
    "subject": {
@@ -340,6 +1548,142 @@
     "CLM-0060"
    ]
   },
+  "CLM-0064": {
+   "subject": {
+    "type": "record",
+    "ref": "E03",
+    "lane": "LN-D03"
+   },
+   "predicate": "dimension",
+   "value": "2",
+   "hypotheses": "Choose a regular integral proper flat finite-type model over Spec ℤ with generic fiber identified with E.",
+   "source": "docs/review/PILOT_05.md#e03 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0056"
+   ]
+  },
+  "CLM-0065": {
+   "subject": {
+    "type": "record",
+    "ref": "E03",
+    "lane": "LN-D04"
+   },
+   "predicate": "relative-dimension",
+   "value": "1",
+   "hypotheses": "Choose a regular integral proper flat finite-type model over Spec ℤ with generic fiber identified with E. Measure the structure morphism, allowing singular special fibers.",
+   "source": "docs/review/PILOT_05.md#e03 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0056"
+   ]
+  },
+  "CLM-0066": {
+   "subject": {
+    "type": "record",
+    "ref": "E04"
+   },
+   "predicate": "structure",
+   "value": "Classifies smooth proper genus-one families with section and their isomorphisms.",
+   "hypotheses": "Moduli stack of elliptic curves with section over ℚ.",
+   "source": "docs/review/PILOT_05.md#e04 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": []
+  },
+  "CLM-0067": {
+   "subject": {
+    "type": "record",
+    "ref": "E04",
+    "lane": "LN-D05"
+   },
+   "predicate": "dimension",
+   "value": "1",
+   "hypotheses": "Moduli stack of elliptic curves with section over ℚ. Smooth Weierstrass presentation in characteristic zero.",
+   "source": "docs/review/PILOT_05.md#e04 · Stacks Project 072S and 0AFN",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0066"
+   ]
+  },
+  "CLM-0068": {
+   "subject": {
+    "type": "record",
+    "ref": "E04"
+   },
+   "predicate": "coarse-classification",
+   "value": "The coarse j-line forgets inertia and does not classify rational twists up to ℚ-isomorphism.",
+   "hypotheses": "Moduli stack of elliptic curves with section over ℚ.",
+   "source": "docs/review/PILOT_05.md#e04 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0066"
+   ]
+  },
+  "CLM-0069": {
+   "subject": {
+    "type": "record",
+    "ref": "E06"
+   },
+   "predicate": "structure",
+   "value": "Dual of the covariant rational Tate module as a Galois representation",
+   "hypotheses": "Geometric H¹ étale of E/ℚ with ℚℓ coefficients, ℓ prime.",
+   "source": "docs/review/PILOT_05.md#e06 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": []
+  },
+  "CLM-0070": {
+   "subject": {
+    "type": "record",
+    "ref": "E06"
+   },
+   "predicate": "coefficient-rank",
+   "value": "2",
+   "hypotheses": "Geometric H¹ étale of E/ℚ with ℚℓ coefficients, ℓ prime.",
+   "source": "docs/review/PILOT_05.md#e06 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0069"
+   ]
+  },
+  "CLM-0071": {
+   "subject": {
+    "type": "record",
+    "ref": "E06",
+    "lane": "LN-SY03"
+   },
+   "predicate": "symmetry",
+   "value": "4",
+   "hypotheses": "Geometric H¹ étale of E/ℚ with ℚℓ coefficients, ℓ prime. Non-CM elliptic curve only. Measure ℓ-adic Lie dimension.",
+   "source": "docs/review/PILOT_05.md#e06 · Serre, Propriétés galoisiennes des points d’ordre fini des courbes elliptiques, 1972",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0069"
+   ]
+  },
+  "CLM-0075": {
+   "subject": {
+    "type": "edge",
+    "ref": "intmodel"
+   },
+   "predicate": "choice",
+   "value": "Generic fiber recovers E. The choice of integral model is not unique.",
+   "hypotheses": "Choose a regular integral proper flat finite-type model over Spec ℤ with generic fiber identified with E.",
+   "source": "docs/review/PILOT_05.md#geometric-relations · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0064",
+    "CLM-0065"
+   ]
+  },
   "CLM-0076": {
    "subject": {
     "type": "edge",
@@ -357,6 +1701,99 @@
     "CLM-0062"
    ]
   },
+  "CLM-0077": {
+   "subject": {
+    "type": "edge",
+    "ref": "classif"
+   },
+   "predicate": "classifying-point",
+   "value": "The family gives Spec ℚ → E04. E04 → E01 is the navigation reading.",
+   "hypotheses": "Pointed elliptic curve E over ℚ.",
+   "source": "docs/review/PILOT_05.md#geometric-relations · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0054",
+    "CLM-0066"
+   ]
+  },
+  "CLM-0082": {
+   "subject": {
+    "type": "record",
+    "ref": "E01",
+    "lane": "LN-SY02"
+   },
+   "predicate": "automorphism-order",
+   "value": "2",
+   "hypotheses": "Pointed elliptic curve E over ℚ. Over an algebraic closure, fixing the origin and excluding j = 0, 1728.",
+   "source": "docs/review/PILOT_05.md#e01 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0055"
+   ]
+  },
+  "CLM-0083": {
+   "subject": {
+    "type": "record",
+    "ref": "E02"
+   },
+   "predicate": "symmetry",
+   "value": "Complex scalars carrying Λ onto itself",
+   "hypotheses": "Base change E/ℚ to ℂ and analytify, retaining the origin. Holomorphic automorphisms fixing the origin.",
+   "source": "docs/review/PILOT_05.md#e02 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0060"
+   ]
+  },
+  "CLM-0084": {
+   "subject": {
+    "type": "record",
+    "ref": "E02"
+   },
+   "predicate": "classification",
+   "value": "Lattices up to complex homothety",
+   "hypotheses": "Base change E/ℚ to ℂ and analytify, retaining the origin. Isomorphism as pointed complex tori.",
+   "source": "docs/review/PILOT_05.md#e02 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0060"
+   ]
+  },
+  "CLM-0085": {
+   "subject": {
+    "type": "record",
+    "ref": "E03"
+   },
+   "predicate": "symmetry",
+   "value": "Only the identity preserves the fixed generic fiber identification.",
+   "hypotheses": "Choose a regular integral proper flat finite-type model over Spec ℤ with generic fiber identified with E.",
+   "source": "docs/review/PILOT_05.md#e03 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0075"
+   ]
+  },
+  "CLM-0086": {
+   "subject": {
+    "type": "record",
+    "ref": "E06"
+   },
+   "predicate": "realization",
+   "value": "det(1−T Frob_geom | H¹) = 1−aₚT+pT²",
+   "hypotheses": "Good prime p ≠ ℓ. Geometric Frobenius on E06, equivalently arithmetic Frobenius on the covariant rational Tate module.",
+   "source": "docs/review/PILOT_05.md#e06 · docs/CLASSIFIERS_07_ARITHMETIC.md#li02",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0069",
+    "CLM-0070"
+   ]
+  },
   "CLM-0087": {
    "subject": {
     "type": "record",
@@ -370,6 +1807,158 @@
    "editStatus": "reviewer-ready",
    "dependsOn": [
     "CLM-0054"
+   ]
+  },
+  "CLM-0088": {
+   "subject": {
+    "type": "record",
+    "ref": "E03"
+   },
+   "predicate": "structure",
+   "value": "Regular proper flat integral surface with identified generic fiber E.",
+   "hypotheses": "Finite type over Spec ℤ. This is an input condition.",
+   "source": "docs/review/PILOT_05.md#e03 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0054"
+   ]
+  },
+  "CLM-0089": {
+   "subject": {
+    "type": "record",
+    "ref": "E03"
+   },
+   "predicate": "classification",
+   "value": "Compare by ℤ-isomorphisms respecting the generic identification.",
+   "hypotheses": "Models with the same generic fiber can differ by vertical blowups.",
+   "source": "docs/review/PILOT_05.md#e03 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0075"
+   ]
+  },
+  "CLM-0090": {
+   "subject": {
+    "type": "record",
+    "ref": "E04",
+    "lane": "LN-SY01"
+   },
+   "predicate": "symmetry",
+   "value": "0",
+   "hypotheses": "Geometric inertia dimension in characteristic zero. Inversion is a nonidentity automorphism.",
+   "source": "docs/review/PILOT_05.md#e04 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0066"
+   ]
+  },
+  "CLM-0091": {
+   "subject": {
+    "type": "record",
+    "ref": "E04"
+   },
+   "predicate": "realization",
+   "value": "The coarse map sends a pointed elliptic curve to its j-invariant.",
+   "hypotheses": "Base ℚ, no level structure.",
+   "source": "docs/review/PILOT_05.md#e04 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0066"
+   ]
+  },
+  "CLM-0092": {
+   "subject": {
+    "type": "record",
+    "ref": "E06"
+   },
+   "predicate": "classification",
+   "value": "Rational Tate representations determine the ℚ-isogeny class among elliptic curves over ℚ.",
+   "hypotheses": "Compare full continuous Galois representations up to ℚℓ-linear isomorphism at one fixed ℓ. Use duality and the Tate isogeny theorem of Faltings.",
+   "source": "docs/review/PILOT_05.md#e06 · docs/DIMENSIONS.md §5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0069"
+   ]
+  },
+  "CLM-0220": {
+   "subject": {
+    "type": "record",
+    "ref": "E05"
+   },
+   "predicate": "structure",
+   "value": "First algebraic de Rham cohomology of E01",
+   "hypotheses": "For the pointed smooth proper elliptic curve E01 over ℚ. Compare with Betti cohomology after extension to ℂ.",
+   "source": "docs/review/PILOT_05.md#e05",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0054"
+   ]
+  },
+  "CLM-0221": {
+   "subject": {
+    "type": "record",
+    "ref": "E05"
+   },
+   "predicate": "symmetry",
+   "value": "Pullback along automorphisms preserves the filtration",
+   "hypotheses": "For the pointed smooth proper elliptic curve E01 over ℚ. Compare with Betti cohomology after extension to ℂ.",
+   "source": "docs/review/PILOT_05.md#e05",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0220"
+   ]
+  },
+  "CLM-0222": {
+   "subject": {
+    "type": "record",
+    "ref": "E05"
+   },
+   "predicate": "vector-dimension",
+   "value": "2",
+   "hypotheses": "For the pointed smooth proper elliptic curve E01 over ℚ. Compare with Betti cohomology after extension to ℂ.",
+   "source": "docs/review/PILOT_05.md#e05",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0220"
+   ]
+  },
+  "CLM-0223": {
+   "subject": {
+    "type": "record",
+    "ref": "E05"
+   },
+   "predicate": "classification",
+   "value": "F¹ is the one-dimensional space of regular differentials",
+   "hypotheses": "For the pointed smooth proper elliptic curve E01 over ℚ. Compare with Betti cohomology after extension to ℂ.",
+   "source": "docs/review/PILOT_05.md#e05",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0220"
+   ]
+  },
+  "CLM-0224": {
+   "subject": {
+    "type": "record",
+    "ref": "E05"
+   },
+   "predicate": "realization",
+   "value": "Contravariant de Rham–Betti comparison over ℂ",
+   "hypotheses": "For the pointed smooth proper elliptic curve E01 over ℚ. Compare with Betti cohomology after extension to ℂ.",
+   "source": "docs/review/PILOT_05.md#e05",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0220",
+    "CLM-0058"
    ]
   }
  }

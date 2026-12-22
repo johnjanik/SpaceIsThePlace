@@ -33,6 +33,7 @@ import {
 import {
   HOME,
   assembleAtlas,
+  compareAt,
   crossing,
   crossingsAt,
   decodeNav,
@@ -40,14 +41,19 @@ import {
   encodeNav,
   explainMove,
   follow,
+  hold,
   laneTitle,
+  observe,
   origin,
   pick,
   readingsOf,
   scaffold,
+  stepObservation,
   validateEvidence,
+  visit,
   type AtlasData,
   type NavState,
+  type ObservationSet,
   type RawDataFiles,
   type Reading,
   type RecordEntry,
@@ -56,7 +62,9 @@ import {
   validateAtlas,
 } from '@atlas/core';
 import { esc, labelSprite } from './cards';
-import { crossingCardHTML, crossingText, offersHTML, whySentence, type CardState } from './crossing-card';
+import { comparisonCardHTML, comparisonText, crossingCardHTML, crossingText, dimensionTableHTML, offersHTML, questionsHTML, whySentence, type CardState } from './crossing-card';
+import { createPlates, type Plates } from './cohomology-plates';
+import { createComparisonBoard, type ComparisonBoard } from './comparison-board';
 import { createCrossingLayer, setTileStrength } from './crossing-layer';
 import { createWorldsView, type WorldsView } from './views/worlds';
 import { createRouteView, type RouteView } from './views/route';
@@ -141,6 +149,9 @@ const state = {
   anchor: null as string | null,
   crossing: null as string | null,
   filter: HOME.filter,
+  withheld: [] as string[],
+  compare: null as string | null,
+  observe: null as string | null,
   preview: true,
   before: null as Reading | null,
 };
@@ -148,22 +159,38 @@ const state = {
 let notice = '';
 const nav = (): NavState => ({
   view: viewId, lane: state.lane, anchor: state.anchor, focus: state.sel, crossing: state.crossing, filter: state.filter,
+  withheld: state.withheld, compare: state.compare, observe: state.observe,
 });
 const cardState = (): CardState => ({
-  lane: state.lane, anchor: state.anchor, focus: state.sel, crossing: state.crossing, filter: state.filter, before: state.before,
+  lane: state.lane, anchor: state.anchor, focus: state.sel, crossing: state.crossing, filter: state.filter, withheld: state.withheld, before: state.before,
 });
-const openCrossing = () => (state.crossing && state.preview ? crossing(data, state.crossing, state.filter) : null);
+const openCrossing = () => (state.crossing && state.preview ? crossing(data, state.crossing, state.filter, state.withheld) : null);
+const observed = () => (state.compare && state.observe ? observe(data, state.compare, state.observe, state.filter) : null);
+/** Paths that may be followed from the selection right now. */
+const offersNow = () =>
+  state.preview && state.sel && !state.crossing
+    ? crossingsAt(data, state.sel, state.filter, state.withheld).filter((o) => o.reading === 'construction' && o.verdict.ok)
+    : [];
 
 function renderInspector(): void {
   /* Rebuilding the card must not drop a keyboard reader back to the page top. */
   const act = (document.activeElement as HTMLElement | null)?.dataset?.act;
-  const openDetails = inspEl.querySelector('details')?.open;
+  const openKeys = [...inspEl.querySelectorAll<HTMLDetailsElement>('details[open]')].map((d) => d.dataset.key);
   renderCard();
   if (notice) inspEl.insertAdjacentHTML('afterbegin', '<div class="xnotice" role="alert">' + esc(notice) + '</div>');
-  if (openDetails) inspEl.querySelector('details')?.setAttribute('open', '');
+  for (const k of openKeys) inspEl.querySelector('details[data-key="' + k + '"]')?.setAttribute('open', '');
+  if (viewId === 'wheel' && wheelView && state.preview && state.sel) {
+    const axes = wheelView.hud().axes.map((i) => (i === null ? null : data.principles[i]));
+    inspEl.insertAdjacentHTML('afterbegin', questionsHTML(data, state.sel, axes, state.filter));
+  }
   if (act) (inspEl.querySelector('[data-act="' + act + '"]') as HTMLElement | null)?.focus({ preventScroll: true });
 }
 function renderCard(): void {
+  const seen = observed();
+  if (seen) {
+    inspEl.innerHTML = comparisonCardHTML(data, seen);
+    return;
+  }
   if (openCrossing() && !state.sel?.startsWith('floor:')) {
     inspEl.innerHTML = crossingCardHTML(data, cardState());
     return;
@@ -189,7 +216,7 @@ function renderCard(): void {
     '<div class="kind">' + esc(r.kind) + ' · ' + r.status + '</div>' +
     '<div class="iname">' + esc(r.label ?? r.id) + ' · ' + esc(r.name) + '</div>' +
     '<div>' + esc(r.text) + '</div>' +
-    (state.preview ? offersHTML(data, r.id, state.filter) : '');
+    (state.preview ? offersHTML(data, r.id, state) : '');
   if (r.measurements) {
     const rows = Object.entries(r.measurements)
       .map(([k, v]) => {
@@ -205,6 +232,7 @@ function renderCard(): void {
     h += '<table>' + rows + '</table>';
   }
   h += matrixWallHTML(r);
+  if (state.preview) h += dimensionTableHTML(data, r.id, state.filter);
   h += '<div class="src">' + esc(r.src) + '</div>';
   inspEl.innerHTML = h;
 }
@@ -276,6 +304,11 @@ const floorY = (value: number): number => 0.12 + ruler.indexOf(value) * 0.13;
 let ruler: number[] = layout.floors;
 let heldFloors: number[] | null = null;
 const crossingLayer = createCrossingLayer();
+const plates: Plates = createPlates(
+  Object.values(data.evidence?.applications ?? {}).sort((a, b) => a.order - b.order).flatMap((a) => a.coefficients ?? []),
+);
+/** Where a record is drawn on the scaffold: its tile, or its plate beside the ruler. */
+const spotOf = (id: string): Vector3 => tiles.get(id)?.position ?? plates.position(id) ?? new Vector3();
 
 function buildStatic(): void {
   const recordIds = [...new Set([...data.scaffoldView.placed, ...data.scaffoldView.gutter])];
@@ -293,7 +326,7 @@ function buildStatic(): void {
     tiles.set(id, tile);
     model.add(tile);
   }
-  model.add(crossingLayer.group);
+  model.add(crossingLayer.group, plates.group);
   applyLayout(true);
   /* interdimensional edges between tiles present in the scaffold */
   for (const e of data.edges) {
@@ -362,7 +395,7 @@ function applyLayout(immediate = false): void {
      the reader keeps it in sight instead of searching the gutter. */
   const x = openCrossing();
   if (x)
-    for (const id of [x.from, x.to]) {
+    for (const id of [x.from, x.to, ...x.comparisons.flatMap((c) => c.with ?? [])]) {
       const home = readingsOf(data, id).find((r) => ruler.includes(r.value!));
       if (home && layout.parked.some((g) => g.id === id)) tileTargets.set(id, new Vector3(0.6, floorY(home.value!), 0.02));
     }
@@ -376,33 +409,52 @@ function applyLayout(immediate = false): void {
 /** Quiet everything the open crossing is not about, and describe the path itself. */
 function dressCrossing(): void {
   const x = openCrossing();
-  for (const [id, tile] of tiles) setTileStrength(tile, !x || id === x.from || id === x.to ? 1 : 0.16);
-  const offered = new Set(
-    state.preview && state.sel && !x
-      ? crossingsAt(data, state.sel, state.filter).filter((o) => o.reading === 'construction' && o.verdict.ok).map((o) => crossing(data, o.id)!.edge)
-      : [],
-  );
+  const partners = x ? x.comparisons.flatMap((c) => (c.with && !c.removed ? [c.with] : [])) : [];
+  for (const [id, tile] of tiles) setTileStrength(tile, !x || id === x.from || id === x.to ? 1 : partners.includes(id) ? 0.7 : 0.16);
+  const offers = offersNow();
+  const offered = new Map(offers.map((o) => [crossing(data, o.id)!.edge, o.id]));
   for (const line of edgeLines) {
     const m = line.material as LineBasicMaterial;
     const mine = offered.has(line.userData.edge as string);
     line.visible = !(x && x.edge === line.userData.edge);
+    line.userData.follow = mine ? offered.get(line.userData.edge as string) : null;
     m.color.set(mine ? 0x7aa2ff : 0xb8503f);
     m.opacity = x ? 0.12 : mine ? 1 : 0.85;
   }
+  /* Plates stand to the right of the ruler, unless a tall gutter needs the room. */
+  const roomy = 0.12 + layout.parked.length * 0.055 < (tileTargets.get(state.anchor ?? '')?.y ?? 0) + 0.06;
+  for (const id of plates.ids()) {
+    const offer = offers.find((o) => o.target === id && roomy)?.id ?? null;
+    const open = !!x && x.to === id;
+    const c = open ? x.comparisons[0] : undefined;
+    plates.set(id, state.preview && (offer || open)
+      ? { offer, open, selected: state.sel === id, comparison: c ? { symbol: c.symbol, to: c.with ?? null, removed: c.removed } : null }
+      : null);
+  }
   if (!x) {
     if (crossingLayer.active()) crossingLayer.hide();
+    placeOverlays();
     return;
   }
   const now = dimensionReading(data, x.to, state.lane, state.filter);
   const alt = readingsOf(data, x.to, state.filter).find((r) => r.lane !== now.lane && ruler.includes(r.value!));
   const start = dimensionReading(data, x.from, state.lane, state.filter);
+  const plate = !tiles.has(x.to);
   crossingLayer.show({
-    steps: [x.steps[0].short, x.steps[1].short],
-    local: x.steps[0].output.label,
-    other: alt && now.value !== undefined ? { y: floorY(alt.value!), label: `${x.to} if ${alt.laneName.replace(' dimension', '')}: ${alt.value}` } : null,
-    parkedCaption: start.value === undefined ? `${x.from}: no ${laneTitle(start.lane)}` : null,
+    arcs: x.arcs.map((a, i) => ({ ...a, side: i > 0 || (plate && start.value === undefined) ? -1 : 1 })),
+    other: alt && now.value !== undefined ? { id: x.to, beside: x.from, y: floorY(alt.value!), label: `${x.to} if ${alt.laneName.replace(' dimension', '')}: ${alt.value}` } : null,
+    parked: start.value === undefined ? { id: x.from, text: `${x.from}: no ${laneTitle(start.lane)}` } : null,
+    split: x.split && now.value !== undefined ? { id: x.split.subject, text: `${now.value} = ` + x.split.parts.map((p) => `${p.value} ${p.label}`).join(' + ') } : null,
   });
-  crossingLayer.update(tiles.get(x.from)!.position, tiles.get(x.to)!.position);
+  placeOverlays();
+}
+/** Plates hang off the start of their branch; arcs then run to wherever both ends are. */
+function placeOverlays(): void {
+  const from = openCrossing()?.from ?? state.anchor ?? 'E01';
+  plates.update(spotOf, from);
+  /* From the gutter an arc rises to the plate's left edge, clear of the text below it. */
+  const steep = spotOf(from).x > 0.4;
+  if (crossingLayer.active()) crossingLayer.update((id) => (steep && !tiles.has(id) ? spotOf(id).clone().add(new Vector3(-0.09, -0.01, 0)) : spotOf(id)));
 }
 
 function updateEdges(): void {
@@ -415,19 +467,23 @@ function updateEdges(): void {
     line.geometry.setFromPoints(curve.getPoints(24));
     line.geometry.computeBoundingSphere(); // picking caches it, and the ends move
   }
-  const x = openCrossing();
-  if (x && crossingLayer.active()) crossingLayer.update(tiles.get(x.from)!.position, tiles.get(x.to)!.position);
+  placeOverlays();
 }
 
 type ViewId = ViewName;
 let worldsView: WorldsView | null = null;
 let routeView: RouteView | null = null;
 let wheelView: WheelView | null = null;
+let board: ComparisonBoard | null = null;
+/** What fills the stage: one of the four views, or a comparison inside Worlds. */
+type Stage = ViewId | 'board';
+const stage = (): Stage => (state.compare && board ? 'board' : viewId);
 let ctrlPhys = false;
 addEventListener('keydown', (e) => { if (e.key === 'Control') ctrlPhys = true; });
 addEventListener('keyup', (e) => { if (e.key === 'Control') ctrlPhys = false; });
 addEventListener('blur', () => { ctrlPhys = false; });
 function currentGroup(): Group {
+  if (stage() === 'board') return board!.group;
   if (viewId === 'worlds' && worldsView) return worldsView.group;
   if (viewId === 'route' && routeView) return routeView.group;
   if (viewId === 'wheel' && wheelView) return wheelView.group;
@@ -448,9 +504,9 @@ function setInspectorHTML(h: string): void {
 }
 /* ---------- places: the desk model's pose per view, history and links ---------- */
 interface Pose { p: number[]; r: number[]; s: number; stage: string; xr: boolean }
-interface Place { nav: NavState; floors: number[] | null; poses: Partial<Record<ViewId, Pose>> }
+interface Place { nav: NavState; floors: number[] | null; poses: Partial<Record<Stage, Pose>> }
 interface Entry { atlas: 1; depth: number; place: Place }
-const poses: Partial<Record<ViewId, Pose>> = {};
+const poses: Partial<Record<Stage, Pose>> = {};
 let depth = 0;
 const stageKey = () => container.clientWidth + 'x' + container.clientHeight;
 const inXr = () => !!worldRef?.renderer.xr.isPresenting;
@@ -469,7 +525,7 @@ function applyPose(c: Pose | undefined): boolean {
   return true;
 }
 function place(): Place {
-  poses[viewId] = readPose();
+  poses[stage()] = readPose();
   return { nav: nav(), floors: heldFloors, poses: { ...poses } };
 }
 let saveTimer = 0;
@@ -493,16 +549,26 @@ function saveSoon(): void {
 }
 /** Enter a navigation state. Poses are the caller's business. */
 function enter(next: NavState): void {
+  const was = stage();
+  const pose = readPose();
   state.lane = next.lane;
   state.anchor = next.anchor;
   state.sel = next.focus;
   state.crossing = next.crossing;
   state.filter = next.filter;
+  state.withheld = next.withheld;
+  state.compare = next.compare;
+  state.observe = next.observe;
   laneSel.value = next.lane;
   laneNote.textContent = data.lanes.find((l) => l.id === next.lane)!.note;
   (document.getElementById('acceptedOnly') as HTMLInputElement).checked = next.filter === 'accepted';
   if (!next.crossing) heldFloors = null;
-  if (next.view !== viewId) setView(next.view);
+  if (stage() !== was || next.view !== viewId) {
+    poses[was] = pose;
+    showView(next.view);
+  }
+  const seen = observed();
+  if (seen) board?.show(seen);
   applyLayout();
   drawRings();
   renderInspector();
@@ -516,7 +582,7 @@ function restore(entry: Entry): void {
   notice = '';
   Object.assign(poses, entry.place.poses);
   enter(entry.place.nav);
-  if (!applyPose(entry.place.poses[viewId])) requestAnimationFrame(() => frameModel());
+  if (!applyPose(entry.place.poses[stage()])) requestAnimationFrame(() => frameModel());
 }
 /** Open whatever the address bar says, naming the parts that make no sense. */
 function openLink(): void {
@@ -525,9 +591,11 @@ function openLink(): void {
   if (next.crossing) heldFloors = scaffold(data, HOME.lane).floors;
   state.before = null;
   enter(next);
+  if (state.sel?.startsWith('floor:') === false) wheelView?.setSelected(state.sel);
 }
 addEventListener('popstate', (e) => {
   const entry = e.state as Entry | null;
+  clearTimeout(saveTimer);
   if (entry?.atlas === 1) restore(entry);
   else {
     depth = 0;
@@ -553,11 +621,38 @@ function followCrossing(id: string): void {
   enter(step.nav);
   savePlace('push');
 }
+function openComparison(id: string, obs?: string): void {
+  const step = compareAt(data, nav(), id, obs);
+  notice = step.problem;
+  if (step.problem) {
+    renderInspector();
+    return;
+  }
+  savePlace('replace');
+  depth++;
+  state.before = null;
+  enter(step.nav);
+  savePlace('push');
+}
+/** Change only what is observed; both curves and the view stay where they are. */
+function setObservation(next: NavState): void {
+  notice = '';
+  enter(next);
+  saveSoon();
+}
+function setChoice(id: string): void {
+  notice = '';
+  state.before = null;
+  enter(hold(nav(), id, state.withheld.includes(id)));
+  saveSoon();
+}
 function returnToStart(): void {
-  if (!state.crossing) return;
+  if (!state.crossing && !state.compare) return;
   /* The entry behind this one holds the departure exactly as it was left. */
-  if (depth > 0) history.back();
-  else {
+  if (depth > 0) {
+    savePlace('replace'); // so that Forward finds the last lens or observation
+    history.back();
+  } else {
     state.before = null;
     enter(origin(nav()));
     requestAnimationFrame(() => frameModel());
@@ -576,25 +671,44 @@ function setLens(id: string): void {
 /** Tell a screen reader and the headset what the picture just did. */
 function announce(): void {
   const x = openCrossing();
+  const seen = observed();
   const live = document.getElementById('live');
-  if (live) live.textContent = x ? whySentence(data, cardState(), x) : state.sel ? 'Selected ' + state.sel : '';
+  if (live) {
+    const t = seen ? comparisonText(seen) : null;
+    live.textContent = t ? t.title + '. ' + t.body : x ? whySentence(data, cardState(), x) : state.sel ? 'Selected ' + state.sel : '';
+  }
   if (inXr()) mirrorToXr();
 }
 function mirrorToXr(): void {
-  if (openCrossing()) {
+  const seen = observed();
+  if (seen) {
+    const t = comparisonText(seen);
+    updateXrPanel(t.title, t.body + ' Right stick: next observation. B returns.');
+  } else if (openCrossing()) {
     const t = crossingText(data, cardState());
     updateXrPanel(t.title, t.body);
   } else {
-    const offer = state.preview && state.sel ? crossingsAt(data, state.sel, state.filter).find((o) => o.reading === 'construction' && o.verdict.ok) : undefined;
-    updateXrPanel(state.sel ?? 'Atlas', (offer ? `Point at the blue arc and pull the trigger to follow ${offer.label.toLowerCase()} to ${offer.target}. ` : '') + (inspEl.textContent ?? '').slice(0, 640));
+    const offers = viewId === 'scaffold' ? offersNow() : [];
+    updateXrPanel(state.sel ?? 'Atlas', (offers.length ? `Point at a blue arc and pull the trigger to follow it to ${offers.map((o) => o.target).join(', ')}. ` : '') + (inspEl.textContent ?? '').slice(0, 640));
   }
 }
 
+/** The reader asks for a view. A comparison lives in Worlds and closes elsewhere. */
 function setView(v: ViewId): void {
-  if (v !== viewId) poses[viewId] = readPose();
+  const next = visit(nav(), v);
+  if (next.compare !== state.compare) {
+    enter(next);
+    saveSoon();
+    return;
+  }
+  if (v !== viewId) poses[stage()] = readPose();
+  showView(v);
+}
+function showView(v: ViewId): void {
   viewId = v;
   model.visible = v === 'scaffold';
-  if (worldsView) worldsView.group.visible = v === 'worlds';
+  if (worldsView) worldsView.group.visible = stage() === 'worlds';
+  if (board) board.group.visible = stage() === 'board';
   if (routeView) routeView.group.visible = v === 'route';
   if (wheelView) wheelView.group.visible = v === 'wheel';
   (
@@ -610,12 +724,12 @@ function setView(v: ViewId): void {
     if (el) el.style.display = show ? '' : 'none';
   };
   sec('secScaffold', v === 'scaffold');
-  sec('secWorlds', v === 'worlds');
+  sec('secWorlds', stage() === 'worlds');
   sec('secRoute', v === 'route');
   sec('secWheel', v === 'wheel');
   if (v === 'route' && routeView) setInspectorHTML(routeView.stepHTML());
   else renderInspector();
-  if (!applyPose(poses[v])) requestAnimationFrame(() => frameModel());
+  if (!applyPose(poses[stage()])) requestAnimationFrame(() => frameModel());
 }
 
 /** Bounds of what is drawn. Box3.setFromObject also counts hidden floors and overlays. */
@@ -647,7 +761,8 @@ function frameModel(): void {
   /* Desk distance, or as far back as a narrow stage needs to show the whole width. */
   const spread = 2 * Math.tan((cam.fov * Math.PI) / 360) * cam.aspect;
   const free = Math.max(0.2, 1 - sideW / Math.max(1, rect.width));
-  const dist = inXr() ? 1.7 : Math.min(6, Math.max(1.7, ((box.max.x - box.min.x) * 1.08) / (spread * free)));
+  const near = stage() === 'board' ? 1.15 : 1.7;
+  const dist = inXr() ? 1.7 : Math.min(6, Math.max(near, ((box.max.x - box.min.x) * 1.08) / (spread * free)));
   const viewW = dist * spread;
   const offsetX = -((sideW / 2) / Math.max(1, rect.width)) * viewW;
   const target = camPos.clone().add(fwd.multiplyScalar(dist)).add(right.multiplyScalar(offsetX));
@@ -690,7 +805,7 @@ function selectRecord(id: string | null): void {
   const ended = state.crossing !== null && next.crossing === null;
   notice = '';
   state.before = null;
-  if (ended || state.crossing) enter(next);
+  if (ended || state.crossing || next.compare !== state.compare) enter(next);
   else {
     state.anchor = next.anchor;
     state.sel = next.focus;
@@ -699,6 +814,7 @@ function selectRecord(id: string | null): void {
     renderInspector();
     announce();
   }
+  if (id && !id.startsWith('floor:')) wheelView?.setSelected(id);
   saveSoon();
 }
 function act(what: string): void {
@@ -706,6 +822,9 @@ function act(what: string): void {
   if (verb === 'follow') followCrossing(arg);
   else if (verb === 'return') returnToStart();
   else if (verb === 'lane') setLens(arg);
+  else if (verb === 'choice') setChoice(arg);
+  else if (verb === 'compare') openComparison(arg);
+  else if (verb === 'observe') setObservation({ ...nav(), observe: arg });
   else if (verb === 'select') selectRecord(arg);
 }
 inspEl.addEventListener('click', (e) => {
@@ -816,6 +935,13 @@ function updateXrPanel(title: string, body: string): void {
   wheelView.group.position.set(0, 1.15, -1.35);
   wheelView.group.visible = false;
   world.scene.add(wheelView.group);
+  const pair = Object.values(data.evidence?.comparisons ?? {}).find((c): c is ObservationSet => c.kind === 'observation');
+  if (pair) {
+    board = createComparisonBoard(pair, () => matchMedia('(prefers-reduced-motion: reduce)').matches);
+    board.group.position.set(0, 1.15, -1.35);
+    board.group.visible = false;
+    world.scene.add(board.group);
+  }
   buildWorldsHud();
   buildWheelHud();
   /* IWSDK sizes the canvas to the window; the stage starts below the header.
@@ -916,12 +1042,16 @@ function updateXrPanel(title: string, body: string): void {
       wheelView.tick();
       if (++hudCounter % 6 === 0) updateWheelHud();
     }
+    if (state.compare) board?.tick();
     let moved = false;
     for (const [id, t] of tileTargets) {
       const tile = tiles.get(id);
       if (!tile) continue;
       if (tile.position.distanceToSquared(t) > 1e-8) {
         tile.position.lerp(t, 0.15);
+        moved = true;
+      } else if (!tile.position.equals(t)) {
+        tile.position.copy(t); // land, so that the same floor is always the same height
         moved = true;
       }
     }
@@ -949,7 +1079,10 @@ function updateXrPanel(title: string, body: string): void {
             if (viewId === 'wheel' && wheelView && Math.abs(x) > 0.25) wheelView.nudge(x * 0.03);
             /* On the scaffold the lens is a list, so one push is one lane. */
             const push = Math.abs(x) > 0.6 ? Math.sign(x) : Math.abs(x) < 0.3 ? 0 : stickWas;
-            if (viewId === 'scaffold' && push !== 0 && push !== stickWas) stepLens(push);
+            if (push !== 0 && push !== stickWas) {
+              if (state.compare) setObservation(stepObservation(data, nav(), push));
+              else if (viewId === 'scaffold') stepLens(push);
+            }
             stickWas = push;
             const aPressed = !!gp.buttons[4]?.pressed;
             if (aPressed && !aWas) frameModel();
@@ -1010,15 +1143,19 @@ function updateXrPanel(title: string, body: string): void {
     {
       if (viewId === 'scaffold') {
         const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
-        const offers = state.preview && state.sel && !state.crossing ? crossingsAt(data, state.sel, state.filter).filter((o) => o.reading === 'construction' && o.verdict.ok) : [];
-        const arcs = edgeLines.filter((l) => l.visible && offers.some((o) => crossing(data, o.id)!.edge === l.userData.edge));
-        const arcHit = tileHit ? undefined : ray.intersectObjects(arcs, false)[0];
+        const plateHit = tileHit ? undefined : ray.intersectObjects(plates.pickables(), false)[0];
+        const arcHit = tileHit || plateHit ? undefined : ray.intersectObjects(edgeLines.filter((l) => l.visible && l.userData.follow), false)[0];
+        const path = (plateHit ?? arcHit)?.object.userData as { follow?: string; recordId?: string } | undefined;
         if (tileHit) selectRecord(tileHit.object.userData.recordId as string);
-        else if (arcHit) followCrossing(offers.find((o) => crossing(data, o.id)!.edge === arcHit.object.userData.edge)!.id);
+        else if (path?.follow) followCrossing(path.follow);
+        else if (path?.recordId) selectRecord(path.recordId);
         else {
           const floorHit = ray.intersectObjects([...floorMeshes.values()].filter((m) => m.visible), false)[0];
           selectRecord(floorHit ? 'floor:' + floorHit.object.userData.floorValue : null);
         }
+      } else if (stage() === 'board') {
+        const hit = ray.intersectObjects(board!.pickables(), false)[0];
+        if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
       } else if (viewId === 'wheel') {
         const hit = wheelView ? ray.intersectObjects(wheelView.pickables(), false)[0] : undefined;
         if (hit && wheelView) {
@@ -1059,7 +1196,7 @@ function updateXrPanel(title: string, body: string): void {
   );
 
   const arcMiddle = (edge: string): Vector3 | null => {
-    const line = edgeLines.find((l) => l.userData.edge === edge);
+    const line = edgeLines.find((l) => l.userData.edge === edge) ?? (plates.pickables().find((o) => (o as Line).isLine && o.userData.follow === edge) as Line | undefined);
     if (!line?.visible) return null;
     const p = line.geometry.attributes.position;
     return line.localToWorld(new Vector3().fromBufferAttribute(p, Math.floor(p.count / 2)));
@@ -1073,6 +1210,10 @@ function updateXrPanel(title: string, body: string): void {
     state: () => ({ ...nav(), sel: state.sel }),
     follow: (id: string) => followCrossing(id),
     returnToStart: () => returnToStart(),
+    board: () => (state.compare && board ? board.layout() : null),
+    /** Whether a coefficient space is drawn, and where; it has no tile. */
+    platePos: (id: string) => (plates.position(id) ? model.localToWorld(plates.position(id)!.clone()).toArray() : null),
+    compare: (id: string, obs?: string) => openComparison(id, obs),
     /** The floors drawn, which a crossing holds still; floors() stays the lens's own. */
     ruler: () => ruler,
     pose: () => readPose(),
@@ -1128,7 +1269,8 @@ function updateXrPanel(title: string, body: string): void {
     arcPos: (edge: string) => arcMiddle(edge)?.toArray() ?? null,
     /** The floor a tile rests on, measured from the drawn slabs; null when it rests on none. */
     onFloor: (id: string) => {
-      const t = tiles.get(id)!.position;
+      const t = tiles.get(id)?.position;
+      if (!t) return null;
       for (const [v, m] of floorMeshes)
         if (m.visible && Math.abs(t.y - m.position.y - 0.03) < 0.004 && Math.abs(t.x) < 0.525) return v;
       return null;
@@ -1137,7 +1279,9 @@ function updateXrPanel(title: string, body: string): void {
     renderInfo: () => ({ calls: world.renderer.info.render.calls, triangles: world.renderer.info.render.triangles, ...world.renderer.info.memory }),
     /** Client pixel where a tile, or an arc as 'arc:<relation>', is drawn. */
     screenPos: (id: string) => {
-      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : tiles.get(id)?.getWorldPosition(new Vector3());
+      const chip = id.startsWith('chip:') ? board?.pickables().find((o) => o.userData.observe === id.slice(5)) : undefined;
+      const plate = plates.position(id);
+      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : chip ? chip.getWorldPosition(new Vector3()) : plate ? model.localToWorld(plate.clone()) : tiles.get(id)?.getWorldPosition(new Vector3());
       if (!at) return null;
       const v = at.project(world.camera);
       const r = world.renderer.domElement.getBoundingClientRect();
@@ -1180,7 +1324,7 @@ function bindEvidence(): void {
     document.getElementById('evidenceNote')!.textContent = 'Preview off: ' + evidenceProblems[0];
   }
   prev.addEventListener('change', () => {
-    if (!prev.checked && state.crossing) enter({ ...nav(), focus: state.anchor, crossing: null });
+    if (!prev.checked && (state.crossing || state.compare)) enter({ ...nav(), focus: state.anchor, crossing: null, compare: null, observe: null });
     state.preview = prev.checked;
     applyLayout();
     renderInspector();
@@ -1214,7 +1358,8 @@ addEventListener('keydown', (e) => {
   else if (viewId === 'route' && e.key === 'ArrowRight') stepRoute(1);
   else if (viewId === 'route' && e.key === 'ArrowLeft') stepRoute(-1);
   else if (e.key === '[' || e.key === ']') {
-    if (viewId === 'wheel' && wheelView) {
+    if (state.compare) setObservation(stepObservation(data, nav(), e.key === ']' ? 1 : -1));
+    else if (viewId === 'wheel' && wheelView) {
       wheelView.click(e.key === ']' ? 1 : -1);
     } else if (viewId === 'scaffold') {
       stepLens(e.key === ']' ? 1 : -1);
@@ -1298,6 +1443,7 @@ function buildWheelHud(): void {
   updateWheelHud();
 }
 let lastShelfKey = '';
+let lastAxes = '';
 function updateWheelHud(): void {
   if (!wheelView) return;
   const h = wheelView.hud();
@@ -1306,6 +1452,11 @@ function updateWheelHud(): void {
     ro.innerHTML =
       'θ = <b>' + h.theta.toFixed(2) + '</b> clicks · nearest detent ' + h.nearest +
       '<br>frame legibility <b>' + (h.legibility * 100).toFixed(1) + '%</b> · parked ' + h.parked.length;
+  const asks = h.axes.join();
+  if (viewId === 'wheel' && asks !== lastAxes && state.sel) {
+    lastAxes = asks;
+    renderInspector();
+  }
   const shelf = document.getElementById('wShelf');
   const key = h.parked.map((p) => p.id + p.principle).join(',');
   if (shelf && key !== lastShelfKey) {

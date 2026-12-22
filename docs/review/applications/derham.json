@@ -1,0 +1,150 @@
+{
+  "id": "derham",
+  "order": 3,
+  "edge": null,
+  "display": [
+    "E01",
+    "E05"
+  ],
+  "label": "De Rham cohomology",
+  "status": "proposed",
+  "signature": "docs/review/visualization/VI03_SIGNATURES.md",
+  "reviewer": null,
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "scope": {
+    "key": "pointed/Q",
+    "text": "First algebraic de Rham cohomology of the pointed curve over ℚ. No embedding, model or period basis enters."
+  },
+  "participants": {
+    "E01": {
+      "kind": "pointed-curve",
+      "record": "E01",
+      "base": "ℚ"
+    },
+    "E05": {
+      "kind": "filtered-space",
+      "record": "E05",
+      "label": "E05",
+      "base": "ℚ"
+    }
+  },
+  "steps": [
+    {
+      "id": "derham",
+      "type": "ET03.apply-functor",
+      "recipe": "de-rham-h1",
+      "label": "Take H¹ de Rham",
+      "short": "H¹ de Rham",
+      "roles": {
+        "curve": "E01"
+      },
+      "out": "E05",
+      "variance": "contravariant",
+      "witness": [
+        "CLM-0220"
+      ],
+      "text": "A map of curves pulls classes back, so arrows reverse direction."
+    }
+  ],
+  "draw": [
+    {
+      "from": "E01",
+      "to": "E05",
+      "steps": [
+        "derham"
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "embedding",
+      "label": "ℚ ⊂ ℂ",
+      "text": "The complex embedding of ℚ. E05 does not need it. Its comparison with Betti cohomology does."
+    }
+  ],
+  "coefficients": {
+    "subject": "E05",
+    "park": "E05 is a vector space over ℚ. Its dimension 2 counts coefficients, so it rests on no floor.",
+    "value": 2,
+    "claim": "CLM-0222",
+    "unit": "dimension over ℚ",
+    "field": "ℚ",
+    "symbol": "H¹ de Rham",
+    "cells": [
+      {
+        "label": "F¹",
+        "text": "regular differentials",
+        "claim": "CLM-0223"
+      },
+      {
+        "label": "quotient",
+        "text": "H¹ of the structure sheaf",
+        "source": "docs/review/PILOT_05.md#e05"
+      }
+    ],
+    "action": null
+  },
+  "comparisons": [
+    {
+      "id": "betti",
+      "type": "ET12.natural-transformation",
+      "label": "Compare with Betti cohomology of E02",
+      "symbol": "≅ Betti, over ℂ",
+      "needs": [
+        "embedding"
+      ],
+      "claims": [
+        "CLM-0224",
+        "CLM-0058"
+      ],
+      "text": "After extending both sides to ℂ, integration identifies them. The two rational structures stay different, and the periods measure by how much.",
+      "with": "E02"
+    }
+  ],
+  "answers": {
+    "kept": [
+      {
+        "text": "The regular differentials of the curve, as the line F¹. Automorphisms preserve it.",
+        "claims": [
+          "CLM-0221",
+          "CLM-0223"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "text": "A curve became a vector space over ℚ with a filtration, and maps now run backwards.",
+        "claims": [
+          "CLM-0220",
+          "CLM-0224"
+        ]
+      }
+    ],
+    "lost": [
+      {
+        "text": "Everything that tells curves apart. Any two elliptic curves over ℚ give isomorphic filtered spaces.",
+        "claims": [],
+        "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-filtered-space-keeps"
+      }
+    ],
+    "back": [
+      {
+        "text": "Keep the comparison over ℂ. The integral Betti lattice together with F¹ gives back the torus E02, still without its form over ℚ.",
+        "claims": [],
+        "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-filtered-space-keeps"
+      }
+    ]
+  },
+  "parks": [],
+  "contrast": [
+    {
+      "claim": "CLM-0063",
+      "label": "Betti rank of E02",
+      "why": "Also 2, with a lattice in place of a filtration."
+    }
+  ]
+}

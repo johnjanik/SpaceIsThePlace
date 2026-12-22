@@ -1,0 +1,125 @@
+{
+  "id": "e01-principles",
+  "kind": "principles",
+  "anchor": "E01",
+  "label": "One curve, five questions",
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "reviewer": null,
+  "source": "docs/COVERAGE_MATRIX.md",
+  "text": "The same claims, grouped by the question each principle asks. Turning the wheel changes the question and leaves every answer as it was.",
+  "cells": {
+    "E01": {
+      "S": [
+        "CLM-0054"
+      ],
+      "Sy": [
+        "CLM-0055",
+        "CLM-0082"
+      ],
+      "D": [
+        "CLM-0056",
+        "CLM-0087"
+      ],
+      "C": [
+        "CLM-0057"
+      ],
+      "R": [
+        "CLM-0058",
+        "CLM-0059"
+      ]
+    },
+    "E02": {
+      "S": [
+        "CLM-0060"
+      ],
+      "Sy": [
+        "CLM-0083"
+      ],
+      "D": [
+        "CLM-0061",
+        "CLM-0062",
+        "CLM-0063"
+      ],
+      "C": [
+        "CLM-0084"
+      ],
+      "R": [
+        "CLM-0076"
+      ]
+    },
+    "E03": {
+      "S": [
+        "CLM-0088"
+      ],
+      "Sy": [
+        "CLM-0085"
+      ],
+      "D": [
+        "CLM-0064",
+        "CLM-0065"
+      ],
+      "C": [
+        "CLM-0089"
+      ],
+      "R": [
+        "CLM-0075"
+      ]
+    },
+    "E04": {
+      "S": [
+        "CLM-0066"
+      ],
+      "Sy": [
+        "CLM-0090"
+      ],
+      "D": [
+        "CLM-0067"
+      ],
+      "C": [
+        "CLM-0068"
+      ],
+      "R": [
+        "CLM-0091",
+        "CLM-0077"
+      ]
+    },
+    "E05": {
+      "S": [
+        "CLM-0220"
+      ],
+      "Sy": [
+        "CLM-0221"
+      ],
+      "D": [
+        "CLM-0222"
+      ],
+      "C": [
+        "CLM-0223"
+      ],
+      "R": [
+        "CLM-0224"
+      ]
+    },
+    "E06": {
+      "S": [
+        "CLM-0069"
+      ],
+      "Sy": [
+        "CLM-0071"
+      ],
+      "D": [
+        "CLM-0070"
+      ],
+      "C": [
+        "CLM-0092"
+      ],
+      "R": [
+        "CLM-0086"
+      ]
+    }
+  }
+}

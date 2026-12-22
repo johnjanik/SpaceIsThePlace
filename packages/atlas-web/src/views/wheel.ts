@@ -29,6 +29,8 @@ export interface WheelHud {
   mode: WheelMode;
   oriented: boolean;
   parked: { id: string; principle: string; reason: string }[];
+  /** Index of the principle on each visible axis; null between reading positions. */
+  axes: (number | null)[];
 }
 
 export interface WheelView {
@@ -284,6 +286,10 @@ export function createWheelView(data: AtlasData): WheelView {
         mode,
         oriented: !isIdentity3(),
         parked: parkedNow,
+        axes: [0, 1, 2].map((r) => {
+          const i = frame[r].findIndex((v) => Math.abs(v) > 0.98);
+          return i < 0 ? null : i;
+        }),
       };
     },
     dragRotate(dx: number, dy: number) {

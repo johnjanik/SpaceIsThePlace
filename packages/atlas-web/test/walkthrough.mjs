@@ -3,7 +3,7 @@
    E02, read it as complex and as real, return. Uses real pointer, wheel and
    keyboard events; hooks only read state.
    Usage: node test/walkthrough.mjs [--browser=chromium|webkit] [--port=8091] */
-import { cliArgs, counter, launch, serve, settle } from './harness.mjs';
+import { act, clickAt, cliArgs, counter, launch, opener, read, same, serve, settle } from './harness.mjs';
 
 const args = cliArgs();
 const name = args.browser || 'chromium';
@@ -11,24 +11,7 @@ const { ok, done } = counter();
 const { url, stop } = await serve(args.port || 8091);
 const browser = await launch(name);
 const ctx = await browser.newContext({ viewport: { width: 1400, height: 820 } });
-const errors = [];
-const open = async (hash = '') => {
-  const p = await ctx.newPage();
-  p.on('pageerror', (e) => errors.push(e.message));
-  await p.goto(url + hash);
-  await p.waitForFunction(() => window.ATLAS_APP?.ready, null, { timeout: 30000 });
-  await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
-  await settle(p);
-  return p;
-};
-const read = (p) => p.evaluate(() => ({
-  ...ATLAS_APP.state(), pose: ATLAS_APP.pose(), ruler: ATLAS_APP.ruler(), floors: ATLAS_APP.floors(), parked: ATLAS_APP.parked().length,
-  e01: ATLAS_APP.onFloor('E01'), e02: ATLAS_APP.onFloor('E02'), text: document.querySelector('#insp').textContent, live: document.querySelector('#live').textContent,
-}));
-const act = async (p, what) => { await p.click(`[data-act="${what}"]`); await settle(p); };
-const clickAt = async (p, id) => { const [x, y] = await p.evaluate((i) => ATLAS_APP.screenPos(i), id); await p.mouse.click(x, y); };
-const near = (a, b) => a.length === b.length && a.every((v, i) => Math.abs(v - b[i]) < 1e-9);
-const same = (a, b) => near(a.p, b.p) && near(a.r, b.r) && Math.abs(a.s - b.s) < 1e-9;
+const { open, errors } = opener(ctx, url);
 
 /* 1. Select E01 on floor 1, then look at it from a pose of our own. */
 const page = await open();

@@ -1,6 +1,6 @@
-/* What an open crossing adds to the scaffold: the two-step path with its local
-   intermediate, an outline at the focus's other reading, and a caption where the
-   start has no floor. Lives in model space, so the desk and the headset share it. */
+/* What an open crossing adds to the scaffold: its arcs with the local terms they
+   pass through, an outline at the focus's other reading, and short captions.
+   Lives in model space, so the desk and the headset share it. */
 import {
   BoxGeometry,
   BufferGeometry,
@@ -23,114 +23,175 @@ import {
 import { labelSprite } from './cards';
 
 const PATH = 0x7aa2ff;
+const BROKEN = 0x5b6472;
 const INK = '#cfdcff';
 
-export interface CrossingScene {
-  steps: [string, string];
-  local: string;
-  /** The focus's other value: which floor height, and how to label it. */
-  other: { y: number; label: string } | null;
-  parkedCaption: string | null;
+export interface ArcScene {
+  from: string;
+  to: string;
+  labels: string[];
+  via: string | null;
+  ok: boolean;
+  /** Which way a steep arc bows, and where its labels go: 1 right, -1 left. */
+  side: 1 | -1;
 }
+
+export interface CrossingScene {
+  arcs: ArcScene[];
+  /** The focus's other value: which floor height, and how to label it. */
+  other: { id: string; beside: string; y: number; label: string } | null;
+  parked: { id: string; text: string } | null;
+  /** How a total splits, written next to its tile. */
+  split: { id: string; text: string } | null;
+}
+
+export type Where = (id: string) => Vector3;
 
 export interface CrossingLayer {
   group: Group;
   show(scene: CrossingScene): void;
   hide(): void;
-  /** Follow the tiles; call whenever either end moved. */
-  update(from: Vector3, to: Vector3): void;
+  /** Follow the tiles; call whenever an end moved. */
+  update(at: Where): void;
   active(): boolean;
+}
+
+/** Labels ignore depth: floors are translucent slabs and must not cut them. */
+export function pathLabel(text: string, h: number, color = INK): Sprite {
+  const sp = labelSprite(text, 40, color, h);
+  sp.material.depthTest = false;
+  sp.renderOrder = 10;
+  return sp;
+}
+
+/** Free everything a group holds, then empty it. */
+export function clearGroup(g: Group): void {
+  g.traverse((o) => {
+    if (o === g) return;
+    const m = o as Mesh | Sprite;
+    /* All sprites share one geometry, owned by three. */
+    if (!(o as Sprite).isSprite) m.geometry?.dispose();
+    const mat = m.material as (MeshBasicMaterial & { map?: { dispose(): void } | null }) | undefined;
+    mat?.map?.dispose();
+    mat?.dispose();
+  });
+  g.clear();
+}
+
+interface ArcParts {
+  scene: ArcScene;
+  tube: Mesh;
+  tip: Mesh;
+  local: LineSegments | null;
+  localLabel: Sprite | null;
+  steps: Sprite[];
 }
 
 export function createCrossingLayer(): CrossingLayer {
   const group = new Group();
   group.visible = false;
-  const tube = new Mesh(new BufferGeometry(), new MeshBasicMaterial({ color: PATH }));
-  const tip = new Mesh(new ConeGeometry(0.009, 0.026, 14), new MeshBasicMaterial({ color: PATH }));
-  const local = new LineSegments(new EdgesGeometry(new OctahedronGeometry(0.017)), new LineBasicMaterial({ color: PATH }));
-  const ghost = new LineSegments(new EdgesGeometry(new BoxGeometry(0.075, 0.03, 0.05)), new LineBasicMaterial({ color: 0xe8b25a, transparent: true, opacity: 0.75 }));
-  const link = new Line(new BufferGeometry(), new LineDashedMaterial({ color: 0xe8b25a, dashSize: 0.012, gapSize: 0.01, transparent: true, opacity: 0.6 }));
-  group.add(tube, tip, local, ghost, link);
-  const labels: Record<string, Sprite | null> = { one: null, two: null, local: null, ghost: null, parked: null };
   let scene: CrossingScene | null = null;
+  let arcs: ArcParts[] = [];
+  let ghost: LineSegments | null = null;
+  let link: Line | null = null;
+  let captions: Record<'ghost' | 'parked' | 'split', Sprite | null> = { ghost: null, parked: null, split: null };
 
-  const setLabel = (key: string, text: string | null, h: number, color = INK) => {
-    const old = labels[key];
-    if (old) {
-      group.remove(old);
-      old.material.map?.dispose();
-      old.material.dispose();
+  const add = <T extends Object3D>(o: T): T => {
+    group.add(o);
+    return o;
+  };
+  const beside = (sp: Sprite, at: Vector3, side: number, dy = 0) => sp.position.set(at.x + side * (0.026 + sp.scale.x / 2), at.y + dy, at.z + 0.01);
+  const above = (sp: Sprite, at: Vector3, dy: number) => sp.position.set(at.x, at.y + dy, at.z + 0.01);
+
+  function drawArc(a: ArcParts, at: Where): void {
+    const { side, via } = a.scene;
+    const start = at(a.scene.from).clone();
+    const end = at(a.scene.to).clone();
+    const dx = Math.abs(end.x - start.x);
+    const dy = Math.abs(end.y - start.y);
+    const flat = dx / (dx + dy + 1e-6); // 0 for a vertical arc, 1 for a level one
+    const mid = start.clone().add(end).multiplyScalar(0.5).add(new Vector3(side * 0.21 * (1 - flat), 0.13 * flat, 0.05));
+    const curve = new QuadraticBezierCurve3(start, mid, end);
+    a.tube.geometry.dispose();
+    a.tube.geometry = new TubeGeometry(curve, 28, 0.0024, 6);
+    a.tip.position.copy(curve.getPoint(0.86));
+    a.tip.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), curve.getTangent(0.86).normalize());
+    const half = curve.getPoint(0.5);
+    a.local?.position.copy(half);
+    const steep = flat < 0.5;
+    const rising = start.y < end.y;
+    if (a.localLabel) {
+      if (steep) beside(a.localLabel, half, side);
+      else above(a.localLabel, half, 0.036);
     }
-    labels[key] = null;
-    if (text === null) return;
-    const sp = labelSprite(text, 40, color, h);
-    /* Floors are translucent slabs; path text must not be cut by them. */
-    sp.material.depthTest = false;
-    sp.renderOrder = 10;
-    group.add(sp);
-    labels[key] = sp;
-  };
-  const right = (key: string, at: Vector3, dx = 0.022, dy = 0) => {
-    const sp = labels[key];
-    if (sp) sp.position.set(at.x + dx + sp.scale.x / 2, at.y + dy, at.z + 0.01);
-  };
-  const above = (key: string, at: Vector3, dy: number) => {
-    const sp = labels[key];
-    if (sp) sp.position.set(at.x, at.y + dy, at.z + 0.01);
-  };
+    if (a.steps.length === 1) {
+      if (steep) beside(a.steps[0], half, side);
+      else above(a.steps[0], half, 0.034);
+      return;
+    }
+    const [q1, q3] = [curve.getPoint(0.24), curve.getPoint(0.74)];
+    a.steps.forEach((sp, i) => {
+      const q = i === 0 ? q1 : q3;
+      if (!steep) return above(sp, q, 0.034);
+      const low = (i === 0) === rising;
+      beside(sp, new Vector3(half.x, q.y, q.z), side, (low ? -1 : 1) * (via ? 0.012 : 0));
+    });
+  }
 
   return {
     group,
     active: () => group.visible,
     show(next) {
+      clearGroup(group);
       scene = next;
-      setLabel('one', '1 · ' + next.steps[0], 0.031);
-      setLabel('two', '2 · ' + next.steps[1], 0.031);
-      setLabel('local', next.local, 0.033);
-      setLabel('ghost', next.other?.label ?? null, 0.03, '#f3d9a0');
-      setLabel('parked', next.parkedCaption, 0.03, '#f3d9a0');
-      ghost.visible = link.visible = next.other !== null;
+      ghost = link = null;
+      arcs = next.arcs.map((s) => {
+        const color = s.ok ? PATH : BROKEN;
+        const mat = () => new MeshBasicMaterial({ color, transparent: !s.ok, opacity: s.ok ? 1 : 0.6 });
+        const ink = s.ok ? INK : '#98a2b3';
+        return {
+          scene: s,
+          tube: add(new Mesh(new BufferGeometry(), mat())),
+          tip: add(new Mesh(new ConeGeometry(0.009, 0.026, 14), mat())),
+          local: s.via ? add(new LineSegments(new EdgesGeometry(new OctahedronGeometry(0.017)), new LineBasicMaterial({ color }))) : null,
+          localLabel: s.via ? add(pathLabel(s.via, 0.033, ink)) : null,
+          steps: s.labels.map((t) => add(pathLabel(t, 0.031, ink))),
+        };
+      });
+      const amber = '#f3d9a0';
+      captions = {
+        ghost: next.other ? add(pathLabel(next.other.label, 0.03, amber)) : null,
+        parked: next.parked ? add(pathLabel(next.parked.text, 0.03, amber)) : null,
+        split: next.split ? add(pathLabel(next.split.text, 0.03, amber)) : null,
+      };
+      if (next.other) {
+        ghost = add(new LineSegments(new EdgesGeometry(new BoxGeometry(0.075, 0.03, 0.05)), new LineBasicMaterial({ color: 0xe8b25a, transparent: true, opacity: 0.75 })));
+        link = add(new Line(new BufferGeometry(), new LineDashedMaterial({ color: 0xe8b25a, dashSize: 0.012, gapSize: 0.01, transparent: true, opacity: 0.6 })));
+      }
       group.visible = true;
     },
     hide() {
       scene = null;
+      arcs = [];
+      ghost = link = null;
+      captions = { ghost: null, parked: null, split: null };
+      clearGroup(group);
       group.visible = false;
-      for (const k of Object.keys(labels)) setLabel(k, null, 0);
     },
-    update(from, to) {
+    update(at) {
       if (!scene) return;
-      const dx = Math.abs(to.x - from.x);
-      const dy = Math.abs(to.y - from.y);
-      const flat = dx / (dx + dy + 1e-6); // 0 for a vertical path, 1 for a level one
-      const start = from.clone();
-      const end = to.clone();
-      const mid = start.clone().add(end).multiplyScalar(0.5).add(new Vector3(0.21 * (1 - flat), 0.13 * flat, 0.05));
-      const curve = new QuadraticBezierCurve3(start, mid, end);
-      tube.geometry.dispose();
-      tube.geometry = new TubeGeometry(curve, 28, 0.0024, 6);
-      const near = curve.getPoint(0.86);
-      tip.position.copy(near);
-      tip.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), curve.getTangent(0.86).normalize());
-      const half = curve.getPoint(0.5);
-      local.position.copy(half);
-      const q1 = curve.getPoint(0.24);
-      const q3 = curve.getPoint(0.74);
-      if (flat < 0.5) {
-        const low = start.y < end.y ? q1 : q3;
-        const high = start.y < end.y ? q3 : q1;
-        const lowKey = start.y < end.y ? 'one' : 'two';
-        const highKey = start.y < end.y ? 'two' : 'one';
-        right('local', half, 0.026);
-        right(lowKey, new Vector3(half.x, low.y, low.z), 0.026, -0.012);
-        right(highKey, new Vector3(half.x, high.y, high.z), 0.026, 0.012);
-      } else {
-        above('local', half, 0.036);
-        above('one', q1, 0.034);
-        above('two', q3, 0.034);
+      for (const a of arcs) drawArc(a, at);
+      if (captions.parked) {
+        const p = at(scene.parked!.id);
+        captions.parked.position.set(p.x + 0.04 - captions.parked.scale.x / 2, p.y - 0.036, p.z + 0.01);
       }
-      const cap = labels.parked;
-      if (cap) cap.position.set(from.x + 0.04 - cap.scale.x / 2, from.y - 0.036, from.z + 0.01);
-      if (scene.other) {
+      if (captions.split) {
+        const p = at(scene.split!.id);
+        captions.split.position.set(p.x + 0.05 + captions.split.scale.x / 2, p.y + 0.012, p.z + 0.03);
+      }
+      if (scene.other && ghost && link) {
+        const to = at(scene.other.id);
+        const from = at(scene.other.beside);
         /* Never draw the outline over the other end's own tile. */
         const taken = Math.abs(from.y - scene.other.y) < 0.03 && Math.abs(from.x - to.x) < 0.09;
         const x = to.x - (taken ? 0.115 : 0);
@@ -138,8 +199,7 @@ export function createCrossingLayer(): CrossingLayer {
         const lift = Math.sign(to.y - scene.other.y) * 0.015;
         link.geometry.setFromPoints([new Vector3(to.x - 0.0375, to.y - lift, to.z), new Vector3(x - 0.0375, scene.other.y + lift, to.z)]);
         link.computeLineDistances();
-        const sp = labels.ghost;
-        if (sp) sp.position.set(x - 0.045 - sp.scale.x / 2, scene.other.y, to.z + 0.01);
+        captions.ghost!.position.set(x - 0.045 - captions.ghost!.scale.x / 2, scene.other.y, to.z + 0.01);
       }
     },
   };

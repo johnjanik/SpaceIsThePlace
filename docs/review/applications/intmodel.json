@@ -1,0 +1,207 @@
+{
+  "id": "intmodel",
+  "order": 2,
+  "edge": "intmodel",
+  "display": [
+    "E01",
+    "E03"
+  ],
+  "label": "Integral model",
+  "status": "proposed",
+  "signature": "docs/review/charts/r-05.md",
+  "reviewer": null,
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "scope": {
+    "key": "SN02/Q",
+    "text": "A regular, integral, proper, flat, finite-type model over Spec ℤ, chosen together with an isomorphism from its generic fiber to E01. No minimality is assumed."
+  },
+  "participants": {
+    "E01": {
+      "kind": "pointed-curve",
+      "record": "E01",
+      "base": "ℚ"
+    },
+    "E03": {
+      "kind": "integral-model",
+      "record": "E03",
+      "base": "ℤ",
+      "choice": "model"
+    },
+    "SpecQ": {
+      "kind": "base-point",
+      "label": "Spec ℚ",
+      "text": "The generic point of Spec ℤ."
+    },
+    "generic": {
+      "kind": "curve",
+      "label": "generic fiber",
+      "base": "ℚ",
+      "text": "The part of the model over the generic point. It has no record and no floor of its own."
+    },
+    "generic≅E01": {
+      "kind": "isomorphism",
+      "label": "≅ E01",
+      "base": "ℚ",
+      "text": "The chosen identification of the generic fiber with the curve we started from."
+    }
+  },
+  "steps": [
+    {
+      "id": "choose",
+      "type": "ET07.choose-model",
+      "label": "Choose a model over ℤ",
+      "short": "choose a model",
+      "roles": {
+        "curve": "E01",
+        "model": "E03"
+      },
+      "out": "E03",
+      "witness": [
+        "CLM-0075"
+      ],
+      "text": "Pick a surface over Spec ℤ that spreads the curve out over all primes. This is a choice, not a function of E01."
+    },
+    {
+      "id": "restrict",
+      "type": "ET09.generic-fiber-of",
+      "label": "Restrict to the generic fiber",
+      "short": "generic fiber",
+      "roles": {
+        "pullback": [
+          "E03",
+          "SpecQ"
+        ]
+      },
+      "out": "generic",
+      "witness": [
+        "CLM-0075"
+      ],
+      "text": "Keep the part over ℚ and forget the fibers over the primes."
+    },
+    {
+      "id": "identify",
+      "type": "ET04.sameness-witness",
+      "label": "Use the chosen identification",
+      "short": "≅ E01",
+      "roles": {
+        "comparison": [
+          "generic",
+          "E01"
+        ]
+      },
+      "out": "generic≅E01",
+      "witness": [
+        "CLM-0075"
+      ],
+      "text": "The model came with an isomorphism from this fiber to E01 over ℚ."
+    }
+  ],
+  "draw": [
+    {
+      "from": "E01",
+      "to": "E03",
+      "steps": [
+        "choose"
+      ]
+    },
+    {
+      "from": "E03",
+      "via": "generic",
+      "to": "E01",
+      "steps": [
+        "restrict",
+        "identify"
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "model",
+      "label": "a model over ℤ",
+      "text": "Many models share the same generic fiber, so one has to be picked."
+    }
+  ],
+  "split": {
+    "subject": "E03",
+    "total": "CLM-0064",
+    "text": "Total Krull dimension 2 is 1 along each fiber plus 1 along the base Spec ℤ.",
+    "parts": [
+      {
+        "label": "along the fiber",
+        "value": 1,
+        "claim": "CLM-0065",
+        "map": "E03 → Spec ℤ"
+      },
+      {
+        "label": "along Spec ℤ",
+        "value": 1,
+        "source": "docs/review/PILOT_05.md#e03"
+      }
+    ]
+  },
+  "answers": {
+    "kept": [
+      {
+        "text": "The curve itself, as the generic fiber of the model.",
+        "claims": [
+          "CLM-0075",
+          "CLM-0088"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "text": "The base, from Spec ℚ to Spec ℤ. The surface has total dimension 2, and its map to Spec ℤ still has relative dimension 1.",
+        "claims": [
+          "CLM-0064",
+          "CLM-0065"
+        ]
+      }
+    ],
+    "lost": [
+      {
+        "text": "Nothing about E01. What is gone is uniqueness. Blowing up a point on a special fiber gives another model with the same generic fiber.",
+        "claims": [
+          "CLM-0075",
+          "CLM-0089"
+        ],
+        "source": "docs/review/PILOT_05.md#e03"
+      }
+    ],
+    "back": [
+      {
+        "text": "Steps 2 and 3 do lead back to E01, and they forget which model was chosen. Choosing again may give a different surface.",
+        "claims": [
+          "CLM-0075"
+        ]
+      },
+      {
+        "text": "Reducing modulo a prime needs this model and that prime. A special fiber may be singular.",
+        "claims": [
+          "CLM-0065"
+        ]
+      }
+    ]
+  },
+  "parks": [
+    {
+      "subject": "E03",
+      "lane": "LN-D01",
+      "state": "na",
+      "reason": "E03 is a surface over Spec ℤ and this lane measures manifolds. Its complex points are those of E02.",
+      "source": "docs/LANES.md#3-lane-records"
+    },
+    {
+      "subject": "E03",
+      "lane": "LN-D02",
+      "state": "na",
+      "reason": "E03 is a surface over Spec ℤ and this lane measures complex spaces. Extend its generic fiber to ℂ first.",
+      "source": "docs/LANES.md#3-lane-records"
+    }
+  ],
+  "contrast": []
+}

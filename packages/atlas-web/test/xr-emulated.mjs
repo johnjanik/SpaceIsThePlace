@@ -150,6 +150,36 @@ ok(walk.complex.join() === 'complex,1' && walk.real.join() === 'real,2', 'right 
 ok(/E02 · floor 1 · complex dimension/.test(walk.panel) && /Way back:/.test(walk.panel), 'the spatial panel explains the move', walk.panel);
 ok(walk.back.join() === 'E01,kinddef,,1', 'B returns to E01 in the original lens', JSON.stringify(walk.back));
 
+// a branch without a tile: point at its plate; then step the twist comparison
+const more = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const press = async (id) => { ctl.updateButtonValue(id, 1); await wait(150); ctl.updateButtonValue(id, 0); await wait(200); };
+  const push = async (x) => { ctl.updateAxes('thumbstick', x, 0); await wait(200); ctl.updateAxes('thumbstick', 0, 0); await wait(900); };
+  const out = {};
+  const at = ATLAS_APP.platePos('E05');
+  ctl.position.set(at[0], at[1], at[2] + 0.12);
+  ctl.quaternion.set(0, 0, 0, 1);
+  await wait(250);
+  await press('trigger');
+  out.plate = [ATLAS_APP.state().sel, ATLAS_APP.state().crossing];
+  out.platePanel = ATLAS_APP.xrPanelText();
+  await press('b-button');
+  await wait(600);
+  ATLAS_APP.compare('twist', 'trace-3');
+  await wait(600);
+  await push(1);
+  out.stepped = [ATLAS_APP.state().compare, ATLAS_APP.state().observe];
+  out.twistPanel = ATLAS_APP.xrPanelText();
+  await press('b-button');
+  await wait(600);
+  out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
+  return out;
+});
+ok(more.plate.join() === 'E05,derham' && /E05 · 2, dimension over ℚ, no floor/.test(more.platePanel), 'trigger follows a plate to E05', JSON.stringify(more));
+ok(more.stepped.join() === 'twist,trace-5' && /Point count at 5: different values/.test(more.twistPanel), 'right stick steps the observation', JSON.stringify(more));
+ok(more.back.join() === 'E01,,scaffold', 'B leaves the comparison for E01', JSON.stringify(more.back));
+
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });

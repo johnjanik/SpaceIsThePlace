@@ -41,9 +41,17 @@ Select E01, press **Follow analytification to E02**, switch between **real 2** a
 
     http://localhost:8082/#anchor=E01&focus=E02&crossing=analytify&lane=complex
 
-Crossings are proposals read from `docs/review/applications/`. Untick *Proposed crossings* under *Evidence shown* to use the viewer without them.
+Three more paths leave E01. **E03** is an integral model: a chosen one, whose generic fiber is E01 again. **E05** and **E06** are cohomology spaces, drawn as plates beside the floors because a vector space has no floor. Under *Choices you supply*, set aside ℚ ⊂ ℂ or the model over ℤ to see what depended on it. *Every dimension near E01* opens the full table. In the Wheel view the card lists what the three visible principles ask of the selected record.
 
-`npm run test:walkthrough` runs the walk with a real pointer and keyboard (add `-- --browser=webkit` on macOS). `npm run capture -- --set=walkthrough` writes the pictures and their numbers to `captures/`.
+Crossings are proposals read from `docs/review/applications/`, comparisons from `docs/review/comparisons/`. Untick *Proposed crossings and comparisons* under *Evidence shown* to use the viewer without them.
+
+## Comparing two curves
+
+On the E01 card press **Two curves, one shadow?** The curves y² = x³ − x and y² = x³ − 4x stay on the left. Pick an observation with the buttons, on the stage, with `[` and `]`, or with the right stick in the headset. They agree at 3, separate at 5 and agree again at 3. A link opens one directly:
+
+    http://localhost:8082/#anchor=E01&compare=twist&observe=trace-5
+
+`npm run test:walkthrough`, `test:branches` and `test:twist` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). They use separate ports and can run at the same time. `npm run capture -- --set=walkthrough`, `branches` or `twist` writes the pictures and their numbers to `captures/`.
 
 ## XR suite
 

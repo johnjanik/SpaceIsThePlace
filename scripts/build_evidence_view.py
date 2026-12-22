@@ -1,27 +1,38 @@
 #!/usr/bin/env python3
 """Generate data/views/evidence.json, the viewer's evidence projection (VI00b).
 
-Inputs: docs/review/applications/*.json (proposed typed applications), the claim
-stream, records, relations, the edge-type registry, docs/LANES.md and the R05
-signature table. Output: only what those applications reach. Each claim comes
-with its prerequisite closure, hypotheses, source and both statuses.
+Inputs: docs/review/applications/*.json (proposed typed applications),
+docs/review/comparisons/*.json (dimension table, observations), the claim
+stream, records, relations, the edge-type registry, docs/LANES.md and the
+signature table each application names. Output: only what those reach. Each
+claim comes with its prerequisite closure, hypotheses, source and both statuses.
 
 The projection accepts nothing. A blocked claim may appear as an explanation;
 whether it supports a step is decided by the queries in packages/atlas-core.
 Deterministic: no timestamps, sorted claims. Run after a change to any input,
 then scripts/build_bundle.py and scripts/check_data.py."""
-import json, os, pathlib, re
+import importlib.util, json, os, pathlib, re
+from fractions import Fraction
+from math import isqrt
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 APPS = pathlib.Path(os.environ.get("ATLAS_APPLICATIONS_DIR", ROOT / "docs/review/applications"))
 
 # Proposed participant signatures. Named roles are unordered; a list is ordered.
-# "base" relates the output's base to its inputs; "at" fixes the required base.
+# A functor step also names its recipe. "at" and "to" fix the bases of the first
+# input and the output; "extend" reads them off the base map. A role listed in
+# "names" is the choice being made, so it is the output rather than an input.
 SIGNATURES = {
     "ET09.base-change": {"roles": {"change": ["pointed-curve", "base-map"]}, "out": "pointed-curve", "base": "extend"},
-    "ET03.apply-functor": {"roles": {"analytic": "pointed-curve"}, "out": "pointed-complex-manifold", "base": "same", "at": "ℂ"},
+    "ET09.generic-fiber-of": {"roles": {"pullback": ["integral-model", "base-point"]}, "out": "curve", "at": "ℤ", "to": "ℚ"},
+    "ET07.choose-model": {"roles": {"curve": "pointed-curve", "model": "integral-model"}, "names": "model", "out": "integral-model", "at": "ℚ", "to": "ℤ"},
+    "ET04.sameness-witness": {"roles": {"comparison": ["curve", "pointed-curve"]}, "out": "isomorphism", "at": "ℚ", "to": "ℚ"},
+    "ET03.apply-functor:analytification": {"roles": {"analytic": "pointed-curve"}, "out": "pointed-complex-manifold", "at": "ℂ", "to": "ℂ", "variance": "covariant"},
+    "ET03.apply-functor:de-rham-h1": {"roles": {"curve": "pointed-curve"}, "out": "filtered-space", "at": "ℚ", "to": "ℚ", "variance": "contravariant"},
+    "ET03.apply-functor:l-adic-h1": {"roles": {"curve": "pointed-curve"}, "out": "galois-representation", "at": "ℚ̄", "to": "ℚℓ", "variance": "contravariant"},
 }
+SUPPLIED = {"base-map", "base-point"}
 STATES = {"undefined", "na", "infinite", "unreviewed"}
 ANSWERS = ("kept", "changed", "lost", "back")
 
@@ -52,7 +63,8 @@ def lane_registry():
 
 
 def slug(title):
-    return re.sub(r"\s+", "-", re.sub(r"[^\w\s-]", "", title.lower()).strip())
+    """GitHub's heading anchor: every space becomes a hyphen, also around a dropped sign."""
+    return re.sub(r"\s", "-", re.sub(r"[^\w\s-]", "", title.lower()).strip())
 
 
 def locator(ref, ctx):
@@ -64,25 +76,31 @@ def locator(ref, ctx):
         need(anchor in heads, f"{ctx}: source heading #{anchor} not found in {path}")
 
 
-def r05_rows():
+def signature_rows(path):
     rows = {}
-    for line in (ROOT / "docs/review/charts/r-05.md").read_text(encoding="utf-8").splitlines():
+    for line in (ROOT / path).read_text(encoding="utf-8").splitlines():
         p = [x.strip() for x in line.split("|")]
         if len(p) == 9 and "→" in p[2]:
             rows[p[1]] = p[2:8]
     return rows
 
 
+def signature_key(step):
+    return step["type"] + (":" + step["recipe"] if "recipe" in step else "")
+
+
 def check_steps(app, types):
     """Typed ports: roles, tuple order, kinds, bases, no forward reference."""
     name, terms = app["id"], app["participants"]
-    ready = {t for t, v in terms.items() if v.get("record") or v["kind"] == "base-map"} - {app["display"][1]}
+    ready = {t for t, v in terms.items() if v.get("record") or v["kind"] in SUPPLIED} - {app["display"][1]}
     for st in app["steps"]:
-        ctx = f"application {name} step {st['id']}"
+        ctx, key = f"application {name} step {st['id']}", signature_key(st)
         need(st["type"] in types, f"{ctx}: unknown edge type {st['type']}")
-        need(st["type"] in SIGNATURES, f"{ctx}: no participant signature for {st['type']}")
-        sig = SIGNATURES[st["type"]]
+        need(key in SIGNATURES, f"{ctx}: no participant signature for {key}")
+        sig = SIGNATURES[key]
         need(set(st["roles"]) == set(sig["roles"]), f"{ctx}: roles {sorted(st['roles'])} differ from the signature")
+        need(st.get("variance") == sig.get("variance"), f"{ctx}: variance must be {sig.get('variance', 'absent')}")
+        need(st["out"] != app["display"][0], f"{ctx}: a step cannot construct the start {st['out']}")
         used = []
         for role, want in sig["roles"].items():
             got = st["roles"][role]
@@ -92,18 +110,176 @@ def check_steps(app, types):
             for term, kind in pairs:
                 need(term in terms, f"{ctx}: unresolved participant {term}")
                 need(terms[term]["kind"] == kind, f"{ctx}: {term} is a {terms[term]['kind']} where {role} needs a {kind}")
+                if role == sig.get("names"):
+                    need(term == st["out"], f"{ctx}: {role} must be the output {st['out']}")
+                    continue
                 need(term in ready, f"{ctx}: {term} is used before it is constructed")
                 used.append(terms[term])
         out = terms.get(st["out"])
         need(out is not None and out["kind"] == sig["out"], f"{ctx}: output {st['out']} is not a {sig['out']}")
         obj = used[0]
-        if sig["base"] == "extend":
+        if sig.get("base") == "extend":
             move = used[1]
             need(obj["base"] == move["source"] and out["base"] == move["target"], f"{ctx}: bases do not match along {move['label']}")
         else:
-            need(out["base"] == obj["base"] == sig["at"], f"{ctx}: needs an input over {sig['at']}")
+            need(obj["base"] == sig["at"], f"{ctx}: needs an input over {sig['at']}")
+            need(out["base"] == sig["to"], f"{ctx}: {st['out']} must be over {sig['to']}")
         ready.add(st["out"])
-    need(app["steps"][-1]["out"] == app["display"][1], f"application {name}: last output is not {app['display'][1]}")
+    need(app["display"][1] in ready, f"application {name}: no step constructs {app['display'][1]}")
+
+
+def number(text):
+    return float(text) if "." in text else int(text)
+
+
+# ---------- exact arithmetic for the observations ----------
+# The viewer recomputes all of this in TypeScript and compares.
+
+def rational_root(q, n):
+    """The nonnegative rational x with x**n = q, or None. n is 2 or 4."""
+    if q < 0:
+        return None
+    for _ in range(n // 2):
+        a, b = isqrt(q.numerator), isqrt(q.denominator)
+        if a * a != q.numerator or b * b != q.denominator:
+            return None
+        q = Fraction(a, b)
+    return q
+
+
+def scaling(a1, a2, d=None):
+    """u with u^4 a1 = a2 over Q, or over Q(sqrt d) for d > 0. Curves y^2 = x^3 + ax."""
+    ratio = Fraction(a2, a1)
+    x = rational_root(ratio, 4)
+    if x is not None:
+        return str(x)
+    # In a real quadratic field a fourth root of a rational is x or x*sqrt(d).
+    x = rational_root(ratio / (d * d), 4) if d else None
+    return None if x is None else ("" if x.numerator == 1 else str(x.numerator)) + f"√{d}" + ("" if x.denominator == 1 else f"/{x.denominator}")
+
+
+def pilot_point_count():
+    spec = importlib.util.spec_from_file_location("check_pilot_05", ROOT / "scripts/check_pilot_05.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.example
+
+
+def observe(obs, examples, ctx):
+    """One output per example. A null key never equals anything."""
+    need(all(e["b"] == 0 and e["a"] != 0 for e in examples), f"{ctx}: the recipes cover y² = x³ + ax only")
+    if obs["recipe"] == "j":
+        out = [Fraction(1728 * 4 * e["a"] ** 3, 4 * e["a"] ** 3 + 27 * e["b"] ** 2) for e in examples]
+        return [{"key": str(j), "text": f"j = {j}"} for j in out]
+    if obs["recipe"] == "isomorphism":
+        d = {"Q": None, "Q(√2)": 2}[obs["field"]]
+        u = scaling(examples[0]["a"], examples[1]["a"], d)
+        keys = [examples[0]["id"], examples[0]["id"] if u else examples[1]["id"]]
+        return [{"key": k, "text": f"≅ by u = {u}" if u else f"class of {e['name']}"} for k, e in zip(keys, examples)]
+    need(obs["recipe"] == "trace", f"{ctx}: unknown recipe {obs['recipe']}")
+    p, count, out = obs["prime"], pilot_point_count(), []
+    for e in examples:
+        try:
+            counts, poly = count(e["a"], p)
+            out.append({"key": str(-poly[1]), "text": f"{sum(counts) + 1} points, trace {-poly[1]}".replace("-", "−"), "counts": counts})
+        except ValueError:
+            out.append({"key": None, "text": f"singular modulo {p}"})
+    return out
+
+
+def check_picture(app, records, claims, types, cite, ctx):
+    """Arcs, choices, coefficients, the split and comparisons of one application."""
+    terms, drawn = app["participants"], []
+    outs = {s["id"]: s["out"] for s in app["steps"]}
+    for arc in app["draw"]:
+        need(all(terms.get(arc[k], {}).get("record") for k in ("from", "to")), f"{ctx}: arc ends must be records")
+        need("via" not in arc or (arc["via"] == outs.get(arc["steps"][0]) and "record" not in terms[arc["via"]]), f"{ctx}: arc passes through {arc.get('via')}, which its first step does not construct")
+        drawn += arc["steps"]
+    need(drawn == [s["id"] for s in app["steps"]], f"{ctx}: the arcs must draw every step once, in order")
+    choices = [c["id"] for c in app["choices"]]
+    comparisons = app.get("comparisons", [])
+    asked = {v["choice"] for v in terms.values() if "choice" in v} | {n for c in comparisons for n in c["needs"]}
+    need(len(set(choices)) == len(choices) and set(choices) == asked, f"{ctx}: choices {sorted(choices)} differ from those used, {sorted(asked)}")
+    for c in comparisons:
+        need(c["type"] in types, f"{ctx}: unknown edge type {c['type']}")
+        need(c["claims"], f"{ctx}: comparison {c['id']} needs a claim")
+        need("with" not in c or c["with"] in records, f"{ctx}: comparison {c['id']} reaches no record")
+        cite(c["claims"], f"{ctx} comparison {c['id']}")
+    coeff = app.get("coefficients")
+    if coeff:
+        rid, c = coeff["subject"], claims.get(coeff["claim"], {})
+        cite([coeff["claim"]], f"{ctx} coefficients")
+        need(c["subject"] == {"type": "record", "ref": rid} and number(c["value"]) == coeff["value"], f"{ctx}: coefficients differ from {coeff['claim']}")
+        need(not any(k.startswith("LN-D") for k in records[rid].get("measurements", {})), f"{ctx}: {rid} has a floor, so its coefficients cannot stand in for one")
+        need(coeff["park"].strip(), f"{ctx}: {rid} needs a reason for resting on no floor")
+        need(terms[rid]["base"] == coeff["field"], f"{ctx}: coefficient field differs from the base of {rid}")
+        for part in coeff["cells"] + ([coeff["action"]] if coeff["action"] else []):
+            need(part.get("claim") or part.get("source"), f"{ctx}: {part['label']} has neither claim nor source")
+            if part.get("claim"):
+                cite([part["claim"]], f"{ctx} coefficients")
+            else:
+                locator(part["source"], f"{ctx} coefficients")
+    split = app.get("split")
+    if split:
+        cite([split["total"]] + [q["claim"] for q in split["parts"] if q.get("claim")], f"{ctx} split")
+        for q in split["parts"]:
+            need(q.get("claim") or q.get("source"), f"{ctx}: split part {q['label']} has neither claim nor source")
+            need(not q.get("claim") or number(claims[q["claim"]]["value"]) == q["value"], f"{ctx}: split part {q['label']} differs from {q.get('claim')}")
+            if q.get("source"):
+                locator(q["source"], f"{ctx} split")
+        need(number(claims[split["total"]]["value"]) == sum(q["value"] for q in split["parts"]), f"{ctx}: the split does not add up to {split['total']}")
+
+
+def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
+    ctx = f"comparison {cmp['id']}"
+    need(cmp["anchor"] in records, f"{ctx}: anchor unresolved")
+    if cmp["kind"] == "dimensions":
+        need(all(m in records for m in cmp["members"]), f"{ctx}: member unresolved")
+        for r in cmp["rows"]:
+            cite([r["claim"]], ctx)
+            c = claims[r["claim"]]
+            s = c["subject"]
+            need(s["type"] == "record" and s["ref"] == r["subject"] and r["subject"] in cmp["members"], f"{ctx}: {r['claim']} is not about {r['subject']}")
+            if "value" in r:
+                need(re.search(rf"\b{r['value']}\b", c["value"]), f"{ctx}: {r['claim']} does not state {r['value']}")
+            else:
+                need(re.fullmatch(r"-?\d+(\.\d+)?", c["value"]), f"{ctx}: {r['claim']} has no numeric value")
+                r["value"] = number(c["value"])
+            # Only a recorded dimension of the object itself is a floor.
+            stored = records[r["subject"]].get("measurements", {})
+            floor = s.get("lane") in lanes and s["lane"] in stored
+            need(floor == r.get("floor", False), f"{ctx}: {r['claim']} {'is' if floor else 'is not'} a floor of {r['subject']}")
+            if s.get("lane"):
+                r["lane"] = s["lane"]
+        notes = cmp["notes"]
+    elif cmp["kind"] == "principles":
+        for rid, row in cmp["cells"].items():
+            need(rid in records and set(row) == principles, f"{ctx}: {rid} must answer each principle once")
+            for pid, ids in row.items():
+                cite(ids, f"{ctx} {rid} {pid}")
+                for i in ids:
+                    s = claims[i]["subject"]
+                    ends = {edges[s["ref"]]["a"], edges[s["ref"]]["b"]} if s["type"] == "edge" else {s["ref"]}
+                    need(s["type"] in ("record", "edge") and rid in ends, f"{ctx}: {i} is not about {rid}")
+        notes = []
+    else:
+        need(cmp["kind"] == "observation", f"{ctx}: unknown kind {cmp['kind']}")
+        need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+        need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
+        locator(cmp["source"], ctx)
+        need(len({e["id"] for e in cmp["examples"]}) == len(cmp["examples"]) == 2, f"{ctx}: needs two distinct examples")
+        need(len({o["id"] for o in cmp["observations"]}) == len(cmp["observations"]), f"{ctx}: duplicate observation")
+        for o in cmp["observations"]:
+            need(o["notion"] in ("SN02", "SN12"), f"{ctx}: {o['id']} names no sameness notion")
+            need((o["notion"] == "SN02") == (o["recipe"] == "isomorphism"), f"{ctx}: {o['id']} equal values are SN12, never an isomorphism")
+            o["outputs"] = observe(o, cmp["examples"], f"{ctx} {o['id']}")
+        notes = cmp["observations"] + cmp["notes"]
+    for n in notes:
+        need(n["claims"] or n.get("source"), f"{ctx}: a statement has neither claim nor source")
+        cite(n["claims"], ctx)
+        if n.get("source"):
+            locator(n["source"], ctx)
+    return cmp
 
 
 def build(data_dir=None, apps_dir=None):
@@ -114,8 +290,10 @@ def build(data_dir=None, apps_dir=None):
     edges = {e["id"]: e for e in load("relations/edges.json")["edges"]}
     types = {f"{f['id']}.{s}" for f in load("entities/edgetypes.json")["families"] for s in f["subtypes"]}
     claims = {c["id"]: c for c in (json.loads(l) for l in (data / "claims/claims.jsonl").read_text(encoding="utf-8").splitlines() if l.strip())}
-    lanes, rows = lane_registry(), r05_rows()
-    applications, reached, measurements = {}, set(), {}
+    principles = {p["id"] for p in load("entities/principles.json")["principles"]}
+    lanes = lane_registry()
+    orders = set()
+    applications, comparisons, reached, measurements = {}, {}, set(), {}
 
     def cite(ids, ctx):
         for i in ids:
@@ -126,27 +304,38 @@ def build(data_dir=None, apps_dir=None):
         app = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
         name, ctx = app["id"], f"application {app['id']}"
         need(name == path.stem and name not in applications, f"{ctx}: id must match its file name")
+        need(isinstance(app["order"], int) and app["order"] not in orders, f"{ctx}: order must be a distinct number")
+        orders.add(app["order"])
         need(app["status"] == "proposed" or app.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
-        edge = edges.get(app["edge"])
-        need(edge is not None, f"{ctx}: relation {app['edge']} unresolved")
-        need(app["display"] == [edge["a"], edge["b"]], f"{ctx}: display differs from relation {app['edge']}")
+        if app["edge"] is None:
+            # No live relation: nothing may pretend otherwise.
+            need(not any({e["a"], e["b"]} == set(app["display"]) for e in edges.values()), f"{ctx}: a relation between its ends exists and must be named")
+            need(all(i in records for i in app["display"]), f"{ctx}: display unresolved")
+        else:
+            edge = edges.get(app["edge"])
+            need(edge is not None, f"{ctx}: relation {app['edge']} unresolved")
+            need(app["display"] == [edge["a"], edge["b"]], f"{ctx}: display differs from relation {app['edge']}")
         for t, v in app["participants"].items():
-            need(("record" in v or v["kind"] == "base-map" or v.get("text")), f"{ctx}: local term {t} needs an explanation")
+            need(("record" in v or v["kind"] in SUPPLIED or v.get("text")), f"{ctx}: local term {t} needs an explanation")
             need("record" not in v or v["record"] in records, f"{ctx}: participant {t} unresolved")
         check_steps(app, types)
-        # Reverse support: the steps cite exactly the claims about this relation.
-        about = {i for i, c in claims.items() if c["subject"] == {"type": "edge", "ref": app["edge"]}}
+        # Reverse support: the steps cite exactly the claims about this relation,
+        # or, without a relation, the claims that define the target record.
+        subject = {"type": "edge", "ref": app["edge"]} if app["edge"] else {"type": "record", "ref": app["display"][1]}
+        about = {i for i, c in claims.items() if c["subject"] == subject and (app["edge"] or c["predicate"] == "structure")}
         cited = {i for st in app["steps"] for i in st["witness"]}
         need(all(st["witness"] for st in app["steps"]), f"{ctx}: every step needs a witness")
-        need(cited == about, f"{ctx}: witnesses {sorted(cited)} differ from the claims on {app['edge']}, {sorted(about)}")
+        need(cited == about, f"{ctx}: witnesses {sorted(cited)} differ from the claims on {subject['ref']}, {sorted(about)}")
         cite(cited, ctx)
-        # The packet may explain R05's signature. It may not change it.
+        # The packet may explain its signature row. It may not change it.
         locator(app["signature"], ctx)
-        display, steps, slots, result, scope, ids = rows[name]
+        row = signature_rows(app["signature"]).get(name)
+        need(row is not None, f"{ctx}: no signature row in {app['signature']}")
+        display, steps, slots, result, scope, ids = row
         need(display == "→".join(app["display"]) and steps.split() == [s["type"] for s in app["steps"]]
              and dict(s.split("=") for s in slots.split()) == {r: ",".join(v) if isinstance(v, list) else v for s in app["steps"] for r, v in s["roles"].items()}
              and result == app["steps"][-1]["out"] and scope == app["scope"]["key"]
-             and {f"CLM-{int(i):04d}" for i in ids.split()} == cited, f"{ctx}: differs from the R05 signature row")
+             and {f"CLM-{int(i):04d}" for i in ids.split()} == cited, f"{ctx}: differs from its signature row in {app['signature']}")
         need(set(app["answers"]) == set(ANSWERS), f"{ctx}: answers must be {', '.join(ANSWERS)}")
         for kind in ANSWERS:
             need(app["answers"][kind], f"{ctx}: answer {kind} is empty")
@@ -157,6 +346,7 @@ def build(data_dir=None, apps_dir=None):
                     locator(a["source"], f"{ctx} answer {kind}")
         for c in app["contrast"]:
             cite([c["claim"]], f"{ctx} contrast")
+        check_picture(app, records, claims, types, cite, ctx)
         # Dimension readings of the participating records come from claims.
         for v in app["participants"].values():
             rid = v.get("record")
@@ -165,7 +355,7 @@ def build(data_dir=None, apps_dir=None):
                 if rid and s.get("type") == "record" and s["ref"] == rid and s.get("lane") in lanes:
                     stored = records[rid].get("measurements", {}).get(s["lane"])
                     need(stored is None or str(stored) == c["value"], f"{ctx}: {i} says {c['value']}, records.json says {stored} for {rid} {s['lane']}")
-                    measurements[rid, s["lane"]] = {"subject": rid, "lane": s["lane"], "value": float(c["value"]) if "." in c["value"] else int(c["value"]),
+                    measurements[rid, s["lane"]] = {"subject": rid, "lane": s["lane"], "value": number(c["value"]),
                                                     "base": v["base"], "claim": i}
                     cite([i], ctx)
         for p in app["parks"]:
@@ -176,6 +366,11 @@ def build(data_dir=None, apps_dir=None):
             locator(p["source"], f"{ctx} park {key}")
             measurements[key] = {k: p[k] for k in ("subject", "lane", "state", "reason", "source")}
         applications[name] = app
+
+    for path in sorted((apps_dir.parent / "comparisons").glob("*.json")):
+        cmp = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
+        need(cmp["id"] == path.stem and cmp["id"] not in comparisons, f"comparison {cmp['id']}: id must match its file name")
+        comparisons[cmp["id"]] = check_comparison(cmp, records, edges, principles, claims, lanes, cite)
 
     # Prerequisite closure, rejecting cycles.
     state = {}
@@ -197,10 +392,11 @@ def build(data_dir=None, apps_dir=None):
     return {
         "schemaVersion": "0.1.2", "projection": 1, "status": "preview",
         "generatedBy": "scripts/build_evidence_view.py",
-        "note": "Derived display data for proposed applications. The claim stream decides status; the R05 review decides signatures. Never edit by hand.",
-        "signatures": {t: SIGNATURES[t] for t in sorted({s["type"] for a in applications.values() for s in a["steps"]})},
+        "note": "Derived display data for proposed applications. The claim stream decides status; the signature tables wait for review. Never edit by hand.",
+        "signatures": {t: SIGNATURES[t] for t in sorted({signature_key(s) for a in applications.values() for s in a["steps"]})},
         "lanes": {k: v for k, v in lanes.items() if k in lanes_used},
         "applications": applications,
+        "comparisons": comparisons,
         "measurements": [measurements[k] for k in sorted(measurements)],
         "claims": {i: {k: claims[i][k] for k in keep if k in claims[i]} for i in sorted(state)},
     }
@@ -209,4 +405,4 @@ def build(data_dir=None, apps_dir=None):
 if __name__ == "__main__":
     out = build()
     (DATA / "views/evidence.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"evidence.json: {len(out['applications'])} application(s), {len(out['claims'])} claims, {len(out['measurements'])} readings and parks")
+    print(f"evidence.json: {len(out['applications'])} applications, {len(out['comparisons'])} comparisons, {len(out['claims'])} claims, {len(out['measurements'])} readings and parks")

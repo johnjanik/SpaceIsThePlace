@@ -44,6 +44,19 @@ const SETS = {
     ['4-real-floor-2', () => document.querySelector('[data-act="lane:real"]').click()],
     ['5-returned-to-e01', () => document.querySelector('[data-act="return"]').click()],
   ],
+  branches: [
+    ['e01-offers', () => { ATLAS_APP.setView('scaffold'); ATLAS_APP.setLane('kinddef'); ATLAS_APP.select('E01'); }],
+    ['e03-integral-model', () => document.querySelector('[data-act="follow:intmodel"]').click()],
+    ['e05-de-rham', () => { ATLAS_APP.select('E01'); ATLAS_APP.follow('derham'); }],
+    ['e05-without-embedding', () => document.querySelector('[data-act="choice:embedding"]').click()],
+    ['e06-etale', () => { document.querySelector('[data-act="choice:embedding"]').click(); ATLAS_APP.select('E01'); ATLAS_APP.follow('ladic'); }],
+    ['e06-complex-lens', () => ATLAS_APP.setLane('complex')],
+    ['wheel-e01', () => { ATLAS_APP.setLane('kinddef'); ATLAS_APP.select('E01'); ATLAS_APP.setView('wheel'); ATLAS_APP.setTheta(1); }],
+  ],
+  twist: [
+    ['q-iso', () => { ATLAS_APP.select('E01'); ATLAS_APP.compare('twist'); }],
+    ...['j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
+  ],
 };
 
 const server = spawn('npx', ['vite', 'preview', '--port', port, '--strictPort'], { cwd: root, stdio: 'ignore' });

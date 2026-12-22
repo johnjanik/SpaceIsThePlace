@@ -1,0 +1,170 @@
+{
+  "id": "ladic",
+  "order": 4,
+  "edge": null,
+  "display": [
+    "E01",
+    "E06"
+  ],
+  "label": "Étale cohomology",
+  "status": "proposed",
+  "signature": "docs/review/visualization/VI03_SIGNATURES.md",
+  "reviewer": null,
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "scope": {
+    "key": "geometric/l",
+    "text": "First étale cohomology of E01 over an algebraic closure, with coefficients in ℚℓ for one fixed prime ℓ."
+  },
+  "participants": {
+    "E01": {
+      "kind": "pointed-curve",
+      "record": "E01",
+      "base": "ℚ"
+    },
+    "Q→Qbar": {
+      "kind": "base-map",
+      "label": "ℚ ⊂ ℚ̄",
+      "source": "ℚ",
+      "target": "ℚ̄"
+    },
+    "EQbar": {
+      "kind": "pointed-curve",
+      "label": "E over ℚ̄",
+      "base": "ℚ̄",
+      "text": "The same curve over an algebraic closure. Galois acts on it through the coefficients. It has no record and no floor of its own."
+    },
+    "E06": {
+      "kind": "galois-representation",
+      "record": "E06",
+      "label": "E06",
+      "base": "ℚℓ"
+    }
+  },
+  "steps": [
+    {
+      "id": "closure",
+      "type": "ET09.base-change",
+      "label": "Pass to ℚ̄",
+      "short": "pass to ℚ̄",
+      "roles": {
+        "change": [
+          "E01",
+          "Q→Qbar"
+        ]
+      },
+      "out": "EQbar",
+      "witness": [
+        "CLM-0069"
+      ],
+      "text": "Extend scalars to an algebraic closure and remember that the Galois group of ℚ still acts."
+    },
+    {
+      "id": "etale",
+      "type": "ET03.apply-functor",
+      "recipe": "l-adic-h1",
+      "label": "Take H¹ étale",
+      "short": "H¹ étale",
+      "roles": {
+        "curve": "EQbar"
+      },
+      "out": "E06",
+      "variance": "contravariant",
+      "witness": [
+        "CLM-0069"
+      ],
+      "text": "The result is a ℚℓ-vector space on which Galois acts. A map of curves pulls classes back."
+    }
+  ],
+  "draw": [
+    {
+      "from": "E01",
+      "via": "EQbar",
+      "to": "E06",
+      "steps": [
+        "closure",
+        "etale"
+      ]
+    }
+  ],
+  "choices": [],
+  "coefficients": {
+    "subject": "E06",
+    "park": "E06 is a vector space over ℚℓ with a Galois action. Its rank 2 counts coefficients, so it rests on no floor.",
+    "value": 2,
+    "claim": "CLM-0070",
+    "unit": "rank over ℚℓ",
+    "field": "ℚℓ",
+    "symbol": "H¹ étale",
+    "cells": [],
+    "action": {
+      "label": "Gal(ℚ̄/ℚ) acts",
+      "claim": "CLM-0069"
+    }
+  },
+  "comparisons": [
+    {
+      "id": "tate",
+      "type": "ET12.natural-transformation",
+      "label": "Read it through the Tate module",
+      "symbol": "dual of the Tate module",
+      "needs": [],
+      "claims": [
+        "CLM-0069",
+        "CLM-0086"
+      ],
+      "text": "E06 is the linear dual of the rational Tate module. At a good prime p ≠ ℓ, geometric Frobenius here matches arithmetic Frobenius there, with polynomial 1 − aₚT + pT²."
+    }
+  ],
+  "answers": {
+    "kept": [
+      {
+        "text": "The Galois action, and with it the curve up to isogeny over ℚ.",
+        "claims": [
+          "CLM-0069",
+          "CLM-0092"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "text": "A curve became a two-dimensional representation over ℚℓ, and maps now run backwards.",
+        "claims": [
+          "CLM-0069",
+          "CLM-0070"
+        ]
+      }
+    ],
+    "lost": [
+      {
+        "text": "The curve up to isomorphism. Isogenous curves give isomorphic representations.",
+        "claims": [],
+        "source": "docs/review/PILOT_05.md#e06"
+      },
+      {
+        "text": "The filtration that de Rham cohomology keeps.",
+        "claims": [],
+        "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-representation-keeps"
+      }
+    ],
+    "back": [
+      {
+        "text": "Isomorphic representations give an isogeny between the curves, by the theorem of Faltings. They do not single one out, and an isogeny is weaker than an isomorphism.",
+        "claims": [
+          "CLM-0092"
+        ]
+      }
+    ]
+  },
+  "parks": [],
+  "contrast": [
+    {
+      "claim": "CLM-0071",
+      "label": "Dimension of the Galois image",
+      "why": "Only for curves without complex multiplication. It measures the image of Galois, not the curve."
+    }
+  ]
+}

@@ -46,6 +46,16 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**22 December 2026 · Spaces beside the ruler, supplied choices and the two-curve comparison (visualization plan VI03 and VI04, first part of VI05).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *Plates.* A vector space such as E05 or E06 has no floor, so it gets no tile. It is a plate beside the ruler, with an amber cell for F¹, a hollow cell for the quotient and a green loop for a Galois action. Its dimension or rank is printed hollow and never moves a tile.
+- *Several paths per crossing.* E03 is drawn with the choice going up and the generic fiber coming back. A dashed violet line is a comparison map.
+- *Choices you supply.* ℚ ⊂ ℂ and a model over ℤ can be set aside. Whatever needs the choice closes or disappears, with the reason, and nothing else does. The link carries the setting.
+- *Questions in the wheel.* At a detent the card lists what the three visible principles ask of the selected record. Between detents it reads nothing. Turning the wheel changes no answer.
+- *Comparison board.* Inside Worlds, two example curves stay on the left while one observation sends both to values on the right. Equal values meet, different ones separate, and an absent value stops short, hollow. One curve is solid and the other dashed, so colour is never the only sign. The bracket keys and the right stick step the observation. Leaving Worlds closes the board.
+
+The four views, four semantic commands, floors, detents and all counts are unchanged. Tiles now land exactly on their floor. Return and Forward reopen the last observation. Evidence: [signatures](review/visualization/VI03_SIGNATURES.md), [checklist](review/visualization/CHECKLIST.md), `test/branches.mjs`, `test/twist.mjs`, `test/evidence.test.ts`.
+
 **22 December 2026 · Following a crossing (visualization plan VI00, first VI03/VI04 path).** Requested by the owner for the [E01 → E02 walkthrough](VISUALIZATION_INTEGRATION_WORK_PLAN.md) and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *One selection with an anchor and a focus.* Following a proposed application moves the focus and keeps the anchor. A blue ring marks the anchor, a white ring and outline the focus.

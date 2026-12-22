@@ -2,6 +2,19 @@
 
 22 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
+## Batch 4 handoff · 22 December 2026
+
+The [inventory](review/CHART_INVENTORY.md) shows claim references for 40/40 chart edges and 13/13 overlays. All 44 records have direct claims. The [review summary](../data/views/review.json) has 286 proposed, 29 blocked and zero accepted. The crosswalk has 269 components across 203 intake parents. This completes the initial evidence inventory. Mathematical acceptance remains open.
+
+| Packet | Result | Next review |
+|---|---|---|
+| [R05 classification proposal](review/PROPOSAL_R05_CLASSIF.md) | Five application steps and an exact pointed pullback example under CLM-0077. | Review the witnesses and the proposed contract before a freeze amendment. No production schema change. |
+| [C10](review/charts/chart-10.md) | 0310–11 cover the complex four-point PGL₂ case. 0312 blocks the unrestricted inference. | R08 should retain the operator domains and normalization. |
+| [C13](review/charts/chart-13.md) | 0313–14 give DG11 direct claims. Period survives coefficient deletion. | Preserve six absolute conjectural blockers and both ghosts. |
+| [R04](review/charts/r-04.md) | 0315 supplies a finite model for F02. All 17 broader readings remain blocked. | Review classifier choices and build a stamped manifestation registry. Wheel coordinates labeled demo only remain illustrative. |
+
+**Next work.** Independent R05 review can proceed alongside R06. Start R06 with O01–03, including the difference between an underlying set, a topology and a homotopy type. Preserve all 29 blocks until their scopes are reviewed. Counts in earlier handoffs are historical.
+
 ## Batch 3 handoff · 22 December 2026
 
 The [inventory](review/CHART_INVENTORY.md) now lists 39 of 40 edges with claim references. All 13 identity overlays retain scoped support. The [ledger](../data/views/review.json) has 281 proposed and 28 blocked claims, zero accepted. Twelve partial components bring the crosswalk to 268 components across 202 intake parents. No public IDs, schema or approval states changed for existing claims.

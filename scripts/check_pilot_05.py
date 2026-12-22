@@ -100,6 +100,22 @@ def report():
     edges = {e['id']: (e['a'], e['b']) for e in json.loads(read(data / 'relations/edges.json'))['edges']}
     for n, name, a, b in [(75,'intmodel','E01','E03'), (76,'analytify','E01','E02'), (77,'classif','E04','E01')]:
         check(edges[name] == (a, b) and claim(n)['subject'] == dict(type='edge', ref=name), name)
+    # The two worked curves are examples of E01, so every claim carries its own equation.
+    curves = {-1: 'y² = x³ − x', -4: 'y² = x³ − 4x'}
+    pair = ', '.join(curves.values())
+    twist = [(316, 'pointed-isomorphism', dict(pair=pair, base='ℚ'), 'not isomorphic'),
+             (317, 'pointed-isomorphism', dict(pair=pair, base='ℚ(√2)'), 'isomorphic by u = √2')]
+    for i, (a, eq) in enumerate(curves.items()):
+        twist += [(318+i, 'j-invariant', dict(example=eq), '1728'),
+                  (324+i, 'equation-reduction', dict(example=eq, prime=2), 'singular'),
+                  (326+i, 'complex-multiplication', dict(example=eq), 'ℤ[i]')]
+        for k, p in enumerate((3, 5)):
+            counts, poly = example(a, p)
+            twist.append((320+2*i+k, 'frobenius-trace', dict(example=eq, prime=p), str(-poly[1])))
+            check(f"{sum(counts)+1} points, by x: {', '.join(map(str, counts))}" in claim(320+2*i+k)['hypotheses'], f'{eq} count at {p}')
+    for n, predicate, domain, value in twist:
+        c = claim(n)
+        check((c['subject'], c['predicate'], c.get('domain'), c['value']) == (dict(type='record', ref='E01'), predicate, domain, value), c['id'])
     chart = json.loads(read(data / 'charts/global.json'))
     route = chart['identities']['h1e']
     for world, rid in [('mot','h1E'), ('gal','E06'), ('auto','fE'), ('lfun','LEs')]:
@@ -132,6 +148,7 @@ def report():
         check(claim(n)['subject']['ref'] == rid, rid)
         intake.append(rid+' '+cell(n))
     lines += ['', '**Intake** · '+', '.join(intake)+'. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.', '',
+              f'**Two worked curves of E01** · {pair} · '+', '.join(cell(n) for n in sorted(t[0] for t in twist))+'.', '',
               '**Global chart, h1e only** · '+', '.join(claim(n)['subject']['ref']+' '+cell(n) for n in range(78,82))+'.', end]
     return '\n'.join(lines)
 

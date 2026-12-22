@@ -46,6 +46,16 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**22 December 2026 · A comparison as a path in the Route view (second part of visualization plan VI05).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *Route menu.* The Route view has a menu. The prime route is first and stays the default. Comparisons are listed after it as previews and disappear with the preview switch.
+- *Two rails.* The two curves run the length of the path and never meet. Each observation is a stop where both drop to their value between the rails: one card for a shared value, two for different ones, and a line that breaks off where there is none. Every drop starts at a rail, so no stop looks like the input of the next.
+- *The same card grammar.* Each stop answers the three traversal questions with five chips. Where nothing was measured, every chip says lost.
+- *One comparison, two hosts.* Worlds and Route share the observation, and one button moves between them. The path has two ends, while the choices on the board wrap around. Leaving both views closes the comparison. This replaces the sentence "Leaving Worlds closes the board" below.
+- *Claims on the card.* Each value names the claim that states it.
+
+The four views, four semantic commands, floors, detents, the nine steps of the prime route and all counts are unchanged. Return to the prime route restores its step, card and camera. Evidence: [checklist](review/visualization/CHECKLIST.md), `test/twist.mjs`, `test/evidence.test.ts`.
+
 **22 December 2026 · Spaces beside the ruler, supplied choices and the two-curve comparison (visualization plan VI03 and VI04, first part of VI05).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *Plates.* A vector space such as E05 or E06 has no floor, so it gets no tile. It is a plate beside the ruler, with an amber cell for F¹, a hollow cell for the quotient and a green loop for a Galois action. Its dimension or rank is printed hollow and never moves a tile.

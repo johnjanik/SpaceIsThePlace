@@ -62,7 +62,7 @@ The stack, the curve, the classifying morphism and the navigation link have diff
 
 The [registry](docs/review/GPT_PROPOSAL_ET_REGISTRY.md) defines twelve families of relations. [Schema 0.1.2](data/schema/SCHEMA.md) validates optional type references, their vocabulary and the required ambient family name for degeneration. The [R05 audit](docs/review/charts/r-05.md) proposes signatures for all six original relations. A [classification prototype](docs/review/PROPOSAL_R05_CLASSIF.md) checks a pointed pullback on the Weierstrass cover, including a quadratic twist. The live relations await independent review and migration.
 
-**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. All 44 records have direct claims and all 40 chart edges have claim references. Three physical comparisons carry explicit blocks on theorem use. The [review summary](data/views/review.json) lists 315 claims, with 286 proposed, 29 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
+**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. All 44 records have direct claims and all 40 chart edges have claim references. Three physical comparisons carry explicit blocks on theorem use. The [review summary](data/views/review.json) lists 327 claims, with 298 proposed, 29 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
 
 The [measurement review](docs/review/charts/r-04.md) distinguishes demonstration coordinates from measurements. The inspector labels provisional values and subgroup dimensions. Coverage counts include blocked claims.
 

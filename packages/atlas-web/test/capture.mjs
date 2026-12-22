@@ -56,6 +56,7 @@ const SETS = {
   twist: [
     ['q-iso', () => { ATLAS_APP.select('E01'); ATLAS_APP.compare('twist'); }],
     ...['j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
+    ...['q-iso', 'j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((o) => ['route-' + o, new Function(`if (ATLAS_APP.view() !== 'route') ATLAS_APP.setView('route'); document.querySelector('[data-act="observe:${o}"]').click();`)]),
   ],
 };
 

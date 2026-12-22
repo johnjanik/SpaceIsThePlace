@@ -1,6 +1,6 @@
 # Pilot 5 · One elliptic curve across the atlas
 
-20 December 2026 · [Coverage](../COVERAGE_MATRIX.md) · [E01–E06](../DIMENSIONS.md#5-one-elliptic-curve-across-bases) · [Claims 0054–0092](../../data/claims/claims.jsonl)
+20 December 2026 · [Coverage](../COVERAGE_MATRIX.md) · [E01–E06](../DIMENSIONS.md#5-one-elliptic-curve-across-bases) · [Claims 0054–0092, 0316–0327](../../data/claims/claims.jsonl)
 
 Fix a pointed elliptic curve E over ℚ. The origin, base, choice of integral model, coefficient field and Frobenius convention all matter. Select the same E throughout a comparison. Only the relevant hypotheses travel with it. The three global intake records stay at intake and E05 is a registered manifestation.
 
@@ -80,6 +80,8 @@ Use $E:y^2=x^3-x$ and its quadratic twist $E':y^2=x^3-4x$. The coordinate change
 | E | 5 | 1, 1, 2, 2, 1 | 8 | −2 | 1 + 2T + 5T² |
 | E′ | 3 | 1, 1, 1 | 4 | 0 | 1 + 3T² |
 | E′ | 5 | 1, 0, 1, 1, 0 | 4 | 2 | 1 − 2T + 5T² |
+
+**CLM-0316–0327.** These results as twelve proposed claims on E01, each bound to its own equation: the isomorphism over ℚ and over ℚ(√2), j, the traces at 3 and 5 with their counts, the singular equations at 2, and complex multiplication. The map above goes to its negative under √2 ↦ −√2, which is the descent datum of the twist. Over a closure (x,y) ↦ (−x,iy) acts on both, so each has geometric endomorphism ring ℤ[i]. Modulo 3 the two equations coincide, since 4 ≡ 1.
 
 The complex torus and j cannot separate these rational forms. A single trace at 3 also fails, while 5 separates them. Both curves have CM, so neither tests the non-CM dimension claim. At 2 both displayed equations have singular reduction and the good-prime routine must decline them. No bad local factor is inferred just from a nonminimal equation.
 

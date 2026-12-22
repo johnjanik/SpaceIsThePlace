@@ -93,6 +93,9 @@ label.opt span{flex:1;text-align:left}
 .choices button{padding:4px 7px;font-size:12px;text-align:left}
 .choices button[aria-pressed=false]{border-style:dashed;color:var(--muted)}
 .choices span{color:var(--muted);font-size:11.5px;line-height:1.35}
+.chips+.far{margin-top:10px}
+#secRoute button:disabled{opacity:.45;cursor:default}
+.far+.row{margin:8px 0}
 .obs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:10px 0}
 .obs button{padding:5px 4px;font-size:12px}
 .obs button[aria-pressed=true]{background:#20304a;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
@@ -174,7 +177,8 @@ label.opt span{flex:1;text-align:left}
       <div class="note">Drag grabs the frame: the axes reorient inside the fixed window (the readout marks a custom orientation). Shift+drag orbits the model. Ctrl or &#8984; + scroll turns the wheel; [ ] one click; Reset view (under Controls) returns to the window frame; detents are the reading positions.</div>
     </div>
     <div class="group" id="secRoute" style="display:none">
-      <h2>Route step (&larr; &rarr;)</h2>
+      <h2>Route (&larr; &rarr;)</h2>
+      <select id="routeSel" aria-label="Route"></select>
       <div class="row">
         <button id="routePrev" type="button">&larr; Prev</button>
         <button id="routeNext" type="button">Next &rarr;</button>

@@ -199,7 +199,7 @@ function structureHTML(co: NonNullable<ReturnType<typeof coefficientsOf>>): stri
 function evidenceHTML(data: AtlasData, claims: string[], foot: string): string {
   return '<details data-key="evidence"><summary>Evidence: ' + claims.length + ' claims</summary>' + claims.map((cid) => {
     const c = data.evidence!.claims[cid];
-    return '<div class="claim"><b>' + esc(cid) + '</b> ' + esc(c.predicate) + ' of ' + esc(String(c.subject.ref)) + ': ' + esc(c.value) +
+    return '<div class="claim"><b>' + esc(cid) + '</b> ' + esc(c.predicate) + ' of ' + esc(String(c.subject.ref)) + (c.domain ? ', ' + esc(Object.entries(c.domain).map(([k, v]) => (k === 'example' || k === 'pair' ? v : `${k} ${v}`)).join(', ')) : '') + ': ' + esc(c.value) +
       '<br><i>' + esc(c.hypotheses) + '</i><br><span class="ref">' + esc(c.source) + ' · ' + esc(c.mathStatus) + ' · ' + esc(c.editStatus) +
       (c.dependsOn?.length ? ' · rests on ' + c.dependsOn.map(num).join(', ') : '') + '</span></div>';
   }).join('') + '<div class="ref">' + esc(foot) + '</div></details>';
@@ -210,33 +210,50 @@ const NOTION = {
   SN02: 'Equal here means an isomorphism over the stated field (SN02).',
 } as const;
 
-export function comparisonCardHTML(data: AtlasData, o: Observed): string {
+/** The three traversal answers and five principle chips of one stop, as on every route card. */
+function stopHTML(data: AtlasData, o: Observed): string {
+  const s = o.observation.path;
+  return '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + esc(s.same) + '</div>' +
+    '<div class="q">What was forgotten?</div><div class="a">' + esc(s.forgot) + '</div>' +
+    '<div class="q">What extra choice would let me go back?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">' +
+    s.chips.map(([p, kind, note]) => {
+      const pr = data.principles.find((q) => q.id === p)!;
+      return '<div class="chip5"><span style="color:' + pr.color + '">' + esc(pr.name) + '</span><span class="st ' + kind + '">' + kind + '</span><span>' + esc(note) + '</span></div>';
+    }).join('') + '</div>';
+}
+
+/** One card for both hosts. In Route it is a stop of a path and carries the traversal answers. */
+export function comparisonCardHTML(data: AtlasData, o: Observed, route = false): string {
   const { set, observation: ob } = o;
+  const step = set.observations.indexOf(ob) + 1;
   const counts = o.rows.some((r) => r.output.counts);
-  const claims = [...new Set([...set.observations.flatMap((x) => x.claims), ...set.notes.flatMap((n) => n.claims)])];
+  const claims = [...new Set([...ob.results, ...ob.claims, ...set.observations.flatMap((x) => [...x.results, ...x.claims]), ...set.notes.flatMap((n) => n.claims)])];
   const accepted = claims.filter((c) => data.evidence!.claims[c]?.editStatus === 'accepted').length;
   return '<div class="trail"><span>Two examples of <b>' + esc(set.anchor) + '</b></span>' + act('return', '&larr; Return to ' + esc(set.anchor)) + '</div>' +
-    '<div class="kind">comparison</div><div class="iname">' + esc(set.label) + '</div><div>' + esc(set.text) + '</div>' +
+    '<div class="kind">' + (route ? 'route step ' + step + ' of ' + set.observations.length : 'comparison') + '</div><div class="iname">' + esc(route ? ob.label : set.label) + '</div>' + (route && step > 1 ? '' : '<div>' + esc(set.text) + '</div>') +
     '<div class="obs" role="group" aria-label="Observation">' + set.observations.map((x) => act('observe:' + x.id, esc(x.short), ' aria-pressed="' + (x.id === ob.id) + '"')).join('') + '</div>' +
     '<div class="outcome ' + (o.same === null ? 'none' : o.same ? 'yes' : 'no') + '">' + esc(ob.label) + ': <b>' + outcome(o) + '</b></div>' + unavailable(o.verdict) +
     '<table><thead><tr><th>Curve</th><th>Value</th></tr></thead><tbody>' + o.rows.map((r) =>
-      '<tr><td class="p"><b>' + esc(r.example.name) + '</b><br>' + esc(r.example.equation) + '</td><td>' + esc(r.output.text) + (r.formula ? '<br><span class="ref">' + esc(r.formula) + '</span>' : '') + '</td></tr>').join('') + '</tbody></table>' +
+      '<tr><td class="p"><b>' + esc(r.example.name) + '</b><br>' + esc(r.example.equation) + '</td><td>' + esc(r.output.text) + '<br><span class="ref">' + (r.formula ? esc(r.formula) + ' · ' : '') + 'claim ' + num(r.output.claim!) + '</span>' + '</td></tr>').join('') + '</tbody></table>' +
     (counts ? '<table class="counts"><thead><tr><th>Points over 𝔽' + '₀₁₂₃₄₅₆₇₈₉'[ob.prime!] + '</th>' + o.rows[0].output.counts!.map((_, x) => '<th>x=' + x + '</th>').join('') + '<th>∞</th><th>all</th></tr></thead><tbody>' +
       o.rows.map((r) => '<tr><td class="p">' + esc(r.example.name) + '</td>' + r.output.counts!.map((n) => '<td>' + n + '</td>').join('') + '<td>1</td><td><b>' + r.output.counts!.reduce((a, n) => a + n, 1) + '</b></td></tr>').join('') + '</tbody></table>' : '') +
     (o.verdict.ok ? '<div class="why">' + esc(ob.says) + '</div>' : '') +
+    (route && o.verdict.ok ? stopHTML(data, o) : '') +
     '<div class="far">' + esc(ob.limit) + '</div><div class="far">' + NOTION[ob.notion] + '</div>' +
-    /* The twist itself is a calculation without a claim, so no badge calls it established. */
-    '<div class="xstatus"><span class="st kept">' + (ob.claims.length ? 'calculation using ' + ob.claims.length + (ob.claims.length > 1 ? ' claims' : ' claim') : 'calculation, no claim yet') + '</span>' +
+    '<div class="row">' + (route ? act('view:worlds', 'Show it on the board') : act('view:route', 'Walk it as a route')) + '</div>' +
+    '<div class="xstatus"><span class="st kept">' + 'calculated twice, stated by ' + (ob.results.length > 1 ? ob.results.length + ' claims' : 'one claim') + '</span>' +
     '<span class="st gained">' + accepted + ' of ' + claims.length + ' cited claims accepted</span>' + (o.preview ? '<span class="st changed">preview · comparison unreviewed</span>' : '') + '</div>' +
     '<div class="contrast">' + set.notes.map((n) => '<div>' + esc(n.text) + ' <span class="ref">' + esc(cites(n.claims, n.source)) + '</span></div>').join('') + '</div>' +
     evidenceHTML(data, claims, 'calculation: ' + set.source.split('#')[0] + ', checked twice');
 }
 
 /** One plain sentence or two for the live region and the headset. */
-export function comparisonText(o: Observed): { title: string; body: string } {
+export function comparisonText(o: Observed, route = false): { title: string; body: string } {
+  const s = o.observation.path;
   return {
     title: `${o.observation.label}: ${outcome(o)}`,
-    body: `${o.rows.map((r) => `${r.example.name}: ${r.output.text}.`).join(' ')} ${o.verdict.ok ? o.observation.says : o.verdict.reason} ${o.observation.limit}`,
+    body: `${o.rows.map((r) => `${r.example.name}: ${r.output.text}.`).join(' ')} ${o.verdict.ok ? o.observation.says : o.verdict.reason} ${o.observation.limit}` +
+      (route && o.verdict.ok ? ` Kept: ${s.same} Lost: ${s.forgot} Way back: ${s.back}` : ''),
   };
 }
 

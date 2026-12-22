@@ -298,6 +298,60 @@ def seed_without_item(d):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 case("corpus seed without an item", seed_without_item, "seed 0ABC has no corpus item")
 
+def compact_citation(d, text):
+    path = d / "claims/claims.jsonl"
+    original = path.read_text(encoding="utf-8")
+    assert "Stacks Project 072S and 0AFN" in original
+    path.write_text(original.replace("Stacks Project 072S and 0AFN", text), encoding="utf-8")
+    regen_review(d)
+
+
+for citation in ("Stacks Project ZZ9Z and 0AFN", "Stacks Project 072S and ZZ9Z",
+                 "Stacks Project 072S, ZZ9Z", "https://stacks.math.columbia.edu/tag/ZZ9Z"):
+    case("invalid citation " + citation, lambda d: compact_citation(d, citation),
+         "cited Stacks tag ZZ9Z is not in the Stacks tags file")
+
+for filename in ("NOTICE.md", "COPYING-stacks", "tags.txt", "corpus.jsonl"):
+    case("missing " + filename, lambda d: (d / "corpus/stacks" / filename).unlink(),
+         "missing or empty " + filename)
+
+
+def corpus_change(d, change):
+    path = "corpus/stacks/corpus.jsonl"
+    rows = [json.loads(line) for line in (d / path).read_text(encoding="utf-8").splitlines()]
+    change(rows)
+    jsonl_write(d, path, rows)
+
+
+def remove_direct(rows):
+    rows.remove(next(item for item in rows[1:] if item["tag"] == "01W3"))
+    rows[0]["items"] -= 1
+
+
+case("missing immediate dependency with correct count",
+     lambda d: corpus_change(d, remove_direct), "direct dependency 01W3 has no corpus item")
+for field, value, message in [
+    ("items", 400, "metadata item count mismatch"),
+    ("upstreamSha", "unverified", "invalid upstreamSha"),
+    ("depth", True, "expected stacks-project at depth 1"),
+    ("depth", 2, "expected stacks-project at depth 1"),
+    ("seeds", [], "seed/citation mismatch"),
+]:
+    case("invalid corpus metadata " + field,
+         lambda d: corpus_change(d, lambda rows: rows[0].update({field: value})), message)
+
+for field, value, message in [
+    ("tag", "ZZ9Z", "unknown item tag"),
+    ("chapter", "other-chapter", "label mismatch"),
+    ("statement", "(not extracted: test)", "missing extracted statement"),
+    ("source", "https://example.org", "source mismatch"),
+    ("dependsOn", ["ZZ9Z"], "unknown dependency"),
+    ("dependsOn", "01W6", "must be a list of tags"),
+]:
+    case("invalid corpus item " + field,
+         lambda d: corpus_change(d, lambda rows: rows[1].update({field: value})), message)
+
+
 # -- edge-type registry (0.1.2) ------------------------------------------------
 def bad_family(d):
     eds = jread(d, "relations/edges.json")

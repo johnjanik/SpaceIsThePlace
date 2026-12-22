@@ -23,7 +23,7 @@
                                 (meta line with pinned upstream SHA, then depth-1 items), tags.txt
                                 (upstream tag index), NOTICE.md and COPYING-stacks (GFDL); never
                                 authored, never bundled; regenerate with scripts/build_stacks_corpus.py.
-                                The validator audits every Stacks tag cited under data/ against tags.txt
+                                The validator audits recognized citations against tags.txt
                                 and checks the corpus's internal consistency. Corpus membership asserts
                                 nothing: promotion goes through crosswalk, register and claims.
 
@@ -112,6 +112,12 @@ Current data values are pinned in test fixtures across the repository; the inven
 ## 0.1.2 · The edge-type registry (additive, 21 December 2026)
 
 Adopted from [docs/review/GPT_PROPOSAL_ET_REGISTRY.md](../../docs/review/GPT_PROPOSAL_ET_REGISTRY.md) (owner acceptance of 21 December 2026, superseding the 37b71ee draft). `entities/edgetypes.json` registers twelve edge-type families (ET01 Taxonomy · ET02 Binding · ET03 Functor · ET04 Sameness · ET05 Degeneration · ET06 Observation · ET07 Construction · ET08 Maps and structure · ET09 Relative geometry · ET10 Classification · ET11 Correspondence · ET12 Comparison), each with subtypes, required inputs, licensed and forbidden inferences, and definitional citations. The family alone authorizes no inference; the subtype determines the signature. A relation edge may carry an optional `etypes` list of `{ "family", "subtype", "params"? }` references, validated against the registry; an ET05 reference requires `params.family` (the compactification or ambient family: the Deligne–Mumford versus ambient-Weierstrass cuspidal pair is the permanent reason). The six legacy edges stay untyped until the R05 audit accepts their decompositions; mandatory typing is deferred until that migration passes. A new family or subtype is a dated registry revision under this protocol, never minted in a packet. Multi-participant applications store binary incidences from an application id to named participants; correspondences retain their middle object.
+
+## Stacks corpus integrity · 22 December 2026
+
+The pilot requires all four files listed above. The generator and validator use the same citation scanner for data, docs and scripts, excluding the corpus itself and deliberate self-test fixtures. Use permanent tag URLs, `Tag 072K` or compact lists such as `Stacks Project 072S and 0AFN`. Unknown tags fail generation and validation. The source label and URL must agree with the indexed tag. Reviewers still verify that the cited result supports the claim.
+
+Seeds must equal the distinct recognized citations. The item set must equal the seeds plus their recorded direct references. References from nonseed entries need only resolve in the upstream index. Sections supply navigation titles. The extracted references include statement and proof citations and do not establish logical proof dependence. Check extraction against a clean upstream checkout at the recorded revision with `python3 -I scripts/build_stacks_corpus.py /path/to/stacks-project` and inspect the diff. The offline validator checks metadata and internal consistency. Reproduction against upstream is the separate check for omitted references or altered text.
 
 ## Validation contract (scripts/check_data.py)
 

@@ -3,8 +3,7 @@
 
 Usage: python3 -I scripts/build_stacks_corpus.py /path/to/stacks-project
 
-Seeds are every Stacks tag cited anywhere in this repository (data/, docs/,
-scripts/). The corpus is the depth-1 closure: each seed, extracted in full,
+Seeds come from data/, docs/ and scripts/ outside generated corpus and test fixtures. The corpus is the depth-1 closure: each seed, extracted in full,
 plus every tag its statement and proof reference directly, also extracted;
 dependencies of dependencies are listed in tag space but not expanded.
 
@@ -21,35 +20,9 @@ import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/corpus/stacks"
-ENVS = ("definition", "lemma", "proposition", "theorem", "remark", "remarks",
-        "example", "exercise", "situation", "equation", "section",
-        "subsection", "subsubsection", "item")
-KIND = {"definition": "record-candidate", "lemma": "claim-candidate",
-        "proposition": "claim-candidate", "theorem": "claim-candidate",
-        "situation": "context-candidate", "section": "navigation",
-        "subsection": "navigation", "subsubsection": "navigation"}
-TAG_RE = re.compile(r"stacks\.math\.columbia\.edu/tag/([0-9A-Z]{4})|Tag ([0-9A-Z]{4})")
-
-
-def split_label(full):
-    for env in ENVS:
-        i = full.find("-" + env + "-")
-        if i >= 0:
-            return full[:i], env, full[i + len(env) + 2:]
-        if full.endswith("-" + env):
-            return full[: -len(env) - 1], env, ""
-    return None, None, None
-
-
-def cited_tags():
-    tags = set()
-    for base in ("data", "docs", "scripts"):
-        for p in (ROOT / base).rglob("*"):
-            if p.suffix not in (".json", ".jsonl", ".md", ".py", ".ts", ".mjs") or "corpus" in p.parts:
-                continue
-            for m in TAG_RE.finditer(p.read_text(encoding="utf-8", errors="ignore")):
-                tags.add(m.group(1) or m.group(2))
-    return tags
+# Support the documented python -I invocation without relying on the cwd.
+sys.path.insert(0, str(ROOT / "scripts"))
+from stacks_corpus import KIND, split_label, index_labels, citation_sources, audit
 
 
 def extract(root, tag, label, tag_by_label):
@@ -90,19 +63,23 @@ def extract(root, tag, label, tag_by_label):
 
 def main():
     root = pathlib.Path(sys.argv[1])
-    sha = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"],
-                         capture_output=True, text=True).stdout.strip()
-    date = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%cs"],
-                          capture_output=True, text=True).stdout.strip()
-    tags_text = (root / "tags/tags").read_text(encoding="utf-8")
-    tag_by_label, label_by_tag = {}, {}
-    for line in tags_text.splitlines():
-        if line and not line.startswith("#"):
-            t, label = line.split(",", 1)
-            tag_by_label[label] = t
-            label_by_tag[t] = label
+    def git(*args):
+        return subprocess.check_output(["git", "-C", str(root), *args], text=True).strip()
 
-    seeds = sorted(t for t in cited_tags() if t in label_by_tag)
+    if git("status", "--porcelain"):
+        raise SystemExit("Use a clean upstream checkout for reproducible extraction")
+    generate(root, git("rev-parse", "HEAD"), git("log", "-1", "--format=%cs"))
+
+
+def generate(root, sha, date):
+    tags_text = (root / "tags/tags").read_text(encoding="utf-8")
+    label_by_tag = index_labels(tags_text)
+    tag_by_label = {label: tag for tag, label in label_by_tag.items()}
+    sources = citation_sources(ROOT, ROOT / "data")
+    seeds = sorted(sources)
+    for tag in seeds:
+        if tag not in label_by_tag:
+            raise SystemExit(f"{sources[tag]}: unknown Stacks tag {tag}")
     items = {}
     for s in seeds:
         items[s] = extract(root, s, label_by_tag[s], tag_by_label)
@@ -119,6 +96,9 @@ def main():
             "proposer": {"kind": "script", "name": "build_stacks_corpus", "date": date},
             "mathStatus": "established", "editStatus": "draft",
             "seeds": seeds, "items": len(items)}
+    errors = audit([meta, *items.values()], label_by_tag, sources)
+    if errors:
+        raise SystemExit("\n".join(errors))
     with open(OUT / "corpus.jsonl", "w", encoding="utf-8") as f:
         f.write(json.dumps(meta, ensure_ascii=False) + "\n")
         for t in sorted(items):

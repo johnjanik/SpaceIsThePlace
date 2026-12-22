@@ -46,6 +46,17 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**22 December 2026 · Following a crossing (visualization plan VI00, first VI03/VI04 path).** Requested by the owner for the [E01 → E02 walkthrough](VISUALIZATION_INTEGRATION_WORK_PLAN.md) and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *One selection with an anchor and a focus.* Following a proposed application moves the focus and keeps the anchor. A blue ring marks the anchor, a white ring and outline the focus.
+- *Return.* A button, the `b` key, controller B and browser Back restore the lens, selection and camera exactly as they were left. The address bar carries the same state as a link. Return is navigation and is labelled as such.
+- *A held ruler.* While a crossing is open the scaffold keeps the floors the reader left from and fades the ones the current lens does not use, so a tile can be seen to move. Outside a crossing a lens change still replaces the floors.
+- *An end without a floor steps off beside its former floor* with its reason, instead of joining the gutter. Everything unrelated fades.
+- *The crossing card* states type, direction, scope, source and both statuses first, then the four traversal answers, the readings side by side and the evidence. It is marked preview until a named reviewer signs the application. Two switches hide proposals or count accepted claims only.
+- *Headset.* On the scaffold the right stick steps the dimension lane. Pointing at the blue arc follows it.
+
+The four views, four semantic commands, floors, detents and all counts are unchanged. Corrections made on the way: the canvas now fits its stage so picks match the drawing, floor labels are no longer cut by neighbouring slabs, and a narrow stage moves the model back until its width fits. Evidence: [baseline](review/visualization/BASELINE.md), [checklist](review/visualization/CHECKLIST.md), `test/walkthrough.mjs`, `test/evidence.test.ts`.
+
 **21 December 2026 · Content wave 1: the pilot locators register.** Under the §3 authoring workflow (no grammar change): ten records registered from the eight pilot packets' register rows — B01, B02 (classifiers), E05, M06, M09 (manifestation records), M01, M02, M03 (the sign-motive source chain), H03, H04 (Spin(7) pair) — with M01, M02, M03, H03, H04 placed on the scaffold and B01, B02 in the gutter. Record count 34 → 44; kinddef floors gain 8 and 21; every pinned fixture updated per [PINNED_FIXTURES.md](review/PINNED_FIXTURES.md) and the pilot matrices regenerated. Alongside: @atlas/core now accepts the whole 0.1.x schema family (the 0.1.1 stamp bump of the pilot-8 commit briefly broke the app boot, caught by the core regression and web suites; `check_data.py` now guards the stamp family at data level). Identity log untouched beyond the accepted DEC-0000 baseline; claims for the new records arrive with later review batches, so their pilot-matrix cells read "claims pending".
 
 

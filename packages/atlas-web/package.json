@@ -12,7 +12,9 @@
     "preview": "vite preview --port 8082",
     "dev:lan": "npm run core && vite --port 8082 --host",
     "test:integration": "node test/integration.mjs",
-    "test:xr": "node test/xr-emulated.mjs"
+    "test:xr": "node test/xr-emulated.mjs",
+    "test:walkthrough": "node test/walkthrough.mjs",
+    "capture": "node test/capture.mjs"
   },
   "dependencies": {
     "@atlas/core": "file:../atlas-core",

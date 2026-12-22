@@ -118,6 +118,38 @@ const dTheta = await page.evaluate(async () => {
 });
 ok(dTheta > 0.05, 'right stick advances the lens wheel', dTheta.toFixed(4));
 
+// the E01 walkthrough by controller alone: select, follow the arc, change lens, return
+const walk = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const press = async (id) => { ctl.updateButtonValue(id, 1); await wait(150); ctl.updateButtonValue(id, 0); await wait(200); };
+  const push = async (x) => { ctl.updateAxes('thumbstick', x, 0); await wait(200); ctl.updateAxes('thumbstick', 0, 0); await wait(900); };
+  const aim = async (at) => { ctl.position.set(at[0], at[1], at[2] + 0.12); ctl.quaternion.set(0, 0, 0, 1); await wait(250); await press('trigger'); };
+  const out = {};
+  ATLAS_APP.setView('scaffold');
+  ATLAS_APP.setLane('kinddef');
+  await wait(900);
+  await aim(ATLAS_APP.tilePos('E01'));
+  out.selected = ATLAS_APP.state().sel;
+  await aim(ATLAS_APP.arcPos('analytify'));
+  await wait(300);
+  out.followed = [ATLAS_APP.state().sel, ATLAS_APP.state().crossing, ATLAS_APP.onFloor('E02')];
+  await push(1); // kind defaults -> real
+  await push(1); // real -> complex
+  out.complex = [ATLAS_APP.state().lane, ATLAS_APP.onFloor('E02')];
+  out.panel = ATLAS_APP.xrPanelText();
+  await push(-1);
+  out.real = [ATLAS_APP.state().lane, ATLAS_APP.onFloor('E02')];
+  await press('b-button');
+  await wait(900);
+  out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().lane, ATLAS_APP.state().crossing, ATLAS_APP.onFloor('E01')];
+  return out;
+});
+ok(walk.selected === 'E01' && walk.followed.join() === 'E02,analytify,2', 'trigger selects E01 and follows its arc to E02', JSON.stringify(walk));
+ok(walk.complex.join() === 'complex,1' && walk.real.join() === 'real,2', 'right stick steps the lens and E02 changes floors', JSON.stringify(walk));
+ok(/E02 · floor 1 · complex dimension/.test(walk.panel) && /Way back:/.test(walk.panel), 'the spatial panel explains the move', walk.panel);
+ok(walk.back.join() === 'E01,kinddef,,1', 'B returns to E01 in the original lens', JSON.stringify(walk.back));
+
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });

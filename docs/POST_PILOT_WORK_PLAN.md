@@ -2,6 +2,19 @@
 
 22 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
+## Batch 3 handoff · 22 December 2026
+
+The [inventory](review/CHART_INVENTORY.md) now lists 39 of 40 edges with claim references. All 13 identity overlays retain scoped support. The [ledger](../data/views/review.json) has 281 proposed and 28 blocked claims, zero accepted. Twelve partial components bring the crosswalk to 268 components across 202 intake parents. No public IDs, schema or approval states changed for existing claims.
+
+| Packet | Delivered | Remaining boundary |
+|---|---|---|
+| [R05](review/charts/r-05.md) | Six signatures and twelve sameness notions. Review tests cover missing witnesses, ordered slots, conflicting evidence and dependent claims. | Request independent review of classif and a freeze amendment for typed ports. The tests do not implement runtime inference. |
+| [C03](review/charts/chart-03.md) | 0302–04 cover the twisted converse, newform motives and reduced polynomials. | C13 can now integrate the arithmetic comparison. No general inverse from equal invariants. |
+| [C09](review/charts/chart-09.md) | 0305–06 separate the de Rham equivalence and the normalized eigenobject. | C10 can use the vocabulary. It needs independent analytic domains and measures. |
+| [C12](review/charts/chart-12.md) | 0307–09 record the dual physical frames and two compactifications. | All three remain blocked for theorem use. A regular Hitchin fiber theorem cannot prove a physical path. |
+
+**Next batch.** Close the last unsupported occurrence in C10 (analytic/efk) or record a precise blocker. In parallel review C13, including DG11, and R04 measurements. Keep R05 migration separate pending review. All prior counts below describe earlier snapshots.
+
 ## Batch 2 handoff · 22 December 2026
 
 All five packets are committed and await independent review. The [inventory](review/CHART_INVENTORY.md) counts 31 of 40 edges with claim references, including blocked claims. The [review summary](../data/views/review.json) counts 276 proposed, 25 blocked and zero accepted.
@@ -14,7 +27,7 @@ All five packets are committed and await independent review. The [inventory](rev
 | [C07](review/charts/chart-07.md) | Z20 now has direct claims. Semisimplification loses monodromy data. | C13 retains that limitation and owns DG11, the last record without a direct claim. |
 | [C11](review/charts/chart-11.md) | Principal W-algebras now have separate endpoints. | Keep CLM-0300 blocked. Test in R05 that W-algebra duality cannot establish global quantum equivalence. |
 
-**Next batch.** Start R05 with the six legacy relations and C03 with the three unsupported global edges. C09 and C12 can proceed independently. The nine remaining gaps belong to C03 (3), C09 (2), C10 (1) and C12 (3). C10 follows C09 terminology. C13 awaits C03 integration.
+**Batch 3 at dispatch.** Start R05 with the six legacy relations and C03 with the three unsupported global edges. C09 and C12 can proceed independently. The nine remaining gaps belong to C03 (3), C09 (2), C10 (1) and C12 (3). C10 follows C09 terminology. C13 awaits C03 integration.
 
 ## First handoffs
 

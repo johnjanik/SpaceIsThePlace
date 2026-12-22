@@ -97,4 +97,38 @@ check(len(set(objects.values())) == len(objects) and len(set(arrows.values())) <
 check(claims[300]['editStatus'] == 'blocked' and
       claims[301]['domain']['endpoints'] == 'principal-W' and
       'CLM-0301' not in claims[300]['dependsOn'], 'W/global barrier')
-print('R05: six signatures, twelve notions, typed slots, scoped certificates and conflicts')
+
+
+def reopen(seed):
+    """Compute the review impact without changing decisions in the ledger."""
+    affected = {seed}
+    while True:
+        consumers = {row['id'] for row in claims.values()
+                     if affected.intersection(row.get('dependsOn', []))}
+        if consumers <= affected:
+            return affected
+        affected.update(consumers)
+
+
+impact = reopen('CLM-0119')
+check({'CLM-0120', 'CLM-0258'} <= impact and 'CLM-0301' not in impact,
+      'return action must reopen indirect consumers')
+check('CLM-0306' in reopen('CLM-0305'), 'eigenobject depends on GLC')
+check('CLM-0300' not in reopen('CLM-0301'), 'no indirect W/global dependency')
+
+
+def composable(output, required):
+    # Fixture ports bind identity, kind, base, coefficients and variance together.
+    return (output == required and output[1] in {'pointed-curve', 'representation'}
+            and all(output) and len(output) == 5)
+
+
+curve = ('EC', 'pointed-curve', 'C', 'C', 'covariant')
+check(composable(curve, curve), 'analytic intermediate')
+for i, replacement in enumerate(('E01', 'representation', 'Q', 'Q', 'contravariant')):
+    check(not composable(curve, curve[:i]+(replacement,)+curve[i+1:]), 'port mismatch')
+unknown = ('EC', 'unknown', *curve[2:])
+check(not composable(unknown, unknown), 'unknown ambient family')
+check(claims[120]['domain'] == {'primeClass': 'odd'} and claims[123]['domain']['prime'] == 3,
+      'flowglue specialization')
+print('R05: six signatures, twelve notions, typed slots, conflicts and downstream impact')

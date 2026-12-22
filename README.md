@@ -62,7 +62,7 @@ The stack, the curve, the classifying morphism and the navigation link have diff
 
 The [registry](docs/review/GPT_PROPOSAL_ET_REGISTRY.md) defines twelve families of relations. [Schema 0.1.2](data/schema/SCHEMA.md) validates optional type references, their vocabulary and the required ambient family name for degeneration. The six original relations await the R05 audit. Checking full participant signatures and reviewing the mathematical meaning of each application remain open work.
 
-**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. Of 40 chart edges, 31 have claim references. The [review summary](data/views/review.json) lists 301 claims, with 276 proposed, 25 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
+**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. Of 40 chart edges, 39 have claim references. Three physical comparisons carry explicit blocks on theorem use. The [review summary](data/views/review.json) lists 309 claims, with 281 proposed, 28 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
 
 ## Working with the Stacks Project
 

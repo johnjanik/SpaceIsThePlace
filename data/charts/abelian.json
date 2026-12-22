@@ -205,13 +205,21 @@
     755,
     140
    ],
-   "label": "motivic L-functions",
+   "label": "Artin L-function of the sign motive",
    "dashed": false,
    "card": {
-    "title": "motivic L-functions",
-    "dir": "Rank-one motives → L-functions",
-    "status": "Established.",
-    "body": "For rank-one motives the Hasse–Weil L-function is a Dirichlet or Hecke L-function; continuation is Hecke’s theorem."
+    "title": "Artin L-function of the sign motive",
+    "dir": "Quadratic sign line → Dirichlet beta",
+    "status": "Theorem for ℚ(i)/ℚ.",
+    "body": "Use inertia invariants at every finite prime. At 2 the factor is 1. The completed Artin and Hecke expressions agree with the same conductor and odd gamma factor."
+   },
+   "scope": true,
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0283",
+     "CLM-0284"
+    ]
    }
   },
   {
@@ -263,14 +271,21 @@
     748,
     128
    ],
-   "label": "trace formula / explicit formulas",
+   "label": "Semilocal trace formula",
    "dashed": false,
    "scope": true,
    "card": {
-    "title": "trace formula and explicit formulas",
-    "dir": "Adelic dynamics → L-functions",
-    "status": "Established as a reformulation; the Riemann hypothesis itself remains open.",
-    "body": "Connes’ trace-formula interpretation of the Weil explicit formulas on the adèle class space. The chip marks that what is established is the dictionary, not the estimate."
+    "title": "Semilocal trace formula",
+    "dir": "Adelic scaling → local terms of the explicit formula",
+    "status": "Theorem for a finite set of places.",
+    "body": "A cutoff trace on the S-adèle model yields regularized local terms for compactly supported smooth tests. This comparison alone gives neither global positivity nor the Riemann hypothesis."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0285",
+     "CLM-0286"
+    ]
    }
   }
  ],

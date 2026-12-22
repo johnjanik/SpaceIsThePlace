@@ -165,7 +165,7 @@ const sup = await page.evaluate(() => ATLAS_APP.edgeSupport('global'));
 ok(sup && sup.total === 9 && sup.supported >= 5, 'global chart edge support surfaced', JSON.stringify(sup));
 
 await page.evaluate(() => ATLAS_APP.setView('worlds'));
-for (const [name, total, minimum] of [['abelian',6,4], ['funcfield',5,3], ['localarith',5,3], ['localgeom',2,2]]) {
+for (const [name, total, minimum] of [['abelian',6,6], ['funcfield',5,3], ['localarith',5,3], ['localgeom',2,2]]) {
   await page.evaluate(key => ATLAS_APP.setChart(key), name);
   await page.waitForFunction(key => ATLAS_APP.worlds()?.chart === key, name);
   const result = await page.evaluate(key => ATLAS_APP.edgeSupport(key), name);

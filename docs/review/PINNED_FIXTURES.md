@@ -36,9 +36,13 @@ The E01 → E02 walkthrough pins: `analytify` as ET09.base-change then ET03.appl
 | measurement review | F02 names its finite triple. M04 and H01 mark classifier zeros as provisional. R04 and A05 label subgroup dimensions. E01 labels demonstration breadth. |
 | review layer | derived totals load and sum; H03 direct claims ≥ 5; global chart support: total 9, supported 9. Worlds panel abelian 6/6, funcfield 5/5, localarith 5/5, localgeom 2/2, globalgeom 2/2, physical 3/3, analytic 1/1, quantum 2/2 with four worlds in two disjoint pairs (lower bounds, monotone under review progress) |
 
+## packages/atlas-web/test/walkthrough.mjs (`npm run test:walkthrough` after `npm run build`)
+
+Real pointer, wheel and keyboard over E01 → E02: E01 on floor 1 and E02 on floor 2 in the default lens, E02 on floor 1 in the complex lens and 2 in the real lens, a ruler of 10 floors held throughout, exact restoration of lens, selection and camera, "0 of 6 claims accepted". The last value changes when a person accepts a claim.
+
 ## packages/atlas-web/test/xr-emulated.mjs (`npm run test:xr` after `npm run build`)
 
-Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 10.
+Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 10. The controller walkthrough needs E01, E02 and the `analytify` arc on the scaffold.
 
 ## Structural guards (not value pins, but touched by the same changes)
 

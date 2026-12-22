@@ -51,7 +51,7 @@
     {"subject": "E02", "lane": "LN-D03", "state": "na", "reason": "E02 is a complex manifold. The Krull reading 1 belongs to the algebraic curve E01.", "source": "docs/LANES.md#3-lane-records"}
   ],
   "contrast": [
-    {"claim": "CLM-0063", "label": "Betti rank of E02", "why": "A rank of cohomology. It equals the real dimension here and moves no tile."},
-    {"claim": "CLM-0087", "label": "Real points E(ℝ)", "why": "A different object from E02. It has no record, so it has no floor."}
+    {"claim": "CLM-0063", "label": "Betti rank of E02", "why": "A rank of cohomology that happens to equal the real dimension."},
+    {"claim": "CLM-0087", "label": "Real points of E01", "why": "A different object from E02. It has no record, so it has no floor."}
   ]
 }

@@ -35,6 +35,16 @@ Then browse `https://<server-ip>:8082` in the Quest Browser and accept the self-
 
 After `npm run build`: `npm run test:integration` (Chromium). For the WebKit pass on macOS: `npx playwright install webkit`, then `node test/integration.mjs --browser=webkit`. The suite serves `dist/` itself, checks the frozen validation counts, all four views against the accepted contract, search, and a bundle budget guard on the eager chunk.
 
+## Following a crossing
+
+Select E01, press **Follow analytification to E02**, switch between **real 2** and **complex 1**, then **Return to E01**. The same walk works from the keyboard (`[` and `]` change the lens, `b` returns), with browser Back and Forward, and in the headset (trigger on the blue arc, right stick for the lens, B to return). A link opens it directly:
+
+    http://localhost:8082/#anchor=E01&focus=E02&crossing=analytify&lane=complex
+
+Crossings are proposals read from `docs/review/applications/`. Untick *Proposed crossings* under *Evidence shown* to use the viewer without them.
+
+`npm run test:walkthrough` runs the walk with a real pointer and keyboard (add `-- --browser=webkit` on macOS). `npm run capture -- --set=walkthrough` writes the pictures and their numbers to `captures/`.
+
 ## XR suite
 
 After `npm run build`: `npm run test:xr`. Opening the app with `#xrtest` makes it install [IWER](https://github.com/meta-quest/immersive-web-emulation-runtime)'s emulated Quest 3 (lazy-loaded; never part of the ordinary path) before the session-mode capability check, exposed as `window.XRTEST.device`. The suite enters the immersive session through `ATLAS_APP.launchXR()` and drives the controllers programmatically: trigger select on an aimed record, squeeze-drag reposition, right-stick lens wheel, clean exit. It also asserts that capability selection picks `immersive-ar` on the Quest 3 profile.

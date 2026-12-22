@@ -4,6 +4,8 @@
 
 [Parent plan §3](WORK_PLAN.md) · [Design freeze](DESIGN_FREEZE.md) · [Post-pilot plan](POST_PILOT_WORK_PLAN.md) · [Pilot 5](review/PILOT_05.md) · [Coverage matrix](COVERAGE_MATRIX.md)
 
+**Progress:** [checklist](review/visualization/CHECKLIST.md) · [baseline](review/visualization/BASELINE.md) · [E01 source manifest](review/visualization/E01_MANIFEST.md)
+
 ## 1. What a successful build looks like
 
 Select **E01** on floor 1. The viewer offers six questions about the same pointed elliptic curve. Each answer changes the visible diagram, carries the selection forward and lets the reader inspect why a line, placement or comparison is warranted. Returning restores the previous lens, focus and camera. A reader should be able to answer these questions without opening the repository.

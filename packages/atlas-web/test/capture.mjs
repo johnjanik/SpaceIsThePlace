@@ -37,6 +37,13 @@ const SETS = {
     ['route-prime-step-1', () => { ATLAS_APP.setView('route'); ATLAS_APP.routeStep(0); }],
     ['route-prime-step-9', () => ATLAS_APP.routeStep(8)],
   ],
+  walkthrough: [
+    ['1-e01-selected', () => { ATLAS_APP.setView('scaffold'); ATLAS_APP.setLane('kinddef'); ATLAS_APP.select('E01'); }],
+    ['2-followed-to-e02', () => document.querySelector('[data-act="follow:analytify"]').click()],
+    ['3-complex-floor-1', () => document.querySelector('[data-act="lane:complex"]').click()],
+    ['4-real-floor-2', () => document.querySelector('[data-act="lane:real"]').click()],
+    ['5-returned-to-e01', () => document.querySelector('[data-act="return"]').click()],
+  ],
 };
 
 const server = spawn('npx', ['vite', 'preview', '--port', port, '--strictPort'], { cwd: root, stdio: 'ignore' });

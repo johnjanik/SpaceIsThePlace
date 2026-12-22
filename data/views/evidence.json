@@ -194,11 +194,11 @@
     {
      "claim": "CLM-0063",
      "label": "Betti rank of E02",
-     "why": "A rank of cohomology. It equals the real dimension here and moves no tile."
+     "why": "A rank of cohomology that happens to equal the real dimension."
     },
     {
      "claim": "CLM-0087",
-     "label": "Real points E(ℝ)",
+     "label": "Real points of E01",
      "why": "A different object from E02. It has no record, so it has no floor."
     }
    ]

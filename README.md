@@ -62,13 +62,13 @@ The stack, the curve, the classifying morphism and the navigation link have diff
 
 The [registry](docs/review/GPT_PROPOSAL_ET_REGISTRY.md) defines twelve families of relations. [Schema 0.1.2](data/schema/SCHEMA.md) validates optional type references, their vocabulary and the required ambient family name for degeneration. The six original relations await the R05 audit. Checking full participant signatures and reviewing the mathematical meaning of each application remain open work.
 
-**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. Of 40 chart edges, 23 have claim references. The [review summary](data/views/review.json) lists 282 claims, with 258 proposed, 24 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
+**Snapshot, 22 December 2026.** The atlas has 44 live records and 10 world charts. Of 40 chart edges, 31 have claim references. The [review summary](data/views/review.json) lists 301 claims, with 276 proposed, 25 blocked and none yet accepted by a human reviewer. An established theorem can still be awaiting review of how we use it.
 
 ## Working with the Stacks Project
 
 We use [permanent Stacks tags](https://stacks.math.columbia.edu/tags) to make definitions and hypotheses easy to check. For example, [dimension at a point of an algebraic stack](https://stacks.math.columbia.edu/tag/0AFN), [dimension of a quotient stack](https://stacks.math.columbia.edu/tag/0AFR) and [relative fiber dimension](https://stacks.math.columbia.edu/tag/0DRG) answer different questions.
 
-The [corpus pilot](docs/review/PROPOSAL_STACKS_CORPUS.md) keeps a pinned reference collection outside the app bundle. Its index contains 21,489 tags. The [extract](data/corpus/stacks/corpus.jsonl) contains 22 cited seeds and nine additional direct references. Sections provide navigation titles. A reference in a statement or proof alone cannot establish a logical dependency. Importing an entry confers no atlas identity or approval.
+The [corpus pilot](docs/review/PROPOSAL_STACKS_CORPUS.md) keeps a pinned reference collection outside the app bundle. Its index contains 21,489 tags. The [extract](data/corpus/stacks/corpus.jsonl) contains 23 cited seeds and nine additional direct references. Sections provide navigation titles. A reference in a statement or proof alone cannot establish a logical dependency. Importing an entry confers no atlas identity or approval.
 
 We hope eventually to offer a visual way to explore the whole Stacks Project. For now, the pilot connects a small selection of source material to the review process while we concentrate on the existing atlas.
 

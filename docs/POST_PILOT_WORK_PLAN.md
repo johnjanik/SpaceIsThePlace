@@ -2,7 +2,21 @@
 
 22 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
-## Handoffs through 22 December 2026
+## Batch 2 handoff · 22 December 2026
+
+All five packets are committed and await independent review. The [inventory](review/CHART_INVENTORY.md) counts 31 of 40 edges with claim references, including blocked claims. The [review summary](../data/views/review.json) counts 276 proposed, 25 blocked and zero accepted.
+
+| Packet | Result | Handoff |
+|---|---|---|
+| [R03](review/charts/r-03.md) | 99 specialist readings across 73 intake parents. | Use the role table and failed reversals in R05. Preserve intake wording in the crosswalk. |
+| [C02](review/charts/chart-02.md) | Separated Euler products, completions and semilocal trace statements. | Preserve the sign convention in C03 and the trace scope in C13. |
+| [C05](review/charts/chart-05.md) | Distinguished cohomological and standard unramified factors. | Check hypotheses before transporting purity across comparisons. |
+| [C07](review/charts/chart-07.md) | Z20 now has direct claims. Semisimplification loses monodromy data. | C13 retains that limitation and owns DG11, the last record without a direct claim. |
+| [C11](review/charts/chart-11.md) | Principal W-algebras now have separate endpoints. | Keep CLM-0300 blocked. Test in R05 that W-algebra duality cannot establish global quantum equivalence. |
+
+**Next batch.** Start R05 with the six legacy relations and C03 with the three unsupported global edges. C09 and C12 can proceed independently. The nine remaining gaps belong to C03 (3), C09 (2), C10 (1) and C12 (3). C10 follows C09 terminology. C13 awaits C03 integration.
+
+## First handoffs
 
 | Packet | Result | Handoff |
 |---|---|---|
@@ -16,7 +30,7 @@
 
 Published packets await independent review. For dispatch use this checkpoint and the live ledgers. The [earlier readiness audit](review/DISPATCH_READINESS.md) records conditions at 19319ca. Its missing-input flags predate the packet directory and the first publications.
 
-## Current baseline
+## Pre-batch baseline
 
 Measured at [45034b2](https://github.com/johnjanik/SpaceIsThePlace/commit/45034b28de8c2e45b30a61b027db17c710eceed52900d03b1661ef575f511c94). The immediate goal is to make the current roster intelligible and traceable across views.
 
@@ -29,7 +43,7 @@ Measured at [45034b2](https://github.com/johnjanik/SpaceIsThePlace/commit/45034b
 | Relations | All six legacy relations have evidence. None has migrated to typed references. | R03 fixes vocabulary. R05 checks signatures and witnesses before migration. Chart support is a separate mechanism. |
 | Intake | 795 linked rows, 172 components across 130 parents. 62 resolved, 110 partial. | 665 parents still lack components. A linked row, a resolved component and an accepted claim count different things. |
 
-## Recommended next batch
+## Batch 2 brief at dispatch
 
 Start four independent drafts and one review of existing work. Follow the [packet contract](review/charts/README.md). Keep one writer per file. The integrator can publish each passing unit separately.
 
@@ -80,7 +94,7 @@ The [corpus](../data/corpus/stacks/corpus.jsonl) is a separate reference collect
 
 ## Chart packets
 
-The third column partitions the **17 remaining gaps**. Zero means no missing support references. C03 and C13 also revisit eleven supported edges. Prerequisites govern integration. Source reading and draft work can start earlier.
+The third column partitions the **17 gaps at dispatch**. Zero means no missing support references. C03 and C13 also revisit eleven supported edges. Prerequisites govern integration. Source reading and draft work can start earlier.
 
 | Packet and owner specialty | Chart and exact edge IDs | Gaps | Needs | Required result and failure test |
 |---|---|---:|---|---|
@@ -98,7 +112,7 @@ The third column partitions the **17 remaining gaps**. Zero means no missing sup
 | C12 · mathematical physics | physical · sdual, kwa, kwb | 3 | LI10, Q06-011, Q08 | Name the twist, coupling, group form, Hitchin targets and brane categories. Separate physical arguments from cited mathematical consequences. An all-solid subpath must still fail a theorem-only query when physical. |
 | C13 · absolute comparison | absolute · gl1flow, toGestalt, gestaltSh, f1Sh, periods | 0 | Pilot 8, C02, C03, C07 | Own DG11 and distinguish DG17. Recheck all Q11 slots, MA10 and A12, route links 0–9 and global/gestalt handoff. Delete coefficients and verify that the period survives while Frobenius transport does not. Preserve both ghost worlds. |
 
-**Following batches.** C03 can start source work now. Reserve a separate integration pass for its nine edges, two identities, zoom columns and three operations. Coordinate common M04 conventions with C02. C09 and C12 are independent of the arithmetic branch. C10 waits for C09 terminology. C13 integrates after C02, C03 and C07. If C11 remains blocked, record its specific missing witness separately. Split a large packet into independently valid edge or diagram publications.
+**Following batches.** C03 can start source work now. Reserve a separate integration pass for its nine edges, two identities, zoom columns and three operations. Coordinate common M04 conventions with C02. C09 and C12 are independent of the arithmetic branch. C10 waits for C09 terminology. C13 integrates after C02, C03 and C07. Split a large packet into independently valid edge or diagram publications.
 
 **Chart exit.** Reconcile all 40 edge rows, all 13 identity traversals, the 15 dot slots, world cards, operations and zoom states. For every two-ended edge list what can be traversed in each direction. Any unreviewed row needs an owner and reason. Only supported, appropriately reviewed claims may feed a released theorem path. Inventory closure and human approval remain separate milestones.
 

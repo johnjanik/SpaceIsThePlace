@@ -76,6 +76,22 @@ await page.waitForTimeout(500);
 ok((await page.evaluate(() => ATLAS_APP.parked())).length === 25, 'Hausdorff lane parks 25');
 await page.evaluate(() => ATLAS_APP.setLane('kinddef'));
 
+// R04: provisional coordinates must remain visibly qualified in the inspector.
+const readings = await page.evaluate(() => {
+  const out = {};
+  for (const id of ['F02', 'H01', 'M04', 'R04', 'A05', 'E01']) {
+    ATLAS_APP.select(id);
+    out[id] = document.querySelector('#insp').textContent;
+  }
+  ATLAS_APP.select(null);
+  return out;
+});
+ok(readings.F02.includes('D = 0') && readings.F02.includes('summability'), 'finite spectral model');
+ok(['M04', 'H01'].every(id => readings[id].includes('demo only (0)') &&
+  readings[id].includes('provisional')), 'unbound classifier zero is visibly provisional');
+ok(readings.R04.includes('subgroup only (2)') && readings.A05.includes('subgroup only (1)') &&
+  readings.E01.includes('demo only (3)'), 'subgroup and breadth qualifications');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};

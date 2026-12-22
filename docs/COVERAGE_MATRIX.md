@@ -20,6 +20,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C12 · Mathematical physics](review/charts/chart-12.md)** · Five new parents and five partial components. Three newly supported edges, all three claims blocked for theorem use. No decisions. Independent review pending.
 
+**[R04 · Measurement review](review/charts/r-04.md)** · 17 broad readings remain blocked. One new scoped proposal, 0315, supports F02 on its finite triple. No changes to parents, components, support or decisions. Independent review pending.
+
 **[C13 · Absolute comparisons](review/charts/chart-13.md)** · DG11 receives two proposed claims, bringing direct record coverage to 44/44. Six existing conjectures remain blocked. No changes to parents, components, chart support or decisions. Independent review pending.
 
 **[C10 · Analytic geometric Langlands](review/charts/chart-10.md)** · One new parent, one partial component, two proposed claims and one blocked generalization. Final unsupported edge linked. No decisions. Independent review pending.

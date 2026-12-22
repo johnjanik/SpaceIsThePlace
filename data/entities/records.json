@@ -41,7 +41,7 @@
     },
     "Sy": {
      "text": "1 for the scaling subgroup only. Full automorphism dimension unresolved.",
-     "rank": "theorem, draft"
+     "rank": "subgroup"
     },
     "D": {
      "text": "Covering dimension parked under the atlas separation convention.",
@@ -52,8 +52,8 @@
      "rank": "state"
     },
     "R": {
-     "text": "2 established · dashed +2 conjectural (A12 motivic, Gaussian)",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. The evidence toggle illustrates two filters. Registry count pending."
     }
    },
    "principleParks": {
@@ -148,8 +148,8 @@
      "rank": "rule"
     },
     "R": {
-     "text": "2 recorded · LN-R01 (B01, B02 variants)",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. B01 and B02 are different classification settings. Registry count pending."
     }
    },
    "principleParks": {
@@ -189,8 +189,8 @@
      "rank": "rule"
     },
     "R": {
-     "text": "1 recorded · LN-R01 (mapping stack to B03)",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. Mapping into B03 constructs a classifier. Registry count pending."
     }
    },
    "principleParks": {
@@ -294,8 +294,8 @@
      "rank": "theorem"
     },
     "R": {
-     "text": "3 recorded · LN-R01 (E02, E05, E06)",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. Candidate manifestations E02, E05 and E06. Registry count pending."
     }
    },
    "principleParks": {}
@@ -394,7 +394,7 @@
    "kind": "object · operator",
    "status": "registered",
    "panel": "obs",
-   "text": "Commutative finite-dimensional C*-algebra: the dual shadow of the finite set by Gelfand duality.",
+   "text": "Finite commutative C*-algebra ℂⁿ, n ≥ 1. Spectral dimension 0 for the diagonal action on ℂⁿ with D = 0, using the positive summability infimum. The algebra alone does not fix this exponent.",
    "src": "docs/FOUNDATIONS.md",
    "measurements": {
     "LN-D08": 0
@@ -443,12 +443,12 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "0, rigid · LN-C01; classified, Killing–Cartan (LN-C03)",
-     "rank": "theorem"
+     "rank": "provisional",
+     "text": "Demo only. Lie algebra rigidity does not specify the classifier."
     },
     "R": {
-     "text": "1 recorded · LN-R01 (representation on ℝ⁷)",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. The action on ℝ⁷ is one example. Registry count pending."
     }
    },
    "principleParks": {
@@ -511,7 +511,7 @@
    "kind": "coefficient object",
    "status": "registered",
    "panel": "cls",
-   "text": "Sign summand of the Artin motive of Spec ℚ(i); rank 1, weight (0,0); the register’s widest reviewed constellation.",
+   "text": "Sign summand of the Artin motive of Spec ℚ(i), rank 1 and weight 0. Five chart dots illustrate the comparison.",
    "src": "docs/ARITHMETIC.md",
    "measurements": {
     "LN-D03": 0,
@@ -534,12 +534,12 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "0, rigid · LN-C01; classified, rational C₂ reps (LN-C03)",
-     "rank": "theorem"
+     "rank": "provisional",
+     "text": "Demo only. Framed sign point and unframed stack have different dimensions."
     },
     "R": {
-     "text": "5 recorded · LN-R01 (M05, M06, M07, M08/M09, A10); LN-R02 = 4 on Artin subcategory",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. Five chart dots need separate world witnesses. Registry count pending."
     }
    },
    "principleParks": {
@@ -586,7 +586,7 @@
    "kind": "object · operator",
    "status": "registered",
    "panel": "obs",
-   "text": "Spectral dimension 2 for the canonical triple; moduli dimension 1 in θ (Rieffel; Pimsner–Voiculescu).",
+   "text": "Spectral dimension 2 for the canonical triple. One angle parametrizes the presentation. Its moduli dimension remains open here.",
    "src": "docs/FOUNDATIONS.md",
    "measurements": {
     "LN-D08": 2,
@@ -601,20 +601,20 @@
      "rank": "derived"
     },
     "Sy": {
-     "text": "≥2 · LN-SY01, canonical torus action",
-     "rank": "theorem, bound"
+     "text": "Canonical torus action of dimension 2. Full automorphism dimension unresolved.",
+     "rank": "subgroup"
     },
     "D": {
      "text": "2 · LN-D08 spectral (Connes)",
      "rank": "theorem"
     },
     "C": {
-     "text": "1 · LN-C01 (θ up to ±θ; Rieffel, Pimsner–Voiculescu)",
-     "rank": "theorem"
+     "rank": "provisional",
+     "text": "Demo only. One angle does not determine moduli dimension."
     },
     "R": {
-     "text": "1 recorded · LN-R01 (R02); contrast R01 coarse collapse",
-     "rank": "derived, provisional"
+     "rank": "provisional",
+     "text": "Demo only. R02 is a presentation. Registry count pending."
     }
    },
    "principleParks": {

@@ -133,7 +133,15 @@ function renderInspector(): void {
     '<div>' + esc(r.text) + '</div>';
   if (r.measurements) {
     const rows = Object.entries(r.measurements)
-      .map(([k, v]) => '<tr><td class="p">' + esc(k) + '</td><td>' + v + '</td></tr>')
+      .map(([k, v]) => {
+        const axis = Object.keys(data.wheelView.principleLanes).find(
+          id => data.wheelView.principleLanes[id] === k
+        );
+        const rank = axis && r.principles?.[axis]?.rank;
+        const label = rank === 'provisional' ? 'demo only' : rank === 'subgroup' ? 'subgroup only' : '';
+        const value = axis && r.principleParks?.[axis] ? 'parked' : label ? label + ' (' + v + ')' : v;
+        return '<tr><td class="p">' + esc(k) + '</td><td>' + value + '</td></tr>';
+      })
       .join('');
     h += '<table>' + rows + '</table>';
   }

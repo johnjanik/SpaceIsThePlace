@@ -29,6 +29,7 @@ Frozen-count changes (records, charts, route steps and the other counts in the f
 | wheel | θ=0: parked 7, legibility 1; θ=3: parked 4; θ=0.5: legibility ≈ 0.647 |
 | bundle budget | eager index chunk under 8 MB |
 | wave-1 cards | ten rendered inspector cards pin exactly 5 principle chips each (`.chip5 .st`); the review row renders under `.chiprev`, deliberately outside that selector, so claim-count growth never breaks these |
+| measurement review | F02 names its finite triple. M04 and H01 mark classifier zeros as provisional. R04 and A05 label subgroup dimensions. E01 labels demonstration breadth. |
 | review layer | derived totals load and sum; H03 direct claims ≥ 5; global chart support: total 9, supported 9. Worlds panel abelian 6/6, funcfield 5/5, localarith 5/5, localgeom 2/2, globalgeom 2/2, physical 3/3, analytic 1/1, quantum 2/2 with four worlds in two disjoint pairs (lower bounds, monotone under review progress) |
 
 ## packages/atlas-web/test/xr-emulated.mjs (`npm run test:xr` after `npm run build`)

@@ -17,6 +17,7 @@ import {
   dimensionReading,
   dimensionTable,
   encodeNav,
+  reviveNav,
   explainMove,
   follow,
   hold,
@@ -408,4 +409,19 @@ test('comparison state: opens at E01, steps through observations, closes elsewhe
   assert.match(decodeNav(data, 'anchor=E01&compare=twist&observe=trace-7').problems.join(), /no observation trace-7/);
   assert.match(decodeNav(data, 'anchor=E01&without=luck').problems.join(), /no choice called luck/);
   assert.match(decodeNav(data, 'anchor=E01&focus=E02&crossing=analytify&without=embedding').problems.join(), /set aside/);
+});
+
+test('a place remembered by an earlier build is completed, and names that are gone are dropped', () => {
+  const start = pick(data, HOME, 'E01');
+  const { withheld: _w, compare: _c, observe: _o, ...first } = start; // what the first walkthrough build saved
+  assert.deepEqual(reviveNav(data, first), { nav: start, problems: [] });
+  assert.equal(compareAt(data, reviveNav(data, first).nav, 'twist').problem, '');
+  const walk = follow(data, start, 'analytify').nav;
+  const at5 = compareAt(data, start, 'twist', 'trace-5').nav;
+  for (const s of [HOME, walk, hold(walk, 'embedding', false), { ...walk, filter: 'accepted' as const }, pick(data, HOME, 'floor:2'), pick(data, walk, 'floor:2'), at5, visit(at5, 'route'), hold(at5, 'model', false)])
+    assert.deepEqual(reviveNav(data, s), { nav: s, problems: [] }, 'a current place comes back unchanged');
+  const gone = reviveNav(data, { ...walk, crossing: 'renamed' });
+  assert.deepEqual([gone.nav.focus, gone.nav.crossing], ['E01', null]);
+  assert.match(gone.problems.join(), /no crossing renamed/);
+  assert.match(reviveNav(data, { ...start, withheld: ['luck'] }).problems.join(), /no choice called luck/);
 });

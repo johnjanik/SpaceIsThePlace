@@ -49,6 +49,7 @@ import {
   origin,
   pick,
   readingsOf,
+  reviveNav,
   scaffold,
   stepObservation,
   validateEvidence,
@@ -81,15 +82,18 @@ console.log('[atlas-web] build', __ATLAS_BUILD__);
   if (sub) sub.textContent += ' · build ' + __ATLAS_BUILD__;
 }
 
-/* ---------- boot failures are shown, never silent ---------- */
+/* ---------- failures are shown, never silent ---------- */
+let booted = false;
 function reportFatal(context: string, err: unknown): void {
   const msg = context + ': ' + (err instanceof Error ? err.message : String(err));
   const el = document.getElementById('insp');
   if (el)
     el.innerHTML =
-      '<div class="kind">boot failure</div><div class="iname">' +
+      '<div class="kind">' + (booted ? 'error in this step' : 'boot failure') + '</div><div class="iname">' +
       msg.replace(/</g, '&lt;') +
-      '</div><div class="src">see the browser console; the app renders nothing on failure</div>';
+      '</div><div class="src">' +
+      (booted ? 'This step could not be shown. Opening the page in a new tab starts fresh; details are in the browser console.' : 'see the browser console; the app renders nothing on failure') +
+      '</div>';
   console.error('[atlas-web]', context, err);
 }
 window.addEventListener('error', (e) => reportFatal('runtime error', (e as ErrorEvent).error ?? (e as ErrorEvent).message));
@@ -594,11 +598,12 @@ function restore(entry: Entry): void {
   depth = entry.depth;
   heldFloors = entry.place.floors;
   atStep = entry.place.atStep ?? true; // an entry from an older build has neither
+  const { nav: next, problems } = reviveNav(data, entry.place.nav);
   if (routeView && routeView.step() !== (entry.place.step ?? 0)) routeView.setStep(entry.place.step ?? 0);
   state.before = null;
-  notice = '';
+  notice = problems.join(' ');
   Object.assign(poses, entry.place.poses);
-  enter(entry.place.nav);
+  enter(next);
   if (!applyPose(entry.place.poses[stage()])) requestAnimationFrame(() => frameModel());
 }
 /** Open whatever the address bar says, naming the parts that make no sense. */
@@ -1232,6 +1237,7 @@ function updateXrPanel(title: string, body: string): void {
     const p = line.geometry.attributes.position;
     return line.localToWorld(new Vector3().fromBufferAttribute(p, Math.floor(p.count / 2)));
   };
+  booted = true;
   (window as unknown as { ATLAS_APP: object }).ATLAS_APP = {
     ready: true,
     validation: validation.counts,

@@ -156,3 +156,15 @@ export function decodeNav(data: AtlasData, text: string): { nav: NavState; probl
   }
   return { nav, problems };
 }
+
+/** Take up a remembered state, which an earlier build may have saved with fewer fields or with names that are gone.
+    Unlike a link, it may hold an open crossing whose choice was set aside since. */
+export function reviveNav(data: AtlasData, saved: Partial<NavState>): { nav: NavState; problems: string[] } {
+  const { filter, withheld, ...rest } = { ...HOME, ...saved };
+  const place = decodeNav(data, encodeNav({ ...HOME, ...rest }));
+  const evidence = decodeNav(data, encodeNav({ ...HOME, filter, withheld }));
+  return {
+    nav: { ...place.nav, filter: evidence.nav.filter, withheld: evidence.nav.withheld },
+    problems: [...place.problems, ...evidence.problems],
+  };
+}

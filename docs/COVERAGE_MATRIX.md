@@ -20,6 +20,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C12 · Mathematical physics](review/charts/chart-12.md)** · Five new parents and five partial components. Three newly supported edges, all three claims blocked for theorem use. No decisions. Independent review pending.
 
+**[R05 · classif prototype](review/PROPOSAL_R05_CLASSIF.md)** · CLM-0077. Five proposed applications and a computed pointed comparison on the Weierstrass cover. Review pending. No changes to live claims, components, parents, blocks, edges or decisions.
+
 **[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
 
 **[R03 · Classifier foundations](review/charts/r-03.md)** · 73 intake rows, 99 specialist readings. Preserve 14 existing parents and add scoped mappings for 59. Review pending. No floor or live identity changed.

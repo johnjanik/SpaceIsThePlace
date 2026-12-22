@@ -1,0 +1,12 @@
+{
+  "edge": "classif",
+  "scope": {"base": "SpecQ", "problem": "pointed-elliptic", "classifier": "E04", "family": "E01"},
+  "steps": [
+    {"id": "universal", "type": "ET10.universal-family", "roles": {"classifier": "E04", "problem": "pointed-elliptic"}, "out": "U/M", "witness": "tautological-section"},
+    {"id": "classify", "type": "ET10.classifying-map", "roles": {"base": "SpecQ", "classifier": "E04", "family": "E01"}, "out": "f", "witness": "CLM-0077"},
+    {"id": "restrict", "type": "ET09.base-change", "roles": {"legs": ["f", "U/M"]}, "out": "P/S", "witness": "chart-lift"},
+    {"id": "identify", "type": "ET04.sameness-witness", "roles": {"source": "E01", "target": "P/S", "notion": "SN02"}, "out": "alpha", "witness": "pointed-scaling"},
+    {"id": "square", "type": "ET12.cartesian", "roles": {"map": "f", "projection": "U/M", "family": "E01", "pullback": "P/S", "comparison": "alpha"}, "out": "square-2-cell", "witness": "induced-by-lift"}
+  ],
+  "example": {"source": [-1, 0], "lift": [-16, 0], "origin": [0, 1, 0], "scale": 2}
+}

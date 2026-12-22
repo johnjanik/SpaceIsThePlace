@@ -497,8 +497,22 @@ function updateXrPanel(title: string, body: string): void {
   world.scene.add(wheelView.group);
   buildWorldsHud();
   buildWheelHud();
+  /* IWSDK sizes the canvas to the window; the stage starts below the header.
+     Registered after IWSDK's own resize handler, so the stage size wins. */
+  const fitStage = () => {
+    if (world.renderer.xr.isPresenting) return;
+    const w = Math.max(1, container.clientWidth);
+    const h = Math.max(1, container.clientHeight);
+    world.renderer.setSize(w, h);
+    world.camera.aspect = w / h;
+    world.camera.updateProjectionMatrix();
+  };
+  fitStage();
   requestAnimationFrame(() => frameModel());
-  addEventListener('resize', () => frameModel());
+  addEventListener('resize', () => {
+    fitStage();
+    frameModel();
+  });
   document.getElementById('recenter')?.addEventListener('click', () => frameModel());
   document.getElementById('resetView')?.addEventListener('click', () => resetView());
 
@@ -557,7 +571,10 @@ function updateXrPanel(title: string, body: string): void {
   renderer.xr.addEventListener('sessionend', () => {
     controllers.forEach((c) => (c.visible = false));
     xrPanel.visible = false;
-    requestAnimationFrame(() => frameModel());
+    requestAnimationFrame(() => {
+      fitStage();
+      frameModel();
+    });
   });
 
   let hudCounter = 0;
@@ -759,6 +776,14 @@ function updateXrPanel(title: string, body: string): void {
     tilePos: (id: string) => {
       const t = tiles.get(id);
       return t ? t.getWorldPosition(new Vector3()).toArray() : null;
+    },
+    /** Client pixel where a scaffold tile is drawn, for tests with a real pointer. */
+    screenPos: (id: string) => {
+      const t = tiles.get(id);
+      if (!t) return null;
+      const v = t.getWorldPosition(new Vector3()).project(world.camera);
+      const r = world.renderer.domElement.getBoundingClientRect();
+      return [r.left + ((v.x + 1) / 2) * r.width, r.top + ((1 - v.y) / 2) * r.height];
     },
     resetOrientation: () => {
       wheelView?.resetOrientation();

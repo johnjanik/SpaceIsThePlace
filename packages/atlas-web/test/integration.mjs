@@ -76,6 +76,21 @@ await page.waitForTimeout(500);
 ok((await page.evaluate(() => ATLAS_APP.parked())).length === 25, 'Hausdorff lane parks 25');
 await page.evaluate(() => ATLAS_APP.setLane('kinddef'));
 
+// a real click must land on what is drawn, at top and bottom of the stage
+await page.waitForTimeout(700);
+const boxes = await page.evaluate(() => ['#app', '#app canvas'].map((q) => {
+  const r = document.querySelector(q).getBoundingClientRect();
+  return [r.x, r.y, r.width, r.height].map(Math.round).join(',');
+}));
+ok(boxes[0] === boxes[1], 'canvas fills the stage exactly', boxes.join(' vs '));
+const clicked = {};
+for (const id of ['H02', 'E01', 'M01']) {
+  const [x, y] = await page.evaluate((i) => ATLAS_APP.screenPos(i), id);
+  await page.mouse.click(x, y);
+  clicked[id] = await page.evaluate(() => ATLAS_APP.state().sel);
+}
+ok(Object.entries(clicked).every(([want, got]) => want === got), 'pointer selects the tile under it', JSON.stringify(clicked));
+
 // R04: provisional coordinates must remain visibly qualified in the inspector.
 const readings = await page.evaluate(() => {
   const out = {};

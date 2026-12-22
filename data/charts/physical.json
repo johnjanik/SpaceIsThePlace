@@ -16,7 +16,7 @@
    "card": {
     "kind": "physical theory",
     "title": "Electric theory",
-    "body": "Twisted N=4 super Yang–Mills with gauge group G. Kind: physical theory, per the ontology’s status vocabulary.",
+    "body": "GL-twisted N=4 theory with gauge group SU(2) and fundamental Wilson line.",
     "extra": ""
    },
    "ops": []
@@ -33,7 +33,7 @@
    "card": {
     "kind": "physical theory",
     "title": "Magnetic theory",
-    "body": "The S-dual description with the Langlands dual gauge group.",
+    "body": "Dual SO(3)+ frame with pure minimal magnetic line.",
     "extra": ""
    },
    "ops": []
@@ -50,7 +50,7 @@
    "card": {
     "kind": "world",
     "title": "Hitchin moduli",
-    "body": "Compactification on the curve lands both theories on sigma-models into Hitchin moduli spaces; mirror symmetry statements live here, some proven (topological mirror symmetry: Groechenig–Wyss–Ziegler).",
+    "body": "Separate SL₂ and PGL₂ Hitchin targets. Duality of regular neutral fibers does not prove the physical brane equivalence.",
     "extra": ""
    },
    "ops": []
@@ -80,7 +80,13 @@
     "title": "S-duality",
     "dir": "Electric ↔ Magnetic",
     "status": "Physical proposal.",
-    "body": "Electric-magnetic duality exchanging G and Ĝ and inverting the coupling. Not a mathematical theorem; the register keeps physical proposals outside theorem paths while recording their proven shadows."
+    "body": "SU(2) and SO(3)+ exchange electric and magnetic charges. For this pair S sends τ to −1/τ and Ψ to −1/Ψ."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0307"
+    ]
    }
   },
   {
@@ -105,8 +111,14 @@
    "card": {
     "title": "Kapustin–Witten twist (electric)",
     "dir": "Electric theory → Hitchin sigma-model",
-    "status": "Construction at the physical level; selected consequences proven.",
-    "body": "Compactification identifies boundary categories with the A-model on Hitchin moduli."
+    "status": "Physical proposal. Outside theorem paths.",
+    "body": "At Ψ = 0, compactification predicts the A-model on Hitchin moduli (SL₂, ω_K)."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0308"
+    ]
    }
   },
   {
@@ -131,8 +143,14 @@
    "card": {
     "title": "Kapustin–Witten twist (magnetic)",
     "dir": "Magnetic theory → Hitchin sigma-model",
-    "status": "Construction at the physical level.",
-    "body": "The B-model on the dual Hitchin space; S-duality becomes mirror symmetry of Hitchin systems."
+    "status": "Physical proposal. Outside theorem paths.",
+    "body": "At Ψ = infinity, compactification predicts the B-model on Hitchin moduli (PGL₂, J)."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0309"
+    ]
    }
   }
  ],

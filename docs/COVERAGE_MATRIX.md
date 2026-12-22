@@ -8,7 +8,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [250 components](../data/review/crosswalk.jsonl) across 189 intake rows reach 44/44 live IDs through direct record targets. 62 mappings resolved, 188 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [253 components](../data/review/crosswalk.jsonl) across 192 intake rows reach 44/44 live IDs through direct record targets. 62 mappings resolved, 191 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
 
@@ -19,6 +19,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[C02 · Abelian comparisons](review/charts/chart-02.md)** · Claims 0283–0286. motL and trace scoped separately. No global positivity inference.
 
 **[C05 · Function-field factors](review/charts/chart-05.md)** · Claims 0287–0290. grothL and stdL use geometric Frobenius on a common open. Purity remains conditional.
+
+**[C07 · Local parameters](review/charts/chart-07.md)** · Claims 0291–0298. Z20 now has direct claims. 43/44 IDs have direct evidence. DG11 remains for C13.
 
 [R02 family index](review/charts/r-02.md) · 45 navigation headings, 44 direct consumer examples. T43 has a proposed comparison only. Heading resolution carries no object approval.
 
@@ -33,7 +35,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
 
 <!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (27 with claims, 0 navigation, 13 unreviewed) · 13/13 overlay links with identity-specific evidence.
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (29 with claims, 0 navigation, 11 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->
 
 <!-- pilot-08 -->

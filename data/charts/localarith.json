@@ -27,13 +27,13 @@
    "rx": 175,
    "ry": 72,
    "shape": "ellipse",
-   "name": "Weil–Deligne representations",
+   "name": "Weil and WD parameters",
    "fill": "#2a1a1e",
    "stroke": "#e08a97",
    "card": {
     "kind": "world",
-    "title": "Weil–Deligne representations",
-    "body": "Classical GLₙ parameters retain a Weil action with semisimple Frobenius and a nilpotent monodromy operator N.",
+    "title": "Weil and Weil–Deligne data",
+    "body": "The classical GLₙ edge retains N. The Fargues–Scholze edge reaches a semisimple Weil parameter only. Do not pass it to a full WD factor calculation.",
     "extra": ""
    },
    "ops": []
@@ -124,14 +124,21 @@
     548,
     622
    ],
-   "label": "Fargues–Scholze parameters",
+   "label": "Semisimple parameters",
    "dashed": false,
    "scope": true,
    "card": {
-    "title": "Fargues–Scholze parameters",
-    "dir": "Smooth representations → Weil–Deligne (general G)",
-    "status": "Established construction; full correspondence open.",
-    "body": "Semisimplified parameters for all G via geometrization (2021). The full categorical local Langlands remains partly conjectural."
+    "title": "Semisimple parameters",
+    "dir": "Irreducible smooth representation → semisimple Weil parameter",
+    "status": "Theorem up to dual-group conjugacy.",
+    "body": "For split reductive G over ℚₚ and ℓ-adic coefficients with ℓ ≠ p, the parameter omits monodromy. For GLₙ compare with classical LLC after semisimplification. No general inverse is supplied."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0291",
+     "CLM-0292"
+    ]
    }
   },
   {
@@ -150,14 +157,22 @@
     415,
     445
    ],
-   "label": "geometrization",
+   "label": "The neutral bundle stratum",
    "dashed": false,
    "scope": true,
    "card": {
-    "title": "geometrization",
-    "dir": "Fargues–Fontaine geometry → Smooth representations",
-    "status": "Established framework.",
-    "body": "Smooth representations realized in sheaves on Bun_G of the Fargues–Fontaine curve. The route view’s final comparison opens the one-leg shtuka Z20 from this world."
+    "title": "The neutral bundle stratum",
+    "dir": "Lisse complexes on the neutral stratum → derived smooth representations",
+    "status": "Equivalence on the specified stratum.",
+    "body": "For b = 1 the group is G(ℚₚ). Other strata use their own groups. The route to the marked one-leg shtuka Z20 is a comparison, not a construction from an orbit."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0293",
+     "CLM-0294",
+     "CLM-0298"
+    ]
    }
   },
   {

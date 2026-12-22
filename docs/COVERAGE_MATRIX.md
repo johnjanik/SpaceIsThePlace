@@ -14,6 +14,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 [Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
 
+**[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
+
 **[R03 · Classifier foundations](review/charts/r-03.md)** · 73 intake rows, 99 specialist readings. Preserve 14 existing parents and add scoped mappings for 59. Review pending. No floor or live identity changed.
 
 **[C02 · Abelian comparisons](review/charts/chart-02.md)** · Claims 0283–0286. motL and trace scoped separately. No global positivity inference.

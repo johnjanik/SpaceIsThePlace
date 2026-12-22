@@ -3,9 +3,9 @@
  "generatedBy": "scripts/build_review_view.py",
  "note": "Derived display data. The claim stream (data/claims/claims.jsonl) is authoritative for status and scope; never edit this file by hand.",
  "totals": {
-  "claims": 312,
+  "claims": 314,
   "accepted": 0,
-  "proposed": 283,
+  "proposed": 285,
   "blocked": 29
  },
  "records": {
@@ -82,6 +82,11 @@
   "C02": {
    "accepted": 0,
    "proposed": 6,
+   "blocked": 0
+  },
+  "DG11": {
+   "accepted": 0,
+   "proposed": 2,
    "blocked": 0
   },
   "E01": {

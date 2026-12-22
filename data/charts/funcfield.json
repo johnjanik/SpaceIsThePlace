@@ -190,13 +190,21 @@
     752,
     140
    ],
-   "label": "Grothendieck L-functions",
+   "label": "L-function of a specified sheaf",
    "dashed": false,
    "card": {
-    "title": "cohomological L-functions",
-    "dir": "Shtukas → L-functions",
-    "status": "Established.",
-    "body": "Rationality by the Grothendieck–Lefschetz trace formula; purity and the function-field Riemann hypothesis by Deligne."
+    "title": "L-function of a specified sheaf",
+    "dir": "Attached sheaf on an open curve → Euler product",
+    "status": "Trace formula for finite-type inputs.",
+    "body": "First specify a constructible ℓ-adic sheaf on a separated curve over a finite field. Compactly supported cohomology gives rationality. Purity needs extra hypotheses. The whole shtuka stack is not the input."
+   },
+   "scope": true,
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0287",
+     "CLM-0288"
+    ]
    }
   },
   {
@@ -215,13 +223,21 @@
     488,
     150
    ],
-   "label": "standard L-functions",
+   "label": "Unramified standard factors",
    "dashed": false,
    "card": {
-    "title": "standard L-functions",
-    "dir": "Automorphic → L-functions",
-    "status": "Established.",
-    "body": "Godement–Jacquet over function fields."
+    "title": "Unramified standard factors",
+    "dir": "Cuspidal GLₙ → incomplete L-function",
+    "status": "Theorem in the C04 normalization.",
+    "body": "Compare normalized Satake roots with geometric Frobenius off a common finite set. Multiply the matching inverse polynomials there. Bad places need separate data."
+   },
+   "scope": true,
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0289",
+     "CLM-0290"
+    ]
    }
   }
  ],

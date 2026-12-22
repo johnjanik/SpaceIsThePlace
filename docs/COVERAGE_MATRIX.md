@@ -18,6 +18,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C02 · Abelian comparisons](review/charts/chart-02.md)** · Claims 0283–0286. motL and trace scoped separately. No global positivity inference.
 
+**[C05 · Function-field factors](review/charts/chart-05.md)** · Claims 0287–0290. grothL and stdL use geometric Frobenius on a common open. Purity remains conditional.
+
 [R02 family index](review/charts/r-02.md) · 45 navigation headings, 44 direct consumer examples. T43 has a proposed comparison only. Heading resolution carries no object approval.
 
 **[C01 · Abelian / class field (GL₁)](review/charts/chart-01.md)** · real, reciprocity, heckeL, flow. Claims 0251–0259 await independent review.
@@ -31,7 +33,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
 
 <!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (25 with claims, 0 navigation, 15 unreviewed) · 13/13 overlay links with identity-specific evidence.
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 34 worlds · 4 operations · 40 edges (27 with claims, 0 navigation, 13 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->
 
 <!-- pilot-08 -->

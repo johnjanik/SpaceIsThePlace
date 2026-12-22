@@ -20,6 +20,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C12 · Mathematical physics](review/charts/chart-12.md)** · Five new parents and five partial components. Three newly supported edges, all three claims blocked for theorem use. No decisions. Independent review pending.
 
+**[C10 · Analytic geometric Langlands](review/charts/chart-10.md)** · One new parent, one partial component, two proposed claims and one blocked generalization. Final unsupported edge linked. No decisions. Independent review pending.
+
 **[R05 · classif prototype](review/PROPOSAL_R05_CLASSIF.md)** · CLM-0077. Five proposed applications and a computed pointed comparison on the Weierstrass cover. Review pending. No changes to live claims, components, parents, blocks, edges or decisions.
 
 **[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
@@ -45,7 +47,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
 
 <!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 edges (39 with claims, 0 navigation, 1 unreviewed) · 13/13 overlay links with identity-specific evidence.
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 edges (40 with claims, 0 navigation, 0 unreviewed) · 13/13 overlay links with identity-specific evidence.
 <!-- /chart-inventory -->
 
 <!-- pilot-08 -->

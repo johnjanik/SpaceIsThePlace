@@ -2,7 +2,7 @@
  "schemaVersion": "0.1.0",
  "id": "analytic",
  "name": "Analytic geometric",
- "note": "The analytic Langlands program of Etingof–Frenkel–Kazhdan: Hecke operators as actual commuting self-adjoint operators on a Hilbert space.",
+ "note": "Analytic geometric Langlands. The highlighted case uses parabolic PGL₂ on the complex projective line with four marked points.",
  "worlds": {
   "hilb": {
    "x": 360,
@@ -10,13 +10,13 @@
    "rx": 190,
    "ry": 85,
    "shape": "ellipse",
-   "name": "Hilbert space on Bun_G",
+   "name": "Parabolic half-densities",
    "fill": "#2a2616",
    "stroke": "#cdb45e",
    "card": {
     "kind": "world",
     "title": "Analytic automorphic side",
-    "body": "An L²-space of half-densities on Bun_G over ℂ or ℝ with commuting self-adjoint Hecke operators.",
+    "body": "L² half-densities on the stable parabolic locus after identifying parity components. Modified Hecke operators at unmarked points commute and are compact self-adjoint in this case.",
     "extra": ""
    },
    "ops": []
@@ -33,7 +33,7 @@
    "card": {
     "kind": "world",
     "title": "Spectrum: real opers",
-    "body": "The conjectural joint spectrum: Ĝ-opers with real monodromy.",
+    "body": "Real-monodromy SL₂ Lamé opers in the complex four-point case. The ground field here is ℂ.",
     "extra": ""
    },
    "ops": []
@@ -62,9 +62,17 @@
    "scope": true,
    "card": {
     "title": "analytic Langlands correspondence",
-    "dir": "Hilbert space ↔ Real opers",
-    "status": "Program; established cases.",
-    "body": "Etingof–Frenkel–Kazhdan: spectral decomposition conjectures, proved in genus-zero cases with parabolic points for PGL(2). The chip marks established cases inside a dashed program."
+    "dir": "Joint spectral parameters ↔ Real opers",
+    "status": "Four-point theorem within a wider program.",
+    "body": "Parabolic PGL₂ on complex P¹ with four distinct marks. Joint spectral parameters match real-monodromy Lamé opers. A parameter does not select a normalized vector."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0310",
+     "CLM-0311",
+     "CLM-0312"
+    ]
    }
   }
  ],

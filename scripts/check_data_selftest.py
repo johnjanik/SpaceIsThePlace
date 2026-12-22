@@ -372,6 +372,28 @@ def et05_without_family(d):
 case("ET05 reference without its compactification parameter", et05_without_family,
      "ET05 requires params.family")
 
+def typed_refs(d, value):
+    edges = jread(d, "relations/edges.json")
+    edges["edges"][0]["etypes"] = value
+    jwrite(d, "relations/edges.json", edges)
+    rebundle(d)
+
+
+for value in ({}, None, "ET07"):
+    case("invalid etypes container " + repr(value), lambda d: typed_refs(d, value),
+         "etypes must be a list")
+case("malformed reference", lambda d: typed_refs(d, [None]), "etype[0]: expected an object")
+case("non-string family", lambda d: typed_refs(d, [{"family": []}]), "unknown family []")
+case("non-string subtype", lambda d: typed_refs(d, [{"family": "ET07", "subtype": {}}]),
+     "unknown subtype {}")
+case("invalid params container", lambda d: typed_refs(d, [
+    {"family": "ET07", "subtype": "mapping-object", "params": []}]), "params must be an object")
+for value in ("  ", 42, True, None, ["family"]):
+    case("invalid degeneration family " + repr(value), lambda d: typed_refs(d, [
+        {"family": "ET05", "subtype": "degenerates-to", "params": {"family": value}}]),
+         "ET05 requires params.family")
+
+
 # -- chart support ------------------------------------------------------------
 def bad_support(d):
     ch = jread(d, "charts/global.json")

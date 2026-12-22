@@ -108,15 +108,27 @@ for e in edges:
         if end not in records:
             fail(f"relations edge {e['id']}: endpoint {end} unresolved")
     # 0.1.2: optional typed references (ET registry); legacy untyped edges stay valid
-    for t in e.get("etypes") or []:
-        fam = t.get("family")
-        ctx2 = f"relations edge {e['id']} etype"
-        if fam not in et_subtypes:
+    typed = e.get("etypes", [])
+    if not isinstance(typed, list):
+        fail(f"relations edge {e['id']}: etypes must be a list")
+        continue
+    for index, t in enumerate(typed):
+        ctx2 = f"relations edge {e['id']} etype[{index}]"
+        if not isinstance(t, dict):
+            fail(f"{ctx2}: expected an object")
+            continue
+        fam, subtype = t.get("family"), t.get("subtype")
+        if not isinstance(fam, str) or fam not in et_subtypes:
             fail(f"{ctx2}: unknown family {fam}")
-        elif t.get("subtype") not in et_subtypes[fam]:
-            fail(f"{ctx2}: unknown subtype {t.get('subtype')} for {fam}")
-        if fam == "ET05" and not (t.get("params") or {}).get("family"):
-            fail(f"{ctx2}: ET05 requires params.family (the compactification or ambient family)")
+        elif not isinstance(subtype, str) or subtype not in et_subtypes[fam]:
+            fail(f"{ctx2}: unknown subtype {subtype} for {fam}")
+        params = t.get("params", {})
+        if not isinstance(params, dict):
+            fail(f"{ctx2}: params must be an object")
+            continue
+        ambient = params.get("family")
+        if fam == "ET05" and (not isinstance(ambient, str) or not ambient.strip()):
+            fail(f"{ctx2}: ET05 requires params.family (nonblank compactification or ambient family name)")
 edge_ids = {e["id"] for e in edges}
 
 # ---------- decision log: shape, authorship, replay ----------

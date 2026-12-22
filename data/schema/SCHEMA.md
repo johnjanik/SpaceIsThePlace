@@ -123,13 +123,15 @@ Seeds must equal the distinct recognized citations. The item set must equal the 
 
 ## Evidence projection preview · 22 December 2026
 
-`views/evidence.json` gives the viewer the part of the claim stream that a proposed application needs, and nothing else. `scripts/build_evidence_view.py` generates it from [docs/review/applications/](../../docs/review/applications/), the claims, records, relations, the edge-type registry, [LANES.md](../../docs/LANES.md) and the [R05](../../docs/review/charts/r-05.md) signature table. It is display data under schema 0.1.2. No live record, relation or claim gains a field, and the six relations stay untyped.
+`views/evidence.json` gives the viewer the part of the claim stream that a proposed application needs, and nothing else. `scripts/build_evidence_view.py` generates it from [docs/review/applications/](../../docs/review/applications/), [docs/review/comparisons/](../../docs/review/comparisons/), the claims, records, relations, the edge-type registry, [LANES.md](../../docs/LANES.md) the [R05](../../docs/review/charts/r-05.md) signature table and the proposed [VI03 signatures](../../docs/review/visualization/VI03_SIGNATURES.md). It is display data under schema 0.1.2. No live record, relation or claim gains a field, and the six relations stay untyped.
 
 | Key | Content |
 |---|---|
 | projection, status | format version 1 · `preview` |
 | signatures | per step type: named roles with participant kinds, output kind and base rule. A list role is an ordered tuple, a named role is unordered |
 | applications | the packet: `display` (navigation direction), `scope`, `participants` (records or local terms), `steps` with `roles`, `out` and `witness`, `answers` (kept, changed, lost, back), `contrast` |
+| applications, picture | `edge` (null when no live relation exists), `order`, `draw` (arcs that cover every step once, in order), `choices` (what a reader supplies, tied to a participant or a comparison), `coefficients` (a space with `field`, `symbol`, `cells`, `action`, `value`, `unit`, `claim` and its `park` reason), `comparisons` (maps to another realization, with the choice they need), `split` (one floor as a sum, each part with its claim or base) |
+| comparisons | `dimensions` (one row per subject, measured map, base, lane, unit, value, claim), `principles` (claims per record and principle) and `observation` (examples, recipes and their computed `results`). Rows quote claims, and results are recomputed by atlas-core |
 | measurements | subject and lane with either `value`, `base` and `claim`, or a park `state` (undefined, na, infinite, unreviewed) with `reason` and `source` |
 | lanes | name, rank and domain of the lanes used, copied from LANES.md |
 | claims | every claim cited, plus its prerequisite closure, with hypotheses, source and both statuses |

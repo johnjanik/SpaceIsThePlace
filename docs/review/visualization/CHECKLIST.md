@@ -7,25 +7,39 @@
 | VI00a baseline | a84fdbf | none needed | Twelve recorded states, manifest, eight evidence gaps | Lost locators fail the manifest | recorded | not run | not run | not run | not run | open | ready for review |
 | VI00b projection | r-05.md, analytify.json | 0054, 0056, 0060–0063, 0076, 0087 | Evidence card with hypotheses, sources and both statuses | 16 self-test mutations: swapped tuple, early use, reversed display, wrong witness, cycle, stale file and others | pass | n/a | n/a | n/a | n/a | open | preview |
 | VI00c core and state | as above | as above | One anchor and focus in all views, exact return, links | Rename, witness removal, blocked premise, permuted roles, no inverse, bad links | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
-| VI03 E01 → E02 | analytify, CLM-0076 | 0054, 0056, 0060–0062, 0076 | Two typed steps through E_ℂ, four answers, return | Missing or blocked premise disables the steps. Accepted-only disables the offer | pass | not run | as above | pass | not run | open | one of four branches |
-| VI04 E02 real and complex | R04 lanes, CLM-0061, 0062 | 0056, 0061–0063, 0087 | E02 moves between floors 1 and 2 on a held ruler. E01 parks with its reason | Betti rank and E(ℝ) move no tile. A park over a value fails | pass | not run | as above | pass | not run | open | E03 to E06 pending |
+| VI03 E01 → E02 | analytify, CLM-0076 | 0054, 0056, 0060–0062, 0076 | Two typed steps through E_ℂ, four answers, return | Missing or blocked premise disables the steps. Accepted-only disables the offer | pass | not run | as above | pass | not run | open | ready for review |
+| VI03 E01 → E03 | intmodel, CLM-0075 | 0054, 0056, 0064, 0065, 0075, 0088 | A chosen model, then the generic fiber back to E01. The choice does not come back | Setting the model aside closes E03 and nothing else | pass | not run | as above | not run | not run | open | ready for review |
+| VI03 E01 → E05 | derham, [signature](VI03_SIGNATURES.md) | 0220, 0222–0224, 0058 | Plate with ℚ, F¹ and quotient. Comparison with Betti over ℂ | Setting ℚ ⊂ ℂ aside removes the comparison and keeps E05 | pass | not run | as above | pass | not run | open | preview, no live relation |
+| VI03 E01 → E06 | ladic, [signature](VI03_SIGNATURES.md) | 0069, 0070, 0092 | Plate with ℚℓ, undivided, with a Galois action. Dual of the Tate module | Rank 2 gives no floor in any lens | pass | not run | portrait size emulated in Chromium | not run | not run | open | preview, no live relation |
+| VI04 E02 real and complex | R04 lanes, CLM-0061, 0062 | 0056, 0061–0063, 0087 | E02 moves between floors 1 and 2 on a held ruler. E01 parks with its reason | Betti rank and E(ℝ) move no tile. A park over a value fails | pass | not run | as above | pass | not run | open | ready for review |
+| VI04 table and wheel | e01-dimensions.json, e01-principles.json | 0055–0057, 0061–0067, 0070, 0087, 0090, 0222 | 14 rows with map, base, unit and claim. The wheel lists what the visible principles ask | No rank moves a tile. A zero keeps its floor. Four park reasons. Turning changes no answer. CLM-0059 stays open | pass | not run | not run | not run | not run | open | ready for review |
+| VI05 twist | twist.json, [Pilot 5](../PILOT_05.md) | calculation, with 0068, 0071, 0086, 0091 | Two fixed curves, six observations, point counts and traces | 3, 5, 3 separates and reunites. Swapped order changes nothing. Singular, blocked or missing values form no group | pass | not run | portrait size emulated in Chromium | pass | not run | open | Worlds part done, Route part open |
 
-## Measured on the walkthrough
+## Measured
 
 Chromium with software rendering, 1400 × 820. Frame rate on real hardware is unmeasured.
 
 | State | Draw calls | Triangles | Geometries | Textures |
 |---|---:|---:|---:|---:|
-| E01 selected | 81 | 580 | 46 | 37 |
-| Crossing open, real | 91 | 1016 | 53 | 41 |
-| Crossing open, complex | 90 | 954 | 51 | 42 |
+| E01 selected, all offers drawn | 96 | 1176 | 55 | 43 |
+| E01 → E02 | 91 | 1016 | 62 | 47 |
+| E01 → E03 | 92 | 1382 | 62 | 48 |
+| E01 → E05 | 93 | 978 | 59 | 45 |
+| E01 → E06 | 96 | 1518 | 61 | 47 |
+| Comparison, count at 5 | 49 | 3408 | 82 | 65 |
 
-A lens change or a selection takes 3 to 5 ms of script. Eight repeated walks leave no geometry or texture behind.
+A change of observation takes 4 ms of script, 6 ms at worst. Setting a choice aside takes 2 ms. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
 
 ## Open before VI03 and VI04 can close
 
-- A mathematical reviewer for the `analytify` signature and for the three proposed park reasons.
+- A mathematical reviewer for the four signatures, the proposed park reasons and the questions listed in [VI03_SIGNATURES.md](VI03_SIGNATURES.md).
+- Live relations for E01 → E05 and E01 → E06, if the signatures are approved.
 - Claims for what analytification loses. Today two review notes carry it.
-- LN-I02 is still evidence pending in the lane registry.
-- Branches E01 → E03, E05 and E06, the readings of E03 to E06, and the wheel's part of VI04.
+- LN-I02 is still evidence pending in the lane registry. LN-D04 has no selectable lane.
 - WebKit, a physical iPad in both orientations, and a physical Quest.
+
+## Open before VI05 can close
+
+- The same comparison in the Route view.
+- Claims for the twist, the point counts and the ℚ(√2) isomorphism. The card says that they are calculations.
+- An arithmetic reviewer.

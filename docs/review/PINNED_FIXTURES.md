@@ -40,9 +40,15 @@ The E01 → E02 walkthrough pins: `analytify` as ET09.base-change then ET03.appl
 
 Real pointer, wheel and keyboard over E01 → E02: E01 on floor 1 and E02 on floor 2 in the default lens, E02 on floor 1 in the complex lens and 2 in the real lens, a ruler of 10 floors held throughout, exact restoration of lens, selection and camera, "0 of 6 claims accepted". The last value changes when a person accepts a claim.
 
+## packages/atlas-web/test/branches.mjs (`npm run test:branches`) and test/twist.mjs (`npm run test:twist`)
+
+Branches: E01 offers exactly `analytify`, `intmodel`, `derham`, `ladic` and the `twist` comparison, in that order. E05 and E06 have a plate, no tile and no floor in every lens. The dimension table has 14 rows, with E03 at total 2 and relative 1. M04 rests on floor 0. CLM-0059 reads as open in the wheel until it is unblocked.
+
+Twist: #E(𝔽₅) = 8 with point counts 1, 1, 2, 2, 1 and #E′(𝔽₅) = 4 with 1, 0, 1, 1, 0, each plus the point at infinity. Traces 0 and 0 at 3, −2 and 2 at 5, no value at 2. j = 1728 for both. These are pinned three times: in `scripts/check_pilot_05.py`, in `packages/atlas-core/src/observation.ts` and on the card.
+
 ## packages/atlas-web/test/xr-emulated.mjs (`npm run test:xr` after `npm run build`)
 
-Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 10. The controller walkthrough needs E01, E02 and the `analytify` arc on the scaffold.
+Record **A05** must exist, be placed in the scaffold and be pickable (the trigger-select check aims at it through `ATLAS_APP.tilePos('A05')`); the floors list keeps length 10. The controller walkthrough needs E01, E02 and the `analytify` arc on the scaffold, the E05 plate and the `twist` comparison.
 
 ## Structural guards (not value pins, but touched by the same changes)
 

@@ -14,6 +14,8 @@
     "test:integration": "node test/integration.mjs",
     "test:xr": "node test/xr-emulated.mjs",
     "test:walkthrough": "node test/walkthrough.mjs",
+    "test:branches": "node test/branches.mjs",
+    "test:twist": "node test/twist.mjs",
     "capture": "node test/capture.mjs"
   },
   "dependencies": {

@@ -7,19 +7,30 @@ import { dirname, resolve } from 'node:path';
 import {
   HOME,
   claimClosure,
+  choicesAt,
   claimVerdict,
+  coefficientsOf,
+  compareAt,
   crossing,
   crossingsAt,
   decodeNav,
   dimensionReading,
+  dimensionTable,
   encodeNav,
   explainMove,
   follow,
+  hold,
+  observe,
   origin,
   pick,
+  pointCount,
+  principleAnswers,
   readingsOf,
   scaffold,
+  scaling,
+  stepObservation,
   validateEvidence,
+  visit,
   type AtlasData,
   type NavState,
 } from '../src/index.js';
@@ -37,7 +48,8 @@ const changed = (f: (d: AtlasData) => void): AtlasData => {
 
 test('projection: the live file is structurally sound', () => {
   assert.deepEqual(validateEvidence(data), []);
-  for (const m of ev.measurements.filter((x) => x.claim))
+  /* LN-D04 belongs to a map, so no record stores it. */
+  for (const m of ev.measurements.filter((x) => x.claim && x.lane !== 'LN-D04'))
     assert.equal(data.records.get(m.subject)!.measurements![m.lane], m.value, `${m.subject} ${m.lane}`);
 });
 
@@ -138,7 +150,8 @@ test('roles: named order is free, tuple order is not', () => {
 });
 
 test('backwards: E02 offers navigation only, never an inverse construction', () => {
-  assert.deepEqual(crossingsAt(data, 'E01').map((o) => [o.reading, o.target]), [['construction', 'E02']]);
+  assert.deepEqual(crossingsAt(data, 'E01').map((o) => [o.reading, o.target]), ['E02', 'E03', 'E05', 'E06'].map((t) => ['construction', t]));
+  for (const id of ['E03', 'E05', 'E06']) assert.deepEqual(crossingsAt(data, id).map((o) => [o.reading, o.target]), [['navigation', 'E01']]);
   assert.deepEqual(crossingsAt(data, 'E02').map((o) => [o.reading, o.target]), [['navigation', 'E01']]);
   const r = follow(data, pick(data, HOME, 'E02'), 'analytify');
   assert.equal(r.nav.crossing, null);
@@ -192,4 +205,152 @@ test('builds without the projection keep every older query', () => {
   assert.equal(scaffold(d, 'kinddef').placed.length, 21);
   assert.equal(validateEvidence(d).length, 1);
   assert.deepEqual(claimClosure(ev, ['CLM-0076']).sort(), ['CLM-0054', 'CLM-0056', 'CLM-0060', 'CLM-0061', 'CLM-0062', 'CLM-0076']);
+});
+
+/* ---------------- VI03: the other branches ---------------- */
+
+test('E03: a chosen model, then two steps back to the same curve and not to the choice', () => {
+  const x = crossing(data, 'intmodel')!;
+  assert.deepEqual(x.steps.map((s) => s.type), ['ET07.choose-model', 'ET09.generic-fiber-of', 'ET04.sameness-witness']);
+  assert.deepEqual(x.steps[0].inputs.map((i) => i.label), ['E01'], 'the model is the output of the choice, not an input');
+  assert.deepEqual(x.arcs.map((a) => [a.from, a.via, a.to]), [['E01', null, 'E03'], ['E03', 'generic fiber', 'E01']]);
+  assert.match(x.answers[3].items[0].text, /forget which model/);
+  assert.equal(x.split!.parts.reduce((n, p) => n + p.value, 0), dimensionReading(data, 'E03', 'krull').value);
+  assert.equal(dimensionReading(data, 'E03', 'krull').base, 'ℤ');
+});
+
+test('E05 and E06: different field, structure and action, and no floor in any lens', () => {
+  const [dr, et] = [coefficientsOf(data, 'E05')!, coefficientsOf(data, 'E06')!];
+  assert.deepEqual([dr.value, et.value], [2, 2], 'the number alone cannot tell them apart');
+  assert.deepEqual([dr.field, et.field], ['ℚ', 'ℚℓ']);
+  assert.deepEqual([dr.cells.length, et.cells.length], [2, 0]);
+  assert.deepEqual([dr.action, !!et.action], [null, true]);
+  for (const id of ['derham', 'ladic']) {
+    const x = crossing(data, id)!;
+    assert.equal(x.edge, null, 'no live relation is claimed');
+    assert.equal(x.steps[x.steps.length - 1].variance, 'contravariant');
+  }
+  for (const id of ['E05', 'E06'])
+    for (const l of data.lanes) {
+      const r = dimensionReading(data, id, l.id);
+      assert.equal(r.value, undefined);
+      assert.match(r.park!.reason, /counts coefficients/);
+      assert.ok(!scaffold(data, l.id).placed.some((p) => p.id === id));
+    }
+  assert.match(explainMove(dimensionReading(data, 'E05', 'real'), dimensionReading(data, 'E05', 'complex')), /no floor in this lens either/);
+});
+
+test('choices: each one takes away exactly what needs it', () => {
+  const ok = (without: string[]) => crossingsAt(data, 'E01', 'reviewed', without).filter((o) => o.verdict.ok).map((o) => o.target);
+  assert.deepEqual(ok([]), ['E02', 'E03', 'E05', 'E06']);
+  assert.deepEqual(ok(['model']), ['E02', 'E05', 'E06'], 'analytification needs no integral model');
+  assert.deepEqual(ok(['embedding']), ['E03', 'E05', 'E06'], 'de Rham cohomology itself needs no embedding');
+  const betti = (without: string[]) => crossing(data, 'derham', 'reviewed', without)!.comparisons[0].removed;
+  assert.equal(betti([]), '');
+  assert.equal(betti(['embedding']), 'ℚ ⊂ ℂ', 'its comparison with Betti does');
+  assert.equal(betti(['model']), '');
+  assert.deepEqual(choicesAt(data, 'E01').map((c) => [c.id, c.usedBy]), [['embedding', ['Analytification', 'De Rham cohomology']], ['model', ['Integral model']]]);
+  const nav = hold(pick(data, HOME, 'E01'), 'embedding', false);
+  assert.match(follow(data, nav, 'analytify').problem, /a choice you set aside: ℚ ⊂ ℂ/);
+  assert.deepEqual(hold(nav, 'embedding', true), pick(data, HOME, 'E01'));
+});
+
+/* ---------------- VI04: every number near E01 ---------------- */
+
+test('table: floors are floors, ranks are not, and a zero is a value', () => {
+  const t = dimensionTable(data, 'E04')!;
+  assert.deepEqual(t.rows.filter((r) => r.floor).map((r) => [r.subject, r.lane, r.value]), [['E01', 'LN-D03', 1], ['E02', 'LN-D02', 1], ['E02', 'LN-D01', 2], ['E03', 'LN-D03', 2], ['E04', 'LN-D05', 1]]);
+  for (const r of t.rows.filter((x) => x.floor)) {
+    const lane = data.lanes.find((l) => l.ln === r.lane);
+    if (lane) assert.equal(scaffold(data, lane.id).placed.find((p) => p.id === r.subject)!.value, r.value);
+  }
+  const by = (claim: string) => t.rows.find((r) => r.claim === claim)!;
+  assert.equal(by('CLM-0065').lane, 'LN-D04');
+  assert.equal(by('CLM-0055').value, 0);
+  assert.equal(by('CLM-0082').value, 2, 'a group of dimension 0 with two elements');
+  assert.notEqual(by('CLM-0055').unit, by('CLM-0082').unit);
+  assert.ok(t.rows.every((r) => r.verdict.ok && r.unit && r.base));
+  assert.equal(new Set(t.rows.map((r) => [r.subject, r.measures, r.unit, r.base].join())).size, t.rows.length);
+});
+
+test('parks: all four states keep their own reason', () => {
+  const d = changed((x) => x.evidence!.measurements.push({ subject: 'E04', lane: 'LN-D01', state: 'infinite', reason: 'test: infinite here' }));
+  const at = (id: string, lane: string) => dimensionReading(d, id, lane).park!;
+  assert.deepEqual([at('A05', 'real').state, at('E03', 'complex').state, at('E04', 'real').state, at('E01', 'haus').state], ['undefined', 'na', 'infinite', 'unreviewed']);
+  assert.equal(new Set([at('A05', 'real'), at('E03', 'complex'), at('E04', 'real'), at('E01', 'haus')].map((p) => p.reason)).size, 4);
+});
+
+test('wheel: a principle selects claims and changes none', () => {
+  const before = JSON.stringify(ev.claims);
+  const ask = (p: string) => principleAnswers(data, 'E02', p).map((a) => a.claim);
+  assert.deepEqual(ask('D'), ['CLM-0061', 'CLM-0062', 'CLM-0063']);
+  assert.deepEqual(ask('R'), ['CLM-0076']);
+  assert.equal(principleAnswers(data, 'E01', 'R')[1].verdict.ok, false, 'CLM-0059 stays blocked and visible');
+  assert.deepEqual(principleAnswers(data, 'C01', 'D'), []);
+  assert.equal(JSON.stringify(ev.claims), before);
+});
+
+/* ---------------- VI05: two curves, one observation ---------------- */
+
+const twist = (id: string, swapped = false) => observe(data, 'twist', id, 'reviewed', swapped)!;
+
+test('twist: which observations separate the curves', () => {
+  const same = Object.fromEntries(['q-iso', 'j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((id) => [id, twist(id).same]));
+  assert.deepEqual(same, { 'q-iso': false, j: true, sqrt2: true, 'trace-3': true, 'trace-5': false, 'trace-2': null });
+  assert.deepEqual(twist('trace-5').rows.map((r) => [r.output.counts, r.formula]), [
+    [[1, 1, 2, 2, 1], 'a₅ = 5 + 1 − 8 = −2'],
+    [[1, 0, 1, 1, 0], 'a₅ = 5 + 1 − 4 = 2'],
+  ]);
+  assert.deepEqual(twist('trace-3').rows.map((r) => r.output.text), ['4 points, trace 0', '4 points, trace 0']);
+  assert.equal(twist('sqrt2').rows[0].output.text, '≅ by u = √2');
+  for (const o of twist('j').set.observations) assert.equal(o.notion, o.recipe === 'isomorphism' ? 'SN02' : 'SN12');
+});
+
+test('twist: swapping the curves changes no conclusion, and sources never merge', () => {
+  for (const o of twist('j').set.observations) {
+    const [a, b] = [twist(o.id), twist(o.id, true)];
+    assert.equal(a.same, b.same, o.id);
+    assert.deepEqual(a.groups.map((g) => [...g.members].sort()).sort(), b.groups.map((g) => [...g.members].sort()).sort(), o.id);
+    assert.deepEqual(a.rows.map((r) => r.example.id), ['E', 'Et']);
+    assert.deepEqual(b.rows.map((r) => r.example.id), ['Et', 'E']);
+  }
+  assert.equal(scaling(-4, -1, 2), '√2/2');
+});
+
+test('twist: an absent value joins no group, whatever the reason', () => {
+  assert.deepEqual(twist('trace-2').groups, []);
+  assert.equal(pointCount({ a: -1, b: 0 }, 2), null);
+  const d = changed((x) => Object.assign(x.evidence!.claims['CLM-0086'], { editStatus: 'blocked', reason: 'test block' }));
+  const blocked = observe(d, 'twist', 'trace-3')!;
+  assert.deepEqual([blocked.same, blocked.groups, blocked.verdict.ok], [null, [], false]);
+  assert.match(blocked.verdict.reason, /test block/);
+  assert.equal(observe(data, 'twist', 'q-iso', 'accepted')!.same, null);
+  assert.equal(observe(data, 'twist', 'nothing'), null);
+});
+
+test('twist: a tampered output is caught by the second calculation', () => {
+  const d = changed((x) => {
+    const c = x.evidence!.comparisons.twist;
+    if (c.kind === 'observation') c.observations[4].outputs[1].key = '-2';
+  });
+  assert.deepEqual(validateEvidence(d), ['twist/trace-5: the two calculations disagree']);
+});
+
+test('comparison state: opens at E01, steps through observations, closes elsewhere', () => {
+  const start = pick(data, { ...HOME, lane: 'krull' }, 'E01');
+  const open = compareAt(data, start, 'twist').nav;
+  assert.deepEqual([open.view, open.anchor, open.focus, open.compare, open.observe], ['worlds', 'E01', 'E01', 'twist', 'q-iso']);
+  const at3 = compareAt(data, start, 'twist', 'trace-3').nav;
+  assert.deepEqual(stepObservation(data, stepObservation(data, at3, 1), -1), at3, '3, 5, 3 comes back to the same state');
+  assert.equal(stepObservation(data, compareAt(data, start, 'twist', 'trace-2').nav, 1).observe, 'q-iso');
+  assert.match(compareAt(data, pick(data, HOME, 'E02'), 'twist').problem, /starts at E01/);
+  assert.equal(visit(at3, 'wheel').compare, null);
+  assert.equal(visit(at3, 'worlds').compare, 'twist');
+  assert.equal(pick(data, at3, 'E02').compare, null);
+  assert.deepEqual(decodeNav(data, encodeNav(at3)), { nav: at3, problems: [] });
+  const held = hold(at3, 'model', false);
+  assert.deepEqual(decodeNav(data, encodeNav(held)), { nav: held, problems: [] });
+  assert.match(decodeNav(data, 'anchor=E01&compare=twist&observe=trace-7').problems.join(), /no observation trace-7/);
+  assert.match(decodeNav(data, 'anchor=E01&without=luck').problems.join(), /no choice called luck/);
+  assert.match(decodeNav(data, 'anchor=E01&focus=E02&crossing=analytify&without=embedding').problems.join(), /set aside/);
 });

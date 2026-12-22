@@ -1,0 +1,127 @@
+{
+  "id": "twist",
+  "kind": "observation",
+  "anchor": "E01",
+  "label": "Two curves, one shadow?",
+  "status": "proposed",
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "reviewer": null,
+  "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+  "check": "scripts/check_pilot_05.py",
+  "text": "Two elliptic curves over ℚ stay fixed on the left. Each observation sends both to a value. Watch when the values meet.",
+  "examples": [
+    {
+      "id": "E",
+      "name": "E",
+      "equation": "y² = x³ − x",
+      "a": -1,
+      "b": 0
+    },
+    {
+      "id": "Et",
+      "name": "E′",
+      "equation": "y² = x³ − 4x",
+      "a": -4,
+      "b": 0
+    }
+  ],
+  "observations": [
+    {
+      "id": "q-iso",
+      "recipe": "isomorphism",
+      "field": "Q",
+      "short": "over ℚ",
+      "label": "Isomorphism over ℚ",
+      "notion": "SN02",
+      "claims": [],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+      "says": "They are different curves over ℚ. An isomorphism keeping the origin rescales by some u with u⁴ = 4, and 4 is not the fourth power of a rational number.",
+      "limit": "This is the question itself. The other observations are attempts to answer it from less."
+    },
+    {
+      "id": "j",
+      "recipe": "j",
+      "short": "j",
+      "label": "j-invariant",
+      "notion": "SN12",
+      "claims": [
+        "CLM-0068",
+        "CLM-0091"
+      ],
+      "says": "Both have j = 1728. Equal j means isomorphic over an algebraic closure, so j cannot see a difference that lives over ℚ.",
+      "limit": "The values meet. Over ℚ the curves stay distinct."
+    },
+    {
+      "id": "sqrt2",
+      "recipe": "isomorphism",
+      "field": "Q(√2)",
+      "short": "over ℚ(√2)",
+      "label": "Isomorphism over ℚ(√2)",
+      "notion": "SN02",
+      "claims": [],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+      "says": "With √2 available, u = √2 works: (x, y) ↦ (2x, 2√2 y) carries E to E′ and keeps the origin.",
+      "limit": "The base changed. Over ℚ they are still two curves."
+    },
+    {
+      "id": "trace-3",
+      "recipe": "trace",
+      "prime": 3,
+      "short": "count at 3",
+      "label": "Point count at 3",
+      "notion": "SN12",
+      "claims": [
+        "CLM-0086"
+      ],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+      "says": "Both have 4 points over 𝔽₃, so both traces are 0.",
+      "limit": "One equal trace identifies nothing. The next prime may differ."
+    },
+    {
+      "id": "trace-5",
+      "recipe": "trace",
+      "prime": 5,
+      "short": "count at 5",
+      "label": "Point count at 5",
+      "notion": "SN12",
+      "claims": [
+        "CLM-0086"
+      ],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+      "says": "8 points against 4, so the traces are −2 and 2. This prime separates the curves.",
+      "limit": "One good prime with different traces separates two curves. No single prime identifies them."
+    },
+    {
+      "id": "trace-2",
+      "recipe": "trace",
+      "prime": 2,
+      "short": "count at 2",
+      "label": "Point count at 2",
+      "notion": "SN12",
+      "claims": [
+        "CLM-0086"
+      ],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+      "says": "Both equations are singular modulo 2, so the good-prime count does not apply. There is nothing to compare.",
+      "limit": "Two missing readings are not an agreement. No bad factor is inferred from these equations."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Both curves have complex multiplication, so the open image statement recorded on E06 applies to neither.",
+      "claims": [
+        "CLM-0071"
+      ],
+      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss"
+    },
+    {
+      "text": "Equal values say nothing about how maps between the curves behave.",
+      "claims": [],
+      "source": "docs/VISUALIZATION_INTEGRATION_WORK_PLAN.md#vi05--twists-and-information-loss"
+    }
+  ]
+}

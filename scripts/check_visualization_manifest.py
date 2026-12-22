@@ -28,6 +28,8 @@ LOCAL = [
     ('f_E : S → M', 'Classifying map, opposite to the display tether', 'VI02', 'data/claims/claims.jsonl', 'CLM-0077'),
     ('(U → M, e)', 'Universal pointed family', 'VI02', 'docs/review/classif.json', 'tautological-section'),
     ('P/S and its 2-cell', 'Pulled-back family and pointed comparison', 'VI02', 'docs/review/classif.json', 'square-2-cell'),
+    ('E over ℚ̄', 'E01 pulled back to an algebraic closure, where étale H¹ is taken', 'VI03', 'docs/review/visualization/VI03_SIGNATURES.md', 'Q→Qbar'),
+    ('F¹ and quotient of E05', 'The filtration drawn on the de Rham plate', 'VI03', 'data/claims/claims.jsonl', 'CLM-0223'),
     ('Generic fiber of E03', 'Compared with E01 by a chosen identification', 'VI03', 'data/claims/claims.jsonl', 'CLM-0075'),
 ]
 EXAMPLES = [
@@ -39,10 +41,11 @@ MISSING = [
     ('VI01', 'No claim states the predicate inclusions, the failed converses or the functor forgetting the origin.', 'Draft claims before drawing', 'docs/VISUALIZATION_INTEGRATION_WORK_PLAN.md', 'Draft the missing predicate and functor claims'),
     ('VI02', 'Four of the five square obligations are local witnesses without claim IDs. CLM-0077 covers the direction only.', 'Independent R05 review', 'docs/review/PROPOSAL_R05_CLASSIF.md', 'They have no independent approved claim IDs'),
     ('VI03', 'What analytification loses (rational form, preferred lattice basis) rests on R05 prose and the Pilot 5 twist pair. No claim on the relation says it.', 'Draft a claim on `analytify`', 'docs/review/charts/r-05.md', 'Neither rational descent nor a period basis follows'),
+    ('VI03', 'E01 → E05 and E01 → E06 have no live relation. Their signature rows are proposals outside R05.', 'Independent signature review, then a relation', 'docs/review/visualization/VI03_SIGNATURES.md', 'derham'),
     ('VI04', 'LN-I02 (real = 2 × complex) is still marked evidence pending in the lane registry. CLM-0076 supports the E02 instance only.', 'Lane reviewer', 'docs/LANES.md', '| LN-I02 | LN-D01 = 2 · LN-D02 | smooth complex points | standard | 🔍 |'),
     ('VI04', 'E01 has no recorded reason for its empty complex lane, and the lane fixture still gives the real-lane reason that Pilot 5 corrected.', 'Lane reviewer', 'docs/review/PILOT_05.md', '**Lane correction.**'),
-    ('VI04', 'LN-D04 is not a selectable lane, so the relative dimension of E03 (CLM-0065) needs an inspector comparison.', 'Viewer maintainer', 'data/claims/claims.jsonl', 'CLM-0065'),
-    ('VI05', 'The twist, both point-count tables and the ℚ(√2) isomorphism have an executable check and no claims.', 'Draft claims before release', 'scripts/check_pilot_05.py', '1728'),
+    ('VI04', 'LN-D04 is not a selectable lane. The relative dimension of E03 (CLM-0065) is shown in the E03 card and the dimension table instead.', 'Decide whether to add the lane', 'data/claims/claims.jsonl', 'CLM-0065'),
+    ('VI05', 'The twist, both point-count tables and the ℚ(√2) isomorphism have two independent calculations and no claims.', 'Draft claims before release', 'scripts/check_pilot_05.py', '1728'),
     ('VI06', 'The dynamical position of h1e is deliberately empty. No comparison may be inherited from m04.', 'Keep empty', 'docs/review/PILOT_05.md', 'The dynamical socket remains empty'),
 ]
 
@@ -114,7 +117,7 @@ def build():
     for path in [ROOT / 'docs/review/classif.json', *sorted((ROOT / 'docs/review/applications').glob('*.json'))]:
         a = json.loads(path.read_text(encoding='utf-8'))
         rel = path.relative_to(ROOT).as_posix()
-        apps.append([a.get('id', a['edge']), a['edge'], ' then '.join(s['type'] for s in a['steps']),
+        apps.append([a.get('id', a['edge']), a['edge'] or 'none live', ' then '.join(s['type'] for s in a['steps']),
                      f'[{path.name}](../../../{rel})', 'in the viewer preview' if '/applications/' in rel else 'review fixture only'])
     ident = chart['identities'][IDENTITY]
     occ = [[f'{IDENTITY}.dots.{w}', dot['ref'] if dot else 'empty', '—',

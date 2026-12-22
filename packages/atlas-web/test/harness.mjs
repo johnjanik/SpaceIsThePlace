@@ -60,3 +60,28 @@ export const settle = (page, ids = ['E01', 'E02', 'C01', 'A05', 'H02']) => page.
     last = now;
   }
 }, ids);
+
+/** Open the app at a link and wait until it is at rest; page errors collect in one list. */
+export function opener(ctx, url) {
+  const errors = [];
+  const open = async (hash = '') => {
+    const p = await ctx.newPage();
+    p.on('pageerror', (e) => errors.push(e.message));
+    await p.goto(url + hash);
+    await p.waitForFunction(() => window.ATLAS_APP?.ready, null, { timeout: 30000 });
+    await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+    await settle(p);
+    return p;
+  };
+  return { open, errors };
+}
+export const read = (p) => p.evaluate(() => ({
+  ...ATLAS_APP.state(), pose: ATLAS_APP.pose(), ruler: ATLAS_APP.ruler(), floors: ATLAS_APP.floors(), parked: ATLAS_APP.parked().length,
+  e01: ATLAS_APP.onFloor('E01'), e02: ATLAS_APP.onFloor('E02'), text: document.querySelector('#insp').textContent, live: document.querySelector('#live').textContent,
+}));
+export const act = async (p, what) => { await p.click(`[data-act="${what}"]`); await settle(p); };
+export const clickAt = async (p, id) => { const [x, y] = await p.evaluate((i) => ATLAS_APP.screenPos(i), id); await p.mouse.click(x, y); };
+const near = (a, b) => a.length === b.length && a.every((v, i) => Math.abs(v - b[i]) < 1e-9);
+export const same = (a, b) => near(a.p, b.p) && near(a.r, b.r) && Math.abs(a.s - b.s) < 1e-9;
+/** What the renderer holds, read after two drawn frames. */
+export const renderInfo = (p) => p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(ATLAS_APP.renderInfo())))));

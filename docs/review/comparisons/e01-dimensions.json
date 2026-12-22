@@ -1,0 +1,153 @@
+{
+  "id": "e01-dimensions",
+  "kind": "dimensions",
+  "anchor": "E01",
+  "members": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06"
+  ],
+  "label": "Every dimension near E01",
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-22"
+  },
+  "reviewer": null,
+  "rows": [
+    {
+      "subject": "E01",
+      "measures": "the curve",
+      "unit": "Krull dimension",
+      "base": "ℚ",
+      "claim": "CLM-0056",
+      "floor": true
+    },
+    {
+      "subject": "E02",
+      "measures": "the torus",
+      "unit": "complex dimension",
+      "base": "ℂ",
+      "claim": "CLM-0061",
+      "floor": true
+    },
+    {
+      "subject": "E02",
+      "measures": "the same torus",
+      "unit": "real dimension",
+      "base": "ℝ",
+      "claim": "CLM-0062",
+      "floor": true
+    },
+    {
+      "subject": "E03",
+      "measures": "the whole surface",
+      "unit": "Krull dimension",
+      "base": "ℤ",
+      "claim": "CLM-0064",
+      "floor": true
+    },
+    {
+      "subject": "E04",
+      "measures": "the moduli stack",
+      "unit": "stack dimension",
+      "base": "ℚ",
+      "claim": "CLM-0067",
+      "floor": true
+    },
+    {
+      "subject": "E03",
+      "measures": "the map to Spec ℤ",
+      "unit": "relative dimension",
+      "base": "ℤ",
+      "claim": "CLM-0065"
+    },
+    {
+      "subject": "E01",
+      "measures": "its moduli problem, at this curve",
+      "unit": "moduli dimension",
+      "base": "ℚ",
+      "claim": "CLM-0057"
+    },
+    {
+      "subject": "E01",
+      "measures": "its real points",
+      "unit": "real dimension",
+      "base": "ℝ",
+      "claim": "CLM-0087",
+      "value": 1
+    },
+    {
+      "subject": "E02",
+      "measures": "Betti cohomology",
+      "unit": "rank",
+      "base": "ℤ",
+      "claim": "CLM-0063"
+    },
+    {
+      "subject": "E05",
+      "measures": "de Rham cohomology",
+      "unit": "vector space dimension",
+      "base": "ℚ",
+      "claim": "CLM-0222"
+    },
+    {
+      "subject": "E06",
+      "measures": "étale cohomology",
+      "unit": "rank",
+      "base": "ℚℓ",
+      "claim": "CLM-0070"
+    },
+    {
+      "subject": "E01",
+      "measures": "symmetries fixing the origin",
+      "unit": "group dimension",
+      "base": "ℚ̄",
+      "claim": "CLM-0055"
+    },
+    {
+      "subject": "E04",
+      "measures": "stabilizers of the stack",
+      "unit": "group dimension",
+      "base": "ℚ̄",
+      "claim": "CLM-0090"
+    },
+    {
+      "subject": "E01",
+      "measures": "the number of those symmetries",
+      "unit": "order, away from j = 0 and 1728",
+      "base": "ℚ̄",
+      "claim": "CLM-0082"
+    }
+  ],
+  "notes": [
+    {
+      "text": "E01 and E04 share floor 1 for unrelated reasons. One number measures the curve, the other the space of all such curves.",
+      "claims": [
+        "CLM-0056",
+        "CLM-0067"
+      ]
+    },
+    {
+      "text": "The moduli dimension of E01 does agree with E04 for a reason: it is the dimension of that stack at the point E01.",
+      "claims": [
+        "CLM-0057"
+      ]
+    },
+    {
+      "text": "A symmetry group of dimension 0 can still have more than one element. Here it has two.",
+      "claims": [
+        "CLM-0055",
+        "CLM-0082"
+      ]
+    },
+    {
+      "text": "The dimensions of the j-line, of a tangent space or of a virtual problem are further questions. None of these rows answers them.",
+      "claims": [],
+      "source": "docs/review/PILOT_05.md#e04"
+    }
+  ]
+}

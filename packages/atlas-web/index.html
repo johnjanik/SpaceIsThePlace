@@ -39,7 +39,7 @@ label.opt span{flex:1;text-align:left}
 .qa .q{color:var(--accent);font-size:11px;letter-spacing:.05em;text-transform:uppercase;margin-top:6px}
 .qa .a{margin:2px 0 4px}
 .chips{display:flex;flex-direction:column;gap:3px;margin-top:8px}
-.chip5{display:grid;grid-template-columns:92px 54px 1fr;gap:6px;font-size:11.5px;align-items:baseline}
+.chip5{display:grid;grid-template-columns: 86px 82px 1fr;gap:6px;font-size:11.5px;align-items:baseline}
 .chip5 .st{font-family:var(--font-mono);font-size:10.5px;border-radius:4px;padding:1px 5px;text-align:center}
 .chiprev{display:flex;gap:6px;font-size:11.5px;align-items:baseline;flex-wrap:wrap;margin-top:4px}
 .chiprev .st{font-family:var(--font-mono);font-size:10.5px;border-radius:4px;padding:1px 5px;text-align:center}
@@ -82,6 +82,31 @@ label.opt span{flex:1;text-align:left}
 #insp summary{cursor:pointer}
 .claim{margin:8px 0;padding-left:8px;border-left:2px solid var(--line)}
 .claim i{color:var(--muted);font-style:normal}
+.xmeta{color:var(--muted);font-size:11.5px;margin:2px 0 8px}
+.xoffer .xoff{color:#e08a97}
+.reading .num.hollow{color:transparent;-webkit-text-stroke:1.4px var(--pt)}
+.split,.natural{border-left:2px solid var(--pt);padding-left:8px;margin:8px 0}
+.natural{border-left-color:#c9a7ff}
+.natural.gone{border-left-style:dashed;color:var(--muted)}
+.choices{display:flex;flex-direction:column;gap:5px;margin:10px 0;font-size:12px}
+.choices>div{display:grid;grid-template-columns:124px 1fr;gap:9px;align-items:center}
+.choices button{padding:4px 7px;font-size:12px;text-align:left}
+.choices button[aria-pressed=false]{border-style:dashed;color:var(--muted)}
+.choices span{color:var(--muted);font-size:11.5px;line-height:1.35}
+.obs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:10px 0}
+.obs button{padding:5px 4px;font-size:12px}
+.obs button[aria-pressed=true]{background:#20304a;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.outcome{border-radius:8px;padding:7px 10px;font-size:13.5px;background:#1c2330}
+.outcome.yes{background:#1a2333;color:#b7ccff}
+.outcome.no{background:#2a2616;color:#f0d98c}
+#insp table.made{margin:2px 0 8px}
+#insp table.counts th,#insp table.counts td{text-align:center;padding:3px 2px;font-size:11.5px}
+#insp table.counts .p,#insp table.counts th:first-child{text-align:left}
+#insp table.wide td,#insp table.wide th{font-size:11.5px;padding-right:4px}
+#insp table.wide th[colspan]{color:var(--ink);padding-top:9px}
+.tnote{margin-top:7px;font-size:12px}
+.ask{background:#1b2436;border:1px solid #2f4266;border-radius:8px;padding:8px 10px;margin-bottom:10px;display:flex;flex-direction:column;gap:6px}
+.askrow{display:grid;grid-template-columns:86px 1fr;gap:8px}
 .note{font-size:12px;color:var(--muted);line-height:1.45;border-left:2px solid var(--line);padding-left:8px}
 #results{display:flex;flex-direction:column;gap:3px;max-height:150px;overflow-y:auto}
 #results button{font:inherit;font-size:12.5px;text-align:left;color:var(--ink);background:#1c2330;border:1px solid var(--line);border-radius:6px;padding:4px 8px;cursor:pointer}
@@ -163,9 +188,9 @@ label.opt span{flex:1;text-align:left}
     </div>
     <div class="group">
       <h2>Evidence shown</h2>
-      <label class="opt"><input type="checkbox" id="previewOn" checked><span>Proposed crossings (preview)</span></label>
+      <label class="opt"><input type="checkbox" id="previewOn" checked><span>Proposed crossings and comparisons (preview)</span></label>
       <label class="opt"><input type="checkbox" id="acceptedOnly"><span>Count accepted claims only</span></label>
-      <div class="note" id="evidenceNote">A proposed crossing cites reviewed claims that no person has accepted yet.</div>
+      <div class="note" id="evidenceNote">Proposed crossings and comparisons cite reviewed claims that no person has accepted yet.</div>
     </div>
     <div class="group">
       <h2>Legend</h2>
@@ -173,7 +198,8 @@ label.opt span{flex:1;text-align:left}
         Floors: typed-dimension values, rank spacing, labels carry the truth.<br>
         Bands per floor: classifiers &middot; bases &middot; observables.<br>
         Amber tiles: records; white ring: selection; blue ring: where a crossing started; right column: gutter with reasons.<br>
-        Arcs: interdimensional edges from the register.
+        Plates beside the ruler: vector spaces, which have no floor. Amber cell: F&sup1;; green loop: Galois action.<br>
+        Arcs: interdimensional edges from the register; blue arcs can be followed.
       </div>
     </div>
     <div class="group">
@@ -186,9 +212,9 @@ label.opt span{flex:1;text-align:left}
         <b>Orbit</b>: drag (turns the model, never the mathematics).
         <b>Zoom</b>: scroll or pinch (scales the desk model).
         <b>Lens</b>: the lane selector.
-        <b>Select</b>: click. Keys: / search, [ ] cycle lane, b return from a crossing, Esc clear.
+        <b>Select</b>: click. Keys: / search, [ ] cycle lane or observation, b return, Esc clear.
         <b>Follow</b>: the blue button on a card, or the blue arc. Browser Back also returns.<br>
-        <b>In XR</b> (headset or emulator): trigger selects, squeeze-drag moves the desk model, both grips scale it, right stick turns the lens, A recenters, B returns from a crossing; a spatial panel mirrors the inspector.
+        <b>In XR</b> (headset or emulator): trigger selects, squeeze-drag moves the desk model, both grips scale it, right stick turns the lens or changes the observation, A recenters, B returns; a spatial panel mirrors the inspector.
       </div>
     </div>
   </div>

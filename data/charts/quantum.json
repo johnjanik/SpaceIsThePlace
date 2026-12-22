@@ -1,42 +1,80 @@
 {
- "schemaVersion": "0.1.0",
+ "schemaVersion": "0.1.1",
  "id": "quantum",
  "name": "Quantum geometric",
- "note": "A one-parameter deformation: twisted D-modules at level κ against the dual twist at −1/κ. The W-algebra duality underneath is a theorem.",
+ "note": "Global twisted categories and principal W-algebras have separate endpoints. The W-isomorphism supplies no global equivalence.",
  "worlds": {
   "tk": {
-   "x": 360,
-   "y": 420,
-   "rx": 190,
-   "ry": 85,
+   "x": 300,
+   "y": 265,
+   "rx": 180,
+   "ry": 82,
    "shape": "ellipse",
-   "name": "Twisted D-modules at level κ",
+   "name": "Bun_G at c",
    "fill": "#2a2616",
    "stroke": "#cdb45e",
    "card": {
     "kind": "world",
-    "title": "Level κ side",
-    "body": "κ-twisted D-modules on Bun_G.",
+    "title": "Bun_G at c",
+    "body": "Derived category of c-twisted D-modules on Bun_G for a smooth complete complex curve. Here c is shifted and irrational.",
     "extra": ""
    },
-   "ops": []
+   "ops": [],
+   "tag": "twisted D-modules"
   },
   "tdual": {
-   "x": 930,
-   "y": 420,
-   "rx": 200,
-   "ry": 85,
+   "x": 980,
+   "y": 265,
+   "rx": 180,
+   "ry": 82,
    "shape": "ellipse",
-   "name": "Twisted D-modules at −1/κ for Ĝ",
+   "name": "Bun_Ĝ at −1/c",
    "fill": "#18241a",
    "stroke": "#6fbf85",
    "card": {
     "kind": "world",
-    "title": "Dual level side",
-    "body": "The Langlands dual group at the reciprocal twist.",
+    "title": "Bun_Ĝ at −1/c",
+    "body": "The proposed global target uses the opposite dual twist for simple simply laced G.",
     "extra": ""
    },
-   "ops": []
+   "ops": [],
+   "tag": "twisted D-modules"
+  },
+  "principal": {
+   "x": 300,
+   "y": 570,
+   "rx": 180,
+   "ry": 82,
+   "shape": "ellipse",
+   "name": "W(𝔤) at u",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "W(𝔤) at u",
+    "body": "Principal W vertex algebra at irrational shifted level u = k + h∨. Normalize long roots to squared length two.",
+    "extra": ""
+   },
+   "ops": [],
+   "tag": "vertex algebra"
+  },
+  "principalDual": {
+   "x": 980,
+   "y": 570,
+   "rx": 180,
+   "ry": 82,
+   "shape": "ellipse",
+   "name": "W(ĝ) at 1/(m u)",
+   "fill": "#2a2616",
+   "stroke": "#cdb45e",
+   "card": {
+    "kind": "world",
+    "title": "W(ĝ) at 1/(m u)",
+    "body": "Principal W vertex algebra of the Langlands dual Lie algebra. The lacing number is m. Undo the shift with the dual Coxeter number of the target.",
+    "extra": ""
+   },
+   "ops": [],
+   "tag": "vertex algebra"
   }
  },
  "edges": [
@@ -45,51 +83,65 @@
    "from": "tk",
    "to": "tdual",
    "p0": [
-    550,
-    400
+    480,
+    265
    ],
    "c": [
-    645,
-    330
+    640,
+    225
    ],
    "p1": [
-    730,
-    400
+    800,
+    265
    ],
-   "label": "quantum geometric Langlands",
+   "label": "Quantum Langlands",
    "dashed": true,
    "both": true,
    "card": {
-    "title": "quantum geometric Langlands",
-    "dir": "Level κ ↔ Level −1/κ",
-    "status": "Conjectural.",
-    "body": "The Feigin–Frenkel–Gaitsgory deformation of the geometric correspondence; it degenerates to the proven case as κ approaches the critical level on one side."
+    "title": "Quantum Langlands",
+    "dir": "Twisted D-modules on Bun_G ↔ those on Bun_Ĝ",
+    "status": "Global equivalence conjectural.",
+    "body": "For a smooth complete complex curve and simple simply laced G compare irrational shifted twists c and −1/c. The reciprocal has no value at zero. A critical limit needs a separate construction."
+   },
+   "scope": true,
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0299",
+     "CLM-0300"
+    ]
    }
   },
   {
    "id": "walg",
-   "from": "tk",
-   "to": "tdual",
+   "from": "principal",
+   "to": "principalDual",
    "p0": [
-    550,
-    470
+    480,
+    570
    ],
    "c": [
-    645,
-    545
+    640,
+    530
    ],
    "p1": [
-    730,
-    470
+    800,
+    570
    ],
-   "label": "Feigin–Frenkel W-algebra duality",
+   "label": "Feigin–Frenkel duality",
    "dashed": false,
    "scope": true,
    "card": {
-    "title": "W-algebra duality",
-    "dir": "Level κ → Dual level",
-    "status": "Theorem (scope: W-algebras).",
-    "body": "W(𝔤, κ) ≅ W(ĝ, κ̌): the established shadow of the quantum conjecture."
+    "title": "Feigin–Frenkel duality",
+    "dir": "Principal W vertex algebra → dual principal W vertex algebra",
+    "status": "Theorem for principal W-algebras.",
+    "body": "Use irrational shifted levels u and 1/(m u) with lacing number m. The isomorphism and its inverse act on vertex algebras only."
+   },
+   "support": {
+    "kind": "claims",
+    "refs": [
+     "CLM-0301"
+    ]
    }
   }
  ],

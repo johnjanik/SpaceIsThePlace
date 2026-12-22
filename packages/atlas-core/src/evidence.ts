@@ -287,9 +287,12 @@ export function validateEvidence(data: AtlasData): string[] {
   }
   for (const c of Object.values(view.comparisons)) {
     if (c.kind !== 'observation') continue;
-    for (const o of c.observations)
+    for (const o of c.observations) {
       if (JSON.stringify(computeOutputs(o, c.examples).map((r) => [r.key, r.text, r.counts])) !== JSON.stringify(o.outputs.map((r) => [r.key, r.text, r.counts])))
         fail(`${c.id}/${o.id}: the two calculations disagree`);
+      else if (o.outputs.some((r) => !r.claim || !o.results.includes(r.claim) || !view.claims[r.claim])) fail(`${c.id}/${o.id}: a value has no claim`);
+      else if (o.path?.chips?.map((ch) => ch[0]).join() !== data.principles.map((p) => p.id).join()) fail(`${c.id}/${o.id}: a stop has one chip per principle, in order`);
+    }
   }
   for (const [id, c] of Object.entries(view.claims)) {
     const open = new Set<string>();

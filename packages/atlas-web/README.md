@@ -51,6 +51,10 @@ On the E01 card press **Two curves, one shadow?** The curves y² = x³ − x and
 
     http://localhost:8082/#anchor=E01&compare=twist&observe=trace-5
 
+**Walk it as a route** shows the same six observations as a path. The curves are two rails that never meet, and the values lie between them: one card where they agree, two where they differ, a broken line where there is none. `←` and `→` move along it, and each stop says what stayed, what was forgotten and what would lead back. You can also pick it from the menu in the Route view. The prime route stays the default there. Add `view=route` to the link to open it directly.
+
+Every value names the claim that states it. The claims are proposals until a person accepts them.
+
 `npm run test:walkthrough`, `test:branches` and `test:twist` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). They use separate ports and can run at the same time. `npm run capture -- --set=walkthrough`, `branches` or `twist` writes the pictures and their numbers to `captures/`.
 
 ## XR suite

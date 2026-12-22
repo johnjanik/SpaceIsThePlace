@@ -45,7 +45,7 @@ MISSING = [
     ('VI04', 'LN-I02 (real = 2 × complex) is still marked evidence pending in the lane registry. CLM-0076 supports the E02 instance only.', 'Lane reviewer', 'docs/LANES.md', '| LN-I02 | LN-D01 = 2 · LN-D02 | smooth complex points | standard | 🔍 |'),
     ('VI04', 'E01 has no recorded reason for its empty complex lane, and the lane fixture still gives the real-lane reason that Pilot 5 corrected.', 'Lane reviewer', 'docs/review/PILOT_05.md', '**Lane correction.**'),
     ('VI04', 'LN-D04 is not a selectable lane. The relative dimension of E03 (CLM-0065) is shown in the E03 card and the dimension table instead.', 'Decide whether to add the lane', 'data/claims/claims.jsonl', 'CLM-0065'),
-    ('VI05', 'The twist, both point-count tables and the ℚ(√2) isomorphism have two independent calculations and no claims.', 'Draft claims before release', 'scripts/check_pilot_05.py', '1728'),
+    ('VI05', 'The twist results are stated by CLM-0316 to CLM-0327 and match two calculations. Nobody has reviewed them.', 'Arithmetic reviewer', 'data/claims/claims.jsonl', 'CLM-0327'),
     ('VI06', 'The dynamical position of h1e is deliberately empty. No comparison may be inherited from m04.', 'Keep empty', 'docs/review/PILOT_05.md', 'The dynamical socket remains empty'),
 ]
 
@@ -136,7 +136,8 @@ def build():
     for i in sorted(used):
         c, s = claims[i], claims[i]['subject']
         subject = s['ref'] if s['type'] != 'chart-edge' else f"{s['chart']}/{s['ref']}"
-        facts.append([i[4:], subject + (f" · {s['lane']}" if s.get('lane') else ''), c['predicate'], c['value'],
+        facts.append([i[4:], subject + (f" · {s['lane']}" if s.get('lane') else '')
+                      + (' · ' + ', '.join(map(str, c['domain'].values())) if c.get('domain') else ''), c['predicate'], c['value'],
                       c['hypotheses'], ', '.join(d[4:] for d in c.get('dependsOn', [])) or '—',
                       c['source'], f"{c['mathStatus']} / {c['editStatus']}"])
     accepted = sum(claims[i]['editStatus'] == 'accepted' for i in used)

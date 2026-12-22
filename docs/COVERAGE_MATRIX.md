@@ -163,6 +163,8 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 
 **Intake** · h1E 0072 reviewer-ready, fE 0073 reviewer-ready, LEs 0074 reviewer-ready. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.
 
+**Two worked curves of E01** · y² = x³ − x, y² = x³ − 4x · 0316 reviewer-ready, 0317 reviewer-ready, 0318 reviewer-ready, 0319 reviewer-ready, 0320 reviewer-ready, 0321 reviewer-ready, 0322 reviewer-ready, 0323 reviewer-ready, 0324 reviewer-ready, 0325 reviewer-ready, 0326 reviewer-ready, 0327 reviewer-ready.
+
 **Global chart, h1e only** · etale 0078 reviewer-ready, modularity 0079 reviewer-ready, explicit 0080 reviewer-ready, hasseweil 0081 reviewer-ready.
 <!-- /pilot-05 -->
 

@@ -171,6 +171,17 @@ const more = await page.evaluate(async () => {
   await push(1);
   out.stepped = [ATLAS_APP.state().compare, ATLAS_APP.state().observe];
   out.twistPanel = ATLAS_APP.xrPanelText();
+  ATLAS_APP.setView('route');
+  await wait(300);
+  await push(1);
+  await push(1);
+  out.end = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.path().stops.length];
+  const stop = ATLAS_APP.chipPos('sqrt2');
+  ctl.position.set(stop[0], stop[1], stop[2] + 0.12);
+  await wait(250);
+  await press('trigger');
+  out.walked = ATLAS_APP.state().observe;
+  out.pathPanel = ATLAS_APP.xrPanelText();
   await press('b-button');
   await wait(600);
   out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
@@ -178,6 +189,7 @@ const more = await page.evaluate(async () => {
 });
 ok(more.plate.join() === 'E05,derham' && /E05 · 2, dimension over ℚ, no floor/.test(more.platePanel), 'trigger follows a plate to E05', JSON.stringify(more));
 ok(more.stepped.join() === 'twist,trace-5' && /Point count at 5: different values/.test(more.twistPanel), 'right stick steps the observation', JSON.stringify(more));
+ok(more.end.join() === 'route,trace-2,6' && more.walked === 'sqrt2' && /isomorphic/.test(more.pathPanel) && /Way back:/.test(more.pathPanel), 'in Route the stick stops at the last step and the trigger picks a stop', JSON.stringify(more));
 ok(more.back.join() === 'E01,,scaffold', 'B leaves the comparison for E01', JSON.stringify(more.back));
 
 // exit and recover

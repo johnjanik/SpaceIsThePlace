@@ -18,7 +18,7 @@ export interface NavState {
   filter: EvidenceFilter;
   /** Choices set aside, sorted. */
   withheld: string[];
-  /** An open observation set and the observation in use. Shown in Worlds. */
+  /** An open observation set and the observation in use. Shown in Worlds or as a path in Route. */
   compare: string | null;
   observe: string | null;
 }
@@ -38,27 +38,31 @@ export function follow(data: AtlasData, nav: NavState, id: string): Step {
   return { nav: { ...nav, anchor: x.from, focus: x.to, crossing: id, compare: null, observe: null }, problem: '' };
 }
 
-/** Put two curves side by side under an observation, starting from their anchor. */
+/** The views that can show a comparison. */
+const hosts = (view: ViewName) => view === 'worlds' || view === 'route';
+
+/** Put two curves side by side under an observation, starting from their anchor. Opens in Route for a reader already there. */
 export function compareAt(data: AtlasData, nav: NavState, id: string, observeId?: string): Step {
   const set = observationSet(data, id);
   if (!set) return { nav, problem: `Comparison ${id} is not in this build.` };
   if (nav.focus !== set.anchor) return { nav, problem: `${set.label} starts at ${set.anchor}.` };
   const observe = observeId ?? set.observations[0].id;
   if (!set.observations.some((o) => o.id === observe)) return { nav, problem: `${set.label} has no observation ${observe}.` };
-  return { nav: { ...nav, view: 'worlds', anchor: set.anchor, focus: set.anchor, crossing: null, compare: id, observe }, problem: '' };
+  return { nav: { ...nav, view: hosts(nav.view) ? nav.view : 'worlds', anchor: set.anchor, focus: set.anchor, crossing: null, compare: id, observe }, problem: '' };
 }
 
-/** The neighbouring observation, wrapping around. */
+/** The neighbouring observation. The choices in Worlds wrap around; a path in Route has two ends. */
 export function stepObservation(data: AtlasData, nav: NavState, d: number): NavState {
   const obs = nav.compare ? observationSet(data, nav.compare)?.observations : undefined;
   if (!obs) return nav;
-  const i = obs.findIndex((o) => o.id === nav.observe);
-  return { ...nav, observe: obs[(i + d + obs.length) % obs.length].id };
+  const i = obs.findIndex((o) => o.id === nav.observe) + d;
+  const at = nav.view === 'route' ? Math.max(0, Math.min(obs.length - 1, i)) : (i + obs.length) % obs.length;
+  return { ...nav, observe: obs[at].id };
 }
 
-/** Change view. A comparison lives in Worlds and closes elsewhere. */
+/** Change view. A comparison moves between Worlds and Route and closes elsewhere. */
 export function visit(nav: NavState, view: ViewName): NavState {
-  return view === 'worlds' ? { ...nav, view } : { ...nav, view, compare: null, observe: null };
+  return hosts(view) ? { ...nav, view } : { ...nav, view, compare: null, observe: null };
 }
 
 /** Set a choice aside or take it back. */
@@ -84,7 +88,7 @@ const KEYS = ['view', 'lane', 'anchor', 'focus', 'crossing', 'filter', 'compare'
 
 /** Compact link text; defaults are omitted so the home state is an empty string. */
 export function encodeNav(nav: NavState): string {
-  const parts = KEYS.filter((k) => nav[k] !== null && nav[k] !== HOME[k] && !(k === 'focus' && nav.focus === nav.anchor) && !(k === 'view' && nav.compare))
+  const parts = KEYS.filter((k) => nav[k] !== null && nav[k] !== HOME[k] && !(k === 'focus' && nav.focus === nav.anchor) && !(k === 'view' && nav.compare && nav.view === 'worlds'))
     .map((k) => `${k}=${encodeURIComponent(String(nav[k]))}`);
   if (nav.withheld.length) parts.push('without=' + nav.withheld.map(encodeURIComponent).join(','));
   return parts.join('&');

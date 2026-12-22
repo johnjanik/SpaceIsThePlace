@@ -21,6 +21,7 @@ import {
   follow,
   hold,
   observe,
+  observeAll,
   origin,
   pick,
   pointCount,
@@ -324,8 +325,31 @@ test('twist: an absent value joins no group, whatever the reason', () => {
   const blocked = observe(d, 'twist', 'trace-3')!;
   assert.deepEqual([blocked.same, blocked.groups, blocked.verdict.ok], [null, [], false]);
   assert.match(blocked.verdict.reason, /test block/);
+  /* One blocked result hides that curve's value and leaves the other. */
+  const half = observe(changed((x) => Object.assign(x.evidence!.claims['CLM-0322'], { editStatus: 'blocked', reason: 'recount' })), 'twist', 'trace-3')!;
+  assert.deepEqual(half.rows.map((r) => r.output.text), ['4 points, trace 0', 'unavailable']);
+  assert.deepEqual([half.same, half.groups.map((g) => g.members), half.verdict.ok], [null, [['E']], false]);
+  assert.match(half.verdict.reason, /recount/);
   assert.equal(observe(data, 'twist', 'q-iso', 'accepted')!.same, null);
   assert.equal(observe(data, 'twist', 'nothing'), null);
+});
+
+test('twist: every value has its own proposed claim about its own equation', () => {
+  for (const o of observeAll(data, 'twist')) {
+    for (const r of o.rows) {
+      const c = data.evidence!.claims[r.output.claim!];
+      assert.deepEqual(c.subject, { type: 'record', ref: 'E01' });
+      assert.ok(String(c.domain!.example ?? c.domain!.pair).includes(r.example.equation), o.observation.id);
+      assert.deepEqual([c.mathStatus, c.editStatus, c.reviewer], ['established', 'reviewer-ready', undefined]);
+      if (o.observation.notion === 'SN12') assert.equal(c.value, r.output.key ?? 'singular');
+    }
+    assert.deepEqual(observe(data, 'twist', o.observation.id, 'reviewed', true)!.rows.map((r) => r.output.claim).reverse(), o.rows.map((r) => r.output.claim));
+  }
+  const loose = changed((x) => {
+    const c = x.evidence!.comparisons.twist;
+    if (c.kind === 'observation') delete c.observations[0].outputs[1].claim;
+  });
+  assert.deepEqual(validateEvidence(loose), ['twist/q-iso: a value has no claim']);
 });
 
 test('twist: a tampered output is caught by the second calculation', () => {
@@ -334,6 +358,36 @@ test('twist: a tampered output is caught by the second calculation', () => {
     if (c.kind === 'observation') c.observations[4].outputs[1].key = '-2';
   });
   assert.deepEqual(validateEvidence(d), ['twist/trace-5: the two calculations disagree']);
+});
+
+test('twist as a path: Worlds and Route share one state, and a path has two ends', () => {
+  const at = (id: string, from = HOME) => compareAt(data, pick(data, from, 'E01'), 'twist', id).nav;
+  const route = visit(at('trace-3'), 'route');
+  assert.deepEqual([route.view, route.compare, route.observe], ['route', 'twist', 'trace-3']);
+  assert.deepEqual(visit(route, 'worlds'), at('trace-3'));
+  assert.equal(at('j', { ...HOME, view: 'route' }).view, 'route', 'a reader in Route stays there');
+  assert.equal(at('j', { ...HOME, view: 'wheel' }).view, 'worlds');
+  assert.equal(stepObservation(data, visit(at('trace-2'), 'route'), 1).observe, 'trace-2');
+  assert.equal(stepObservation(data, visit(at('q-iso'), 'route'), -1).observe, 'q-iso');
+  assert.equal(encodeNav(route), 'view=route&anchor=E01&compare=twist&observe=trace-3');
+  assert.deepEqual(decodeNav(data, encodeNav(route)), { nav: route, problems: [] });
+});
+
+test('twist stops: one per observation, each read from the curves, with five chips', () => {
+  const stops = observeAll(data, 'twist');
+  assert.deepEqual(stops.map((o) => [o.observation.id, o.groups.length]), [['q-iso', 2], ['j', 1], ['sqrt2', 1], ['trace-3', 1], ['trace-5', 2], ['trace-2', 0]]);
+  for (const o of stops) {
+    assert.deepEqual(o, observe(data, 'twist', o.observation.id));
+    assert.deepEqual(o.observation.path.chips.map((c) => c[0]), ['S', 'Sy', 'D', 'C', 'R']);
+    if (o.same === null) assert.ok(o.observation.path.chips.every((c) => c[1] === 'lost'), 'nothing is kept without a value');
+  }
+  assert.ok(observeAll(data, 'twist', 'accepted').every((o) => o.same === null && !o.groups.length));
+  assert.deepEqual(observeAll(data, 'nothing'), []);
+  const short = changed((x) => {
+    const c = x.evidence!.comparisons.twist;
+    if (c.kind === 'observation') c.observations[1].path.chips.pop();
+  });
+  assert.deepEqual(validateEvidence(short), ['twist/j: a stop has one chip per principle, in order']);
 });
 
 test('comparison state: opens at E01, steps through observations, closes elsewhere', () => {
@@ -345,6 +399,7 @@ test('comparison state: opens at E01, steps through observations, closes elsewhe
   assert.equal(stepObservation(data, compareAt(data, start, 'twist', 'trace-2').nav, 1).observe, 'q-iso');
   assert.match(compareAt(data, pick(data, HOME, 'E02'), 'twist').problem, /starts at E01/);
   assert.equal(visit(at3, 'wheel').compare, null);
+  assert.equal(visit(at3, 'scaffold').compare, null);
   assert.equal(visit(at3, 'worlds').compare, 'twist');
   assert.equal(pick(data, at3, 'E02').compare, null);
   assert.deepEqual(decodeNav(data, encodeNav(at3)), { nav: at3, problems: [] });

@@ -13,7 +13,8 @@
 | VI03 E01 → E06 | ladic, [signature](VI03_SIGNATURES.md) | 0069, 0070, 0092 | Plate with ℚℓ, undivided, with a Galois action. Dual of the Tate module | Rank 2 gives no floor in any lens | pass | not run | portrait size emulated in Chromium | not run | not run | open | preview, no live relation |
 | VI04 E02 real and complex | R04 lanes, CLM-0061, 0062 | 0056, 0061–0063, 0087 | E02 moves between floors 1 and 2 on a held ruler. E01 parks with its reason | Betti rank and E(ℝ) move no tile. A park over a value fails | pass | not run | as above | pass | not run | open | ready for review |
 | VI04 table and wheel | e01-dimensions.json, e01-principles.json | 0055–0057, 0061–0067, 0070, 0087, 0090, 0222 | 14 rows with map, base, unit and claim. The wheel lists what the visible principles ask | No rank moves a tile. A zero keeps its floor. Four park reasons. Turning changes no answer. CLM-0059 stays open | pass | not run | not run | not run | not run | open | ready for review |
-| VI05 twist | twist.json, [Pilot 5](../PILOT_05.md) | calculation, with 0068, 0071, 0086, 0091 | Two fixed curves, six observations, point counts and traces | 3, 5, 3 separates and reunites. Swapped order changes nothing. Singular, blocked or missing values form no group | pass | not run | portrait size emulated in Chromium | pass | not run | open | Worlds part done, Route part open |
+| VI05 twist, Worlds | twist.json, [Pilot 5](../PILOT_05.md) | 0316–0327, with 0068, 0071, 0086, 0091 | Two fixed curves, six observations, point counts and traces. Each value names its claim | 3, 5, 3 separates and reunites. Swapped order changes nothing. Singular, blocked or missing values form no group. A claim that differs from the calculation fails the build | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
+| VI05 twist, Route | as above | as above | Two rails and six stops, each with three answers and five chips. A menu keeps the prime route as default | Only the lines at 2 break off. Accepted-only breaks every line. The path ends at both ends. Return restores the prime route's step and camera | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 
 ## Measured
 
@@ -27,8 +28,9 @@ Chromium with software rendering, 1400 × 820. Frame rate on real hardware is un
 | E01 → E05 | 93 | 978 | 59 | 45 |
 | E01 → E06 | 96 | 1518 | 61 | 47 |
 | Comparison, count at 5 | 49 | 3408 | 82 | 65 |
+| Comparison as a route, count at 5 | 89 | 484 | 92 | 71 |
 
-A change of observation takes 4 ms of script, 6 ms at worst. Setting a choice aside takes 2 ms. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
+A change of observation takes 4 ms of script, 6 ms at worst. A step on the comparison route takes 6 ms, and 40 ms when every stop changes at once. Setting a choice aside takes 2 ms. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
 
 ## Open before VI03 and VI04 can close
 
@@ -40,6 +42,5 @@ A change of observation takes 4 ms of script, 6 ms at worst. Setting a choice as
 
 ## Open before VI05 can close
 
-- The same comparison in the Route view.
-- Claims for the twist, the point counts and the ℚ(√2) isomorphism. The card says that they are calculations.
-- An arithmetic reviewer.
+- An arithmetic reviewer for CLM-0316 to CLM-0327 and for the comparison itself. The claims are one result each, so they can be accepted or refused one by one.
+- WebKit, a physical iPad and a physical Quest, as above.

@@ -18,6 +18,16 @@ export interface Output {
   text: string;
   /** Affine points for x = 0 .. p-1. */
   counts?: number[];
+  /** The claim that states this value. */
+  claim?: string;
+}
+
+/** What the Route card says about one stop: the three traversal answers and one chip per principle. */
+export interface Stop {
+  same: string;
+  forgot: string;
+  back: string;
+  chips: [string, 'kept' | 'changed' | 'lost' | 'gained', string][];
 }
 
 export interface Observation {
@@ -29,10 +39,14 @@ export interface Observation {
   label: string;
   /** SN12 for equal values of one observation, SN02 for a scoped isomorphism. */
   notion: 'SN02' | 'SN12';
+  /** General statements the reading relies on. */
   claims: string[];
+  /** The claims that state the values, one per curve or one for the pair. */
+  results: string[];
   source?: string;
   says: string;
   limit: string;
+  path: Stop;
   outputs: Output[];
 }
 
@@ -140,6 +154,11 @@ export function observationSetsAt(data: AtlasData, recordId: string): Observatio
   return Object.values(data.evidence?.comparisons ?? {}).filter((c): c is ObservationSet => c.kind === 'observation' && c.anchor === recordId);
 }
 
+/** Every observation of a set in its order: the stops of its path. Each one starts from the curves, never from the stop before. */
+export function observeAll(data: AtlasData, setId: string, filter: EvidenceFilter = 'reviewed'): Observed[] {
+  return (observationSet(data, setId)?.observations ?? []).map((o) => observe(data, setId, o.id, filter)!);
+}
+
 const SUB = '₀₁₂₃₄₅₆₇₈₉';
 const sub = (n: number) => [...String(n)].map((c) => SUB[Number(c)]).join('');
 
@@ -148,10 +167,15 @@ export function observe(data: AtlasData, setId: string, obsId: string, filter: E
   const set = observationSet(data, setId);
   const observation = set?.observations.find((o) => o.id === obsId);
   if (!set || !observation) return null;
-  const bad = observation.claims.map((c) => claimVerdict(data.evidence!, c, filter)).find((v) => !v.ok);
-  const verdict: Verdict = bad ?? (observation.claims.length || filter === 'reviewed' ? { ok: true, reason: '' } : { ok: false, reason: 'review note without an accepted claim' });
+  const check = (ids: readonly string[]) => ids.map((c) => claimVerdict(data.evidence!, c, filter)).find((v) => !v.ok);
+  const general = check(observation.claims);
   const pair = swapped ? [...set.examples].reverse() : set.examples;
-  const out: Output[] = verdict.ok ? computeOutputs(observation, pair) : pair.map(() => ({ key: null, text: 'unavailable' }));
+  /* A value whose own claim is unusable is absent, while the other curve keeps its value. */
+  const out: Output[] = computeOutputs(observation, pair).map((o, i) => {
+    const { claim } = observation.outputs[set.examples.indexOf(pair[i])];
+    return general || !claim || check([claim]) ? { key: null, text: 'unavailable', claim } : { ...o, claim };
+  });
+  const verdict: Verdict = general ?? check(observation.results) ?? { ok: true, reason: '' };
   const rows = pair.map((example, i) => {
     const row: Observed['rows'][number] = { example, output: out[i] };
     const p = observation.prime;

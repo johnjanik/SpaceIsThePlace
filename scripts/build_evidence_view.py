@@ -187,6 +187,41 @@ def observe(obs, examples, ctx):
     return out
 
 
+def check_results(obs, cmp, claims, cite, ctx):
+    """Each value is stated by a claim about that very equation, and the claim agrees with the calculation."""
+    out, eqs = obs["outputs"], [e["equation"] for e in cmp["examples"]]
+    if obs["recipe"] == "isomorphism":
+        same = out[0]["key"] == out[1]["key"]
+        want = [("pointed-isomorphism", {"pair": ", ".join(eqs), "base": obs["field"].replace("Q", "ℚ")}, out[0]["text"].replace("≅", "isomorphic") if same else "not isomorphic")]
+    elif obs["recipe"] == "j":
+        want = [("j-invariant", {"example": q}, o["key"]) for q, o in zip(eqs, out)]
+    else:
+        want = [("equation-reduction" if o["key"] is None else "frobenius-trace", {"example": q, "prime": obs["prime"]}, o["key"] or "singular") for q, o in zip(eqs, out)]
+    ids = obs.get("results", [])
+    need(len(ids) == len(want), f"{ctx}: needs {len(want)} claims that state its values")
+    cite(ids, ctx)
+    for i, (predicate, domain, value) in zip(ids, want):
+        c = claims[i]
+        need(c["subject"] == {"type": "record", "ref": cmp["anchor"]} and c["predicate"] == predicate and c.get("domain") == domain, f"{ctx}: {i} is not a {predicate} claim about {', '.join(map(str, domain.values()))}")
+        need(c["value"] == value, f"{ctx}: {i} says {c['value']}, the calculation gives {value}")
+        for o in out if len(ids) == 1 else [out[ids.index(i)]]:
+            o["claim"] = i
+    for i, o in zip(ids, out):
+        if "counts" in o:
+            stated = f"{sum(o['counts']) + 1} points, by x: {', '.join(map(str, o['counts']))}, and"
+            need(stated in claims[i]["hypotheses"], f"{ctx}: {i} states other point counts")
+
+
+def check_stop(obs, principles, ctx):
+    """The Route card of one observation: three answers and one chip per principle, in cycle order."""
+    stop = obs.get("path", {})
+    need(set(stop) == {"same", "forgot", "back", "chips"} and all(stop[k] for k in stop), f"{ctx}: a stop needs same, forgot, back and chips")
+    need([c[0] for c in stop["chips"]] == principles, f"{ctx}: a stop has one chip per principle, in order")
+    need(all(len(c) == 3 and c[1] in ("kept", "changed", "lost", "gained") and c[2].strip() for c in stop["chips"]), f"{ctx}: a chip needs a kind and a note")
+    if any(r["key"] is None for r in obs["outputs"]):
+        need(all(c[1] == "lost" for c in stop["chips"]), f"{ctx}: without a value nothing can be kept, changed or gained")
+
+
 def check_picture(app, records, claims, types, cite, ctx):
     """Arcs, choices, coefficients, the split and comparisons of one application."""
     terms, drawn = app["participants"], []
@@ -254,7 +289,7 @@ def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
         notes = cmp["notes"]
     elif cmp["kind"] == "principles":
         for rid, row in cmp["cells"].items():
-            need(rid in records and set(row) == principles, f"{ctx}: {rid} must answer each principle once")
+            need(rid in records and set(row) == set(principles), f"{ctx}: {rid} must answer each principle once")
             for pid, ids in row.items():
                 cite(ids, f"{ctx} {rid} {pid}")
                 for i in ids:
@@ -268,11 +303,16 @@ def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
         need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
         locator(cmp["source"], ctx)
         need(len({e["id"] for e in cmp["examples"]}) == len(cmp["examples"]) == 2, f"{ctx}: needs two distinct examples")
+        for e in cmp["examples"]:
+            shown = f"y² = x³ {'−' if e['a'] < 0 else '+'} {'' if abs(e['a']) == 1 else abs(e['a'])}x"
+            need(e["equation"] == shown, f"{ctx}: {e['id']} is not written as {shown}")
         need(len({o["id"] for o in cmp["observations"]}) == len(cmp["observations"]), f"{ctx}: duplicate observation")
         for o in cmp["observations"]:
             need(o["notion"] in ("SN02", "SN12"), f"{ctx}: {o['id']} names no sameness notion")
             need((o["notion"] == "SN02") == (o["recipe"] == "isomorphism"), f"{ctx}: {o['id']} equal values are SN12, never an isomorphism")
             o["outputs"] = observe(o, cmp["examples"], f"{ctx} {o['id']}")
+            check_results(o, cmp, claims, cite, f"{ctx} {o['id']}")
+            check_stop(o, principles, f"{ctx} {o['id']}")
         notes = cmp["observations"] + cmp["notes"]
     for n in notes:
         need(n["claims"] or n.get("source"), f"{ctx}: a statement has neither claim nor source")
@@ -290,7 +330,7 @@ def build(data_dir=None, apps_dir=None):
     edges = {e["id"]: e for e in load("relations/edges.json")["edges"]}
     types = {f"{f['id']}.{s}" for f in load("entities/edgetypes.json")["families"] for s in f["subtypes"]}
     claims = {c["id"]: c for c in (json.loads(l) for l in (data / "claims/claims.jsonl").read_text(encoding="utf-8").splitlines() if l.strip())}
-    principles = {p["id"] for p in load("entities/principles.json")["principles"]}
+    principles = [p["id"] for p in sorted(load("entities/principles.json")["principles"], key=lambda p: p["cycleOrder"])]
     lanes = lane_registry()
     orders = set()
     applications, comparisons, reached, measurements = {}, {}, set(), {}

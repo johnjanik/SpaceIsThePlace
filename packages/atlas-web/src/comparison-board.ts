@@ -29,8 +29,8 @@ export function outcome(o: Observed): string {
 }
 
 const ROW = [0.13, -0.13];
-const COLOR = [0xe8b25a, 0x5fc9c0];
-const INK = ['#f3d9a0', '#a9ece6'];
+export const COLOR = [0xe8b25a, 0x5fc9c0];
+export const INK = ['#f3d9a0', '#a9ece6'];
 const SRC_X = -0.5;
 const OUT_X = 0.42;
 

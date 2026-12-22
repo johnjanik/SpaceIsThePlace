@@ -454,8 +454,24 @@ evidence_case("a principle answered by another record", lambda a: a["cells"]["E0
               "CLM-0069 is not about E05", "../comparisons/e01-principles.json")
 evidence_case("an equal value sold as an isomorphism", lambda a: a["observations"][1].update(notion="SN02"),
               "equal values are SN12, never an isomorphism", "../comparisons/twist.json")
-evidence_case("a different curve in the comparison", lambda a: a["examples"][1].update(a=-9),
-              "views/evidence.json is stale", "../comparisons/twist.json")
+evidence_case("a stop that skips a principle", lambda a: a["observations"][1]["path"]["chips"].pop(2),
+              "a stop has one chip per principle, in order", "../comparisons/twist.json")
+evidence_case("something kept where nothing was measured", lambda a: a["observations"][5]["path"]["chips"][0].__setitem__(1, "kept"),
+              "without a value nothing can be kept, changed or gained", "../comparisons/twist.json")
+evidence_case("a different curve in the comparison", lambda a: a["examples"][1].update(a=-9, equation="y² = x³ − 9x"),
+              "is not a pointed-isomorphism claim about", "../comparisons/twist.json")
+evidence_case("an altered coefficient behind the same label", lambda a: a["examples"][1].update(a=-9),
+              "Et is not written as y² = x³ − 9x", "../comparisons/twist.json")
+evidence_case("a value without a claim", lambda a: a["observations"][4]["results"].pop(),
+              "needs 2 claims that state its values", "../comparisons/twist.json")
+evidence_case("the two curves' claims exchanged", lambda a: a["observations"][4]["results"].reverse(),
+              "CLM-0323 is not a frobenius-trace claim about y² = x³ − x, 5", "../comparisons/twist.json")
+case("evidence: a claim with the wrong trace", claims_change(lambda c: c["CLM-0321"].update(value="2")),
+     "CLM-0321 says 2, the calculation gives -2")
+case("evidence: a claim with the wrong point count", claims_change(lambda c: c["CLM-0323"].update(hypotheses=c["CLM-0323"]["hypotheses"].replace("1, 0, 1, 1, 0", "1, 0, 1, 0, 1"))),
+     "CLM-0323 states other point counts")
+case("evidence: an isomorphism claimed over ℚ", claims_change(lambda c: c["CLM-0316"].update(value="isomorphic")),
+     "CLM-0316 says isomorphic, the calculation gives not isomorphic")
 
 def duplicate_role(a):
     f = a / "analytify.json"

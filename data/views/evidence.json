@@ -1151,16 +1151,53 @@
      "notion": "SN02",
      "claims": [],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "results": [
+      "CLM-0316"
+     ],
      "says": "They are different curves over ℚ. An isomorphism keeping the origin rescales by some u with u⁴ = 4, and 4 is not the fourth power of a rational number.",
      "limit": "This is the question itself. The other observations are attempts to answer it from less.",
+     "path": {
+      "same": "Each curve with its origin and its base ℚ.",
+      "forgot": "Only the choice of coordinates. Equations related by a rational u count as one curve.",
+      "back": "A Weierstrass equation for each class.",
+      "chips": [
+       [
+        "S",
+        "kept",
+        "group law and origin"
+       ],
+       [
+        "Sy",
+        "kept",
+        "y ↦ −y acts on both curves"
+       ],
+       [
+        "D",
+        "kept",
+        "both have dimension 1"
+       ],
+       [
+        "C",
+        "kept",
+        "two classes over ℚ"
+       ],
+       [
+        "R",
+        "kept",
+        "rational coefficients"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": "E",
-       "text": "class of E"
+       "text": "class of E",
+       "claim": "CLM-0316"
       },
       {
        "key": "Et",
-       "text": "class of E′"
+       "text": "class of E′",
+       "claim": "CLM-0316"
       }
      ]
     },
@@ -1174,16 +1211,54 @@
       "CLM-0068",
       "CLM-0091"
      ],
+     "results": [
+      "CLM-0318",
+      "CLM-0319"
+     ],
      "says": "Both have j = 1728. Equal j means isomorphic over an algebraic closure, so j cannot see a difference that lives over ℚ.",
      "limit": "The values meet. Over ℚ the curves stay distinct.",
+     "path": {
+      "same": "The curve over an algebraic closure, up to isomorphism.",
+      "forgot": "The rational form, and the automorphisms of the curve.",
+      "back": "The class over ℚ. For j = 1728 that is the number a in y² = x³ + ax, up to rational fourth powers.",
+      "chips": [
+       [
+        "S",
+        "lost",
+        "a number has no points to add"
+       ],
+       [
+        "Sy",
+        "lost",
+        "the coarse j-line forgets automorphisms"
+       ],
+       [
+        "D",
+        "changed",
+        "a curve becomes a point of the j-line"
+       ],
+       [
+        "C",
+        "changed",
+        "classes over an algebraic closure"
+       ],
+       [
+        "R",
+        "changed",
+        "j fixes the complex torus, not the rational form"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": "1728",
-       "text": "j = 1728"
+       "text": "j = 1728",
+       "claim": "CLM-0318"
       },
       {
        "key": "1728",
-       "text": "j = 1728"
+       "text": "j = 1728",
+       "claim": "CLM-0319"
       }
      ]
     },
@@ -1196,16 +1271,53 @@
      "notion": "SN02",
      "claims": [],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "results": [
+      "CLM-0317"
+     ],
      "says": "With √2 available, u = √2 works: (x, y) ↦ (2x, 2√2 y) carries E to E′ and keeps the origin.",
      "limit": "The base changed. Over ℚ they are still two curves.",
+     "path": {
+      "same": "Both curves with their origins, and the dimension.",
+      "forgot": "Which rational form each curve came from.",
+      "back": "The action of √2 ↦ −√2 on each curve. It turns the map (2x, 2√2 y) into its negative, and that sign separates the two forms.",
+      "chips": [
+       [
+        "S",
+        "kept",
+        "group law and origin"
+       ],
+       [
+        "Sy",
+        "gained",
+        "√2 ↦ −√2 now acts"
+       ],
+       [
+        "D",
+        "kept",
+        "dimension 1 after the extension"
+       ],
+       [
+        "C",
+        "changed",
+        "two classes over ℚ, one over ℚ(√2)"
+       ],
+       [
+        "R",
+        "changed",
+        "coefficients in ℚ(√2)"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": "E",
-       "text": "≅ by u = √2"
+       "text": "≅ by u = √2",
+       "claim": "CLM-0317"
       },
       {
        "key": "E",
-       "text": "≅ by u = √2"
+       "text": "≅ by u = √2",
+       "claim": "CLM-0317"
       }
      ]
     },
@@ -1220,8 +1332,44 @@
       "CLM-0086"
      ],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
-     "says": "Both have 4 points over 𝔽₃, so both traces are 0.",
+     "results": [
+      "CLM-0320",
+      "CLM-0322"
+     ],
+     "says": "Both have 4 points over 𝔽₃, so both traces are 0. Modulo 3 the two equations are the same, because 4 ≡ 1.",
      "limit": "One equal trace identifies nothing. The next prime may differ.",
+     "path": {
+      "same": "The number of points over 𝔽₃, and with it a₃.",
+      "forgot": "The equation over ℚ and every other prime.",
+      "back": "The equation over ℚ. One good prime supplies only one local test.",
+      "chips": [
+       [
+        "S",
+        "lost",
+        "points are counted, not added"
+       ],
+       [
+        "Sy",
+        "changed",
+        "of Frobenius only the trace is read"
+       ],
+       [
+        "D",
+        "changed",
+        "a number, no longer a dimension"
+       ],
+       [
+        "C",
+        "changed",
+        "groups curves by a₃"
+       ],
+       [
+        "R",
+        "changed",
+        "reduced modulo 3"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": "0",
@@ -1230,7 +1378,8 @@
         1,
         1,
         1
-       ]
+       ],
+       "claim": "CLM-0320"
       },
       {
        "key": "0",
@@ -1239,7 +1388,8 @@
         1,
         1,
         1
-       ]
+       ],
+       "claim": "CLM-0322"
       }
      ]
     },
@@ -1254,8 +1404,44 @@
       "CLM-0086"
      ],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "results": [
+      "CLM-0321",
+      "CLM-0323"
+     ],
      "says": "8 points against 4, so the traces are −2 and 2. This prime separates the curves.",
      "limit": "One good prime with different traces separates two curves. No single prime identifies them.",
+     "path": {
+      "same": "The number of points over 𝔽₅, and with it a₅.",
+      "forgot": "The equation over ℚ and every other prime. What is left is still enough to tell these two apart.",
+      "back": "The equation over ℚ. Many curves share one count.",
+      "chips": [
+       [
+        "S",
+        "lost",
+        "points are counted, not added"
+       ],
+       [
+        "Sy",
+        "changed",
+        "Frobenius has trace −2 on E and 2 on E′"
+       ],
+       [
+        "D",
+        "changed",
+        "a number, no longer a dimension"
+       ],
+       [
+        "C",
+        "changed",
+        "groups curves by a₅"
+       ],
+       [
+        "R",
+        "changed",
+        "reduced modulo 5"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": "-2",
@@ -1266,7 +1452,8 @@
         2,
         2,
         1
-       ]
+       ],
+       "claim": "CLM-0321"
       },
       {
        "key": "2",
@@ -1277,7 +1464,8 @@
         1,
         1,
         0
-       ]
+       ],
+       "claim": "CLM-0323"
       }
      ]
     },
@@ -1292,16 +1480,54 @@
       "CLM-0086"
      ],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+     "results": [
+      "CLM-0324",
+      "CLM-0325"
+     ],
      "says": "Both equations are singular modulo 2, so the good-prime count does not apply. There is nothing to compare.",
      "limit": "Two missing readings are not an agreement. No bad factor is inferred from these equations.",
+     "path": {
+      "same": "Nothing was measured. The two curves over ℚ are untouched.",
+      "forgot": "There is no output, so nothing can be said to have been forgotten by it.",
+      "back": "An equation with good reduction at 2, if there is one. This calculation does not decide that.",
+      "chips": [
+       [
+        "S",
+        "lost",
+        "the reduced equation is singular"
+       ],
+       [
+        "Sy",
+        "lost",
+        "no trace from this count"
+       ],
+       [
+        "D",
+        "lost",
+        "no number"
+       ],
+       [
+        "C",
+        "lost",
+        "nothing to group"
+       ],
+       [
+        "R",
+        "lost",
+        "no elliptic curve modulo 2 from this equation"
+       ]
+      ]
+     },
      "outputs": [
       {
        "key": null,
-       "text": "singular modulo 2"
+       "text": "singular modulo 2",
+       "claim": "CLM-0324"
       },
       {
        "key": null,
-       "text": "singular modulo 2"
+       "text": "singular modulo 2",
+       "claim": "CLM-0325"
       }
      ]
     }
@@ -1310,7 +1536,9 @@
     {
      "text": "Both curves have complex multiplication, so the open image statement recorded on E06 applies to neither.",
      "claims": [
-      "CLM-0071"
+      "CLM-0071",
+      "CLM-0326",
+      "CLM-0327"
      ],
      "source": "docs/review/PILOT_05.md#two-tests-for-information-loss"
     },
@@ -1960,6 +2188,206 @@
     "CLM-0220",
     "CLM-0058"
    ]
+  },
+  "CLM-0316": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "pointed-isomorphism",
+   "value": "not isomorphic",
+   "hypotheses": "Elliptic curves over ℚ with the point at infinity as origin. Pointed isomorphisms from y² = x³ + ax to y² = x³ + a′x are the maps (x, y) ↦ (u²x, u³y) with a′ = u⁴a. Here u⁴ = 4, which no rational u satisfies.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "pair": "y² = x³ − x, y² = x³ − 4x",
+    "base": "ℚ"
+   },
+   "dependsOn": []
+  },
+  "CLM-0317": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "pointed-isomorphism",
+   "value": "isomorphic by u = √2",
+   "hypotheses": "Both curves after extending scalars from ℚ to ℚ(√2), origins kept. The map is (x, y) ↦ (2x, 2√2 y). The symmetry √2 ↦ −√2 turns it into its negative. No statement over ℚ follows.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "pair": "y² = x³ − x, y² = x³ − 4x",
+    "base": "ℚ(√2)"
+   },
+   "dependsOn": []
+  },
+  "CLM-0318": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "j-invariant",
+   "value": "1728",
+   "hypotheses": "Short Weierstrass equation with b = 0 and a ≠ 0, j = 1728 · 4a³ / (4a³ + 27b²). Equal j does not decide isomorphism over ℚ.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x"
+   },
+   "dependsOn": []
+  },
+  "CLM-0319": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "j-invariant",
+   "value": "1728",
+   "hypotheses": "Short Weierstrass equation with b = 0 and a ≠ 0, j = 1728 · 4a³ / (4a³ + 27b²). Equal j does not decide isomorphism over ℚ.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x"
+   },
+   "dependsOn": []
+  },
+  "CLM-0320": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "frobenius-trace",
+   "value": "0",
+   "hypotheses": "Good prime 3 for this equation. The trace is p + 1 − #E(𝔽ₚ) with 4 points, by x: 1, 1, 1, and the point at infinity.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x",
+    "prime": 3
+   },
+   "dependsOn": []
+  },
+  "CLM-0321": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "frobenius-trace",
+   "value": "-2",
+   "hypotheses": "Good prime 5 for this equation. The trace is p + 1 − #E(𝔽ₚ) with 8 points, by x: 1, 1, 2, 2, 1, and the point at infinity.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x",
+    "prime": 5
+   },
+   "dependsOn": []
+  },
+  "CLM-0322": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "frobenius-trace",
+   "value": "0",
+   "hypotheses": "Good prime 3 for this equation. The trace is p + 1 − #E(𝔽ₚ) with 4 points, by x: 1, 1, 1, and the point at infinity.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x",
+    "prime": 3
+   },
+   "dependsOn": []
+  },
+  "CLM-0323": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "frobenius-trace",
+   "value": "2",
+   "hypotheses": "Good prime 5 for this equation. The trace is p + 1 − #E(𝔽ₚ) with 4 points, by x: 1, 0, 1, 1, 0, and the point at infinity.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x",
+    "prime": 5
+   },
+   "dependsOn": []
+  },
+  "CLM-0324": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "equation-reduction",
+   "value": "singular",
+   "hypotheses": "This equation modulo 2, discriminant 64, singular at (1, 0). Nothing is said about other equations for the curve or about its local factor at 2.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x",
+    "prime": 2
+   },
+   "dependsOn": []
+  },
+  "CLM-0325": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "equation-reduction",
+   "value": "singular",
+   "hypotheses": "This equation modulo 2, discriminant 4096, singular at (0, 0). Nothing is said about other equations for the curve or about its local factor at 2.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x",
+    "prime": 2
+   },
+   "dependsOn": []
+  },
+  "CLM-0326": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "complex-multiplication",
+   "value": "ℤ[i]",
+   "hypotheses": "Endomorphisms over an algebraic closure of ℚ. The map (x, y) ↦ (−x, iy) keeps the origin, and applied twice it is y ↦ −y. ℤ[i] is the maximal order of ℚ(i), so nothing larger acts.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x"
+   },
+   "dependsOn": []
+  },
+  "CLM-0327": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "complex-multiplication",
+   "value": "ℤ[i]",
+   "hypotheses": "Endomorphisms over an algebraic closure of ℚ. The map (x, y) ↦ (−x, iy) keeps the origin, and applied twice it is y ↦ −y. ℤ[i] is the maximal order of ℚ(i), so nothing larger acts.",
+   "source": "docs/review/PILOT_05.md#two-tests-for-information-loss",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x"
+   },
+   "dependsOn": []
   }
  }
 }

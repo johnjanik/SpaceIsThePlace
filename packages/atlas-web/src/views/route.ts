@@ -17,6 +17,7 @@ import {
 import type { AtlasData } from '@atlas/core';
 import { traversedLinks } from '@atlas/core';
 import { esc, labelSprite, nodeCardTexture } from '../cards';
+import { clearGroup } from '../crossing-layer';
 
 const S = 0.0011;
 const CX = 690;
@@ -45,7 +46,7 @@ export function createRouteView(data: AtlasData): RouteView {
   let picks: Object3D[] = [];
 
   function rebuild(): void {
-    group.clear();
+    clearGroup(group);
     picks = [];
     const s = route.steps[stepIdx];
     const done = traversedLinks(data, stepIdx);

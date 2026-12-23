@@ -2,6 +2,8 @@
    panel, a phone sheet and, as plain text, the headset panel. Everything comes
    from @atlas/core queries; this file only arranges it. */
 import {
+  circuitsAt,
+  circuitSet,
   choicesAt,
   coefficientsOf,
   crossing,
@@ -12,12 +14,15 @@ import {
   observationSetsAt,
   principleAnswers,
   readingsOf,
+  stopAt,
   type AtlasData,
+  type CircuitView,
   type CrossingView,
   type EvidenceFilter,
   type Observed,
   type Principle,
   type Reading,
+  type Stop,
   type Verdict,
 } from '@atlas/core';
 import { outcome } from './comparison-board';
@@ -88,8 +93,16 @@ export function offersHTML(data: AtlasData, recordId: string, s: { filter: Evide
     )
     .join('');
   for (const c of observationSetsAt(data, recordId)) h += '<div class="xoffer">' + act('compare:' + c.id, esc(c.label) + ' &rarr;') + '</div>';
+  h += circuitOffersHTML(data, recordId);
   if (offers.some((o) => o.reading === 'construction')) h += '<div class="xmeta">Proposed paths, open to review.</div>' + choicesHTML(choicesAt(data, recordId), s.withheld);
   return h;
+}
+/** Ways into a chart circuit from a record it passes through, opening at the stop that reaches it. */
+export function circuitOffersHTML(data: AtlasData, recordId: string, stop?: string): string {
+  return circuitsAt(data, recordId).map((c) => {
+    const world = Object.entries(data.charts.get(c.binding.chart)!.identities[c.binding.identity].dots).find(([, d]) => d?.ref === recordId)?.[0];
+    return '<div class="xoffer">' + act('compare:' + c.id + ':' + (stop ?? (world ? stopAt(c, world) : c.stops[0].id)), esc(c.label) + ' &rarr;') + '</div>';
+  }).join('');
 }
 const lower = (label: string) => label[0].toLowerCase() + label.slice(1);
 
@@ -149,6 +162,7 @@ export function crossingCardHTML(data: AtlasData, s: CardState): string {
   if (x.split && x.split.subject === id && now.value !== undefined)
     h += '<div class="split"><b>' + now.value + ' = ' + x.split.parts.map((p) => p.value).join(' + ') + '.</b> ' + esc(x.split.text) + ' <span class="ref">' + esc(cites([x.split.total, ...x.split.parts.flatMap((p) => p.claim ?? [])])) + '</span></div>';
 
+  if (id !== x.from) h += circuitOffersHTML(data, id);
   const choices = readingsOf(data, id, s.filter);
   if (choices.length > 1)
     h += '<div class="seg" role="group" aria-label="Read ' + esc(id) + ' as">' +
@@ -211,25 +225,27 @@ const NOTION = {
 } as const;
 
 /** The three traversal answers and five principle chips of one stop, as on every route card. */
-function stopHTML(data: AtlasData, o: Observed): string {
-  const s = o.observation.path;
-  return '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + esc(s.same) + '</div>' +
+/** Where nothing is compared, nothing was kept or forgotten either: one question is left. */
+function stopHTML(data: AtlasData, s: Stop, absent = false): string {
+  return (absent ? '<div class="qa"><div class="q">What would fill it?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">' : '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + esc(s.same) + '</div>' +
     '<div class="q">What was forgotten?</div><div class="a">' + esc(s.forgot) + '</div>' +
-    '<div class="q">What extra choice would let me go back?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">' +
+    '<div class="q">What extra choice would let me go back?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">') +
     s.chips.map(([p, kind, note]) => {
       const pr = data.principles.find((q) => q.id === p)!;
-      return '<div class="chip5"><span style="color:' + pr.color + '">' + esc(pr.name) + '</span><span class="st ' + kind + '">' + kind + '</span><span>' + esc(note) + '</span></div>';
+      return '<div class="chip5"><span style="color:' + pr.color + '">' + esc(pr.name) + '</span><span class="st ' + kind + '">' + (absent ? 'none' : kind) + '</span><span>' + esc(note) + '</span></div>';
     }).join('') + '</div>';
 }
 
 /** One card for both hosts. In Route it is a stop of a path and carries the traversal answers. */
-export function comparisonCardHTML(data: AtlasData, o: Observed, route = false): string {
+export function comparisonCardHTML(data: AtlasData, o: Observed, route: boolean, from: string): string {
   const { set, observation: ob } = o;
   const step = set.observations.indexOf(ob) + 1;
   const counts = o.rows.some((r) => r.output.counts);
+  /* The same prime, seen from the global chart. */
+  const further = circuitsAt(data, set.anchor).flatMap((c) => c.examples === set.id && ob.prime ? c.stops.filter((x) => x.kind === 'factor' && x.prime === ob.prime).map((x) => act('compare:' + c.id + ':' + x.id, 'Follow the trace at ' + ob.prime + ' into the Langlands chart &rarr;')) : []);
   const claims = [...new Set([...ob.results, ...ob.claims, ...set.observations.flatMap((x) => [...x.results, ...x.claims]), ...set.notes.flatMap((n) => n.claims)])];
   const accepted = claims.filter((c) => data.evidence!.claims[c]?.editStatus === 'accepted').length;
-  return '<div class="trail"><span>Two examples of <b>' + esc(set.anchor) + '</b></span>' + act('return', '&larr; Return to ' + esc(set.anchor)) + '</div>' +
+  return '<div class="trail"><span>Two examples of <b>' + esc(set.anchor) + '</b></span>' + act('return', '&larr; Return to ' + esc(from)) + '</div>' +
     '<div class="kind">' + (route ? 'route step ' + step + ' of ' + set.observations.length : 'comparison') + '</div><div class="iname">' + esc(route ? ob.label : set.label) + '</div>' + (route && step > 1 ? '' : '<div>' + esc(set.text) + '</div>') +
     '<div class="obs" role="group" aria-label="Observation">' + set.observations.map((x) => act('observe:' + x.id, esc(x.short), ' aria-pressed="' + (x.id === ob.id) + '"')).join('') + '</div>' +
     '<div class="outcome ' + (o.same === null ? 'none' : o.same ? 'yes' : 'no') + '">' + esc(ob.label) + ': <b>' + outcome(o) + '</b></div>' + unavailable(o.verdict) +
@@ -238,13 +254,95 @@ export function comparisonCardHTML(data: AtlasData, o: Observed, route = false):
     (counts ? '<table class="counts"><thead><tr><th>Points over 𝔽' + '₀₁₂₃₄₅₆₇₈₉'[ob.prime!] + '</th>' + o.rows[0].output.counts!.map((_, x) => '<th>x=' + x + '</th>').join('') + '<th>∞</th><th>all</th></tr></thead><tbody>' +
       o.rows.map((r) => '<tr><td class="p">' + esc(r.example.name) + '</td>' + r.output.counts!.map((n) => '<td>' + n + '</td>').join('') + '<td>1</td><td><b>' + r.output.counts!.reduce((a, n) => a + n, 1) + '</b></td></tr>').join('') + '</tbody></table>' : '') +
     (o.verdict.ok ? '<div class="why">' + esc(ob.says) + '</div>' : '') +
-    (route && o.verdict.ok ? stopHTML(data, o) : '') +
+    (route && o.verdict.ok ? stopHTML(data, ob.path) : '') +
     '<div class="far">' + esc(ob.limit) + '</div><div class="far">' + NOTION[ob.notion] + '</div>' +
-    '<div class="row">' + (route ? act('view:worlds', 'Show it on the board') : act('view:route', 'Walk it as a route')) + '</div>' +
+    '<div class="row">' + (route ? act('view:worlds', 'Show it on the board') : act('view:route', 'Walk it as a route')) + further.join('') + '</div>' +
     '<div class="xstatus"><span class="st kept">' + 'calculated twice, stated by ' + (ob.results.length > 1 ? ob.results.length + ' claims' : 'one claim') + '</span>' +
     '<span class="st gained">' + accepted + ' of ' + claims.length + ' cited claims accepted</span>' + (o.preview ? '<span class="st changed">preview · comparison unreviewed</span>' : '') + '</div>' +
     '<div class="contrast">' + set.notes.map((n) => '<div>' + esc(n.text) + ' <span class="ref">' + esc(cites(n.claims, n.source)) + '</span></div>').join('') + '</div>' +
     evidenceHTML(data, claims, 'calculation: ' + set.source.split('#')[0] + ', checked twice');
+}
+
+const recordName = (v: CircuitView, world: string) => {
+  const r = v.dots.find((d) => d.world === world)!.record;
+  return r ? r.label ?? r.id : 'empty';
+};
+/** What the stop comes to, in a few words. */
+function circuitOutcome(v: CircuitView): { text: string; tone: 'yes' | 'no' | 'none' } {
+  const s = v.stop;
+  if (s.kind === 'empty') return { text: 'nothing is compared', tone: 'none' };
+  if (!v.verdict.ok) return { text: 'unavailable', tone: 'none' };
+  if (s.kind === 'binding') return { text: `${v.set.anchor} enters as ${recordName(v, v.set.binding.enters)}`, tone: 'yes' };
+  if (s.kind === 'theorem') return { text: 'both routes give one series', tone: 'yes' };
+  if (s.kind === 'factor') return v.factors.every((f) => f.factor.text === v.factors[0].factor.text) ? { text: 'the same factor', tone: 'yes' } : { text: 'different factors', tone: 'no' };
+  const l = v.links.find((x) => x.over === s.link)!;
+  return { text: `${recordName(v, l.from)} → ${recordName(v, l.to)}`, tone: 'yes' };
+}
+
+/** The circuit's card, the same on the chart and as a route. Its list of routes is the diagram in words. */
+export function circuitCardHTML(data: AtlasData, v: CircuitView, route: boolean, from: string): string {
+  const { set, stop: s } = v;
+  const n = set.stops.indexOf(s) + 1;
+  const chart = data.charts.get(set.binding.chart)!;
+  const out = circuitOutcome(v);
+  const link = v.links.find((l) => l.over === s.link);
+  const usable = v.verdict.ok || s.kind === 'empty';
+  const intake = (w: string) => (v.dots.find((d) => d.world === w)!.record?.status === 'intake' ? ' <span class="st changed">intake</span>' : '');
+  const spot = (w: string) => '<b>' + esc(recordName(v, w)) + '</b>' + intake(w);
+  let h =
+    '<div class="trail"><span><b>' + esc(set.anchor) + '</b> on the chart ' + esc(chart.name) + '</span>' + act('return', '&larr; Return to ' + esc(from)) + '</div>' +
+    '<div class="kind">' + (route ? 'route step ' : 'step ') + n + ' of ' + set.stops.length + '</div><div class="iname">' + esc(s.label) + '</div>' +
+    (n === 1 ? '<div>' + esc(set.text) + '</div>' : '') +
+    '<div class="obs" role="group" aria-label="Step">' + set.stops.map((x) => act('observe:' + x.id, esc(x.short), ' aria-pressed="' + (x.id === s.id) + '"')).join('') + '</div>' +
+    '<div class="outcome ' + out.tone + '"><b>' + esc(out.text) + '</b></div>' + (s.kind === 'empty' ? '' : unavailable(v.verdict));
+
+  if (v.factors.length)
+    h += '<table class="factors"><thead><tr><th>Curve</th><th>Points</th><th>a' + String(s.prime).replace(/\d/g, (d) => '₀₁₂₃₄₅₆₇₈₉'[+d]) + '</th><th>Polynomial, T = ' + s.prime + '⁻ˢ</th></tr></thead><tbody>' + v.factors.map((f) =>
+      '<tr><td class="p"><b>' + esc(f.example.name) + '</b><br>' + esc(f.example.equation) + '</td>' + (f.verdict.ok && v.verdict.ok
+        ? '<td>' + f.factor.points + '</td><td>' + String(f.factor.trace).replace('-', '−') + '</td><td><b>' + esc(f.factor.text) + '</b><br><span class="ref">claim ' + num(f.factor.claim) + '</span></td>'
+        : '<td colspan="3" class="xoff">unavailable</td>') + '</tr>').join('') + '</tbody></table>';
+  if (usable) h += '<div class="why">' + esc(s.says) + ' <span class="ref">' + esc(cites(s.claims, s.source)) + '</span></div>';
+  if (s.kind === 'factor' && usable)
+    h += '<div class="far">The L-function has the reciprocal of this polynomial as its factor at ' + s.prime + '.</div><div class="far"><b>By the direct route</b> you count points. <b>By the long route</b> claim 0079 says that the trace of Frobenius on E06 and the coefficient of f_E are this same number. Only the points were counted here.</div>' +
+      '<div class="far"><b>Convention.</b> Geometric Frobenius on E06, read with ℓ = ' + s.ell + '. Any ℓ other than ' + s.prime + ' gives the same factor. Arithmetic Frobenius on E06 would give ' + v.factors.map((f) => esc(f.factor.arithmetic) + ' for ' + esc(f.example.name)).join(' and ') + '.</div>';
+  if (link)
+    h += '<div class="scope"><b>Scope.</b> ' + esc(link.scope.text) + '</div>' +
+      link.elsewhere.map((e) => '<div class="far">Claim ' + num(e.claim) + ' stands on the same arrow. It is about ' + esc(who(data, set.id, e.identity)) + ' and does not count here.</div>').join('');
+  if (s.kind === 'empty')
+    h += '<table><thead><tr><th>Arrow into this world</th><th>What the chart has</th></tr></thead><tbody>' + set.empty.elsewhere.map((e) =>
+      '<tr><td class="p">' + esc(chart.edges.find((x) => x.id === e.over)!.label) + '</td><td>' + (e.blocked ? 'a proposal, blocked: ' + esc(e.reason) : e.claims + ' claims, all about ' + esc(e.identities.map((i) => who(data, set.id, i)).join(', '))) + '</td></tr>').join('') + '</tbody></table>';
+  h += '<div class="far">' + esc(s.limit) + '</div>';
+  if (usable) h += stopHTML(data, s.path, s.kind === 'empty') + (s.kind === 'empty' ? '' : '<div class="far">Going back a step is navigation. It proves nothing in that direction.</div>');
+
+  h += '<div class="row">' + (route ? act('view:worlds', 'Show it on the chart') : act('view:route', 'Walk it as a route')) +
+    (s.kind === 'factor' ? act('compare:' + set.examples + ':trace-' + s.prime, 'See both counts at ' + s.prime) : '') +
+    (from === set.anchor ? '' : act('view:scaffold', 'Go to ' + esc(set.anchor) + ' on the scaffold')) + '</div>';
+
+  h += '<h3>The two routes in words</h3><ol class="steps">' + v.paths.map((p) =>
+    '<li><b>' + esc(p.label[0].toUpperCase() + p.label.slice(1)) + '.</b> ' + p.links.map((o, i) => {
+      const l = v.links.find((x) => x.over === o)!;
+      return (i ? '' : spot(l.from)) + ' &rarr; ' + spot(l.to) + ' <span class="ref">' + esc(l.label) + ', ' + (l.verdict.ok ? cites(l.witness) : '<span class="xoff">unavailable: ' + esc(l.verdict.reason) + '</span>') + '</span>';
+    }).join('') + '</li>').join('') + '</ol><div class="far">' + esc(v.dots.find((d) => !d.record)!.name) + ': empty.</div>';
+
+  const settled = v.claims.filter((c) => v.stop.claims.includes(c)).every((c) => data.evidence!.claims[c]?.mathStatus === 'established');
+  return h + '<div class="xstatus">' + (s.kind === 'empty' ? '' : '<span class="st ' + (settled ? 'kept">mathematics established' : 'changed">mathematics open') + '</span>') +
+    '<span class="st gained">' + v.accepted + ' of ' + v.claims.length + ' cited claims accepted</span>' + (v.preview ? '<span class="st changed">preview · circuit unreviewed</span>' : '') + '</div>' +
+    evidenceHTML(data, v.claims, 'signatures and audit: ' + set.signature);
+}
+/** The object an identity key stands for. */
+function who(data: AtlasData, id: string, identity: string | null): string {
+  const c = circuitSet(data, id)!;
+  return identity === null ? 'something else' : data.charts.get(c.binding.chart)!.identities[identity]?.name.split(' · ')[0] ?? identity;
+}
+
+export function circuitText(v: CircuitView): { title: string; body: string } {
+  const s = v.stop;
+  const usable = v.verdict.ok || s.kind === 'empty';
+  return {
+    title: `${s.label}: ${circuitOutcome(v).text}`,
+    body: (v.verdict.ok ? v.factors.map((f) => `${f.example.name}: polynomial ${f.factor.text}.`).join(' ') + (v.factors.length ? ' ' : '') : '') +
+      `${usable ? s.says : v.verdict.reason + '.'} ${s.limit}` + (usable && s.kind !== 'empty' ? ` Kept: ${s.path.same} Lost: ${s.path.forgot} Way back: ${s.path.back}` : ''),
+  };
 }
 
 /** One plain sentence or two for the live region and the headset. */

@@ -55,7 +55,13 @@ On the E01 card press **Two curves, one shadow?** The curves y² = x³ − x and
 
 Every value names the claim that states it. The claims are proposals until a person accepts them.
 
-`npm run test:walkthrough`, `test:branches` and `test:twist` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). They use separate ports and can run at the same time. `npm run capture -- --set=walkthrough`, `branches` or `twist` writes the pictures and their numbers to `captures/`.
+## Following E through the Langlands chart
+
+On the E01 card press **E in the Langlands chart**. The global chart opens with two routes from h¹(E) to L(E,s): a solid one through E06 and the newform, a dashed one directly. The buttons, `[` and `]`, the stage and the right stick all step through it. **factor at 5** works out the Euler factor of both curves from the comparison above, and that comparison links back here. **empty** explains why nothing stands in the dynamical world. **Walk it as a route** shows the same nine steps in the Route view, where the prime route stays the default.
+
+    http://localhost:8082/#anchor=E01&compare=langlands&observe=factor-5
+
+`npm run test:walkthrough`, `test:branches`, `test:twist` and `test:circuit` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). They use separate ports and can run at the same time. `npm run capture -- --set=walkthrough`, `branches`, `twist` or `circuit` writes the pictures and their numbers to `captures/`.
 
 ## XR suite
 

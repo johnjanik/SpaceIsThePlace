@@ -24,7 +24,7 @@ await settle(page);
 const start = await read(page);
 const rest = await tiles(page);
 const offers = await page.$$eval('#insp .xoffer button', (l) => l.map((b) => b.dataset.act));
-ok(offers.join() === 'follow:analytify,follow:intmodel,follow:derham,follow:ladic,compare:twist', 'E01 offers four branches and a comparison', offers);
+ok(offers.join() === 'follow:analytify,follow:intmodel,follow:derham,follow:ladic,compare:twist,compare:langlands:motive', 'E01 offers four branches and two comparisons', offers);
 const drawn = await page.evaluate(() => ['E05', 'E06'].map((i) => [!!ATLAS_APP.platePos(i), !!ATLAS_APP.tilePos(i), ATLAS_APP.onFloor(i)]));
 ok(drawn.every(([plate, tile, floor]) => plate && !tile && floor === null), 'E05 and E06 are plates with no tile and no floor', drawn);
 ok(await page.evaluate(() => ATLAS_APP.onFloor('M04') === 0 && !ATLAS_APP.parked().includes('M04')), 'a genuine zero keeps its floor');

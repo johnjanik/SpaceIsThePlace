@@ -15,10 +15,12 @@ import {
   PlaneGeometry,
   QuadraticBezierCurve3,
   SphereGeometry,
+  Sprite,
   Vector3,
 } from 'three';
 import type { AtlasData, Chart, ChartEdge } from '@atlas/core';
 import { esc, labelSprite, nodeCardTexture } from '../cards';
+import { clearGroup } from '../crossing-layer';
 
 const S = 0.0011; // chart units to meters
 const CX = 650;
@@ -39,6 +41,14 @@ export interface WorldsView {
   handlePick(obj: Object3D): { html: string; ref?: string };
   worldCount(): number;
   dotRefs(): string[];
+  /** Hold one chart and identity for a circuit, and give the reader's own choice back afterwards. */
+  bind(chartId: string, ident: string): void;
+  release(): void;
+  /** Quiet every arrow except these, or null to draw the chart as usual. The captions of redrawn arrows and the dots' names make room for the circuit's own. */
+  quiet(keep: string[] | null, redrawn?: string[]): void;
+  /** Where a position's dot stands, and the arc between the dots of one identity link. */
+  spot(world: string): Vector3;
+  rail(over: string): QuadraticBezierCurve3;
 }
 
 export function createWorldsView(data: AtlasData): WorldsView {
@@ -46,14 +56,42 @@ export function createWorldsView(data: AtlasData): WorldsView {
   let chart: Chart = data.charts.get(data.chartOrder[0])!;
   let ident: string | null = Object.keys(chart.identities)[0] ?? null;
   let picks: Object3D[] = [];
+  const content = new Group();
+  group.add(content);
+  let held: { chart: string; ident: string | null } | null = null;
+  let kept: string[] | null = null;
+  let doubled: string[] = [];
+  /** What quieting changes: each arrow's parts, and the links and captions a circuit draws itself. */
+  let arrows: { id: string; part: Mesh | Line | Sprite }[] = [];
+  let own: Object3D[] = [];
+
+  const spotOf = (world: string): Vector3 => {
+    const w = chart.worlds[world];
+    return toLocal(w.x, w.y + w.ry * 0.55, 0.014);
+  };
+  function applyQuiet(): void {
+    for (const { id, part } of arrows) {
+      const m = part.material as LineBasicMaterial;
+      m.transparent = true;
+      m.opacity = !kept || kept.includes(id) ? 1 : (part as Sprite).isSprite ? 0.16 : 0.22;
+      part.visible = !kept || !(part as Sprite).isSprite || !doubled.includes(id);
+    }
+    for (const o of own) o.visible = !kept;
+  }
 
   function edgeById(id: string): ChartEdge | undefined {
     return chart.edges.find((e) => e.id === id);
   }
 
   function rebuild(): void {
-    group.clear();
+    clearGroup(content);
     picks = [];
+    arrows = [];
+    own = [];
+    const part = (id: string, o: Mesh | Line | Sprite) => {
+      arrows.push({ id, part: o });
+      content.add(o);
+    };
     /* edges first (behind nodes) */
     let edgeIdx = 0;
     for (const e of chart.edges) {
@@ -68,14 +106,14 @@ export function createWorldsView(data: AtlasData): WorldsView {
       const line = new Line(geo, mat);
       if (e.dashed) line.computeLineDistances();
       line.userData = { kind: 'edge', id: e.id };
-      group.add(line);
+      part(e.id, line);
       picks.push(line);
       const tip = (at: Vector3, from: Vector3) => {
         const cone = new Mesh(new ConeGeometry(0.008, 0.022, 10), new MeshBasicMaterial({ color: 0xb8503f }));
         cone.position.copy(at);
         cone.lookAt(at.clone().add(at.clone().sub(from)));
         cone.rotateX(Math.PI / 2);
-        group.add(cone);
+        part(e.id, cone);
       };
       tip(p1, c);
       if (e.both) tip(p0, c);
@@ -91,7 +129,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
       const lab = labelSprite(e.label + (e.scope ? '  [scope]' : '') + supMark, 32,
         e.support ? '#d8a090' : '#9b8578', 0.034);
       lab.position.copy(mid).add(perp.multiplyScalar(0.055 * side)).add(new Vector3(0, 0, 0.012));
-      group.add(lab);
+      part(e.id, lab);
       edgeIdx++;
     }
     /* worlds */
@@ -110,7 +148,7 @@ export function createWorldsView(data: AtlasData): WorldsView {
       );
       plane.position.copy(toLocal(w.x, w.y, 0.002));
       plane.userData = { kind: 'world', id: wid };
-      group.add(plane);
+      content.add(plane);
       picks.push(plane);
     }
     /* constellation */
@@ -118,12 +156,18 @@ export function createWorldsView(data: AtlasData): WorldsView {
       const I = chart.identities[ident];
       const dotPos = new Map<string, Vector3>();
       for (const [wid, dot] of Object.entries(I.dots)) {
-        const w = chart.worlds[wid];
-        const pos = toLocal(w.x, w.y + w.ry * 0.55, 0.014);
+        const pos = spotOf(wid);
         if (dot === null) {
           const lab = labelSprite('( no reviewed manifestation )', 26, '#98a2b3', 0.034);
           lab.position.copy(pos);
-          group.add(lab);
+          /* A plane answers the ray: a sprite needs a camera, which a headset controller has not. */
+          const zone = new Mesh(new PlaneGeometry(lab.scale.x, 0.05), new MeshBasicMaterial());
+          zone.visible = false;
+          zone.position.copy(pos);
+          zone.userData = { kind: 'empty', world: wid };
+          content.add(lab, zone);
+          own.push(lab);
+          picks.push(zone);
           continue;
         }
         dotPos.set(wid, pos);
@@ -140,19 +184,16 @@ export function createWorldsView(data: AtlasData): WorldsView {
         );
         sphere.position.copy(pos);
         sphere.userData = { kind: 'dot', world: wid, ref: dot.ref };
-        group.add(sphere);
+        content.add(sphere);
         picks.push(sphere);
         const lab = labelSprite(rec.label ?? rec.id, 32, '#f3d9a0', 0.04);
         lab.position.copy(pos).add(new Vector3(0, -0.035, 0));
-        group.add(lab);
+        content.add(lab);
+        own.push(lab);
       }
       for (const oe of I.edges) {
-        const A = dotPos.get(oe.a);
-        const B = dotPos.get(oe.b);
-        const base = edgeById(oe.over);
-        if (!A || !B || !base) continue;
-        const mid = toLocal(base.c[0], base.c[1], 0.03);
-        const curve = new QuadraticBezierCurve3(A, mid, B);
+        if (!dotPos.has(oe.a) || !dotPos.has(oe.b) || !edgeById(oe.over)) continue;
+        const curve = railOf(oe.over);
         const geo = new BufferGeometry().setFromPoints(curve.getPoints(28));
         const mat = oe.dashed
           ? new LineDashedMaterial({ color: 0xe8b25a, dashSize: 0.015, gapSize: 0.01 })
@@ -160,14 +201,28 @@ export function createWorldsView(data: AtlasData): WorldsView {
         const line = new Line(geo, mat);
         if (oe.dashed) line.computeLineDistances();
         line.userData = { kind: 'oedge', over: oe.over };
-        group.add(line);
+        content.add(line);
+        own.push(line);
         picks.push(line);
       }
     }
     /* chart caption */
     const cap = labelSprite(chart.name + ' · draft', 36, '#98a2b3', 0.055);
     cap.position.copy(toLocal(CX, 40, 0.01));
-    group.add(cap);
+    content.add(cap);
+    own.push(cap);
+    applyQuiet();
+  }
+  function railOf(over: string): QuadraticBezierCurve3 {
+    const link = chart.identities[ident!].edges.find((x) => x.over === over)!;
+    const base = edgeById(over)!;
+    return new QuadraticBezierCurve3(spotOf(link.a), toLocal(base.c[0], base.c[1], 0.03), spotOf(link.b));
+  }
+  function choose(chartId: string, identKey: string | null): void {
+    if (chart.id === chartId && ident === identKey) return;
+    chart = data.charts.get(chartId)!;
+    ident = identKey;
+    rebuild();
   }
 
   rebuild();
@@ -186,6 +241,23 @@ export function createWorldsView(data: AtlasData): WorldsView {
       ident = key;
       rebuild();
     },
+    bind(chartId, identKey) {
+      held ??= { chart: chart.id, ident };
+      choose(chartId, identKey);
+    },
+    release() {
+      if (!held) return;
+      const back = held;
+      held = null;
+      choose(back.chart, back.ident);
+    },
+    quiet(keep, redrawn = []) {
+      kept = keep;
+      doubled = redrawn;
+      applyQuiet();
+    },
+    spot: spotOf,
+    rail: railOf,
     chartId: () => chart.id,
     identKey: () => ident,
     pickables: () => picks,
@@ -229,6 +301,14 @@ export function createWorldsView(data: AtlasData): WorldsView {
           html:
             '<div class="kind">object-level comparison (rides over: ' + esc(oe.over) + ')</div>' +
             '<div class="iname">' + esc(oe.label) + '</div><div>' + esc(oe.text) + '</div>',
+        };
+      }
+      if (u.kind === 'empty') {
+        const who = chart.identities[ident!].name;
+        return {
+          html:
+            '<div class="kind">empty position</div><div class="iname">' + esc(chart.worlds[u.world!].name) + '</div>' +
+            '<div>Nothing is recorded here for ' + esc(who) + '. Links that other identities have into this world are no evidence about this one.</div>',
         };
       }
       /* dot */

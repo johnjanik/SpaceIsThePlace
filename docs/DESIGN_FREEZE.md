@@ -46,6 +46,17 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**23 December 2026 · One identity followed through a chart (visualization plan VI06).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *A circuit in place.* From E01, or from E06, h¹(E), f_E or L(E,s), the global chart opens with four links lying over it. The route through the newform is solid and numbered 1 to 3, the direct route is dashed. The other arrows fade. The chart and identity a reader had chosen come back afterwards.
+- *Support by identity.* A link counts only claims about E. The card names the claim about M04 on the same arrow and says that it does not count.
+- *An empty position that answers.* The dynamical position stays a dashed ring without a line. Picking it says what is missing. This also works on the plain chart.
+- *One factor before the theorem.* Two steps work out the Euler factors of the two VI05 curves at 3 and 5, with the Frobenius convention. A later step states the theorem for all primes. The card says which part was calculated.
+- *A second route.* The same nine steps can be walked in Route, from the same menu. Each has the three traversal answers and five chips. The empty position has one question, "What would fill it?", and its chips say none.
+- *Return names its destination.* A comparison can be opened from another one. Return goes back one place at a time and says where it leads.
+
+The four views, four semantic commands, floors, detents, the nine steps of the prime route and all counts are unchanged. Evidence: [signatures and audit](review/visualization/VI06_SIGNATURES.md), [checklist](review/visualization/CHECKLIST.md), `test/circuit.mjs`, `test/circuit.test.ts`.
+
 **22 December 2026 · A comparison as a path in the Route view (second part of visualization plan VI05).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *Route menu.* The Route view has a menu. The prime route is first and stays the default. Comparisons are listed after it as previews and disappear with the preview switch.

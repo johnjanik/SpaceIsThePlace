@@ -192,6 +192,35 @@ ok(more.stepped.join() === 'twist,trace-5' && /Point count at 5: different value
 ok(more.end.join() === 'route,trace-2,6' && more.walked === 'sqrt2' && /isomorphic/.test(more.pathPanel) && /Way back:/.test(more.pathPanel), 'in Route the stick stops at the last step and the trigger picks a stop', JSON.stringify(more));
 ok(more.back.join() === 'E01,,scaffold', 'B leaves the comparison for E01', JSON.stringify(more.back));
 
+// the circuit through the global chart: the stick steps it, the trigger reaches the empty position
+const tour = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const press = async (id) => { ctl.updateButtonValue(id, 1); await wait(150); ctl.updateButtonValue(id, 0); await wait(200); };
+  const push = async (x) => { ctl.updateAxes('thumbstick', x, 0); await wait(200); ctl.updateAxes('thumbstick', 0, 0); await wait(900); };
+  const aim = async (id) => { const at = ATLAS_APP.chipPos(id); ctl.position.set(at[0], at[1], at[2] + 0.12); ctl.quaternion.set(0, 0, 0, 1); await wait(250); await press('trigger'); };
+  const out = {};
+  ATLAS_APP.compare('langlands', 'factor-3');
+  await wait(900);
+  await push(1);
+  out.stepped = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.worlds().chart, ATLAS_APP.worlds().ident];
+  out.factor = ATLAS_APP.xrPanelText();
+  await aim('empty');
+  out.empty = ATLAS_APP.state().observe;
+  out.emptyPanel = ATLAS_APP.xrPanelText();
+  ATLAS_APP.setView('route');
+  await wait(300);
+  await aim('modularity');
+  out.card = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.circuit().links.length];
+  await press('b-button');
+  await wait(600);
+  out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
+  return out;
+});
+ok(tour.stepped.join() === 'worlds,factor-5,global,h1e' && /1 \+ 2T \+ 5T²/.test(tour.factor), 'right stick steps the circuit on its chart', JSON.stringify(tour));
+ok(tour.empty === 'empty' && /nothing is compared/.test(tour.emptyPanel), 'trigger on the empty position explains it', JSON.stringify(tour));
+ok(tour.card.join() === 'route,modularity,4' && tour.back.join() === 'E01,,scaffold', 'the route is picked by card and B returns to E01', JSON.stringify(tour));
+
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });

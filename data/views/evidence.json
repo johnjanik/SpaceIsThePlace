@@ -3323,7 +3323,7 @@
    "predicate": "conductor",
    "value": "32",
    "hypotheses": "E over ℚ. The discriminant is 2⁶, so 2 is the only bad prime. Tate’s algorithm gives type III and exponent 5 there. The reduction is additive.",
-   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition · Martin–Ono, Eta-quotients and elliptic curves, Proc. Amer. Math. Soc. 125 (1997), 3169–3176, Theorem 2 for the 2-isogenous curve y² = x³ + 4x",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -3339,7 +3339,7 @@
    "predicate": "conductor",
    "value": "64",
    "hypotheses": "E′ over ℚ. The discriminant is 2¹², so 2 is the only bad prime. Tate’s algorithm gives type I₂* and exponent 6 there. The reduction is additive.",
-   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition · Martin–Ono, Eta-quotients and elliptic curves, Proc. Amer. Math. Soc. 125 (1997), 3169–3176, Theorem 2",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -3355,7 +3355,7 @@
    "predicate": "newform",
    "value": "η(4z)²η(8z)²",
    "hypotheses": "f_E for the curve of conductor 32. S₂(Γ₀(32)) has dimension 1 and S₂(Γ₀(16)) is zero, so level 32 has exactly one newform. Expansion: q − 2q⁵ − 3q⁹ + 6q¹³ + 2q¹⁷ + …",
-   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Martin–Ono, Eta-quotients and elliptic curves, Proc. Amer. Math. Soc. 125 (1997), 3169–3176, Theorem 1, and Theorem 2 for the 2-isogenous curve y² = x³ + 4x",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -3374,7 +3374,7 @@
    "predicate": "newform",
    "value": "η(8z)⁸/(η(4z)²η(16z)²)",
    "hypotheses": "f_E for the curve of conductor 64. S₂(Γ₀(64)) has dimension 3. Two dimensions are old and come from level 32, where T₅ acts by −2. Here T₅ acts by 2, so this is the one newform of level 64. Expansion: q + 2q⁵ − 3q⁹ − 6q¹³ + 2q¹⁷ + …",
-   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Martin–Ono, Eta-quotients and elliptic curves, Proc. Amer. Math. Soc. 125 (1997), 3169–3176, Theorems 1 and 2",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {

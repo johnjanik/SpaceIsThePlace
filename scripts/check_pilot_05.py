@@ -64,9 +64,15 @@ def modular_side():
     f = newforms.newform({4: 2, 8: 2}, 32, 100)
     g = newforms.newform({8: 8, 4: -2, 16: -2}, 64, 100, (32, f))
     check([newforms.conductor(a) for a in (-1, -4)] == [(32, {2: 'III'}), (64, {2: 'I2*'})], 'conductors')
+    check(newforms.conductor(4)[0] == 32, 'conductor of the isogenous curve')
     check([newforms.dimension(n) for n in (16, 32, 64)] == [0, 1, 3], 'dimensions at levels 16, 32 and 64')
     for p in (p for p in range(3, 100) if all(p % d for d in range(2, p))):
         check([-example(a, p)[1][1] for a in (-1, -4)] == [f[p], g[p]], f'counts and newforms at {p}')
+        # Martin and Ono list y² = x³ + 4x at conductor 32. It is 2-isogenous to y² = x³ − x, so the counts agree.
+        check(example(4, p)[1] == example(-1, p)[1], f'isogenous curves at {p}')
+        # Their Theorem 3: p = (2n+1)² + 4m² with n, m ≥ 0 when p ≡ 1 mod 4, and both coefficients are 0 when p ≡ 3.
+        published = [((-1)**(n+m)*(4*n+2), (-1)**n*(4*n+2)) for n in range(p) for m in range(p) if (2*n+1)**2+4*m*m == p]
+        check((published or [(0, 0)]) == [(f[p], g[p])] and bool(published) == (p % 4 == 1), f'published formula at {p}')
     for parts, n, older in (({4: 2, 8: 2}, 64, (32, f)), ({8: 8, 4: -2, 16: -2}, 32, None), ({8: 3}, 64, (32, f))):
         try:
             newforms.newform(parts, n, 17, older)

@@ -36,7 +36,7 @@ John Janik answered the four questions of the first audit. These answers settle 
 | May the third link end at the record `LEs`? | Yes, keep the links | Unchanged. |
 | Should the modular side be calculated too? | Yes | CLM-0329 to 0332 state the conductors and newforms of the two worked curves. See [Pilot 5](../PILOT_05.md#conductors-and-newforms-of-the-two-curves). |
 
-## Where the published chapter is used
+## Where the published sources are used
 
 Diamond–Shurman, *A First Course in Modular Forms*, chapter 8. Pages follow the supplied copy.
 
@@ -48,8 +48,16 @@ Diamond–Shurman, *A First Course in Modular Forms*, chapter 8. Pages follow th
 | 0328 | Remark after Theorem 8.8.4, p. 362 | Continuation and functional equation from Theorem 5.10.2 now apply to L(s, E) | Theorem 5.10.2 is in chapter 5, which has not been read here. |
 | 0329, 0330 | Section 8.3, p. 324 | Definition of the conductor and its possible exponents | The two values. The chapter refers to Tate's algorithm and does not carry it out. |
 
+Martin–Ono, *Eta-quotients and elliptic curves*, Proc. Amer. Math. Soc. 125 (1997), 3169–3176. Theorem numbers follow the manuscript of 6 May 1996 that John Janik supplied.
+
+| Claim | Place | What the place says | What it leaves to us |
+|---|---|---|---|
+| 0329, 0331 | Theorems 1 and 2, conductor 32 | η²(4τ)η²(8τ) is a newform and belongs to y² = x³ + 4x | The isogeny of degree 2 from y² = x³ − x to that curve. [Pilot 5](../PILOT_05.md#conductors-and-newforms-of-the-two-curves) writes it down. |
+| 0330, 0332 | Theorems 1 and 2, conductor 64 | η⁸(8τ)/(η²(4τ)η²(16τ)) is a newform and belongs to y² = x³ − 4x | nothing |
+
 ## Questions for the reviewer
 
 1. Are the four signature rows right?
 2. Does Theorem 5.10.2 cover CLM-0328 as worded? The claim states the continuation only and leaves out the functional equation.
-3. Are the two newforms right? They were found in [newforms.py](../../../scripts/newforms.py), again by another formula in the viewer, and once more in PARI/GP 2.15.4 outside the repository. Y. Martin and K. Ono, *Eta-quotients and elliptic curves* (Proc. AMS 125, 1997), is reported to list all such forms. The paper could not be opened from here, so no claim cites it.
+
+A third question, whether the two newforms are right, now has a published answer. Theorem 1 of Martin and Ono lists both. Claims 0331 and 0332 still await human acceptance.

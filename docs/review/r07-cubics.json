@@ -13,7 +13,7 @@
    "kind": "object · scheme",
    "status": "registered",
    "panel": "base",
-   "text": "Plane cubic over ℚ with one node and the marked point at infinity. Adding it to the elliptic curves of E04 gives every one-parameter family a limit after a base change.",
+   "text": "Plane cubic over ℚ with one node and the marked point at infinity. With this curve and its forms y² = x³ + d·x² added to the elliptic curves of E04, every one-parameter family of elliptic curves has a stable limit after a base change t = sⁿ.",
    "src": "docs/DIMENSIONS.md",
    "measurements": {
     "LN-D03": 1
@@ -47,7 +47,7 @@
   ]
  },
  "register": {
-  "E07": "| E07 | O09-004 | 14H20 14H10 | Plane cubic y² = x³ + x² over ℚ marked at infinity | Inversion, group μ₂ | Krull 1 | Pointed nodal cubics up to isomorphism, one for each square class | Normalization by ℙ¹ glues two points, smooth part 𝔾_m |",
+  "E07": "| E07 | O09-004 | 14H20 14H10 | Plane cubic y² = x³ + x² over ℚ marked at infinity | Inversion, group μ₂ | Krull 1 | Pointed cubics with exactly one node up to isomorphism, one for each square class | Normalization by ℙ¹ glues two points, smooth part 𝔾_m |",
   "E08": "| E08 | O09-004 | 14H20 14B05 | Plane cubic y² = x³ over ℚ marked at infinity | 𝔾_m by weights 2 and 3 | Krull 1 | Unique pointed cuspidal cubic over ℚ | Normalization by ℙ¹ is a homeomorphism, smooth part 𝔾_a |"
  },
  "placed": [
@@ -66,14 +66,14 @@
      "subtype": "boundary-stratum-of",
      "params": {
       "family": "stable pointed curves of genus one over ℚ",
-      "witness": "legendre"
+      "witness": "y² = x(x−1)(x−t) at t = 1"
      }
     }
    ],
    "card": {
     "dir": "E07 → E04",
-    "status": "Proposed.",
-    "text": "Stable curves add one geometric point to M₁,₁, the nodal cubic. In the family y² = x(x−1)(x−t) it is the fiber at t = 1.",
+    "status": "Established.",
+    "text": "Stable curves add one geometric point to M₁,₁, of dimension 0, and E07 is the curve over it. In the family y² = x(x−1)(x−t) this curve is the fiber at t = 1.",
     "src": "docs/review/PROPOSAL_R07_CUBICS.md"
    }
   },
@@ -88,13 +88,13 @@
      "subtype": "specializes-to",
      "params": {
       "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
-      "witness": "scaling"
+      "witness": "y² = x³ + s⁴ax + s⁶b at s = 0"
      }
     }
    ],
    "card": {
     "dir": "E01 → E08",
-    "status": "Proposed.",
+    "status": "Established.",
     "text": "For E: y² = x³ + ax + b the family y² = x³ + s⁴ax + s⁶b has fiber E for every s ≠ 0 and the cusp at s = 0. Among stable curves its limit is E itself.",
     "src": "docs/review/PROPOSAL_R07_CUBICS.md"
    }
@@ -110,13 +110,13 @@
      "subtype": "specializes-to",
      "params": {
       "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
-      "witness": "tangents"
+      "witness": "y² = x³ + s²x² at s = 0"
      }
     }
    ],
    "card": {
     "dir": "E07 → E08",
-    "status": "Proposed.",
+    "status": "Established.",
     "text": "In y² = x³ + s²x² the two tangents y = ±s·x at the node come together at s = 0. Among stable curves the limit is E07 itself.",
     "src": "docs/review/PROPOSAL_R07_CUBICS.md"
    }
@@ -140,14 +140,14 @@
     ]
    ],
    "at": 1,
-   "generic": "smooth"
+   "parameter": "t"
   },
   "scaling": {
    "equation": "y² = x³ + s⁴ax + s⁶b",
    "general": "E01",
    "coefficients": null,
    "at": 0,
-   "generic": "E01"
+   "parameter": "s"
   },
   "tangents": {
    "equation": "y² = x³ + s²x²",
@@ -166,7 +166,7 @@
     ]
    ],
    "at": 0,
-   "generic": "E07"
+   "parameter": "s"
   }
  },
  "limits": [
@@ -185,6 +185,29 @@
     ]
    ],
    "power": 6,
+   "limit": [
+    0,
+    0,
+    1
+   ],
+   "limitEquation": "y² = x³ + 1"
+  },
+  {
+   "equation": "y² = x³ + t²",
+   "coefficients": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "power": 3,
    "limit": [
     0,
     0,
@@ -254,7 +277,8 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": []
   },
   {
    "key": "nodal-symmetry",
@@ -272,7 +296,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "nodal-structure"
+   ]
   },
   {
    "key": "nodal-dimension",
@@ -291,7 +318,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "nodal-structure"
+   ]
   },
   {
    "key": "nodal-classification",
@@ -300,7 +330,7 @@
     "ref": "E07"
    },
    "predicate": "classification",
-   "value": "The pointed nodal cubics over ℚ are the curves y² = x³ + d·x², one for each d in ℚ^×/(ℚ^×)². E07 has d = 1. All of them become isomorphic over an algebraic closure.",
+   "value": "The pointed cubics over ℚ with exactly one node are the curves y² = x³ + d·x², one for each d in ℚ^×/(ℚ^×)². E07 has d = 1. All of them become isomorphic over an algebraic closure.",
    "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
    "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal",
    "mathStatus": "established",
@@ -309,7 +339,11 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "nodal-structure",
+    "nodal-symmetry"
+   ]
   },
   {
    "key": "nodal-realization",
@@ -327,7 +361,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "nodal-structure"
+   ]
   },
   {
    "key": "cusp-structure",
@@ -345,7 +382,8 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": []
   },
   {
    "key": "cusp-symmetry",
@@ -363,7 +401,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "cusp-structure"
+   ]
   },
   {
    "key": "cusp-dimension",
@@ -382,7 +423,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "cusp-structure"
+   ]
   },
   {
    "key": "cusp-classification",
@@ -392,7 +436,7 @@
    },
    "predicate": "classification",
    "value": "Every pointed cuspidal cubic over ℚ is isomorphic to E08.",
-   "hypotheses": "Over ℚ. The marked point at infinity is part of the data. A second form would be a 𝔾_m-torsor over ℚ, and these are trivial by Hilbert 90.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data. The isomorphisms from E08 to a second form are a 𝔾_m-torsor over ℚ, and these are trivial by Hilbert 90.",
    "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
@@ -400,7 +444,11 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "cusp-structure",
+    "cusp-symmetry"
+   ]
   },
   {
    "key": "cusp-realization",
@@ -418,7 +466,10 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "cusp-structure"
+   ]
   },
   {
    "key": "boundary-point",
@@ -429,14 +480,18 @@
    "predicate": "boundary-stratum",
    "value": "The stack of stable pointed curves of genus one over ℚ contains E04 as an open substack. The complement has one geometric point. E07 represents it, with automorphism group μ₂.",
    "hypotheses": "Stable means proper and geometrically connected of arithmetic genus one, with at worst nodes, one smooth marked point and a finite automorphism group.",
-   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations · Knudsen, The projectivity of the moduli space of stable curves II, Math. Scand. 52 (1983)",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations · Knudsen, The projectivity of the moduli space of stable curves, II: The stacks M_{g,n}, Math. Scand. 52 (1983), 161–199, for the general construction",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "proposer": {
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "CLM-0066",
+    "nodal-symmetry"
+   ]
   },
   {
    "key": "boundary-witness",
@@ -446,7 +501,7 @@
    },
    "predicate": "smoothing",
    "value": "In y² = x(x−1)(x−t), marked at infinity, the fiber at t = 1 is E07 and the fibers with t(t−1) ≠ 0 are smooth. Every fiber over the t-line is a stable pointed curve.",
-   "hypotheses": "Over ℚ. The discriminant is 16t²(t−1)².",
+   "hypotheses": "Over ℚ. The discriminant is 16t²(t−1)². The family of plane cubics is flat over the t-line.",
    "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
@@ -454,7 +509,11 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "CLM-0066",
+    "nodal-structure"
+   ]
   },
   {
    "key": "cusp-limit",
@@ -464,7 +523,7 @@
    },
    "predicate": "specialization",
    "value": "Let E be y² = x³ + ax + b. In the stack of Weierstrass curves [𝔸²/𝔾_m] the point of E specializes to the point of E08, along y² = x³ + s⁴ax + s⁶b at s = 0.",
-   "hypotheses": "Over ℚ. Every pointed elliptic curve has such an equation. For s ≠ 0 the change x = s²X, y = s³Y gives back E, so the limit among stable curves is E.",
+   "hypotheses": "Over ℚ. Every pointed elliptic curve has such an equation. For s ≠ 0 the change x = s²X, y = s³Y gives back E, so the limit among stable curves is E. The family of plane cubics is flat over the s-line.",
    "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
@@ -472,7 +531,11 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
-   }
+   },
+   "dependsOn": [
+    "CLM-0054",
+    "cusp-structure"
+   ]
   },
   {
    "key": "node-to-cusp",
@@ -482,7 +545,7 @@
    },
    "predicate": "specialization",
    "value": "In the stack of Weierstrass curves [𝔸²/𝔾_m] the point of E07 specializes to the point of E08, along y² = x³ + s²x² at s = 0.",
-   "hypotheses": "Over ℚ. For s ≠ 0 the change x = s²X, y = s³Y gives back E07, so the limit among stable curves is E07.",
+   "hypotheses": "Over ℚ. For s ≠ 0 the change x = s²X, y = s³Y gives back E07, so the limit among stable curves is E07. The family of plane cubics is flat over the s-line.",
    "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
@@ -490,30 +553,48 @@
     "kind": "llm",
     "name": "Claude",
     "date": "2026-12-23"
+   },
+   "dependsOn": [
+    "nodal-structure",
+    "cusp-structure"
+   ]
+  }
+ ],
+ "crosswalk": {
+  "key": "O09-004#v04",
+  "add": [
+   {
+    "type": "record",
+    "to": "E07",
+    "rel": "illustrates"
+   },
+   {
+    "type": "review",
+    "to": "docs/DIMENSIONS.md · E07",
+    "rel": "qualifies"
+   },
+   {
+    "type": "record",
+    "to": "E08",
+    "rel": "illustrates"
+   },
+   {
+    "type": "review",
+    "to": "docs/DIMENSIONS.md · E08",
+    "rel": "qualifies"
    }
-  }
- ],
- "crosswalk": [
-  {
-   "parent": "O09-004",
-   "to": "E07",
-   "rel": "illustrates"
-  },
-  {
-   "parent": "O09-004",
-   "to": "E08",
-   "rel": "illustrates"
-  }
- ],
+  ],
+  "reason": "V04 fixes integral varieties over ℂ. Other base fields, where nonregular and nonsmooth points can differ, and reducible varieties are left out. E07 and E08 add two curves over ℚ and DG14 one reducible example over a field, the nodal fiber xy = 0."
+ },
  "decision": {
-  "event": "DEC-0002",
+  "event": "r07-register",
   "action": "register",
   "predecessors": [],
   "successors": [
    "E07",
    "E08"
   ],
-  "scope": "The nodal and the cuspidal cubic over ℚ with their marked points, as boundary examples for ET05",
+  "scope": "The nodal and the cuspidal cubic over ℚ with their marked points, the two examples the edge-type registry asks for before the first ET05 relation",
   "reason": "The edge-type registry asks for both examples before the first live degeneration edge",
   "evidence": "docs/review/PROPOSAL_R07_CUBICS.md",
   "proposer": {
@@ -521,5 +602,530 @@
    "name": "Claude",
    "date": "2026-12-23"
   }
- }
+ },
+ "signatures": {
+  "ET09.generic-fiber-of:cubic-family": {
+   "roles": {
+    "pullback": [
+     "cubic-family",
+     "base-point"
+    ]
+   },
+   "out": "pointed-cubic",
+   "base": {
+    "from": "𝔸¹",
+    "to": "ℚ(s)"
+   }
+  },
+  "ET09.special-fiber-of:cubic-family": {
+   "roles": {
+    "pullback": [
+     "cubic-family",
+     "base-point"
+    ]
+   },
+   "out": "pointed-cubic",
+   "base": {
+    "from": "𝔸¹",
+    "to": "ℚ"
+   }
+  },
+  "ET09.base-change:extend-cubic": {
+   "roles": {
+    "change": [
+     "pointed-cubic",
+     "base-map"
+    ]
+   },
+   "out": "pointed-cubic",
+   "base": "along"
+  },
+  "ET04.sameness-witness:cubics": {
+   "roles": {
+    "from": "pointed-cubic",
+    "to": "pointed-cubic"
+   },
+   "out": "isomorphism",
+   "base": "same",
+   "notion": [
+    "SN02"
+   ]
+  },
+  "ET05.specializes-to": {
+   "roles": {
+    "total": "cubic-family",
+    "general": "isomorphism",
+    "special": "isomorphism"
+   },
+   "out": "specialization",
+   "base": {
+    "as": "special"
+   }
+  },
+  "ET05.boundary-stratum-of": {
+   "roles": {
+    "total": "cubic-family",
+    "special": "isomorphism",
+    "open": "classifier"
+   },
+   "out": "boundary-stratum",
+   "base": {
+    "as": "special"
+   }
+  }
+ },
+ "applications": [
+  {
+   "id": "nodalboundary/legendre",
+   "edge": "nodalboundary",
+   "display": [
+    "E07",
+    "E04"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "family": "stable pointed curves of genus one over ℚ"
+   },
+   "terms": {
+    "E07": {
+     "record": "E07",
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "E04": {
+     "record": "E04",
+     "kind": "classifier",
+     "base": "ℚ"
+    },
+    "L": {
+     "supplied": "y² = x(x−1)(x−t) over the t-line, with the section at infinity",
+     "kind": "cubic-family",
+     "base": "𝔸¹"
+    },
+    "p": {
+     "supplied": "the point t = 1",
+     "kind": "base-point",
+     "base": "𝔸¹"
+    },
+    "L₁": {
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "ρ": {
+     "kind": "isomorphism",
+     "base": "ℚ"
+    },
+    "point": {
+     "kind": "boundary-stratum",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "special",
+     "type": "ET09.special-fiber-of",
+     "recipe": "cubic-family",
+     "roles": {
+      "pullback": [
+       "L",
+       "p"
+      ]
+     },
+     "out": "L₁",
+     "witness": [
+      "boundary-witness"
+     ]
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "recipe": "cubics",
+     "notion": "SN02",
+     "world": "pointed cubics over ℚ",
+     "roles": {
+      "from": "L₁",
+      "to": "E07"
+     },
+     "out": "ρ",
+     "witness": [
+      "boundary-witness"
+     ]
+    },
+    {
+     "id": "stratum",
+     "type": "ET05.boundary-stratum-of",
+     "family": "stable pointed curves of genus one over ℚ",
+     "roles": {
+      "total": "L",
+      "special": "ρ",
+      "open": "E04"
+     },
+     "out": "point",
+     "witness": [
+      "boundary-point",
+      "boundary-witness"
+     ]
+    }
+   ],
+   "result": "point",
+   "reverse": "Over an algebraic closure the boundary point determines the curve. Over ℚ it is shared by the forms y² = x³ + d·x².",
+   "limits": [
+    "Nothing is said about cuspidal curves, which have no place among stable curves.",
+    "No invariant of the smooth fibers passes to E07 without a theorem of its own."
+   ]
+  },
+  {
+   "id": "cusplimit/scaling",
+   "edge": "cusplimit",
+   "display": [
+    "E01",
+    "E08"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6"
+   },
+   "terms": {
+    "E01": {
+     "record": "E01",
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "E08": {
+     "record": "E08",
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "W": {
+     "supplied": "y² = x³ + s⁴ax + s⁶b over the s-line, with the section at infinity",
+     "kind": "cubic-family",
+     "base": "𝔸¹"
+    },
+    "η": {
+     "supplied": "the generic point of the s-line",
+     "kind": "base-point",
+     "base": "𝔸¹"
+    },
+    "o": {
+     "supplied": "the point s = 0",
+     "kind": "base-point",
+     "base": "𝔸¹"
+    },
+    "ℚ→ℚ(s)": {
+     "supplied": "the inclusion of ℚ in ℚ(s)",
+     "kind": "base-map",
+     "source": "ℚ",
+     "target": "ℚ(s)"
+    },
+    "W_η": {
+     "kind": "pointed-cubic",
+     "base": "ℚ(s)"
+    },
+    "C_η": {
+     "kind": "pointed-cubic",
+     "base": "ℚ(s)"
+    },
+    "γ": {
+     "kind": "isomorphism",
+     "base": "ℚ(s)"
+    },
+    "W₀": {
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "ρ": {
+     "kind": "isomorphism",
+     "base": "ℚ"
+    },
+    "limit": {
+     "kind": "specialization",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "generic",
+     "type": "ET09.generic-fiber-of",
+     "recipe": "cubic-family",
+     "roles": {
+      "pullback": [
+       "W",
+       "η"
+      ]
+     },
+     "out": "W_η",
+     "witness": [
+      "cusp-limit"
+     ]
+    },
+    {
+     "id": "extend",
+     "type": "ET09.base-change",
+     "recipe": "extend-cubic",
+     "roles": {
+      "change": [
+       "E01",
+       "ℚ→ℚ(s)"
+      ]
+     },
+     "out": "C_η",
+     "witness": [
+      "cusp-limit"
+     ]
+    },
+    {
+     "id": "general",
+     "type": "ET04.sameness-witness",
+     "recipe": "cubics",
+     "notion": "SN02",
+     "world": "pointed cubics over ℚ(s)",
+     "roles": {
+      "from": "W_η",
+      "to": "C_η"
+     },
+     "out": "γ",
+     "witness": [
+      "cusp-limit"
+     ]
+    },
+    {
+     "id": "special",
+     "type": "ET09.special-fiber-of",
+     "recipe": "cubic-family",
+     "roles": {
+      "pullback": [
+       "W",
+       "o"
+      ]
+     },
+     "out": "W₀",
+     "witness": [
+      "cusp-limit"
+     ]
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "recipe": "cubics",
+     "notion": "SN02",
+     "world": "pointed cubics over ℚ",
+     "roles": {
+      "from": "W₀",
+      "to": "E08"
+     },
+     "out": "ρ",
+     "witness": [
+      "cusp-limit"
+     ]
+    },
+    {
+     "id": "specialize",
+     "type": "ET05.specializes-to",
+     "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
+     "roles": {
+      "total": "W",
+      "general": "γ",
+      "special": "ρ"
+     },
+     "out": "limit",
+     "witness": [
+      "cusp-limit"
+     ]
+    }
+   ],
+   "result": "limit",
+   "reverse": "E08 alone gives back no elliptic curve, because all of them have this limit. The family has to be supplied.",
+   "limits": [
+    "Among stable curves the limit is E01 itself.",
+    "For s ≠ 0 every fiber is E01 again. The family contains no second elliptic curve."
+   ]
+  },
+  {
+   "id": "nodetocusp/tangents",
+   "edge": "nodetocusp",
+   "display": [
+    "E07",
+    "E08"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6"
+   },
+   "terms": {
+    "E07": {
+     "record": "E07",
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "E08": {
+     "record": "E08",
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "W": {
+     "supplied": "y² = x³ + s²x² over the s-line, with the section at infinity",
+     "kind": "cubic-family",
+     "base": "𝔸¹"
+    },
+    "η": {
+     "supplied": "the generic point of the s-line",
+     "kind": "base-point",
+     "base": "𝔸¹"
+    },
+    "o": {
+     "supplied": "the point s = 0",
+     "kind": "base-point",
+     "base": "𝔸¹"
+    },
+    "ℚ→ℚ(s)": {
+     "supplied": "the inclusion of ℚ in ℚ(s)",
+     "kind": "base-map",
+     "source": "ℚ",
+     "target": "ℚ(s)"
+    },
+    "W_η": {
+     "kind": "pointed-cubic",
+     "base": "ℚ(s)"
+    },
+    "C_η": {
+     "kind": "pointed-cubic",
+     "base": "ℚ(s)"
+    },
+    "γ": {
+     "kind": "isomorphism",
+     "base": "ℚ(s)"
+    },
+    "W₀": {
+     "kind": "pointed-cubic",
+     "base": "ℚ"
+    },
+    "ρ": {
+     "kind": "isomorphism",
+     "base": "ℚ"
+    },
+    "limit": {
+     "kind": "specialization",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "generic",
+     "type": "ET09.generic-fiber-of",
+     "recipe": "cubic-family",
+     "roles": {
+      "pullback": [
+       "W",
+       "η"
+      ]
+     },
+     "out": "W_η",
+     "witness": [
+      "node-to-cusp"
+     ]
+    },
+    {
+     "id": "extend",
+     "type": "ET09.base-change",
+     "recipe": "extend-cubic",
+     "roles": {
+      "change": [
+       "E07",
+       "ℚ→ℚ(s)"
+      ]
+     },
+     "out": "C_η",
+     "witness": [
+      "node-to-cusp"
+     ]
+    },
+    {
+     "id": "general",
+     "type": "ET04.sameness-witness",
+     "recipe": "cubics",
+     "notion": "SN02",
+     "world": "pointed cubics over ℚ(s)",
+     "roles": {
+      "from": "W_η",
+      "to": "C_η"
+     },
+     "out": "γ",
+     "witness": [
+      "node-to-cusp"
+     ]
+    },
+    {
+     "id": "special",
+     "type": "ET09.special-fiber-of",
+     "recipe": "cubic-family",
+     "roles": {
+      "pullback": [
+       "W",
+       "o"
+      ]
+     },
+     "out": "W₀",
+     "witness": [
+      "node-to-cusp"
+     ]
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "recipe": "cubics",
+     "notion": "SN02",
+     "world": "pointed cubics over ℚ",
+     "roles": {
+      "from": "W₀",
+      "to": "E08"
+     },
+     "out": "ρ",
+     "witness": [
+      "node-to-cusp"
+     ]
+    },
+    {
+     "id": "specialize",
+     "type": "ET05.specializes-to",
+     "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
+     "roles": {
+      "total": "W",
+      "general": "γ",
+      "special": "ρ"
+     },
+     "out": "limit",
+     "witness": [
+      "node-to-cusp"
+     ]
+    }
+   ],
+   "result": "limit",
+   "reverse": "E08 alone gives back no nodal curve. The family has to be supplied.",
+   "limits": [
+    "Among stable curves the limit is E07 itself.",
+    "For s ≠ 0 every fiber is E07 again."
+   ]
+  }
+ ]
 }

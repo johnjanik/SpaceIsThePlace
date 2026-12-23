@@ -1,0 +1,60 @@
+{
+ "status": "proposed",
+ "revision": "draft of 23 December 2026",
+ "reviewer": null,
+ "proposer": {"kind": "llm", "name": "Claude", "date": "2026-12-23"},
+ "worlds": [
+  {"id": "RW01", "name": "Finite sets", "objects": "Finite sets and functions", "sameness": "SN02"},
+  {"id": "RW02", "name": "Topological spaces", "objects": "Topological spaces and continuous maps", "sameness": "SN03"},
+  {"id": "RW03", "name": "Homotopy types", "objects": "CW complexes and homotopy classes of maps", "sameness": "SN06"},
+  {"id": "RW04", "name": "Compact Lie groups", "objects": "Compact real Lie groups and smooth homomorphisms", "sameness": "SN02"},
+  {"id": "RW05", "name": "Unital C*-algebras", "objects": "Unital complex C*-algebras and unital *-homomorphisms", "sameness": "SN02"},
+  {"id": "RW06", "name": "Finite étale schemes", "objects": "Finite étale schemes over a field k and k-maps", "sameness": "SN02", "index": "k"},
+  {"id": "RW07", "name": "Algebraic stacks", "objects": "Algebraic stacks over a field k", "sameness": "SN02", "index": "k"},
+  {"id": "RW08", "name": "Pointed elliptic curves over ℚ", "objects": "Elliptic curves over ℚ and maps that fix the origin", "sameness": "SN02"},
+  {"id": "RW09", "name": "Pointed complex tori", "objects": "Complex tori of dimension one and holomorphic maps that fix the origin", "sameness": "SN02"},
+  {"id": "RW10", "name": "Filtered ℚ-vector spaces", "objects": "Finite-dimensional ℚ-vector spaces with a finite filtration and filtered linear maps", "sameness": "SN02"},
+  {"id": "RW11", "name": "ℓ-adic Galois representations", "objects": "Finite-dimensional continuous ℚℓ-representations of Gal(ℚ̄/ℚ) and equivariant maps", "sameness": "SN02", "index": "ℓ", "charts": ["global/gal", "abelian/galchar"]},
+  {"id": "RW12", "name": "Chow motives over ℚ", "objects": "Chow motives over ℚ with rational coefficients", "sameness": "SN02", "charts": ["global/mot", "abelian/motive"]},
+  {"id": "RW13", "name": "Automorphic representations", "objects": "Cuspidal automorphic representations of GLₙ over ℚ", "sameness": "SN02", "index": "n", "charts": ["global/auto", "abelian/hecke"]},
+  {"id": "RW14", "name": "Line systems on marked orbits", "objects": "Rational local systems on the oriented circle attached to a prime p", "sameness": "SN02", "index": "p", "charts": ["global/dyn", "abelian/dyn"]}
+ ],
+ "receptacles": [
+  {"id": "RQ01", "name": "Functions of s", "holds": "L-functions and their local factors", "charts": ["global/lfun", "abelian/lfun"], "records": ["LEs", "M08", "M09"]},
+  {"id": "RQ02", "name": "Numbers", "holds": "Periods, orders, conductors", "records": ["A09"]}
+ ],
+ "home": {"F01": "RW01", "C01": "RW02", "E01": "RW08", "M04": "RW12", "B03": "RW07", "B04": "RW07", "R04": "RW05", "H01": "RW04", "H03": "RW04", "A05": "RW02"},
+ "rows": [
+  {"record": "F01", "world": "RW05", "image": "F02", "by": "functor", "how": "Complex functions on the set. Maps reverse.", "keeps": "The set, as the characters of the algebra", "loses": "Nothing on finite sets", "witness": ["CLM-0005", "CLM-0010"], "status": "established", "bind": {"n": 3}},
+  {"record": "F01", "world": "RW06", "image": "F03", "by": "functor", "how": "The constant scheme, one copy of Spec k for each element.", "keeps": "The set, as geometric points with trivial Galois action", "loses": "Nothing on finite sets", "witness": ["CLM-0016"], "status": "established", "bind": {"n": 3}},
+  {"record": "E01", "world": "RW09", "image": "E02", "by": "functor", "how": "Base change along ℚ ⊂ ℂ, then complex points.", "keeps": "The curve over ℂ", "loses": "The form over ℚ. Curves with equal j-invariant become isomorphic.", "witness": ["CLM-0076", "CLM-0060"], "status": "established"},
+  {"record": "E01", "world": "RW10", "image": "E05", "by": "functor", "how": "First algebraic de Rham cohomology with its Hodge filtration. Maps reverse.", "keeps": "Dimension two and one step of filtration", "loses": "Everything else. All elliptic curves over ℚ give isomorphic objects.", "witness": ["CLM-0220"], "status": "established"},
+  {"record": "E01", "world": "RW11", "image": "E06", "by": "functor", "how": "First ℓ-adic étale cohomology of the geometric curve. Maps reverse.", "keeps": "The curve up to isogeny over ℚ", "loses": "The curve inside its isogeny class", "witness": ["CLM-0069"], "status": "established"},
+  {"record": "E01", "world": "RW12", "image": "h1E", "by": "functor", "how": "The degree-one part of the Chow motive. Maps reverse.", "keeps": "The curve up to isogeny over ℚ", "loses": "The curve inside its isogeny class", "witness": ["CLM-0072"], "status": "established"},
+  {"record": "E01", "world": "RW13", "image": "fE", "by": "theorem", "how": "The newform of weight two attached by modularity.", "keeps": "The curve up to isogeny over ℚ", "loses": "The curve inside its isogeny class", "witness": ["CLM-0073", "CLM-0079"], "status": "established", "bind": {"n": 2}},
+  {"record": "M04", "world": "RW11", "image": "M05", "by": "functor", "how": "ℓ-adic realization of the Artin motive.", "keeps": "The motive, by the equivalence with representations of C₂", "loses": "Nothing on this subcategory", "witness": ["CLM-0115", "CLM-0251"], "status": "established"},
+  {"record": "M04", "world": "RW13", "image": "M07", "by": "theorem", "how": "Abelian reciprocity applied to M05.", "keeps": "The character", "loses": "Nothing at this object", "witness": ["CLM-0116", "CLM-0254"], "status": "established", "bind": {"n": 1}},
+  {"record": "M04", "world": "RW14", "image": "A10", "by": "functor", "how": "Return on the marked orbit with coefficients in M05.", "keeps": "The value χ₋₄(p) at one odd prime p", "loses": "All other primes. At p = 5 the sign system and the trivial system are isomorphic.", "witness": ["CLM-0119", "CLM-0114"], "status": "established", "convention": "Arithmetic Frobenius is the return in the chosen direction."},
+  {"record": "H01", "world": "RW03", "image": "B01", "by": "functor", "how": "The classifying space BG at G = H01.", "keeps": "The group up to isomorphism, among connected compact Lie groups", "loses": "Maps. BG has self-maps that no homomorphism induces.", "witness": ["CLM-0225", "CLM-0226"], "status": "established", "bind": {"G": "H01"}},
+  {"record": "H03", "world": "RW03", "image": "B01", "by": "functor", "how": "The classifying space BG at G = H03.", "keeps": "The group up to isomorphism, among connected compact Lie groups", "loses": "Maps. BG has self-maps that no homomorphism induces.", "witness": ["CLM-0225", "CLM-0226"], "status": "established", "bind": {"G": "H03"}}
+ ],
+ "leftOut": [
+  {"record": "C01", "item": "C02", "reason": "choice", "why": "C02 is a metric on the Cantor space. Other metrics give other Hausdorff dimensions."},
+  {"record": "E01", "item": "E03", "reason": "choice", "why": "A regular model can be blown up at a closed point, so the curve does not fix it."},
+  {"record": "E01", "item": "LEs", "reason": "receptacle", "why": "The L-function is a value attached to the curve."},
+  {"record": "M04", "item": "M04", "reason": "home", "why": "The motive itself is the object that is realized."},
+  {"record": "M04", "item": "M06", "reason": "same-world", "why": "The Dirichlet character describes M07 at the odd primes."},
+  {"record": "M04", "item": "M08", "reason": "receptacle", "why": "The L-function is a value attached to the motive."},
+  {"record": "M04", "item": "M09", "reason": "receptacle", "why": "Local factors of the same L-function."},
+  {"record": "B03", "item": "B01", "reason": "no-comparison", "why": "A topological realization needs k = ℂ and a comparison theorem. No claim states one."},
+  {"record": "B03", "item": "B02", "reason": "family", "why": "B03 is a member of the family B02."},
+  {"record": "B04", "item": "B03", "reason": "direction", "why": "The mapping stack is built from B03. B03 is the source."},
+  {"record": "R04", "item": "R02", "reason": "direction", "why": "The algebra is built from the groupoid. R02 is the source."},
+  {"record": "H01", "item": "ℝ⁷", "reason": "choice", "why": "The representation is one of many. The group does not single it out by a functor."},
+  {"record": "H03", "item": "ℝ⁸", "reason": "choice", "why": "The spin representation is one of many. The group does not single it out by a functor."},
+  {"record": "A05", "item": "A07", "reason": "construction", "why": "A quotient of A05 in the same world."},
+  {"record": "A05", "item": "A08", "reason": "construction", "why": "An orbit inside A07."},
+  {"record": "A05", "item": "A09", "reason": "receptacle", "why": "The period log p is a number."},
+  {"record": "A05", "item": "A12", "reason": "no-comparison", "why": "A proposal without an accepted moduli problem."}
+ ]
+}

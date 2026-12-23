@@ -1,0 +1,738 @@
+{
+ "contract": "proposed for schema 0.1.3",
+ "signatures": {
+  "ET10.universal-family": {
+   "roles": {
+    "classifier": "classifier",
+    "problem": "moduli-problem"
+   },
+   "out": "universal-family",
+   "base": "same"
+  },
+  "ET10.classifying-map": {
+   "roles": {
+    "base": "base-point",
+    "family": "pointed-curve",
+    "classifier": "classifier"
+   },
+   "out": "classifying-map",
+   "base": "first"
+  },
+  "ET09.base-change:pull-back-family": {
+   "roles": {
+    "legs": [
+     "universal-family",
+     "classifying-map"
+    ]
+   },
+   "out": "pointed-curve",
+   "base": "second",
+   "variance": "contravariant"
+  },
+  "ET09.base-change:extend-scalars": {
+   "roles": {
+    "change": [
+     "pointed-curve",
+     "base-map"
+    ]
+   },
+   "out": "pointed-curve",
+   "base": "along",
+   "variance": "covariant"
+  },
+  "ET04.sameness-witness": {
+   "roles": {
+    "from": "pointed-curve|curve",
+    "to": "pointed-curve"
+   },
+   "out": "isomorphism",
+   "base": "same",
+   "needs": "notion"
+  },
+  "ET12.cartesian": {
+   "roles": {
+    "paths": [
+     "classifying-map",
+     "universal-family"
+    ],
+    "comparison": "isomorphism"
+   },
+   "out": "cartesian-square",
+   "base": "first",
+   "needs": "level"
+  },
+  "ET03.apply-functor:analytification": {
+   "roles": {
+    "input": "pointed-curve"
+   },
+   "out": "pointed-complex-manifold",
+   "base": "same",
+   "variance": "covariant"
+  },
+  "ET07.choose-model": {
+   "roles": {
+    "curve": "pointed-curve",
+    "model": "integral-model"
+   },
+   "out": "integral-model",
+   "base": "any",
+   "chosen": "model"
+  },
+  "ET09.generic-fiber-of": {
+   "roles": {
+    "pullback": [
+     "integral-model",
+     "base-point"
+    ]
+   },
+   "out": "curve",
+   "base": "any",
+   "variance": "contravariant"
+  },
+  "ET07.mapping-object": {
+   "roles": {
+    "mapping": [
+     "curve",
+     "stack"
+    ]
+   },
+   "out": "stack",
+   "base": "same"
+  },
+  "ET12.natural-transformation": {
+   "roles": {
+    "tests": "test-scheme",
+    "from": "stack",
+    "to": "stack"
+   },
+   "out": "equivalence",
+   "base": "same",
+   "needs": "level"
+  },
+  "ET08.reduces-structure": {
+   "roles": {
+    "reduction": [
+     "riemannian-manifold",
+     "tensor",
+     "lie-group"
+    ]
+   },
+   "out": "frame-reduction",
+   "base": "same"
+  },
+  "ET06.measurement": {
+   "roles": {
+    "frame": "frame-reduction",
+    "connection": "connection"
+   },
+   "out": "holonomy-containment",
+   "base": "same"
+  },
+  "ET06.realization-value": {
+   "roles": {
+    "source": "motive",
+    "coefficients": "coefficient-field"
+   },
+   "out": "galois-representation",
+   "base": "any"
+  },
+  "ET07.glue": {
+   "roles": {
+    "coefficient": "galois-representation",
+    "return": "group-element",
+    "base": "orbit"
+   },
+   "out": "local-system",
+   "base": "first"
+  },
+  "ET09.lies-over": {
+   "roles": {
+    "projection": [
+     "local-system",
+     "orbit"
+    ]
+   },
+   "out": "projection",
+   "base": "any"
+  }
+ },
+ "applications": [
+  {
+   "id": "classif/pointed-family",
+   "edge": "classif",
+   "display": [
+    "E04",
+    "E01"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "problem": "pointed elliptic curves"
+   },
+   "terms": {
+    "E04": {
+     "record": "E04",
+     "kind": "classifier",
+     "base": "ℚ"
+    },
+    "problem": {
+     "supplied": "elliptic curves with a section, up to pointed isomorphism",
+     "kind": "moduli-problem",
+     "base": "ℚ"
+    },
+    "E01": {
+     "record": "E01",
+     "kind": "pointed-curve",
+     "base": "ℚ"
+    },
+    "SpecQ": {
+     "supplied": "Spec ℚ as a test object",
+     "kind": "base-point",
+     "base": "ℚ"
+    },
+    "U": {
+     "kind": "universal-family",
+     "base": "ℚ"
+    },
+    "f": {
+     "kind": "classifying-map",
+     "base": "ℚ"
+    },
+    "P": {
+     "kind": "pointed-curve",
+     "base": "ℚ"
+    },
+    "α": {
+     "kind": "isomorphism",
+     "base": "ℚ"
+    },
+    "square": {
+     "kind": "cartesian-square",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "universal",
+     "type": "ET10.universal-family",
+     "roles": {
+      "classifier": "E04",
+      "problem": "problem"
+     },
+     "out": "U",
+     "witness": [
+      {
+       "locator": "docs/review/PROPOSAL_R05_CLASSIF.md#the-square-to-check"
+      }
+     ]
+    },
+    {
+     "id": "classify",
+     "type": "ET10.classifying-map",
+     "roles": {
+      "base": "SpecQ",
+      "family": "E01",
+      "classifier": "E04"
+     },
+     "out": "f",
+     "witness": [
+      "CLM-0077"
+     ]
+    },
+    {
+     "id": "restrict",
+     "type": "ET09.base-change",
+     "recipe": "pull-back-family",
+     "roles": {
+      "legs": [
+       "U",
+       "f"
+      ]
+     },
+     "out": "P",
+     "variance": "contravariant",
+     "witness": [
+      {
+       "locator": "docs/review/PROPOSAL_R05_CLASSIF.md#executable-scope"
+      }
+     ]
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "notion": "SN02",
+     "roles": {
+      "from": "E01",
+      "to": "P"
+     },
+     "out": "α",
+     "witness": [
+      {
+       "locator": "docs/review/PROPOSAL_R05_CLASSIF.md#executable-scope"
+      }
+     ]
+    },
+    {
+     "id": "square",
+     "type": "ET12.cartesian",
+     "level": "2-cell",
+     "roles": {
+      "paths": [
+       "f",
+       "U"
+      ],
+      "comparison": "α"
+     },
+     "out": "square",
+     "witness": [
+      {
+       "locator": "docs/review/PROPOSAL_R05_CLASSIF.md#the-square-to-check"
+      }
+     ]
+    }
+   ],
+   "limits": [
+    "No map from the classifier to the chosen curve.",
+    "Equal j does not identify curves over ℚ."
+   ]
+  },
+  {
+   "id": "analytify/complex-points",
+   "edge": "analytify",
+   "display": [
+    "E01",
+    "E02"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "embedding": "ℚ ⊂ ℂ"
+   },
+   "terms": {
+    "E01": {
+     "record": "E01",
+     "kind": "pointed-curve",
+     "base": "ℚ"
+    },
+    "ℚ→ℂ": {
+     "supplied": "the inclusion ℚ ⊂ ℂ",
+     "kind": "base-map",
+     "source": "ℚ",
+     "target": "ℂ"
+    },
+    "E_ℂ": {
+     "kind": "pointed-curve",
+     "base": "ℂ"
+    },
+    "E02": {
+     "record": "E02",
+     "kind": "pointed-complex-manifold",
+     "base": "ℂ"
+    }
+   },
+   "steps": [
+    {
+     "id": "extend",
+     "type": "ET09.base-change",
+     "recipe": "extend-scalars",
+     "roles": {
+      "change": [
+       "E01",
+       "ℚ→ℂ"
+      ]
+     },
+     "out": "E_ℂ",
+     "variance": "covariant",
+     "witness": [
+      "CLM-0076"
+     ]
+    },
+    {
+     "id": "analytify",
+     "type": "ET03.apply-functor",
+     "recipe": "analytification",
+     "roles": {
+      "input": "E_ℂ"
+     },
+     "out": "E02",
+     "variance": "covariant",
+     "witness": [
+      "CLM-0076"
+     ]
+    }
+   ],
+   "limits": [
+    "No descent to ℚ from the torus.",
+    "No basis of periods is chosen."
+   ]
+  },
+  {
+   "id": "intmodel/regular-model",
+   "edge": "intmodel",
+   "display": [
+    "E01",
+    "E03"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "model": "regular integral proper flat of finite type over ℤ"
+   },
+   "terms": {
+    "E01": {
+     "record": "E01",
+     "kind": "pointed-curve",
+     "base": "ℚ"
+    },
+    "E03": {
+     "record": "E03",
+     "kind": "integral-model",
+     "base": "ℤ"
+    },
+    "Specℚ": {
+     "supplied": "the generic point of Spec ℤ",
+     "kind": "base-point",
+     "base": "ℤ"
+    },
+    "E03_ℚ": {
+     "kind": "curve",
+     "base": "ℚ"
+    },
+    "β": {
+     "kind": "isomorphism",
+     "base": "ℚ"
+    }
+   },
+   "steps": [
+    {
+     "id": "choose",
+     "type": "ET07.choose-model",
+     "roles": {
+      "curve": "E01",
+      "model": "E03"
+     },
+     "out": "E03",
+     "witness": [
+      "CLM-0075"
+     ]
+    },
+    {
+     "id": "restrict",
+     "type": "ET09.generic-fiber-of",
+     "roles": {
+      "pullback": [
+       "E03",
+       "Specℚ"
+      ]
+     },
+     "out": "E03_ℚ",
+     "variance": "contravariant",
+     "witness": [
+      "CLM-0075"
+     ]
+    },
+    {
+     "id": "identify",
+     "type": "ET04.sameness-witness",
+     "notion": "SN02",
+     "roles": {
+      "from": "E03_ℚ",
+      "to": "E01"
+     },
+     "out": "β",
+     "witness": [
+      "CLM-0075"
+     ]
+    }
+   ],
+   "limits": [
+    "The model is a choice.",
+    "Recovery of the curve does not make the model minimal or unique."
+   ]
+  },
+  {
+   "id": "mapstack/genus-two",
+   "edge": "mapstack",
+   "display": [
+    "B03",
+    "B04"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "k",
+    "curve": "X smooth projective geometrically connected of genus 2"
+   },
+   "terms": {
+    "B03": {
+     "record": "B03",
+     "kind": "stack",
+     "base": "k"
+    },
+    "X": {
+     "supplied": "a fixed curve X of genus 2",
+     "kind": "curve",
+     "base": "k"
+    },
+    "T": {
+     "supplied": "an arbitrary k-scheme T",
+     "kind": "test-scheme",
+     "base": "k"
+    },
+    "Map(X,B03)": {
+     "kind": "stack",
+     "base": "k"
+    },
+    "B04": {
+     "record": "B04",
+     "kind": "stack",
+     "base": "k"
+    },
+    "γ": {
+     "kind": "equivalence",
+     "base": "k"
+    }
+   },
+   "steps": [
+    {
+     "id": "map",
+     "type": "ET07.mapping-object",
+     "roles": {
+      "mapping": [
+       "X",
+       "B03"
+      ]
+     },
+     "out": "Map(X,B03)",
+     "witness": [
+      "CLM-0049"
+     ]
+    },
+    {
+     "id": "compare",
+     "type": "ET12.natural-transformation",
+     "level": "equivalence",
+     "roles": {
+      "tests": "T",
+      "from": "Map(X,B03)",
+      "to": "B04"
+     },
+     "out": "γ",
+     "witness": [
+      "CLM-0049"
+     ]
+    }
+   ],
+   "limits": [
+    "CLM-0050 computes the dimension of the output and proves no comparison.",
+    "Nothing is said about recovering X from B04."
+   ]
+  },
+  {
+   "id": "holonomy/parallel-form",
+   "edge": "holonomy",
+   "display": [
+    "H01",
+    "H02"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℝ",
+    "stage": "parallel"
+   },
+   "terms": {
+    "H01": {
+     "record": "H01",
+     "kind": "lie-group",
+     "base": "ℝ"
+    },
+    "H02": {
+     "record": "H02",
+     "kind": "riemannian-manifold",
+     "base": "ℝ"
+    },
+    "φ": {
+     "supplied": "a positive three-form with ∇φ = 0",
+     "kind": "tensor",
+     "base": "ℝ"
+    },
+    "∇": {
+     "supplied": "Levi-Civita connection of the metric of φ",
+     "kind": "connection",
+     "base": "ℝ"
+    },
+    "P_φ": {
+     "kind": "frame-reduction",
+     "base": "ℝ"
+    },
+    "Hol⊆G₂": {
+     "kind": "holonomy-containment",
+     "base": "ℝ"
+    }
+   },
+   "steps": [
+    {
+     "id": "reduce",
+     "type": "ET08.reduces-structure",
+     "roles": {
+      "reduction": [
+       "H02",
+       "φ",
+       "H01"
+      ]
+     },
+     "out": "P_φ",
+     "witness": [
+      "CLM-0149"
+     ]
+    },
+    {
+     "id": "transport",
+     "type": "ET06.measurement",
+     "roles": {
+      "frame": "P_φ",
+      "connection": "∇"
+     },
+     "out": "Hol⊆G₂",
+     "witness": [
+      "CLM-0151"
+     ]
+    }
+   ],
+   "limits": [
+    "Containment only. Equality needs CLM-0152 with compact connected M and finite π₁.",
+    "The flat torus has trivial holonomy with the same reduction (CLM-0153)."
+   ]
+  },
+  {
+   "id": "flowglue/three",
+   "edge": "flowglue",
+   "display": [
+    "M04",
+    "A08"
+   ],
+   "status": "proposed",
+   "reviewer": null,
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   },
+   "scope": {
+    "base": "ℚ",
+    "prime": 3,
+    "coefficients": "ℚ₅",
+    "frobenius": "arithmetic"
+   },
+   "terms": {
+    "M04": {
+     "record": "M04",
+     "kind": "motive",
+     "base": "ℚ"
+    },
+    "ℚ₅": {
+     "supplied": "5-adic numbers",
+     "kind": "coefficient-field"
+    },
+    "M05": {
+     "record": "M05",
+     "kind": "galois-representation",
+     "base": "ℚ₅"
+    },
+    "Frob₃": {
+     "supplied": "arithmetic Frobenius at 3 for the unramified sign character",
+     "kind": "group-element"
+    },
+    "A08": {
+     "record": "A08",
+     "kind": "orbit",
+     "base": "ℝ"
+    },
+    "A10": {
+     "record": "A10",
+     "kind": "local-system",
+     "base": "ℚ₅"
+    },
+    "π": {
+     "kind": "projection",
+     "base": "ℝ"
+    }
+   },
+   "steps": [
+    {
+     "id": "realize",
+     "type": "ET06.realization-value",
+     "roles": {
+      "source": "M04",
+      "coefficients": "ℚ₅"
+     },
+     "out": "M05",
+     "witness": [
+      "CLM-0115"
+     ]
+    },
+    {
+     "id": "glue",
+     "type": "ET07.glue",
+     "roles": {
+      "coefficient": "M05",
+      "return": "Frob₃",
+      "base": "A08"
+     },
+     "out": "A10",
+     "witness": [
+      "CLM-0119",
+      "CLM-0123"
+     ]
+    },
+    {
+     "id": "project",
+     "type": "ET09.lies-over",
+     "roles": {
+      "projection": [
+       "A10",
+       "A08"
+      ]
+     },
+     "out": "π",
+     "witness": [
+      "CLM-0120"
+     ]
+    }
+   ],
+   "limits": [
+    "The period log 3 does not determine the return map.",
+    "The sign cannot detect the orientation, so the Frobenius convention is part of the scope."
+   ]
+  }
+ ]
+}

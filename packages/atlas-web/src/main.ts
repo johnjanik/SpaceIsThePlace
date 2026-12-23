@@ -33,7 +33,10 @@ import {
 import {
   HOME,
   assembleAtlas,
+  circuit,
+  circuitSet,
   compareAt,
+  comparisonStops,
   crossing,
   crossingsAt,
   decodeNav,
@@ -43,12 +46,12 @@ import {
   follow,
   hold,
   laneTitle,
-  observationSet,
   observe,
   observeAll,
   origin,
   pick,
   readingsOf,
+  reviveNav,
   scaffold,
   stepObservation,
   validateEvidence,
@@ -64,10 +67,11 @@ import {
   validateAtlas,
 } from '@atlas/core';
 import { esc, labelSprite } from './cards';
-import { comparisonCardHTML, comparisonText, crossingCardHTML, crossingText, dimensionTableHTML, offersHTML, questionsHTML, whySentence, type CardState } from './crossing-card';
+import { circuitCardHTML, circuitOffersHTML, circuitText, comparisonCardHTML, comparisonText, crossingCardHTML, crossingText, dimensionTableHTML, offersHTML, questionsHTML, whySentence, type CardState } from './crossing-card';
 import { createPlates, type Plates } from './cohomology-plates';
 import { createComparisonBoard, type ComparisonBoard } from './comparison-board';
 import { createComparisonPath, type ComparisonPath } from './comparison-path';
+import { createCircuitLayer, routePlaces, type CircuitLayer } from './circuit-layer';
 import { createCrossingLayer, setTileStrength } from './crossing-layer';
 import { createWorldsView, type WorldsView } from './views/worlds';
 import { createRouteView, type RouteView } from './views/route';
@@ -81,15 +85,18 @@ console.log('[atlas-web] build', __ATLAS_BUILD__);
   if (sub) sub.textContent += ' · build ' + __ATLAS_BUILD__;
 }
 
-/* ---------- boot failures are shown, never silent ---------- */
+/* ---------- failures are shown, never silent ---------- */
+let booted = false;
 function reportFatal(context: string, err: unknown): void {
   const msg = context + ': ' + (err instanceof Error ? err.message : String(err));
   const el = document.getElementById('insp');
   if (el)
     el.innerHTML =
-      '<div class="kind">boot failure</div><div class="iname">' +
+      '<div class="kind">' + (booted ? 'error in this step' : 'boot failure') + '</div><div class="iname">' +
       msg.replace(/</g, '&lt;') +
-      '</div><div class="src">see the browser console; the app renders nothing on failure</div>';
+      '</div><div class="src">' +
+      (booted ? 'This step could not be shown. Opening the page in a new tab starts fresh; details are in the browser console.' : 'see the browser console; the app renders nothing on failure') +
+      '</div>';
   console.error('[atlas-web]', context, err);
 }
 window.addEventListener('error', (e) => reportFatal('runtime error', (e as ErrorEvent).error ?? (e as ErrorEvent).message));
@@ -169,6 +176,10 @@ const cardState = (): CardState => ({
 });
 const openCrossing = () => (state.crossing && state.preview ? crossing(data, state.crossing, state.filter, state.withheld) : null);
 const observed = () => (state.compare && state.observe ? observe(data, state.compare, state.observe, state.filter) : null);
+const touring = () => (state.compare && state.observe ? circuit(data, state.compare, state.observe, state.filter) : null);
+/** What Return leads back to: the record or the comparison an open comparison was entered from. */
+let cameFrom: string | null = null;
+const backTo = () => cameFrom ?? (state.sel ? data.records.get(state.sel)?.label ?? state.sel : 'the atlas');
 /** Paths that may be followed from the selection right now. */
 const offersNow = () =>
   state.preview && state.sel && !state.crossing
@@ -191,7 +202,12 @@ function renderInspector(): void {
 function renderCard(): void {
   const seen = observed();
   if (seen) {
-    inspEl.innerHTML = comparisonCardHTML(data, seen, viewId === 'route');
+    inspEl.innerHTML = comparisonCardHTML(data, seen, viewId === 'route', backTo());
+    return;
+  }
+  const tour = touring();
+  if (tour) {
+    inspEl.innerHTML = circuitCardHTML(data, tour, viewId === 'route', backTo());
     return;
   }
   if (viewId === 'route' && routeView && atStep) {
@@ -483,11 +499,18 @@ let routeView: RouteView | null = null;
 let wheelView: WheelView | null = null;
 let board: ComparisonBoard | null = null;
 let path: ComparisonPath | null = null;
+/** A circuit lies over its chart in Worlds, and has cards of its own in Route. Both are drawn when first needed. */
+let overlay: CircuitLayer | null = null;
+let tourPath: CircuitLayer | null = null;
+const tourGroup = new Group();
 /** In Route the inspector shows the step, until the reader picks a record. */
 let atStep = true;
 /** What fills the stage: one of the four views, or a comparison inside Worlds or Route. */
-type Stage = ViewId | 'board' | 'path';
-const stage = (): Stage => (!state.compare || !board ? viewId : viewId === 'route' ? 'path' : 'board');
+type Stage = ViewId | 'board' | 'path' | 'tour';
+const stage = (): Stage =>
+  !state.compare ? viewId
+  : circuitSet(data, state.compare) ? (viewId === 'route' ? 'tour' : viewId)
+  : !board ? viewId : viewId === 'route' ? 'path' : 'board';
 let ctrlPhys = false;
 addEventListener('keydown', (e) => { if (e.key === 'Control') ctrlPhys = true; });
 addEventListener('keyup', (e) => { if (e.key === 'Control') ctrlPhys = false; });
@@ -495,6 +518,7 @@ addEventListener('blur', () => { ctrlPhys = false; });
 function currentGroup(): Group {
   if (stage() === 'board') return board!.group;
   if (stage() === 'path') return path!.group;
+  if (stage() === 'tour') return tourGroup;
   if (viewId === 'worlds' && worldsView) return worldsView.group;
   if (viewId === 'route' && routeView) return routeView.group;
   if (viewId === 'wheel' && wheelView) return wheelView.group;
@@ -515,7 +539,7 @@ function setInspectorHTML(h: string): void {
 }
 /* ---------- places: the desk model's pose per view, history and links ---------- */
 interface Pose { p: number[]; r: number[]; s: number; stage: string; xr: boolean }
-interface Place { nav: NavState; floors: number[] | null; poses: Partial<Record<Stage, Pose>>; step: number; atStep: boolean }
+interface Place { nav: NavState; floors: number[] | null; poses: Partial<Record<Stage, Pose>>; step: number; atStep: boolean; from?: string | null }
 interface Entry { atlas: 1; depth: number; place: Place }
 const poses: Partial<Record<Stage, Pose>> = {};
 let depth = 0;
@@ -537,7 +561,7 @@ function applyPose(c: Pose | undefined): boolean {
 }
 function place(): Place {
   poses[stage()] = readPose();
-  return { nav: nav(), floors: heldFloors, poses: { ...poses }, step: routeView?.step() ?? 0, atStep };
+  return { nav: nav(), floors: heldFloors, poses: { ...poses }, step: routeView?.step() ?? 0, atStep, from: cameFrom };
 }
 let saveTimer = 0;
 function savePlace(mode: 'replace' | 'push'): void {
@@ -583,28 +607,80 @@ function enter(next: NavState): void {
     if (stage() === 'path') path!.show(observeAll(data, state.compare!, state.filter), state.observe!);
     else board?.show(seen);
   }
+  dressTour();
   if (viewId === 'route') noteStep();
   applyLayout();
   drawRings();
   renderInspector();
   announce();
 }
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+/** Lay an open circuit over its own chart, or give the reader's chart back. */
+function dressTour(): void {
+  const v = touring();
+  const onChart = !!v && viewId === 'worlds';
+  if (worldsView) {
+    if (onChart) {
+      const w = worldsView;
+      w.bind(v.set.binding.chart, v.set.binding.identity);
+      w.quiet(v.stop.kind === 'empty' ? v.set.empty.elsewhere.map((e) => e.over) : [], v.links.map((l) => l.over));
+      if (!overlay) {
+        const above = (v0: Vector3, x: number, y: number) => v0.clone().add(new Vector3(x, y, 0.02));
+        overlay = createCircuitLayer({
+          spot: (k) => w.spot(k), rail: (o) => w.rail(o), cards: false,
+          label: (o) => CHART_LABEL[o] ?? { t: 0.5, off: new Vector3(0, 0.05, 0.02), align: 0 },
+          name: (k) => CHART_NAME[k] ?? { off: new Vector3(0, -0.038, 0.01), align: 0 },
+          note: above(w.spot('lfun'), 0, 0.17), title: above(w.spot('lfun'), 0, 0.235),
+        }, calm);
+        w.group.add(overlay.group);
+      }
+      overlay.show(v);
+    } else {
+      worldsView.quiet(null);
+      worldsView.release();
+    }
+    if (overlay) overlay.group.visible = onChart;
+  }
+  if (v && viewId === 'route') {
+    if (!tourPath) {
+      tourPath = createCircuitLayer(routePlaces(v.set.layout, { binding: [v.set.anchor, v.set.binding.enters], ...Object.fromEntries(v.set.links.map((l) => [l.over, [l.from, l.to] as [string, string]])) }), calm);
+      tourGroup.add(tourPath.group);
+    }
+    tourPath.show(v);
+  }
+  document.getElementById('secWorlds')!.style.display = viewId === 'worlds' && !state.compare ? '' : 'none';
+}
+/** Texts of the circuit on the global chart, clear of its lines and of the worlds' names. */
+const CHART_LABEL: Record<string, { t: number; off: Vector3; align: number }> = {
+  etale: { t: 0.27, off: new Vector3(-0.03, 0.012, 0.02), align: -1 },
+  modularity: { t: 0.6, off: new Vector3(-0.02, -0.02, 0.02), align: -1 },
+  explicit: { t: 0.5, off: new Vector3(-0.025, 0.01, 0.02), align: -1 },
+  hasseweil: { t: 0.5, off: new Vector3(0.025, 0.01, 0.02), align: 1 },
+};
+const CHART_NAME: Record<string, { off: Vector3; align: number }> = {
+  mot: { off: new Vector3(0.034, 0.004, 0.01), align: 1 },
+  auto: { off: new Vector3(-0.034, 0.004, 0.01), align: -1 },
+};
+const openTour = () => (!touring() ? null : viewId === 'route' ? tourPath : overlay);
 function restore(entry: Entry): void {
   clearTimeout(saveTimer);
   depth = entry.depth;
   heldFloors = entry.place.floors;
   atStep = entry.place.atStep ?? true; // an entry from an older build has neither
+  cameFrom = entry.place.from ?? null;
+  const { nav: next, problems } = reviveNav(data, entry.place.nav);
   if (routeView && routeView.step() !== (entry.place.step ?? 0)) routeView.setStep(entry.place.step ?? 0);
   state.before = null;
-  notice = '';
+  notice = problems.join(' ');
   Object.assign(poses, entry.place.poses);
-  enter(entry.place.nav);
+  enter(next);
   if (!applyPose(entry.place.poses[stage()])) requestAnimationFrame(() => frameModel());
 }
 /** Open whatever the address bar says, naming the parts that make no sense. */
 function openLink(): void {
   const { nav: next, problems } = decodeNav(data, location.hash);
   notice = problems.join(' ');
+  cameFrom = null;
   if (next.crossing) heldFloors = scaffold(data, HOME.lane).floors;
   state.before = null;
   enter(next);
@@ -647,6 +723,7 @@ function openComparison(id: string, obs?: string, from: NavState = nav()): void 
     return;
   }
   savePlace('replace');
+  cameFrom = state.compare ? comparisonStops(data, state.compare)!.label : state.sel ? data.records.get(state.sel)?.label ?? state.sel : 'where you were';
   depth++;
   state.before = null;
   enter(step.nav);
@@ -690,18 +767,23 @@ function setLens(id: string): void {
 function announce(): void {
   const x = openCrossing();
   const seen = observed();
+  const tour = touring();
   const live = document.getElementById('live');
   if (live) {
-    const t = seen ? comparisonText(seen, viewId === 'route') : null;
+    const t = seen ? comparisonText(seen, viewId === 'route') : tour ? circuitText(tour) : null;
     live.textContent = t ? t.title + '. ' + t.body : x ? whySentence(data, cardState(), x) : state.sel ? 'Selected ' + state.sel : '';
   }
   if (inXr()) mirrorToXr();
 }
 function mirrorToXr(): void {
   const seen = observed();
+  const tour = touring();
   if (seen) {
     const t = comparisonText(seen, viewId === 'route');
     updateXrPanel(t.title, t.body + ' Right stick: next observation. B returns.');
+  } else if (tour) {
+    const t = circuitText(tour);
+    updateXrPanel(t.title, t.body + ' Right stick: next step. B returns.');
   } else if (openCrossing()) {
     const t = crossingText(data, cardState());
     updateXrPanel(t.title, t.body);
@@ -729,6 +811,7 @@ function showView(v: ViewId): void {
   if (worldsView) worldsView.group.visible = stage() === 'worlds';
   if (board) board.group.visible = stage() === 'board';
   if (path) path.group.visible = stage() === 'path';
+  tourGroup.visible = stage() === 'tour';
   if (routeView) routeView.group.visible = stage() === 'route';
   if (wheelView) wheelView.group.visible = v === 'wheel';
   (
@@ -744,7 +827,7 @@ function showView(v: ViewId): void {
     if (el) el.style.display = show ? '' : 'none';
   };
   sec('secScaffold', v === 'scaffold');
-  sec('secWorlds', stage() === 'worlds');
+  sec('secWorlds', v === 'worlds' && !state.compare);
   sec('secRoute', v === 'route');
   sec('secWheel', v === 'wheel');
   if (v === 'route') noteStep();
@@ -838,13 +921,21 @@ function selectRecord(id: string | null): void {
   if (id && !id.startsWith('floor:')) wheelView?.setSelected(id);
   saveSoon();
 }
+/** The selection as it is if the comparison can start there, or its anchor. */
+function fromAnchor(id: string): NavState {
+  const set = comparisonStops(data, id);
+  return !set || set.entries.includes(state.sel ?? '') ? nav() : pick(data, nav(), set.anchor);
+}
 function act(what: string): void {
   const [verb, arg] = what.split(/:(.*)/);
   if (verb === 'follow') followCrossing(arg);
   else if (verb === 'return') returnToStart();
   else if (verb === 'lane') setLens(arg);
   else if (verb === 'choice') setChoice(arg);
-  else if (verb === 'compare') openComparison(arg);
+  else if (verb === 'compare') {
+    const [id, stop] = arg.split(':');
+    openComparison(id, stop, fromAnchor(id));
+  }
   else if (verb === 'observe') setObservation({ ...nav(), observe: arg });
   else if (verb === 'select') selectRecord(arg);
   else if (verb === 'view') {
@@ -962,7 +1053,7 @@ function updateXrPanel(title: string, body: string): void {
   world.scene.add(wheelView.group);
   const pair = Object.values(data.evidence?.comparisons ?? {}).find((c): c is ObservationSet => c.kind === 'observation');
   if (pair) {
-    board = createComparisonBoard(pair, () => matchMedia('(prefers-reduced-motion: reduce)').matches);
+    board = createComparisonBoard(pair, calm);
     board.group.position.set(0, 1.15, -1.35);
     board.group.visible = false;
     world.scene.add(board.group);
@@ -971,6 +1062,9 @@ function updateXrPanel(title: string, body: string): void {
     path.group.visible = false;
     world.scene.add(path.group);
   }
+  tourGroup.position.set(0, 1.15, -1.35);
+  tourGroup.visible = false;
+  world.scene.add(tourGroup);
   buildWorldsHud();
   buildWheelHud();
   /* IWSDK sizes the canvas to the window; the stage starts below the header.
@@ -1071,7 +1165,10 @@ function updateXrPanel(title: string, body: string): void {
       wheelView.tick();
       if (++hudCounter % 6 === 0) updateWheelHud();
     }
-    if (state.compare) board?.tick();
+    if (state.compare) {
+      board?.tick();
+      openTour()?.tick();
+    }
     let moved = false;
     for (const [id, t] of tileTargets) {
       const tile = tiles.get(id);
@@ -1167,6 +1264,14 @@ function updateXrPanel(title: string, body: string): void {
     if (drag && drag.moved >= 6) saveSoon();
     drag = null;
   });
+  /** From a dot, or from the empty position, into the circuit bound to this very chart and identity. */
+  function worldsOffer(ref: string | undefined, u: { kind: string; world?: string }): string {
+    if (ref) return circuitOffersHTML(data, ref);
+    if (u.kind !== 'empty') return '';
+    return Object.values(data.evidence?.comparisons ?? {}).map((c) =>
+      c.kind === 'circuit' && c.binding.chart === worldsView!.chartId() && c.binding.identity === worldsView!.identKey() && c.empty.world === u.world
+        ? circuitOffersHTML(data, c.anchor, c.stops.find((s) => s.kind === 'empty')!.id) : '').join('');
+  }
   function dispatchPick(): void {
     ray.params.Line = { threshold: 0.012 };
     {
@@ -1183,7 +1288,7 @@ function updateXrPanel(title: string, body: string): void {
           selectRecord(floorHit ? 'floor:' + floorHit.object.userData.floorValue : null);
         }
       } else if (state.compare) {
-        const hit = ray.intersectObjects((stage() === 'path' ? path! : board!).pickables(), false)[0];
+        const hit = ray.intersectObjects((openTour() ?? (stage() === 'path' ? path! : board!)).pickables(), false)[0];
         if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
       } else if (viewId === 'wheel') {
         const hit = wheelView ? ray.intersectObjects(wheelView.pickables(), false)[0] : undefined;
@@ -1201,6 +1306,7 @@ function updateXrPanel(title: string, body: string): void {
             const rec = data.records.get(res.ref);
             if (rec) html += matrixWallHTML(rec);
           }
+          if (state.preview && viewId === 'worlds') html += worldsOffer(res.ref, hit.object.userData as { kind: string; world?: string });
           setInspectorHTML(html);
         }
       }
@@ -1225,13 +1331,14 @@ function updateXrPanel(title: string, body: string): void {
   );
 
   /** An observation's button on the board, or its stop on the path. */
-  const chipAt = (obs: string): Object3D | undefined => (stage() === 'path' ? path : board)?.pickables().find((o) => o.userData.observe === obs);
+  const chipAt = (obs: string): Object3D | undefined => (openTour() ?? (stage() === 'path' ? path : board))?.pickables().find((o) => o.userData.observe === obs);
   const arcMiddle = (edge: string): Vector3 | null => {
     const line = edgeLines.find((l) => l.userData.edge === edge) ?? (plates.pickables().find((o) => (o as Line).isLine && o.userData.follow === edge) as Line | undefined);
     if (!line?.visible) return null;
     const p = line.geometry.attributes.position;
     return line.localToWorld(new Vector3().fromBufferAttribute(p, Math.floor(p.count / 2)));
   };
+  booted = true;
   (window as unknown as { ATLAS_APP: object }).ATLAS_APP = {
     ready: true,
     validation: validation.counts,
@@ -1241,7 +1348,8 @@ function updateXrPanel(title: string, body: string): void {
     state: () => ({ ...nav(), sel: state.sel }),
     follow: (id: string) => followCrossing(id),
     returnToStart: () => returnToStart(),
-    board: () => (state.compare && board ? board.layout() : null),
+    board: () => (observed() && board ? board.layout() : null),
+    circuit: () => openTour()?.layout() ?? null,
     /** What the comparison path draws, read back from its cards and lines. */
     path: () => (stage() === 'path' ? path!.layout() : null),
     /** Whether a coefficient space is drawn, and where; it has no tile. */
@@ -1467,8 +1575,8 @@ function stepRoute(d: number): void {
   renderInspector();
 }
 function noteStep(): void {
-  const all = state.compare ? observationSet(data, state.compare)!.observations : null;
-  const n = all ? all.findIndex((o) => o.id === state.observe) : routeView?.step() ?? 0;
+  const all = state.compare ? comparisonStops(data, state.compare)!.stops : null;
+  const n = all ? all.indexOf(state.observe!) : routeView?.step() ?? 0;
   const of = all ? all.length : routeView?.stepCount() ?? 0;
   document.getElementById('routePos')!.textContent = `Step ${n + 1} of ${of}`;
   (document.getElementById('routePrev') as HTMLButtonElement).disabled = n === 0;
@@ -1478,11 +1586,11 @@ function noteStep(): void {
 /** The curated tour first, then the comparisons, which stay in the preview. */
 function buildRouteMenu(): void {
   const sel = document.getElementById('routeSel') as HTMLSelectElement;
-  const sets = state.preview ? Object.values(data.evidence?.comparisons ?? {}).filter((c) => c.kind === 'observation') : [];
+  const sets = state.preview ? Object.values(data.evidence?.comparisons ?? {}).filter((c) => c.kind === 'observation' || c.kind === 'circuit') : [];
   sel.replaceChildren(new Option(data.route.name, ''), ...sets.map((c) => new Option(`${c.label} · ${c.anchor}, preview`, c.id)));
   sel.onchange = () => {
     sel.blur(); // the arrow keys belong to the route again
-    if (sel.value) openComparison(sel.value, undefined, pick(data, nav(), observationSet(data, sel.value)!.anchor));
+    if (sel.value) openComparison(sel.value, undefined, fromAnchor(sel.value));
     else {
       enter({ ...nav(), compare: null, observe: null });
       saveSoon();

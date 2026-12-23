@@ -58,6 +58,11 @@ const SETS = {
     ...['j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
     ...['q-iso', 'j', 'sqrt2', 'trace-3', 'trace-5', 'trace-2'].map((o) => ['route-' + o, new Function(`if (ATLAS_APP.view() !== 'route') ATLAS_APP.setView('route'); document.querySelector('[data-act="observe:${o}"]').click();`)]),
   ],
+  circuit: [
+    ['motive', () => { ATLAS_APP.select('E01'); ATLAS_APP.compare('langlands'); }],
+    ...['etale', 'modularity', 'explicit', 'hasseweil', 'factor-3', 'factor-5', 'theorem', 'empty'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
+    ...['motive', 'etale', 'hasseweil', 'factor-5', 'empty'].map((o) => ['route-' + o, new Function(`if (ATLAS_APP.view() !== 'route') ATLAS_APP.setView('route'); document.querySelector('[data-act="observe:${o}"]').click();`)]),
+  ],
 };
 
 const server = spawn('npx', ['vite', 'preview', '--port', port, '--strictPort'], { cwd: root, stdio: 'ignore' });
@@ -90,7 +95,7 @@ for (const [name, act] of SETS[args.set || 'baseline']) {
       if (n > 600) throw new Error('tiles never settled');
       await new Promise((r) => requestAnimationFrame(r));
       const now = read();
-      still = now === last ? still + 1 : 0;
+      still = now === last && !ATLAS_APP.circuit()?.moving ? still + 1 : 0;
       last = now;
     }
   }, TILES);

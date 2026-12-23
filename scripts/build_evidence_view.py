@@ -2,8 +2,8 @@
 """Generate data/views/evidence.json, the viewer's evidence projection (VI00b).
 
 Inputs: docs/review/applications/*.json (proposed typed applications),
-docs/review/comparisons/*.json (dimension table, observations), the claim
-stream, records, relations, the edge-type registry, docs/LANES.md and the
+docs/review/comparisons/*.json (dimension table, observations, chart circuit),
+the claim stream, the charts, records, relations, the edge-type registry, docs/LANES.md and the
 signature table each application names. Output: only what those reach. Each
 claim comes with its prerequisite closure, hypotheses, source and both statuses.
 
@@ -212,13 +212,13 @@ def check_results(obs, cmp, claims, cite, ctx):
             need(stated in claims[i]["hypotheses"], f"{ctx}: {i} states other point counts")
 
 
-def check_stop(obs, principles, ctx):
-    """The Route card of one observation: three answers and one chip per principle, in cycle order."""
-    stop = obs.get("path", {})
+def check_stop(stop, principles, ctx, absent):
+    """The Route card of one stop: three answers and one chip per principle, in cycle order."""
+    stop = stop or {}
     need(set(stop) == {"same", "forgot", "back", "chips"} and all(stop[k] for k in stop), f"{ctx}: a stop needs same, forgot, back and chips")
     need([c[0] for c in stop["chips"]] == principles, f"{ctx}: a stop has one chip per principle, in order")
     need(all(len(c) == 3 and c[1] in ("kept", "changed", "lost", "gained") and c[2].strip() for c in stop["chips"]), f"{ctx}: a chip needs a kind and a note")
-    if any(r["key"] is None for r in obs["outputs"]):
+    if absent:
         need(all(c[1] == "lost" for c in stop["chips"]), f"{ctx}: without a value nothing can be kept, changed or gained")
 
 
@@ -263,6 +263,118 @@ def check_picture(app, records, claims, types, cite, ctx):
             if q.get("source"):
                 locator(q["source"], f"{ctx} split")
         need(number(claims[split["total"]]["value"]) == sum(q["value"] for q in split["parts"]), f"{ctx}: the split does not add up to {split['total']}")
+
+
+def polynomial(b, c):
+    """1 + bT + cT² for rational b and c, written out."""
+    out = "1"
+    for q, t in ((Fraction(b), "T"), (Fraction(c), "T²")):
+        if q:
+            n, d = abs(q.numerator), q.denominator
+            out += (" − " if q < 0 else " + ") + ("" if n == 1 else str(n)) + t + ("" if d == 1 else f"/{d}")
+    return out
+
+
+def euler_factors(stop, twist, ctx):
+    """The good Euler polynomial of each worked curve at one prime: geometric Frobenius on E06, from the point count."""
+    p, ell = stop["prime"], stop["ell"]
+    need(all(n > 1 and all(n % d for d in range(2, n)) for n in (p, ell)) and p != ell, f"{ctx}: needs a prime ℓ other than p = {p}")
+    seen = next((o for o in twist["observations"] if o["recipe"] == "trace" and o["prime"] == p), None)
+    need(seen is not None, f"{ctx}: {twist['id']} has no count at {p}")
+    out = []
+    for e, o in zip(twist["examples"], seen["outputs"]):
+        need(o["key"] is not None, f"{ctx}: {e['equation']} is singular modulo {p}, so it has no good factor there")
+        a = int(o["key"])
+        out.append({"example": e["id"], "points": sum(o["counts"]) + 1, "trace": a, "text": polynomial(-a, p),
+                    "arithmetic": polynomial(Fraction(-a, p), Fraction(1, p)), "claim": o["claim"]})
+    return out
+
+
+def check_circuit(cmp, records, chart, twist, types, principles, claims, cite):
+    """One identity followed through one chart. Support for another identity on the same arrow never counts."""
+    ctx, bind = f"circuit {cmp['id']}", cmp["binding"]
+    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    need(bind["record"] == cmp["anchor"] and cmp["anchor"] in records, f"{ctx}: the binding must start at the anchor")
+    ident = chart["identities"].get(bind["identity"]) if chart and chart["id"] == bind["chart"] else None
+    need(ident is not None, f"{ctx}: {bind['chart']} has no identity {bind['identity']}")
+    dots = {w: d["ref"] if d else None for w, d in ident["dots"].items()}
+    need(dots.get(bind["enters"]), f"{ctx}: {bind['enters']} holds no record")
+    need(bind["claims"], f"{ctx}: the binding needs a claim")
+    cite(bind["claims"], f"{ctx} binding")
+    need(all(claims[i]["subject"] == {"type": "record", "ref": dots[bind["enters"]]} for i in bind["claims"]), f"{ctx}: the binding is not about {dots[bind['enters']]}")
+    locator(bind["source"], ctx)
+    locator(cmp["source"], ctx)
+
+    arrows = {e["id"]: e for e in chart["edges"]}
+    on = lambda c: c["subject"]["type"] == "chart-edge" and c["subject"].get("chart") == chart["id"]
+    whose = lambda i: claims[i].get("domain", {}).get("identity")
+    cited = lambda arrow: [i for i in arrow.get("support", {}).get("refs", []) if i in claims]
+    mine = {i for i, c in claims.items() if on(c) and whose(i) == bind["identity"]}
+    rows, given = signature_rows(cmp["signature"]), {l["over"]: l for l in ident["edges"]}
+    need([l["over"] for l in cmp["links"]] and {l["over"] for l in cmp["links"]} == set(given) and len(given) == len(cmp["links"]), f"{ctx}: links differ from those of {bind['identity']}, {sorted(given)}")
+    for l in cmp["links"]:
+        at, g, arrow = f"{ctx} link {l['over']}", given[l["over"]], arrows[l["over"]]
+        need((g["a"], g["b"]) == (arrow["from"], arrow["to"]), f"{at}: runs against its arrow")
+        l["from"], l["to"] = g["a"], g["b"]
+        need(l["witness"], f"{at}: needs a witness")
+        for i in l["witness"]:
+            need(i in claims, f"{at}: claim {i} unresolved")
+            need(whose(i) == bind["identity"], f"{at}: {i} is about {whose(i) or 'no identity'}, not {bind['identity']}")
+            need(on(claims[i]) and claims[i]["subject"]["ref"] == l["over"] and i in cited(arrow), f"{at}: {i} does not support this arrow")
+        cite(l["witness"], at)
+        l["elsewhere"] = [{"claim": i, "identity": whose(i)} for i in cited(arrow) if i not in l["witness"]]
+        need(all(t in types for t in l["steps"]), f"{at}: unknown edge type")
+        row = rows.get(l["over"])
+        need(row is not None, f"{at}: no signature row in {cmp['signature']}")
+        need(row[0] == f"{dots[g['a']]}→{dots[g['b']]}" and row[1].split() == l["steps"] and dict(s.split("=") for s in row[2].split()) == l["slots"]
+             and row[3] == l["result"] and row[4] == l["scope"]["key"] and [f"CLM-{int(i):04d}" for i in row[5].split()] == l["witness"], f"{at}: differs from its signature row in {cmp['signature']}")
+    need({i for l in cmp["links"] for i in l["witness"]} == mine, f"{ctx}: witnesses differ from the claims on {bind['identity']}, {sorted(mine)}")
+
+    # Two ordered routes with the same ends, using every link once.
+    by = {l["over"]: l for l in cmp["links"]}
+    need(sorted(o for p in cmp["paths"] for o in p["links"]) == sorted(by), f"{ctx}: the paths must use every link once")
+    for p in cmp["paths"]:
+        hops = [by[o] for o in p["links"]]
+        need(all(a["to"] == b["from"] for a, b in zip(hops, hops[1:])), f"{ctx}: path {p['id']} is not connected in order")
+    need({(by[p["links"][0]]["from"], by[p["links"][-1]]["to"]) for p in cmp["paths"]} == {(bind["enters"], by[cmp["paths"][0]["links"][-1]]["to"])}, f"{ctx}: the paths must share both ends")
+
+    # The empty position stays empty until a claim about this identity says otherwise.
+    empty = cmp["empty"]
+    need([w for w, r in dots.items() if r is None] == [empty["world"]], f"{ctx}: {empty['world']} is not the empty position")
+    touching = [e for e in chart["edges"] if empty["world"] in (e["from"], e["to"])]
+    empty["elsewhere"] = [{"over": e["id"], "claims": len(cited(e)), "identities": sorted({whose(i) for i in cited(e)} - {None}),
+                           "blocked": any(cited(e)) and all(claims[i]["editStatus"] == "blocked" for i in cited(e)),
+                           "reason": next((claims[i]["reason"] for i in cited(e) if claims[i]["editStatus"] == "blocked"), "")} for e in touching]
+    need(set(cmp["layout"]) == {cmp["anchor"], *dots}, f"{ctx}: the layout must place the anchor and every position")
+
+    stops = cmp["stops"]
+    need(len({s["id"] for s in stops}) == len(stops), f"{ctx}: duplicate stop")
+    need([s["link"] for s in stops if s["kind"] == "link"] == [o for p in cmp["paths"] for o in p["links"]], f"{ctx}: the stops must follow the links in path order")
+    need([sum(s["kind"] == k for s in stops) for k in ("binding", "theorem", "empty")] == [1, 1, 1], f"{ctx}: needs one binding, one theorem and one empty stop")
+    need(twist and twist["kind"] == "observation" and twist["anchor"] == cmp["anchor"], f"{ctx}: examples {cmp['examples']} unresolved")
+    for s in stops:
+        at = f"{ctx} stop {s['id']}"
+        need(s["kind"] in ("binding", "link", "factor", "theorem", "empty"), f"{at}: unknown kind {s['kind']}")
+        if s["kind"] == "link":
+            need(s["claims"] == by[s["link"]]["witness"], f"{at}: must rest on the witness of {s['link']}")
+        if s["kind"] == "factor":
+            s["factors"] = euler_factors(s, twist, at)
+            cite([f["claim"] for f in s["factors"]], at)
+        need(s["claims"] or s["kind"] == "empty", f"{at}: needs a claim")
+        need(not (s["kind"] == "empty" and s["claims"]), f"{at}: an empty position has no claim")
+        cite(s["claims"] + s.get("cites", []), at)
+        if s.get("source"):
+            locator(s["source"], at)
+        check_stop(s.get("path"), principles, at, s["kind"] == "empty")
+    # Nothing used here may rest on a claim about another identity.
+    seen, queue = set(), [i for s in stops for i in s["claims"] + s.get("cites", [])] + [i for l in cmp["links"] for i in l["witness"]]
+    while queue:
+        i = queue.pop()
+        if i not in seen and i in claims:
+            seen.add(i)
+            need(whose(i) in (None, bind["identity"]), f"{ctx}: rests on {i}, which is about {whose(i)}")
+            queue += claims[i].get("dependsOn", [])
+    return cmp
 
 
 def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
@@ -312,7 +424,7 @@ def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
             need((o["notion"] == "SN02") == (o["recipe"] == "isomorphism"), f"{ctx}: {o['id']} equal values are SN12, never an isomorphism")
             o["outputs"] = observe(o, cmp["examples"], f"{ctx} {o['id']}")
             check_results(o, cmp, claims, cite, f"{ctx} {o['id']}")
-            check_stop(o, principles, f"{ctx} {o['id']}")
+            check_stop(o.get("path"), principles, f"{ctx} {o['id']}", any(r["key"] is None for r in o["outputs"]))
         notes = cmp["observations"] + cmp["notes"]
     for n in notes:
         need(n["claims"] or n.get("source"), f"{ctx}: a statement has neither claim nor source")
@@ -407,10 +519,17 @@ def build(data_dir=None, apps_dir=None):
             measurements[key] = {k: p[k] for k in ("subject", "lane", "state", "reason", "source")}
         applications[name] = app
 
-    for path in sorted((apps_dir.parent / "comparisons").glob("*.json")):
-        cmp = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
-        need(cmp["id"] == path.stem and cmp["id"] not in comparisons, f"comparison {cmp['id']}: id must match its file name")
-        comparisons[cmp["id"]] = check_comparison(cmp, records, edges, principles, claims, lanes, cite)
+    packets = [(path.stem, json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)) for path in sorted((apps_dir.parent / "comparisons").glob("*.json"))]
+    # A circuit reads the counts of an observation set, so it comes after them.
+    for stem, cmp in sorted(packets, key=lambda p: p[1]["kind"] == "circuit"):
+        need(cmp["id"] == stem and cmp["id"] not in comparisons, f"comparison {cmp['id']}: id must match its file name")
+        if cmp["kind"] == "circuit":
+            chart = f"charts/{cmp['binding']['chart']}.json"
+            need((data / chart).is_file(), f"circuit {cmp['id']}: {chart} not found")
+            check_circuit(cmp, records, load(chart), comparisons.get(cmp["examples"]), types, principles, claims, cite)
+        else:
+            check_comparison(cmp, records, edges, principles, claims, lanes, cite)
+        comparisons[cmp["id"]] = cmp
 
     # Prerequisite closure, rejecting cycles.
     state = {}

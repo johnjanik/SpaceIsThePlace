@@ -185,6 +185,29 @@ for (const [hash, why] of [['#anchor=E01&compare=nope', /nope/], ['#anchor=E01&c
   await bad.close();
 }
 
+/* A tab that an earlier build left open: its remembered place has fewer fields, or names that are gone. */
+const remembered = async (nav) => {
+  const p = await open();
+  await p.evaluate((n) => history.replaceState({ atlas: 1, depth: 0, place: { nav: n, floors: null, poses: {} } }, ''), nav);
+  await p.reload();
+  await p.waitForFunction(() => window.ATLAS_APP?.ready, null, { timeout: 30000 });
+  await settle(p);
+  return p;
+};
+const before = { view: 'scaffold', lane: 'kinddef', anchor: 'E01', focus: 'E01', crossing: null, filter: 'reviewed' };
+const kept = await remembered(before);
+await kept.keyboard.press('3');
+for (let i = 0; i < 8; i++) await kept.keyboard.press('ArrowRight');
+const nine = await kept.textContent('#routePos');
+await kept.selectOption('#routeSel', 'twist');
+const k = { ...(await read(kept)), pos: await kept.textContent('#routePos') };
+ok(nine === 'Step 9 of 9' && k.compare === 'twist' && k.pos === 'Step 1 of 6' && /Isomorphism over/.test(k.text), "a tab left open by an earlier build opens the comparison from the prime route's last step", [nine, k.pos, k.text.slice(0, 120)]);
+await kept.close();
+const lost = await remembered({ ...before, focus: 'E02', crossing: 'renamed' });
+const l = await read(lost);
+ok(/no crossing renamed/.test(l.text) && l.crossing === null, 'a remembered crossing that is gone is named, not opened', l.text.slice(0, 120));
+await lost.close();
+
 /* Narrow stage. */
 const tall = await open('#anchor=E01&compare=twist&observe=trace-5');
 await tall.setViewportSize({ width: 820, height: 1180 });

@@ -473,6 +473,37 @@ case("evidence: a claim with the wrong point count", claims_change(lambda c: c["
 case("evidence: an isomorphism claimed over ℚ", claims_change(lambda c: c["CLM-0316"].update(value="isomorphic")),
      "CLM-0316 says isomorphic, the calculation gives not isomorphic")
 
+# The elliptic circuit through the global chart (VI06)
+CIRCUIT = "../comparisons/langlands.json"
+evidence_case("a circuit link witnessed by M04", lambda a: a["links"][0].update(witness=["CLM-0115"]),
+              "CLM-0115 is about m04, not h1e", CIRCUIT)
+evidence_case("a circuit link without a witness", lambda a: a["links"][1].update(witness=[]), "link modularity: needs a witness", CIRCUIT)
+evidence_case("a circuit bound to the other identity", lambda a: a["binding"].update(identity="m04"),
+              "the binding is not about M04", CIRCUIT)
+evidence_case("a circuit bound by a similar name", lambda a: a["binding"].update(identity="h1E"), "global has no identity h1E", CIRCUIT)
+evidence_case("a converse theorem slipped into the circuit", lambda a: a["links"][3].update(over="converse"),
+              "links differ from those of h1e", CIRCUIT)
+evidence_case("a route out of order", lambda a: a["paths"][0]["links"].reverse(), "path long is not connected in order", CIRCUIT)
+evidence_case("a circuit scope widened past its row", lambda a: a["links"][1]["scope"].update(key="h1e/all-p"),
+              "link modularity: differs from its signature row", CIRCUIT)
+evidence_case("the empty position given a claim", lambda a: a["stops"][8].update(claims=["CLM-0187"]), "an empty position has no claim", CIRCUIT)
+evidence_case("another position declared empty", lambda a: a["empty"].update(world="auto"), "auto is not the empty position", CIRCUIT)
+evidence_case("something kept at the empty position", lambda a: a["stops"][8]["path"]["chips"][0].__setitem__(1, "kept"),
+              "without a value nothing can be kept, changed or gained", CIRCUIT)
+evidence_case("an Euler factor with ℓ = p", lambda a: a["stops"][6].update(ell=5), "needs a prime ℓ other than p = 5", CIRCUIT)
+evidence_case("a good factor at a singular prime", lambda a: a["stops"][6].update(prime=2), "is singular modulo 2, so it has no good factor there", CIRCUIT)
+evidence_case("a circuit accepted without a reviewer", lambda a: a.update(status="accepted"), "circuit langlands: only a named reviewer lifts the preview status", CIRCUIT)
+case("evidence: a circuit prerequisite about M04", claims_change(lambda c: c["CLM-0079"].update(dependsOn=c["CLM-0079"]["dependsOn"] + ["CLM-0116"])),
+     "rests on CLM-0116, which is about m04")
+case("evidence: E's claim rescoped to M04", claims_change(lambda c: c["CLM-0078"].update(domain={"identity": "m04"})),
+     "CLM-0078 is about m04, not h1e")
+
+def fill_dyn(d):
+    g = jread(d, "charts/global.json")
+    g["identities"]["h1e"]["dots"]["dyn"] = {"ref": "A10"}
+    jwrite(d, "charts/global.json", g)
+case("evidence: the empty position filled from M04", fill_dyn, "dyn is not the empty position")
+
 def duplicate_role(a):
     f = a / "analytify.json"
     t = f.read_text(encoding="utf-8")

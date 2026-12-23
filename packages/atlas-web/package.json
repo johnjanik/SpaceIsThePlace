@@ -16,6 +16,7 @@
     "test:walkthrough": "node test/walkthrough.mjs",
     "test:branches": "node test/branches.mjs",
     "test:twist": "node test/twist.mjs",
+    "test:circuit": "node test/circuit.mjs",
     "capture": "node test/capture.mjs"
   },
   "dependencies": {

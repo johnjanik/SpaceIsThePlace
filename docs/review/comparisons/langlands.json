@@ -1,0 +1,282 @@
+{
+  "id": "langlands",
+  "kind": "circuit",
+  "anchor": "E01",
+  "label": "E in the Langlands chart",
+  "status": "proposed",
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+  },
+  "reviewer": null,
+  "source": "docs/review/PILOT_05.md#global-comparison",
+  "signature": "docs/review/visualization/VI06_SIGNATURES.md",
+  "text": "Two routes lead from the motive of E to its L-function. One position of the chart stays empty.",
+  "binding": {
+    "record": "E01",
+    "chart": "global",
+    "identity": "h1e",
+    "enters": "mot",
+    "claims": ["CLM-0072"],
+    "source": "docs/review/PILOT_05.md#global-comparison"
+  },
+  "links": [
+    {
+      "over": "etale",
+      "label": "ℓ-adic realization",
+      "steps": ["ET06.realization-value"],
+      "slots": {"motive": "h1E", "recipe": "ladic-H1"},
+      "result": "E06",
+      "scope": {"key": "h1e/l", "text": "h¹(E) with rational coefficients, one fixed prime ℓ."},
+      "witness": ["CLM-0078"]
+    },
+    {
+      "over": "modularity",
+      "label": "modularity",
+      "steps": ["ET06.invariant-of", "ET04.sameness-witness"],
+      "slots": {"representation": "E06", "form": "fE", "recipe": "trace-at-p"},
+      "result": "SN12",
+      "scope": {"key": "h1e/good-p≠l", "text": "E over ℚ with conductor N, weight two, a₁ = 1. Good primes p ≠ ℓ, geometric Frobenius on E06."},
+      "witness": ["CLM-0079"]
+    },
+    {
+      "over": "explicit",
+      "label": "Dirichlet series",
+      "steps": ["ET06.invariant-of"],
+      "slots": {"form": "fE", "recipe": "Dirichlet-series"},
+      "result": "LEs",
+      "scope": {"key": "h1e/absolute", "text": "Finite factors, a₁ = 1, inside the half-plane of absolute convergence."},
+      "witness": ["CLM-0080"]
+    },
+    {
+      "over": "hasseweil",
+      "label": "Euler product",
+      "steps": ["ET06.invariant-of", "ET04.sameness-witness"],
+      "slots": {"motive": "h1E", "form": "fE", "recipe": "Euler-product"},
+      "result": "LEs",
+      "scope": {"key": "h1e/all-p", "text": "All finite places, bad primes included, in the variable T = p⁻ˢ."},
+      "witness": ["CLM-0081"]
+    }
+  ],
+  "paths": [
+    {"id": "long", "label": "through the newform", "links": ["etale", "modularity", "explicit"]},
+    {"id": "direct", "label": "direct", "links": ["hasseweil"]}
+  ],
+  "examples": "twist",
+  "empty": {
+    "world": "dyn",
+    "label": "empty: no comparison for E"
+  },
+  "layout": {"E01": [110, 330], "mot": [350, 330], "gal": [540, 150], "auto": [920, 150], "lfun": [1110, 330], "dyn": [730, 480]},
+  "stops": [
+    {
+      "id": "motive",
+      "kind": "binding",
+      "short": "motive",
+      "label": "The curve enters as a motive",
+      "claims": ["CLM-0072"],
+      "says": "The origin of E cuts two point projectors out of the diagonal. What remains is h¹(E), the degree-one part. It takes the motivic position of the chart.",
+      "limit": "E itself has no position on this chart. The link from E01 to the chart is written down in the review packet, never guessed from a similar name.",
+      "path": {
+        "same": "The degree-one part of the curve, with the endomorphisms of E acting on it.",
+        "forgot": "Degrees zero and two, which the two point projectors carry. Coefficients are now rational.",
+        "back": "The curve and its origin, named again.",
+        "chips": [
+          ["S", "changed", "a summand with rational coefficients"],
+          ["Sy", "kept", "endomorphisms of E act"],
+          ["D", "lost", "a motive rests on no floor"],
+          ["C", "changed", "one summand per pointed curve"],
+          ["R", "gained", "one source for several realizations"]
+        ]
+      }
+    },
+    {
+      "id": "etale",
+      "kind": "link",
+      "link": "etale",
+      "short": "realize",
+      "label": "Realize the motive at ℓ",
+      "claims": ["CLM-0078"],
+      "says": "Choose a prime ℓ. The degree-one summand becomes E06, a space of rank 2 over ℚℓ on which the Galois group of ℚ acts.",
+      "limit": "One ℓ is fixed. A claim about primes p below always takes p ≠ ℓ.",
+      "path": {
+        "same": "Degree one, now visible as a space of rank 2.",
+        "forgot": "The filtration that de Rham cohomology keeps.",
+        "back": "Two curves with isomorphic representations are isogenous over ℚ (claim 0092). That returns a class of curves and never singles one out.",
+        "chips": [
+          ["S", "changed", "a ℚℓ-vector space"],
+          ["Sy", "gained", "the Galois group of ℚ acts"],
+          ["D", "changed", "rank 2, which is no floor"],
+          ["C", "changed", "curves up to isogeny over ℚ"],
+          ["R", "changed", "one prime ℓ is fixed"]
+        ]
+      },
+      "cites": ["CLM-0070", "CLM-0092"],
+      "source": "docs/review/visualization/VI03_SIGNATURES.md#what-the-representation-keeps"
+    },
+    {
+      "id": "modularity",
+      "kind": "link",
+      "link": "modularity",
+      "short": "modularity",
+      "label": "Match it with a newform",
+      "claims": ["CLM-0079"],
+      "says": "At every good prime p ≠ ℓ the trace of geometric Frobenius on E06 equals the coefficient aₚ of a newform f_E of weight two. Its level is the conductor of E.",
+      "limit": "The theorem speaks about elliptic curves over ℚ. The same arrow for other objects needs its own claim.",
+      "path": {
+        "same": "The number aₚ at every good prime p ≠ ℓ.",
+        "forgot": "The space over ℚℓ and the choice of ℓ.",
+        "back": "A construction of the representation from the form. No claim here records one for weight two: claim 0303 on this chart starts at weight three.",
+        "chips": [
+          ["S", "changed", "a cusp form of weight two"],
+          ["Sy", "changed", "Hecke operators supply the aₚ"],
+          ["D", "changed", "weight 2 and rank 2 measure different things"],
+          ["C", "kept", "a rational isogeny class, a rational newform"],
+          ["R", "changed", "no ℓ is needed any more"]
+        ]
+      },
+      "cites": ["CLM-0303"],
+      "source": "docs/CLASSIFIERS_07_ARITHMETIC.md#li02"
+    },
+    {
+      "id": "explicit",
+      "kind": "link",
+      "link": "explicit",
+      "short": "series",
+      "label": "Read the newform as a series",
+      "claims": ["CLM-0080"],
+      "says": "The coefficients of f_E give the Dirichlet series Σ aₙ n⁻ˢ, starting with a₁ = 1.",
+      "limit": "The claim covers the half-plane of absolute convergence. Continuation to the whole plane is a further theorem, and no claim about E states it yet.",
+      "path": {
+        "same": "Every coefficient aₙ.",
+        "forgot": "The form as a function, and the symmetry under which it transforms.",
+        "back": "A converse theorem. Claim 0302 asks for growth conditions, continuation and a functional equation for every primitive twist coprime to N. The series alone supplies none of them.",
+        "chips": [
+          ["S", "changed", "a function of one complex variable"],
+          ["Sy", "lost", "the modular symmetry is out of sight"],
+          ["D", "lost", "weight and level are not coefficients"],
+          ["C", "kept", "the coefficients still tell newforms apart"],
+          ["R", "changed", "coefficients become an analytic series"]
+        ]
+      },
+      "cites": ["CLM-0302"]
+    },
+    {
+      "id": "hasseweil",
+      "kind": "link",
+      "link": "hasseweil",
+      "short": "direct",
+      "label": "Go straight to the L-function",
+      "claims": ["CLM-0081"],
+      "says": "Take one polynomial for each prime, put T = p⁻ˢ and multiply the reciprocals. Bad primes contribute 1 − T, 1 + T or 1, depending on the reduction.",
+      "limit": "This route never mentions a modular form until its result is compared with the other one.",
+      "path": {
+        "same": "The trace at every good prime and the reduction type at every bad one.",
+        "forgot": "The curve inside its isogeny class.",
+        "back": "Equal L-functions lead back to the isogeny class, by the theorem of Faltings. They single out no curve.",
+        "chips": [
+          ["S", "lost", "a series has no group law"],
+          ["Sy", "changed", "Frobenius at each prime, as a polynomial"],
+          ["D", "lost", "no floor and no rank"],
+          ["C", "changed", "isogeny classes over ℚ"],
+          ["R", "changed", "one local factor for every prime"]
+        ]
+      },
+      "source": "docs/DATA_STRUCTURE.md#3-coarsening-along-functors"
+    },
+    {
+      "id": "factor-3",
+      "kind": "factor",
+      "prime": 3,
+      "ell": 5,
+      "short": "factor at 3",
+      "label": "One factor, at 3",
+      "claims": ["CLM-0079", "CLM-0086"],
+      "says": "Both worked curves have the same factor at 3. This one test cannot tell them apart.",
+      "limit": "A finite calculation. It counts points and says nothing about any other prime.",
+      "path": {
+        "same": "The point count at 3, written as a polynomial of degree 2.",
+        "forgot": "Every other prime.",
+        "back": "The factors at all primes, the bad ones included.",
+        "chips": [
+          ["S", "lost", "a polynomial has no group law"],
+          ["Sy", "changed", "Frobenius at 3, through its trace"],
+          ["D", "kept", "degree 2 is the rank of E06"],
+          ["C", "lost", "both curves share this factor"],
+          ["R", "changed", "reduction modulo 3"]
+        ]
+      },
+      "cites": ["CLM-0070"]
+    },
+    {
+      "id": "factor-5",
+      "kind": "factor",
+      "prime": 5,
+      "ell": 3,
+      "short": "factor at 5",
+      "label": "One factor, at 5",
+      "claims": ["CLM-0079", "CLM-0086"],
+      "says": "At 5 the factors differ, so the two worked curves have different L-functions.",
+      "limit": "A finite calculation. One different factor settles a difference. Equal factors at a few primes settle nothing.",
+      "path": {
+        "same": "The point count at 5, written as a polynomial of degree 2.",
+        "forgot": "Every other prime.",
+        "back": "The factors at all primes, the bad ones included.",
+        "chips": [
+          ["S", "lost", "a polynomial has no group law"],
+          ["Sy", "changed", "Frobenius at 5, through its trace"],
+          ["D", "kept", "degree 2 is the rank of E06"],
+          ["C", "kept", "the two curves stay apart"],
+          ["R", "changed", "reduction modulo 5"]
+        ]
+      },
+      "cites": ["CLM-0070"]
+    },
+    {
+      "id": "theorem",
+      "kind": "theorem",
+      "short": "all primes",
+      "label": "All factors: the theorem",
+      "claims": ["CLM-0081"],
+      "says": "Both routes end at one series: L(h¹(E),s) = L(E,s) = L(f_E,s), with matching factors at every prime. For elliptic curves over ℚ this is the modularity theorem.",
+      "limit": "No list of matching factors proves it. At 2 both worked equations are singular, which by itself does not decide the factor there.",
+      "path": {
+        "same": "Every local factor.",
+        "forgot": "Which route was taken.",
+        "back": "Along the long route, the converse theorem with all its twists. Along the direct one, only the isogeny class. Neither is supplied by the equality itself.",
+        "chips": [
+          ["S", "kept", "one Euler product, two constructions"],
+          ["Sy", "lost", "Galois and Hecke leave only their numbers"],
+          ["D", "lost", "no floor and no rank"],
+          ["C", "changed", "isogeny classes over ℚ"],
+          ["R", "kept", "the motive and the form agree here"]
+        ]
+      },
+      "cites": ["CLM-0302"],
+      "source": "docs/review/PILOT_05.md#global-comparison"
+    },
+    {
+      "id": "empty",
+      "kind": "empty",
+      "short": "empty",
+      "label": "The empty position",
+      "claims": [],
+      "says": "No construction takes E to the dynamical world here, so the position stays empty.",
+      "limit": "The sign motive M04 does reach this world. Its arrow is stated for M04 and arithmetic Frobenius, and it is no evidence about E.",
+      "path": {
+        "same": "Nothing is compared.",
+        "forgot": "Nothing is compared.",
+        "back": "A construction for E with its own claim, scope and Frobenius convention would fill the position.",
+        "chips": [
+          ["S", "lost", "no construction recorded"],
+          ["Sy", "lost", "no flow recorded"],
+          ["D", "lost", "no orbit or period recorded"],
+          ["C", "lost", "no classes to compare"],
+          ["R", "lost", "no dynamical realization"]
+        ]
+      },
+      "source": "docs/review/PILOT_05.md#global-comparison"
+    }
+  ]
+}

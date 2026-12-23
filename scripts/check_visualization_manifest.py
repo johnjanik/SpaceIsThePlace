@@ -30,11 +30,12 @@ LOCAL = [
     ('P/S and its 2-cell', 'Pulled-back family and pointed comparison', 'VI02', 'docs/review/classif.json', 'square-2-cell'),
     ('E over ℚ̄', 'E01 pulled back to an algebraic closure, where étale H¹ is taken', 'VI03', 'docs/review/visualization/VI03_SIGNATURES.md', 'Q→Qbar'),
     ('F¹ and quotient of E05', 'The filtration drawn on the de Rham plate', 'VI03', 'data/claims/claims.jsonl', 'CLM-0223'),
+    ('Identity h1e of the global chart', 'The positions and links of E there, bound to E01 by the circuit packet', 'VI06', 'docs/review/comparisons/langlands.json', '"identity": "h1e"'),
     ('Generic fiber of E03', 'Compared with E01 by a chosen identification', 'VI03', 'data/claims/claims.jsonl', 'CLM-0075'),
 ]
 EXAMPLES = [
-    ('y² = x³ − x', 'VI02 VI05', 'docs/review/PILOT_05.md', 'E:y^2=x^3-x'),
-    ('y² = x³ − 4x', 'VI05', 'docs/review/PILOT_05.md', "E':y^2=x^3-4x"),
+    ('y² = x³ − x', 'VI02 VI05 VI06', 'docs/review/PILOT_05.md', 'E:y^2=x^3-x'),
+    ('y² = x³ − 4x', 'VI05 VI06', 'docs/review/PILOT_05.md', "E':y^2=x^3-4x"),
     ('Weierstrass lift (−16, 0)', 'VI02', 'docs/review/classif.json', '"lift": [-16, 0]'),
 ]
 MISSING = [
@@ -46,6 +47,10 @@ MISSING = [
     ('VI04', 'E01 has no recorded reason for its empty complex lane, and the lane fixture still gives the real-lane reason that Pilot 5 corrected.', 'Lane reviewer', 'docs/review/PILOT_05.md', '**Lane correction.**'),
     ('VI04', 'LN-D04 is not a selectable lane. The relative dimension of E03 (CLM-0065) is shown in the E03 card and the dimension table instead.', 'Decide whether to add the lane', 'data/claims/claims.jsonl', 'CLM-0065'),
     ('VI05', 'The twist results are stated by CLM-0316 to CLM-0327 and match two calculations. Nobody has reviewed them.', 'Arithmetic reviewer', 'data/claims/claims.jsonl', 'CLM-0327'),
+    ('VI06', 'The four signature rows of the circuit are proposals. Nobody has reviewed them.', 'Independent signature review', 'docs/review/visualization/VI06_SIGNATURES.md', 'h1E→LEs'),
+    ('VI06', 'CLM-0081 rests on modularity, but CLM-0079 is not among its prerequisites.', 'Claims reviewer', 'docs/review/visualization/VI06_SIGNATURES.md', '0079 is not among its prerequisites'),
+    ('VI06', 'The chart text of `explicit` mentions the continuation of L(E, s). CLM-0080 covers the half-plane of convergence only.', 'Draft a claim', 'docs/review/visualization/VI06_SIGNATURES.md', 'A claim for the continuation is missing'),
+    ('VI06', 'No claim states the newforms of the two worked curves, so the modular side of the factors is not calculated.', 'Draft claims if wanted', 'docs/review/visualization/VI06_SIGNATURES.md', 'No claim states them'),
     ('VI06', 'The dynamical position of h1e is deliberately empty. No comparison may be inherited from m04.', 'Keep empty', 'docs/review/PILOT_05.md', 'The dynamical socket remains empty'),
 ]
 

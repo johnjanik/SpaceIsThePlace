@@ -4,6 +4,7 @@
 import type { AtlasData } from './types.js';
 import { crossing, type EvidenceFilter } from './evidence.js';
 import { observationSet } from './observation.js';
+import { circuitEntries, circuitSet } from './circuit.js';
 
 export const VIEWS = ['scaffold', 'worlds', 'route', 'wheel'] as const;
 export type ViewName = (typeof VIEWS)[number];
@@ -18,7 +19,7 @@ export interface NavState {
   filter: EvidenceFilter;
   /** Choices set aside, sorted. */
   withheld: string[];
-  /** An open observation set and the observation in use. Shown in Worlds or as a path in Route. */
+  /** An open comparison, an observation set or a chart circuit, and the stop in use. Shown in Worlds or as a path in Route. */
   compare: string | null;
   observe: string | null;
 }
@@ -41,28 +42,36 @@ export function follow(data: AtlasData, nav: NavState, id: string): Step {
 /** The views that can show a comparison. */
 const hosts = (view: ViewName) => view === 'worlds' || view === 'route';
 
-/** Put two curves side by side under an observation, starting from their anchor. Opens in Route for a reader already there. */
+/** What an open comparison steps through, in order, and the records it may be entered from. */
+export function comparisonStops(data: AtlasData, id: string): { label: string; anchor: string; entries: string[]; stops: string[] } | null {
+  const pair = observationSet(data, id);
+  if (pair) return { label: pair.label, anchor: pair.anchor, entries: [pair.anchor], stops: pair.observations.map((o) => o.id) };
+  const tour = circuitSet(data, id);
+  return tour && { label: tour.label, anchor: tour.anchor, entries: circuitEntries(data, tour), stops: tour.stops.map((s) => s.id) };
+}
+
+/** Open a comparison at one stop. The focus stays on the record the reader came from. Opens in Route for a reader already there. */
 export function compareAt(data: AtlasData, nav: NavState, id: string, observeId?: string): Step {
-  const set = observationSet(data, id);
+  const set = comparisonStops(data, id);
   if (!set) return { nav, problem: `Comparison ${id} is not in this build.` };
-  if (nav.focus !== set.anchor) return { nav, problem: `${set.label} starts at ${set.anchor}.` };
-  const observe = observeId ?? set.observations[0].id;
-  if (!set.observations.some((o) => o.id === observe)) return { nav, problem: `${set.label} has no observation ${observe}.` };
-  return { nav: { ...nav, view: hosts(nav.view) ? nav.view : 'worlds', anchor: set.anchor, focus: set.anchor, crossing: null, compare: id, observe }, problem: '' };
+  if (nav.focus === null || !set.entries.includes(nav.focus)) return { nav, problem: `${set.label} starts at ${set.anchor}.` };
+  const observe = observeId ?? set.stops[0];
+  if (!set.stops.includes(observe)) return { nav, problem: `${set.label} has no observation ${observe}.` };
+  return { nav: { ...nav, view: hosts(nav.view) ? nav.view : 'worlds', anchor: set.anchor, crossing: null, compare: id, observe }, problem: '' };
 }
 
 /** The neighbouring observation. The choices in Worlds wrap around; a path in Route has two ends. */
 export function stepObservation(data: AtlasData, nav: NavState, d: number): NavState {
-  const obs = nav.compare ? observationSet(data, nav.compare)?.observations : undefined;
-  if (!obs) return nav;
-  const i = obs.findIndex((o) => o.id === nav.observe) + d;
-  const at = nav.view === 'route' ? Math.max(0, Math.min(obs.length - 1, i)) : (i + obs.length) % obs.length;
-  return { ...nav, observe: obs[at].id };
+  const stops = nav.compare ? comparisonStops(data, nav.compare)?.stops : undefined;
+  if (!stops) return nav;
+  const i = stops.indexOf(nav.observe!) + d;
+  const at = nav.view === 'route' ? Math.max(0, Math.min(stops.length - 1, i)) : (i + stops.length) % stops.length;
+  return { ...nav, observe: stops[at] };
 }
 
-/** Change view. A comparison moves between Worlds and Route and closes elsewhere. */
+/** Change view. A comparison moves between Worlds and Route and closes elsewhere, which leaves the reader at its anchor. */
 export function visit(nav: NavState, view: ViewName): NavState {
-  return hosts(view) ? { ...nav, view } : { ...nav, view, compare: null, observe: null };
+  return hosts(view) || !nav.compare ? { ...nav, view } : { ...nav, view, focus: nav.anchor, compare: null, observe: null };
 }
 
 /** Set a choice aside or take it back. */
@@ -79,9 +88,10 @@ export function pick(data: AtlasData, nav: NavState, id: string | null): NavStat
   return { ...nav, anchor: id !== null && id.startsWith('floor:') ? null : id, focus: id, crossing: null, compare: null, observe: null };
 }
 
-/** Where 'return' leads when nothing earlier is remembered: the anchor in the default lens. */
+/** Where 'return' leads when nothing earlier is remembered: the start of a crossing, or the record a comparison was entered from, in the default lens. */
 export function origin(nav: NavState): NavState {
-  return { ...nav, view: 'scaffold', lane: HOME.lane, focus: nav.anchor, crossing: null, compare: null, observe: null };
+  const at = nav.compare ? nav.focus : nav.anchor;
+  return { ...nav, view: 'scaffold', lane: HOME.lane, anchor: at, focus: at, crossing: null, compare: null, observe: null };
 }
 
 const KEYS = ['view', 'lane', 'anchor', 'focus', 'crossing', 'filter', 'compare', 'observe'] as const;

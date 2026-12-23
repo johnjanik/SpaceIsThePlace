@@ -1,0 +1,171 @@
+/* VI06 exit tests: E in the Langlands chart. Identity isolation, two ordered
+   routes, one empty position, good Euler factors and no inverse. No DOM. */
+import { strict as assert } from 'node:assert';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+import {
+  HOME, circuit, circuitSet, circuitsAt, claimClosure, compareAt, comparisonStops, crossingsAt, decodeNav, encodeNav, eulerFactor, follow,
+  origin, pick, reviveNav, stepObservation, stopAt, validateEvidence, visit, type AtlasData, type ClaimView,
+} from '../src/index.js';
+import { loadAtlasFromDir } from '../src/node.js';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const load = (): AtlasData => loadAtlasFromDir(resolve(here, '../../../../data'));
+const data = load();
+const changed = (f: (d: AtlasData) => void): AtlasData => {
+  const d = load();
+  f(d);
+  return d;
+};
+const at = (stop: string, d = data, filter: 'reviewed' | 'accepted' = 'reviewed') => circuit(d, 'langlands', stop, filter)!;
+const STOPS = ['motive', 'etale', 'modularity', 'explicit', 'hasseweil', 'factor-3', 'factor-5', 'theorem', 'empty'];
+/** What M04 has on the same arrow, put beside E's own claim. */
+const m04 = (ref: string): ClaimView => ({
+  subject: { type: 'chart-edge', ref, chart: 'global' }, predicate: 'realization', value: 'about M04', hypotheses: 'm04 only', source: 'test',
+  mathStatus: 'established', editStatus: 'accepted', domain: { identity: 'm04' }, dependsOn: [],
+});
+
+test('circuit: four supported links, three intake records, one empty position', () => {
+  const v = at('motive');
+  assert.deepEqual(v.links.map((l) => [l.over, l.source, l.target, l.verdict.ok, l.witness]), [
+    ['etale', 'h1E', 'E06', true, ['CLM-0078']],
+    ['modularity', 'E06', 'fE', true, ['CLM-0079']],
+    ['explicit', 'fE', 'LEs', true, ['CLM-0080']],
+    ['hasseweil', 'h1E', 'LEs', true, ['CLM-0081']],
+  ]);
+  assert.deepEqual(v.paths.map((p) => [p.links, p.verdict.ok]), [[['etale', 'modularity', 'explicit'], true], [['hasseweil'], true]]);
+  assert.deepEqual(v.dots.filter((d) => d.record?.status === 'intake').map((d) => d.record!.id).sort(), ['LEs', 'fE', 'h1E']);
+  assert.deepEqual(v.dots.filter((d) => !d.record).map((d) => d.world), ['dyn']);
+  assert.deepEqual(circuitSet(data, 'langlands')!.stops.map((s) => s.id), STOPS);
+  for (const s of STOPS) assert.deepEqual(at(s).stop.path.chips.map((c) => c[0]), ['S', 'Sy', 'D', 'C', 'R'], s);
+  assert.deepEqual([v.preview, v.accepted], [true, 0]);
+  assert.equal(circuit(data, 'langlands', 'nowhere'), null);
+  assert.equal(circuit(data, 'twist', 'j'), null);
+});
+
+test('circuit: support for M04 never stands in for E', () => {
+  for (const [over, own] of [['etale', 'CLM-0078'], ['modularity', 'CLM-0079'], ['explicit', 'CLM-0080'], ['hasseweil', 'CLM-0081']] as const) {
+    const refs = data.charts.get('global')!.edges.find((e) => e.id === over)!.support!.refs!;
+    assert.equal(refs.length, 2, 'the arrow keeps both claims');
+    const d = changed((x) => {
+      delete x.evidence!.claims[own];
+      x.evidence!.claims[refs.find((r) => r !== own)!] = m04(over);
+    });
+    const v = at(over, d);
+    assert.deepEqual([v.verdict.ok, v.verdict.reason], [false, `${own} is missing`]);
+    /* 0081 rests on 0080, so losing the series also closes the direct route. Nothing else falls. */
+    assert.deepEqual(v.links.filter((l) => !l.verdict.ok).map((l) => l.over), over === 'explicit' ? ['explicit', 'hasseweil'] : [over]);
+    assert.equal(at('theorem', d).verdict.ok, false, 'the theorem needs both routes');
+  }
+  const swapped = changed((x) => {
+    x.evidence!.claims['CLM-0115'] = m04('etale');
+    circuitSet(x, 'langlands')!.links[0].witness = ['CLM-0115'];
+  });
+  assert.deepEqual(validateEvidence(swapped), ['langlands/etale: CLM-0115 is about m04']);
+  assert.match(at('etale', swapped).verdict.reason, /CLM-0115 is not about h1e/);
+  const all = claimClosure(data.evidence!, STOPS.flatMap((s) => at(s).claims));
+  assert.ok(all.every((c) => (data.evidence!.claims[c].domain?.identity ?? 'h1e') === 'h1e'), 'no prerequisite belongs to M04');
+});
+
+test('circuit: a blocked premise closes exactly what rests on it', () => {
+  const block = (id: string) => changed((x) => Object.assign(x.evidence!.claims[id], { editStatus: 'blocked', reason: 'recount' }));
+  const off = (d: AtlasData) => at('motive', d).links.filter((l) => !l.verdict.ok).map((l) => l.over);
+  assert.deepEqual(off(block('CLM-0069')), ['etale', 'modularity']);
+  assert.deepEqual(off(block('CLM-0073')), ['modularity', 'explicit', 'hasseweil']);
+  assert.deepEqual(off(block('CLM-0302')), [], 'the converse theorem supports nothing here');
+  assert.deepEqual(at('motive', data, 'accepted').links.filter((l) => l.verdict.ok), []);
+  assert.match(at('theorem', data, 'accepted').verdict.reason, /not accepted yet/);
+  const one = at('factor-5', block('CLM-0323'));
+  assert.deepEqual([one.factors.map((f) => f.verdict.ok), one.verdict.ok], [[true, false], false]);
+});
+
+test('circuit: the empty position stays empty', () => {
+  const v = at('empty');
+  assert.deepEqual([v.verdict.ok, v.stop.claims, v.lit], [false, [], []]);
+  assert.deepEqual(v.set.empty.elsewhere.map((e) => [e.over, e.claims, e.identities, e.blocked]), [['flow', 13, ['m04'], false], ['gestalt', 1, [], true]]);
+  assert.ok(v.stop.path.chips.every((c) => c[1] === 'lost'));
+  assert.ok(!v.links.some((l) => l.from === 'dyn' || l.to === 'dyn'));
+  const filled = changed((x) => { x.charts.get('global')!.identities.h1e.dots.dyn = { ref: 'A10' }; });
+  assert.deepEqual(validateEvidence(filled), ['langlands: dyn is not empty']);
+});
+
+test('circuit: walking back is navigation and builds nothing', () => {
+  const set = circuitSet(data, 'langlands')!;
+  let nav = compareAt(data, pick(data, { ...HOME, view: 'route' }, 'E01'), 'langlands', 'empty').nav;
+  const seen = [nav.observe];
+  for (let i = 0; i < 12; i++) seen.push((nav = stepObservation(data, nav, -1)).observe);
+  assert.deepEqual([...new Set(seen)].reverse(), STOPS);
+  assert.deepEqual(at(seen.at(-1)!), at('motive'), 'the way through a stop does not change what it says');
+  const turned = changed((x) => { const l = circuitSet(x, 'langlands')!.links[3]; [l.from, l.to] = [l.to, l.from]; });
+  assert.deepEqual(validateEvidence(turned), ['langlands/hasseweil: runs against its arrow']);
+  const back = changed((x) => { circuitSet(x, 'langlands')!.links[3].over = 'converse'; });
+  assert.ok(validateEvidence(back).includes('langlands: links differ from those of h1e'));
+  for (const s of ['explicit', 'theorem']) {
+    const stop = set.stops.find((q) => q.id === s)!;
+    assert.match(stop.path.back, /converse theorem/i);
+    assert.ok(!stop.claims.includes('CLM-0302'), 'the converse is mentioned, never relied on');
+  }
+  assert.ok(['h1E', 'fE', 'LEs'].every((r) => crossingsAt(data, r).length === 0), 'no crossing starts or ends at the new positions');
+});
+
+/** Points over the field with p² elements, written F_p[t]/(t² − 2). 2 is not a square modulo 3 or 5. */
+function pointsOverSquare(a: number, p: number): number {
+  type F = [number, number];
+  const m = (n: number) => ((n % p) + p) % p;
+  const mul = ([x, y]: F, [u, v]: F): F => [m(x * u + 2 * y * v), m(x * v + y * u)];
+  const all: F[] = Array.from({ length: p * p }, (_, i) => [i % p, Math.floor(i / p)]);
+  const squares = all.map((y) => mul(y, y).join());
+  return 1 + all.reduce((n, x) => {
+    const c = mul(mul(x, x), x);
+    return n + squares.filter((s) => s === [m(c[0] + a * x[0]), m(c[1] + a * x[1])].join()).length;
+  }, 0);
+}
+
+test('circuit: good Euler factors at 3 and 5, and what must be declined', () => {
+  const texts = (s: string) => at(s).factors.map((f) => f.factor.text);
+  assert.deepEqual(texts('factor-3'), ['1 + 3T²', '1 + 3T²']);
+  assert.deepEqual(texts('factor-5'), ['1 + 2T + 5T²', '1 − 2T + 5T²']);
+  assert.deepEqual(at('factor-5').factors.map((f) => f.factor.arithmetic), ['1 + 2T/5 + T²/5', '1 − 2T/5 + T²/5']);
+  /* The whole polynomial predicts the count over the quadratic extension: p² + 1 − (a² − 2p). */
+  for (const p of [3, 5]) for (const a of [-1, -4]) {
+    const f = eulerFactor({ a, b: 0 }, p, p === 3 ? 5 : 3);
+    assert.ok('trace' in f);
+    assert.equal(pointsOverSquare(a, p), p * p + 1 - (f.trace ** 2 - 2 * p));
+  }
+  const why = (p: number, l: number) => { const f = eulerFactor({ a: -1, b: 0 }, p, l); return 'declined' in f ? f.declined : ''; };
+  assert.match(why(5, 5), /ramified at 5/);
+  assert.match(why(2, 3), /singular modulo 2/);
+  assert.match(why(4, 3), /must be primes/);
+  assert.deepEqual(eulerFactor({ a: -1, b: 0 }, 5, 3), eulerFactor({ a: -1, b: 0 }, 5, 7), 'another ℓ gives the same factor');
+  const d = changed((x) => { circuitSet(x, 'langlands')!.stops[6].factors![1].trace = -2; });
+  assert.deepEqual(validateEvidence(d), ['langlands/factor-5: the two calculations disagree']);
+});
+
+test('circuit state: entered by binding, left to where the reader was', () => {
+  assert.deepEqual(['E01', 'E02', 'E06', 'h1E', 'fE', 'LEs', 'M04'].map((r) => circuitsAt(data, r).length), [1, 0, 1, 1, 1, 1, 0]);
+  const set = circuitSet(data, 'langlands')!;
+  assert.deepEqual(['mot', 'gal', 'auto', 'lfun', 'dyn'].map((w) => stopAt(set, w)), ['motive', 'etale', 'modularity', 'theorem', 'empty']);
+  const start = pick(data, HOME, 'E01');
+  const open = compareAt(data, start, 'langlands').nav;
+  assert.deepEqual([open.view, open.anchor, open.focus, open.observe], ['worlds', 'E01', 'E01', 'motive']);
+  assert.match(compareAt(data, pick(data, HOME, 'M04'), 'langlands').problem, /starts at E01/);
+  assert.match(compareAt(data, pick(data, HOME, 'E06'), 'twist').problem, /starts at E01/);
+  /* From the realization E06, with its crossing still open. */
+  const real = follow(data, start, 'ladic').nav;
+  const from = compareAt(data, real, 'langlands', 'etale').nav;
+  assert.deepEqual([from.anchor, from.focus, from.crossing], ['E01', 'E06', null]);
+  assert.deepEqual([origin(from).view, origin(from).focus, origin(open).focus], ['scaffold', 'E06', 'E01']);
+  assert.deepEqual([visit(from, 'scaffold').focus, visit(from, 'route').focus], ['E01', 'E06']);
+  for (const n of [open, from, visit(from, 'route'), compareAt(data, start, 'langlands', 'factor-5').nav]) {
+    assert.deepEqual(decodeNav(data, encodeNav(n)), { nav: n, problems: [] });
+    assert.deepEqual(reviveNav(data, n), { nav: n, problems: [] });
+  }
+  assert.equal(encodeNav(from), 'anchor=E01&focus=E06&compare=langlands&observe=etale');
+  /* The trace seen in the twist comparison leads to the same prime here, and the prime route is untouched. */
+  const seen = compareAt(data, start, 'twist', 'trace-5').nav;
+  assert.equal(compareAt(data, seen, 'langlands', 'factor-5').nav.observe, 'factor-5');
+  assert.deepEqual(comparisonStops(data, 'langlands')!.stops, STOPS);
+  assert.equal(data.route.id, 'prime-to-adele');
+  assert.match(decodeNav(data, 'anchor=E01&compare=langlands&observe=flow').problems.join(), /no observation flow/);
+});

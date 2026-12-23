@@ -4,6 +4,7 @@
    here ever returns an inverse construction. */
 import type { AtlasData, RecordEntry } from './types.js';
 import { computeOutputs, type ObservationSet } from './observation.js';
+import { circuitProblems, type CircuitSet } from './circuit.js';
 
 export type EvidenceFilter = 'reviewed' | 'accepted';
 export type ParkState = 'undefined' | 'na' | 'infinite' | 'unreviewed';
@@ -171,7 +172,7 @@ export interface EvidenceView {
   signatures: Record<string, Signature>;
   lanes: Record<string, { name: string; rank: string; domain: string }>;
   applications: Record<string, Application>;
-  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet>;
+  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet | CircuitSet>;
   measurements: Measurement[];
   claims: Record<string, ClaimView>;
 }
@@ -286,6 +287,7 @@ export function validateEvidence(data: AtlasData): string[] {
     if (co && Object.keys(data.records.get(co.subject)?.measurements ?? {}).some((k) => k.startsWith('LN-D'))) fail(`${id}: ${co.subject} has a floor and cannot be a coefficient space`);
   }
   for (const c of Object.values(view.comparisons)) {
+    if (c.kind === 'circuit') fails.push(...circuitProblems(data, c));
     if (c.kind !== 'observation') continue;
     for (const o of c.observations) {
       if (JSON.stringify(computeOutputs(o, c.examples).map((r) => [r.key, r.text, r.counts])) !== JSON.stringify(o.outputs.map((r) => [r.key, r.text, r.counts])))

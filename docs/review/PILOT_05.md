@@ -67,12 +67,19 @@ The codes above qualify the linked reviews. Reassess individual primary codes at
 
 1. **etale · 0078.** Realize the degree-one projector to obtain E06. Keep its Galois action.
 2. **modularity · 0079.** For a good prime p distinct from ℓ, use geometric Frobenius on E06 or arithmetic Frobenius on the Tate module. The two inversions cancel under duality. Both give $P_p(T)=1-a_pT+pT^2$ with $a_p=p+1-\#E(\mathbb F_p)$. Arithmetic Frobenius on E06 instead gives $1-(a_p/p)T+T^2/p$. Use the correct convention before comparing the newform coefficient. That the coefficient equals the count at every prime is the modularity theorem in its first version. See Diamond–Shurman, chapter 8, Theorem 8.8.1 (p. 356), with Definition 8.3.1 and Proposition 8.3.2 (pp. 324–325). The trace on E06 follows by duality.
-3. **explicit · 0080.** The newform gives the Dirichlet series with coefficients $a_n$ and first coefficient 1 in its half-plane of absolute convergence. See the same chapter, equation 8.43 (p. 361).
+3. **explicit · 0080.** The newform gives the Dirichlet series with coefficients $a_n$ and first coefficient 1 in its half-plane of absolute convergence. See the same chapter, equation 8.43 (p. 361). For a cusp form of weight 2 the series converges absolutely when Re(s) > 2, by chapter 5, Proposition 5.9.1 (p. 200).
 4. **hasseweil · 0081.** With $T=p^{-s}$ multiply the reciprocal local polynomials. For split and nonsplit multiplicative reduction the polynomials are $1-T$ and $1+T$ respectively. For additive reduction use 1. At p = ℓ use an auxiliary prime different from p for the unramified calculation. Equality with the modular L-function uses modularity and local compatibility, not extrapolation from the good-prime tests. See [Breuil–Conrad–Diamond–Taylor, Theorem A](https://dash.harvard.edu/entities/publication/73120378-8338-6bd4-e053-0100007fdf3b) and Diamond–Shurman, *A First Course in Modular Forms*, chapter 8, Theorem 8.8.3 (p. 362). CLM-0079 is a prerequisite, as John Janik confirmed on 23 December 2026.
 
-**CLM-0328, continuation.** L(E, s) continues to all complex s. Page 362 of the same chapter states it as a consequence of Theorem 8.8.3: continuation and the functional equation of the L-function of a newform now hold for L(E, s). The proof for newforms is Theorem 5.10.2, in chapter 5. That chapter has not been read for this review. The claim states the continuation only.
+**CLM-0328, continuation.** L(E, s) continues to all complex s. Two places in Diamond–Shurman give it.
 
-Page numbers of chapter 8 follow the copy that John Janik supplied on 23 December 2026. Other printings may differ.
+- Chapter 5, Theorem 5.10.2 (p. 204). If f is a cusp form with $W_Nf=\pm f$, then L(s, f) continues to the full s-plane, and its completed form satisfies a functional equation. Here $W_N$ is the operator $(W_Nf)(\tau)=i^kN^{-k/2}\tau^{-k}f(-1/(N\tau))$.
+- Chapter 8, p. 362. By Theorem 8.8.3 this now applies to L(E, s).
+
+The theorem asks for $W_Nf=\pm f$. The continuation needs no such condition: by the same page every cusp form is a sum f⁺ + f⁻ of one form of each sign, and L(s, f) = L(s, f⁺) + L(s, f⁻). For the two worked curves the condition holds with sign +. The rule $\eta(-1/\tau)=\sqrt{\tau/i}\,\eta(\tau)$ gives $f(-1/(N\tau))=-N\tau^2f(\tau)$ for both eta quotients, with N = 32 and 64.
+
+The claim states the continuation only. The integral in the proof of the theorem was also evaluated for both worked curves at s = 3, 2.5, 1, 0.5, −0.5 and −1.5, outside the repository. The twelve values of L(E, s) differ from those of PARI/GP 2.15.4 by less than 10⁻⁸.
+
+Page numbers of chapters 5 and 8 follow the copies that John Janik supplied on 23 December 2026. Other printings may differ.
 
 ## Two tests for information loss
 

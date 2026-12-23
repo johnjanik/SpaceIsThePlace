@@ -38,14 +38,14 @@ John Janik answered the four questions of the first audit. These answers settle 
 
 ## Where the published sources are used
 
-Diamond–Shurman, *A First Course in Modular Forms*, chapter 8. Pages follow the supplied copy.
+Diamond–Shurman, *A First Course in Modular Forms*, chapters 5 and 8. Pages follow the supplied copies.
 
 | Claim | Place | What the place says | What it leaves to us |
 |---|---|---|---|
 | 0079 | Theorem 8.8.1, p. 356 | Some newform f of level N_E has aₚ(f) = aₚ(E) for all primes p | The trace on E06 is on the dual of the Tate module. The chapter works with Pic⁰ (Proposition 8.3.2, p. 325). |
-| 0080 | Equation 8.43, p. 361 | L(s, f) is the series Σ aₙ(f) n⁻ˢ and an Euler product, convergent in a right half-plane | nothing |
+| 0080 | Equation 8.43, p. 361, with Proposition 5.9.1, p. 200, and Theorem 5.9.2, p. 201 | L(s, f) is the series Σ aₙ(f) n⁻ˢ and an Euler product. In weight 2 the series converges absolutely when Re(s) > 2. | nothing |
 | 0081 | Theorem 8.8.3, p. 362 | L(s, f) = L(s, E) for some newform of level N_E | That L(h¹(E), s) is L(E, s) is our description of the motive. |
-| 0328 | Remark after Theorem 8.8.4, p. 362 | Continuation and functional equation from Theorem 5.10.2 now apply to L(s, E) | Theorem 5.10.2 is in chapter 5, which has not been read here. |
+| 0328 | Remark after Theorem 8.8.4, p. 362 | Continuation and functional equation from Theorem 5.10.2 now apply to L(s, E) | Theorem 5.10.2 is in section 5.10. The supplied copy of chapter 5 ends at p. 203, before that section. [Pilot 5](../PILOT_05.md#global-comparison) writes out a proof from Exercise 5.5.1 and Proposition 5.9.1. |
 | 0329, 0330 | Section 8.3, p. 324 | Definition of the conductor and its possible exponents | The two values. The chapter refers to Tate's algorithm and does not carry it out. |
 
 Martin–Ono, *Eta-quotients and elliptic curves*, Proc. Amer. Math. Soc. 125 (1997), 3169–3176. Theorem numbers follow the manuscript of 6 May 1996 that John Janik supplied.
@@ -58,6 +58,6 @@ Martin–Ono, *Eta-quotients and elliptic curves*, Proc. Amer. Math. Soc. 125 (1
 ## Questions for the reviewer
 
 1. Are the four signature rows right?
-2. Does Theorem 5.10.2 cover CLM-0328 as worded? The claim states the continuation only and leaves out the functional equation.
+2. Is the proof of CLM-0328 in [Pilot 5](../PILOT_05.md#global-comparison) right? Theorem 5.10.2 would settle the claim too, once someone has read it. The claim states the continuation only and leaves out the functional equation.
 
 A third question, whether the two newforms are right, now has a published answer. Theorem 1 of Martin and Ono lists both. Claims 0331 and 0332 still await human acceptance.

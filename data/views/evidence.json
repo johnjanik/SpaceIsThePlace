@@ -2785,7 +2785,7 @@
    "predicate": "dirichlet-series",
    "value": "L(f_E,s) is the classical Dirichlet series Σ aₙ n⁻ˢ in its half-plane of absolute convergence.",
    "hypotheses": "E/ℚ of conductor N. Classical normalization with a₁ = 1. Finite factors only.",
-   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02 · Diamond–Shurman, A First Course in Modular Forms, chapter 8, equation 8.43 (p. 361)",
+   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02 · Diamond–Shurman, A First Course in Modular Forms, chapter 8, equation 8.43 (p. 361) and chapter 5, Proposition 5.9.1 (p. 200)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -3307,7 +3307,7 @@
    "predicate": "analytic-continuation",
    "value": "L(E,s) continues analytically to all complex s",
    "hypotheses": "E over ℚ. L(E,s) = L(f_E,s) by the modularity theorem, and the L-function of a weight-two newform continues to the whole plane. The original product is defined on a right half-plane only.",
-   "source": "docs/review/PILOT_05.md#global-comparison · Diamond–Shurman, A First Course in Modular Forms, chapter 8, remark after Theorem 8.8.4 (p. 362), which applies Theorem 5.10.2 of chapter 5",
+   "source": "docs/review/PILOT_05.md#global-comparison · Diamond–Shurman, A First Course in Modular Forms, chapter 8, remark after Theorem 8.8.4 (p. 362), which applies Theorem 5.10.2 of chapter 5 · Pilot 5 writes out a proof from chapter 5, Exercise 5.5.1 (p. 187) and Proposition 5.9.1 (p. 200)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "dependsOn": [

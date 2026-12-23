@@ -267,6 +267,8 @@ const recordName = (v: CircuitView, world: string) => {
   const r = v.dots.find((d) => d.world === world)!.record;
   return r ? r.label ?? r.id : 'empty';
 };
+const small = (n: number) => String(n).replace(/\d/g, (d) => '₀₁₂₃₄₅₆₇₈₉'[+d]);
+const minus = (n: number) => String(n).replace('-', '−');
 /** What the stop comes to, in a few words. */
 function circuitOutcome(v: CircuitView): { text: string; tone: 'yes' | 'no' | 'none' } {
   const s = v.stop;
@@ -296,15 +298,25 @@ export function circuitCardHTML(data: AtlasData, v: CircuitView, route: boolean,
     '<div class="obs" role="group" aria-label="Step">' + set.stops.map((x) => act('observe:' + x.id, esc(x.short), ' aria-pressed="' + (x.id === s.id) + '"')).join('') + '</div>' +
     '<div class="outcome ' + out.tone + '"><b>' + esc(out.text) + '</b></div>' + (s.kind === 'empty' ? '' : unavailable(v.verdict));
 
-  if (v.factors.length)
-    h += '<table class="factors"><thead><tr><th>Curve</th><th>Points</th><th>a' + String(s.prime).replace(/\d/g, (d) => '₀₁₂₃₄₅₆₇₈₉'[+d]) + '</th><th>Polynomial, T = ' + s.prime + '⁻ˢ</th></tr></thead><tbody>' + v.factors.map((f) =>
+  if (v.factors.length) {
+    const ap = 'a' + small(s.prime!) + ' = ';
+    h += '<table class="factors"><thead><tr><th>Curve</th><th>Direct: count</th><th>Long: newform</th><th>Polynomial, T = ' + s.prime + '⁻ˢ</th></tr></thead><tbody>' + v.factors.map((f, i) =>
       '<tr><td class="p"><b>' + esc(f.example.name) + '</b><br>' + esc(f.example.equation) + '</td>' + (f.verdict.ok && v.verdict.ok
-        ? '<td>' + f.factor.points + '</td><td>' + String(f.factor.trace).replace('-', '−') + '</td><td><b>' + esc(f.factor.text) + '</b><br><span class="ref">claim ' + num(f.factor.claim) + '</span></td>'
+        ? '<td><b>' + ap + minus(f.factor.trace) + '</b><br>' + f.factor.points + ' points<br><span class="ref">claim ' + num(f.factor.claim) + '</span></td>' +
+          (f.form.ok ? '<td><b>' + ap + minus(f.factor.coefficient) + '</b><br>level ' + v.newforms[i].newform.level + '<br><span class="ref">claim ' + num(f.factor.form) + '</span></td>' : '<td class="xoff">unavailable: ' + esc(f.form.reason) + '</td>') +
+          '<td><b>' + esc(f.factor.text) + '</b></td>'
         : '<td colspan="3" class="xoff">unavailable</td>') + '</tr>').join('') + '</tbody></table>';
+  }
   if (usable) h += '<div class="why">' + esc(s.says) + ' <span class="ref">' + esc(cites(s.claims, s.source)) + '</span></div>';
   if (s.kind === 'factor' && usable)
-    h += '<div class="far">The L-function has the reciprocal of this polynomial as its factor at ' + s.prime + '.</div><div class="far"><b>By the direct route</b> you count points. <b>By the long route</b> claim 0079 says that the trace of Frobenius on E06 and the coefficient of f_E are this same number. Only the points were counted here.</div>' +
+    h += '<div class="far">The L-function has the reciprocal of this polynomial as its factor at ' + s.prime + '.</div><div class="far"><b>By the direct route</b> you count points modulo ' + s.prime + '. ' + (v.factors.every((f) => f.form.ok) ?
+      '<b>By the long route</b> you read the coefficient of q' + String(s.prime).replace(/\d/g, (d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d]) + ' in the newform, whose level is the conductor of the curve. Neither calculation uses the other. That they agree at every good prime p ≠ ℓ is claim 0079.' : 'The newform of a curve is unavailable, so nothing is compared with the count there.') + '</div>' +
       '<div class="far"><b>Convention.</b> Geometric Frobenius on E06, read with ℓ = ' + s.ell + '. Any ℓ other than ' + s.prime + ' gives the same factor. Arithmetic Frobenius on E06 would give ' + v.factors.map((f) => esc(f.factor.arithmetic) + ' for ' + esc(f.example.name)).join(' and ') + '.</div>';
+  if (link && v.newforms.length)
+    h += '<table class="factors"><thead><tr><th>Worked curve</th><th>Level</th><th>Its newform</th></tr></thead><tbody>' + v.newforms.map((f) =>
+      '<tr><td class="p"><b>' + esc(f.example.name) + '</b><br>' + esc(f.example.equation) + '</td>' + (f.verdict.ok && usable
+        ? '<td>' + f.newform.level + '<br><span class="ref">claim ' + num(f.newform.conductor) + '</span></td><td><b>' + esc(f.newform.text) + '</b><br>' + esc(f.newform.series) + '<br><span class="ref">claim ' + num(f.newform.claim) + '</span></td>'
+        : '<td colspan="2" class="xoff">unavailable' + (f.verdict.ok ? '' : ': ' + esc(f.verdict.reason)) + '</td>') + '</tr>').join('') + '</tbody></table><div class="far">Each level has exactly one newform, so the conductor alone picks it out.</div>';
   if (link)
     h += '<div class="scope"><b>Scope.</b> ' + esc(link.scope.text) + '</div>' +
       link.elsewhere.map((e) => '<div class="far">Claim ' + num(e.claim) + ' stands on the same arrow. It is about ' + esc(who(data, set.id, e.identity)) + ' and does not count here.</div>').join('');
@@ -340,7 +352,7 @@ export function circuitText(v: CircuitView): { title: string; body: string } {
   const usable = v.verdict.ok || s.kind === 'empty';
   return {
     title: `${s.label}: ${circuitOutcome(v).text}`,
-    body: (v.verdict.ok ? v.factors.map((f) => `${f.example.name}: polynomial ${f.factor.text}.`).join(' ') + (v.factors.length ? ' ' : '') : '') +
+    body: (v.verdict.ok ? v.factors.map((f) => `${f.example.name}: ${f.form.ok ? `count ${minus(f.factor.trace)}, newform ${minus(f.factor.coefficient)}, ` : ''}polynomial ${f.factor.text}.`).join(' ') + (v.factors.length ? ' ' : '') : '') +
       `${usable ? s.says : v.verdict.reason + '.'} ${s.limit}` + (usable && s.kind !== 'empty' ? ` Kept: ${s.path.same} Lost: ${s.path.forgot} Way back: ${s.path.back}` : ''),
   };
 }

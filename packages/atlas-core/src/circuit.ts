@@ -4,6 +4,7 @@
    navigation: a link has conditions for a return, never an inverse. */
 import type { AtlasData, RecordEntry } from './types.js';
 import { claimClosure, claimVerdict, type EvidenceFilter, type EvidenceView, type Verdict } from './evidence.js';
+import { gaussianCoefficient, type Newform } from './newform.js';
 import { pointCount, type Example, type ObservationSet, type Stop } from './observation.js';
 
 export interface CircuitLink {
@@ -30,7 +31,11 @@ export interface Factor {
   text: string;
   /** The same with arithmetic Frobenius on E06, to show that the convention matters. */
   arithmetic: string;
+  /** The coefficient of the curve's newform at the same prime, found without counting. */
+  coefficient: number;
+  /** The claim that states the count, and the one that states the newform. */
   claim: string;
+  form: string;
 }
 
 export interface CircuitStop {
@@ -67,6 +72,9 @@ export interface CircuitSet {
   paths: { id: string; label: string; links: string[] }[];
   /** The observation set whose two curves are worked out. */
   examples: string;
+  /** The record at the modular position, and what it is for each worked curve. */
+  form: string;
+  newforms: Newform[];
   empty: { world: string; label: string; elsewhere: { over: string; claims: number; identities: string[]; blocked: boolean; reason: string }[] };
   layout: Record<string, [number, number]>;
   stops: CircuitStop[];
@@ -88,7 +96,7 @@ function polynomial(b: number, c: number, den = 1): string {
 }
 
 /** The good Euler polynomial at p, or the reason there is none to show. */
-export function eulerFactor(e: { a: number; b: number }, p: number, ell: number): Omit<Factor, 'example' | 'claim'> | { declined: string } {
+export function eulerFactor(e: { a: number; b: number }, p: number, ell: number): Omit<Factor, 'example' | 'coefficient' | 'claim' | 'form'> | { declined: string } {
   if (!isPrime(p) || !isPrime(ell)) return { declined: 'p and ℓ must be primes.' };
   if (p === ell) return { declined: `With ℓ = ${p} the representation E06 is ramified at ${p}, so Frobenius has no trace there. Choose another ℓ.` };
   const c = pointCount(e, p);
@@ -144,7 +152,10 @@ export interface CircuitView {
   dots: { world: string; name: string; record: RecordEntry | null }[];
   /** Links drawn at full strength at this stop. */
   lit: string[];
-  factors: { example: Example; factor: Factor; verdict: Verdict }[];
+  /** The count and the newform stand on different claims, so each has its own verdict. */
+  factors: { example: Example; factor: Factor; verdict: Verdict; form: Verdict }[];
+  /** The newforms of the worked curves, at the step that reaches them and beside each factor. */
+  newforms: { example: Example; newform: Newform; verdict: Verdict }[];
   /** Whether the stop may be read as a result. An empty position never is one. */
   verdict: Verdict;
   preview: boolean;
@@ -176,15 +187,18 @@ export function circuit(data: AtlasData, id: string, stopId: string, filter: Evi
     return { ...p, verdict: broken ? { ok: false, reason: `${broken.label} is unavailable: ${broken.verdict.reason}` } : FINE };
   });
   const twist = view.comparisons[set.examples] as ObservationSet;
-  const factors = (stop.factors ?? []).map((factor) => ({ factor, example: twist.examples.find((e) => e.id === factor.example)!, verdict: check([factor.claim]) ?? FINE }));
+  const curve = (example: string) => twist.examples.find((e) => e.id === example)!;
+  const factors = (stop.factors ?? []).map((factor) => ({ factor, example: curve(factor.example), verdict: check([factor.claim]) ?? FINE, form: check([factor.form]) ?? FINE }));
+  const newforms = stop.kind === 'factor' || (stop.link && by.get(stop.link)!.target === set.form)
+    ? set.newforms.map((newform) => ({ newform, example: curve(newform.example), verdict: check([newform.claim]) ?? FINE })) : [];
 
-  /* The theorem compares both routes, so it needs both. Pilot 5 says as much; see VI06_SIGNATURES.md, question 1. */
+  /* The theorem compares both routes, so it needs both. */
   const verdict: Verdict =
     stop.kind === 'empty' ? { ok: false, reason: 'nothing is compared' }
     : stop.kind === 'link' ? by.get(stop.link!)!.verdict
     : (stop.kind === 'theorem' ? paths.find((p) => !p.verdict.ok)?.verdict : undefined) ?? check(stop.claims) ?? factors.find((f) => !f.verdict.ok)?.verdict ?? FINE;
 
-  const claims = claimClosure(view, [...stop.claims, ...factors.map((f) => f.factor.claim), ...(stop.cites ?? []), ...set.binding.claims, ...set.links.flatMap((l) => l.witness)]);
+  const claims = claimClosure(view, [...stop.claims, ...factors.map((f) => f.factor.claim), ...newforms.map((f) => f.newform.claim), ...(stop.cites ?? []), ...set.binding.claims, ...set.links.flatMap((l) => l.witness)]);
   const worlds = data.charts.get(chart)!.worlds;
   return {
     set,
@@ -194,6 +208,7 @@ export function circuit(data: AtlasData, id: string, stopId: string, filter: Evi
     dots: Object.keys(ident.dots).map((world) => ({ world, name: worlds[world].name, record: data.records.get(refOf(world)) ?? null })),
     lit: stop.kind === 'link' ? [stop.link!] : stop.kind === 'factor' || stop.kind === 'theorem' ? links.map((l) => l.over) : [],
     factors,
+    newforms,
     verdict,
     preview: !set.reviewer,
     claims,
@@ -222,11 +237,15 @@ export function circuitProblems(data: AtlasData, set: CircuitSet): string[] {
   if (set.paths.flatMap((p) => p.links).sort().join() !== set.links.map((l) => l.over).sort().join()) out.push(`${set.id}: the paths must use every link once`);
   const twist = view.comparisons[set.examples];
   if (twist?.kind !== 'observation') return [...out, `${set.id}: examples ${set.examples} unresolved`];
+  if (set.newforms.map((f) => f.example).join() !== twist.examples.map((e) => e.id).join()) return [...out, `${set.id}: needs one newform for each worked curve, in order`];
+  for (const f of set.newforms)
+    if (f.coefficients.some((a, i) => a !== gaussianCoefficient(i + 1, f.symbol))) out.push(`${set.id}/${f.example}: the two calculations of the newform disagree`);
   for (const s of set.stops) {
     if (s.path?.chips?.map((c) => c[0]).join() !== data.principles.map((p) => p.id).join()) out.push(`${set.id}/${s.id}: a stop has one chip per principle, in order`);
     if (s.kind !== 'factor') continue;
-    const again = twist.examples.map((e) => ({ example: e.id, ...eulerFactor(e, s.prime!, s.ell!) }));
-    if (JSON.stringify(again) !== JSON.stringify((s.factors ?? []).map(({ claim: _c, ...f }) => f))) out.push(`${set.id}/${s.id}: the two calculations disagree`);
+    const again = twist.examples.map((e, i) => ({ example: e.id, ...eulerFactor(e, s.prime!, s.ell!), coefficient: gaussianCoefficient(s.prime!, set.newforms[i].symbol) }));
+    for (const f of again) if ('trace' in f && f.trace !== f.coefficient) out.push(`${set.id}/${s.id}: the count and the newform differ for ${f.example}`);
+    if (JSON.stringify(again) !== JSON.stringify((s.factors ?? []).map(({ claim: _c, form: _f, ...f }) => f))) out.push(`${set.id}/${s.id}: the two calculations disagree`);
   }
   return out;
 }

@@ -498,6 +498,19 @@ case("evidence: a circuit prerequisite about M04", claims_change(lambda c: c["CL
 case("evidence: E's claim rescoped to M04", claims_change(lambda c: c["CLM-0078"].update(domain={"identity": "m04"})),
      "CLM-0078 is about m04, not h1e")
 
+# The modular side of the two worked curves
+case("evidence: a newform claim with another expansion", claims_change(lambda c: c["CLM-0331"].update(hypotheses=c["CLM-0331"]["hypotheses"].replace("6q¹³", "4q¹³"))),
+     "CLM-0331 states another expansion")
+case("evidence: a claim with the wrong conductor", claims_change(lambda c: c["CLM-0330"].update(value="32")),
+     "CLM-0330 says 32, the calculation gives 64")
+case("evidence: a newform claim that leaves out its level", claims_change(lambda c: c["CLM-0332"].update(dependsOn=["CLM-0073"])),
+     "CLM-0332 does not rest on CLM-0330")
+evidence_case("a newform at another level", lambda a: a["newforms"][1].update(level=32), "has conductor 64, not 32", CIRCUIT)
+evidence_case("the old form offered at level 64", lambda a: a["newforms"][1].update(eta={"4": 2, "8": 2}), "T₅ does not tell this form from the old ones", CIRCUIT)
+evidence_case("an eta quotient of the wrong weight", lambda a: a["newforms"][0].update(eta={"8": 3}), "not a cusp form of weight 2 and level 32", CIRCUIT)
+evidence_case("the newforms of the two curves exchanged", lambda a: a["newforms"].reverse(), "needs one newform for each worked curve, in order", CIRCUIT)
+evidence_case("an expansion that stops too early", lambda a: a["newforms"][0].update(terms=4), "CLM-0331 states another expansion", CIRCUIT)
+
 def fill_dyn(d):
     g = jread(d, "charts/global.json")
     g["identities"]["h1e"]["dots"]["dyn"] = {"ref": "A10"}

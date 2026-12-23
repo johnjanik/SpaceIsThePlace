@@ -225,6 +225,8 @@ export function createCircuitLayer(places: CircuitPlaces, reducedMotion: () => b
       say(s.label, 0.055, '#ffffff', places.title);
       const line = (k: number) => places.note.clone().add(new Vector3(0, -0.042 * k, 0));
       if (s.kind === 'factor') v.factors.forEach((f, i) => say(`${f.example.name} at ${s.prime}: ${f.verdict.ok && v.verdict.ok ? f.factor.text : 'unavailable'}`, 0.042, v.verdict.ok ? INK[i] : '#98a2b3', line(i)));
+      if (s.kind === 'factor' && v.verdict.ok && v.factors.every((f) => f.verdict.ok && f.form.ok))
+        say(`counted ${v.factors.map((f) => f.factor.trace).join(', ')} · newforms ${v.factors.map((f) => f.factor.coefficient).join(', ')}`.replace(/-/g, '−'), 0.034, '#c4b28a', line(v.factors.length));
       if (s.kind === 'theorem') say(v.verdict.ok ? 'both routes, one series' : 'the routes do not meet', 0.042, v.verdict.ok ? '#8fb3ff' : '#98a2b3', line(0));
 
       /* What travels: along one link, or along both routes at once. */

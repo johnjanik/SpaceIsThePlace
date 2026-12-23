@@ -57,7 +57,7 @@ Every value names the claim that states it. The claims are proposals until a per
 
 ## Following E through the Langlands chart
 
-On the E01 card press **E in the Langlands chart**. The global chart opens with two routes from h¹(E) to L(E,s): a solid one through E06 and the newform, a dashed one directly. The buttons, `[` and `]`, the stage and the right stick all step through it. **factor at 5** works out the Euler factor of both curves from the comparison above, and that comparison links back here. **empty** explains why nothing stands in the dynamical world. **Walk it as a route** shows the same nine steps in the Route view, where the prime route stays the default.
+On the E01 card press **E in the Langlands chart**. The global chart opens with two routes from h¹(E) to L(E,s): a solid one through E06 and the newform, a dashed one directly. The buttons, `[` and `]`, the stage and the right stick all step through it. **factor at 5** works out the Euler factor of both curves from the comparison above and sets the coefficient of the newform beside it. That comparison links back here. **empty** explains why nothing stands in the dynamical world. **Walk it as a route** shows the same nine steps in the Route view, where the prime route stays the default.
 
     http://localhost:8082/#anchor=E01&compare=langlands&observe=factor-5
 

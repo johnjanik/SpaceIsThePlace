@@ -630,7 +630,7 @@ function dressTour(): void {
           spot: (k) => w.spot(k), rail: (o) => w.rail(o), cards: false,
           label: (o) => CHART_LABEL[o] ?? { t: 0.5, off: new Vector3(0, 0.05, 0.02), align: 0 },
           name: (k) => CHART_NAME[k] ?? { off: new Vector3(0, -0.038, 0.01), align: 0 },
-          note: above(w.spot('lfun'), 0, 0.17), title: above(w.spot('lfun'), 0, 0.235),
+          note: above(w.spot('lfun'), 0, 0.19), title: above(w.spot('lfun'), 0, 0.25),
         }, calm);
         w.group.add(overlay.group);
       }

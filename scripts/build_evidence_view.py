@@ -158,11 +158,11 @@ def scaling(a1, a2, d=None):
     return None if x is None else ("" if x.numerator == 1 else str(x.numerator)) + f"√{d}" + ("" if x.denominator == 1 else f"/{x.denominator}")
 
 
-def pilot_point_count():
+def pilot():
     spec = importlib.util.spec_from_file_location("check_pilot_05", ROOT / "scripts/check_pilot_05.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.example
+    return mod
 
 
 def observe(obs, examples, ctx):
@@ -177,7 +177,7 @@ def observe(obs, examples, ctx):
         keys = [examples[0]["id"], examples[0]["id"] if u else examples[1]["id"]]
         return [{"key": k, "text": f"≅ by u = {u}" if u else f"class of {e['name']}"} for k, e in zip(keys, examples)]
     need(obs["recipe"] == "trace", f"{ctx}: unknown recipe {obs['recipe']}")
-    p, count, out = obs["prime"], pilot_point_count(), []
+    p, count, out = obs["prime"], pilot().example, []
     for e in examples:
         try:
             counts, poly = count(e["a"], p)
@@ -275,18 +275,45 @@ def polynomial(b, c):
     return out
 
 
-def euler_factors(stop, twist, ctx):
-    """The good Euler polynomial of each worked curve at one prime: geometric Frobenius on E06, from the point count."""
+def check_newforms(cmp, twist, claims, cite, ctx):
+    """The newform of each worked curve, from its conductor and an eta quotient. Point counts play no part here."""
+    calc, below = pilot().newforms, None
+    need([f["example"] for f in cmp["newforms"]] == [e["id"] for e in twist["examples"]], f"{ctx}: needs one newform for each worked curve, in order")
+    for f, e in zip(cmp["newforms"], twist["examples"]):
+        at, parts = f"{ctx} newform {f['example']}", {int(d): r for d, r in f["eta"].items()}
+        level, _ = calc.conductor(e["a"])
+        need(f["level"] == level, f"{at}: {e['equation']} has conductor {level}, not {f['level']}")
+        try:
+            a = calc.newform(parts, level, f["terms"], below)
+        except ValueError as err:
+            raise EvidenceError(f"{at}: {err}") from None
+        below = below or (level, a)
+        f.update(text=calc.eta_text(parts), series=calc.series(a), coefficients=a[1:])
+        cite([f["conductor"], f["claim"]], at)
+        for i, ref, predicate, value in ((f["conductor"], cmp["anchor"], "conductor", str(level)), (f["claim"], cmp["form"], "newform", f["text"])):
+            c = claims[i]
+            need((c["subject"], c["predicate"], c.get("domain")) == ({"type": "record", "ref": ref}, predicate, {"example": e["equation"]}), f"{at}: {i} is not a {predicate} claim about {e['equation']}")
+            need(c["value"] == value, f"{at}: {i} says {c['value']}, the calculation gives {value}")
+        need(f"Expansion: {f['series']}" in claims[f["claim"]]["hypotheses"], f"{at}: {f['claim']} states another expansion")
+        need(f["conductor"] in claims[f["claim"]]["dependsOn"], f"{at}: {f['claim']} does not rest on {f['conductor']}")
+
+
+def euler_factors(stop, twist, forms, ctx):
+    """The good Euler polynomial of each worked curve at one prime: geometric Frobenius on E06, from the point count.
+    Beside it stands the coefficient of the newform, which must be the same number."""
     p, ell = stop["prime"], stop["ell"]
     need(all(n > 1 and all(n % d for d in range(2, n)) for n in (p, ell)) and p != ell, f"{ctx}: needs a prime ℓ other than p = {p}")
     seen = next((o for o in twist["observations"] if o["recipe"] == "trace" and o["prime"] == p), None)
     need(seen is not None, f"{ctx}: {twist['id']} has no count at {p}")
     out = []
-    for e, o in zip(twist["examples"], seen["outputs"]):
+    for e, o, f in zip(twist["examples"], seen["outputs"], forms):
         need(o["key"] is not None, f"{ctx}: {e['equation']} is singular modulo {p}, so it has no good factor there")
         a = int(o["key"])
+        need(p <= len(f["coefficients"]), f"{ctx}: the expansion for {e['name']} stops before {p}")
+        need(f["coefficients"][p - 1] == a, f"{ctx}: the count gives {a} and the newform {f['coefficients'][p - 1]} for {e['equation']}")
         out.append({"example": e["id"], "points": sum(o["counts"]) + 1, "trace": a, "text": polynomial(-a, p),
-                    "arithmetic": polynomial(Fraction(-a, p), Fraction(1, p)), "claim": o["claim"]})
+                    "arithmetic": polynomial(Fraction(-a, p), Fraction(1, p)),
+                    "coefficient": f["coefficients"][p - 1], "claim": o["claim"], "form": f["claim"]})
     return out
 
 
@@ -352,13 +379,15 @@ def check_circuit(cmp, records, chart, twist, types, principles, claims, cite):
     need([s["link"] for s in stops if s["kind"] == "link"] == [o for p in cmp["paths"] for o in p["links"]], f"{ctx}: the stops must follow the links in path order")
     need([sum(s["kind"] == k for s in stops) for k in ("binding", "theorem", "empty")] == [1, 1, 1], f"{ctx}: needs one binding, one theorem and one empty stop")
     need(twist and twist["kind"] == "observation" and twist["anchor"] == cmp["anchor"], f"{ctx}: examples {cmp['examples']} unresolved")
+    need(cmp["form"] in dots.values(), f"{ctx}: {cmp['form']} is no position of {bind['identity']}")
+    check_newforms(cmp, twist, claims, cite, ctx)
     for s in stops:
         at = f"{ctx} stop {s['id']}"
         need(s["kind"] in ("binding", "link", "factor", "theorem", "empty"), f"{at}: unknown kind {s['kind']}")
         if s["kind"] == "link":
             need(s["claims"] == by[s["link"]]["witness"], f"{at}: must rest on the witness of {s['link']}")
         if s["kind"] == "factor":
-            s["factors"] = euler_factors(s, twist, at)
+            s["factors"] = euler_factors(s, twist, cmp["newforms"], at)
             cite([f["claim"] for f in s["factors"]], at)
         need(s["claims"] or s["kind"] == "empty", f"{at}: needs a claim")
         need(not (s["kind"] == "empty" and s["claims"]), f"{at}: an empty position has no claim")
@@ -367,7 +396,7 @@ def check_circuit(cmp, records, chart, twist, types, principles, claims, cite):
             locator(s["source"], at)
         check_stop(s.get("path"), principles, at, s["kind"] == "empty")
     # Nothing used here may rest on a claim about another identity.
-    seen, queue = set(), [i for s in stops for i in s["claims"] + s.get("cites", [])] + [i for l in cmp["links"] for i in l["witness"]]
+    seen, queue = set(), [i for f in cmp["newforms"] for i in (f["claim"], f["conductor"])] + [i for s in stops for i in s["claims"] + s.get("cites", [])] + [i for l in cmp["links"] for i in l["witness"]]
     while queue:
         i = queue.pop()
         if i not in seen and i in claims:

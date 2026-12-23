@@ -165,7 +165,9 @@ Claim numbers refer to the [review stream](../data/claims/claims.jsonl). MSC2020
 
 **Two worked curves of E01** · y² = x³ − x, y² = x³ − 4x · 0316 reviewer-ready, 0317 reviewer-ready, 0318 reviewer-ready, 0319 reviewer-ready, 0320 reviewer-ready, 0321 reviewer-ready, 0322 reviewer-ready, 0323 reviewer-ready, 0324 reviewer-ready, 0325 reviewer-ready, 0326 reviewer-ready, 0327 reviewer-ready.
 
-**Global chart, h1e only** · etale 0078 reviewer-ready, modularity 0079 reviewer-ready, explicit 0080 reviewer-ready, hasseweil 0081 reviewer-ready.
+**Conductors and newforms of the two curves** · 0329 reviewer-ready, 0330 reviewer-ready, 0331 reviewer-ready, 0332 reviewer-ready.
+
+**Global chart, h1e only** · etale 0078 reviewer-ready, modularity 0079 reviewer-ready, explicit 0080 reviewer-ready, hasseweil 0081 reviewer-ready, continuation 0328 reviewer-ready.
 <!-- /pilot-05 -->
 
 <!-- pilot-04 -->

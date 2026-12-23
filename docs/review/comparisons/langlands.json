@@ -64,6 +64,11 @@
     {"id": "direct", "label": "direct", "links": ["hasseweil"]}
   ],
   "examples": "twist",
+  "form": "fE",
+  "newforms": [
+    {"example": "E", "level": 32, "eta": {"4": 2, "8": 2}, "symbol": null, "terms": 17, "conductor": "CLM-0329", "claim": "CLM-0331"},
+    {"example": "Et", "level": 64, "eta": {"8": 8, "4": -2, "16": -2}, "symbol": 2, "terms": 17, "conductor": "CLM-0330", "claim": "CLM-0332"}
+  ],
   "empty": {
     "world": "dyn",
     "label": "empty: no comparison for E"
@@ -147,7 +152,7 @@
       "label": "Read the newform as a series",
       "claims": ["CLM-0080"],
       "says": "The coefficients of f_E give the Dirichlet series Σ aₙ n⁻ˢ, starting with a₁ = 1.",
-      "limit": "The claim covers the half-plane of absolute convergence. Continuation to the whole plane is a further theorem, and no claim about E states it yet.",
+      "limit": "Claim 0080 covers the half-plane of absolute convergence. Claim 0328 continues L(E,s) to the whole plane, and it needs the theorem that ends this path.",
       "path": {
         "same": "Every coefficient aₙ.",
         "forgot": "The form as a function, and the symmetry under which it transforms.",
@@ -160,7 +165,7 @@
           ["R", "changed", "coefficients become an analytic series"]
         ]
       },
-      "cites": ["CLM-0302"]
+      "cites": ["CLM-0302", "CLM-0328"]
     },
     {
       "id": "hasseweil",
@@ -193,8 +198,8 @@
       "short": "factor at 3",
       "label": "One factor, at 3",
       "claims": ["CLM-0079", "CLM-0086"],
-      "says": "Both worked curves have the same factor at 3. This one test cannot tell them apart.",
-      "limit": "A finite calculation. It counts points and says nothing about any other prime.",
+      "says": "Both worked curves have the same factor at 3, and the count agrees with the newform for each. This one test cannot tell the curves apart.",
+      "limit": "A finite calculation, done once on each side. It says nothing about any other prime.",
       "path": {
         "same": "The point count at 3, written as a polynomial of degree 2.",
         "forgot": "Every other prime.",
@@ -217,8 +222,8 @@
       "short": "factor at 5",
       "label": "One factor, at 5",
       "claims": ["CLM-0079", "CLM-0086"],
-      "says": "At 5 the factors differ, so the two worked curves have different L-functions.",
-      "limit": "A finite calculation. One different factor settles a difference. Equal factors at a few primes settle nothing.",
+      "says": "At 5 the factors differ, so the two worked curves have different L-functions. For each curve the count agrees with the newform.",
+      "limit": "A finite calculation, done once on each side. One different factor settles a difference. Equal factors at a few primes settle nothing.",
       "path": {
         "same": "The point count at 5, written as a polynomial of degree 2.",
         "forgot": "Every other prime.",
@@ -239,8 +244,8 @@
       "short": "all primes",
       "label": "All factors: the theorem",
       "claims": ["CLM-0081"],
-      "says": "Both routes end at one series: L(h¹(E),s) = L(E,s) = L(f_E,s), with matching factors at every prime. For elliptic curves over ℚ this is the modularity theorem.",
-      "limit": "No list of matching factors proves it. At 2 both worked equations are singular, which by itself does not decide the factor there.",
+      "says": "Both routes end at one series: L(h¹(E),s) = L(E,s) = L(f_E,s), with matching factors at every prime. For elliptic curves over ℚ this is the modularity theorem. It also carries the continuation to the whole plane over to L(E,s) (claim 0328).",
+      "limit": "Agreement at 3 and 5 does not prove it. At 2 both worked equations are singular, which by itself decides nothing. The conductors 32 and 64 do (claims 0329 and 0330): the reduction is additive, so both factors there are 1.",
       "path": {
         "same": "Every local factor.",
         "forgot": "Which route was taken.",
@@ -253,7 +258,7 @@
           ["R", "kept", "the motive and the form agree here"]
         ]
       },
-      "cites": ["CLM-0302"],
+      "cites": ["CLM-0302", "CLM-0328", "CLM-0329", "CLM-0330"],
       "source": "docs/review/PILOT_05.md#global-comparison"
     },
     {

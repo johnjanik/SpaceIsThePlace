@@ -54,7 +54,7 @@ Fisher–Rao metric on the positive simplex · [T40](FAMILIES_31_45.md#t40) · [
 | Classification | The square-root map p ↦ 2√p identifies this model isometrically with the positive orthant of the radius-two sphere |
 | Realization | Intrinsic distance is 2 arccos(Σ √(pᵢqᵢ)). The shorter great-circle arc stays in the positive orthant |
 
-**G** The second derivative at t=0 of D(p+tu∥p) equals gₚ(u,u). **T** Independent observations add Fisher information. **Cn** The square roots are positive unit vectors before rescaling by two. **Sch** Positive-locus tensors do not extend in the same coordinates through all boundary faces.
+**G** The second derivative at t=0 of D(p+tu∥p) equals gₚ(u,u). **T** Independent observations add Fisher information. **Cn** The square roots are positive unit vectors before rescaling by two. **Sch** At every boundary face some coefficient 1/pᵢ of g blows up. In the coordinates 2√pᵢ the metric extends.
 
 **Check.** For a Bernoulli parameter s, g=ds²/(s(1−s)). Integrating gives coordinate 2 arcsin √s. Thus its Hausdorff dimension is one, whereas [I06](OBJECTS_06_TRANSPORT.md#i06) gives two for W₂ on the same interval.
 

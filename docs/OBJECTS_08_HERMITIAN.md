@@ -54,7 +54,7 @@ Almost hyper-Hermitian manifolds · [T22](FAMILIES_16_30.md#t22) · [T13](FAMILI
 | Classification | A global ordered triple is stronger data than a local quaternionic span. Parallelism remains a separate test |
 | Realization | Every unit combination aI+bJ+cK gives an N07 structure |
 
-**G** Tangent vectors test quaternionic identities. **T** Frames act on quaternionic tensor bundles. **Cn** No quantization chosen. **Sch** The ordered endomorphisms define global sections.
+**G** Tangent vectors test quaternionic identities. **T** Adapted frames give quaternionic tensor bundles. **Cn** No quantization chosen. **Sch** The ordered endomorphisms define global sections.
 
 **Check.** On flat ℍ rotate J,K by a smooth nonconstant angle while keeping I fixed. The identities survive pointwise but the rotated pair has nonzero covariant derivative somewhere.
 

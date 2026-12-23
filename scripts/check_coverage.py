@@ -909,6 +909,21 @@ additional_rows = {
     'D07': ['Q03-014'],
     'D09': ['Q03-014'],
 }
+# Links found while the intake rows were split into components (R06 to R09).
+found_links = {
+    'CL02': ['X08-012'],
+    'CL04': ['X08-011'],
+    'D05': ['O03-004'],
+    'G11': ['O05-012'],
+    'MD07': ['X08-065'],
+    'MD09': ['X08-066'],
+    'NQ15': ['X08-019'],
+    'ST08': ['X08-018'],
+}
+for key, found in found_links.items():
+    additional_rows.setdefault(key, []).extend(found)
+
+
 def check_floor(key, part, values):
     header = '| Example | MSC2020 | Convention | Placement or qualification |\n|---|---|---|---|\n'
     if part.count(header) != 1:

@@ -58,4 +58,4 @@ Higher groupoids as ∞-groupoids · [T06](FAMILIES_01_15.md#t06) · [T34](FAMIL
 
 **Check.** S² and a point have equivalent fundamental groupoids but different π₂. Truncation at one forgets the sphere’s degree-two data. Compare [D06](OBJECTS_03_CLASSIFIERS.md#d06).
 
-**Evidence.** See Lurie, [*Higher Algebra*](https://www.math.ias.edu/~lurie/papers/HA.pdf), §§1.4.2–1.4.3 and Remark 5.2.6.26, and [*Kerodon*, §3.1.5](https://kerodon.net/tag/00TR). For simplicial conventions see [K07](OBJECTS_01_CELLS.md#k07). The equivalence in D08 includes the coherent structure, while the last example tests what happens when it is forgotten.
+**Evidence.** See Lurie, [*Higher Algebra*](https://www.math.ias.edu/~lurie/papers/HA.pdf), §§1.4.2–1.4.3 and Remark 5.2.6.26, and [*Kerodon*, §3.1.5](https://kerodon.net/tag/00TR). For simplicial conventions see [K07](OBJECTS_01_CELLS.md#k07). The equivalence in D08 includes the coherent structure, while the last example there tests what happens when it is forgotten.

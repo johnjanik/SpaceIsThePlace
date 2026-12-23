@@ -20,7 +20,7 @@ Algebraic classifying stack · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16
 | Classification | Maps from T to BG form the groupoid of torsors and equivariant isomorphisms |
 | Realization | The tautological torsor pulls back to each classified family |
 
-**G** Local trivializations glue by descent. **T** Representations of G give vector bundles on BG. **Cn** No analytic completion is prescribed. **Sch** Quasi-coherent sheaves encode algebraic representations.
+**G** Trivial torsors over a cover glue along a cocycle by descent. **T** Representations of G give vector bundles on BG. **Cn** No analytic completion is prescribed. **Sch** Quasi-coherent sheaves encode algebraic representations.
 
 **Loss.** The map to the coarse point loses stabilizers and nontrivial families.
 

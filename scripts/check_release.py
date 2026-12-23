@@ -56,7 +56,7 @@ check(len(start['revision']) in (40, 64) and start['claims'], 'starting revision
 full = counts()
 cases = [
     # claims to delete, and the only counts that may fall
-    (['CLM-0077'], {'Relations between records': [1, 1]}),
+    (['CLM-0120'], {'Relations between records': [1, 1]}),
     (['CLM-0310', 'CLM-0311', 'CLM-0312'], {'Chart arrows': [1, 1]}),
     # The arrow keeps the evidence for E. Only the path of M04 loses its own.
     (['CLM-0115'], {'Paths of one object through a chart': [1, 1]}),

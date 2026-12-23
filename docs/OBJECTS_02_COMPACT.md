@@ -70,7 +70,7 @@ Metric continua · [T04](FAMILIES_01_15.md#t04) · [T10](FAMILIES_01_15.md#t10)
 | Symmetry | Homeomorphisms |
 | Dimension | Covering dimension varies, including 0 for a point and 1 for an interval |
 | Classification | Classify up to homeomorphism, regardless of compatible metric |
-| Realization | Continuous images in Hausdorff metric spaces remain continua |
+| Realization | Continuous images in Hausdorff spaces remain continua |
 
 **G** Maps into a discrete pair must be constant. **T** No fiber functor specified. **Cn** C(X) has no projections other than 0 and 1. **Sch** A clopen decomposition would split the terminal sheaf.
 

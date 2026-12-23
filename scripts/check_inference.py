@@ -24,7 +24,7 @@ def signature(row):
 
 
 expected = {}
-expected['classif'] = signature(['classif', 'E04→E01', 'ET10.classifying-map', 'base=SpecQ family=E01 classifier=E04', 'SpecQ→E04', 'pointed/Q', '77'])
+expected['classif'] = signature(['classif', 'E04→E01', 'ET10.classifying-map', 'base=SpecQ family=E01 classifier=E04', 'SpecQ→E04', 'pointed/Q', '77 333 334 335 336'])
 expected['analytify'] = signature(['analytify', 'E01→E02', 'ET09.base-change ET03.apply-functor', 'change=E01,Q→C analytic=EC', 'E02', 'pointed/C', '76'])
 expected['intmodel'] = signature(['intmodel', 'E01→E03', 'ET07.choose-model ET09.generic-fiber-of ET04.sameness-witness', 'curve=E01 model=E03 pullback=E03,SpecQ comparison=generic,E01', 'generic≅E01', 'SN02/Q', '75'])
 expected['mapstack'] = signature(['mapstack', 'B03→B04', 'ET07.mapping-object ET12.natural-transformation', 'mapping=X,B03 tests=T comparison=Map(T),B04(T)', 'B04', 'genus2/k', '49 50'])

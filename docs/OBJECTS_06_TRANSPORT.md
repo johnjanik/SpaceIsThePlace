@@ -18,7 +18,7 @@ Borel probability laws with weak topology · [T12](FAMILIES_01_15.md#t12) · [T0
 | Classification | Two laws agree iff all bounded continuous expectations agree. Given a self-map of X, equality of pushforwards alone need not imply equality of inputs |
 | Realization | The Dirac map embeds X as the extreme points. A continuous f sends δₓ to δ at f(x) |
 
-**G** Bounded continuous test functions detect weak convergence. **T** No reconstruction category fixed. **Cn** For compact Hausdorff X probabilities correspond to states on C(X). **Sch** Pushforward preserves total mass. Restriction to an open can lose it, so ordinary sheaf gluing of normalized laws needs extra data.
+**G** Bounded continuous test functions detect weak convergence. **T** No reconstruction category fixed. **Cn** For compact Hausdorff X regular Borel probabilities correspond to states on C(X). Regularity is automatic for metrizable X. **Sch** Pushforward preserves total mass. Restriction to an open can lose it, so ordinary sheaf gluing of normalized laws needs extra data.
 
 **Check.** On ℝ take μₙ=(1−1/n)δ₀+(1/n)δₙ. For a bounded continuous f the expectation differs from f(0) by at most twice its supremum norm divided by n. Thus μₙ converges weakly to δ₀.
 

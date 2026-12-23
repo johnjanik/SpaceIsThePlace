@@ -20,7 +20,7 @@ Boolean algebras · [T02](FAMILIES_01_15.md#t02) · [T05](FAMILIES_01_15.md#t05)
 
 **G** Maps to the two-element algebra detect ultrafilters. **T** No fiber functor chosen. **Cn** Clopens give characteristic projections on the Stone space. **Sch** Clopens form a basis for sheaf descent.
 
-**Check.** Three atoms give eight elements and three ultrafilters. An element corresponds exactly to the atoms below it.
+**Check.** A finite algebra with three atoms has eight elements and three ultrafilters. An element corresponds exactly to the atoms below it.
 
 ## K18
 
@@ -84,7 +84,7 @@ Continuous geometries · [T39](FAMILIES_31_45.md#t39) · [T02](FAMILIES_01_15.md
 
 | Principle | Model under review |
 |---|---|
-| Structure | Complete complemented modular lattices with meet continuous over increasing directed joins and the dual continuity for decreasing meets. Use complete lattice isomorphisms |
+| Structure | Complete complemented modular lattices with meet continuous over increasing directed joins and the dual continuity for decreasing meets. Irreducibility, von Neumann’s Axiom VI, is not assumed. Use complete lattice isomorphisms |
 | Symmetry | Order automorphisms, including conjugations in the projection example |
 | Dimension | For a type II₁ factor normalized trace gives projection dimensions in [0,1] |
 | Classification | Compare whole lattices by isomorphism. Trace instead classifies individual projections up to Murray–von Neumann equivalence in the fixed factor |

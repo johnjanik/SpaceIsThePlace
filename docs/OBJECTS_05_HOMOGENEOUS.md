@@ -38,7 +38,7 @@ Sub-Riemannian Heisenberg geometry · [T10](FAMILIES_01_15.md#t10) · [T23](FAMI
 | Classification | Compare horizontal isometries. Hausdorff dimension distinguishes this metric from G15 |
 | Realization | Horizontal curves obey dz=x dy. A rectangular loop downstairs creates signed vertical displacement equal to its oriented area |
 
-**G** A horizontal square of side a returns above its starting point by a² with positive orientation. **T** Horizontal frames have group O(2). **Cn** With Haar measure a nonnegative sub-Laplacian convention is −X²−Y². **Sch** The same open sets as G15 give the same ordinary sheaves.
+**G** A horizontal square of side a returns above its starting point by a² with positive orientation. **T** Orthonormal horizontal frames have group O(2). **Cn** With Haar measure a nonnegative sub-Laplacian convention is −X²−Y². **Sch** The same open sets as G15 give the same ordinary sheaves.
 
 **Check.** The Jacobian of δᵣ is r⁴. Translating and dilating the unit ball therefore gives Haar mass c r⁴ at every center for a fixed finite positive c. This uniform ball growth gives Hausdorff dimension 4, agreeing with [G14](OBJECTS_05_TENSORS.md#g14).
 
@@ -58,7 +58,7 @@ Geodesics in two conventions · [T10](FAMILIES_01_15.md#t10) · [T13](FAMILIES_0
 
 **G** Endpoint and initial-value tests ask different questions. **T** Parallel transport requires a connection. **Cn** No spectral reconstruction assumed. **Sch** Coefficients can be pulled back along paths.
 
-**Check.** A full unit-speed great circle returns to its initial point after length 2π. It solves the geodesic equation but is not an isometric embedding of the full interval.
+**Check.** A full unit-speed great circle of the unit sphere returns to its initial point after length 2π. It solves the geodesic equation but is not an isometric embedding of the full interval.
 
 ## G17
 
@@ -69,7 +69,7 @@ Connected Riemannian symmetric spaces · [T13](FAMILIES_01_15.md#t13) · [T23](F
 | Principle | Model under review |
 |---|---|
 | Structure | At every point p require a global isometry fixing p with derivative minus identity there. Use Riemannian isometries |
-| Symmetry | Transvections act transitively. K denotes a point stabilizer in a chosen transitive Lie group G |
+| Symmetry | Transvections act transitively. K denotes a point stabilizer in a chosen transitive Lie group G of isometries |
 | Dimension | Real dim G minus dim K |
 | Classification | The symmetry condition imposes more than transitivity. Retain the invariant metric, including its scale |
 | Realization | Forgetting the symmetric metric leaves G18. The point symmetry reverses geodesics through p |

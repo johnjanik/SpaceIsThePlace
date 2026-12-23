@@ -60,13 +60,13 @@ Real analytic manifolds · [T08](FAMILIES_01_15.md#t08)
 
 ## N03
 
-**Riemann surfaces** · O08-003 · MSC2020 30F20 30F10
+**Riemann surfaces** · O08-003 · MSC2020 30F10 53C18
 
 Connected Riemann surfaces · [T17](FAMILIES_16_30.md#t17) · [T16](FAMILIES_16_30.md#t16)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Complex curves with holomorphic maps |
+| Structure | Connected complex manifolds from N02 with m=1, and holomorphic maps |
 | Symmetry | Biholomorphisms |
 | Dimension | Complex 1, real 2 |
 | Classification | Equivalent to oriented conformal surfaces under orientation-preserving conformal isomorphisms. Genus alone classifies compact oriented topology |
@@ -96,7 +96,7 @@ Almost symplectic manifolds · [T18](FAMILIES_16_30.md#t18)
 
 ## N05
 
-**symplectic** · O08-005 · MSC2020 53D05 53D20
+**symplectic** · O08-005 · MSC2020 53D05 53D17
 
 Symplectic manifolds · [T18](FAMILIES_16_30.md#t18)
 

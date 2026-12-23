@@ -16,7 +16,7 @@ Geodesic Gromov-hyperbolic spaces · [T10](FAMILIES_01_15.md#t10)
 | Symmetry | Isometries preserve the set of admissible δ |
 | Dimension | Thinness is a length bound, independent of dimension |
 | Classification | Use isometry for exact geometry. Quasi-isometry preserves hyperbolicity among geodesic spaces but can change the constant |
-| Realization | A proper geodesic hyperbolic space admits a boundary of geodesic rays modulo bounded distance from a fixed basepoint |
+| Realization | A proper geodesic hyperbolic space has a boundary made of the geodesic rays from a fixed basepoint, two of them identified when they stay at bounded distance from each other |
 
 **G** Large triangles probe uniform thinness. **T** No tensor data chosen. **Cn** Distance observables measure deviations from a tripod. **Sch** Boundary sheaves require the boundary topology.
 
@@ -30,9 +30,9 @@ Ultrametric spaces · [T10](FAMILIES_01_15.md#t10) · [T29](FAMILIES_16_30.md#t2
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use nonexpanding maps and the strong inequality d(x,z) ≤ max(d(x,y),d(y,z)). Valued fields provide examples |
+| Structure | Use nonexpanding maps and the strong inequality d(x,z) ≤ max(d(x,y),d(y,z)). Fields with a non-Archimedean absolute value provide examples |
 | Symmetry | Surjective isometries |
-| Dimension | Nonempty separable examples have covering dimension zero, while Hausdorff dimension may vary |
+| Dimension | Every nonempty example, separable or not, has covering dimension zero, while Hausdorff dimension may vary |
 | Classification | Compare up to isometry. Distance values and nested balls both matter |
 | Realization | Intersecting open balls are nested. Each positive-radius open ball is clopen |
 

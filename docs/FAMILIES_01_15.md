@@ -184,7 +184,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Classification | Isometry requires pullback equality of metrics |
 | Realization | Infimum of lengths of joining curves yields T10 |
 
-**G** Curves measure tangent lengths. **T** Orthogonal frames give associated representations. **Cn** Scalar Laplacian on closed manifolds leads to T38. **Sch** Metric ball sheaves require the distance as input.
+**G** Curves measure tangent lengths. **T** Orthonormal frames turn representations of O(n) into associated bundles. **Cn** Scalar Laplacian on closed manifolds leads to T38. **Sch** Metric ball sheaves require the distance as input.
 
 ## T14
 

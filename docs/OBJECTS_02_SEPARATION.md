@@ -126,7 +126,7 @@ Hausdorff spaces · [T04](FAMILIES_01_15.md#t04)
 | Classification | Equivalent to closed diagonal in X × X |
 | Realization | Equalizers of continuous maps into X are closed by pulling back the diagonal |
 
-**G** Pairs of test maps detect coincidence. **T** No category of representations fixed. **Cn** Compact Hausdorff spaces are recovered by unital complex function algebras for nonempty X. **Sch** Sheaves restrict along open embeddings.
+**G** Pairs of test maps detect coincidence. **T** No category of representations fixed. **Cn** A nonempty compact Hausdorff X is recovered as the character space of the algebra C(X) of all continuous complex functions, see [PH23](CLASSIFIERS_08_DUALITIES.md#ph23). **Sch** Sheaves restrict along open embeddings.
 
 **Check.** Outside the diagonal, disjoint neighborhoods give a product rectangle missing the diagonal and conversely. Separating a point from each other point makes its complement open, hence T₂ implies T₁.
 

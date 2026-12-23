@@ -6,7 +6,7 @@ P-IDs identify models. O-IDs preserve manuscript mentions. Family links give con
 
 ## P08
 
-**sober and spectral spaces** · O02-008 · MSC2020 54A05 18F70
+**sober and spectral spaces** · O02-008 · MSC2020 54D10 18F70
 
 Sober spaces · [T04](FAMILIES_01_15.md#t04) · [T05](FAMILIES_01_15.md#t05)
 
@@ -54,7 +54,7 @@ Alexandrov spaces · [T02](FAMILIES_01_15.md#t02) · [T04](FAMILIES_01_15.md#t04
 | Classification | Equivalent to preorders with monotone maps using x ≤ y iff x belongs to the closure of {y} |
 | Realization | Open sets are upper sets. The T₀ subcategory corresponds to posets |
 
-**G** The smallest open around x is ↑x. **T** No representation input. **Cn** Comparable points have identical scalar values for continuous functions. **Sch** A sheaf restricts to a covariant diagram on minimal neighborhoods indexed by specialization.
+**G** The smallest open around x is ↑x. **T** No representation input. **Cn** Comparable points have identical scalar values for continuous functions. **Sch** A sheaf restricts to a covariant diagram on minimal neighborhoods indexed by ≤, with maps from a point to its generizations.
 
 **Check.** If x ≤ y then ↑y lies in ↑x, giving restriction from x to y. On ℝ the opens (−1/n,1/n) intersect in a nonopen singleton. Alexandrov curvature is a separate notion.
 
@@ -66,7 +66,7 @@ Scott topology on dcpos · [T02](FAMILIES_01_15.md#t02) · [T04](FAMILIES_01_15.
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use directed-complete posets and monotone maps preserving nonempty directed suprema. Scott opens are upper sets meeting every directed set whose supremum they contain |
+| Structure | Use directed-complete posets and monotone maps preserving nonempty directed suprema. Scott opens are upper sets meeting every nonempty directed set whose supremum they contain |
 | Symmetry | Order automorphisms |
 | Dimension | No numerical dimension implied |
 | Classification | Scott specialization recovers the order since the complement of ↓y is Scott open |

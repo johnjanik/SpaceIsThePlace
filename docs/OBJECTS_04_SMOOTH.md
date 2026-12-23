@@ -48,7 +48,7 @@ Differentiable spaces in a local C∞-ring convention · [T09](FAMILIES_01_15.md
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use locally ringed spaces locally modeled on closed subsets of Euclidean opens with a quotient smooth structure sheaf by an ideal vanishing exactly there. Allow nilpotents. Maps are local C∞-ringed morphisms |
+| Structure | Use locally ringed spaces locally modeled on closed subsets of Euclidean opens with a quotient smooth structure sheaf by an ideal closed in the C∞ topology and vanishing exactly there. Allow nilpotents. Maps are local C∞-ringed morphisms |
 | Symmetry | Automorphisms preserve the full structure sheaf |
 | Dimension | Separate support dimension from tangent dimension |
 | Classification | Compare local rings and their gluing, including nilpotent ideals |
@@ -66,7 +66,7 @@ Real smooth supermanifolds · [T09](FAMILIES_01_15.md#t09)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Locally ringed spaces with smooth functions tensored locally with an exterior algebra on q odd generators. Maps preserve parity and the smooth structure |
+| Structure | Hausdorff second-countable locally ringed spaces with smooth functions tensored locally with an exterior algebra on q odd generators. Maps preserve parity and the smooth structure |
 | Symmetry | Superdiffeomorphisms |
 | Dimension | Superdimension p even and q odd coordinates |
 | Classification | Isomorphism requires the superalgebra sheaf and its gluing |
@@ -78,17 +78,17 @@ Real smooth supermanifolds · [T09](FAMILIES_01_15.md#t09)
 
 ## L11
 
-**graded manifolds** · O04-011 · MSC2020 58A50 58C50
+**graded manifolds** · O04-011 · MSC2020 58A50
 
 Nonnegatively graded manifolds · [T09](FAMILIES_01_15.md#t09)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use local smooth degree-zero functions with free graded-commutative polynomial generators in finitely many positive degrees. Maps preserve degree |
+| Structure | Over a manifold as in L03 use local smooth degree-zero functions with finitely many free graded-commutative polynomial generators in positive degrees. Maps preserve degree |
 | Symmetry | Degree-preserving automorphisms |
 | Dimension | Body dimension and generator count in each degree |
 | Classification | Transition maps may mix monomials of the same total degree |
-| Realization | Reducing degrees modulo two keeps parity but may leave the finite exterior-algebra models of L10 |
+| Realization | Reducing degrees modulo two keeps parity. The result lies in L10 exactly when every generator has odd degree |
 
 **G** Graded probes test homogeneous coordinates. **T** Koszul signs govern tensor products. **Cn** Ordinary scalar points forget positive degrees. **Sch** Graded modules retain all shifts.
 
@@ -102,7 +102,7 @@ NQ-manifolds as a specified Q-manifold class · [T09](FAMILIES_01_15.md#t09) · 
 
 | Principle | Model under review |
 |---|---|
-| Structure | Equip L11 with a degree-one derivation Q satisfying Q²=0. Pullbacks must commute with Q. More general super Q-manifolds only require odd parity |
+| Structure | Equip L11 with a degree-one derivation Q satisfying Q²=0. Pullbacks must commute with Q. More general super Q-manifolds replace degree one by odd parity and keep Q²=0 |
 | Symmetry | Graded automorphisms commuting with Q |
 | Dimension | Q shifts degree by one independently of body dimension |
 | Classification | Use strict Q-isomorphisms. Cohomology alone need not recover Q |

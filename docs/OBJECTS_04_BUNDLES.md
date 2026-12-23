@@ -18,13 +18,13 @@ Smooth locally trivial bundles · [T08](FAMILIES_01_15.md#t08) · [T32](FAMILIES
 | Classification | Transition diffeomorphisms varying smoothly in the base satisfy the cocycle law. Compare after refinement and changes of trivialization |
 | Realization | Forgetting the projection drops which points share a fiber |
 
-**G** Test maps pull back bundles. **T** Representations require a structure group. **Cn** Scalar functions restrict to fibers. **Sch** Local trivializations glue by descent.
+**G** Test maps pull back bundles. **T** Representations require a structure group. **Cn** Scalar functions restrict to fibers. **Sch** Products U × F glue along a cocycle by descent.
 
 **Check.** The cylinder and Möbius strip both have interval fibers over a circle but their boundaries have two components and one respectively. Allow fibers with boundary in this example.
 
 ## L18
 
-**principal bundles** · O04-018 · MSC2020 55R35 55R10
+**principal bundles** · O04-018 · MSC2020 55R10 55R35
 
 Smooth principal G-bundles · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_30.md#t23) · [T32](FAMILIES_31_45.md#t32)
 

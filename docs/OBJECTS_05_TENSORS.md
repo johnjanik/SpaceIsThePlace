@@ -13,7 +13,7 @@ Connected Riemannian manifolds · [T13](FAMILIES_01_15.md#t13) · [T10](FAMILIES
 | Principle | Model under review |
 |---|---|
 | Structure | Smooth positive-definite inner product on each tangent space varying smoothly. Use Riemannian isometries |
-| Symmetry | Orthogonal frames have structure group O(n). Global isometries can be much smaller |
+| Symmetry | Orthonormal frames have structure group O(n). Global isometries can be much smaller |
 | Dimension | Real dimension n equals Hausdorff dimension for the induced distance |
 | Classification | A diffeomorphism preserves the metric iff it identifies inner products under its derivative |
 | Realization | Infimum of curve lengths gives G05. On a complete connected manifold minimizing geodesics join every pair |
@@ -36,7 +36,7 @@ Indefinite pseudo-Riemannian manifolds · [T14](FAMILIES_01_15.md#t14)
 | Classification | Signature classifies each tangent form over ℝ. Local curvature and global data are still needed |
 | Realization | Levi-Civita connection exists. The indefinite tensor does not yield the ordinary path metric of G10 |
 
-**G** Tangent vectors distinguish signs and null directions. **T** Frame representations supply tensor bundles. **Cn** No positive Hilbert inner product is specified by this form alone. **Sch** Local tensor fields glue over charts.
+**G** Tangent vectors distinguish signs and null directions. **T** Frame representations supply tensor bundles. **Cn** The metric volume density gives functions a positive L² product. On vector fields the form gives only an indefinite pairing. **Sch** Local tensor fields glue over charts.
 
 **Check.** Take orthogonal unit directions of squared lengths +1 and −1. Their sum is nonzero with squared length zero, excluding a norm obtained directly by taking the square root of the absolute quadratic form.
 

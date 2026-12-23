@@ -28,7 +28,7 @@ An application ID is local to its parent edge. Resolve a record binding through 
 | identify | ET04.sameness-witness | E/S, P/S | α and inverse, SN02 in pointed elliptic curves over S |
 | square | ET12.cartesian | f, universal projection, α, family and P | 2-Cartesian comparison, with the identification induced by the chosen chart lift |
 
-CLM-0077 supports the classifying direction only. The other obligations are local witnesses for review. They have no independent approved claim IDs. Never apply these identifiers to another relation, derive a global identity from SN02, or infer a Cartesian property from commutation alone. A change of base requires a new scope and comparison. A failed witness blocks that application and its dependents. Omission of applications preserves legacy navigation and confers no inference.
+CLM-0077 supports the classifying direction only. The other obligations are local witnesses for review. They have no independent approved claim IDs. Since 23 December 2026 CLM-0333 to CLM-0336 state them as proposed claims. Never apply these identifiers to another relation, derive a global identity from SN02, or infer a Cartesian property from commutation alone. A change of base requires a new scope and comparison. A failed witness blocks that application and its dependents. Omission of applications preserves legacy navigation and confers no inference.
 
 ## Executable scope
 

@@ -20,7 +20,7 @@ Partially ordered sets · [T02](FAMILIES_01_15.md#t02)
 
 **G** Maps from a two-element chain probe comparison. **T** No tensor category chosen. **Cn** Finite incidence algebras require coefficients. **Sch** Poset diagrams describe systems of coefficients.
 
-**Check.** A bijection from a two-element antichain to a two-element chain is monotone but its inverse fails. The longest nondegenerate nerve simplex records height.
+**Check.** A bijection from a two-element antichain to a two-element chain is monotone but its inverse fails. For a nonempty poset, height is the supremum of the degrees of nondegenerate nerve simplices, possibly infinite.
 
 ## K11
 
@@ -103,7 +103,7 @@ Typed chamber systems · [T03](FAMILIES_01_15.md#t03)
 | Principle | Model under review |
 |---|---|
 | Structure | A nonempty chamber set with one equivalence relation per type in a finite set I. Maps preserve each relation |
-| Symmetry | Permutations preserving the named relations |
+| Symmetry | Permutations preserving the named relations in both directions |
 | Dimension | Rank card(I), distinct from a simplicial dimension |
 | Classification | Isomorphisms identify all typed panels, the equivalence classes |
 | Realization | Convert each panel to a colored clique on its chambers |

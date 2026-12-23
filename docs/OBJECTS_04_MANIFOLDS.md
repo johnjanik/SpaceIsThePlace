@@ -6,7 +6,7 @@ L-IDs identify models. O-IDs index source mentions. The first MSC2020 code is pr
 
 ## L01
 
-**Topological manifolds** · O04-001 · MSC2020 57N16 54D10
+**Topological manifolds** · O04-001 · MSC2020 57N99 54D10
 
 Topological manifolds · [T04](FAMILIES_01_15.md#t04)
 
@@ -14,9 +14,9 @@ Topological manifolds · [T04](FAMILIES_01_15.md#t04)
 |---|---|
 | Structure | Hausdorff second-countable spaces locally homeomorphic to ℝⁿ, without boundary here. Use continuous maps |
 | Symmetry | Homeomorphisms |
-| Dimension | Real chart dimension n, invariant by invariance of dimension |
+| Dimension | Real chart dimension n. A nonempty space determines n by invariance of dimension, the empty space is an n-manifold for every n |
 | Classification | Compare up to homeomorphism. A chosen atlas is auxiliary |
-| Realization | Forget local Euclidean structure to [P01](OBJECTS_02_SEPARATION.md#p01) |
+| Realization | The inclusion into [P01](OBJECTS_02_SEPARATION.md#p01) is fully faithful. Being a manifold is a property of the space, so no structure is forgotten |
 
 **G** Open chart embeddings cover the space. **T** Local systems need coefficients. **Cn** C₀(M) recovers the locally compact Hausdorff space. **Sch** Sheaves glue over chart overlaps.
 
@@ -78,7 +78,7 @@ Locally Euclidean spaces allowing failure of Hausdorffness · [T04](FAMILIES_01_
 
 ## L05
 
-**branching spaces/manifolds (distinguish definitions)** · O04-005 · MSC2020 57P05 58A35
+**branching spaces/manifolds (distinguish definitions)** · O04-005 · MSC2020 58A35 57N80
 
 Hausdorff branching model · [T25](FAMILIES_16_30.md#t25) · [T04](FAMILIES_01_15.md#t04)
 
@@ -128,6 +128,6 @@ Change of spatial topology via a cobordism · [T08](FAMILIES_01_15.md#t08) · [T
 
 **G** Level sets probe the slicing. **T** A field theory would supply additional tensor data. **Cn** No operator dynamics specified. **Sch** Pushforward along height can track the changing fibers.
 
-**Check.** Near the saddle the level equation is x²−y²=0 after translating height. The singular level crosses even though the total surface is smooth and Hausdorff. No nonsingular causal Lorentzian evolution is inferred.
+**Check.** Near the saddle the level equation is x²−y²=0 after translating height. The singular level crosses even though the total surface is smooth and Hausdorff. The Euler characteristic is −1, so no Lorentzian metric on the surface makes all three circles spacelike.
 
-**Evidence.** See Lee, *Introduction to Smooth Manifolds*, Chs. 1–3, Rourke–Sanderson, *Introduction to Piecewise-Linear Topology*, Chs. 1–2, McCabe, [The Topology of Branching Universes](https://arxiv.org/abs/gr-qc/0505150), and Milnor, *Morse Theory*, §3. L05, L06 and L23 are scoped examples rather than a classification of physical histories.
+**Evidence.** See Lee, *Introduction to Smooth Manifolds*, Chs. 1–3, Rourke–Sanderson, *Introduction to Piecewise-Linear Topology*, Chs. 1–2, McCabe, [The Topology of Branching Universes](https://arxiv.org/abs/gr-qc/0505150), and Milnor, *Morse Theory*, §§2–3. L05, L06 and L23 are scoped examples rather than a classification of physical histories.

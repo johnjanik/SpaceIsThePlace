@@ -15,7 +15,7 @@ Hypersurface-type CR manifolds · [T17](FAMILIES_16_30.md#t17) · [T08](FAMILIES
 | Structure | On a real (2m+1)-manifold choose a complex rank m subbundle T¹⁰ of the complexified tangent, disjoint from its conjugate and closed under Lie bracket of sections. Use CR diffeomorphisms |
 | Symmetry | Automorphisms preserve complex tangencies |
 | Dimension | Real 2m+1, CR dimension m, CR codimension one |
-| Classification | Compare the complex distribution with its integrability. An embedding into a complex manifold is additional data |
+| Classification | Compare T¹⁰ up to CR diffeomorphism. The Levi form i[Z, conjugate(W)] on T¹⁰, modulo T¹⁰ and its conjugate, has a pointwise signature (p,q) invariant up to exchanging p and q. An embedding into a complex manifold is additional data |
 | Realization | A smooth real hypersurface in ℂᵐ⁺¹ inherits the complex tangent structure |
 
 **G** Tangential Cauchy–Riemann equations test CR functions. **T** Complex frame changes preserve the type decomposition. **Cn** Hardy space constructions require additional analytic data. **Sch** Local CR functions form a sheaf.
@@ -33,7 +33,7 @@ Positive twistor space of an oriented Riemannian four-manifold · [T13](FAMILIES
 | Structure | At each point take the orientation-compatible orthogonal complex structures on its tangent space. Orientation-preserving conformal maps act by conjugation |
 | Symmetry | SO(4) acts transitively on the fiber with stabilizer U(2) |
 | Dimension | Base real 4, fiber SO(4)/U(2) ≅ S² real 2, total real 6 |
-| Classification | Retain the projection and chosen orientation. The standard twistor almost complex structure need not be integrable |
+| Classification | Retain the projection and chosen orientation. The standard twistor almost complex structure is integrable exactly when the self-dual Weyl part W₊ vanishes. Atiyah–Hitchin–Singer use the complex structures of the opposite orientation, where the condition is W₋=0 |
 | Realization | The round four-sphere has complex twistor space ℂP³, projecting to ℍP¹ ≅ S⁴ with ℂP¹ fibers |
 
 **G** Sections select compatible almost complex structures on the base. **T** The oriented frame bundle constructs the associated sphere bundle. **Cn** No distinguished operator model fixed. **Sch** Holomorphic sheaves on the total space require integrability.

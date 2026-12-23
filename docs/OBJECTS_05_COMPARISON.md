@@ -20,7 +20,7 @@ Finite-valued metric spaces · [T10](FAMILIES_01_15.md#t10)
 
 **G** Maps from a pair at distance r detect d(x,y) ≤ r. **T** No tensor input fixed. **Cn** On compact spaces the supremum of differences of real 1-Lipschitz functions recovers distance. **Sch** Sheaves on opens forget metric scale.
 
-**Check.** The triangle inequality bounds each observable difference by d(x,y). The function z ↦ d(x,z) attains equality. Doubling the metric preserves opens while changing the Lipschitz constraint.
+**Check.** The Lipschitz condition bounds each observable difference by d(x,y). The triangle inequality makes z ↦ d(x,z) 1-Lipschitz, and its values at x and y differ by d(x,y). Doubling the metric preserves opens while changing the Lipschitz constraint.
 
 ## G02
 
@@ -48,7 +48,7 @@ Alexandrov lower curvature bound · [T10](FAMILIES_01_15.md#t10)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use complete locally compact finite-dimensional geodesic spaces with global lower comparison bound κ. Compare triangles with the constant-curvature κ surface, restricting perimeter to below 2π/√κ for positive κ |
+| Structure | Use complete locally compact finite-dimensional geodesic spaces with global lower comparison bound κ. Compare triangles with the complete simply connected surface of constant curvature κ, restricting perimeter to below 2π/√κ for positive κ |
 | Symmetry | Isometries |
 | Dimension | Hausdorff dimension. The curvature bound is a separate parameter |
 | Classification | CBB(κ) requires distances between points on triangle sides at least their comparison distances. Use isometry as equivalence |
@@ -88,7 +88,7 @@ Intrinsic length spaces · [T10](FAMILIES_01_15.md#t10)
 | Symmetry | Surjective isometries |
 | Dimension | No dimension fixed by the length property |
 | Classification | Compare by isometry. An infimum need not be attained |
-| Realization | Passing from a distance to its path distance can enlarge distances or produce infinity between components |
+| Realization | Passing from a distance to its path distance can enlarge distances. It gives infinity whenever no curve of finite length joins two points, even in a connected space |
 
 **G** Rectifiable curves test approximate attainment. **T** No fiber data. **Cn** Lengths can be tested using distance functions and partitions. **Sch** Path transport needs additional coefficient data.
 

@@ -14,7 +14,7 @@ Quaternionic-Kähler geometry · [T22](FAMILIES_16_30.md#t22) · [T13](FAMILIES_
 |---|---|
 | Structure | Riemannian 4m-manifolds with m ≥ 2 and a parallel rank-three subbundle of endomorphisms locally spanned by orthogonal quaternionic triples. Compare by isometries preserving the subbundle |
 | Symmetry | Holonomy contained in Sp(m)Sp(1) |
-| Dimension | Real 4m. The four-dimensional self-dual Einstein convention is separate |
+| Dimension | Real 4m. The four-dimensional convention is separate and asks for Einstein metrics with W₊=0 in the orientation of the triples, called self-dual in the opposite orientation |
 | Classification | Allow the hyperkähler case. Only the quaternionic span must be parallel |
 | Realization | The unit sphere in each span gives an associated twistor bundle |
 
@@ -88,7 +88,7 @@ Admissible Cayley forms and torsion-free Spin(7) structures · [T22](FAMILIES_16
 | Symmetry | Frame stabilizer Spin(7), dimension 21 |
 | Dimension | Real base dimension eight |
 | Classification | For an admissible form, closure dΩ=0 is equivalent to ∇Ω=0. Full Spin(7) holonomy requires additional evidence |
-| Realization | The induced metric makes Ω self-dual. [H04](DIMENSIONS.md) records the parallel case |
+| Realization | The induced metric and orientation make Ω self-dual. [H04](DIMENSIONS.md) records the parallel case |
 
 **G** Frame tests must precede the differential test. **T** A parallel Cayley form constrains holonomy. **Cn** The induced Hodge star gives a self-duality check. **Sch** Local compatible forms define the reduction.
 

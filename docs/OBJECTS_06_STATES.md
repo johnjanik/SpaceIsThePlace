@@ -34,7 +34,7 @@ Classical finite Gibbs laws · [T12](FAMILIES_01_15.md#t12) · [T40](FAMILIES_31
 | Symmetry | Permutations within equal-energy levels preserve the law |
 | Dimension | At fixed β varying energies gives n−1 independent probability coordinates. At fixed energies the temperature family has dimension at most one |
 | Classification | At fixed β equal labelled laws determine energies up to a common additive constant by log ratios |
-| Realization | The law uniquely minimizes mean energy minus H/β. The excess functional at q is D(q∥p)/β |
+| Realization | With H the Shannon entropy in nats, as in [I13](OBJECTS_06_INFORMATION.md#i13), the law uniquely minimizes mean energy minus H/β. The excess functional at q is D(q∥p)/β |
 
 **G** Varying β tests energy fluctuations through the second derivative of log Z. **T** Independent noninteracting systems multiply partition functions. **Cn** A diagonal Hamiltonian gives the commuting instance of I14. **Sch** Marginalization over hidden outcomes sums Gibbs weights.
 
@@ -51,11 +51,11 @@ Finite matrix Gibbs states and KMS condition · [T36](FAMILIES_31_45.md#t36) · 
 | Structure | For self-adjoint H on ℂᵈ use ρ=exp(−βH)/Tr(exp(−βH)) at β > 0. Observable dynamics are αₜ(A)=exp(itH)A exp(−itH). Use unitary changes of basis |
 | Symmetry | Unitaries commuting with H fix the state |
 | Dimension | At fixed β the family over all H is the full-rank locus of real dimension d²−1 |
-| Classification | A faithful state determines H up to a scalar identity shift by taking the matrix logarithm |
+| Classification | At fixed β a faithful state determines H up to a scalar identity shift by taking the matrix logarithm |
 | Realization | For φ(A)=Tr(ρA) the KMS identity in this convention is φ(A α(iβ)(B))=φ(BA), with complex time iβ. It holds for every matrix by cyclicity |
 
 **G** Matrix units test all pairs by linearity. **T** Noninteracting Hamiltonians on tensor factors yield product states. **Cn** The state and dynamics refer to the full matrix algebra. General infinite systems need an algebraic KMS formulation. **Sch** No comparison with arithmetic coefficient categories established.
 
 **Check.** At imaginary time α(iβ)(B)=ρBρ⁻¹. Cyclicity turns Tr(ρAρBρ⁻¹) into Tr(AρB)=φ(BA). A rank-one pure state for d>1 cannot arise at finite β from a finite Hamiltonian.
 
-**Evidence.** See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4, and Bratteli–Robinson, *Operator Algebras and Quantum Statistical Mechanics* II, §5.3. I14 verifies a finite-dimensional identity. The arithmetic Bost–Connes system, its phase transitions and classification of its KMS states remain separate review tasks.
+**Evidence.** See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4, and Bratteli–Robinson, *Operator Algebras and Quantum Statistical Mechanics* II, §5.3. I14 verifies a finite-dimensional identity. The arithmetic Bost–Connes system and its KMS states are treated in [OS11](OBJECTS_20_ARITHMETIC.md#os11) and [OS19](OBJECTS_20_ARITHMETIC.md#os19).

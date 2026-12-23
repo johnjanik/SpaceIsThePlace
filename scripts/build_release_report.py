@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT, IDS, START = (ROOT / 'docs/review' / n for n in ('RELEASE_REPORT.md', 'RELEASE_IDS.md', 'release-start.json'))
+MATRIX, OPEN, CLOSE = ROOT / 'docs/COVERAGE_MATRIX.md', '<!-- snapshot -->', '<!-- /snapshot -->'
 PRINCIPLES = ['structure', 'symmetry', 'dimension', 'classification', 'realization']
 FAMILY = {'O': 'Objects', 'Q': 'Classifiers and comparisons', 'T': 'Families', 'X': 'Further names'}
 RESOLUTIONS = ['resolved', 'partial', 'ambiguous', 'missing', 'out-of-scope']
@@ -232,6 +233,18 @@ def matrix(s):
                             'Relations', 'Chart dots', 'Demo values', 'Manuscript names'], rows))
 
 
+def headline(s):
+    """The snapshot that stands in the coverage matrix."""
+    status = Counter(bucket(c) for c in s['claims'])
+    total = intake(s)[-1]
+    named = dict(zip(RESOLUTIONS, total[3:-1]))
+    states = ', '.join(f"{n} {r.replace('-', ' ')}" for r, n in named.items() if n)
+    return (f"**[Component crosswalk](review/CROSSWALK.md)** · [{total[2]} components](../data/review/crosswalk.jsonl) for {total[1] - total[-1]} of {total[1]} rows. "
+            f"By row: {states}, {total[-1]} without a component. These are mapping counts, independent of acceptance.\n\n"
+            f"**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · {len(s['claims'])} claims: "
+            f"{status['accepted']} accepted, {status['proposed']} proposed, {status['blocked']} blocked.")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--write', action='store_true')
@@ -242,7 +255,11 @@ def main():
         START.write_text(json.dumps(snapshot(load(Source(sha=sha)), sha), ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     s = load(Source())
     start = json.loads(START.read_text(encoding='utf-8'))
-    for path, text in ((REPORT, report(s, start)), (IDS, matrix(s))):
+    old = MATRIX.read_text(encoding='utf-8')
+    if old.count(OPEN) != 1 or old.count(CLOSE) != 1:
+        raise SystemExit('Check snapshot markers in the coverage matrix')
+    block = old[:old.index(OPEN)] + OPEN + '\n' + headline(s) + '\n' + old[old.index(CLOSE):]
+    for path, text in ((REPORT, report(s, start)), (IDS, matrix(s)), (MATRIX, block)):
         if args.write:
             path.write_text(text, encoding='utf-8')
         elif not path.exists() or path.read_text(encoding='utf-8') != text:

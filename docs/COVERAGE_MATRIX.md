@@ -8,7 +8,11 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
 
-**[Component crosswalk](review/CROSSWALK.md)** · [256 components](../data/review/crosswalk.jsonl) across 193 intake rows reach 44/44 live IDs through direct record targets. 62 mappings resolved, 194 partial. Q04-002, Q04-006 and Q05-002 have 11, 17 and 3 components respectively. Six relation cards triaged. These are mapping counts, independent of acceptance.
+<!-- snapshot -->
+**[Component crosswalk](review/CROSSWALK.md)** · [269 components](../data/review/crosswalk.jsonl) for 203 of 795 rows. By row: 60 resolved, 143 partial, 592 without a component. These are mapping counts, independent of acceptance.
+
+**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · 332 claims: 0 accepted, 303 proposed, 29 blocked.
+<!-- /snapshot -->
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
 

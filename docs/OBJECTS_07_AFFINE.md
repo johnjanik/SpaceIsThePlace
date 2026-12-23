@@ -74,6 +74,6 @@ Flat real projective manifolds · [T15](FAMILIES_01_15.md#t15) · [T08](FAMILIES
 
 **G** Local projective lines test the unparametrized straight paths. **T** A projective holonomy representation needs a lift to give linear holonomy on the original vector space. **Cn** Continuous functions omit the chart group. **Sch** Projective transition functions give locally constant descent data.
 
-**Check.** Take ℝPⁿ itself with the identity atlas. Its developing image is all of projective space, so no projective hyperplane can be deleted globally while retaining this atlas. The local affine charts therefore do not give the reduction above.
+**Check.** Take ℝPⁿ itself with the identity atlas, n ≥ 1. Its developing image is all of projective space, so no projective hyperplane can be deleted globally while retaining this atlas. The local affine charts therefore do not give the reduction above.
 
 **Evidence.** See Goldman, *Geometric Structures on Manifolds*, on affine and projective models, developing maps and holonomy. The atlas conventions here concern real locally homogeneous structures. Compare [J03](OBJECTS_07_CONFORMAL.md#j03) for the curved Cartan framework and [L22](OBJECTS_04_BUNDLES.md#l22) for connections.

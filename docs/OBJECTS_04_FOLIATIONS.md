@@ -16,11 +16,11 @@ Effective smooth orbifolds · [T32](FAMILIES_31_45.md#t32) · [T09](FAMILIES_01_
 | Symmetry | Finite stabilizers act faithfully on chart germs |
 | Dimension | Real chart dimension |
 | Classification | Compare presentations up to Morita equivalence. Ineffective orbifolds require a larger class |
-| Realization | Passing to the coarse space forgets isotropy |
+| Realization | Passing to the coarse topological space forgets isotropy |
 
 **G** Test manifolds carry principal groupoid bundles. **T** Isotropy acts on tangent fibers. **Cn** Groupoid C*-algebras provide analytic models. **Sch** Equivariant sheaves descend along the presentation.
 
-**Check.** For rotations of ℂ by mth roots of unity, z ↦ zᵐ identifies the orbit space with ℂ. For m ≥ 2 the origin retains stabilizer order m. Different orders distinguish orbifolds on the same coarse space.
+**Check.** For rotations of ℂ by mth roots of unity, z ↦ zᵐ induces a homeomorphism from the orbit space to ℂ. For m ≥ 2 the origin retains stabilizer order m. Different orders distinguish orbifolds on the same coarse space.
 
 ## L14
 
@@ -42,7 +42,7 @@ Regular smooth foliations · [T08](FAMILIES_01_15.md#t08) · [T32](FAMILIES_31_4
 
 ## L15
 
-**leaves** · O04-015 · MSC2020 57R30 57N35
+**leaves** · O04-015 · MSC2020 57R30 57R42
 
 Leaves with their immersion · [T08](FAMILIES_01_15.md#t08) · [T04](FAMILIES_01_15.md#t04)
 
@@ -66,7 +66,7 @@ Standard Reeb foliation on the three-sphere · [T08](FAMILIES_01_15.md#t08) · [
 
 | Principle | Model under review |
 |---|---|
-| Structure | Glue two standard Reeb components along their torus leaves by the genus-one Heegaard gluing for S³ with compatible smooth collars |
+| Structure | Glue two standard Reeb components along their torus leaves by the genus-one Heegaard gluing for S³ with compatible smooth collars. Boundary holonomy must be infinitely tangent to the identity |
 | Symmetry | Foliated diffeomorphisms preserve the unique compact leaf |
 | Dimension | Ambient 3, leaves 2, codimension 1 |
 | Classification | Fix this construction up to foliated diffeomorphism. The list of leaves omits holonomy |

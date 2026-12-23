@@ -15,7 +15,7 @@ Weak homotopy types · [T06](FAMILIES_01_15.md#t06) · [T34](FAMILIES_31_45.md#t
 | Structure | Spaces localized at weak homotopy equivalences, retaining derived mapping spaces. Use CW representatives for computations |
 | Symmetry | Homotopy self-equivalences form a grouplike space under composition |
 | Dimension | Cell dimension varies with the representative. Truncation bounds higher homotopy groups |
-| Classification | A map inducing a bijection on components and isomorphisms on every based homotopy group is a weak equivalence. Between CW complexes it is a homotopy equivalence |
+| Classification | A map inducing a bijection on path components and isomorphisms on every based homotopy group is a weak equivalence. Between CW complexes it is a homotopy equivalence |
 | Realization | Singular complexes give the Kan model [D09](OBJECTS_03_STABLE.md#d09) |
 
 **G** Derived maps from all probes determine the type by Yoneda. **T** Ordinary local systems see the fundamental groupoid. **Cn** Functions on a compact Hausdorff representative can retain more than homotopy type. **Sch** Space-valued local systems retain higher transport.
@@ -54,7 +54,7 @@ Singular cohomology functor · [T06](FAMILIES_01_15.md#t06)
 | Classification | Compare graded groups or, for ring coefficients, the graded ring. Neither is claimed complete |
 | Realization | For CW sources [D04](OBJECTS_03_CLASSIFIERS.md#d04) represents degree n by maps to K(A,n) |
 
-**G** Classes pull back from the universal class. **T** No neutral tensor structure specified. **Cn** The cup product is a graded operation without a C*-norm here. **Sch** Derived Hom gives cochains with coefficients.
+**G** For CW sources classes pull back from the universal class. **T** No neutral tensor structure specified. **Cn** The cup product is a graded operation without a C*-norm here. **Sch** Derived Hom gives cochains with coefficients.
 
 **Check.** On the torus the two integral coordinate classes multiply to a generator of H². On the wedge in D02 every product of two degree-one classes vanishes by restriction to the summands. Thus the cup ring separates this pair while the groups agree.
 

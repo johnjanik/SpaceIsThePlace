@@ -20,7 +20,7 @@ Measure spaces with pointwise maps · [T11](FAMILIES_01_15.md#t11)
 
 **G** Measurable indicators probe events. **T** No tensor fiber functor chosen. **Cn** Bounded measurable functions act by multiplication on L². **Sch** The σ-algebra alone supplies no distinguished open-cover site.
 
-**Check.** The unit interval with Lebesgue measure of mass one and that interval with an extra measurable null point give identical event classes after quotienting. A finite example in I02 also rules out strict isomorphism by counting points.
+**Check.** The unit interval with Lebesgue measure of mass one and that interval with an extra measurable null point give identical event classes after quotienting. They are strictly isomorphic as well, by sending the extra point to x₁ and xₖ to xₖ₊₁ along a sequence of distinct points of the interval. In the finite example of I02 the event classes agree too, but counting points rules out a strict isomorphism.
 
 ## I02
 
@@ -49,7 +49,7 @@ Centered finite-dimensional Gaussian spaces · [T12](FAMILIES_01_15.md#t12)
 | Principle | Model under review |
 |---|---|
 | Structure | A real Euclidean space ℝⁿ with law N(0,Σ) for a symmetric positive semidefinite covariance. Use linear maps pushing one law to another |
-| Symmetry | Orthogonal symmetries stabilize Σ |
+| Symmetry | Invertible linear A with AΣAᵀ=Σ. For positive definite Σ they form the group Σ^(1/2) O(n) Σ^(−1/2). An orthogonal map is one of them iff it commutes with Σ |
 | Dimension | Ambient dimension n and support dimension rank Σ |
 | Classification | Covariance determines the centered law in fixed coordinates. Orthogonal equivalence uses the eigenvalue multiset. General invertible linear equivalence uses rank in fixed dimension |
 | Realization | A linear map A gives covariance AΣAᵀ |
@@ -60,7 +60,7 @@ Centered finite-dimensional Gaussian spaces · [T12](FAMILIES_01_15.md#t12)
 
 ## I04
 
-**Wiener spaces** · O06-004 · MSC2020 60J65 60G15
+**Wiener spaces** · O06-004 · MSC2020 28C20 60J65 60G15
 
 Classical real Wiener space · [T12](FAMILIES_01_15.md#t12) · [T42](FAMILIES_31_45.md#t42)
 
@@ -76,4 +76,4 @@ Classical real Wiener space · [T12](FAMILIES_01_15.md#t12) · [T42](FAMILIES_31
 
 **Check.** At times 1/2 and 1 the covariance matrix has rows (1/2,1/2) and (1/2,1). Translating by h(t)=t gives an equivalent but different law since the endpoint mean changes to one.
 
-**Evidence.** Fremlin, *Measure Theory*, vol. 3, chapter 32, on measure algebras, and Bogachev, *Gaussian Measures*, chapters 2–3, on Gaussian laws and Cameron–Martin spaces. The covariance example concerns ordinary real Gaussians. Its link to X10-034 makes no assertion about arithmetic rescaling.
+**Evidence.** Fremlin, *Measure Theory*, vol. 3, chapter 32, on measure algebras, and Bogachev, *Gaussian Measures*, chapters 1–3, on Gaussian laws and Cameron–Martin spaces. The covariance example concerns ordinary real Gaussians. Its link to X10-034 makes no assertion about arithmetic rescaling.

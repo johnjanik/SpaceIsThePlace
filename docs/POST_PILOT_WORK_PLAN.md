@@ -2,6 +2,18 @@
 
 22 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
+## Batch 5 handoff · 23 December 2026
+
+The owner asked to work through the open packets first and to review once at the end. Everything below is proposed. No claim is accepted, no record registered and no relation typed. The drafts that need a signature change no live data.
+
+| Packet | Result | Next review |
+|---|---|---|
+| [R06](review/charts/r-06.md) | 185 intake rows of O01 to O09, 185 new components. 72 corrections in 62 reviews, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-06.md#open-questions-for-a-person). |
+| [R05 contract](review/AMENDMENT_DRAFT_R05_APPLICATIONS.md) | A format for typed applications, tried on all six relations, with a broken copy for every rule. | Owner: the format. Mathematical reviewer: each application. |
+| [R04 roster](review/PROPOSAL_R04_MANIFESTATIONS.md) | A rule and a list of manifestations from which breadth can be counted. | Owner: the rule and the list. |
+| [R07 registration](review/PROPOSAL_R07_CUBICS.md) | The nodal and the cuspidal cubic, drafted as records with exact limits. | Owner: the registration. Mathematical reviewer: the statements. |
+| [R10](review/RELEASE_REPORT.md) | Release report, [matrix per ID](review/RELEASE_IDS.md) and a test that removes witnesses, all generated. | Name the accepted subset. |
+
 ## Batch 4 handoff · 22 December 2026
 
 The [inventory](review/CHART_INVENTORY.md) shows claim references for 40/40 chart edges and 13/13 overlays. All 44 records have direct claims. The [review summary](../data/views/review.json) has 286 proposed, 29 blocked and zero accepted. The crosswalk has 269 components across 203 intake parents. This completes the initial evidence inventory. Mathematical acceptance remains open.

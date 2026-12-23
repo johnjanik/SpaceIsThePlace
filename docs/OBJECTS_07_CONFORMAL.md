@@ -20,7 +20,7 @@ Cartan geometry of fixed type (G,H) · [T23](FAMILIES_16_30.md#t23) · [T08](FAM
 
 **G** A local section pulls ω back to a local form. **T** H-representations give associated bundles. **Cn** No operator completion specified. **Sch** Local forms obey gauge change on overlaps.
 
-**Check.** On G → G/H the left Maurer–Cartan form has zero curvature. For the affine group and its linear subgroup the model is affine space. For PGL and a line stabilizer it is projective space. A principal H-connection alone lacks the full tangent-space isomorphism.
+**Check.** On G → G/H the left Maurer–Cartan form has zero curvature. For the affine group and its linear subgroup the model is affine space. For PGL and a line stabilizer it is projective space. If dim H < dim G, a principal H-connection alone lacks the full tangent-space isomorphism.
 
 ## J04
 
@@ -58,4 +58,4 @@ Weyl connections in conformal geometry · [T16](FAMILIES_16_30.md#t16) · [T08](
 
 **Check.** On S¹ × ℝ with product metric choose the pullback θ of the angular form of period 2π. Define DₓY=∇ₓY+θ(X)Y+θ(Y)X−g(X,Y)θ♯ with ∇ the Levi-Civita connection. This gives the displayed sign convention. Since θ is closed with nonzero period, D is locally metric but no global scale makes θ vanish.
 
-**Evidence.** See Sharpe, *Differential Geometry: Cartan’s Generalization of Klein’s Erlangen Program*, Ch. 5, and [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404) for Weyl connections. The sign of θ is fixed by the equation in J05. Compare [the flat atlas cases](OBJECTS_07_AFFINE.md) and [principal connections](OBJECTS_04_BUNDLES.md#l22).
+**Evidence.** See Sharpe, *Differential Geometry: Cartan’s Generalization of Klein’s Erlangen Program*, Ch. 5, for the Cartan geometries of J03, and [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404) for Weyl connections. The sign of θ is fixed by the equation in J05. Compare [the flat atlas cases](OBJECTS_07_AFFINE.md) and [principal connections](OBJECTS_04_BUNDLES.md#l22).

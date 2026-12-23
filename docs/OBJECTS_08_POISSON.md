@@ -18,7 +18,7 @@ Poisson manifolds · [T20](FAMILIES_16_30.md#t20)
 | Classification | Poisson isomorphisms match bivectors. Leaf dimensions alone omit symplectic forms |
 | Realization | Define π♯ by β(π♯α)=π(α,β). Its image integrates to symplectic leaves |
 
-**G** Pairs of scalar functions test π. **T** The cotangent Lie algebroid packages the bracket. **Cn** Deformation quantization needs extra input. **Sch** Local Poisson brackets restrict to opens.
+**G** Pairs of scalar functions test π. **T** The cotangent Lie algebroid packages the bracket. **Cn** By Kontsevich every π has a formal star product, canonical up to gauge equivalence. A quantization by operators needs extra input. **Sch** Local Poisson brackets restrict to opens.
 
 **Check.** On ℝ² take π=x ∂x∧∂y. The Jacobi trivector vanishes by dimension. Each open half-plane is a leaf. Every point on x=0 is a zero-dimensional leaf.
 
@@ -78,7 +78,7 @@ Symplectic Lie groupoids · [T20](FAMILIES_16_30.md#t20) · [T32](FAMILIES_31_45
 
 ## N21
 
-**coadjoint orbits** · O08-021 · MSC2020 53D20 53D05
+**coadjoint orbits** · O08-021 · MSC2020 17B08 53D20 53D05
 
 Coadjoint orbits · [T18](FAMILIES_16_30.md#t18) · [T23](FAMILIES_16_30.md#t23)
 
@@ -87,7 +87,7 @@ Coadjoint orbits · [T18](FAMILIES_16_30.md#t18) · [T23](FAMILIES_16_30.md#t23)
 | Structure | For connected Lie group G take the orbit of ξ in the dual Lie algebra with its homogeneous manifold structure and Kirillov–Kostant–Souriau form |
 | Symmetry | G acts transitively with stabilizer Gξ |
 | Dimension | Real dimension dim G−dim Gξ is even |
-| Classification | Classify as subsets by coadjoint orbits, retaining the moment map inclusion |
+| Classification | With their moment map inclusions two orbits are isomorphic only if they are the same subset. Without them an orbit and its shift by a G-fixed covector are isomorphic symplectic G-manifolds |
 | Realization | With a consistent sign the form on generators X,Y evaluates to ξ([X,Y]). These orbits are leaves of the linear Poisson structure |
 
 **G** Linear observables recover infinitesimal generators. **T** Orbit data alone do not classify all group representations. **Cn** Prequantization imposes an integral class condition. **Sch** The symplectic form defines a de Rham class.
@@ -112,4 +112,4 @@ Lie algebroids · [T20](FAMILIES_16_30.md#t20) · [T32](FAMILIES_31_45.md#t32)
 
 **Check.** Over a point the anchor vanishes and only a Lie algebra remains. For A=TM with identity anchor the differential is de Rham, as in [L12](OBJECTS_04_SMOOTH.md#l12).
 
-**Evidence.** See Courant, *Dirac manifolds*, Lichnerowicz, *Les variétés de Jacobi et leurs algèbres de Lie associées*, and Crainic–Fernandes, [Integrability of Lie brackets](https://arxiv.org/abs/math/0105033) and [Integrability of Poisson brackets](https://arxiv.org/abs/math/0210152). The Courant convention appears in [N23](OBJECTS_08_GENERALIZED.md#n23).
+**Evidence.** See Courant, *Dirac manifolds*, Lichnerowicz, *Les variétés de Jacobi et leurs algèbres de Lie associées*, and Crainic–Fernandes, [Integrability of Lie brackets](https://arxiv.org/abs/math/0105033) and [Integrability of Poisson brackets](https://arxiv.org/abs/math/0210152). Courant uses the skew-symmetric bracket. [N23](OBJECTS_08_GENERALIZED.md#n23) uses the Dorfman operation, and the two agree on sections of an isotropic subbundle.

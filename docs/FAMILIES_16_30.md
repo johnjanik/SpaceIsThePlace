@@ -72,7 +72,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Classification | Poisson isomorphism preserves the entire bracket |
 | Realization | Symplectic leaves give T18. Zero bracket gives point leaves |
 
-**G** Pairs of functions test the bracket. **T** No tensor category fixed. **Cn** Deformation quantization requires extra structure. **Sch** Brackets restrict to open sets.
+**G** Pairs of functions test the bracket. **T** No tensor category fixed. **Cn** A formal star product exists for every bracket. A quantization by operators requires extra structure. **Sch** Brackets restrict to open sets.
 
 ## T21
 

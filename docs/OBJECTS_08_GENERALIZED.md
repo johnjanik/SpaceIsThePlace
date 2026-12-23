@@ -66,7 +66,7 @@ Exceptional generalized tangent model in seven dimensions · [T21](FAMILIES_16_3
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use the split local E₇₍₇₎ × ℝ⁺ model in the M-theory description on a seven-manifold. Preserve the exceptional structure and anchor. Twisted patching and equations of motion are outside this model |
+| Structure | Use the split local E₇₍₇₎ × ℝ⁺ model in the M-theory description on an oriented seven-manifold. Preserve the exceptional structure and anchor. Twisted patching and equations of motion are outside this model |
 | Symmetry | Exceptional frame group E₇₍₇₎ × ℝ⁺, distinct from global symmetries |
 | Dimension | Base 7 and generalized fiber 56 |
 | Classification | Fix the exceptional model and splitting convention. Equal bundle rank does not specify its structure |
@@ -76,4 +76,4 @@ Exceptional generalized tangent model in seven dimensions · [T21](FAMILIES_16_3
 
 **Check.** Ranks add as 7+21+21+7=56. On this same base N23 has rank 14. Neither number changes the seven-dimensional base or determines a spacetime dimension.
 
-**Evidence.** See Gualtieri, [Generalized complex geometry](https://arxiv.org/abs/math/0401221), and Coimbra–Strickland-Constable–Waldram, [Generalised Geometry, Connections and M theory](https://arxiv.org/abs/1112.3989). In N28 the sign of the first structure is reversed relative to the complex example in N24 to match the chosen fundamental-form convention.
+**Evidence.** See Gualtieri, [Generalized complex geometry](https://arxiv.org/abs/math/0401221), and Coimbra–Strickland-Constable–Waldram, [E_{d(d)} × ℝ⁺ Generalised Geometry, Connections and M theory](https://arxiv.org/abs/1112.3989). In N28 the sign of the first structure is reversed relative to the complex example in N24 to match the chosen fundamental-form convention.

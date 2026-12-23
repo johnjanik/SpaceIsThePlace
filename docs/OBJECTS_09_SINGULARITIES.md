@@ -16,9 +16,9 @@ Singular complex algebraic varieties · [T26](FAMILIES_16_30.md#t26) · [T25](FA
 | Symmetry | Algebraic automorphisms preserve the singular locus |
 | Dimension | Local Krull dimension, Zariski tangent dimension and real stratum dimension are distinct data |
 | Classification | Compare by scheme isomorphism over ℂ. Normalization gives a finite birational morphism and need not resolve all singularities in higher dimensions |
-| Realization | Analytification and passage to underlying topology can hide failure of regularity |
+| Realization | Analytification preserves and reflects regularity at closed points. Passing on to the underlying topological space can hide a singular point |
 
-**G** Maps from dual numbers over a fixed point test tangent vectors. **T** The local ring alone gives no specified neutral fiber functor. **Cn** Continuous scalar functions can lose the algebraic distinction. **Sch** The structure sheaf retains local rings. Constructible sheaves require a choice of stratification and coefficients.
+**G** Maps from dual numbers over a fixed point test tangent vectors. **T** The local ring alone gives no specified neutral fiber functor. **Cn** Continuous scalar functions can lose the algebraic distinction. **Sch** The structure sheaf retains local rings. Constructible sheaves require a choice of coefficients. A suitable stratification only has to exist and may vary with the sheaf.
 
 **Check.** For y²=x³ the origin has Krull dimension one and tangent dimension two because the relation has no linear term. The map t ↦ (t²,t³) normalizes the curve. It is a homeomorphism on complex points in the analytic topology. Away from zero the inverse is y/x and its absolute value is √abs(x), so it extends continuously at zero. The inverse cannot be regular there since regularity of the local ring is preserved by isomorphism.
 

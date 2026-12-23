@@ -24,7 +24,7 @@ Embedded Whitney stratifications · [T25](FAMILIES_16_30.md#t25) · [T08](FAMILI
 
 ## V02
 
-**pseudomanifolds** · O09-002 · MSC2020 55N33 57P05
+**pseudomanifolds** · O09-002 · MSC2020 55N33 57N80
 
 Stratified topological pseudomanifolds without boundary · [T25](FAMILIES_16_30.md#t25) · [T06](FAMILIES_01_15.md#t06)
 

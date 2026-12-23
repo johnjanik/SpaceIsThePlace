@@ -16,11 +16,11 @@ Category of small sets · [T01](FAMILIES_01_15.md#t01)
 | Symmetry | Permutations of X |
 | Dimension | Cardinality, with no geometric dimension imposed |
 | Classification | Bijection classes are cardinals |
-| Realization | The discrete-space functor into K03 is left adjoint to forgetting topology on arbitrary spaces |
+| Realization | The discrete-space functor into Top, with values in K03, is left adjoint to forgetting topology on arbitrary spaces |
 
 **G** Maps 1 → X recover elements. **T** No tensor fiber functor chosen. **Cn** Bounded complex functions pull back along functions. **Sch** Discrete sets yield condensed sets using locally constant maps.
 
-**Check.** Every function from discrete X to a space Y is continuous, since every inverse image is open. The reverse direction fails for a nonconstant map from a connected interval to a discrete set.
+**Check.** Every function from discrete X to a space Y is continuous, since every inverse image is open. Functions into X need not be continuous, and a nonconstant map from a connected interval to a discrete set never is.
 
 ## K02
 
@@ -52,7 +52,7 @@ Discrete topological spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMILIES_01
 | Symmetry | All permutations |
 | Dimension | Covering dimension 0 for nonempty examples |
 | Classification | Homeomorphism iff equal cardinality |
-| Realization | Forgetting topology gives an equivalence with K01 restricted on the source to discrete spaces |
+| Realization | Restricted to discrete spaces, forgetting topology is an equivalence with K01 |
 
 **G** Maps into X are locally constant. **T** No tensor category fixed. **Cn** C₀(X) uses functions vanishing at infinity. **Sch** Sheaves of sets are families indexed by points.
 
@@ -74,7 +74,7 @@ Terminal object in ordinary spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMI
 
 **G** A generalized element has arbitrary test domain U. **T** No representation input. **Cn** C(1) is ℂ. **Sch** Sheaves on 1 reduce to their values there.
 
-**Check.** Discrete and indiscrete two-point spaces have the same point set. A map from the indiscrete pair exchanging its two distinct values into the discrete pair fails continuity. Scheme-valued and topos points require separate tests.
+**Check.** Discrete and indiscrete two-point spaces have the same point set. Neither bijection from the indiscrete pair to the discrete pair is continuous, while both inverses are. Scheme-valued and topos points require separate tests.
 
 ## K05
 

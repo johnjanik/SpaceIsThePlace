@@ -70,17 +70,14 @@ The codes above qualify the linked reviews. Reassess individual primary codes at
 3. **explicit · 0080.** The newform gives the Dirichlet series with coefficients $a_n$ and first coefficient 1 in its half-plane of absolute convergence. See the same chapter, equation 8.43 (p. 361). For a cusp form of weight 2 the series converges absolutely when Re(s) > 2, by chapter 5, Proposition 5.9.1 (p. 200).
 4. **hasseweil · 0081.** With $T=p^{-s}$ multiply the reciprocal local polynomials. For split and nonsplit multiplicative reduction the polynomials are $1-T$ and $1+T$ respectively. For additive reduction use 1. At p = ℓ use an auxiliary prime different from p for the unramified calculation. Equality with the modular L-function uses modularity and local compatibility, not extrapolation from the good-prime tests. See [Breuil–Conrad–Diamond–Taylor, Theorem A](https://dash.harvard.edu/entities/publication/73120378-8338-6bd4-e053-0100007fdf3b) and Diamond–Shurman, *A First Course in Modular Forms*, chapter 8, Theorem 8.8.3 (p. 362). CLM-0079 is a prerequisite, as John Janik confirmed on 23 December 2026.
 
-**CLM-0328, continuation.** L(E, s) continues to all complex s. Page 362 of the same chapter states it as a consequence of Theorem 8.8.3: continuation and the functional equation of the L-function of a newform now hold for L(E, s). The book proves it for newforms in Theorem 5.10.2. The supplied copy of chapter 5 ends at page 203, before section 5.10, so that theorem has not been read for this review. The claim states the continuation only.
+**CLM-0328, continuation.** L(E, s) continues to all complex s. Two places in Diamond–Shurman give it.
 
-**A proof to check.** Drafted by Claude from the pages at hand. It is not the text of Theorem 5.10.2.
+- Chapter 5, Theorem 5.10.2 (p. 204). If f is a cusp form with $W_Nf=\pm f$, then L(s, f) continues to the full s-plane, and its completed form satisfies a functional equation. Here $W_N$ is the operator $(W_Nf)(\tau)=i^kN^{-k/2}\tau^{-k}f(-1/(N\tau))$.
+- Chapter 8, p. 362. By Theorem 8.8.3 this now applies to L(E, s).
 
-1. Let f be the newform of E, with level N and weight 2. Put $\Lambda(s)=\int_0^\infty f(iy)\,y^{s-1}\,dy$.
-2. For Re(s) > 2 the series $\sum a_n n^{-s}$ converges absolutely (Proposition 5.9.1, p. 200). Integrating term by term gives $\Lambda(s)=(2\pi)^{-s}\,\Gamma(s)\,L(s,f)$.
-3. Let $g=w_Nf$, with $w_N$ the operator of the matrix with rows (0, −1) and (N, 0). It maps cusp forms of weight 2 for Γ₁(N) to cusp forms of the same kind (Exercise 5.5.1, p. 187). In weight 2 the definition gives $f(i/(Ny))=-N\,y^2\,g(iy)$.
-4. A cusp form has no constant term, so f(iy) and g(iy) are both at most a constant times $e^{-2\pi y}$ for y ≥ 1. By step 3, f(iy) also tends to 0 faster than every power of y as y → 0.
-5. So the integral converges for every complex s, uniformly on compact sets, and Λ is entire. Since 1/Γ is entire, $L(s,f)=(2\pi)^s\,\Lambda(s)/\Gamma(s)$ is entire. CLM-0081 gives L(E, s) = L(s, f).
+The theorem asks for $W_Nf=\pm f$. The continuation needs no such condition: by the same page every cusp form is a sum f⁺ + f⁻ of one form of each sign, and L(s, f) = L(s, f⁺) + L(s, f⁻). For the two worked curves the condition holds with sign +. The rule $\eta(-1/\tau)=\sqrt{\tau/i}\,\eta(\tau)$ gives $f(-1/(N\tau))=-N\tau^2f(\tau)$ for both eta quotients, with N = 32 and 64.
 
-The proof uses modularity only in its last sentence. The formula was compared with the L-function of each worked curve in PARI/GP 2.15.4, outside the repository, at s = 3, 2.5, 1, 0.5, −0.5 and −1.5. The twelve values differ from PARI by less than 10⁻⁸.
+The claim states the continuation only. The integral in the proof of the theorem was also evaluated for both worked curves at s = 3, 2.5, 1, 0.5, −0.5 and −1.5, outside the repository. The twelve values of L(E, s) differ from those of PARI/GP 2.15.4 by less than 10⁻⁸.
 
 Page numbers of chapters 5 and 8 follow the copies that John Janik supplied on 23 December 2026. Other printings may differ.
 

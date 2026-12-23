@@ -3307,7 +3307,7 @@
    "predicate": "analytic-continuation",
    "value": "L(E,s) continues analytically to all complex s",
    "hypotheses": "E over ℚ. L(E,s) = L(f_E,s) by the modularity theorem, and the L-function of a weight-two newform continues to the whole plane. The original product is defined on a right half-plane only.",
-   "source": "docs/review/PILOT_05.md#global-comparison · Diamond–Shurman, A First Course in Modular Forms, chapter 8, remark after Theorem 8.8.4 (p. 362), which applies Theorem 5.10.2 of chapter 5 · Pilot 5 writes out a proof from chapter 5, Exercise 5.5.1 (p. 187) and Proposition 5.9.1 (p. 200)",
+   "source": "docs/review/PILOT_05.md#global-comparison · Diamond–Shurman, A First Course in Modular Forms, chapter 5, Theorem 5.10.2 (p. 204), applied to L(E,s) in chapter 8, remark after Theorem 8.8.4 (p. 362)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "dependsOn": [

@@ -1,0 +1,525 @@
+{
+ "status": "proposed",
+ "proposer": {
+  "kind": "llm",
+  "name": "Claude",
+  "date": "2026-12-23"
+ },
+ "reviewer": null,
+ "records": [
+  {
+   "id": "E07",
+   "name": "nodal cubic y² = x³ + x²",
+   "kind": "object · scheme",
+   "status": "registered",
+   "panel": "base",
+   "text": "Plane cubic over ℚ with one node and the marked point at infinity. Adding it to the elliptic curves of E04 gives every one-parameter family a limit after a base change.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D03": 1
+   },
+   "defaultDimLane": "LN-D03"
+  },
+  {
+   "id": "E08",
+   "name": "cuspidal cubic y² = x³",
+   "kind": "object · scheme",
+   "status": "registered",
+   "panel": "base",
+   "text": "Plane cubic over ℚ with one cusp and the marked point at infinity. It belongs to the family of all Weierstrass curves and to no family of stable curves.",
+   "src": "docs/DIMENSIONS.md",
+   "measurements": {
+    "LN-D03": 1
+   },
+   "defaultDimLane": "LN-D03"
+  }
+ ],
+ "equations": {
+  "E07": [
+   1,
+   0,
+   0
+  ],
+  "E08": [
+   0,
+   0,
+   0
+  ]
+ },
+ "register": {
+  "E07": "| E07 | O09-004 | 14H20 14H10 | Plane cubic y² = x³ + x² over ℚ marked at infinity | Inversion, group μ₂ | Krull 1 | Pointed nodal cubics up to isomorphism, one for each square class | Normalization by ℙ¹ glues two points, smooth part 𝔾_m |",
+  "E08": "| E08 | O09-004 | 14H20 14B05 | Plane cubic y² = x³ over ℚ marked at infinity | 𝔾_m by weights 2 and 3 | Krull 1 | Unique pointed cuspidal cubic over ℚ | Normalization by ℙ¹ is a homeomorphism, smooth part 𝔾_a |"
+ },
+ "placed": [
+  "E07",
+  "E08"
+ ],
+ "relations": [
+  {
+   "id": "nodalboundary",
+   "a": "E07",
+   "b": "E04",
+   "label": "boundary of the stable compactification",
+   "etypes": [
+    {
+     "family": "ET05",
+     "subtype": "boundary-stratum-of",
+     "params": {
+      "family": "stable pointed curves of genus one over ℚ",
+      "witness": "legendre"
+     }
+    }
+   ],
+   "card": {
+    "dir": "E07 → E04",
+    "status": "Proposed.",
+    "text": "Stable curves add one geometric point to M₁,₁, the nodal cubic. In the family y² = x(x−1)(x−t) it is the fiber at t = 1.",
+    "src": "docs/review/PROPOSAL_R07_CUBICS.md"
+   }
+  },
+  {
+   "id": "cusplimit",
+   "a": "E01",
+   "b": "E08",
+   "label": "specializes among Weierstrass curves",
+   "etypes": [
+    {
+     "family": "ET05",
+     "subtype": "specializes-to",
+     "params": {
+      "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
+      "witness": "scaling"
+     }
+    }
+   ],
+   "card": {
+    "dir": "E01 → E08",
+    "status": "Proposed.",
+    "text": "For E: y² = x³ + ax + b the family y² = x³ + s⁴ax + s⁶b has fiber E for every s ≠ 0 and the cusp at s = 0. Among stable curves its limit is E itself.",
+    "src": "docs/review/PROPOSAL_R07_CUBICS.md"
+   }
+  },
+  {
+   "id": "nodetocusp",
+   "a": "E07",
+   "b": "E08",
+   "label": "specializes among Weierstrass curves",
+   "etypes": [
+    {
+     "family": "ET05",
+     "subtype": "specializes-to",
+     "params": {
+      "family": "Weierstrass curves [𝔸²/𝔾_m] over ℚ, weights 4 and 6",
+      "witness": "tangents"
+     }
+    }
+   ],
+   "card": {
+    "dir": "E07 → E08",
+    "status": "Proposed.",
+    "text": "In y² = x³ + s²x² the two tangents y = ±s·x at the node come together at s = 0. Among stable curves the limit is E07 itself.",
+    "src": "docs/review/PROPOSAL_R07_CUBICS.md"
+   }
+  }
+ ],
+ "families": {
+  "legendre": {
+   "equation": "y² = x(x−1)(x−t)",
+   "general": null,
+   "coefficients": [
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": 1,
+   "generic": "smooth"
+  },
+  "scaling": {
+   "equation": "y² = x³ + s⁴ax + s⁶b",
+   "general": "E01",
+   "coefficients": null,
+   "at": 0,
+   "generic": "E01"
+  },
+  "tangents": {
+   "equation": "y² = x³ + s²x²",
+   "general": null,
+   "coefficients": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "at": 0,
+   "generic": "E07"
+  }
+ },
+ "limits": [
+  {
+   "equation": "y² = x³ + t",
+   "coefficients": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "power": 6,
+   "limit": [
+    0,
+    0,
+    1
+   ],
+   "limitEquation": "y² = x³ + 1"
+  },
+  {
+   "equation": "y² = x³ − t·x",
+   "coefficients": [
+    [
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0
+    ]
+   ],
+   "power": 4,
+   "limit": [
+    0,
+    -1,
+    0
+   ],
+   "limitEquation": "y² = x³ − x"
+  },
+  {
+   "equation": "y² = x³ + t·x²",
+   "coefficients": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "power": 2,
+   "limit": [
+    1,
+    0,
+    0
+   ],
+   "limitEquation": "y² = x³ + x²"
+  }
+ ],
+ "claims": [
+  {
+   "key": "nodal-structure",
+   "subject": {
+    "type": "record",
+    "ref": "E07"
+   },
+   "predicate": "structure",
+   "value": "The plane cubic y²z = x³ + x²z with marked point [0:1:0]. Its only singular point is an ordinary double point at the origin, with the two rational tangents y = x and y = −x.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal · Silverman, The Arithmetic of Elliptic Curves, III.1.4",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "nodal-symmetry",
+   "subject": {
+    "type": "record",
+    "ref": "E07"
+   },
+   "predicate": "symmetry",
+   "value": "The pointed automorphism group is μ₂, generated by y ↦ −y.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "nodal-dimension",
+   "subject": {
+    "type": "record",
+    "ref": "E07",
+    "lane": "LN-D03"
+   },
+   "predicate": "dimension",
+   "value": "1",
+   "hypotheses": "Krull dimension of the curve.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "nodal-classification",
+   "subject": {
+    "type": "record",
+    "ref": "E07"
+   },
+   "predicate": "classification",
+   "value": "The pointed nodal cubics over ℚ are the curves y² = x³ + d·x², one for each d in ℚ^×/(ℚ^×)². E07 has d = 1. All of them become isomorphic over an algebraic closure.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "nodal-realization",
+   "subject": {
+    "type": "record",
+    "ref": "E07"
+   },
+   "predicate": "realization",
+   "value": "The normalization ℙ¹ → E07 glues two rational points. The smooth points form the group 𝔾_m with the marked point as identity.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#nodal · Silverman, The Arithmetic of Elliptic Curves, III.2.5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-structure",
+   "subject": {
+    "type": "record",
+    "ref": "E08"
+   },
+   "predicate": "structure",
+   "value": "The plane cubic y²z = x³ with marked point [0:1:0]. Its only singular point is a cusp at the origin.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal · Silverman, The Arithmetic of Elliptic Curves, III.1.4",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-symmetry",
+   "subject": {
+    "type": "record",
+    "ref": "E08"
+   },
+   "predicate": "symmetry",
+   "value": "The pointed automorphism group is 𝔾_m, acting by (x,y) ↦ (u²x, u³y).",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-dimension",
+   "subject": {
+    "type": "record",
+    "ref": "E08",
+    "lane": "LN-D03"
+   },
+   "predicate": "dimension",
+   "value": "1",
+   "hypotheses": "Krull dimension of the curve.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-classification",
+   "subject": {
+    "type": "record",
+    "ref": "E08"
+   },
+   "predicate": "classification",
+   "value": "Every pointed cuspidal cubic over ℚ is isomorphic to E08.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data. A second form would be a 𝔾_m-torsor over ℚ, and these are trivial by Hilbert 90.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-realization",
+   "subject": {
+    "type": "record",
+    "ref": "E08"
+   },
+   "predicate": "realization",
+   "value": "The normalization ℙ¹ → E08 is a homeomorphism and no isomorphism. The smooth points form the group 𝔾_a with the marked point as identity.",
+   "hypotheses": "Over ℚ. The marked point at infinity is part of the data.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#cuspidal · Silverman, The Arithmetic of Elliptic Curves, III.2.5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "boundary-point",
+   "subject": {
+    "type": "edge",
+    "ref": "nodalboundary"
+   },
+   "predicate": "boundary-stratum",
+   "value": "The stack of stable pointed curves of genus one over ℚ contains E04 as an open substack. The complement has one geometric point. E07 represents it, with automorphism group μ₂.",
+   "hypotheses": "Stable means proper and geometrically connected of arithmetic genus one, with at worst nodes, one smooth marked point and a finite automorphism group.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations · Knudsen, The projectivity of the moduli space of stable curves II, Math. Scand. 52 (1983)",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "boundary-witness",
+   "subject": {
+    "type": "edge",
+    "ref": "nodalboundary"
+   },
+   "predicate": "smoothing",
+   "value": "In y² = x(x−1)(x−t), marked at infinity, the fiber at t = 1 is E07 and the fibers with t(t−1) ≠ 0 are smooth. Every fiber over the t-line is a stable pointed curve.",
+   "hypotheses": "Over ℚ. The discriminant is 16t²(t−1)².",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "cusp-limit",
+   "subject": {
+    "type": "edge",
+    "ref": "cusplimit"
+   },
+   "predicate": "specialization",
+   "value": "Let E be y² = x³ + ax + b. In the stack of Weierstrass curves [𝔸²/𝔾_m] the point of E specializes to the point of E08, along y² = x³ + s⁴ax + s⁶b at s = 0.",
+   "hypotheses": "Over ℚ. Every pointed elliptic curve has such an equation. For s ≠ 0 the change x = s²X, y = s³Y gives back E, so the limit among stable curves is E.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "key": "node-to-cusp",
+   "subject": {
+    "type": "edge",
+    "ref": "nodetocusp"
+   },
+   "predicate": "specialization",
+   "value": "In the stack of Weierstrass curves [𝔸²/𝔾_m] the point of E07 specializes to the point of E08, along y² = x³ + s²x² at s = 0.",
+   "hypotheses": "Over ℚ. For s ≠ 0 the change x = s²X, y = s³Y gives back E07, so the limit among stable curves is E07.",
+   "source": "docs/review/PROPOSAL_R07_CUBICS.md#relations",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-23"
+   }
+  }
+ ],
+ "crosswalk": [
+  {
+   "parent": "O09-004",
+   "to": "E07",
+   "rel": "illustrates"
+  },
+  {
+   "parent": "O09-004",
+   "to": "E08",
+   "rel": "illustrates"
+  }
+ ],
+ "decision": {
+  "event": "DEC-0002",
+  "action": "register",
+  "predecessors": [],
+  "successors": [
+   "E07",
+   "E08"
+  ],
+  "scope": "The nodal and the cuspidal cubic over ℚ with their marked points, as boundary examples for ET05",
+  "reason": "The edge-type registry asks for both examples before the first live degeneration edge",
+  "evidence": "docs/review/PROPOSAL_R07_CUBICS.md",
+  "proposer": {
+   "kind": "llm",
+   "name": "Claude",
+   "date": "2026-12-23"
+  }
+ }
+}

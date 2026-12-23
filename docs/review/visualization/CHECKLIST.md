@@ -53,7 +53,7 @@ A change of observation takes 4 ms of script, 6 ms at worst. A step on the compa
 
 ## Open before VI06 can close
 
-- A mathematical reviewer for the four signature rows and the three questions in [VI06_SIGNATURES.md](VI06_SIGNATURES.md).
-- An arithmetic reviewer for the continuation (CLM-0328) and for the conductors and newforms (CLM-0329 to CLM-0332).
+- A mathematical reviewer for the two questions in [VI06_SIGNATURES.md](VI06_SIGNATURES.md): the four signature rows and the continuation.
+- An arithmetic reviewer to accept the conductors and newforms (CLM-0329 to CLM-0332). They match two calculations and the table of Martin and Ono, 1997.
 - The chart prints ✓1 on the Gestalt arrow although its only claim is blocked. The mark counts claims of every status, on every chart. The circuit's card says blocked.
 - WebKit, a physical iPad and a physical Quest, as above.

@@ -106,6 +106,14 @@ The modular side of the comparison, found without counting points.
 
 **CLM-0329–0332.** The two conductors as claims on E01 and the two newforms as claims on f_E, each bound to its equation. [newforms.py](../../scripts/newforms.py) carries out the steps in integers. The viewer finds the same coefficients another way, as sums of the Gaussian integers α ≡ 1 mod 2+2i of norm n, with the sign (2/n) for E′. Agreement at finitely many primes is a test of CLM-0079 and does not prove it.
 
+**Published table.** Y. Martin and K. Ono, *Eta-quotients and elliptic curves*, Proc. Amer. Math. Soc. 125 (1997), no. 11, 3169–3176.
+
+- **Theorem 1** lists all twelve eta quotients that are newforms of weight 2. The entries for conductors 32 and 64 are the two above.
+- **Theorem 2** gives one curve for each. For 64 it is E′ itself. For 32 it is y² = x³ + 4x, a different curve from E. The map (x, y) ↦ (y²/x², −y(1 + x²)/x²) is an isogeny of degree 2 from E to it. Isogenous curves have the same conductor and the same L-function, so the entry covers E as well.
+- **Theorem 3** gives the coefficients. They are 0 at p ≡ 3 mod 4. At p ≡ 1 mod 4 write p = (2n+1)² + 4m² with n, m ≥ 0. Then the coefficient is (−1)ⁿ⁺ᵐ(4n+2) at level 32 and (−1)ⁿ(4n+2) at level 64. The checker compares this with the expansions at every prime from 3 to 97.
+
+Theorem numbers follow the manuscript of 6 May 1996 that John Janik supplied on 23 December 2026. The printed version has not been compared with it.
+
 ## Four languages and release boundary
 
 | Language | Input and output | Information boundary |

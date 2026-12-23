@@ -15,7 +15,7 @@ Abelian variety over a field k · [T26](FAMILIES_16_30.md#t26)
 | Structure | Smooth proper geometrically connected group variety, necessarily commutative and projective. |
 | Symmetry | Group automorphisms fix zero. Translations act on the underlying variety. |
 | Dimension | g over k, real dimension 2g over the complex numbers after analytification. |
-| Classification | The stack A_g classifies principally polarized abelian varieties of dimension g. Record the polarization separately. |
+| Classification | The stack A_g classifies pairs (A,λ) with dim A = g and λ a principal polarization. Its isomorphisms preserve λ. A alone may have no such λ or several inequivalent ones. |
 | Realization | Complex torus with a Riemann form for a chosen polarization. |
 
 **G** Test families of points with their addition law. **T** A polarized rational Hodge structure on H¹ sees isogeny data and loses the integral lattice. **Cn** Continuous functions retain the compact analytic topology. **Sch** The Poincaré bundle gives a Fourier–Mukai equivalence with the derived category of the dual.
@@ -32,7 +32,7 @@ Elliptic curve with origin · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_
 |---|---|
 | Structure | Smooth proper geometrically connected genus-one curve with a rational point O. In families specify a section. |
 | Symmetry | Pointed automorphisms preserve addition. |
-| Dimension | Relative dimension one. See [E01 and E04](DIMENSIONS.md) for base-sensitive comparisons. |
+| Dimension | Relative dimension one. See [E01 to E03](DIMENSIONS.md) for base-sensitive comparisons. |
 | Classification | The smooth pointed moduli stack M₁,₁ retains automorphisms. The j-invariant classifies over algebraically closed fields. |
 | Realization | Over the complex numbers use a lattice up to homothety. |
 
@@ -84,7 +84,7 @@ Normal split toric variety with identified dense torus · [T26](FAMILIES_16_30.m
 
 | Principle | Model under review |
 |---|---|
-| Structure | Glue affine monoid charts for a finite rational fan in the cocharacter lattice. See [K16](OBJECTS_01_INCIDENCE.md#k16). |
+| Structure | Glue affine monoid charts for a nonempty finite rational fan in the cocharacter lattice. See [K16](OBJECTS_01_INCIDENCE.md#k16). |
 | Symmetry | Torus translation extends to the boundary. |
 | Dimension | Lattice rank n. A cone of dimension d indexes an orbit of dimension n−d. |
 | Classification | Fans up to lattice isomorphism classify these models allowing torus isomorphisms and preserving the marked identity. |
@@ -94,4 +94,4 @@ Normal split toric variety with identified dense torus · [T26](FAMILIES_16_30.m
 
 **Check.** The zero cone in rank one gives the torus. Adding one ray gives the affine line and adding both opposite rays gives the projective line.
 
-**Evidence.** See Milne, *Algebraic Groups*, chapters 1 and 9, Deligne and Milne, *Tannakian Categories*, Theorem 2.11, Silverman, *The Arithmetic of Elliptic Curves*, III.1, and Fulton, *Introduction to Toric Varieties*, chapter 1.
+**Evidence.** See Milne, *Algebraic Groups*, chapters 1 and 9, Deligne and Milne, *Tannakian Categories*, Theorem 2.11, Silverman, *The Arithmetic of Elliptic Curves*, III and VI, and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3.

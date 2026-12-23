@@ -50,7 +50,7 @@ Single-point bundle modification at x on the curve · [T29](FAMILIES_16_30.md#t2
 
 | Principle | Model under review |
 |---|---|
-| Structure | Choose bundles V and V′ and an isomorphism away from x. Fixing V and the identification on the complement leaves a lattice in the completed meromorphic fiber. |
+| Structure | Choose bundles V and V′ and an isomorphism away from x, meromorphic at x. On the schematic curve this condition is automatic. Fixing V and the identification on the complement leaves a lattice in the completed meromorphic fiber. |
 | Symmetry | After a frame choice the positive loop group GL_n(B_dR⁺) changes an integral basis. |
 | Dimension | Record rank, degree change and relative position separately from curve dimension. |
 | Classification | Writing B⁺ = B_dR⁺(C) and B = Frac(B⁺), framed lattice choices form GL_n(B)/GL_n(B⁺). Double cosets record elementary divisors. |

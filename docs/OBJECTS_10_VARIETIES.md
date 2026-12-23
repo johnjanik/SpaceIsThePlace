@@ -14,7 +14,7 @@ Affine varieties · [T26](FAMILIES_16_30.md#t26)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Affine k-varieties with regular maps, represented by finitely generated integral k-algebras |
+| Structure | Affine k-varieties with regular maps, represented by finitely generated k-algebras that are integral domains |
 | Symmetry | Polynomial automorphisms of the coordinate algebra act in reverse |
 | Dimension | Transcendence degree of the function field over k |
 | Classification | Isomorphism of coordinate k-algebras classifies abstract affine varieties |

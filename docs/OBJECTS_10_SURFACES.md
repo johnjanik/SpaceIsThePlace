@@ -20,7 +20,7 @@ Rational surfaces · [T26](FAMILIES_16_30.md#t26)
 | Classification | Function field ℂ(u,v) detects rationality in this scope |
 | Realization | Blowing up a smooth point preserves birational type |
 
-**G** Exceptional curves test the contraction. **T** The H² Hodge structure alone misses the positions of blown-up points. **Cn** Compact complex topology records Betti numbers. **Sch** Divisor classes distinguish models.
+**G** Exceptional curves test the contraction. **T** The H² Hodge structure alone misses the positions of blown-up points. **Cn** Compact complex topology records Betti numbers. **Sch** The intersection form on divisor classes separates some models, but not ℙ¹ × ℙ¹ from the ruled surface ℙ(𝒪 ⊕ 𝒪(2)) over ℙ¹.
 
 **Check.** Blowing up one point of ℙ² raises the Picard rank from one to two. The surfaces are birational and cannot be isomorphic.
 
@@ -36,7 +36,7 @@ Ruled surfaces · [T26](FAMILIES_16_30.md#t26)
 | Symmetry | Fiber-preserving automorphisms for a marked ruling |
 | Dimension | Complex 2, generic fiber dimension 1, κ=−∞ |
 | Classification | The base curve determines the birational type. Distinguish isomorphism of a marked bundle from this coarser relation |
-| Realization | Projection yields the ruling |
+| Realization | The projection ℙ(E) → C is the ruling. A surface only birational to C × ℙ¹ need not carry one, for example ℙ² |
 
 **G** Sections correspond to quotient line bundles in the quotient convention. **T** Twisting E by a line bundle preserves its projectivization, so the ruling alone cannot recover E. **Cn** Product topology does not specify an algebraic ruling. **Sch** Direct image of 𝒪 for the bundle recovers 𝒪 on C.
 

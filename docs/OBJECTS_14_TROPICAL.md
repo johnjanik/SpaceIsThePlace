@@ -34,7 +34,7 @@ Tropicalization from a Berkovich analytification · [T30](FAMILIES_16_30.md#t30)
 |---|---|
 | Structure | Fix the torus embedding in DG01. Evaluate each invertible coordinate at a multiplicative seminorm, then take minus its logarithm. |
 | Symmetry | A monomial morphism induces the corresponding integral linear map on weights. |
-| Dimension | The image dimension in DG01 uses the embedding. Projection to fewer coordinates can lower it. |
+| Dimension | For every closed embedding in a torus the image has dimension d, as in DG01. Projection to fewer coordinates can lower it. |
 | Classification | Fibers group analytic points with equal coordinate norms. Retain the embedding when comparing maps. |
 | Realization | The continuous map from the analytification has image the tropicalization in this setting. |
 

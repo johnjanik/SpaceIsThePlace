@@ -35,7 +35,7 @@ Open coarse modular curve Y₀(N) · [T27](FAMILIES_16_30.md#t27) · [T17](FAMIL
 | Structure | Fix a positive integer N. Use the coarse curve over ℚ for pairs (E,C) with C cyclic of order N. The complex points are Γ₀(N) orbits in the upper half-plane. |
 | Symmetry | The automorphisms of a pair disappear on passing to its coarse point. |
 | Dimension | Complex dimension one and real dimension two on the complex realization. |
-| Classification | Geometric points classify pairs up to pointed elliptic isomorphism preserving the subgroup. A subgroup generator would specify different level data. |
+| Classification | Geometric points classify pairs up to pointed elliptic isomorphism preserving the subgroup. For N ≥ 3 a subgroup generator is additional level data. |
 | Realization | The two maps to the j-line remember E and E/C respectively. See [AM14](OBJECTS_18_HECKE.md#am14). |
 
 **G** A family gives a map to the coarse curve. The map need not recover the original family. **T** The degree-one cohomology of the elliptic fibers is naturally defined on the stack. Inversion obstructs its descent to the coarse space. **Cn** The analytic realization carries the hyperbolic orbifold metric inherited from the upper half-plane. **Sch** The compactification X₀(N) adds cusps. Compactly supported cohomology of the open curve has boundary terms in its comparison with ordinary cohomology.

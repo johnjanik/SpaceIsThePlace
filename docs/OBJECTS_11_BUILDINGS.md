@@ -26,7 +26,7 @@ Reduced affine building of PGL_n over a non-Archimedean local field F, n ≥ 2 �
 
 **Bruhat--Tits buildings and trees** · O11-007 · MSC2020 51E24 22E50
 
-Bruhat–Tits tree of PGL₂(F) · [T29](FAMILIES_16_30.md#t29) · [T10](FAMILIES_01_15.md#t10) · [T03](FAMILIES_01_15.md#t03)
+Bruhat–Tits tree of PGL₂(F) for a non-Archimedean local field F · [T29](FAMILIES_16_30.md#t29) · [T10](FAMILIES_01_15.md#t10) · [T03](FAMILIES_01_15.md#t03)
 
 | Principle | Model under review |
 |---|---|

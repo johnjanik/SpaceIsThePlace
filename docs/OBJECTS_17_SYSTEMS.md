@@ -17,7 +17,7 @@ Framed representation scheme and variety · [T26](FAMILIES_16_30.md#t26) · [T23
 | Structure | The affine scheme Hom(Γ,G) imposes the surface relation that the product of g commutators equals the identity on 2g matrices. |
 | Symmetry | Changing the frame acts by simultaneous conjugation. The stabilizer is the centralizer of the image. |
 | Dimension | At a complex irreducible representation the scheme is smooth of dimension (2g−1)n²+1. At other points compute tangent and local dimensions separately. |
-| Classification | Classify homomorphisms in a fixed basis. The scheme retains infinitesimal tests that reduction may discard. |
+| Classification | Classify homomorphisms in a fixed basis. For g ≥ 2 the scheme is irreducible and reduced, so the variety keeps all its infinitesimal tests. |
 | Realization | Choose a basis of the fiber of a Betti local system at the basepoint. |
 
 **G** On a commutative complex algebra R use tuples of invertible R-matrices satisfying the relation. **T** Tensor constructions transport each tuple to new monodromy matrices. **Cn** Unitary matrices give a compact real form. General complex monodromy need not be unitary. **Sch** The tangent space at ρ consists of group 1-cocycles for the conjugation action on endomorphisms.
@@ -26,7 +26,7 @@ Framed representation scheme and variety · [T26](FAMILIES_16_30.md#t26) · [T23
 
 ## MD18
 
-**character and representation varieties** · O17-005 · MSC2020 14L24 14D22
+**character and representation varieties** · O17-005 · MSC2020 14M35 14L24 14D22
 
 Affine character variety · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30.md#t23)
 
@@ -38,7 +38,7 @@ Affine character variety · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30
 | Classification | Complex points correspond to completely reducible representations up to conjugation. A nonclosed orbit maps to the class of its semisimplification. |
 | Realization | Invariant regular functions include traces of words in the generators. |
 
-**G** A family of representations induces a map to the quotient. A quotient map from a test scheme need not supply a chosen family. **T** Semisimplification loses extensions between simple factors. **Cn** On the unitary locus traces can be evaluated on unitary representations of the group C∗-algebra. **Sch** At smooth irreducible classes first cohomology with endomorphism coefficients describes tangent directions.
+**G** A family of representations induces a map to the quotient. A quotient map from a test scheme need not supply a chosen family. **T** Semisimplification loses extensions between simple factors. **Cn** On the unitary locus the traces are characters of finite-dimensional ∗-representations of the full group C∗-algebra of Γ. The reduced algebra has no nonzero ones, since Γ is nonamenable. **Sch** At smooth irreducible classes first cohomology with endomorphism coefficients describes tangent directions.
 
 **Check.** Send one generator to a two-by-two unipotent Jordan block and all others to the identity. Conjugating by diag(t,1) scales the off-diagonal entry by t. The limit is the trivial representation. The quotient identifies these two distinct isomorphism classes.
 
@@ -76,7 +76,7 @@ Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMI
 
 **G** Test by derived families on C_dR, which ignores nilpotents in its own input by evaluating C on the reduced classical test. **T** A flat principal bundle induces flat associated bundles preserving tensor operations. **Cn** The de Rham complex admits an analytic realization. Hilbert adjoints require metric choices. **Sch** The shifted complex retains degree-one obstruction data in addition to automorphisms and deformations.
 
-**Check.** At rank one the shifted tangent cohomology dimensions in degrees −1,0,1 are 1,2g,1. The alternating rank is 2g−2. The derived direction survives even though the classical rank-one character variety is smooth.
+**Check.** At rank one the shifted tangent cohomology dimensions in degrees −1,0,1 are 1,2g,1. The alternating rank is 2g−2. The derived direction survives even though the classical stack of flat line bundles is smooth of dimension 2g−1.
 
 ## MD20
 
@@ -92,7 +92,7 @@ Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMI
 | Classification | These sheaves correspond to continuous representations of the étale fundamental group on a finite vector space, up to change of basis. |
 | Realization | A finite étale trivializing cover gives a descent presentation. |
 
-**G** Pulling back along a test scheme restricts the local system. **T** Geometric stalks respect tensor products. A chosen stalk identifies the underlying vector space. **Cn** A finite monodromy group acts on its complex regular representation, which changes coefficients. **Sch** The fundamental group must retain the arithmetic base when it is not algebraically closed.
+**G** Pulling back along a test scheme restricts the local system. **T** Geometric stalks respect tensor products. A chosen stalk identifies the underlying vector space. **Cn** A finite monodromy group acts on its complex regular representation, which changes coefficients. **Sch** The fundamental group must retain the arithmetic base when it is not separably closed.
 
 **Check.** Over Spec 𝔽₃, rank-one coefficients in 𝔽₅ admit four possibilities for the image of arithmetic Frobenius. They become trivial over an algebraic closure. See [U11](OBJECTS_12_FIELDS.md#u11). General ℓ-adic families require their own topology.
 

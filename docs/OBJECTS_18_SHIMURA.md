@@ -54,7 +54,7 @@ Finite level Shimura datum · [T27](FAMILIES_16_30.md#t27) · [T26](FAMILIES_16_
 | Classification | Complex points are G(ℚ)∖(X × G(𝔸_f)/K). The canonical model is over the reflex field |
 | Realization | Each finite adelic representative gives an arithmetic quotient with the corresponding stabilizer |
 
-**G** Use maps from reflex-field schemes to the canonical model. A universal abelian family requires extra hypotheses. **T** Representations composed with h in X give Hodge structures. **Cn** Hecke operators act on suitable automorphic Hilbert spaces. **Sch** Cohomology of the model carries a reflex-field Galois action with ℓ-adic coefficients.
+**G** Use maps from reflex-field schemes to the canonical model. A universal abelian family requires extra hypotheses. **T** Representations of G composed with h in X give real Hodge structures, and rational ones when the weight is defined over ℚ. **Cn** Hecke operators act on suitable automorphic Hilbert spaces. **Sch** Cohomology of the model carries a reflex-field Galois action with ℓ-adic coefficients.
 
 **Check.** A torus datum has a singleton conjugacy class and dimension zero even when the adelic quotient has several points.
 
@@ -72,7 +72,7 @@ Varying compact open level · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_
 | Classification | The inverse system retains every level and transition |
 | Realization | At K use the two maps from level K ∩ aKa⁻¹ given by forgetting and by translating by a |
 
-**G** A compatible family of maps to the stages tests the pro-object. **T** Level changes transport the same rational tensors. **Cn** With volume of K one, the characteristic function of KaK acts by summing right cosets. **Sch** Pullback followed by trace realizes the span on cohomology.
+**G** A compatible family of maps to the stages tests the pro-object. **T** Level changes transport the same rational tensors. **Cn** With volume of K one, the characteristic function of KaK acts on right K-invariant functions by summing over the cosets bK in KaK. **Sch** Pullback followed by trace realizes the span on cohomology.
 
 **Check.** For a in K both maps agree with the identity. A general translation need not preserve K.
 
@@ -85,7 +85,7 @@ Perfectoid modular tower · [T29](FAMILIES_16_30.md#t29) · [T27](FAMILIES_16_30
 | Principle | Model under review |
 |---|---|
 | Structure | Base change the open modular tower to ℂ_p, fix sufficiently small tame level and vary full p-power level |
-| Symmetry | Changes of integral p-adic basis act at infinite level |
+| Symmetry | GL₂(ℚ_p) acts at infinite level. Its subgroup GL₂(ℤ_p) of integral basis changes already acts on every finite stage |
 | Dimension | Finite stages are curves. The integer m in pᵐ measures level |
 | Classification | Use the perfectoid tilde-limit of the adic stages in this modular case |
 | Realization | The Hodge–Tate period map lands in the projective line |

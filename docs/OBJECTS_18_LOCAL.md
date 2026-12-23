@@ -36,7 +36,7 @@ Lubin–Tate deformation component · [T27](FAMILIES_16_30.md#t27) · [T29](FAMI
 | Classification | The pointed deformation functor on local Artin W(k)-algebras with residue k has a noncanonical power series ring W(k)[[u₁,…,uₕ₋₁]] |
 | Realization | The generic fiber of this formal neighborhood is an open unit ball over W(k)[1/p] |
 
-**G** Continuous local maps select nilpotent parameter values on Artin tests. **T** The generic Tate module has rank h, independent of the number of deformation parameters. **Cn** At the tower use GL_h(ℚ_p) Hecke operators alongside the commuting framing action. **Sch** The finite-level étale cohomology groups form a direct system under pullback.
+**G** Continuous local maps select nilpotent parameter values on Artin tests. **T** The generic Tate module has rank h, one more than the number of deformation parameters. **Cn** On the tower over all height components use GL_h(ℚ_p) Hecke operators alongside the commuting framing action. Elements whose determinant has nonzero valuation leave this component. **Sch** The finite-level étale cohomology groups form a direct system under pullback.
 
 **Check.** At height two there is one parameter. The formal neighborhood has a single closed residue point while the generic fiber is an open disc. At height one there are no parameters.
 

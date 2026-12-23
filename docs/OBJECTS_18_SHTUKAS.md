@@ -26,7 +26,7 @@ Global GL_n shtukas over a function field · [T27](FAMILIES_16_30.md#t27) · [T3
 
 ## AM15
 
-**shtuka moduli** · O18-010 · MSC2020 14G15 11G09
+**shtuka moduli** · O18-010 · MSC2020 11G09 14G15
 
 Local GL_n shtuka at a fixed function-field place · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILIES_16_30.md#t29)
 
@@ -54,7 +54,7 @@ Framed mixed characteristic local shtuka diamond, one leg · [T27](FAMILIES_16_3
 | Symmetry | J_b(ℚ_p) changes the framing. G(ℚ_p) changes level across the tower |
 | Dimension | In the degree-one elementary case the ambient lattice parameter has dimension n−1. The admissible locus can be empty for incompatible b |
 | Classification | Describe a modification of the framed bundle E_b on the Fargues–Fontaine curve to a fiberwise trivial bundle with K-level on the resulting local system |
-| Realization | Use [AM13](OBJECTS_18_HECKE.md#am13) and impose the target condition. This is the rational local Shimura setting, distinct from an integral shtuka on the relative Witt space |
+| Realization | Use [AM13](OBJECTS_18_HECKE.md#am13) and impose the target condition. For K=GL_n(ℤ_p) this is equivalent to a one-leg integral shtuka of the same type on the relative Witt space, as in [Z20](OBJECTS_13_CURVES.md#z20), framed by b. The untilt has characteristic zero, which is the rational local Shimura setting |
 
 **G** On perfectoid tests vary the untilt, modification and level compatibly by descent. **T** The framing is an isocrystal. The target gives a rational local system. **Cn** The tower admits commuting Hecke and framing actions. **Sch** Take the v-sheaf of modifications with level over the completed unramified reflex base.
 

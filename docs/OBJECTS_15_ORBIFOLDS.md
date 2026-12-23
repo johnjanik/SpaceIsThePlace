@@ -18,7 +18,7 @@ Weighted projective stack ℙ(a,b) · [T32](FAMILIES_31_45.md#t32) · [T26](FAMI
 | Symmetry | On the first and second axes the stabilizers are μ_a and μ_b. Off both axes the stabilizer is μ_gcd(a,b). |
 | Dimension | Complex stack dimension one and real analytic dimension two. |
 | Classification | Compare the stacks with their inertia. Their coarse projective lines alone cannot determine the weights. |
-| Realization | A compact smooth presentation of the analytic stack uses the weighted circle action on S³ in ST12. |
+| Realization | A compact smooth presentation of the analytic stack uses the circle action on S³ with the same weights. ST12 treats the coprime case. |
 
 **G** A test consists of a line bundle L and sections of its powers a and b with no common zero. **T** The weight-one character gives a line bundle detecting the stabilizers. **Cn** The compact action groupoid gives an equivariant operator model after analytification. **Sch** Equivariant coherent sheaves on the punctured plane encode sheaves on the quotient.
 
@@ -92,7 +92,7 @@ Effective three-dimensional cyclic orbifold chart · [T32](FAMILIES_31_45.md#t32
 | Classification | Keep the normal-plane representation together with the group along the axis. |
 | Realization | Write the chart as ℂ × ℝ. The map (z,t) ↦ (zⁿ,t) realizes a coarse space homeomorphic to ℝ³. |
 
-**G** A test map to the quotient lifts to a rotation-equivariant map after choosing the principal cover. **T** The tangent representation splits into the trivial axis and a rotation plane. **Cn** Invariant functions on the coarse space cannot distinguish the different n. **Sch** Sheaf fibers on the axis can carry nontrivial cyclic characters.
+**G** A test map to the quotient stack is a principal C_n-cover of the test with a rotation-equivariant map to ℝ³. **T** The tangent representation splits into the trivial axis and a rotation plane. **Cn** Continuous functions on the coarse space cannot distinguish the different n. The smooth invariant functions on the chart determine n. **Sch** Sheaf fibers on the axis can carry nontrivial cyclic characters.
 
 **Check.** With the Euclidean quotient metric a small normal circle of radius ρ has length 2πρ/n. The quotient topology alone misses the cone angle.
 
@@ -114,4 +114,4 @@ Seifert circle bundle over an orbifold stack · [T32](FAMILIES_31_45.md#t32) · 
 
 **Check.** Weights (1,1) give the Hopf fibration. Weights (2,3) keep S³ fixed and give two exceptional fibers over a coarse two-sphere. The map to that coarse sphere fails to be a principal circle bundle at those fibers.
 
-**References.** Cadman, [Using stacks to impose tangency conditions on curves](https://arxiv.org/abs/math/0312349), Geiges and Lange, [Seifert fibrations of lens spaces](https://arxiv.org/abs/1608.06844), and Adem, Leida and Ruan, *Orbifolds and Stringy Topology*. These are particular presentations of the source examples, including one local three-dimensional chart.
+**References.** Cadman, [Using stacks to impose tangency conditions on curves](https://arxiv.org/abs/math/0312349), Amer. J. Math. 129 (2007), 405–427, Geiges and Lange, [Seifert fibrations of lens spaces](https://arxiv.org/abs/1608.06844), and Adem, Leida and Ruan, *Orbifolds and Stringy Topology*. These are particular presentations of the source examples, including one local three-dimensional chart.

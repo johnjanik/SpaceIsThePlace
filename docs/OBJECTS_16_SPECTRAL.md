@@ -14,7 +14,7 @@ Connective spectral scheme · [T34](FAMILIES_31_45.md#t34) · [T26](FAMILIES_16_
 
 | Principle | Model under review |
 |---|---|
-| Structure | Glue spectra of connective E∞-rings along Zariski opens. Their structure sheaves have homotopy groups in nonnegative homotopy degrees. |
+| Structure | Glue spectra of connective E∞-rings along Zariski opens. Their structure sheaves have homotopy sheaves in nonnegative degrees only. |
 | Symmetry | Ring-spectrum equivalences act contravariantly on spectral affines. |
 | Dimension | Use Krull dimension of π₀ for the underlying scheme. Homotopy degrees belong to the sheaf. |
 | Classification | Compare by equivalence of spectral locally ringed objects. Simplicial commutative rings and connective E∞-rings require a comparison functor, especially outside characteristic zero. |
@@ -40,6 +40,6 @@ Spectral algebraic stack in the connective Deligne–Mumford case · [T34](FAMIL
 
 **G** A test gives a map to X and an H-torsor on the test. **T** Representations on module spectra produce equivariant coefficients. **Cn** Ordinary complex representations of H capture only one realization of the symmetry. **Sch** Descent from the atlas gives H-equivariant modules with coherent action.
 
-**Check.** Take H of order two and X the sphere affine in DC03. The atlas has two copies of X on its double overlap. Replacing X by Spec Hℤ leaves this classical quotient presentation unchanged after truncation and changes the atlas π₁.
+**Check.** Take H of order two and X the sphere affine in DC03. The atlas has two copies of X on its double overlap. Replacing X by Spec Hℤ leaves this classical quotient presentation unchanged after truncation and changes π₁ of the atlas ring from ℤ/2 to 0.
 
 **References.** Lurie, [Spectral Algebraic Geometry](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf), chapter 1, and *Higher Algebra*, chapter 7. For the classical atlas test see [ST06](OBJECTS_15_ALGEBRAIC.md#st06). More general spectral Artin presentations remain outside this example.

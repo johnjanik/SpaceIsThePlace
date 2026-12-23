@@ -18,9 +18,9 @@ Sheaf of sets on a Grothendieck site · [T33](FAMILIES_31_45.md#t33) · [T45](FA
 | Classification | Isomorphism means natural bijections on every test. For sheaves on a topological space a map is an isomorphism exactly when all its stalk maps are bijective. |
 | Realization | On a topological space a sheaf of sets corresponds to its étalé space of germs with local homeomorphism to the base. |
 
-**G** On a subcanonical site, Yoneda identifies maps from the represented test h_U to F with F(U). **T** Set-valued gluing requires no linear tensor structure. **Cn** Complex-valued continuous functions on a compact Hausdorff space have a sup norm globally. Bounded continuous functions on arbitrary opens can fail gluing. **Sch** Sheafification is left adjoint to inclusion into presheaves and preserves finite limits.
+**G** On a subcanonical site, Yoneda identifies maps from the represented test h_U to F with F(U). **T** Set-valued gluing requires no linear tensor structure. **Cn** Complex-valued continuous functions on a compact Hausdorff space have a sup norm globally. Bounded continuous functions on arbitrary opens can fail gluing. **Sch** On a small site sheafification is left adjoint to inclusion into presheaves and preserves finite limits.
 
-**Check.** On a union of two disjoint nonempty open intervals the constant presheaf with two values cannot glue different values on the components. Its sheafification has four sections there.
+**Check.** On a union of two disjoint nonempty open intervals the presheaf of constant functions to {0,1} cannot glue different values on the components, although they agree on the empty overlap. Its sheafification has four sections there.
 
 ## ST23
 
@@ -85,7 +85,7 @@ Grothendieck ∞-topos · [T34](FAMILIES_31_45.md#t34) · [T33](FAMILIES_31_45.m
 | Principle | Model under review |
 |---|---|
 | Structure | An accessible left-exact localization of a presheaf ∞-category of spaces on a small ∞-category. Use ordinary sheaf descent unless hyperdescent is stated. |
-| Symmetry | Autoequivalences and transformations between them form higher spaces of symmetries. |
+| Symmetry | Autoequivalences and invertible transformations between them form higher spaces of symmetries. |
 | Dimension | Truncation of objects, cohomological dimension and homotopy dimension are separate invariants. |
 | Classification | Compare by equivalences preserving the ∞-categorical structure. Hypercompletion is a further localization and need not be automatic. |
 | Realization | Sheaves of spaces on a topological space give an example. Its 0-truncated objects recover ordinary sheaves of sets. |

@@ -15,10 +15,10 @@ Perfectoid spaces over a perfectoid field K · [T29](FAMILIES_16_30.md#t29) · [
 | Structure | Take K complete of rank one with nondiscrete valuation, residue characteristic p and surjective Frobenius on 𝒪_K/p. Use uniform Banach K-algebras R with surjective Frobenius on R°/p. Glue Spa(R,R⁺) for open integrally closed R⁺ in R°. |
 | Symmetry | Automorphisms preserve bounded functions and the chosen integral subring. |
 | Dimension | Use the underlying adic space for topological dimension. Tower height counts stages and supplies no dimension formula. |
-| Classification | Compare perfectoid spaces over K by adic isomorphisms. K need not be discretely valued and ℚ_p itself is excluded. |
+| Classification | Compare perfectoid spaces over K by adic isomorphisms. K is never discretely valued, which excludes ℚ_p itself. |
 | Realization | Complete the union of K⟨T^(1/pⁿ)⟩ with the compatible Gauss norms to obtain the perfectoid closed disc. |
 
-**G** A map to this disc over K on an affinoid test with full power-bounded integral subring specifies compatible bounded p-power roots. **T** A geometric point gives a fiber functor for finite étale local systems. **Cn** Uniformity concerns bounded powers in a non-Archimedean Banach algebra. **Sch** Completed rational localizations supply the sheaf on affinoid charts.
+**G** A map to this disc over K on an affinoid test with full power-bounded integral subring specifies compatible bounded p-power roots. **T** On a connected space a geometric point gives a fiber functor for finite étale local systems. **Cn** Uniformity concerns bounded powers in a non-Archimedean Banach algebra. **Sch** Completed rational localizations supply the sheaf on affinoid charts.
 
 **Check.** In the ordinary disc T has no pth root modulo p because pth powers contain only exponents divisible by p. In the completed tower T^(1/p) maps to T and every fractional exponent can be divided by p again.
 
@@ -40,4 +40,4 @@ Tilting equivalence over a fixed base and the untilt problem · [T29](FAMILIES_1
 
 **Check.** Take K = ℂ_p. The map x ↦ x♯ from its tilt preserves multiplication and sends 1 to 1. If it preserved addition, the equation p·1 = 0 would hold in ℂ_p. Thus the point comparison is stronger than a bare analogy and weaker than a ring isomorphism.
 
-**References.** Scholze, [Perfectoid spaces](https://arxiv.org/abs/1205.3463), §§3–7, and [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §15. See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.
+**References.** Scholze, [Perfectoid spaces](https://arxiv.org/abs/1111.4914), §§3–7, and [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §15. See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.

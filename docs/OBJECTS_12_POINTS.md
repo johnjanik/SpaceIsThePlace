@@ -60,7 +60,7 @@ Spectrum of a field k · [T26](FAMILIES_16_30.md#t26)
 
 ## U14
 
-**residue fields** · O12-014 · MSC2020 13A15 14A15
+**residue fields** · O12-014 · MSC2020 14A15 13B30
 
 Residue field κ(x) · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
 
@@ -105,7 +105,7 @@ Closed point of an arithmetic scheme of finite type over ℤ · [T26](FAMILIES_1
 | Structure | On an affine chart a closed point corresponds to a maximal ideal. Finite type over the Jacobson ring ℤ ensures its residue field is finite. |
 | Symmetry | The geometric points above a degree-f closed point form a Frobenius orbit of size f over 𝔽_p. |
 | Dimension | Closure dimension zero. Local dimension can be positive. |
-| Classification | Closed points over p correspond to Frobenius orbits of geometric points of the p-fiber. |
+| Classification | Closed points over p correspond to Frobenius orbits of points of the p-fiber with values in an algebraic closure of 𝔽_p. |
 | Realization | A closed immersion of the residue spectrum marks the point. |
 
 **G** Embeddings of the residue field into an algebraic closure split the orbit into geometric points. **T** A lisse sheaf gives a Frobenius conjugacy class after choosing a convention. **Cn** Counting measure on an orbit gives a finite permutation representation. **Sch** A skyscraper sheaf extends coefficients from the closed point.

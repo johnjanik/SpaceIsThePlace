@@ -12,7 +12,7 @@ Polarized weight-one complex period domain · [T17](FAMILIES_16_30.md#t17) · [T
 
 | Principle | Model under review |
 |---|---|
-| Structure | Fix an integral symplectic lattice of rank 2g. Parametrize polarized Hodge filtrations with Hodge numbers (g,g) by positive complex Lagrangian g-planes. |
+| Structure | Fix a unimodular integral symplectic lattice of rank 2g. Parametrize polarized Hodge filtrations with Hodge numbers (g,g) by positive complex Lagrangian g-planes. |
 | Symmetry | Sp(2g,ℝ) acts transitively with stabilizer U(g). Integral changes of marking act through Sp(2g,ℤ). |
 | Dimension | The Siegel upper half-space has complex dimension g(g+1)/2 and twice that real dimension. |
 | Classification | Marked filtrations lie in the domain. Dividing by the integral group forgets the marking. The stack quotient retains isotropy. |
@@ -36,7 +36,7 @@ Weakly admissible p-adic period domain for a filtered isocrystal · [T29](FAMILI
 | Classification | Require t_H(D) = t_N(D) and t_H(D′) ≤ t_N(D′) for each stable subspace with induced filtration. Use the sum of graded indices with multiplicity and the normalized p-valuation of the Frobenius determinant. |
 | Realization | For filtration lines in dimension two the ambient flag space is the analytic projective line. |
 
-**G** For a finite extension L of ℚ_p test filtrations on D tensor L and subobjects defined over the isocrystal base. **T** Weakly admissible filtered modules over the classical finite-extension setting correspond to crystalline representations via the admissibility theorem. **Cn** A filtration alone selects no complex Hilbert norm. **Sch** On the flag variety the universal filtration restricts to this open. Existence of a relative local system is a separate question.
+**G** For a finite extension L of ℚ_p put the filtration on D tensor L and test every subspace of D tensor L₀ stable under the semilinear Frobenius, where L₀ is the largest unramified subfield of L. **T** Weakly admissible filtered modules over the classical finite-extension setting correspond to crystalline representations via the admissibility theorem. **Cn** A filtration alone selects no complex Hilbert norm. **Sch** On the flag variety the universal filtration restricts to this open. Existence of a relative local system is a separate question.
 
 **Check.** Take Frobenius diag(1,p) and Fil⁰ = D_L, Fil¹ a line, Fil² = 0. Both totals equal one. The first eigenline violates the inequality exactly when it equals Fil¹. The second has Newton number one and always passes. Thus precisely the first eigenline is excluded.
 

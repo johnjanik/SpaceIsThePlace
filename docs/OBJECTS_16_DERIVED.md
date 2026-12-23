@@ -52,11 +52,11 @@ n-shifted symplectic derived Artin stack · [T34](FAMILIES_31_45.md#t34) · [T18
 |---|---|
 | Structure | Over characteristic zero use a derived Artin stack locally of finite presentation with a closed two-form of degree n inducing an equivalence T_X → L_X[n]. Closedness includes coherent derived de Rham data. |
 | Symmetry | Preserving the form requires compatible homotopies. |
-| Dimension | The shift measures cohomological degree. It is independent of virtual dimension. |
+| Dimension | The shift measures cohomological degree. Record it separately from the virtual dimension over the base, the rank of T_X. An odd shift forces this rank to be zero, since T_X and L_X have equal rank and T_X ≃ L_X[n]. |
 | Classification | Compare equivalences carrying the chosen closed form to the other one. |
 | Realization | A smooth symplectic variety gives the zero-shifted case. A nondegenerate invariant symmetric form on the Lie algebra of a reductive group gives a 2-shifted form on BG. |
 
-**G** A test pulls back the closed form. Its pullback need not remain nondegenerate. **T** An invariant pairing gives an equivariant identification of the adjoint representation with its dual. **Cn** Quantization needs additional choices beyond the shifted form. **Sch** The form pairs the tangent and shifted cotangent complexes in quasi-coherent coefficients.
+**G** A test pulls back the closed form. Its pullback need not remain nondegenerate. **T** A nondegenerate invariant pairing gives an equivariant identification of the adjoint representation with its dual. **Cn** Quantization needs additional choices beyond the shifted form. **Sch** The underlying two-form is a map T_X ⊗ T_X → 𝒪_X[n] in quasi-coherent coefficients and identifies T_X with L_X[n].
 
 **Check.** For GL_n the trace pairing pairs the matrix unit E_ij with E_ji. The tangent gl_n[1] identifies with gl_n dual shifted by one, precisely the cotangent shifted by two. The stack dimension remains −n².
 
@@ -74,7 +74,7 @@ Derived critical locus and the classical BV example · [T34](FAMILIES_31_45.md#t
 | Classification | Keep the derived structure and the shifted form. The ordinary critical set omits obstruction groups. |
 | Realization | Locally the Koszul complex of the partial derivatives models the structure sheaf. |
 
-**G** A derived test gives a map to M and a homotopy between its two lifts to the cotangent bundle. **T** The Hessian pairs variations with their duals. This supplies no canonical fiber functor. **Cn** A BV quantization or operator algebra is additional physical input. **Sch** At a critical point the tangent complex is tangent → cotangent in degrees 0,1 with differential the Hessian.
+**G** A derived test gives a map to M and a homotopy between its two lifts to the cotangent bundle. **T** The Hessian pairs variations with each other and the shifted form pairs them with covectors. This supplies no canonical fiber functor. **Cn** A BV quantization or operator algebra is additional physical input. **Sch** At a critical point the tangent complex is tangent → cotangent in degrees 0,1 with differential the Hessian.
 
 **Check.** On the affine line f=x²/2 gives an invertible Hessian at zero. For f=0 the differential vanishes everywhere. Both virtual dimensions are zero although the classical critical loci have dimensions zero and one.
 

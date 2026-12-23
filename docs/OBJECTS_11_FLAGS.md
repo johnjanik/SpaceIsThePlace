@@ -20,7 +20,7 @@ Complete flags in complex n-space · [T23](FAMILIES_16_30.md#t23) · [T26](FAMIL
 
 **G** Families are filtrations by subbundles with line bundle quotients. **T** Highest weight lines in exterior powers recover the standard flag through their common stabilizer. **Cn** Continuous functions on the compact manifold retain its topology. **Sch** Tautological quotient lines give coefficients varying over the flag variety.
 
-**Check.** In dimension three choose a line in ℙ², then a plane containing it from ℙ¹. The complex dimensions add to three. See [Y17](OBJECTS_10_INCIDENCE.md#y17).
+**Check.** In dimension three the lines L in ℂ³ form ℙ², and the planes containing a fixed L form ℙ(ℂ³/L) ≅ ℙ¹. The complex dimensions add to three. See [Y17](OBJECTS_10_INCIDENCE.md#y17).
 
 ## W04
 
@@ -66,7 +66,7 @@ Projective homogeneous quotient over ℂ · [T23](FAMILIES_16_30.md#t23) · [T26
 
 | Principle | Model under review |
 |---|---|
-| Structure | The fppf sheaf quotient G/P represents right cosets locally lifted to G. |
+| Structure | The fppf sheaf quotient G/P represents left cosets gP locally lifted to G. |
 | Symmetry | Left G acts with stabilizers conjugate to P. |
 | Dimension | Complex dimension dim G − dim P. The tangent space at the base point is Lie(G)/Lie(P). |
 | Classification | For fixed G, G-equivariant isomorphism classes correspond to conjugacy classes of parabolics. |

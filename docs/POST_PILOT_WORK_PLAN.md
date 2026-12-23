@@ -9,6 +9,7 @@ The owner asked to work through the open packets first and to review once at the
 | Packet | Result | Next review |
 |---|---|---|
 | [R06](review/charts/r-06.md) | 185 intake rows of O01 to O09, 185 new components. 72 corrections in 62 reviews, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-06.md#open-questions-for-a-person). |
+| [R07](review/charts/r-07.md) | 180 intake rows of O10 to O18, 197 new components. 93 corrections in 76 reviews, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-07.md#open-questions-for-a-person). |
 | [R05 contract](review/AMENDMENT_DRAFT_R05_APPLICATIONS.md) | A format for typed applications, tried on all six relations, with a broken copy for every rule. | Owner: the format. Mathematical reviewer: each application. |
 | [R04 roster](review/PROPOSAL_R04_MANIFESTATIONS.md) | A rule and a list of manifestations from which breadth can be counted. | Owner: the rule and the list. |
 | [R07 registration](review/PROPOSAL_R07_CUBICS.md) | The nodal and the cuspidal cubic, drafted as records with exact limits. | Owner: the registration. Mathematical reviewer: the statements. |

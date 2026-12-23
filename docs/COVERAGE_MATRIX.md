@@ -11,7 +11,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 <!-- snapshot -->
 **[Component crosswalk](review/CROSSWALK.md)** · [454 components](../data/review/crosswalk.jsonl) for 378 of 795 rows. By row: 161 resolved, 215 partial, 2 ambiguous, 417 without a component. These are mapping counts, independent of acceptance.
 
-**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · 332 claims: 0 accepted, 303 proposed, 29 blocked.
+**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · 336 claims: 0 accepted, 307 proposed, 29 blocked.
 <!-- /snapshot -->
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
@@ -32,7 +32,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C10 · Analytic geometric Langlands](review/charts/chart-10.md)** · One new parent, one partial component, two proposed claims and one blocked generalization. Final unsupported edge linked. No decisions. Independent review pending.
 
-**[R05 · classif prototype](review/PROPOSAL_R05_CLASSIF.md)** · CLM-0077. Five proposed applications and a computed pointed comparison on the Weierstrass cover. Review pending. No changes to live claims, components, parents, blocks, edges or decisions.
+**[R05 · classif prototype](review/PROPOSAL_R05_CLASSIF.md)** · CLM-0077 and CLM-0333 to 0336. Five proposed steps, each with a claim, and a computed pointed comparison on the Weierstrass cover. Review pending. No changes to components, parents, blocks, edges or decisions.
 
 **[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
 

@@ -40,7 +40,7 @@ EXAMPLES = [
 ]
 MISSING = [
     ('VI01', 'No claim states the predicate inclusions, the failed converses or the functor forgetting the origin.', 'Draft claims before drawing', 'docs/VISUALIZATION_INTEGRATION_WORK_PLAN.md', 'Draft the missing predicate and functor claims'),
-    ('VI02', 'Four of the five square obligations are local witnesses without claim IDs. CLM-0077 covers the direction only.', 'Independent R05 review', 'docs/review/PROPOSAL_R05_CLASSIF.md', 'They have no independent approved claim IDs'),
+    ('VI02', 'The five square obligations are stated by CLM-0077 and CLM-0333 to CLM-0336. Nobody has reviewed them.', 'Independent R05 review', 'data/claims/claims.jsonl', 'CLM-0336'),
     ('VI03', 'What analytification loses (rational form, preferred lattice basis) rests on R05 prose and the Pilot 5 twist pair. No claim on the relation says it.', 'Draft a claim on `analytify`', 'docs/review/charts/r-05.md', 'Neither rational descent nor a period basis follows'),
     ('VI03', 'E01 → E05 and E01 → E06 have no live relation. Their signature rows are proposals outside R05.', 'Independent signature review, then a relation', 'docs/review/visualization/VI03_SIGNATURES.md', 'derham'),
     ('VI04', 'LN-I02 (real = 2 × complex) is still marked evidence pending in the lane registry. CLM-0076 supports the E02 instance only.', 'Lane reviewer', 'docs/LANES.md', '| LN-I02 | LN-D01 = 2 · LN-D02 | smooth complex points | standard | 🔍 |'),

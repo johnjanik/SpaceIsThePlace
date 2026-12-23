@@ -25,9 +25,31 @@ R05 types M04 → M05 over the same arrow `etale` as `realization-value`, so the
 | Reverse arrows | `converse` 0302 has weight ≥ 2 and asks for all primitive twists coprime to N. `shimura` 0303 has weight ≥ 3. Neither carries an identity, so neither is used for E. |
 | Frobenius | 0079 and 0086 use geometric Frobenius on E06. The `m04` claims 0116 and 0119 use arithmetic Frobenius. |
 
+## Answers of 23 December 2026
+
+John Janik answered the four questions of the first audit. These answers settle how the packet is built. They accept no claim.
+
+| Question | Answer | What was done |
+|---|---|---|
+| Should CLM-0079 be a prerequisite of CLM-0081? | Yes | Added. Blocking 0079 now closes the direct route as well as the long one. Claims 0079, 0080 and 0081 also cite Diamond–Shurman, chapter 8. |
+| Which claim states the continuation of L(E, s)? | Look in the supplied chapter | Page 362 states it. CLM-0328 is drafted from there and rests on 0081. No link rests on it. |
+| May the third link end at the record `LEs`? | Yes, keep the links | Unchanged. |
+| Should the modular side be calculated too? | Yes | CLM-0329 to 0332 state the conductors and newforms of the two worked curves. See [Pilot 5](../PILOT_05.md#conductors-and-newforms-of-the-two-curves). |
+
+## Where the published chapter is used
+
+Diamond–Shurman, *A First Course in Modular Forms*, chapter 8. Pages follow the supplied copy.
+
+| Claim | Place | What the place says | What it leaves to us |
+|---|---|---|---|
+| 0079 | Theorem 8.8.1, p. 356 | Some newform f of level N_E has aₚ(f) = aₚ(E) for all primes p | The trace on E06 is on the dual of the Tate module. The chapter works with Pic⁰ (Proposition 8.3.2, p. 325). |
+| 0080 | Equation 8.43, p. 361 | L(s, f) is the series Σ aₙ(f) n⁻ˢ and an Euler product, convergent in a right half-plane | nothing |
+| 0081 | Theorem 8.8.3, p. 362 | L(s, f) = L(s, E) for some newform of level N_E | That L(h¹(E), s) is L(E, s) is our description of the motive. |
+| 0328 | Remark after Theorem 8.8.4, p. 362 | Continuation and functional equation from Theorem 5.10.2 now apply to L(s, E) | Theorem 5.10.2 is in chapter 5, which has not been read here. |
+| 0329, 0330 | Section 8.3, p. 324 | Definition of the conductor and its possible exponents | The two values. The chapter refers to Tate's algorithm and does not carry it out. |
+
 ## Questions for the reviewer
 
-1. Pilot 5 says that equality with the modular L-function uses modularity and local compatibility. CLM-0081 cites the theorem in its source, but 0079 is not among its prerequisites. Should it be? Until then the viewer counts the theorem as supported only while both routes are.
-2. The text of the `explicit` link on the chart says that it gives the continuation of L(E, s). CLM-0080 covers only the half-plane of absolute convergence. A claim for the continuation is missing.
-3. CLM-0080 ends at L(f_E, s). The dot is the record `LEs`. The two are one function by CLM-0081. Is it right to let the third link end at that dot?
-4. A finite check on the modular side needs the level and first coefficients of the newforms of the two worked curves. No claim states them. The viewer therefore computes only the point counts and says so.
+1. Are the four signature rows right?
+2. Does Theorem 5.10.2 cover CLM-0328 as worded? The claim states the continuation only and leaves out the functional equation.
+3. Are the two newforms right? They were found in [newforms.py](../../../scripts/newforms.py), again by another formula in the viewer, and once more in PARI/GP 2.15.4 outside the repository. Y. Martin and K. Ono, *Eta-quotients and elliptic curves* (Proc. AMS 125, 1997), is reported to list all such forms. The paper could not be opened from here, so no claim cites it.

@@ -1,6 +1,6 @@
 # Pilot 5 · One elliptic curve across the atlas
 
-20 December 2026 · [Coverage](../COVERAGE_MATRIX.md) · [E01–E06](../DIMENSIONS.md#5-one-elliptic-curve-across-bases) · [Claims 0054–0092, 0316–0327](../../data/claims/claims.jsonl)
+20 December 2026 · [Coverage](../COVERAGE_MATRIX.md) · [E01–E06](../DIMENSIONS.md#5-one-elliptic-curve-across-bases) · [Claims 0054–0092, 0316–0332](../../data/claims/claims.jsonl)
 
 Fix a pointed elliptic curve E over ℚ. The origin, base, choice of integral model, coefficient field and Frobenius convention all matter. Select the same E throughout a comparison. Only the relevant hypotheses travel with it. The three global intake records stay at intake and E05 is a registered manifestation.
 
@@ -66,9 +66,13 @@ Only the **h1e** instance of the [global chart](../../data/charts/global.json) i
 The codes above qualify the linked reviews. Reassess individual primary codes at registration.
 
 1. **etale · 0078.** Realize the degree-one projector to obtain E06. Keep its Galois action.
-2. **modularity · 0079.** For a good prime p distinct from ℓ, use geometric Frobenius on E06 or arithmetic Frobenius on the Tate module. The two inversions cancel under duality. Both give $P_p(T)=1-a_pT+pT^2$ with $a_p=p+1-\#E(\mathbb F_p)$. Arithmetic Frobenius on E06 instead gives $1-(a_p/p)T+T^2/p$. Use the correct convention before comparing the newform coefficient.
-3. **explicit · 0080.** The newform gives the Dirichlet series with coefficients $a_n$ and first coefficient 1 in its half-plane of absolute convergence.
-4. **hasseweil · 0081.** With $T=p^{-s}$ multiply the reciprocal local polynomials. For split and nonsplit multiplicative reduction the polynomials are $1-T$ and $1+T$ respectively. For additive reduction use 1. At p = ℓ use an auxiliary prime different from p for the unramified calculation. Equality with the modular L-function uses modularity and local compatibility, not extrapolation from the good-prime tests. See [Breuil–Conrad–Diamond–Taylor, Theorem A](https://dash.harvard.edu/entities/publication/73120378-8338-6bd4-e053-0100007fdf3b) and Diamond–Shurman, *A First Course in Modular Forms*, chapter 8.
+2. **modularity · 0079.** For a good prime p distinct from ℓ, use geometric Frobenius on E06 or arithmetic Frobenius on the Tate module. The two inversions cancel under duality. Both give $P_p(T)=1-a_pT+pT^2$ with $a_p=p+1-\#E(\mathbb F_p)$. Arithmetic Frobenius on E06 instead gives $1-(a_p/p)T+T^2/p$. Use the correct convention before comparing the newform coefficient. That the coefficient equals the count at every prime is the modularity theorem in its first version. See Diamond–Shurman, chapter 8, Theorem 8.8.1 (p. 356), with Definition 8.3.1 and Proposition 8.3.2 (pp. 324–325). The trace on E06 follows by duality.
+3. **explicit · 0080.** The newform gives the Dirichlet series with coefficients $a_n$ and first coefficient 1 in its half-plane of absolute convergence. See the same chapter, equation 8.43 (p. 361).
+4. **hasseweil · 0081.** With $T=p^{-s}$ multiply the reciprocal local polynomials. For split and nonsplit multiplicative reduction the polynomials are $1-T$ and $1+T$ respectively. For additive reduction use 1. At p = ℓ use an auxiliary prime different from p for the unramified calculation. Equality with the modular L-function uses modularity and local compatibility, not extrapolation from the good-prime tests. See [Breuil–Conrad–Diamond–Taylor, Theorem A](https://dash.harvard.edu/entities/publication/73120378-8338-6bd4-e053-0100007fdf3b) and Diamond–Shurman, *A First Course in Modular Forms*, chapter 8, Theorem 8.8.3 (p. 362). CLM-0079 is a prerequisite, as John Janik confirmed on 23 December 2026.
+
+**CLM-0328, continuation.** L(E, s) continues to all complex s. Page 362 of the same chapter states it as a consequence of Theorem 8.8.3: continuation and the functional equation of the L-function of a newform now hold for L(E, s). The proof for newforms is Theorem 5.10.2, in chapter 5. That chapter has not been read for this review. The claim states the continuation only.
+
+Page numbers of chapter 8 follow the copy that John Janik supplied on 23 December 2026. Other printings may differ.
 
 ## Two tests for information loss
 
@@ -84,6 +88,23 @@ Use $E:y^2=x^3-x$ and its quadratic twist $E':y^2=x^3-4x$. The coordinate change
 **CLM-0316–0327.** These results as twelve proposed claims on E01, each bound to its own equation: the isomorphism over ℚ and over ℚ(√2), j, the traces at 3 and 5 with their counts, the singular equations at 2, and complex multiplication. The map above goes to its negative under √2 ↦ −√2, which is the descent datum of the twist. Over a closure (x,y) ↦ (−x,iy) acts on both, so each has geometric endomorphism ring ℤ[i]. Modulo 3 the two equations coincide, since 4 ≡ 1.
 
 The complex torus and j cannot separate these rational forms. A single trace at 3 also fails, while 5 separates them. Both curves have CM, so neither tests the non-CM dimension claim. At 2 both displayed equations have singular reduction and the good-prime routine must decline them. No bad local factor is inferred just from a nonminimal equation.
+
+## Conductors and newforms of the two curves
+
+The modular side of the comparison, found without counting points.
+
+| Curve | Discriminant | Type at 2 | Conductor | Newform | Expansion |
+|---|---|---|---:|---|---|
+| E | 2⁶ | III | 32 | η(4z)²η(8z)² | q − 2q⁵ − 3q⁹ + 6q¹³ + 2q¹⁷ + … |
+| E′ | 2¹² | I₂* | 64 | η(8z)⁸/(η(4z)²η(16z)²) | q + 2q⁵ − 3q⁹ − 6q¹³ + 2q¹⁷ + … |
+
+1. **Conductor.** Tate's algorithm at 2 gives the exponents 5 and 6. No other prime is bad. An exponent of at least 2 means additive reduction, so both local factors at 2 are 1.
+2. **Level 32.** S₂(Γ₀(32)) has dimension 1 and S₂(Γ₀(16)) is zero. The eta quotient is a cusp form of level 32, so it is the only newform there.
+3. **Level 64.** S₂(Γ₀(64)) has dimension 3. The old part has dimension 2 and comes from level 32, where T₅ acts by −2. The eta quotient is an eigenform with T₅ = 2, checked up to the Sturm bound 16. It is therefore new, and level 64 has only one newform.
+4. **Which newform belongs to which curve.** The newform attached to a curve has the conductor as its level. Each of the two levels has only one newform, so no coefficient is needed to choose it.
+5. **The test.** The coefficients at 3 and 5 are 0 and −2 for E, 0 and 2 for E′. The point counts give the same traces. Both sides also agree at every prime from 3 to 97.
+
+**CLM-0329–0332.** The two conductors as claims on E01 and the two newforms as claims on f_E, each bound to its equation. [newforms.py](../../scripts/newforms.py) carries out the steps in integers. The viewer finds the same coefficients another way, as sums of the Gaussian integers α ≡ 1 mod 2+2i of norm n, with the sign (2/n) for E′. Agreement at finitely many primes is a test of CLM-0079 and does not prove it.
 
 ## Four languages and release boundary
 

@@ -1707,6 +1707,76 @@
     }
    ],
    "examples": "twist",
+   "form": "fE",
+   "newforms": [
+    {
+     "example": "E",
+     "level": 32,
+     "eta": {
+      "4": 2,
+      "8": 2
+     },
+     "symbol": null,
+     "terms": 17,
+     "conductor": "CLM-0329",
+     "claim": "CLM-0331",
+     "text": "η(4z)²η(8z)²",
+     "series": "q − 2q⁵ − 3q⁹ + 6q¹³ + 2q¹⁷ + …",
+     "coefficients": [
+      1,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      -3,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "example": "Et",
+     "level": 64,
+     "eta": {
+      "8": 8,
+      "4": -2,
+      "16": -2
+     },
+     "symbol": 2,
+     "terms": 17,
+     "conductor": "CLM-0330",
+     "claim": "CLM-0332",
+     "text": "η(8z)⁸/(η(4z)²η(16z)²)",
+     "series": "q + 2q⁵ − 3q⁹ − 6q¹³ + 2q¹⁷ + …",
+     "coefficients": [
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -3,
+      0,
+      0,
+      0,
+      -6,
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ],
    "empty": {
     "world": "dyn",
     "label": "empty: no comparison for E",
@@ -1906,7 +1976,7 @@
       "CLM-0080"
      ],
      "says": "The coefficients of f_E give the Dirichlet series Σ aₙ n⁻ˢ, starting with a₁ = 1.",
-     "limit": "The claim covers the half-plane of absolute convergence. Continuation to the whole plane is a further theorem, and no claim about E states it yet.",
+     "limit": "Claim 0080 covers the half-plane of absolute convergence. Claim 0328 continues L(E,s) to the whole plane, and it needs the theorem that ends this path.",
      "path": {
       "same": "Every coefficient aₙ.",
       "forgot": "The form as a function, and the symmetry under which it transforms.",
@@ -1940,7 +2010,8 @@
       ]
      },
      "cites": [
-      "CLM-0302"
+      "CLM-0302",
+      "CLM-0328"
      ]
     },
     {
@@ -1999,8 +2070,8 @@
       "CLM-0079",
       "CLM-0086"
      ],
-     "says": "Both worked curves have the same factor at 3. This one test cannot tell them apart.",
-     "limit": "A finite calculation. It counts points and says nothing about any other prime.",
+     "says": "Both worked curves have the same factor at 3, and the count agrees with the newform for each. This one test cannot tell the curves apart.",
+     "limit": "A finite calculation, done once on each side. It says nothing about any other prime.",
      "path": {
       "same": "The point count at 3, written as a polynomial of degree 2.",
       "forgot": "Every other prime.",
@@ -2043,7 +2114,9 @@
        "trace": 0,
        "text": "1 + 3T²",
        "arithmetic": "1 + T²/3",
-       "claim": "CLM-0320"
+       "coefficient": 0,
+       "claim": "CLM-0320",
+       "form": "CLM-0331"
       },
       {
        "example": "Et",
@@ -2051,7 +2124,9 @@
        "trace": 0,
        "text": "1 + 3T²",
        "arithmetic": "1 + T²/3",
-       "claim": "CLM-0322"
+       "coefficient": 0,
+       "claim": "CLM-0322",
+       "form": "CLM-0332"
       }
      ]
     },
@@ -2066,8 +2141,8 @@
       "CLM-0079",
       "CLM-0086"
      ],
-     "says": "At 5 the factors differ, so the two worked curves have different L-functions.",
-     "limit": "A finite calculation. One different factor settles a difference. Equal factors at a few primes settle nothing.",
+     "says": "At 5 the factors differ, so the two worked curves have different L-functions. For each curve the count agrees with the newform.",
+     "limit": "A finite calculation, done once on each side. One different factor settles a difference. Equal factors at a few primes settle nothing.",
      "path": {
       "same": "The point count at 5, written as a polynomial of degree 2.",
       "forgot": "Every other prime.",
@@ -2110,7 +2185,9 @@
        "trace": -2,
        "text": "1 + 2T + 5T²",
        "arithmetic": "1 + 2T/5 + T²/5",
-       "claim": "CLM-0321"
+       "coefficient": -2,
+       "claim": "CLM-0321",
+       "form": "CLM-0331"
       },
       {
        "example": "Et",
@@ -2118,7 +2195,9 @@
        "trace": 2,
        "text": "1 − 2T + 5T²",
        "arithmetic": "1 − 2T/5 + T²/5",
-       "claim": "CLM-0323"
+       "coefficient": 2,
+       "claim": "CLM-0323",
+       "form": "CLM-0332"
       }
      ]
     },
@@ -2130,8 +2209,8 @@
      "claims": [
       "CLM-0081"
      ],
-     "says": "Both routes end at one series: L(h¹(E),s) = L(E,s) = L(f_E,s), with matching factors at every prime. For elliptic curves over ℚ this is the modularity theorem.",
-     "limit": "No list of matching factors proves it. At 2 both worked equations are singular, which by itself does not decide the factor there.",
+     "says": "Both routes end at one series: L(h¹(E),s) = L(E,s) = L(f_E,s), with matching factors at every prime. For elliptic curves over ℚ this is the modularity theorem. It also carries the continuation to the whole plane over to L(E,s) (claim 0328).",
+     "limit": "Agreement at 3 and 5 does not prove it. At 2 both worked equations are singular, which by itself decides nothing. The conductors 32 and 64 do (claims 0329 and 0330): the reduction is additive, so both factors there are 1.",
      "path": {
       "same": "Every local factor.",
       "forgot": "Which route was taken.",
@@ -2165,7 +2244,10 @@
       ]
      },
      "cites": [
-      "CLM-0302"
+      "CLM-0302",
+      "CLM-0328",
+      "CLM-0329",
+      "CLM-0330"
      ],
      "source": "docs/review/PILOT_05.md#global-comparison"
     },
@@ -2683,7 +2765,7 @@
    "predicate": "comparison",
    "value": "aₚ(f_E) = p+1−#E(𝔽ₚ) = tr(Frob_geom | E06)",
    "hypotheses": "E/ℚ of conductor N. Classical normalization with a₁ = 1. Good prime p ≠ ℓ. Geometric Frobenius on E06, equivalently arithmetic Frobenius on the covariant rational Tate module.",
-   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02",
+   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02 · Diamond–Shurman, A First Course in Modular Forms, chapter 8, Theorem 8.8.1 (p. 356), Definition 8.3.1 and Proposition 8.3.2 (pp. 324–325)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -2703,7 +2785,7 @@
    "predicate": "dirichlet-series",
    "value": "L(f_E,s) is the classical Dirichlet series Σ aₙ n⁻ˢ in its half-plane of absolute convergence.",
    "hypotheses": "E/ℚ of conductor N. Classical normalization with a₁ = 1. Finite factors only.",
-   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02",
+   "source": "docs/review/PILOT_05.md#global-comparison · docs/CLASSIFIERS_07_ARITHMETIC.md#li02 · Diamond–Shurman, A First Course in Modular Forms, chapter 8, equation 8.43 (p. 361)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -2722,7 +2804,7 @@
    "predicate": "euler-product",
    "value": "L(h¹(E),s) = L(E,s) = L(f_E,s) with matching local factors.",
    "hypotheses": "E/ℚ of conductor N. Classical normalization with a₁ = 1. Arithmetic variable T = p⁻ˢ. Include all bad primes in the product over finite places.",
-   "source": "docs/review/PILOT_05.md#global-comparison · Breuil–Conrad–Diamond–Taylor, 2001, Theorem A and modularity in newform normalization",
+   "source": "docs/review/PILOT_05.md#global-comparison · Breuil–Conrad–Diamond–Taylor, 2001, Theorem A and modularity in newform normalization · Diamond–Shurman, A First Course in Modular Forms, chapter 8, Theorem 8.8.3 (p. 362)",
    "mathStatus": "established",
    "editStatus": "reviewer-ready",
    "domain": {
@@ -2732,6 +2814,7 @@
     "CLM-0072",
     "CLM-0073",
     "CLM-0074",
+    "CLM-0079",
     "CLM-0080"
    ]
   },
@@ -3215,6 +3298,92 @@
     "example": "y² = x³ − 4x"
    },
    "dependsOn": []
+  },
+  "CLM-0328": {
+   "subject": {
+    "type": "record",
+    "ref": "LEs"
+   },
+   "predicate": "analytic-continuation",
+   "value": "L(E,s) continues analytically to all complex s",
+   "hypotheses": "E over ℚ. L(E,s) = L(f_E,s) by the modularity theorem, and the L-function of a weight-two newform continues to the whole plane. The original product is defined on a right half-plane only.",
+   "source": "docs/review/PILOT_05.md#global-comparison · Diamond–Shurman, A First Course in Modular Forms, chapter 8, remark after Theorem 8.8.4 (p. 362), which applies Theorem 5.10.2 of chapter 5",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "dependsOn": [
+    "CLM-0074",
+    "CLM-0081"
+   ]
+  },
+  "CLM-0329": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "conductor",
+   "value": "32",
+   "hypotheses": "E over ℚ. The discriminant is 2⁶, so 2 is the only bad prime. Tate’s algorithm gives type III and exponent 5 there. The reduction is additive.",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x"
+   },
+   "dependsOn": []
+  },
+  "CLM-0330": {
+   "subject": {
+    "type": "record",
+    "ref": "E01"
+   },
+   "predicate": "conductor",
+   "value": "64",
+   "hypotheses": "E′ over ℚ. The discriminant is 2¹², so 2 is the only bad prime. Tate’s algorithm gives type I₂* and exponent 6 there. The reduction is additive.",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves · Diamond–Shurman, A First Course in Modular Forms, chapter 8, section 8.3 (p. 324) for the definition",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x"
+   },
+   "dependsOn": []
+  },
+  "CLM-0331": {
+   "subject": {
+    "type": "record",
+    "ref": "fE"
+   },
+   "predicate": "newform",
+   "value": "η(4z)²η(8z)²",
+   "hypotheses": "f_E for the curve of conductor 32. S₂(Γ₀(32)) has dimension 1 and S₂(Γ₀(16)) is zero, so level 32 has exactly one newform. Expansion: q − 2q⁵ − 3q⁹ + 6q¹³ + 2q¹⁷ + …",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − x"
+   },
+   "dependsOn": [
+    "CLM-0073",
+    "CLM-0329"
+   ]
+  },
+  "CLM-0332": {
+   "subject": {
+    "type": "record",
+    "ref": "fE"
+   },
+   "predicate": "newform",
+   "value": "η(8z)⁸/(η(4z)²η(16z)²)",
+   "hypotheses": "f_E for the curve of conductor 64. S₂(Γ₀(64)) has dimension 3. Two dimensions are old and come from level 32, where T₅ acts by −2. Here T₅ acts by 2, so this is the one newform of level 64. Expansion: q + 2q⁵ − 3q⁹ − 6q¹³ + 2q¹⁷ + …",
+   "source": "docs/review/PILOT_05.md#conductors-and-newforms-of-the-two-curves",
+   "mathStatus": "established",
+   "editStatus": "reviewer-ready",
+   "domain": {
+    "example": "y² = x³ − 4x"
+   },
+   "dependsOn": [
+    "CLM-0073",
+    "CLM-0330"
+   ]
   }
  }
 }

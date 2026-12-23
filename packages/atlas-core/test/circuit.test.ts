@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import {
   HOME, circuit, circuitSet, circuitsAt, claimClosure, compareAt, comparisonStops, crossingsAt, decodeNav, encodeNav, eulerFactor, follow,
-  origin, pick, reviveNav, stepObservation, stopAt, validateEvidence, visit, type AtlasData, type ClaimView,
+  gaussianCoefficient, origin, pick, pointCount, reviveNav, stepObservation, stopAt, validateEvidence, visit, type AtlasData, type ClaimView,
 } from '../src/index.js';
 import { loadAtlasFromDir } from '../src/node.js';
 
@@ -54,8 +54,8 @@ test('circuit: support for M04 never stands in for E', () => {
     });
     const v = at(over, d);
     assert.deepEqual([v.verdict.ok, v.verdict.reason], [false, `${own} is missing`]);
-    /* 0081 rests on 0080, so losing the series also closes the direct route. Nothing else falls. */
-    assert.deepEqual(v.links.filter((l) => !l.verdict.ok).map((l) => l.over), over === 'explicit' ? ['explicit', 'hasseweil'] : [over]);
+    /* 0081 rests on 0079 and 0080, so losing either also closes the direct route. Nothing else falls. */
+    assert.deepEqual(v.links.filter((l) => !l.verdict.ok).map((l) => l.over), over === 'modularity' || over === 'explicit' ? [over, 'hasseweil'] : [over]);
     assert.equal(at('theorem', d).verdict.ok, false, 'the theorem needs both routes');
   }
   const swapped = changed((x) => {
@@ -71,7 +71,8 @@ test('circuit: support for M04 never stands in for E', () => {
 test('circuit: a blocked premise closes exactly what rests on it', () => {
   const block = (id: string) => changed((x) => Object.assign(x.evidence!.claims[id], { editStatus: 'blocked', reason: 'recount' }));
   const off = (d: AtlasData) => at('motive', d).links.filter((l) => !l.verdict.ok).map((l) => l.over);
-  assert.deepEqual(off(block('CLM-0069')), ['etale', 'modularity']);
+  assert.deepEqual(off(block('CLM-0069')), ['etale', 'modularity', 'hasseweil']);
+  for (const c of ['CLM-0328', 'CLM-0329', 'CLM-0331']) assert.deepEqual(off(block(c)), [], 'no link rests on the continuation or on a worked example');
   assert.deepEqual(off(block('CLM-0073')), ['modularity', 'explicit', 'hasseweil']);
   assert.deepEqual(off(block('CLM-0302')), [], 'the converse theorem supports nothing here');
   assert.deepEqual(at('motive', data, 'accepted').links.filter((l) => l.verdict.ok), []);
@@ -140,6 +141,40 @@ test('circuit: good Euler factors at 3 and 5, and what must be declined', () => 
   assert.deepEqual(eulerFactor({ a: -1, b: 0 }, 5, 3), eulerFactor({ a: -1, b: 0 }, 5, 7), 'another ℓ gives the same factor');
   const d = changed((x) => { circuitSet(x, 'langlands')!.stops[6].factors![1].trace = -2; });
   assert.deepEqual(validateEvidence(d), ['langlands/factor-5: the two calculations disagree']);
+});
+
+test('circuit: the newforms of the two curves, found without counting', () => {
+  const v = at('factor-5');
+  assert.deepEqual(v.newforms.map((f) => [f.example.equation, f.newform.level, f.newform.text]), [['y² = x³ − x', 32, 'η(4z)²η(8z)²'], ['y² = x³ − 4x', 64, 'η(8z)⁸/(η(4z)²η(16z)²)']]);
+  assert.deepEqual(['factor-3', 'factor-5'].map((s) => at(s).factors.map((f) => [f.factor.trace, f.factor.coefficient])), [[[0, 0], [0, 0]], [[-2, -2], [2, 2]]]);
+  assert.deepEqual(STOPS.filter((s) => at(s).newforms.length), ['modularity', 'factor-3', 'factor-5']);
+  /* Far past the coefficients the claims state. */
+  for (let p = 3; p < 200; p += 2) {
+    if (Array.from({ length: p - 2 }, (_, i) => i + 2).some((d) => p % d === 0)) continue;
+    assert.equal(pointCount({ a: -1, b: 0 }, p)!.trace, gaussianCoefficient(p, null), `E at ${p}`);
+    assert.equal(pointCount({ a: -4, b: 0 }, p)!.trace, gaussianCoefficient(p, 2), `E′ at ${p}`);
+  }
+  for (const s of [null, 2] as const) {
+    const a = (n: number) => gaussianCoefficient(n, s);
+    assert.deepEqual([a(1), a(2), a(4), a(65), a(25)], [1, 0, 0, a(5) * a(13), a(5) ** 2 - 5], 'the recurrences of a newform whose level is even');
+  }
+  const block = (id: string) => changed((x) => Object.assign(x.evidence!.claims[id], { editStatus: 'blocked', reason: 'recount' }));
+  for (const c of ['CLM-0331', 'CLM-0329']) {
+    const w = at('factor-5', block(c));
+    assert.deepEqual([w.factors.map((f) => f.verdict.ok), w.factors.map((f) => f.form.ok), w.verdict.ok], [[true, true], [false, true], true], 'the count stands without the newform');
+  }
+  const wrong = changed((x) => { circuitSet(x, 'langlands')!.newforms[1].coefficients[4] = -2; });
+  assert.deepEqual(validateEvidence(wrong), ['langlands/Et: the two calculations of the newform disagree']);
+  const crossed = changed((x) => { circuitSet(x, 'langlands')!.newforms[1].symbol = null; });
+  assert.ok(validateEvidence(crossed).includes('langlands/factor-5: the count and the newform differ for Et'));
+});
+
+test('circuit: the continuation is a consequence of the theorem and supports no link', () => {
+  const c = data.evidence!.claims;
+  assert.deepEqual([c['CLM-0328'].subject.ref, c['CLM-0328'].dependsOn], ['LEs', ['CLM-0074', 'CLM-0081']]);
+  assert.ok(c['CLM-0081'].dependsOn!.includes('CLM-0079'));
+  assert.deepEqual(['explicit', 'theorem'].map((s) => at(s).stop.cites!.includes('CLM-0328') && !at(s).stop.claims.includes('CLM-0328')), [true, true]);
+  assert.ok(['CLM-0079', 'CLM-0080', 'CLM-0081', 'CLM-0328'].every((i) => /Diamond–Shurman/.test(c[i].source)));
 });
 
 test('circuit state: entered by binding, left to where the reader was', () => {

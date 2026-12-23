@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exercise Pilot 5 and reproduce its coverage block. No application data writes."""
 import argparse
+import importlib.util
 import json
 from fractions import Fraction
 from pathlib import Path
@@ -9,6 +10,9 @@ root = Path(__file__).resolve().parents[1]
 data = root / 'data'
 ledger = root / 'docs/COVERAGE_MATRIX.md'
 start, end = '<!-- pilot-05 -->', '<!-- /pilot-05 -->'
+_spec = importlib.util.spec_from_file_location('newforms', root / 'scripts/newforms.py')
+newforms = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(newforms)
 
 
 def check(condition, name):
@@ -53,6 +57,23 @@ def examples():
     good = example(-1, 5)[1]
     check(reverse(good) == (1, Fraction(2, 5), Fraction(1, 5)), 'Frobenius orientation')
     check(reverse(reverse(good)) == good, 'dual and inverse cancel')
+
+
+def modular_side():
+    """The newforms of the two worked curves, found without counting, against the counts at every good prime to 97."""
+    f = newforms.newform({4: 2, 8: 2}, 32, 100)
+    g = newforms.newform({8: 8, 4: -2, 16: -2}, 64, 100, (32, f))
+    check([newforms.conductor(a) for a in (-1, -4)] == [(32, {2: 'III'}), (64, {2: 'I2*'})], 'conductors')
+    check([newforms.dimension(n) for n in (16, 32, 64)] == [0, 1, 3], 'dimensions at levels 16, 32 and 64')
+    for p in (p for p in range(3, 100) if all(p % d for d in range(2, p))):
+        check([-example(a, p)[1][1] for a in (-1, -4)] == [f[p], g[p]], f'counts and newforms at {p}')
+    for parts, n, older in (({4: 2, 8: 2}, 64, (32, f)), ({8: 8, 4: -2, 16: -2}, 32, None), ({8: 3}, 64, (32, f))):
+        try:
+            newforms.newform(parts, n, 17, older)
+        except ValueError:
+            continue
+        raise ValueError(f'{parts} passed as the newform of level {n}')
+    return [(newforms.eta_text(q), newforms.series(x[:18])) for q, x in (({4: 2, 8: 2}, f), ({8: 8, 4: -2, 16: -2}, g))]
 
 
 def report():
@@ -116,6 +137,15 @@ def report():
     for n, predicate, domain, value in twist:
         c = claim(n)
         check((c['subject'], c['predicate'], c.get('domain'), c['value']) == (dict(type='record', ref='E01'), predicate, domain, value), c['id'])
+    forms = []
+    for i, (eq, level, (eta, q)) in enumerate(zip(curves.values(), ('32', '64'), modular_side())):
+        for n, rid, predicate, value in ((329+i, 'E01', 'conductor', level), (331+i, 'fE', 'newform', eta)):
+            c = claim(n)
+            check((c['subject'], c['predicate'], c.get('domain'), c['value']) == (dict(type='record', ref=rid), predicate, dict(example=eq), value), c['id'])
+            forms.append(n)
+        check(f'Expansion: {q}' in claim(331+i)['hypotheses'] and f'CLM-{329+i:04d}' in claim(331+i)['dependsOn'], f'{eq} newform')
+    check({'CLM-0079', 'CLM-0080'} <= set(claim(81)['dependsOn']), 'CLM-0081 rests on modularity')
+    check(claim(328)['subject'] == dict(type='record', ref='LEs') and 'CLM-0081' in claim(328)['dependsOn'], 'CLM-0328 rests on the theorem')
     chart = json.loads(read(data / 'charts/global.json'))
     route = chart['identities']['h1e']
     for world, rid in [('mot','h1E'), ('gal','E06'), ('auto','fE'), ('lfun','LEs')]:
@@ -149,7 +179,8 @@ def report():
         intake.append(rid+' '+cell(n))
     lines += ['', '**Intake** · '+', '.join(intake)+'. See [MA12](OBJECTS_22_MOTIVES.md#ma12) and [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) for MSC scope.', '',
               f'**Two worked curves of E01** · {pair} · '+', '.join(cell(n) for n in sorted(t[0] for t in twist))+'.', '',
-              '**Global chart, h1e only** · '+', '.join(claim(n)['subject']['ref']+' '+cell(n) for n in range(78,82))+'.', end]
+              '**Conductors and newforms of the two curves** · '+', '.join(cell(n) for n in sorted(forms))+'.', '',
+              '**Global chart, h1e only** · '+', '.join(claim(n)['subject']['ref']+' '+cell(n) for n in range(78,82))+', continuation '+cell(328)+'.', end]
     return '\n'.join(lines)
 
 
@@ -165,4 +196,4 @@ if __name__ == '__main__':
         ledger.write_text(updated, encoding='utf8')
     else:
         check(updated == text, 'stale Pilot 5 matrix, rerun with --write')
-    print('OK: elliptic dimensions, ranks, twists, Frobenius, three relations, four chart comparisons and Pilot 5 matrix')
+    print('OK: elliptic dimensions, ranks, twists, Frobenius, conductors, newforms, three relations, four chart comparisons and Pilot 5 matrix')

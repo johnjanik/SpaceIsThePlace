@@ -46,6 +46,13 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**23 December 2026 · Both sides of a factor (visualization plan VI06, second part).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *Two columns for two routes.* At 3 and 5 the card shows the number from the point count beside the coefficient of the newform. Each has its own claim, and each can be unavailable without the other. A line on the stage repeats both.
+- *The newforms by name.* The modularity step lists the level, the eta quotient and the first coefficients for both worked curves.
+
+The nine steps, the four links and all else in the entry below are unchanged. Evidence: [signatures and answers](review/visualization/VI06_SIGNATURES.md), [Pilot 5](review/PILOT_05.md#conductors-and-newforms-of-the-two-curves), `scripts/newforms.py`, `test/circuit.test.ts`.
+
 **23 December 2026 · One identity followed through a chart (visualization plan VI06).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *A circuit in place.* From E01, or from E06, h¹(E), f_E or L(E,s), the global chart opens with four links lying over it. The route through the newform is solid and numbered 1 to 3, the direct route is dashed. The other arrows fade. The chart and identity a reader had chosen come back afterwards.

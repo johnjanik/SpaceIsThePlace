@@ -46,6 +46,8 @@ Branches: E01 offers exactly `analytify`, `intmodel`, `derham`, `ladic` and the 
 
 Twist: #E(𝔽₅) = 8 with point counts 1, 1, 2, 2, 1 and #E′(𝔽₅) = 4 with 1, 0, 1, 1, 0, each plus the point at infinity. Traces 0 and 0 at 3, −2 and 2 at 5, no value at 2. j = 1728 for both. These are pinned four times: in `scripts/check_pilot_05.py`, in `packages/atlas-core/src/observation.ts`, on the card, and in CLM-0316 to CLM-0327, which the builder compares with the calculation. The card reads "0 of 16 cited claims accepted" until a person accepts one.
 
+Circuit (`npm run test:circuit`): conductors 32 and 64. Newforms η(4z)²η(8z)² and η(8z)⁸/(η(4z)²η(16z)²), with a₁ to a₁₇ in CLM-0331 and CLM-0332. Coefficients 0 and 0 at 3, −2 and 2 at 5. Pinned in `scripts/check_pilot_05.py`, in the circuit packet, in `packages/atlas-core/test/circuit.test.ts` and on the card.
+
 Route: the prime route stays the default with nine steps. The comparison path has six stops in the order over ℚ, j, over ℚ(√2), 3, 5, 2, with 2, 1, 1, 1, 2 and 2 value cards. Only the lines at 2 break off.
 
 ## packages/atlas-web/test/xr-emulated.mjs (`npm run test:xr` after `npm run build`)

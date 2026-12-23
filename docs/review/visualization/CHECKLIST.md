@@ -15,7 +15,7 @@
 | VI04 table and wheel | e01-dimensions.json, e01-principles.json | 0055–0057, 0061–0067, 0070, 0087, 0090, 0222 | 14 rows with map, base, unit and claim. The wheel lists what the visible principles ask | No rank moves a tile. A zero keeps its floor. Four park reasons. Turning changes no answer. CLM-0059 stays open | pass | not run | not run | not run | not run | open | ready for review |
 | VI05 twist, Worlds | twist.json, [Pilot 5](../PILOT_05.md) | 0316–0327, with 0068, 0071, 0086, 0091 | Two fixed curves, six observations, point counts and traces. Each value names its claim | 3, 5, 3 separates and reunites. Swapped order changes nothing. Singular, blocked or missing values form no group. A claim that differs from the calculation fails the build | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 | VI05 twist, Route | as above | as above | Two rails and six stops, each with three answers and five chips. A menu keeps the prime route as default | Only the lines at 2 break off. Accepted-only breaks every line. The path ends at both ends. Return restores the prime route's step and camera | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
-| VI06 circuit, Worlds | langlands.json, [signatures and audit](VI06_SIGNATURES.md), C03 | 0078–0081, with 0072–0074, 0086 and 0320–0323 | Four links over the global chart, three intake badges, one empty position, factors at 3 and 5, the theorem apart from them | Removing E's claim while M04's stays closes that link. A witness, prerequisite or binding from M04 fails the build. ℓ = p and singular primes give no factor. Accepted-only breaks all four links | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
+| VI06 circuit, Worlds | langlands.json, [signatures and audit](VI06_SIGNATURES.md), C03 | 0078–0081, with 0072–0074, 0086, 0320–0323 and 0328–0332 | Four links over the global chart, three intake badges, one empty position, factors at 3 and 5 from the count and from the newform, the theorem apart from them | Removing E's claim while M04's stays closes that link. A wrong level, expansion or old form fails the build. Without a newform claim the count stands alone. A witness, prerequisite or binding from M04 fails the build. ℓ = p and singular primes give no factor. Accepted-only breaks all four links | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 | VI06 circuit, Route | as above | as above | Nine steps with chips and reverse conditions, beside the prime route and the twist | Walking backwards says and draws the same. No converse link can be added. Return leads to the scaffold, the realization or the prime route's step | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 
 ## Measured
@@ -31,8 +31,10 @@ Chromium with software rendering, 1400 × 820. Frame rate on real hardware is un
 | E01 → E06 | 96 | 1518 | 61 | 47 |
 | Comparison, count at 5 | 49 | 3408 | 82 | 65 |
 | Comparison as a route, count at 5 | 89 | 484 | 92 | 71 |
-| Circuit on the global chart, factor at 5 | 67 | 8846 | 84 | 62 |
-| Circuit as a route, factor at 5 | 28 | 5044 | 57 | 51 |
+| Circuit on the global chart, factor at 5 | 68 | 8848 | 90 | 63 |
+| Circuit as a route, factor at 5 | 29 | 5046 | 79 | 65 |
+
+The two circuit rows were measured again after the newform line was added, from E01 on the scaffold and, for the route, through the chart. The line itself costs one draw call.
 
 A change of observation takes 4 ms of script, 6 ms at worst. A step on the comparison route takes 6 ms, and 40 ms when every stop changes at once. A step of the circuit takes 4 ms, 14 ms at worst. Setting a choice aside takes 2 ms. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
 
@@ -51,7 +53,7 @@ A change of observation takes 4 ms of script, 6 ms at worst. A step on the compa
 
 ## Open before VI06 can close
 
-- A mathematical reviewer for the four signature rows and the four questions in [VI06_SIGNATURES.md](VI06_SIGNATURES.md).
-- A claim for the continuation of L(E, s), and claims for the newforms of the two worked curves if the modular side is to be calculated too.
+- A mathematical reviewer for the four signature rows and the three questions in [VI06_SIGNATURES.md](VI06_SIGNATURES.md).
+- An arithmetic reviewer for the continuation (CLM-0328) and for the conductors and newforms (CLM-0329 to CLM-0332).
 - The chart prints ✓1 on the Gestalt arrow although its only claim is blocked. The mark counts claims of every status, on every chart. The circuit's card says blocked.
 - WebKit, a physical iPad and a physical Quest, as above.

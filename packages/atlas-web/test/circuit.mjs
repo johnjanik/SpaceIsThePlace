@@ -62,17 +62,23 @@ for (const [stop, [over, said, claim, other]] of Object.entries(want)) {
   ok(lit(s) === over && said.test(s.said) && claim.test(s.text) && other.test(s.text) && s.drawn.tokens.length === 1, `${stop}: one link is lit, with E's own claim, and M04's is set aside`, [lit(s), s.said]);
 }
 
+const form = await see(page, 'modularity');
+ok(/η\(4z\)²η\(8z\)²q − 2q⁵ − 3q⁹/.test(form.text) && /η\(8z\)⁸\/\(η\(4z\)²η\(16z\)²\)q \+ 2q⁵/.test(form.text) && /the conductor alone picks it out/.test(form.text), 'the newforms of both worked curves are shown with their levels');
+ok(/Claim 0328 continues L\(E,s\) to the whole plane/.test((await see(page, 'explicit')).text), 'the continuation has its own claim');
+
 /* One factor, both conventions, then the theorem. */
 const three = await see(page, 'factor-3');
-ok(/the same factor/.test(three.said) && j(three.drawn.notes.slice(1)) === j(['E at 3: 1 + 3T²', 'E′ at 3: 1 + 3T²']), 'at 3 both curves have the factor 1 + 3T²', three.drawn.notes);
+ok(/the same factor/.test(three.said) && j(three.drawn.notes.slice(1)) === j(['E at 3: 1 + 3T²', 'E′ at 3: 1 + 3T²', 'counted 0, 0 · newforms 0, 0']), 'at 3 both curves have the factor 1 + 3T²', three.drawn.notes);
 const five = await see(page, 'factor-5');
-ok(/different factors/.test(five.said) && j(five.drawn.notes.slice(1)) === j(['E at 5: 1 + 2T + 5T²', 'E′ at 5: 1 − 2T + 5T²']), 'at 5 the factors differ in one sign', five.drawn.notes);
+ok(/different factors/.test(five.said) && j(five.drawn.notes.slice(1)) === j(['E at 5: 1 + 2T + 5T²', 'E′ at 5: 1 − 2T + 5T²', 'counted −2, 2 · newforms −2, 2']), 'at 5 the factors differ in one sign', five.drawn.notes);
 ok(/Geometric Frobenius on E06, read with ℓ = 3/.test(five.text) && /Arithmetic Frobenius on E06 would give 1 \+ 2T\/5 \+ T²\/5/.test(five.text), 'the Frobenius convention is stated, and what the other one would give');
 ok(/has the reciprocal of this polynomial as its factor at 5/.test(five.text), 'the factor is the reciprocal of the polynomial shown');
-ok(/Only the points were counted here/.test(five.text) && /A finite calculation/.test(five.text), 'the finite calculation is told apart from the theorem');
+ok(/a₅ = −28 pointsclaim 0321a₅ = −2level 32claim 0331/.test(five.text) && /a₅ = 24 pointsclaim 0323a₅ = 2level 64claim 0332/.test(five.text), 'the count and the newform stand side by side, each with its own claim');
+ok(/Neither calculation uses the other/.test(five.text) && /every good prime p ≠ ℓ is claim 0079/.test(five.text) && /A finite calculation/.test(five.text), 'the finite calculation is told apart from the theorem');
+ok(/count −2, newform −2, polynomial 1 \+ 2T \+ 5T²/.test(five.live), 'and both numbers are announced', five.live.slice(0, 120));
 ok(five.drawn.tokens.length === 2 && Math.hypot(...five.drawn.tokens[0].map((v, i) => v - five.drawn.tokens[1][i])) < 1e-3, 'both routes end at one point', five.drawn.tokens);
 const all = await see(page, 'theorem');
-ok(lit(all) === 'etale,modularity,explicit,hasseweil' && /No list of matching factors proves it/.test(all.text), 'the theorem uses all four links and says what a list of factors cannot do');
+ok(lit(all) === 'etale,modularity,explicit,hasseweil' && /Agreement at 3 and 5 does not prove it/.test(all.text) && /conductors 32 and 64 do \(claims 0329 and 0330\)/.test(all.text) && /whole plane over to L\(E,s\) \(claim 0328\)/.test(all.text), 'the theorem uses all four links and says what two factors cannot do');
 ok(all.chips === 5 && /converse theorem/i.test(all.text) && !/converse/.test(j(all.drawn)), 'the converse is named as a condition and never drawn');
 
 /* The empty position, by pointer, on the stage. */

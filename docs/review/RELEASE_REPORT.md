@@ -34,11 +34,11 @@ A row counts once, with its least settled component. Resolved identifies what th
 
 | Family | Rows | Components | Resolved | Partial | Ambiguous | Missing | Out of scope | Without a component |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Objects | 334 | 383 | 202 | 126 | 6 | 0 | 0 | 0 |
-| Classifiers and comparisons | 152 | 428 | 103 | 39 | 9 | 0 | 1 | 0 |
+| Objects | 334 | 383 | 234 | 93 | 7 | 0 | 0 | 0 |
+| Classifiers and comparisons | 152 | 428 | 108 | 35 | 8 | 0 | 1 | 0 |
 | Families | 45 | 45 | 14 | 31 | 0 | 0 | 0 | 0 |
-| Further names | 264 | 273 | 213 | 45 | 6 | 0 | 0 | 0 |
-| All | 795 | 1129 | 532 | 241 | 21 | 0 | 1 | 0 |
+| Further names | 264 | 273 | 219 | 39 | 6 | 0 | 0 | 0 |
+| All | 795 | 1129 | 575 | 198 | 21 | 0 | 1 | 0 |
 
 ## Decisions
 
@@ -57,5 +57,5 @@ Start: `45034b28de8c2e45b30a61b027db17c710eceed52900d03b1661ef575f511c94`. Chang
 | Decisions | 2 | 2 | 0 | 0 | 0 |
 | Claims | 282 | 351 | 69 | 0 | 2 |
 | Chart arrows with claims | 23 | 40 | 17 | 0 | 0 |
-| Name components | 172 | 1129 | 957 | 0 | 155 |
-| Register reviews | 710 | 722 | 12 | 0 | 375 |
+| Name components | 172 | 1129 | 957 | 0 | 157 |
+| Register reviews | 710 | 740 | 30 | 0 | 411 |

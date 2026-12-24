@@ -474,3 +474,470 @@ def sx26_2():
     chain=lambda k:{(i,i+1):1 for i in range(k-1)}
     E8=dict(chain(7)); E8[(2,7)]=1
     assert h1([(-2,1)]*8,E8)==1 and h1([(-2,1)]*8,chain(8))==9  # E8 gives a homology sphere, the chain A8 does not
+
+
+def g06_1():
+    """Four points: a free group passes, the square grid and the graph of the absolute value fail."""
+    from itertools import product
+    from math import isqrt
+    def gap(d,P):
+        "largest difference of the two largest sums over four points, which has to stay below 2*delta"
+        best=0
+        for x,y,z,w in product(P,repeat=4):
+            s=sorted((d(x,y)+d(z,w),d(x,z)+d(y,w),d(x,w)+d(y,z)))
+            best=max(best,s[2]-s[1])
+        return best
+    inv={'a':'A','A':'a','b':'B','B':'b'}
+    W=['']+list(inv)+[u+v for u in inv for v in inv if v!=inv[u]]
+    def word(u,v):
+        k=0
+        while k<min(len(u),len(v)) and u[k]==v[k]: k+=1
+        return len(u)+len(v)-2*k
+    assert gap(word,W)==0                                    # free group, elements only, no geodesics
+    grid=lambda u,v:abs(u[0]-v[0])+abs(u[1]-v[1])
+    assert [gap(grid,[(0,0),(t,0),(0,t),(t,t)]) for t in (1,5,20)]==[2,10,40]
+    # Tempting: every space that is quasi-isometric to the line satisfies the condition.
+    plane=lambda u,v:isqrt(10**12*((u[0]-v[0])**2+(u[1]-v[1])**2))   # millionths, rounded down
+    g=[gap(plane,[(t,t),(-t,t),(2*t,2*t),(-2*t,2*t)]) for t in (1,10,100)]
+    assert g[1]>3*10**6 and g[2]>32*10**6 and not max(g)<=g[0]
+
+
+def g14_1():
+    """Weighted sums of the bracket flag jump for the Martinet and the Grushin fields."""
+    from fractions import Fraction as F
+    def mul(p,q):
+        r=[0]*(len(p)+len(q)-1)
+        for i,a in enumerate(p):
+            for j,b in enumerate(q): r[i+j]+=a*b
+        return r
+    def der(p): return [i*a for i,a in enumerate(p)][1:] or [0]
+    def sub(p,q): n=max(len(p),len(q)); return [a-b for a,b in zip(p+[0]*(n-len(p)),q+[0]*(n-len(q)))]
+    def br(V,W): return [sub(mul(V[0],der(w)),mul(W[0],der(v))) for v,w in zip(V,W)]  # coefficients depend on x only
+    def rank(M):
+        M=[[F(a) for a in r] for r in M]; k=0
+        for c in range(len(M[0])):
+            p=next((i for i in range(k,len(M)) if M[i][c]),None)
+            if p is None: continue
+            M[k],M[p]=M[p],M[k]
+            for i in range(k+1,len(M)): f=M[i][c]/M[k][c]; M[i]=[a-f*b for a,b in zip(M[i],M[k])]
+            k+=1
+        return k
+    def total(D,x):
+        new=L=D; d=[0]
+        while d[-1]<len(D[0]): d.append(rank([[sum(c*x**i for i,c in enumerate(p)) for p in V] for V in L])); new=[br(V,W) for V in D for W in new]; L=L+new
+        return sum(i*(d[i]-d[i-1]) for i in range(1,len(d)))
+    martinet=[[[1],[0],[0]],[[0],[1],[0,0,1]]]; grushin=[[[1],[0]],[[0],[0,1]]]; heisenberg=[[[1],[0],[0]],[[0],[1],[0,1]]]
+    assert [total(martinet,x) for x in (3,0)]==[4,5] and [total(grushin,x) for x in (3,0)]==[2,3]
+    assert total(heisenberg,0)==total(heisenberg,3)==4 and not total(martinet,0)==total(martinet,3)  # tempting: one sum for the whole space
+
+
+def i16_1():
+    """The mixture connection has cubic form −C and is flat in the probabilities."""
+    from fractions import Fraction as F
+    class D:                                   # dual numbers a+b*e, e*e=0, give exact derivatives
+        def __init__(s,a,b=0): s.a,s.b=F(a),F(b)
+        def __add__(s,o): return D(s.a+o.a,s.b+o.b)
+        def __mul__(s,o): return D(s.a*o.a,s.a*o.b+s.b*o.a)
+        def inv(s): return D(1/s.a,-s.b/s.a**2)
+    def moment(p,idx):                         # E of the product of the scores, laws p0,p1,p2, coordinates p1,p2
+        t=D(0)
+        for o in range(3):
+            f=p[o]
+            for i in idx: f=f*(p[o].inv() if o==i else D(-1)*p[0].inv() if o==0 else D(0))
+            t=t+f
+        return t
+    P=[F(1,2),F(1,3),F(1,6)]
+    def at(k): return [D(P[0],-1 if k else 0)]+[D(P[i],1 if i==k else 0) for i in (1,2)]
+    dg=lambda k,i,j: moment(at(k),(i,j)).b
+    C=lambda i,j,k: moment(at(0),(i,j,k)).a
+    R=[(i,j,k) for i in (1,2) for j in (1,2) for k in (1,2)]
+    def coeff(al,i,j,k): return (dg(i,j,k)+dg(j,i,k)-dg(k,i,j))/2-F(al)*C(i,j,k)/2
+    assert all(dg(k,i,j)==-C(i,j,k) for i,j,k in R)
+    assert all(coeff(-1,*t)==0 for t in R)      # the mixture connection is flat in the coordinates p1,p2
+    assert any(coeff(1,*t)!=0 for t in R) and any(coeff(0,*t)!=0 for t in R)  # tempting: the other sign
+
+
+def i15_1():
+    """A sum of squares of normal variables with weights 1/n² is finite, with weights 1 it is not."""
+    from fractions import Fraction as F
+    # E exp(-sum g_n^2 w_n) = prod (1+2 w_n)^(-1/2) for independent standard normal g_n.
+    def product_of(w,N):
+        p=F(1)
+        for n in range(1,N+1): p*=1+2*w(n)
+        return p
+    # Weights 1/n^2: the product stays bounded, so the sum is finite with positive probability.
+    P=[product_of(lambda n:F(1,n*n),N) for N in (10,50,200)]
+    assert P[0]<P[1]<P[2]<10
+    assert sum(F(1,n*n) for n in range(1,201))<2          # mean of the sum over n<=200
+    # Tempting: the same law lives on l^2 itself. Weights 1 give 3^N, so E exp(-sum) tends to 0.
+    Q=[product_of(lambda n:F(1),N) for N in (10,50,200)]
+    assert Q==[3**10,3**50,3**200] and not Q[2]<10**90
+
+
+def g08_1():
+    """Overlapping maps: the equation for s counts words, the attractor has fewer pieces."""
+    from fractions import Fraction as F
+    # maps x/3, (x+2)/3 and x/9: images of 0 under all words with total ratio 3^-k
+    L=[[F(0)]]
+    for k in range(1,11):
+        L.append([y/3 for y in L[k-1]]+[(y+2)/3 for y in L[k-1]]+([y/9 for y in L[k-2]] if k>1 else []))
+    words=[len(l) for l in L]; pieces=[len(set(l)) for l in L]
+    assert pieces==[2**k for k in range(11)]                       # growth 2, dimension log 2/log 3
+    assert all(words[k]==2*words[k-1]+words[k-2] for k in range(2,11))  # growth 1+sqrt(2), the number s
+    # Tempting: the equation for s counts the pieces of the attractor.
+    assert (words[10],pieces[10])==(5741,1024) and not words[10]==pieces[10]
+
+
+def j14_1():
+    """The theorem of Desargues fails over the octonions and holds over the quaternions."""
+    from fractions import Fraction as F
+    def conj(a): return [a[0]]+[-x for x in a[1:]]
+    def mul(a,b):  # Cayley-Dickson product, length 4 gives the quaternions and length 8 the octonions
+        if len(a)==1: return [a[0]*b[0]]
+        h=len(a)//2; p,q,r,s=a[:h],a[h:],b[:h],b[h:]
+        return [x-y for x,y in zip(mul(p,r),mul(conj(s),q))]+[x+y for x,y in zip(mul(s,p),mul(q,conj(r)))]
+    def sub(a,b): return [x-y for x,y in zip(a,b)]
+    def inv(a): n=sum(x*x for x in a); return [x/n for x in conj(a)]
+    def slope(P,Q): return mul(sub(P[1],Q[1]),inv(sub(P[0],Q[0])))  # m in y=mx+k
+    e=[[F(i==j) for j in range(8)] for i in range(8)]; o=[F(0)]*8
+    def pairs(w):  # two triangles on the lines y=0, x=0, y=x, seen from (0,0), sides 12 and 23 parallel
+        a=[(e[0],o),(o,e[1]),(e[2],e[2])]; v=mul(e[1],w)
+        z=mul(inv(sub(e[0],slope(a[1],a[2]))),v); b=[(w,o),(o,v),(z,z)]
+        return [slope(a[i],a[j])==slope(b[i],b[j]) for i,j in ((0,1),(1,2),(0,2))]
+    a,b,c=e[1],e[2],e[4]
+    assert mul(mul(a,b),c)==[-x for x in mul(a,mul(b,c))]
+    assert pairs(e[3])==[True,True,True]    # inside the quaternions the third pair is parallel as well
+    assert pairs(e[4])==[True,True,False]   # over the octonions the theorem of Desargues fails
+    z=[-x for x in mul(b,c)]; half=[F(1,2)]+[F(0)]*7
+    assert slope((e[0],o),(b,b))==mul(half,sub(e[0],b)) and slope((c,o),(z,z))==[F(1,2),0,F(1,2),0,0,0,0,0]
+
+
+def j01_1():
+    """Lines over the field with two elements do not determine affine maps."""
+    from itertools import permutations, combinations
+    # AG(3,2): points 0..7, addition is xor, the line through a and b is {a,b}
+    P=list(permutations(range(8)))
+    affine=sum(all(p[a^b^c]==p[a]^p[b]^p[c] for a,b,c in ((0,1,2),(0,1,4),(0,2,4),(1,2,4))) for p in P)
+    pairs={frozenset(x) for x in combinations(range(8),2)}
+    assert len(P)==40320 and affine==8*7*6*4==1344
+    assert all({frozenset((p[a],p[b])) for a,b in pairs}==pairs for p in P[::101])
+    # over F_2 lines do not determine the affine maps, parallelism does
+    par=lambda p: all(p[a]^p[b]==p[c]^p[d] for a,b,c,d in combinations(range(8),4) if a^b==c^d)
+    assert affine!=len(P) and sum(par(p) for p in P)==affine
+    # AG(2,3): permutations that fix 0 and keep the twelve lines are exactly the linear ones
+    pt=[(x,y) for x in range(3) for y in range(3)]; no={q:i for i,q in enumerate(pt)}
+    third=[[no[(-a[0]-b[0])%3,(-a[1]-b[1])%3] for b in pt] for a in pt]
+    def keeps(p): return all(p[third[a][b]]==third[p[a]][p[b]] for a,b in combinations(range(9),2))
+    lin=sum(keeps((0,)+p) for p in permutations(range(1,9)))
+    assert lin==(9-1)*(9-3)==48
+
+
+def j15_1():
+    """Constants of the Crofton and kinematic formulas and of Radon inversion."""
+    from fractions import Fraction as F
+    from math import comb, factorial as f
+    def k(n):  # volume of the unit ball in R^n as (rational, power of pi)
+        m=n//2; return (F(1,f(m)),m) if n%2==0 else (F(2**n*f(m),f(n)),m)
+    def pr(*a):  # product of (value, exponent)
+        q,p=F(1),0
+        for (x,y),s in a: q*=F(x)**s; p+=s*y
+        return q,p
+    N=lambda x:(F(x),0)
+    def V(j,n): return pr((N(comb(n,j)),1),(k(n),1),(k(n-j),-1))  # intrinsic volume of the unit ball
+    def c(j,p,r,n): return pr((N(f(p)*f(r)),1),(k(p),1),(k(r),1),(N(f(j)*f(n)),-1),(k(j),-1),(k(n),-1))
+    for n in range(1,9):
+        for m in range(n+1):  # measure of the motions g for which rB meets g(sB): coefficient of r^m s^(n-m)
+            assert pr((c(0,m,n-m,n),1),(V(m,n),1),(V(n-m,n),1))==pr((N(comb(n,m)),1),(k(n),1))
+            for j in range(m+1):  # sections of B by m-planes: V_j(B^m) times the integral of (1-t^2)^(j/2)
+                left=pr((V(j,m),1),(k(n-m+j),1),(k(j),-1)); q=n+j-m
+                assert left==pr((c(j,q,m,n),1),(V(q,n),1))
+    assert pr((V(1,2),1),(V(1,2),1))!=pr((N(2),1),(k(2),1))  # without the constant the formula is false for n=2
+    assert c(0,1,1,2)==(2,-1) and c(1,2,2,3)==(F(1,4),1)
+    # Radon inversion in R^3 on the unit ball, with the Laplacian p(p+1) r^(p-2) of r^p
+    lap=lambda p:p*(p+1); g=F(-1,8)  # the integral over u is 4 pi^2 (1-r^2/3) inside and 8 pi^2/(3r) outside
+    assert g*4*F(-1,3)*lap(2)==1 and g*F(8,3)*lap(-1)==0 and 2*g*4*F(-1,3)*lap(2)!=1
+
+
+def j16_1():
+    """Axioms of convex spaces and two examples without cancellation."""
+    from fractions import Fraction as F
+    ts=[F(i,6) for i in range(7)]; inf=float('inf')
+    def line(x,t,y): return t*x+(1-t)*y
+    def meet(x,t,y): return x if t==1 else y if t==0 else x*y
+    def ext(x,t,y):  # extended real line, -inf absorbs everything and +inf every finite value
+        return x if t==1 else y if t==0 else -inf if -inf in (x,y) else inf if inf in (x,y) else t*x+(1-t)*y
+    def axioms(m,X,r=lambda s,t:t*(1-s)/(1-s*t)):
+        return all(m(x,F(1),y)==x and m(x,t,x)==x and m(x,t,y)==m(y,1-t,x) for x in X for y in X for t in ts) and all(
+            m(m(x,s,y),t,z)==m(x,s*t,m(y,r(s,t),z)) for x in X for y in X for z in X for s in ts for t in ts if s*t<1)
+    def cancels(m,X): return all(y==z or m(x,t,y)!=m(x,t,z) for x in X for y in X for z in X for t in ts[1:6])
+    Q=[F(0),F(1),F(2,7)]; E=[-inf,F(0),F(1),inf]
+    assert axioms(line,Q) and cancels(line,Q)
+    assert axioms(meet,[0,1]) and not cancels(meet,[0,1])      # a convex space that lies in no vector space
+    assert axioms(ext,E) and not cancels(ext,E)
+    assert not axioms(line,Q,lambda s,t:t*(1-s))               # the weight without the denominator is wrong
+    low=lambda x:int(x==1)                                     # quotient [0,1] -> {0,1} that sends 1 to 1 and the rest to 0
+    assert all(low(line(x,t,y))==meet(low(x),t,low(y)) for x in ts for y in ts for t in ts)
+    for t in ts[1:6]:                                          # equality for t gives equality for t/(2-t)
+        s=1/(2-t); assert s*t==t/(2-t)<t and s*(1-t)==1-s
+
+
+def j13_1():
+    """The equation of unparametrized geodesics and the change of connection."""
+    from random import Random
+    R=Random(7); D=lambda i,j:int(i==j); I=(0,1)
+    def ode(G):  # y''=A+By'+Cy'^2+Dy'^3 for the geodesics of the connection G[k][i][j] on the plane
+        return (-G[1][0][0],G[0][0][0]-2*G[1][0][1],2*G[0][0][1]-G[1][1][1],G[0][1][1])
+    def change(G,a,c=0):  # c=0: projective change by the one-form a, c=1: the change of a Weyl connection
+        return [[[G[k][i][j]+a[i]*D(j,k)+a[j]*D(i,k)-c*D(i,j)*a[k] for j in I] for i in I] for k in I]
+    def rnd():
+        G=[[[0,0],[0,0]] for _ in I]
+        for k in I:
+            for i,j in ((0,0),(0,1),(1,1)): G[k][i][j]=G[k][j][i]=R.randint(-9,9)
+        return G
+    for _ in range(200):
+        G,a=rnd(),[R.randint(-9,9),R.randint(1,9)]
+        assert ode(change(G,a))==ode(G) and ode(change(G,a,1))!=ode(G)
+        # connections with the same equation differ by a one-form
+        A=[G[0][0][0]/2,G[1][1][1]/2]; H=change(G,[-x for x in A])
+        assert H[0][0][0]==H[1][1][1]==0 and ode(H)==ode(G)
+        assert (H[1][0][0],H[1][0][1],H[0][0][1],H[0][1][1])==(-ode(G)[0],-ode(G)[1]/2,ode(G)[2]/2,ode(G)[3])
+
+
+def sx31_1():
+    """Betti numbers and the symplectic form of the Kodaira–Thurston manifold."""
+    from fractions import Fraction as F
+    from itertools import combinations as C
+    def wedge(a, b):
+        if set(a) & set(b): return 0, ()
+        l = a + b
+        return (-1) ** sum(x > y for i, x in enumerate(l) for y in l[i+1:]), tuple(sorted(l))
+    def d(m, r):                       # d e3 = -r e1^e2, the other three forms are closed
+        if 3 not in m: return {}
+        s, w = wedge((1, 2), tuple(x for x in m if x != 3))
+        return {w: -r * s * (-1) ** m.index(3)} if s else {}
+    def rank(M):
+        r = 0
+        for c in range(len(M[0]) if M else 0):
+            p = next((i for i in range(r, len(M)) if M[i][c]), None)
+            if p is None: continue
+            M[r], M[p] = M[p], M[r]
+            for i in range(r + 1, len(M)): M[i] = [x - F(M[i][c]) / M[r][c] * y for x, y in zip(M[i], M[r])]
+            r += 1
+        return r
+    def betti(r):
+        B = [list(C((1, 2, 3, 4), p)) for p in range(5)]
+        k = [0] + [rank([[d(m, r).get(w, 0) for w in B[p+1]] for m in B[p]]) for p in range(4)] + [0]
+        return [len(B[p]) - k[p] - k[p+1] for p in range(5)]
+    assert betti(1) == [1, 3, 4, 3, 1] and betti(0) == [1, 4, 6, 4, 1]      # KT, and the torus without the term xy'
+    assert not d((1, 4), 1) and not d((2, 3), 1) and d((3, 4), 1)           # dt^dx + dz^dy is closed, e1^e2 + e3^e4 is not
+
+
+def sx33_1():
+    """Hodge numbers of the resolution of E³ modulo ℤ/3 and of its free quotient."""
+    from itertools import combinations, product
+    def invariant(group, order, p, q):                 # characters of a diagonal group on dz_I ^ dzbar_J
+        return sum(all((sum(g[i] for i in I) - sum(g[j] for j in J)) % order == 0 for g in group)
+                   for I in combinations(range(3), p) for J in combinations(range(3), q))
+    z3 = [(1, 1, 1)]
+    h = {(p, q): invariant(z3, 3, p, q) for p, q in product(range(4), repeat=2)}
+    assert h[1, 0] == h[2, 0] == h[2, 1] == 0 and h[3, 0] == 1 and h[1, 1] == 9
+    fixed = 3 ** 3                                     # |1 - zeta|^2 = 3 fixed points on each factor
+    h11, h21 = h[1, 1] + fixed, h[2, 1]
+    assert (h11, h21) == (36, 0) and 2 * (h11 - h21) == 72 == (0 - fixed) // 3 + 3 * fixed
+    signs = [(0, 1, 1), (1, 1, 0)]                     # two signs at a time: the volume form survives, but so do three (2,1)-forms
+    assert invariant(signs, 2, 3, 0) == 1 and invariant(signs, 2, 2, 1) == 3
+    pair = [(1, 1, 1), (0, 1, 2)]                      # zeta, and g with exponents 0, 1, 2 and the translation s of order three
+    assert all(any((a + k * b) % 3 == 0 for k in range(3)) for a in range(3) for b in (1, 2))     # zeta^a g^b translates one coordinate by b s
+    assert (invariant(pair, 3, 1, 1) + fixed // 3, invariant(pair, 3, 2, 1), invariant(pair, 3, 3, 0)) == (12, 0, 1) and 72 // 3 == 2 * 12
+
+
+def sx34_1():
+    """Euler number, 101 parameters and 2875 lines of quintic threefolds."""
+    from itertools import product
+    from math import comb
+    def euler(n, d):                                   # top Chern number of a smooth hypersurface of degree d in P^n
+        return d * sum(comb(n + 1, i) * (-d) ** (n - 1 - i) for i in range(n))
+    def lines(n, d):                                   # integral of the top Chern class of Sym^d S* over the Grassmannian of lines
+        p = {(0, 0): 1}
+        for f in [{(1, 0): i, (0, 1): d - i} for i in range(d + 1)] + [{(2, 0): 1, (1, 1): -2, (0, 2): 1}]:
+            q = {}
+            for (a, b), c in p.items():
+                for (e, g), h in f.items(): q[a+e, b+g] = q.get((a+e, b+g), 0) + c * h
+            p = q
+        return -p[n, n] // 2
+    assert euler(4, 5) == -200 and lines(4, 5) == 2875
+    jacobian = sum(1 for m in product(range(4), repeat=5) if sum(m) == 5)     # exponents at most three
+    assert jacobian == comb(9, 4) - 1 - 24 == 101 and 2 * (1 - jacobian) == -200
+    assert euler(3, 5) == 55 and lines(3, 3) == 27                            # a quintic surface is a different object
+
+
+def sx35_1():
+    """Sphere bundles over S⁴ do not give all exotic 7-spheres, Brieskorn spheres do."""
+    from fractions import Fraction as F
+    from itertools import product
+    up = lambda c: min(c % 28, -c % 28)                                       # forget the orientation
+    bundles = {h * (h - 1) // 2 % 28 for h in range(56)}
+    assert len(bundles - {0}) == 15 and len({up(c) for c in bundles} - {0}) == 10    # 15 of 27 for one orientation, 10 of 14 without
+    assert len({s * c % 28 for c in bundles for s in (1, -1)} - {0}) == 19    # both orientations of each bundle
+    assert set(range(1, 15)) - {up(c) for c in bundles} == {2, 5, 9, 12}      # so the bundles miss four types
+    def signature(a):
+        s = [sum(F(j, x) for j, x in zip(t, a)) % 2 for t in product(*[range(1, x) for x in a])]
+        return sum(1 if 0 < x < 1 else -1 for x in s)
+    found = [signature((2, 2, 2, 3, 6 * k - 1)) for k in range(1, 5)]
+    assert found == [8, 16, 24, 32]
+    assert {up(k) for k in range(1, 29)} == set(range(15))                    # the equations reach every type
+    mu = lambda h: F(4 * (2 * h - 1) ** 2 - 4, 896)                           # (p1^2 - 4 sigma)/896 of the disk bundle
+    assert all(28 * mu(h) == F(h * (h - 1), 2) for h in range(-9, 9)) and mu(2) % 1 != 0 == mu(8) % 1
+
+
+def sx36_1():
+    """The mass formula counts the 24 Niemeier lattices."""
+    from fractions import Fraction as F
+    from math import comb, factorial as f, prod
+    import re
+    E = {6: 51840, 7: 2903040, 8: 696729600}
+    def weyl(t, n): return f(n + 1) if t == 'A' else 2 ** (n - 1) * f(n) if t == 'D' else E[n]
+    N = """D24:1 D16E8:1 E8^3:6 A24:2 D12^2:2 A17E7:2 D10E7^2:2 A15D9:2 D8^3:6 A12^2:4 A11D7E6:2 E6^4:48 A9^2D6:4 D6^4:24 A8^3:12
+    A7^2D5^2:8 A6^4:24 A5^4D4:48 D4^6:2160 A4^6:240 A3^8:2688 A2^12:190080 A1^24:244823040""".split()
+    total = F(1, 8315553613086720000)                                         # the Leech lattice
+    for name in N:
+        roots, g = name.split(':'); order, rank = int(g), 0
+        for t, n, m in re.findall(r'([ADE])(\d+)(?:\^(\d+))?', roots):
+            order *= weyl(t, int(n)) ** int(m or 1); rank += int(n) * int(m or 1)
+        assert rank == 24
+        total += F(1, order)
+    B = [F(1)]
+    for n in range(1, 24): B.append(-sum(comb(n + 1, k) * B[k] for k in range(n)) / (n + 1))
+    mass = abs(B[12]) / 24 * prod(abs(B[2 * j]) / (4 * j) for j in range(1, 12))
+    assert len(N) + 1 == 24 and total == mass
+    assert total - F(1, 8315553613086720000) != mass                          # without the Leech lattice the list is not complete
+
+
+def sx32_1():
+    """The commutator in the normal form of primary Kodaira surfaces."""
+    def conj(a): return (a[0], -a[1])
+    def mul(a, b): return (a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0])
+    def add(*t): return tuple(map(sum, zip(*t)))
+    def neg(a): return (-a[0], -a[1])
+    def g(alpha, twist):                               # (z1, z2) -> (z1 + alpha, z2 + twist(alpha) z1), Gaussian integers
+        return lambda z: (add(z[0], alpha), add(z[1], mul(twist(alpha), z[0])))
+    def commutator(a, b, twist, z):                    # difference of the two compositions in the second coordinate
+        p, q = g(a, twist)(g(b, twist)(z)), g(b, twist)(g(a, twist)(z))
+        assert p[0] == q[0]
+        return add(p[1], neg(q[1]))
+    points = [((x, y), (0, 0)) for x in range(-2, 3) for y in range(-2, 3)]
+    one, i = (1, 0), (0, 1)
+    assert {commutator(one, i, conj, z) for z in points} == {(0, 2)}                  # the translation by 2i, so c is not zero
+    assert {commutator(one, i, lambda a: a, z) for z in points} == {(0, 0)}           # without the bar the group is abelian: a torus
+    assert {commutator((1, 0), (0, n), conj, points[0]) for n in (1, 2, 3)} == {(0, 2), (0, 4), (0, 6)}   # torsion grows with n
+
+
+def y31_1():
+    """Lengths and points of small Artinian rings, and two rings with the same data."""
+    from itertools import product
+    def study(R, add, mul):                       # length of the ring and number of its maximal ideals
+        R = list(R)
+        I = {frozenset(add(mul(r, a), mul(s, b)) for r in R for s in R) for a in R for b in R}
+        top = max(I, key=len); memo = {}
+        def height(i):
+            if i not in memo: memo[i] = max([1 + height(j) for j in I if j < i], default=0)
+            return memo[i]
+        maximal = [i for i in I if i != top and not any(i < j < top for j in I)]
+        return height(top), len(maximal)
+    def Z(n): return range(n), lambda a, b: (a + b) % n, lambda a, b: a * b % n
+    def dual(p):                                  # F_p[e] with e*e = 0
+        return (product(range(p), repeat=2), lambda a, b: ((a[0] + b[0]) % p, (a[1] + b[1]) % p),
+                lambda a, b: (a[0] * b[0] % p, (a[0] * b[1] + a[1] * b[0]) % p))
+    assert study(*Z(12)) == (3, 2) and study(*Z(8)) == (3, 1) and study(*Z(30)) == (3, 3)
+    assert study(*Z(4)) == study(*dual(2)) == (2, 1)
+    # tempting but wrong: points, residue fields and lengths determine the ring
+    two = {"Z/4": (1 + 1) % 4 == 0, "dual": dual(2)[1]((1, 0), (1, 0)) == (0, 0)}
+    assert two["Z/4"] != two["dual"]
+
+
+def y06_1():
+    """Tangent vectors of the groups given by x to the n = 1 and x to the p = 0."""
+    def power(x, n, p):                           # x = a + b*e over F_p with e*e = 0
+        r = (1, 0)
+        for _ in range(n): r = (r[0] * x[0] % p, (r[0] * x[1] + r[1] * x[0]) % p)
+        return r
+    for p in (2, 3, 5, 7):
+        D = [(a, b) for a in range(p) for b in range(p)]
+        def tangent(n): return [x for x in D if x[0] == 1 and power(x, n, p) == (1, 0)]
+        def points(n): return [a for a in range(p) if pow(a, n, p) == 1]
+        assert len(tangent(p + 1)) == 1 and len(tangent(1)) == 1       # smooth of dimension 0
+        assert len(tangent(p)) == p                                    # mu_p: one tangent direction in dimension 0
+        alpha = [x for x in D if power(x, p, p) == (0, 0)]
+        assert len(alpha) == p and all(x[0] == 0 for x in alpha)       # the same for alpha_p
+        # tempting but wrong: points in fields determine the group scheme
+        assert points(p) == points(1) == [1] and len(tangent(p)) != len(tangent(1))
+
+
+def y16_1():
+    """Pfaffian, minors of size three and the codimension for alternating matrices of size four."""
+    from itertools import product, combinations
+    def det(M):
+        if len(M) == 1: return M[0][0]
+        return sum((-1) ** j * M[0][j] * det([r[:j] + r[j + 1:] for r in M[1:]]) for j in range(len(M)))
+    def alt(v):
+        a, b, c, d, e, f = v
+        return [[0, a, b, c], [-a, 0, d, e], [-b, -d, 0, f], [-c, -e, -f, 0]]
+    def pf(v): return v[0] * v[5] - v[1] * v[4] + v[2] * v[3]
+    def minors(v, k):
+        M, S = alt(v), list(combinations(range(4), k))
+        return [det([[M[i][j] for j in J] for i in I]) for I in S for J in S]
+    for v in product((0, 1, 2), (0, 1), (-1, 1), (0, 3), (1, 2), (0, 1)):
+        assert det(alt(v)) == pf(v) ** 2
+        assert sorted(map(abs, minors(v, 3))) == sorted(abs(pf(v) * x) for r in alt(v) for x in r)
+    v = (2, 0, 0, 0, 0, 2)                        # entries t with t*t*t = 0 in Z/8, t = 2
+    assert all(m % 8 == 0 for m in minors(v, 3)) and pf(v) % 8 != 0   # the two ideals differ
+    for q in (2, 3):
+        n = sum(pf(v) % q == 0 for v in product(range(q), repeat=6))
+        assert n == q ** 5 + q ** 3 - q ** 2      # codimension (4-2)(4-2-1)/2 = 1
+        assert n != q ** 2 and n > 2 * q ** 3     # tempting but wrong: (4-2)(4-2) = 4 as for a general matrix
+
+
+def y30_1():
+    """The two Schubert surfaces of Sp4: equal point counts, different tangent spaces."""
+    from itertools import product
+    def form(u, v, q): return (u[0] * v[3] + u[1] * v[2] - u[2] * v[1] - u[3] * v[0]) % q
+    for q in (2, 3):
+        V = list(product(range(q), repeat=4)); L = set()
+        for u in V:
+            for v in V:
+                if form(u, v, q) == 0:
+                    S = frozenset(tuple((a * x + b * y) % q for x, y in zip(u, v)) for a in range(q) for b in range(q))
+                    if len(S) == q * q: L.add(S)
+        F2 = {v for v in V if v[2] == v[3] == 0}
+        surface = [S for S in L if len(S & F2) > 1]
+        lines = lambda W: (sum(1 for v in V if W(v)) - 1) // (q - 1)
+        assert len(L) == lines(lambda v: True) == 1 + q + q ** 2 + q ** 3
+        assert len(surface) == lines(lambda v: v[3] == 0) == 1 + q + q ** 2
+        # tangent vectors at F2: symmetric matrices e*(a,b;b,c) with e*e = 0 and determinant zero
+        cone = [(a, b, c) for a, b, c in product(range(0, q * q, q), repeat=3) if (a * c - b * b) % (q * q) == 0]
+        plane = [t for t in product(range(q), repeat=2)]
+        assert len(cone) == q ** 3 and len(plane) == q ** 2      # singular point against smooth point
+        # tempting but wrong: equal cell dimensions give isomorphic varieties
+        assert len(cone) != len(plane)
+
+
+def zd26_1():
+    """Virtual dimension from equations: tangent and obstruction spaces jump, their difference does not."""
+    def rank(M):
+        M, r = [list(map(int, x)) for x in M], 0
+        for c in range(len(M[0])):
+            p = next((i for i in range(r, len(M)) if M[i][c]), None)
+            if p is None: continue
+            M[r], M[p] = M[p], M[r]
+            for i in range(r + 1, len(M)): M[i] = [M[i][j] * M[r][c] - M[r][j] * M[i][c] for j in range(len(M[0]))]
+            r += 1
+        return r
+    def spaces(J): return len(J[0]) - rank(J), len(J) - rank(J)          # dim T, dim Ob for a Jacobian matrix J
+    data = {y: spaces([[0, 0], [y, 0]]) for y in range(-3, 4)}           # x*x = x*y = 0 at the points (0, y)
+    assert data[0] == (2, 2) and all(data[y] == (1, 1) for y in data if y)
+    assert {t - o for t, o in data.values()} == {0}                      # rank 2 - 2 at every point
+    assert len({t for t, o in data.values()}) == 2                       # tempting but wrong: use dim T alone
+    for r in range(5): assert (lambda s: s[0] - s[1])(spaces([[0]] * r) if r else (1, 0)) == 1 - r   # the line, r zero equations
+    def maps(g, n, c1): return (1 - g) * (n - 3) + c1
+    assert all(maps(0, n, n + 1) == 2 * (n - 1) for n in range(2, 7))    # lines in projective n-space
+    assert maps(2, 4, 0) == -1

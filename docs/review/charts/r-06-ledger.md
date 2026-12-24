@@ -109,22 +109,24 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
 | O05-001 | [G01](../../OBJECTS_05_COMPARISON.md#g01) | 54E35 51F30 | Finite-valued metric spaces and nonexpanding maps | ET03.functor → P20 | resolved |
-| O05-002 | [G02](../../OBJECTS_05_COMPARISON.md#g02) | 54E35 28A12 | Complete separable metric spaces with a full-support Borel probability measure | ET03.forget-structure → G01 | partial |
-| O05-003 | [G03](../../OBJECTS_05_COMPARISON.md#g03) | 53C23 51K05 | Complete locally compact finite-dimensional geodesic spaces with lower curvature bound κ | ET03.forget-structure → G05 | partial |
+| O05-002 | [G02](../../OBJECTS_05_COMPARISON.md#g02) | 54E35 28A12 | Complete separable metric spaces with a full-support Borel probability measure | ET03.forget-structure → G01 | resolved |
+| O05-003 | [G03](../../OBJECTS_05_COMPARISON.md#g03) | 53C23 51K05 | Complete locally compact finite-dimensional geodesic spaces with lower curvature bound κ | ET03.forget-structure → G05 | resolved |
+| O05-003 | [G20](../../OBJECTS_05_COMPARISON.md#g20) | 53C23 51K05 | Upper curvature bounds for every real κ, global and local, with circles as test case | ET02.bind-parameters → G04 | resolved |
 | O05-004 | [G04](../../OBJECTS_05_COMPARISON.md#g04) | 53C23 51K05 | Geodesic spaces with the global CAT(0) comparison, completeness not assumed | ET01.subclass-of → G05 | resolved |
 | O05-005 | [G05](../../OBJECTS_05_COMPARISON.md#g05) | 51K05 53C23 | Metric spaces whose finite distance is the infimum of curve lengths | ET12.adjunction → G01 | resolved |
-| O05-006 | [G06](../../OBJECTS_05_METRICS.md#g06) | 51F30 53C23 | Geodesic metric spaces with uniformly δ-thin triangles | ET03.functor → P19 | partial |
+| O05-006 | [G06](../../OBJECTS_05_METRICS.md#g06) | 51F30 53C23 | Geodesic metric spaces with uniformly δ-thin triangles | ET03.functor → P19 | resolved |
 | O05-007 | [G07](../../OBJECTS_05_METRICS.md#g07) | 54E35 12J25 | Metric spaces with the strong triangle inequality, nonexpanding maps | ET01.full-subcategory-of → G01 | resolved |
-| O05-008 | [G08](../../OBJECTS_05_METRICS.md#g08) | 28A80 28A78 | Attractors of finitely many contracting Euclidean similarities with the open set condition | ET07.quotient → C01 | partial |
+| O05-008 | [G08](../../OBJECTS_05_METRICS.md#g08) | 28A80 28A78 | Attractors of finitely many contracting Euclidean similarities with the open set condition | ET07.quotient → C01 | ambiguous |
+| O05-008 | [G21](../../OBJECTS_05_METRICS.md#g21) | 28A80 28A78 54F45 | Four uses of the word fractal, their relations, self-affine, random, Julia and limit sets | ET02.bind-parameters → G08 | ambiguous |
 | O05-009 | [G09](../../OBJECTS_05_METRICS.md#g09) | 51K05 53C23 | Metric spaces whose points are joined by a unique arc, isometric to an interval | ET01.subclass-of → G06 | resolved |
 | O05-010 | [G10](../../OBJECTS_05_TENSORS.md#g10) | 53C20 53B20 | Connected smooth manifolds with a positive-definite metric tensor, with Riemannian isometries | ET03.functor → G05 | resolved |
 | O05-011 | [G11](../../OBJECTS_05_TENSORS.md#g11) | 53B30 53C50 | Smooth manifolds with a nondegenerate metric tensor of signature (p,q), p and q both positive | ET03.functor → L22 | resolved |
 | O05-012 | [G12](../../OBJECTS_05_TENSORS.md#g12) | 53C50 53B30 | Time-oriented Lorentzian manifolds of signature (d,1), d ≥ 1 | ET03.forget-structure → G11 | resolved |
 | O05-013 | [G13](../../OBJECTS_05_TENSORS.md#g13) | 53C60 53B40 | Connected manifolds with a smooth strongly convex Finsler function, reversibility not assumed | ET03.functor → G05 | resolved |
-| O05-014 | [G14](../../OBJECTS_05_TENSORS.md#g14) | 53C17 58A30 | Connected equiregular sub-Riemannian manifolds, bracket-generating with constant ranks | ET06.measurement → ZD05 | partial |
-| O05-015 | [G15](../../OBJECTS_05_HOMOGENEOUS.md#g15) | 57K35 22E25 | Three-dimensional Heisenberg group with the left-invariant metric dx²+dy²+(dz−x dy)² | ET05.degenerates-to → G19 | partial |
-| O05-015 | [G19](../../OBJECTS_05_HOMOGENEOUS.md#g19) | 53C17 22E25 | Three-dimensional Heisenberg group with the Carnot–Carathéodory distance of span(X,Y) | ET01.instance-of → G14 | partial |
-| O05-016 | [G16](../../OBJECTS_05_HOMOGENEOUS.md#g16) | 53C22 58E10 | Metric segments and affinely parametrized Riemannian geodesics, up to ambient isometry | ET08.morphism → G10 | ambiguous |
+| O05-014 | [G14](../../OBJECTS_05_TENSORS.md#g14) | 53C17 58A30 | Connected equiregular sub-Riemannian manifolds, bracket-generating with constant ranks | ET06.measurement → ZD05 | resolved |
+| O05-015 | [G15](../../OBJECTS_05_HOMOGENEOUS.md#g15) | 57K35 22E25 | Three-dimensional Heisenberg group with the left-invariant metric dx²+dy²+(dz−x dy)² | ET05.degenerates-to → G19 | resolved |
+| O05-015 | [G19](../../OBJECTS_05_HOMOGENEOUS.md#g19) | 53C17 22E25 | Three-dimensional Heisenberg group with the Carnot–Carathéodory distance of span(X,Y) | ET01.instance-of → G14 | resolved |
+| O05-016 | [G16](../../OBJECTS_05_HOMOGENEOUS.md#g16) | 53C22 58E10 | Metric segments and affinely parametrized Riemannian geodesics, up to ambient isometry | ET08.morphism → G10 | resolved |
 | O05-017 | [G17](../../OBJECTS_05_HOMOGENEOUS.md#g17) | 53C35 51M10 | Connected Riemannian manifolds with a point symmetry at every point, presented as G/K | ET03.forget-structure → G18 | resolved |
 | O05-018 | [G18](../../OBJECTS_05_HOMOGENEOUS.md#g18) | 22F30 22E15 | Quotients G/H of a fixed Lie group by closed subgroups, with smooth G-equivariant maps | ET08.equips → G10 | resolved |
 
@@ -133,15 +135,17 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
 | O06-001 | [I01](../../OBJECTS_06_MEASURES.md#i01) | 28A12 60A10 | Measure spaces of any total mass, measurable maps pushing the source measure to the target | ET03.functor → I02 | resolved |
-| O06-002 | [I02](../../OBJECTS_06_MEASURES.md#i02) | 28A60 06E05 | Events of probability spaces modulo null events, with measure-preserving Boolean σ-homomorphisms | ET03.forget-structure → K17 | partial |
-| O06-003 | [I03](../../OBJECTS_06_MEASURES.md#i03) | 60G15 60E05 | Centered Gaussian laws N(0,Σ) on ℝⁿ, Σ possibly singular, with law-preserving linear maps | ET03.forget-structure → I01 | partial |
-| O06-004 | [I04](../../OBJECTS_06_MEASURES.md#i04) | 28C20 60J65 60G15 | Real continuous paths on [0,1] from zero with Wiener measure and law-preserving linear isomorphisms | ET08.morphism → I03 | partial |
-| O06-005 | [I05](../../OBJECTS_06_TRANSPORT.md#i05) | 60B05 60B10 | Borel probabilities on a nonempty Polish space, weak topology of bounded continuous functions | ET08.embedding → PR12 | partial |
+| O06-002 | [I02](../../OBJECTS_06_MEASURES.md#i02) | 28A60 06E05 | Events of probability spaces modulo null events, with measure-preserving Boolean σ-homomorphisms | ET03.forget-structure → K17 | resolved |
+| O06-003 | [I03](../../OBJECTS_06_MEASURES.md#i03) | 60G15 60E05 | Centered Gaussian laws N(0,Σ) on ℝⁿ, Σ possibly singular, with law-preserving linear maps | ET03.forget-structure → I01 | resolved |
+| O06-003 | [I15](../../OBJECTS_06_MEASURES.md#i15) | 28C20 60G15 46G12 | Radon Gaussian laws, Cameron–Martin space, Gross’s condition and closed spaces of normal variables | ET02.bind-parameters → I04 | resolved |
+| O06-004 | [I04](../../OBJECTS_06_MEASURES.md#i04) | 28C20 60J65 60G15 | Real continuous paths on [0,1] from zero with Wiener measure and law-preserving linear isomorphisms | ET08.morphism → I03 | resolved |
+| O06-005 | [I05](../../OBJECTS_06_TRANSPORT.md#i05) | 60B05 60B10 | Borel probabilities on a nonempty Polish space, weak topology of bounded continuous functions | ET08.embedding → PR12 | resolved |
 | O06-006 | [I06](../../OBJECTS_06_TRANSPORT.md#i06) | 49Q22 60B10 | Laws with finite pth moment on a nonempty complete separable metric space, distance Wₚ, 1 ≤ p < ∞ | ET08.morphism → I05 | resolved |
 | O06-007 | [I07](../../OBJECTS_06_INFORMATION.md#i07) | 62B11 62B10 | Strictly positive probability vectors on n outcomes, stochastic maps, relative entropy in nats | ET08.equips → I09 | resolved |
-| O06-008 | [I08](../../OBJECTS_06_INFORMATION.md#i08) | 53B12 62B11 | Embedded submanifolds of the open simplex on n outcomes with the induced Fisher metric | ET08.embedding → I09 | partial |
+| O06-008 | [I08](../../OBJECTS_06_INFORMATION.md#i08) | 53B12 62B11 | Embedded submanifolds of the open simplex on n outcomes with the induced Fisher metric | ET08.embedding → I09 | resolved |
+| O06-008 | [I16](../../OBJECTS_06_INFORMATION.md#i16) | 53B12 62B11 53A15 | Metric, torsion-free connection and symmetric cubic form, dual connections, relation to models | ET07.choose-model → I08 | resolved |
 | O06-009 | [I09](../../OBJECTS_06_INFORMATION.md#i09) | 53B12 62B11 | Open simplex on n labeled outcomes with the Fisher–Rao metric and Riemannian isometries | ET01.instance-of → G10 | resolved |
-| O06-010 | [I10](../../OBJECTS_06_INFORMATION.md#i10) | 94A17 62H30 | Partitions of a finite probability space with positive masses, with the metric VI | ET06.measurement → I13 | partial |
+| O06-010 | [I10](../../OBJECTS_06_INFORMATION.md#i10) | 94A17 62H30 | Partitions of a finite probability space with positive masses, with the metric VI | ET06.measurement → I13 | ambiguous |
 | O06-011 | [I11](../../OBJECTS_06_STATES.md#i11) | 81P16 46L30 | Density matrices on ℂᵈ with completely positive trace-preserving maps | ET07.mapping-object → OS01 | resolved |
 | O06-012 | [I12](../../OBJECTS_06_STATES.md#i12) | 82B05 94A17 | Gibbs laws on n labeled outcomes with real energies at inverse temperature β > 0 | ET08.embedding → I14 | resolved |
 | O06-012 | [I14](../../OBJECTS_06_STATES.md#i14) | 82B10 46L55 | Gibbs states of a Hermitian matrix H on M_d(ℂ) at β > 0, with αₜ conjugation by exp(itH) | ET08.morphism → I11 | resolved |
@@ -151,19 +155,22 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O07-001 | [J01](../../OBJECTS_07_AFFINE.md#j01) | 51N10 51A15 | Real affine spaces of finite dimension n ≥ 0 and maps preserving affine combinations | ET08.embedding → J12 | partial |
-| O07-001 | [J12](../../OBJECTS_07_AFFINE.md#j12) | 51A05 51N15 | Lines through 0 in a real vector space of dimension n+1, maps induced by invertible linear maps | ET05.compactifies → J01 | partial |
-| O07-002 | [J02](../../OBJECTS_07_AFFINE.md#j02) | 53B05 53A15 | Smooth n-manifolds with an atlas whose changes are locally affine, affine diffeomorphisms | ET03.forget-structure → J13 | partial |
-| O07-002 | [J13](../../OBJECTS_07_AFFINE.md#j13) | 53A20 53B10 | Smooth n-manifolds with an atlas into ℝPⁿ with changes locally in PGL(n+1,ℝ) | ET01.subclass-of → J03 | partial |
+| O07-001 | [J01](../../OBJECTS_07_AFFINE.md#j01) | 51N10 51A15 | Real affine spaces of finite dimension n ≥ 0 and maps preserving affine combinations | ET08.embedding → J12 | resolved |
+| O07-001 | [J12](../../OBJECTS_07_AFFINE.md#j12) | 51A05 51N15 | Lines through 0 in a real vector space of dimension n+1, maps induced by invertible linear maps | ET05.compactifies → J01 | resolved |
+| O07-001 | [J14](../../OBJECTS_07_AFFINE.md#j14) | 51A05 51A30 51A35 51A15 | incidence axioms, theorems of Desargues and Pappus, coordinates over a skew field, the octonionic plane | ET12.reconstructs → J12 | resolved |
+| O07-002 | [J02](../../OBJECTS_07_AFFINE.md#j02) | 53B05 53A15 | Smooth n-manifolds with an atlas whose changes are locally affine, affine diffeomorphisms | ET03.forget-structure → J13 | resolved |
+| O07-002 | [J13](../../OBJECTS_07_AFFINE.md#j13) | 53A20 53B10 | Smooth n-manifolds with an atlas into ℝPⁿ with changes locally in PGL(n+1,ℝ) | ET01.subclass-of → J03 | resolved |
 | O07-003 | [J03](../../OBJECTS_07_CONFORMAL.md#j03) | 53C05 53C10 | Principal H-bundles with a Cartan connection of fixed type (G,H), isomorphisms preserving it | ET03.functor → L22 | resolved |
-| O07-004 | [J04](../../OBJECTS_07_CONFORMAL.md#j04) | 53C18 | Smooth n-manifolds, n ≥ 2, with a conformal class of Riemannian metrics, conformal diffeomorphisms | ET07.choose-model → G10 | partial |
-| O07-005 | [J05](../../OBJECTS_07_CONFORMAL.md#j05) | 53C18 53B05 | Torsion-free connections preserving a conformal class, maps preserving the class and the connection | ET03.forget-structure → J04 | partial |
-| O07-006 | [J06](../../OBJECTS_07_BOUNDARIES.md#j06) | 32V05 32V15 | Smooth real (2m+1)-manifolds with an integrable CR structure of CR codimension one | ET08.embedding → N02 | partial |
-| O07-007 | [J07](../../OBJECTS_07_BOUNDARIES.md#j07) | 53C28 32L25 | Oriented Riemannian four-manifolds with their orientation-compatible orthogonal complex structures | ET09.lies-over → J04 | partial |
-| O07-008 | [J08](../../OBJECTS_07_BOUNDARIES.md#j08) | 53C18 53C50 | Metrics with a smooth conformal completion and nondegenerate boundary metric (non-null infinity) | ET03.functor → J04 | partial |
-| O07-009 | [J09](../../OBJECTS_07_CONVEX.md#j09) | 52A20 | Nonempty compact convex subsets of ℝⁿ with affine maps | ET06.measurement → J11 | partial |
-| O07-010 | [J10](../../OBJECTS_07_CONVEX.md#j10) | 52B45 53C65 | Continuous Euclidean-invariant real valuations on compact convex subsets of ℝⁿ | ET06.invariant-of → J09 | partial |
-| O07-011 | [J11](../../OBJECTS_07_CONVEX.md#j11) | 53C65 52A22 | Planar compact convex bodies with interior and the line measure dt dθ on 0 ≤ θ < π | ET01.instance-of → J10 | partial |
+| O07-004 | [J04](../../OBJECTS_07_CONFORMAL.md#j04) | 53C18 | Smooth n-manifolds, n ≥ 2, with a conformal class of Riemannian metrics, conformal diffeomorphisms | ET07.choose-model → G10 | resolved |
+| O07-005 | [J05](../../OBJECTS_07_CONFORMAL.md#j05) | 53C18 53B05 | Torsion-free connections preserving a conformal class, maps preserving the class and the connection | ET03.forget-structure → J04 | resolved |
+| O07-006 | [J06](../../OBJECTS_07_BOUNDARIES.md#j06) | 32V05 32V15 | Smooth real (2m+1)-manifolds with an integrable CR structure of CR codimension one | ET08.embedding → N02 | resolved |
+| O07-007 | [J07](../../OBJECTS_07_BOUNDARIES.md#j07) | 53C28 32L25 | Oriented Riemannian four-manifolds with their orientation-compatible orthogonal complex structures | ET09.lies-over → J04 | resolved |
+| O07-008 | [J08](../../OBJECTS_07_BOUNDARIES.md#j08) | 53C18 53C50 | Metrics with a smooth conformal completion and nondegenerate boundary metric (non-null infinity) | ET03.functor → J04 | resolved |
+| O07-009 | [J09](../../OBJECTS_07_CONVEX.md#j09) | 52A20 | Nonempty compact convex subsets of ℝⁿ with affine maps | ET06.measurement → J11 | resolved |
+| O07-009 | [J16](../../OBJECTS_07_CONVEX.md#j16) | 52A01 08C15 18C15 | sets with mixtures tx+(1−t)y, cancellation, embedding into real vector spaces | ET12.adjunction → J09 | resolved |
+| O07-010 | [J10](../../OBJECTS_07_CONVEX.md#j10) | 52B45 53C65 | Continuous Euclidean-invariant real valuations on compact convex subsets of ℝⁿ | ET06.invariant-of → J09 | resolved |
+| O07-011 | [J11](../../OBJECTS_07_CONVEX.md#j11) | 53C65 52A22 | Planar compact convex bodies with interior and the line measure dt dθ on 0 ≤ θ < π | ET01.instance-of → J10 | resolved |
+| O07-011 | [J15](../../OBJECTS_07_CONVEX.md#j15) | 53C65 52A22 44A12 | integrals over families of subsets, Crofton and kinematic formulas in ℝⁿ, inversion of the Radon transform | ET02.bind-parameters → J11 | resolved |
 
 ### O08 · Differential structures and holonomy
 
@@ -220,6 +227,12 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-028 | [SX24](../../SUPPLEMENTAL_08_THREE.md#sx24) | 57K10 57K32 57M05 57R40 | Smooth knots in three-manifolds up to isotopy, their exteriors and groups, with both trefoils | ET07.glue → SX26 | resolved |
 | X08-028 | [SX25](../../SUPPLEMENTAL_08_THREE.md#sx25) | 57K10 22E40 11F06 32S55 | SL₂(ℤ)∖SL₂(ℝ) as the space of unimodular lattices in ℂ and as the complement of the trefoil in S³ | ET07.quotient → MD08 | resolved |
 | X08-029 | [SX26](../../SUPPLEMENTAL_08_THREE.md#sx26) | 57K30 57R65 57K10 57K32 | Dehn surgery on links in oriented three-manifolds along arbitrary slopes, with the right-handed trefoil | ET07.glue → L03 | resolved |
+| X08-032 | [SX35](../../SUPPLEMENTAL_08_COMPLEX.md#sx35) | 57R60 57R55 55R25 32S55 | Exotic 7-spheres with the group of order 28, the Brieskorn equations and the sphere bundles over S⁴ | ET02.specialize-statement → L26 | resolved |
+| X08-033 | [SX30](../../SUPPLEMENTAL_08_COMPLEX.md#sx30) | 32J15 32G05 57K40 | Compact complex surfaces with universal cover ℂ²∖{0}, primary and secondary, up to biholomorphic maps | ET01.subclass-of → N02 | resolved |
+| X08-034 | [SX31](../../SUPPLEMENTAL_08_COMPLEX.md#sx31) | 53D05 22E25 57K43 32J15 | The integer Heisenberg nilmanifold times a circle, with its symplectic form and a complex structure | ET01.instance-of → N05 | resolved |
+| X08-035 | [SX32](../../SUPPLEMENTAL_08_COMPLEX.md#sx32) | 32J15 32G05 53D05 | Compact complex surfaces with trivial canonical bundle and b₁ = 3, with their moduli and secondary quotients | ET03.forget-structure → SX31 | resolved |
+| X08-039 | [SX33](../../SUPPLEMENTAL_08_COMPLEX.md#sx33) | 14J32 14J30 32G05 32Q25 | Compact Kähler threefolds with c₁ = 0 and H¹ of the tangent sheaf zero, with the resolution of E³ modulo ℤ/3 | ET08.equips → N11 | resolved |
+| X08-047 | [SX36](../../SUPPLEMENTAL_08_COMPLEX.md#sx36) | 11H56 11E41 11F55 14J28 | The groupoid of Niemeier lattices, the cusps of the quotient for II₂,₂₆, and K3 families with their fibrations | ET10.classifying-map → FL17 | resolved |
 
 ### Names read through other reviews
 
@@ -245,17 +258,17 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-029 | Dehn surgery | [FL05](../../CLASSIFIERS_04_LOW.md#fl05) [SX26](../../SUPPLEMENTAL_08_THREE.md#sx26) | resolved | The linked reviews define the name. |
 | X08-030 | exotic R⁴ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
 | X08-031 | E₈ intersection form manifold | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
-| X08-032 | Milnor exotic spheres | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked review defines the name. |
-| X08-033 | Hopf surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | FL06 places Hopf surfaces on real floor four and names one model, the scalar primary quotient of ℂ²∖0. The general definition by the universal cover ℂ²∖0, secondary quotients, b₁ = 1 and the absence of a symplectic form are left out. |
-| X08-034 | Kodaira–Thurston | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | FL06 gives a compact quotient of the Heisenberg group times ℝ, its dimension and a primary Kodaira complex structure. The lattice, the symplectic form and b₁ = 3, which excludes Kähler metrics, are left out. |
-| X08-035 | primary Kodaira surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | FL06 only places it on real floor four and names it on the Kodaira–Thurston manifold. No review defines it as a topologically nontrivial principal bundle of elliptic curves over an elliptic curve, with b₁ = 3 and trivial canonical bundle. |
+| X08-032 | Milnor exotic spheres | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked reviews define the name. |
+| X08-033 | Hopf surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX30](../../SUPPLEMENTAL_08_COMPLEX.md#sx30) | resolved | The linked reviews define the name. |
+| X08-034 | Kodaira–Thurston | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX31](../../SUPPLEMENTAL_08_COMPLEX.md#sx31) | resolved | The linked reviews define the name. |
+| X08-035 | primary Kodaira surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX32](../../SUPPLEMENTAL_08_COMPLEX.md#sx32) | resolved | The linked reviews define the name. |
 | X08-038 | Calabi–Yau threefold | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) [N29](../../OBJECTS_08_HERMITIAN.md#n29) | resolved | The linked reviews define the name. |
-| X08-039 | rigid Calabi–Yau threefold | [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | partial | FL08 gives the condition that H¹ of the tangent sheaf vanishes, which is h²·¹ = 0 of tex:752, and real dimension six. The Calabi–Yau convention and compactness are not fixed there, and no example is named. N11 supplies one convention. |
+| X08-039 | rigid Calabi–Yau threefold | [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) [SX33](../../SUPPLEMENTAL_08_COMPLEX.md#sx33) | resolved | The linked reviews define the name. |
 | X08-043 | Berger space | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked review defines the name. |
 | X08-044 | Spin(7) manifold | H04 [N27](../../OBJECTS_08_HOLONOMY.md#n27) [SG10](../../CLASSIFIERS_02_HOLONOMY.md#sg10) [FL10](../../CLASSIFIERS_04_MIDDLE.md#fl10) | resolved | The linked review defines the name. |
 | X08-045 | G₂ manifold | H02 [N16](../../OBJECTS_08_HOLONOMY.md#n16) [SG09](../../CLASSIFIERS_02_HOLONOMY.md#sg09) [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked review defines the name. |
 | X08-046 | Leech lattice | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved | The linked review defines the name. |
-| X08-047 | Niemeier lattices | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved | The linked review defines the name. |
+| X08-047 | Niemeier lattices | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved | The linked reviews define the name. |
 | X08-048 | Cayley projective plane | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | resolved | The linked review defines the name. |
 | X08-049 | quaternionic projective space | [N13](../../OBJECTS_08_HOLONOMY.md#n13) [SG11](../../CLASSIFIERS_02_HOLONOMY.md#sg11) [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved | The linked review defines the name. |
 | X08-064 | A₁ × A₁ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |

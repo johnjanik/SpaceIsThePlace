@@ -46,6 +46,8 @@ Elliptic curve with origin · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_
 
 Smooth algebraic group over k · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30.md#t23)
 
+**Range.** In general an algebraic group over a field k is a group scheme of finite type over k. Maps are homomorphisms of group schemes over k. Every such group is separated. Smoothness is the extra condition of the table. In characteristic zero it always holds, by a theorem of Cartier. In characteristic p it fails for μ_p, given by xᵖ=1 in 𝔾_m, and for α_p, given by xᵖ=0 in 𝔾_a. Always dim Lie(G) ≥ dim G, with equality exactly if G is smooth. For μ_p the two numbers are 1 and 0, so the Dimension row fails. Points in fields do not see this: μ_p and the trivial group have the same points in every field of characteristic p. A homomorphism that is bijective on points over an algebraic closure need not be an isomorphism, for example x ↦ xᵖ on 𝔾_m, whose kernel is μ_p. Kernels, centers and stabilizers are therefore taken as group schemes. Over a perfect field the reduced subscheme of G is a smooth subgroup with the same points in fields. Groups that are only locally of finite type, such as Picard schemes, form a wider class. The table takes G smooth.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Smooth separated finite-type group scheme. Keep non-smooth group schemes in the wider class. |
@@ -63,6 +65,8 @@ Smooth algebraic group over k · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_
 **linear algebraic groups** · O10-007 · MSC2020 14L17 20G05
 
 Smooth linear algebraic group · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30.md#t23)
+
+**Range.** In general a linear algebraic group over a field k is an affine group scheme of finite type over k, smooth or not. Equivalently it is a closed subgroup scheme of some GL_n over k, or the spectrum of a finitely generated commutative Hopf algebra over k. Maps are homomorphisms of group schemes. The classical convention adds smoothness, as in the table. In characteristic zero both agree. In characteristic p they differ for μ_p in GL₁ and for the group of unipotent matrices (1 a; 0 1) with aᵖ=0. All rows hold for the wider class. The T reading then needs tensor automorphisms over all k-algebras. Representations of μ_p are vector spaces graded by ℤ/p, and over k itself the forgetful functor has only the trivial tensor automorphism, because xᵖ=1 forces x=1. An infinite profinite group such as ℤ_p, read as an affine group scheme, has a coordinate ring that is not finitely generated. It is a limit of linear algebraic groups and is not linear. The table takes G smooth.
 
 | Principle | Model under review |
 |---|---|
@@ -82,9 +86,11 @@ Smooth linear algebraic group · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_
 
 Normal split toric variety with identified dense torus · [T26](FAMILIES_16_30.md#t26) · [T03](FAMILIES_01_15.md#t03)
 
+**Range.** In general a toric variety over a field k is a variety X with an open subvariety T that is a torus, such that the multiplication of T extends to an action on X. A torus is a group scheme that becomes a power of 𝔾_m over a separable closure. Maps restrict to homomorphisms of tori. The table takes T split and X normal, and fans classify only these. For split T the affine ones are the spectra of k[S] for finitely generated submonoids S that generate the character lattice, normal exactly if S is saturated. The curve t ↦ (t²,t³) has S={0,2,3,…}. The nodal cubic is toric, and no invariant affine open set contains its node. Some authors ask for a cover by such sets, which normal X with split T have. For other T and normal X the fan lives over a separable closure with a Galois action. A Galois-stable fan comes from X over k exactly if the translates of each cone span a subfan with quasi-projective variety. Over ℝ the conic x²+y²=z² is toric for the circle x²+y²=1. Some authors replace T by an open orbit that is a torsor under T. This admits x²+y²+z²=0 over ℝ, which has no real point.
+
 | Principle | Model under review |
 |---|---|
-| Structure | Glue affine monoid charts for a nonempty finite rational fan in the cocharacter lattice. See [K16](OBJECTS_01_INCIDENCE.md#k16). |
+| Structure | Glue affine monoid charts for a nonempty finite rational fan of strongly convex cones in the cocharacter lattice. See [K16](OBJECTS_01_INCIDENCE.md#k16). |
 | Symmetry | Torus translation extends to the boundary. |
 | Dimension | Lattice rank n. A cone of dimension d indexes an orbit of dimension n−d. |
 | Classification | Fans up to lattice isomorphism classify these models allowing torus isomorphisms and preserving the marked identity. |
@@ -94,4 +100,4 @@ Normal split toric variety with identified dense torus · [T26](FAMILIES_16_30.m
 
 **Check.** The zero cone in rank one gives the torus. Adding one ray gives the affine line and adding both opposite rays gives the projective line.
 
-**Evidence.** See Milne, *Algebraic Groups*, chapters 1 and 9, Deligne and Milne, *Tannakian Categories*, Theorem 2.11, Silverman, *The Arithmetic of Elliptic Curves*, III and VI, and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3.
+**Evidence.** See Milne, *Algebraic Groups*, chapters 1, 3, 4 and 9, Deligne and Milne, *Tannakian Categories*, Proposition 2.8 for the recovery of the group in Y07 and Theorem 2.11 for Y05, Silverman, *The Arithmetic of Elliptic Curves*, III and VI, and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3. For Y04 the Stacks Project, chapter Groupoid Schemes, section Abelian varieties, proves commutativity and projectivity, and Mukai, *Duality between D(X) and D(X̂) with its application to Picard sheaves*, Nagoya Math. J. 81 (1981), 153–175, the equivalence with the derived category of the dual. Toric varieties that are not normal are in the appendix to chapter 3 of Cox, Little and Schenck, *Toric Varieties* (2011), and, with the cover by invariant affine open sets as part of the definition, in González Pérez and Teissier, [Toric geometry and the Semple–Nash modification](https://arxiv.org/abs/0912.0593). Nonsplit tori are in Huruguen, [Toric varieties and spherical embeddings over an arbitrary field](https://arxiv.org/abs/0912.0676), section 1, and torsors in Elizondo, Lima-Filho, Sottile and Teitler, [Arithmetic toric varieties](https://arxiv.org/abs/1003.5141).

@@ -1,4 +1,4 @@
-# Y09–Y10, Y18–Y20 and Y22 · Schemes and their test points
+# Y09–Y10, Y18–Y20, Y22 and Y31 · Schemes and their test points
 
 [Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
 
@@ -45,6 +45,8 @@ Affine schemes over Spec R · [T26](FAMILIES_16_30.md#t26)
 **affine and projective schemes** · O10-010 · MSC2020 14A15 14N05
 
 Projective schemes over S · [T26](FAMILIES_16_30.md#t26)
+
+**Range.** In general X is projective over S if it has a closed immersion over S into ℙ(E) for a quasi-coherent sheaf E of finite type on S. This is the definition of EGA. The table takes E=𝒪ⁿ⁺¹, the definition of Hartshorne, which is a special case. Both agree if S is quasi-compact and has an ample invertible sheaf L, for example if S is affine or quasi-projective over an affine scheme. Then some twist of E by a power of L is a quotient of 𝒪ⁿ⁺¹, and twists do not change ℙ(E). They differ for the disjoint union of all ℙⁿ, n ≥ 0, over a disjoint union of points Spec k, since no single ℙᴺ contains every ℙⁿ. A third notion asks for the first one locally on S and is weaker. Hironaka's proper threefold that is not projective has a map to a projective one with this property. All three imply proper. Without a named base a projective scheme is projective over a field or a ring, where the first two notions agree. Maps are morphisms over S. The table takes a trivial bundle.
 
 | Principle | Model under review |
 |---|---|
@@ -112,4 +114,28 @@ Relative projective n-space · [T26](FAMILIES_16_30.md#t26) · [T15](FAMILIES_01
 
 **Check.** The identity on ℙ¹ over a field corresponds to 𝒪(1) with two coordinate sections. A pair of global scalar functions cannot represent this map because all such functions are constant. Compare the line convention in [J12](OBJECTS_07_AFFINE.md#j12).
 
-**Evidence.** See the Stacks Project, [Projective space](https://stacks.math.columbia.edu/tag/01ND), and Hartshorne, *Algebraic Geometry*, II.2–II.5. The projective convention here uses a finite trivial ambient bundle. See [Y01 and Y21](OBJECTS_10_VARIETIES.md) for integral finite-type models over fields.
+**Evidence.** See the Stacks Project, [Projective space](https://stacks.math.columbia.edu/tag/01ND), and Hartshorne, *Algebraic Geometry*, II.2–II.5. The projective convention here uses a finite trivial ambient bundle, and EGA II, 5.5, has the general one. The statement on tensor functors in Y09 is a theorem of Brandenburg and Chirvasitu, [Tensor functors between categories of quasi-coherent sheaves](https://arxiv.org/abs/1202.5147). Hilbert schemes are constructed in Grothendieck, *Techniques de construction et théorèmes d'existence en géométrie algébrique IV : les schémas de Hilbert*, Séminaire Bourbaki 221 (1961). See [Y01 and Y21](OBJECTS_10_VARIETIES.md) for integral finite-type models over fields.
+
+## Y31
+
+**schemes** · O10-009 · MSC2020 13E10 14A15 14B10
+
+Artinian schemes · [T26](FAMILIES_16_30.md#t26)
+
+| Principle | Model under review |
+|---|---|
+| Structure | The spectrum of a commutative Artinian ring A, with maps of schemes. Equivalently a Noetherian scheme whose points are all closed, or a finite disjoint union of spectra of local Artinian rings |
+| Symmetry | Ring automorphisms of A in reverse. They permute points with isomorphic local rings and can move nilpotents over a fixed point |
+| Dimension | Krull dimension zero if nonempty. The finer number is the length ℓ(A)=Σ ℓ(A_x) over the points. If A is finite over a field k, then dim_k A=Σ ℓ(A_x)[κ(x):k] |
+| Classification | Two are isomorphic exactly if the rings are. A is the product of its local rings A_x, each with a nilpotent maximal ideal and residue field κ(x). Points, residue fields and lengths do not determine A |
+| Realization | A finite discrete space with the ring A_x at the point x. X has nilpotents exactly if some A_x is not a field. The reduced scheme is the disjoint union of the spectra of the κ(x) |
+
+**G** Spectra of local Artinian rings with a fixed residue field are the tests of infinitesimal deformation theory. A map from one to a scheme Y is a point of Y with a local ring map from its local ring. **T** Vector bundles on X have one rank at each point and are free there, so X and its reduced scheme have the same isomorphism classes. The endomorphism ring of the unit bundle is A and keeps the nilpotents. **Cn** For A finite over ℂ the continuous functions on the points form ℂⁿ with n the number of points. A equals this algebra exactly if X is reduced. **Sch** Coherent sheaves on X are the A-modules of finite length. Étale sheaves on X and on its reduced scheme agree.
+
+Three neighboring notions differ. Dimension zero alone is weaker: the spectrum of k[x₁,x₂,…]/(x₁²,x₂²,…) has one point and is not Noetherian. Finite over a field k is stronger: Spec k(t) is Artinian and not finite over k. Finite étale over k is stronger again and means that every A_x is a finite separable field extension of k. An infinite disjoint union of nonempty Artinian schemes is locally Artinian and not affine. [FL02](CLASSIFIERS_04_LOW.md#fl02) compares Artinian schemes with other spaces of dimension zero.
+
+Over an algebraically closed field k there are finitely many isomorphism classes of commutative k-algebras A of dimension n exactly if n ≤ 6.
+
+**Evidence.** Grothendieck and Dieudonné, EGA I, 6.2.1, for the definition. Atiyah and Macdonald, *Introduction to Commutative Algebra* (1969), chapter 8, for the structure of Artinian rings. Schlessinger, *Functors of Artin rings* (1968). Poonen, *Isomorphism types of commutative algebras of finite rank over an algebraically closed field* (2008).
+
+**Check.** Spec ℤ/4 and Spec 𝔽₂[ε]/(ε²) have one point each, the residue field 𝔽₂ and length two. They are not isomorphic, since 1+1 is nonzero in ℤ/4 only. The fibers of x ↦ x² on the affine line over ℚ at 0, 1 and 2 are the spectra of ℚ[x]/(x²), ℚ × ℚ and ℚ(√2). They have one, two and one points. The length is 2, 2 and 1, and the dimension over ℚ is 2 each time.

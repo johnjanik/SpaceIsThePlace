@@ -3,7 +3,7 @@ import re
 
 import examples_names
 from chart_packet import check
-from intake_packet import charts, corrections, crosswalk, examples, matrix, must_fail, reviews
+from intake_packet import charts, corrections, crosswalk, examples, matrix, must_fail, reviews, worst
 
 KEY = r'(?:[OQX]\d\d-\d{3}|T\d\d)#[\w-]+'
 WAYS = {'widened', 'linked', 'new', 'readings', 'open', 'parts', 'later'}
@@ -26,8 +26,11 @@ def names(text):
         check(now != 'ambiguous' or way in ('readings', 'open', 'parts', 'later'), f'{key} is ambiguous and {way}')
         for review in re.findall(r'\[(\w+)\]\(', defined):
             check(any(m['to'].endswith(f'#{review.lower()}') and m['rel'] == 'defines' for m in maps), f'{key} is not defined by {review}')
-        check(now != 'resolved' or any(m['rel'] == 'defines' for m in maps), f'{key} has no definition')
+        check(now != 'resolved' or way == 'parts' or any(m['rel'] == 'defines' for m in maps), f'{key} has no definition')
         seen[key] = way
+    for key in (key for key, way in seen.items() if way == 'parts'):
+        rest = [part for part in crosswalk()[key.split('#')[0]] if seen.get(part['key']) != 'parts']
+        check(parts[key]['resolution'] == worst(rest), f'{key} does not follow its parts')
     for key, part in parts.items():
         check(part['resolution'] in ('resolved', 'out-of-scope') or key in seen, f'{key} is open and has no line')
     return seen

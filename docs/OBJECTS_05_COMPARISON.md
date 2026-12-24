@@ -1,4 +1,4 @@
-# G01–G05 · Distances, length and triangle comparison
+# G01–G05 and G20 · Distances, length and triangle comparison
 
 [Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
 
@@ -28,6 +28,8 @@ Finite-valued metric spaces · [T10](FAMILIES_01_15.md#t10)
 
 Metric measure spaces · [T10](FAMILIES_01_15.md#t10) · [T11](FAMILIES_01_15.md#t11)
 
+**Range.** In general the measure is a nonzero Borel measure on a complete separable metric space that is finite on some ball around every point. Its total mass may be infinite, as for Lebesgue measure on ℝⁿ. Its support, the set of points all of whose balls have positive mass, carries all of the mass and may be smaller than the space. Arrows are nonexpanding maps between the supports that push one measure to the other. Two spaces are the same if a measure-preserving isometry exists between the supports. Compact sets have finite mass. A bounded set may have infinite mass, as ℕ with distance 1 between any two different points and counting measure shows, and many theorems exclude this. The exponent of the Dimension row has a meaning only at points of the support. Integration is a state, and forgetting the distance gives a probability space, only if the total mass is one. The table takes total mass one and full support.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Complete separable metric space with a full-support Borel probability measure. Use measure-preserving nonexpanding maps |
@@ -38,13 +40,15 @@ Metric measure spaces · [T10](FAMILIES_01_15.md#t10) · [T11](FAMILIES_01_15.md
 
 **G** Balls sample local mass. **T** No fiber functor chosen. **Cn** Integration defines a state on bounded continuous functions. **Sch** Ordinary topological sheaves do not retain the measure.
 
-**Check.** On [0,1], uniform mass and density 2x give masses r and r² near zero. Their exponents there are 1 and 2 despite identical metric dimension. This convention excludes infinite-volume examples.
+**Check.** On [0,1], uniform mass and density 2x give masses r and r² near zero. Their exponents there are 1 and 2 despite identical metric dimension. The total mass one of the table excludes infinite-volume examples, which the general definition allows.
 
 ## G03
 
 **Alexandrov curvature spaces (not Alexandrov topologies)** · O05-003 · MSC2020 53C23 51K05
 
 Alexandrov lower curvature bound · [T10](FAMILIES_01_15.md#t10)
+
+**Range.** In general the space is a complete length space as in G05, of any dimension. Two points need not be joined by a shortest curve then, so the bound is a condition on four points. For all p, x, y, z the comparison angles at p of the pairs (x,y), (y,z) and (z,x) have sum at most 2π, unless one is undefined. The angle of (x,y) is taken in the triangle with sides d(p,x), d(p,y), d(x,y) on the surface of curvature κ. It is defined if p differs from x and y and, for κ>0, the perimeter is below 2π/√κ. If every point has a neighborhood with this property, the space has it. For the spaces of the table it is equivalent to the condition there. Every Hilbert space satisfies it for κ=0, since the pairwise angles of three vectors have sum at most 2π. For κ>0 it also holds for ℝ, half-lines, segments longer than π/√κ and circles longer than 2π/√κ, which many authors exclude. All other examples have diameter at most π/√κ. Arrows are nonexpanding maps. Upper bounds are defined in [G20](OBJECTS_05_COMPARISON.md#g20). The table keeps finite dimension.
 
 | Principle | Model under review |
 |---|---|
@@ -94,4 +98,24 @@ Intrinsic length spaces · [T10](FAMILIES_01_15.md#t10)
 
 **Check.** The punctured Euclidean plane with restricted distance is a length space. Opposite points across zero admit arbitrarily short detours above the straight-line distance but no minimizer because the only Euclidean minimizing segment crosses zero.
 
-**Evidence.** See Burago–Burago–Ivanov, *A Course in Metric Geometry*, Chs. 1–2 and 4, and Alexander–Kapovitch–Petrunin, [Alexandrov geometry: foundations](https://arxiv.org/abs/1903.08539), on upper and lower triangle comparison. Compare the tripod with [G09](OBJECTS_05_METRICS.md#g09).
+**Evidence.** See Sturm, *On the geometry of metric measure spaces* I (2006), for locally finite measures, Burago–Burago–Ivanov, *A Course in Metric Geometry*, Chs. 1–2 and 4, Burago–Gromov–Perelman, *A. D. Alexandrov spaces with curvature bounded below* (1992), for lower bounds in any dimension, and Alexander–Kapovitch–Petrunin, [Alexandrov geometry: foundations](https://arxiv.org/abs/1903.08539), on upper and lower triangle comparison. Compare the tripod with [G09](OBJECTS_05_METRICS.md#g09).
+
+## G20
+
+**Alexandrov curvature spaces (not Alexandrov topologies)** · O05-003 · MSC2020 53C23 51K05
+
+Upper curvature bounds and CAT(κ) spaces · [T10](FAMILIES_01_15.md#t10)
+
+| Principle | Model under review |
+|---|---|
+| Structure | Let κ be real, and D=π/√κ for κ>0, D=∞ for κ ≤ 0. A metric space is CAT(κ) if any two points at distance below D are joined by a segment, and if in every geodesic triangle of perimeter below 2D the distances between points on the sides are at most the comparison distances on the complete simply connected surface of curvature κ. It has curvature ≤ κ if every point is the center of a ball of positive radius that is CAT(κ). Maps are nonexpanding |
+| Symmetry | Isometries |
+| Dimension | No finite dimension assumed. Every Hilbert space is CAT(0), and a real tree is CAT(κ) for every κ |
+| Classification | Compare by isometry. CAT(κ) implies CAT(κ′) for every κ′ ≥ κ. Multiplying all distances by c>0 turns the bound κ into κ/c². Completeness is an additional property |
+| Realization | κ=0 gives [G04](OBJECTS_05_COMPARISON.md#g04). A connected Riemannian manifold with its path distance has curvature ≤ κ iff all sectional curvatures are ≤ κ. For κ ≤ 0 the universal covering of a complete connected space of curvature ≤ κ is CAT(κ) with the induced length metric |
+
+**G** Geodesic triangles of perimeter below 2D test the bound. Points at distance D or more need not be joined by any curve. **T** No tensor input. **Cn** For κ ≤ 0 the distance to p is convex along segments. For κ>0 the function cos(√κ d(p,·)) is concave along segments in the open ball of radius D/2 around p. **Sch** Curvature ≤ κ can be tested on the members of an open cover. CAT(κ) cannot, as circles show.
+
+**Evidence.** Bridson–Haefliger, *Metric Spaces of Non-Positive Curvature*, II.1 with its appendix and II.4, has the definitions and the theorems of the table. Alexander, Kapovitch and Petrunin, [Alexandrov geometry: foundations](https://arxiv.org/abs/1903.08539), define the bound by a condition on four points. Lower bounds stand in [G03](OBJECTS_05_COMPARISON.md#g03).
+
+**Check.** A circle of length ℓ with arc distance is locally a segment, so its curvature is ≤ κ for every κ. It is CAT(κ) exactly for κ ≥ 4π²/ℓ². For smaller κ>0 three arcs of length ℓ/3 form a triangle of perimeter below 2D, and the midpoint of one arc has distance ℓ/2 from the opposite corner, which exceeds the comparison distance. For κ ≤ 0 two segments join antipodes, which CAT(κ) excludes. Two points at distance π form a CAT(1) space, although no curve joins them.

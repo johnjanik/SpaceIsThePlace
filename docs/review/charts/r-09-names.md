@@ -6,7 +6,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 
 ## One object under several names
 
-189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 144 objects are resolved, 41 partial and 4 ambiguous. 22 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
+189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 149 objects are resolved, 36 partial and 4 ambiguous. 19 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
 
 | Object | Entries with their spelling | Defined in | Status |
 |---|---|---|---|
@@ -100,15 +100,15 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | Leech lattice | X08-046#fl17 “Leech lattice” · Q04-017#leech “Leech lattice ambient geometry” | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved |
 | Niemeier lattices | X08-047#fl17 “Niemeier lattices” · Q04-017#niemeier “Niemeier lattices” | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved |
 | Cayley plane 𝕆P² | X08-048#fl16 “Cayley projective plane” · Q04-016#op2 “Cayley/octonionic projective plane $\mathbb{OP}^2$” | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | resolved |
-| K3 surfaces | O10-003#k3 “K3” · X08-036#y24 “K3 surface” · Q04-006#k3 “K3” | [Y24](../../OBJECTS_10_SURFACES.md#y24) | partial |
+| K3 surfaces | O10-003#k3 “K3” · X08-036#y24 “K3 surface” · Q04-006#k3 “K3” | [Y24](../../OBJECTS_10_SURFACES.md#y24) | resolved |
 | abelian surfaces | O10-003#abelian “abelian” · X08-037#y26 “abelian surface” · Q04-006#abelian-surface “abelian” | [Y26](../../OBJECTS_10_SURFACES.md#y26) | resolved |
-| Hopf surfaces | X08-033#hopf “Hopf surface” · Q04-006#hopf “Hopf” | none yet | partial |
-| Kodaira–Thurston manifold | X08-034#kodaira-thurston “Kodaira–Thurston” · Q04-006#kodaira-thurston “Kodaira--Thurston” | none yet | partial |
+| Hopf surfaces | X08-033#hopf “Hopf surface” · Q04-006#hopf “Hopf” | [SX30](../../SUPPLEMENTAL_08_COMPLEX.md#sx30) | resolved |
+| Kodaira–Thurston manifold | X08-034#kodaira-thurston “Kodaira–Thurston” · Q04-006#kodaira-thurston “Kodaira--Thurston” | [SX31](../../SUPPLEMENTAL_08_COMPLEX.md#sx31) | resolved |
 | A₁ × A₁ | X08-064#fl06 “A₁ × A₁” · Q04-006#a1-product “$\mathcal A_1\times\mathcal A_1$” | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved |
 | the exotic ℝ⁴ | X08-030#fl06 “exotic R⁴” · Q04-006#exotic “exotic $\mathbb R^4$” | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved |
 | the trefoil knot | X08-028#knot “trefoil knot” · Q04-003#trefoil “trefoil knot as embedded circle” | [SX24](../../SUPPLEMENTAL_08_THREE.md#sx24) | resolved |
 | the flag variety SL₃/B | X08-063#w03 “SL₃/B” · Q04-008#flag “flag $\mathrm{SL}_3/B$ over $\mathbb C$” | [W03](../../OBJECTS_11_FLAGS.md#w03) | resolved |
-| the quintic threefold | X08-040#fl08 “quintic” · Q04-008#quintic “Quintic Calabi--Yau threefold” | none yet | partial |
+| the quintic threefold | X08-040#fl08 “quintic” · Q04-008#quintic “Quintic Calabi--Yau threefold” | [SX34](../../SUPPLEMENTAL_08_COMPLEX.md#sx34) | resolved |
 | SL₂(ℝ) | X08-057#w13 “SL₂(R)” · Q04-005#sl2r “$\mathrm{SL}_2(\mathbb R)$” | [W13](../../OBJECTS_11_GROUPS.md#w13) | resolved |
 | compact F₄ | X08-059#w18 “F₄” · Q04-019#f4 “F_4” | [W18](../../OBJECTS_11_GROUPS.md#w18) | resolved |
 | compact E₆ | X08-060#w18 “E₆” · Q04-019#e6 “E_6” | none yet | ambiguous |
@@ -163,7 +163,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | type III₀ | Q09-004#iii-0 “\mathrm{III}_0” · X09-011#ft05 “type III₀” | [FT05](../../CLASSIFIERS_09_MODULAR.md#ft05) | resolved |
 | type III_λ | Q09-004#iii-lambda “\mathrm{III}_\lambda” · X09-012#ft06 “type III_λ” | [FT06](../../CLASSIFIERS_09_MODULAR.md#ft06) | resolved |
 | type III₁ | Q09-004#iii-1 “\mathrm{III}_1” · X09-013#ft07 “type III₁” | [FT07](../../CLASSIFIERS_09_MODULAR.md#ft07) | resolved |
-| algebraic groups | O10-006#y06 “algebraic groups” · O11-002#y06 “algebraic groups” | [Y06](../../OBJECTS_10_GROUPS.md#y06) | partial |
+| algebraic groups | O10-006#y06 “algebraic groups” · O11-002#y06 “algebraic groups” | [Y06](../../OBJECTS_10_GROUPS.md#y06) | resolved |
 | Langlands dual groups | O11-012#w12 “Langlands dual groups” · Q08-034#ph34 “Langlands duality” | [W12](../../OBJECTS_11_DUALITY.md#w12) [PH34](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph34) | resolved |
 | algebraic curves | O10-002#y02 “algebraic curves” · Q04-003#curves “algebraic curves (Krull 1)” | [Y02](../../OBJECTS_10_VARIETIES.md#y02) | resolved |
 | schemes | O10-009#y09 “schemes” · Q04-021#schemes “Schemes” · Q05-002#scheme “Scheme” | [Y09](../../OBJECTS_10_SCHEMES.md#y09) | resolved |

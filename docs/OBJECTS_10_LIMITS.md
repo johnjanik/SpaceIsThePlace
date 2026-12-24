@@ -10,6 +10,8 @@ Y-IDs identify models. O-IDs index source mentions. The first MSC2020 code is pr
 
 Dedekind scheme in dimension one · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
 
+**Range.** In general a Dedekind scheme is a locally Noetherian normal scheme of dimension at most one. Equivalently it is locally Noetherian and every local ring is a field or a discrete valuation ring. It is a disjoint union of open integral parts, each the spectrum of a field or a scheme as in the table, though perhaps only locally Noetherian. Authors restrict this in different ways. Bosch, Lütkebohmert and Raynaud ask that it is Noetherian, others that it is connected or that its dimension is exactly one. Maps are maps of schemes. In dimension zero the statements about closed points fail: Spec ℚ is one closed point, and its local ring is a field. With several parts the function field becomes one field for each part, and the places are recorded part by part. An affine Noetherian one is the spectrum of a finite product of Dedekind domains and fields. Normality is needed: Spec ℤ[√−3] is integral and Noetherian of dimension one, and its local ring at (2,1+√−3) is not normal. The table takes X integral and Noetherian of dimension one.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Integral normal Noetherian scheme of dimension one. Closed points have discrete valuation rings. |
@@ -46,6 +48,8 @@ Algebraic space over a base scheme S · [T26](FAMILIES_16_30.md#t26) · [T32](FA
 
 Locally Noetherian adic formal scheme · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general a formal scheme is a space with a sheaf of topological rings that is locally Spf A for an admissible ring A. This means that ideals form a basis of neighborhoods of 0 in A, that A is complete and separated, and that for some open ideal I every neighborhood of 0 contains a power of I. Such I are ideals of definition. The space of Spf A is Spec(A/I), and the sections over D(f) are the limit of (A/J)_f over the open ideals J. Maps are continuous and local on stalks. Maps Spf B → Spf A are the continuous ring maps A → B. On affine tests Spf A is the colimit of the Spec(A/J). A is adic if the powers of some I form a basis, as the Realization row needs, and most texts also take I finitely generated. A p-adic formal scheme is locally Spf A with A p-adically complete and separated, as in [LC21](CLASSIFIERS_06_REALIZATIONS.md#lc21). The ring 𝒪 of integers of ℂ_p is an example that is not Noetherian. Spf 𝒪 is one point, 𝒪 has Krull dimension one, and its maximal ideal equals its square, so there is no largest ideal of definition. The table takes A Noetherian and adic.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Locally Spf A with A Noetherian and complete and separated for an ideal of definition I. |
@@ -63,6 +67,8 @@ Locally Noetherian adic formal scheme · [T26](FAMILIES_16_30.md#t26)
 **ind-schemes** · O10-014 · MSC2020 14A20 18A30
 
 Strict ind-scheme of ind-finite type on affine k-tests · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
+
+**Range.** In general an ind-scheme over S is a functor on affine schemes over S that is isomorphic to a pointwise filtered colimit of schemes over S along closed immersions. The stages may have any size. Maps are natural transformations, equal to lim_i colim_j Hom(X_i,Y_j) if the X_i are quasi-compact. It is ind-affine, ind-projective or of ind-finite type if some presentation has such stages. The loop group R ↦ G(R((t))) of an affine algebraic group G is ind-affine. For the additive group its stages are the spectra of k[a₋N,a₋N₊₁,…], and no presentation has stages of finite type. Opers on the punctured disc for an adjoint group become tuples of Laurent series after a choice of coordinate, so they form an ind-scheme of this kind. The formal scheme Spf A of [Y13](OBJECTS_10_LIMITS.md#y13) is an ind-scheme with stages Spec(A/J). Some authors allow any filtered diagram of schemes, as in [DY15](OBJECTS_21_LIMITS.md#dy15), and say strict if the maps are closed immersions. A test that is not quasi-compact need not factor through a stage. The table takes stages of finite type over a field k.
 
 | Principle | Model under review |
 |---|---|
@@ -94,4 +100,4 @@ Pro-object of finite-type k-schemes · [T26](FAMILIES_16_30.md#t26) · [T45](FAM
 
 **Check.** Projecting away the last coordinate gives an inverse tower of affine spaces. Its limit has a polynomial ring in countably many variables and allows every sequence, including (1,1,…) over k. Compare Y14.
 
-**Evidence.** See the Stacks Project on [algebraic spaces](https://stacks.math.columbia.edu/download/spaces.pdf) and [limits of schemes](https://stacks.math.columbia.edu/download/limits.pdf), EGA I §10 on formal schemes and [Gaitsgory and Rozenblyum](https://arxiv.org/abs/1108.1738) for the broader derived theory of ind-schemes. Y14 uses only the classical convention stated here.
+**Evidence.** See the Stacks Project on [algebraic spaces](https://stacks.math.columbia.edu/download/spaces.pdf) and [limits of schemes](https://stacks.math.columbia.edu/download/limits.pdf), EGA I §10 on formal schemes, Zhu, [An introduction to affine Grassmannians and the geometric Satake equivalence](https://arxiv.org/abs/1603.05593), on ind-schemes and loop groups, Frenkel and Gaitsgory, [Local geometric Langlands correspondence and affine Kac–Moody algebras](https://arxiv.org/abs/math/0508382), on opers, and [Gaitsgory and Rozenblyum](https://arxiv.org/abs/1108.1738) for the broader derived theory of ind-schemes. Dedekind schemes are in Bosch, Lütkebohmert and Raynaud, *Néron Models*, section 1.1, and the affine case is Atiyah and Macdonald, *Introduction to Commutative Algebra*, Theorem 9.3. The table of Y14 uses only the classical convention stated there.

@@ -58,4 +58,4 @@ Finite matrix Gibbs states and KMS condition · [T36](FAMILIES_31_45.md#t36) · 
 
 **Check.** At imaginary time α(iβ)(B)=ρBρ⁻¹. Cyclicity turns Tr(ρAρBρ⁻¹) into Tr(AρB)=φ(BA). A rank-one pure state for d>1 cannot arise at finite β from a finite Hamiltonian.
 
-**Evidence.** See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4, and Bratteli–Robinson, *Operator Algebras and Quantum Statistical Mechanics* II, §5.3. I14 verifies a finite-dimensional identity. The arithmetic Bost–Connes system and its KMS states are treated in [OS11](OBJECTS_20_ARITHMETIC.md#os11) and [OS19](OBJECTS_20_ARITHMETIC.md#os19).
+**Evidence.** See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4 for density operators and partial trace and §8.2 for completely positive trace-preserving maps, and Bratteli–Robinson, *Operator Algebras and Quantum Statistical Mechanics* II, §5.3. I14 verifies a finite-dimensional identity. The arithmetic Bost–Connes system and its KMS states are treated in [OS11](OBJECTS_20_ARITHMETIC.md#os11) and [OS19](OBJECTS_20_ARITHMETIC.md#os19).

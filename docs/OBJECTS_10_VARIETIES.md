@@ -12,6 +12,8 @@ Throughout these records a variety is an integral separated scheme of finite typ
 
 Affine varieties · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general a variety over a field k is an integral separated scheme X of finite type over k. Maps are morphisms over k, and sameness is isomorphism over k. X is quasi-projective if it is an open subscheme of a projective variety as in [Y21](OBJECTS_10_VARIETIES.md#y21). The plane without the origin is quasi-projective, neither affine nor projective. Hironaka's smooth proper threefolds that are not projective are not quasi-projective either. Every nonempty open subset of X has the same dimension, the transcendence degree of the function field over k. The Classification and Realization rows need X affine: 𝔸² and 𝔸² without the origin have the same global functions, and ℙⁿ has only constants. Two other conventions are in use. Some authors allow a reduced X with several components, such as xy=0. This is a finite union of varieties in the sense above. Others ask that X stays integral over an algebraic closure, which is stronger: x²+y²=0 is integral over ℝ and splits into two lines over ℂ. The table takes X affine.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Affine k-varieties with regular maps, represented by finitely generated k-algebras that are integral domains |
@@ -60,4 +62,4 @@ Algebraic curves · [T26](FAMILIES_16_30.md#t26)
 
 **Check.** The [cusp V04](OBJECTS_09_SINGULARITIES.md#v04) and its normalization have the same rational functions but distinct local rings. For genus one with marked origin see [Y05](OBJECTS_10_GROUPS.md#y05).
 
-**Evidence.** Hartshorne, *Algebraic Geometry*, I.1–I.6 and II.7, and Deligne–Mumford, *The irreducibility of the space of curves of given genus*. The genus restriction keeps the moduli dimension formula within the stated scope.
+**Evidence.** Hartshorne, *Algebraic Geometry*, I.1–I.6, II.4, II.7 and Appendix B, and Deligne–Mumford, *The irreducibility of the space of curves of given genus*. The genus restriction keeps the moduli dimension formula within the stated scope.

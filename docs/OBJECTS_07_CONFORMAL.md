@@ -28,6 +28,8 @@ Cartan geometry of fixed type (G,H) · [T23](FAMILIES_16_30.md#t23) · [T08](FAM
 
 Riemannian conformal manifolds · [T16](FAMILIES_16_30.md#t16) · [T13](FAMILIES_01_15.md#t13)
 
+**Range.** In general g is a nondegenerate metric of fixed signature, with p positive and q negative directions and p+q=n, and [g] consists of the metrics exp(2f)g. Maps are the diffeomorphisms φ with φ*g′ in [g]. The conformal frame group becomes ℝ₊ × O(p,q). [SG03](CLASSIFIERS_02_FRAMES.md#sg03) treats the metrics themselves, and the boundary of AdS₅ in [J08](OBJECTS_07_BOUNDARIES.md#j08) carries a Lorentzian class. Angles need a definite metric, so the Realization row changes. For p, q ≥ 1 the class retains the null vectors, and they determine it up to sign: a metric with the same null vectors as g is hg with a smooth function h without zeros. On a connected manifold it therefore lies in [g] or in [−g]. For p ≠ q the signature tells these two apart. For p=q it does not, as dx dy and −dx dy on ℝ² show. For n=1 all metrics of one sign form one class. The table takes positive-definite metrics and n ≥ 2.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Smooth n-manifolds for n ≥ 2 with a positive-definite metric class [g] under g′=exp(2f)g for smooth real f. Maps are conformal diffeomorphisms |
@@ -46,6 +48,8 @@ Riemannian conformal manifolds · [T16](FAMILIES_16_30.md#t16) · [T13](FAMILIES
 
 Weyl connections in conformal geometry · [T16](FAMILIES_16_30.md#t16) · [T08](FAMILIES_01_15.md#t08)
 
+**Range.** The definition applies to classes of any signature, see the Range line of [J04](OBJECTS_07_CONFORMAL.md#j04). For a fixed metric g in the class every one-form θ belongs to exactly one D, given by the formula in the Check. Authors who write Dg=2φ⊗g or Dg=φ⊗g have φ=−θ or φ=−2θ for the same D. Čap and Slovák use the name more widely. Take a Cartan geometry P → M of [J03](OBJECTS_07_CONFORMAL.md#j03) whose type is a semisimple Lie group G with a parabolic subgroup Q, let Q₊ be the unipotent radical of Q and G₀ ≅ Q/Q₊ a Levi subgroup. A Weyl structure is a smooth G₀-equivariant section of P → P/Q₊. Maps are isomorphisms of Cartan geometries that carry section to section. Such sections always exist, they form an affine space modeled on the one-forms of M, and each defines a linear connection on TM. For the normal Cartan geometry of a conformal class with n ≥ 3 one gets the connections D of the table. For a projective structure with n ≥ 2 one gets the connections in its class, see [J13](OBJECTS_07_AFFINE.md#j13). The table takes positive-definite conformal classes.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Take a torsion-free connection D on TM satisfying Dg=−2θ⊗g in a chosen scale. Morphisms preserve the conformal class and D |
@@ -58,4 +62,4 @@ Weyl connections in conformal geometry · [T16](FAMILIES_16_30.md#t16) · [T08](
 
 **Check.** On S¹ × ℝ with product metric choose the pullback θ of the angular form of period 2π. Define DₓY=∇ₓY+θ(X)Y+θ(Y)X−g(X,Y)θ♯ with ∇ the Levi-Civita connection. This gives the displayed sign convention. Since θ is closed with nonzero period, D is locally metric but no global scale makes θ vanish.
 
-**Evidence.** See Sharpe, *Differential Geometry: Cartan’s Generalization of Klein’s Erlangen Program*, Ch. 5, for the Cartan geometries of J03, and [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404) for Weyl connections. The sign of θ is fixed by the equation in J05. Compare [the flat atlas cases](OBJECTS_07_AFFINE.md) and [principal connections](OBJECTS_04_BUNDLES.md#l22).
+**Evidence.** See Sharpe, *Differential Geometry: Cartan’s Generalization of Klein’s Erlangen Program*, Ch. 5, for the Cartan geometries of J03. For Weyl connections see Folland, *Weyl manifolds* (1970), and Belgun, [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404). The wider definition of Weyl structures is due to Čap and Slovák, [Weyl structures for parabolic geometries](https://arxiv.org/abs/math/0001166) (2003). The sign of θ is fixed by the equation in J05. Compare [the flat atlas cases](OBJECTS_07_AFFINE.md) and [principal connections](OBJECTS_04_BUNDLES.md#l22).

@@ -32,9 +32,9 @@ Affine blue scheme in the blueprint framework · [T26](FAMILIES_16_30.md#t26) ·
 
 | Principle | Model under review |
 |---|---|
-| Structure | Start with a multiplicative monoid and a compatible equivalence relation on formal finite sums called a pre-addition. Use proper blueprints with zero. Blue schemes glue spectra with their localized blueprint sheaves. |
+| Structure | Start with a commutative multiplicative monoid and a compatible equivalence relation on formal finite sums called a pre-addition. Use proper blueprints with zero. Blue schemes glue spectra with their localized blueprint sheaves. |
 | Symmetry | Automorphisms must preserve the specified additive relations. |
-| Dimension | Use prime chains in the chosen spectrum. Record the Krull dimension after ring extension separately. |
+| Dimension | Use chains in the spectrum, whose points are the prime ideals I that respect the relations: if Σaᵢ+c ≡ Σbⱼ with all aᵢ, bⱼ in I, then c is in I. Record the Krull dimension after ring extension separately. |
 | Classification | Blueprint maps preserve multiplication and all declared sum relations. A presentation can be changed without changing the blueprint. |
 | Realization | For the universal ring impose each formal relation as equality of sums in the contracted monoid ring. |
 
@@ -51,7 +51,7 @@ Monoid interpretation of schemes over 𝔽₁ · [T26](FAMILIES_16_30.md#t26) ·
 | Principle | Model under review |
 |---|---|
 | Structure | Take the pointed monoid {0,1} as initial base in DG09. Every pointed monoid scheme has a unique structure map to its spectrum. |
-| Symmetry | Monomial symmetries lift through the chosen toric charts. Arbitrary automorphisms of the extended scheme need not lift. |
+| Symmetry | Monomial symmetries with all coefficients 1 lift through the chosen toric charts. Arbitrary automorphisms of the extended scheme need not lift. |
 | Dimension | The base spectrum has one point and dimension zero. Its integral extension Spec ℤ has dimension one. |
 | Classification | A model for a ℤ-scheme X consists here of a monoid scheme and an identification of its integral extension with X. |
 | Realization | For a fan take the additive monoids of integral points of dual cones, adjoin an absorbing element and glue. Integral extension gives the split toric scheme of the fan. |
@@ -62,7 +62,7 @@ Monoid interpretation of schemes over 𝔽₁ · [T26](FAMILIES_16_30.md#t26) ·
 
 ## DG17
 
-**$\mathbb F_1$-schemes** · O14-011 · MSC2020 14A23 13A35
+**$\mathbb F_1$-schemes** · O14-011 · MSC2020 14A23 13F35
 
 Borger’s Λ-geometry in the torsion-free affine case · [T27](FAMILIES_16_30.md#t27) · [T26](FAMILIES_16_30.md#t26)
 

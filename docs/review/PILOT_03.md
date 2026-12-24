@@ -19,7 +19,7 @@ Keep all eight identifiers. Seven refer to review rows only. Only R04 occurs in 
 
 Write z for the origin orbit and u for the nonzero orbit. A saturated open has preimage empty, the punctured line or the whole line. Thus the only proper nonempty open is {u}. Use **x ≤ y iff x belongs to the closure of {y}**. Then z < u, or equivalently u specializes to z. A homeomorphism must fix both. For any space T, pulling back {u} gives a natural bijection between continuous maps T → S01 and opens of T. The inverse assigns u precisely on the chosen open.
 
-Every open cover contains the whole space. Under the unrestricted refinement convention this gives covering dimension zero. The strict specialization chain has length one. Do not import the separable metric hypothesis of ZD04 into this non-T₁ example. See [FL02](../CLASSIFIERS_04_LOW.md#fl02) and [P12](../OBJECTS_02_LOCAL.md#p12).
+Every open cover contains the whole space. Under the unrestricted refinement convention this gives covering dimension zero. The strict specialization chain has length one. Do not import the Hausdorff hypothesis of ZD04 into this non-T₁ example. See [FL02](../CLASSIFIERS_04_LOW.md#fl02) and [P12](../OBJECTS_02_LOCAL.md#p12).
 
 ## S02
 

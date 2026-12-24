@@ -8,17 +8,17 @@ Keep the polarization and admissibility condition with each Grassmannian. The al
 
 ## DY13
 
-**Sato Grassmannians** · O21-013 · MSC2020 37K20 14M15 14H70
+**Sato Grassmannians** · O21-013 · MSC2020 14M15 14H70 37K20
 
 Algebraic Sato Grassmannian over a field k · [T26](FAMILIES_16_30.md#t26) · [T42](FAMILIES_31_45.md#t42)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Polarize k((z)) into P=z⁻¹k[z⁻¹] and L=k[[z]]. Use closed subspaces W whose projection to P has finite kernel and cokernel in the z-adic topology |
-| Symmetry | Continuous automorphisms preserving L act on these subspaces |
+| Structure | Polarize k((z)) into P=z⁻¹k[z⁻¹] and L=k[[z]]. Use subspaces W whose projection to P has finite-dimensional kernel and cokernel. Such W are discrete, hence closed, in the z-adic topology |
+| Symmetry | All continuous linear automorphisms g of k((z)) act, since L ∩ g(L) has finite codimension in L and in g(L). If g(L)=L the index is kept, multiplication by z raises it by one |
 | Dimension | Index equals dim(W ∩ L) minus dim(k((z))/(W+L)). This integer grades loci of subspaces |
 | Classification | In the big cell projection is invertible and W is the graph of a linear map P → L |
-| Realization | Krichever data with a curve, marked point, coordinate and trivialized line bundle yield examples by Laurent expansion of sections off the point |
+| Realization | Krichever data, that is a complete integral curve, a regular rational point p with a coordinate, and a line bundle trivialized near p, yield examples by Laurent expansion of sections off p |
 
 **G** Over a test ring the big cell uses graphs from the negative polynomial part to formal power series. **T** Tensoring geometric coefficient bundles requires separate trivializations. **Cn** No Hilbert norm or Schatten condition has been chosen. **Sch** The two-term projection complex retains kernel and cokernel.
 
@@ -38,7 +38,7 @@ Hilbert–Schmidt restricted Grassmannian · [T42](FAMILIES_31_45.md#t42) · [T3
 | Classification | Require a closed W whose projection onto H₊ is Fredholm and whose projection into H₋ is Hilbert–Schmidt |
 | Realization | Graphs of Hilbert–Schmidt maps H₊ → H₋ form the chart around H₊ |
 
-**G** Test smooth families in the Hilbert–Schmidt chart norm. **T** The determinant line uses exterior powers of the finite kernel and cokernel. **Cn** The orthogonal projection onto W differs from the reference projection by a Hilbert–Schmidt operator. **Sch** The index is locally constant in continuous Fredholm families.
+**G** Test smooth families in the Hilbert–Schmidt chart norm. **T** The determinant line uses exterior powers of the finite kernel and cokernel. **Cn** The orthogonal projection onto W differs from the reference projection by a Hilbert–Schmidt operator. **Sch** The index is locally constant in norm-continuous Fredholm families.
 
 **Check.** With bases indexed by n ≥ 1, diagonal entries 1/n give a Hilbert–Schmidt graph of index zero. Entries 1/√n give a compact map whose squared singular values are not summable, so its graph fails this test.
 
@@ -80,4 +80,4 @@ Cofiltered pro-object · [T45](FAMILIES_31_45.md#t45) · [T04](FAMILIES_01_15.md
 
 **Reading the two morphism formulas.** First choose a representative map at a sufficiently large stage using the colimit. The outer limit imposes compatibility. For ind-objects compatibility runs over source stages. For pro-objects it runs over target stages.
 
-**References.** Álvarez Vázquez, Muñoz Porras and Plaza Martín, *The algebraic formalism of soliton equations over arbitrary base fields*, Plaza Martín, [Arithmetic infinite Grassmannians and the induced central extensions](https://arxiv.org/abs/0810.0354), [Hopf–Rinow Theorem in the Sato Grassmannian](https://arxiv.org/abs/0808.2525), and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6.
+**References.** Álvarez Vázquez, Muñoz Porras and Plaza Martín, *The algebraic formalism of soliton equations over arbitrary base fields*, Plaza Martín, [Arithmetic infinite Grassmannians and the induced central extensions](https://arxiv.org/abs/0810.0354), Andruchow and Larotonda, [Hopf–Rinow Theorem in the Sato Grassmannian](https://arxiv.org/abs/0808.2525), and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6.

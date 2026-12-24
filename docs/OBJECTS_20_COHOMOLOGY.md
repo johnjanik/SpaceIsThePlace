@@ -8,7 +8,7 @@ Specify coefficients and topology before comparing records. Algebraic Hochschild
 
 ## OS10
 
-**Hochschild and cyclic cohomology** · O20-010 · MSC2020 16E40 19D55
+**Hochschild and cyclic cohomology** · O20-010 · MSC2020 16E40 16S80
 
 Algebraic Hochschild cohomology · [T36](FAMILIES_31_45.md#t36) · [T45](FAMILIES_31_45.md#t45)
 
@@ -32,7 +32,7 @@ Continuous cyclic cocycle on the smooth circle · [T36](FAMILIES_31_45.md#t36) �
 
 | Principle | Model under review |
 |---|---|
-| Structure | On the Fréchet algebra C∞(S¹) use continuous scalar multilinear cochains with cyclic symmetry and differential b |
+| Structure | On the Fréchet algebra C∞(S¹) use continuous scalar multilinear cochains with cyclic symmetry up to the sign (−1)ⁿ in degree n and differential b |
 | Symmetry | Orientation-preserving reparametrizations preserve the integral |
 | Dimension | Degree one is a cohomological grading. Periodic cyclic theory retains parity |
 | Classification | Take ψ(f₀,f₁)=(1/2πi)∫ f₀ df₁ on the positively oriented circle |

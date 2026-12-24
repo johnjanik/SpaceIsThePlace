@@ -101,7 +101,7 @@ Fisher rank and statistical model dimension · [T40](FAMILIES_31_45.md#t40) · [
 | Principle | Dimension convention |
 |---|---|
 | Structure | Fix a smooth positive discrete likelihood on a finite sample space with a finite-dimensional parameter manifold |
-| Symmetry | Smooth invertible reparametrization preserves matrix rank |
+| Symmetry | Smooth reparametrization with smooth inverse preserves matrix rank |
 | Dimension | Record parameter dimension and the rank of the Fisher quadratic form at the named parameter |
 | Classification | The rank equals the rank of the differential of the probability map under these assumptions |
 | Realization | In a regular identifiable parametrization of full differential rank it equals the parameter dimension |

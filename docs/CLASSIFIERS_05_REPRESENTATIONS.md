@@ -32,7 +32,7 @@ State of a unital C*-algebra A · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES
 
 **Noncommutative space — States, representations, modules (framework dependent)** · Q05-008 · MSC2020 46L05 46L30
 
-Hilbert space representation · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31_45.md#t38)
+Hilbert space representation of a unital C*-algebra A · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31_45.md#t38)
 
 | Principle | Point or representation |
 |---|---|
@@ -60,7 +60,7 @@ Algebraic left module · [T36](FAMILIES_31_45.md#t36) · [T45](FAMILIES_31_45.md
 |---|---|
 | Structure | Use a unital associative complex algebra and a unital action |
 | Symmetry | Invertible module maps compare objects |
-| Dimension | Vector dimension depends on the algebra presentation |
+| Dimension | Vector dimension depends on which algebra presents the module category |
 | Classification | Morita equivalence compares whole module categories |
 | Realization | For a matrix algebra apply the first diagonal idempotent e to M |
 
@@ -128,16 +128,16 @@ Categorical test for a Gestalt · [T45](FAMILIES_31_45.md#t45) · [T34](FAMILIES
 | Symmetry | Equivalences respect the coherent monoidal tower |
 | Dimension | Tower level indexes categorical structure |
 | Classification | A test Gest(B) → Gest(A) corresponds to a Stefanich ring map A → B |
-| Realization | A suitable six-functor formalism D supplies [X]ᴰ over the base Gestalt |
+| Realization | A suitable six-functor formalism D supplies [X]_D over the base Gestalt |
 
 **G** Vary B and retain composition. **T** The tower includes monoidal structure beyond any one fiber. **Cn** No operator representation is specified. **Sch** Level one gives D(X), level two includes kernels.
 
 **Probe.** Compare maps in the relevant mapping space. For relative tests retain the structure maps to the base.
 
-**Loss.** A single coefficient object in D(X) omits the tower and does not specify a Gestalt map.
+**Loss.** A single coefficient object in D(X) omits the tower. A test of [X]_D consists of compatible symmetric monoidal functors out of every level.
 
-**Check.** The terminal object in the slice over X gives the kernel unit. Its endomorphism category is D(X ×ₓ X) ≃ D(X). This checks one compatibility, without constructing the conjectural arithmetic Gestalt.
+**Check.** The terminal object in the slice over X gives the kernel unit. Its endomorphism category is D(X ×_X X) ≃ D(X). This checks one compatibility, without constructing the conjectural arithmetic Gestalt.
 
 ### Reading
 
-See [operator algebras](OBJECTS_20_ALGEBRAS.md), [projection dimensions](CLASSIFIERS_03_RANKS.md#zd11), [motivic models](OBJECTS_16_ANALYTIC.md#dc17), [DC11](OBJECTS_16_OPERATIONS.md#dc11) and [Scholze, Geometry and Higher Category Theory](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf), Definitions 1.18 and 1.26 and Lecture IX.
+See [operator algebras](OBJECTS_20_ALGEBRAS.md), [projection dimensions](CLASSIFIERS_03_RANKS.md#zd11), [geometric motives](OBJECTS_22_MOTIVES.md#ma11), [Berkovich motives](OBJECTS_16_ANALYTIC.md#dc17), [DC11](OBJECTS_16_OPERATIONS.md#dc11) and [Scholze, Geometry and Higher Category Theory](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf), Definitions 1.18 and 1.26 and Lecture IX.

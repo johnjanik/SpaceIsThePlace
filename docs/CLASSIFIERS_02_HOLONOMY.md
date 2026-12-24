@@ -20,7 +20,7 @@ Compact symplectic group acting on ℍᵐ · [T13](FAMILIES_01_15.md#t13) · [T2
 | Classification | The triple identifies three fundamental forms by pairing each endomorphism with the metric |
 | Realization | A parallel triple makes the manifold Kähler for every constant unit combination of I,J,K |
 
-**G** Check each endomorphism separately along the manifold fibers. **T** With I fixed the other two forms combine into a complex symplectic form. **Cn** A parallel triple yields three Kähler descriptions of the same metric Laplacian. **Sch** The three parallel sections trivialize their rank-three span.
+**G** Check each endomorphism separately along the manifold fibers. **T** With I fixed the other two forms combine into a complex symplectic form on each tangent space. **Cn** A parallel triple yields three Kähler descriptions of the same metric Laplacian. **Sch** The three parallel sections trivialize their rank-three span.
 
 **Condition.** Require ∇I=∇J=∇K=0 for the specified hyperkähler triple. Compact Sp(m) differs from the real symplectic group of [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05).
 
@@ -61,7 +61,7 @@ Compact G₂ in the seven-dimensional representation · [T22](FAMILIES_16_30.md#
 | Structure | Use a positive three-form φ in the compact model orbit. It induces both orientation and metric |
 | Symmetry | The stabilizer is compact G₂ of dimension 14 |
 | Dimension | The orbit has dimension 49−14=35, equal to the dimension of all three-forms on a seven-space, so it is open |
-| Classification | Positivity is an algebraic orbit condition. The metric determines the Hodge star used in the differential test |
+| Classification | Positivity is an algebraic orbit condition. The induced metric and orientation determine the Hodge star used in the differential test |
 | Realization | A torsion-free example gives a parallel cross product with g(u×v,w)=φ(u,v,w) |
 
 **G** Check positivity pointwise before differentiating the dual form. **T** The three-form and its dual are invariant tensors. **Cn** The Hodge Laplacian annihilates a closed and coclosed form. **Sch** Parallel tensors restrict and glue by holonomy invariance.
@@ -84,9 +84,9 @@ Spin(7) acting by its real eight-dimensional spin representation · [T22](FAMILI
 | Symmetry | Its stabilizer in GL(8,ℝ) is the spin representation image of Spin(7) |
 | Dimension | The orbit has dimension 64−21=43 in the 70-dimensional space of four-forms. Admissibility has codimension 27 |
 | Classification | An adapted frame is required at each point. The lift of a seven-dimensional oriented bundle in [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) is a different problem |
-| Realization | For its induced metric the Cayley form is self-dual |
+| Realization | For its induced metric and orientation the Cayley form is self-dual |
 
-**G** Test membership in the model orbit on each tangent space. **T** Contraction with Ω encodes invariant tensor operations. **Cn** Self-duality and closure imply harmonicity in the differential sense. **Sch** Parallel transport preserves the induced decomposition of two-forms.
+**G** Test membership in the model orbit on each tangent space. **T** Contraction with Ω encodes invariant tensor operations. **Cn** Self-duality and closure imply harmonicity in the differential sense. **Sch** When dΩ=0 parallel transport preserves the induced decomposition of two-forms.
 
 **Condition.** For admissible Ω the single equation dΩ=0 is equivalent to ∇Ω=0.
 

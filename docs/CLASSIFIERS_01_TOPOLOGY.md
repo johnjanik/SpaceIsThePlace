@@ -35,12 +35,12 @@ Real vector bundles of rank n · [T04](FAMILIES_01_15.md#t04) · [T06](FAMILIES_
 | Principle | Classification claim |
 |---|---|
 | Structure | Rank n real bundles over X with fiberwise linear isomorphisms |
-| Symmetry | An orthonormal frame has structure group O(n) |
+| Symmetry | The orthonormal frames of a chosen metric form a principal O(n)-bundle |
 | Dimension | Rank n measures the fiber. Finite Grassmannian stages Grₙ(ℝᴺ) have real dimension n(N−n) |
 | Classification | Pull back the tautological bundle on the infinite Grassmannian BO(n) to classify by [X,BO(n)] |
 | Realization | Taking the determinant gives the orientation character |
 
-**G** A family over X × S restricts along every parameter map. **T** Tensor products change rank. **Cn** Over compact Hausdorff X sections give projective modules over real continuous functions. **Sch** The locally free sheaf retains transition maps.
+**G** A family over X × S restricts along every parameter map. **T** Tensor products multiply ranks, so bundles of rank n are closed under them only for n ≤ 1. **Cn** Over compact Hausdorff X sections give projective modules over real continuous functions. **Sch** The locally free sheaf retains transition maps.
 
 **Loss.** The determinant alone misses higher characteristic classes.
 

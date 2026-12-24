@@ -38,7 +38,7 @@ Equilibrium states and their GNS factors over ℚ · [T36](FAMILIES_31_45.md#t36
 | Classification | For 0<β≤1 there is one KMS state and its GNS factor is III₁. For β>1 extremal states indexed by Ẑ× give I∞ factors |
 | Realization | For β>1 take the normalized Gibbs trace in the representation indexed by w. General equilibrium states integrate the extremal ones |
 
-**G** For a continuous diagonal f the extremal expectation is Σ k^(−β) f(kw) divided by ζ(β). **T** Reciprocity on the arithmetic subalgebra needs that subalgebra and a normalization. **Cn** With σₜ(x)=ρ^(it)xρ^(−it) the faithful Gibbs density gives σₜ=α_(−βt) in the represented factor. **Sch** Apply [OS17](OBJECTS_20_ALGEBRAS.md#os17) before assigning type and [OS16](OBJECTS_20_FACTORS.md#os16) before comparing cores.
+**G** For a continuous diagonal f the extremal expectation is Σ k^(−β) f(kw) divided by ζ(β). **T** On the arithmetic subalgebra, the ℚ-span of all μₙe(r)μₘ* with r rational and e(r)(z)=exp(2πirz) on Ẑ, the extremal limit states for β → ∞ have Galois equivariant values in ℚᵃᵇ once reciprocity is normalized. At β=2 this fails. **Cn** With σₜ(x)=ρ^(it)xρ^(−it) the faithful Gibbs density gives σₜ=α_(−βt) in the represented factor. **Sch** Apply [OS17](OBJECTS_20_ALGEBRAS.md#os17) before assigning type and [OS16](OBJECTS_20_FACTORS.md#os16) before comparing cores.
 
 **Check.** Inserting μₙ and its adjoint into the KMS relation gives φ(μₙμₙ*)=n^(−β) since μₙ*μₙ=e. At β=1 the Gibbs series diverges while the KMS state exists.
 

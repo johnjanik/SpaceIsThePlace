@@ -56,7 +56,7 @@ Classical Tate rigid analytic spaces · [T29](FAMILIES_16_30.md#t29) · [T28](FA
 | Classification | Affinoids are contravariantly described by their K-affinoid algebras. General spaces require descent across admissible covers. |
 | Realization | Classical points have residue fields finite over K. |
 
-**G** A bounded affinoid homomorphism A → B defines a map from the test affinoid of B. **T** A finite étale covering yields finite monodromy via a geometric base point. **Cn** The algebra of analytic functions is a non-Archimedean Banach algebra with no specified complex C*-structure. **Sch** Tate acyclicity supports gluing on affinoid covers.
+**G** A bounded affinoid homomorphism A → B defines a map from the test affinoid of B. **T** A finite étale covering yields finite monodromy via a geometric base point. **Cn** On an affinoid the algebra of analytic functions is a non-Archimedean Banach algebra with no specified complex C*-structure. **Sch** Tate acyclicity supports gluing on affinoid covers.
 
 **Check.** Over ℚ₃ the maximal ideal (T²+1) gives a degree-two point of the closed disc, splitting into two rational points over ℚ₃(i). The Gauss norm of Z14 is absent from the classical point set.
 
@@ -74,7 +74,7 @@ Huber analytic adic spaces in the affinoid finite-type case · [T29](FAMILIES_16
 | Classification | Use morphisms of valued locally ringed spaces respecting the adic charts. |
 | Realization | Passing to the maximal rank-one generization and normalizing on K gives the Berkovich comparison in this setting. |
 
-**G** A valued test field with a selected open bounded valuation subring can retain higher-rank data. **T** Finite étale coefficients compare via the corresponding analytic sites. **Cn** A Hausdorff function algebra cannot separate a point from its proper generization. **Sch** The integral structure sheaf records sections bounded by one.
+**G** A valued test field with a selected open bounded valuation subring can retain higher-rank data. **T** Finite étale coefficients compare via the corresponding étale sites. **Cn** A Hausdorff function algebra cannot separate a point from its proper generization. **Sch** The integral structure sheaf records sections bounded by one.
 
 **Check.** Over ℚ_p refine the Gauss valuation by the order at T = 0 on its residue field 𝔽_p(T). In additive lexicographic coordinates v(p) = (1,0) and v(T) = (0,1). Forgetting the second coordinate recovers the Gauss point.
 

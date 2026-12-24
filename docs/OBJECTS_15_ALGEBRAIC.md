@@ -16,7 +16,7 @@ Algebraic stack via descent and an atlas · [T32](FAMILIES_31_45.md#t32) · [T26
 |---|---|
 | Structure | Require a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. The diagonal represents comparison of objects. |
 | Symmetry | Pulling the diagonal back along a pair of test objects gives their isomorphism space. On equal objects it gives automorphisms. |
-| Dimension | For a pure-dimensional smooth atlas of constant relative dimension r use dim U−r. |
+| Dimension | For a locally Noetherian stack and a pure-dimensional smooth atlas of constant relative dimension r use dim U−r. |
 | Classification | Equivalence over the base preserves families and arrows, including pullbacks. |
 | Realization | For atlas U the groupoid U ×_X U ⇉ U presents X. The arrow object can be an algebraic space. |
 
@@ -52,7 +52,7 @@ Artin stacks beyond the Deligne–Mumford locus · [T32](FAMILIES_31_45.md#t32) 
 |---|---|
 | Structure | Use the algebraic stack definition of ST05. The atlas need only be smooth. The Deligne–Mumford case ST06 is included. |
 | Symmetry | Positive-dimensional or infinitesimal stabilizers can occur. |
-| Dimension | A smooth group of dimension d acting on a pure n-dimensional scheme gives quotient stack dimension n−d regardless of stabilizer jumps. |
+| Dimension | A smooth group of dimension d acting on a pure n-dimensional scheme of finite type over a field gives quotient stack dimension n−d regardless of stabilizer jumps. |
 | Classification | The existence of one smooth atlas of positive relative dimension does not rule out a different étale atlas. Test the diagonal. |
 | Realization | The stack of line bundles with a section has presentation [𝔸¹/𝔾_m] with scaling action. |
 
@@ -70,7 +70,7 @@ Quotient stack [X/G] for a smooth affine group over k · [T32](FAMILIES_31_45.md
 |---|---|
 | Structure | Let G act on a scheme X on the left. Stackify the action groupoid, allowing locally chosen representatives. |
 | Symmetry | Geometric stabilizers are the subgroups fixing the selected point. Their conjugacy classes are independent of the lift. |
-| Dimension | For a smooth d-dimensional G use dim X−d for pure X. Coarse quotient dimension can differ. |
+| Dimension | For a smooth d-dimensional G use dim X−d for pure X of finite type over k. Coarse quotient dimension can differ. |
 | Classification | Identify pairs of a torsor and equivariant map by torsor isomorphisms intertwining those maps. |
 | Realization | The projection X → [X/G] is a G-torsor even when the action on X has fixed points. |
 

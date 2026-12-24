@@ -36,7 +36,7 @@ Arithmetic curve of a number field K · [T27](FAMILIES_16_30.md#t27) · [T26](FA
 | Classification | The normal finite model is obtained by integral closure of ℤ in K. |
 | Realization | Localize at a nonzero prime to obtain a discrete valuation ring. |
 
-**G** Maps into algebraically closed residue fields mark primes and residue embeddings. **T** Finite monodromy representations see the unramified quotients of the absolute Galois group. **Cn** The adèle ring assembles completions including infinite places. **Sch** Étale sheaves restrict to generic and closed points.
+**G** Ring maps from 𝒪_K to an algebraically closed field mark a prime and an embedding of its residue field. **T** Finite monodromy representations see the quotients of the absolute Galois group unramified at every finite prime. Real places may ramify. **Cn** The adèle ring assembles completions including infinite places. **Sch** Étale sheaves restrict to generic and closed points.
 
 **Check.** In ℤ[i], 5 splits as (2+i)(2−i), 3 stays prime and 2 ramifies. All primes above them have codimension one.
 
@@ -72,7 +72,7 @@ Arithmetic threefold over Spec ℤ · [T27](FAMILIES_16_30.md#t27) · [T26](FAMI
 | Classification | Record the model and its generic surface separately. |
 | Realization | The projective plane over ℤ has projective planes as fibers. |
 
-**G** Test by rank-one locally free quotients of the trivial rank-three bundle. **T** The generic cohomology representation does not determine the integral model. **Cn** A metric on the complex fiber permits a Laplacian after an extra choice. **Sch** The projective bundle formula computes the cohomology of each projective-plane fiber.
+**G** Test the projective plane by rank-one locally free quotients of the trivial rank-three bundle. **T** The generic cohomology representation does not determine the integral model. **Cn** A metric on the complex fiber is an extra choice and determines a scalar Laplacian. **Sch** The projective bundle formula computes the cohomology of each projective-plane fiber.
 
 **Check.** On the affine chart ℤ[x,y], the chain (0) ⊊ (p) ⊊ (p,x) ⊊ (p,x,y) witnesses total dimension three.
 
@@ -86,7 +86,7 @@ Marked integral model · [T27](FAMILIES_16_30.md#t27) · [T26](FAMILIES_16_30.md
 |---|---|
 | Structure | A flat separated finite-type scheme over a Dedekind base with a specified isomorphism of its generic fiber to X. Regularity and properness are extra conditions. |
 | Symmetry | Model automorphisms respecting the marking are trivial by schematic density and separatedness. |
-| Dimension | For an integral model dominating the one-dimensional base, total dimension is dim X + 1. |
+| Dimension | For an irreducible model with a nonempty closed fiber over the one-dimensional base, total dimension is dim X + 1. Over ℤ dominance gives such a fiber, over a discrete valuation ring it need not. |
 | Classification | Compare by marked isomorphism. Also record proper birational morphisms inducing the marked generic identity. |
 | Realization | Blow up a closed point in a special fiber. |
 

@@ -14,7 +14,7 @@ Connected finite étale Galois cover Y → X of a connected locally Noetherian s
 |---|---|
 | Structure | A finite étale surjection with connected source whose deck group acts simply transitively on a geometric fiber. |
 | Symmetry | After marking a lift of a geometric base point the cover corresponds to a finite quotient of the étale fundamental group. |
-| Dimension | Relative dimension zero. Fiber cardinality equals degree and deck group order. |
+| Dimension | Relative dimension zero. Geometric fiber cardinality equals degree and deck group order. |
 | Classification | Open normal subgroups classify connected Galois covers up to isomorphism over X. Naming the quotient group requires additional identification. |
 | Realization | The torsor identity identifies the fiber product Y ×_X Y with a disjoint union of copies of Y indexed by deck transformations. |
 

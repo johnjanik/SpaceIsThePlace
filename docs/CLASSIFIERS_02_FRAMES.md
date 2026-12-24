@@ -24,7 +24,7 @@ Positive determinant frames · [T08](FAMILIES_01_15.md#t08) · [T06](FAMILIES_01
 
 **G** Test the signs of transition determinants on overlaps. **T** A ray in the determinant line fixes orientation without fixing scale. **Cn** Integration of top forms uses this choice of sign. **Sch** The orientation local system becomes trivialized.
 
-**Condition.** No differential equation is needed. Orientability is the global obstruction.
+**Condition.** No differential equation is needed. The first Stiefel–Whitney class is the only global obstruction.
 
 **Loss.** Forgetting the orientation loses the sign of integration of top forms.
 
@@ -66,11 +66,11 @@ Indefinite metric of fixed signature · [T08](FAMILIES_01_15.md#t08) · [T14](FA
 | Classification | Existence is equivalent to a splitting into subbundles of ranks p and q. An auxiliary positive metric supplies the spectral splitting for a given indefinite form |
 | Realization | With q=1 the negative cone has two components in each tangent space |
 
-**G** A family must keep signature constant. **T** The bilinear form pairs tangent vectors with covectors. **Cn** The inverse form gives the wave operator principal symbol in Lorentz signature. **Sch** Local negative lines may fail to admit a global choice of future direction.
+**G** A family must keep signature constant. **T** The bilinear form identifies tangent vectors with covectors. **Cn** The inverse form gives the wave operator principal symbol in Lorentz signature. **Sch** Local negative lines may fail to admit a global choice of future direction.
 
 **Condition.** No further differential equation defines a pseudo-Riemannian metric. Einstein equations are extra conditions.
 
-**Loss.** Passing to the null cones forgets positive conformal scale.
+**Loss.** Passing to the null cones forgets positive conformal scale, and for p=q also the sign of the form.
 
 **Check.** A Lorentz metric on S² would give a line subbundle. Every real line bundle there is trivial, contradicting the hairy ball theorem. The torus has a global frame and admits signature (1,1).
 

@@ -14,7 +14,7 @@ Affine differential graded model · [T36](FAMILIES_31_45.md#t36) · [T34](FAMILI
 |---|---|
 | Structure | For a unital dg algebra A over a field k retain the small idempotent-complete stable category Perf(A) of perfect right modules |
 | Symmetry | Invert derived Morita equivalences |
-| Dimension | The vector dimension of A depends on presentation. No geometric dimension is assigned here |
+| Dimension | The vector dimension of A changes under derived Morita equivalence. No geometric dimension is assigned here |
 | Classification | Keep the k-linear enhancement up to equivalence, optionally marking the generator if the algebra must be recovered |
 | Realization | Endomorphisms of the free rank-one right module recover A |
 

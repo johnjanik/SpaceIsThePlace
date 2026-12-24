@@ -38,9 +38,9 @@ Free smooth loop manifold LM · [T42](FAMILIES_31_45.md#t42) · [T41](FAMILIES_3
 | Classification | Keep parametrized loops. Quotient by reparametrizations only when requested |
 | Realization | Evaluation at 1 maps LM to M and constant loops provide a section |
 
-**G** A smooth family over B is a smooth map B × S¹ → M. **T** Pullback of tensor fields uses the evaluation map. **Cn** Rotation-invariant observables are constant on parametrization orbits. **Sch** The fiber at a marked point x consists of smooth based loops.
+**G** A smooth family over B is a smooth map B × S¹ → M. **T** Pullback of tensor fields uses the evaluation map. **Cn** Rotation-invariant observables are constant on rotation orbits. The energy of a loop for a metric on M is rotation-invariant and can change under other reparametrizations. **Sch** The fiber at a marked point x consists of smooth based loops.
 
-**Check.** In the target circle the loop z ↦ zⁿ has stabilizer the roots of unity of order abs(n) for nonzero n. Constant loops have the entire circle as stabilizer.
+**Check.** In the target circle the loop z ↦ zⁿ has stabilizer the group of abs(n)-th roots of unity for nonzero n. Constant loops have the entire circle as stabilizer.
 
 ## DY18
 
@@ -92,13 +92,13 @@ Real scalar field configurations · [T42](FAMILIES_31_45.md#t42) · [T08](FAMILI
 | Classification | Keep configurations, solutions of a specified equation and any quotient separate |
 | Realization | For the Dirichlet energy the smooth critical fields satisfy the scalar Laplace equation |
 
-**G** A parameterized field is a smooth function on the parameter space times B. **T** Products and derivatives generate local tensor expressions. **Cn** Laplace eigenmodes give finite cutoffs in L². **Sch** Restrictions of smooth fields form a sheaf on B.
+**G** A parameterized field is a smooth function on the parameter space times B. **T** Products and derivatives generate local tensor expressions. **Cn** Laplace eigenmodes give finite cutoffs in L². **Sch** Smooth fields on the open subsets of B form a sheaf. Restrictions of fields from all of B give only a separated presheaf.
 
 **Check.** On the circle the real Fourier cutoff at frequency n has 2n+1 coordinates. Only the constant mode solves the periodic Laplace equation. Neither count measures the dimension of the circle.
 
 ## DY20
 
-**field configuration spaces** · O21-014 · MSC2020 53C07 58D19 70S15
+**field configuration spaces** · O21-014 · MSC2020 53C05 58D19 70S15
 
 Gauge fields on the trivial circle bundle over a circle · [T42](FAMILIES_31_45.md#t42) · [T32](FAMILIES_31_45.md#t32)
 

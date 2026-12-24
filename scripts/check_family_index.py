@@ -38,7 +38,8 @@ for row in index:
     else:
         check('['+key+']' in example, key+' backlink')
     c = cross[key+'#scope']
-    check(c['maps'] == [dict(type='review', to='docs/'+target, rel='defines')]
+    check(c['maps'][0] == dict(type='review', to='docs/'+target, rel='defines')
           and c['locator'].endswith(':'+str(line)), key+' crosswalk')
+    check(c['resolution'] == 'resolved' or c['resolution'] == 'partial' and c.get('reason'), key+' status')
 check(ids == [f'T{i:02}' for i in range(1,46)], 'expected T01–T45 exactly once in order')
 print('R02: 45 headings, 44 consumer backlinks, one proposed comparison')

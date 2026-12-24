@@ -1,4 +1,4 @@
-"""Checks shared by the intake packets R06 to R09. The packet and its ledger are the input."""
+"""Checks shared by the intake packets R06 to R09 and by the second readings R02b and R03b. The packet and its ledger are the input."""
 import json
 import re
 
@@ -6,17 +6,18 @@ from chart_packet import check, data, root
 
 docs = root / 'docs'
 charts = docs / 'review/charts'
-HEAD = r'\n## ([A-Z]+\d{2})\n\n\*\*.+?\*\* · ([OQX]\d\d-\d{3}) · MSC2020 (.+)\n'
+HEAD = r'\n## ([A-Z]+\d{2})\n\n\*\*.+?\*\* · (?:([OQX]\d\d-\d{3}) · )?MSC2020 (.+)\n'
+ROW = r'\| (?:[OQX]\d\d-\d{3}|T\d\d) \|'
 ORDER = ['resolved', 'out-of-scope', 'partial', 'ambiguous', 'missing']
 
 
 def reviews():
-    """Every specialist review: its file, its intake row, its MSC codes."""
+    """Every review: its file, its intake row, its MSC codes. A family is its own row."""
     found = {}
     for path in sorted(docs.glob('*_[0-9][0-9]_*.md')):
-        if path.name.startswith(('OBJECTS', 'CLASSIFIERS', 'SUPPLEMENTAL')):
+        if path.name.startswith(('FAMILIES', 'OBJECTS', 'CLASSIFIERS', 'SUPPLEMENTAL')):
             for key, row, codes in re.findall(HEAD, path.read_text(encoding='utf-8')):
-                found[key] = (path.name, row, codes)
+                found[key] = (path.name, row or key, codes)
     return found
 
 
@@ -24,7 +25,7 @@ def matrix():
     """Every intake row and the reviews its cell links to."""
     rows = {}
     for line in (docs / 'COVERAGE_MATRIX.md').read_text(encoding='utf-8').splitlines():
-        if re.match(r'\| [OQX]\d\d-\d{3} \|', line):
+        if re.match(ROW, line):
             rows[line.split('|')[1].strip()] = re.findall(r'\[(\w+)\]\([A-Z_0-9]+\.md', line)
     return rows
 
@@ -39,8 +40,8 @@ def crosswalk():
 def ledger(text):
     """One line with six cells per review, one line with five cells per name read through other reviews."""
     own, named = [], []
-    for line in text.splitlines():
-        if re.match(r'\| [OQX]\d\d-\d{3} \|', line):
+    for line in text.split('\n## Proposed links')[0].splitlines():
+        if re.match(ROW, line):
             cells = [cell.strip() for cell in re.split(r'(?<!\\)\|', line)[1:-1]]
             check(len(cells) in (5, 6), f'{cells[0]} ledger line')
             (own if len(cells) == 6 else named).append(cells)
@@ -84,9 +85,10 @@ def corrections(text):
         section = (docs / known[key][0]).read_text(encoding='utf-8').split(f'\n## {key}\n')[1].split('\n## ')[0]
         check(new in section, f'{key} correction is not in the review')
         count += 1
-    for path, new in re.findall(r'^- \[.+?\]\(\.\./\.\./(\w+\.md)#[\w-]+\) .*\n  Now: “(.*)”$', text, re.M):
+    for path, new in re.findall(r'^- \[.+?\]\(\.\./\.\./([\w/-]+\.md)(?:#[\w-]+)?\) .*\n  Now: “(.*)”$', text, re.M):
         check(new in (docs / path).read_text(encoding='utf-8'), f'{path} correction is not in the text')
         count += 1
+    check(count == len(re.findall(r'^  Now: “', text, re.M)), 'a correction was not compared with the reviews')
     return count
 
 
@@ -102,7 +104,7 @@ def must_fail(expected, test, *arguments):
 
 def broken(text, families):
     """Break the first line of each kind in every way a careless edit could."""
-    own = [line for line in text.splitlines() if re.match(r'\| [OQX]\d\d-\d{3} \| \[', line)]
+    own = [line for line in text.splitlines() if re.match(ROW + r' \[', line)]
     first, second = own[0], own[1]
     row, cells = first.split('|')[1].strip(), first.split(' | ')
     status = 'partial' if cells[-1].startswith('resolved') else 'resolved'

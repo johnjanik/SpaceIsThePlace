@@ -32,7 +32,7 @@ Finite quantum space in the finite-dimensional C∗ convention · [T36](FAMILIES
 |---|---|
 | Structure | Use the opposite category of finite-dimensional unital complex C∗-algebras and unital ∗-homomorphisms |
 | Symmetry | Permute equal blocks and conjugate within each block |
-| Dimension | For blocks of sizes nᵢ the algebra dimension is Σ nᵢ². The finite primitive spectrum has covering dimension zero |
+| Dimension | For blocks of sizes nᵢ the algebra dimension is Σ nᵢ². The finite primitive spectrum of a nonzero algebra has covering dimension zero |
 | Classification | The multiset of block sizes classifies these algebras up to ∗-isomorphism |
 | Realization | Central projections separate summands |
 
@@ -54,7 +54,7 @@ Complex C∗-algebras and commutative reconstruction · [T36](FAMILIES_31_45.md#
 | Classification | Gelfand duality identifies commutative examples with C₀(X) for locally compact Hausdorff X |
 | Realization | The Gelfand transform evaluates at nonzero characters |
 
-**G** For compact X unital maps C(X) → C(Y) test continuous maps Y → X. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of state representations is faithful. **Sch** Morita equivalence preserves the Hilbert module theory while allowing different algebras.
+**G** For compact X unital ∗-homomorphisms C(X) → C(Y) test continuous maps Y → X. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of state representations is faithful. **Sch** Morita equivalence preserves the Hilbert module theory while allowing different algebras.
 
 **Check.** C([0,1]) and M₂(C([0,1])) have homeomorphic primitive spectra. Only the first has characters. The primitive spectrum alone loses the block size.
 
@@ -76,4 +76,4 @@ Gelfand–Naimark–Segal construction · [T36](FAMILIES_31_45.md#t36) · [T11](
 
 **Check.** Identify a with aρ^(1/2) in Hilbert–Schmidt space. Only r columns vary in an eigenbasis. For M₂ a pure state gives dimension two and the normalized trace gives four.
 
-**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2. Compare [NQ01](OBJECTS_19_CATEGORIES.md#nq01) for algebraic Morita equivalence.
+**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2. Compare [PR14](CLASSIFIERS_05_REPRESENTATIONS.md#pr14) for algebraic and [NQ01](OBJECTS_19_CATEGORIES.md#nq01) for derived Morita equivalence.

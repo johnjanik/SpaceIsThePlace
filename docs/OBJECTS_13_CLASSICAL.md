@@ -30,11 +30,11 @@ Complex analytic spaces allowing nilpotents · [T28](FAMILIES_16_30.md#t28) · [
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use locally closed analytic subspaces of open domains in complex Euclidean space, with structure sheaf a quotient by a coherent ideal. |
+| Structure | Hausdorff space glued from closed analytic subspaces of open domains in complex Euclidean space, with structure sheaf locally a quotient by a coherent ideal. |
 | Symmetry | Biholomorphisms preserve the structure sheaf including nilpotents. |
 | Dimension | Local complex dimension is the Krull dimension of the analytic local ring. A smooth complex d-fold has real dimension 2d. |
 | Classification | Compare analytic locally ringed spaces with holomorphic maps. |
-| Realization | Analytification sends finite-type complex schemes to analytic spaces. |
+| Realization | Analytification sends separated finite-type complex schemes to analytic spaces. |
 
 **G** Tests by nonreduced spaces can distinguish maps agreeing on all classical points. **T** Local systems on the reduced space miss nilpotent directions. **Cn** Functions on the underlying Hausdorff point set lose infinitesimal structure. **Sch** Coherent modules retain the local algebra and its nilpotent ideal.
 

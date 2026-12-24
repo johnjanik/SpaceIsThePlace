@@ -6,7 +6,7 @@ Y-IDs identify models. O-IDs index source mentions. The first MSC2020 code is pr
 
 ## Y11
 
-**Dedekind schemes** · O10-011 · MSC2020 14G40 13F05
+**Dedekind schemes** · O10-011 · MSC2020 13F05 14G40
 
 Dedekind scheme in dimension one · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
 
@@ -15,7 +15,7 @@ Dedekind scheme in dimension one · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILI
 | Structure | Integral normal Noetherian scheme of dimension one. Closed points have discrete valuation rings. |
 | Symmetry | Automorphisms transport closed points and their normalized valuations. |
 | Dimension | Generic point of codimension zero, closed points of codimension one. |
-| Classification | Use scheme isomorphism. Retain the chosen set of places as well as the function field. |
+| Classification | Use scheme isomorphism. A separated X is determined by its function field together with the set of places at its closed points. |
 | Realization | Spec ℤ has generic field ℚ and residue fields 𝔽_p. |
 
 **G** Maps from spectra of valuation rings test specialization. **T** With a geometric base point, finite étale covers recover the profinite fundamental group by Galois theory. **Cn** The discrete set of primes alone omits the generic specialization data. **Sch** Étale sheaves allow restriction to the generic and closed fibers.
@@ -54,7 +54,7 @@ Locally Noetherian adic formal scheme · [T26](FAMILIES_16_30.md#t26)
 | Classification | Use formal isomorphisms allowing cofinal systems of thickenings. |
 | Realization | Recover the structure sheaf from the inverse system modulo powers of I. |
 
-**G** Maps from discrete affine rings as test schemes correspond to continuous ring maps out of A. **T** Thickening data alone do not specify a tensor fiber functor. **Cn** Functions on the underlying point discard all infinitesimal data. **Sch** Compatible reductions of finite locally free modules track formal vector bundles.
+**G** Maps from discrete affine rings as test schemes correspond to continuous ring maps out of A. **T** Thickening data alone do not specify a tensor fiber functor. **Cn** Functions on the underlying reduced scheme discard all infinitesimal data. **Sch** Compatible reductions of finite locally free modules track formal vector bundles.
 
 **Check.** Spf k[[t]] has one point and its ring has dimension one. A dual-number test sends t to any multiple of ε with ε² = 0.
 
@@ -62,7 +62,7 @@ Locally Noetherian adic formal scheme · [T26](FAMILIES_16_30.md#t26)
 
 **ind-schemes** · O10-014 · MSC2020 14A20 18A30
 
-Strict ind-scheme on affine k-tests · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
+Strict ind-scheme of ind-finite type on affine k-tests · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
 
 | Principle | Model under review |
 |---|---|

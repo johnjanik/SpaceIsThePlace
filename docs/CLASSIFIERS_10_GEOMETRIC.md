@@ -41,7 +41,7 @@ Quantum Hitchin Hamiltonians and real opers · [T17](FAMILIES_16_30.md#t17) · [
 | Structure | Use unbounded differential Hamiltonians Hᵣ in the paper’s common eigenproblem |
 | Symmetry | Monodromy controls single-valuedness of the paired holomorphic and antiholomorphic solutions |
 | Dimension | There are n−3 independent Hamiltonians in the stated model |
-| Classification | In a local coordinate set T(y) = Σᵣ [jᵣ(jᵣ+1)/(y−zᵣ)² + Hᵣ/(y−zᵣ)] over the finite marked points |
+| Classification | In a local coordinate set T(y) = Σᵣ [−jᵣ(jᵣ+1)/(y−zᵣ)² + Hᵣ/(y−zᵣ)] over the finite marked points |
 | Realization | The differential relation (∂ᵧ² + T(y))Q_y = 0 yields a scalar oper equation on a joint eigenstate |
 
 **G** Fix the allowed singular behavior at punctures. **T** Use dual-group oper data. **Cn** Domain control for Hᵣ is separate from boundedness of Q_y. **Sch** An oper includes extra structure on a local system.
@@ -50,7 +50,7 @@ Quantum Hitchin Hamiltonians and real opers · [T17](FAMILIES_16_30.md#t17) · [
 
 **Loss.** A local differential equation alone supplies neither global single-valuedness nor the Hilbert-space norm bound. No all-ranks extension is inferred.
 
-**Check.** For n = 4 one independent Hamiltonian remains. With sᵣ = 1 the fixed double-pole coefficient jᵣ(jᵣ+1) is −5/4. The simple-pole terms carry the eigenvalue data.
+**Check.** For n = 4 one independent Hamiltonian remains. With sᵣ = 1 the fixed double-pole coefficient −jᵣ(jᵣ+1) is 5/4 and the local exponents at zᵣ are 1/2 ± i. The simple-pole terms carry the eigenvalue data.
 
 ## SC14
 

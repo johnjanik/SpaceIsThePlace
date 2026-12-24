@@ -105,7 +105,7 @@ Space-valued higher stack F · [T34](FAMILIES_31_45.md#t34) · [T33](FAMILIES_31
 | Structure | Specify a site and descent convention |
 | Symmetry | Paths identify objects and higher paths identify identifications |
 | Dimension | Truncation level measures homotopy |
-| Classification | Use equivalences of mapping spaces |
+| Classification | Use equivalences of mapping spaces that are natural in the test |
 | Realization | Evaluate a representable test via Yoneda |
 
 **G** Use Map(yT,F) with sheafified representable yT. **T** Monoidal coefficients need a separate choice. **Cn** There is no preferred operator. **Sch** State separately if hyperdescent is required.
@@ -118,4 +118,4 @@ Space-valued higher stack F · [T34](FAMILIES_31_45.md#t34) · [T33](FAMILIES_31
 
 ### Reading
 
-See [topoi](OBJECTS_15_TOPOI.md), [groupoids](OBJECTS_15_GROUPOIDS.md), [higher classifying stacks](OBJECTS_15_GERBES.md) and the Stacks Project on [torsors and quotient stacks](https://stacks.math.columbia.edu/download/examples.pdf).
+See [topoi](OBJECTS_15_TOPOI.md), [groupoids](OBJECTS_15_GROUPOIDS.md), [higher classifying stacks](OBJECTS_15_GERBES.md) and the Stacks Project on [torsors and quotient stacks](https://stacks.math.columbia.edu/download/examples-stacks.pdf).

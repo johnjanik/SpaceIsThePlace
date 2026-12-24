@@ -18,7 +18,7 @@ Schemes over a fixed base S · [T26](FAMILIES_16_30.md#t26)
 | Classification | Yoneda recovers an S-scheme from its functor of points on S-schemes |
 | Realization | Restriction to affine probes suffices by gluing. Passing to the underlying topology forgets nilpotents |
 
-**G** Test schemes can carry infinitesimal directions. **T** Reconstruction from quasi-coherent sheaves requires hypotheses on tensor functors. **Cn** Complex points alone forget nilpotents. **Sch** Quasi-coherent modules glue on affine covers.
+**G** Test schemes can carry infinitesimal directions. **T** For quasi-compact quasi-separated X, scheme maps T → X correspond to cocontinuous tensor functors from quasi-coherent sheaves on X to those on T. **Cn** Complex points alone forget nilpotents. **Sch** Quasi-coherent modules glue on affine covers.
 
 **Check.** Spec k and Spec k[ε]/(ε²) each have one point. A dual-number probe distinguishes them because ε may map to any scalar multiple of ε in a k-algebra endomorphism.
 
@@ -85,7 +85,7 @@ Relative affine n-space · [T26](FAMILIES_16_30.md#t26) · [T15](FAMILIES_01_15.
 | Principle | Model under review |
 |---|---|
 | Structure | Over Spec R use Spec R[x₁,…,xₙ]. Over S obtain the relative model by base change from ℤ |
-| Symmetry | Scheme automorphisms include polynomial changes beyond the affine group for n≥2 |
+| Symmetry | Scheme automorphisms include polynomial changes beyond the affine group for n≥2, and for n=1 when S has nonzero nilpotent functions |
 | Dimension | Relative n. The affine line over ℤ has total dimension two |
 | Classification | The represented functor sends T over S to n global functions on T |
 | Realization | Identifies with a standard open of Y20 after selecting one homogeneous coordinate |

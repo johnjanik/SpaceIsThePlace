@@ -85,7 +85,7 @@ Holonomy algebra of an irrational linear foliation · [T32](FAMILIES_31_45.md#t3
 | Principle | Model under review |
 |---|---|
 | Structure | On the two-torus take leaves of slope irrational α. Use the reduced holonomy groupoid algebra |
-| Symmetry | A transverse circle has return action by rotation through α turns |
+| Symmetry | The transverse circle x = 0 has return action by rotation through α turns |
 | Dimension | Leaves and transversal each have real dimension one. The ambient torus has dimension two |
 | Classification | Reduction to the complete transversal gives a Morita equivalent algebra |
 | Realization | The transverse crossed product is the irrational rotation algebra NQ06 |

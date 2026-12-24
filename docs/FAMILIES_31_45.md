@@ -11,7 +11,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Principle | Working scope |
 |---|---|
 | Structure | Fine saturated log schemes and log morphisms. A smooth pair with normal crossings boundary gives the divisorial example |
-| Symmetry | Automorphisms preserving the log structure |
+| Symmetry | Scheme automorphisms together with a compatible isomorphism of log monoids |
 | Dimension | Underlying Krull dimension and characteristic monoid rank are separate |
 | Classification | Compare the structure map from the log monoid to the multiplicative structure sheaf, including units |
 | Realization | Forgetting log structure loses boundary data. On a smooth curve a marked point has characteristic rank one |
@@ -82,7 +82,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 |---|---|
 | Structure | Unital complex C*-algebras viewed oppositely with unital *-homomorphisms |
 | Symmetry | *-automorphisms |
-| Dimension | No dimension inferred from the algebra alone |
+| Dimension | No spectral dimension inferred from the algebra alone. For commutative algebras the covering dimension of the character space is available |
 | Classification | *-isomorphism is finer than strong Morita equivalence. M₂(ℂ) and ℂ illustrate this |
 | Realization | On the commutative part the character spectrum recovers compact Hausdorff spaces |
 
@@ -90,17 +90,17 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 ## T37
 
-**Quantum geometry** · MSC2020 46L67 53D50
+**Quantum geometry** · MSC2020 46L67 20G42
 
 | Principle | Working scope |
 |---|---|
-| Structure | Compact quantum groups as unital C*-algebras with coassociative coproduct and cancellation density, using coproduct-preserving *-isomorphisms |
+| Structure | Compact quantum groups as nonzero unital C*-algebras with coassociative coproduct and cancellation density, using coproduct-preserving *-isomorphisms |
 | Symmetry | Quantum group automorphisms |
 | Dimension | Representation dimension attached to each corepresentation |
 | Classification | Retain the coproduct. Geometric quantization is a separate branch |
 | Realization | A compact group gives C(G) with coproduct induced by multiplication |
 
-**G** Characters recover ordinary points in the classical case. **T** Rigid corepresentations with concrete unitary fiber data support reconstruction. **Cn** Haar state gives a GNS representation. **Sch** Categorical comparison open.
+**G** Characters recover ordinary points in the classical case. **T** Rigid corepresentations with concrete unitary fiber data reconstruct the dense Hopf *-algebra. Its C*-completions can differ. **Cn** Haar state gives a GNS representation. **Sch** Categorical comparison open.
 
 ## T38
 
@@ -160,7 +160,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 ## T42
 
-**Infinite-dimensional geometry** · MSC2020 58B10 58B05
+**Infinite-dimensional geometry** · MSC2020 58B10 46T05
 
 | Principle | Working scope |
 |---|---|
@@ -194,7 +194,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 |---|---|
 | Structure | Rational Artin motives over ℚ in the finite-image Galois representation model with equivariant linear maps |
 | Symmetry | Tensor automorphisms of the forgetful functor |
-| Dimension | Representation rank, distinct from Krull dimension zero of finite étale sources |
+| Dimension | Representation rank, distinct from Krull dimension zero of nonempty finite étale sources |
 | Classification | Intertwining isomorphism. M03 and M04 distinguish permutation and sign |
 | Realization | Extending scalars to ℚℓ gives an ℓ-adic realization. Broader motives require separate equivalence conventions |
 

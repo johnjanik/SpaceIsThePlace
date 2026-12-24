@@ -51,7 +51,7 @@ Principally polarized abelian varieties of dimension g · [T26](FAMILIES_16_30.m
 | Principle | Model under review |
 |---|---|
 | Structure | Take abelian schemes with principal polarization as an isomorphism to the dual induced fiberwise by ample line bundles. |
-| Symmetry | Group automorphisms preserve the polarization. Inversion remains a stabilizer with no level structure. |
+| Symmetry | Automorphisms are the group automorphisms that preserve the polarization. Inversion remains a stabilizer with no level structure. |
 | Dimension | Classifier dimension g(g+1)/2. Each abelian variety has dimension g. |
 | Classification | Use isomorphisms of polarized abelian schemes. Full symplectic level N ≥ 3 with chosen pairing convention rigidifies the complex problem. |
 | Realization | Analytically take the quotient stack of Siegel upper half-space by Sp(2g,ℤ). Compare [Z11](OBJECTS_13_PERIODS.md#z11). |

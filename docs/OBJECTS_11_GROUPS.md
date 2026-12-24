@@ -6,7 +6,7 @@ W-IDs distinguish models of O11 entries. The first MSC2020 code is primary. G de
 
 ## W01
 
-**Lie groups** · O11-001 · MSC2020 22E15 17B05
+**Lie groups** · O11-001 · MSC2020 22E15 22E60
 
 Connected finite-dimensional real Lie groups · [T23](FAMILIES_16_30.md#t23) · [T08](FAMILIES_01_15.md#t08)
 
@@ -20,7 +20,7 @@ Connected finite-dimensional real Lie groups · [T23](FAMILIES_16_30.md#t23) · 
 
 **G** Smooth test manifolds see smooth families of group elements. **T** Finite-dimensional representations may miss covering data. **Cn** Haar measure defines the left regular representation and reduced group C*-algebra. **Sch** Sheaves on the differentiable classifying stack encode descent along the group action.
 
-**Check.** The universal cover of SL₂(ℝ) has infinite cyclic covering kernel since the group retracts onto SO(2). The cover and base both have dimension three.
+**Check.** The universal cover of SL₂(ℝ) has infinite cyclic covering kernel since the group deformation retracts onto SO(2). The cover and base both have dimension three.
 
 ## W18
 

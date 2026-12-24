@@ -110,7 +110,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Placement.** In each row use real dimension for the compact form and dimension over the field for the split algebraic group. Double only for the underlying real manifold of the complex group.
 
-**Loss.** The number alone forgets the center and real form.
+**Loss.** The number alone forgets the center and real form. For 78 it also forgets the type, since Spin(13) and compact Sp(6) have the dimension and rank of E₆.
 
 **Check.** For E₈ the adjoint representation has dimension 248. Its root lattice has rank eight, and a four-manifold carrying its intersection form is a third object.
 

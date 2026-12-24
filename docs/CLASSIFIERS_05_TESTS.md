@@ -42,7 +42,7 @@ Point of a topological space X · [T04](FAMILIES_01_15.md#t04)
 | Classification | Distinct points have distinct neighborhood filters exactly in T₀ spaces |
 | Realization | Evaluate opens by membership |
 
-**G** Every singleton map is continuous. **T** No fiber functor follows. **Cn** On compact Hausdorff X evaluation gives a character of C(X). **Sch** A sheaf has a stalk at x.
+**G** Every singleton map is continuous. **T** On connected X the stalk at x is a fiber functor on finite-rank local systems over a field. **Cn** On compact Hausdorff X evaluation gives a character of C(X). **Sch** A sheaf has a stalk at x.
 
 **Probe.** Use a singleton map together with the topology on its target.
 

@@ -64,7 +64,7 @@ Hilbert dimension of a space or representation · [T42](FAMILIES_31_45.md#t42) �
 
 **G** Test completeness by vanishing of the orthogonal complement. **T** Hilbert tensor products multiply basis cardinalities. **Cn** The GNS Hilbert space depends on the state. **Sch** The forgetful functor from representations discards the algebra action.
 
-**Placement.** Name the scalar field, Hilbert space and representation. Distinguish a space of vectors from the manifold of rays or density operators.
+**Placement.** Name the scalar field, Hilbert space and representation. Distinguish a space of vectors from the manifold of rays and from the convex set of density operators.
 
 **Loss.** The algebraic Hamel dimension and orthonormal dimension can differ. ℓ² on the natural numbers has countable Hilbert dimension but no countable Hamel basis by Baire category.
 

@@ -18,7 +18,7 @@ Small groupoid · [T32](FAMILIES_31_45.md#t32) · [T06](FAMILIES_01_15.md#t06)
 | Classification | Up to equivalence choose one representative per component and retain its automorphism group up to isomorphism. |
 | Realization | Geometric realization of the nerve gives a classifying space. |
 
-**G** A functor from the terminal groupoid picks an object. Natural isomorphisms between such functors are its arrows to other objects. **T** A representation assigns vector spaces to objects and invertible linear maps to arrows. **Cn** Finite groupoids admit convolution of complex functions on arrows using counting measure. **Sch** Functors to a coefficient category encode transport along arrows.
+**G** A functor from the terminal groupoid picks an object. Natural isomorphisms between two such functors are the arrows between the chosen objects, loops included. **T** A representation assigns vector spaces to objects and invertible linear maps to arrows. **Cn** Finite groupoids admit convolution of complex functions on arrows using counting measure. **Sch** Functors to a coefficient category encode transport along arrows.
 
 **Check.** The pair groupoid on two points is equivalent to the terminal groupoid. Its convolution algebra is the two-by-two matrix algebra, Morita equivalent to the scalars. A one-object groupoid with group C₂ also has one orbit but has nontrivial fundamental group.
 
@@ -54,7 +54,7 @@ Smooth action groupoid G ⋉ M · [T32](FAMILIES_31_45.md#t32) · [T23](FAMILIES
 | Classification | An equivariant diffeomorphism induces an isomorphism of the corresponding presentations for fixed G. |
 | Realization | Passing to the orbit set forgets isotropy. Compare the scaling and irrational rotation models [S02 and R02](FOUNDATIONS.md). |
 
-**G** A smooth test can record both x and a group-valued change of representative. **T** The stabilizer acts on the fiber of every equivariant vector bundle. **Cn** For a Lie group G acting smoothly on M the full transformation groupoid C∗-algebra identifies with the full crossed product of C₀(M) by G. **Sch** Equivariant sheaves include a cocycle on composable pairs.
+**G** A smooth test can record both x and a group-valued change of representative. **T** The stabilizer acts on the fiber of every equivariant vector bundle. **Cn** For a Lie group G acting smoothly on M the full transformation groupoid C∗-algebra identifies with the full crossed product of C₀(M) by G. **Sch** An equivariant sheaf carries an isomorphism between its two pullbacks to the arrows, with the cocycle identity on composable pairs.
 
 **Check.** For S¹ rotating ℂ, zero has isotropy S¹ and every other point has trivial isotropy. The orbit space is the closed half-line via the radius. The action groupoid still has every loop at zero.
 

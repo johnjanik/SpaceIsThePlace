@@ -14,11 +14,11 @@ Tensor-power filtration and Gaussian limit · [T39](FAMILIES_31_45.md#t39) · [T
 
 | Principle | Model under review |
 |---|---|
-| Structure | Take a split filtered vector space D of dimension d. Give each weight probability equal to its graded multiplicity divided by d. Write μ for its mean and σ² for its variance |
+| Structure | Take a split filtered vector space D of dimension d ≥ 1. Give each weight probability equal to its graded multiplicity divided by d. Write μ for its mean and σ² for its variance |
 | Symmetry | Changing a basis inside each weight space preserves the law |
 | Dimension | The nth tensor power has dimension dⁿ. Divide the rank above a threshold by dⁿ |
 | Classification | Use the sum of n weights, subtract nμ and divide by √n. For σ² positive the limiting upper tail is that of a centered normal of variance σ² |
-| Realization | For the de Rham fiber of [MA12](OBJECTS_22_MOTIVES.md#ma12) the weights 0 and 1 each occur once |
+| Realization | For the Hodge filtration on the de Rham fiber of [MA12](OBJECTS_22_MOTIVES.md#ma12) the weights 0 and 1 each occur once |
 
 **G** Test the fraction of summands above a real threshold. **T** Tensor multiplicities give the independent sum law. Joint intersection ranks require a common splitting in this model. **Cn** A diagonal weight operator with normalized trace gives the same finite distribution. **Sch** Passing to the weight law forgets extensions and Frobenius eigenvalues.
 
@@ -62,7 +62,7 @@ Metric ultraproduct of subspace lattices · [T39](FAMILIES_31_45.md#t39) · [T02
 
 ## MA22
 
-**conjectural motivic dynamical Gestalt** · O22-010 · MSC2020 11C20 11H06 15A03
+**conjectural motivic dynamical Gestalt** · O22-010 · MSC2020 11C20 15B36 15A03
 
 Specialization, saturation and image defect · [T27](FAMILIES_16_30.md#t27) · [T39](FAMILIES_31_45.md#t39)
 
@@ -86,11 +86,11 @@ Finite split product inequality · [T27](FAMILIES_16_30.md#t27) · [T40](FAMILIE
 
 | Principle | Model under review |
 |---|---|
-| Structure | Fix a based lattice ℤᴺ, coordinate subspaces Uⱼ in ℚᴺ and integral columns vᵢ. Start from the product of the Uⱼ and successively add vᵢℚᴺ until the full space is reached |
+| Structure | Fix a based lattice ℤᴺ, J coordinate subspaces Uⱼ in ℚᴺ and integral columns vᵢ in ℤᴶ. Start from the product of the Uⱼ in (ℚᴺ)ᴶ and successively add vᵢℚᴺ until (ℚᴺ)ᴶ is reached |
 | Symmetry | Permuting the common coordinate basis preserves the split model |
 | Dimension | Normalize dimensions by N. At step i take the length eₚᵢ of the saturated new lattice modulo the previous lattice plus the integral column image |
 | Classification | Use nonnegative weights wⱼᵢ supported on nonzero entries, with row sums 1−d(Uⱼ) and column sums the normalized dimension increments |
-| Realization | The split theorem bounds the sum of eₚᵢ log p divided by N by the entropy and log-entry expression below |
+| Realization | The split theorem bounds the sum of eₚᵢ log p divided by N by the maximum over such weights of the entropy and log-entry expression below |
 
 **G** Test full spanning and simultaneous coordinate splitting first. **T** A tensor realization must justify these hypotheses for each application. **Cn** No operator inequality is inferred. **Sch** Extension to all distinguished subspaces of MA18 remains a separate requirement.
 
@@ -100,4 +100,4 @@ For MA23 write η(x)=−x log x with η(0)=0. The upper bound in the split theor
 
 $$\sum_j \eta(d(U_j))+\sum_{j,i:\,w_{ji}>0}\left(w_{ji}\log\lvert v_{ji}\rvert+\eta(w_{ji})\right).$$
 
-**Source map.** The supplied *Deriving Arithmetic Gaussian Geometry from the Asymptotic Tensor Geometry of Motivic Shtukas* gives Theorems 4.1–4.2, Proposition 5.1, Theorem 6.1, Proposition 7.1 and Theorem 8.1 respectively. Conjecture 11.1 asks for the additional compatibility. Compare *Shtukas over Spec Z: Definition, Calculus and Use*, §§3–5. These are source-specific statements and worked checks, without independent certification of the full manuscripts.
+**Source map.** The supplied *Deriving Arithmetic Gaussian Geometry from the Asymptotic Tensor Geometry of Motivic Shtukas* gives Theorems 4.1–4.2 for MA19, Theorem 6.1 for MA20, Proposition 5.1 for MA21, Proposition 7.1 for MA22 and Theorem 8.1 for MA23. Conjecture 11.1 asks for the additional compatibility. Compare *Shtukas over Spec Z: Definition, Calculus and Use*, §§3–5. These are source-specific statements and worked checks, without independent certification of the full manuscripts.

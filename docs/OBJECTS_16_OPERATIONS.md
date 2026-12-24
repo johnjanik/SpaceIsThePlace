@@ -20,7 +20,7 @@ Six-functor formalism · [T45](FAMILIES_31_45.md#t45) · [T34](FAMILIES_31_45.md
 | Classification | Record the bases, coefficient categories, allowed maps and compatibility data. Equal lists of functor names do not identify theories. |
 | Realization | For a span X ← S → Y with maps a,b use pullback by a followed by exceptional pushforward by b. |
 
-**G** After base change by g into Y the Cartesian square with induced maps f′,g′ gives $g^* f_! \simeq f'_! (g')^*$ in the applicable formalism. **T** For M on X and N on Y the projection formula identifies $f_!(M \otimes f^*N)$ with $f_!M \otimes N$. **Cn** Compact support in a sheaf theory supplies no choice of operator norm. **Sch** Composition of spans uses fiber products. The comparison of their operations uses base change and the projection formula coherently.
+**G** After base change by g into Y the Cartesian square with induced maps f′,g′ gives $g^* f_! \simeq f'_! (g')^*$ in the applicable formalism. **T** For M on X and N on Y the projection formula identifies $f_!(M \otimes f^*N)$ with $f_!M \otimes N$. **Cn** Compact support in a sheaf theory supplies no choice of operator norm. **Sch** Composition of spans uses fiber products. The comparison of their operations uses coherent base change. With coefficients on the apexes, tensored in before the pushforward, it also uses the projection formula.
 
 **Check.** For sheaves of vector spaces on the discrete natural numbers mapped to a point, ordinary pushforward takes a product and compactly supported pushforward takes a direct sum. The constant sequence of ones belongs only to the product. The two operations agree for a finite discrete fiber.
 
@@ -40,7 +40,7 @@ The category of kernels of D · [T45](FAMILIES_31_45.md#t45) · [T34](FAMILIES_3
 
 **G** Its action on M in D(X) is $(p_2)_!(p_1^*M \otimes K)$. **T** The diagonal pushforward $\Delta_!$ of the unit is the identity kernel. **Cn** Passing from abstract integral transforms to bounded Hilbert operators requires analytic hypotheses. **Sch** The middle base Y indexes the coefficients contracted by exceptional pushforward. Associativity uses coherent comparison maps.
 
-**Check.** A graph kernel for f from X to Y acts by $f_!$ in this convention. The diagonal acts as the identity, so composing with it on either side preserves the kernel.
+**Check.** A graph kernel for f from X to Y acts by $f_!$ in this convention. The diagonal acts as the identity. Base change and the projection formula also show that composing with it on either side preserves the kernel.
 
 ## DC18
 
@@ -72,7 +72,7 @@ Gestalt of a Stefanich ring · [T45](FAMILIES_31_45.md#t45) · [T34](FAMILIES_31
 | Symmetry | Automorphisms preserve the whole compatible sequence. |
 | Dimension | The index n is a categorical level. The tower is not an infinite-dimensional manifold. |
 | Classification | An equivalence must respect the monoidal levels and their unit-endomorphism comparisons. The first category alone is insufficient data in this definition. |
-| Realization | Lecture IX constructs A_{D,X} from D on the slice over X. Its first levels are D(X) and the category of kernels on that slice. Write [X]_D for Gest(A_{D,X}). |
+| Realization | Lecture IX constructs A_{D,X} from D on the slice over X. Its first levels are D(X) and the presentable version of the category of kernels on that slice. Write [X]_D for Gest(A_{D,X}). |
 
 **G** A map Gest(B) → Gest(A) corresponds to A → B in StRing. The test is itself categorical. **T** The monoidal structure enters at every level. This construction does not assume a neutral fiber functor. **Cn** The unit-endomorphism construction supplies no canonical C*-completion. **Sch** In Proposition 9.5 the assignment X ↦ [X]_D preserves finite limits over the base Gestalt. The first level recovers monoidal coefficients and pullback. The stronger recovery of all exceptional operations needs separate justification.
 

@@ -4,7 +4,7 @@
 
 Start with a nonzero complex von Neumann algebra M with separable predual. Require Z(M) = ℂ1 before assigning a single factor type. For a state on a C*-algebra, first form its [represented weak closure](OBJECTS_20_ALGEBRAS.md#os17). The algebra ℂ ⊕ ℂ has a faithful trace and minimal projections but two central summands, each of type I₁.
 
-For projections p and q write p ∼ q if a partial isometry v satisfies v* v = p and v v* = q. A finite projection has no equivalent proper subprojection. A minimal projection has no proper nonzero subprojection. These are different tests. In the four cases below a faithful normal semifinite trace τ classifies projections up to ∼ by their extended trace values. The chosen scale matters.
+For projections p and q write p ∼ q if a partial isometry v satisfies v* v = p and v v* = q. A finite projection has no equivalent proper subprojection. A minimal projection is nonzero and has no proper nonzero subprojection. These are different tests. In the four cases below a faithful normal semifinite trace τ classifies projections up to ∼ by their extended trace values. The chosen scale matters.
 
 | Model | Minimal projections | Unit | Projection values in the chosen scale |
 |---|---|---|---|
@@ -57,9 +57,9 @@ Type I∞ on a separable infinite-dimensional Hilbert space · [T36](FAMILIES_31
 
 **Criterion.** I∞. The factor has a minimal projection and an infinite unit. The usual trace assigns 1 to every minimal projection.
 
-**Loss.** A probability density supplies a normalized state but generally fails the trace identity.
+**Loss.** A probability density supplies a normalized state, which never satisfies the trace identity.
 
-**Check.** For the shift V, V*V = 1 and VV* = 1−p with p rank one. Any tracial state would assign p zero, contradicting faithfulness.
+**Check.** For the shift V, V*V = 1 and VV* = 1−p with p rank one. A tracial state would assign p zero, so none is faithful. With q the projection onto the even basis vectors, q ∼ 1 ∼ 1−q would give 1 = 2, so none exists.
 
 ## FT03
 
@@ -97,7 +97,7 @@ Type II∞ by semifinite amplification · [T36](FAMILIES_31_45.md#t36) · [T39](
 | Classification | Nonzero finite projections cut out II₁ corners |
 | Realization | Use increasing finite matrix corners over R |
 
-**G** Vary the cutoff projection. **T** Amplification changes finiteness of the unit. **Cn** A faithful normal semifinite trace is unique up to a positive scalar. **Sch** A corner retains a choice of projection.
+**G** Vary the cutoff projection. **T** Tensoring with B(ℓ²) makes the unit infinite, tensoring with Mₖ(ℂ) keeps it finite. **Cn** A faithful normal semifinite trace is unique up to a positive scalar. **Sch** A corner retains a choice of projection.
 
 **Criterion.** II∞. Require a nonzero finite projection, no minimal projections and infinite unit. The first condition excludes type III.
 

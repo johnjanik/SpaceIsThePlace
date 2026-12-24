@@ -32,7 +32,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL21
 
-**Arbitrary $n$ — Spheres $S^n$, tori $T^n$, Euclidean spaces, homogeneous spaces — Schemes, varieties, moduli and classifiers** · Q04-021 · MSC2020 57N65 22E15 57T15 14A15 13C15 14K10 14D23
+**Arbitrary $n$ — Spheres $S^n$, tori $T^n$, Euclidean spaces, homogeneous spaces — Schemes, varieties, moduli and classifiers** · Q04-021 · MSC2020 58A05 22E15 22F30 14A15 13C15 14K10 14D23
 
 [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45.md#t32)
 
@@ -46,8 +46,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| Sphere Sⁿ, torus (S¹)ⁿ and ℝⁿ | 57N65 22E15 | ZD02 | Real n by the regular unit constraint, product charts and standard coordinates respectively. |
-| Homogeneous space G/H | 57T15 | ZD02 | For Lie G and closed H use dim G−dim H. For example SO(n+1)/SO(n) gives n for n ≥ 1. |
+| Sphere Sⁿ, torus (S¹)ⁿ and ℝⁿ | 58A05 22E15 | ZD02 | Real n by the regular unit constraint, product charts and standard coordinates respectively. |
+| Homogeneous space G/H | 22F30 | ZD02 | For Lie G and closed H use dim G−dim H. For example SO(n+1)/SO(n) gives n for n ≥ 1. |
 | Affine n-space over a field | 14A15 13C15 | ZD03 | Krull n. Complex points for the complex model have real dimension 2n. |
 | Moduli and classifiers | 14K10 14D23 | ZD08 | The product of n elliptic moduli stacks has dimension n over ℂ. Its dimension comes from the product, independent of any rank-n classifying problem. |
 
@@ -79,10 +79,10 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Banach and Fréchet models | 46E15 46A04 | Locally convex model | Continuous functions on a compact interval use a uniform norm. Smooth circle functions use all derivative seminorms. |
 | Loop and mapping manifolds | 58D15 55P35 | Section model | For positive-dimensional closed source and positive-dimensional target the smooth tangent model consists of sections of the pulled-back tangent bundle. |
 | Field configurations | 70S20 | Section model | Smooth scalar fields on a positive-dimensional closed manifold form an infinite-dimensional vector space before equations and gauge equivalence. |
-| Infinite-dimensional parameter problem | 58D17 | Manifold model | Metrics on a fixed positive-dimensional closed manifold form an open cone of smooth symmetric tensors. A diffeomorphism quotient needs its own analysis. |
+| Infinite-dimensional parameter problem | 58D17 | Manifold model | Metrics on a fixed positive-dimensional closed manifold form an open cone of smooth symmetric tensors. The quotient by diffeomorphisms needs its own analysis. For a circle it is the open half-line of lengths. From dimension two on it stays infinite-dimensional. |
 | Ind-objects and pro-objects | 18A30 46M40 | Diagram | Increasing coordinate inclusions give a direct sum. Truncation gives an inverse system realized as a product. Constant diagrams are also possible. |
 
-**G** Check how test maps factor at the stages. **T** A completed tensor product needs its topology. **Cn** State which Hilbert representation is counted. **Sch** Ind and pro mapping formulas have opposite variance.
+**G** Check how test maps factor at the stages. **T** A completed tensor product needs its topology. **Cn** State which Hilbert representation is counted. **Sch** In the mapping formulas the outer limit runs over source stages for ind-objects and over target stages for pro-objects.
 
 **Placement.** Use a separate named infinite-dimensional view. Unbounded finite stages alone give no value for other conventions.
 

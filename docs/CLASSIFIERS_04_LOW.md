@@ -26,7 +26,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **G** Test stabilizers and square-zero extensions. **T** Ranks add with signs in complexes. **Cn** Operator gradings need their own index. **Sch** Shifts change cohomological degrees.
 
-**Placement.** No nonempty ordinary manifold goes here.
+**Placement.** No nonempty ordinary manifold goes here. BG enters when dim G ≥ 1 and a derived zero locus when the rank exceeds the ambient dimension.
 
 **Loss.** The same negative integer can record different phenomena.
 
@@ -50,15 +50,15 @@ The bold heading preserves the source bundle. Each example below names the measu
 |---|---|---|---|
 | Point, nonempty discrete set with discrete metric | 54F45 | ZD04 | Covering dimension zero, independently of cardinality. |
 | Middle-thirds Cantor set | 54F45 28A80 | ZD04 ZD05 | Zero for covers and log 2/log 3 for Euclidean Hausdorff dimension. |
-| Sierpiński space | 54D10 | ZD04 | Outside its separable metric scope. Under the open refinement definition every cover contains the whole space, giving zero. Its specialization chain has length one. |
+| Sierpiński space | 54D10 | ZD04 | Outside its scope, since the space is not Hausdorff. Under the open refinement definition every cover contains the whole space, giving zero. Its specialization chain has length one. |
 | Spec k, nonzero Artinian affine schemes, nonempty finite étale schemes over k | 14A15 | ZD03 | Krull zero, even in the presence of nilpotents in the Artinian case. |
-| Finite étale group stack BΓ | 14D23 | ZD08 | Stack zero over the field. |
+| Classifying stack BΓ of a finite étale group | 14D23 | ZD08 | Stack zero over the field. |
 | Artin motive | 14C15 | ZD03 | Zero belongs to the finite étale source. Realization rank is separate. |
 | Matrix algebra with finite spectral data | 46L05 58B34 | ZD09 | Zero summability threshold for a finite-dimensional representation with finite trace and self-adjoint D. |
 
-**G** Probe with dual numbers. **T** Artin realizations remember permutation actions. **Cn** A finite triple has a finite trace for every positive exponent. **Sch** The stack retains finite automorphisms.
+**G** Probe with dual numbers. **T** Artin realizations keep the permutation representation, which nonisomorphic finite étale schemes can share. **Cn** A finite triple has a finite trace for every positive exponent. **Sch** The stack retains finite automorphisms.
 
-**Placement.** Keep the non-Hausdorff case outside the metric convention.
+**Placement.** Keep the non-Hausdorff case outside the convention of ZD04.
 
 **Loss.** Zero does not imply one point or trivial symmetry.
 
@@ -66,7 +66,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL03
 
-**1 — $\mathbb R$, $S^1=\mathrm U(1)$, trefoil knot as embedded circle, graphs, trees — $\operatorname{Spec}\mathbb Z$ and algebraic curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles $[S^1/\mathbb Z_n]$, $C(S^1)\rtimes\mathbb Z_n$, Toeplitz algebra** · Q04-003 · MSC2020 22E15 57K10 05C05 54F45 20E42 13C15 14H05 14D23 46L55 47L80
+**1 — $\mathbb R$, $S^1=\mathrm U(1)$, trefoil knot as embedded circle, graphs, trees — $\operatorname{Spec}\mathbb Z$ and algebraic curves (Krull 1), Bruhat--Tits trees, stacky intervals/circles $[S^1/\mathbb Z_n]$, $C(S^1)\rtimes\mathbb Z_n$, Toeplitz algebra** · Q04-003 · MSC2020 22E15 57K10 05C05 54F45 20E42 13C15 14H05 57R18 46L55 47L80
 
 [T04](FAMILIES_01_15.md#t04) · [T27](FAMILIES_16_30.md#t27) · [T32](FAMILIES_31_45.md#t32) · [T36](FAMILIES_31_45.md#t36)
 
@@ -85,7 +85,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Graphs and trees | 05C05 54F45 | ZD04 | Locally finite geometric realizations with an edge have covering dimension one. Vertex sets alone may be discrete. |
 | Bruhat–Tits tree of PGL₂ over ℚ_p | 20E42 | ZD04 | The edge realization is one-dimensional. |
 | Spec ℤ and integral algebraic curves | 13C15 14H05 | ZD03 | Krull one. |
-| Stacky circle or interval | 14D23 54F45 | ZD02 | Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors. |
+| Stacky circle or interval | 57R18 | ZD02 | Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors. |
 | Circle crossed product and Toeplitz algebra | 46L55 47L80 | ZD04 | One applies to the orbit circle for free finite rotations or to the Toeplitz symbol circle. No spectral value follows for the algebra. |
 
 **G** Test local branches or prime chains. **T** Transport around loops can act on coefficients. **Cn** A symbol map retains a boundary. **Sch** Groupoid sheaves keep endpoint inertia.
@@ -98,7 +98,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL04
 
-**2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2** · Q04-004 · MSC2020 57K20 53D05 14H52 14G35 14D23 54F45 58B34 58B32 13C15
+**2 — $S^2$, $T^2$, Riemann and symplectic surfaces, elliptic curves over $\mathbb C$, modular curves, $\mathbb H^2$ — $\mathcal M_{1,1}$, $Y_0(N)$, $[T^2/\Gamma]$, weighted projective lines, $A_\alpha$ with 2D spectral triple; $\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2** · Q04-004 · MSC2020 57K20 53D05 14H52 14G35 14D23 57R18 58B34 58B32 13C15
 
 [T13](FAMILIES_01_15.md#t13) · [T17](FAMILIES_16_30.md#t17) · [T18](FAMILIES_16_30.md#t18) · [T32](FAMILIES_31_45.md#t32) · [T38](FAMILIES_31_45.md#t38)
 
@@ -115,7 +115,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | S², T², hyperbolic plane, Riemann and symplectic surfaces | 57K20 53D05 | ZD02 | Real two. A Riemann surface has complex dimension one. |
 | Elliptic curves, Y₀(N), modular curves | 14H52 14G35 | ZD02 | Complex one under smooth complex realization. |
 | Elliptic stack and weighted projective line | 14D23 | ZD08 ZD02 | Over ℂ the weighted quotient of the punctured affine plane by positive-weight multiplicative scaling has dimension 2−1=1 complex. Both stacks have real two-dimensional orbifold charts. |
-| Torus quotient by finite Γ | 54F45 | ZD02 | A smooth finite group action gives real two-dimensional orbifold charts. |
+| Torus quotient by finite Γ | 57R18 | ZD02 | A smooth finite group action gives real two-dimensional orbifold charts. |
 | Rotation algebra and Podleś sphere | 58B34 58B32 | ZD09 | Two for the flat torus triple and the isospectral sphere triple respectively. |
 | Spec ℤ[x] | 13C15 | ZD03 | Krull two. No real surface asserted. |
 
@@ -123,13 +123,13 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Placement.** Move the chosen Podleś spectral model here from its source association in FL05.
 
-**Loss.** Equal real dimension does not identify a family with its base.
+**Loss.** Equal real dimension does not identify a fiber of a family with its base.
 
 **Check.** The elliptic stack and an elliptic fiber each give two real dimensions in analytic charts. Their universal family has four.
 
 ## FL05
 
-**3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3)** · Q04-005 · MSC2020 57K35 22E15 57K10 57K30 53D10 55R10 57R30 46L55 58B32 58B34 14G40
+**3 — $S^3$, $\mathbb H^3$, $\mathrm{SU}(2)$, $\mathrm{SL}_2(\mathbb R)$, knot complements, contact 3-manifolds, Thurston geometries — 3D orbifolds, Seifert fibered stacks, foliation algebras, quantum $\mathrm{SU}_q(2)$ and Podleś sphere, arithmetic threefolds (Krull 3)** · Q04-005 · MSC2020 57K35 22E15 57K10 57K30 53D10 57R18 55R10 57R30 46L55 58B32 58B34 14G40
 
 [T13](FAMILIES_01_15.md#t13) · [T19](FAMILIES_16_30.md#t19) · [T23](FAMILIES_16_30.md#t23) · [T32](FAMILIES_31_45.md#t32) · [T38](FAMILIES_31_45.md#t38)
 
@@ -147,7 +147,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | SU(2) and SL₂(ℝ) | 22E15 | ZD02 | Both real three. SU(2) is diffeomorphic to S³. |
 | Trefoil complement and Dehn surgery | 57K10 57K30 | ZD02 | The open complement is three-dimensional. Filling its compact exterior along a slope produces a closed three-manifold. |
 | Contact three-manifold | 53D10 | ZD02 | Three-dimensional base with a two-plane contact field. |
-| Orbifold and Seifert examples | 57K35 55R10 | ZD02 | A three-orbifold has three-dimensional charts. A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. |
+| Orbifold and Seifert examples | 57R18 57K35 55R10 | ZD02 | A three-orbifold has three-dimensional charts. A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. |
 | Foliation algebra | 57R30 46L55 | ZD09 | An ambient three-manifold alone supplies no summability threshold. |
 | Quantum SU_q(2) and Podleś sphere | 58B32 58B34 | ZD09 | For 0<q<1 the isospectral SU_q(2) triple has dimension three. The indicated sphere triple has dimension two. |
 | Arithmetic threefold | 14G40 | ZD03 | Krull three when total dimension is meant, for example Spec ℤ[x,y]. |

@@ -24,7 +24,7 @@ Weight-zero hyperbolic Laplacian · [T13](FAMILIES_01_15.md#t13) · [T23](FAMILI
 
 **Spectrum.** Mixed. Discrete eigenvalues coexist with a continuous part starting at 1/4. Write λ = s(1−s) = 1/4+r² for s = 1/2+ir. A λ below 1/4 requires imaginary r.
 
-**Loss.** The same Laplace value can label different spectral contributions. A single λ supplies no finite-prime eigenvalues.
+**Loss.** The same Laplace value can label different spectral contributions. A single λ need not determine the finite-prime eigenvalues.
 
 **Check.** The constant is square-integrable because the area is finite. Its eigenvalue zero corresponds to r = ±i/2. It is not cuspidal.
 
@@ -88,7 +88,7 @@ Automorphic right regular representation for connected reductive G over ℚ · [
 
 **G** Vary level and central character. **T** Keep the local factors of a representation. **Cn** Use the right regular action before taking fixed vectors. **Sch** Distinguish a direct integral from a sum.
 
-**Spectrum.** Automorphic. Casimir eigenvalues can index constituents under specified conventions. General invariant operators need domains and a separate adjoint analysis.
+**Spectrum.** Automorphic. For a fixed invariant bilinear form the Casimir acts on an irreducible constituent by a scalar, which inequivalent constituents can share. General invariant operators need domains and a separate adjoint analysis.
 
 **Loss.** K-fixed vectors can vanish. A fixed-vector space need not carry the full right G(𝔸) action.
 
@@ -96,7 +96,7 @@ Automorphic right regular representation for connected reductive G over ℚ · [
 
 ## SC10
 
-**General $G$ — $G(\mathbb Q)\backslash G(\mathbb A)/K$ — Invariant differential/Casimir operators, Hecke algebra $\mathcal H(G,K)$, automorphic representations and $L$-parameters** · Q10-003 · MSC2020 22E50 11F70 43A20
+**General $G$ — $G(\mathbb Q)\backslash G(\mathbb A)/K$ — Invariant differential/Casimir operators, Hecke algebra $\mathcal H(G,K)$, automorphic representations and $L$-parameters** · Q10-003 · MSC2020 22E50 11F70 20C08
 
 Local convolution at a finite place · [T23](FAMILIES_16_30.md#t23) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 

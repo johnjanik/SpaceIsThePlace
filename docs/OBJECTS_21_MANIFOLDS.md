@@ -33,9 +33,9 @@ Positive continuous functions as a Banach manifold · [T42](FAMILIES_31_45.md#t4
 | Principle | Model under review |
 |---|---|
 | Structure | Use strictly positive functions in C([0,1],ℝ) with the uniform norm |
-| Symmetry | Multiplication by a positive continuous function is a smooth automorphism of the manifold |
+| Symmetry | Multiplication by a strictly positive continuous function is a smooth automorphism of the manifold |
 | Dimension | Every tangent is the infinite-dimensional sup-norm Banach space |
-| Classification | Pointwise log and exp give inverse global smooth charts between the positive cone and the full linear space |
+| Classification | Pointwise log and exp give inverse global smooth charts between the open cone of strictly positive functions and the full linear space |
 | Realization | Compactness makes each strictly positive function bounded away from zero |
 
 **G** Norm-smooth parameter dependence controls all evaluations uniformly. **T** Pointwise multiplication is continuous bilinear on the ambient space. **Cn** These functions act by bounded multiplication on Lebesgue L². **Sch** Differentiation of log gives the continuous family h ↦ h/f.

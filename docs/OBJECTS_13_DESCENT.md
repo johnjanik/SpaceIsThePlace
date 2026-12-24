@@ -18,11 +18,11 @@ v-sheaf of sets · [T33](FAMILIES_31_45.md#t33) · [T29](FAMILIES_16_30.md#t29)
 | Symmetry | Natural automorphisms act on sections. Individual sections have no additional arrows. |
 | Dimension | A general v-sheaf carries no default geometric dimension. |
 | Classification | Use natural isomorphism on all tests, including tests with nontrivial covers. |
-| Realization | A perfectoid space represents a v-sheaf by subcanonicity. |
+| Realization | A perfectoid space of characteristic p represents a v-sheaf by subcanonicity. A perfectoid space over ℚ_p enters through its tilt. |
 
 **G** Evaluate on S and compare with the equalizer on a cover and its double overlap. **T** Set-valued descent does not specify a linear tensor category. **Cn** The descent condition selects no operator algebra. **Sch** Sheafification enforces local equality and gluing.
 
-**Check.** For S covered by two copies of itself by the identity, a matching pair must be (a,a). The equalizer is exactly the original set of sections.
+**Check.** For S covered by two copies of itself by the identity, a matching pair must be (a,a). The equalizer is F(S) for every presheaf F, since this cover is split. For S = S₁ ⊔ S₂ with nonempty parts a v-sheaf needs F(S) = F(S₁) × F(S₂). The presheaf with two values on nonempty tests and one on ∅ fails, with two sections instead of four.
 
 ## Z07
 
@@ -32,7 +32,7 @@ Diamond on Perf · [T29](FAMILIES_16_30.md#t29) · [T33](FAMILIES_31_45.md#t33)
 
 | Principle | Model under review |
 |---|---|
-| Structure | A pro-étale sheaf presented as X/R for a perfectoid X with a pro-étale equivalence relation R represented by a perfectoid space. Both projections are pro-étale. Diamonds satisfy v-descent. |
+| Structure | A pro-étale sheaf presented as X/R for a perfectoid X with a pro-étale equivalence relation R represented by a perfectoid space. Both projections are pro-étale. Every diamond is a v-sheaf. |
 | Symmetry | An equivalence relation is a subobject of X × X. Its quotient has no residual stabilizer groups at sections. |
 | Dimension | For a spatial diamond one can measure chains of specializations on the underlying spectral space. |
 | Classification | Compare sheaves independently of the chosen presentation. |
@@ -40,7 +40,7 @@ Diamond on Perf · [T29](FAMILIES_16_30.md#t29) · [T33](FAMILIES_31_45.md#t33)
 
 **G** A point of Spd ℚ_p on S is an isomorphism class of untilts over ℚ_p with the tilt identified with S. **T** Finite étale objects over connected examples support Galois fiber functors. **Cn** Forgetting to an orbit set alone loses sheaf data. **Sch** Suitable diamonds support étale coefficient categories and pullbacks.
 
-**Check.** The relation identifying the two copies of each point in X ⊔ X has quotient X. In contrast the trivial action of a group on X yields a stack with nontrivial automorphisms if the action groupoid is retained.
+**Check.** The relation identifying the two copies of each point in X ⊔ X has quotient X. In contrast the trivial action of a nontrivial group on a nonempty X yields a stack with nontrivial automorphisms if the action groupoid is retained.
 
 ## Z09
 
@@ -70,7 +70,7 @@ Artin v-stack in the sense of Fargues and Scholze · [T32](FAMILIES_31_45.md#t32
 |---|---|
 | Structure | A small v-stack with diagonal representable in locally spatial diamonds and a surjective separated cohomologically smooth atlas from a locally spatial diamond. |
 | Symmetry | Pulling back the diagonal produces the sheaf of isomorphisms between two objects. |
-| Dimension | Use cohomological dimension of smooth maps in the geometric normalization, keeping cohomological shifts separate. |
+| Dimension | Use the ℓ-dimension d of a cohomologically smooth map f, for which f^!𝔽_ℓ is locally 𝔽_ℓ[2d]. It can vary between components. |
 | Classification | Existence of a qualifying atlas is a property of the stack. Different atlases may present the same stack. |
 | Realization | A locally spatial diamond itself has an identity atlas. |
 
@@ -88,7 +88,7 @@ The bundle stack on the relative Fargues–Fontaine curve · [T32](FAMILIES_31_4
 |---|---|
 | Structure | Fix a connected reductive G over ℚ_p. On perfectoid bases S over the algebraic closure of 𝔽_p consider G-bundles on the relative curve X_S. |
 | Symmetry | Each bundle has its own automorphism v-sheaf. |
-| Dimension | The stack is cohomologically smooth of dimension zero in the Fargues–Scholze sense. Its curve and individual strata have their own dimension conventions. |
+| Dimension | The stack is cohomologically smooth of dimension zero in the Fargues–Scholze sense. In the same sense the stratum of b in B(G) has dimension −⟨2ρ, ν_b⟩, with 2ρ the sum of positive roots and ν_b the dominant Newton point. This is 0 exactly for basic b. Over a geometric point the schematic curve has Krull dimension one. |
 | Classification | Geometric isomorphism classes over algebraically closed perfectoid fields are indexed by B(G), the set of Frobenius-conjugacy classes over the completed maximal unramified extension. |
 | Realization | For GL_n use rank-n vector bundles. See [Z12](OBJECTS_13_CURVES.md#z12). |
 

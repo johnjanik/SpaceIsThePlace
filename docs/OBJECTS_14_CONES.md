@@ -4,7 +4,7 @@
 
 DG-IDs distinguish models of O14 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Use additive notation for sharp fine saturated monoids P. Sharp means the only unit is 0. The three constructions below retain different information from the same chart.
+Use additive notation for sharp fine saturated monoids P. Sharp means the only unit is 0. For one chart the three constructions below determine the same monoid P. They differ in the geometry they build from it and in the maps that geometry allows.
 
 ## DG06
 
@@ -20,7 +20,7 @@ Kato fan with sharp monoid sheaf · [T31](FAMILIES_31_45.md#t31) · [T03](FAMILI
 | Classification | A monoid prime has a face as its complement. The stalk at the prime is the sharpening after inverting that face. |
 | Realization | For a simple normal crossings pair without branch identifications, the local fan records the boundary strata and their characteristic monoids. |
 
-**G** A local map from a sharp monoid stalk to a test monoid detects which sections stay nonunits. **T** The group completions provide lattices. They omit coefficients along strata. **Cn** Continuous complex functions on a finite specialization chain are constant and lose its order. **Sch** Restriction maps between stalks encode generization by sharpening.
+**G** A map from a chart P to a sharp test monoid has a face as its zero set. The induced map from the stalk at the complementary prime is local. **T** The group completions provide lattices. They omit coefficients along strata. **Cn** Continuous complex functions on a finite specialization chain are constant and lose its order. **Sch** Restriction maps between stalks encode generization by sharpening.
 
 **Check.** For ℕ² the four faces are the origin, two coordinate rays and the whole quadrant. The corresponding stalk ranks are 2,1,1,0. The fan has four points even when a boundary stratum contains infinitely many scheme points.
 

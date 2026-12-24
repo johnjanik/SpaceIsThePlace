@@ -8,7 +8,7 @@ For the Higgs and Hitchin records take a smooth connected projective complex cur
 
 ## MD06
 
-**Higgs-bundle and instanton moduli** · O17-006 · MSC2020 14H60 14D20 53D30
+**Higgs-bundle and instanton moduli** · O17-006 · MSC2020 14H60 14D20 53C07
 
 Dolbeault moduli of Higgs bundles · [T26](FAMILIES_16_30.md#t26) · [T17](FAMILIES_16_30.md#t17) · [T18](FAMILIES_16_30.md#t18)
 
@@ -20,7 +20,7 @@ Dolbeault moduli of Higgs bundles · [T26](FAMILIES_16_30.md#t26) · [T17](FAMIL
 | Classification | The semistable coarse space identifies S-equivalent pairs. Each class has a polystable representative. Coprime n and d force semistability to imply stability. |
 | Realization | In degree zero nonabelian Hodge theory relates polystable pairs to semisimple complex representations. This correspondence depends on the complex curve and is generally nonalgebraic. |
 
-**G** An object over T has a bundle and relative Higgs field on C × T with stability imposed fiberwise. **T** Tensoring Higgs pairs adds their fields by the Leibniz rule. Fixed rank and degree are not closed under this operation. **Cn** The harmonic metric solves the analytic equations for a polystable degree-zero pair. The corresponding flat monodromy need not be unitary. **Sch** The commutator with Φ defines the two-term deformation complex End E → End E ⊗ K.
+**G** An object over T has a bundle and relative Higgs field on C × T with stability imposed fiberwise. **T** Tensoring Higgs pairs adds their fields by the Leibniz rule. Two pairs of rank n and degree d give rank n² and degree 2dn. Fixed rank and degree are closed under this operation only for n=1 and d=0. **Cn** The harmonic metric solves the analytic equations for a polystable degree-zero pair. The corresponding flat monodromy need not be unitary. **Sch** The commutator with Φ defines the two-term deformation complex End E → End E ⊗ K.
 
 **Check.** In rank one every line is stable and the field is a holomorphic one-form. The coarse space is Picᵈ(C) × H⁰(C,K), of dimension 2g. The zero section retains all degree-d lines.
 

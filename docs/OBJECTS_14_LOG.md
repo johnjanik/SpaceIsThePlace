@@ -33,7 +33,7 @@ Semistable nodal family xy = t · [T31](FAMILIES_31_45.md#t31) · [T25](FAMILIES
 | Structure | Over a field k take Spec k[x,y,t]/(xy−t) over Spec k[t]. Mark t=0 on the base and xy=0 on the total space with divisorial log structures. |
 | Symmetry | The action (x,y) ↦ (ux,u⁻¹y) preserves the fibers. Swapping x and y exchanges the branches. |
 | Dimension | Total dimension two, fiber dimension one. At the node characteristic ranks are one on the base and two on the source. |
-| Classification | The log chart ℕ → ℕ² sends 1 to (1,1). Retain the map to the base when comparing degenerations. |
+| Classification | The log chart ℕ → ℕ² sends 1 to (1,1). In general a degeneration is a flat family over a base with a marked point. Its fibers over the other points degenerate to the fiber there, the special fiber. Retain the map to the base when comparing degenerations. |
 | Realization | Each nonzero fiber over a k-rational parameter is a multiplicative group as a variety. The special fiber is two affine lines crossing transversely. |
 
 **G** For a test arc with finite orders a and b on x and y the order of t is a+b. **T** Over ℂ the two boundary loops map to the same generator of the fundamental group of the punctured base. **Cn** The circle action given by unit complex u preserves the product and acts on the nearby annulus. **Sch** Relative log differentials satisfy dlog x + dlog y = 0, giving a free rank-one module in this chart.

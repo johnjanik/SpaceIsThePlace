@@ -38,7 +38,7 @@ Instance of a specified class · [T01](FAMILIES_01_15.md#t01) · [T45](FAMILIES_
 |---|---|
 | Structure | Check an object against the defining data of the class |
 | Symmetry | Require the property to be invariant under the chosen isomorphisms |
-| Dimension | The class label supplies no single dimension |
+| Dimension | The class label fixes a dimension only when its definition implies one, as for smooth surfaces |
 | Classification | Record X as an object of a category or an example of a family |
 | Realization | Use an explicit structure witness |
 
@@ -64,7 +64,7 @@ Subset inclusion A ⊆ B · [T01](FAMILIES_01_15.md#t01) · [T02](FAMILIES_01_15
 | Classification | The canonical injection sends each element to itself |
 | Realization | Compositions give nested subsets |
 
-**G** Check the element predicate. **T** No tensor operation required. **Cn** Subalgebras require closure conditions. **Sch** A categorical subobject uses a monomorphism up to isomorphism over its target.
+**G** Check the element predicate. **T** No tensor operation required. **Cn** Subalgebras require closure conditions. **Sch** A categorical subobject uses a monomorphism up to isomorphism over its target. A subcategory takes some objects and some arrows between them, with their identities and closed under composition. It is full when it takes every arrow between its objects.
 
 **Evidence.** Definition. Literal inclusions form a partial order on subsets of a fixed set.
 
@@ -83,10 +83,10 @@ Underlying-set functor Top → Set · [T04](FAMILIES_01_15.md#t04) · [T45](FAMI
 | Structure | Keep points and underlying functions |
 | Symmetry | Homeomorphisms induce bijections |
 | Dimension | The output omits topological dimension |
-| Classification | The functor is faithful and generally not full |
-| Realization | Forget the topology |
+| Classification | The functor is faithful and generally not full. The discrete topology on a set gives its left adjoint, the indiscrete topology its right adjoint. A functor F is left adjoint to U when Hom(FS,X) ≅ Hom(S,UX) naturally in S and X |
+| Realization | Forget the topology. In general a forgetful functor drops a structure or a condition on the objects and keeps the underlying map of each arrow. Riem → Diff drops the metric in this way, and Diff → TopMan the smooth atlas |
 
-**G** Singleton tests survive. **T** Tensor compatibility needs separate specification. **Cn** Forgetting the norm changes the morphism test. **Sch** Check the induced map on Hom sets.
+**G** Singleton tests survive. **T** Tensor compatibility needs separate specification. **Cn** Forgetting the norm changes the morphism test for Banach spaces and not for C*-algebras. **Sch** Check the induced map on Hom sets. A functor is faithful when these maps are injective, full when they are surjective and fully faithful when they are bijective.
 
 **Evidence.** Example. Faithfulness follows because continuous maps are determined by their underlying functions.
 
@@ -102,13 +102,13 @@ Contravariant equivalence via Gelfand duality · [T04](FAMILIES_01_15.md#t04) ·
 
 | Principle | Supplemental review |
 |---|---|
-| Structure | Use compact Hausdorff spaces and commutative unital complex C*-algebras with unital star maps |
+| Structure | Use compact Hausdorff spaces and commutative unital complex C*-algebras with unital ∗-homomorphisms |
 | Symmetry | Automorphisms act by pullback |
 | Dimension | No universal dimension shift |
 | Classification | An equivalence from the opposite category reverses arrows |
 | Realization | Use continuous functions and the character spectrum |
 
-**G** Evaluate characters. **T** Tensor products represent products of compact spaces. **Cn** The norm and involution enter reconstruction. **Sch** Use natural isomorphisms for both composites.
+**G** Evaluate characters. **T** Tensor products represent products of compact spaces. **Cn** The norm and involution enter reconstruction. **Sch** A natural transformation from F to G is a family of arrows η_x: F(x) → G(x) with G(f)η_x = η_yF(f) for every arrow f: x → y. It is a natural isomorphism when every η_x is invertible. A functor is an equivalence when some functor back makes both composites naturally isomorphic to the identity, for ∞-categories naturally equivalent.
 
 **Evidence.** Theorem. Gelfand duality is an anti-equivalence in these categories.
 
@@ -124,7 +124,7 @@ Invertible morphism in a fixed category · [T45](FAMILIES_31_45.md#t45) · [T01]
 
 | Principle | Supplemental review |
 |---|---|
-| Structure | Specify f and its two-sided inverse |
+| Structure | Specify f: X → Y and its two-sided inverse. A category has for f: X → Y and g: Y → Z a composite gf: X → Z, associative and with an identity for every object |
 | Symmetry | Automorphisms are isomorphisms from an object to itself |
 | Dimension | Only invariants of the chosen category are preserved |
 | Classification | Require both compositions to be identities |
@@ -172,9 +172,9 @@ Binary product with projections · [T01](FAMILIES_01_15.md#t01) · [T45](FAMILIE
 | Symmetry | Permuting factors gives a canonical isomorphism |
 | Dimension | Finite cardinalities multiply in Set |
 | Classification | Maps into the product correspond naturally to pairs of maps from a common source |
-| Realization | For sets take ordered pairs |
+| Realization | For sets take ordered pairs. The pullback of B → A ← C then consists of the pairs (b,c) with equal images in A |
 
-**G** Test with every source S. **T** Tensor products represent bilinear maps in vector spaces. **Cn** Product algebras need their own norm convention. **Sch** Retain the limiting cone.
+**G** Test with every source S. **T** Tensor products represent bilinear maps in vector spaces. **Cn** A product of Banach algebras needs a norm convention. For C*-algebras the maximum norm is forced. **Sch** Retain the limiting cone. A limit of a small diagram is an object with compatible arrows to all its members through which every other such family factors uniquely. Products are the limits of two objects without arrows, pullbacks those of B → A ← C. When the pullbacks along a fixed arrow S′ → S exist, X ↦ X ×_S S′ is a functor from objects over S to objects over S′, the base change.
 
 **Evidence.** Universal property. Each pair of maps factors uniquely through the projections.
 
@@ -190,13 +190,13 @@ Pushout of B ← A → C · [T01](FAMILIES_01_15.md#t01) · [T45](FAMILIES_31_45
 
 | Principle | Supplemental review |
 |---|---|
-| Structure | Identify the two images of each element of A in the disjoint union |
+| Structure | For sets identify the two images of each element of A in the disjoint union |
 | Symmetry | Isomorphic spans give isomorphic pushouts |
 | Dimension | For finite sets with both maps injective subtract the size of A from the sum of the other sizes |
 | Classification | Maps out correspond to pairs agreeing on A |
-| Realization | Use the equivalence relation generated by the identifications |
+| Realization | Use the equivalence relation generated by the identifications. The quotient of X by an equivalence relation R is the colimit of the two projections R ⇉ X, so maps out of it are the maps out of X that agree on related points. In spaces it has the quotient topology, in groups and rings R comes from a normal subgroup or an ideal |
 
-**G** Test maps to every target. **T** Module pushouts use a cokernel. **Cn** Operator-algebraic gluing needs a specified category. **Sch** A homotopy pushout retains coherence.
+**G** Test maps to every target. **T** Module pushouts use a cokernel. **Cn** Operator-algebraic gluing needs a specified category. **Sch** Reversing all arrows in the definition of a limit in [SX08](SUPPLEMENTAL_05_RELATIONS.md#sx08) gives colimits, and pushouts are the colimits of B ← A → C. A homotopy pushout retains coherence.
 
 **Evidence.** Universal property. The two structure maps give the universal compatible cocone.
 
@@ -222,13 +222,13 @@ Hausdorff compactification · [T04](FAMILIES_01_15.md#t04)
 
 **Evidence.** Example. A noncompact locally compact Hausdorff space has a one-point compactification.
 
-**Loss.** The original space alone does not choose a unique compactification.
+**Loss.** The original space alone need not determine the compactification. A compact X has only itself.
 
-**Check.** The open interval embeds densely in its closed interval and in a circle missing one point. The remainders have two points and one point respectively.
+**Check.** The open interval embeds densely in its closed interval and in a circle, where its image misses one point. The remainders have two points and one point respectively.
 
 ## SX11
 
-**analogy** · X05-029 · MSC2020 11M55 11F72
+**analogy** · X05-029 · MSC2020 11M36 11F72
 
 Analogy between arithmetic and geodesic trace formulas · [T27](FAMILIES_16_30.md#t27) · [T38](FAMILIES_31_45.md#t38) · [T41](FAMILIES_31_45.md#t41)
 
@@ -246,7 +246,7 @@ Analogy between arithmetic and geodesic trace formulas · [T27](FAMILIES_16_30.m
 
 **Loss.** No theorem, map or equality may be inferred from the label alone.
 
-**Check.** At the second repeat the prime weight contains p⁻¹. A hyperbolic orbit has a denominator involving sinh of its length. Matching lengths would still leave different weights.
+**Check.** At the second repeat the prime weight contains p⁻¹. A hyperbolic orbit of primitive length ℓ has the denominator 2 sinh ℓ there, which is p − p⁻¹ for ℓ = log p. Matching lengths would still leave different weights.
 
 ### Sources and related records
 

@@ -17,7 +17,7 @@ Smooth genus-g curve stack, g ≥ 2 · [T26](FAMILIES_16_30.md#t26) · [T32](FAM
 | Structure | Take unpointed curve families of genus g. Compactification by stable curves is a separate moduli problem. |
 | Symmetry | Curve automorphisms are finite. The stabilizer can vary across the stack. |
 | Dimension | The tangent space H¹(C,T_C) has dimension 3g−3 by Riemann–Roch since H⁰(C,T_C)=0. The curve has dimension one. |
-| Classification | This is a smooth Deligne–Mumford stack. A coarse point remembers a geometric isomorphism class. |
+| Classification | This is a smooth Deligne–Mumford stack. A coarse point remembers a geometric isomorphism class. In genus 0 and 1 the stack of smooth curves is algebraic as well, of dimension −3 and 0, with stabilizers PGL₂ and extensions of finite groups by elliptic curves. In genus 1 a family may then be an algebraic space over its base. For 2g−2+n > 0 the stable curves of arithmetic genus g, proper connected nodal curves with n distinct smooth marked points and finitely many automorphisms that fix them, form a proper smooth Deligne–Mumford stack of dimension 3g−3+n |
 | Realization | The Torelli morphism sends a curve to its principally polarized Jacobian in MD09. |
 
 **G** An object over T is a smooth proper family of curves with the stated fiber conditions. **T** A family carries the weight-one cohomology variation with its symplectic pairing. **Cn** Uniformization supplies a hyperbolic metric on each complex fiber and hence a Laplacian. **Sch** The relative canonical bundle pushes forward to the rank-g Hodge bundle.

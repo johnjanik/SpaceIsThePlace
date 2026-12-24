@@ -54,7 +54,7 @@ Singular cohomology functor · [T06](FAMILIES_01_15.md#t06)
 | Classification | Compare graded groups or, for ring coefficients, the graded ring. Neither is claimed complete |
 | Realization | For CW sources [D04](OBJECTS_03_CLASSIFIERS.md#d04) represents degree n by maps to K(A,n) |
 
-**G** For CW sources classes pull back from the universal class. **T** No neutral tensor structure specified. **Cn** The cup product is a graded operation without a C*-norm here. **Sch** Derived Hom gives cochains with coefficients.
+**G** For CW sources classes pull back from the universal class. **T** No neutral tensor structure specified. **Cn** The cup product is a graded operation without a C*-norm here. **Sch** Derived Hom gives cochains with coefficients. For a connected X with universal cover X̃ and a module M over ℤ[π₁] the complex Hom over ℤ[π₁] from the chains of X̃ to M computes cohomology with local coefficients. For X = BG with a discrete group G this is group cohomology. Sheaf cohomology is the derived functor of global sections. For a profinite group continuous cochains with values in a discrete module compute its cohomology, and for the absolute Galois group of a field this is Galois cohomology.
 
 **Check.** On the torus the two integral coordinate classes multiply to a generator of H². On the wedge in D02 every product of two degree-one classes vanishes by restriction to the summands. Thus the cup ring separates this pair while the groups agree.
 

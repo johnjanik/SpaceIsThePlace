@@ -51,10 +51,10 @@ Complex C∗-algebras and commutative reconstruction · [T36](FAMILIES_31_45.md#
 | Structure | A complete normed complex ∗-algebra with the C∗ identity, allowing nonunital examples |
 | Symmetry | Use ∗-isomorphism for exact recovery |
 | Dimension | For commutative A use covering dimension of its character space when appropriate. No default spectral dimension |
-| Classification | Gelfand duality identifies commutative examples with C₀(X) for locally compact Hausdorff X |
+| Classification | Gelfand duality identifies commutative examples with C₀(X) for locally compact Hausdorff X. Here C₀(X) consists of the continuous functions f: X → ℂ such that the set where abs(f) ≥ ε is compact for every ε > 0 |
 | Realization | The Gelfand transform evaluates at nonzero characters |
 
-**G** For compact X unital ∗-homomorphisms C(X) → C(Y) test continuous maps Y → X. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of state representations is faithful. **Sch** Morita equivalence preserves the Hilbert module theory while allowing different algebras.
+**G** For compact X and Y unital ∗-homomorphisms C(X) → C(Y) test continuous maps Y → X. For locally compact X and Y the nondegenerate ∗-homomorphisms C₀(X) → C₀(Y) are the pullbacks along proper maps Y → X. A general ∗-homomorphism is the pullback along a proper map from an open subset of Y, extended by zero. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of state representations is faithful. **Sch** Morita equivalence preserves the Hilbert module theory while allowing different algebras.
 
 **Check.** C([0,1]) and M₂(C([0,1])) have homeomorphic primitive spectra. Only the first has characters. The primitive spectrum alone loses the block size.
 

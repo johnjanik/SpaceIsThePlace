@@ -14,7 +14,7 @@ Fargues–Scholze spectral action for split reductive G over a p-adic field F ·
 
 | Principle | Langlands incarnation |
 |---|---|
-| Structure | Use the relative Fargues–Fontaine curve and ℓ-adic coefficients with ℓ distinct from p |
+| Structure | Use the relative Fargues–Fontaine curve and coefficients in ℚ̄_ℓ with ℓ distinct from p and a fixed square root of q. The other square root twists a parameter of GL₂ by the unramified quadratic character |
 | Symmetry | Bundle strata encode groups of automorphisms including G(F) at the trivial bundle |
 | Dimension | The dimension of the schematic curve does not grade the entire sheaf category |
 | Classification | Separate the stack of Weil parameters from its semisimple points |
@@ -22,11 +22,11 @@ Fargues–Scholze spectral action for split reductive G over a p-adic field F ·
 
 **G** Test bundles on relative curves. **T** Geometric Satake supplies dual-group coefficients. **Cn** Smooth representations occur through bundle strata. **Sch** Perfect complexes give endofunctors by the spectral action.
 
-**Bridge.** Theorem. The Fargues–Scholze construction includes a monoidal action and attaches semisimple parameters to irreducible smooth representations. See [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05) and [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15).
+**Bridge.** Theorem. The Fargues–Scholze construction includes a monoidal action and attaches semisimple parameters to irreducible smooth representations. On the stratum of b the lisse derived category is the derived category of all smooth representations of G_b(F), and it contains sheaves extended by zero from the open stratum of the trivial bundle. So its objects need not be locally constant, in contrast to the lisse sheaves of [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19). See [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05) and [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15). Fargues and Scholze treat every reductive group over every non-Archimedean local field, and the action also exists over ℤ_ℓ under a condition on ℓ. For quasisplit G they conjecture an equivalence between the compact objects of the category on Bun_G and the bounded coherent complexes on the parameter stack with quasicompact support, for integral coefficients with nilpotent singular support.
 
-**Loss.** An action alone does not establish an equivalence of the acting and receiving categories. Semisimplification can lose monodromy as in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04).
+**Loss.** An action alone does not establish an equivalence of the acting and receiving categories. The chart named Local geometric shows another program, critical-level modules and opers over the complex formal disc, see [C08](review/charts/chart-08.md). Semisimplification can lose monodromy as in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04).
 
-**Check.** The unit perfect complex acts by the identity. For a split torus the trivial character and its tensor product with itself must therefore induce the same unit operation.
+**Check.** The unit perfect complex acts by the identity. For a split torus the trivial character of the dual torus and its tensor product with itself must therefore induce the same unit operation.
 
 ## LI06
 
@@ -58,7 +58,7 @@ Etingof–Frenkel–Kazhdan parabolic PGL₂ model on the complex projective lin
 
 | Principle | Langlands incarnation |
 |---|---|
-| Structure | Fix four distinct marked points and use the paper’s Hilbert space of square-integrable half-densities on the stable parabolic moduli locus |
+| Structure | Fix four distinct marked points and use the paper’s Hilbert space of square-integrable half-densities on the stable parabolic moduli locus, with its two parity components identified by the modification at one marked point, as in [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12) |
 | Symmetry | Normalized Hecke operators at unmarked points commute |
 | Dimension | The Hilbert space can be infinite-dimensional while joint eigenspaces are finite-dimensional |
 | Classification | Record joint eigenvalue functions and their multiplicities |
@@ -66,7 +66,7 @@ Etingof–Frenkel–Kazhdan parabolic PGL₂ model on the complex projective lin
 
 **G** Keep the moving modification point separate from the marked set. **T** The modification type is discrete data. **Cn** Compactness and self-adjointness are analytic theorems in this example. **Sch** A sheaf kernel by itself does not specify a Hilbert completion.
 
-**Bridge.** Theorem. In this genus-zero model the commuting compact self-adjoint Hecke operators admit an orthogonal joint eigenspace decomposition. See Proposition 3.11 and Theorem 3.17 of the parabolic study.
+**Bridge.** Theorem. In this genus-zero model the commuting compact self-adjoint Hecke operators admit an orthogonal joint eigenspace decomposition. See Proposition 3.11 and Theorem 3.17 of the parabolic study. In general take a split group G and a smooth projective curve over a local field F, which is ℝ, ℂ or a field as in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04). A half-density on the F-points of a locus in Bun_G is a section of a square root of the bundle of densities, so the product of one with the conjugate of another can be integrated. The very stable locus consists of the bundles without nonzero nilpotent Higgs field. The Hecke operator of a coweight λ at a point x integrates a half-density over the modifications of type λ at x. For simple G and λ ≠ 0 Etingof, Frenkel and Kazhdan conjecture that these operators are compact, normal and commuting on square-integrable half-densities, and for F = ℂ that the opers for the dual group with real monodromy index their joint spectrum.
 
 **Loss.** One operator can have coincident eigenvalues on different joint eigenspaces. Compactness in this example cannot be assumed on arbitrary moduli spaces.
 

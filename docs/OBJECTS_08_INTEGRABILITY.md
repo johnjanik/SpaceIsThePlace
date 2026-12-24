@@ -126,8 +126,8 @@ Cooriented contact manifolds · [T19](FAMILIES_16_30.md#t19) · [T18](FAMILIES_1
 | Classification | Defining forms for the same cooriented field differ by a positive function |
 | Realization | Symplectization gives d(exp(t)α) on ℝ × M |
 
-**G** Curves test tangency to the field. **T** The contact planes carry a conformal symplectic structure. **Cn** Reeb dynamics need a chosen form. **Sch** Local defining forms glue up to positive factors.
+**G** Curves test tangency to the field. **T** The contact planes carry a conformal symplectic structure. **Cn** Reeb dynamics need a chosen form. **Sch** Local defining forms glue up to positive factors. Without a coorientation a contact structure is a field of hyperplanes that is locally the kernel of such a form, glued up to nonzero factors. An example is ker(cos(θ/2)dx + sin(θ/2)dy) on ℝ² × S¹.
 
 **Check.** For α=dz−x dy on ℝ³, dα=−dx∧dy and α∧dα never vanishes. The Reeb vector is ∂z. Doubling α halves the Reeb vector while leaving the planes unchanged.
 
-**Evidence.** Newlander–Nirenberg, *Complex analytic coordinates in almost complex manifolds* (1957), Forster, *Lectures on Riemann Surfaces*, and Cannas da Silva, *Lectures on Symplectic Geometry*, sections on Darboux coordinates and contact geometry. See [N07–N12](OBJECTS_08_HERMITIAN.md) for the compatibility conditions and [N17](OBJECTS_08_POISSON.md#n17) for the inverse construction.
+**Evidence.** Newlander–Nirenberg, *Complex analytic coordinates in almost complex manifolds* (1957), Forster, *Lectures on Riemann Surfaces*, Cannas da Silva, *Lectures on Symplectic Geometry*, sections on Darboux coordinates and contact geometry, and Geiges, *An Introduction to Contact Topology*, for fields without coorientation. See [N07–N12](OBJECTS_08_HERMITIAN.md) for the compatibility conditions and [N17](OBJECTS_08_POISSON.md#n17) for the inverse construction.

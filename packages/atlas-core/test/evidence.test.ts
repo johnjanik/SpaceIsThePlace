@@ -2,8 +2,6 @@
    No graphics context, no DOM. */
 import { strict as assert } from 'node:assert';
 import test from 'node:test';
-import { fileURLToPath } from 'node:url';
-import { dirname, resolve } from 'node:path';
 import {
   HOME,
   claimClosure,
@@ -36,20 +34,13 @@ import {
   type AtlasData,
   type NavState,
 } from '../src/index.js';
-import { loadAtlasFromDir } from '../src/node.js';
+import { changed, live, load, sign } from './atlas.js';
 
-const here = dirname(fileURLToPath(import.meta.url));
-const load = (): AtlasData => loadAtlasFromDir(resolve(here, '../../../../data'));
 const data = load();
 const ev = data.evidence!;
-const changed = (f: (d: AtlasData) => void): AtlasData => {
-  const d = load();
-  f(d);
-  return d;
-};
 
 test('projection: the live file is structurally sound', () => {
-  assert.deepEqual(validateEvidence(data), []);
+  assert.deepEqual(validateEvidence(live()), []);
   /* LN-D04 belongs to a map, so no record stores it. */
   for (const m of ev.measurements.filter((x) => x.claim && x.lane !== 'LN-D04'))
     assert.equal(data.records.get(m.subject)!.measurements![m.lane], m.value, `${m.subject} ${m.lane}`);
@@ -131,10 +122,9 @@ test('blocked premises: explain, never license', () => {
   assert.equal(follow(d, pick(d, HOME, 'E01'), 'analytify').nav.focus, 'E01', 'an unavailable crossing cannot be followed');
 });
 
-test('accepted-only: legitimately empty today, and open once people accept', () => {
+test('accepted-only: empty before anybody signs, and open afterwards', () => {
   assert.equal(crossing(data, 'analytify', 'accepted')!.verdict.ok, false);
-  const d = changed((x) => Object.values(x.evidence!.claims).forEach((c) => (c.editStatus = 'accepted')));
-  assert.equal(crossing(d, 'analytify', 'accepted')!.verdict.ok, true);
+  assert.equal(crossing(sign(load()), 'analytify', 'accepted')!.verdict.ok, true);
 });
 
 test('roles: named order is free, tuple order is not', () => {

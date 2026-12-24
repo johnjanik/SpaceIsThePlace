@@ -92,7 +92,7 @@ Real scalar field configurations · [T42](FAMILIES_31_45.md#t42) · [T08](FAMILI
 | Classification | Keep configurations, solutions of a specified equation and any quotient separate |
 | Realization | For the Dirichlet energy the smooth critical fields satisfy the scalar Laplace equation |
 
-**G** A parameterized field is a smooth function on the parameter space times B. **T** Products and derivatives generate local tensor expressions. **Cn** Laplace eigenmodes give finite cutoffs in L². **Sch** Smooth fields on the open subsets of B form a sheaf. Restrictions of fields from all of B give only a separated presheaf.
+**G** A parameterized field is a smooth function on the parameter space times B. **T** Products and derivatives generate local tensor expressions. **Cn** Laplace eigenmodes give finite cutoffs in L². **Sch** Smooth fields on the open subsets of B form a sheaf. Restrictions of fields from all of B give only a separated presheaf. In general a field configuration on B is a smooth section of a fiber bundle E → B, for E = B × X a map to the target X. Over a closed B these sections form a Fréchet manifold. Its tangent space at s consists of the sections of the vertical tangent bundle of E along s.
 
 **Check.** On the circle the real Fourier cutoff at frequency n has 2n+1 coordinates. Only the constant mode solves the periodic Laplace equation. Neither count measures the dimension of the circle.
 

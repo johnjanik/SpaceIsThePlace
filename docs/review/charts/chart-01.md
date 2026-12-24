@@ -8,8 +8,8 @@ Read paths relative to [abelian.json](../../../data/charts/abelian.json). The ch
 
 | worlds key and identities.m04.dots key | Caption and dot | Intake and MSC2020 rationale | Evidence and limit |
 |---|---|---|---|
-| motive | Rank-one motives · M04 | X07-001#m04 · 14C15 motivic summand | CLM-0093–0094, 0204–0207. M03 has rank two. No extension to arbitrary Tate twists here. |
-| galchar | Abelian Galois characters · M05 | X07-003#m05 · 11R32 Galois action | CLM-0101–0105. Use the sign values ±1 across coefficient fields. |
+| motive | Rank-one motives · M04 | X07-001#m04 names the rank-two motive M03 of Spec ℚ(i), and M04 is its sign summand · 14C15 | CLM-0093–0094, 0204–0207. M03 has rank two. No extension to arbitrary Tate twists here. |
+| galchar | Abelian Galois characters · M05 | X07-003#m05 names the Dirichlet character M06, and M05 is its Galois counterpart · 11R32 Galois action | CLM-0101–0105. Use the sign values ±1 across coefficient fields. |
 | hecke | Hecke characters · M07 | X07-005#m07 · 11R37 reciprocity | CLM-0106–0107. Use the finite-order part of the character group of A04. |
 | lfun | Dirichlet & Hecke L-functions · M08 | X07-004#m08 · 11M06 Dirichlet series | CLM-0108–0110, 0219. M06 supplies coefficients and M09 the finite factors. Entire continuation fails for the trivial character at 1. |
 | dyn | Adelic dynamics · A10 | X10-019#a10 · 11R37 monodromy | CLM-0113–0114, 0170–0172. The prime circle lies in A07. A05 retains the finite-unit directions. |

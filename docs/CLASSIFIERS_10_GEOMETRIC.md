@@ -44,9 +44,9 @@ Quantum Hitchin Hamiltonians and real opers · [T17](FAMILIES_16_30.md#t17) · [
 | Classification | In a local coordinate set T(y) = Σᵣ [−jᵣ(jᵣ+1)/(y−zᵣ)² + Hᵣ/(y−zᵣ)] over the finite marked points |
 | Realization | The differential relation (∂ᵧ² + T(y))Q_y = 0 yields a scalar oper equation on a joint eigenstate |
 
-**G** Fix the allowed singular behavior at punctures. **T** Use dual-group oper data. **Cn** Domain control for Hᵣ is separate from boundedness of Q_y. **Sch** An oper includes extra structure on a local system.
+**G** Fix the allowed singular behavior at punctures. **T** Use dual-group oper data. **Cn** Domain control for Hᵣ is separate from boundedness of Q_y. **Sch** An oper includes extra structure on a local system. For a reductive group an oper on a smooth curve over ℂ is a principal bundle with a flat connection and a reduction to a Borel subgroup that the connection moves in the simple root directions only, with every simple root component nowhere zero. The same data over ℂ((t)) give the opers on a punctured formal disc.
 
-**Spectrum.** Scoped result. Ambrosino–Teschner, Theorem 1, reports one-dimensional joint eigenspaces and a bijection with real opers under those hypotheses. Reality concerns monodromy. The general [Etingof–Frenkel–Kazhdan formulation](https://arxiv.org/abs/1908.09677) is broader.
+**Spectrum.** Scoped result. Ambrosino–Teschner, Theorem 1, reports one-dimensional joint eigenspaces and a bijection with real opers under those hypotheses. Reality concerns monodromy. The general [Etingof–Frenkel–Kazhdan formulation](https://arxiv.org/abs/1908.09677) is broader. For a smooth projective connected curve over ℂ of genus at least two and a simple simply connected group G Beilinson and Drinfeld quantize the Hitchin map. The global differential operators on a square root of the canonical bundle of Bun_G commute and form the algebra of functions on the space of opers on the curve for the dual group.
 
 **Loss.** A local differential equation alone supplies neither global single-valuedness nor the Hilbert-space norm bound. No all-ranks extension is inferred.
 
@@ -68,7 +68,7 @@ Comparison model outside bundle geometry, the twisted spin-1/2 XXX chain · [T37
 
 **G** Vary the spectral parameter u. **T** Tensor the site spaces. **Cn** The twist and normalization affect the operators. **Sch** Keep the difference equation distinct from the differential equation in SC13.
 
-**Spectrum.** Comparison. This TQ relation constrains eigenvalues of a finite chain. A common name for Q is insufficient to identify the two operator families.
+**Spectrum.** Comparison. This TQ relation constrains eigenvalues of a finite chain. A common name for Q is insufficient to identify the two operator families. In general a Baxter operator of a quantum integrable system is a family Q(u) that commutes with itself and with the transfer matrices at all parameters and solves a linear difference or differential equation in u with the transfer matrices as coefficients. For spin chains it is a difference equation. For the Gaudin and quantum Hitchin systems it is a differential equation, as for the Q_y of [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12) and [SC13](CLASSIFIERS_10_GEOMETRIC.md#sc13). For a 𝔤𝔩ₙ spin chain the equation has order n and its coefficients are the transfer matrices of the exterior powers.
 
 **Loss.** Dividing by q(u) at its zeros loses the cancellation condition. A zero-twist limit needs separate analysis.
 
@@ -76,4 +76,4 @@ Comparison model outside bundle geometry, the twisted spin-1/2 XXX chain · [T37
 
 ### Sources and related records
 
-[Analytic correspondence for complex curves](https://arxiv.org/abs/1908.09677) · [Hecke operators over local fields](https://arxiv.org/abs/2103.01509) · [Parabolic PGL₂](https://arxiv.org/abs/2106.05243) · [Separation of variables, equations (2.7)–(2.10) and Theorem 1](https://arxiv.org/abs/2510.06991) · [A Shortcut to the Q-Operator, equation (2.29)](https://arxiv.org/abs/1005.3261).
+[Analytic correspondence for complex curves](https://arxiv.org/abs/1908.09677) · Beilinson and Drinfeld, *Quantization of Hitchin’s integrable system and Hecke eigensheaves* · Krichever, Lipan, Wiegmann and Zabrodin, *Quantum integrable models and discrete classical Hirota equations* (1997) · Beilinson and Drinfeld, *Opers* (2005) · [A general framework for the analytic Langlands correspondence](https://arxiv.org/abs/2311.03743) · [Hecke operators over local fields](https://arxiv.org/abs/2103.01509) · [Parabolic PGL₂](https://arxiv.org/abs/2106.05243) · [Separation of variables, equations (2.7)–(2.10) and Theorem 1](https://arxiv.org/abs/2510.06991) · [A Shortcut to the Q-Operator, equation (2.29)](https://arxiv.org/abs/1005.3261).

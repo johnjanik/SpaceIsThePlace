@@ -18,7 +18,7 @@ Six-functor formalism · [T45](FAMILIES_31_45.md#t45) · [T34](FAMILIES_31_45.md
 | Symmetry | An equivalence must respect the operations and their coherence, including base change and projection formulas. |
 | Dimension | A cohomological shift determined by a dualizing object requires a normalization and hypotheses. Six counts operations only. |
 | Classification | Record the bases, coefficient categories, allowed maps and compatibility data. Equal lists of functor names do not identify theories. |
-| Realization | For a span X ← S → Y with maps a,b use pullback by a followed by exceptional pushforward by b. |
+| Realization | For a span X ← S → Y with maps a,b use pullback by a followed by exceptional pushforward by b. A correspondence from X to Y is such a span, and two spans count as the same when an isomorphism of the middle objects commutes with the maps to X and Y. |
 
 **G** After base change by g into Y the Cartesian square with induced maps f′,g′ gives $g^* f_! \simeq f'_! (g')^*$ in the applicable formalism. **T** For M on X and N on Y the projection formula identifies $f_!(M \otimes f^*N)$ with $f_!M \otimes N$. **Cn** Compact support in a sheaf theory supplies no choice of operator norm. **Sch** Composition of spans uses fiber products. The comparison of their operations uses coherent base change. With coefficients on the apexes, tensored in before the pushforward, it also uses the projection formula.
 

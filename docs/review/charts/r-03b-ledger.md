@@ -10,9 +10,9 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q01-002 | [CL02](../../CLASSIFIERS_01_TOPOLOGY.md#cl02) | 55R25 55R35 | Real vector bundles of rank n over a CW complex, up to isomorphism over the base | ET06.measurement → CL07 | resolved |
 | Q01-003 | [CL03](../../CLASSIFIERS_01_TOPOLOGY.md#cl03) | 55R25 55R35 55R40 | Complex vector bundles of rank n over a CW complex, up to isomorphism over the base | ET03.forget-structure → CL02 | resolved |
 | Q01-004 | [CL04](../../CLASSIFIERS_01_TOPOLOGY.md#cl04) | 55R15 55R40 | Oriented real vector bundles of rank n ≥ 1 over a CW complex | ET03.forget-structure → CL02 | resolved |
-| Q01-005 | [CL05](../../CLASSIFIERS_01_TOPOLOGY.md#cl05) | 55R37 57R15 55R40 | Spin structures on a fixed oriented Euclidean bundle of rank n ≥ 3 over a CW complex | ET03.forget-structure → CL04 | partial |
-| Q01-006 | [CL06](../../CLASSIFIERS_01_TOPOLOGY.md#cl06) | 55R35 55R15 | Principal bundles of a Lie group G over a CW complex, up to isomorphism over the base | ET03.functor → CL02 | partial |
-| Q01-006 | [CL16](../../CLASSIFIERS_01_MODULI.md#cl16) | 14D23 18F20 | fppf torsors under a smooth affine algebraic group of finite type over ℂ | ET03.apply-functor → CL06 | partial |
+| Q01-005 | [CL05](../../CLASSIFIERS_01_TOPOLOGY.md#cl05) | 55R37 57R15 55R40 | Spin structures on a fixed oriented Euclidean bundle of rank n ≥ 3 over a CW complex | ET03.forget-structure → CL04 | resolved |
+| Q01-006 | [CL06](../../CLASSIFIERS_01_TOPOLOGY.md#cl06) | 55R35 55R15 | Principal bundles of a Lie group G over a CW complex, up to isomorphism over the base | ET03.functor → CL02 | resolved |
+| Q01-006 | [CL16](../../CLASSIFIERS_01_MODULI.md#cl16) | 14D23 18F20 | fppf torsors under a smooth affine algebraic group of finite type over ℂ | ET03.apply-functor → CL06 | resolved |
 | Q01-007 | [CL07](../../CLASSIFIERS_01_TOPOLOGY.md#cl07) | 55P20 55N10 | Unreduced singular cohomology of CW complexes with constant coefficients A, n ≥ 0 | ET10.classifying-map → D04 | resolved |
 | Q01-008 | [CL08](../../CLASSIFIERS_01_MODULI.md#cl08) | 14H10 14D23 | Smooth proper families of connected complex curves of genus g ≥ 2 without marked points | ET08.morphism → CL10 | resolved |
 | Q01-009 | [CL09](../../CLASSIFIERS_01_MODULI.md#cl09) | 14H52 14H10 14D23 | Smooth proper genus-one families with a section over complex test schemes | ET09.base-change → E04 | resolved |

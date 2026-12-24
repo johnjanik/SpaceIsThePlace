@@ -44,11 +44,11 @@ Finite matroids · [T03](FAMILIES_01_15.md#t03) · [T02](FAMILIES_01_15.md#t02)
 
 **quivers** · O01-012 · MSC2020 18A10 16G20
 
-Finite quivers · [T03](FAMILIES_01_15.md#t03) · [T45](FAMILIES_31_45.md#t45)
+Quivers · [T03](FAMILIES_01_15.md#t03) · [T45](FAMILIES_31_45.md#t45)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Vertices and arrows with source and target maps. Morphisms commute with both maps. Loops and parallel arrows allowed |
+| Structure | A set of vertices and a set of arrows, each of any size, with source and target maps. Morphisms commute with both maps. Loops and parallel arrows allowed |
 | Symmetry | Compatible vertex and arrow permutations |
 | Dimension | Separate vertex and arrow counts from the dimension vector of a representation |
 | Classification | Isomorphism preserves arrow multiplicities for every ordered vertex pair |
@@ -56,13 +56,15 @@ Finite quivers · [T03](FAMILIES_01_15.md#t03) · [T45](FAMILIES_31_45.md#t45)
 
 **G** Vertex and one-arrow probes recover the two underlying sets. **T** A representation category alone supplies no specified neutral fiber functor. **Cn** Path operators need Hilbert spaces. **Sch** Diagrams in a coefficient category assign maps to arrows.
 
-**Check.** Two parallel arrows and a single arrow have the same simple underlying graph. Scalar representations of the former specify two linear maps.
+**Check.** Two parallel arrows and a single arrow have the same simple underlying graph. Scalar representations of the former specify two linear maps. The path category needs no finiteness. The path algebra, spanned by all paths, has a unit exactly when there are finitely many vertices.
 
 ## K13
 
 **incidence geometries** · O01-013 · MSC2020 51E30 05B30
 
 Finite point-line incidence structures · [T03](FAMILIES_01_15.md#t03) · [T15](FAMILIES_01_15.md#t15)
+
+**Range.** In general an incidence geometry over a set I of types is a set X of elements with a type map X → I and a symmetric reflexive relation, called incidence, in which incident elements of the same type are equal. X and I may be infinite, and the rank is card I. Maps preserve type and incidence, and isomorphisms are bijections that do so both ways. A flag is a set of pairwise incident elements. Points, lines and planes of a projective 3-space give rank 3. The incidence graph with colored vertices still retains everything. Buekenhout and Cohen call this an incidence system, and a geometry only if every maximal flag has an element of each type, which excludes a point on no line. Axiomatic geometry asks for exactly one line through two distinct points, at least two points on every line and three points on no common line. This implies the condition on flags, and one line with two points shows that the converse fails. In the real projective plane a point lies on infinitely many lines, so the matrix of the table does not act on all line functions. The table keeps two types and finite sets.
 
 | Principle | Model under review |
 |---|---|
@@ -102,7 +104,7 @@ Typed chamber systems · [T03](FAMILIES_01_15.md#t03)
 
 | Principle | Model under review |
 |---|---|
-| Structure | A nonempty chamber set with one equivalence relation per type in a finite set I. Maps preserve each relation |
+| Structure | A set of chambers and a set I of types, each of any size, with one equivalence relation on the chambers per type. Maps preserve each relation |
 | Symmetry | Permutations preserving the named relations in both directions |
 | Dimension | Rank card(I), distinct from a simplicial dimension |
 | Classification | Isomorphisms identify all typed panels, the equivalence classes |
@@ -110,13 +112,15 @@ Typed chamber systems · [T03](FAMILIES_01_15.md#t03)
 
 **G** Pairs of chambers test typed adjacency. **T** Tensor comparison needs a representation category. **Cn** Finite panels give averaging operators on chamber functions. **Sch** Panel diagrams carry coefficients.
 
-**Check.** A three-chamber panel is allowed. It cannot occur in K14 where every panel has two chambers. Building axioms would impose further conditions.
+**Check.** A three-chamber panel is allowed. It cannot occur in K14 where every panel has two chambers. Building axioms would impose further conditions. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s.
 
 ## K16
 
 **fans of cones** · O01-016 · MSC2020 14M25
 
 Rational polyhedral fans · [T03](FAMILIES_01_15.md#t03) · [T26](FAMILIES_16_30.md#t26)
+
+**Range.** In general a fan in a finite-dimensional real vector space V is a collection of polyhedral cones, the sets of nonnegative combinations of finitely many vectors. It contains all faces of its cones, and any two cones meet in a common face. No lattice is needed, the collection may be infinite, and the cones may contain lines, with the same largest linear subspace in all of them. Maps are linear and carry each cone into a cone of the target, and two fans are the same if a linear isomorphism carries one onto the other. With a lattice it must preserve the lattice, which separates the cone spanned by (1,0) and (1,2) from the quadrant. Five lines in the plane at equal angles cut out ten sectors. This fan is rational for no lattice, since four of the lines have cross ratio (1+√5)/2. Realization needs the toric hypotheses. The dual monoid of an irrational cone need not be finitely generated, a rational cone containing a line gives a chart of dimension below dim V, and an infinite toric fan gives a scheme that is not quasi-compact. The table keeps finite rational fans of strongly convex cones.
 
 | Principle | Model under review |
 |---|---|
@@ -130,4 +134,4 @@ Rational polyhedral fans · [T03](FAMILIES_01_15.md#t03) · [T26](FAMILIES_16_30
 
 **Check.** The zero cone alone in rank two gives the two-dimensional torus. The fan has maximum cone dimension zero. Subdivision can change the toric variety even with unchanged support.
 
-**Evidence.** See Oxley, *Matroid Theory*, §1.1, Assem–Simson–Skowroński, *Elements of the Representation Theory of Associative Algebras* I, Ch. II, [Chambers and the Coxeter complex](https://www.maths.usyd.edu.au/u/gaston/buildingsI.pdf), and Cox–Little–Schenck, *Toric Varieties*, §§3.1–3.3. The Levi graph and nerve comparisons follow directly from the indicated constructions.
+**Evidence.** See Oxley, *Matroid Theory*, §1.1 and Ch. 6 on representable matroids, Assem–Simson–Skowroński, *Elements of the Representation Theory of Associative Algebras* I, Ch. II on quivers and Ch. III on representations, Buekenhout and Cohen, *Diagram Geometry*, on incidence systems, Hartshorne, *Geometry: Euclid and Beyond*, Ch. 2, on incidence axioms, Ronan, *Lectures on Buildings*, on chamber systems, [Chambers and the Coxeter complex](https://www.maths.usyd.edu.au/u/gaston/buildingsI.pdf), Cox–Little–Schenck, *Toric Varieties*, §§3.1–3.3, Ewald and Ishida, *Completion of real fans and Zariski–Riemann spaces*, on fans without a lattice, Ziegler, *Lectures on Polytopes*, Lecture 7, on fans whose cones may contain lines, and Cox, *Recent developments in toric geometry* (1997), on infinite fans. The Levi graph and nerve comparisons follow directly from the indicated constructions.

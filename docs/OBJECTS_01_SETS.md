@@ -64,6 +64,8 @@ Discrete topological spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMILIES_01
 
 Terminal object in ordinary spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMILIES_01_15.md#t01)
 
+**Range.** In a category with a terminal object 1 a point of X is a map 1 → X, and two points are the same if the maps are equal. For sets and spaces this is an element of X, see [PR01](CLASSIFIERS_05_TESTS.md#pr01) and PR02, and for locales a frame map from the opens to {0,1}, see [PR07](CLASSIFIERS_05_DESCENT.md#pr07). Other uses of the word have their own definitions: points of an incidence geometry in [K13](OBJECTS_01_INCIDENCE.md#k13), of schemes in PR03 and PR04, of Berkovich and adic spaces in PR05 and PR06, of topoi in PR08, of groupoids and stacks in PR09 to PR11. What takes the place of points in noncommutative, continuous, motivic and Gestalt geometry stands in [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17. The Realization row fails for schemes and locales. The scheme Spec ℚ has one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ. The frame of regular open subsets of ℝ has no point. Points of a topos, a groupoid or a stack are the objects of a category and are compared by isomorphisms. The table keeps the one-point space.
+
 | Principle | Model under review |
 |---|---|
 | Structure | One-point space 1 with all continuous maps in Top |
@@ -82,6 +84,8 @@ Terminal object in ordinary spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMI
 
 Finite simple undirected graphs · [T03](FAMILIES_01_15.md#t03)
 
+**Range.** In general a graph has sets V of vertices and E of edges, of any size, and a map giving every edge its ends, a set of one or two vertices. A map is a pair V → V′, E → E′ that respects ends, and an isomorphism is a pair of bijections. An edge with one end is a loop, and edges with the same ends are parallel. A graph with neither is simple. Maps into it are determined on V, and an automorphism preserves adjacency both ways, unlike the shift by 1 on ℤ with the edges {n,n+1} for n ≥ 0. Directed graphs are the quivers of [K12](OBJECTS_01_INCIDENCE.md#k12). Serre gives each edge two orientations, exchanged by a free involution. Without loops this is equivalent, and a loop gains a reversal. A cycle is a closed walk of positive length that repeats no edge, and no vertex but the first at its end. A tree is a nonempty connected graph without cycles. It is simple, and exactly one path joins any two vertices. The realization glues one interval per edge, which agrees with K06 only for simple graphs. Adjacency is bounded on ℓ²(V) exactly for bounded degrees. The table keeps finite simple graphs.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Finite vertex sets with edges given by two-element subsets, maps sending edges to edges |
@@ -94,4 +98,4 @@ Finite simple undirected graphs · [T03](FAMILIES_01_15.md#t03)
 
 **Check.** A triangle graph has three edges and no filled face. Adding the 2-simplex changes the circle into a disk despite the identical 1-skeleton.
 
-**Evidence.** The checks use the definitions of terminal objects, discrete topology and simple graphs. For categorical conventions see Mac Lane, *Categories for the Working Mathematician*, I.5 and IV.1. For graph conventions see Diestel, *Graph Theory*, §1.1. For the geometry of the last example see [K06–K09](OBJECTS_01_CELLS.md).
+**Evidence.** The checks use the definitions of terminal objects, discrete topology and simple graphs. For categorical conventions see Mac Lane, *Categories for the Working Mathematician*, I.5 and IV.1. For graph conventions, trees and multigraphs see Diestel, *Graph Theory*, Ch. 1, and for oriented edges and infinite trees Serre, *Trees*, Ch. I. For the geometry of the last example see [K06–K09](OBJECTS_01_CELLS.md).

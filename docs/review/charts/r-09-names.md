@@ -1,12 +1,12 @@
 # R09 · Names
 
-Two tables for [R09](r-09.md). They compare the names of all intake rows with each other, also across physics, Langlands and operator geometry. The [check](../../../scripts/check_cross_family.py) reads them against the crosswalk.
+Two tables for [R09](r-09.md). They compare the names of all intake rows with each other, also across physics, Langlands and operator geometry. The status column follows [R09b](r-09b.md). The [check](../../../scripts/check_cross_family.py) reads them against the crosswalk.
 
 An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, then the part of it that carries the name.
 
 ## One object under several names
 
-189 objects have more than one name in the intake. Their entries now agree in status and share a defining review: 138 objects are resolved, 47 partial and 4 ambiguous. 25 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
+189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 144 objects are resolved, 41 partial and 4 ambiguous. 22 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
 
 | Object | Entries with their spelling | Defined in | Status |
 |---|---|---|---|
@@ -14,7 +14,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | real vector bundles and BO(n) | Q01-002#cl02 “Rank-$n$ real vector bundles — $BO(n)$” · X08-012#cl02 “BO(n)” | [CL02](../../CLASSIFIERS_01_TOPOLOGY.md#cl02) | resolved |
 | complex vector bundles and BU(n) | Q01-003#cl03 “Rank-$n$ complex vector bundles — $BU(n)$” · X08-013#sx15 “BU(n)” | [CL03](../../CLASSIFIERS_01_TOPOLOGY.md#cl03) [SX15](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx15) | resolved |
 | oriented vector bundles and BSO(n) | Q01-004#cl04 “Oriented bundles — $BSO(n)$” · X08-011#cl04 “BSO(n)” | [CL04](../../CLASSIFIERS_01_TOPOLOGY.md#cl04) | resolved |
-| spin structures and BSpin(n) | Q01-005#cl05 “Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$” · X08-015#sx17 “BSpin(n)” | [CL05](../../CLASSIFIERS_01_TOPOLOGY.md#cl05) [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | partial |
+| spin structures and BSpin(n) | Q01-005#cl05 “Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$” · X08-015#sx17 “BSpin(n)” | [CL05](../../CLASSIFIERS_01_TOPOLOGY.md#cl05) [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | resolved |
 | cohomology classes and K(A,n) | Q01-007#cl07 “Ordinary degree-$n$ cohomology — $K(A,n)$ for abelian $A$” · X08-016#d04 “K(A,n)” · O03-004#d04 “Eilenberg--Mac Lane spaces” | [D04](../../OBJECTS_03_CLASSIFIERS.md#d04) | resolved |
 | the classifying stack BG of an algebraic group | X08-008#b02 “algebraic BG” · Q04-001#bg “$BG$” | [PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) | resolved |
 | the classifying stack BΓ of a finite group | X08-010#st21 “finite group BΓ” · Q04-002#bg “$B\Gamma$” | [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) | resolved |
@@ -50,7 +50,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | weighted projective lines | X08-018#st08 “weighted projective line” · O15-008#st08 “weighted projective lines” · Q04-004#weighted-lines “weighted projective lines” | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) | partial |
 | stacky intervals | O15-009#st09 “stacky intervals” · Q04-003#intervals “stacky intervals” | none yet | partial |
 | circles [S¹/ℤₙ] | O15-010#circles “circles” · Q04-003#circles “circles $[S^1/\mathbb Z_n]$” | [ST10](../../OBJECTS_15_ORBIFOLDS.md#st10) | resolved |
-| three-dimensional orbifolds | O15-011#st11 “3D orbifolds” · Q04-005#orbifolds “3D orbifolds” | [L13](../../OBJECTS_04_FOLIATIONS.md#l13) | partial |
+| three-dimensional orbifolds | O15-011#st11 “3D orbifolds” · Q04-005#orbifolds “3D orbifolds” | [L13](../../OBJECTS_04_FOLIATIONS.md#l13) | resolved |
 | Seifert fibered stacks | O15-012#st12 “Seifert fibered stacks” · Q04-005#seifert “Seifert fibered stacks” | none yet | partial |
 | sheaves on a site | O15-015#st15 “sheaves” · X01-004#st15 “sheaves” | [ST15](../../OBJECTS_15_TOPOI.md#st15) | resolved |
 | topoi | O15-016#st16 “topoi” · Q05-005#topos “Topos” | [ST16](../../OBJECTS_15_TOPOI.md#st16) | resolved |
@@ -63,7 +63,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | sets | O01-001#k01 “Sets” · Q05-001#set “Set” | [K01](../../OBJECTS_01_SETS.md#k01) | resolved |
 | finite sets | O01-002#f01 “finite sets” · Q04-002#finite “finite” | [K02](../../OBJECTS_01_SETS.md#k02) | resolved |
 | discrete spaces | O01-003#k03 “discrete spaces” · Q04-002#discrete “discrete sets” | [K03](../../OBJECTS_01_SETS.md#k03) | resolved |
-| graphs | O01-005#k05 “graphs” · Q04-003#graphs “graphs” | none yet | partial |
+| graphs | O01-005#k05 “graphs” · Q04-003#graphs “graphs” | [K05](../../OBJECTS_01_SETS.md#k05) | resolved |
 | Bruhat–Tits trees | O11-007#trees “trees” · Q04-003#bruhat-tits “Bruhat--Tits trees” | [W14](../../OBJECTS_11_BUILDINGS.md#w14) | partial |
 | continuous geometries | O01-021#k21 “continuous geometries” · Q05-009#continuous-geometry “Continuous geometry” | [K21](../../OBJECTS_01_ORDER.md#k21) | resolved |
 | topological spaces | O02-001#p01 “Topological spaces” · Q05-001#topological-space “topological space” | [P01](../../OBJECTS_02_SEPARATION.md#p01) | resolved |
@@ -80,7 +80,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | Lorentzian manifolds | O05-012#g12 “Lorentzian” · Q04-006#spacetime “Lorentzian spacetime” · Q08-007#lorentzian-manifolds “Lorentzian manifolds” | [G12](../../OBJECTS_05_TENSORS.md#g12) | resolved |
 | homogeneous spaces G/H | O05-018#g18 “homogeneous spaces $G/H$” · Q04-011#homogeneous “homogeneous spaces” · Q04-021#homogeneous “homogeneous spaces” | [G18](../../OBJECTS_05_HOMOGENEOUS.md#g18) | resolved |
 | Nil geometry | O05-015#nil “Nil” · X08-026#g15 “Nil” | [G15](../../OBJECTS_05_HOMOGENEOUS.md#g15) | resolved |
-| Thurston geometries | Q04-005#thurston “Thurston geometries” · X08-020#fl05 “Thurston geometries” | none yet | partial |
+| Thurston geometries | Q04-005#thurston “Thurston geometries” · X08-020#fl05 “Thurston geometries” | [SX23](../../SUPPLEMENTAL_08_THREE.md#sx23) | resolved |
 | almost complex structures and GL(m,ℂ)-structures | O08-001#n01 “Almost complex” · Q02-004#sg04 “$\mathrm{GL}(m,\mathbb C)$ — Almost complex — Nijenhuis tensor zero” | [N01](../../OBJECTS_08_INTEGRABILITY.md#n01) | resolved |
 | almost symplectic structures and Sp(2m,ℝ)-structures | O08-004#n04 “almost symplectic” · Q02-005#sg05 “$\mathrm{Sp}(2m,\mathbb R)$ — Almost symplectic — $d\omega=0$” | [N04](../../OBJECTS_08_INTEGRABILITY.md#n04) | resolved |
 | almost Hermitian structures and U(m)-structures | O08-007#n07 “almost Hermitian” · Q02-006#sg06 “$\mathrm U(m)$ — Almost Hermitian — Kähler integrability” | [N07](../../OBJECTS_08_HERMITIAN.md#n07) | resolved |
@@ -92,7 +92,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | nearly Kähler manifolds | O08-012#n12 “nearly Kähler” · Q04-008#nearly-kahler “nearly Kähler” | [N12](../../OBJECTS_08_HERMITIAN.md#n12) | resolved |
 | Sasakian manifolds | O08-014#n14 “Sasakian” · Q04-007#sasakian “Sasakian” | [N14](../../OBJECTS_08_HOLONOMY.md#n14) | resolved |
 | hyperkähler fourfolds | Q04-010#hyperkahler “hyperkähler fourfolds” · X08-041#n10 “hyperkähler fourfold” | [N10](../../OBJECTS_08_HERMITIAN.md#n10) | resolved |
-| Calabi–Yau fourfolds | Q04-010#calabi-yau “Calabi--Yau fourfolds” · X08-042#n11 “Calabi–Yau fourfold” | [N11](../../OBJECTS_08_HERMITIAN.md#n11) | partial |
+| Calabi–Yau fourfolds | Q04-010#calabi-yau “Calabi--Yau fourfolds” · X08-042#n11 “Calabi–Yau fourfold” | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [N29](../../OBJECTS_08_HERMITIAN.md#n29) | resolved |
 | G₂ manifolds | O08-016#g2 “$G_2$” · X08-045#h02 “G₂ manifold” · Q04-009#g2 “$G_2$ manifolds” | [N16](../../OBJECTS_08_HOLONOMY.md#n16) | resolved |
 | Spin(7) manifolds | O08-016#spin7 “$\operatorname{Spin}(7)$” · X08-044#spin7 “Spin(7) manifold” · Q04-010#spin7 “$\mathrm{Spin}(7)$” | [N27](../../OBJECTS_08_HOLONOMY.md#n27) | resolved |
 | compact G₂ | Q02-009#group “$G_2$” · Q04-015#compact-g2 “Compact $G_2$ Lie group” · X08-058#h01 “compact G₂” | record H01 | resolved |
@@ -106,7 +106,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | Kodaira–Thurston manifold | X08-034#kodaira-thurston “Kodaira–Thurston” · Q04-006#kodaira-thurston “Kodaira--Thurston” | none yet | partial |
 | A₁ × A₁ | X08-064#fl06 “A₁ × A₁” · Q04-006#a1-product “$\mathcal A_1\times\mathcal A_1$” | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved |
 | the exotic ℝ⁴ | X08-030#fl06 “exotic R⁴” · Q04-006#exotic “exotic $\mathbb R^4$” | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved |
-| the trefoil knot | X08-028#knot “trefoil knot” · Q04-003#trefoil “trefoil knot as embedded circle” | none yet | partial |
+| the trefoil knot | X08-028#knot “trefoil knot” · Q04-003#trefoil “trefoil knot as embedded circle” | [SX24](../../SUPPLEMENTAL_08_THREE.md#sx24) | resolved |
 | the flag variety SL₃/B | X08-063#w03 “SL₃/B” · Q04-008#flag “flag $\mathrm{SL}_3/B$ over $\mathbb C$” | [W03](../../OBJECTS_11_FLAGS.md#w03) | resolved |
 | the quintic threefold | X08-040#fl08 “quintic” · Q04-008#quintic “Quintic Calabi--Yau threefold” | none yet | partial |
 | SL₂(ℝ) | X08-057#w13 “SL₂(R)” · Q04-005#sl2r “$\mathrm{SL}_2(\mathbb R)$” | [W13](../../OBJECTS_11_GROUPS.md#w13) | resolved |

@@ -429,6 +429,17 @@ absolute_components = {
     'AC12': ('Q11-001', 'Conjectural comparison'),
 }
 models.update({key: row for key, (row, _) in absolute_components.items()})
+# Reviews written when the manuscript names were settled (R09b).
+models.update({
+    'P25': 'O02-023',
+    'D10': 'O03-005',
+    'L24': 'O04-005',
+    'L25': 'O04-006',
+    'L26': 'O04-002',
+    'N29': 'O08-011',
+    'N30': 'O08-025',
+    'V07': 'O09-003',
+})
 # Direct reviews for supplemental mentions without an earlier model.
 supplemental = {
     'SX01': ('X05-001', 'Definition'),
@@ -453,6 +464,10 @@ supplemental = {
     'SX20': ('X10-046', 'Unverified target'),
     'SX21': ('X10-047', 'Unverified target'),
     'SX22': ('X10-048', 'Unverified target'),
+    'SX23': ('X08-020', 'Definition'),
+    'SX24': ('X08-028', 'Definition'),
+    'SX25': ('X08-028', 'Theorem'),
+    'SX26': ('X08-029', 'Theorem'),
 }
 models.update({key: row for key, (row, _) in supplemental.items()})
 additional_rows = {
@@ -917,6 +932,7 @@ found_links = {
     'CL03': ['X08-013'],
     'CL04': ['X08-011'],
     'CL05': ['Q08-007', 'X08-015'],
+    'CL06': ['X08-007'],
     'CL08': ['Q04-008'],
     'CL09': ['Q04-004'],
     'CL10': ['Q04-008'],
@@ -943,8 +959,10 @@ found_links = {
     'K02': ['Q04-002'],
     'K03': ['Q04-002'],
     'K04': ['Q04-002'],
+    'K05': ['Q04-003'],
     'K21': ['Q05-009'],
     'L01': ['Q03-002'],
+    'L04': ['O04-005'],
     'L13': ['O15-011', 'Q04-005'],
     'L18': ['Q08-008'],
     'LC01': ['O22-006', 'Q01-015'],
@@ -971,6 +989,7 @@ found_links = {
     'N05': ['Q08-017'],
     'N06': ['Q04-005', 'Q04-007', 'Q04-011', 'Q08-004'],
     'N14': ['Q04-007'],
+    'N29': ['Q04-010', 'X08-038', 'X08-042'],
     'NQ01': ['Q04-001'],
     'NQ10': ['Q04-010'],
     'NQ15': ['X08-019'],
@@ -989,6 +1008,8 @@ found_links = {
     'PH30': ['Q08-017'],
     'PH32': ['Q07-009', 'X09-029'],
     'PH33': ['Q04-012', 'X09-024'],
+    'PR01': ['O01-004'],
+    'PR02': ['O01-004'],
     'PR10': ['Q01-006', 'Q04-001', 'X02-004', 'X08-008'],
     'PR11': ['X01-001'],
     'SC09': ['Q07-002', 'Q10-002'],
@@ -1010,6 +1031,8 @@ found_links = {
     'SX17': ['Q01-005'],
     'SX19': ['X08-051'],
     'SX22': ['Q10-001'],
+    'SX23': ['Q04-005', 'X08-021', 'X08-023', 'X08-024', 'X08-025', 'X08-027'],
+    'SX24': ['Q04-003', 'Q04-005'],
     'V04': ['Q04-011', 'Q04-012', 'Q04-021'],
     'W06': ['Q04-016'],
     'W18': ['Q04-005'],

@@ -120,7 +120,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | X08-013 | [SX15](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx15) | 55R35 55R25 55R40 | Complex vector bundles of rank n ≥ 1 on CW complexes, BU(n) as colimit of Grassmannians | ET05.stabilizes-to → SX18 | resolved |
 | X08-014 | [SX16](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx16) | 55R35 55R15 20B30 | Covers with n sheets of a connected CW complex, total space allowed to be disconnected | ET03.functor → CL02 | resolved |
-| X08-015 | [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | 55R35 57R15 57R20 | Oriented real vector bundles of rank n ≥ 3 on connected CW complexes and their spin structures | ET07.limit → D04 | partial |
+| X08-015 | [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | 55R35 57R15 57R20 | Oriented real vector bundles of rank n ≥ 3 on connected CW complexes and their spin structures | ET07.limit → D04 | resolved |
 | X08-050 | [SX18](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx18) | 55R45 55N15 | Reduced complex and real topological K-theory on finite pointed CW complexes | ET01.instance-of → D07 | resolved |
 | X08-052 | [SX19](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx19) | 17A75 17A35 | Finite-dimensional real algebras with unit and a positive definite multiplicative quadratic norm | ET12.reconstructs → SG09 | resolved |
 

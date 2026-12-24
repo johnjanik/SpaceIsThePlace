@@ -28,6 +28,8 @@ Poisson manifolds · [T20](FAMILIES_16_30.md#t20)
 
 Dirac structures in an untwisted exact Courant bundle · [T20](FAMILIES_16_30.md#t20) · [T21](FAMILIES_16_30.md#t21)
 
+**Range.** The same definition applies to every exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23). In a splitting its operation contains a closed three-form H, and the subbundles are called H-twisted Dirac structures. Rank, Lie algebroid and comparison stay as in the table. The Classification row changes. The graph of a two-form B is involutive exactly if dB=−H. The graph of a bivector π is involutive exactly if {f,{g,h}}+{g,{h,f}}+{h,{f,g}} = −H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=π♯df as in [N17](OBJECTS_08_POISSON.md#n17). In the Check T*M is a Dirac structure for every H, while TM is one only for H=0. Shifts by closed two-forms preserve H, and the shift by any two-form B replaces H by H−dB. So for exact H the twisted structures correspond to the untwisted ones. If the class of H in H³(M,ℝ) is nonzero, no two-form has an involutive graph. The table takes H=0, the notion of Courant.
+
 | Principle | Model under review |
 |---|---|
 | Structure | A maximal isotropic subbundle of TM ⊕ T*M closed under the Dorfman operation of N23. Compare under Courant isomorphisms carrying the subbundle |
@@ -112,4 +114,4 @@ Lie algebroids · [T20](FAMILIES_16_30.md#t20) · [T32](FAMILIES_31_45.md#t32)
 
 **Check.** Over a point the anchor vanishes and only a Lie algebra remains. For A=TM with identity anchor the differential is de Rham, as in [L12](OBJECTS_04_SMOOTH.md#l12).
 
-**Evidence.** See Courant, *Dirac manifolds*, Lichnerowicz, *Les variétés de Jacobi et leurs algèbres de Lie associées*, and Crainic–Fernandes, [Integrability of Lie brackets](https://arxiv.org/abs/math/0105033) and [Integrability of Poisson brackets](https://arxiv.org/abs/math/0210152). Courant uses the skew-symmetric bracket. [N23](OBJECTS_08_GENERALIZED.md#n23) uses the Dorfman operation, and the two agree on sections of an isotropic subbundle.
+**Evidence.** See Courant, *Dirac manifolds*, Lichnerowicz, *Les variétés de Jacobi et leurs algèbres de Lie associées*, and Crainic–Fernandes, [Integrability of Lie brackets](https://arxiv.org/abs/math/0105033) and [Integrability of Poisson brackets](https://arxiv.org/abs/math/0210152). For the twist by a closed three-form see Ševera–Weinstein, [Poisson geometry with a 3-form background](https://arxiv.org/abs/math/0107133). For the symplectic form on coadjoint orbits, their place as symplectic leaves and the integrality condition see Kirillov, *Lectures on the Orbit Method*, chapter 1. Courant uses the skew-symmetric bracket. [N23](OBJECTS_08_GENERALIZED.md#n23) uses the Dorfman operation, and the two agree on sections of an isotropic subbundle.

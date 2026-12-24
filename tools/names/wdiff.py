@@ -10,6 +10,7 @@ def text(d):
     out = []
     for e in d['edits']:
         out += [f"### {e['at']} {e.get('kind','range')} OLD {str(e.get('old'))[:50]}"] + (e.get('range') or e.get('new') or '').split('\n')
+        out += [f'{f.upper()} {e.get(f)}' for f in ('why', 'witness', 'source')]
     for n in d.get('new', []):
         out += [f"[{n['page']}]"] + render(n).split('\n')
     for x in d['names']:

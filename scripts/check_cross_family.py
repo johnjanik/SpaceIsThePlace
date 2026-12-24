@@ -133,7 +133,8 @@ must_fail(key, names, spelled.replace(first, f'{first[:first.rindex(same[0][3])]
 must_fail(f'{key}x', names, spelled.replace(key, f'{key}x', 1))
 must_fail('shares its spelling', names, spelled.replace('| ' + ' | '.join(apart[0]) + ' |\n', ''))
 changed = table(packet, 'Both directions of the implications', 5)[0]
-must_fail(f"{re.match(r'.(\w+)', changed[0])[1]} {changed[2]}", implications, packet, {**ledgers, **{n: ledgers[n].replace(changed[3], 'x') for n in ledgers}})
+review = re.match(r'.(\w+)', changed[0])[1]
+must_fail(f'{review} {changed[2]}', implications, packet, {**ledgers, **{n: ledgers[n].replace(changed[3], 'x') for n in ledgers}})
 point = table(lists, 'Ambiguous names', 4)[0]
 must_fail(f'{point[1]} note', owners, lists.replace(point[3], point[3].replace('#', '#no-', 1)))
 arrow = table(page, 'Arrow by arrow', 5)[0]

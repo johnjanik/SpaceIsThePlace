@@ -1,0 +1,9 @@
+[
+ {
+  "in": "edits",
+  "id": "N11",
+  "field": "witness",
+  "old": "On an Enriques surface K_X has order two, so the holonomy of a Ricci-flat Kähler metric contains an element of U(2) with determinant −1.",
+  "new": "A bielliptic surface is a free quotient of a flat torus, so it has flat Kähler metrics. Its geometric genus is zero, so it has no nonzero holomorphic two-form. Its canonical bundle is pulled back from a line bundle of degree zero on an elliptic curve, so c₁(X)=0 in H²(X,ℤ)."
+ }
+]

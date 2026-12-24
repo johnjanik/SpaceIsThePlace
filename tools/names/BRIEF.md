@@ -43,7 +43,7 @@ Example of the tone, for metric measure spaces: "**Range.** In general the measu
 
 A section has: an ID from your list, the intake row it belongs to, a page, a short name for the model, one to three families (T01 to T45), MSC2020 codes with the main subject first, the five table rows, the four readings, and labelled paragraphs. Write as tersely as the existing sections do, print a few with `show.py SX17 G17 DC16` first. The four readings: **G** (Grothendieck: test objects, families, functor of points), **T** (Tannaka: tensor category, fiber functor, representations), **Cn** (Connes: algebras, operators, spectral data), **Sch** (Scholze: sites, coefficients, descent). When a reading has nothing to say about the object, say what is missing instead of inventing a relation.
 
-Labelled paragraphs by row: every section has **Check.**, one worked example that could fail, and a new section also has **Evidence.** with its sources. Rows X…: Evidence starts with one of `Definition.` `Convention.` `Theorem.` `Example.` `Construction.` `Universal property.`, and **Loss.** says which information a comparison or realization forgets. Rows Q01: Loss. Q02: Condition and Loss. Q03 and Q04: Placement and Loss. Q05: Probe and Loss. Q08: `Scope.` with a status word and Loss.
+Labelled paragraphs by row: every section has **Check.**, one worked example that could fail, and a new section also has **Evidence.** with its sources. Rows X…: Evidence starts with one of `Definition.` `Convention.` `Theorem.` `Example.` `Construction.` `Universal property.`, and **Loss.** says which information a comparison or realization forgets. Rows Q01: Loss. Q02: Condition and Loss. Q03 and Q04: Placement and Loss. Q05: Probe and Loss. Q06: Comparison and Loss. Q07: Bridge and Loss. Q08: Scope and Loss. Q09: Criterion and Loss. Q10: Spectrum and Loss. Q11: Evidence and Loss. From Q06 on the first of the two starts with a status of one to three words and a period, as `Theorem.` in Bridge and Scope, `Spherical.` in Spectrum or `Open requirement.` in Evidence. Comparison takes `Construction.` or `Theorem.`, and for Q06-021 `Proposal.`
 
 ## Rules for text
 
@@ -89,7 +89,8 @@ Labelled paragraphs by row: every section has **Check.**, one worked example tha
 }
 ```
 
-- `names` has every name of the dossier exactly once. `maps` lists only what changes: a new review, or a review whose relation changes (`defines`, `illustrates`, `compares`, `qualifies`, `mentions`). A resolved name needs at least one review that `defines` it. `reason` is required unless the status is `resolved`.
+- `names` has every name of the dossier exactly once. `maps` lists only what changes: a new review, or a review whose relation changes (`defines`, `illustrates`, `compares`, `qualifies`, `mentions`). A resolved name needs at least one review that `defines` it. `reason` is required unless the status is `resolved`. `covers` of a name that stays open says what the reviews already define.
+- `newPages` opens the pages of your directions that do not exist yet. If a finished batch has opened such a page already, repeat its title and its intro word for word and put a further convention into your section.
 - `at` is a section ID on your pages, or `page:<name>` for text outside of the sections or in the source paragraphs. `kind`: `definition` · `hypothesis` · `convention` · `false` · `direction` · `reference` · `source` · `wording`. A `range` edit needs neither `old` nor `kind`.
 - `why`: one or two sentences. `witness`: the example, derivation or comparison that lets a mathematician check the text by hand, with the test that a wrong version of the definition would fail. `source` as above.
 - `points`: every `P…` of the dossier. For a missing source: find the real source, add it to the source paragraph of the page (kind `source`), and settle the point. If you cannot confirm it, leave the point open and name the best candidate.
@@ -113,9 +114,10 @@ You read the batch of another author. Assume that every new sentence is wrong un
  "batch": "A01",
  "edits": [{"index": 0, "verdict": "accept", "why": "what you derived or recomputed"},
            {"index": 1, "verdict": "amend", "new": "complete replacement for `new` or `range`", "why": "…"},
-           {"index": 2, "verdict": "reject", "why": "…"}],
+           {"index": 2, "verdict": "amend", "fix": {"source": "…"}, "why": "…"},
+           {"index": 3, "verdict": "reject", "why": "…"}],
  "new": [{"id": "SX23", "verdict": "amend", "fix": {"table": {"Symmetry": "…"}, "Cn": "…", "paras": [["Check", "…"]]}, "why": "…"}],
- "names": [{"key": "O01-012#k12", "verdict": "accept"}, {"key": "…", "verdict": "amend", "status": "partial", "reason": "…", "maps": [], "why": "…"}],
+ "names": [{"key": "O01-012#k12", "verdict": "accept"}, {"key": "…", "verdict": "amend", "status": "partial", "reason": "…", "maps": [["K12", "illustrates"]], "why": "…"}],
  "points": [{"id": "P012", "verdict": "accept"}],
  "implications": [{"index": 0, "verdict": "amend", "fix": {"witness": "…"}, "why": "…"}],
  "tests": [{"index": 0, "verdict": "accept", "why": "…"}],
@@ -124,6 +126,6 @@ You read the batch of another author. Assume that every new sentence is wrong un
 }
 ```
 
-One verdict for every edit, new section, name, point, implication and test. `amend` always carries the full corrected text, so that nobody has to guess. In `fix` give only the fields that change, `paras` replaces the paragraphs with the same label. `added` holds errors in the reviews that you found and the author did not, applied after everything else. Amend instead of rejecting whenever a correct text exists.
+One verdict for every edit, new section, name, point, implication and test. `amend` always carries the full corrected text, so that nobody has to guess. In `fix` give only the fields that change, `paras` replaces the paragraphs with the same label. The packet prints `why`, `witness` and `source` of every edit, so correct them in its `fix` when they are wrong or no longer fit. Names and points take only `accept` and `amend`. The `maps` of an amendment replace the author's list, `[]` empties it, and without the field the list stays. `added` holds errors in the reviews that you found and the author did not, applied after everything else. Amend instead of rejecting whenever a correct text exists.
 
 Write JSON with a Python script or the Write tool, never by hand-escaping in a shell string. Finish only when the validator prints OK. The file is the result, your return value is only a short summary.

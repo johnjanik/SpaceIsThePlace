@@ -106,7 +106,7 @@ Three lists for [R09](r-09.md), collected from all packets of the sweep. The own
 
 ## Ambiguous names
 
-22 names of the intake need a choice, and 4 remarks on the way a row is split follow. The last column leads to the question on the [page for the final review](../REVIEW_QUEUE.md), with a recommendation, or to the packet.
+20 names of the intake need a choice, and 3 remarks on the way a row is split follow. The last column leads to the question on the [page for the final review](../REVIEW_QUEUE.md), with a recommendation, or to the packet.
 
 | Owner (proposed) | Where | Point | Full note |
 |---|---|---|---|

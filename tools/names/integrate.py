@@ -83,7 +83,9 @@ def load(b):
 
 
 def apply_ruling(b, m, x):
-    """{"in": "edits", "id": <at of an edit, ID of a section, key of a name …>, "nth": 0, "field": "new", "old": …, "new": …} or {"in":…, "id":…, "set": {…}} or {"in":…, "drop": true} or {"in": "edits", "add": {…}}"""
+    """{"in": "edits", "id": <at of an edit, ID of a section, key of a name …>, "nth": 0, "field": "new", "old": …, "new": …} or
+    {"in": …, "id": …, "set": {…}} or {"in": …, "id": …, "drop": true} or {"in": "edits", "add": {…}}. The field of a Range line is
+    "range". Fields of a new section are "table/Structure", "paras/Check", "link/text", "Cn" and so on."""
     if 'add' in x:
         m.setdefault(x['in'], []).append(dict(x['add'], by='ruling'))
         return
@@ -99,6 +101,7 @@ def apply_ruling(b, m, x):
         items.remove(hit[0])
         return
     for f, t in x.get('set', {}).items():
+        assert f in hit[0] or f in ('reason', 'extra'), (b, x['id'], f, 'is no field of this entry')
         hit[0][f] = t
     if 'old' in x:
         path = x['field'].split('/')
@@ -147,6 +150,9 @@ def pages(FS):
         for p, x in F.get('newPages', {}).items():
             f = f'docs/{p}.md'
             if f in titles:
+                assert (
+                    x['title'] == titles[f] and x['intro'].strip() in FILES[f]
+                ), f'{b}: another batch has written {p} with a different title or intro'
                 continue
             titles[f] = x['title']
             FILES[f] = f"# {x['title']}\n\n{NAV.format(date=DATES[b])}\n\n{x['intro'].strip()}\n\n{KEYS}\n"
@@ -297,7 +303,7 @@ def crosswalk(FS, newids):
                 out.append(dict(type='record', to=k, rel=rel))
             if k in m1:
                 out.append(dict(type='review', to=m1[k], rel='qualifies' if k in live else rel))
-        assert out, k
+        assert out, f'{k} stands in no published batch, see README.md, step 4'
         return out
 
     gained = collections.defaultdict(list)
@@ -493,7 +499,9 @@ def requote(FS):
                     n = n.replace(a, z)
             n = fix.get(f'{num} {k} {q[:40]}', n)
             if n not in now:
-                trouble.append(f'quotation r-{num} {k}: “{q[:90]}…”')
+                trouble.append(
+                    f'quotation r-{num} {k}: “{q}” Give its present words in quotes.json under the key {json.dumps(f"{num} {k} {q[:40]}", ensure_ascii=False)}'
+                )
                 continue
             out = out.replace(m[0], m[0].replace(f'“{q}”', f'“{n}”'))
             log.append(f'quotation in r-{num} {k} follows')
@@ -572,6 +580,7 @@ def open_points(FS):
     i = -1
     out = []
     title = None
+    quoted = 0
     n = collections.Counter()
     for l in t.split('\n'):
         if l.startswith('## '):
@@ -585,8 +594,18 @@ def open_points(FS):
                 gone.append((k, title, c, x['how']))
                 continue
             n[title] += 1
+            quoted += title == 'Ambiguous names' and '“' in c[1]
         out.append(l)
     t = '\n'.join(out)
+    rest = packet9b.number(
+        n['Ambiguous names'] - quoted, 'remark on the way a row is split follows', 'remarks on the way a row is split follow'
+    )
+    t, k = re.subn(
+        r'\n\d+ names of the intake need a choice, and \d+ remarks on the way a row is split follow\.',
+        f'\n{quoted} names of the intake need a choice, and {rest}.',
+        t,
+    )
+    assert k == 1
     for title, word in (('Names in the manuscript without a review', 'points'), ('Statements without a source', 'points')):
         t, k = re.subn(rf'(\n## {title}\n\n)\d+ points\.', rf'\g<1>{n[title]} points.', t)
         assert k == 1, title
@@ -610,15 +629,21 @@ def queue(FS, byk, rows):
     over = json.load(open(D / 'questions.json', encoding='utf8'))
     done = {}
     lines = t.split('\n')
+    for q, v in over.items():  # a question that no packet had asked yet
+        if v['state'] == 'new':
+            i = next(i for i, l in enumerate(lines) if l.startswith(f'| <a id="{v["after"]}"></a>'))
+            lines.insert(i + 1, f'| <a id="{q}"></a>{q} | ' + ' | '.join(cell(c) for c in v['cells']) + ' |')
     out = []
     moved = []
     for l in lines:
         g = re.match(r'\| <a id="([\w-]+)"></a>', l)
-        if g and g[1] in says or g and g[1] in over:
+        if g and over.get(g[1], {}).get('state') != 'new' and (g[1] in says or g[1] in over):
             q = g[1]
             c = split(l)
             if q in over:
                 verdict = over[q]
+                if verdict['state'] == 'needed' and says[q] and all(x['state'] == 'answered' for _, x in says[q]):
+                    trouble.append(f'{q}: the batches answer this question, and questions.json still says needed')
             else:
                 xs = says[q]
                 ready = {b for b, _ in xs} >= asked[q] & set(B)
@@ -627,6 +652,9 @@ def queue(FS, byk, rows):
                     if ready and all(x['state'] == 'answered' for _, x in xs)
                     else {'state': 'needed', 'how': ''}
                 )
+            own = {b: x['state'] for b, x in says[q]}
+            if set(own.values()) - {verdict['state']} and (q in over or ready):
+                log.append(f'question {q} is {verdict["state"]} on the page: ' + ', '.join(f'{b} says {s}' for b, s in own.items()))
             if verdict['state'] == 'answered':
                 done[q] = verdict['how']
                 moved.append(f'| <a id="{q}"></a>{q} | {cell(verdict["how"])} | {verdict.get("from", c[-1])} |')
@@ -642,11 +670,10 @@ def queue(FS, byk, rows):
                 c[3] = ' '.join(left) or 'none yet'
                 l = '| ' + ' | '.join(c) + ' |'
         out.append(l)
-    for q, v in over.items():  # a question that no packet had asked yet
-        if v['state'] != 'new':
-            continue
-        i = next(i for i, l in enumerate(out) if l.startswith(f'| <a id="{v["after"]}"></a>'))
-        out.insert(i + 1, f'| <a id="{q}"></a>{q} | ' + ' | '.join(cell(c) for c in v['cells']) + ' |')
+    for q, v in over.items():
+        if v['state'] == 'answered' and q not in done:  # this round had added the question itself
+            done[q] = v['how']
+            moved.append(f'| <a id="{q}"></a>{q} | {cell(v["how"])} | {v["from"]} |')
     t = '\n'.join(out)
     mark = '\n\n## 11. After an answer'
     assert t.count(mark) == 1
@@ -669,8 +696,14 @@ def queue(FS, byk, rows):
             for r in re.findall(r'\b(?:[OQX]\d\d-\d{3}|T\d\d)\b', split(l)[3])
         }
     )
-    t, k = re.subn(r'the \d+ questions resolve \d+ intake rows', f'the {n1} questions resolve {n2} intake rows', t)
-    assert k == 1
+    said = re.search(r' Section 1 comes first .*? intake rows\.', t)[0]
+    verb = 'one question resolves' if n1 == 1 else f'{n1} questions resolve'
+    now = (
+        f' Section 1 comes first because one sentence there settles a name: the {verb} {packet9b.number(n2, "intake row", "intake rows")}.'
+    )
+    t = t.replace(said, now if n2 else '')
+    if not n1:
+        t = re.sub(r'(?s)(## 1\. Conventions\n\n)\|.*?\n\n', r'\g<1>Nothing is left to decide here.\n\n', t, count=1)
     put(f, t)
     return done
 

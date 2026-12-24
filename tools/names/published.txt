@@ -1,0 +1,9 @@
+# Batch and date, in the order in which the batches were published. publish.sh adds the lines.
+A01 2026-12-24
+A02 2026-12-24
+A05 2026-12-24
+A06 2026-12-24
+A03 2026-12-24
+A04 2026-12-24
+A07 2026-12-24
+A08 2026-12-24

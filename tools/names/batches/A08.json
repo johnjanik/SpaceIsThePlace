@@ -1,0 +1,892 @@
+{
+ "batch": "A08",
+ "names": [
+  {
+   "key": "O10-003#elliptic",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Y25",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of Y27 defines elliptic surfaces over every field, with or without a section, with multiple fibers and without relative minimality, and as compact complex surfaces. It places the Enriques surfaces among them and separates quasi-elliptic fibrations."
+  },
+  {
+   "key": "O10-003#enriques",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y25 states the definition by K numerically trivial and b₂=10, which holds over every field and in characteristic two, and shows where the description by K of order two fails."
+  },
+  {
+   "key": "O10-003#general-type",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y28 defines the class by a big canonical bundle over every field, covers surfaces over number fields and in characteristic p, and names the complex facts that do not carry over."
+  },
+  {
+   "key": "O10-003#k3",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y24 defines K3 surfaces over every field and complex K3 surfaces that need not be projective, with the maps and the row that needs a polarization."
+  },
+  {
+   "key": "O10-003#rational",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y03 defines rational and geometrically rational surfaces over every field, states the implication and separates the two over ℝ."
+  },
+  {
+   "key": "O10-003#ruled",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y23 defines ruled surfaces over every field, the narrower use for bundles ℙ(E) and the wider use over an algebraic closure, with examples that separate all three."
+  },
+  {
+   "key": "O10-003#surfaces",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "Y29",
+     "defines"
+    ]
+   ],
+   "covers": "Y29 defines algebraic surfaces over any field, singular, affine or proper, with their maps, birational equivalence and Kodaira dimension. It places the seven classes and bielliptic surfaces in the classification and names what stays outside."
+  },
+  {
+   "key": "O10-006#y06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y06 defines algebraic groups as group schemes of finite type over a field, smooth or not, and says that the table adds smoothness. This is the wide meaning that tex:576 presupposes."
+  },
+  {
+   "key": "O10-007#y07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y07 defines linear algebraic groups as affine group schemes of finite type, equivalently closed subgroup schemes of GL_n, and names the classical smooth convention as the special case."
+  },
+  {
+   "key": "O10-008#y08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y08 defines toric varieties without normality and for every torus, says when a fan classifies them, and separates the version without a marked point in the torus."
+  },
+  {
+   "key": "O10-010#projective",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y22 states the definition of EGA, the one of Hartshorne and the local one, with the implications, the bases over which the first two agree and examples that separate them. Affine schemes are defined in Y10."
+  },
+  {
+   "key": "O10-011#y11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y11 takes locally Noetherian normal schemes of dimension at most one, so spectra of fields and disjoint unions count, and says what each narrower convention adds."
+  },
+  {
+   "key": "O10-013#y13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y13 defines formal schemes by admissible rings, then adic ones and p-adic ones, which covers the non-Noetherian cases of LC21 and Spf of the integers of ℂ_p."
+  },
+  {
+   "key": "O10-014#y14",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y14 allows stages of any size along closed immersions. It covers loop groups, the opers of CLM-0277 and formal spectra, and says how the convention of DY15 differs."
+  },
+  {
+   "key": "O10-016#y16",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y16 defines determinantal loci of maps of vector bundles by the vanishing of an exterior power, with the codimension bound, the twisted cubic, and the symmetric and alternating cases."
+  },
+  {
+   "key": "O10-017#y17",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "Y30",
+     "defines"
+    ],
+    [
+     "AM08",
+     "illustrates"
+    ],
+    [
+     "LC06",
+     "illustrates"
+    ],
+    [
+     "W10",
+     "illustrates"
+    ]
+   ],
+   "covers": "Y30 defines Schubert varieties in G/P for every split reductive group, their forms over other fields and the closures in affine Grassmannians and affine flag varieties. The Range line of Y17 identifies its table as the case GL_n."
+  },
+  {
+   "key": "O11-002#y06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y06 defines algebraic groups as group schemes of finite type over a field, smooth or not, and says that the table adds smoothness."
+  },
+  {
+   "key": "Q04-002#artin-ring",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "Y31",
+     "defines"
+    ]
+   ],
+   "covers": "Y31 defines Artinian schemes by Artinian rings and by their points, with local rings, nilpotents, length, residue fields and maps, and separates them from schemes of dimension zero and from finite and finite étale schemes."
+  },
+  {
+   "key": "Q04-006#k3",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y24 includes compact complex K3 surfaces without a polarization. They have real dimension four like the projective ones, and all of them carry Ricci-flat Kähler metrics."
+  },
+  {
+   "key": "X08-036#y24",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y24 defines K3 surfaces over every field and complex K3 surfaces without projectivity, as tex:744 uses them for hyperkähler metrics."
+  },
+  {
+   "key": "Q04-011#varieties",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y01 defines varieties over every field in every dimension, with the two other conventions. The dimension is the transcendence degree of the function field, so dimension nine needs no further definition, and FL11 works ℙ⁹."
+  },
+  {
+   "key": "Q04-021#varieties",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of Y01 defines varieties over every field, affine, projective, quasi-projective or none of these, in every dimension, with the two other conventions of the literature."
+  },
+  {
+   "key": "Q03-007#zd07",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ZD26",
+     "defines"
+    ],
+    [
+     "ZD07",
+     "defines"
+    ]
+   ],
+   "covers": "ZD26 defines perfect obstruction theories on schemes and Deligne–Mumford stacks with their rank as virtual dimension. The Range line of ZD07 defines the number for derived schemes and derived Artin stacks."
+  },
+  {
+   "key": "Q04-001#virtual",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ZD26",
+     "defines"
+    ]
+   ],
+   "covers": "ZD26 covers perfect obstruction theories on moduli spaces and states when the rank is negative. The Range line of ZD07 covers derived stacks and separates the two sources of negative values, automorphisms and excess equations."
+  }
+ ],
+ "edits": [
+  {
+   "at": "Y27",
+   "range": "In general an elliptic surface over a field k is a smooth projective surface X with a map f onto a smooth projective curve C whose generic fiber is a smooth geometrically connected curve of genus one. Maps respect f. Some authors ask only that f exists. No section is required, and (−1)-curves may lie in the fibers. Contracting them gives the unique relatively minimal model. A section excludes multiple fibers. The converse fails: divide E × E′ by a point (p,p′) with p and p′ of order two, for elliptic curves E and E′ that are not isogenous. The map to E′/p′ has smooth fibers and no section. Every Enriques surface over an algebraically closed field of characteristic other than two is elliptic over ℙ¹, with exactly two double fibers and hence no section. Without a section the generic fiber is a torsor under its Jacobian, so the Realization row needs one. If the generic fiber has arithmetic genus one and is not smooth, f is quasi-elliptic, which occurs only in characteristics two and three. In the holomorphic version X is any compact complex surface. The table marks a section.",
+   "why": "A marked section leaves out surfaces with multiple fibers and all Enriques surfaces. The line gives the general notion over every field and says what a section adds.",
+   "witness": "A section meets each fiber with intersection number one, so a fiber mF₀ forces m=1. In the quotient A of E × E′ the only elliptic subgroups are the images of E and E′, since the curves are not isogenous. They share the two points (0,0) and (p,0)=(0,p′), so no elliptic curve meets the fibers E of A → E′/p′ in one point, and there is no section. For an Enriques surface K is numerically trivial and χ(𝒪)=1, so the canonical bundle formula in characteristic other than two gives Σ(1−1/mᵢ)=1 over the multiple fibers. Each term is at least 1/2 and less than 1, so there are exactly two and both are double. A definition with a section would exclude every Enriques surface.",
+   "source": "Beauville, Complex Algebraic Surfaces, chapters VIII and IX. Cossec and Dolgachev, Enriques Surfaces I (1989), chapter V. Martin, Mezzedimi and Veniani, Enriques surfaces of zero entropy, arXiv 2406.18407, Lemma 2.1, for the double fibers in every characteristic. Bombieri and Mumford, Enriques' classification of surfaces in char. p, III (1976), for quasi-elliptic fibrations. Derivation for the example."
+  },
+  {
+   "at": "Y25",
+   "range": "Over an algebraically closed field an Enriques surface is a smooth projective surface with K numerically trivial and second Betti number 10, taken in ℓ-adic cohomology. Over any field k it is a smooth proper surface that becomes one over an algebraic closure. Outside characteristic two this says q=0, K nontrivial and K⊗K ≅ 𝒪, as in the table. Compact complex surfaces with these properties are projective. In characteristic two the group scheme of numerically trivial line bundles has order two, and there are three types. For ℤ/2, called classical, K has order two and q=0. For μ₂, called singular, and for α₂, called supersingular, K is trivial and q=1, so the Structure and Classification rows fail. The value b₂=10 still excludes K3 surfaces, where it is 22. The double cover is a torsor under the Cartier dual group scheme. In characteristic two it is étale, with a K3 surface above, only for μ₂. For the other two types it is inseparable. Over a field with nonsquares the étale cover of the table depends on the trivialization of K⊗K up to squares. The table takes k=ℂ.",
+   "why": "The manuscript names no base field. The line states the definition that holds in every characteristic and says where the complex description fails.",
+   "witness": "If q=0, K is nontrivial and K⊗K ≅ 𝒪, then K has no section, χ(𝒪)=1, and Noether's formula 12χ(𝒪)=K²+c₂ gives c₂=12 and b₂=10. In characteristic two a surface with K trivial and q=1 has χ(𝒪)=1−1+1=1, so again c₂=12 and b₂=10 with b₁=0. A definition by q=0 and K of order two would miss these two types. A definition by K numerically trivial alone would admit K3 and abelian surfaces.",
+   "source": "Bombieri and Mumford, Enriques' classification of surfaces in char. p, II (1977) and III (1976). Cossec and Dolgachev, Enriques Surfaces I (1989). Liedtke, Arithmetic moduli and lifting of Enriques surfaces, arXiv 1007.0787."
+  },
+  {
+   "at": "Y28",
+   "range": "Over any field k a surface of general type is a smooth proper geometrically connected surface whose canonical bundle K is big. This means that dim H⁰(K^m) grows like m², or κ=2, and it does not change under extensions of k. Over a perfect field a singular or nonproper geometrically integral surface gets the name from a smooth projective surface birational to it. A compact complex surface with κ=2 is projective. The canonical ring is finitely generated over every field. Over an algebraically closed field its Proj, the canonical model, has at most rational double points. The rows of the table hold over every k, with isomorphism and birational equivalence taken over k. Two facts over ℂ do not carry over to characteristic p. Kodaira vanishing can fail. A surface dominated by ℙ² need not be rational: for p≥5 the Fermat surface of degree p+1 in ℙ³ has K=𝒪(p−3) ample and is dominated by ℙ² over an algebraic closure. The table takes k=ℂ.",
+   "why": "The definition by a big canonical bundle makes sense over every field, and the manuscript names none. The line says which complex facts do not carry over.",
+   "witness": "Flat base change gives dim H⁰(X,K^m)=dim H⁰(X′,K^m) for every field extension, so κ does not change. Adjunction gives K=𝒪(p+1−4)=𝒪(p−3) on the Fermat surface of degree p+1, trivial for p=3 and ample for p≥5. A definition that also asks that no dominant map from ℙ² exists would exclude this surface.",
+   "source": "Beauville, Complex Algebraic Surfaces, chapter X. Shioda, An example of unirational surfaces in characteristic p (1974). Liedtke, Algebraic surfaces in positive characteristic, arXiv 0912.4291."
+  },
+  {
+   "at": "Y24",
+   "range": "Over any field k a K3 surface is a smooth proper geometrically connected surface with K trivial and H¹(𝒪)=0, up to isomorphism over k. It is automatically projective. A complex K3 surface is a compact connected complex manifold of dimension two with the same two properties, up to biholomorphism. It is simply connected and Kähler, so Yau's theorem gives the Realization row. It is projective exactly if some line bundle L has L²>0, and these are the algebraic K3 surfaces over ℂ. The Kummer surface of a complex two-torus that is not projective is a complex K3 surface without this property. It has no polarization, so the Classification row does not apply to it. All complex K3 surfaces depend on 20 parameters, those with a polarization of fixed degree on 19. Over other fields H² means ℓ-adic cohomology of rank 22. In characteristic p there is no Hodge structure and no Kähler metric, and the Picard number can be 22, while in characteristic zero it is at most 20. The table takes projective surfaces over ℂ.",
+   "why": "The manuscript uses K3 surfaces over an unnamed field, as compact complex surfaces with hyperkähler metrics (tex:744) and in real dimension four. The line defines all of them and says which row needs a polarization.",
+   "witness": "The Kummer surface S of a two-torus T is the quotient of the blowup of T in its 16 points of order at most two by −1. If S were projective, the blowup would have two algebraically independent meromorphic functions, so T would be projective. The form dz₁∧dz₂ is invariant under −1 and gives K trivial, and no holomorphic one-form is invariant. A definition that asks for an ample line bundle would exclude S. In characteristic zero h¹·¹=20 bounds the Picard number.",
+   "source": "Huybrechts, Lectures on K3 Surfaces (2016), chapter 1. Siu, Every K3 surface is Kähler (1983). Yau, On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I (1978). Barth, Hulek, Peters and Van de Ven, Compact Complex Surfaces, chapter VIII."
+  },
+  {
+   "at": "Y03",
+   "range": "Over any field k an integral separated surface X of finite type is rational if it is birational to ℙ² over k, that is if its function field is isomorphic to k(u,v) over k. It may be singular, affine or nonprojective. It is geometrically rational if it becomes rational over an algebraic closure, and much of the literature over nonclosed fields calls this rational. The first property implies the second. The converse fails over ℝ. A proper surface that is rational over k has a k-point, and the quadric x²+y²+z²+w²=0 in ℙ³ has none. A k-point is not enough: a smooth projective model of y²+z²=(x²−1)(4−x²) has a real locus with two components, while the real locus of a smooth projective rational surface over ℝ is connected. Over ℂ both surfaces are rational. For smooth projective X the table holds over every field with k(u,v) in place of ℂ(u,v), except that Hodge structure and complex topology need k=ℂ. The table takes X smooth and projective over ℂ.",
+   "why": "The table fixes ℂ. Over other fields two inequivalent meanings are in use, and the line defines both, with the implication and two examples.",
+   "witness": "Over ℂ the quadric is ℙ¹ × ℙ¹, and with v=y+iz, w=y−iz the second surface is vw=P(x), so its function field is ℂ(x,v). For real x the right side P(x)=(x²−1)(4−x²) is nonnegative exactly on [−2,−1] and [1,2], and it is negative near infinity, so the real locus is two spheres. A definition over ℝ that only looks at the complex function field would call both surfaces rational over ℝ.",
+   "source": "Lang–Nishimura theorem for the k-point. Comessatti's theorem for the real locus, see Mangolte, Real rational surfaces, arXiv 1503.01248. Beauville, Complex Algebraic Surfaces, chapters IV and V. Derivation for the two examples."
+  },
+  {
+   "at": "Y23",
+   "range": "Over any field k an integral surface is ruled if it is birational over k to C × ℙ¹ for a smooth projective curve C over k. A narrower use reserves the word for the bundles ℙ(E) of the table. They are ruled, and ℙ² shows that the converse fails. In a wider use X is ruled if it becomes so over an algebraic closure. For smooth projective X this is equivalent to κ=−∞, in every characteristic. Over ℝ let A be an elliptic curve and Q the conic x²+y²+z²=0 without real points. Then κ(A × Q)=−∞. The rational curves of A × Q lie in fibers over A, so a ruling over ℝ would have base A and give Q a point over the function field of A. This field embeds in ℝ((t)), where x²+y²+z²=0 has no nonzero solution. So A × Q is ruled only in the wider sense. The map A × Q → A is smooth with fibers ℙ¹ over ℂ and is no bundle ℙ(E). Over an algebraically closed field every smooth proper map onto C with fibers ℙ¹ has the form ℙ(E) → C. The table takes k=ℂ.",
+   "why": "The table fixes ℂ, where the birational and the numerical description agree. The line separates three uses of the word over a general field.",
+   "witness": "The function field of A embeds in ℝ((t)) through the completed local ring at the origin of A, which is a real point. In ℝ((t)) the squares of leading coefficients are positive, so a sum of three squares vanishes only for zero entries. Over ℂ the conic Q is ℙ¹, so A × Q becomes a product with ℙ¹. A bundle ℙ(E) → A over ℝ has rational points on its generic fiber, and A × Q → A has none. A definition by κ=−∞ alone would call A × Q ruled over ℝ.",
+   "source": "Beauville, Complex Algebraic Surfaces, chapters III and VI. Mumford, Enriques' classification of surfaces in char p: I (1969). Hartshorne, Algebraic Geometry, V.2. Derivation for A × Q."
+  },
+  {
+   "at": "Y06",
+   "range": "In general an algebraic group over a field k is a group scheme of finite type over k. Maps are homomorphisms of group schemes over k. Every such group is separated. Smoothness is the extra condition of the table. In characteristic zero it always holds, by a theorem of Cartier. In characteristic p it fails for μ_p, given by xᵖ=1 in 𝔾_m, and for α_p, given by xᵖ=0 in 𝔾_a. Always dim Lie(G) ≥ dim G, with equality exactly if G is smooth. For μ_p the two numbers are 1 and 0, so the Dimension row fails. Points in fields do not see this: μ_p and the trivial group have the same points in every field of characteristic p. A homomorphism that is bijective on points over an algebraic closure need not be an isomorphism, for example x ↦ xᵖ on 𝔾_m, whose kernel is μ_p. Kernels, centers and stabilizers are therefore taken as group schemes. Over a perfect field the reduced subscheme of G is a smooth subgroup with the same points in fields. Groups that are only locally of finite type, such as Picard schemes, form a wider class. The table takes G smooth.",
+   "why": "The manuscript names smoothness as an extra condition (tex:576), so its algebraic groups need not be smooth. The line gives the wide definition and says what fails without smoothness.",
+   "witness": "In k[ε] with ε²=0 one has (1+aε)ᵖ=1 for every a, so Lie(μ_p) has dimension one, while k[x]/(xᵖ−1) is finite over k. In a field of characteristic p the equation xᵖ=1 has only the solution 1. A definition by points over an algebraic closure would identify μ_p with the trivial group. The kernel of SL_p → PGL_p is μ_p, so kernels of maps between smooth groups need not be smooth.",
+   "source": "Milne, Algebraic Groups (2017), chapters 1 and 3. Derivation for μ_p."
+  },
+  {
+   "at": "Y07",
+   "range": "In general a linear algebraic group over a field k is an affine group scheme of finite type over k, smooth or not. Equivalently it is a closed subgroup scheme of some GL_n over k, or the spectrum of a finitely generated commutative Hopf algebra over k. Maps are homomorphisms of group schemes. The classical convention adds smoothness, as in the table. In characteristic zero both agree. In characteristic p they differ for μ_p in GL₁ and for the group of unipotent matrices (1 a; 0 1) with aᵖ=0. All rows hold for the wider class. The T reading then needs tensor automorphisms over all k-algebras. Representations of μ_p are vector spaces graded by ℤ/p, and over k itself the forgetful functor has only the trivial tensor automorphism, because xᵖ=1 forces x=1. An infinite profinite group such as ℤ_p, read as an affine group scheme, has a coordinate ring that is not finitely generated. It is a limit of linear algebraic groups and is not linear. The table takes G smooth.",
+   "why": "In the scheme convention every closed subgroup scheme of GL_n carries the name. The line states this meaning, the classical one, and what separates them.",
+   "witness": "A tensor automorphism of the forgetful functor on spaces graded by ℤ/p acts on weight one by a unit u with uᵖ=1. Over k this leaves u=1, and over R=k[ε] it allows u=1+aε, which recovers μ_p. The coordinate ring of ℤ_p consists of the locally constant functions ℤ_p → k. It is a union of the finite rings for ℤ/pⁿ and no finite set generates it. A definition by k-valued matrices would lose μ_p.",
+   "source": "Milne, Algebraic Groups (2017), chapters 1, 3, 4 and 9. Deligne and Milne, Tannakian Categories (1982), Proposition 2.8."
+  },
+  {
+   "at": "Y08",
+   "range": "In general a toric variety over a field k is a variety X with an open subvariety T that is a torus, such that the multiplication of T extends to an action on X. A torus is a group scheme that becomes a power of 𝔾_m over a separable closure. Maps restrict to homomorphisms of tori. The table takes T split and X normal, and fans classify only these. For split T the affine ones are the spectra of k[S] for finitely generated submonoids S that generate the character lattice. They are normal exactly if S is saturated. The curve t ↦ (t²,t³) has S={0,2,3,…}. The nodal cubic is toric, and no invariant affine open set contains its node. If T is not split and X is normal, the fan lives over a separable closure, with an action of the Galois group. A Galois-stable fan comes from X over k if its variety is quasi-projective, and otherwise only under a further condition. Over ℝ the conic x²+y²=z² is toric for the circle x²+y²=1, with two conjugate boundary points. Some authors replace T by an open orbit that is a torsor under T. This admits x²+y²+z²=0 over ℝ, which has no real point.",
+   "why": "The table fixes a split torus and a normal variety. The line gives the definition without both, says when a fan exists, and separates the version without a marked point.",
+   "witness": "The smooth part of the nodal cubic is 𝔾_m, and its action by multiplication fixes the node. An invariant open set that contains the node is the whole curve, which is projective and not affine. The set {0,2,3,…} generates ℤ and misses 1, while 2·1 lies in it, so it is not saturated. On x²+y²+z²=0 rotations of (x,y) act with the open orbit z≠0, a torsor without real point. A definition by fans alone would exclude all four examples of the line.",
+   "source": "Cox, Little and Schenck, Toric Varieties (2011), chapters 1 and 3. Huruguen, Toric varieties and spherical embeddings over an arbitrary field, arXiv 0912.0676. González Pérez and Teissier, Toric geometry and the Semple–Nash modification, arXiv 0912.0593, for the nodal cubic. Elizondo, Lima-Filho, Sottile and Teitler, Arithmetic toric varieties, arXiv 1003.5141, for torsors."
+  },
+  {
+   "at": "Y22",
+   "range": "In general X is projective over S if it has a closed immersion over S into ℙ(E) for a quasi-coherent sheaf E of finite type on S. This is the definition of EGA. The table takes E=𝒪ⁿ⁺¹, the definition of Hartshorne, which is a special case. Both agree if S is quasi-compact and has an ample invertible sheaf L, for example if S is affine or quasi-projective over an affine scheme. Then some twist of E by a power of L is a quotient of 𝒪ⁿ⁺¹, and twists do not change ℙ(E). They differ for the disjoint union of all ℙⁿ, n ≥ 0, over a disjoint union of points Spec k, since no single ℙᴺ contains every ℙⁿ. A third notion asks for the first one locally on S and is weaker. Hironaka's proper threefold that is not projective has a map to a projective one with this property. All three imply proper. Without a named base a projective scheme is projective over a field or a ring, where the first two notions agree. Maps are morphisms over S. The table takes a trivial bundle.",
+   "why": "The table uses one of three definitions in the literature. The line states all three, with the implications, the condition under which two agree, and examples that separate them.",
+   "witness": "If L is ample and E has finite type, then E⊗Lᵐ is generated by finitely many sections for large m, so 𝒪ⁿ⁺¹ → E⊗Lᵐ is surjective and ℙ(E) ≅ ℙ(E⊗Lᵐ) is closed in ℙⁿ over S. A closed immersion of ⊔ℙⁿ over ⊔Spec k into ℙᴺ would restrict to ℙⁿ → ℙᴺ for every n, impossible for n>N. Hironaka's threefold is obtained by two blowups whose order is chosen locally, so the map is projective over an open cover, and a composite with a projective threefold would be projective if the map were.",
+   "source": "EGA II, 5.5. Hartshorne, Algebraic Geometry, II.4, II.7 and Appendix B. Stacks Project, chapter Morphisms of Schemes, section Projective morphisms."
+  },
+  {
+   "at": "Y11",
+   "range": "In general a Dedekind scheme is a locally Noetherian normal scheme of dimension at most one. Equivalently it is locally Noetherian and every local ring is a field or a discrete valuation ring. It is a disjoint union of open integral parts, each the spectrum of a field or a scheme as in the table, though perhaps only locally Noetherian. Authors restrict this in different ways. Bosch, Lütkebohmert and Raynaud ask that it is Noetherian, others that it is connected or that its dimension is exactly one. Maps are maps of schemes. In dimension zero the statements about closed points fail: Spec ℚ is one closed point, and its local ring is a field. With several parts the function field becomes one field for each part, and the places are recorded part by part. An affine Noetherian one is the spectrum of a finite product of Dedekind domains and fields. Normality is needed: Spec ℤ[√−3] is integral and Noetherian of dimension one, and its local ring at (2,1+√−3) is not normal. The table takes X integral and Noetherian of dimension one.",
+   "why": "The conventions differ in dimension zero, connectedness and finiteness. The line gives the widest one and says what each restriction adds, so no choice is needed.",
+   "witness": "In a locally Noetherian normal scheme the irreducible components are locally finite and pairwise disjoint, since each local ring is a domain, so they are open. A Noetherian normal local domain of dimension one is a discrete valuation ring. In ℤ[√−3] the element ω=(1+√−3)/2 satisfies ω²−ω+1=0 and lies outside the local ring at (2,1+√−3), so this ring is not normal. A definition without normality would admit it.",
+   "source": "Bosch, Lütkebohmert and Raynaud, Néron Models (1990), section 1.1. Atiyah and Macdonald, Introduction to Commutative Algebra (1969), Theorem 9.3. Derivation."
+  },
+  {
+   "at": "Y13",
+   "range": "In general a formal scheme is a space with a sheaf of topological rings that is locally Spf A for an admissible ring A. This means that ideals form a basis of neighborhoods of 0 in A, that A is complete and separated, and that for some open ideal I every neighborhood of 0 contains a power of I. Such I are ideals of definition. The space of Spf A is Spec(A/I), and the sections over D(f) are the limit of (A/J)_f over the open ideals J. Maps are continuous and local on stalks. Maps Spf B → Spf A are the continuous ring maps A → B. On affine tests Spf A is the colimit of the Spec(A/J). A is adic if the powers of some I form a basis, as the Realization row needs, and most texts also take I finitely generated. A p-adic formal scheme is locally Spf A with A p-adically complete and separated, as in [LC21](CLASSIFIERS_06_REALIZATIONS.md#lc21). The ring 𝒪 of integers of ℂ_p is an example that is not Noetherian. Spf 𝒪 is one point, 𝒪 has Krull dimension one, and its maximal ideal equals its square, so there is no largest ideal of definition. The table takes A Noetherian and adic.",
+   "why": "The table needs Noetherian rings, which leaves out the p-adic formal schemes over a general bounded prism. The line gives the definition of EGA and the usual intermediate classes.",
+   "witness": "In 𝒪 every element of the maximal ideal 𝔪 is topologically nilpotent, and 𝔪ⁿ=𝔪 because the value group is divisible. An ideal of definition that contains all others would contain 𝔪, and 𝔪 has no power inside p𝒪. For Noetherian A the topologically nilpotent elements form the largest ideal of definition. A definition with Noetherian rings would exclude Spf 𝒪, and one with discrete rings only would give back schemes.",
+   "source": "Grothendieck and Dieudonné, EGA I, 0.7 and 10. Stacks Project, chapter Formal Algebraic Spaces. Derivation for 𝒪."
+  },
+  {
+   "at": "Y14",
+   "range": "In general an ind-scheme over S is a functor on affine schemes over S that is isomorphic to a pointwise filtered colimit of schemes over S along closed immersions. The stages may have any size. Maps are natural transformations, equal to lim_i colim_j Hom(X_i,Y_j) if the X_i are quasi-compact. It is ind-affine, ind-projective or of ind-finite type if some presentation has such stages. The loop group R ↦ G(R((t))) of an affine algebraic group G is ind-affine. For the additive group its stages are the spectra of k[a₋N,a₋N₊₁,…], and no presentation has stages of finite type. Opers on the punctured disc for an adjoint group become tuples of Laurent series after a choice of coordinate, so they form an ind-scheme of this kind. The formal scheme Spf A of [Y13](OBJECTS_10_LIMITS.md#y13) is an ind-scheme with stages Spec(A/J). Some authors allow any filtered diagram of schemes, as in [DY15](OBJECTS_21_LIMITS.md#dy15), and say strict if the maps are closed immersions. A test that is not quasi-compact need not factor through a stage. The table takes stages of finite type over a field k.",
+   "why": "The table needs stages of finite type. Loop groups and the opers of CLM-0277 have larger stages. The line gives the general notion and says which presentation is missing for them.",
+   "witness": "A Laurent series with coefficients in R and pole order at most N is a sequence (a₋N,a₋N₊₁,…) in R. If stages Z_j of finite type existed, the quasi-compact closed subscheme Spec k[a₀,a₁,…] would factor through some Z_j as a closed subscheme, so a polynomial ring in infinitely many variables would be finitely generated. A definition with stages of finite type would exclude the loop group. The infinite disjoint union of points with the n-th point at the n-th basis vector of colim 𝔸ⁿ factors through no stage.",
+   "source": "Zhu, An introduction to affine Grassmannians and the geometric Satake equivalence, arXiv 1603.05593. Frenkel and Gaitsgory, Local geometric Langlands correspondence and affine Kac–Moody algebras, arXiv math/0508382, for opers. Derivation for the additive group."
+  },
+  {
+   "at": "Y16",
+   "range": "In general let φ: E → F be a map of vector bundles of ranks e and f on a scheme S, and 0 ≤ r ≤ min(e,f). The determinantal locus D_r(φ) is the closed subscheme of S where Λʳ⁺¹φ vanishes, locally given by the minors of size r+1. It commutes with base change and is locally the preimage of the table's locus. On ℙ³ the matrix with rows (x₀,x₁,x₂) and (x₁,x₂,x₃) gives the twisted cubic for r=1. In general the Dimension row is a bound: for Noetherian S every component of D_r has codimension at most (e−r)(f−r), and φ=0 gives codimension zero. Some authors use the name only if equality holds. D_r need not be integral: diag(x,y) gives xy=0 for r=1. For symmetric matrices of size n the generic codimension is (n−r)(n−r+1)/2. Alternating matrices have even rank. For rank at most 2s one takes the Pfaffians of size 2s+2, with generic codimension (n−2s)(n−2s−1)/2. For n=4 and s=1 the minors of size 3 give the same set and a smaller ideal, generated by the Pfaffian times the entries. The table takes the generic matrix over k.",
+   "why": "The table is the generic matrix. The manuscript means all rank loci, for example the twisted cubic. The line defines them for maps of vector bundles and adds the symmetric and the alternating case.",
+   "witness": "The twisted cubic is the image of (s³:s²t:st²:t³), and its ideal is generated by x₀x₂−x₁², x₀x₃−x₁x₂ and x₁x₃−x₂², the three minors of size two. The Dimension row gives codimension mn−r(m+n−r)=(m−r)(n−r). Over 𝔽_q the alternating matrices of size 4 with Pfaffian zero number q⁵+q³−q², which agrees with codimension one, while the count for a general matrix of rank at most two would suggest codimension four. For t with t³=0 and t²≠0 the alternating matrix with a₁₂=a₃₄=t and all other entries above the diagonal zero has all minors of size 3 equal to zero and Pfaffian t².",
+   "source": "Bruns and Vetter, Determinantal Rings (1988), chapters 1 and 2. Eagon and Northcott, Ideals defined by matrices and a certain complex associated with them (1962), for the bound. Harris and Tu, On symmetric and skew-symmetric determinantal varieties (1984). Derivation."
+  },
+  {
+   "at": "Y17",
+   "range": "In general a Schubert variety is the closure, with reduced structure, of an orbit of a Borel subgroup B on G/P. Here G is a split connected reductive group over a field and P is a parabolic subgroup that contains B. [Y30](OBJECTS_10_INCIDENCE.md#y30) gives dimension, inclusion and the closures in affine Grassmannians that carry the same name. The table is the case G=GL_n with B the stabilizer of F and P the stabilizer of a d-dimensional subspace in F. Its Realization row takes P=B. The indices are i_j=w(j) for j ≤ d, where w is the permutation of its coset with w(1)<…<w(d) and w(d+1)<…<w(n), and Σ(i_j−j) is the number of inversions of w. The description by intersections with F and by minors belongs to GL_n. Two closures with different indices can be isomorphic as varieties. In Gr(2,4) the indices (1,4) and (2,3) give the subspaces that contain F₁ and those inside F₃, and both loci are projective planes. The table takes GL_n over a field k.",
+   "why": "The table covers Grassmannians and complete flags. The line places it inside the general notion and translates its indices into the Weyl group.",
+   "witness": "An inversion of w is a pair a ≤ d < b with w(a)>w(b). For fixed a=j there are i_j−j such b, namely the values below i_j that are not among i₁,…,i_(j−1). The sum is Σ(i_j−j). For (1,4) the condition is F₁ ⊂ W, so W/F₁ is any line in kⁿ/F₁ with n=4, a projective plane. For (2,3) it is W ⊂ F₃, the dual plane of F₃. Both have dimension two.",
+   "source": "Brion, Lectures on the geometry of flag varieties, arXiv math/0410240, section 1. Derivation for the indices."
+  },
+  {
+   "at": "Y01",
+   "range": "In general a variety over a field k is an integral separated scheme X of finite type over k. Maps are morphisms over k, and sameness is isomorphism over k. X is quasi-projective if it is an open subscheme of a projective variety as in [Y21](OBJECTS_10_VARIETIES.md#y21). The plane without the origin is quasi-projective, neither affine nor projective. Hironaka's smooth proper threefolds that are not projective are not quasi-projective either. Every nonempty open subset of X has the same dimension, the transcendence degree of the function field over k. The Classification and Realization rows need X affine: 𝔸² and 𝔸² without the origin have the same global functions, and ℙⁿ has only constants. Two other conventions are in use. Some authors allow a reduced X with several components, such as xy=0. This is a finite union of varieties in the sense above. Others ask that X stays integral over an algebraic closure, which is stronger: x²+y²=0 is integral over ℝ and splits into two lines over ℂ. The table takes X affine.",
+   "why": "The table and Y21 cover affine and projective varieties. The manuscript uses the word for all of them, in every dimension and with no base field named. The line also covers the two other conventions, so no choice is needed.",
+   "witness": "Functions on 𝔸² without the origin extend over the origin, because k[x,y] is an intersection of its localizations at primes of height one. If this set were affine, its inclusion in 𝔸² would be an isomorphism. It is not proper. A proper quasi-projective scheme is projective, so Hironaka's threefolds are not quasi-projective. Without separatedness the line with doubled origin would count as a variety, and without finite type so would the spectrum of k(t).",
+   "source": "Hartshorne, Algebraic Geometry, II.3, II.4 and Appendix B. Stacks Project, chapter Varieties. Derivation."
+  },
+  {
+   "at": "ZD07",
+   "range": "In general let X be a derived scheme or derived Artin stack, locally of finite presentation over a field, so that its cotangent complex is perfect. At a point x the virtual dimension is Σ(−1)ⁱ dim Hⁱ(T_x) for the tangent complex T_x. This number is locally constant. Degree −1 holds infinitesimal automorphisms, degree 0 tangent directions, and positive degrees obstructions. For a smooth Artin stack it is the dimension of [ZD08](CLASSIFIERS_03_MODULI.md#zd08), so −dim G for BG. A classical scheme has such a number by itself if its own cotangent complex is perfect. This holds for local complete intersections, where the number is the local dimension. Otherwise one chooses a perfect obstruction theory. [ZD26](CLASSIFIERS_03_MODULI.md#zd26) defines it on a scheme or Deligne–Mumford stack, and the virtual dimension is its rank. Negative values come from automorphisms, as for B𝔾_m, or from excess equations, as for the origin of the line met with itself in [DC01](OBJECTS_16_DERIVED.md#dc01). Both have the value −1 and are nonempty. The table takes the derived zero locus of a section.",
+   "why": "The manuscript speaks of derived geometry and obstruction theories in general and of negative virtual dimensions. The line gives the definition for derived stacks and names the choice needed on a classical space.",
+   "witness": "For BG with G smooth the tangent complex at the point is Lie(G) in degree −1, so the sum is −dim G. For Bμ_p in characteristic p, which is [𝔾_m/𝔾_m] with t acting by tᵖ, it has dimension one in degrees −1 and 0, and the sum is 0. For the origin of the line met with itself T_x is k in degree 1, so the sum is −1. A definition by dim H⁰(T_x) alone would give 0 there and 0 for B𝔾_m.",
+   "source": "Toën and Vezzosi, Homotopical algebraic geometry II (2008). Schürg, Toën and Vezzosi, arXiv 1102.1150. Behrend and Fantechi, The intrinsic normal cone, arXiv alg-geom/9601010. Derivation for the examples."
+  },
+  {
+   "at": "page:OBJECTS_10_SURFACES",
+   "old": "# Y03 and Y23–Y28 · Seven overlapping surface classes",
+   "new": "# Y03 and Y23–Y29 · Algebraic surfaces and seven overlapping classes",
+   "kind": "reference",
+   "why": "The page also holds the general notion of a surface.",
+   "witness": "Y29 stands on this page and the title lists the sections.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_10_SURFACES",
+   "old": "All seven models are smooth connected projective surfaces over ℂ. The labels overlap and do not exhaust surface classification.",
+   "new": "The tables of Y03 and Y23 to Y28 take smooth connected projective surfaces over ℂ. Their Range lines state the definitions over other fields and, where it is in use, for compact complex surfaces. Abelian surfaces over every field are the case g=2 of [Y04](OBJECTS_10_GROUPS.md#y04). The seven labels overlap and do not exhaust surface classification. [Y29](OBJECTS_10_SURFACES.md#y29) defines surfaces in general and says what the labels leave out.",
+   "kind": "convention",
+   "why": "The head of the page fixed ℂ for all sections. The definitions cover every field, while the tables keep ℂ.",
+   "witness": "Y26 is Y04 with g=2 and k=ℂ, and nothing in the definition of Y04 uses ℂ. For the other six classes the Range lines name the statements that need ℂ.",
+   "source": "Bombieri and Mumford, Enriques' classification of surfaces in char. p, II (1977) and III (1976)."
+  },
+  {
+   "at": "Y28",
+   "old": "and Huybrechts, *Lectures on K3 Surfaces*, Ch. 1. The Enriques conventions here do not cover characteristic two.",
+   "new": "and Huybrechts, *Lectures on K3 Surfaces*, Ch. 1. The Ricci-flat metrics of Y24 are due to Yau, *On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I* (1978). They exist on every complex K3 surface by Siu, *Every K3 surface is Kähler* (1983). For other base fields see Bombieri and Mumford, *Enriques' classification of surfaces in char. p, II* (1977) and *III* (1976), with Enriques surfaces in characteristic two, Cossec and Dolgachev, *Enriques Surfaces I* (1989), chapter V, for the double fibers in Y27, Shioda, *An example of unirational surfaces in characteristic p* (1974), for the Fermat surfaces in Y28, and Mangolte, [Real rational surfaces](https://arxiv.org/abs/1503.01248), for ℝ.",
+   "kind": "source",
+   "why": "The Ricci-flat representative of Y24 had no source on this page, and the sentence on characteristic two is out of date with the Range line of Y25.",
+   "witness": "Yau's theorem gives one Ricci-flat metric in each Kähler class of a compact Kähler manifold with vanishing first Chern class. Siu's theorem supplies the Kähler hypothesis for complex K3 surfaces that are not projective.",
+   "source": "Yau (1978). Siu, Inventiones Mathematicae 73 (1983), 139–150. Bombieri and Mumford (1977, 1976). Cossec and Dolgachev (1989), chapter V. Shioda, Mathematische Annalen 211 (1974). Mangolte, arXiv 1503.01248."
+  },
+  {
+   "at": "Y08",
+   "old": "See Milne, *Algebraic Groups*, chapters 1 and 9, Deligne and Milne, *Tannakian Categories*, Theorem 2.11,",
+   "new": "See Milne, *Algebraic Groups*, chapters 1, 3, 4 and 9, Deligne and Milne, *Tannakian Categories*, Proposition 2.8 for the recovery of the group in Y07 and Theorem 2.11 for Y05,",
+   "kind": "source",
+   "why": "The line cited the theorem for abstract tensor categories only. The recovery of a given group is a separate proposition there, and Hopf algebras and the embedding in GL_n are in further chapters of Milne.",
+   "witness": "Proposition 2.8 starts with an affine group scheme G and identifies G with the tensor automorphisms of the forgetful functor on its representations. Theorem 2.11 starts with a tensor category and a fiber functor.",
+   "source": "Deligne and Milne, Tannakian Categories (1982), Proposition 2.8 and Theorem 2.11. Milne, Algebraic Groups (2017)."
+  },
+  {
+   "at": "Y08",
+   "old": "and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3.",
+   "new": "and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3. For Y04 the Stacks Project, chapter Groupoid Schemes, section Abelian varieties, proves commutativity and projectivity, and Mukai, *Duality between D(X) and D(X̂) with its application to Picard sheaves*, Nagoya Math. J. 81 (1981), 153–175, the equivalence with the derived category of the dual. Toric varieties that are not normal are in Cox, Little and Schenck, *Toric Varieties* (2011), nonsplit tori in Huruguen, [Toric varieties and spherical embeddings over an arbitrary field](https://arxiv.org/abs/0912.0676), and torsors in Elizondo, Lima-Filho, Sottile and Teitler, [Arithmetic toric varieties](https://arxiv.org/abs/1003.5141).",
+   "kind": "source",
+   "why": "Two statements of Y04 had no source, and the Range line of Y08 needs its own.",
+   "witness": "The section of the Stacks Project defines abelian varieties as proper geometrically integral group schemes and proves that they are projective, smooth and commutative. Theorem 2.2 of Mukai's article is the equivalence of derived categories.",
+   "source": "Stacks Project, chapter Groupoid Schemes, section Abelian varieties. Mukai (1981). Huruguen, arXiv 0912.0676. Elizondo, Lima-Filho, Sottile and Teitler, arXiv 1003.5141."
+  },
+  {
+   "at": "Y20",
+   "old": "The projective convention here uses a finite trivial ambient bundle.",
+   "new": "The projective convention here uses a finite trivial ambient bundle, and EGA II, 5.5, has the general one. The statement on tensor functors in Y09 is a theorem of Brandenburg and Chirvasitu, [Tensor functors between categories of quasi-coherent sheaves](https://arxiv.org/abs/1202.5147). Hilbert schemes are constructed in Grothendieck, *Techniques de construction et théorèmes d'existence en géométrie algébrique IV : les schémas de Hilbert*, Séminaire Bourbaki 221 (1961).",
+   "kind": "source",
+   "why": "The T reading of Y09 and the Hilbert scheme sentence of Y22 had no source, and the Range line of Y22 uses the definition of EGA.",
+   "witness": "The abstract of the paper states that for quasi-compact quasi-separated X maps T → X correspond to cocontinuous tensor functors between the categories of quasi-coherent sheaves, for every T. The talk of Grothendieck constructs the Hilbert scheme of a projective scheme over a locally Noetherian base.",
+   "source": "Brandenburg and Chirvasitu, arXiv 1202.5147. Grothendieck, Séminaire Bourbaki 221 (1960/61). EGA II, 5.5."
+  },
+  {
+   "at": "Y15",
+   "old": "EGA I §10 on formal schemes and [Gaitsgory and Rozenblyum](https://arxiv.org/abs/1108.1738) for the broader derived theory of ind-schemes.",
+   "new": "EGA I §10 on formal schemes, Zhu, [An introduction to affine Grassmannians and the geometric Satake equivalence](https://arxiv.org/abs/1603.05593), on ind-schemes and loop groups, Frenkel and Gaitsgory, [Local geometric Langlands correspondence and affine Kac–Moody algebras](https://arxiv.org/abs/math/0508382), on opers, and [Gaitsgory and Rozenblyum](https://arxiv.org/abs/1108.1738) for the broader derived theory of ind-schemes. Dedekind schemes are in Bosch, Lütkebohmert and Raynaud, *Néron Models*, section 1.1, and the affine case is Atiyah and Macdonald, *Introduction to Commutative Algebra*, Theorem 9.3.",
+   "kind": "source",
+   "why": "The line had no source for the Dedekind schemes of Y11 and none for ind-schemes with stages of infinite type.",
+   "witness": "Theorem 9.3 of Atiyah and Macdonald: for a Noetherian domain of dimension one being integrally closed is equivalent to all local rings at nonzero primes being discrete valuation rings. This is the Structure row of Y11 on affine schemes.",
+   "source": "Atiyah and Macdonald, Introduction to Commutative Algebra (1969), Theorem 9.3. Bosch, Lütkebohmert and Raynaud, Néron Models (1990), section 1.1. Zhu, arXiv 1603.05593. Frenkel and Gaitsgory, arXiv math/0508382."
+  },
+  {
+   "at": "Y15",
+   "old": "Y14 uses only the classical convention stated here.",
+   "new": "The table of Y14 uses only the classical convention stated there.",
+   "kind": "wording",
+   "why": "Y14 has a Range line with the general notion, so the sentence is about its table.",
+   "witness": "The Range line of Y14 allows stages of any size, while the table asks for finite type.",
+   "source": "derivation"
+  },
+  {
+   "at": "Y17",
+   "old": "Affine Grassmannians require a separate loop-group model. See Bruns and Vetter, *Determinantal Rings*, chapter 2, and [Brion,",
+   "new": "Affine Grassmannians require a separate loop-group model, see [Y30](OBJECTS_10_INCIDENCE.md#y30). See Bruns and Vetter, *Determinantal Rings*, chapter 2, Eagon and Northcott, *Ideals defined by matrices and a certain complex associated with them* (1962), for the codimension bound of Y16, Harris and Tu, *On symmetric and skew-symmetric determinantal varieties* (1984), and [Brion,",
+   "kind": "source",
+   "why": "The Range line of Y16 uses the bound of Eagon and Northcott and the symmetric and alternating loci, and affine Grassmannians have a section to refer to.",
+   "witness": "For a map of bundles of ranks e and f the ideal of minors of size r+1 has height at most (e−r)(f−r) if it is proper. For r=0 this is the statement that ef elements generate an ideal of height at most ef.",
+   "source": "Eagon and Northcott, Proceedings of the Royal Society A 269 (1962), 188–204. Harris and Tu, Topology 23 (1984), 71–84."
+  },
+  {
+   "at": "Y02",
+   "old": "Hartshorne, *Algebraic Geometry*, I.1–I.6 and II.7, and Deligne–Mumford,",
+   "new": "Hartshorne, *Algebraic Geometry*, I.1–I.6, II.4, II.7 and Appendix B, and Deligne–Mumford,",
+   "kind": "source",
+   "why": "The Range line of Y01 uses separated and proper varieties and Hironaka's example.",
+   "witness": "Appendix B describes Hironaka's smooth proper threefolds that are not projective.",
+   "source": "Hartshorne, Algebraic Geometry (1977), II.4 and Appendix B."
+  },
+  {
+   "at": "page:OBJECTS_10_SCHEMES",
+   "old": "# Y09–Y10, Y18–Y20 and Y22 · Schemes and their test points",
+   "new": "# Y09–Y10, Y18–Y20, Y22 and Y31 · Schemes and their test points",
+   "kind": "reference",
+   "why": "Y31 stands on this page.",
+   "witness": "The title lists the sections of the page.",
+   "source": "derivation"
+  },
+  {
+   "at": "ZD03",
+   "old": "Use the supremum of lengths of strict chains of nonempty irreducible closed subsets. Count inclusions",
+   "new": "Use the supremum of lengths of strict chains of nonempty irreducible closed subsets. Count inclusions. The empty scheme has no such chain, and the supremum counts as −∞",
+   "kind": "convention",
+   "why": "The row left the value for the empty scheme to a supremum over the empty set, which is written −∞ or −1 in the literature.",
+   "witness": "Over a field dim(X × Y)=dim X+dim Y for schemes of finite type. For empty X and Y=𝔸¹ the product is empty, and −1 would give −1=0, while −∞ is consistent.",
+   "source": "derivation"
+  },
+  {
+   "at": "ZD08",
+   "old": "so stack dimension is dim R − dim G",
+   "new": "so stack dimension is dim R − dim G. For empty R the stack is empty and gets −∞ as in [ZD03](CLASSIFIERS_03_MODULI.md#zd03)",
+   "kind": "convention",
+   "why": "The row uses dim R, so the value for empty R has to be named.",
+   "witness": "−∞ minus the finite number dim G is −∞ for every G, so the value does not depend on the presentation of the empty stack. With −1 it would be −1−dim G.",
+   "source": "derivation"
+  }
+ ],
+ "new": [
+  {
+   "id": "Y29",
+   "row": "O10-003",
+   "page": "OBJECTS_10_SURFACES",
+   "model": "Algebraic surfaces over a field and their Kodaira dimension",
+   "families": [
+    "T26",
+    "T17"
+   ],
+   "msc": [
+    "14J10",
+    "14E30",
+    "14J25",
+    "14G17"
+   ],
+   "scope": "Surfaces over any field in general, with the place of the seven classes by Kodaira dimension",
+   "table": {
+    "Structure": "An integral separated scheme of finite type and dimension two over a field k, with morphisms over k. It may be singular, affine or proper. Smooth proper surfaces are projective, normal proper ones need not be",
+    "Symmetry": "Automorphisms over k, and the larger group of birational self-maps, as for ℙ². For a minimal surface with κ ≥ 0 over an algebraically closed field the two groups agree",
+    "Dimension": "Always two, the transcendence degree of the function field. The Kodaira dimension κ of a smooth projective surface is −∞, 0, 1 or 2 and depends only on the function field over k",
+    "Classification": "Up to isomorphism, or up to birational equivalence over k. If k is algebraically closed and κ ≥ 0, a birational class of smooth projective surfaces contains exactly one minimal surface up to isomorphism. For κ=−∞ this fails",
+    "Realization": "Every surface is birational to a regular projective one, which is smooth if k is perfect. A compact connected complex manifold of dimension two is algebraic exactly if it has two algebraically independent meromorphic functions"
+   },
+   "G": "In a smooth projective family over a connected base the geometric fibers have the same κ, while h⁰(K) can jump. An Enriques surface in characteristic two with trivial K lifts to characteristic zero, where K has no section.",
+   "T": "Blowing up a k-point adds a summand ℚ_ℓ(−1) to H². The part of H² orthogonal to the classes of all curves over an algebraic closure is a birational invariant.",
+   "Cn": "The algebra of continuous functions does not determine κ. A Dolgachev surface with fibers of multiplicity 2 and 3 has κ=1 and is homeomorphic to ℙ² blown up in nine points, where κ=−∞.",
+   "Sch": "On a smooth projective surface tensoring with K and shifting by two is the Serre functor of the derived category. An equivalence of these categories preserves the canonical ring and κ. An abelian surface and its dual are equivalent and need not be isomorphic.",
+   "extra": "| Kodaira dimension | Minimal smooth projective surfaces over an algebraically closed field |\n|---|---|\n| κ = −∞ | ℙ² and the bundles ℙ(E) over a smooth projective curve, except the one that is a blowup of ℙ² in a point. All are ruled, see [Y23](OBJECTS_10_SURFACES.md#y23). The first and those over ℙ¹ are rational, see [Y03](OBJECTS_10_SURFACES.md#y03) |\n| κ = 0 | K is numerically trivial. The second Betti number separates K3 surfaces with 22 in [Y24](OBJECTS_10_SURFACES.md#y24), Enriques surfaces with 10 in [Y25](OBJECTS_10_SURFACES.md#y25), abelian surfaces with 6 in [Y26](OBJECTS_10_SURFACES.md#y26) and bielliptic surfaces with 2 |\n| κ = 1 | K is nef and not numerically trivial, with K²=0. A multiple of K defines a map onto a curve whose general fiber has arithmetic genus one. It is elliptic as in [Y27](OBJECTS_10_SURFACES.md#y27) or quasi-elliptic |\n| κ = 2 | K is nef with K²>0. General type in [Y28](OBJECTS_10_SURFACES.md#y28) |\n\nA bielliptic surface over ℂ is a quotient (A × B)/G with elliptic curves A and B and a finite group G. It acts freely on the product, by translations on A, and B/G is ℙ¹. In characteristics two and three G can be a nonreduced finite group scheme, and B can be a cuspidal cubic. In every case the projection to B/G is elliptic. So each smooth projective surface over an algebraically closed field is birational to a member of one of the seven classes, unless κ=1 and the fibration is quasi-elliptic.\n\nThe classes overlap. Every rational surface is ruled. Rational surfaces, K3 surfaces and abelian surfaces can be elliptic. No surface with κ=2 is elliptic, since K has degree zero on the fibers. Compact complex surfaces that are not algebraic, such as Hopf surfaces and general complex two-tori, lie outside this notion. So do the arithmetic surfaces of [U17](OBJECTS_12_MODELS.md#u17), which have dimension two and no base field. Some authors allow several components, or ask that X stays integral over an algebraic closure, as for varieties in [Y01](OBJECTS_10_VARIETIES.md#y01).",
+   "paras": [
+    [
+     "Evidence",
+     "Beauville, *Complex Algebraic Surfaces*, and Barth, Hulek, Peters and Van de Ven, *Compact Complex Surfaces*, for k=ℂ. Mumford, *Enriques' classification of surfaces in char p: I* (1969), and Bombieri and Mumford, *Enriques' classification of surfaces in char. p, II* (1977) and *III* (1976), for every algebraically closed field. Lipman, *Desingularization of two-dimensional schemes* (1978), for the regular model. Schröer, *On non-projective normal surfaces* (1999). Katsura and Ueno, *On elliptic surfaces in characteristic p* (1985), and Liedtke, [Arithmetic moduli and lifting of Enriques surfaces](https://arxiv.org/abs/1007.0787), for families. Donaldson, *Irrationality and the h-cobordism conjecture* (1987). Orlov, *Derived categories of coherent sheaves and equivalences between them* (2003)."
+    ],
+    [
+     "Check",
+     "For smooth projective curves C and D one has H⁰(K^m) of C × D equal to the tensor product of the spaces for C and D, so κ(C × D)=κ(C)+κ(D). Genus 0, 1 and at least 2 give −∞, 0 and 1. So ℙ¹ × D has κ=−∞, two elliptic curves give 0, an elliptic curve and a curve of genus two give 1, and two curves of genus two give 2. A smooth surface of degree d in ℙ³ over an algebraically closed field has K=𝒪(d−4). It is rational for d ≤ 3, a K3 surface for d=4 and of general type for d ≥ 5. The value κ=1 does not occur there."
+    ]
+   ],
+   "link": {
+    "to": "Y01",
+    "type": "ET01.subclass-of",
+    "text": "Algebraic surfaces are the varieties of dimension two in the general sense of the Range line.",
+    "reverse": "Varieties of dimension two have regular projective models and a classification by Kodaira dimension."
+   },
+   "why": "The manuscript names algebraic surfaces first and lists seven classes in brackets. The general notion and the relation of the classes had no text.",
+   "witness": "Künneth for H⁰ gives dim H⁰(K^m) of a product as a product of (2m−1)(g−1) for g ≥ 2 and m ≥ 2, of 1 for g=1 and of 0 for g=0, which was tabulated for all genera up to three. The numbers dim H⁰(𝒪(m(d−4))) on a surface of degree d were computed from binomial coefficients and grow like m² for d ≥ 5. If F is a fiber of an elliptic fibration, then F²=0 and adjunction give K·F=0. If K were big, a multiple would be ample plus effective, and K·F would be positive.",
+   "source": "Beauville, Complex Algebraic Surfaces. Bombieri and Mumford, Enriques' classification of surfaces in char. p, II (1977) and III (1976). Lipman (1978). Donaldson (1987). Katsura and Ueno (1985)."
+  },
+  {
+   "id": "Y30",
+   "row": "O10-017",
+   "page": "OBJECTS_10_INCIDENCE",
+   "model": "Schubert varieties in G/P for a reductive group",
+   "families": [
+    "T26",
+    "T23"
+   ],
+   "msc": [
+    "14M15",
+    "20G05",
+    "14L30"
+   ],
+   "scope": "Closures of Borel orbits in G/P for split reductive G, with nonsplit forms and affine Grassmannians",
+   "table": {
+    "Structure": "G is a split connected reductive group over a field k with a split maximal torus T, a Borel subgroup B and a parabolic subgroup P, T ⊂ B ⊂ P. For w in the Weyl group W the Schubert variety X_w is the closure of BwP/P in G/P with reduced structure",
+    "Symmetry": "B acts with finitely many orbits BvP/P, one for each coset in W/W_P. The stabilizer of X_w in G is a parabolic subgroup that contains B and is often larger",
+    "Dimension": "dim X_w=ℓ(w) if w is the shortest representative of its coset wW_P. The longest of these gives G/P itself",
+    "Classification": "As subvarieties of G/P they correspond to W/W_P. For shortest representatives X_v ⊂ X_w exactly if v ≤ w in the Bruhat order. As abstract varieties X_v and X_w can be isomorphic for v ≠ w",
+    "Realization": "For the shortest representative w a reduced word gives a Bott–Samelson variety, an iterated ℙ¹-bundle of dimension ℓ(w) that maps birationally onto X_w. Every X_w is normal and Cohen–Macaulay, in all characteristics"
+   },
+   "G": "In the projective embedding of G/P by an ample line bundle X_w is cut out scheme-theoretically by linear equations. A test of X_w is a test of G/P that satisfies them.",
+   "T": "For a dominant weight λ that defines a line bundle L on G/P the dual of H⁰(X_w,L) is the Demazure module of w and λ. It is a representation of B, and of G for X_w=G/P.",
+   "Cn": "Over ℂ the orbits are cells of even real dimension. So K₀ of C(X_w) is free with one generator for each cell in X_w, and K₁ vanishes. This count does not see singularities.",
+   "Sch": "On G/B the intersection complex of X_w with rational coefficients has stalks on the cells counted by the Kazhdan–Lusztig polynomials of the pairs v ≤ w.",
+   "extra": "For G=GL_n and P the stabilizer of a d-dimensional subspace this is [Y17](OBJECTS_10_INCIDENCE.md#y17), and P=B gives complete flags. The orbits themselves come from the Bruhat decomposition, compare [W10](OBJECTS_11_ROOTS.md#w10).\n\nIf G is reductive and not split, take the orbits over a separable closure of k. If B and P are defined over k, then X_w is defined over k exactly if the Galois group fixes the coset of w in W/W_P. If G has no Borel subgroup over k, the closures need not be defined over k for any choice of B. On a conic without rational point the closed orbits are single points over the separable closure, and no such point is defined over k.\n\nThe name is also used for infinite-dimensional ambient spaces. In the affine Grassmannian G(k((t)))/G(k[[t]]) the closures of the orbits of the positive loop group are indexed by dominant cocharacters μ and have dimension ⟨2ρ,μ⟩, see [AM08](OBJECTS_18_HECKE.md#am08) and [LC06](CLASSIFIERS_06_GEOMETRY.md#lc06). The closures of the orbits of an Iwahori subgroup are indexed by cosets of the Iwahori–Weyl group and lie in the affine Grassmannian or the affine flag variety. All of them are projective of finite dimension. They are normal if the characteristic of k does not divide the order of the fundamental group of the derived group of G. Otherwise normality can fail. In the affine Grassmannian of PGL₂ in characteristic two only the closures of dimension at most one are normal.",
+   "paras": [
+    [
+     "Evidence",
+     "Brion, [Lectures on the geometry of flag varieties](https://arxiv.org/abs/math/0410240) (2005). Jantzen, *Representations of Algebraic Groups*, second edition (2003), part II, chapters 13 and 14. Ramanathan, *Equations defining Schubert varieties and Frobenius splittings of diagonals* (1987), for the linear equations. Haines, Lourenço and Richarz, [On the normality of Schubert varieties: remaining cases in positive characteristic](https://arxiv.org/abs/1806.11001) (2024), for affine Grassmannians. Richmond and Slofstra, [The isomorphism problem for Schubert varieties](https://arxiv.org/abs/2103.08114) (2021)."
+    ],
+    [
+     "Check",
+     "Let G=Sp₄. The Weyl group has eight elements and each maximal parabolic subgroup has a Weyl group with two. So each of the two quotients G/P has four Schubert varieties, of dimensions 0, 1, 2, 3. For the stabilizer of a line the quotient is ℙ³ and the surface is a plane, which is smooth. For the stabilizer of a Lagrangian plane F₂ the surface consists of the Lagrangian planes that meet F₂ in at least a line. Near F₂ these are the symmetric matrices with entries a, b, b, c and determinant ac−b²=0. This is a quadric cone, singular at F₂. Over 𝔽_q both surfaces have 1+q+q² points."
+    ]
+   ],
+   "link": {
+    "to": "Y17",
+    "type": "ET02.bind-parameters",
+    "text": "G=GL_n with P the stabilizer of a d-dimensional subspace, or P=B, gives the table of Y17.",
+    "reverse": "Flags, index sets and minors are special to GL_n. For other groups use the Weyl group and representations."
+   },
+   "why": "Schubert varieties in G/P for a general reductive group and the closures in affine Grassmannians had no definition. The word covers all of them in current usage.",
+   "witness": "The lengths of the shortest representatives were computed in the group of signed permutations of two letters and are 0, 1, 2, 3 for both parabolic subgroups. The Lagrangian planes over 𝔽₂ and 𝔽₃ were listed: 15 and 40, of which 7 and 13 meet F₂. The equation ac−b²=0 has no linear part, so all three tangent directions at F₂ are allowed, while the plane has two. A rule that reads off the variety from its cells would make the two surfaces isomorphic.",
+   "source": "Brion, Lectures on the geometry of flag varieties, arXiv math/0410240. Jantzen, Representations of Algebraic Groups, part II, chapters 13 and 14. Haines, Lourenço and Richarz, arXiv 1806.11001, with Corollary 6.8 for PGL₂. Derivation for Sp₄."
+  },
+  {
+   "id": "Y31",
+   "row": "O10-009",
+   "page": "OBJECTS_10_SCHEMES",
+   "model": "Artinian schemes",
+   "families": [
+    "T26"
+   ],
+   "msc": [
+    "13E10",
+    "14A15",
+    "14B10"
+   ],
+   "scope": "Spectra of Artinian rings: points, local rings, length, nilpotents, and what finite over a field adds",
+   "table": {
+    "Structure": "The spectrum of a commutative Artinian ring A, with maps of schemes. Equivalently a Noetherian scheme whose points are all closed, or a finite disjoint union of spectra of local Artinian rings",
+    "Symmetry": "Ring automorphisms of A in reverse. They permute points with isomorphic local rings and can move nilpotents over a fixed point",
+    "Dimension": "Krull dimension zero if nonempty. The finer number is the length ℓ(A)=Σ ℓ(A_x) over the points. If A is finite over a field k, then dim_k A=Σ ℓ(A_x)[κ(x):k]",
+    "Classification": "Two are isomorphic exactly if the rings are. A is the product of its local rings A_x, each with a nilpotent maximal ideal and residue field κ(x). Points, residue fields and lengths do not determine A",
+    "Realization": "A finite discrete space with the ring A_x at the point x. X has nilpotents exactly if some A_x is not a field. The reduced scheme is the disjoint union of the spectra of the κ(x)"
+   },
+   "G": "Spectra of local Artinian rings with a fixed residue field are the tests of infinitesimal deformation theory. A map from one to a scheme Y is a point of Y with a local ring map from its local ring.",
+   "T": "Vector bundles on X have one rank at each point and are free there, so X and its reduced scheme have the same isomorphism classes. The endomorphism ring of the unit bundle is A and keeps the nilpotents.",
+   "Cn": "For A finite over ℂ the continuous functions on the points form ℂⁿ with n the number of points. A equals this algebra exactly if X is reduced.",
+   "Sch": "Coherent sheaves on X are the A-modules of finite length. Étale sheaves on X and on its reduced scheme agree.",
+   "extra": "Three neighboring notions differ. Dimension zero alone is weaker: the spectrum of k[x₁,x₂,…]/(x₁²,x₂²,…) has one point and is not Noetherian. Finite over a field k is stronger: Spec k(t) is Artinian and not finite over k. Finite étale over k is stronger again and means that every A_x is a finite separable field extension of k. An infinite disjoint union of nonempty Artinian schemes is locally Artinian and not affine. [FL02](CLASSIFIERS_04_LOW.md#fl02) compares Artinian schemes with other spaces of dimension zero.\n\nOver an algebraically closed field k there are finitely many isomorphism classes of commutative k-algebras A of dimension n exactly if n ≤ 6.",
+   "paras": [
+    [
+     "Evidence",
+     "Grothendieck and Dieudonné, EGA I, 6.2.1, for the definition. Atiyah and Macdonald, *Introduction to Commutative Algebra* (1969), chapter 8, for the structure of Artinian rings. Schlessinger, *Functors of Artin rings* (1968). Poonen, *Isomorphism types of commutative algebras of finite rank over an algebraically closed field* (2008)."
+    ],
+    [
+     "Check",
+     "Spec ℤ/4 and Spec 𝔽₂[ε]/(ε²) have one point each, the residue field 𝔽₂ and length two. They are not isomorphic, since 1+1 is nonzero in ℤ/4 only. The fibers of x ↦ x² on the affine line over ℚ at 0, 1 and 2 are the spectra of ℚ[x]/(x²), ℚ × ℚ and ℚ(√2). They have one, two and one points. The length is 2, 2 and 1, and the dimension over ℚ is 2 each time."
+    ]
+   ],
+   "link": {
+    "to": "Y09",
+    "type": "ET01.full-subcategory-of",
+    "text": "Artinian schemes with all scheme maps form a full subcategory of schemes, here over S=Spec ℤ.",
+    "reverse": "A scheme is Artinian exactly if it is Noetherian and all its points are closed."
+   },
+   "why": "The manuscript lists Artinian schemes with nilpotents. The floor section gives their dimension, and points, local rings, length and maps need a review.",
+   "witness": "A Noetherian scheme with all points closed has finitely many irreducible components, each a single point, so it is a finite discrete space and affine. Its local rings are Noetherian of dimension zero, so the maximal ideal is nilpotent and the length is finite. Lengths and points were computed for ℤ/n and for 𝔽₂[ε]/(ε²) by listing ideals. A definition by dimension zero would admit the ring in infinitely many variables, where the ideals (x₁), (x₁,x₂), … never stop.",
+   "source": "EGA I, 6.2.1. Atiyah and Macdonald, Introduction to Commutative Algebra (1969), chapter 8. Poonen, Isomorphism types of commutative algebras of finite rank over an algebraically closed field (2008). Derivation."
+  },
+  {
+   "id": "ZD26",
+   "row": "Q03-007",
+   "page": "CLASSIFIERS_03_MODULI",
+   "model": "Perfect obstruction theory on a classical space",
+   "families": [
+    "T34",
+    "T26",
+    "T32"
+   ],
+   "msc": [
+    "14D15",
+    "14C17",
+    "14A30",
+    "14N35"
+   ],
+   "scope": "Perfect obstruction theories on schemes and Deligne–Mumford stacks, with their rank as virtual dimension",
+   "table": {
+    "Structure": "X is a scheme or Deligne–Mumford stack locally of finite type over a field k, with cotangent complex L_X. An obstruction theory is a map φ: E → L_X in the derived category with h⁰(φ) an isomorphism and h⁻¹(φ) surjective. It is perfect if E is locally a complex of vector bundles E⁻¹ → E⁰ in degrees −1 and 0",
+    "Symmetry": "Two theories are identified by an isomorphism E ≅ E′ in the derived category that commutes with the maps to L_X. Adding a complex 𝒪 → 𝒪 with the identity changes nothing",
+    "Dimension": "The virtual dimension is rk E⁰ − rk E⁻¹. At a point x it equals dim T_x − dim Ob_x, where T_x and Ob_x are h⁰ and h¹ of the dual of the fiber of E. It is locally constant, and every component of X through x has at least this dimension",
+    "Classification": "The number belongs to the pair (X,E). The same X can carry theories of different rank. Theories of the same rank can differ too: on ℙ¹ the zero maps L → Ω for line bundles L of different degrees are inequivalent, and all have rank 0",
+    "Realization": "The zero locus X of a section s of a vector bundle V of rank r on a smooth M of dimension d has the theory V^∨ → Ω_M on X, given by the derivative of s. Its rank is d−r"
+   },
+   "G": "Let T′ be an affine scheme, T the closed subscheme of an ideal J with J²=0, and g: T → X. The obstruction to an extension of g to T′ lies in Ext¹(g*E,J) and vanishes exactly if g extends. The extensions then form a torsor under Hom(g*E,J).",
+   "T": "Theories on X and Y add to one on X × Y, and the ranks add.",
+   "Cn": "In analysis the index of a linearized elliptic equation plays the part of the virtual dimension. E itself is algebraic and comes without an operator.",
+   "Sch": "E lives on X and sees only the first two cohomology sheaves of L_X. The first cohomology of the dual of E vanishes exactly if X is smooth of dimension rk E.",
+   "extra": "A quasi-smooth derived scheme or Deligne–Mumford stack gives a perfect obstruction theory on its classical truncation, by restriction of its cotangent complex. The rank is then the virtual dimension of [ZD07](CLASSIFIERS_03_MODULI.md#zd07). Near a k-point x of a scheme X every perfect obstruction theory has the form of the Realization row up to a complex 𝒪ᵐ → 𝒪ᵐ with the identity: X is closed in a smooth M of dimension dim T_x, E⁰ is Ω_M on X, and E⁻¹ maps onto I/I² for the ideal I of X. So dim Ob_x equations define X near x.\n\nOn an Artin stack E can have a third term E¹, which accounts for infinitesimal automorphisms. The virtual dimension is then rk E⁰ − rk E⁻¹ − rk E¹, and BG with G smooth has −dim G.",
+   "paras": [
+    [
+     "Placement",
+     "Name the pair (X,E). The number can be negative while X is nonempty, and it need not be the dimension of X. If X is of finite type, the virtual class of (X,E) lies in the Chow group of dimension rk E, with rational coefficients for a stack. So it is zero if the rank is negative."
+    ],
+    [
+     "Loss",
+     "The number forgets E. A point and the double point x²=0 in the line both get 0 from one equation each, and the obstruction space is 0 in the first case and one-dimensional in the second. E forgets the structure sheaf of a derived scheme that induces it."
+    ],
+    [
+     "Evidence",
+     "Behrend and Fantechi, [The intrinsic normal cone](https://arxiv.org/abs/alg-geom/9601010) (1997), for the definition, the criterion by square-zero extensions and the virtual class. Schürg, Toën and Vezzosi, [Derived algebraic geometry, determinants of perfect complexes, and applications to obstruction theories for maps and complexes](https://arxiv.org/abs/1102.1150) (2015), for derived structures. Poma, [Virtual classes of Artin stacks](https://arxiv.org/abs/1211.4339) (2015), and Aranha and Pstrągowski, [The intrinsic normal cone for Artin stacks](https://arxiv.org/abs/1909.07478) (2024), for three-term theories."
+    ],
+    [
+     "Check",
+     "On the line X=𝔸¹ take E=(𝒪ʳ → Ω_X) with the zero map and φ the identity in degree 0. Since L_X=Ω_X, both conditions hold for every r, and the virtual dimension is 1−r. The case r=2 is the Check of [ZD07](CLASSIFIERS_03_MODULI.md#zd07) with value −1. For stable maps over ℂ of genus g and class β to a smooth projective variety V of dimension n the standard theory has rank (1−g)(n−3)+∫_β c₁(V). For lines in ℙ² this gives 2, the dimension of the dual plane. For g=2, n=4 and c₁(V)=0 it gives −1."
+    ]
+   ],
+   "link": {
+    "to": "ZD07",
+    "type": "ET02.bind-parameters",
+    "text": "The derivative V^∨ → Ω_M on the zero locus of a section is the theory of rank d−r of ZD07.",
+    "reverse": "Restrict the cotangent complex of the derived zero locus to its truncation to get the pair (X,E)."
+   },
+   "why": "The manuscript names obstruction theories next to derived geometry. A perfect obstruction theory on a classical space had no definition, and its rank is the virtual dimension used for moduli of curves and sheaves.",
+   "witness": "Take M of dimension dim T_x at x. The map E⁰ → Ω_M on X is an isomorphism at x if E is minimal there. If i lies in I/I², its image in Ω_M dies in Ω_X, so it is the image of some e in E⁻¹, and i−φ(e) lies in h⁻¹(L_X), the image of h⁻¹(E). So E⁻¹ → I/I² is surjective, dim Ob_x equations define X, and each component has dimension at least dim T_x − dim Ob_x. For x²=xy=0 in the plane with its two equations the pair (dim T, dim Ob) is (2,2) at the origin and (1,1) on the rest of the line, with difference 0. A definition by dim X would give 1, and one by dim T_x would jump.",
+   "source": "Behrend and Fantechi, The intrinsic normal cone, arXiv alg-geom/9601010. Schürg, Toën and Vezzosi, arXiv 1102.1150. Poma, arXiv 1211.4339. Aranha and Pstrągowski, arXiv 1909.07478. Derivation for the local form and the examples."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P022": {
+   "state": "settled",
+   "how": "The Range line of Y27 defines elliptic surfaces without section and states that every Enriques surface outside characteristic two is one, with exactly two double fibers."
+  },
+  "P023": {
+   "state": "settled",
+   "how": "The Range lines of Y06 and Y07 define group schemes of finite type that need not be smooth, with μ_p and α_p as examples."
+  },
+  "P024": {
+   "state": "settled",
+   "how": "The Range line of Y13 covers p-adic formal schemes over rings that need not be Noetherian, and the one of Y14 covers stages of infinite type, among them the opers on the punctured disc."
+  },
+  "P025": {
+   "state": "settled",
+   "how": "Y30 defines Schubert varieties in G/P for every split reductive group, their forms over other fields, and those in affine Grassmannians and affine flag varieties."
+  },
+  "P071": {
+   "state": "settled",
+   "how": "ZD26 defines perfect obstruction theories on schemes and Deligne–Mumford stacks, with their rank as virtual dimension."
+  },
+  "P109": {
+   "state": "settled",
+   "how": "The Evidence paragraph after Y28 cites Yau (1978) for the metrics and Siu (1983) for the Kähler property of every complex K3 surface."
+  },
+  "P110": {
+   "state": "settled",
+   "how": "The Evidence paragraph after Y08 cites the Stacks Project, chapter Groupoid Schemes, section Abelian varieties, and Mukai, Nagoya Math. J. 81 (1981), 153–175. Both were confirmed in search results."
+  },
+  "P111": {
+   "state": "settled",
+   "how": "The Evidence paragraph after Y08 names Proposition 2.8 of Deligne and Milne for the recovery of a given group in Y07, next to Theorem 2.11 for Y05."
+  },
+  "P112": {
+   "state": "settled",
+   "how": "The Evidence paragraph after Y20 cites Brandenburg and Chirvasitu, arXiv 1202.5147. The hypotheses on X agree with Y09, as their abstract shows."
+  },
+  "P113": {
+   "state": "settled",
+   "how": "The Evidence paragraph after Y20 cites the talk of Grothendieck on Hilbert schemes (Séminaire Bourbaki 221), and the one after Y15 cites Atiyah and Macdonald, Theorem 9.3, and section 1.1 of Néron Models for Dedekind schemes."
+  }
+ },
+ "questions": {
+  "variety": {
+   "state": "answered",
+   "how": "The Range line of Y01 keeps integral schemes as the definition and says how reducible ones are finite unions of them. O10-001, O10-002, Q04-011 and Q04-021 do not depend on the answer."
+  },
+  "complex-surfaces": {
+   "state": "answered",
+   "how": "Y29 and the Range lines of Y03, Y23, Y24, Y25, Y27 and Y28 define surfaces and the classes over every field and say what holds over ℂ only. The narrow reading is contained in the wide one."
+  },
+  "algebraic-groups": {
+   "state": "answered",
+   "how": "The Range lines of Y06, Y07 and Y08 define the wide meanings and say that smoothness, normality and a split torus are what the tables add."
+  },
+  "empty-dimension": {
+   "state": "needed",
+   "how": "ZD03 and ZD08 let the supremum over the empty set count as −∞. The infimum in ZD05 still gives 0, and the owner has to say what the dimension table shows for an empty object."
+  }
+ },
+ "implications": [
+  {
+   "review": "Y03",
+   "if": "X is rational over k",
+   "then": "X is rational over an algebraic closure of k",
+   "on": "geometrically integral separated surfaces of finite type over a field k",
+   "converse": "fails",
+   "witness": "A birational map to ℙ² stays birational after extension of the field. The quadric x²+y²+z²+w²=0 in ℙ³ over ℝ is ℙ¹ × ℙ¹ over ℂ and has no real point. A proper surface that is rational over ℝ has one by the theorem of Lang and Nishimura."
+  },
+  {
+   "review": "Y23",
+   "if": "X is ruled over k",
+   "then": "κ(X)=−∞",
+   "on": "smooth projective geometrically connected surfaces over a field k",
+   "converse": "fails",
+   "witness": "The spaces H⁰(K^m) are birational invariants of smooth projective surfaces and vanish on C × ℙ¹ for m ≥ 1. Over ℝ take an elliptic curve A times the conic x²+y²+z²=0. Here κ=−∞, and a ruling would give the conic a point over ℝ(A) ⊂ ℝ((t)). Over an algebraically closed field the converse holds."
+  },
+  {
+   "review": "Y25",
+   "if": "q=0, K is nontrivial and K⊗K ≅ 𝒪",
+   "then": "K is numerically trivial and b₂=10",
+   "on": "smooth projective surfaces over an algebraically closed field",
+   "converse": "fails",
+   "witness": "Then K has no section, χ(𝒪)=1, c₂=12 by Noether's formula and b₁=0, so b₂=10. In characteristic two the Enriques surfaces of type μ₂ and α₂ have b₂=10 with K trivial and q=1. In other characteristics the converse holds."
+  },
+  {
+   "review": "Y27",
+   "if": "the elliptic fibration has a section",
+   "then": "no fiber is multiple",
+   "on": "elliptic fibrations of smooth projective surfaces over an algebraically closed field",
+   "converse": "fails",
+   "witness": "A section meets a fiber mF₀ with intersection number one, so m=1. The quotient of E × E′ by a point (p,p′) of order two in both factors, with E and E′ not isogenous, maps to E′/p′ with smooth fibers. Its only elliptic subgroups are E and E′, which share two points, so no curve is a section."
+  },
+  {
+   "review": "Y06",
+   "if": "G is smooth over k",
+   "then": "G is reduced",
+   "on": "group schemes of finite type over a field k",
+   "converse": "fails",
+   "witness": "Over k=𝔽_p(t) let G be the subgroup xᵖ=t·yᵖ of 𝔾_a × 𝔾_a. The polynomial is irreducible because t is no p-th power, so G is integral. After adjoining s with sᵖ=t it becomes (x−s·y)ᵖ, so G is not smooth. Over a perfect field the converse holds."
+  },
+  {
+   "review": "Y22",
+   "if": "X has a closed immersion over S into some ℙⁿ over S",
+   "then": "X has a closed immersion over S into ℙ(E) with E quasi-coherent of finite type",
+   "on": "schemes X over a base scheme S",
+   "converse": "fails",
+   "witness": "Take E=𝒪ⁿ⁺¹. For the converse let S be the disjoint union of points Spec k for n=0,1,2,…, and E of rank n+1 on the n-th point. A closed immersion of ℙ(E) into ℙᴺ over S would embed ℙⁿ in ℙᴺ for every n."
+  },
+  {
+   "review": "Y14",
+   "if": "X=Spf A for an admissible ring A",
+   "then": "X is an ind-scheme",
+   "on": "functors on affine schemes",
+   "converse": "fails",
+   "witness": "The stages are Spec(A/J) for the open ideals J. All points of Spf A with values in fields factor through one stage Spec(A/I), I an ideal of definition. In colim 𝔸ⁿ the stage would map to some 𝔸ᴺ, since it is quasi-compact, and the points of 𝔸ᴺ⁺¹ with last coordinate one would be missing."
+  },
+  {
+   "review": "Y30",
+   "if": "v ≤ w in the Bruhat order",
+   "then": "ℓ(v) ≤ ℓ(w)",
+   "on": "shortest representatives of the cosets in W/W_P",
+   "converse": "fails",
+   "witness": "X_v ⊂ X_w gives the inequality of dimensions. In Gr(2,4) the index sets (1,4) and (2,3) have dimension two each and neither is componentwise below the other. The first locus contains the planes through F₁, the second the planes inside F₃."
+  },
+  {
+   "review": "Y31",
+   "if": "X is Artinian and nonempty",
+   "then": "X has Krull dimension zero",
+   "on": "schemes",
+   "converse": "fails",
+   "witness": "Every prime ideal of an Artinian ring is maximal. The spectrum of k[x₁,x₂,…]/(x₁²,x₂²,…) is one point. The ideals (x₁) ⊂ (x₁,x₂) ⊂ … grow forever, so the ring is not Noetherian and not Artinian. For Noetherian schemes the converse holds."
+  },
+  {
+   "review": "ZD26",
+   "if": "h¹ of the dual of E vanishes",
+   "then": "X is smooth of dimension rk E",
+   "on": "schemes X locally of finite type over a field with a perfect obstruction theory E",
+   "converse": "holds",
+   "witness": "If h¹ vanishes, E is a vector bundle in degree 0 and h⁻¹(L_X)=0, so Ω_X is a bundle and X is smooth. If X is smooth of dimension rk E, the kernel of E⁻¹ → E⁰ is a bundle of rank dim X − rk E=0. Smoothness alone does not suffice: the line with 𝒪² → Ω, the zero map, has rank −1."
+  }
+ ],
+ "tests": [
+  {
+   "review": "Y31",
+   "title": "Lengths and points of small Artinian rings, and two rings with the same data",
+   "code": "from itertools import product\ndef study(R, add, mul):                       # length of the ring and number of its maximal ideals\n    R = list(R)\n    I = {frozenset(add(mul(r, a), mul(s, b)) for r in R for s in R) for a in R for b in R}\n    top = max(I, key=len); memo = {}\n    def height(i):\n        if i not in memo: memo[i] = max([1 + height(j) for j in I if j < i], default=0)\n        return memo[i]\n    maximal = [i for i in I if i != top and not any(i < j < top for j in I)]\n    return height(top), len(maximal)\ndef Z(n): return range(n), lambda a, b: (a + b) % n, lambda a, b: a * b % n\ndef dual(p):                                  # F_p[e] with e*e = 0\n    return (product(range(p), repeat=2), lambda a, b: ((a[0] + b[0]) % p, (a[1] + b[1]) % p),\n            lambda a, b: (a[0] * b[0] % p, (a[0] * b[1] + a[1] * b[0]) % p))\nassert study(*Z(12)) == (3, 2) and study(*Z(8)) == (3, 1) and study(*Z(30)) == (3, 3)\nassert study(*Z(4)) == study(*dual(2)) == (2, 1)\n# tempting but wrong: points, residue fields and lengths determine the ring\ntwo = {\"Z/4\": (1 + 1) % 4 == 0, \"dual\": dual(2)[1]((1, 0), (1, 0)) == (0, 0)}\nassert two[\"Z/4\"] != two[\"dual\"]\n"
+  },
+  {
+   "review": "Y06",
+   "title": "Tangent vectors of the groups given by x to the n = 1 and x to the p = 0",
+   "code": "def power(x, n, p):                           # x = a + b*e over F_p with e*e = 0\n    r = (1, 0)\n    for _ in range(n): r = (r[0] * x[0] % p, (r[0] * x[1] + r[1] * x[0]) % p)\n    return r\nfor p in (2, 3, 5, 7):\n    D = [(a, b) for a in range(p) for b in range(p)]\n    def tangent(n): return [x for x in D if x[0] == 1 and power(x, n, p) == (1, 0)]\n    def points(n): return [a for a in range(p) if pow(a, n, p) == 1]\n    assert len(tangent(p + 1)) == 1 and len(tangent(1)) == 1       # smooth of dimension 0\n    assert len(tangent(p)) == p                                    # mu_p: one tangent direction in dimension 0\n    alpha = [x for x in D if power(x, p, p) == (0, 0)]\n    assert len(alpha) == p and all(x[0] == 0 for x in alpha)       # the same for alpha_p\n    # tempting but wrong: points in fields determine the group scheme\n    assert points(p) == points(1) == [1] and len(tangent(p)) != len(tangent(1))\n"
+  },
+  {
+   "review": "Y16",
+   "title": "Pfaffian, minors of size three and the codimension for alternating matrices of size four",
+   "code": "from itertools import product, combinations\ndef det(M):\n    if len(M) == 1: return M[0][0]\n    return sum((-1) ** j * M[0][j] * det([r[:j] + r[j + 1:] for r in M[1:]]) for j in range(len(M)))\ndef alt(v):\n    a, b, c, d, e, f = v\n    return [[0, a, b, c], [-a, 0, d, e], [-b, -d, 0, f], [-c, -e, -f, 0]]\ndef pf(v): return v[0] * v[5] - v[1] * v[4] + v[2] * v[3]\ndef minors(v, k):\n    M, S = alt(v), list(combinations(range(4), k))\n    return [det([[M[i][j] for j in J] for i in I]) for I in S for J in S]\nfor v in product((0, 1, 2), (0, 1), (-1, 1), (0, 3), (1, 2), (0, 1)):\n    assert det(alt(v)) == pf(v) ** 2\n    assert sorted(map(abs, minors(v, 3))) == sorted(abs(pf(v) * x) for r in alt(v) for x in r)\nv = (2, 0, 0, 0, 0, 2)                        # entries t with t*t*t = 0 in Z/8, t = 2\nassert all(m % 8 == 0 for m in minors(v, 3)) and pf(v) % 8 != 0   # the two ideals differ\nfor q in (2, 3):\n    n = sum(pf(v) % q == 0 for v in product(range(q), repeat=6))\n    assert n == q ** 5 + q ** 3 - q ** 2      # codimension (4-2)(4-2-1)/2 = 1\n    assert n != q ** 2 and n > 2 * q ** 3     # tempting but wrong: (4-2)(4-2) = 4 as for a general matrix\n"
+  },
+  {
+   "review": "Y30",
+   "title": "The two Schubert surfaces of Sp4: equal point counts, different tangent spaces",
+   "code": "from itertools import product\ndef form(u, v, q): return (u[0] * v[3] + u[1] * v[2] - u[2] * v[1] - u[3] * v[0]) % q\nfor q in (2, 3):\n    V = list(product(range(q), repeat=4)); L = set()\n    for u in V:\n        for v in V:\n            if form(u, v, q) == 0:\n                S = frozenset(tuple((a * x + b * y) % q for x, y in zip(u, v)) for a in range(q) for b in range(q))\n                if len(S) == q * q: L.add(S)\n    F2 = {v for v in V if v[2] == v[3] == 0}\n    surface = [S for S in L if len(S & F2) > 1]\n    lines = lambda W: (sum(1 for v in V if W(v)) - 1) // (q - 1)\n    assert len(L) == lines(lambda v: True) == 1 + q + q ** 2 + q ** 3\n    assert len(surface) == lines(lambda v: v[3] == 0) == 1 + q + q ** 2\n    # tangent vectors at F2: symmetric matrices e*(a,b;b,c) with e*e = 0 and determinant zero\n    cone = [(a, b, c) for a, b, c in product(range(0, q * q, q), repeat=3) if (a * c - b * b) % (q * q) == 0]\n    plane = [t for t in product(range(q), repeat=2)]\n    assert len(cone) == q ** 3 and len(plane) == q ** 2      # singular point against smooth point\n    # tempting but wrong: equal cell dimensions give isomorphic varieties\n    assert len(cone) != len(plane)\n"
+  },
+  {
+   "review": "ZD26",
+   "title": "Virtual dimension from equations: tangent and obstruction spaces jump, their difference does not",
+   "code": "def rank(M):\n    M, r = [list(map(int, x)) for x in M], 0\n    for c in range(len(M[0])):\n        p = next((i for i in range(r, len(M)) if M[i][c]), None)\n        if p is None: continue\n        M[r], M[p] = M[p], M[r]\n        for i in range(r + 1, len(M)): M[i] = [M[i][j] * M[r][c] - M[r][j] * M[i][c] for j in range(len(M[0]))]\n        r += 1\n    return r\ndef spaces(J): return len(J[0]) - rank(J), len(J) - rank(J)          # dim T, dim Ob for a Jacobian matrix J\ndata = {y: spaces([[0, 0], [y, 0]]) for y in range(-3, 4)}           # x*x = x*y = 0 at the points (0, y)\nassert data[0] == (2, 2) and all(data[y] == (1, 1) for y in data if y)\nassert {t - o for t, o in data.values()} == {0}                      # rank 2 - 2 at every point\nassert len({t for t, o in data.values()}) == 2                       # tempting but wrong: use dim T alone\nfor r in range(5): assert (lambda s: s[0] - s[1])(spaces([[0]] * r) if r else (1, 0)) == 1 - r   # the line, r zero equations\ndef maps(g, n, c1): return (1 - g) * (n - 3) + c1\nassert all(maps(0, n, n + 1) == 2 * (n - 1) for n in range(2, 7))    # lines in projective n-space\nassert maps(2, 4, 0) == -1\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "Y31",
+    "FL02",
+    "Z13",
+    "Q04-002"
+   ],
+   "text": "Y31 defines Artinian schemes with points, local rings, length and maps. The scheme row of FL02 states the same definition in one sentence, so the two agree, and FL02 can link to Y31. Z13 remains the analytic example."
+  },
+  {
+   "refs": [
+    "Y24",
+    "MD10",
+    "FL06",
+    "ZD02"
+   ],
+   "text": "Y24 includes complex K3 surfaces without a polarization, which depend on 20 parameters. MD10 and FL06 speak of the polarized case with 19 parameters and stay correct."
+  },
+  {
+   "refs": [
+    "Y13",
+    "LC21",
+    "Y14",
+    "DY15",
+    "CLM-0277"
+   ],
+   "text": "The Range line of Y13 covers the p-adic formal schemes of LC21, and the one of Y14 covers the ind-scheme of opers in CLM-0277. LC21 and DY15 could link to them."
+  },
+  {
+   "refs": [
+    "Y30",
+    "W10",
+    "W03",
+    "AM08",
+    "LC06"
+   ],
+   "text": "Y30 is the general reference for Schubert varieties. W10 indexes the Borel orbits on G/B by the Weyl group, W03 has complete flags, and AM08 and LC06 have the orbits in affine Grassmannians whose closures Y30 names. Links from these reviews to Y30 would help."
+  },
+  {
+   "refs": [
+    "ZD26",
+    "DC01",
+    "MD19",
+    "FL01"
+   ],
+   "text": "DC01 and MD19 use virtual dimensions of derived objects. ZD26 is the reference for the same number on a classical space, where the pair (X,E) has to be named."
+  },
+  {
+   "refs": [
+    "ZD03",
+    "ZD05",
+    "ZD08"
+   ],
+   "text": "ZD03 and ZD08 give the empty object −∞. In ZD05 the infimum over s ≥ 0 gives 0 for the empty set. If the owner prefers one convention, only ZD05 needs a clause."
+  },
+  {
+   "refs": [
+    "Y27",
+    "Y29",
+    "T26"
+   ],
+   "text": "Quasi-elliptic surfaces with κ=1 occur in characteristics two and three. They are named in Y27 and Y29 and have no table of their own. The manuscript does not mention them."
+  }
+ ]
+}

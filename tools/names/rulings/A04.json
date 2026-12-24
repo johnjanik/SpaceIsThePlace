@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "Curved projective connections require a further review.",
+   "new": "The Range line of J13 defines the curved projective classes. J14 gives projective and affine geometries by incidence axioms, J15 treats invariant measures, kinematic formulas and Radon transforms, and J16 convex spaces with an abstract operation of mixing.",
+   "kind": "reference",
+   "why": "J13 now has the definition that the note asked for, and three sections are new.",
+   "witness": "The class of the product metric on S² × S¹ is curved and satisfies the Range line of J13.",
+   "source": "Derivation"
+  }
+ }
+]

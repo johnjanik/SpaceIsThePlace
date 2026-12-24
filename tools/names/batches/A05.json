@@ -1,0 +1,652 @@
+{
+ "batch": "A05",
+ "names": [
+  {
+   "key": "O08-011#n11",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "N29",
+     "defines"
+    ]
+   ],
+   "covers": "N29 defines the name in five strengths, from c₁=0 in real cohomology to holonomy equal to SU(m), with implications and separating examples. The Range line of N11 adds metrics on noncompact manifolds. This is the range that tex:741-742 describes."
+  },
+  {
+   "key": "X08-038#n11",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "N29",
+     "defines"
+    ]
+   ],
+   "covers": "N29 defines the name in five strengths, from c₁=0 in real cohomology to holonomy equal to SU(m), with implications and separating examples. Threefolds are the case m=3, where the quintic satisfies all conditions, a complex torus only the first three and the quotient in the Check the first four."
+  },
+  {
+   "key": "X08-042#n11",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "N29",
+     "defines"
+    ]
+   ],
+   "covers": "N29 defines the name in five strengths, from c₁=0 in real cohomology to holonomy equal to SU(m), with implications and separating examples. Fourfolds are the case m=4, separated by tori, hyperkähler manifolds and products of K3 surfaces. N29 also defines elliptic fibrations and gives a fourfold that has one."
+  },
+  {
+   "key": "Q04-010#calabi-yau",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "N29",
+     "defines"
+    ]
+   ],
+   "covers": "N29 defines the name in five strengths, from c₁=0 in real cohomology to holonomy equal to SU(m), with implications and separating examples. Fourfolds are the case m=4 on the real floor eight. MD17 gives the smooth sextics as examples."
+  },
+  {
+   "key": "O08-023#n23",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "N23",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of N23 states the axioms for any vector bundle with pairing, anchor and operation, the isomorphisms, the case over a point, exactness and the class in H³(M,ℝ)."
+  },
+  {
+   "key": "O08-024#generalized-complex",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of N24 allows any exact Courant algebroid, so the twist by a closed three-form is included, and it states the condition on complex and symplectic examples."
+  },
+  {
+   "key": "O08-024#generalized-kahler",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of N28 allows any exact Courant algebroid, gives the equivalent bi-Hermitian data and works the twisted example on SU(2) × U(1)."
+  },
+  {
+   "key": "O08-025#n25",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "N30",
+     "defines"
+    ]
+   ],
+   "covers": "N30 defines the bundles for internal dimension 3 to 7 with groups, ranks, operation, twisted gluing and generalized metrics, in M-theory and type II form, and says why dimension 8 needs more."
+  },
+  {
+   "key": "O09-002#v02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of V02 defines pseudomanifolds without a chosen filtration, simplicial pseudomanifolds and pseudomanifolds with boundary, and says how they compare."
+  },
+  {
+   "key": "O09-003#v03",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "V07",
+     "defines"
+    ],
+    [
+     "V06",
+     "illustrates"
+    ]
+   ],
+   "covers": "V03 with its Range line defines the topological notion with compact and with general links. V07 defines metric cones and Riemannian spaces with conical points, and V06 works the flat cone of angle 2π/m."
+  },
+  {
+   "key": "O09-004#v04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of V04 defines singular points for reduced separated schemes of finite type over any field, irreducible or not, and separates nonregular from nonsmooth points."
+  },
+  {
+   "key": "O09-005#v05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of V05 gives the definition of Crainic and Mestre with nilpotents and marks the reduced case, which is the one of the table."
+  },
+  {
+   "key": "O09-006#v06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "V06",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of V06 defines cone points for quotients of Riemannian manifolds of any dimension by finite or infinite discrete groups of isometries."
+  }
+ ],
+ "edits": [
+  {
+   "at": "N11",
+   "range": "The name covers five conditions on a compact connected complex manifold X of dimension m that admits a Kähler metric: c₁(X)=0 in H²(X,ℝ), c₁(X)=0 in H²(X,ℤ), trivial canonical bundle, trivial canonical bundle with Hⁱ(X,𝒪_X)=0 for 0<i<m, and a Kähler metric with holonomy equal to SU(m). [N29](OBJECTS_08_HERMITIAN.md#n29) states them without a chosen metric, shows that each follows from the next and separates them. The table takes the third condition together with a Ricci-flat Kähler metric and a normalized parallel form. Its Structure and Symmetry rows fail for the first two: an Enriques surface has a Ricci-flat Kähler metric and no nonzero holomorphic two-form. Without compactness the name means a Kähler manifold, usually complete, with a parallel holomorphic volume form, or in the strict use with holonomy equal to SU(m). Flat ℂᵐ is of the first kind, the Eguchi–Hanson metric on T*ℂP¹ of both. A holomorphic volume form alone does not give such a metric there: ℂ∖{0,1} carries dz and no complete flat metric. The theorem of Yau in the Check needs compactness.",
+   "why": "The manuscript uses the name with several strengths of the condition. The line lists them, says which one the table takes, and covers noncompact metrics.",
+   "witness": "On an Enriques surface K_X has order two, so the holonomy of a Ricci-flat Kähler metric contains an element of U(2) with determinant −1. A complete Kähler metric with parallel dz on ℂ∖{0,1} would be flat with universal cover ℂ, while the universal cover is the disc. A line that asks only for a holomorphic volume form would admit ℂ∖{0,1}.",
+   "source": "Yau (1978) and Beauville (1983) as cited in N29. Joyce, Compact Manifolds with Special Holonomy (2000). Derivation for ℂ∖{0,1}."
+  },
+  {
+   "at": "N18",
+   "range": "The same definition applies to every exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23). In a splitting its operation contains a closed three-form H, and the subbundles are called H-twisted Dirac structures. Rank, Lie algebroid and comparison stay as in the table. The Classification row changes. The graph of a two-form B is involutive exactly if dB=−H. The graph of a bivector π is involutive exactly if {f,{g,h}}+{g,{h,f}}+{h,{f,g}} = −H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=π♯df as in [N17](OBJECTS_08_POISSON.md#n17). In the Check T*M is a Dirac structure for every H, while TM is one only for H=0. Shifts by closed two-forms preserve H, and the shift by any two-form B replaces H by H−dB. So for exact H the twisted structures correspond to the untwisted ones. If the class of H in H³(M,ℝ) is nonzero, no two-form has an involutive graph. The table takes H=0, the notion of Courant.",
+   "why": "Dirac structures twisted by a closed three-form belong to current usage and had no definition here.",
+   "witness": "On polynomial data over ℝ⁴ let D be the vector part of [X_f+df, X_g+dg] minus π♯ of its covector part. Then dh(D) equals the cyclic sum plus H(X_f,X_g,X_h), confirmed exactly for an arbitrary bivector and a closed H. With the opposite sign of H the equality fails. The graph of B closes for H=−dB and fails for H=dB.",
+   "source": "Ševera and Weinstein, Poisson geometry with a 3-form background (2001). Derivation for the signs in the conventions of N17 and N23."
+  },
+  {
+   "at": "N23",
+   "range": "In general a Courant algebroid is a smooth real vector bundle E → M with a nondegenerate symmetric pairing, an anchor ρ: E → TM and an ℝ-bilinear operation on sections such that [a,[b,c]] = [[a,b],c] + [b,[a,c]], ρ(a)⟨b,c⟩ = ⟨[a,b],c⟩ + ⟨b,[a,c]⟩ and 2⟨[a,a],b⟩ = ρ(b)⟨a,a⟩. The Leibniz rule for [a,fb] and ρ([a,b])=[ρ(a),ρ(b)] follow. Isomorphisms are bundle maps over diffeomorphisms that preserve the three data. Over a point it is a Lie algebra with a nondegenerate invariant pairing, of any signature. It is exact if 0 → T*M → E → TM → 0 is exact, where the first map is the adjoint of ρ. An isotropic splitting then identifies E with the bundle of the table, with H(X,Y,·) added to the operation for a closed three-form H. The shift X+α ↦ X+α+B(X,·) replaces H by H−dB. The class of H in H³(M,ℝ) classifies exact Courant algebroids up to isomorphism over the identity of M. A diffeomorphism lifts exactly if it preserves this class, so for a nonzero class a reflection of S³ does not lift. The table is the case of class zero with a chosen splitting.",
+   "why": "The table is one model. The line gives the axioms, the exact case and the class that separates the exact ones.",
+   "witness": "With a closed H the three axioms were confirmed exactly on polynomial sections over ℝ⁴. For H=x₄dx₁∧dx₂∧dx₃, which is not closed, the first axiom fails. The shift by B carries the operation of H+dB to that of H. A trivial plane bundle over ℝ with a pairing of signature (1,1), zero anchor and zero operation satisfies the axioms and is not exact, so signature (n,n) does not imply exactness.",
+   "source": "Liu, Weinstein and Xu, Manin triples for Lie bialgebroids (1997). Uchino, Remarks on the definition of a Courant algebroid (2002). Ševera, Letters to Alan Weinstein about Courant algebroids (arXiv 1707.00265)."
+  },
+  {
+   "at": "N24",
+   "range": "In general the bundle is any exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23), so its operation may contain a closed three-form H. These structures are also called twisted generalized complex. Definition, comparison and type carry over, since every shift by a two-form fixes T*M. The two examples of the Realization row then need a condition. A complex structure is an example for H exactly if H has no part of type (0,3), which is automatic in complex dimension at most two. Type zero everywhere means that the +i eigenbundle is the graph of B+iω with ω nondegenerate. This graph is involutive exactly if dω=0 and dB=−H, so the class of H has to vanish. Let H be the volume form of S³ on S³ × S¹. The complex structure of a Hopf surface gives a generalized complex structure for H, and no structure on this bundle has type zero everywhere. Isomorphisms over a diffeomorphism φ exist only between bundles whose classes correspond under φ. The table and its Check take H=0.",
+   "why": "Current usage allows any exact Courant algebroid. The line states this and corrects the two standard examples for a nonzero three-form.",
+   "witness": "For X, Y of type (0,1) the extra term of the operation is H(X,Y,·). It lies in the eigenbundle T⁰¹ ⊕ T*¹⁰ exactly if H(X,Y,Z)=0 for all Z of type (0,1). In complex dimension two there are no forms of type (0,3). For type zero apply the graph rule dB=−H to the complex form B+iω. The volume form of S³ has a nonzero class on S³ × S¹ by Künneth, so no B exists there.",
+   "source": "Gualtieri, Generalized complex geometry (2004). Derivation for both conditions."
+  },
+  {
+   "at": "N28",
+   "range": "In general both structures live on one exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23), whose operation may contain a closed three-form H. Up to isomorphism over the identity the same data are a Riemannian metric g and two orthogonal complex structures I₊, I₋ such that dᶜ₊ω₊ = −dᶜ₋ω₋ and this three-form is closed. Here ω±=g(I±·,·) and dᶜ±=i(∂̄±−∂±). Up to a sign the class of this form is the class of the bundle. The pair comes from an ordinary Kähler structure exactly if I₊=I₋ or I₊=−I₋ on each component. The form is then zero, so the Realization row needs class zero. On SU(2) × U(1), which is S³ × S¹, take a bi-invariant metric with I₊ left-invariant and I₋ right-invariant. The three-form is a nonzero multiple of the volume form of S³, and there is no Kähler metric because the second Betti number is zero. The rows on symmetry, dimension and comparison hold as they stand. The table takes the untwisted bundle.",
+   "why": "Generalized Kähler geometry now includes the twist by a closed three-form, which examples on compact Lie groups need.",
+   "witness": "Take e₀ central and [e₁,e₂]=e₃ cyclically with Ie₀=e₃ and Ie₁=e₂. The Nijenhuis tensor vanishes and dᶜω(X,Y,Z)=g([X,Y],Z), a nonzero multiple of the volume form of S³. Right-invariant fields have the opposite bracket, which reverses the sign and gives the condition. For I₊=I₋ the condition reads dᶜω=−dᶜω. For I₊=−I₋ both ω and dᶜ change sign, with the same result. Two left-invariant structures violate the condition.",
+   "source": "Gualtieri, Generalized Kähler geometry (arXiv 1007.3485). Derivation for the example and the two special cases."
+  },
+  {
+   "at": "N25",
+   "range": "Exceptional generalized geometry uses one construction for each internal dimension d from 3 to 7, with frame group G_d × ℝ⁺. The M-theory form has a base of dimension d and is glued by closed three-forms and six-forms. The type II forms have a base of dimension d−1. [N30](OBJECTS_08_GENERALIZED.md#n30) defines the bundles, their maps and their invariants. The table keeps d=7 in M-theory form with one global splitting. Its group, rank and summands do not carry over. For d=4 the group is SL(5,ℝ) and the rank is 4+6=10, for d=6 it is E₆₍₆₎ with rank 6+15+6=27. For d=8 the four summands have rank 156 and do not give the representation of dimension 248 of E₈₍₈₎.",
+   "why": "The name covers all internal dimensions, both forms and twisted gluing. The line says what the table fixes and points to the general definition.",
+   "witness": "The ranks are 4+6=10 for d=4, 6+15+6=27 for d=6 and 8+28+56+64=156 for d=8. A definition by the summands of the table alone would give 156 in place of 248.",
+   "source": "Coimbra, Strickland-Constable and Waldram, E_{d(d)} × ℝ⁺ generalised geometry, connections and M theory (2014). Derivation for the ranks."
+  },
+  {
+   "at": "V02",
+   "range": "Without a chosen filtration a pseudomanifold of dimension n is a space that admits one as in the table, compared by homeomorphisms. The filtration is not unique: a point of ℝⁿ with n ≥ 2 may be declared a stratum. The older simplicial notion takes a countable locally finite simplicial complex in which every simplex lies in an n-simplex and every (n−1)-simplex lies in exactly two, n ≥ 1, often with the condition that n-simplices are joined through (n−1)-simplices. Filtered by its skeleta below dimension n−1 it is an example of the first notion. The converse fails: Freedman’s closed four-manifold with intersection form E₈ has no triangulation. With boundary one takes a closed B ⊂ X such that X∖B and B are pseudomanifolds of dimension n and n−1 and B has a neighborhood B × [0,1) respecting the filtrations. The simplicial condition “at most two” is wider. A closed disc with two boundary points identified satisfies it and has no such neighborhood at the common point. Some authors also admit strata of codimension one. The table takes a chosen filtration, no boundary and no such strata.",
+   "why": "The name is used without a chosen filtration, for simplicial complexes and with boundary. The line defines the three uses and compares them.",
+   "witness": "Skeleta: the link of a k-simplex is a finite complex with the same two properties in dimension n−k−1. Freedman’s manifold with form E₈ is a manifold, so it is a topological pseudomanifold with one stratum, and by Casson it is homeomorphic to no simplicial complex. Pinched disc: a neighborhood of the common point minus the point is disconnected, while in B × [0,1) it stays connected.",
+   "source": "Goresky and MacPherson, Intersection homology II (1983). Friedman and McClure, Cup and cap products in intersection (co)homology (2013), for boundaries. Akbulut and McCarthy, Casson’s Invariant for Oriented Homology Three-Spheres (1990)."
+  },
+  {
+   "at": "V03",
+   "range": "In the widest topological use every point has an open neighborhood Z × C(L) with Z any space and L any stratified space, where Z × {tip} lies in the stratum of the point and the sets r<ε form a neighborhood base at the tip. For compact L this is the quotient topology of the table. For L infinite and discrete the quotient topology has no countable base at the tip. In this sense a Cantor set with one stratum is conical, and the table excludes it by Z=ℝᵏ. Isomorphisms are stratum-preserving homeomorphisms. A nonempty subset of ℝᴺ closed under multiplication by all t ≥ 0 is such a cone on its intersection with the unit sphere. The name also belongs to metric spaces, namely cones with the distance given by the law of cosines and length spaces with metric dr²+r²h(r) near isolated tips. [V07](OBJECTS_09_STRATA.md#v07) defines both. If the links are closed manifolds, forgetting the metric gives a space as in the table, and cones on circles of different lengths then agree. The table takes compact links, charts ℝᵏ × C(L) and no metric.",
+   "why": "The line gives the wide topological definition, says when the quotient topology agrees with it, and separates the metric meaning.",
+   "witness": "If L is compact, an open set of L × [0,1) that contains L × {0} contains L × [0,ε) for some ε, so the two topologies agree. If L is infinite and discrete, for countably many neighborhoods one chooses on the i-th ray a point outside the i-th neighborhood and gets by a diagonal argument a neighborhood that contains none of them. A space with one stratum is Z × C(∅).",
+   "source": "Lurie, Higher Algebra, Appendix A.5, for conically stratified spaces. Derivation for the topologies."
+  },
+  {
+   "at": "V04",
+   "range": "In general X is a reduced separated scheme of finite type over a field k, irreducible or not, with k-morphisms, and it is singular if some local ring is not regular. At a closed point x the test is dim m/m² over the residue field κ(x) against the Krull dimension of the local ring. A point on two components is always singular, as on xy=0, because a regular local ring is a domain. The singular points form a closed set without interior points. If X is smooth over k then it is regular, and the converse holds for perfect k. For k=𝔽_p(t) the curve y²=xᵖ−t is regular at the closed point y=0, where y generates m, and is not smooth there. Over such fields one has to say which test is meant. For reduced complex analytic spaces use the analytic local rings. The Realization row needs k=ℂ, and the normalization of a reducible X is the disjoint union of those of its components. The table keeps the word variety for integral X, as [Y01](OBJECTS_10_VARIETIES.md#y01) does, and takes k=ℂ.",
+   "why": "The name does not presuppose the field ℂ or irreducibility. The line defines singular points in general and separates regular from smooth.",
+   "witness": "Curve y²=xᵖ−t over 𝔽_p(t): the quotient by y is the field k[x]/(xᵖ−t), so y generates the maximal ideal of a one-dimensional local ring, which is regular. Both partial derivatives vanish there, so the curve is not smooth. This holds for p=2 as well. On xy=0 the local ring at the origin has zero divisors. A definition by the Jacobian matrix alone would call the first curve singular.",
+   "source": "Hartshorne, Algebraic Geometry, Exercise III.10.1, for the curve. Derivation for the reducible case."
+  },
+  {
+   "at": "V05",
+   "range": "In general the functions may contain nilpotents. A differentiable space (X,𝒪) is locally the zero set of a closed ideal 𝔞 of C∞(ℝᴺ) with the functions C∞(ℝᴺ)/𝔞. It is a differentiable stratified space if X is Hausdorff and second countable with a locally finite partition into connected locally closed smooth manifolds, the frontier condition holds, and each stratum S is embedded, that is, functions of 𝒪 restrict to smooth functions on S and locally give all of them. Isomorphisms are isomorphisms of differentiable spaces that map strata diffeomorphically onto strata. If 𝔞 contains every function that vanishes on its zero set, the space is reduced and this is the definition of the table. In general the map of points does not determine the isomorphism, so the Symmetry row changes. The line with functions C∞(ℝ²)/(y²) has the automorphism y ↦ 2y, which fixes every point. Its point derivations have dimension two, while the reduced line has dimension one. The table takes the reduced case.",
+   "why": "Crainic and Mestre define differentiable stratified spaces without assuming that the space is reduced. The line gives their definition and marks the reduced case.",
+   "witness": "The ideal (y²) consists of the functions f with f(x,0)=0 and ∂f/∂y(x,0)=0, so it is closed. The quotient is C∞(ℝ)[ε] with ε²=0, on which ε ↦ 2ε is an automorphism over the identity of the line. Derivations at a point are spanned by ∂/∂x and ∂/∂ε. Under the definition of the table the only automorphism over the identity is the identity.",
+   "source": "Crainic and Mestre, Orbispaces as differentiable stratified spaces (2018), Definitions 18, 23, 36, 48 and 51, read in the open copy PMC5818699."
+  },
+  {
+   "at": "V06",
+   "range": "In general the name covers quotients M/Γ of a connected Riemannian n-manifold M, n ≥ 2, by a discrete group Γ, finite or infinite, that acts properly by isometries. The stabilizer of a point acts on its tangent space through a finite group G ⊂ O(n). The image in M/Γ is a cone point if G ≠ 1 and no element of G except the identity fixes a unit vector. Its link is then Sⁿ⁻¹/G. For n=2 the group G consists of m ≥ 2 rotations and the angle is 2π/m. For PSL₂(ℤ) on the hyperbolic plane there are two cone points, with angles π and 2π/3. For n ≥ 3 the Classification and Realization rows change. The link has fundamental group G, so the topology determines G and no neighborhood is a ball, as for ℂ²/±1 with link ℝP³. If another element of G fixes a unit vector, points with nontrivial stabilizer accumulate there. A sphere with a single cone point of angle 2π/m is locally of this kind and is no quotient M/Γ. It is an orbifold in the sense of [L13](OBJECTS_04_FOLIATIONS.md#l13). Stack, orbit space and quotient metric are compared as in the table, which takes M=ℂ and Γ the mth roots of unity.",
+   "why": "The name is a plural and covers quotients by any discrete group of isometries. The line defines cone points in dimension n and says what changes for n ≥ 3.",
+   "witness": "A finite group of rotations and reflections that moves every unit vector of ℝ² consists of rotations, so it is cyclic. PSL₂(ℤ) has the stabilizers of order 2 at i and 3 at the sixth root of unity. For n ≥ 3 the sphere Sⁿ⁻¹ is simply connected, so the link has fundamental group G, and a point with a ball neighborhood would give a simply connected punctured neighborhood. The sphere with one cone point is a bad orbifold.",
+   "source": "Scott, The geometries of 3-manifolds (1983), on two-dimensional orbifolds. Derivation for the links."
+  },
+  {
+   "at": "page:OBJECTS_08_HERMITIAN",
+   "old": "# N07–N12 · Hermitian and special unitary structures",
+   "new": "# N07–N12 and N29 · Hermitian and special unitary structures",
+   "kind": "wording",
+   "why": "The page also holds N29.",
+   "witness": "The heading lists the IDs of the page.",
+   "source": "Page heading."
+  },
+  {
+   "at": "page:OBJECTS_08_GENERALIZED",
+   "old": "# N23–N25 and N28 · Courant, generalized and exceptional geometry",
+   "new": "# N23–N25, N28 and N30 · Courant, generalized and exceptional geometry",
+   "kind": "wording",
+   "why": "The page also holds N30.",
+   "witness": "The heading lists the IDs of the page.",
+   "source": "Page heading."
+  },
+  {
+   "at": "page:OBJECTS_09_STRATA",
+   "old": "# V01–V03 · Strata, pseudomanifolds and links",
+   "new": "# V01–V03 and V07 · Strata, pseudomanifolds and links",
+   "kind": "wording",
+   "why": "The page also holds V07.",
+   "witness": "The heading lists the IDs of the page.",
+   "source": "Page heading."
+  },
+  {
+   "at": "page:OBJECTS_08_POISSON",
+   "old": "Courant uses the skew-symmetric bracket.",
+   "new": "For the twist by a closed three-form see Ševera–Weinstein, [Poisson geometry with a 3-form background](https://arxiv.org/abs/math/0107133). For the symplectic form on coadjoint orbits, their place as symplectic leaves and the integrality condition see Kirillov, *Lectures on the Orbit Method*, chapter 1. Courant uses the skew-symmetric bracket.",
+   "kind": "source",
+   "why": "N21 and the twisted structures of N18 had no source.",
+   "witness": "The contents of chapter 1, Geometry of Coadjoint Orbits, list the symplectic structure with the Poisson approach and the integrality condition.",
+   "source": "Kirillov, Lectures on the Orbit Method (2004), chapter 1. Ševera and Weinstein, Poisson geometry with a 3-form background (2001)."
+  },
+  {
+   "at": "page:OBJECTS_08_GENERALIZED",
+   "old": "In N28 the sign of the first structure is reversed",
+   "new": "For the axioms and the exact case see Liu–Weinstein–Xu, [Manin triples for Lie bialgebroids](https://arxiv.org/abs/dg-ga/9508013), Uchino, [Remarks on the definition of a Courant algebroid](https://arxiv.org/abs/math/0204010), and Ševera, [Letters to Alan Weinstein about Courant algebroids](https://arxiv.org/abs/1707.00265). For the twisted pairs of N28 see Gualtieri, [Generalized Kähler geometry](https://arxiv.org/abs/1007.3485). In N28 the sign of the first structure is reversed",
+   "kind": "source",
+   "why": "The general definition of N23 and the twisted structures need their sources.",
+   "witness": "The titles and years were compared with search results. Ševera classifies exact Courant algebroids by a class in H³(M,ℝ).",
+   "source": "Liu, Weinstein and Xu (1997). Uchino (2002). Ševera (arXiv 1707.00265). Gualtieri (arXiv 1007.3485)."
+  },
+  {
+   "at": "page:OBJECTS_08_HOLONOMY",
+   "old": "See Boyer–Galicki, *Sasakian Geometry*, the [cone definition of 3-Sasakian geometry](https://arxiv.org/pdf/1204.1630), and Joyce,",
+   "new": "See Boyer–Galicki, *Sasakian Geometry*, their survey [3-Sasakian manifolds](https://arxiv.org/abs/hep-th/9810250) for the definition by a hyperkähler metric cone, and Joyce,",
+   "kind": "reference",
+   "why": "The old link leads to a paper on Sasaki-extremal metrics that states the definition in passing, under a title that differs from the link text. The survey has 3-Sasakian manifolds as its subject.",
+   "witness": "The survey takes a Riemannian manifold as 3-Sasakian if its metric cone is hyperkähler, so the base has dimension 4n+3. This agrees with the cone dimension 4m and base dimension 4m−1 in N15.",
+   "source": "Boyer and Galicki, 3-Sasakian manifolds (Surveys in Differential Geometry, 1999)."
+  },
+  {
+   "at": "page:OBJECTS_09_QUOTIENTS",
+   "old": "For the stack model see Moerdijk,",
+   "new": "For cone points on quotients of surfaces and for the sphere with one cone point see Scott, *The geometries of 3-manifolds* (1983), the section on two-dimensional orbifolds. For the stack model see Moerdijk,",
+   "kind": "source",
+   "why": "The Range line of V06 covers quotients of any surface and names a bad orbifold.",
+   "witness": "Scott lists the bad two-dimensional orbifolds without boundary: the sphere with one cone point and the sphere with two cone points of different orders.",
+   "source": "Scott, The geometries of 3-manifolds (1983)."
+  },
+  {
+   "at": "page:OBJECTS_09_SINGULARITIES",
+   "old": "The chosen reduced convention excludes nilpotent thickenings.",
+   "new": "For a regular point that is not smooth over a nonperfect field see Exercise III.10.1 of Hartshorne’s book. For the definition with nilpotents see Crainic and Mestre, [Orbispaces as differentiable stratified spaces](https://doi.org/10.1007/s11005-017-1011-6) (2018), Definition 48. The table of V05 takes the reduced case and excludes nilpotent thickenings.",
+   "kind": "source",
+   "why": "The Range lines of V04 and V05 need their sources, and the last sentence should speak of the table only.",
+   "witness": "Definition 48 asks for a differentiable space with a stratification whose strata are embedded. The text after it identifies the reduced case with smooth structures given by singular charts.",
+   "source": "Crainic and Mestre, Orbispaces as differentiable stratified spaces, Lett. Math. Phys. 108 (2018). Hartshorne, Algebraic Geometry (1977)."
+  },
+  {
+   "at": "page:OBJECTS_09_STRATA",
+   "old": "The chart model uses topological cones.",
+   "new": "For pseudomanifolds without a chosen stratification see Goresky–MacPherson, *Intersection homology II* (1983), and for boundaries Friedman–McClure, [Cup and cap products in intersection (co)homology](https://arxiv.org/abs/1106.4799). For conical charts with an arbitrary factor see Lurie, *Higher Algebra*, Appendix A.5. The chart model uses topological cones.",
+   "kind": "source",
+   "why": "The Range lines of V02 and V03 need their sources.",
+   "witness": "Goresky and MacPherson show that intersection homology does not depend on the stratification, so a stratification only has to exist. Papers on constructible sheaves cite Appendix A.5 for the chart Z × C(L).",
+   "source": "Goresky and MacPherson, Intersection homology II (1983). Friedman and McClure, Cup and cap products in intersection (co)homology (2013). Lurie, Higher Algebra, Appendix A.5."
+  },
+  {
+   "at": "page:CLASSIFIERS_02_FRAMES",
+   "old": "Milnor and Stasheff, *Characteristic Classes*, and Berger,",
+   "new": "Milnor and Stasheff, *Characteristic Classes*, O’Neill, *Semi-Riemannian Geometry*, chapter 5, for Lorentz signature, and Berger,",
+   "kind": "source",
+   "why": "The page names no source for indefinite metrics.",
+   "witness": "Chapter 5 shows that a compact manifold has a Lorentz metric exactly if its Euler characteristic is zero. This agrees with the Check of SG03: S² has Euler characteristic two, the torus zero.",
+   "source": "O’Neill, Semi-Riemannian Geometry (1983), chapter 5."
+  }
+ ],
+ "new": [
+  {
+   "id": "N29",
+   "row": "O08-011",
+   "page": "OBJECTS_08_HERMITIAN",
+   "model": "Compact Kähler manifolds with vanishing first Chern class",
+   "families": [
+    "T17",
+    "T22",
+    "T26"
+   ],
+   "msc": [
+    "32Q25",
+    "14J32",
+    "53C29"
+   ],
+   "scope": "Compact complex manifolds of Kähler type with c₁ = 0, in five strengths up to holonomy equal to SU(m)",
+   "table": {
+    "Structure": "Compact connected complex manifold X of dimension m ≥ 1 that admits a Kähler metric and satisfies one of the conditions (a) to (e) below. No metric and no form is chosen",
+    "Symmetry": "Biholomorphic maps. Under (d) with m ≥ 2 every holomorphic vector field vanishes and Aut(X) is discrete. A complex torus satisfies (c) and has translations",
+    "Dimension": "Complex m and real 2m. Threefolds have m = 3, fourfolds m = 4",
+    "Classification": "Up to biholomorphic maps. Each of the conditions (b) to (e) implies the one before it, and no converse holds in every dimension",
+    "Realization": "Under (c) a Kähler class and a phase give the metric and the form of [N11](OBJECTS_08_HERMITIAN.md#n11). Every X with (a) has a finite étale cover that is a product of a complex torus, simply connected manifolds with holonomy SU(mᵢ), mᵢ ≥ 3, and simply connected hyperkähler manifolds with holonomy Sp(rⱼ)"
+   },
+   "G": "In a smooth proper family of compact Kähler manifolds over a connected complex manifold each condition holds for all members or for none, since c₁ and the numbers h⁰(Ωⁱ) are locally constant, also on finite étale covers.",
+   "T": "Holomorphic forms are parallel for a Ricci-flat Kähler metric, so they are the invariants of its holonomy group in the exterior powers. For SU(m) these are nonzero only in degrees 0 and m.",
+   "Cn": "Under (c) the spinors for the spin structure of a trivialized K_X are the forms of type (0,p). The kernel of the Dirac operator has dimension Σ h⁰(Ωᵖ), which is 2 under (d) and 2ᵐ for a torus.",
+   "Sch": "Conditions (c) and (d) use coherent sheaves only and make sense for smooth proper varieties over any field. Conditions (b) and (e) use topology and a metric.",
+   "extra": "| Condition | Equivalent form | Satisfies it and fails the next |\n|---|---|---|\n| (a) c₁(X)=0 in H²(X,ℝ) | Some positive power of K_X is trivial. Also: X has a Ricci-flat Kähler metric, and then exactly one in each Kähler class | Enriques surface. K_X has order two and c₁(X) is a nonzero torsion class |\n| (b) c₁(X)=0 in H²(X,ℤ) | K_X is trivial as a smooth line bundle | Bielliptic surface. K_X has order 2, 3, 4 or 6 and is pulled back from an elliptic curve, where it has degree zero |\n| (c) K_X ≅ 𝒪_X | Some Ricci-flat Kähler metric has holonomy inside SU(m), and then every one has | Complex torus with m ≥ 2. Compact manifold with holonomy Sp(m/2), m ≥ 4 |\n| (d) K_X ≅ 𝒪_X and Hⁱ(X,𝒪_X)=0 for 0<i<m | K_X ≅ 𝒪_X and every holomorphic i-form with 0<i<m is zero | The quotient of three elliptic curves in the Check |\n| (e) Some Kähler metric has holonomy equal to SU(m) | Every connected finite étale cover of X satisfies (d) | Smooth quintic threefolds satisfy all five |\n\nFrom (e) to (d) one uses that SU(m) fixes no nonzero form of type (i,0) with 0<i<m. The other steps are immediate. If all finite étale covers satisfy (d), the product cover of the Realization row has no torus factor for m ≥ 2, no second factor and no factor with a holomorphic two-form for m ≥ 3, which leaves holonomy SU(m).\n\nFor m = 1 all five conditions describe curves of genus one. For m = 2 both (d) and (e) describe K3 surfaces, projective or not. For m ≥ 3 condition (d) makes X projective because H²(X,𝒪_X)=0, so asking for a projective X restricts (d) and (e) only for m = 2. A simply connected X with (c) satisfies (e) for m = 2 and m = 3. A product of two K3 surfaces shows that this ends at m = 4. Many authors add π₁(X)=1 to (d), which gives (e). Under (e) with m ≥ 2 the group π₁(X) is finite, and for even m it is trivial, because χ(X,𝒪_X)=2 is multiplied by the degree of a cover. The Fermat quintic modulo the free action xⱼ ↦ ζʲxⱼ of the fifth roots of unity has (e) and a fundamental group of order five.\n\nThe Kähler hypothesis matters: a primary Kodaira surface has trivial K_X and no Kähler metric, and a Hopf surface has c₁=0 while no positive power of K_X is trivial.\n\nAn elliptic fibration on X is a surjective holomorphic map with connected fibers onto a normal compact complex space of dimension m−1 whose general fiber is a curve of genus one. Under (a) the genus is automatic, since K_X restricts to the canonical bundle of a general fiber. A general hypersurface of bidegree (3,4) in ℂP² × ℂP³ is a fourfold with (e), fibered over ℂP³ in plane cubics. F-theory often asks for a section in addition.",
+   "paras": [
+    [
+     "Evidence",
+     "Yau, *On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I*, for the metrics. Beauville, *Variétés kähleriennes dont la première classe de Chern est nulle* (1983), for the finite cover, from which the torsion of K_X follows. Barth, Hulek, Peters and Van de Ven, *Compact Complex Surfaces*, for the surfaces named here. Oguiso and Sakurai, [Calabi–Yau threefolds of quotient type](https://arxiv.org/abs/math/9909175), for free quotients of abelian threefolds. Joyce, *Compact Manifolds with Special Holonomy*, for holonomy and parallel forms. Singular varieties with trivial canonical class need hypotheses on the singularities and stay outside."
+    ],
+    [
+     "Check",
+     "Let Eᵢ=ℂ/(ℤ+ℤτᵢ) for i=1,2,3 and take a(z)=(z₁+½, −z₂, −z₃) and b(z)=(−z₁, z₂+½, −z₃+½) on E₁ × E₂ × E₃. Then ab(z)=(−z₁+½, −z₂−½, z₃−½). Each of a, b and ab is an involution that translates one coordinate by a half period, so the group of order four acts freely. It multiplies dz₁, dz₂, dz₃ by (+,−,−), (−,+,−) and (−,−,+). The form dz₁∧dz₂∧dz₃ is invariant and no nonzero holomorphic form of degree one or two is. The quotient therefore satisfies (d). It fails (e), because its cover E₁ × E₂ × E₃ has holomorphic one-forms, and a flat metric has holonomy of order four. If the shift of z₃ is omitted from b, then ab fixes the points with z₁=¼ and z₂=−¼ and the quotient is singular."
+    ]
+   ],
+   "link": {
+    "to": "N11",
+    "type": "ET08.equips",
+    "text": "under (c) a Kähler class and a phase fix a Ricci-flat Kähler metric and a normalized parallel form",
+    "reverse": "forgetting metric and form keeps X, and X with (a) or (b) alone may admit no such form"
+   },
+   "why": "The manuscript lets the name run from c₁ = 0 to exact SU(n) holonomy, also for threefolds and fourfolds. N11 has a chosen metric and a chosen parallel form, which the two weakest conditions do not allow, so the range needs a section without these choices.",
+   "witness": "Torsion: if a Galois cover of degree N has a nowhere-zero section of its canonical bundle, the product of its N translates descends to the N-th power of K_X. (c) and Ricci-flat: the length of a holomorphic volume form has pluriharmonic logarithm, hence is constant, so the form is parallel. (d) gives H⁰(T_X) ≅ H⁰(Ωᵐ⁻¹)=0. Deformation: a torsion K_X is trivial exactly if h⁰(K_X)=1, and h⁰(Ωⁱ) is constant in Kähler families. Bielliptic surface (E × F)/G: K_X comes from a character of G on dw, a flat bundle on E/G whose integral class vanishes because H²(E/G,ℤ)=ℤ. The group in the Check was recomputed exactly: four elements, invariants of degree 0 to 3 of dimension 1, 0, 0, 1. Bidegree (3,4): the canonical bundle is 𝒪(−3+3, −4+4), the hypersurface is simply connected by Lefschetz, and ten general quartic forms in four variables have no common zero, so every fiber is a cubic curve.",
+   "source": "Yau, On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I (1978). Beauville, Variétés kähleriennes dont la première classe de Chern est nulle (1983). Oguiso and Sakurai, Calabi–Yau threefolds of quotient type (2001). Derivation for the examples."
+  },
+  {
+   "id": "N30",
+   "row": "O08-025",
+   "page": "OBJECTS_08_GENERALIZED",
+   "model": "Exceptional tangent bundles in internal dimension three to seven",
+   "families": [
+    "T21"
+   ],
+   "msc": [
+    "53D18",
+    "83E50",
+    "53C10"
+   ],
+   "scope": "Exceptional tangent bundles for d = 3 to 7, M-theory and type II forms, twisted gluing, generalized metrics",
+   "table": {
+    "Structure": "Vector bundle E over an oriented manifold M with a reduction of its frames to G_d × ℝ⁺, 3 ≤ d ≤ 7, an anchor E → TM and an ℝ-bilinear operation on sections. In M-theory form M has dimension d, E is locally E₀ = TM ⊕ Λ²T*M ⊕ Λ⁵T*M ⊕ (T*M ⊗ Λ⁷T*M) with the operation below, and the local copies are glued by closed three-forms and closed six-forms. The type II forms have a base of dimension d−1",
+    "Symmetry": "Bundle maps over orientation-preserving diffeomorphisms that preserve the three data. Closed three-forms and six-forms act locally by shifts. The group G_d × ℝ⁺ acts on fibers, and its general elements do not preserve the operation",
+    "Dimension": "Base d, or d−1 in type II form. Rank 6, 10, 16, 27, 56 for d = 3, 4, 5, 6, 7",
+    "Classification": "For d ≤ 6 the gluings in M-theory form with fixed graded pieces are classified over the identity of M by the class of a closed four-form F in H⁴(M,ℝ). For d = 7 a seven-form joins F. Equal rank does not determine the frame group",
+    "Realization": "A generalized metric is a reduction of the frames to the maximal compact subgroup H_d. In a splitting it is a Riemannian metric, a three-form, a six-form and a positive function. [N25](OBJECTS_08_GENERALIZED.md#n25) is the case d = 7 in M-theory form with one global splitting"
+   },
+   "G": "Vector fields, two-forms and five-forms test the operation separately. A shift by a three-form that is not closed changes it.",
+   "T": "The fiber is an irreducible representation of G_d. It has an equivariant quadratic map to a second representation for d ≤ 5, an invariant cubic form for d = 6, and invariant symplectic and quartic forms for d = 7.",
+   "Cn": "No operator algebra or spectral triple is supplied.",
+   "Sch": "For d ≤ 6 the gluing in M-theory form defines a class in H¹ of the sheaf of closed three-forms, which is H⁴(M,ℝ) by the de Rham sequence.",
+   "extra": "| d | G_d | M-theory form over dimension d | Type II form over dimension d−1 | H_d | dim (G_d × ℝ⁺)/H_d |\n|---|---|---|---|---|---|\n| 3 | SL(3,ℝ) × SL(2,ℝ) | 3+3=6 | 2+2+2=6 | SO(3) × SO(2) | 8 |\n| 4 | SL(5,ℝ) | 4+6=10 | 3+3+4=10 | SO(5) | 15 |\n| 5 | Spin(5,5) | 5+10+1=16 | 4+4+8=16 | (Sp(2) × Sp(2))/ℤ₂ | 26 |\n| 6 | E₆₍₆₎ | 6+15+6=27 | 5+5+16+1=27 | Sp(4)/ℤ₂ | 43 |\n| 7 | E₇₍₇₎ | 7+21+21+7=56 | 6+6+32+6+6=56 | SU(8)/ℤ₂ | 71 |\n\nThe reduction on E₀ is induced from the oriented frames of TM through GL⁺(d,ℝ) ⊂ G_d × ℝ⁺ and is preserved by all shifts below. For sections V=X+ω+σ+τ and V′=Y+ω′+σ′+τ′ of E₀ the operation is [V,V′] = [X,Y] + (ℒₓω′ − ιᵧdω) + (ℒₓσ′ − ιᵧdσ − ω′∧dω) + (ℒₓτ′ − jσ′∧dω − jω′∧dσ), where (jα∧β)(Z) = ι_Zα∧β. It satisfies [U,[V,W]] = [[U,V],W] + [V,[U,W]]. For d ≤ 6 its square is [V,V] = d(ιₓω) + d(ιₓσ − ½ω∧ω), so it is not skew. A closed three-form A acts for d ≤ 6 by ω ↦ ω+ιₓA and σ ↦ σ+A∧ω+½A∧ιₓA, a closed six-form Ã by σ ↦ σ+ιₓÃ. For d = 7 both also act on τ. For d ≤ 6, writing the transition forms as differences of local three-forms Aᵢ with dAᵢ=F identifies E with E₀ on all of M, with dω−ιₓF in place of dω and dσ+F∧ω in place of dσ.\n\nIn type II form M has dimension d−1 and the fiber is TM ⊕ T*M ⊕ S ⊕ Λ⁵T*M ⊕ (T*M ⊗ Λ⁶T*M). For type IIA S consists of the forms of even degree, and the sections of E are the circle-invariant sections of the M-theory form over M × S¹ or over another principal circle bundle on M. On M × S¹ the sections X+α∧dθ, with X tangent to M, are closed under the operation and form [N23](OBJECTS_08_GENERALIZED.md#n23) over M, and F=H∧dθ gives its three-form H.\n\nFor type IIB S consists of the forms of odd degree. Collect the one-forms and the five-forms into λ and σ with values in ℝ², and let ⟨ , ⟩ be the wedge product combined with the determinant of ℝ². The operation on X+λ+ρ+σ+τ and Y+λ′+ρ′+σ′+τ′ is [X,Y] + (ℒₓλ′ − ιᵧdλ) + (ℒₓρ′ − ιᵧdρ + ⟨dλ,λ′⟩) + (ℒₓσ′ − ιᵧdσ + dρ∧λ′ − dλ∧ρ′) + (ℒₓτ′ + ⟨jλ′,dσ⟩ − jρ′∧dρ − ⟨jσ′,dλ⟩). The gluing uses closed two-forms and six-forms with values in ℝ² and closed four-forms. In both types the reduction is again induced from the oriented frames of TM and preserved by the shifts. The equations of supergravity are conditions on a generalized metric and are no part of these definitions.",
+   "paras": [
+    [
+     "Evidence",
+     "Coimbra, Strickland-Constable and Waldram, [E_{d(d)} × ℝ⁺ Generalised Geometry, Connections and M theory](https://arxiv.org/abs/1112.3989), for the bundle, the operation and the twisted gluing, and [Supergravity as Generalised Geometry II](https://arxiv.org/abs/1212.1586) for generalized metrics and the equations of supergravity. Hull, [Generalised Geometry for M-Theory](https://arxiv.org/abs/hep-th/0701203), and Pires Pacheco and Waldram, [M-theory, exceptional generalised geometry and superpotentials](https://arxiv.org/abs/0804.1362), introduced the summands. Bugden, Hulík, Valach and Waldram, [G-algebroids](https://arxiv.org/abs/2103.01139), give axioms without a local model, and [Exceptional Algebroids and Type IIB Superstrings](https://arxiv.org/abs/2107.00091) treats type IIB. Hulík and Valach, [Exceptional algebroids and type IIA superstrings](https://arxiv.org/abs/2202.00355), treat type IIA. For d=8 see Hohm and Samtleben, [Exceptional field theory III: E₈₍₈₎](https://arxiv.org/abs/1406.3348)."
+    ],
+    [
+     "Check",
+     "A generalized metric at a point has dim G_d + 1 − dim H_d parameters. A metric, a three-form, a six-form and a scale have d(d+1)/2 + C(d,3) + C(d,6) + 1. Both counts give 8, 15, 26, 43 and 71 for d = 3, 4, 5, 6 and 7. For d = 8 they differ. The group E₈₍₈₎ with maximal compact subgroup of dimension 120 gives 248+1−120=129, the fields give 36+56+28+1=121. The four summands have rank 8+28+56+64=156, and the representation of dimension 248 needs 56+28+8 more. The operation then has to be enlarged by a constrained parameter, so d = 8 lies outside this definition."
+    ]
+   ],
+   "link": {
+    "to": "N25",
+    "type": "ET02.bind-parameters",
+    "text": "set d = 7, take the M-theory form and one global splitting",
+    "reverse": "the model in dimension seven fixes neither the groups for other d nor the type II forms nor the twisted gluing"
+   },
+   "why": "The manuscript names the whole subject. N25 treats one dimension, one form and one splitting. The other groups, the type II forms and the twisted gluing need a definition of their own.",
+   "witness": "With polynomial forms and exact arithmetic the Leibniz identity was confirmed for d=4, 5, 6 and 7, and the shifts by closed A and Ã preserve the operation for d=5, 6 and 7. A nonclosed A does not. Without the term ω′∧dω the identity still holds for d=6 and the shifts by closed A fail, so invariance under shifts is what forces the term. The formula with F was confirmed for d=6 by conjugating with a nonclosed A, and the reduction to N23 with F=H∧dθ for a base of dimension four. For type IIB the identity and the shifts by closed forms were confirmed over bases of dimension 4, 5 and 6. A change of one sign in the σ or τ component breaks the identity. Orientation is needed: a frame change with negative determinant reverses the cubic form for d=6 and the symplectic form for d=7 up to a positive factor. The classification uses H¹(M,Ω³cl)=H⁴(M,ℝ) and H⁷(M,ℝ)=H⁸(M,ℝ)=0 for d ≤ 6.",
+   "source": "Coimbra, Strickland-Constable and Waldram, E_{d(d)} × ℝ⁺ generalised geometry, connections and M theory (2014), and Supergravity as generalised geometry II (2014). Bugden, Hulík, Valach and Waldram, Exceptional algebroids and type IIB superstrings (2021). Hohm and Samtleben, Exceptional field theory III: E₈₍₈₎ (2014). Derivation for the type IIB formula, the count, the classification and the circle reduction."
+  },
+  {
+   "id": "V07",
+   "row": "O09-003",
+   "page": "OBJECTS_09_STRATA",
+   "model": "Metric cones and Riemannian spaces with conical points",
+   "families": [
+    "T10",
+    "T25",
+    "T13"
+   ],
+   "msc": [
+    "53C23",
+    "58A35"
+   ],
+   "scope": "Cones with the law-of-cosines distance and length spaces with metric dr²+r²h(r) near isolated tips",
+   "table": {
+    "Structure": "The cone C(L) on a metric space L is L × [0,∞) with L × {0} collapsed to the tip and distance √(s²+t²−2st cos min(d(x,y),π)) between (x,s) and (y,t). A space with conical points is a length space that is a smooth Riemannian n-manifold, n ≥ 2, outside a closed discrete set. Near each point p of this set the metric is dr²+r²h(r) on (0,ε) × L, with r the distance to p, L a closed manifold and h(r) Riemannian metrics on L that are smooth up to r=0",
+    "Symmetry": "Isometries. They permute the conical points that are not smooth and preserve the metric h(0) of the link",
+    "Dimension": "n = dim L + 1",
+    "Classification": "Up to isometry. A conical point is exactly conical if h can be taken constant, so that a neighborhood is a ball around the tip of C(L)",
+    "Realization": "Forgetting the metric gives a conical space [V03](OBJECTS_09_STRATA.md#v03) with the conical points as strata of dimension zero"
+   },
+   "G": "Spheres of radius r around p, rescaled by 1/r, converge to the link with metric h(0).",
+   "T": "Parallel transport on the smooth part gives its holonomy group. For the cone on a circle of length θ it is generated by the rotation by θ.",
+   "Cn": "On an exact cone over a closed L the Laplacian on smooth functions with compact support away from the tip is essentially self-adjoint exactly if dim L ≥ 3. In lower dimension a condition at the tip has to be chosen.",
+   "Sch": "Sheaves on the space see the stratified topology and neither the length of a link nor an angle.",
+   "extra": "The cone on a circle of length θ is the plane with cone angle θ. It is flat outside the tip, and transport once around the tip rotates by θ. For θ=4π this rotation is trivial and the tip is still singular. For a closed L of dimension ℓ ≥ 2 the cone is flat outside the tip exactly if L has constant curvature 1, and Ricci-flat exactly if Ric=(ℓ−1)h. The tip of an exact cone is a smooth point exactly if L is the round unit sphere, which for ℓ=1 means length 2π.\n\nConical does not mean exactly conical. The unit sphere modulo rotations of order m ≥ 2 around an axis has the metric dr²+sin²r dφ² near each fixed point, with φ of period 2π/m. Here h(r)=(sin r/r)²dφ² varies with r, and the curvature is 1, while an exact cone on a circle is flat. Many authors also allow singular strata of dimension k, with local model ℝᵏ × C(L) and metric dy²+dr²+r²h up to terms that vanish at r=0.",
+   "paras": [
+    [
+     "Evidence",
+     "Burago, Burago and Ivanov, *A Course in Metric Geometry* (2001), for cones over metric spaces. Cheeger, *Spectral geometry of singular Riemannian spaces* (1983), for conical metrics and their Laplacian. Melrose and Wunsch, [Propagation of singularities for the wave equation on conic manifolds](https://arxiv.org/abs/math/0111255), for metrics that are conical and not exactly conical. The metric cone in [V06](OBJECTS_09_QUOTIENTS.md#v06) is the cone on the circle of length 2π/m."
+    ],
+    [
+     "Check",
+     "On a circle L of length 4π let y be opposite to x, so d(x,y)=2π. The points (x,1) and (y,1) have distance √(2−2cos π)=2 in C(L), the length of the path through the tip. Without the minimum the formula gives √(2−2cos 2π)=0 for two different points, so it defines no metric. On a circle of length at most 2π all distances are at most π and the minimum has no effect."
+    ]
+   ],
+   "link": {
+    "to": "V03",
+    "type": "ET03.forget-structure",
+    "text": "keep the underlying space with its conical points as strata, each with chart C(L)",
+    "reverse": "cones on circles of all lengths have the same topology, so the angle at the tip cannot be recovered"
+   },
+   "why": "Conical spaces in the metric sense carry data that V03 leaves out on purpose: a distance, a link with a metric and an angle. A Range line cannot hold the two definitions and the relation between them.",
+   "witness": "Exact cone over (L,h): the curvature of planes tangent to L is (K−1)/r² and the Ricci curvature is Ric−(ℓ−1)h on L and zero in the radial direction. Conjugating the Laplacian with the volume factor r^{ℓ/2} gives −∂ᵣ²+(λ+(ℓ/2)(ℓ/2−1))/r² on an eigenspace of the link. This is essentially self-adjoint at 0 exactly if λ+((ℓ−1)/2)² ≥ 1, and λ=0 gives ℓ ≥ 3. For the formula: at angle at least π the shortest path runs through the tip and has length s+t, which is the value for cos π.",
+   "source": "Cheeger, Spectral geometry of singular Riemannian spaces (1983). Burago, Burago and Ivanov, A Course in Metric Geometry (2001). Derivation for the curvature and the self-adjointness condition."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P018": {
+   "state": "settled",
+   "how": "The Range lines of N18, N24 and N28 define the twisted structures, give the changed conditions for graphs, complex and symplectic structures, and name an example that needs the twist."
+  },
+  "P019": {
+   "state": "settled",
+   "how": "The Range line of N23 states the axioms, exactness and the classification of exact Courant algebroids by a class in H³(M,ℝ)."
+  },
+  "P020": {
+   "state": "settled",
+   "how": "N30 gives groups, ranks, operation and generalized metrics for internal dimensions 3 to 7 in M-theory and type II form. For dimension 8 it states the group and the two reasons why the definition changes."
+  },
+  "P107": {
+   "state": "settled",
+   "how": "The link now leads to Boyer and Galicki, 3-Sasakian manifolds, whose title names the subject and which defines it by a hyperkähler metric cone."
+  },
+  "P108": {
+   "state": "settled",
+   "how": "Kirillov, Lectures on the Orbit Method, chapter 1, stands in the Evidence paragraph after N22. It treats the orbit form, the Poisson view and integrality."
+  },
+  "P146": {
+   "state": "settled",
+   "how": "O’Neill, Semi-Riemannian Geometry, chapter 5, stands in the references for Lorentz signature. For signature (p,q) the Classification row of SG03 contains the proof of the splitting criterion."
+  }
+ },
+ "questions": {
+  "variety": {
+   "state": "answered",
+   "how": "The Range line of V04 defines singular points with and without irreducibility and says that the table keeps the word variety for the integral case. O09-004 no longer depends on the answer."
+  },
+  "calabi-yau": {
+   "state": "answered",
+   "how": "N29 defines every convention from c₁ = 0 to exact SU(m) holonomy and N11 says which one its table takes. No sentence in the manuscript is needed."
+  },
+  "dirac": {
+   "state": "needed",
+   "how": "The question concerns O20-007 and OS07 only. O08-018 means the subbundles of N18, now with and without a twist, and does not depend on the answer."
+  },
+  "holonomy-cards": {
+   "state": "needed",
+   "how": "The texts of the live records H02 and H04 have to be widened or kept by their owner. N16 and N27 accept every parallel form, and no name here depends on the two records."
+  }
+ },
+ "implications": [
+  {
+   "review": "N29",
+   "if": "Some Kähler metric on X has holonomy equal to SU(m)",
+   "then": "K_X is trivial and Hⁱ(X,𝒪_X)=0 for 0<i<m",
+   "on": "compact connected complex manifolds X of dimension m that admit a Kähler metric",
+   "converse": "fails",
+   "witness": "Such a metric is Ricci-flat, holomorphic forms are parallel for it, and SU(m) fixes none of type (i,0) with 0<i<m. The free quotient of three elliptic curves in the Check of N29 satisfies the right side, and each of its Ricci-flat Kähler metrics is flat. If X is simply connected, or if m ≤ 2, the converse holds."
+  },
+  {
+   "review": "N29",
+   "if": "K_X is trivial and Hⁱ(X,𝒪_X)=0 for 0<i<m",
+   "then": "K_X is trivial",
+   "on": "compact connected complex manifolds X of dimension m that admit a Kähler metric",
+   "converse": "fails",
+   "witness": "A complex torus of dimension m ≥ 2 has trivial K_X and h¹(𝒪_X)=m. For even m ≥ 4 a compact manifold with holonomy Sp(m/2) has trivial K_X and h²(𝒪_X)=1."
+  },
+  {
+   "review": "N29",
+   "if": "K_X is trivial",
+   "then": "c₁(X)=0 in H²(X,ℤ)",
+   "on": "compact connected complex manifolds X that admit a Kähler metric",
+   "converse": "fails",
+   "witness": "On a bielliptic surface K_X is pulled back from a nontrivial line bundle of degree zero on an elliptic curve. Its integral Chern class is zero and it has order 2, 3, 4 or 6."
+  },
+  {
+   "review": "N29",
+   "if": "c₁(X)=0 in H²(X,ℤ)",
+   "then": "c₁(X)=0 in H²(X,ℝ)",
+   "on": "compact connected complex manifolds X that admit a Kähler metric",
+   "converse": "fails",
+   "witness": "On an Enriques surface K_X has order two. Since H¹(X,𝒪_X)=0, line bundles are determined by their integral Chern class, so c₁(X) is a nonzero torsion class."
+  },
+  {
+   "review": "N28",
+   "if": "M has a Kähler structure",
+   "then": "M has a generalized Kähler structure for some exact Courant algebroid over M",
+   "on": "smooth manifolds M",
+   "converse": "fails",
+   "witness": "A Kähler structure gives the pair in the Check of N28. SU(2) × U(1) has the twisted pair of the Range line, and its second Betti number is zero, so it has no Kähler metric."
+  },
+  {
+   "review": "N23",
+   "if": "E is exact",
+   "then": "The pairing has signature (n,n)",
+   "on": "Courant algebroids E over connected n-manifolds",
+   "converse": "fails",
+   "witness": "In an exact E the image of T*M is isotropic of rank n in rank 2n, which forces signature (n,n). Over ℝ the trivial plane bundle with a pairing of signature (1,1), zero anchor and zero operation satisfies the axioms and is not exact."
+  },
+  {
+   "review": "V02",
+   "if": "X is a countable locally finite simplicial complex in which every simplex lies in an n-simplex and every (n−1)-simplex in exactly two",
+   "then": "X is a topological pseudomanifold of dimension n for the filtration by skeleta below dimension n−1",
+   "on": "spaces X and integers n ≥ 1",
+   "converse": "fails",
+   "witness": "The star of an open k-simplex is ℝᵏ × C(L) with L its link, a finite complex with the same properties in dimension n−k−1. Freedman’s closed four-manifold with form E₈ is a pseudomanifold with one stratum and is homeomorphic to no simplicial complex."
+  },
+  {
+   "review": "V04",
+   "if": "X is smooth over k",
+   "then": "Every local ring of X is regular",
+   "on": "schemes X of finite type over a field k",
+   "converse": "fails",
+   "witness": "The curve y²=xᵖ−t over 𝔽_p(t) is regular at the closed point y=0 and not smooth there. For perfect k the converse holds."
+  },
+  {
+   "review": "V06",
+   "if": "S is the quotient M/Γ of a connected oriented Riemannian surface by a discrete group acting properly and effectively by orientation-preserving isometries",
+   "then": "S is an oriented surface that is smooth outside a discrete set of cone points with angles 2π/m, m ≥ 2",
+   "on": "length spaces S",
+   "converse": "fails",
+   "witness": "Nontrivial stabilizers act on tangent planes as cyclic groups of rotations. A sphere with a single cone point of angle 2π/m has the local structure, and by the classification of bad orbifolds it is no quotient of a surface."
+  },
+  {
+   "review": "V07",
+   "if": "p has a neighborhood isometric to a ball around the tip of the cone on a closed Riemannian manifold",
+   "then": "p is a conical point",
+   "on": "length spaces that are Riemannian outside a closed discrete set",
+   "converse": "fails",
+   "witness": "The unit sphere modulo rotations of order m ≥ 2 has metric dr²+sin²r dφ² near a fixed point, which is conical with h(r)=(sin r/r)²dφ². Its curvature is 1, while a cone on a circle is flat."
+  }
+ ],
+ "tests": [
+  {
+   "review": "N29",
+   "title": "The free quotient of three elliptic curves has (d) and not (e)",
+   "code": "from itertools import combinations\nfrom fractions import Fraction as F\nfrom math import prod\nh, o = F(1, 2), F(0)\n# an entry (s, t) is the map z -> s*z + t on C/(Z + Z tau), with t a multiple of 1/2 modulo 1\ndef comp(g, k): return tuple((s*u, (s*v + t) % 1) for (s, t), (u, v) in zip(g, k))\ndef free(g): return any(s == 1 and t != 0 for s, t in g)   # z -> -z + t always has a fixed point\ndef invariants(G): return [sum(all(prod(g[i][0] for i in I) == 1 for g in G) for I in combinations(range(3), p)) for p in range(4)]\ne = ((1, o),)*3\na, b = ((1, h), (-1, o), (-1, o)), ((-1, o), (1, h), (-1, h))\nG = {e, a, b, comp(a, b)}\nassert len(G) == 4 and all(comp(x, y) in G for x in G for y in G)\nassert all(free(g) for g in G - {e})\nassert invariants(G) == [1, 0, 0, 1]      # h^0 of the i-forms: condition (d)\nassert invariants({e}) == [1, 3, 3, 1]    # the torus cover has one-forms, so (e) fails\nwrong_b = ((-1, o), (1, h), (-1, o))      # without the shift of the third coordinate\nassert not free(comp(a, wrong_b))\n"
+  },
+  {
+   "review": "N23",
+   "title": "The operation with H satisfies the Leibniz identity exactly for closed H",
+   "code": "from itertools import product\n# polynomials in x0..x3 as {exponents: coefficient}, three-forms as {(i<j<k): polynomial}\ndef d(p, i):\n    return {m[:i] + (m[i]-1,) + m[i+1:]: c*m[i] for m, c in p.items() if m[i]}\ndef add(*terms):\n    r = {}\n    for s, p in terms:\n        for m, c in p.items(): r[m] = r.get(m, 0) + s*c\n    return {m: c for m, c in r.items() if c}\ndef val(H, i, j, k):\n    if len({i, j, k}) < 3: return {}\n    s = (-1)**((i > j) + (i > k) + (j > k))\n    return {m: s*c for m, c in H.get(tuple(sorted((i, j, k))), {}).items()}\n# for coordinate fields [i,j] = H(i,j,.), [i,beta] = L_i beta and [beta,k] = -i_k d beta\ndef defect(H, i, j, k, l):\n    first = d(val(H, j, k, l), i)\n    second = add((-1, d(val(H, i, j, l), k)), (1, d(val(H, i, j, k), l)))\n    third = d(val(H, i, k, l), j)\n    return add((1, first), (-1, second), (-1, third))   # dx_l part of [i,[j,k]] - [[i,j],k] - [j,[i,k]]\ndef leibniz(H): return not any(defect(H, *t) for t in product(range(4), repeat=4))\nx2, x3 = {(0, 0, 1, 0): 1}, {(0, 0, 0, 1): 1}\nassert leibniz({(0, 1, 3): x3, (0, 1, 2): x2})   # closed and not zero\nassert not leibniz({(0, 1, 2): x3})              # not closed\n"
+  },
+  {
+   "review": "N28",
+   "title": "The bi-Hermitian condition on SU(2) × U(1) with nonzero three-form",
+   "code": "from itertools import product\nR = range(4); E = [[int(i == j) for j in R] for i in R]\ndef br(u, v): return [0, u[2]*v[3]-u[3]*v[2], u[3]*v[1]-u[1]*v[3], u[1]*v[2]-u[2]*v[1]]   # [e1,e2]=e3, cyclic\ndef g(u, v): return sum(x*y for x, y in zip(u, v))\ndef I(u): return [-u[3], -u[2], u[1], u[0]]      # e0 -> e3, e1 -> e2\ndef dc_omega(s):                                 # s=1 left-invariant, s=-1 right-invariant fields\n    def B(u, v): return [s*x for x in br(u, v)]\n    def w(u, v): return g(I(u), v)\n    def dw(u, v, z): return -w(B(u, v), z) + w(B(u, z), v) - w(B(v, z), u)\n    for u, v in product(E, repeat=2):            # the Nijenhuis tensor vanishes\n        assert [p+q+r-t for p, q, r, t in zip(I(B(I(u), v)), I(B(u, I(v))), B(u, v), B(I(u), I(v)))] == [0]*4\n    return {t: -dw(*(I(E[i]) for i in t)) for t in product(R, repeat=3)}\nplus, minus = dc_omega(1), dc_omega(-1)\nH = {t: g(br(E[t[0]], E[t[1]]), E[t[2]]) for t in product(R, repeat=3)}\nassert all(plus[t] == -minus[t] for t in H)      # left- and right-invariant structures form a pair\nassert plus == H and H[1, 2, 3] == 1             # the three-form is the volume form of S^3\nassert not all(plus[t] == -plus[t] for t in H)   # two left-invariant structures do not form a pair\n"
+  },
+  {
+   "review": "N30",
+   "title": "Ranks and generalized metrics for d = 3 to 7, and the failure at d = 8",
+   "code": "from math import comb as C\ndim_G = {3: 8+3, 4: 24, 5: 45, 6: 78, 7: 133, 8: 248}\ndim_H = {3: 3+1, 4: 10, 5: 20, 6: 36, 7: 63, 8: 120}\nrank = {3: 6, 4: 10, 5: 16, 6: 27, 7: 56, 8: 248}\ndef m_theory(d): return d + C(d, 2) + C(d, 5) + d*C(d, 7)\ndef type_two(d, parity):                 # base of dimension d-1, parity 0 for IIA and 1 for IIB\n    n = d - 1\n    return 2*n + sum(C(n, k) for k in range(parity, n+1, 2)) + C(n, 5) + n*C(n, 6)\ndef fields(d): return d*(d+1)//2 + C(d, 3) + C(d, 6) + 1   # metric, three-form, six-form, scale\nfor d in range(3, 8):\n    assert m_theory(d) == type_two(d, 0) == type_two(d, 1) == rank[d]\n    assert dim_G[d] + 1 - dim_H[d] == fields(d)\nassert [fields(d) for d in range(3, 8)] == [8, 15, 26, 43, 71]\nassert m_theory(8) == 156 and rank[8] == 156 + 56 + 28 + 8\nassert dim_G[8] + 1 - dim_H[8] == 129 and fields(8) == 121   # the recipe does not extend to d = 8\n"
+  },
+  {
+   "review": "V07",
+   "title": "The cone distance needs the minimum with π",
+   "code": "from itertools import product\n# circle of length 4 pi with the points k*pi/3, k modulo 12, and 2*cos(j*pi/3) for j = 0..5\ntwo_cos = [2, 1, -1, -2, -1, 1]\ndef arc(j, k): return min((j-k) % 12, (k-j) % 12)            # distance on the circle in units of pi/3\ndef square(p, q, cut=True):                                  # squared cone distance, an integer\n    (j, s), (k, t) = p, q\n    a = min(arc(j, k), 3) if cut else arc(j, k)\n    return s*s + t*t - s*t*two_cos[a % 6]\ndef triangle(a, b, c): return a <= b+c or (a-b-c)**2 <= 4*b*c   # sqrt(a) <= sqrt(b) + sqrt(c)\nP = [(k, s) for k in range(12) for s in (1, 2, 3)] + [(0, 0)]\nD = {(p, q): square(p, q) for p in P for q in P}\nassert all((D[p, q] == 0) == (p == q) for p in P for q in P)\nassert all(triangle(D[p, r], D[p, q], D[q, r]) for p, q, r in product(P, repeat=3))\nassert D[(0, 1), (6, 1)] == 4                                # opposite points: the path through the tip has length 2\nassert square((0, 1), (6, 1), cut=False) == 0                # without the minimum they have distance zero\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "V04",
+    "Q04-011",
+    "Q04-021"
+   ],
+   "text": "The Range line of V04 defines singular points for reducible X and over any field. It can serve other names in the manuscript that use the word variety without a base field or without irreducibility."
+  },
+  {
+   "refs": [
+    "N29",
+    "X08-039",
+    "X08-040",
+    "Q04-008"
+   ],
+   "text": "N29 fixes the conditions that rigid Calabi–Yau threefolds and the quintic threefold presuppose. A rigid threefold is one with (d) or (e) and h²·¹=0, and a smooth quintic satisfies all five conditions."
+  },
+  {
+   "refs": [
+    "T21",
+    "N23",
+    "N24",
+    "N28",
+    "N30"
+   ],
+   "text": "T21 describes untwisted generalized complex structures and says that exceptional extensions need a separate bundle and group. N23, N24 and N28 now include the twist and N30 supplies that bundle, so the Structure and Classification rows of T21 can cite them."
+  },
+  {
+   "refs": [
+    "T25",
+    "V02",
+    "V03",
+    "V07"
+   ],
+   "text": "T25 takes Whitney stratified subsets as its scope. The Range lines of V02 and V03 and the section V07 go beyond it, with unfiltered and simplicial pseudomanifolds, general links and metric cones."
+  },
+  {
+   "refs": [
+    "O08-023",
+    "O08-024",
+    "O08-025"
+   ],
+   "text": "The paragraph on O08 in COVERAGE_MATRIX.md says that N23 uses the untwisted exact model and N25 a local splitting in dimension seven. This stays true of the tables, and the Range lines with N30 now carry the general definitions."
+  }
+ ]
+}

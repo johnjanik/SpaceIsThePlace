@@ -1,0 +1,62 @@
+{
+ "branching": {
+  "state": "needed",
+  "cells": {
+   "2": "All three, as separate names. [L05](../OBJECTS_04_MANIFOLDS.md#l05) defines the stratified one, [L04](../OBJECTS_04_MANIFOLDS.md#l04) the non-Hausdorff one and [L24](../OBJECTS_04_MANIFOLDS.md#l24) the branched manifolds of Williams. No standard definition of a branching space was found, so L05 fixes one. A yes accepts it.",
+   "3": "O04-005"
+  }
+ },
+ "fractals": {
+  "state": "new",
+  "after": "entropy",
+  "cells": [
+   "What does the word fractal mean in tex:260?",
+   "A metric space whose Hausdorff dimension is larger than its covering dimension, use (a) in [G21](../OBJECTS_05_METRICS.md#g21). The line lists kinds of metric spaces, tex:573 names fractals beside the Hausdorff dimension, and the other uses describe a construction. Attractors, random sets and Julia sets then keep their own names. A yes settles O05-008.",
+   "O05-008",
+   "[R09b](charts/r-09b.md#names-that-stay-open)"
+  ]
+ },
+ "entropy": {
+  "state": "needed",
+  "cells": {
+   "2": "Partitions of finite entropy with the metric VI, the first of the four uses that [I10](../OBJECTS_06_INFORMATION.md#i10) defines, unless you had another space in mind. One word settles O06-010."
+  }
+ },
+ "empty-dimension": {
+  "state": "needed",
+  "cells": {
+   "2": "None. The atlas shows no number for it. The reviews say so now: [ZD02](../CLASSIFIERS_03_SPACES.md#zd02), [ZD04](../CLASSIFIERS_03_SPACES.md#zd04), [ZD05](../CLASSIFIERS_03_SPACES.md#zd05), [ZD13](../CLASSIFIERS_03_GROWTH.md#zd13) and [ZD16](../CLASSIFIERS_03_SPACES.md#zd16) ask for nonempty objects, and in [ZD03](../CLASSIFIERS_03_MODULI.md#zd03) and [ZD08](../CLASSIFIERS_03_MODULI.md#zd08) the supremum over the empty set counts as −∞. A yes accepts these sentences."
+  }
+ },
+ "higher-moduli": {
+  "state": "needed",
+  "cells": {
+   "2": "Moduli spaces of dimension five and above, each placed by its own dimension, the first of the three meanings that [FL07](../CLASSIFIERS_04_MIDDLE.md#fl07) defines. One example in the text, such as 𝓜₂,₂ of dimension five, settles Q04-007.",
+   "3": "Q04-007"
+  }
+ },
+ "nc-threefolds": {
+  "state": "needed",
+  "cells": {
+   "2": "A smooth proper dg category over ℂ whose Serre functor is the shift by three, the second of the three uses that [FL08](../CLASSIFIERS_04_MIDDLE.md#fl08) defines, because the same line goes on with quantum Calabi–Yau and Landau–Ginzburg categories. Projective schemes of Artin–Schelter regular algebras of dimension four then get a name of their own."
+  }
+ },
+ "quantum-g2": {
+  "state": "needed",
+  "cells": {
+   "2": "The deformation of [NQ16](../OBJECTS_19_DEFORMATIONS.md#nq16) for floor 7, and the quantum group of [NQ24](../OBJECTS_19_QUANTUM.md#nq24) under its own name. [FL09](../CLASSIFIERS_04_MIDDLE.md#fl09) defines both uses and a third one, the quantum homogeneous spaces of this group. Only the first has dimension seven."
+  }
+ },
+ "niemeier-moduli": {
+  "state": "needed",
+  "cells": {
+   "2": "The finite groupoid of the 24 classes, the first of the three problems that [SX36](../SUPPLEMENTAL_08_COMPLEX.md#sx36) defines and the only reading that needs no further choice. Its dimension is zero, so it would be a companion of floor 24 and no object on it. The other two have the dimensions 26 and 20 − rank M.",
+   "3": "Q04-017"
+  }
+ },
+ "unbounded-cases": {
+  "state": "answered",
+  "from": "[R03b](charts/r-03b.md#open-questions-for-a-person)",
+  "how": "The Range line of ZD09 defines the spectral dimension for algebras without unit, and ZD12 takes every random vector whose integer part has finite entropy. The earlier definitions are special cases, so nothing has to be decided. FL06 cites ZD09 for the Moyal plane."
+ }
+}

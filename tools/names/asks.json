@@ -1,0 +1,262 @@
+[
+ {
+  "batch": "A01",
+  "refs": [
+   "K16"
+  ],
+  "text": "Ziegler, *Lectures on Polytopes*, §7.1. The text says that this definition of a fan admits cones that contain lines, and that a fan is called pointed if {0} belongs to it. The page was not opened.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A01",
+  "refs": [
+   "K13"
+  ],
+  "text": "Buekenhout and Cohen, *Diagram Geometry*, chapter 1. The difference between an incidence system and a geometry was read in papers that cite the book.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A02",
+  "refs": [
+   "L05"
+  ],
+  "text": "Is a branching space what the Range line says? The definition is the atlas’s own, because no standard one was found.",
+  "queue": "branching"
+ },
+ {
+  "batch": "A02",
+  "refs": [
+   "L24"
+  ],
+  "text": "Williams, *Expanding attractors* (1974), the axioms at the start. The general and the nonsingular case were read in entries that quote the paper.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A02",
+  "refs": [
+   "L25"
+  ],
+  "text": "Belnap, *Branching space-time* (1992), and Belnap, Müller and Placek, *New Foundations for Branching Space-Times* (2021). Compare the list of axioms, above all the two choice principles and the axioms on suprema.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A05",
+  "refs": [
+   "N30"
+  ],
+  "text": "The operation of type IIB is derived here, and its identity was checked by exact calculation in dimensions 4, 5 and 6. Compare its terms with the appendix of Ashmore and Waldram, *Exceptional Calabi–Yau spaces* (arXiv 1510.00022). The sign of τ is a convention.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A05",
+  "refs": [
+   "V02"
+  ],
+  "text": "Friedman and McClure on pseudomanifolds with boundary. The definition with a collar was not compared with theirs.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A06",
+  "refs": [
+   "SX26"
+  ],
+  "text": "Moser, *Elementary surgery along a torus knot* (1971). Compare the sign of the slope p/q. Here μ·λ = 1 with the outward normal first, so slope 1 on the right-handed trefoil gives the Poincaré sphere.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A03",
+  "refs": [
+   "G21"
+  ],
+  "text": "Which of the four uses of the word fractal does tex:260 mean?",
+  "queue": "fractals"
+ },
+ {
+  "batch": "A03",
+  "refs": [
+   "I10"
+  ],
+  "text": "Which of the four uses of the name entropy spaces does tex:359-360 mean?",
+  "queue": "entropy"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "FL07"
+  ],
+  "text": "Which of the three meanings of higher moduli does tex:660-661 use? One example in the text settles it.",
+  "queue": "higher-moduli"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "SX36"
+  ],
+  "text": "Which of the three moduli problems does tex:684-685 associate with the Niemeier lattices?",
+  "queue": "niemeier-moduli"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "FL08"
+  ],
+  "text": "Which of the three uses of the words noncommutative threefold does tex:665 mean? The definitions stand, and the floor needs one of them.",
+  "queue": "nc-threefolds"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "FL09"
+  ],
+  "text": "Which of the three uses of the name quantum G₂ space belongs on floor seven?",
+  "queue": "quantum-g2"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "ZD03",
+   "ZD08"
+  ],
+  "text": "The empty scheme and the empty stack now count as −∞, and the metric notions ask for nonempty spaces. Is that right?",
+  "queue": "empty-dimension"
+ },
+ {
+  "batch": "A03",
+  "refs": [
+   "ZD09"
+  ],
+  "text": "Carey, Gayral, Rennie and Sukochev, *Index theory for locally compact noncommutative geometries* (arXiv 1107.0805). Compare their spectral dimension for algebras without unit with the Range line. Only a restatement was seen.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A03",
+  "refs": [
+   "I16"
+  ],
+  "text": "Lê, *Monotone invariants and embeddings of statistical manifolds* (arXiv math/0506163), and the later book. Is the sample space finite for compact M and countable in general? The abstract claims a finite one without the condition on M.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A03",
+  "refs": [
+   "I05",
+   "I11"
+  ],
+  "text": "Rudin, *Real and Complex Analysis*, Theorem 6.19, and Nielsen and Chuang, §8.2. Only the numbers have to be compared.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A04",
+  "refs": [
+   "J07"
+  ],
+  "text": "O’Brian and Rawnsley, *Twistor spaces* (1985), and Salamon, *Quaternionic Kähler manifolds* (1982). From dimension six on the twistor space is complex exactly for locally conformally flat metrics, and the one of a quaternionic Kähler manifold always is.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A04",
+  "refs": [
+   "J08"
+  ],
+  "text": "Fefferman and Graham, *The Ambient Metric* (arXiv 0710.0919), for the terms with a logarithm in even dimension at least four, and Bonk and Schramm, *Embeddings of Gromov hyperbolic spaces* (2000), for the class of metrics on the boundary of a general hyperbolic space.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A04",
+  "refs": [
+   "J10"
+  ],
+  "text": "McMullen, *Valuations and Euler-type relations on certain classes of convex polytopes* (1977). Does the decomposition of translation-invariant valuations by degree stand there?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A04",
+  "refs": [
+   "J14",
+   "J15"
+  ],
+  "text": "Beutelspacher and Rosenbaum, *Projective Geometry*, sections 2.2 and 3.4, Artin, *Geometric Algebra*, chapter II, and Schneider and Weil, *Stochastic and Integral Geometry*, section 5.1. Only the numbers have to be compared.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A04",
+  "refs": [
+   "J16"
+  ],
+  "text": "Stone (1949), Neumann (1970) and Świrszcz (1974) on convex spaces. The axioms and the embedding were derived here. Compare them with the texts.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "FL06"
+  ],
+  "text": "Sun and Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications* (arXiv 2108.12991). Compare the list of six ends and their volume exponents 4, 3, 2, 2, 4/3 and 1.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "SX32"
+  ],
+  "text": "Borcea, *Moduli for Kodaira surfaces* (1984). For each n the classes should correspond to a j-invariant and a number q in the punctured unit disk.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A07",
+  "refs": [
+   "SX36"
+  ],
+  "text": "Nishiyama, *The Jacobian fibrations on some K3 surfaces and their Mordell–Weil groups* (1996). Does every elliptic fibration with a section come from an embedding of T₀ in a Niemeier lattice, with T₀ of rank r+6?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "Y08"
+  ],
+  "text": "Huruguen, *Toric varieties and spherical embeddings over an arbitrary field* (arXiv 0912.0676), section 1. Compare the condition on Galois-stable fans in the Range line, which was derived here, with the one in the paper.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "Y25",
+   "Y27"
+  ],
+  "text": "Bombieri and Mumford, *Enriques’ classification of surfaces in char. p, III* (1976), for the three types in characteristic two, and Lemma 2.1 of arXiv 2406.18407 for the two double fibers in the other characteristics.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "Y29"
+  ],
+  "text": "Katsura and Ueno, *On elliptic surfaces in characteristic p* (1985), that κ is constant in smooth projective families, and Orlov (2003), that derived equivalences keep the canonical ring.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "Y30"
+  ],
+  "text": "Ramanathan, *Equations defining Schubert varieties and Frobenius splittings of diagonals* (1987), for the linear equations, and Haines, Lourenço and Richarz (arXiv 1806.11001) for normality in affine Grassmannians.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "Y14"
+  ],
+  "text": "Frenkel and Gaitsgory (arXiv math/0508382) for opers on the punctured disc as tuples of Laurent series.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A08",
+  "refs": [
+   "ZD26"
+  ],
+  "text": "Aranha and Pstrągowski, *The intrinsic normal cone for Artin stacks* (arXiv 1909.07478). The rank with three terms was derived here.",
+  "queue": "src-names"
+ }
+]

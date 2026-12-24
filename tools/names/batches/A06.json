@@ -1,0 +1,627 @@
+{
+ "batch": "A06",
+ "names": [
+  {
+   "key": "Q04-003#trefoil",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX24",
+     "defines"
+    ],
+    [
+     "SX25",
+     "compares"
+    ]
+   ],
+   "covers": "SX24 defines a knot as the image of a smooth embedding, isotopy and orientation, and gives both trefoils by explicit embeddings of S¹ in S³. SX25 compares the complement with the space of unimodular lattices."
+  },
+  {
+   "key": "Q04-005#knot-complements",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX24",
+     "defines"
+    ],
+    [
+     "SX25",
+     "illustrates"
+    ]
+   ],
+   "covers": "SX24 defines complement and exterior for knots and links in every three-manifold, the knot group, meridians, fibrations over the circle and hyperbolic complements, and says when two complements in S³ come from the same knot."
+  },
+  {
+   "key": "Q04-005#thurston",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 defines a model geometry with maximality and the condition on a compact quotient, says when two geometries agree, and lists all eight with group, stabilizer, metric and closed quotient."
+  },
+  {
+   "key": "X08-020#fl05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 gives the definition, the theorem that there are eight, the table of groups and stabilizers and the meaning of a manifold modeled on one of them."
+  },
+  {
+   "key": "X08-021#g10",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 defines 𝔼³ and Euclidean geometry of every dimension n ≥ 1 as ℝⁿ with the group ℝⁿ⋊O(n) and its invariant metric, and counts the closed quotients in dimension three."
+  },
+  {
+   "key": "X08-023#fl05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 gives the product metric, the group O(3)×Isom(ℝ) of dimension four, the stabilizer O(2)×O(1) and all four closed quotients."
+  },
+  {
+   "key": "X08-024#fl05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 gives the product metric, the group of dimension four, the stabilizer and a closed quotient. The planes orthogonal to the fibers are integrable here and a contact structure for the universal cover of SL₂(ℝ), which states the difference between the two."
+  },
+  {
+   "key": "X08-025#w01",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "W01 defines the group. SX23 adds the left-invariant metric, the isometry group of dimension four with stabilizer O(2), and unit tangent bundles as closed quotients."
+  },
+  {
+   "key": "X08-027#fl05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "defines"
+    ]
+   ],
+   "covers": "SX23 defines Sol as ℝ²⋊ℝ with t acting by diag(eᵗ,e⁻ᵗ), with metric, isometry group, stabilizer of order eight and the torus bundles modeled on it."
+  },
+  {
+   "key": "X08-028#complement",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX24",
+     "defines"
+    ],
+    [
+     "SX25",
+     "defines"
+    ]
+   ],
+   "covers": "SX24 defines the complement, its group and its fibration. SX25 proves that SL₂(ℤ)∖SL₂(ℝ) is diffeomorphic to the trefoil complement and explains the role of the center."
+  },
+  {
+   "key": "X08-028#knot",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX24",
+     "defines"
+    ]
+   ],
+   "covers": "SX24 fixes the embedding, isotopy, the hand and the direction of the trefoil, and says that the name without a hand allows both."
+  },
+  {
+   "key": "X08-029#fl05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX26",
+     "defines"
+    ]
+   ],
+   "covers": "SX26 defines the operation for links in every oriented three-manifold, with slopes as curves, their numbers for null-homologous components, linking numbers, H₁ of the result and a table for the trefoil."
+  }
+ ],
+ "edits": [
+  {
+   "at": "FL01",
+   "old": "| Graded noncommutative algebra | 18G80 14A22 | ZD23 | Negative degree is a grading only. |",
+   "new": "| Derived or graded noncommutative algebra | 18G80 14A22 | ZD23 | A derived algebra is a dg algebra up to quasi-isomorphism. [NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules and inverts derived Morita equivalences. A graded algebra is a direct sum of pieces Aₙ, n ∈ ℤ, with AₘAₙ ⊂ Aₘ₊ₙ and 1 ∈ A₀. Negative degree is a grading only. |",
+   "kind": "definition",
+   "why": "The heading of the section names derived and graded noncommutative algebras. The row spoke of graded algebras only and defined neither.",
+   "witness": "Over a field k the exterior algebra on one generator of degree −1 with zero differential is a graded algebra and a dg algebra. The Koszul dg algebra k[x]⟨ε⟩ with ε in degree −1 and dε = x is quasi-isomorphic to k, so as derived algebras the two agree although their underlying graded algebras differ. A definition up to isomorphism of dg algebras would separate them. The matrix algebra M₂(k) and k are derived Morita equivalent and not quasi-isomorphic, so the relation of NQ01 is coarser.",
+   "source": "Keller, On differential graded categories, 2006, arXiv math/0601185, for dg algebras, quasi-isomorphisms and Morita equivalence. Derivation for the examples."
+  },
+  {
+   "at": "FL02",
+   "old": "Krull zero, even in the presence of nilpotents in the Artinian case. |",
+   "new": "Krull zero, even in the presence of nilpotents in the Artinian case. An Artinian scheme is the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings. Its topological space is finite and discrete. |",
+   "kind": "definition",
+   "why": "The heading and the row use Artinian schemes, and no sentence defined them.",
+   "witness": "An Artinian ring is a finite product of Artinian local rings, and each factor has a nilpotent maximal ideal and one prime. ℤ/12 ≅ ℤ/4 × ℤ/3 gives two points, one of them with nilpotents. Zero-dimensional alone would be too weak: an infinite disjoint union of copies of Spec k is not quasi-compact, and the spectrum of a product of infinitely many copies of k is affine of Krull dimension zero with a space that is not discrete. A locally Noetherian scheme of dimension zero is a disjoint union of spectra of Artinian local rings, and finiteness is the extra condition.",
+   "source": "Atiyah and Macdonald, Introduction to Commutative Algebra, 1969, chapter 8."
+  },
+  {
+   "at": "FL03",
+   "old": "| Trefoil in S³ | 57K10 | ZD02 | Embedded circle dimension one, ambient dimension three. |",
+   "new": "| Trefoil in S³ | 57K10 | ZD02 | Embedded circle dimension one, ambient dimension three. [SX24](SUPPLEMENTAL_08_THREE.md#sx24) defines knots up to isotopy and gives both trefoils by explicit embeddings. |",
+   "kind": "reference",
+   "why": "The row uses the trefoil as an embedded circle. The definition of the embedding and of isotopy stands in SX24.",
+   "witness": "SX24 parametrizes the right-handed trefoil by e^(it) ↦ (r e^(2it), s e^(3it)) and obtains the left-handed one by conjugating w.",
+   "source": "SX24."
+  },
+  {
+   "at": "FL05",
+   "old": "universal cover of SL₂(ℝ), Nil and Sol all have real dimension three. |",
+   "new": "universal cover of SL₂(ℝ), Nil and Sol all have real dimension three. [SX23](SUPPLEMENTAL_08_THREE.md#sx23) defines a model geometry and lists groups, stabilizers, metrics and closed quotients. |",
+   "kind": "reference",
+   "why": "The row lists eight names. Definition and data of each stand in SX23.",
+   "witness": "The eight names of the row are the eight rows of the table in SX23.",
+   "source": "SX23."
+  },
+  {
+   "at": "FL05",
+   "old": "Filling its compact exterior along a slope produces a closed three-manifold. |",
+   "new": "Filling its compact exterior along a slope produces a closed three-manifold. [SX24](SUPPLEMENTAL_08_THREE.md#sx24) defines complement and exterior, [SX26](SUPPLEMENTAL_08_THREE.md#sx26) defines slopes and surgery on links, and [SX25](SUPPLEMENTAL_08_THREE.md#sx25) compares the complement with SL₂(ℤ)∖SL₂(ℝ). |",
+   "kind": "reference",
+   "why": "The row uses complement, exterior, slope and filling without definitions, and the manuscript relates the complement to SL₂(ℤ)∖SL₂(ℝ).",
+   "witness": "The filling glues a solid torus to the only boundary torus of the exterior, so the result is closed for every slope. The table of SX26 has S³, a lens space, a connected sum and a torus bundle among the results.",
+   "source": "SX24, SX25 and SX26."
+  },
+  {
+   "at": "FL05",
+   "old": "Krull three when total dimension is meant, for example Spec ℤ[x,y]. |",
+   "new": "Krull three as total dimension. The name means an integral scheme, separated, flat and of finite type over ℤ, with generic fiber of dimension two. Regularity and properness are extra conditions. Spec ℤ[x,y] is affine, and [U02](OBJECTS_12_MODELS.md#u02) takes projective models. |",
+   "kind": "definition",
+   "why": "The name covers the affine example here and the projective models of U02. The row now states the wide meaning and says what the narrow one adds.",
+   "witness": "X is integral and flat over ℤ, so X → Spec ℤ is dominant with open image and X has points over almost every prime p. Each nonempty fiber over p is cut out locally by the nonzerodivisor p, so its components have codimension one in X, and they have the dimension of the generic fiber. Hence dim X = 1 + 2 = 3. For ℤ[x,y] the chain (0) ⊊ (p) ⊊ (p,x) ⊊ (p,x,y) shows it. Flatness matters: the affine space of dimension three over 𝔽ₚ is integral, separated and of finite type over ℤ with Krull dimension three, and its generic fiber is empty. Spec ℚ[x,y,z] has dimension three and is not of finite type over ℤ.",
+   "source": "Derivation for the dimension. For the usage: Moriwaki, The number of algebraic cycles with bounded degree, 2004, arXiv math/0209287, calls flat quasi-projective integral schemes over ℤ arithmetic varieties."
+  },
+  {
+   "at": "FL05",
+   "old": "Scott, *The geometries of 3-manifolds*, [The Dirac operator on SU_q(2)]",
+   "new": "Scott, *The geometries of 3-manifolds*, Atiyah and Macdonald, *Introduction to Commutative Algebra*, chapter 8, Keller, [On differential graded categories](https://arxiv.org/abs/math/0601185), [The Dirac operator on SU_q(2)]",
+   "kind": "source",
+   "why": "The definitions added to FL01 and FL02 need their sources on the page.",
+   "witness": "Chapter 8 of Atiyah and Macdonald treats Artin rings and their decomposition into local factors. Keller surveys dg algebras and dg categories up to quasi-isomorphism and Morita equivalence.",
+   "source": "Atiyah and Macdonald, Introduction to Commutative Algebra, 1969. Keller, On differential graded categories, 2006."
+  }
+ ],
+ "new": [
+  {
+   "id": "SX23",
+   "row": "X08-020",
+   "page": "SUPPLEMENTAL_08_THREE",
+   "model": "Model geometries of dimension three",
+   "families": [
+    "T23",
+    "T13",
+    "T08"
+   ],
+   "msc": [
+    "57K35",
+    "53C30",
+    "22E40",
+    "57M50"
+   ],
+   "scope": "Maximal homogeneous geometries on simply connected three-manifolds with a compact quotient, all eight",
+   "table": {
+    "Structure": "A model geometry is a pair (X,G). X is a connected, simply connected three-manifold and G a Lie group of diffeomorphisms of X that acts transitively with compact stabilizers. G is contained in no larger Lie group of diffeomorphisms with these properties, and some discrete subgroup Γ of G acts freely with compact quotient Γ∖X",
+    "Symmetry": "G is the full isometry group of every G-invariant Riemannian metric on X. An isometry that fixes a point is determined by its derivative there, so the stabilizer K is a closed subgroup of O(3)",
+    "Dimension": "X has real dimension three and dim G = 3 + dim K with dim K = 3, 1 or 0. In dimension two the same definition gives S², the Euclidean plane 𝔼² and the hyperbolic plane ℍ²",
+    "Classification": "(X,G) and (X′,G′) are the same geometry if a diffeomorphism X → X′ carries G to G′. There are exactly eight, listed below. Two quotients Γ∖X and Γ′∖X are isomorphic as quotients of (X,G) exactly when Γ and Γ′ are conjugate in G",
+    "Realization": "A G-invariant metric makes X a homogeneous Riemannian manifold. It is extra data. For K = O(3) it is unique up to a constant factor. In the other five cases K splits the tangent space into a plane and a line, and each part has its own factor"
+   },
+   "G": "A map from a manifold S to Γ∖X is a principal Γ-bundle P → S with a Γ-equivariant map P → X.",
+   "T": "The G-invariant tensor fields on X are the K-invariant tensors on one tangent space.",
+   "Cn": "The Laplacian of an invariant metric commutes with G and descends to Γ∖X. Its spectrum there depends on Γ and on the metric.",
+   "Sch": "X is simply connected, so the locally constant sheaves on Γ∖X are the sets with an action of Γ.",
+   "extra": "| X | G | K | An invariant metric | A closed quotient |\n|---|---|---|---|---|\n| S³ | O(4) | O(3) | restriction of the metric of ℝ⁴ | S³ |\n| 𝔼³ = ℝ³ | ℝ³⋊O(3) | O(3) | dx²+dy²+dz² | ℝ³/ℤ³ |\n| ℍ³, z > 0 | O⁺(3,1) | O(3) | (dx²+dy²+dz²)/z² | dodecahedral space |\n| S²×ℝ | O(3)×Isom(ℝ) | O(2)×O(1) | round metric + dt² | S²×S¹ |\n| ℍ²×ℝ, y > 0 | Isom(ℍ²)×Isom(ℝ) | O(2)×O(1) | (dx²+dy²)/y²+dt² | F×S¹ |\n| U, the universal cover of SL₂(ℝ) | U⋊O(2) | O(2) | (dx²+dy²)/y²+(dθ+dx/y)² | unit tangent bundle of F |\n| Nil | Nil⋊O(2) | O(2) | dx²+dy²+(dz−x dy)² | Nil modulo its integer points |\n| Sol | Sol⋊D | D, dihedral of order 8 | e⁻²ᵗdx²+e²ᵗdy²+dt² | mapping torus of (2 1; 1 1) on T² |\n\nF is a closed orientable surface with a metric of curvature −1. O⁺(3,1) is generated by PSL₂(ℂ) and the reflection x ↦ −x. The dodecahedral space glues opposite faces of a regular dodecahedron in ℍ³ with dihedral angles 72° after three tenths of a full turn.\n\nIn the last three rows X is a Lie group, G contains its left translations, and K acts by automorphisms. For U see [W01](OBJECTS_11_GROUPS.md#w01). PSL₂(ℝ) acts simply transitively on the unit tangent vectors of ℍ². The coordinates (x,y,θ) denote the unit vector at x+iy with angle θ, and θ runs through ℝ on U. Matrices in O(2) act on U by conjugation and −1 acts trivially, so K = O(2)/±1, which is again isomorphic to O(2). Nil has the product of [G15](OBJECTS_05_HOMOGENEOUS.md#g15). A ∈ O(2) acts linearly on (x,y) and by det A on z − xy/2. Sol is ℝ²⋊ℝ with t acting by diag(eᵗ,e⁻ᵗ), and D is generated by (x,y,t) ↦ (−x,y,t) and (x,y,t) ↦ (y,x,−t).\n\nS²×ℝ, ℍ²×ℝ, U and Nil fiber over S², ℍ², ℍ² and 𝔼² by lines that G permutes. The planes orthogonal to the fibers form an integrable field for the two products and a contact structure for U and Nil. This separates U from ℍ²×ℝ.\n\nEuclidean geometry of dimension n ≥ 1 is ℝⁿ with the group ℝⁿ⋊O(n) and the metric Σdxᵢ². It satisfies the same conditions, because O(n) is a maximal compact subgroup of GLₙ(ℝ) and ℝⁿ/ℤⁿ is compact.\n\nA complete geometric structure on a manifold M, modeled on (X,G), is a diffeomorphism M ≅ Γ∖X with Γ ⊂ G discrete and acting freely. On a closed M every atlas with charts in X and coordinate changes in G comes from one. Up to diffeomorphism 𝔼³ has ten closed quotients and S²×ℝ has four, namely S²×S¹, the nonorientable S²-bundle over S¹, ℝP²×S¹ and ℝP³ # ℝP³. Every other geometry has infinitely many. The mapping torus of A ∈ SL₂(ℤ) on T² is modeled on Sol if the trace of A has absolute value above 2, on Nil if this value is 2 and A ≠ ±1, and on 𝔼³ otherwise.",
+   "paras": [
+    [
+     "Evidence",
+     "Definition. Thurston, *Three-Dimensional Geometry and Topology* (1997), §3.8, with the theorem that there are eight, and Scott, *The Geometries of 3-Manifolds* (1983), §§4 and 5. The same eight result if finite volume replaces compactness of Γ∖X. The ten closed quotients of 𝔼³ are described in Conway and Rossetti, [Describing the platycosms](https://arxiv.org/abs/math/0311476), the dodecahedral space in Weber and Seifert, *Die beiden Dodekaederräume* (1933). Geometrization was conjectured by Thurston and proved by Perelman. It says that every closed orientable prime three-manifold contains finitely many disjoint incompressible tori and Klein bottles such that each component of the complement has a complete geometric structure of finite volume, see Morgan and Tian, [Completion of the Proof of the Geometrization Conjecture](https://arxiv.org/abs/0809.4040)."
+    ],
+    [
+     "Loss",
+     "X as a manifold forgets G, since six of the eight are diffeomorphic to ℝ³. A closed three-manifold is modeled on at most one of the eight. A noncompact one can have complete structures of finite volume for two of them, see [SX25](SUPPLEMENTAL_08_THREE.md#sx25)."
+    ],
+    [
+     "Check",
+     "A Berger metric on S³, with the Hopf fibers scaled by a positive factor different from 1, has an isometry group of dimension four inside O(4). This group acts transitively with compact stabilizers and has the closed quotient S³, and only maximality removes it. On ℝ²⋊ℝ with t acting by diag(eᵗ,e²ᵗ) the left-invariant metric e⁻²ᵗdx²+e⁻⁴ᵗdy²+dt² has the Ricci eigenvalues −3, −6 and −5. Its stabilizers are therefore finite, and left translations have finite index in its isometry group. The group ℝ²⋊ℝ is not unimodular in this case, so it has no discrete subgroup with compact quotient, and no closed manifold is locally isometric to it. This space fails only the condition on a compact quotient."
+    ]
+   ],
+   "link": {
+    "to": "G18",
+    "type": "ET01.subclass-of",
+    "text": "a base point writes X as the homogeneous space G/K with K compact",
+    "reverse": "G/H needs compact H, simply connected G/H, maximal G and a compact quotient by a discrete group"
+   },
+   "why": "The manuscript lists the eight geometries by name (tex:651, tex:757), and each row X08-020 to X08-027 needs the definition of a model geometry together with group, stabilizer, metric and closed quotients. One section settles all of them.",
+   "witness": "Isometry groups: every G-invariant metric is a constant multiple of the listed one for K = O(3), and a metric with separate factors on a plane and a line otherwise. The Ricci tensor separates line and plane: (1,1;0) for S²×ℝ, (−1,−1;0) for ℍ²×ℝ, (−3/2,−3/2;1/2) for U, (−1/2,−1/2;1/2) for Nil, (0,0;−2) for Sol, so K lies in O(2)×O(1). For the products all of it acts. For U and Nil the one-form η dual to the fibers has dη equal to the area form of the base up to sign, so the sign on the line is the determinant on the plane, which leaves O(2). For Sol the planes t = const have second fundamental form with eigenvalues ±1 on the two axes, so K preserves the pair of axes and exchanging them reverses t, which leaves order 8. A larger group with compact stabilizers would preserve one of these metrics, hence every G is maximal. The formulas were checked by the Koszul formula in exact arithmetic and by direct substitution of the left translations. Four quotients of S²×ℝ: the image of Γ in Isom(ℝ) is ℤ or infinite dihedral, the kernel acts freely on S² and is trivial or ±1. ℤ with trivial kernel gives the two S²-bundles, ℤ with kernel ±1 gives ℝP²×S¹ because SO(3) is connected, the dihedral group with trivial kernel gives two antipodal ends and ℝP³ # ℝP³, and with kernel ±1 an element A and −A of O(3) would both be free on S², which a real eigenvalue ±1 forbids. Mapping tori: A is unipotent up to sign, hyperbolic up to sign, or of finite order, and −1 on the fiber plane is an isometry of Sol and, with the fiber coordinates y and z − xy/2, of Nil. Uniqueness for closed manifolds: Γ is finite for S³, virtually ℤ for S²×ℝ, virtually ℤ³ for 𝔼³, otherwise virtually nilpotent for Nil and virtually solvable for Sol, and among the remaining three ℍ³ has no infinite cyclic normal subgroup, while a finite cover of the quotient is a product with a circle for ℍ²×ℝ and never for U. The gluing of the dodecahedron by three tenths gives one vertex class and six edge classes of five edges, which fits 72°. Ricci of the Check: −1·3, −2·3 and −(1²+2²), while the trace of ad(∂t) is 3. A left-invariant metric of curvature −1 also lives on a group that is not unimodular, so without the Ricci step the argument would exclude ℍ³ by mistake.",
+   "source": "Thurston, Three-Dimensional Geometry and Topology, volume 1, 1997, §3.8. Scott, The Geometries of 3-Manifolds, 1983, §§4 and 5. Milnor, Curvatures of left invariant metrics on Lie groups, 1976. Conway and Rossetti, Describing the platycosms, arXiv math/0311476. Weber and Seifert, Die beiden Dodekaederräume, 1933. Morgan and Tian, Completion of the Proof of the Geometrization Conjecture, arXiv 0809.4040. Derivation for the isometry groups and the quotients of S²×ℝ."
+  },
+  {
+   "id": "SX24",
+   "row": "X08-028",
+   "page": "SUPPLEMENTAL_08_THREE",
+   "model": "Knots, links, complements and groups",
+   "families": [
+    "T08",
+    "T04",
+    "T06"
+   ],
+   "msc": [
+    "57K10",
+    "57K32",
+    "57M05",
+    "57R40"
+   ],
+   "scope": "Smooth knots in three-manifolds up to isotopy, their exteriors and groups, with both trefoils",
+   "table": {
+    "Structure": "A knot in a three-manifold M without boundary is the image K of a smooth embedding S¹ → M. A link is a union of finitely many disjoint knots. K has a closed tubular neighborhood N(K), which is a solid torus if M is oriented. The complement is M∖K, and the exterior E(K) is M without the interior of N(K)",
+    "Symmetry": "An isotopy is a smooth family φₜ, 0 ≤ t ≤ 1, of diffeomorphisms of M with φ₀ = id. It carries K to K′ if φ₁(K) = K′. A knot has no preferred direction. For oriented knots φ₁ also respects the directions",
+    "Dimension": "K has dimension one. M, M∖K and E(K) have dimension three, and the boundary ∂E(K) has dimension two. It is a torus if M is oriented",
+    "Classification": "Isotopic knots are the same. In S³ this holds exactly when an orientation-preserving diffeomorphism of S³ carries K to K′. In other manifolds isotopy can be finer. A cyclic permutation of the coordinates of T³ preserves the orientation and carries one coordinate circle to another, whose homology class is different even up to sign",
+    "Realization": "M∖K is diffeomorphic to the interior of E(K). The knot group of K ⊂ S³ is π₁(S³∖K). Its abelianization H₁(S³∖K) is ℤ, generated by a meridian, the boundary of a disk in N(K) that meets K once and transversally"
+   },
+   "G": "A family of knots over a manifold S is a closed submanifold of S×M that projects to S as a fiber bundle with circle fibers. Over a connected S its members are isotopic.",
+   "T": "Local systems on S³∖K are the representations of the knot group. Those of rank one are fixed by their value on a meridian.",
+   "Cn": "For a hyperbolic knot the complete metric of curvature −1 on S³∖K is unique up to isometry, so its volume and its Laplace spectrum are invariants of K.",
+   "Sch": "A locally constant sheaf on S³∖K with trivial monodromy along a meridian extends over K and is constant, because S³ is simply connected.",
+   "extra": "The right-handed trefoil is T = {(z,w) ∈ S³ : z³ = w²}. With r, s > 0, r³ = s² and r²+s² = 1 it is the image of the embedding e^(it) ↦ (r e^(2it), s e^(3it)), an orbit of the circle action of [ST12](OBJECTS_15_ORBIFOLDS.md#st12) with weights 2 and 3. The left-handed trefoil is the image of T under (z,w) ↦ (z,w̄). The two are not isotopic, and the name trefoil without a hand allows either. The map (z,w) ↦ (z̄,w̄) preserves the orientation of S³ and reverses the direction of T. The group of both is ⟨x,y : xyx = yxy⟩ with meridians x and y. With a = xyx and b = xy it becomes ⟨a,b : a² = b³⟩, and a² generates its center.\n\nA knot K in S³ is fibered if S³∖K is a smooth fiber bundle over S¹ whose projection near K is the angle around K. The trefoil is fibered by the argument of z³−w². The fiber is a torus without one point, and the monodromy (z,w) ↦ (e^(2πi/3)z, −w) has order six. A knot in S³ is fibered exactly when the commutator subgroup of its group is finitely generated.\n\nA nontrivial knot in S³ is of exactly one of three kinds. A torus knot lies on an unknotted torus. The exterior of a satellite knot contains an incompressible torus that is not parallel to the boundary. The complement of a hyperbolic knot has a complete metric of curvature −1 and finite volume, as for the figure-eight knot.",
+   "paras": [
+    [
+     "Evidence",
+     "Definition. Rolfsen, *Knots and Links* (1976), and Burde and Zieschang, *Knots* (1985). Polygonal and smooth knots in S³ have the same classes, and wild knots are excluded. A family of diffeomorphisms of M is required, because a continuous family of topological embeddings alone can shrink a knotted arc to a point. The two descriptions of sameness in S³ agree because every orientation-preserving diffeomorphism of S³ is isotopic to the identity (Cerf, *Sur les difféomorphismes de la sphère de dimension trois*, 1968). Two knots in S³ are isotopic exactly when an orientation-preserving diffeomorphism between their complements exists (Gordon and Luecke, *Knots are determined by their complements*, 1989). The two trefoils were separated by Dehn, *Die beiden Kleeblattschlingen* (1914). The fibration criterion is due to Stallings, *On fibering certain 3-manifolds* (1962), and the three kinds of knots to Thurston, *Three dimensional manifolds, Kleinian groups and hyperbolic geometry* (1982)."
+    ],
+    [
+     "Loss",
+     "K as a manifold is a circle and forgets the embedding. The knot group forgets the hand. The granny knot and the square knot have isomorphic groups and complements that are not homeomorphic (Fox, *On the complementary domains of a certain pair of inequivalent knots*, 1952). For links even the complement does not determine the link."
+    ],
+    [
+     "Check",
+     "The permutations (12) and (23) satisfy xyx = yxy, so the trefoil group maps onto S₃ and is nonabelian. The unknot has complement S¹×ℝ² and group ℤ, so the trefoil is knotted. In H₁ the elements a and b become 3 and 2 times the class of a meridian, which agrees with a² = b³."
+    ]
+   ],
+   "link": {
+    "to": "SX26",
+    "type": "ET07.glue",
+    "text": "gluing a solid torus to the exterior along a slope gives Dehn surgery on the knot",
+    "reverse": "the surgered manifold forgets the knot, lens spaces arise from the unknot and from torus knots"
+   },
+   "why": "The manuscript uses knots, the trefoil and knot complements (tex:641, tex:650, tex:761). No review fixes an embedding, isotopy, a hand, the exterior, the knot group or a fibration.",
+   "witness": "T: |z³| = |w²| on S³ fixes r and s, and z³ = w² gives the arguments 2t and 3t. The map e^(it) ↦ (r e^(2it), s e^(3it)) is injective because 2 and 3 are coprime. The curve is the link of the singularity z³ = w², a positive braid closure, hence right-handed. (z,w) ↦ (z,w̄) has determinant −1 on ℝ⁴ and (z̄,w̄) has determinant +1. Group: a² = (xyx)(xyx) = (xyx)(yxy) = (xy)³ = b³, and x = b⁻¹a, y = a⁻¹b² recover the generators. The quotient by a² is ℤ/2 ∗ ℤ/3, which has trivial center, so the center is generated by a². Fibration: f = z³−w² satisfies f(e^(2is)z, e^(3is)w) = e^(6is)f(z,w), so the flow moves the fibers of arg f, and s = π/3 returns to the same fiber by (e^(2πi/3)z, −w). The Milnor number is (3−1)(2−1) = 2 and the boundary is one circle, so the fiber has genus one. T³: (x,y,z) ↦ (z,x,y) preserves the orientation and carries the first coordinate circle to the second. Their classes in H₁(T³) = ℤ³ differ even up to sign, while isotopic knots have the same class up to sign. Sch: trivial monodromy along a meridian extends the sheaf over N(K), and a locally constant sheaf on S³ is constant. The unknot has to be left out of the uniqueness of the hyperbolic metric, since S¹×ℝ² is the quotient of ℍ³ by many different cyclic groups. A definition by diffeomorphisms of S³ without the orientation would identify the two trefoils, and one by isomorphism of groups would identify the granny and the square knot.",
+   "source": "Rolfsen, Knots and Links, 1976. Burde and Zieschang, Knots, 1985. Cerf, Sur les difféomorphismes de la sphère de dimension trois (Γ₄ = 0), 1968. Gordon and Luecke, Knots are determined by their complements, 1989. Dehn, Die beiden Kleeblattschlingen, 1914. Stallings, On fibering certain 3-manifolds, 1962. Fox, On the complementary domains of a certain pair of inequivalent knots, 1952. Thurston, Three dimensional manifolds, Kleinian groups and hyperbolic geometry, 1982."
+  },
+  {
+   "id": "SX25",
+   "row": "X08-028",
+   "page": "SUPPLEMENTAL_08_THREE",
+   "model": "Unimodular lattices and the trefoil complement",
+   "families": [
+    "T23",
+    "T17",
+    "T08"
+   ],
+   "msc": [
+    "57K10",
+    "22E40",
+    "11F06",
+    "32S55"
+   ],
+   "scope": "SL₂(ℤ)∖SL₂(ℝ) as the space of unimodular lattices in ℂ and as the complement of the trefoil in S³",
+   "table": {
+    "Structure": "𝓛 is the space of lattices Λ ⊂ ℂ and 𝓛₁ the subspace of lattices of covolume one. SL₂(ℝ) acts transitively on 𝓛₁ and the stabilizer of ℤ+ℤi is SL₂(ℤ), so 𝓛₁ = SL₂(ℝ)/SL₂(ℤ). The map g ↦ g⁻¹ identifies this quotient with SL₂(ℤ)∖SL₂(ℝ)",
+    "Symmetry": "SL₂(ℝ) acts on 𝓛₁ with discrete stabilizers. The rotations Λ ↦ e^(iφ)Λ have period π in general, π/2 at square lattices and π/3 at hexagonal lattices",
+    "Dimension": "𝓛 has complex dimension two. 𝓛₁ and S³∖K have real dimension three, and K has dimension one",
+    "Classification": "SL₂(ℤ) contains −1, so SL₂(ℤ)∖SL₂(ℝ) → PSL₂(ℤ)∖PSL₂(ℝ) is a diffeomorphism, and both are the unit tangent bundle of the modular orbifold PSL₂(ℤ)∖ℍ². For a discrete subgroup without −1, such as the group Γ(3) of matrices in SL₂(ℤ) congruent to 1 modulo 3, the map to the quotient of PSL₂(ℝ) is a double cover",
+    "Realization": "The pair of invariants (g₂,g₃) of a lattice, scaled to a point of S³, gives a diffeomorphism from 𝓛₁ to S³∖K. The knot K = {(u,v) ∈ S³ : u³ = 27v²} is isotopic to the right-handed trefoil of [SX24](SUPPLEMENTAL_08_THREE.md#sx24)"
+   },
+   "G": "A smooth map S → 𝓛₁ is a local system H of free abelian groups of rank two on S with a smooth isomorphism of vector bundles H ⊗ ℝ ≅ S × ℂ that makes every fiber a lattice of covolume one.",
+   "T": "The modular forms of weight k and level one are the holomorphic functions f on 𝓛 with f(cΛ) = c⁻ᵏf(Λ) for c ∈ ℂˣ for which f(ℤ+ℤτ) stays bounded as Im τ → ∞. Over all weights they form the ring ℂ[g₂,g₃].",
+   "Cn": "The invariant measure of 𝓛₁ is finite. The matrices diag(eᵗ,e⁻ᵗ) act as the geodesic flow of the modular orbifold up to parametrization, and its closed orbits are knots in S³∖K.",
+   "Sch": "The quotient stack [𝓛/ℂˣ] is the analytic stack of elliptic curves, see [MD08](OBJECTS_17_CURVES.md#md08).",
+   "extra": "π₁(𝓛₁) is the preimage of SL₂(ℤ) in the universal cover U of SL₂(ℝ). It is the group ⟨x,y : xyx = yxy⟩ of the trefoil, with x over (1 1; 0 1) and y over (1 0; −1 1). Its center is generated by c = (xy)³, which lies over −1. Dividing by c gives PSL₂(ℤ), and dividing by c² gives SL₂(ℤ).\n\nThe discriminant Δ = g₂³−27g₃² has no zero on 𝓛, and its argument 𝓛₁ → S¹ is the fibration of the trefoil complement. The fiber is Γ′∖ℍ² for the commutator subgroup Γ′ of PSL₂(ℤ), which has index six. It is a torus without one point, and the monodromy is an isometry of order six. So S³∖K is a quotient of U and also a quotient of ℍ²×ℝ in the sense of [SX23](SUPPLEMENTAL_08_THREE.md#sx23), both complete and of finite volume.",
+   "paras": [
+    [
+     "Evidence",
+     "Theorem. Let g₂(Λ) = 60 Σ ω⁻⁴ and g₃(Λ) = 140 Σ ω⁻⁶ with sums over the nonzero ω ∈ Λ. The map (g₂,g₃) sends 𝓛 biholomorphically onto the pairs (u,v) ∈ ℂ² with u³ ≠ 27v² (Serre, *A Course in Arithmetic*, chapter VII). For r > 0 one has g₂(rΛ) = r⁻⁴g₂(Λ) and g₃(rΛ) = r⁻⁶g₃(Λ). Each orbit of this scaling in 𝓛 meets 𝓛₁ once, and each orbit of (u,v) ↦ (r⁻⁴u, r⁻⁶v) in ℂ²∖{0} meets S³ once and transversally. This gives the diffeomorphism from 𝓛₁ to S³∖K. The curves {u³ = cv²} ∩ S³ with 1 ≤ c ≤ 27 are an isotopy from the trefoil to K. Milnor, *Introduction to Algebraic K-Theory* (1971), §10, attributes the result to Quillen. See also Ghys, *Knots and dynamics* (2006), for the closed orbits, and Tsanov, [Triangle groups, automorphic forms, and torus knots](https://arxiv.org/abs/1011.0461)."
+    ],
+    [
+     "Loss",
+     "S³∖K as a manifold forgets the action of SL₂(ℝ), and with it the geometry that is meant. The class of a lattice up to ℂˣ, a point of the modular orbifold, forgets the direction."
+    ],
+    [
+     "Check",
+     "Square lattices have g₃ = 0 and hexagonal lattices have g₂ = 0. Their rotation orbits go to the circles v = 0 and u = 0 of S³, which have linking numbers 3 and 2 with K for a common choice of directions. A general rotation orbit has linking number 6 with K. Its period π is twice the period π/2 and three times the period π/3, in agreement with 2·3 = 3·2 = 6."
+    ]
+   ],
+   "link": {
+    "to": "MD08",
+    "type": "ET07.quotient",
+    "text": "dividing all lattices by ℂˣ gives the analytic stack of elliptic curves, with weights 4 and 6 on g₂ and g₃",
+    "reverse": "a curve with a nonzero invariant differential gives the lattice, the curve alone gives it only up to ℂˣ"
+   },
+   "why": "tex:758-761 relates SL₂(ℤ)∖SL₂(ℝ) to the trefoil complement with a remark on the central subgroup. No review states or proves the relation.",
+   "witness": "Biholomorphic: the period lattice of y² = 4x³ − ux − v exists and is unique for u³ ≠ 27v², so (g₂,g₃) is a holomorphic bijection between complex manifolds of dimension two, and such a map is biholomorphic. Transversality: the squared norm r⁻⁸|u|²+r⁻¹²|v|² is strictly decreasing in r with nonzero derivative. Both slices 𝓛₁ and S³∖K therefore represent the quotient of 𝓛 by ℝ₊. K: on {u³ = cv²} the circle action (e^(2iψ)u, e^(3iψ)v) is transitive on the points of S³, so each member is one embedded circle and the family is smooth in c. Rotation gives (e^(−4iφ)g₂, e^(−6iφ)g₃), hence Δ ↦ e^(−12iφ)Δ, whose argument winds 6, 3 and 2 times over the periods π, π/2 and π/3. Numerical lattices confirm the zeros of g₂ and g₃ and the winding numbers. Fiber: Δ > 0 on 𝓛₁ is the quotient of ℍ² by the kernel of the character of η⁴, a homomorphism of PSL₂(ℤ) onto ℤ/6, which is the commutator subgroup because the abelianization of ℤ/2 ∗ ℤ/3 is ℤ/6. It is torsion-free with one cusp and Euler characteristic −1, so it is a torus without one point. Γ(2) has the same index and gives a sphere with three punctures. The group PSL₂(ℤ)/Γ′ acts by isometries and contains the monodromy, so the mapping torus is a quotient of ℍ²×ℝ of finite volume. The Euler number that separates ℍ²×ℝ from U is defined only for closed Seifert manifolds and excludes neither structure here. Central subgroup: x and y map to matrices with xyx = yxy and (xy)³ = −1, so c dies in PSL₂(ℤ) and only c² dies in SL₂(ℤ). For Γ without −1 the points Γg and Γ(−g) differ and have the same image, which is the double cover.",
+   "source": "Milnor, Introduction to Algebraic K-Theory, 1971, §10. Serre, A Course in Arithmetic, chapter VII. Ghys, Knots and dynamics, 2006. Tsanov, Triangle groups, automorphic forms, and torus knots, arXiv 1011.0461. Derivation for the scaling argument, the isotopy and the second geometric structure."
+  },
+  {
+   "id": "SX26",
+   "row": "X08-029",
+   "page": "SUPPLEMENTAL_08_THREE",
+   "model": "Surgery on links in oriented three-manifolds",
+   "families": [
+    "T08",
+    "T04"
+   ],
+   "msc": [
+    "57K30",
+    "57R65",
+    "57K10",
+    "57K32"
+   ],
+   "scope": "Dehn surgery on links in oriented three-manifolds along arbitrary slopes, with the right-handed trefoil",
+   "table": {
+    "Structure": "Let L = K₁ ∪ … ∪ Kₙ be a link in the interior of an oriented three-manifold M, with disjoint closed tubular neighborhoods Nᵢ. A slope αᵢ on the torus ∂Nᵢ is the isotopy class of a simple closed curve without direction that bounds no disk in ∂Nᵢ. Dehn surgery removes the interiors of the Nᵢ and glues a solid torus S¹×D² to each ∂Nᵢ so that {1}×∂D² goes to αᵢ. The gluing step alone is called Dehn filling",
+    "Symmetry": "The orientation of the exterior extends to the result. An orientation-preserving diffeomorphism M → M′ that carries L to L′ and slopes to slopes induces one between the results. Reversing the orientation of M changes the sign of p/q",
+    "Dimension": "The result has dimension three and the gluing tori have dimension two. Slopes on ∂Nᵢ are the primitive elements of H₁(∂Nᵢ) ≅ ℤ² up to sign",
+    "Classification": "Up to diffeomorphism the result depends only on L and the slopes. A diffeomorphism of the torus S¹×∂D² that preserves the slope {1}×∂D² extends over S¹×D². Different links and slopes can give the same manifold",
+    "Realization": "The meridian μᵢ bounds a disk in Nᵢ, and filling along it returns M. If Kᵢ is null-homologous in M, its longitude λᵢ is the curve on ∂Nᵢ that is parallel to Kᵢ in Nᵢ and null-homologous in M∖Kᵢ. With directions such that μᵢ·λᵢ = 1 on ∂Nᵢ, oriented by the outward normal of Nᵢ first, the slope ±(pμᵢ+qλᵢ) is written p/q, and ∞ = 1/0 is the meridian"
+   },
+   "G": "A map from the result to a space Z is a map from the exterior of L with extensions over the solid tori.",
+   "T": "Local systems on the result are the local systems on M∖L for which every αᵢ has trivial monodromy.",
+   "Cn": "The gluing carries no metric. If M is closed and M∖L has a complete metric of curvature −1 and finite volume, there are finitely many slopes on each ∂Nᵢ such that surgery along slopes avoiding them gives a hyperbolic manifold.",
+   "Sch": "A sheaf on the result is a sheaf on the exterior and one on each solid torus with isomorphisms over the gluing tori.",
+   "extra": "If Kᵢ is not null-homologous in M, a slope has no canonical number and is given as a curve. In a nonorientable M the same gluing is defined for every component with a solid torus as tubular neighborhood. A slope that meets the meridian once is called integral. It is the same as a framing of Kᵢ, a nowhere zero section of the normal bundle up to homotopy.\n\nFor disjoint directed knots K, K′ in S³ the linking number lk(K,K′) is the integer with K′ = lk(K,K′)·μ in H₁(S³∖K) = ℤμ, where λ is directed as K. It is symmetric. For a link in S³ with slopes pᵢ/qᵢ the group H₁ of the result has generators μᵢ and relations pᵢμᵢ + qᵢ Σ_{j≠i} lk(Kᵢ,Kⱼ)μⱼ = 0. One knot with slope p/q gives ℤ/p, which is ℤ for p = 0. Integral slopes give the linking matrix with the pᵢ on the diagonal.\n\nFor the right-handed trefoil take μ = x in the group of [SX24](SUPPLEMENTAL_08_THREE.md#sx24). Its longitude is λ = (xyx)²x⁻⁶, because (xyx)² is a nearby orbit of the circle action, which has linking number 6 with the trefoil. An integral slope p adds the relation (xyx)² = x⁶⁻ᵖ. For p ≠ 6 the result is a Seifert manifold over the sphere with cone points of orders 2, 3 and the absolute value of 6−p.\n\n| Slope | H₁ | Fundamental group | Result |\n|---|---|---|---|\n| ∞ | 0 | trivial | S³ |\n| 1 | 0 | order 120 | Poincaré sphere, modeled on S³ |\n| 2 | ℤ/2 | order 48 | modeled on S³ |\n| 5 | ℤ/5 | ℤ/5 | lens space |\n| 6 | ℤ/6 | ℤ/2 ∗ ℤ/3 | ℝP³ # a lens space with group ℤ/3, not prime |\n| 12 | ℤ/12 | infinite, virtually nilpotent | modeled on Nil |\n| 0 | ℤ | ℤ²⋊ℤ | torus bundle with monodromy of order six, modeled on 𝔼³ |\n| −1 | 0 | infinite | modeled on the universal cover of SL₂(ℝ) |",
+   "paras": [
+    [
+     "Evidence",
+     "Theorem. Every closed connected oriented three-manifold is the result of surgery on a link in S³ with integral slopes (Wallace, *Modifications and cobounding manifolds*, 1960, and Lickorish, *A representation of orientable combinatorial 3-manifolds*, 1962). Two links in S³ with integral slopes give manifolds that are diffeomorphic with orientation exactly when isotopies and the two Kirby moves relate them (Kirby, *A calculus for framed links in S³*, 1978). One move adds or removes a separate unknot with slope 1 or −1, the other slides one component over another. For the definition see Rolfsen, *Knots and Links* (1976), for torus knots Moser, *Elementary surgery along a torus knot* (1971), and for hyperbolic complements Thurston, *Three dimensional manifolds, Kleinian groups and hyperbolic geometry* (1982)."
+    ],
+    [
+     "Loss",
+     "The result forgets the link and the slopes. On the unknot every slope 1/q gives S³. On a nontrivial knot in S³ only the slope ∞ gives S³ (Gordon and Luecke, *Knots are determined by their complements*, 1989)."
+    ],
+    [
+     "Check",
+     "On the right-handed trefoil slope 1 gives (xyx)² = x⁵ and a group of order 120 with trivial abelianization. Slope −1 gives (xyx)² = x⁷ and a group that maps onto PSL₂(𝔽₇), which has order 168. Both results have the homology of S³ and they are different, so the sign of a slope matters. On the left-handed trefoil the two slopes exchange their roles."
+    ]
+   ],
+   "link": {
+    "to": "L03",
+    "type": "ET07.glue",
+    "text": "gluing solid tori to the exterior of a link along chosen slopes gives a new three-manifold",
+    "reverse": "a closed connected oriented three-manifold fixes a framed link in S³ only up to Kirby moves"
+   },
+   "why": "tex:762 names Dehn surgery without a definition, and FL05 has only the filling of one exterior. The general operation needs slopes, their numbers, links and other ambient manifolds.",
+   "witness": "Well defined: a diffeomorphism of S¹×∂D² that preserves the class of {1}×∂D² up to sign is isotopic to a linear one with matrix (±1 ∗; 0 ±1), and these extend over the solid torus. The longitude is unique: a Seifert surface of Kᵢ meets μᵢ once, so μᵢ has infinite order in H₁(M∖Kᵢ). Slopes: exchanging the directions of μ and λ together leaves p/q unchanged, and reversing the orientation of M changes μ·λ and thus the sign. H₁: λᵢ is Σ lk(Kᵢ,Kⱼ)μⱼ in H₁(S³∖L), a free group on the μⱼ. Trefoil: a² = (xyx)² is central, equals 6 in H₁ and is an orbit of the circle action on ∂N, whose class is λ+6μ because nearby orbits (r e^(2it), s e^(3it)) link 2·3 times. So λ = a²x⁻⁶ and the slope p gives xᵖa²x⁻⁶ = 1. Coset enumeration gives the orders 120, 48, 24, 12 and 5 for p = 1, 2, 3, 4, 5. At p = 6 the relation is a² = 1, which gives ℤ/2 ∗ ℤ/3. For the other p the cone points 2, 3 and 6−p have orbifold Euler characteristic −1/6+1/(absolute value of 6−p): positive for p = 1, …, 5, zero for p = 0 and 12, negative for p = −1. H₁ is finite for p ≠ 0, which makes the Euler number of the fibration nonzero and separates Nil from 𝔼³ and U from ℍ²×ℝ. Slope 0 closes the fibers of the fibration of the trefoil complement to tori, with monodromy of order six. Opposite sign convention for λ would exchange the rows 1 and −1, and pairs of matrices over 𝔽₅ and 𝔽₇ show that these two groups differ.",
+   "source": "Rolfsen, Knots and Links, 1976. Wallace, Modifications and cobounding manifolds, 1960. Lickorish, A representation of orientable combinatorial 3-manifolds, 1962. Kirby, A calculus for framed links in S³, 1978. Moser, Elementary surgery along a torus knot, 1971. Gordon and Luecke, Knots are determined by their complements, 1989. Thurston, Three dimensional manifolds, Kleinian groups and hyperbolic geometry, 1982. Derivation for the relation, the longitude and the table."
+  }
+ ],
+ "newPages": {
+  "SUPPLEMENTAL_08_THREE": {
+   "title": "X08 · Model geometries, knots and surgery",
+   "intro": "Manifolds are smooth, Hausdorff and second countable, and maps between them are smooth. Every topological three-manifold has a smooth structure, unique up to diffeomorphism. S³ is the unit sphere of ℂ², oriented as the boundary of the unit ball. Homology has integer coefficients."
+  }
+ },
+ "points": {
+  "P021": {
+   "state": "settled",
+   "how": "SX23 lists a closed quotient for each of the eight geometries, all four for S²×ℝ, the number ten for 𝔼³, and the torus bundles modeled on 𝔼³, Nil and Sol."
+  },
+  "P075": {
+   "state": "settled",
+   "how": "The last row of FL01 now defines derived and graded noncommutative algebras and links NQ01."
+  },
+  "P076": {
+   "state": "settled",
+   "how": "The scheme row of FL02 now defines Artinian schemes, with the source on the page."
+  },
+  "P077": {
+   "state": "settled",
+   "how": "SX25 states and proves the comparison through the invariants g₂ and g₃ and cites Milnor, who credits Quillen."
+  },
+  "P078": {
+   "state": "settled",
+   "how": "SX23 defines a model geometry and gives model, isometry group and stabilizer for S²×ℝ, ℍ²×ℝ and Sol together with the other five."
+  }
+ },
+ "questions": {
+  "threefold": {
+   "state": "answered",
+   "how": "FL05 defines the wide meaning, an integral scheme that is separated, flat and of finite type over ℤ with generic fiber of dimension two, and says that regularity and properness are extra conditions. U02 works the projective case."
+  },
+  "podles": {
+   "state": "needed",
+   "how": "FL04 and FL05 give dimension two for the equivariant spectral triples on the sphere, and no text of a review can move the name in tex:652 from floor three to floor two. That edit of the manuscript is the decision."
+  }
+ },
+ "implications": [
+  {
+   "review": "SX23",
+   "if": "(X,G) is a model geometry of dimension three",
+   "then": "G is the full isometry group of every G-invariant Riemannian metric on X",
+   "on": "Pairs of a connected, simply connected three-manifold X and a Lie group G of diffeomorphisms that acts transitively with compact stabilizers",
+   "converse": "fails",
+   "witness": "The isometry group of an invariant metric is a larger or equal group with the same properties, and G is maximal. Converse: X = ℝ²⋊ℝ with t acting by diag(eᵗ,e²ᵗ) and G generated by left translations and (±x,±y,t). Every G-invariant metric is diagonal with Ricci eigenvalues −3/c, −6/c, −5/c, and no automorphism reverses t, so G is its full isometry group. The group is not unimodular, so no quotient is compact."
+  },
+  {
+   "review": "SX23",
+   "if": "Γ and Γ′ are conjugate in G",
+   "then": "Γ∖X and Γ′∖X are diffeomorphic",
+   "on": "Discrete subgroups Γ, Γ′ of G that act freely on X, for a model geometry (X,G)",
+   "converse": "fails",
+   "witness": "If Γ′ = gΓg⁻¹ then g descends to a diffeomorphism. Converse: ℤ³ and ℤ²×2ℤ act on 𝔼³ by translations with quotients diffeomorphic to T³. Conjugation in ℝ³⋊O(3) preserves the volume of the quotient, which is 1 and 2."
+  },
+  {
+   "review": "SX24",
+   "if": "K and K′ are isotopic",
+   "then": "their knot groups are isomorphic",
+   "on": "Knots in S³",
+   "converse": "fails",
+   "witness": "The diffeomorphism φ₁ restricts to the complements. Converse: the right-handed and the left-handed trefoil have complements exchanged by (z,w) ↦ (z,w̄) and are not isotopic (Dehn 1914). The granny and the square knot have isomorphic groups and are different even up to reflection."
+  },
+  {
+   "review": "SX24",
+   "if": "there is an orientation-preserving diffeomorphism S³∖K → S³∖K′",
+   "then": "K and K′ are isotopic",
+   "on": "Knots in S³ without direction, with the orientation of S³ fixed",
+   "converse": "holds",
+   "witness": "The implication is the theorem of Gordon and Luecke. Conversely φ₁ of an isotopy restricts to the complements and preserves the orientation. For links with two components the implication fails, since a twist along a disk bounded by an unknotted component changes the other component and keeps the complement."
+  },
+  {
+   "review": "SX24",
+   "if": "K and K′ are isotopic in M",
+   "then": "an orientation-preserving diffeomorphism of M carries K to K′",
+   "on": "Knots in a connected oriented three-manifold M",
+   "converse": "fails",
+   "witness": "φ₁ is isotopic to the identity. Converse: in T³ the map (x,y,z) ↦ (z,x,y) carries the first coordinate circle to the second. Their classes in ℤ³ differ even up to sign, so they are not isotopic. For M = S³ the converse holds by the theorem of Cerf."
+  },
+  {
+   "review": "SX25",
+   "if": "−1 ∈ Γ",
+   "then": "Γ∖SL₂(ℝ) → Γ̄∖PSL₂(ℝ) is a diffeomorphism, with Γ̄ the image of Γ",
+   "on": "Discrete subgroups Γ of SL₂(ℝ)",
+   "converse": "holds",
+   "witness": "The points over the class of g are Γg and Γ(−g). They agree exactly when −1 ∈ Γ. For Γ = SL₂(ℤ) the map is a diffeomorphism, and for Γ(3), which does not contain −1, it is a double cover."
+  },
+  {
+   "review": "SX26",
+   "if": "the slope is ∞",
+   "then": "the result of the surgery is S³",
+   "on": "Surgery on one knot in S³",
+   "converse": "fails",
+   "witness": "Filling along the meridian puts N(K) back. Converse: the exterior of the unknot is a solid torus, and every slope 1/q meets the boundary of its disk once, so the union of the two solid tori is S³. On a nontrivial knot the converse holds by the theorem of Gordon and Luecke."
+  },
+  {
+   "review": "SX26",
+   "if": "the slope is 1/q with q an integer",
+   "then": "the result has the homology of S³",
+   "on": "Surgery on one knot in S³, with ∞ = 1/0",
+   "converse": "holds",
+   "witness": "H₁ of the result is ℤ/p for slope p/q, so it vanishes exactly for p = ±1. A closed connected oriented three-manifold with H₁ = 0 has the homology of S³ by duality. The sign of a slope p/q can be moved to q. Slope 1 on the right-handed trefoil gives the Poincaré sphere, so the homology does not give S³ itself."
+  },
+  {
+   "review": "FL02",
+   "if": "X is finite over k",
+   "then": "X is an Artinian scheme",
+   "on": "Schemes X over a field k",
+   "converse": "fails",
+   "witness": "X is the spectrum of a k-algebra of finite dimension over k, whose ideals satisfy the descending chain condition. Converse: Spec k(t) is the spectrum of a field and hence Artinian, and k(t) has infinite dimension over k. For X of finite type over k the converse holds."
+  },
+  {
+   "review": "FL05",
+   "if": "X is an integral projective flat model over ℤ of a smooth projective surface over ℚ",
+   "then": "X is an arithmetic threefold",
+   "on": "Schemes over ℤ",
+   "converse": "fails",
+   "witness": "Projective schemes are separated and of finite type, and the generic fiber is the surface. Converse: Spec ℤ[x,y] is integral, separated, flat and of finite type with generic fiber the affine plane over ℚ. It is not proper over ℤ, since its generic fiber is affine of positive dimension."
+  }
+ ],
+ "tests": [
+  {
+   "review": "SX23",
+   "title": "The listed metrics on Sol and on the universal cover of SL₂(ℝ) are invariant, and the opposite signs are not",
+   "code": "from fractions import Fraction as F\n# Sol: u=e^t, left translation by (a,b,s) with v=e^s sends (x,y,t) to (a+v x, b+y/v, t+s)\ndef sol(e,u,v): return (u*v)**(-2*e)*v**2==u**(-2*e) and (u*v)**(2*e)*v**-2==u**(2*e)\nassert all(sol(1,F(u),F(v)) for u in (2,3) for v in (5,7))     # e^-2t dx^2+e^2t dy^2 is invariant\nassert not sol(-1,F(2),F(5))                                   # e^2t dx^2+e^-2t dy^2 is not\nflip=lambda p:(-p[0],p[1],p[2]); swap=lambda p:(p[1],p[0],-p[2]); S={(1,2,3)}\nfor _ in range(8): S|={g(p) for g in (flip,swap) for p in S}\nassert len(S)==8 and flip(swap((1,2,3)))!=swap(flip((1,2,3)))  # the stabilizer in Sol is dihedral of order 8\n# U: z=x+iy goes to (az+b)/(cz+d), dz to dz/(cz+d)^2, theta to theta-2arg(cz+d)\nmul=lambda p,q:(p[0]*q[0]-p[1]*q[1],p[0]*q[1]+p[1]*q[0])\ndef form(e,m,x,y,dx,dy,dt):                                    # is dtheta+e*dx/y invariant under m?\n    a,b,c,d=m; n=(c*x+d)**2+(c*y)**2; w=((c*x+d)/n,-c*y/n)\n    dz=mul((dx,dy),mul(w,w)); darg=mul((c*dx,c*dy),w)[1]\n    return dt-2*darg+e*dz[0]/(y/n)==dt+e*dx/y\nP=(F(1,3),F(5,2),F(2),F(-7),F(4)); M=[(2,1,1,1),(1,0,3,1),(0,-1,1,0)]\nassert all(form(1,m,*P) for m in M)\nassert not form(-1,M[0],*P)"
+  },
+  {
+   "review": "SX23",
+   "title": "Ricci eigenvalues of ℝ²⋊ℝ exclude the exponents (1,2) as a geometry with closed quotients and do not exclude ℍ³",
+   "code": "from fractions import Fraction as F\nR=range(3)\ndef ricci(br):                              # orthonormal left-invariant frame with brackets br[i,j]=[e_i,e_j]\n    c=[[[F(0)]*3 for _ in R] for _ in R]\n    for (i,j),v in br.items():\n        for k in R: c[i][j][k]+=v[k]; c[j][i][k]-=v[k]\n    G=[[[(c[i][j][k]-c[j][k][i]+c[k][i][j])/2 for k in R] for j in R] for i in R]   # <nabla_i e_j,e_k>\n    nab=lambda i,v:[sum(v[j]*G[i][j][k] for j in R) for k in R]\n    def Rm(i,j,v):\n        p,q,r=nab(i,nab(j,v)),nab(j,nab(i,v)),[nab(l,v) for l in R]\n        return [p[k]-q[k]-sum(c[i][j][l]*r[l][k] for l in R) for k in R]\n    E=[[F(i==j) for j in R] for i in R]\n    return [[sum(Rm(k,i,E[j])[k] for k in R) for j in R] for i in R],[sum(c[i][k][k] for k in R) for i in R]\ndiag=lambda *d:[[F(d[i]) if i==j else 0 for j in R] for i in R]\nnear=ricci({(2,0):(1,0,0),(2,1):(0,2,0)})   # t acts by diag(e^t,e^2t)\nassert near==(diag(-3,-6,-5),[0,0,3])       # three eigenvalues, so finite stabilizers, and not unimodular\nhyp=ricci({(2,0):(1,0,0),(2,1):(0,1,0)})    # t acts by diag(e^t,e^t), a metric of curvature -1\nassert hyp==(diag(-2,-2,-2),[0,0,2])        # also not unimodular, but H^3 has compact quotients:\nassert hyp[1][2]!=0 and len({hyp[0][i][i] for i in R})==1    # without the Ricci step the argument would be wrong\nassert ricci({(2,0):(1,0,0),(2,1):(0,-1,0)})==(diag(0,0,-2),[0,0,0])                     # Sol\nassert ricci({(0,1):(0,0,1),(1,2):(4,0,0),(2,0):(0,4,0)})[0]==diag('7/2','7/2','1/2')    # a Berger sphere"
+  },
+  {
+   "review": "SX25",
+   "title": "The center of the trefoil group in SL₂(ℤ) and PSL₂(ℤ), and the fiber as a torus without one point",
+   "code": "mul=lambda p,q:(p[0]*q[0]+p[1]*q[2],p[0]*q[1]+p[1]*q[3],p[2]*q[0]+p[3]*q[2],p[2]*q[1]+p[3]*q[3])\ndef word(*w):\n    r=(1,0,0,1)\n    for g in w: r=mul(r,g)\n    return r\nx,y=(1,1,0,1),(1,0,-1,1)                    # images in SL2(Z) of the generators with xyx=yxy\nc,d=word(x,y,x),word(x,y)\nassert c==word(y,x,y) and word(c,c)==word(d,d,d)==(-1,0,0,-1)      # z=(xy)^3 goes to -1\nassert word(*[d]*6)==(1,0,0,1) and word(*[d]*3)!=(1,0,0,1)         # z^2 dies in SL2(Z), z only in PSL2(Z)\ndef cycles(p):                              # number of cycles of a permutation\n    seen=set(); n=0\n    for i in range(len(p)):\n        n+=i not in seen\n        while i not in seen: seen.add(i); i=p[i]\n    return n\ngenus=lambda index,cusps:(2+index//6-cusps)//2                     # 2-2g-cusps = -index/6, no elliptic points\nab=lambda c_,d_:(d_-c_)%6                   # PSL2(Z) -> Z/6 with c -> 3, d -> 2, so c^-1 d is parabolic\nassert (genus(6,cycles([(i+ab(3,2))%6 for i in range(6)])),cycles([(i+ab(3,2))%6 for i in range(6)]))==(1,1)\nG=[(a,b,e,f) for a in (0,1) for b in (0,1) for e in (0,1) for f in (0,1) if (a*f-b*e)%2]    # PSL2(Z)/Gamma(2)\np=[G.index(tuple(t%2 for t in mul(g,x))) for g in G]\nassert len(G)==6 and (genus(6,cycles(p)),cycles(p))==(0,3)         # same index, but a sphere with three punctures"
+  },
+  {
+   "review": "SX26",
+   "title": "Slopes 1 and −1 on the right-handed trefoil give different groups",
+   "code": "from itertools import product\ndef mul(p,q,m): return ((p[0]*q[0]+p[1]*q[2])%m,(p[0]*q[1]+p[1]*q[3])%m,(p[2]*q[0]+p[3]*q[2])%m,(p[2]*q[1]+p[3]*q[3])%m)\ndef word(m,w):\n    r=(1,0,0,1)\n    for g in w: r=mul(r,g,m)\n    return r\nSL=lambda m:[g for g in product(range(m),repeat=4) if (g[0]*g[3]-g[1]*g[2])%m==1]\ndef images(m,slope,X,Y,signs=(1,)):    # nontrivial pairs with xyx=yxy and (xyx)^2=x^(6-slope), up to the given signs\n    same=lambda p,q:any(all((a-e*b)%m==0 for a,b in zip(p,q)) for e in signs); out=[]\n    for x in X:\n        power=word(m,[x]*(6-slope))\n        for y in Y:\n            c=word(m,(x,y,x))\n            if same(c,word(m,(y,x,y))) and same(mul(c,c,m),power) and not same(x,(1,0,0,1)): out.append((x,y))\n    return out\ndef generated(m,gens):\n    S={(1,0,0,1)}; new=S\n    while new: new={mul(s,g,m) for s in new for g in gens}-S; S=S|new\n    return len(S)\nA=SL(5); one=images(5,1,A,A)\nassert one and generated(5,one[0])==120        # slope 1 on the right-handed trefoil: the group maps onto SL2(F5)\nassert not images(5,-1,A,A)                    # slope -1 has no nontrivial map to SL2(F5), so the sign matters\nseven=images(7,-1,[(1,1,0,1)],SL(7),(1,-1))\nassert seven and generated(7,seven[0])//2==168 # slope -1: the group maps onto PSL2(F7), larger than 120"
+  },
+  {
+   "review": "SX26",
+   "title": "H₁ of a surgery uses the linking numbers",
+   "code": "from fractions import Fraction as F\ndef h1(slopes,lk):                      # order of H1 after surgery in S^3, 0 stands for an infinite group\n    n=len(slopes); M=[[F(p) if i==j else F(q*lk.get((min(i,j),max(i,j)),0)) for j in range(n)] for i,(p,q) in enumerate(slopes)]\n    d=F(1)\n    for i in range(n):\n        k=next((r for r in range(i,n) if M[r][i]),None)\n        if k is None: return 0\n        if k!=i: M[i],M[k]=M[k],M[i]; d=-d\n        d*=M[i][i]\n        for r in range(i+1,n):\n            f=M[r][i]/M[i][i]; M[r]=[a-f*b for a,b in zip(M[r],M[i])]\n    return abs(d)\nhopf={(0,1):1}\nassert h1([(2,1),(3,1)],hopf)==5!=2*3                       # the product of the numerators ignores the linking number\nassert h1([(0,1),(0,1)],hopf)==1 and h1([(0,1),(0,1)],{})==0  # S^3 against the connected sum of two S^2 x S^1\nfor n in range(-4,5):                                       # a meridian with slope p/q changes slope n to n-q/p\n    for p,q in ((2,1),(3,2),(5,-3),(7,4)): assert h1([(n,1),(p,q)],hopf)==h1([(n*p-q,p)],{})\nchain=lambda k:{(i,i+1):1 for i in range(k-1)}\nE8=dict(chain(7)); E8[(2,7)]=1\nassert h1([(-2,1)]*8,E8)==1 and h1([(-2,1)]*8,chain(8))==9  # E8 gives a homology sphere, the chain A8 does not"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "U02",
+    "FL05",
+    "O12-002"
+   ],
+   "text": "FL05 now gives the general meaning of an arithmetic threefold. U02 works projective models of smooth projective surfaces, which satisfy it. If U02 receives a general statement of its own, it should use the same conditions: integral, separated, flat and of finite type over ℤ, generic fiber of dimension two."
+  },
+  {
+   "refs": [
+    "FL02",
+    "Z13",
+    "Q04-002"
+   ],
+   "text": "Artinian schemes are defined in the scheme row of FL02. A second definition on another page should agree with it: spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings."
+  },
+  {
+   "refs": [
+    "NQ01",
+    "FL01",
+    "Q04-001"
+   ],
+   "text": "The last row of FL01 defines derived noncommutative algebras as dg algebras up to quasi-isomorphism and mentions that NQ01 inverts the coarser derived Morita equivalences."
+  },
+  {
+   "refs": [
+    "G15",
+    "SX23"
+   ],
+   "text": "G15 states that left translations act transitively on Nil. The full isometry group Nil⋊O(2) and a closed quotient stand in SX23, with the same product and the same metric."
+  },
+  {
+   "refs": [
+    "ST12",
+    "SX24",
+    "SX25"
+   ],
+   "text": "The right-handed trefoil of SX24 is an orbit of the circle action of ST12 with weights 2 and 3, and the rotation of lattices in SX25 runs twice through the orbits of the same action, in the opposite direction."
+  }
+ ]
+}

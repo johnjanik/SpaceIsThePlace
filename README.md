@@ -120,6 +120,7 @@ Follow the evidence links and flag missing or ambiguous support, even when the v
 | `packages/atlas-core` | Pure TypeScript mathematics and validation, with a pinned regression suite |
 | `packages/atlas-web` | The 3D app (three.js via IWSDK, WebXR) with integration and emulated-headset suites |
 | `scripts/` | Validators, generators, and the per-pilot regression checks |
+| `tools/names` | How the pages of packet [R09b](docs/review/charts/r-09b.md) are made: a [guide](tools/names/README.md), the finished texts and the scripts |
 | `prototypes/` | The retired design-phase prototypes, kept for the record |
 
 Atlas code is MIT licensed. Extracted Stacks Project material is covered separately by its [notice](data/corpus/stacks/NOTICE.md) and [GNU Free Documentation License](data/corpus/stacks/COPYING-stacks). The name is borrowed, with love, from Sun Ra. He was right in general; this project just insists on coordinates, and on evidence for every one of them.

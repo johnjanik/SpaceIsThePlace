@@ -45,6 +45,8 @@ import {
   explainMove,
   follow,
   hold,
+  inclusionSet,
+  inclusions,
   laneTitle,
   observe,
   observeAll,
@@ -72,6 +74,8 @@ import { createPlates, type Plates } from './cohomology-plates';
 import { createComparisonBoard, type ComparisonBoard } from './comparison-board';
 import { createComparisonPath, type ComparisonPath } from './comparison-path';
 import { createCircuitLayer, routePlaces, type CircuitLayer } from './circuit-layer';
+import { createInclusionLayer, type InclusionLayer } from './inclusion-layer';
+import { inclusionCardHTML, inclusionText } from './inclusion-card';
 import { createCrossingLayer, setTileStrength } from './crossing-layer';
 import { createWorldsView, type WorldsView } from './views/worlds';
 import { createRouteView, type RouteView } from './views/route';
@@ -177,6 +181,7 @@ const cardState = (): CardState => ({
 const openCrossing = () => (state.crossing && state.preview ? crossing(data, state.crossing, state.filter, state.withheld) : null);
 const observed = () => (state.compare && state.observe ? observe(data, state.compare, state.observe, state.filter) : null);
 const touring = () => (state.compare && state.observe ? circuit(data, state.compare, state.observe, state.filter) : null);
+const nesting = () => (state.compare && state.observe ? inclusions(data, state.compare, state.observe, state.filter) : null);
 /** What Return leads back to: the record or the comparison an open comparison was entered from. */
 let cameFrom: string | null = null;
 const backTo = () => cameFrom ?? (state.sel ? data.records.get(state.sel)?.label ?? state.sel : 'the atlas');
@@ -208,6 +213,11 @@ function renderCard(): void {
   const tour = touring();
   if (tour) {
     inspEl.innerHTML = circuitCardHTML(data, tour, viewId === 'route', backTo());
+    return;
+  }
+  const kinds = nesting();
+  if (kinds) {
+    inspEl.innerHTML = inclusionCardHTML(data, kinds, backTo());
     return;
   }
   if (viewId === 'route' && routeView && atStep) {
@@ -503,12 +513,16 @@ let path: ComparisonPath | null = null;
 let overlay: CircuitLayer | null = null;
 let tourPath: CircuitLayer | null = null;
 const tourGroup = new Group();
+/** The classes of an object, in place of its scaffold. Drawn when first needed. */
+let nest: InclusionLayer | null = null;
+const nestGroup = new Group();
 /** In Route the inspector shows the step, until the reader picks a record. */
 let atStep = true;
-/** What fills the stage: one of the four views, or a comparison inside Worlds or Route. */
-type Stage = ViewId | 'board' | 'path' | 'tour';
+/** What fills the stage: one of the four views, or a comparison inside Scaffold, Worlds or Route. */
+type Stage = ViewId | 'board' | 'path' | 'tour' | 'nest';
 const stage = (): Stage =>
   !state.compare ? viewId
+  : inclusionSet(data, state.compare) ? 'nest'
   : circuitSet(data, state.compare) ? (viewId === 'route' ? 'tour' : viewId)
   : !board ? viewId : viewId === 'route' ? 'path' : 'board';
 let ctrlPhys = false;
@@ -519,6 +533,7 @@ function currentGroup(): Group {
   if (stage() === 'board') return board!.group;
   if (stage() === 'path') return path!.group;
   if (stage() === 'tour') return tourGroup;
+  if (stage() === 'nest') return nestGroup;
   if (viewId === 'worlds' && worldsView) return worldsView.group;
   if (viewId === 'route' && routeView) return routeView.group;
   if (viewId === 'wheel' && wheelView) return wheelView.group;
@@ -608,6 +623,7 @@ function enter(next: NavState): void {
     else board?.show(seen);
   }
   dressTour();
+  dressNest();
   if (viewId === 'route') noteStep();
   applyLayout();
   drawRings();
@@ -650,6 +666,15 @@ function dressTour(): void {
   }
   document.getElementById('secWorlds')!.style.display = viewId === 'worlds' && !state.compare ? '' : 'none';
 }
+function dressNest(): void {
+  const v = nesting();
+  if (!v) return;
+  if (!nest) {
+    nest = createInclusionLayer(v.set, calm);
+    nestGroup.add(nest.group);
+  }
+  nest.show(v);
+}
 /** Texts of the circuit on the global chart, clear of its lines and of the worlds' names. */
 const CHART_LABEL: Record<string, { t: number; off: Vector3; align: number }> = {
   etale: { t: 0.27, off: new Vector3(-0.03, 0.012, 0.02), align: -1 },
@@ -662,6 +687,8 @@ const CHART_NAME: Record<string, { off: Vector3; align: number }> = {
   auto: { off: new Vector3(-0.034, 0.004, 0.01), align: -1 },
 };
 const openTour = () => (!touring() ? null : viewId === 'route' ? tourPath : overlay);
+/** The open comparison, whichever kind it is. */
+const openLayer = () => (stage() === 'nest' ? nest : openTour() ?? (stage() === 'path' ? path : board));
 function restore(entry: Entry): void {
   clearTimeout(saveTimer);
   depth = entry.depth;
@@ -768,9 +795,10 @@ function announce(): void {
   const x = openCrossing();
   const seen = observed();
   const tour = touring();
+  const kinds = nesting();
   const live = document.getElementById('live');
   if (live) {
-    const t = seen ? comparisonText(seen, viewId === 'route') : tour ? circuitText(tour) : null;
+    const t = seen ? comparisonText(seen, viewId === 'route') : tour ? circuitText(tour) : kinds ? inclusionText(kinds) : null;
     live.textContent = t ? t.title + '. ' + t.body : x ? whySentence(data, cardState(), x) : state.sel ? 'Selected ' + state.sel : '';
   }
   if (inXr()) mirrorToXr();
@@ -784,6 +812,9 @@ function mirrorToXr(): void {
   } else if (tour) {
     const t = circuitText(tour);
     updateXrPanel(t.title, t.body + ' Right stick: next step. B returns.');
+  } else if (nesting()) {
+    const t = inclusionText(nesting()!);
+    updateXrPanel(t.title, t.body + ' Right stick: next step. B returns.');
   } else if (openCrossing()) {
     const t = crossingText(data, cardState());
     updateXrPanel(t.title, t.body);
@@ -793,9 +824,9 @@ function mirrorToXr(): void {
   }
 }
 
-/** The reader asks for a view. A comparison moves between Worlds and Route and closes elsewhere. */
+/** The reader asks for a view. A comparison comes along where the view can show it and closes elsewhere. */
 function setView(v: ViewId): void {
-  const next = visit(nav(), v);
+  const next = visit(data, nav(), v);
   if (state.compare) {
     enter(next);
     saveSoon();
@@ -807,11 +838,12 @@ function setView(v: ViewId): void {
 function showView(v: ViewId): void {
   if (v !== viewId) atStep = true;
   viewId = v;
-  model.visible = v === 'scaffold';
+  model.visible = stage() === 'scaffold';
   if (worldsView) worldsView.group.visible = stage() === 'worlds';
   if (board) board.group.visible = stage() === 'board';
   if (path) path.group.visible = stage() === 'path';
   tourGroup.visible = stage() === 'tour';
+  nestGroup.visible = stage() === 'nest';
   if (routeView) routeView.group.visible = stage() === 'route';
   if (wheelView) wheelView.group.visible = v === 'wheel';
   (
@@ -826,7 +858,7 @@ function showView(v: ViewId): void {
     const el = document.getElementById(id);
     if (el) el.style.display = show ? '' : 'none';
   };
-  sec('secScaffold', v === 'scaffold');
+  sec('secScaffold', v === 'scaffold' && !state.compare);
   sec('secWorlds', v === 'worlds' && !state.compare);
   sec('secRoute', v === 'route');
   sec('secWheel', v === 'wheel');
@@ -936,7 +968,7 @@ function act(what: string): void {
     const [id, stop] = arg.split(':');
     openComparison(id, stop, fromAnchor(id));
   }
-  else if (verb === 'observe') setObservation({ ...nav(), observe: arg });
+  else if (verb === 'observe' || verb === 'origin') setObservation({ ...nav(), observe: arg });
   else if (verb === 'select') selectRecord(arg);
   else if (verb === 'view') {
     setView(arg as ViewId);
@@ -1065,6 +1097,9 @@ function updateXrPanel(title: string, body: string): void {
   tourGroup.position.set(0, 1.15, -1.35);
   tourGroup.visible = false;
   world.scene.add(tourGroup);
+  nestGroup.position.set(0, 1.15, -1.35);
+  nestGroup.visible = false;
+  world.scene.add(nestGroup);
   buildWorldsHud();
   buildWheelHud();
   /* IWSDK sizes the canvas to the window; the stage starts below the header.
@@ -1168,6 +1203,7 @@ function updateXrPanel(title: string, body: string): void {
     if (state.compare) {
       board?.tick();
       openTour()?.tick();
+      nest?.tick();
     }
     let moved = false;
     for (const [id, t] of tileTargets) {
@@ -1277,7 +1313,10 @@ function updateXrPanel(title: string, body: string): void {
     worldRef?.scene.updateMatrixWorld();
     ray.params.Line = { threshold: 0.012 };
     {
-      if (viewId === 'scaffold') {
+      if (state.compare) {
+        const hit = ray.intersectObjects(openLayer()!.pickables(), false)[0];
+        if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
+      } else if (viewId === 'scaffold') {
         const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
         const plateHit = tileHit ? undefined : ray.intersectObjects(plates.pickables(), false)[0];
         const arcHit = tileHit || plateHit ? undefined : ray.intersectObjects(edgeLines.filter((l) => l.visible && l.userData.follow), false)[0];
@@ -1289,9 +1328,6 @@ function updateXrPanel(title: string, body: string): void {
           const floorHit = ray.intersectObjects([...floorMeshes.values()].filter((m) => m.visible), false)[0];
           selectRecord(floorHit ? 'floor:' + floorHit.object.userData.floorValue : null);
         }
-      } else if (state.compare) {
-        const hit = ray.intersectObjects((openTour() ?? (stage() === 'path' ? path! : board!)).pickables(), false)[0];
-        if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
       } else if (viewId === 'wheel') {
         const hit = wheelView ? ray.intersectObjects(wheelView.pickables(), false)[0] : undefined;
         if (hit && wheelView) {
@@ -1333,7 +1369,7 @@ function updateXrPanel(title: string, body: string): void {
   );
 
   /** An observation's button on the board, or its stop on the path. */
-  const chipAt = (obs: string): Object3D | undefined => (openTour() ?? (stage() === 'path' ? path : board))?.pickables().find((o) => o.userData.observe === obs);
+  const chipAt = (obs: string): Object3D | undefined => openLayer()?.pickables().find((o) => o.userData.observe === obs);
   const arcMiddle = (edge: string): Vector3 | null => {
     const line = edgeLines.find((l) => l.userData.edge === edge) ?? (plates.pickables().find((o) => (o as Line).isLine && o.userData.follow === edge) as Line | undefined);
     if (!line?.visible) return null;
@@ -1352,6 +1388,7 @@ function updateXrPanel(title: string, body: string): void {
     returnToStart: () => returnToStart(),
     board: () => (observed() && board ? board.layout() : null),
     circuit: () => openTour()?.layout() ?? null,
+    classes: () => (stage() === 'nest' ? nest!.layout() : null),
     /** What the comparison path draws, read back from its cards and lines. */
     path: () => (stage() === 'path' ? path!.layout() : null),
     /** Whether a coefficient space is drawn, and where; it has no tile. */
@@ -1423,7 +1460,8 @@ function updateXrPanel(title: string, body: string): void {
     screenPos: (id: string) => {
       const chip = id.startsWith('chip:') ? chipAt(id.slice(5)) : undefined;
       const plate = plates.position(id);
-      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : chip ? chip.getWorldPosition(new Vector3()) : plate ? model.localToWorld(plate.clone()) : tiles.get(id)?.getWorldPosition(new Vector3());
+      const dot = id.startsWith('dot:') && stage() === 'nest' ? nest!.layout().points[id.slice(4)] : undefined;
+      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : dot ? nestGroup.localToWorld(new Vector3(...dot)) : chip ? chip.getWorldPosition(new Vector3()) : plate ? model.localToWorld(plate.clone()) : tiles.get(id)?.getWorldPosition(new Vector3());
       if (!at) return null;
       const v = at.project(world.camera);
       const r = world.renderer.domElement.getBoundingClientRect();

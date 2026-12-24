@@ -217,6 +217,31 @@ ok(tour.stepped.join() === 'worlds,factor-5,global,h1e' && /1 \+ 2T \+ 5T²/.tes
 ok(tour.empty === 'empty' && /nothing is compared/.test(tour.emptyPanel), 'trigger on the empty position explains it', JSON.stringify(tour));
 ok(tour.card.join() === 'route,modularity,4' && tour.back.join() === 'E01,,scaffold', 'the route is picked by card and B returns to E01', JSON.stringify(tour));
 
+// the classes of E01 in place of the scaffold: the stick steps them, the trigger reaches a dot and a chip
+const kinds = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const press = async (id) => { ctl.updateButtonValue(id, 1); await wait(150); ctl.updateButtonValue(id, 0); await wait(200); };
+  const push = async (x) => { ctl.updateAxes('thumbstick', x, 0); await wait(200); ctl.updateAxes('thumbstick', 0, 0); await wait(900); };
+  const aim = async (id) => { const at = ATLAS_APP.chipPos(id); ctl.position.set(at[0], at[1], at[2] + 0.12); ctl.quaternion.set(0, 0, 0, 1); await wait(250); await press('trigger'); };
+  const out = {};
+  ATLAS_APP.compare('inclusions', 'member');
+  await wait(900);
+  await push(1);
+  out.stepped = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.classes().picture, ATLAS_APP.classes().origin];
+  out.panel = ATLAS_APP.xrPanelText();
+  await aim('open');
+  await wait(900);
+  out.open = [ATLAS_APP.state().observe, ATLAS_APP.classes().open];
+  out.openPanel = ATLAS_APP.xrPanelText();
+  await press('b-button');
+  await wait(600);
+  out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
+  return out;
+});
+ok(kinds.stepped.join() === 'scaffold,forget,regions,false' && /O is forgotten/.test(kinds.panel) && /the object changes/.test(kinds.panel), 'right stick forgets the origin, and the panel names the arrow', JSON.stringify(kinds));
+ok(kinds.open.join() === 'open,true' && /nobody knows/.test(kinds.openPanel) && kinds.back.join() === 'E01,,scaffold', 'trigger opens the undecided overlap and B returns to E01', JSON.stringify(kinds));
+
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });

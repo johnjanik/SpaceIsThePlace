@@ -17,6 +17,7 @@
 | VI05 twist, Route | as above | as above | Two rails and six stops, each with three answers and five chips. A menu keeps the prime route as default | Only the lines at 2 break off. Accepted-only breaks every line. The path ends at both ends. Return restores the prime route's step and camera | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 | VI06 circuit, Worlds | langlands.json, [signatures and audit](VI06_SIGNATURES.md), C03 | 0078–0081, with 0072–0074, 0086, 0320–0323 and 0328–0332 | Four links over the global chart, three intake badges, one empty position, factors at 3 and 5 from the count and from the newform, the theorem apart from them | Removing E's claim while M04's stays closes that link. A wrong level, expansion or old form fails the build. Without a newform claim the count stands alone. A witness, prerequisite or binding from M04 fails the build. ℓ = p and singular primes give no factor. Accepted-only breaks all four links | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 | VI06 circuit, Route | as above | as above | Nine steps with chips and reverse conditions, beside the prime route and the twist | Walking backwards says and draws the same. No converse link can be added. Return leads to the scaffold, the realization or the prime route's step | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
+| VI01 inclusions | inclusions.json, [signatures and proofs](VI01_SIGNATURES.md) | 0054 and 0337–0351 | Ten steps on the scaffold. Three kinds of arrow, a switch for the origin, seven examples, two overlaps and the order without repeated lines | 35 broken packets and claims fail the build, among them a reversed inclusion, a full subcategory nobody claimed, a containment cycle, a functor drawn as a boundary, a side missing from the square and an open overlap with a witness. An open question supports no other step. Accepted-only breaks every arrow and dashes every boundary | pass | not run | portrait size emulated in Chromium | pass | not run | open | ready for review |
 
 ## Measured
 
@@ -33,10 +34,19 @@ Chromium with software rendering, 1400 × 820. Frame rate on real hardware is un
 | Comparison as a route, count at 5 | 89 | 484 | 92 | 71 |
 | Circuit on the global chart, factor at 5 | 68 | 8848 | 90 | 63 |
 | Circuit as a route, factor at 5 | 29 | 5046 | 79 | 65 |
+| Classes of E01, origin forgotten | 74 | 8144 | 99 | 72 |
+| Classes of E01, maps that move O | 48 | 13710 | 116 | 79 |
+| Classes of E01, the order | 54 | 5014 | 136 | 97 |
 
 The two circuit rows were measured again after the newform line was added, from E01 on the scaffold and, for the route, through the chart. The line itself costs one draw call.
 
-A change of observation takes 4 ms of script, 6 ms at worst. A step on the comparison route takes 6 ms, and 40 ms when every stop changes at once. A step of the circuit takes 4 ms, 14 ms at worst. Setting a choice aside takes 2 ms. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
+A change of observation takes 4 ms of script, 6 ms at worst. A step on the comparison route takes 6 ms, and 40 ms when every stop changes at once. A step of the circuit takes 4 ms, 14 ms at worst. Setting a choice aside takes 2 ms. A step between the classes of E01 takes 14 ms, 27 ms at worst. A lens change took 3 to 5 ms on the first path. Repeated walks through every branch and every observation leave no geometry or texture behind.
+
+## Open before VI01 can close
+
+- A mathematical reviewer for the seven signature rows and the three questions in [VI01_SIGNATURES.md](VI01_SIGNATURES.md), and for CLM-0337 to CLM-0351.
+- The value of the lane of forgetful depth for E01, see [the queue](../REVIEW_QUEUE.md#forgetful-depth).
+- WebKit, a physical iPad in both orientations, and a physical Quest.
 
 ## Open before VI03 and VI04 can close
 

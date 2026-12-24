@@ -49,7 +49,18 @@ async function circuit() {
   await p.close();
 }
 
-await Promise.all([branches(), twist(), circuit()]);
+async function classes() {
+  const p = await strict('#anchor=E01&compare=inclusions&observe=forget');
+  const now = async () => { await p.waitForFunction(() => !ATLAS_APP.classes()?.moving, null, { timeout: 8000 }); return p.evaluate(() => ({ ...ATLAS_APP.classes(), text: document.querySelector('#insp').textContent })); };
+  const s = await now();
+  ok(all(s.text) && s.arrows.every((a) => a.ok) && s.regions.every((r) => r.solid), 'inclusions: every arrow and every boundary is drawn', s.arrows);
+  await p.click('[data-act="observe:open"]');
+  const o = await now();
+  ok(o.open && o.notes.includes('?') && /nobody knows/.test(o.text) && !/not accepted yet/.test(o.text), 'inclusions: a signature decides no open question', o.notes);
+  await p.close();
+}
+
+await Promise.all([branches(), twist(), circuit().then(classes)]);
 ok(errors.length === 0, 'zero page errors', errors.join(' | '));
 await browser.close();
 stop();

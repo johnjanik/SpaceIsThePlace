@@ -28,7 +28,7 @@ Global GL₁ on a curve over 𝔽_q · [T27](FAMILIES_16_30.md#t27) · [T32](FAM
 
 ## CL20
 
-**Shtukas — Moduli stacks of shtukas, base/group/legs/bounds specified** · Q01-015 · MSC2020 14G15 11G09
+**Shtukas — Moduli stacks of shtukas, base/group/legs/bounds specified** · Q01-015 · MSC2020 11G09 14G15
 
 Local equal-characteristic GL₁ · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILIES_16_30.md#t29)
 

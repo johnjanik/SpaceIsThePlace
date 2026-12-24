@@ -28,13 +28,13 @@ Cardinality of an underlying set · [T01](FAMILIES_01_15.md#t01) · [T04](FAMILI
 
 ## ZD02
 
-**Manifold / complex — $\dim_{\mathbb R} S^3=3$, $\dim_{\mathbb C} K3=2$** · Q03-002 · MSC2020 32Q55 14J28
+**Manifold / complex — $\dim_{\mathbb R} S^3=3$, $\dim_{\mathbb C} K3=2$** · Q03-002 · MSC2020 58A05 32Q55 14J28
 
 Real and complex chart dimension · [T08](FAMILIES_01_15.md#t08) · [T17](FAMILIES_16_30.md#t17)
 
 | Principle | Dimension convention |
 |---|---|
-| Structure | Take a pure-dimensional smooth real or complex manifold |
+| Structure | Take a nonempty pure-dimensional smooth real or complex manifold |
 | Symmetry | Diffeomorphisms preserve real dimension and biholomorphisms preserve complex dimension |
 | Dimension | A complex m-chart has 2m real coordinates |
 | Classification | Count local model coordinates over the stated scalar field |
@@ -50,13 +50,13 @@ Real and complex chart dimension · [T08](FAMILIES_01_15.md#t08) · [T17](FAMILI
 
 ## ZD04
 
-**Covering/topological — Cantor space 0** · Q03-004 · MSC2020 54F45 54D30
+**Covering/topological — Cantor space 0** · Q03-004 · MSC2020 54F45 54D20
 
 Lebesgue covering dimension · [T04](FAMILIES_01_15.md#t04) · [T05](FAMILIES_01_15.md#t05)
 
 | Principle | Dimension convention |
 |---|---|
-| Structure | Use nonempty separable metric spaces and open covers |
+| Structure | Use nonempty paracompact Hausdorff spaces and open covers |
 | Symmetry | Homeomorphisms preserve the value |
 | Dimension | Least n for which each open cover admits an open refinement of multiplicity at most n+1, infinite if no finite bound exists |
 | Classification | Multiplicity counts simultaneous membership at a point |
@@ -68,7 +68,7 @@ Lebesgue covering dimension · [T04](FAMILIES_01_15.md#t04) · [T05](FAMILIES_01
 
 **Loss.** This invariant ignores metric scaling and point count.
 
-**Check.** Both the Cantor set and ℚ_p have clopen bases and dimension zero. The analytic affine line over ℚ_p has analytic dimension one, a different measurement on a different object.
+**Check.** Both the Cantor set and ℚ_p have countable clopen bases and dimension zero. The analytic affine line over ℚ_p has analytic dimension one, a different measurement on a different object.
 
 ## ZD05
 
@@ -114,4 +114,4 @@ Minkowski or box dimension · [T10](FAMILIES_01_15.md#t10) · [T04](FAMILIES_01_
 
 **Check.** For {0} ∪ {1/n for n≥1}, countability gives Hausdorff dimension zero. The first c/√ε points are separated by more than 2ε for small fixed c. The remaining tail fits in an interval of length O(√ε). Hence N(ε) has order ε^(−1/2) and box dimension is 1/2.
 
-**References.** Hurewicz and Wallman, *Dimension Theory*, Falconer, *Fractal Geometry*, chapters 2–3, Hutchinson, *Fractals and Self-Similarity*. See [the earlier dimension examples](DIMENSIONS.md).
+**References.** Hurewicz and Wallman, *Dimension Theory*, for separable metric spaces, Engelking, *Dimension Theory*, chapter 3, for normal spaces, Falconer, *Fractal Geometry*, chapters 2–3, Hutchinson, *Fractals and Self-Similarity*. See [the Cantor examples C01 and C02](FOUNDATIONS.md) and [the earlier dimension examples](DIMENSIONS.md).

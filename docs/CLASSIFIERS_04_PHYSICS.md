@@ -6,7 +6,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL11
 
-**9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions** · Q04-011 · MSC2020 22E15 53D10 57T15 14A15
+**9 — $\mathrm U(3)$, odd-dimensional contact/homogeneous spaces — Higher varieties with explicit dimensions** · Q04-011 · MSC2020 22E15 53D10 22F30 14A15
 
 [T19](FAMILIES_16_30.md#t19) · [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26)
 
@@ -21,7 +21,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
 | U(3) | 22E15 | ZD02 | Three imaginary diagonal entries and three arbitrary complex entries give nine real parameters. |
-| Homogeneous contact S⁹ | 53D10 57T15 | ZD02 | U(5)/U(4) has dimension 25−16=9 and its standard contact distribution has rank eight. |
+| Homogeneous contact S⁹ | 53D10 22F30 | ZD02 | U(5)/U(4) has dimension 25−16=9 and its standard contact distribution has rank eight. |
 | Projective ninefold | 14A15 | ZD03 | ℙ⁹ over ℂ has Krull dimension nine and real analytic dimension eighteen. |
 
 **G** Evaluate at one unit vector. **T** Skew-Hermitian matrices describe the Lie algebra. **Cn** Harmonic analysis on the group uses Haar measure. **Sch** The quotient has a principal bundle presentation.
@@ -77,7 +77,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| M-theory low-energy spacetime | 83E50 | ZD02 | Eleven real Lorentzian dimensions, for example flat signature (1,10). |
+| M-theory low-energy spacetime | 83E50 | ZD02 | Eleven real Lorentzian dimensions, for example the flat metric with one time and ten space directions. |
 | Higher gauge field C₃ | 83E50 81T30 | Form degree | Degree three and local field-strength degree four. The configuration space has no assigned dimension eleven. |
 
 **G** Probe potentials on opens. **T** Exterior powers count alternating tensor components. **Cn** Quantization requires more than a component count. **Sch** Gluing potentials can involve higher gauge data.
@@ -90,7 +90,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL14
 
-**12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime)** · Q04-014 · MSC2020 53C35 57T15 14J27 81T30
+**12 — Quaternionic projective space $\mathbb{HP}^3$ — Elliptic fibrations in F-theory (not literal 12D spacetime)** · Q04-014 · MSC2020 53C35 22F30 14J27 81T30
 
 [T13](FAMILIES_01_15.md#t13) · [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26)
 
@@ -104,8 +104,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| Quaternionic projective space ℍP³ | 53C35 57T15 | ZD02 | Three quaternionic coordinates give twelve real dimensions. |
-| Elliptic fibration and F-theory | 14J27 81T30 | ZD17 | Over a complex b-fold the smooth relative curve gives total complex dimension b+1. A fourfold over a threefold is real eight on smooth charts. No universal twelve-dimensional spacetime is asserted. |
+| Quaternionic projective space ℍP³ | 53C35 22F30 | ZD02 | ℍPᵐ is the space of quaternionic lines in ℍᵐ⁺¹. Its charts have m quaternionic coordinates, so ℍP³ has twelve real dimensions. |
+| Elliptic fibration and F-theory | 14J27 81T30 | ZD17 | Over a complex b-fold the smooth relative curve gives total complex dimension b+1. A fourfold over a threefold is real eight on smooth charts. F-theory on a Calabi–Yau total space is type IIB theory compactified on the base, with the fiber modulus up to SL₂(ℤ) as axio-dilaton and seven-branes along the discriminant. Its 10−2b extended dimensions and the 2b+2 real dimensions of the total space add up to twelve. No twelve-dimensional spacetime is asserted. |
 
 **G** Singular fibers require local analysis. **T** Quaternionic lines have four real coordinates per affine parameter. **Cn** No extra physical time is inferred. **Sch** An elliptic modulus encodes additional data.
 

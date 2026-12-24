@@ -56,7 +56,7 @@ Self-similar fractal model · [T10](FAMILIES_01_15.md#t10)
 
 **G** Small-radius covers test box dimension. **T** No tensor reconstruction chosen. **Cn** Continuous function algebras alone retain only compact topology. **Sch** Cylinder data live on the coding space.
 
-**Check.** The [middle-thirds example C02](FOUNDATIONS.md) has s=log 2/log 3. Retaining the two outer quarters instead gives s=1/2. Both spaces are homeomorphic to Cantor space. The equality of dimensions here does not extend to arbitrary sets.
+**Check.** The [middle-thirds example C02](FOUNDATIONS.md) has s=log 2/log 3. Retaining the two outer quarters instead gives s=1/2. Both spaces are homeomorphic to Cantor space. The equality of dimensions here does not extend to arbitrary sets, as the reciprocals in [ZD16](CLASSIFIERS_03_SPACES.md#zd16) show.
 
 ## G09
 

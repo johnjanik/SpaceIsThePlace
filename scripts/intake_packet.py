@@ -85,9 +85,10 @@ def corrections(text):
         section = (docs / known[key][0]).read_text(encoding='utf-8').split(f'\n## {key}\n')[1].split('\n## ')[0]
         check(new in section, f'{key} correction is not in the review')
         count += 1
-    for path, new in re.findall(r'^- \[.+?\]\(\.\./\.\./(\w+\.md)#[\w-]+\) .*\n  Now: “(.*)”$', text, re.M):
+    for path, new in re.findall(r'^- \[.+?\]\(\.\./\.\./([\w/-]+\.md)(?:#[\w-]+)?\) .*\n  Now: “(.*)”$', text, re.M):
         check(new in (docs / path).read_text(encoding='utf-8'), f'{path} correction is not in the text')
         count += 1
+    check(count == len(re.findall(r'^  Now: “', text, re.M)), 'a correction was not compared with the reviews')
     return count
 
 

@@ -58,7 +58,7 @@ One elliptic curve through several realizations · [T27](FAMILIES_16_30.md#t27) 
 
 | Principle | Dimension convention |
 |---|---|
-| Structure | Fix an elliptic curve over ℚ, an embedding into ℂ and a regular proper flat integral model over Spec ℤ |
+| Structure | Fix an elliptic curve over ℚ, an embedding of an algebraic closure of ℚ into ℂ and a regular proper flat integral model over Spec ℤ |
 | Symmetry | Changes of basis preserve realization rank |
 | Dimension | The curve has Krull dimension one. The model has Krull dimension two. Complex points form a real surface of complex dimension one |
 | Classification | Each value belongs to a specified incarnation |
@@ -96,7 +96,7 @@ Virtual dimension of a derived zero locus · [T34](FAMILIES_31_45.md#t34) · [T2
 
 ## ZD08
 
-**Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field** · Q03-008 · MSC2020 14D23 14D22
+**Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field** · Q03-008 · MSC2020 14D23 14A20
 
 Dimension of an algebraic quotient stack · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26)
 
@@ -132,15 +132,15 @@ Bundle and curve classifier dimensions · [T32](FAMILIES_31_45.md#t32) · [T26](
 
 **G** A point is a bundle while C is held fixed. **T** The adjoint representation supplies the deformation bundle. **Cn** An analytic gauge presentation requires separate choices. **Sch** Shifting puts infinitesimal automorphisms in degree −1.
 
-**Placement.** Store the fixed curve, bundle, bundle stack and varying-curve stack separately. Non-quasi-compactness alone implies no infinite local dimension.
+**Placement.** Store the fixed curve, bundle, bundle stack and varying-curve stack separately. Non-quasi-compactness alone does not imply infinite local dimension.
 
-**Loss.** Tangent directions by themselves overcount stack dimension.
+**Loss.** Tangent directions by themselves exceed the stack dimension by h⁰(C,ad P), which can be zero.
 
 **Check.** For GL₂ at genera 0,1,2,3,10 the dimensions are −4,0,4,8,36. By contrast varying the curve itself at g=3 gives dimension 3g−3=6 for the curve stack. Every underlying curve has dimension one.
 
 ## ZD21
 
-**Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field** · Q03-008 · MSC2020 14D22 14D23
+**Stack — $\dim BG=-\dim G$ for smooth algebraic group over a field** · Q03-008 · MSC2020 14L30 14D22 14D23
 
 Geometric quotient versus ambient and stack dimensions · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45.md#t32)
 

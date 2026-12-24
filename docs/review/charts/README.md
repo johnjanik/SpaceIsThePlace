@@ -10,4 +10,4 @@ One file per packet: `chart-01.md` â€¦ `chart-13.md` for C packets, `r-01.md` â€
 
 **Publication** is the integrator's, one packet (or one edge, if split) per atomic commit, per the plan's checklist: real IDs assigned against current main, stream appends, exact-edge `support.refs`, card corrections, tests, regenerated bundle, inventory and coverage, fixture updates per [PINNED_FIXTURES.md](../PINNED_FIXTURES.md). Acceptance afterward is the owner's, never the drafter's.
 
-**Ledgers.** The packets on intake rows, R06 to R09, have a second file such as `r-06-ledger.md` with one line per review. The publisher writes both files from the merged reviews.
+**Ledgers.** The packets on intake rows, R02b, R03b and R06 to R09, have a second file such as `r-06-ledger.md` with one line per review. The publisher writes both files from the merged reviews.

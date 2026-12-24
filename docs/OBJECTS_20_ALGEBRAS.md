@@ -76,4 +76,4 @@ Gelfand–Naimark–Segal construction · [T36](FAMILIES_31_45.md#t36) · [T11](
 
 **Check.** Identify a with aρ^(1/2) in Hilbert–Schmidt space. Only r columns vary in an eigenbasis. For M₂ a pure state gives dimension two and the normalized trace gives four.
 
-**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2. Compare [NQ01](OBJECTS_19_CATEGORIES.md#nq01) for algebraic Morita equivalence.
+**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2. Compare [PR14](CLASSIFIERS_05_REPRESENTATIONS.md#pr14) for algebraic and [NQ01](OBJECTS_19_CATEGORIES.md#nq01) for derived Morita equivalence.

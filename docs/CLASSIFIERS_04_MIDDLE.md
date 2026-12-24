@@ -26,9 +26,9 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Gravitational instantons | 53C25 | ZD02 | For example the Eguchi–Hanson metric on the cotangent bundle of the real two-sphere gives 2+2. |
 | Hopf and primary Kodaira surfaces | 32J15 | ZD02 | Complex two even without Kähler metrics. A scalar primary Hopf surface is a contraction quotient of punctured ℂ². |
 | Kodaira–Thurston manifold | 53D05 22E25 | ZD02 | A compact quotient of the real Heisenberg group times ℝ has dimension 3+1 and admits a primary Kodaira complex structure. |
-| Exotic ℝ⁴ and the E₈ intersection form example | 57R55 57K40 | ZD02 | An exotic ℝ⁴ is smooth. The closed simply connected topological E₈ manifold has topological manifold dimension four and no smoothing. Its form has rank eight. |
+| Exotic ℝ⁴ and the E₈ intersection form example | 57R55 57K40 | ZD02 L01 | An exotic ℝ⁴ is a smooth manifold homeomorphic and not diffeomorphic to ℝ⁴. The closed simply connected topological E₈ manifold has topological manifold dimension four and no smoothing. Its form has rank eight. |
 | Hilbert modular surfaces and stacks | 14G35 11F41 | ZD02 ZD08 | Two upper half-planes give real four in analytic charts. |
-| 𝒜₁ × 𝒜₁ | 14K10 | ZD08 | Complex dimension 1+1. This product parameterizes pairs and is smaller than 𝒜₂. |
+| 𝒜₁ × 𝒜₁ | 14K10 | ZD08 | Complex dimension 1+1. This product parameterizes ordered pairs of elliptic curves and is smaller than 𝒜₂. |
 | Primitively polarized K3 moduli | 14J10 14J28 | ZD08 | Fixed degree over ℂ gives dimension 19 on the moduli stack. |
 | Noncommutative K3 category | 14F08 | ZD23 | A Serre functor given by shift two supplies no real four-dimensional metric. |
 | Quantum four-torus and Moyal ℝ⁴ | 58B34 53D55 | ZD09 | Four with the flat torus triple and the localized flat Moyal convention respectively. |
@@ -43,7 +43,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL07
 
-**5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified** · Q04-007 · MSC2020 53D10 53C25 53C50 14D22 14D23
+**5 — Sasakian and contact manifolds, $\mathrm{AdS}_5$ — Higher moduli and character varieties, dimensions specified** · Q04-007 · MSC2020 53D10 53C25 53C50 14M35 14D22 14D23
 
 [T19](FAMILIES_16_30.md#t19) · [T14](FAMILIES_01_15.md#t14) · [T32](FAMILIES_31_45.md#t32)
 
@@ -58,8 +58,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
 | Contact and Sasakian S⁵ | 53D10 53C25 | ZD02 | Real five, with contact distribution of rank four. |
-| AdS₅ | 53C50 | ZD02 | One regular hyperboloid constraint in signature (2,4) gives five. Passing to its universal cover preserves dimension. |
-| Character varieties and higher moduli | 14D22 14D23 | ZD08 | The GL₁ character variety of a free group on five generators is a five-dimensional complex torus. Its conjugation stack has complex dimension four. No general higher-moduli value follows. |
+| AdS₅ | 53C50 | ZD02 | One regular hyperboloid constraint in signature (2,4), two time and four space directions, gives five. Passing to its universal cover preserves dimension. |
+| Character varieties and higher moduli | 14M35 14D22 14D23 | ZD08 | The GL₁ character variety of a free group on five generators is the algebraic torus (ℂ×)⁵ of complex dimension five. Its conjugation stack has complex dimension four. No general higher-moduli value follows. |
 
 **G** Test contact volume by the square of dα wedged with α. **T** The contact hyperplanes carry a conformal symplectic pairing. **Cn** Wave operators require the Lorentzian metric. **Sch** A stack can retain scalar stabilizers.
 
@@ -102,7 +102,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 ## FL09
 
-**7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry** · Q04-009 · MSC2020 53C29 53C10 57R60 55R25 57T15 22E15 58H05 58B34 46L67
+**7 — $G_2$ manifolds, exotic 7-spheres, Berger space $\mathrm{SO}(5)/\mathrm{SO}(3)$ (appropriate embedding) — $[M^7/G]$ (stack dimension depends on $G$), quantum $G_2$ spaces, octonionic geometry** · Q04-009 · MSC2020 53C29 53C10 57R60 55R25 22F30 22E15 58H05 58B34 46L67
 
 [T22](FAMILIES_16_30.md#t22) · [T23](FAMILIES_16_30.md#t23) · [T32](FAMILIES_31_45.md#t32) · [T37](FAMILIES_31_45.md#t37)
 
@@ -118,7 +118,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 |---|---|---|---|
 | G₂ manifolds and imaginary octonions | 53C29 53C10 | ZD02 | The imaginary subspace has real dimension seven within the eight-dimensional octonions. Torsion-free is extra. |
 | Milnor exotic spheres | 57R60 55R25 | ZD02 | Certain S³ bundles over S⁴ have total dimension seven and are homeomorphic but not diffeomorphic to S⁷. |
-| Berger space | 57T15 22E15 | ZD02 | SO(5)/SO(3) with the irreducible embedding on trace-free real symmetric 3-by-3 matrices. |
+| Berger space | 22F30 22E15 | ZD02 | SO(5)/SO(3) with the irreducible embedding on trace-free real symmetric 3-by-3 matrices. |
 | Differentiable quotient stack of M⁷ by G | 58H05 | Smooth stack | For a Lie group action use atlas dimension minus relative dimension, 7−dim G. A finite group preserves seven. |
 | Quantum G₂ models | 58B34 46L67 | ZD09 | Seven for the chosen isospectral torus model in NQ16. The compact quantum group in NQ24 needs its own operator. |
 

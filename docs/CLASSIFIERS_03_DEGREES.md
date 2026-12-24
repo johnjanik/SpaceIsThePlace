@@ -52,7 +52,7 @@ Cohomological dimension of global sections · [T33](FAMILIES_31_45.md#t33) · [T
 
 ## ZD19
 
-**Cohomological — Groups, sheaves and Galois groups** · Q03-006 · MSC2020 11R34 20E18
+**Cohomological — Groups, sheaves and Galois groups** · Q03-006 · MSC2020 12G10 20E18
 
 Continuous ℓ-cohomological dimension · [T27](FAMILIES_16_30.md#t27) · [T33](FAMILIES_31_45.md#t33)
 
@@ -60,11 +60,11 @@ Continuous ℓ-cohomological dimension · [T27](FAMILIES_16_30.md#t27) · [T33](
 |---|---|
 | Structure | Take the profinite absolute Galois group of a field and discrete ℓ-primary torsion modules with continuous action |
 | Symmetry | Changing the separable closure preserves the invariant |
-| Dimension | Bound the nonvanishing degrees of continuous cohomology over all such modules |
+| Dimension | Take the supremum, possibly infinite, of the nonvanishing degrees of continuous cohomology over all such modules |
 | Classification | Use the ordinary ℓ-cohomological dimension with this torsion convention |
 | Realization | For a finite field the Galois group is procyclic, isomorphic to the profinite completion of ℤ |
 
-**G** Continuous homomorphisms to ℤ/ℓ give nonzero first cohomology with trivial action. **T** Finite coefficient systems include tensor powers of finite characters. **Cn** No operator topology replaces continuity of the action. **Sch** The field’s small étale topos realizes discrete continuous Galois modules.
+**G** Nonzero continuous homomorphisms to ℤ/ℓ give nonzero first cohomology with trivial action. **T** Finite coefficient systems include tensor powers of finite characters. **Cn** No operator topology replaces continuity of the action. **Sch** The field’s small étale topos realizes discrete continuous Galois modules.
 
 **Placement.** Name the prime and the continuity convention. Separate this invariant from Krull dimension and from an individual étale cohomology group.
 
@@ -74,7 +74,7 @@ Continuous ℓ-cohomological dimension · [T27](FAMILIES_16_30.md#t27) · [T33](
 
 ## ZD14
 
-**Homotopy truncation and cohomological degree — Higher groupoids, spectra, derived categories (not geometric dimension)** · Q03-014 · MSC2020 55P20 18N60
+**Homotopy truncation and cohomological degree — Higher groupoids, spectra, derived categories (not geometric dimension)** · Q03-014 · MSC2020 55S45 55P20 18N60
 
 Homotopy truncation of spaces · [T06](FAMILIES_01_15.md#t06) · [T34](FAMILIES_31_45.md#t34)
 

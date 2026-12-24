@@ -144,19 +144,34 @@ export function workedCurve(a: number): { points: string[]; moves: Record<string
 /** A point of the worked curve in the plane, or O with both coordinates infinite. */
 export type PlanePoint = [number, number];
 
-/** The two real pieces of y² = x³ + ax for a < 0, each as a closed run of points: the oval first, then the branch through O. */
-export function realPieces(a: number, steps = 96): [PlanePoint[], PlanePoint[]] {
-  const n = Math.sqrt(-a);
-  const height = (x: number) => Math.sqrt(Math.max(0, x ** 3 + a * x));
+/** The real roots of x³ + ax + b in order, for a cubic without a double root. */
+function realRoots(a: number, b: number): number[] {
+  if (b === 0) return a < 0 ? [-Math.sqrt(-a), 0, Math.sqrt(-a)] : [0];
+  if (4 * a ** 3 + 27 * b ** 2 < 0) {
+    const m = 2 * Math.sqrt(-a / 3);
+    const t = Math.acos((3 * b) / (a * m)) / 3;
+    return [0, 1, 2].map((k) => m * Math.cos(t - (2 * Math.PI * k) / 3)).sort((x, y) => x - y);
+  }
+  const s = Math.sqrt(b ** 2 / 4 + a ** 3 / 27);
+  return [Math.cbrt(-b / 2 + s) + Math.cbrt(-b / 2 - s)];
+}
+
+/** The real pieces of a smooth curve y² = x³ + ax + b, each as a closed run of points: the oval when there is one, then the branch through O. */
+export function realPieces(a: number, b = 0, steps = 96): PlanePoint[][] {
+  const roots = realRoots(a, b);
+  const last = roots[roots.length - 1];
+  const reach = Math.max(1, Math.abs(last));
+  const height = (x: number) => Math.sqrt(Math.max(0, x ** 3 + a * x + b));
   const run = (x: (f: number) => number) => Array.from({ length: steps }, (_, i): PlanePoint => {
     const f = (i / steps) * 2 * Math.PI;
     const at = x(f);
     return at === Infinity ? [Infinity, Infinity] : [at, (i * 2 < steps ? 1 : -1) * height(at)];
   });
+  const share = (f: number) => (1 - Math.cos(f)) / 2;
   return [
-    run((f) => (-n / 2) * (1 + Math.cos(f))),
-    /* x runs from n to infinity and back; halfway stands O. */
-    run((f) => { const u = (1 - Math.cos(f)) / 2; return u > 1 - 1e-9 ? Infinity : n / (1 - u); }),
+    ...(roots.length === 3 ? [run((f) => roots[0] + (roots[1] - roots[0]) * share(f))] : []),
+    /* x runs from the last root to infinity and back; halfway stands O. */
+    run((f) => { const u = share(f); return u > 1 - 1e-9 ? Infinity : last + (reach * u) / (1 - u); }),
   ];
 }
 

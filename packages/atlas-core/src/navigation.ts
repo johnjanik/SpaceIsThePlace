@@ -6,6 +6,7 @@ import { crossing, type EvidenceFilter } from './evidence.js';
 import { observationSet } from './observation.js';
 import { circuitEntries, circuitSet } from './circuit.js';
 import { inclusionSet } from './inclusions.js';
+import { squareSet } from './square.js';
 
 export const VIEWS = ['scaffold', 'worlds', 'route', 'wheel'] as const;
 export type ViewName = (typeof VIEWS)[number];
@@ -20,7 +21,7 @@ export interface NavState {
   filter: EvidenceFilter;
   /** Choices set aside, sorted. */
   withheld: string[];
-  /** An open comparison and the stop in use. Observation sets and chart circuits show in Worlds or as a path in Route, inclusions on the scaffold. */
+  /** An open comparison and the stop in use. Observation sets and chart circuits show in Worlds or as a path in Route, inclusions on the scaffold, a square on the scaffold or as a path in Route. */
   compare: string | null;
   observe: string | null;
 }
@@ -48,6 +49,8 @@ export function comparisonStops(data: AtlasData, id: string): { label: string; a
   if (pair) return { label: pair.label, anchor: pair.anchor, entries: [pair.anchor], stops: pair.observations.map((o) => o.id), views: PAIR };
   const nest = inclusionSet(data, id);
   if (nest) return { label: nest.label, anchor: nest.anchor, entries: [nest.anchor], stops: nest.stops.map((s) => s.id), views: ['scaffold'] };
+  const sq = squareSet(data, id);
+  if (sq) return { label: sq.label, anchor: sq.anchor, entries: sq.entries, stops: sq.stops.map((s) => s.id), views: ['scaffold', 'route'] };
   const tour = circuitSet(data, id);
   return tour && { label: tour.label, anchor: tour.anchor, entries: circuitEntries(data, tour), stops: tour.stops.map((s) => s.id), views: PAIR };
 }

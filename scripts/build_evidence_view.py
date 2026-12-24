@@ -2,7 +2,7 @@
 """Generate data/views/evidence.json, the viewer's evidence projection (VI00b).
 
 Inputs: docs/review/applications/*.json (proposed typed applications),
-docs/review/comparisons/*.json (dimension table, observations, chart circuit, inclusions),
+docs/review/comparisons/*.json (dimension table, observations, chart circuit, inclusions, square),
 the claim stream, the charts, records, relations, the edge-type registry, docs/LANES.md and the
 signature table each application names. Output: only what those reach. Each
 claim comes with its prerequisite closure, hypotheses, source and both statuses.
@@ -598,6 +598,159 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     return cmp
 
 
+# The five steps of a square over a classifier: the kind of each input, the kind of the result, and what the witness has to state.
+# "legs" is an ordered pair.
+SQUARE = {
+    "ET10.universal-family": ({"classifier": "classifier", "problem": "problem"}, "universal-family", "universal-family"),
+    "ET10.classifying-map": ({"base": "test-scheme", "classifier": "classifier", "family": "pointed-family"}, "classifying-map", "classifying-point"),
+    "ET09.base-change": ({"legs": ["classifying-map", "universal-family"]}, "pointed-family", "family-pullback"),
+    "ET04.sameness-witness": ({"source": "pointed-family", "target": "pointed-family", "notion": "notion"}, "pointed-isomorphism", "pointed-isomorphism"),
+    "ET12.cartesian": ({"map": "classifying-map", "projection": "universal-family", "family": "pointed-family", "pullback": "pointed-family", "comparison": "pointed-isomorphism"},
+                       "cartesian-square", "cartesian-square"),
+}
+
+
+def fill(x, names, ctx):
+    """A name in braces stands for a calculated value, so a text cannot state another one."""
+    if isinstance(x, list):
+        return [fill(v, names, ctx) for v in x]
+    if isinstance(x, dict):
+        return {k: fill(v, names, ctx) for k, v in x.items()}
+    if not isinstance(x, str):
+        return x
+    for name in re.findall(r"\{(\w+)\}", x):
+        need(name in names, f"{ctx}: no calculated value is called {name}")
+    return re.sub(r"\{(\w+)\}", lambda m: names[m[1]], x)
+
+
+def check_square(cmp, records, edges, types, principles, claims, cite):
+    """The pullback square over a classifier, in the typed steps of its review fixture.
+    A control changes one thing. The calculation must then fail at the step that the control names."""
+    ctx, edge = f"square {cmp['id']}", edges.get(cmp["relation"])
+    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    need(edge is not None, f"{ctx}: relation {cmp['relation']} unresolved")
+    need(cmp["anchor"] == edge["a"] and cmp["entries"] == [edge["a"], edge["b"]], f"{ctx}: must be entered at the two ends of {cmp['relation']}")
+    need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
+    locator(cmp["source"], ctx)
+    calc, terms = script("check_square"), cmp["terms"]
+    need(cmp["fixture"] == calc.FIXTURE, f"{ctx}: the calculation reads {calc.FIXTURE}")
+    fixture = calc.fixture()
+    need(fixture["edge"] == cmp["relation"], f"{ctx}: the fixture is about {fixture['edge']}")
+    for k, x in [*terms.items(), *cmp["nodes"].items()]:
+        need(x.get("label") and x.get("text"), f"{ctx}: {k} has no name or no explanation")
+        need("record" not in x or x["record"] in records, f"{ctx}: {k} unresolved")
+
+    def rests(ids):
+        seen, queue = set(), list(ids)
+        while queue:
+            i = queue.pop()
+            if i not in seen and i in claims:
+                seen.add(i)
+                queue += claims[i].get("dependsOn", [])
+        return seen
+
+    # Steps: type, inputs and result come from the fixture, the witness from the packet, and the signature row repeats both.
+    steps, arrows, rows, made = cmp["steps"], {a["id"]: a for a in cmp["arrows"]}, signature_rows(cmp["signature"]), {}
+    need([s["id"] for s in steps] == [s["id"] for s in fixture["steps"]], f"{ctx}: steps differ from those of {cmp['fixture']}")
+    outs = {s["out"] for s in fixture["steps"]}
+    need(len(arrows) == len(cmp["arrows"]), f"{ctx}: duplicate arrow")
+    for s, given in zip(steps, fixture["steps"]):
+        at = f"{ctx} step {s['id']}"
+        s.update({k: given[k] for k in ("type", "roles", "out")})
+        need(s["type"] in types and s["type"] in SQUARE, f"{at}: {s['type']} builds no square")
+        need(s.get("label") and s.get("short"), f"{at}: has no name")
+        ports, result, predicate = SQUARE[s["type"]]
+        need(set(s["roles"]) == set(ports), f"{at}: roles {sorted(s['roles'])} differ from the signature")
+        need(len(s["witness"]) == 1 and s["witness"][0] in claims, f"{at}: needs one witness")
+        c = claims[s["witness"][0]]
+        need(c["subject"] == {"type": "edge", "ref": cmp["relation"]} and c["predicate"] == predicate, f"{at}: needs a claim on {cmp['relation']} that states {predicate}, {s['witness'][0]} states {c['predicate']}")
+        for role, want in ports.items():
+            got = s["roles"][role]
+            for term, kind in zip(got, want) if isinstance(want, list) else [(got, want)]:
+                need(terms.get(term, {}).get("kind") == kind, f"{at}: {term} is a {terms.get(term, {}).get('kind')} where {role} needs a {kind}")
+                need(term not in outs or term in made, f"{at}: {term} is used before it is constructed")
+                need(term not in outs or made[term] in rests(s["witness"]), f"{at}: {s['witness'][0]} does not rest on {made.get(term)}, which gives {term}")
+        need(terms.get(s["out"], {}).get("kind") == result, f"{at}: output {s['out']} is not a {result}")
+        made[s["out"]] = s["witness"][0]
+        cite(s["witness"], at)
+        arrow, row = arrows.get(s["id"]), rows.get(s["id"])
+        need(arrow is not None and arrow.get("step") == s["id"], f"{at}: no arrow draws it")
+        need(row is not None, f"{at}: no signature row in {cmp['signature']}")
+        need(row[0] == f"{arrow['from']}→{arrow['to']}" and row[1].split() == [s["type"]]
+             and dict(x.split("=") for x in row[2].split()) == {r: ",".join(v) if isinstance(v, list) else v for r, v in s["roles"].items()}
+             and row[3] == s["out"] and row[4] == cmp["scope"]["key"] and [f"CLM-{int(i):04d}" for i in row[5].split()] == s["witness"], f"{at}: differs from its signature row in {cmp['signature']}")
+    need(set(terms) == {t for s in steps for v in s["roles"].values() for t in (v if isinstance(v, list) else [v])} | outs, f"{ctx}: terms differ from those of the steps")
+
+    # The picture: every arrow belongs to a step or cites a claim, and the three marks are one origin.
+    nodes, order = cmp["nodes"], [s["id"] for s in steps]
+    need(set(cmp["layout"]) == set(nodes), f"{ctx}: the layout must place every corner")
+    for a in cmp["arrows"]:
+        need(a["from"] in nodes and a["to"] in nodes and a["from"] != a["to"], f"{ctx} arrow {a['id']}: its ends are no corners")
+        need(a["step"] in order and "claims" not in a if "step" in a else a.get("claims"), f"{ctx} arrow {a['id']}: needs a step or a claim")
+        cite(a.get("claims", []), f"{ctx} arrow {a['id']}")
+    need(all(any(k in (a["from"], a["to"]) for a in cmp["arrows"]) for k in nodes), f"{ctx}: a corner has no arrow")
+    need([k for k, v in nodes.items() if "mark" in v] == ["E01", "P", "U"], f"{ctx}: the origin has three marks, on E01, P and U")
+
+    # The numbers, each from the calculation and stated by its claim.
+    w, by = calc.worked(), cmp["worked"]
+    pair = lambda other: f"{w['source']['equation']}, {other['equation']}"
+
+    def states(i, predicate, subject, domain, value=None, words=()):
+        at = f"{ctx} calculation"
+        need(i in claims, f"{at}: claim {i} unresolved")
+        c = claims[i]
+        need((c["subject"], c["predicate"], c.get("domain")) == (subject, predicate, domain), f"{at}: {i} is not a {predicate} claim about {', '.join((domain or {'': subject['ref']}).values())}")
+        need(value is None or c["value"] == value, f"{at}: {i} says {c['value']}, the calculation gives {value}")
+        for word in words:
+            need(word in c["hypotheses"], f"{at}: {i} does not state {word}")
+        cite([i], at)
+
+    relation, curve, classifier = {"type": "edge", "ref": cmp["relation"]}, {"type": "record", "ref": edge["b"]}, {"type": "record", "ref": edge["a"]}
+    states(by["chart"], "weierstrass-chart", classifier, None)
+    states(by["comparison"], "chart-comparison", relation, {"pair": pair(w["lift"]), "base": "ℚ"}, w["map"],
+           [w["inverse"], w["second"], f"{w['factor']} and", w["jump"], str(w["source"]["discriminant"]), str(w["lift"]["discriminant"]), calc.point(w["lift"]["at"])])
+    states(by["twist"], "pointed-isomorphism", curve, {"pair": pair(w["twist"]), "base": "ℚ"}, "not isomorphic", [w["twist"]["needs"]])
+    states(by["extended"], "pointed-isomorphism", curve, {"pair": pair(w["twist"]), "base": w["field"]}, "isomorphic by u = √2", [w["twist"]["map"]])
+    for i, e in zip(by["j"], (w["source"], w["twist"])):
+        states(i, "j-invariant", curve, {"example": e["equation"]}, e["j"])
+    states(by["points"], "rational-points", curve, {"example": w["source"]["equation"]}, ", ".join(a for a, _ in w["points"]))
+    need(calc.doubling() == len(w["points"]) == 4, f"{ctx} calculation: x ↦ 2x must send all four rational points to O")
+    states(by["doubling"], "commuting-square", relation, None, None, ["multiplication by 2", "degree 4", "all four rational points to O"])
+    by["numbers"] = w
+    for m in cmp["members"]:
+        m.update(calc.curve(*m["at"]))
+    need([m["at"] for m in cmp["members"][:2]] == [w["source"]["at"], w["twist"]["at"]], f"{ctx}: the first two curves of the family must be those of the calculation")
+    need(len({tuple(m["at"]) for m in cmp["members"]}) == len({m["id"] for m in cmp["members"]}) == len(cmp["members"]), f"{ctx}: duplicate curve in the family")
+    names = calc.names(w)
+    cmp["arrows"], cmp["stops"] = fill(cmp["arrows"], names, ctx), fill(cmp["stops"], names, ctx)
+
+    stops = cmp["stops"]
+    need(len({s["id"] for s in stops}) == len(stops), f"{ctx}: duplicate stop")
+    need([s["step"] for s in stops if "step" in s] == order, f"{ctx}: the stops must follow the steps in order")
+    need(stops[0]["picture"] == "tether" and all(s["picture"] != "tether" for s in stops[1:]), f"{ctx}: must begin with the line for the reader")
+    need(sorted(s["change"]["kind"] for s in stops if "change" in s) == ["lift", "map", "omit", "origin", "reverse"], f"{ctx}: needs each of the five changes once")
+    witness = {s["id"]: s["witness"] for s in steps}
+    for s in stops:
+        at = f"{ctx} stop {s['id']}"
+        need(s["picture"] in ("tether", "square", "origin", "line", "chart"), f"{at}: unknown picture")
+        need(all(s.get(k) for k in ("group", "short", "label", "says", "limit", "claims")), f"{at}: a text or a claim is missing")
+        need(("path" in s) == ("step" in s or s["picture"] == "line"), f"{at}: a step, and only a step, says what it keeps and what leads back")
+        if "path" in s:
+            check_stop(s["path"], principles, at, False)
+        rest = witness[s["step"]] if "step" in s else [i for k in ("universal", "restrict", "identify") for i in witness[k]] if s["picture"] == "origin" and "change" not in s else s["claims"]
+        need(s["claims"] == rest, f"{at}: must rest on {', '.join(rest)}")
+        cite(s["claims"] + s.get("cites", []), at)
+        need(("breaks" in s) == ("change" in s), f"{at}: a change, and only a change, breaks a step")
+        if "change" in s:
+            try:
+                step, s["fails"] = calc.breaks(s["change"], fixture)
+            except (SystemExit, ValueError) as err:
+                raise EvidenceError(f"{at}: {err}") from None
+            need(step is not None, f"{at}: this change breaks nothing")
+            need(step == s["breaks"], f"{at}: this change breaks {step}, not {s['breaks']}")
+    return cmp
+
+
 def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
     ctx = f"comparison {cmp['id']}"
     need(cmp["anchor"] in records, f"{ctx}: anchor unresolved")
@@ -750,6 +903,8 @@ def build(data_dir=None, apps_dir=None):
             check_circuit(cmp, records, load(chart), comparisons.get(cmp["examples"]), types, principles, claims, cite)
         elif cmp["kind"] == "inclusions":
             check_inclusions(cmp, records, types, principles, claims, cite)
+        elif cmp["kind"] == "square":
+            check_square(cmp, records, edges, types, principles, claims, cite)
         else:
             check_comparison(cmp, records, edges, principles, claims, lanes, cite)
         comparisons[cmp["id"]] = cmp

@@ -20,7 +20,8 @@ PRINCIPLES = ['structure', 'symmetry', 'dimension', 'classification', 'realizati
 FAMILY = {'O': 'Objects', 'Q': 'Classifiers and comparisons', 'T': 'Families', 'X': 'Further names'}
 RESOLUTIONS = ['resolved', 'partial', 'ambiguous', 'missing', 'out-of-scope']
 # The pages that explain the claims, in an order in which each one needs only itself and earlier ones.
-PAGES = ['PILOTS_01_02', *(f'PILOT_0{n}' for n in range(3, 9)), 'charts/r-04', 'PROPOSAL_R05_CLASSIF', 'visualization/VI01_SIGNATURES',
+PAGES = ['PILOTS_01_02', *(f'PILOT_0{n}' for n in range(3, 9)), 'charts/r-04', 'PROPOSAL_R05_CLASSIF',
+         'visualization/VI01_SIGNATURES', 'visualization/VI02_SIGNATURES',
          *(f'charts/chart-{n:02}' for n in range(1, 14))]
 # Outside readers got this list on 24 December 2026, so it stays as it is. Claims of later demonstrations get a list of their own.
 FIRST = {f'CLM-{n:04}' for a, b in ((54, 58), (60, 92), (220, 224), (302, 303), (316, 332)) for n in range(a, b + 1)}

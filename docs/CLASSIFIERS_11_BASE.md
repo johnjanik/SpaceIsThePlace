@@ -88,7 +88,7 @@ Abelian orbit transport with a direction check · [T27](FAMILIES_16_30.md#t27) �
 
 | Principle | Absolute candidate review |
 |---|---|
-| Structure | Use the prime orbit of length L = log p and the lifted fiber of prime-to-p units from Connes–Consani |
+| Structure | Use the prime orbit of length L = log p and the lifted fiber of prime-to-p units from Connes–Consani. Read a unit u as ζ ↦ ζᵘ on prime-to-p roots of unity, the inverse of its image under the reciprocity map of [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) |
 | Symmetry | In logarithmic coordinates the diagonal quotient identifies (t,u) with (t+L,pu) |
 | Dimension | L is a period and does not determine a coefficient rank |
 | Classification | For positive real-coordinate scaling start at (0,u) and return from (L,u) to (0,p⁻¹u) |

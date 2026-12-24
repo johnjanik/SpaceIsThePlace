@@ -20,7 +20,7 @@ Compact quantum SU(2) · [T37](FAMILIES_31_45.md#t37) · [T36](FAMILIES_31_45.md
 | Classification | Retain the coproduct and polynomial Hopf core |
 | Realization | A diagonal circle subgroup sets c to zero and a to the circle coordinate |
 
-**G** Characters test the maximal classical quotient. **T** The fundamental unitary generates the corepresentation category under tensor operations and subobjects. **Cn** Use the invariant Haar state. **Sch** Intertwiners form a rigid C∗ tensor category.
+**G** Characters form the maximal classical subgroup, the diagonal circle. **T** The fundamental unitary generates the corepresentation category under tensor operations and subobjects. **Cn** Use the invariant Haar state. **Sch** Intertwiners form a rigid C∗ tensor category.
 
 **Check.** Subtracting aa*+q²cc*=1 from a*a+c*c=1 in a scalar representation forces c=0, so the characters form a circle.
 
@@ -50,7 +50,7 @@ Drinfeld–Jimbo enveloping algebra for sl₂ · [T37](FAMILIES_31_45.md#t37) ·
 
 | Principle | Model under review |
 |---|---|
-| Structure | Over ℂ use K invertible with KEK⁻¹=q²E, KFK⁻¹=q⁻²F and EF−FE=(K−K⁻¹)/(q−q⁻¹) |
+| Structure | Over ℂ with q nonzero and not a root of unity, use K invertible with KEK⁻¹=q²E, KFK⁻¹=q⁻²F and EF−FE=(K−K⁻¹)/(q−q⁻¹) |
 | Symmetry | K is group-like. Set ΔE=E⊗1+K⊗E and ΔF=F⊗K⁻¹+1⊗F |
 | Dimension | Finite-dimensional simple type-one modules of highest weight n ≥ 0 have vector dimension n+1 |
 | Classification | Use the Hopf algebra with the displayed coproduct convention |
@@ -74,7 +74,7 @@ Group Hopf algebra · [T37](FAMILIES_31_45.md#t37) · [T45](FAMILIES_31_45.md#t4
 | Classification | The group-like elements recover H |
 | Realization | The dual Hopf algebra is the function algebra on H |
 
-**G** Algebra maps to endomorphisms are linear representations. **T** The coproduct induces diagonal tensor actions. **Cn** The regular representation gives a finite C∗ model with h*=h⁻¹. **Sch** Modules have duals via the antipode.
+**G** Algebra maps to endomorphisms are linear representations. **T** The coproduct induces diagonal tensor actions. **Cn** The regular representation gives a finite C∗ model with h*=h⁻¹. **Sch** Finite-dimensional modules have duals via the antipode.
 
 **Check.** For H=S₃ the product is noncommutative but Δ is cocommutative on every basis element.
 
@@ -86,7 +86,7 @@ Woronowicz compact quantum group · [T37](FAMILIES_31_45.md#t37) · [T36](FAMILI
 
 | Principle | Model under review |
 |---|---|
-| Structure | A unital C∗-algebra A with coassociative unital coproduct such that Δ(A)(1⊗A) and Δ(A)(A⊗1) have dense linear spans |
+| Structure | A nonzero unital C∗-algebra A with coassociative unital coproduct such that Δ(A)(1⊗A) and Δ(A)(A⊗1) have dense linear spans |
 | Symmetry | Left and right invariance specify the Haar state |
 | Dimension | Intrinsic tensor dimension can differ from underlying Hilbert dimension |
 | Classification | Distinguish universal and reduced completions of the polynomial Hopf algebra |
@@ -130,6 +130,6 @@ Compact quantum group of type G₂ · [T37](FAMILIES_31_45.md#t37) · [T45](FAMI
 
 **G** Test the coaction on finite-dimensional coefficient spaces. **T** Highest weights index irreducible corepresentations. **Cn** Complete in the Haar representation. **Sch** The tensor category retains the exceptional root datum through its representation theory.
 
-**Check.** The classical root count is twelve plus rank two. A seven-dimensional representation does not give this group a seven-dimensional base. See [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) for a different reading.
+**Check.** Twelve roots plus rank two give the classical dimension fourteen. A seven-dimensional representation does not give this group a seven-dimensional base. See [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16) for a different reading.
 
 **References.** Woronowicz, *Compact matrix pseudogroups*, Podleś, *Quantum spheres*, [Dirac operators on all Podleś quantum spheres](https://arxiv.org/abs/math/0606480), Neshveyev and Tuset, *Compact Quantum Groups and Their Representation Categories*, and Chari and Pressley, *A Guide to Quantum Groups*.

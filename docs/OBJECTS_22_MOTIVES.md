@@ -16,7 +16,7 @@ Rational Artin motives · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.m
 |---|---|
 | Structure | Take direct summands of finite sums of motives of finite étale ℚ-schemes |
 | Symmetry | Absolute Galois acts on geometric points through finite quotients |
-| Dimension | A finite étale source has Krull dimension zero. Its permutation representation has rank equal to its degree |
+| Dimension | A nonempty finite étale source has Krull dimension zero. Its permutation representation has rank equal to its degree |
 | Classification | Equivalently use finite-dimensional rational continuous representations with finite image |
 | Realization | The geometric fiber of Spec ℚ(i) gives the permutation representation on two embeddings |
 
@@ -92,7 +92,7 @@ Degree-one Chow summand of an elliptic curve E over ℚ · [T44](FAMILIES_31_45.
 | Classification | Record h¹(E) and each realization with its comparison isomorphisms |
 | Realization | Betti and algebraic de Rham cohomology compare over ℂ. Integral ℓ-adic cohomology supplies a Galois-stable lattice |
 
-**G** Base change to a completion selects local data. **T** Cup product identifies the exterior square with ℚ(−1). **Cn** After complex realization a metric gives harmonic representatives. **Sch** At good p use crystalline comparison for p-adic coefficients with the necessary period ring.
+**G** Base change to a completion selects local data. **T** Cup product identifies the exterior square of the realized H¹ with the realized ℚ(−1). In Chow motives, whose symmetry exchanges the two factors, ℚ(−1) is the symmetric square of h¹(E). **Cn** After complex realization a metric gives harmonic representatives. **Sch** At good p use crystalline comparison for p-adic coefficients with the necessary period ring.
 
 **Check.** For y²=x³−x at p=3 all three x give y=0. With infinity the count is four, so the trace is zero and the good Euler polynomial is 1+3T² for geometric Frobenius on H¹ with ℓ different from 3.
 
@@ -132,4 +132,4 @@ Berkovich motives on a small arc-stack X · [T35](FAMILIES_31_45.md#t35) · [T44
 
 **Check.** The zero section splits the ball projection. For a ball-invariant coefficient, restriction to that section is inverse to pullback. The underlying analytic ball can still have many points.
 
-**Sources.** Scholl, *Classical motives*, Mazza, Voevodsky and Weibel, *Lecture Notes on Motivic Cohomology*, especially lecture 4, Morel and Voevodsky, *A¹-homotopy theory of schemes*, and Scholze, [Berkovich Motives](https://arxiv.org/abs/2412.03382), §§1–3. The elliptic comparison also uses the project note *Deriving Arithmetic Gaussian Geometry*, §9.
+**Sources.** Scholl, *Classical motives*, Mazza, Voevodsky and Weibel, *Lecture Notes on Motivic Cohomology*, especially lecture 4, Morel and Voevodsky, *A¹-homotopy theory of schemes*, for spaces, Jardine, *Motivic symmetric spectra*, for the stable category, and Scholze, [Berkovich Motives](https://arxiv.org/abs/2412.03382), §§1–3. The elliptic comparison also uses the project note *Deriving Arithmetic Gaussian Geometry*, §9.

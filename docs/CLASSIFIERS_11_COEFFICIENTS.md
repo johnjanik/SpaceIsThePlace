@@ -36,7 +36,7 @@ Rational quadratic Artin category · [T44](FAMILIES_31_45.md#t44) · [T27](FAMIL
 
 ## AC06
 
-**$\mathcal C_{\rm mot}$ — Tensor category of motivic coefficients** · Q11-004 · MSC2020 18A25 18M25 11R37
+**$\mathcal C_{\rm mot}$ — Tensor category of motivic coefficients** · Q11-004 · MSC2020 18A23 18M25 11R37
 
 Naturality of prime return · [T44](FAMILIES_31_45.md#t44) · [T41](FAMILIES_31_45.md#t41) · [T45](FAMILIES_31_45.md#t45)
 

@@ -36,13 +36,13 @@ Full two-sided shift on q symbols, q ≥ 2 · [T41](FAMILIES_31_45.md#t41) · [T
 | Classification | Use topological conjugacy. Entropy is an invariant and need not classify general subshifts |
 | Realization | The itinerary relative to the coordinate-zero partition recovers the word |
 
-**G** Finite-coordinate cylinders test continuous observations. **T** Independent single-site laws give Bernoulli product measures. **Cn** The pullback acts on continuous functions. A Koopman Hilbert representation requires a measure. **Sch** Compatible finite windows determine a point by inverse limit.
+**G** Finite-coordinate cylinders test continuous observations. **T** Independent copies of one single-site law give a shift-invariant Bernoulli measure. **Cn** The pullback acts on continuous functions. A Koopman Hilbert representation requires a measure. **Sch** Compatible finite windows determine a point by inverse limit.
 
 **Check.** There are qⁿ words of length n and qⁿ points fixed by the nth iterate, including shorter periods. For q=2 the second iterate fixes four words, only two of least period two.
 
 ## DY06
 
-**ergodic systems** · O21-006 · MSC2020 37A05 37A30 37A46
+**ergodic systems** · O21-006 · MSC2020 37A25 37A05 37A30 37A46
 
 Irrational circle rotation with Lebesgue probability · [T41](FAMILIES_31_45.md#t41) · [T11](FAMILIES_01_15.md#t11)
 

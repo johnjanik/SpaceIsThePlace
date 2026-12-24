@@ -26,7 +26,7 @@ Global function-field shtuka in rank one · [T27](FAMILIES_16_30.md#t27) · [T32
 
 ## MA13
 
-**local and global function-field shtukas** · O22-006 · MSC2020 14G15 11G09
+**local and global function-field shtukas** · O22-006 · MSC2020 11G09 14G15
 
 Local equal-characteristic shtuka at a fixed rational leg · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILIES_16_30.md#t29)
 
@@ -50,11 +50,11 @@ Mixed-characteristic local comparison target · [T27](FAMILIES_16_30.md#t27) · 
 
 | Principle | Model under review |
 |---|---|
-| Structure | For a perfectoid field of characteristic p with an untilt over ℚ_p, use a vector bundle on the relative punctured Witt space with a Frobenius identification away from the untilt divisor |
+| Structure | For a perfectoid field F of characteristic p with an untilt over ℚ_p, use a vector bundle on Spa W(𝒪_F) with V([ϖ]) removed and p=0 kept, as in [Z20](OBJECTS_13_CURVES.md#z20), with a Frobenius identification away from the untilt divisor, meromorphic along it |
 | Symmetry | Isomorphisms respect the leg and Frobenius identification |
 | Dimension | The number of legs, bundle rank and relative position are separate invariants |
 | Classification | Specify the integral setting before comparing with a framed rational moduli problem |
-| Realization | [AM16](OBJECTS_18_SHTUKAS.md#am16) fixes extra framing, level and modification data. Its diamond is a different moduli question |
+| Realization | [AM16](OBJECTS_18_SHTUKAS.md#am16) fixes extra framing, level and modification data. At K=GL_n(ℤ_p) its diamond classifies such shtukas of the minuscule type of AM16, framed by b. Another K changes the level |
 
 **G** Perfectoid tests retain the untilt specifying the leg. **T** Tensor operations act on the bundle and Frobenius together. **Cn** A spectrum of return times omits these data. **Sch** Descent over varying tests is part of the local theory.
 
@@ -71,12 +71,12 @@ Proposed absolute coefficient object over an unknown base · [T27](FAMILIES_16_3
 | Structure | Seek a rule M ↦ E_M assigning to a motive coefficients on a common base or an appropriate relative period space |
 | Symmetry | Functoriality should preserve isomorphisms, duality and tensor products |
 | Dimension | No base or moduli dimension has been established. Realized rank belongs to the coefficient |
-| Classification | Open problem. A classifier would require a test category, descent, morphisms, legs, bounds and equivalence criteria |
+| Classification | Open problem. A classifier would require a test category, descent, morphisms, a replacement for the Frobenius pullback σ* of MA06, legs, bounds and equivalence criteria |
 | Realization | Require compatible specialization at p to local data as in MA17, together with comparison of integral, de Rham and étale realizations under explicit hypotheses |
 
 **G** A proposed base must say what a family over a varying test is. **T** Seek tensor-compatible specialization before extracting ranks or taking invariants. **Cn** The adèlic dynamics gives a comparison target for orbit transport. **Sch** A coherent category of coefficients and localization functors remains to be constructed.
 
-**Check.** Specialization must carry a tensor unit to a tensor unit. It must also distinguish the unramified sign character from the unit at 3, even though both have a one-dimensional weight-zero fiber. Passing this test is necessary and insufficient.
+**Check.** Specialization must carry a tensor unit to a tensor unit. It must also distinguish the unramified sign character from the unit at 3, even though both have a one-dimensional weight-zero fiber. Make this comparison over a perfectoid field without 𝔽₉ or keep descent data to such a field, since over a field containing 𝔽₉ both characters give the structure line of MA17. Passing this test is necessary and insufficient.
 
 ## MA18
 

@@ -35,7 +35,7 @@ Real-coordinate dilation before passing to a quotient · [T38](FAMILIES_31_45.md
 
 **Loss.** The differential expression alone omits the measure and domain. The same argument on the full real line gives two half-line copies.
 
-**Check.** W Uₜ W⁻¹ translates by +t. A formal mode x^(−1/2+ir) has squared norm integral ∫dx/x and is no L² eigenvector.
+**Check.** W Uₜ W⁻¹ sends g(u) to g(u+t). A formal mode x^(−1/2+ir) has squared norm integral ∫dx/x and is no L² eigenvector.
 
 ## SC02
 
@@ -75,7 +75,7 @@ Connes’s weighted quotient in characteristic zero · [T27](FAMILIES_16_30.md#t
 
 **G** Rational rescaling reindexes the sum. **T** Choose a character sector before naming the L-function. **Cn** Use the induced translation representation with Connes’s derivative convention. **Sch** Record the image closure and quotient topology.
 
-**Spectrum.** Absorption. In [Connes, §III, Theorem 1](https://arxiv.org/abs/math/9811068) the quotient generator in the trivial sector has discrete spectral values iγ for ζ(1/2+iγ) = 0. For zero order m the recorded multiplicity is the largest integer n ≤ m with n < (1+δ)/2.
+**Spectrum.** Absorption. In [Connes, §III, Theorem 1](https://arxiv.org/abs/math/9811068) the quotient generator in the trivial sector has discrete spectral values iγ for real γ with ζ(1/2+iγ) = 0. For zero order m the recorded multiplicity is the largest integer n ≤ m with n < (1+δ)/2.
 
 **Loss.** The weighted translation need not be unitary. The generator convention and quotient differ from SC01. An unweighted orthogonal complement is not justified by this theorem.
 
@@ -95,7 +95,7 @@ Possible off-line zeros in the resonance interpretation · [T27](FAMILIES_16_30.
 | Classification | Separate poles of continued data from point spectrum of Hilbert operators |
 | Realization | Connes discusses possible noncritical zeros as resonances |
 
-**G** Test a hypothetical ρ without assuming existence. **T** Fix the trivial character for ζ. **Cn** A resonance statement needs the specified continuation. **Sch** Retain the test space and topology.
+**G** Test a hypothetical ρ without assuming existence. **T** Fix the trivial character for ζ. **Cn** In Connes’s trace formula an off-line zero enters through its harmonic measure on the critical line, a critical zero through a point mass. **Sch** Retain the test space and topology.
 
 **Spectrum.** Conditional. If Re ρ differs from 1/2 then ρ−1/2 lies outside the imaginary-axis spectrum of SC03. No off-line zero is asserted, and a resonance interpretation requires more than that exclusion.
 
@@ -121,7 +121,7 @@ Weil explicit formula in a fixed zeta normalization · [T27](FAMILIES_16_30.md#t
 
 **Spectrum.** Distributional. In the zero sum Σρ H(ρ) the finite-prime contribution is −Σₚ Σ_{m≥1}(log p)p^(−m/2)[h(m log p)+h(−m log p)]. Add H(0)+H(1) and the Archimedean logarithmic-derivative term below.
 
-**Loss.** Keeping primitive lengths alone loses repeats, coefficients, poles and the real place. A trace identity alone is no proof of the required positivity for RH.
+**Loss.** Keeping primitive lengths alone loses repeats, coefficients, poles and the real place. This identity holds unconditionally and by itself does not prove the positivity required for RH. Connes’s global cutoff trace formula would imply both.
 
 **Check.** For support inside (log 3,log 5) only 4 contributes among positive prime powers. Its term is −(log 2)h(log 4)/2, with log 2 rather than log 4 as primitive weight.
 

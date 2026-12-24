@@ -94,7 +94,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 | Principle | Working scope |
 |---|---|
-| Structure | Compact quantum groups as unital C*-algebras with coassociative coproduct and cancellation density, using coproduct-preserving *-isomorphisms |
+| Structure | Compact quantum groups as nonzero unital C*-algebras with coassociative coproduct and cancellation density, using coproduct-preserving *-isomorphisms |
 | Symmetry | Quantum group automorphisms |
 | Dimension | Representation dimension attached to each corepresentation |
 | Classification | Retain the coproduct. Geometric quantization is a separate branch |

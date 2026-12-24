@@ -35,7 +35,7 @@ Irrational rotation algebra · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31
 | Structure | Take U,V unitary with VU = exp(2πiα) UV for irrational α |
 | Symmetry | Independent phases rotate the generators |
 | Dimension | Flat smooth triple has spectral dimension two. The inducing circle has dimension one |
-| Classification | Use the circle action of ℤ whose pullback sends z to exp(2πiα)z |
+| Classification | Let ℤ act on the circle with pullback z ↦ exp(2πiα)z. Isomorphism classes correspond to α up to sign and integers, strong Morita classes to GL₂(ℤ) orbits |
 | Realization | The crossed product identifies U with the coordinate and V with the implementer |
 
 **G** A character would force the phase to equal one. **T** The gauge grading is by ℤ². **Cn** Use the trace selecting the constant mode. **Sch** The smooth algebra admits projective modules and index pairings.
@@ -44,7 +44,7 @@ Irrational rotation algebra · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31
 
 ## NQ07
 
-**Moyal planes** · O19-007 · MSC2020 53D55 58B34 81T75
+**Moyal planes** · O19-007 · MSC2020 53D55 58B34
 
 Nondegenerate Moyal plane · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_31_45.md#t37) · [T38](FAMILIES_31_45.md#t38)
 
@@ -86,13 +86,13 @@ Connes–Landi isospectral deformation · [T36](FAMILIES_31_45.md#t36) · [T38](
 
 | Principle | Model under review |
 |---|---|
-| Structure | Fix a closed spin manifold with isometric torus action and compatible spin lift, using a cover when needed |
+| Structure | Fix a closed spin manifold with an effective isometric action of a torus of rank at least two and a compatible spin lift, using a cover when needed |
 | Symmetry | Twist the smooth weight algebra as in NQ09 |
 | Dimension | The Dirac eigenvalue counting exponent stays equal to the real manifold dimension |
 | Classification | Specify the torus action and cocycle along with the original spin geometry |
 | Realization | Deform the representation on spinors and retain D |
 
-**G** Test the twisted multiplication in the represented algebra. **T** Associativity follows from the cocycle identity. **Cn** The commutator with D controls smoothness. **Sch** The triple defines an analytic K-homology class for the deformed algebra.
+**G** Test the twisted multiplication in the represented algebra. **T** Associativity follows from the cocycle identity. **Cn** A bounded commutator with D is a Lipschitz condition. Smoothness needs every iterated commutator with (1+D²)^(1/2) to be bounded. **Sch** The triple defines an analytic K-homology class for the deformed algebra.
 
 **Check.** For S⁴ in ℂ² × ℝ the two phase rotations leave the real coordinate invariant. It stays central and the exponent stays four.
 

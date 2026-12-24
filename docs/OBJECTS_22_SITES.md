@@ -4,7 +4,7 @@
 
 MA-IDs distinguish models of O22 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Fix ℚ. Use K = ∏ₗ ℤₗ× embedded at finite places with real component one. Distinguish a quotient set, its action groupoid and a ringed topos. Write ℝ_max for max-plus scalars with absorbing element −∞.
+Fix ℚ. Use K = ∏ₗ ℤₗ× embedded at finite places with real component one. Distinguish a quotient set, its action groupoid and a semiringed topos. Write ℝ_max for max-plus scalars with absorbing element −∞.
 
 ## MA08
 
@@ -16,8 +16,8 @@ Connes–Consani arithmetic site · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILI
 |---|---|
 | Structure | Presheaf topos of the one-object category of positive integers under multiplication, with structure semiring ℤ_max acted on by integral Frobenius maps |
 | Symmetry | The nth Frobenius multiplies a finite tropical exponent by n |
-| Dimension | The single presenting object gives no Krull dimension for the ringed topos |
-| Classification | Topos points correspond to nonzero ordered subgroups of ℚ up to ordered isomorphism. A point over ℝ_max includes a compatible semiring map |
+| Dimension | The single presenting object gives no Krull dimension for the semiringed topos |
+| Classification | Topos points correspond to nonzero ordered subgroups of ℚ up to isomorphism of ordered groups. A point over ℝ_max includes a compatible semiring map |
 | Realization | Isomorphism classes of points over ℝ_max identify with MA16 |
 
 **G** Use flat functors for points of the presheaf topos. **T** Monoid actions alone supply no motivic fiber functor. **Cn** Comparison with the adèlic quotient concerns points and scaling. **Sch** The semiring is a sheaf object in the topos.
@@ -32,7 +32,7 @@ Scaling site · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILIES_31_45.md#t33) · 
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use the Connes–Consani scalar extension to ℝ_max with the half-line and positive integral dilations, and the structure sheaf of convex piecewise affine functions with integral slopes |
+| Structure | Use the Connes–Consani scalar extension to ℝ_max with the half-line [0,∞) and positive integral dilations, and the structure sheaf of convex piecewise affine functions with integral slopes |
 | Symmetry | Real scaling acts on the point classes |
 | Dimension | A prime circle has one real direction. The half-line presentation does not assign a dimension to all objects of the topos |
 | Classification | Keep the sheaf and site when comparing with the point classification |
@@ -76,7 +76,7 @@ Idèle class group · [T27](FAMILIES_16_30.md#t27) · [T41](FAMILIES_31_45.md#t4
 
 **G** Test invertibility by checking membership of both a and its componentwise inverse in the adèle ring. **T** Continuous characters multiply under tensor product. **Cn** Unitary characters yield one-dimensional representations. **Sch** Class field theory compares finite-order characters with abelian Galois data.
 
-**Check.** The adèle with real coordinate 1 and component l at every finite prime l has no zero coordinate. Its inverse fails integrality at infinitely many primes, so this class is absent from the idèle group.
+**Check.** The adèle with real coordinate 1 and component l at every finite prime l has no zero coordinate. Its inverse fails integrality at infinitely many primes, so this adèle is no idèle and its class is missing from the idèle class group.
 
 ## MA16
 
@@ -88,7 +88,7 @@ Riemann sector and the lift of a prime orbit · [T27](FAMILIES_16_30.md#t27) · 
 |---|---|
 | Structure | Form X=Xᵃᵇ/K. Start with real coordinate one, finite coordinate zero at p and one away from p |
 | Symmetry | Positive real scaling commutes with finite units. Use logarithmic time t for multiplication by exp(t) at infinity |
-| Dimension | The orbit is ℝ/(log p)ℤ after quotient by K |
+| Dimension | After quotient by K the orbit is the circle ℝ/(log p)ℤ as a homogeneous space of the scaling group. With the quotient topology on X the orbit is indiscrete |
 | Classification | The stabilizer in positive reals is p^ℤ because rational multipliers must be units away from p |
 | Realization | In the lift to Xᵃᵇ, finite units away from p record the return. Specify travel direction and reciprocity convention before naming Frobenius |
 

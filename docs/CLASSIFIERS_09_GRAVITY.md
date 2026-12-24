@@ -91,7 +91,7 @@ Entropy comparison for a semiclassical black hole in the microcanonical large-N 
 |---|---|
 | Structure | Choose a faithful normal semifinite trace τ and positive density ρ with τ(ρ) = 1 |
 | Symmetry | Rescaling the trace requires inverse rescaling of the density |
-| Dimension | Entropy normalization is independent of projection rank and spacetime dimension |
+| Dimension | The scale of τ fixes projection traces and the zero of entropy together, since the density p/τ(p) has entropy log τ(p). Spacetime dimension does not enter |
 | Classification | Compare algebraic entropy with generalized entropy at the bifurcation surface in the cited model |
 | Realization | In natural units the leading Bekenstein–Hawking term is A/(4G_N) and the generalized expression includes bulk entropy with compatible renormalization |
 

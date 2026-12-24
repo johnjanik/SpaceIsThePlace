@@ -26,7 +26,7 @@ Unital spectral triple and the periodic circle · [T38](FAMILIES_31_45.md#t38) �
 
 ## OS21
 
-**spectral triples $(\mathcal A,\mathcal H,D)$** · O20-005 · MSC2020 58B34 46L85
+**spectral triples $(\mathcal A,\mathcal H,D)$** · O20-005 · MSC2020 58B34 46L87
 
 Finite two-point spectral metric · [T38](FAMILIES_31_45.md#t38) · [T10](FAMILIES_01_15.md#t10)
 
@@ -74,7 +74,7 @@ Spin Dirac geometry on a closed connected Riemannian manifold · [T13](FAMILIES_
 | Classification | Connes reconstruction requires extra commutative axioms including regularity, finiteness and orientability. Here the manifold is given |
 | Realization | Clifford multiplication by df gives the commutator, with phase depending on convention |
 
-**G** Point evaluations recover geodesic distance by the spectral formula. **T** Spinors arise from a spin representation. **Cn** The commutator norm is the supremum norm of df. **Sch** The Dirac class supports K-theoretic index pairings.
+**G** Point evaluations recover geodesic distance by the spectral formula. **T** Spinors arise from a spin representation. **Cn** For real f the commutator norm is the supremum norm of df. **Sch** The Dirac class supports K-theoretic index pairings.
 
 **Check.** On the unit circle antipodal points have distance π. The derivative bound gives the upper bound and smooth approximations to the distance function approach it. The Dirac structure in O08-018 concerns a different construction.
 
@@ -94,6 +94,6 @@ Milnor’s isospectral flat tori · [T38](FAMILIES_31_45.md#t38) · [T13](FAMILI
 
 **G** Test the spectra by the heat traces at every positive time. **T** No tensor reconstruction from eigenvalue multiplicities alone. **Cn** Forgetting multiplication by functions loses information available to OS07. **Sch** The eigenvalue grading alone omits products of eigenfunctions.
 
-**Check.** Both norm-two shells have 480 vectors, from 240+240 and 2·16·15 respectively. One root system splits and the other is irreducible. Equality at all norms follows from the one-dimensional space of weight-eight level-one modular forms.
+**Check.** Both shells ‖v‖²=2 have 480 vectors, from 240+240 and 2·16·15 respectively. One root system splits and the other is irreducible. Equality at all norms follows from the one-dimensional space of weight-eight level-one modular forms.
 
 **References.** Connes, [On the spectral characterization of manifolds](https://arxiv.org/abs/0810.2088), Carey et al., [The Local Index Formula in Semifinite von Neumann Algebras I](https://arxiv.org/abs/math/0411019), and Milnor, *Eigenvalues of the Laplace operator on certain manifolds*, PNAS 51 (1964), 542.

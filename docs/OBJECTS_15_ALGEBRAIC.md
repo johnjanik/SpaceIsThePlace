@@ -66,6 +66,8 @@ Artin stacks beyond the Deligne–Mumford locus · [T32](FAMILIES_31_45.md#t32) 
 
 Quotient stack [X/G] for a smooth affine group over k · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general G is a sheaf of groups acting on a sheaf X on a site, and the objects of [X/G] over T are pairs (P,f) of a G-torsor P over T, trivial locally in the topology, and a map f: P → X as in the reading G. It is the stack associated with the action groupoid. If X is an algebraic space and G a group algebraic space that is flat and locally of finite presentation over a base scheme, the fppf stack [X/G] is algebraic, and G need not be smooth or affine. For smooth G étale torsors give the same stack. For μ_p in characteristic p they do not: over 𝔽_p(t) the torsor yᵖ=t is nontrivial, while μ_p-torsors over a field that are trivial étale locally are trivial. [X/G] ≅ [Y/H] exactly if some Z with commuting actions of G and H is an H-torsor over X and a G-torsor over Y, equivariantly. Lie groups on manifolds are in [ST04](OBJECTS_15_GROUPOIDS.md#st04), continuous actions in [S03 and R03](FOUNDATIONS.md). Some algebraic stacks are no quotient of an algebraic space by a linear algebraic group (Edidin, Hassett, Kresch and Vistoli). The table keeps smooth affine groups over a field.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Let G act on a scheme X on the left. Stackify the action groupoid, allowing locally chosen representatives. |
@@ -114,4 +116,4 @@ Global bundle stack Bun_GL_n(C) · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIE
 
 **Check.** Riemann–Roch gives χ(End E)=n²(1−g) since its degree is zero. At rank two and genus two the stack dimension is four. At rank one the Picard stack has dimension g−1, accounting for scalar automorphisms. Compare the different local base in [Z19](OBJECTS_13_DESCENT.md#z19).
 
-**References.** [Stacks Project, definition of an algebraic stack](https://stacks.math.columbia.edu/tag/026O), [Morphisms of Algebraic Stacks](https://stacks.math.columbia.edu/download/stacks-morphisms.pdf), Deligne and Mumford, *The irreducibility of the space of curves of given genus*, and Laumon and Moret-Bailly, *Champs algébriques*.
+**References.** [Stacks Project, definition of an algebraic stack](https://stacks.math.columbia.edu/tag/026O), [Morphisms of Algebraic Stacks](https://stacks.math.columbia.edu/download/stacks-morphisms.pdf), Deligne and Mumford, *The irreducibility of the space of curves of given genus*, Laumon and Moret-Bailly, *Champs algébriques*, the chapter [Criteria for Representability](https://stacks.math.columbia.edu/download/criteria.pdf) of the Stacks Project, for quotients by flat groups of finite presentation, and Edidin, Hassett, Kresch and Vistoli, [Brauer groups and quotient stacks](https://arxiv.org/abs/math/9905049), Amer. J. Math. 123 (2001), for algebraic stacks that are no quotients by linear groups.

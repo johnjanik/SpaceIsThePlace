@@ -10,6 +10,8 @@ DG-IDs distinguish models of O14 entries. The first MSC2020 code is primary. G d
 
 Fine saturated log scheme · [T31](FAMILIES_31_45.md#t31) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general a log structure on a scheme X is a sheaf of commutative monoids M on its étale site with a homomorphism α: M → (𝒪_X,·) that maps α⁻¹(𝒪_X×) isomorphically to 𝒪_X×. A map (X,M) → (Y,N) is a map f of schemes with a homomorphism f⁻¹N → M over f⁻¹𝒪_Y → 𝒪_X. A chart is a homomorphism P → M from a monoid P that makes M the sheaf pushout of P and 𝒪_X× over the part of P that maps to 𝒪_X×. M is quasi-coherent if it has charts étale locally, coherent if these can be finitely generated, fine if they can also be integral, that is, cancellative, and fs if also saturated. Each condition is strictly stronger. The cusp Spec k[t²,t³] with chart ⟨2,3⟩ ⊂ ℕ is fine and not fs, and its saturation is Spec k[t] with chart ℕ. The nonzero elements of a valuation ring with value group ℚ form a chart, and no chart there is finitely generated. Fiber products depend on the class. For the map t ↦ tⁿ of marked lines over k the product of the source with itself over the target is the curve xⁿ=yⁿ for fine structures, with M̄ᵍᵖ ≅ ℤ⊕ℤ/n at the origin, and μₙ×𝔸¹ for fs ones. The table keeps fs structures.
+
 | Principle | Model under review |
 |---|---|
 | Structure | On the étale site use a monoid sheaf M → (𝒪_X,·) inducing an isomorphism over units. Étale locally use charts by finitely generated integral saturated monoids. Write M̄ = M/𝒪_X×. |
@@ -46,6 +48,8 @@ Semistable nodal family xy = t · [T31](FAMILIES_31_45.md#t31) · [T25](FAMILIES
 
 Algebraic stack equipped with a fine saturated log structure · [T31](FAMILIES_31_45.md#t31) · [T32](FAMILIES_31_45.md#t32)
 
+**Range.** In general the name has two meanings. (a) An algebraic stack X with a log structure as in [DG04](OBJECTS_14_LOG.md#dg04) on a smooth atlas with descent data, fs or not. (b) A stack in groupoids on the category of fs log schemes with the strict étale topology. An X as in (a) with an fs log structure M gives a stack (b). Its objects over (T,N) are the maps f: T → X with a map f*M → N of log structures. This embeds (a) fully faithfully in (b). An object z over T is minimal if any two maps w → z and w → z′ over the identity of T are completed by a unique map z′ → z. A stack (b) lies in the image if every object maps to a minimal one over the identity of T, a map to a minimal object is strict exactly if its source is minimal, and the minimal objects form an algebraic stack (Gillam). The functor T ↦ Γ(T,M_Tᵍᵖ) is a stack (b) and fails this: over a log point with M̄=ℕ² the element a−b, for the two generators a and b, maps to no minimal object. The logarithmic Picard stack of Molcho and Wise is a stack (b) with a log smooth cover by a log scheme. The table keeps (a) with fs structures.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Use a smooth atlas with a fine saturated log structure and compatible descent isomorphisms over its groupoid. Include the cocycle on triple overlaps. |
@@ -63,6 +67,8 @@ Algebraic stack equipped with a fine saturated log structure · [T31](FAMILIES_3
 **logarithmic analytic spaces** · O14-008 · MSC2020 14A21 32C15
 
 Complex analytic space with fine saturated log structure · [T31](FAMILIES_31_45.md#t31) · [T28](FAMILIES_16_30.md#t28) · [T17](FAMILIES_16_30.md#t17)
+
+**Range.** In general a log structure on an analytic space X is a sheaf of commutative monoids M with a homomorphism to (𝒪_X,·) that is an isomorphism over 𝒪_X×, on the analytic topology over ℂ and on the étale site for the rigid, Berkovich and adic spaces of [Z04, Z14 and Z05](OBJECTS_13_AFFINOIDS.md) over a complete non-Archimedean field. For adic spaces 𝒪_X has to be a sheaf on that site. Maps, charts and the words fine and saturated are those of [DG04](OBJECTS_14_LOG.md#dg04). The perfectoid cover of the marked disc with all roots z^(1/pᵐ) has M̄=ℤ[1/p]≥0 at the origin and no finitely generated chart. The arguments of z in the reading Cn, the group ℤ of the punctured disc in the reading T and the phases in [DG16](OBJECTS_14_LOG.md#dg16) need ℂ. Over ℂ_p the cover yᵖ=1+cz of 0 < |z| ≤ 1 with p^(−p/(p−1)) ≤ |c| < 1 is connected and étale and is no cover z ↦ zⁿ. Over an algebraically closed field of characteristic zero every finite étale cover of the punctured disc becomes on a smaller disc a disjoint union of covers z ↦ zⁿ (Lütkebohmert). The table keeps fs structures over ℂ.
 
 | Principle | Model under review |
 |---|---|
@@ -94,4 +100,4 @@ Kato–Nakayama realization of a simple normal crossings pair · [T31](FAMILIES_
 
 **Check.** For DG14 over ℂ the node has phase torus (S¹)² mapping to the base circle by (u,v) ↦ uv. Fixing the base phase gives a circle, complementary to the interval in [DG07](OBJECTS_14_CONES.md#dg07).
 
-**References.** Kato, *Logarithmic structures of Fontaine–Illusie*, Olsson, *Logarithmic geometry and algebraic stacks*, and Kato and Nakayama, *Log Betti cohomology, log étale cohomology, and log de Rham cohomology of log schemes over ℂ*. The affine family in DG14 describes a local smoothing. No properness hypothesis or global assertion about nearby cohomology is made.
+**References.** Kato, *Logarithmic structures of Fontaine–Illusie*, Ogus, *Lectures on Logarithmic Algebraic Geometry*, for the conditions on log structures, Olsson, *Logarithmic geometry and algebraic stacks*, Gillam, [Logarithmic stacks and minimality](https://arxiv.org/abs/1103.2140), and Molcho and Wise, [The logarithmic Picard group and its tropicalization](https://arxiv.org/abs/1807.11364), for stacks on log schemes, Diao, Lan, Liu and Zhu, [Logarithmic adic spaces: some foundational results](https://arxiv.org/abs/1912.09836), and Lütkebohmert, *Riemann's existence problem for a p-adic field* (1993), for the non-Archimedean case, and Kato and Nakayama, *Log Betti cohomology, log étale cohomology, and log de Rham cohomology of log schemes over ℂ*. The affine family in DG14 describes a local smoothing. No properness hypothesis or global assertion about nearby cohomology is made.

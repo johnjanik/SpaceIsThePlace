@@ -258,5 +258,167 @@
   ],
   "text": "Aranha and Pstrągowski, *The intrinsic normal cone for Artin stacks* (arXiv 1909.07478). The rank with three terms was derived here.",
   "queue": "src-names"
+ },
+ {
+  "batch": "A09",
+  "refs": [
+   "W20"
+  ],
+  "text": "Tits, *Reductive groups over local fields* (1979), section 2, and Rémy, Thuillier and Werner, *Bruhat–Tits buildings and analytic geometry* (arXiv 1110.1362), section 3. Compare the relation in the Structure row and the groups U_x, which were derived here.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A09",
+  "refs": [
+   "W21"
+  ],
+  "text": "Tits, *Classification of algebraic semisimple groups* (1966), theorem 2.7.1, and Springer, *Linear Algebraic Groups*, section 16.4. Later papers quote the theorem without the identification of the diagram of the anisotropic kernel with Δ₀, and W21 has a counterexample to that wording. What does the printed theorem say?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A09",
+  "refs": [
+   "W20"
+  ],
+  "text": "Schneider and Stuhler, *Representation theory and sheaves on the Bruhat–Tits building* (1997), and Baum, Connes and Higson (1994). Does the resolution hold for every smooth representation of finite length, and is the enlarged building named there as a universal space for proper actions?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A09",
+  "refs": [
+   "W19"
+  ],
+  "text": "Macdonald, *Affine root systems and Dedekind’s η-function* (1972), and Kac, *Infinite-Dimensional Lie Algebras* (1990), chapter 4. Compare which dual systems give the twisted diagrams.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A09",
+  "refs": [
+   "FL16"
+  ],
+  "text": "Pazourek, Tuček and Franek (arXiv 1006.3407) and Qiu (arXiv 2401.07735) for the two orbits of F₄ on E₆/P₁. Only the abstracts were read.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A10",
+  "refs": [
+   "Z21"
+  ],
+  "text": "Berkovich, *Spectral Theory and Analytic Geometry over Non-Archimedean Fields* (1990), that the spaces glued from pieces of affine space are the ones without boundary.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A10",
+  "refs": [
+   "Z03"
+  ],
+  "text": "Temkin, *On local properties of non-Archimedean analytic spaces* (2000), for the criterion by which the closed bidisc without the open one is not good at the Gauss point.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A10",
+  "refs": [
+   "U07"
+  ],
+  "text": "Sagnier, *An arithmetic site of Connes–Consani type for imaginary quadratic fields with class number 1* (arXiv 1703.10521). Which monoid and which semiring does the text take?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A10",
+  "refs": [
+   "U22"
+  ],
+  "text": "Liu and Tong, *Néron models of algebraic curves* (arXiv 1312.4822). Is the smooth locus of the minimal regular model the Néron model for every genus at least one? Only the abstract was read.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A10",
+  "refs": [
+   "U17",
+   "U18"
+  ],
+  "text": "Lipman, *Desingularization of two-dimensional schemes* (1978), and Neukirch, *Algebraic Number Theory*, chapter III, §2. Only the place of the two theorems has to be compared.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "DG19"
+  ],
+  "text": "Soulé, *Les variétés sur le corps à un élément* (arXiv math/0304444), Connes and Consani (arXiv 0809.2926 and 0903.2024), and Durov (arXiv 0704.2030). Compare the condition that i is injective, the test rings of Soulé, which are either all rings finite and flat over ℤ or the group rings of finite abelian groups, his second step for varieties that are not affine, the bijection on K-points for every field K, and the ideals of a generalized ring.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "DG05"
+  ],
+  "text": "Gillam, *Logarithmic stacks and minimality* (arXiv 1103.2140). Compare the three conditions on minimal objects.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "ST24"
+  ],
+  "text": "Kobin, *Artin–Schreier root stacks* (arXiv 1910.03146). Are the stacky points of order p classified by the equations that ST24 uses? And Voight and Zureick-Brown (arXiv 1501.04657) for tame stacky curves as root stacks over every field.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "ST25"
+  ],
+  "text": "Neumann and Raymond, *Seifert manifolds, plumbing, μ-invariant and orientation reversing maps* (1978). Compare the signs of β and e.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "ST14"
+  ],
+  "text": "Giraud, *Cohomologie non abélienne* (1971), chapter IV. Does H²(X,Z(L)) act simply transitively on a nonempty H²(X,L)?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A11",
+  "refs": [
+   "DG17"
+  ],
+  "text": "Is there by now a framework over 𝔽₁ in which Spec ℤ has a self-product of dimension two? The paragraph after DG17 says that none is known, after Thas (arXiv 1406.5447), which dates from 2014.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A12",
+  "refs": [
+   "DC20"
+  ],
+  "text": "Clausen and Scholze, *Analytic Stacks* (lecture course, 2023–24), and Kedlaya, *Notes on condensed mathematics*, section 21. Do they fix the same descent condition?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A12",
+  "refs": [
+   "DC10"
+  ],
+  "text": "The same lecture course for the closure conditions of an analytic ring under limits, colimits, internal Hom and completion.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A12",
+  "refs": [
+   "DC21"
+  ],
+  "text": "Heyer and Mann, *6-Functor Formalisms and Smooth Representations* (arXiv 2410.13038), sections 4.4 and 4.5. Compare the criterion with a descendable algebra.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A12",
+  "refs": [
+   "DC11",
+   "DC19"
+  ],
+  "text": "Scholze, *Geometry and Higher Category Theory*, lecture IX. Under which number does the statement on finite limits stand?",
+  "queue": "src-names"
  }
 ]

@@ -28,6 +28,8 @@ Modular quotient at level Γ₀(N), N ≥ 1 · [T27](FAMILIES_16_30.md#t27) · [
 
 Reductive adelic double quotient at fixed level · [T27](FAMILIES_16_30.md#t27) · [T23](FAMILIES_16_30.md#t23)
 
+**Range.** In general an arithmetic quotient is Γ∖G(ℝ)/M for a linear algebraic group G over ℚ, an arithmetic group Γ ⊂ G(ℚ) and a compact subgroup M of G(ℝ). Arithmetic means commensurable with G(ℚ) ∩ GL_n(ℤ) for an embedding of G in GL_n, whose choice does not matter. Conjugate Γ or M give isomorphic quotients. The stabilizers Γ ∩ gMg⁻¹ are finite, so the quotient is an orbifold, and a manifold if Γ has no torsion. M is maximal compact in [AM01](OBJECTS_18_MODULAR.md#am01), trivial in [SX25](SUPPLEMENTAL_08_THREE.md#sx25) and of other kinds in [Z22](OBJECTS_13_PERIODS.md#z22). Γ∖G(ℝ) has finite volume exactly if the identity component of G has no nontrivial character over ℚ. A congruence group is one of the form G(ℚ) ∩ K_f with K_f compact open in G(𝔸_f). The components of the quotient in the table come from such groups. Not every arithmetic group is one: PSL₂(ℤ) has noncongruence subgroups of index 7, each with elements of order two. [U24](OBJECTS_12_QUOTIENTS.md#u24) gives the stack. The table takes G connected reductive and M = K∞ maximal compact.
+
 | Principle | Model under review |
 |---|---|
 | Structure | For a connected reductive ℚ-group G use G(ℚ) ∖ G(𝔸) / (K∞ K_f) with K∞ maximal compact and K_f compact open in the finite adelic group. |
@@ -45,6 +47,8 @@ Reductive adelic double quotient at fixed level · [T27](FAMILIES_16_30.md#t27) 
 **arithmetic sites** · O12-007 · MSC2020 14A23 18F10 58B34
 
 Connes–Consani arithmetic site · [T27](FAMILIES_16_30.md#t27) · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILIES_31_45.md#t33)
+
+**Range.** In general an arithmetic site is the topos of presheaves on the one-object category ℕ^× of positive integers under multiplication, together with an idempotent semiring R on which ℕ^× acts by endomorphisms Fr_n, so that Fr_m Fr_n = Fr_mn. R is the structure sheaf. Two are the same if an equivalence of the topoi carries one semiring to the other. The topos and its points do not depend on R, so the Classification row holds for every R. Stalks do. At the point of an ordered group H the stalk is H ∪ {−∞} for ℤ_max. The first note of Connes and Consani takes ℕ ∪ {∞} with min and +, with stalk {h ∈ H : h ≥ 0} ∪ {∞}. The Realization row is stated for ℤ_max. For another R the points over an extension have to be found again: every map from H ∪ {−∞} to ℝ_max is finite on H, while {h ≥ 0} ∪ {∞} has a map to [0,∞] that sends all h > 0 to ∞. Sagnier constructs analogs for imaginary quadratic fields of class number one, with the integers of the field in place of ℕ^× and another idempotent semiring. The table takes R = ℤ_max.
 
 | Principle | Model under review |
 |---|---|
@@ -78,4 +82,30 @@ Connes–Consani scaling site · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILIES_
 
 **Boundary of the comparison.** [U20](OBJECTS_12_COVERS.md#u20) explains why the period does not fix arithmetic Frobenius on coefficients. The point correspondence neither identifies the two topoi nor constructs a shtuka over Spec ℤ. [A12](ARITHMETIC.md) remains a proposal.
 
-**References.** Diamond and Shurman, *A First Course in Modular Forms*, chapter 1, Borel, *Introduction to Arithmetic Groups*, and Connes and Consani, [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580) and [The Scaling Site](https://arxiv.org/abs/1507.05818).
+**References.** Diamond and Shurman, *A First Course in Modular Forms*, chapter 1, Borel, *Introduction to Arithmetic Groups*, Borel and Harish-Chandra, *Arithmetic subgroups of algebraic groups* (1962), Bakker, Klingler and Tsimerman, [Tame topology of arithmetic quotients and algebraicity of Hodge loci](https://arxiv.org/abs/1810.04801), for the quotients Γ∖G(ℝ)/M, Fiori and Franc, [The unbounded denominator conjecture for the noncongruence subgroups of index 7](https://arxiv.org/abs/2007.01336), and Connes and Consani, [The Arithmetic Site](https://arxiv.org/abs/1405.4527), [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580) and [The Scaling Site](https://arxiv.org/abs/1507.05818). For imaginary quadratic fields see Sagnier, [An arithmetic site of Connes–Consani type for imaginary quadratic fields with class number 1](https://arxiv.org/abs/1703.10521).
+
+## U24
+
+**arithmetic quotients** · O12-006 · MSC2020 22E55 22A22 57R18
+
+Adelic quotient as a stack on topological spaces · [T32](FAMILIES_31_45.md#t32) · [T23](FAMILIES_16_30.md#t23) · [T27](FAMILIES_16_30.md#t27)
+
+| Principle | Model under review |
+|---|---|
+| Structure | G is a linear algebraic group over ℚ and K = K∞ × K_f with K∞ closed in G(ℝ) and K_f closed in G(𝔸_f). On the site of topological spaces with open covers 𝒳(S) is the groupoid of principal G(ℚ)-bundles Q → S, with G(ℚ) discrete, together with a continuous G(ℚ)-equivariant map Q → G(𝔸)/K. |
+| Symmetry | The automorphism group of the point gK is G(ℚ) ∩ gKg⁻¹. The normalizer of K in G(𝔸) acts on 𝒳 by right translation. |
+| Dimension | If K_f is compact open and K∞ is compact, 𝒳 is an orbifold of real dimension dim G(ℝ) − dim K∞. |
+| Classification | If K_f is compact open, 𝒳 is the finite disjoint union of the stacks [Γᵢ∖G(ℝ)/K∞] with Γᵢ = G(ℚ) ∩ gᵢK_fgᵢ⁻¹. The gᵢ represent the finite set G(ℚ)∖G(𝔸_f)/K_f. |
+| Realization | The isomorphism classes of objects over a point form the double coset space of [U21](OBJECTS_12_QUOTIENTS.md#u21). With the quotient topology it is the coarse space of 𝒳. |
+
+**G** Equivalently an object over S is a principal bundle P → S under G(ℚ) × K with an equivariant map P → G(𝔸), where (γ,k) acts on G(𝔸) by g ↦ γgk⁻¹. Here Q = P/K, and P is recovered by pullback because G(𝔸) → G(𝔸)/K has local sections. **T** A representation V of G over ℚ gives the local system (Q × V)/G(ℚ) on every S and so on 𝒳. It comes from a local system on the coarse space only if all stabilizers act trivially on V. **Cn** The crossed product C₀(G(𝔸)/K) ⋊ G(ℚ) is an algebra of the stack. It is Morita equivalent to C₀(G(𝔸)) ⋊ (G(ℚ) × K), with full crossed products on both sides. **Sch** Sheaves on 𝒳 are G(ℚ)-equivariant sheaves on G(𝔸)/K. If K∞ is maximal compact and K_f compact open, G(ℝ)/K∞ is contractible, and the cohomology of 𝒳 with values in the local system of a G(ℚ)-module V is the sum of the group cohomologies H*(Γᵢ,V).
+
+The site is a choice, and [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40) defines sites of test objects in general. Here all principal bundles are locally trivial for open covers. The same recipe works on every site on which G(ℚ), G(𝔸) and K define sheaves of groups: an object over S is a torsor for that site under G(ℚ) × K with an equivariant map to G(𝔸). On smooth manifolds one takes K_f open. Then G(𝔸)/K_f is the manifold G(ℝ) × G(𝔸_f)/K_f, and an object is a torsor under G(ℚ) × K∞ with an equivariant smooth map to it. On profinite sets with finite jointly surjective families one uses the condensed groups of G(ℚ), G(𝔸) and K, see [DC07](OBJECTS_16_CONDENSED.md#dc07).
+
+The stabilizers are finite if K is compact. In general they need not be. For a real quadratic field F take G = Res_{F/ℚ} GL₁, K∞ = G(ℝ) and for K_f the units of the ring of integral finite adeles of F. Then G(𝔸)/K is the group of fractional ideals, and 𝒳 is a disjoint union of copies of B𝒪_F^×, one for each ideal class. If K = 1, then G(ℚ) acts freely and properly on G(𝔸), and 𝒳 is the space G(ℚ)∖G(𝔸).
+
+**Evidence.** Noohi, [Foundations of Topological Stacks I](https://arxiv.org/abs/math/0503247), for stacks on topological spaces and quotients by topological groups. Borel, *Some finiteness properties of adele groups over number fields* (1963), for the finite set of double cosets. The comparison of the two descriptions and the decomposition follow from the local sections of G(𝔸) → G(𝔸)/K and from the discreteness of G(𝔸_f)/K_f for open K_f.
+
+**Loss.** The double coset space forgets the stabilizers. With them it forgets nontrivial bundles Q over spaces S whose map to it is constant.
+
+**Check.** Take G = GL₁ and for K_f the units of the ring of integral finite adeles. Every finite idele is a unique positive rational number times an element of K_f. For K∞ = {±1} the space G(𝔸)/K is ℝ>0 × ℚ>0. The positive rationals permute the second factor simply transitively, and −1 acts trivially. So 𝒳 is ℝ>0 × B{±1}. For K∞ = 1 it is the space ℝ>0. The coarse space is ℝ>0 both times. A constant map from a circle to it lifts to the first stack in two ways up to isomorphism, with the trivial and with the connected double cover. For G = GL₂ at standard finite level and K∞ = ℝ>0·SO(2) the stack is [SL₂(ℤ)∖ℍ], with stabilizer of order four at i as in [U06](OBJECTS_12_QUOTIENTS.md#u06).

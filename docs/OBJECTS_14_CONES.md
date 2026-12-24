@@ -4,13 +4,15 @@
 
 DG-IDs distinguish models of O14 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Use additive notation for sharp fine saturated monoids P. Sharp means the only unit is 0. For one chart the three constructions below determine the same monoid P. They differ in the geometry they build from it and in the maps that geometry allows.
+In the tables below P is a sharp fine saturated monoid, written additively. The Range lines of DG06 and DG07 say what changes for other monoids and other gluings. Sharp means the only unit is 0. For one chart the three constructions below determine the same monoid P. They differ in the geometry they build from it and in the maps that geometry allows.
 
 ## DG06
 
 **Kato fans** · O14-006 · MSC2020 14A21 14M25
 
 Kato fan with sharp monoid sheaf · [T31](FAMILIES_31_45.md#t31) · [T03](FAMILIES_01_15.md#t03)
+
+**Range.** In general a Kato fan is a space F with a sheaf of sharp commutative monoids that is covered by open subspaces of the form Spec P for monoids P. The points of Spec P are the prime ideals of P, ∅ included. The sections over the set of primes that do not contain f are the localization of P at f modulo its units, so P and its sharpening give the same fan. Maps are continuous maps with maps of sheaves that are local on stalks. The fans Spec P form the opposite of the category of sharp monoids. P need not be finitely generated, cancellative or saturated. The monoids ⟨2,3⟩ ⊂ ℕ and ℕ give homeomorphic fans with two points and different stalks at the closed point, and ℝ≥0 also gives two points. The Dimension row holds for sharp cancellative finitely generated P. It fails for the nonnegative elements of ℤ+ℤ√2, which has rank two and two faces, and for {0,x} with x+x=x, which has rank zero and two faces. For fine P the cones Hom(P,ℝ≥0) glue to a cone complex as in [DG07](OBJECTS_14_CONES.md#dg07). The table keeps sharp fs monoids.
 
 | Principle | Model under review |
 |---|---|
@@ -29,6 +31,8 @@ Kato fan with sharp monoid sheaf · [T31](FAMILIES_31_45.md#t31) · [T03](FAMILI
 **cone complexes** · O14-007 · MSC2020 14T15 14A21
 
 Integral rational polyhedral cone complex · [T03](FAMILIES_01_15.md#t03) · [T30](FAMILIES_16_30.md#t30) · [T31](FAMILIES_31_45.md#t31)
+
+**Range.** In general one takes the colimit of a diagram of rational polyhedral cones with lattices in which every arrow is an isomorphism onto a face that respects the lattices. The result is a cone complex as in the table if every face of every cone is the image of exactly one arrow and the diagram is a partially ordered set. Without this condition it is a generalized cone complex. Two faces of one cone may then be glued, and a cone may be divided by automorphisms. The swap in [DG05](OBJECTS_14_LOG.md#dg05) gives the quadrant modulo (a,b) ↦ (b,a). Maps are continuous maps that lift on each cone to an integral linear map into a cone of the target. The map to it from the cone a ≥ b ≥ 0 is a homeomorphism and no isomorphism, since its inverse (max,min) is not linear on the quadrant. Cone stacks also keep the automorphisms, and they are equivalent to the Artin fans of [DG15](OBJECTS_14_CONES.md#dg15) (Cavalieri, Chan, Ulirsch and Wise). Stable tropical curves in [DG18](OBJECTS_14_TROPICAL.md#dg18) form a generalized cone complex. The table keeps ordinary cone complexes.
 
 | Principle | Model under review |
 |---|---|
@@ -60,4 +64,4 @@ Artin cone and its gluing into an Artin fan · [T31](FAMILIES_31_45.md#t31) · [
 
 **Check.** For ℕ² the atlas has dimension two and the quotient has dimension zero. At the origin the stabilizer is the two-dimensional torus. The diagonal monoid map of DG14 corresponds to tensoring the two lines and multiplying their sections.
 
-**References.** Ulirsch, [Functorial tropicalization of logarithmic schemes](https://arxiv.org/abs/1310.6269) and [Non-Archimedean geometry of Artin fans](https://arxiv.org/abs/1603.07589). The axis-exchange example in [DG05](OBJECTS_14_LOG.md#dg05) has branch monodromy. It requires retaining the action or using a generalized cone complex.
+**References.** Kato, *Toric singularities*, Amer. J. Math. 116 (1994), 1073–1099, for Kato fans, Kempf, Knudsen, Mumford and Saint-Donat, *Toroidal Embeddings I* (1973), for cone complexes, Abramovich, Caporaso and Payne, [The tropicalization of the moduli space of curves](https://arxiv.org/abs/1212.0373), for generalized cone complexes, Cavalieri, Chan, Ulirsch and Wise, [A moduli stack of tropical curves](https://arxiv.org/abs/1704.03806), for cone stacks, and Ulirsch, [Functorial tropicalization of logarithmic schemes](https://arxiv.org/abs/1310.6269) and [Non-Archimedean geometry of Artin fans](https://arxiv.org/abs/1603.07589). The axis-exchange example in [DG05](OBJECTS_14_LOG.md#dg05) has branch monodromy. It requires retaining the action or using a generalized cone complex, which the Range line of [DG07](OBJECTS_14_CONES.md#dg07) defines.

@@ -10,6 +10,8 @@ Z-IDs distinguish models of O13 entries. The first MSC2020 code is primary. G de
 
 Perfectoid spaces over a perfectoid field K · [T29](FAMILIES_16_30.md#t29) · [T28](FAMILIES_16_30.md#t28)
 
+**Range.** In general fix a prime p and no base field. A complete Tate ring R is perfectoid if R° is bounded and R has a topologically nilpotent unit ϖ such that ϖᵖ divides p in R° and x ↦ xᵖ is an isomorphism R°/ϖ → R°/ϖᵖ. Then (R,R⁺) is sheafy for every open integrally closed R⁺ in R°. A perfectoid space is an adic space as in [Z05](OBJECTS_13_AFFINOIDS.md#z05) that is covered by such Spa(R,R⁺). Maps are maps of adic spaces. If p = 0 in R, the condition says that R is perfect. For algebras over a perfectoid field K it agrees with the table. A base field need not exist. Take Spa of 𝔽_p[[t^(1/p^∞),u^(1/p^∞)]] without the point t = u = 0. Its global functions contain no topologically nilpotent unit, so it has no map to Spa K for any perfectoid field K. Perf in [Z07](OBJECTS_13_DESCENT.md#z07) contains all perfectoid spaces of characteristic p. Integral perfectoid rings such as 𝔽_p and 𝒪_K are a different notion, without such a unit. The table takes spaces over a perfectoid field K.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Take K complete of rank one with nondiscrete valuation, residue characteristic p and surjective Frobenius on 𝒪_K/p. Use uniform Banach K-algebras R with surjective Frobenius on R°/p. Glue Spa(R,R⁺) for open integrally closed R⁺ in R°. |
@@ -40,4 +42,4 @@ Tilting equivalence over a fixed base and the untilt problem · [T29](FAMILIES_1
 
 **Check.** Take K = ℂ_p. The map x ↦ x♯ from its tilt preserves multiplication and sends 1 to 1. If it preserved addition, the equation p·1 = 0 would hold in ℂ_p. Thus the point comparison is stronger than a bare analogy and weaker than a ring isomorphism.
 
-**References.** Scholze, [Perfectoid spaces](https://arxiv.org/abs/1111.4914), §§3–7, and [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §15. See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.
+**References.** Scholze, [Perfectoid spaces](https://arxiv.org/abs/1111.4914), §§3–7, and [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §15. Section 3 of the second paper defines perfectoid Tate rings and perfectoid spaces without a base field, as in the paragraph Range of [Z06](OBJECTS_13_PERFECTOID.md#z06). See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.

@@ -100,6 +100,8 @@ Generic point of an irreducible closed subset · [T26](FAMILIES_16_30.md#t26)
 
 Closed point of an arithmetic scheme of finite type over ℤ · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
 
+**Range.** In general a point x of a scheme X is closed if the set {x} is closed. Equivalently x corresponds to a maximal ideal in every affine open part that contains it. One such part is not enough: the generic point of the spectrum of a discrete valuation ring is itself an affine open part. One part is enough for Jacobson schemes, for example if X is locally of finite type over a field or over ℤ. Let X be locally of finite type over a field k with algebraic closure k̄. Then x is closed exactly if κ(x) is finite over k, and the closed points correspond to the orbits of Aut(k̄/k) on X(k̄). For k = k̄ they are the k-points. For a curve over ℚ each one is a Galois orbit of points over ℚ̄. The size of the orbit is the separable degree of κ(x) over k. It can be smaller than the degree: over k = 𝔽_p(t) the equation T^p = t defines a closed point of degree p with one geometric point. A nonempty quasi-compact scheme has a closed point, and some other schemes have none. The table takes X of finite type over ℤ, where the residue fields of closed points are finite.
+
 | Principle | Model under review |
 |---|---|
 | Structure | On an affine chart a closed point corresponds to a maximal ideal. Finite type over the Jacobson ring ℤ ensures its residue field is finite. |
@@ -112,4 +114,4 @@ Closed point of an arithmetic scheme of finite type over ℤ · [T26](FAMILIES_1
 
 **Check.** Over 𝔽₃ the two roots of x²+1 in 𝔽₉ are exchanged by cubing. They give one closed point of degree two in the affine line.
 
-**References.** [Stacks Project, Schemes](https://stacks.math.columbia.edu/download/schemes.pdf) and [Commutative Algebra](https://stacks.math.columbia.edu/download/algebra.pdf), especially the Jacobson ring results. U15 and U18 describe roles. A singleton irreducible closed subset has a point serving both roles.
+**References.** [Stacks Project, Schemes](https://stacks.math.columbia.edu/download/schemes.pdf) and [Commutative Algebra](https://stacks.math.columbia.edu/download/algebra.pdf), especially the Jacobson ring results. Schwede, *Gluing schemes and a scheme without closed points*, gives a scheme without closed points. The theorem of Minkowski that every number field other than ℚ has a ramified prime is proved in Neukirch, *Algebraic Number Theory*, chapter III, §2. It shows that Spec ℤ in [U08](OBJECTS_12_POINTS.md#u08) has no connected finite étale cover of degree greater than one. U15 and U18 describe roles. A singleton irreducible closed subset has a point serving both roles.

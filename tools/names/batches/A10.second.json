@@ -1,0 +1,443 @@
+{
+ "batch": "A10",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again: a dominant X is quasi-finite over ℤ, so by the main theorem of Zariski it is open in the spectrum of an order, and open parts of a one-dimensional affine Noetherian scheme are affine. An integral separated curve over a finite field is affine or projective. The maximal ideal (2,1+√−3) of ℤ[√−3] is not principal in its local ring. Spec ℤ_(2) shows that finite type is needed."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again: 𝔸¹ and 𝔸² over ℚ, seen over ℤ_(p), show that the condition on the total dimension and the one on the generic fiber are independent. The equation y² = x³+p² lies in the square of (p,x,y), and the closure is singular only there, so it is normal and not regular. A resolution stays integral and dominant, so it stays flat. The conventions of Silverman and Liu and the theorem of Lipman were found in search results."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The conditions agree with FL05. Derived again: every nonempty open part is dominant over Spec ℤ and meets a closed fiber in dimension two, and ℤ[i] ⊗ ℂ = ℂ × ℂ gives two planes. The attempt to find an integral flat scheme of finite type over ℤ in which the total dimension is not one more than the generic dimension fails, because ℤ has infinitely many primes."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "U23 agrees with U05 on the degree −log ‖e‖ of a free line on Spec ℤ. The data of the works of Silverman and Lipman were found in search results."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Derived again: compactness of M gives a proper action with finite stabilizers, a group that contains Γ(N) with finite index has the form G(ℚ) ∩ K_f, and an involution on seven points has a fixed point. GL₁ shows that the condition on characters is needed for finite volume. The paper of Fiori and Franc and the quotients Γ∖G/M of Bakker, Klingler and Tsimerman were found in search results."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Derived again: a semiring in the topos is a semiring with an action of ℕ^×, stalks are filtered colimits along the maps Fr_n, and the map 0 ↦ 0, h ↦ ∞ for h > 0 respects min and +. In ℤ_max every finite element is a unit, so the points over ℝ_max do depend on the semiring, as the text says. The papers of Connes and Consani and of Sagnier were found in search results."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "All works in the paragraph exist with these authors, titles, years and numbers. The criterion for finite volume belongs to Borel and Harish-Chandra."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived again with the case that breaks a local test, the generic point of a discrete valuation ring. Aut(k̄/k) acts transitively on the embeddings of κ(x) over k, their number is the separable degree, and T^p = t over 𝔽_p(t) separates it from the degree. The word quasi-compact is needed, as the scheme without closed points in the paper of Schwede shows."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "A connected finite étale cover of Spec ℤ is normal, so it is Spec 𝒪_K for a number field K without ramified primes, and the bound of Minkowski leaves K = ℚ. Over ℤ[1/2] the field ℚ(i) shows that the base matters. The place in the book of Neukirch and the paper of Schwede were found in search results."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again: x²+y² is irreducible over ℝ. The cubic x³−z(x²+y²) is irreducible with a zero set of dimension two at the origin, so it generates the vanishing ideal there. It lies in (x,y)² at the other points of the z-axis, where the vanishing ideal is (x,y), so no finite set of functions generates I_V near the origin."
+  },
+  {
+   "index": 10,
+   "verdict": "amend",
+   "why": "The double point satisfies the definition, and no row of the table uses that 𝒪_X is reduced. The statement on the reduction was found in the article Stein space of the Encyclopedia of Mathematics, which cites the book. Search results confirm the title of chapter V and show no section numbers, so the number 4.3 is left out of the source.",
+   "fix": {
+    "source": "Grauert and Remmert, Theory of Stein Spaces (1979), chapter V, and Encyclopedia of Mathematics, Stein space, for the statement that X is Stein exactly if its reduction is."
+   }
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Holomorphic convexity and separation of points are conditions on global sections of 𝒪_X, and maps to ℂ are these sections also if X has nilpotents. Theorems A and B are statements on coherent modules and hold for such spaces."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Derived again: by the theorem of Hartogs and the maximum principle the hull of the unit sphere in ℂ²∖{0} is the closed ball without 0, which is not compact. On a compact space holomorphic functions are constant on the connected components of the reduction, so separation of points leaves finitely many points. Both conditions are needed: ℂ²∖{0} satisfies only the first and a compact curve only the second."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "The book exists with these authors, title and year, and its table of contents treats ringed spaces, coherent sheaves and varieties that are not coherent. The two other sentences describe the tables of Z01 and Z13 correctly."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Spa(ℤ_p,ℤ_p) and ℳ(ℤ) have no base field, so the old first sentence would contradict the new paragraphs. The tables keep the convention."
+  },
+  {
+   "index": 15,
+   "verdict": "amend",
+   "why": "A family of bounded maps of algebras alone is no morphism. In the paper of 1993 a morphism is a continuous map with compatible bounded maps of the algebras, and a refinement of the net gives an isomorphic space. The old sentence named neither. The rest was derived again: the reduction of the germ at the Gauss point consists of the valuations with center outside the origin of the plane, the functions in all of them are the polynomials, and so it is not affine. The example stands in the survey of Temkin.",
+   "new": "In general K is a field complete for a non-Archimedean absolute value, which may be trivial. A K-affinoid algebra is a quotient of K{r₁⁻¹T₁,…,r_n⁻¹T_n} for real rᵢ > 0. A K-analytic space, or Berkovich space, is a locally Hausdorff space X with a family τ of compact parts V = ℳ(A_V), A_V affinoid. Each x has a neighborhood V₁ ∪ … ∪ V_m with x ∈ Vᵢ ∈ τ for all i. For U, V ∈ τ the members of τ inside U ∩ V do the same for U ∩ V, and inclusions in τ are affinoid domains. A refinement of τ gives the same space. Maps are continuous maps with compatible bounded maps of these algebras on refinements. X is good if every point has an affinoid neighborhood. Analytifications of schemes locally of finite type over K are good. The closed bidisc without the open one, {|T₁| = 1} ∪ {|T₂| = 1}, is compact and not good at the Gauss point: its reduction there corresponds to the plane without the origin, which is not affine. If X is not good, coherent sheaves live on the analytic domains, since open sets do not suffice. The table takes good spaces and strict algebras over a nontrivially valued K."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "Derived again: if no positive power of r is a value of K, one term of every nonzero series dominates, so K_r is a field with one point and analytic dimension one. If rᵐ is the absolute value of c in K, the solutions of Tᵐ = c give points with finite residue field, so the condition is needed for all m."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "Derived again: a continuous valuation on ℤ_p has kernel (p) or 0 and is then determined, and the trivial valuation with kernel 0 is not continuous. So Spa(ℤ_p,ℤ_p) has two points. Search results name the two Noetherian conditions of the paper of 1994. For discrete A the trivial valuations turn a rational cover into a Zariski cover, so the sheaf property follows from the one on Spec A."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "The word good and the nets of affinoid domains come from the paper of 1993. Volumes, years and the two arXiv numbers were found in search results."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "Derived again: the bounds for c and c⁻¹ give |c| = ‖c‖ on a field whose norm is an absolute value, and the n-th root of C tends to 1. The usual absolute value on ℤ needs the weak triangle inequality. Without a bound the Gauss norms of all radii occur on k[T], which is what the analytification of a scheme requires."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "Both works exist with these data, and each defines the points of its kind. The link to the seminar notes stays as further reading."
+  },
+  {
+   "index": 21,
+   "verdict": "accept",
+   "why": "Compared with the definition of perfectoid Tate rings in the paper of 2017. Derived again: functions on the union of t ≠ 0 and u ≠ 0 are the elements of the ring itself, which is local with all topologically nilpotent elements in its maximal ideal, so no perfectoid field maps to it. ℚ_p has no such ϖ, because its value group is discrete."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "Section 3 of the paper of 2017 contains the definition without a base field, and the paper of 2012 works over a perfectoid field throughout."
+  },
+  {
+   "index": 23,
+   "verdict": "amend",
+   "why": "The paragraph announced three statements that can fail and then listed their negations, so the sentence that all three fail said the opposite of what is meant. The new version names the three statements that hold for k = 1. Derived again: all nondegenerate alternating forms of rank 2g over ℚ are equivalent, and for the numbers 1,1,1,1 the stabilizer is U(1) × U(1) and 2 of 4 directions are horizontal.",
+   "new": "In general a period domain D is the space of polarized Hodge structures of a fixed weight k with fixed Hodge numbers on a rational vector space H with a form Q, as defined in [Z22](OBJECTS_13_PERIODS.md#z22). Points are filtrations of H_ℂ, and two marked Hodge structures are the same if the filtrations agree. For k = 1 every nondegenerate alternating Q on a space of dimension 2g gives the Siegel space of the table. Only the arithmetic groups change, since an alternating form on a lattice has elementary divisors. Three statements hold for k = 1 and can fail for k ≥ 2: D is a Hermitian symmetric space, periods of algebraic families can move in every direction, and the quotient by an arithmetic group is an algebraic variety. All three fail for k = 3 with Hodge numbers 1,1,1,1, as [Z22](OBJECTS_13_PERIODS.md#z22) shows. Orbits of Mumford–Tate groups in D are Mumford–Tate domains. The p-adic analog is [Z23](OBJECTS_13_PERIODS.md#z23). The table takes k = 1 and a unimodular lattice."
+  },
+  {
+   "index": 24,
+   "verdict": "amend",
+   "why": "The mathematics is right: with σ(u) = −u the vectors (1,0) and (0,u) are fixed by the semilinear map, so all lines spanned by ℚ_p-combinations of them are stable, and for slopes 0 and 1 only the eigenlines are. The subspace that destabilizes with largest slope and rank is unique, so it is defined over L₀. The book of Dat, Orlik and Rapoport has the title Period Domains over Finite and p-adic Fields, and the source is corrected.",
+   "fix": {
+    "source": "Rapoport and Zink, Period Spaces for p-divisible Groups (1996), chapter 1. Dat, Orlik and Rapoport, Period Domains over Finite and p-adic Fields (2010). Derivation for the example."
+   }
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "The page now has four records, so the words the two records had become ambiguous. The sentence on positivity and slopes is correct for all four."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "For b = p the isocrystal has slope 1 and the bundle has the sections f with φ(f) = p⁻¹f, so it is 𝒪(−1) in the convention of Z12. The sign agrees with the text of Fargues and Scholze and with the rest of the page."
+  }
+ ],
+ "new": [
+  {
+   "id": "U22",
+   "verdict": "accept",
+   "why": "Derived again: the discriminants −16p(4+27p), −16p²(4+27p²), −432p² and −432p⁴, the types I₁, I₂, II and IV, the double point uv = x³ with its two projective lines, the self-intersections −2, and the missing Néron model of ℙ¹ through the automorphism x ↦ πx. The columns on existence and change of base were tested with ramified maps, with genus zero and with fibers without smooth points, for which the fiber of N is empty. Search results show the definition, existence and uniqueness of minimal models in section 0C2R and its neighbors of the Stacks Project, the theorem of Liu and Tong, and the other works."
+  },
+  {
+   "id": "U23",
+   "verdict": "amend",
+   "fix": {
+    "Cn": "The metric gives Laplace operators on X(ℂ) with values in Hermitian bundles. Their regularized determinants, together with the L² metric on harmonic forms, define the metric of Quillen on the determinant of cohomology.",
+    "extra": "A Green current for a cycle Z of codimension p is a real current g of type (p−1,p−1) on X(ℂ), multiplied by (−1)^(p−1) under complex conjugation, such that dd^c g + δ_Z is a smooth form. This form is the curvature of the pair (Z,g). ĈHᵖ(X) is the group of all pairs modulo the pairs (div f, −log |f|²) for rational functions f ≠ 0 on integral subschemes of codimension p−1 and the pairs (0, ∂u+∂̄v). These groups have products after tensoring with ℚ. After the same step the subgroups CHᵖ(X,ω₀) are closed under these products if products of harmonic forms are harmonic, for example on arithmetic surfaces. In general this fails.\n\nA Hermitian vector bundle on Spec 𝒪_F is a projective 𝒪_F-module E of finite rank r with a Hermitian scalar product on E ⊗_σ ℂ for every σ, compatible with complex conjugation. For F = ℚ this is a Euclidean lattice. Its degree is log #(E/Σ 𝒪_F sᵢ) − ½ Σ_σ log det(⟨sᵢ,sⱼ⟩_σ) for elements s₁,…,s_r of E that form a basis over F. By the product formula the choice of the sᵢ does not matter. For F = ℚ the degree is minus the logarithm of the covolume. It is additive in exact sequences with the induced metrics, and deg(E⊗E′) = rk E′·deg E + rk E·deg E′. A submodule E″ of finite index with the same metric has deg E″ = deg E − log #(E/E″). So the lattice of [AC08](CLASSIFIERS_11_COEFFICIENTS.md#ac08) with orthonormal e₁ and e₂ has degree 0, and the sublattice spanned by e₁+e₂ and e₁−e₂ has degree −log 2. The isometry classes of rank one form the group ĈH¹(Spec 𝒪_F), an extension of the class group of F by ℝ^(r₁+r₂) modulo the logarithms of units.\n\nThe name has further uses. [U05](OBJECTS_12_MODELS.md#u05) fixes one Hermitian line bundle and no Kähler metric. If the curvature form of the line bundle is positive, it is a possible ω₀. On arithmetic surfaces Arakelov and Faltings take ω₀ of volume one on every X_σ(ℂ) and line bundles whose curvature is a multiple of ω₀. Zhang replaces X and the smooth metrics by an adelic metric on a line bundle over the generic fiber: a continuous norm at every place of F that comes from one model at almost all finite places."
+   },
+   "why": "Three statements were too wide. Products of arithmetic Chow groups exist in general only after tensoring with ℚ, so the statement on the subgroups needs the same step. The determinants of the Laplace operators give a metric on the determinant of cohomology only together with the L² metric on harmonic forms. The norms of an adelic metric are continuous by definition. Derived again: independence of the sᵢ by the product formula, the drop by log 2 for index two, the four isometries of ℙ¹ over ℤ, and the numbers ½ and ½+2c. The works were found in search results."
+  },
+  {
+   "id": "U24",
+   "verdict": "amend",
+   "fix": {
+    "extra": "The site is a choice, and [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40) defines sites of test objects in general. Here all principal bundles are locally trivial for open covers. The same recipe works on every site on which G(ℚ), G(𝔸) and K define sheaves of groups: an object over S is a torsor for that site under G(ℚ) × K with an equivariant map to G(𝔸). On smooth manifolds one takes K_f open. Then G(𝔸)/K_f is the manifold G(ℝ) × G(𝔸_f)/K_f, and an object is a torsor under G(ℚ) × K∞ with an equivariant smooth map to it. On profinite sets with finite jointly surjective families one uses the condensed groups of G(ℚ), G(𝔸) and K, see [DC07](OBJECTS_16_CONDENSED.md#dc07).\n\nThe stabilizers are finite if K is compact. In general they need not be. For a real quadratic field F take G = Res_{F/ℚ} GL₁, K∞ = G(ℝ) and for K_f the units of the ring of integral finite adeles of F. Then G(𝔸)/K is the group of fractional ideals, and 𝒳 is a disjoint union of copies of B𝒪_F^×, one for each ideal class. If K = 1, then G(ℚ) acts freely and properly on G(𝔸), and 𝒳 is the space G(ℚ)∖G(𝔸)."
+   },
+   "why": "Only two links are added, since SX40 now defines sites of test objects in general and DC07 condensed groups. The mathematics was derived again: local sections of G(𝔸) → G(𝔸)/K, the two descriptions of objects, the finite set of double cosets, the ideal class example with infinite stabilizers, the two lifts of the circle for GL₁, and [SL₂(ℤ)∖ℍ] for GL₂. The papers of Noohi and Borel were found in search results."
+  },
+  {
+   "id": "Z21",
+   "verdict": "amend",
+   "fix": {
+    "extra": "The bound x(a) ≤ C‖a‖ with any constant C gives the same points, because x(a)ⁿ = x(aⁿ) ≤ C‖a‖ⁿ for all n. If A ≠ 0, the maximum of x(a) over ℳ(A) is the spectral radius lim ‖aⁿ‖^(1/n). An element a is a unit exactly if x(a) ≠ 0 for all x. This uses that A is complete: in the ring of real polynomials in T with the maximum norm on [0,1] the element T−2 has no zero and is not a unit.\n\nLet A be ℤ with the usual absolute value. By the theorem of Ostrowski ℳ(ℤ) has the following points: the trivial absolute value x₀, the powers of the usual absolute value with exponent ε for 0 < ε ≤ 1, the powers of the p-adic absolute value with exponent ε for 0 < ε < ∞ and each prime p, and for each p the seminorm with value 0 on pℤ and value 1 on all other integers. The last one is the limit of the p-adic powers for ε → ∞, and x₀ is the limit of each family for ε → 0. So ℳ(ℤ) consists of one segment for every place of ℚ, and all segments meet in x₀. Each neighborhood of x₀ contains all but finitely many of them. If ℤ carries the trivial norm instead, x(2) ≤ 1 holds at every point and the segment of the usual absolute value shrinks to x₀.\n\nAffine n-space over A is the set of all multiplicative seminorms on A[T₁,…,T_n] whose restriction to A is bounded. Its topology is again the weakest for which the values x(f) are continuous. The sections of its structure sheaf are locally uniform limits of fractions of polynomials whose denominators have no zero. An analytic space over A is locally the zero set of finitely many sections in an open part of an affine space, with the quotient sheaf. For A = ℂ this gives the complex spaces of [Z13](OBJECTS_13_CLASSICAL.md#z13). For a complete non-Archimedean field it gives the spaces of [Z03](OBJECTS_13_AFFINOIDS.md#z03) without boundary, so the closed disc does not occur. For A = ℤ the fibers over the powers of the usual absolute value are complex spaces modulo complex conjugation, and all other fibers are non-Archimedean."
+   },
+   "why": "At the powers of the usual absolute value the completed residue field is ℝ, so the fiber of affine n-space is ℂⁿ modulo conjugation and no complex space of Z13. The words of both kinds were wrong there. Derived again: the points of ℳ(ℤ) from the theorem of Ostrowski with their limits, the spectral radius 6, the unit criterion with the example T−2, the characters of real and complex Banach algebras, and the comparison with spaces without boundary. The works of Berkovich, Poineau, and Lemanissier and Poineau were found in search results."
+  },
+  {
+   "id": "Z22",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "Fix a finite-dimensional vector space H over ℚ, an integer k ≥ 0, numbers h^(p,q) = h^(q,p) for p+q = k and p, q ≥ 0 with sum dim H, and a nondegenerate bilinear form Q on H, symmetric for even k and alternating for odd k. D is the set of decreasing filtrations F of H_ℂ with three properties. H_ℂ is the direct sum of the spaces H^(p,q) = Fᵖ ∩ F̄^q, and these have dimension h^(p,q). Q vanishes on Fᵖ × F^(k−p+1). For v ≠ 0 in H^(p,q) the number i^(p−q)Q(v,v̄) is positive."
+    },
+    "G": "A polarized variation of Hodge structure on a complex manifold S whose local system is trivialized by (H,Q) is a holomorphic map S → D with horizontal derivative. If the monodromy lies in Γ, a variation gives a map S → Γ∖D that locally lifts to such maps. The map determines the variation if Γ has no torsion. Otherwise a constant map can belong to a variation with finite monodromy.",
+    "extra": "Types with negative p or q are reduced to this case by a Tate twist, which adds the same number to all p and q and leaves the domain unchanged. All tangent directions are horizontal for k = 1, the case of [Z11](OBJECTS_13_PERIODS.md#z11), and for k = 2 with h^(2,0) = 1. In both cases D is a Hermitian symmetric space, with two components in the second, and Γ∖D is a quasi-projective variety by the theorem of Baily and Borel. In general let K be a maximal compact subgroup of G(ℝ) that contains V. D is called classical if the projection D → G(ℝ)/K is holomorphic for an invariant complex structure on G(ℝ)/K. If G(ℝ) is simple and D is not classical, then Γ∖D carries no structure of an algebraic variety for any infinite, finitely generated discrete subgroup Γ of G(ℝ) (Griffiths, Robles and Toledo). The case k = 3 with Hodge numbers 1,1,1,1 is of this kind.\n\nLet φ be a point of D with Mumford–Tate group M. The orbit M(ℝ)φ is a Mumford–Tate domain. It is a closed complex submanifold of D, and all its points have Mumford–Tate groups inside M. It is one point exactly if M is a torus, and then φ has complex multiplication.\n\nWithout a polarization the stabilizer can be noncompact. For marked K3 surfaces with the cup product on all of H², of signature (3,19), the lines spanned by v with Q(v,v) = 0 and Q(v,v̄) > 0 form a space of dimension 20 with stabilizer SO(2) × O(1,19). An arithmetic group does not act properly on it. Mixed Hodge structures with a fixed weight filtration and polarized graded parts have classifying spaces of their own (Pearlstein). Such a space maps onto the product of the domains of the graded parts, and each fiber is isomorphic to some ℂ^m.",
+    "witness": "On H^(p,q) the form Q(v,v̄) has the sign of i^(q−p), which is + for p−q divisible by 4 and − for p−q ≡ 2 modulo 4. This gives the signature for even k. For odd k all nondegenerate alternating forms are equivalent. The isotropy group of a line with Q(v,v) = 0 and Q(v,v̄) > 0 in signature (3,19) contains O(1,19), which is not compact, and a lattice in O(3,19) acts on the quotient by a noncompact subgroup with recurrent orbits by the theorem of Moore, so not properly. For k = 3 and Hodge numbers 1,1,1,1 let the circle act with weights 3, 1, −1, −3. The noncompact roots in the tangent space of D are −2e₁, −2e₂ and e₂−e₁, while the tangent space of the Siegel space at the image is spanned by 2e₁, −2e₂ and e₁−e₂ or by their negatives, so the projection is neither holomorphic nor antiholomorphic. Two filtrations with the same weight filtration and the same graded parts differ by a unipotent automorphism, because each splits compatibly with the weight filtration, so a fiber over the graded parts is a quotient of a complex unipotent group and isomorphic to ℂ^m. If M(ℝ)φ is a point, φ commutes with M(ℝ), so the image of U(1) lies in the center of M, and M is commutative by minimality. With the right dimensions of the Fᵖ the first property follows from the other two by downward induction on p, because H^(p,q) is the orthogonal space of F^(p+1) in Fᵖ for the form Q(v,w̄). Without the factor i^(p−q) the form Q would be definite for even k, G(ℝ) would be compact, and the domains for k = 2 would be lost. With negative p allowed, weight one with the types (2,−1), (1,0), (0,1) and (−1,2) would be a twist of weight three with the numbers 1,1,1,1, and only 2 of 4 directions would be horizontal."
+   },
+   "why": "Without the condition p, q ≥ 0 the statements on k = 1 are false, here, in Z11 and in the implication: weight one with the types (2,−1), (1,0), (0,1), (−1,2) is a Tate twist of weight three with the numbers 1,1,1,1. A map to Γ∖D does not determine the variation if Γ has torsion, since a constant map also belongs to local systems with finite monodromy. Derived again: the signature for even k, the stabilizers, the dimensions, the roots that show that the numbers 1,1,1,1 are not classical, the closed orbits of Mumford–Tate groups, the K3 case and the mixed fibers. The theorem of Griffiths, Robles and Toledo and the other works were found in search results."
+  },
+  {
+   "id": "Z23",
+   "verdict": "amend",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Rapoport and Zink, *Period Spaces for p-divisible Groups* (1996), chapter 1, for the weakly admissible domains. Rapoport and Viehmann, [Towards a theory of local Shimura varieties](https://arxiv.org/abs/1401.2849), Proposition 3.1, with the theorem of Fontaine and Rapoport on nonemptiness. Colmez and Fontaine, *Construction des représentations p-adiques semi-stables* (2000). Chen, Fargues and Shen, [On the structure of some p-adic period domains](https://arxiv.org/abs/1710.06935), and Görtz, He and Nie, [Fully Hodge–Newton decomposable Shimura varieties](https://arxiv.org/abs/1610.05381), for the comparison of the loci. Dat, Orlik and Rapoport, *Period Domains over Finite and p-adic Fields* (2010), and Orlik, [The fundamental group of period domains over finite fields](https://arxiv.org/abs/0711.3728), for finite fields."
+     ]
+    ]
+   },
+   "why": "The book of Dat, Orlik and Rapoport has the title Period Domains over Finite and p-adic Fields. The mathematics was derived again: the bound min(j,d) − jd/n for the polygons, the equivalence with d(n−d) ≤ n, the bundle 𝒪(1/2) ⊕ 𝒪(−1/3) for n = 5 and d = 2, the projective space and the complement of the rational hyperplanes, semistable lines over 𝔽_q, and the three cases for GL₂. A later paper cites Proposition 3.1 of Rapoport and Viehmann for the criterion of nonemptiness. The theorem of Chen, Fargues and Shen was found in search results."
+  }
+ ],
+ "names": [
+  {
+   "key": "O12-001#curves",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-001#surfaces",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-002#u02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-005#u05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-006#u21",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-007#u07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O12-015#closed",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-001#real",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-002#z02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-003#spaces",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-003#spectra",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-005#z05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-006#z06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O13-011#z11",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-005#arithmetic-threefolds",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-003#adic-space",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-003#berkovich-space",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-003#pr05",
+   "verdict": "accept"
+  },
+  {
+   "key": "X10-011#ma08",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P000",
+   "verdict": "accept"
+  },
+  {
+   "id": "P030",
+   "verdict": "accept"
+  },
+  {
+   "id": "P031",
+   "verdict": "accept"
+  },
+  {
+   "id": "P032",
+   "verdict": "accept"
+  },
+  {
+   "id": "P033",
+   "verdict": "accept"
+  },
+  {
+   "id": "P034",
+   "verdict": "accept"
+  },
+  {
+   "id": "P035",
+   "verdict": "accept"
+  },
+  {
+   "id": "P036",
+   "verdict": "accept"
+  },
+  {
+   "id": "P037",
+   "verdict": "accept"
+  },
+  {
+   "id": "P038",
+   "verdict": "accept"
+  },
+  {
+   "id": "P039",
+   "verdict": "accept"
+  },
+  {
+   "id": "P040",
+   "verdict": "accept"
+  },
+  {
+   "id": "P115",
+   "verdict": "accept"
+  },
+  {
+   "id": "P116",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "then": "x is closed in some affine open part of X that contains it",
+    "witness": "A closed point of X is closed in every open part that contains it, so in an affine one. The generic point of the spectrum of a discrete valuation ring is an affine open part by itself. It is closed there and not in the whole spectrum. For Jacobson schemes one affine open part is enough."
+   },
+   "why": "The old statement said that x is closed in every open part that contains it. Its converse is trivially true, because X is an open part of itself, so the word fails was wrong. With one affine open part the example of the discrete valuation ring refutes the converse, as the Range line of U18 says."
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "fix": {
+    "witness": "Theorem of Grauert and Remmert. Holomorphic convexity and separation of points pass to the closed subspace. For the converse let N be the ideal of nilpotent elements and S a coherent sheaf. The sheaves NᵏS/Nᵏ⁺¹S are coherent on the reduction, so S/NᵏS has no higher cohomology. On compact parts NᵏS = 0 for large k, and global sections of S/Nᵏ⁺¹S map onto those of S/NᵏS, so S has no higher cohomology. The double point z² = 0 is an example."
+   },
+   "why": "The old argument used that the ideal of nilpotent elements is nilpotent. On a space that is not compact this holds only on compact parts, for example not on the disjoint union of the points zⁿ = 0 for all n. The new version passes to the limit over k."
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "fix": {
+    "if": "the weight is k = 1, so that only the types (1,0) and (0,1) occur"
+   },
+   "why": "Weight one with the types (2,−1), (1,0), (0,1), (−1,2) has directions that are not horizontal, so the types have to be named. Z22 now asks for p, q ≥ 0, which gives the same condition."
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "fix": {
+    "code": "from fractions import Fraction as F\ndef v(n, p):                                  # p-adic valuation of a nonzero integer\n    k = 0\n    while n % p == 0: n //= p; k += 1\n    return k\ndisc = lambda a, c: -16 * c * (4 * a**3 + 27 * c)                 # of y^2 = x^3 + a x^2 + c\nassert disc(3, -4) == disc(-3, 4) == 0 and disc(0, 1) == -432     # x^3+3x^2-4 = (x-1)(x+2)^2 has a double root\ndef row(a, c, p):                             # p | c: v(disc), regular, semistable\n    return v(disc(a, c), p), c % p**2 != 0, a % p != 0\nfor p in (5, 7, 11, 13):\n    rows = [row(1, p, p), row(1, p*p, p), row(0, p, p), row(0, p*p, p)]\n    assert rows == [(1, True, True), (2, False, True), (2, True, False), (4, False, False)]\n    # Ogg: v(disc) = f + m - 1 with conductor exponent f and m components of the regular model\n    assert [f + m - 1 for f, m in ((1, 1), (1, 2), (2, 1), (2, 3))] == [r[0] for r in rows]\n    # tempting but wrong: a semistable Weierstrass model is regular\n    assert any(s and not r for _, r, s in rows)\ndef double(P):                                # on y^2 = x^3 + c\n    m = F(3 * P[0]**2) / (2 * P[1]); x = m*m - 2 * P[0]\n    return x, m * (P[0] - x) - P[1]\nfor p in (5, 7, 11):\n    P = (F(0), F(p)); assert double(P) == (0, -p)     # 2P = -P, so P has order three\n    n = lambda c: sum((y*y - x**3 - c) % p == 0 for x in range(p) for y in range(p))\n    assert n(p*p) == p                        # cuspidal fiber of W, while the Neron fiber has 3p points"
+   },
+   "why": "The old version still passed with a wrong factor 9 in place of 27 in the discriminant. The new one checks the formula at two cubics with a double root and at y² = x³+1. It fails for that factor, for p = 3, for a wrong test of regularity and for another tangent slope."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "It fails if the index is not squared, if the ranks in the tensor formula are exchanged, for a sum in place of the Kronecker product and for another metric on ℤ²."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "It fails for index six, if one cycle type is left out, for a wrong order of SL₂(ℤ/12) and if the group of the congruence case is taken to be SL₂(𝔽₇)."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "fix": {
+    "title": "Dimension and horizontal directions of the domains of Griffiths, and a Tate twist of weight three to weight one",
+    "code": "def parts(k, h):                              # h[p] = dim of type (p,k-p) for any integers p; parts of type (-r,r), r >= 1\n    out = {}\n    for p in h:\n        for q in h:\n            n = h[p] * h[q] if p != q else h[p] * (h[p] + (1 if k % 2 else -1)) // 2   # Sym^2 or exterior square\n            r = k - p - q\n            if p <= q and r > 0 and n: out[r] = out.get(r, 0) + n\n    return out\ndef dims(k, h):\n    N = sum(h.values()); G = N * (N + 1) // 2 if k % 2 else N * (N - 1) // 2\n    m = h.get(k // 2, 0) if k % 2 == 0 else 0\n    V = sum(h[p]**2 for p in h if 2 * p > k) + m * (m - 1) // 2\n    P = parts(k, h)\n    assert 2 * sum(P.values()) == G - V       # half the real dimension of G(R)/V\n    return sum(P.values()), P.get(1, 0)\nH = lambda *n: dict(enumerate(n))             # types with p, q >= 0\nassert parts(3, H(1, 1, 1, 1)) == {1: 2, 2: 1, 3: 1} and dims(3, H(1, 1, 1, 1)) == (4, 2)\nassert all(dims(1, H(g, g)) == (g * (g + 1) // 2,) * 2 for g in range(1, 7))\nassert all(dims(2, H(1, n, 1)) == (n, n) for n in range(0, 21))\nassert all(dims(2, H(2, n, 2)) == (2 * n + 1, 2 * n) for n in range(0, 9))\n# tempting but wrong: in weight one every direction is horizontal. The types (2,-1), (1,0), (0,1), (-1,2)\n# are the twist of weight three by (1,1), with 2 horizontal directions of 4, so p, q >= 0 is needed\nassert dims(1, {p - 1: 1 for p in range(4)}) == dims(3, H(1, 1, 1, 1)) == (4, 2)"
+   },
+   "why": "The new last lines check the corrected condition: weight one with the types (2,−1), (1,0), (0,1), (−1,2) has 2 horizontal directions of 4, as weight three with the numbers 1,1,1,1. The old lines are kept. The test fails if Sym² and Λ² are exchanged and if the middle Hodge number counts among the unitary factors."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "It fails for the strict inequality d(n−d) < n, if the polygons that touch the bound are dropped and if a break point below the bound counts as one on it."
+  }
+ ],
+ "added": [
+  {
+   "at": "page:OBJECTS_13_AFFINOIDS",
+   "kind": "wording",
+   "old": "# One closed disc in Berkovich, rigid and adic geometry",
+   "new": "# Berkovich, rigid and adic spaces, with one closed disc as an example",
+   "why": "The page now defines Banach rings and their spectra, all Berkovich spaces and adic spaces without a base field. The heading named only the shared example of the tables, so a reader who looks for these definitions would not expect them here.",
+   "witness": "Z21 treats the spectrum of ℤ and the Range line of Z05 the space Spa(ℤ_p,ℤ_p). Neither is a closed disc over a field K.",
+   "source": "derivation"
+  }
+ ],
+ "disputes": []
+}

@@ -58,5 +58,29 @@
   "state": "answered",
   "from": "[R03b](charts/r-03b.md#open-questions-for-a-person)",
   "how": "The Range line of ZD09 defines the spectral dimension for algebras without unit, and ZD12 takes every random vector whose integer part has finite entropy. The earlier definitions are special cases, so nothing has to be decided. FL06 cites ZD09 for the Moyal plane."
+ },
+ "e6-e7": {
+  "state": "needed",
+  "cells": {
+   "2": "Yes, as for the other groups of the list. [W18](../OBJECTS_11_GROUPS.md#w18) defines both groups of each type, the simply connected one and its quotient by the center, so one word settles the rows. The two components of Q04-019 follow."
+  }
+ },
+ "relation-words": {
+  "state": "needed",
+  "cells": {
+   "2": "All the meanings that the reviews work, as separate names. [SX41](../SUPPLEMENTAL_05_MEANINGS.md#sx41) defines six readings of duality and [SX42](../SUPPLEMENTAL_05_MEANINGS.md#sx42) five of fibration, each with a letter, so letters answer for X05-009 and X05-024. Boundary: the frontier of a subset, the boundary of a manifold, the boundary stratum of a compactification, the conformal boundary. Compactification: the topological one and that of a physical theory. The four rows are then split into components, and most of them have a review."
+  }
+ },
+ "f1": {
+  "state": "needed",
+  "cells": {
+   "2": "The open geometry of tex:124-126 and tex:1254-1258. [DG17](../OBJECTS_14_ABSOLUTE.md#dg17) now says which properties are asked for and what the product of Spec ℤ with itself is in the known frameworks. [DG11](../OBJECTS_14_ABSOLUTE.md#dg11) and DG17 are then two models of a part of it, and the row stays open."
+  }
+ },
+ "f1-schemes": {
+  "state": "needed",
+  "cells": {
+   "2": "Two of the six readings that [DG19](../OBJECTS_14_ABSOLUTE.md#dg19) states side by side, as two components: reading 1, the monoid schemes of [DG11](../OBJECTS_14_ABSOLUTE.md#dg11), and reading 2, the schemes with Λ-structure of [DG17](../OBJECTS_14_ABSOLUTE.md#dg17). The other four can follow under their own names. A number for each component settles O14-011."
+  }
  }
 }

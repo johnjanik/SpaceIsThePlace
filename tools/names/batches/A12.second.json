@@ -1,0 +1,316 @@
+{
+ "batch": "A12",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Nothing in DC01, DC02 or DC06 needs a field. The condition on ℚ is needed: over 𝔽_p the p-th power of an element of even degree in an acyclic free commutative dg algebra is a cocycle and no boundary, so the free algebra does not respect quasi-isomorphisms."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again. For discrete B the space Map(A,B) is the set Hom(π₀A,B), so truncation is right adjoint to the inclusion. A sheaf that is locally Spec A is determined by its homotopy sheaves, so the test of sameness holds. The cotangent complex of 𝔽_p over ℤ is 𝔽_p in homological degree 1, and H₁(Σ₂;ℤ) = ℤ/2."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "π₀ of k ⊗ᴸ_{k[t]} k is k for every ring k, and the cotangent complex is free of rank one in homological degree 1. For k = ℤ the old sentence was false, since Spec ℤ is no point."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "In general k is any commutative ring, ℤ included. A derived stack over k is a functor X from simplicial commutative k-algebras to spaces that respects finite products and satisfies X(A) = lim X(B•) for the Čech nerve B• of every étale cover A → B. Maps are natural transformations, and equivalences are tested on every A. Toën and Vezzosi ask for this limit along all étale hypercovers, which is stronger in general and equivalent for geometric stacks. These are defined by induction. The affine stack Spec R: A ↦ Map(R,A) has level −1. A stack has level n if its diagonal is representable by stacks of level n−1 and an atlas, a family of smooth maps from affines, covers it. A map A → B is smooth if π₀A → π₀B is smooth and πᵢB = πᵢA ⊗ π₀B over π₀A for all i, and U → X is smooth if U ×_X T has an atlas smooth over T for each affine T → X. Derived Artin stacks are the geometric ones, Deligne–Mumford stacks those with an étale atlas. BGLₙ has the atlas Spec k. Over ℚ the functor A ↦ (π₀A)_red is a derived stack without an atlas. The table holds for every k. Its Dimension row needs an atlas.",
+   "why": "The atlas consists of smooth maps U → X into a stack, and the text defined smooth only for maps of rings. The new half sentence closes the induction. The rest was derived again: on geometric stacks both descent conditions agree by the Postnikov stages of the test ring, and an atlas of A ↦ (π₀A)_red would give one for the functor of nilpotent elements, which has compatible points over ℚ[t]/(tⁿ) and none over K[[t]]."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "Let 𝒜 be any abelian category. Its derived category D(𝒜) has the complexes in 𝒜 as objects and arises by inverting quasi-isomorphisms, the chain maps that are isomorphisms on cohomology. A map K → L is a fraction K ← K′ → L whose first arrow is a quasi-isomorphism, and it is invertible exactly if the second one is too. D⁺, D⁻ and D^b ask for cohomology bounded below, above or both. The maps K → L can form a proper class. They form a set if 𝒜 is a Grothendieck category, such as modules on a ringed site or quasi-coherent sheaves on a scheme, and then D(𝒜) is the homotopy category of a presentable stable ∞-category. For Noetherian X the category D^b(Coh X) is the part of D(QCoh X) with bounded coherent cohomology. It contains the perfect complexes, with equality exactly if X is regular. Over R = k[ε]/(ε²), k a field, the module k is not perfect and k ⊗ᴸ k is unbounded, so the T entry needs D(R). D^b(𝒜) does not determine 𝒜: D^b(Coh ℙ¹) is D^b of finite-dimensional representations of the quiver ⇉. For dg modules see [ZD27](CLASSIFIERS_03_DEGREES.md#zd27). The table takes R-modules.",
+   "why": "k had no declaration, and the sentence on ℙ¹ compares bounded categories, so its claim now names D^b. The rest was derived again: a fraction is invertible exactly if its second arrow is a quasi-isomorphism, D^b(Coh X) is the coherent bounded part of D(QCoh X) for Noetherian X, and perfect equals bounded coherent exactly for regular X, also in infinite dimension."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The section of Higher Algebra treats derived categories of Grothendieck abelian categories, Beilinson’s paper is of 1978, and the survey of Toën has the sections named."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again. The cotangent complex of S[t] is S[t] ⊗ Hℤ and not projective over S[t], and the free E∞-ring on one generator has π₁ = (ℤ/2)² in weight two, where flatness would give ℤ/2. Surjections of both kinds have sections étale locally, so both notions of atlas fit descent for étale covers."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": "For the two notions of smooth map see *Spectral Algebraic Geometry*, section 11.2, and Khan, [The Morel–Voevodsky localization theorem in spectral algebraic geometry](https://arxiv.org/abs/1610.06871) (2019). For stacks with a fiber smooth atlas see Chough, [Brauer spaces of spectral algebraic stacks](https://arxiv.org/abs/2002.07946) (2020).",
+   "why": "The sentence before cites another review, so “its chapter 11” pointed to the wrong work. The section number was confirmed by a search: section 11.2 defines both notions and compares them over ℚ."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The definitions of the page speak of sheaves on the profinite sets within a bound and use no extremally disconnected set, so they make sense for each of the three bounds."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again. A surjection within the bound κ is a countably cofiltered limit of surjections of light sets, so the left Kan extension of a light sheaf is a sheaf. For the union the condition T₁ is needed by the Sierpinski space and suffices."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived again. Q(S) is C(S,ℝ) modulo locally constant functions because discrete ℝ has no higher cohomology on profinite sets. The exponential sequence gives H¹ of the circle as ℤ, and the other two values are ℝ and 0."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Derived again. The condition is the one of the analytic ring (A,A⁺)□. The element x = e₀ + T·shift x gives φ(x) = 1+φ(x), so ℤ((T⁻¹)) is solid over ℤ and not over ℤ[T]."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "A search confirmed the lectures and theorems of the 2019 notes, the paper of Andreychev with its section on Huber pairs, and the course page."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "The closure conditions are those of Clausen and Scholze. Internal Hom from every condensed K makes the completion compatible with the tensor product. Both structures on ℤ[T] have the same ring, and only the first has ℤ((T⁻¹)) among its complete modules."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Derived again. The map d with eₙ ↦ e₂ₙ+e₂ₙ₊₁ fixes (1,1,1,…), so the sum of pairs equals the sum, and S = 1+S gives 1 = 0 in π₀ of the completion, which then vanishes. A test for this section checks the sequence and its partial sums."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "DC20 gives the definition whose absence the old sentence stated."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "Two searches returned notes of a seminar talk on lecture IX, which state that the functor X ↦ [X]_D commutes with finite limits, there as Theorem 3.4. The number 9.5 was not found."
+  },
+  {
+   "index": 17,
+   "verdict": "amend",
+   "new": "Definitions 1.18 and 1.26, and lecture IX with Proposition 9.9, the discussion following Remark 9.6 and Theorem 9.10. These numbers were compared with search excerpts in December 2026. The statement on finite limits in [DC11](OBJECTS_16_OPERATIONS.md#dc11) is cited without a number. Notes of a seminar talk on lecture IX state it as Theorem 3.4: [Six functors and Gestalten](https://ou-liu-red-sugar.github.io/papers/notes/six-functors-and-gestalten.pdf) (2026).",
+   "why": "A search found notes of a talk on lecture IX that state the claim with a number, so a reader can check it there."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "The old line opens an emphasis at the underscore, so the formula was printed in parts. The Structure row defines Gest(A) as the Gestalt of A, so the new line says the same."
+  }
+ ],
+ "new": [
+  {
+   "id": "DC20",
+   "verdict": "amend",
+   "fix": {
+    "Cn": "A light profinite set S gives AnSpec C(S,ℤ), with the locally constant functions as ring and all condensed modules complete. Gluing gives a stack for each compact metrizable space. No norm on functions and no Hilbert space enters.",
+    "extra": "**Maps of affines.** Let A → B be a map of analytic rings and f: AnSpec B → AnSpec A. Pullback f^∗ sends M to the completion over B of M ⊗ B^▷, with the tensor product over A^▷, and f_∗ is restriction of scalars. The map f is *proper* if B has the induced structure: a B^▷-module is complete over B as soon as it is complete over A. It is an *open immersion* if f^∗ is a localization with a left adjoint f_! that satisfies f_!(N ⊗ f^∗M) = f_!N ⊗ M. Then there is an idempotent algebra C in D(A), the functions on the closed complement, and D(B) consists of the M with Hom(C,M) = 0. It is *!-able* if f = p∘j with j an open immersion and p proper. In this case f_! = p_∗j_!, and f^! is its right adjoint.\n\n**Covers.** A cover of AnSpec A is a finite family of !-able maps for which complete modules glue along the Čech nerve. For finitely many open immersions into AnSpec A with complementary algebras C₁, …, Cₙ the pullbacks are jointly conservative exactly if C₁ ⊗ … ⊗ Cₙ = 0, and then complete modules glue. A proper map A → B gives a cover too if A^▷ is a retract of a finite iterated extension of complete B-modules in D(A). Such maps are called descendable.\n\n**Conventions.** Three conditions are in use. The weakest asks for the limit along Čech nerves of covers only. The strongest asks for it along all hypercovers by covers, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), whether or not complete modules glue along them. The condition of the Structure row lies between them. All three agree for functors whose values are n-truncated for some n. Accessible is a condition of size: X commutes with κ-filtered colimits for some cardinal κ. Rings are light condensed as in [DC10](OBJECTS_16_ANALYTIC.md#dc10). Schemes, adic spaces, complex-analytic spaces and light condensed sets all give examples.",
+    "paras": [
+     [
+      "Evidence",
+      "Clausen and Scholze, [Analytic Stacks](https://people.mpim-bonn.mpg.de/scholze/AnalyticStacks.html) (lecture course, 2023–24). The definition by hypercovers is written down by Kedlaya, [Notes on condensed mathematics](https://kskedlaya.org/condensed/sec_analytic_stacks2.html), section 21, for functors with values in sets. For solid coefficients and the six operations see Rodríguez Camargo, [The analytic de Rham stack in rigid geometry](https://arxiv.org/abs/2401.07738) (2024) and [Notes on Solid Geometry](https://arxiv.org/abs/2603.03012) (2026)."
+     ]
+    ]
+   },
+   "why": "The text compared two descent conditions, and the literature has three: descent for covers, the condition of this section, and descent for all hypercovers. The page of Kedlaya was confirmed by a search and takes values in sets. The definition of a cover, the base of the tensor product and the analytic structure on C(S,ℤ) were missing. The rest was derived again: open pieces are jointly conservative exactly if the product of the complementary algebras is 0, 1−UV is a unit, affine stacks embed fully faithfully, and AnSpec ℤ□ has no point in a ring other than 0 with all condensed modules complete."
+  },
+  {
+   "id": "DC21",
+   "verdict": "accept",
+   "why": "Derived again: the formulas for the operations, the field extension of infinite degree, both criteria, the class on S², k[ε]/(ε²) and the Check. For descendable f_∗1 the tower of partial limits is constant up to pro-isomorphism, so every exact functor respects the limit and both kinds of descent follow. The section numbers 4.4 and 4.5 of Heyer and Mann agree with a citation in a later paper."
+  },
+  {
+   "id": "SX40",
+   "verdict": "amend",
+   "fix": {
+    "extra": "| Tests | Covers | Every h_X a sheaf | Review |\n|---|---|---|---|\n| Affine schemes over a base | Zariski, étale, fppf or fpqc covers | yes | [PR04](CLASSIFIERS_05_TESTS.md#pr04), [PR10](CLASSIFIERS_05_DESCENT.md#pr10) |\n| Open subsets of a space X, with inclusions | open covers | yes | [ST15](OBJECTS_15_TOPOI.md#st15) |\n| Open subsets of all ℝⁿ, with smooth maps | open covers | yes | [L07](OBJECTS_04_SMOOTH.md#l07) |\n| Profinite sets below a bound | finite jointly surjective families | yes | [DC07](OBJECTS_16_CONDENSED.md#dc07) |\n| Perfectoid spaces of characteristic p | v-covers | yes | [Z08](OBJECTS_13_DESCENT.md#z08) |\n| Banach rings, with arrows reversed | arc-covers | no | [DC12](OBJECTS_16_ANALYTIC.md#dc12) |\n| Simplicial commutative rings, with arrows reversed | étale covers | yes | [DC02](OBJECTS_16_DERIVED.md#dc02) |\n| Connective E∞-rings, with arrows reversed | étale covers | yes | [DC04](OBJECTS_16_SPECTRAL.md#dc04) |\n| Analytic rings, with arrows reversed | covers for which complete modules descend | yes | [DC20](OBJECTS_16_ANALYTIC.md#dc20) |\n\n**Diagonals and atlases.** Let 𝒞 have finite products and fiber products. A map F → G of sheaves is representable if F ×_G h_T is representable for every test T → G. The diagonal F → F × F is representable exactly if every map h_T → F is. If a property P of maps of tests is stable under base change and local on the target, a representable map has P if all its base changes to tests do. An atlas of F is a family of representable maps h_U → F with P that covers F. For algebraic stacks this is read with algebraic spaces as representing objects, see [ST05](OBJECTS_15_ALGEBRAIC.md#st05), and for higher stacks with stacks of lower level, see [DC02](OBJECTS_16_DERIVED.md#dc02). A stack is recorded by its site, topology, representable objects, diagonal and atlas.\n\n**Fewer tests.** Let 𝒞₀ be a full subcategory such that every object of 𝒞 is covered by objects of 𝒞₀, with the induced topology. Then restriction to 𝒞₀ is an equivalence for sheaves of sets. So affine schemes suffice for schemes. For sheaves of spaces one needs more, for example that the iterated fiber products of these covers lie in 𝒞₀. For hypersheaves nothing more is needed. On a small category topologies correspond to the left exact localizations of set-valued presheaves. Presheaves of spaces have further ones, such as the localization to hypersheaves.",
+    "paras": [
+     [
+      "Evidence",
+      "Definition. *Théorie des topos et cohomologie étale des schémas* (SGA 4, 1972), exposés II and III, and Mac Lane and Moerdijk, *Sheaves in Geometry and Logic* (1992), chapter III. For subcategories see Johnstone, *Sketches of an Elephant* (2002), Theorem C2.2.3, for hypersheaves on a site Aoki, [Tensor triangular geometry of filtered objects and sheaves](https://arxiv.org/abs/2001.00319) (2023), appendix, and on a topological space Dyckerhoff, Heine and Schneider, [Hypersheaves and bases](https://arxiv.org/abs/2506.14007) (2025). For sheaves of spaces see Lurie, [Higher Topos Theory](https://arxiv.org/abs/math/0608040) (2009), chapter 6, and for tensor functors his *Spectral Algebraic Geometry*, chapter 9."
+     ]
+    ]
+   },
+   "why": "With representing objects in 𝒞 alone the definition of atlas would exclude algebraic stacks whose atlas is representable only by algebraic spaces. The cited paper on hypersheaves treats topological spaces, and the statement of the text is about sites, which the appendix of Aoki covers. The rest was derived again: the diagonal criterion, the comparison for full subcategories, the finite-set Check and the pair ℝ, ℝ²."
+  },
+  {
+   "id": "SX41",
+   "verdict": "amend",
+   "fix": {
+    "extra": "(a) **Dual object.** In a monoidal category with unit 1 a left dual of X is an object X^∨ with maps ev: X^∨ ⊗ X → 1 and coev: 1 → X ⊗ X^∨ for which the composites X → X ⊗ X^∨ ⊗ X → X and X^∨ → X^∨ ⊗ X ⊗ X^∨ → X^∨ are identities. The triple is unique up to a unique isomorphism. Over a commutative ring R the modules with a dual are the finitely generated projective ones, and in D(R) they are the perfect complexes. See [SX07](SUPPLEMENTAL_05_RELATIONS.md#sx07) for vector spaces.\n\n(b) **Reflexive object.** Fix an object ω in a closed symmetric monoidal category, often ω = 1, and put X∗ = Hom(X,ω). X is reflexive if the map X → X∗∗ is an isomorphism.\n\n(c) **Antiequivalence.** An equivalence of the opposite of a category 𝒞 with a category 𝒟, as in [SX05](SUPPLEMENTAL_05_RELATIONS.md#sx05), [PH22](CLASSIFIERS_08_DUALITIES.md#ph22) and [PH23](CLASSIFIERS_08_DUALITIES.md#ph23). If 𝒟 = 𝒞, a duality on 𝒞 is such a functor D together with a natural isomorphism X ≅ D(D(X)), which an equivalence of the opposite of 𝒞 with 𝒞 need not have.\n\n(d) **Perfect pairing.** A bilinear map V × W → L for which V → Hom(W,L) and W → Hom(V,L) are isomorphisms, as cup product with integration in [PH24](CLASSIFIERS_08_DUALITIES.md#ph24). For L = ω this says that V is reflexive and W ≅ V∗.\n\n(e) **Dual data.** An involution that exchanges two halves of a combinatorial object: roots and coroots with their lattices in [PH34](CLASSIFIERS_08_CORRESPONDENCES.md#ph34), or the faces of a convex polytope with the opposite order.\n\n(f) **Duality of theories.** An identification of two descriptions of a physical theory that matches states, operators and correlation functions and changes the parameters. For the free boson of [PH31](CLASSIFIERS_08_CORRESPONDENCES.md#ph31) it is a theorem. The one in [LI10](CLASSIFIERS_07_DUALITIES.md#li10) is a prediction.\n\n**Relations.** (a) in a closed symmetric monoidal category gives (b) with ω = 1, gives (d) by ev, and X ↦ X^∨ gives (c) on the full subcategory of objects with a dual. (b) does not give (a): over R = k[ε]/(ε²) the module k is reflexive and not projective. (c) does not give (a): Hom(−,ℚ/ℤ) is an antiequivalence of finite abelian groups with themselves, and ℤ/2 has no dual in abelian groups with ⊗. No general implication joins (f) to the others."
+   },
+   "why": "The old sentence made the second condition part of reading (c). It is an additional one: following a duality by an automorphism of 𝒞 of infinite order gives an antiequivalence whose square need not be the identity. The rest was derived again: the duals of ℤ/2, the reflexive module k over k[ε]/(ε²), uniqueness of the triple, and the square (−1)ⁿ⁺ʷ at the self-dual radius."
+  },
+  {
+   "id": "SX42",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Classification": "Sameness is fiber homotopy equivalence over B in (a), a chain of weak equivalences over B in (b), isomorphism over B in (c) and (e), and equivalence over B in (d)"
+    },
+    "extra": "(a) **Homotopy lifting.** A continuous map p: E → B is a Hurewicz fibration if for every space T each homotopy T × [0,1] → B, with a lift given on T × {0}, lifts to E with this start. It is a Serre fibration if this holds for all cubes T, equivalently for all CW complexes T. See [DY10](OBJECTS_21_MAPPINGS.md#dy10) and [DY18](OBJECTS_21_MAPPINGS.md#dy18). Over a path-connected base any two fibers are homotopy equivalent for Hurewicz fibrations and weakly homotopy equivalent for Serre fibrations.\n\n(b) **Model categories.** The fibrations are the maps with the right lifting property for all cofibrations that are weak equivalences. For spaces they are the Serre fibrations in the structure of Quillen and the Hurewicz fibrations in that of Strøm, and for simplicial sets the Kan fibrations.\n\n(c) **Algebraic and holomorphic fibrations.** A proper surjective morphism f: X → B of normal varieties, or holomorphic map of normal irreducible complex spaces, with f_∗𝒪_X = 𝒪_B and dim B < dim X. All fibers are connected, and singular and multiple ones are allowed. An adjective describes the general fiber: genus one for elliptic fibrations, see [Y27](OBJECTS_10_SURFACES.md#y27), and a torsor under an abelian variety for the Hitchin fibration on moduli of semistable Higgs bundles, see [LC11](CLASSIFIERS_06_GEOMETRY.md#lc11).\n\n(d) **Fibered categories.** Let p: E → B be a functor. An arrow φ: e′ → e over u: b′ → b is cartesian if every arrow g: e″ → e with p(g) = u∘w is φ∘h for exactly one h over w. The functor p is a Grothendieck fibration if each arrow u: b′ → p(e) has a cartesian arrow over it that ends at e. Choices of pullbacks identify fibrations over B with contravariant pseudofunctors from B to categories. The ∞-categorical version is called a cartesian fibration.\n\n(e) **Fiber bundles.** Locally trivial maps, see [L17](OBJECTS_04_BUNDLES.md#l17).\n\n**Relations.** Every fiber bundle is a Serre fibration, and over a paracompact Hausdorff base it is a Hurewicz fibration. Every Hurewicz fibration is a Serre fibration. No converse holds. The projection (x,y) ↦ x of the triangle 0 ≤ y ≤ x ≤ 1 is a Hurewicz fibration and no bundle. Let T = {0} ∪ {1, 1/2, 1/3, …}, and let E be T × [0,1] with {0} × (0,1] declared open as well. The identity E → T × [0,1] is a Serre fibration, since cubes meet only one point of T, and no Hurewicz fibration. A map as in (c) between complex manifolds is a fiber bundle over the open set of B over which it is submersive, by the theorem of Ehresmann. For groupoids (d) says that isomorphisms lift with given target, and this holds exactly if the nerve is a Kan fibration."
+   },
+   "why": "The Classification row had no entry for (b). The general Hitchin fiber has no chosen point, so it is a torsor, as LC11 says. The rest was derived again: the triangle, the space E over T × [0,1], the Euler number 12, the two inclusions into 0 < 1, groupoids with Kan fibrations, and continuous fields for open maps."
+  },
+  {
+   "id": "ZD27",
+   "verdict": "amend",
+   "fix": {
+    "extra": "**Modules.** A graded right A-module is M = ⊕ Mₙ with MₘAₙ ⊂ Mₘ₊ₙ. Maps preserve degrees, and the shift is M(r)ₙ = Mₙ₊ᵣ. Graded modules form an abelian category. A dg module has d with d(ma) = (dm)a + (−1)ⁿm(da) for m of degree n. Inverting quasi-isomorphisms of dg modules gives the derived category D(A). Its smallest triangulated subcategory that contains A and is closed under direct summands is Perf(A). For A in degree 0 the category D(A) is the derived category of ordinary right A-modules, see [DC06](OBJECTS_16_DERIVED.md#dc06).\n\n**A∞-algebras.** An A∞-algebra is a graded k-module A with maps mₙ: A^⊗ⁿ → A of degree 2−n for n ≥ 1 such that Σ(−1)^{r+st} m_{r+1+t}(1^⊗ʳ ⊗ mₛ ⊗ 1^⊗ᵗ) = 0 over all r+s+t = n, for each n. So m₁ is a differential, and m₂ obeys the Leibniz rule and is associative up to the homotopy m₃. Dg algebras are the case mₙ = 0 for n ≥ 3. A map A → B is a family fₙ: A^⊗ⁿ → B of degree 1−n for n ≥ 1 with analogous identities: f₁ commutes with m₁, it respects m₂ up to the homotopy f₂, and so on. It is a quasi-isomorphism if f₁ induces an isomorphism on cohomology. Over a field every A∞-algebra with a unit in cohomology is quasi-isomorphic to a dg algebra, and H(A) has an A∞-structure with m₁ = 0 that is quasi-isomorphic to A. So A∞-algebras are models of the same derived algebras. Over a general k one takes A with a K-projective underlying complex, and the model on H(A) needs H(A) to be projective.\n\n**Graded algebras in geometry.** For a noetherian graded algebra A over a field with Aₙ = 0 for n < 0 and A₀ = k, finitely generated graded modules modulo finite-dimensional ones form the noncommutative projective scheme of Artin and Zhang, see [FL08](CLASSIFIERS_04_MIDDLE.md#fl08)."
+   },
+   "why": "The text used quasi-isomorphisms of A∞-algebras and defined them for dg algebras only. The rest was derived again: the sign (−1)^{r+st}, the ranks 1, 2, 1 and the cohomology 0, ℤ/2, ℤ/2 of End(C), the value −8 without the sign, the product mₙ(e,…,e) = ±u, and the growth of the Weyl algebra."
+  }
+ ],
+ "names": [
+  {
+   "key": "O16-001#dc01",
+   "verdict": "accept"
+  },
+  {
+   "key": "O16-002#dc02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O16-004#dc04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O16-006#dc06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O16-008#dc08",
+   "verdict": "accept"
+  },
+  {
+   "key": "O16-010#dc10",
+   "verdict": "accept"
+  },
+  {
+   "key": "X04-001#dc07",
+   "verdict": "accept"
+  },
+  {
+   "key": "X04-002#dc10",
+   "verdict": "accept"
+  },
+  {
+   "key": "X01-005#st15",
+   "verdict": "accept"
+  },
+  {
+   "key": "X01-006#dc07",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-001#derived-algebras",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-001#graded-algebras",
+   "verdict": "accept"
+  },
+  {
+   "key": "X05-009#sx07",
+   "verdict": "accept"
+  },
+  {
+   "key": "X05-024#dy10",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P088",
+   "verdict": "accept"
+  },
+  {
+   "id": "P121",
+   "verdict": "accept"
+  },
+  {
+   "id": "P147",
+   "verdict": "accept"
+  },
+  {
+   "id": "P148",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Three broken versions are noticed: 3ᵏ terms stop with an index error in the pairing, and terms 1/(k+1) or S = S in place of S = 1+S fail an assertion."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Broken versions with the relations 1−U and 1+UV and with the series in U alone are all noticed."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Broken versions with multiplication by 3, without the sign and with the opposite sign are all noticed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Broken versions with eleven nodal fibers, a constant lift, Euler number 2 for the nodal cubic and the inclusion of the upper point as a fibration are all noticed."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Broken versions that call constant functions a sheaf, deny it for all functions or ignore the overlaps are all noticed."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "DC20 takes the descent condition that Kedlaya writes down, and a reader with access to the lectures of Clausen and Scholze should confirm that they fix the same one, since later papers use sheaves for a topology or a larger class of maps."
+ ]
+}

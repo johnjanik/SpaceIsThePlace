@@ -24,7 +24,7 @@ Point of a locale with frame L · [T05](FAMILIES_01_15.md#t05) · [T02](FAMILIES
 
 **Probe.** Evaluate each open at every point. The resulting map into subsets of the point set is injective exactly for a spatial locale.
 
-**Loss.** Without spatiality distinct opens can have identical point evaluations.
+**Loss.** Without spatiality distinct opens can have identical point evaluations. The regular open subsets of ℝ, those U equal to the interior of their closure, form a nontrivial complete Boolean algebra and hence a frame without points: a point p of a Boolean frame gives an atom, the complement of the join of all x with p(x) = 0, and every nonempty regular open set contains a smaller nonempty one. So every open has the empty evaluation. The same frame appears in [P25](OBJECTS_02_LOCALES.md#p25).
 
 **Check.** In the chain 0 < u < 1 either truth value for u gives a frame map. These two tests separate the three opens.
 
@@ -46,7 +46,7 @@ Point of a Grothendieck topos E · [T33](FAMILIES_31_45.md#t33)
 
 **Probe.** A family gives enough points if its inverse images jointly detect isomorphisms.
 
-**Loss.** One stalk can miss changes elsewhere. Even enough points need not retain gluing in an unstructured list of fibers.
+**Loss.** One stalk can miss changes elsewhere. Even enough points need not retain gluing in an unstructured list of fibers. Sheaves on the locale of regular open subsets of ℝ in [PR07](CLASSIFIERS_05_DESCENT.md#pr07) form a nondegenerate Grothendieck topos without points, since the points of the topos of sheaves on a locale are the points of the locale. There no family of stalks detects isomorphisms.
 
 **Check.** On a discrete pair the inclusion of the first singleton into the whole space gives a map of subterminal sheaves invertible at the first stalk only.
 

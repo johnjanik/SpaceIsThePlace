@@ -30,6 +30,8 @@ Connective spectral scheme · [T34](FAMILIES_31_45.md#t34) · [T26](FAMILIES_16_
 
 Spectral algebraic stack in the connective Deligne–Mumford case · [T34](FAMILIES_31_45.md#t34) · [T32](FAMILIES_31_45.md#t32)
 
+**Range.** In general a spectral algebraic stack is a functor X from connective E∞-rings to spaces with étale descent, whose diagonal is representable by spectral algebraic spaces and which has a smooth atlas, a covering family of smooth maps from spectral affines. Maps are natural transformations, and equivalences are tested on every ring. Two notions of smoothness are in use for a map A → B, so name one. Fiber smooth: B is flat over A and π₀A → π₀B is smooth. Differentially smooth: B is locally finitely presented over A and its cotangent complex is projective. They agree over ℚ. Over the sphere S the ring S[t] = Σ^∞₊ℕ is only fiber smooth, and the free E∞-ring on one generator of degree 0 only differentially smooth. So BG for G = Spec S[ℤ] has a fiber smooth atlas and BGL₁ a differentially smooth one. Étale maps are smooth in both senses, so the table needs no choice. Lurie’s spectral Deligne–Mumford stacks are ∞-topoi with a sheaf of E∞-rings, locally the étale spectrum of a ring. This admits higher stacks, and nonconnective rings as on the stack of elliptic curves with global sections TMF.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Use an étale stack on connective E∞-rings with representable diagonal in spectral algebraic spaces and a surjective étale atlas by spectral affines. This review takes a finite étale quotient example. |
@@ -42,4 +44,4 @@ Spectral algebraic stack in the connective Deligne–Mumford case · [T34](FAMIL
 
 **Check.** Take H of order two and X the sphere affine in DC03. The atlas has two copies of X on its double overlap. Replacing X by Spec Hℤ leaves this classical quotient presentation unchanged after truncation and changes π₁ of the atlas ring from ℤ/2 to 0.
 
-**References.** Lurie, [Spectral Algebraic Geometry](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf), chapter 1, and *Higher Algebra*, chapter 7. For the classical atlas test see [ST06](OBJECTS_15_ALGEBRAIC.md#st06). More general spectral Artin presentations remain outside this example.
+**References.** Lurie, [Spectral Algebraic Geometry](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf), chapter 1, and *Higher Algebra*, chapter 7. For the classical atlas test see [ST06](OBJECTS_15_ALGEBRAIC.md#st06). For the two notions of smooth map see *Spectral Algebraic Geometry*, section 11.2, and Khan, [The Morel–Voevodsky localization theorem in spectral algebraic geometry](https://arxiv.org/abs/1610.06871) (2019). For stacks with a fiber smooth atlas see Chough, [Brauer spaces of spectral algebraic stacks](https://arxiv.org/abs/2002.07946) (2020).

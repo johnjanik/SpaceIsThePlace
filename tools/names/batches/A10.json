@@ -1,0 +1,1047 @@
+{
+ "batch": "A10",
+ "names": [
+  {
+   "key": "O12-001#curves",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U01",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of U01 takes all integral separated schemes of finite type over ℤ of dimension one. Open parts such as Spec ℤ[1/2], orders such as ℤ[√−3] and curves over finite fields are cases. Regular, flat and finite over ℤ are named as extra conditions with examples."
+  },
+  {
+   "key": "O12-001#surfaces",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U17",
+     "defines"
+    ],
+    [
+     "U22",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of U17 takes integral flat models of dimension two of curves over every Dedekind base of dimension one, regular or not and proper or not, and names the conventions of Liu and Silverman. U22 defines the standard models of one curve."
+  },
+  {
+   "key": "O12-002#u02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "FL05",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of U02 and the row in FL05 state the same general definition: integral, separated, flat and of finite type over ℤ with generic fiber of dimension two. It contains Spec ℤ[x,y] and models over all rings of integers. The table keeps the projective case."
+  },
+  {
+   "key": "O12-005#u05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "U23",
+     "defines"
+    ]
+   ],
+   "covers": "U23 defines the pair of a regular projective flat scheme and a conjugation-invariant Kähler metric, Green currents, arithmetic Chow groups and the degree of Hermitian bundles, and it names the uses of Arakelov, Faltings and Zhang. U05 keeps one Hermitian line bundle."
+  },
+  {
+   "key": "O12-006#u21",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U21",
+     "defines"
+    ],
+    [
+     "U24",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of U21 defines Γ∖G(ℝ)/M for every linear algebraic group over ℚ, every arithmetic group Γ, with or without torsion and congruence or not, and every compact M. U24 adds the adelic quotient as a stack."
+  },
+  {
+   "key": "O12-007#u07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U07",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of U07 defines the site for every idempotent semiring with an action of ℕ^× and says which rows depend on the semiring. The semirings of both papers of Connes and Consani and the analogs of Sagnier are named."
+  },
+  {
+   "key": "O12-015#closed",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U18",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of U18 defines closed points of every scheme, describes them for schemes locally of finite type over any field by Galois orbits, and gives the cases of an algebraically closed field and of curves over ℚ."
+  },
+  {
+   "key": "O13-001#real",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z01",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of Z01 defines real analytic spaces with a chosen ideal of finite type and nilpotents, the real analog of Z13, and compares this with the vanishing ideal of the table by two examples."
+  },
+  {
+   "key": "O13-002#z02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z02",
+     "defines"
+    ]
+   ],
+   "covers": "Z02 no longer asks for a reduced space. Its Range line states the definition for all complex spaces with countable topology, with the reduction theorem and the double point as example."
+  },
+  {
+   "key": "O13-003#spaces",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z03",
+     "defines"
+    ],
+    [
+     "Z21",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of Z03 defines all Berkovich analytic spaces over a non-Archimedean field by nets of affinoid domains, with any radii and a possibly trivial absolute value, and shows one that is not good. Z21 adds spaces over a Banach ring such as ℤ."
+  },
+  {
+   "key": "O13-003#spectra",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z21",
+     "defines"
+    ]
+   ],
+   "covers": "Z21 defines the spectrum of every commutative Banach ring with its topology and functoriality and describes ℳ(ℤ). Z14 keeps the strict affinoid case, and its Range line says what changes for other radii."
+  },
+  {
+   "key": "O13-005#z05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z05",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of Z05 defines Huber pairs, the sheaf condition, adic spaces and their maps without a base field, names the known classes of sheafy pairs and describes Spa(ℤ_p,ℤ_p). PR06 gives the points."
+  },
+  {
+   "key": "O13-006#z06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z06",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of Z06 defines perfectoid Tate rings and perfectoid spaces without a base field, says that this agrees with the table over a perfectoid field, and shows a perfectoid space that lies over no field of this kind."
+  },
+  {
+   "key": "O13-011#z11",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z22",
+     "defines"
+    ],
+    [
+     "Z23",
+     "defines"
+    ]
+   ],
+   "covers": "Z22 defines the domains of Griffiths for every weight and Hodge numbers, horizontal maps and Mumford–Tate domains. Z23 defines the p-adic domains of a triple (G,b,μ) with the weakly admissible and the admissible locus. Z11 and Z16 are the cases k = 1 and G = GL(D)."
+  },
+  {
+   "key": "Q04-005#arithmetic-threefolds",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "FL05",
+     "defines"
+    ]
+   ],
+   "covers": "FL05 defines the name by total Krull dimension three with an integral flat scheme over ℤ, and the Range line of U02 states the same definition with affine and projective examples and with models over larger rings of integers."
+  },
+  {
+   "key": "Q05-003#adic-space",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z05",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of Z05 defines adic spaces glued from any sheafy Huber pairs, and PR06 gives the points as classes of continuous valuations, which is the entry of this row."
+  },
+  {
+   "key": "Q05-003#berkovich-space",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "Z03",
+     "defines"
+    ],
+    [
+     "Z21",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of Z03 defines Berkovich spaces over a non-Archimedean field, good or not, and Z21 defines the spectrum and the analytic spaces over a Banach ring, whose points are the multiplicative seminorms of this row."
+  },
+  {
+   "key": "Q05-003#pr05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "PR05",
+     "defines"
+    ],
+    [
+     "Z21",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of PR05 defines multiplicative seminorms on every commutative ring and the bound for every Banach ring, and separates the spectrum from the analytification of a scheme. Z21 treats the space of all bounded ones with ℤ as example."
+  },
+  {
+   "key": "X10-011#ma08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U07",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of U07 defines the site for every idempotent semiring with an action of ℕ^×, so the example ℤ_max of the manuscript is one case. MA08 keeps this case with its points and maps."
+  }
+ ],
+ "edits": [
+  {
+   "at": "U01",
+   "range": "In general an arithmetic curve is an integral scheme X of dimension one, separated and of finite type over ℤ. Maps are maps of schemes. Its function field K is a global field. If X dominates Spec ℤ, then K is a number field and X is an open part of Spec R for an order R of K, hence affine. Otherwise X is an affine or projective curve over a finite field. Authors often ask in addition that X is regular, flat over ℤ or equal to Spec 𝒪_K. Regular and normal mean the same in dimension one. A regular X is a Dedekind scheme as in [Y11](OBJECTS_10_LIMITS.md#y11), determined by K and the set of places at its closed points. This set contains all but finitely many non-Archimedean places of K. Spec ℤ[1/2] is regular and not finite over ℤ. Spec ℤ[√−3] is finite over ℤ, and the Realization row fails at the prime (2,1+√−3), whose local ring is no discrete valuation ring. The normalization of Spec ℤ[√−3] is Spec 𝒪_K for K = ℚ(√−3). Infinite places are no points of X. The table takes X = Spec 𝒪_K for a number field K.",
+   "why": "The table fixes the full ring of integers of a number field. The line gives the general definition over ℤ and says what regular, flat and finite add, so open parts, orders that are not normal and curves over finite fields are covered.",
+   "witness": "If X dominates Spec ℤ, the generic fiber is one point and every fiber over p is a proper closed subset of an irreducible one-dimensional Noetherian space, hence finite. So X → Spec ℤ is quasi-finite and separated, and by Zariski’s main theorem X is open in some Spec R with R a domain finite over ℤ, an order of K. In an order Pic(R) is finite. For a maximal ideal m and 0 ≠ f ∈ m the ideal that equals fR_m at m and is trivial elsewhere is invertible, so a power of it is principal with zero set {m}. Hence every open part is affine. In ℤ[√−3] the prime m = (2,1+√−3) satisfies m² = 2m and m ≠ 2ℤ[√−3], so it is not invertible. A definition that asks for X = Spec 𝒪_K loses Spec ℤ[1/2], and one that asks only for a Dedekind scheme lets in Spec ℤ_(2), which is not of finite type over ℤ.",
+   "source": "Liu, Algebraic Geometry and Arithmetic Curves (2002), chapters 7 and 8. Neukirch, Algebraic Number Theory (1999), chapter I, for orders. Derivation."
+  },
+  {
+   "at": "U17",
+   "range": "In general let S be an integral Dedekind scheme of dimension one with function field K, as in [Y11](OBJECTS_10_LIMITS.md#y11), such as Spec ℤ, Spec 𝒪_K or Spec ℤ_p. An arithmetic surface over S is an integral scheme X of dimension two, separated, flat and of finite type over S, whose generic fiber is a curve over K. Maps are maps over S. Liu asks in addition that X is regular and projective over S, Silverman that X is normal and excellent with a smooth connected projective generic fiber. For a prime p ≥ 5 the projective closure of y² = x³+p² over ℤ_p is normal. It is not regular at p = x = y = 0, since the equation lies in the square of the maximal ideal. Spec ℤ[x] in [U09](OBJECTS_12_POINTS.md#u09) is regular and not proper. The point x = 1/p of its generic fiber extends to no section, so the reading G needs properness. If S is excellent, some regular arithmetic surface has a proper birational map to X. [U22](OBJECTS_12_MODELS.md#u22) defines the standard models of one curve. The table takes X regular and proper over Spec 𝒪_K with smooth geometrically connected generic fiber.",
+   "why": "The table fixes regular proper models over rings of integers. The line defines arithmetic surfaces over every Dedekind base, regular or not and proper or not, and names the narrower conventions of two textbooks.",
+   "witness": "Both conditions on dimension are needed: 𝔸²_ℚ over ℤ_(p) is flat, separated and of finite type with total dimension two and an empty closed fiber, and its generic fiber is no curve, while 𝔸¹_ℚ over ℤ_(p) has a curve as generic fiber and dimension one. The hypersurface y² = x³+p² is Cohen–Macaulay and singular only at one closed point, so it is normal by the criterion of Serre. In the regular ring with maximal ideal m = (p,x,y) one has y²−x³−p² ∈ m². The map ℤ[x] → ℤ_(p) with x ↦ 1/p does not exist, so the point x = 1/p has no extension over p. A definition with regular and proper would exclude the Weierstrass models of U22.",
+   "source": "Liu, Algebraic Geometry and Arithmetic Curves (2002), chapter 8. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves (1994), chapter IV. Lipman, Desingularization of two-dimensional schemes (1978), for the regular model of an excellent surface. Derivation for the examples."
+  },
+  {
+   "at": "U02",
+   "range": "In general an arithmetic threefold is an integral scheme X, separated, flat and of finite type over ℤ, whose generic fiber has dimension two, as in [FL05](CLASSIFIERS_04_LOW.md#fl05). Then X and all its nonempty open parts have dimension three. Maps are maps of schemes. Properness, regularity and a smooth generic fiber are extra conditions. The affine scheme Spec ℤ[x,y] is regular and not proper. Models of surfaces over the ring of integers 𝒪_L of a number field L are included, because 𝒪_L is flat and of finite type over ℤ. Their generic fiber over ℚ need not be geometrically integral: the complex points of the projective plane over ℤ[i] form two projective planes. For integral X flatness means that X dominates Spec ℤ. It excludes three-dimensional schemes over a finite field, such as 𝔸³ over 𝔽_p. The complex fiber can be singular, so the last sentence of the Dimension row needs a smooth generic fiber. The table takes X projective over ℤ with a smooth geometrically integral generic fiber.",
+   "why": "The table fixes projective models over ℤ of smooth surfaces over ℚ. The line states the general definition with the same conditions as FL05, so affine threefolds and models over larger rings of integers are covered, and it says what the table adds.",
+   "witness": "X_ℚ is integral of dimension two over ℚ, so each nonempty open part U contains its generic point and U_ℚ has dimension two. U → Spec ℤ is dominant of finite type, so its image contains an open set, some fiber over p is nonempty of dimension two, and dim U = 3. The scheme ℙ² over ℤ[i] is flat over ℤ, and ℤ[i] ⊗ ℂ = ℂ × ℂ gives two planes. 𝔸³ over 𝔽_p is integral of dimension three with empty generic fiber. A definition with proper excludes Spec ℤ[x,y], the example of FL05.",
+   "source": "FL05 with Moriwaki, Arithmetic height functions over finitely generated fields, arXiv math/9809016, for flat integral schemes over ℤ. Liu, Algebraic Geometry and Arithmetic Curves (2002), chapter 8, for dimensions. Derivation."
+  },
+  {
+   "at": "U05",
+   "old": "Liu, *Algebraic Geometry and Arithmetic Curves*, chapters 8–10, and Soulé et al., *Lectures on Arakelov Geometry*. The Arakelov entry chooses one metrized line bundle as a concrete example. Other variants use Green currents or more general metrics.",
+   "new": "Liu, *Algebraic Geometry and Arithmetic Curves*, chapters 8–10, Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves*, chapter IV, and Lipman, *Desingularization of two-dimensional schemes* (1978), for arithmetic surfaces, and Soulé et al., *Lectures on Arakelov Geometry*. The entry U05 chooses one metrized line bundle as a concrete example. [U23](OBJECTS_12_MODELS.md#u23) defines Arakelov varieties with a Kähler metric, Green currents and the degree of a Hermitian bundle, and it names adelic metrics.",
+   "kind": "source",
+   "why": "The Range line of U17 needs the sources for the two conventions and for the resolution of surfaces. The last sentence pointed to variants without a place where they are defined, and U23 now defines them.",
+   "witness": "Compared the statements of U05 with U23: U05 has a line bundle with a metric and no Kähler form, U23 a Kähler form and any number of Hermitian bundles. The two agree on Spec ℤ, where a generator e of a free line has degree −log ‖e‖.",
+   "source": "Silverman, Advanced Topics in the Arithmetic of Elliptic Curves (1994). Lipman, Desingularization of two-dimensional schemes, Annals of Mathematics 107 (1978). Gillet and Soulé, Arithmetic intersection theory (1990)."
+  },
+  {
+   "at": "U21",
+   "range": "In general an arithmetic quotient is Γ∖G(ℝ)/M for a linear algebraic group G over ℚ, an arithmetic group Γ ⊂ G(ℚ) and a compact subgroup M of G(ℝ). Arithmetic means commensurable with G(ℚ) ∩ GL_n(ℤ) for an embedding of G in GL_n, whose choice does not matter. Conjugate Γ or M give isomorphic quotients. The stabilizers Γ ∩ gMg⁻¹ are finite, so the quotient is an orbifold, and a manifold if Γ has no torsion. M is maximal compact in [AM01](OBJECTS_18_MODULAR.md#am01), trivial in [SX25](SUPPLEMENTAL_08_THREE.md#sx25) and of other kinds in [Z22](OBJECTS_13_PERIODS.md#z22). Γ∖G(ℝ) has finite volume exactly if the identity component of G has no nontrivial character over ℚ. A congruence group is one of the form G(ℚ) ∩ K_f with K_f compact open in G(𝔸_f). The components of the quotient in the table come from such groups. Not every arithmetic group is one: PSL₂(ℤ) has noncongruence subgroups of index 7, each with elements of order two. [U24](OBJECTS_12_QUOTIENTS.md#u24) gives the stack. The table takes G connected reductive and M = K∞ maximal compact.",
+   "why": "The table reaches congruence groups and maximal compact M only. The line defines the quotient for every arithmetic group, with or without torsion, and every compact M, and it relates congruence groups to the adelic description.",
+   "witness": "Γ is discrete in G(ℝ) and M is compact, so Γ acts properly on G(ℝ)/M and Γ ∩ gMg⁻¹ is finite. A subgroup of index 7 in PSL₂(ℤ) = ℤ/2 * ℤ/3 is the stabilizer of a point in a transitive action on seven points. The generator of order two has a fixed point there, because seven is odd, so every such subgroup contains an element of order two. If the subgroup is a congruence group of level N, then 7 divides the order of SL₂(ℤ/N), where N is the least common multiple of the cycle lengths of the parabolic generator by the theorem of Wohlfahrt. For cycle lengths 6+1, 5+2 and 4+3 the orders 144, 720 and 1152 are prime to 7. A group Γ that contains a principal congruence group Γ(N) with finite index normalizes a compact open K′ ⊂ K(N), and ΓK′ ∩ G(ℚ) = Γ, so the form G(ℚ) ∩ K_f covers all congruence groups. G = GL₁ has a character and infinite volume.",
+   "source": "Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups (1962), for finite volume. Borel, Introduction aux groupes arithmétiques (1969). Bakker, Klingler and Tsimerman, Tame topology of arithmetic quotients and algebraicity of Hodge loci (2020), arXiv 1810.04801, for the quotients Γ∖G/M. Fiori and Franc, arXiv 2007.01336, for noncongruence subgroups of index 7. Derivation."
+  },
+  {
+   "at": "U07",
+   "range": "In general an arithmetic site is the topos of presheaves on the one-object category ℕ^× of positive integers under multiplication, together with an idempotent semiring R on which ℕ^× acts by endomorphisms Fr_n, so that Fr_m Fr_n = Fr_mn. R is the structure sheaf. Two are the same if an equivalence of the topoi carries one semiring to the other. The topos and its points do not depend on R, so the Classification row holds for every R. Stalks do. At the point of an ordered group H the stalk is H ∪ {−∞} for ℤ_max. The first note of Connes and Consani takes ℕ ∪ {∞} with min and +, with stalk {h ∈ H : h ≥ 0} ∪ {∞}. The Realization row is stated for ℤ_max. For another R the points over an extension have to be found again: every map from H ∪ {−∞} to ℝ_max is finite on H, while {h ≥ 0} ∪ {∞} has a map to [0,∞] that sends all h > 0 to ∞. Sagnier constructs analogs for imaginary quadratic fields of class number one, with the integers of the field in place of ℕ^× and another idempotent semiring. The table takes R = ℤ_max.",
+   "why": "The manuscript names ℤ_max only as an example of the appropriate idempotent semiring. The line defines the site for every such semiring and says which rows of the table depend on it.",
+   "witness": "A sheaf of semirings on the presheaf topos of a monoid is a semiring with an action of the monoid. For H ⊂ ℚ write H as a filtered union of groups ≅ ℤ with multiplications by integers as transition maps. The colimit of ℤ_max along the maps Fr_n is H ∪ {−∞}, the colimit of ℕ ∪ {∞} is the part h ≥ 0 with ∞. In ℤ_max all finite elements are units for the tropical product, so a homomorphism to ℝ_max keeps them finite. On {h ≥ 0} ∪ {∞} the map 0 ↦ 0, h ↦ ∞ for h > 0 respects min and +. A statement that every R has the points of the table over ℝ_max would miss this map.",
+   "source": "Connes and Consani, The Arithmetic Site, C. R. Math. Acad. Sci. Paris 352 (2014), arXiv 1405.4527, and Geometry of the arithmetic site (2016), arXiv 1502.05580. Sagnier, An arithmetic site of Connes–Consani type for imaginary quadratic fields with class number 1, arXiv 1703.10521. Derivation for the stalks and maps."
+  },
+  {
+   "at": "U19",
+   "old": "Diamond and Shurman, *A First Course in Modular Forms*, chapter 1, Borel, *Introduction to Arithmetic Groups*, and Connes and Consani, [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580) and [The Scaling Site](https://arxiv.org/abs/1507.05818).",
+   "new": "Diamond and Shurman, *A First Course in Modular Forms*, chapter 1, Borel, *Introduction to Arithmetic Groups*, Borel and Harish-Chandra, *Arithmetic subgroups of algebraic groups* (1962), Bakker, Klingler and Tsimerman, [Tame topology of arithmetic quotients and algebraicity of Hodge loci](https://arxiv.org/abs/1810.04801), for the quotients Γ∖G(ℝ)/M, Fiori and Franc, [The unbounded denominator conjecture for the noncongruence subgroups of index 7](https://arxiv.org/abs/2007.01336), and Connes and Consani, [The Arithmetic Site](https://arxiv.org/abs/1405.4527), [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580) and [The Scaling Site](https://arxiv.org/abs/1507.05818). For imaginary quadratic fields see Sagnier, [An arithmetic site of Connes–Consani type for imaginary quadratic fields with class number 1](https://arxiv.org/abs/1703.10521).",
+   "kind": "source",
+   "why": "The Range lines of U07 and U21 rest on works that the paragraph did not name.",
+   "witness": "The titles, authors and numbers were confirmed by web searches. The first note contains the semiring ℕ ∪ {∞}, the paper of 2015 the semiring ℤ_max.",
+   "source": "Connes and Consani, arXiv 1405.4527. Sagnier, arXiv 1703.10521. Borel and Harish-Chandra, Annals of Mathematics 75 (1962). Fiori and Franc, arXiv 2007.01336."
+  },
+  {
+   "at": "U18",
+   "range": "In general a point x of a scheme X is closed if the set {x} is closed. Equivalently x corresponds to a maximal ideal in every affine open part that contains it. One such part is not enough: the generic point of the spectrum of a discrete valuation ring is itself an affine open part. One part is enough for Jacobson schemes, for example if X is locally of finite type over a field or over ℤ. Let X be locally of finite type over a field k with algebraic closure k̄. Then x is closed exactly if κ(x) is finite over k, and the closed points correspond to the orbits of Aut(k̄/k) on X(k̄). For k = k̄ they are the k-points. For a curve over ℚ each one is a Galois orbit of points over ℚ̄. The size of the orbit is the separable degree of κ(x) over k. It can be smaller than the degree: over k = 𝔽_p(t) the equation T^p = t defines a closed point of degree p with one geometric point. A nonempty quasi-compact scheme has a closed point, and some other schemes have none. The table takes X of finite type over ℤ, where the residue fields of closed points are finite.",
+   "why": "The table treats schemes of finite type over ℤ. The line gives the definition for every scheme, with the description over fields that the manuscript uses for varieties over algebraically closed fields and for curves over ℚ.",
+   "witness": "{x} is closed exactly if {x} ∩ U is closed in U for all members U of an affine open cover, and in U = Spec A this means that the prime is maximal. For a discrete valuation ring with fraction field K the open point Spec K gives the zero ideal, maximal in K and not in the ring. For X locally of finite type over k let A be the ring of an affine open part. If κ(x) is finite over k, then A/P is a domain finite over k, hence a field. The converse is the Nullstellensatz. The k-embeddings of κ(x) into k̄ are permuted transitively by Aut(k̄/k) and their number is the separable degree. For T^p = t it is 1 and the degree is p. A definition with finite residue fields would leave a curve over ℚ without closed points.",
+   "source": "Stacks Project, Schemes and Morphisms of Schemes, for Jacobson schemes and points of finite type. Schwede, Gluing schemes and a scheme without closed points (2005), for schemes without closed points. Derivation."
+  },
+  {
+   "at": "U18",
+   "old": "especially the Jacobson ring results. U15 and U18 describe roles. A singleton irreducible closed subset has a point serving both roles.",
+   "new": "especially the Jacobson ring results. Schwede, *Gluing schemes and a scheme without closed points*, gives a scheme without closed points. The theorem of Minkowski that every number field other than ℚ has a ramified prime is proved in Neukirch, *Algebraic Number Theory*, chapter III, §2. It shows that Spec ℤ in [U08](OBJECTS_12_POINTS.md#u08) has no connected finite étale cover of degree greater than one. U15 and U18 describe roles. A singleton irreducible closed subset has a point serving both roles.",
+   "kind": "source",
+   "why": "The statement on finite étale covers of Spec ℤ rests on the theorem of Minkowski, and the page named no source for it. The Range line of U18 needs a source for schemes without closed points.",
+   "witness": "A connected finite étale cover of Spec ℤ is Spec 𝒪_K for a number field K without ramified primes, because Spec ℤ is normal. Its discriminant is a unit, and Minkowski’s bound gives an absolute value of the discriminant greater than 1 for degree greater than 1. Over ℤ[1/2] the statement fails, since ℚ(i) is unramified outside 2.",
+   "source": "Neukirch, Algebraic Number Theory (1999), chapter III, section 2. Schwede, Gluing schemes and a scheme without closed points (2005)."
+  },
+  {
+   "at": "Z01",
+   "range": "In general a real analytic space is a Hausdorff locally ringed space over ℝ that is locally of the form (V, 𝒪_U/I). Here U is open in ℝⁿ, 𝒪_U is the sheaf of real analytic functions, I is generated by finitely many functions on U, and V is their common zero set. Maps are maps of locally ringed spaces over ℝ. The ideal I belongs to the data, as in [Z13](OBJECTS_13_CLASSICAL.md#z13), and nilpotents are allowed. A second convention takes for I the ideal I_V of all functions that vanish on V. The two agree if I = I_V. For x²+y² = 0 in ℝ² they differ. The first gives one point with local ring ℝ{x,y}/(x²+y²), a domain of dimension one, so the function x vanishes at the only point and is not nilpotent. The second gives the ring ℝ. The ideal I_V need not be locally finitely generated. For x³ = z(x²+y²) this equation generates it at the origin, while x and y generate it at the other points of the z-axis. Such a V with 𝒪_U/I_V is no space of the first kind. The table takes the second convention.",
+   "why": "The table covers the vanishing ideal only. The line defines real analytic spaces with a chosen ideal and nilpotents, the real analog of Z13, and says how the two conventions differ.",
+   "witness": "The quadratic form x²+y² has no linear factor over ℝ, so it is irreducible in the factorial ring ℝ{x,y} and the quotient is a domain of dimension one. The cubic f = x³−z(x²+y²) is homogeneous and linear in z with coprime coefficients, so it is irreducible in ℝ{x,y,z}. Its zero set has dimension two at the origin, so every germ that vanishes on it is divisible by f. For z near z₀ ≠ 0 and small x the equation forces x²+y² = x³/z < x², so V is the z-axis there. The gradient of f vanishes on the z-axis, hence f ∈ (x,y)² does not generate (x,y). A definition by the vanishing ideal alone would lose the first space over the point.",
+   "source": "Guaraldo, Macrì and Tancredi, Topics on Real Analytic Spaces (1986). Encyclopedia of Mathematics, Real-analytic space. Derivation for the two examples."
+  },
+  {
+   "at": "Z02",
+   "old": "Reduced second-countable Stein spaces",
+   "new": "Stein spaces with countable topology",
+   "kind": "hypothesis",
+   "why": "Nothing in the section uses that the space is reduced. The word kept nonreduced Stein spaces out.",
+   "witness": "The double point z² = 0 has one point, all its global functions separate points, hulls are finite, and coherent sheaves on it have no higher cohomology. With the word reduced it would be excluded, although theorems A and B hold for it.",
+   "source": "Grauert and Remmert, Theory of Stein Spaces (1979), chapter V, section 4.3, for the statement that X is Stein exactly if its reduction is."
+  },
+  {
+   "at": "Z02",
+   "old": "Use holomorphic convexity and separation of points by global holomorphic functions on a reduced complex space.",
+   "new": "Use holomorphic convexity and separation of points by global holomorphic functions on a complex space, reduced or not.",
+   "kind": "hypothesis",
+   "why": "The definition is the same for spaces with nilpotents, and the other rows hold for them.",
+   "witness": "Maps X → ℂ of ringed spaces are the global sections of 𝒪_X also if X has nilpotents, and theorems A and B are statements on coherent 𝒪_X-modules. So every row of the table survives.",
+   "source": "Grauert and Remmert, Theory of Stein Spaces (1979), chapters IV and V."
+  },
+  {
+   "at": "Z02",
+   "range": "In general a Stein space is a complex space X as in [Z13](OBJECTS_13_CLASSICAL.md#z13), possibly with nilpotents, that has a countable topology and two properties. Global holomorphic functions separate its points. And X is holomorphically convex: for every compact C ⊂ X the hull, the set of all x with |f(x)| ≤ max_C |f| for every f ∈ 𝒪(X), is compact. Equivalently, all coherent sheaves on X have vanishing cohomology in positive degrees. X is Stein exactly if its reduction is. So the double point z² = 0 is Stein. Maps are holomorphic maps, and two Stein spaces are the same if they are biholomorphic. Some authors do not ask for a countable topology, which admits uncountable discrete sets. A compact complex space is Stein exactly if it is finite. The space ℂ²∖{0} is not Stein. Every holomorphic function on it extends to ℂ², so the hull of the unit sphere is the closed unit ball without 0. The table holds for all Stein spaces in this sense.",
+   "why": "The line states the definition with all hypotheses, for spaces with nilpotents, and gives the smallest spaces that fail one condition.",
+   "witness": "By the theorem of Hartogs functions on ℂ²∖{0} extend, and the maximum principle puts the ball without 0 into the hull of the sphere. Linear functions of norm one exclude points outside the ball, so the hull is the punctured closed ball, which is not compact. On a compact connected reduced space holomorphic functions are constant, so separation of points leaves finitely many points. A definition by separation of points alone would admit ℂ²∖{0}.",
+   "source": "Grauert and Remmert, Theory of Stein Spaces (1979), chapters IV and V. Encyclopedia of Mathematics, Stein space, for the reduction. Derivation for the examples."
+  },
+  {
+   "at": "Z02",
+   "old": "The real model uses the vanishing ideal. The complex model retains the chosen ideal.",
+   "new": "For real analytic spaces with a chosen ideal see Guaraldo, Macrì and Tancredi, *Topics on Real Analytic Spaces* (1986). The table of Z01 uses the vanishing ideal. The complex model retains the chosen ideal.",
+   "kind": "source",
+   "why": "The Range line of Z01 defines real analytic spaces with a chosen ideal and needs a source. The two old sentences remain true of the tables.",
+   "witness": "The book defines real analytic spaces by coherent ideals and studies varieties whose vanishing ideal is not coherent.",
+   "source": "Guaraldo, Macrì and Tancredi, Topics on Real Analytic Spaces, Vieweg (1986), author, title and year confirmed by a web search."
+  },
+  {
+   "at": "page:OBJECTS_13_AFFINOIDS",
+   "old": "Fix a complete nontrivially valued non-Archimedean field K. Work with strict K-affinoid algebras A. For the shared example A = K⟨T⟩ consists of series whose coefficients tend to zero. Write A° for power-bounded elements.",
+   "new": "The tables fix a complete nontrivially valued non-Archimedean field K and work with strict K-affinoid algebras A. The paragraphs named Range and [Z21](OBJECTS_13_AFFINOIDS.md#z21) go beyond this. For the shared example A = K⟨T⟩ consists of series whose coefficients tend to zero. Write A° for power-bounded elements.",
+   "kind": "convention",
+   "why": "The first sentences fixed a field for the whole page. The general definitions on the page need no field, so the convention now names the tables.",
+   "witness": "Spa(ℤ_p,ℤ_p) in the Range line of Z05 and ℳ(ℤ) in Z21 have no base field. With the old sentence they would contradict the convention of the page.",
+   "source": "derivation"
+  },
+  {
+   "at": "Z03",
+   "range": "In general K is a field complete for a non-Archimedean absolute value, which may be trivial. A K-affinoid algebra is a quotient of K{r₁⁻¹T₁,…,r_n⁻¹T_n} for real rᵢ > 0. A K-analytic space, or Berkovich space, is a locally Hausdorff space X with a family τ of compact parts V = ℳ(A_V), A_V affinoid. Each x has a neighborhood V₁ ∪ … ∪ V_m with x ∈ Vᵢ ∈ τ for all i. For U, V ∈ τ the members of τ inside U ∩ V do the same for U ∩ V, and inclusions in τ are affinoid domains. Maps are bounded maps of these algebras on refinements of τ. X is good if every point has an affinoid neighborhood. Analytifications of schemes locally of finite type over K are good. The closed bidisc without the open one, {|T₁| = 1} ∪ {|T₂| = 1}, is compact and not good at the Gauss point: its reduction there corresponds to the plane without the origin, which is not affine. If X is not good, coherent sheaves have to be defined on the analytic domains, since open sets do not suffice. The table takes good spaces and strict algebras over a nontrivially valued K.",
+   "why": "The table fixes good spaces. The line gives the definition of Berkovich of 1993 for all analytic spaces and an example that is not good.",
+   "witness": "Write X for the union of the two affinoid domains |T₁| = 1 and |T₂| = 1 of the closed bidisc. The reduction of the germ of X at the Gauss point consists of the valuations of k(T₁,T₂) over the residue field k with center in the plane outside the origin. The functions in all these valuation rings are the polynomials, because k[T₁,T₂] is normal. An affine set of valuations is given by finitely many functions fᵢ, here polynomials, so it would contain the valuations centered at the origin. So the germ is not affine and X has no affinoid neighborhood of the Gauss point. Requiring an affinoid neighborhood of each point would lose X.",
+   "source": "Berkovich, Étale cohomology for non-Archimedean analytic spaces, Publ. Math. IHÉS 78 (1993), section 1. Temkin, On local properties of non-Archimedean analytic spaces (2000), for reductions of germs, and Introduction to Berkovich analytic spaces, arXiv 1010.2235, for the example."
+  },
+  {
+   "at": "Z14",
+   "range": "In general A is any commutative Banach ring, and [Z21](OBJECTS_13_AFFINOIDS.md#z21) defines its spectrum, with ℤ as example. For a Banach algebra over K a bounded multiplicative seminorm extends the absolute value of K automatically. Berkovich allows affinoid algebras with arbitrary radii, that is quotients of K{r₁⁻¹T₁,…,r_n⁻¹T_n} for real rᵢ > 0, and a trivially valued K. Then the Krull dimension in the Dimension row can be too small. If no power rᵐ with m ≥ 1 is a value of K, the series Σ aᵢTⁱ over i ∈ ℤ with |aᵢ|rⁱ → 0 for i → ±∞ form a field. Its spectrum is one point, whose completed residue field is not finite over K, and its analytic dimension is one. In general the analytic dimension is the Krull dimension after a complete extension of K that makes the algebra strict. The table takes strict affinoid algebras over a nontrivially valued K.",
+   "why": "The table fixes strict affinoid algebras. The line points to the general definition and says which statement fails for affinoid algebras with other radii.",
+   "witness": "The norm max |aᵢ|rⁱ is multiplicative. If no power of r is a value of K, the values |aᵢ|rⁱ of different nonzero terms differ, so one term dominates and every nonzero series is a unit. After extension of K by a field whose values contain r the algebra becomes that of the circle |T| = r, of dimension one. If r is a value of K, the algebra has points T = a with |a| = r and is no field, so the condition on r is needed. The version of the Dimension row without the word strict fails for this field.",
+   "source": "Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields (1990), chapter 2. Derivation."
+  },
+  {
+   "at": "Z05",
+   "range": "In general a Huber ring is a topological ring A with an open subring A₀ whose topology is I-adic for a finitely generated ideal I of A₀. A pair (A,A⁺) adds an open, integrally closed subring A⁺ of A°. [PR06](CLASSIFIERS_05_TESTS.md#pr06) gives the points of Spa(A,A⁺). The pair is sheafy if the completed localizations at rational subsets form a sheaf. An adic space is a space with a sheaf of complete topological rings and a valuation class on each stalk, locally Spa(A,A⁺) of a sheafy pair. Maps are continuous on sections and respect valuations. Discrete rings, rings of finite type over a Noetherian ring of definition and strongly Noetherian Tate rings are sheafy (Huber), perfectoid rings ([Z06](OBJECTS_13_PERFECTOID.md#z06)) too. Some pairs are not. No base field is needed: Spa(ℤ_p,ℤ_p) has two points, a closed one with the trivial valuation of 𝔽_p and an open one with the p-adic valuation. The Dimension and Realization rows need K. Schemes and locally Noetherian formal schemes give adic spaces by Spa(A,A). The table glues spaces Spa(A,A°) with A topologically of finite type over K.",
+   "why": "The table fixes affinoid algebras of finite type over a field. The line defines adic spaces for all sheafy Huber pairs, names the known sufficient conditions and gives the smallest example without a base field.",
+   "witness": "A continuous valuation on ℤ_p has kernel (p) or 0. In the first case it is trivial on 𝔽_p. In the second the value of p is topologically nilpotent and less than 1, and it determines the valuation, because every nonzero element is a unit times a power of p. The rational set where p ≠ 0 contains only the second point, and a rational set that contains the first point has an s that is a unit, so it is the whole space. The valuation at the closed point is trivial, so no absolute value of a field K is fixed there. The condition of being sheafy is needed: Huber gives a pair whose presheaf is no sheaf, and Buzzard and Verberkmoes give locally perfectoid ones.",
+   "source": "Huber, Continuous valuations (1993), and A generalization of formal schemes and rigid analytic varieties (1994). Scholze and Weinstein, Berkeley Lectures on p-adic Geometry (2020), lectures 2 and 3. Buzzard and Verberkmoes, Stably uniform affinoids are sheafy, arXiv 1404.7020. Hübner, Adic spaces, arXiv 2405.06435. Derivation for the example."
+  },
+  {
+   "at": "Z05",
+   "old": "and Huber, *Étale Cohomology of Rigid Analytic Varieties and Adic Spaces*. The comparison concerns points of these specified models. A change of point set alone does not describe the associated sites.",
+   "new": "and Huber, *Étale Cohomology of Rigid Analytic Varieties and Adic Spaces*. Good spaces and the gluing along analytic domains come from Berkovich, *Étale cohomology for non-Archimedean analytic spaces*, Publ. Math. IHÉS 78 (1993). A space that is not good is an example in Temkin, [Introduction to Berkovich analytic spaces](https://arxiv.org/abs/1010.2235). For general Huber pairs see Huber, *Continuous valuations* (1993) and *A generalization of formal schemes and rigid analytic varieties* (1994), and Hübner, [Adic spaces](https://arxiv.org/abs/2405.06435). The comparison concerns points of these specified models. A change of point set alone does not describe the associated sites.",
+   "kind": "source",
+   "why": "The word good and the gluing along analytic domains in Z03 come from the paper of 1993, which was missing. The Range line of Z05 needs the papers of Huber on general pairs.",
+   "witness": "The book of 1990 defines spaces in which every point has an affinoid neighborhood. The nets of affinoid domains and the name good appear in the paper of 1993. Titles, volumes and years were confirmed by web searches.",
+   "source": "Berkovich, Publ. Math. IHÉS 78 (1993), 5–161. Huber, Math. Z. 212 (1993), 455–477, and Math. Z. 217 (1994), 513–551."
+  },
+  {
+   "at": "PR05",
+   "range": "In general a multiplicative seminorm on a commutative ring A is a map a ↦ |a| from A to ℝ≥0 with |0| = 0, |1| = 1, |ab| = |a||b| and |a+b| ≤ |a|+|b|. Its kernel is a prime ideal. A point of the spectrum of a Banach ring (A,‖·‖) is a multiplicative seminorm that is bounded, |a| ≤ C‖a‖ for some C, as in [Z21](OBJECTS_13_AFFINOIDS.md#z21). Then C = 1 also works, because |a|ⁿ = |aⁿ| ≤ C‖a‖ⁿ. No base field is needed, and the triangle inequality need not be the strong one: on ℤ the usual absolute value is a point beside the p-adic ones. If A contains a field k on which the norm of A is an absolute value, every bounded multiplicative seminorm extends it. The analytification of an affine scheme of finite type over k uses all multiplicative seminorms on its coordinate ring that extend the absolute value of k, with no bound. Powers of a non-Archimedean seminorm are in general different points here and one class of valuations in [PR06](CLASSIFIERS_05_TESTS.md#pr06). The table takes A affinoid over a complete non-Archimedean field.",
+   "why": "The table fixes affinoid algebras. The line defines the seminorm for every commutative ring and the bound for every Banach ring, and it separates the spectrum from the analytification of a scheme.",
+   "witness": "For c ≠ 0 in k the bounds for c and c⁻¹ give |c| = ‖c‖, so the restriction is the given absolute value. The kernel is prime because the values multiply in ℝ. On k[T] without a bound the Gauss norms of all radii occur, and on k⟨T⟩ only those of radius at most one. The powers | |^ε of the usual absolute value on ℤ with 0 < ε ≤ 1 are different points with the same comparisons a ≤ b. A definition with the strong triangle inequality would lose the Archimedean points of ℤ.",
+   "source": "Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields (1990), chapter 1. Derivation."
+  },
+  {
+   "at": "PR06",
+   "old": "and [Conrad’s seminar, Lecture 11](https://math.stanford.edu/~conrad/Perfseminar/Notes/L11.pdf) on absolute values and valuation classes.",
+   "new": "and [Conrad’s seminar, Lecture 11](https://math.stanford.edu/~conrad/Perfseminar/Notes/L11.pdf) on absolute values and valuation classes. The points of a Huber pair are defined in Huber, *Continuous valuations*, Math. Z. 212 (1993), and Berkovich points in Berkovich, *Spectral Theory and Analytic Geometry over Non-Archimedean Fields* (1990), chapter 1.",
+   "kind": "source",
+   "why": "The page named only a link to seminar notes for the two kinds of points. The original sources carry the definitions without it.",
+   "witness": "The definition of Spa(A,A⁺) by continuous valuations with values at most 1 on A⁺, up to equivalence, is the one quoted from the paper of 1993 in later lecture notes.",
+   "source": "Huber, Continuous valuations, Math. Z. 212 (1993), 455–477, confirmed by a web search. Berkovich (1990)."
+  },
+  {
+   "at": "Z06",
+   "range": "In general fix a prime p and no base field. A complete Tate ring R is perfectoid if R° is bounded and R has a topologically nilpotent unit ϖ such that ϖᵖ divides p in R° and x ↦ xᵖ is an isomorphism R°/ϖ → R°/ϖᵖ. Then (R,R⁺) is sheafy for every open integrally closed R⁺ in R°. A perfectoid space is an adic space as in [Z05](OBJECTS_13_AFFINOIDS.md#z05) that is covered by such Spa(R,R⁺). Maps are maps of adic spaces. If p = 0 in R, the condition says that R is perfect. For algebras over a perfectoid field K it agrees with the table. A base field need not exist. Take Spa of 𝔽_p[[t^(1/p^∞),u^(1/p^∞)]] without the point t = u = 0. Its global functions contain no topologically nilpotent unit, so it has no map to Spa K for any perfectoid field K. Perf in [Z07](OBJECTS_13_DESCENT.md#z07) contains all perfectoid spaces of characteristic p. Integral perfectoid rings such as 𝔽_p and 𝒪_K are a different notion, without such a unit. The table takes spaces over a perfectoid field K.",
+   "why": "The table fixes a perfectoid base field. The line gives the absolute definition, says that it agrees with the table over K and shows a perfectoid space without a base field.",
+   "witness": "In R = 𝔽_p[[t^(1/p^∞),u^(1/p^∞)]] the parts t ≠ 0 and u ≠ 0 of Spa(R,R) are perfectoid of characteristic p. A function on both is a series in t and u with exponents ≥ 0 in ℤ[1/p], hence in R. R is local and its topologically nilpotent elements lie in the maximal ideal, so none of them is a unit, while a map to Spa K sends a topologically nilpotent unit of K to one. The disjoint union of Spa K₁ and Spa K₂ for perfectoid fields of characteristics 0 and p is another example. The ring ℚ_p is a complete uniform Tate ring without such a ϖ, since its value group is discrete.",
+   "source": "Scholze, Étale cohomology of diamonds, arXiv 1709.07343, Definition 3.1. Fontaine, Perfectoïdes, presque pureté et monodromie-poids (2013), for perfectoid Tate rings. Derivation for the example."
+  },
+  {
+   "at": "Z15",
+   "old": "See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.",
+   "new": "Section 3 of the second paper defines perfectoid Tate rings and perfectoid spaces without a base field, as in the paragraph Range of [Z06](OBJECTS_13_PERFECTOID.md#z06). See [Z07](OBJECTS_13_DESCENT.md#z07) for the test category and [Z17](OBJECTS_13_CURVES.md#z17) for untilts on the curve.",
+   "kind": "source",
+   "why": "The absolute definition stands in section 3 of the paper of 2017, and the paragraph cited only section 15.",
+   "witness": "Definition 3.1 of that paper asks for a complete uniform Tate ring with a pseudo-uniformizer ϖ such that ϖᵖ divides p and Frobenius R°/ϖ → R°/ϖᵖ is an isomorphism. The first paper works over a perfectoid field throughout.",
+   "source": "Scholze, Perfectoid spaces, arXiv 1111.4914, and Étale cohomology of diamonds, arXiv 1709.07343, title and number of both confirmed by web searches."
+  },
+  {
+   "at": "Z11",
+   "range": "In general a period domain D is the space of polarized Hodge structures of a fixed weight k with fixed Hodge numbers on a rational vector space H with a form Q, as defined in [Z22](OBJECTS_13_PERIODS.md#z22). Points are filtrations of H_ℂ, and two marked Hodge structures are the same if the filtrations agree. For k = 1 every nondegenerate alternating Q on a space of dimension 2g gives the Siegel space of the table. Only the arithmetic groups change, since an alternating form on a lattice has elementary divisors. For k ≥ 2 three statements can fail. D need not be a Hermitian symmetric space, periods of algebraic families move only in the horizontal directions, and the quotient by an arithmetic group need not be an algebraic variety. All three fail for k = 3 with Hodge numbers 1,1,1,1, as [Z22](OBJECTS_13_PERIODS.md#z22) shows. Orbits of Mumford–Tate groups in D are Mumford–Tate domains. The p-adic analog is [Z23](OBJECTS_13_PERIODS.md#z23). The table takes k = 1 and a unimodular lattice.",
+   "why": "The table fixes weight one and principal polarizations. The line places it in the general definition of Z22 and says which of its properties are lost in higher weight.",
+   "witness": "Over ℝ, and already over ℚ, all nondegenerate alternating forms of rank 2g are equivalent, so the domain depends only on g. Over ℤ the form diag(1,d) on a lattice of rank 4 has another automorphism group than the unimodular one. For weight 3 and numbers 1,1,1,1 the stabilizer is U(1) × U(1), smaller than the maximal compact subgroup U(2) of Sp(4,ℝ), and 2 of 4 directions are horizontal.",
+   "source": "Griffiths, Periods of integrals on algebraic manifolds (1968). Carlson, Müller-Stach and Peters, Period Mappings and Period Domains (second edition 2017). Derivation."
+  },
+  {
+   "at": "Z16",
+   "range": "In general a p-adic period domain belongs to a triple (G,b,μ) as defined in [Z23](OBJECTS_13_PERIODS.md#z23): a connected reductive group G over ℚ_p, an element b of G over the completed maximal unramified extension ℚ̆_p, and a conjugacy class μ of cocharacters. It is the weakly admissible locus in the flag variety of μ. The admissible locus of [Z23](OBJECTS_13_PERIODS.md#z23) is contained in it and can be smaller. In the table G is GL(D) and b is the Frobenius of D. Over a residue field larger than 𝔽_p Frobenius is semilinear, and the test uses the stable subspaces of D ⊗ ℚ̆_p. There can be more of them than over ℚ_p. For p ≠ 2 and Frobenius diag(1,−1) two lines are stable over ℚ_p. Over ℚ̆_p there is a unit u with σ(u) = −u, the vectors (1,0) and (0,u) are fixed, and infinitely many lines are stable. For Frobenius diag(1,p) the eigenlines remain the only ones. The table takes D over ℚ_p, and for L finite over ℚ_p the test over L₀ in its reading G gives the same answer as the test over ℚ̆_p.",
+   "why": "The table fixes a filtered isocrystal over ℚ_p. The line places it in the definition for a triple (G,b,μ) and shows by an example why stable subspaces have to be taken over ℚ̆_p.",
+   "witness": "Let ε be a unit of ℤ_p that is no square modulo p and u² = ε. Then u lies in the unramified quadratic extension and σ(u) = −u. The semilinear map sends (0,u) to (0,−σ(u)) = (0,u). The lines spanned by a(1,0)+c(0,u) with a, c ∈ ℚ_p are all stable. For slopes 0 and 1 a stable line has one of the two slopes and is the slope line. The destabilizing subspace of largest slope and rank is unique, so for a filtration over a finite L it is fixed by σ^f, with f the degree of L₀ over ℚ_p, and defined over L₀. A test with the eigenlines over ℚ_p alone would accept points over ℚ̆_p that are not weakly admissible.",
+   "source": "Rapoport and Zink, Period Spaces for p-divisible Groups (1996), chapter 1. Dat, Orlik and Rapoport, Period Domains over Finite and Local Fields. Derivation for the example."
+  },
+  {
+   "at": "Z16",
+   "old": "and Colmez and Fontaine, *Construction des représentations p-adiques semi-stables*. The two records share the use of filtrations. Their positivity and slope conditions have different meanings.",
+   "new": "and Colmez and Fontaine, *Construction des représentations p-adiques semi-stables*. [Z22](OBJECTS_13_PERIODS.md#z22) and [Z23](OBJECTS_13_PERIODS.md#z23) give the general definitions with further sources. The records Z11 and Z16 share the use of filtrations. Their positivity and slope conditions have different meanings.",
+   "kind": "reference",
+   "why": "The page now has four records, so the words the two records no longer say which ones are meant.",
+   "witness": "Z11 and Z22 use positivity of a Hermitian form, Z16 and Z23 inequalities between Hodge and Newton numbers.",
+   "source": "derivation"
+  },
+  {
+   "at": "Z19",
+   "old": "For GL₁, geometric line bundles are indexed by integral degree.",
+   "new": "For GL₁, geometric line bundles are indexed by integral degree. An isocrystal of slope λ gives a bundle of slope −λ, so the class of b has degree −v(b) for the p-adic valuation v.",
+   "kind": "convention",
+   "why": "B(G) indexes isocrystals and the stack classifies bundles. The section named no sign for the comparison.",
+   "witness": "For b = p the isocrystal has slope 1. Its bundle is 𝒪(−1), whose sections are the functions f with φ(f) = p⁻¹f, and there are none except 0, in agreement with [Z12](OBJECTS_13_CURVES.md#z12), where 𝒪(d) has the sections with φ(f) = pᵈf. The sign +v(b) would give the bundle 𝒪(1) with many sections. The link from Z16 to Z12 uses the same sign.",
+   "source": "Fargues and Scholze, Geometrization of the Local Langlands Correspondence, arXiv 2102.13459, chapter II. Comparison with Z12 and Z16."
+  }
+ ],
+ "new": [
+  {
+   "id": "U22",
+   "row": "O12-004",
+   "page": "OBJECTS_12_MODELS",
+   "model": "Standard models of a curve over a Dedekind base",
+   "families": [
+    "T27",
+    "T26"
+   ],
+   "msc": [
+    "14G40",
+    "14H25",
+    "11G07"
+   ],
+   "scope": "Minimal regular, semistable, stable, Weierstrass and Néron models of a smooth projective curve",
+   "table": {
+    "Structure": "S is an integral Dedekind scheme of dimension one with function field K, as in the table of [Y11](OBJECTS_10_LIMITS.md#y11), and C a smooth projective geometrically connected curve of genus g over K. The models below are marked models of C as in [U04](OBJECTS_12_MODELS.md#u04) with one extra condition each.",
+    "Symmetry": "For g ≥ 1 every automorphism of C extends to the minimal regular model and to the Néron model. A Weierstrass model has a marked point O. Translation of an elliptic curve by another point need not extend to it.",
+    "Dimension": "The minimal regular, semistable and Weierstrass models have dimension two and fibers of pure dimension one. A fiber of a Néron model is smooth of dimension one or empty.",
+    "Classification": "Maps respect the identification of the generic fiber with C. For g ≥ 1 the minimal regular model X and the Néron model N exist, and each is unique up to a unique isomorphism. For g ≥ 2 a stable model is unique if it exists.",
+    "Realization": "For g ≥ 1 all others come from X. Its smooth locus is N. For an elliptic curve contracting the components of fibers that miss O gives the minimal Weierstrass model. C has a semistable model over S exactly if X is semistable. Then, for g ≥ 2, contracting the smooth rational components that meet the others in two points gives the stable model."
+   },
+   "G": "Maps from a smooth S-scheme Y to N are the maps Y_K → C over K. For g ≥ 2 a stable model is a map from S to the stack of stable curves that extends the point of C.",
+   "T": "Let ℓ be a prime other than the residue characteristic. For an elliptic curve inertia acts trivially on H¹ with ℚ_ℓ coefficients exactly at good reduction and unipotently exactly at semistable reduction. For g ≥ 2 a trivial action does not imply good reduction.",
+   "Cn": "An infinite place has no model of this kind. A metric on the complex points takes its place, see [U23](OBJECTS_12_MODELS.md#u23).",
+   "Sch": "Nearby cycles on a semistable model give the inertia action on H¹. A node xy = a counts with the valuation of a.",
+   "extra": "| Model | Conditions | Existence | Change of base |\n|---|---|---|---|\n| Minimal regular model X | Regular and proper over S. No curve in a fiber can be contracted so that the image is regular. | For g ≥ 1 unique, and every regular proper model of C maps to it. For g = 0 there can be several, and ℙ¹ has infinitely many as marked models. | Kept by étale maps S′ → S. After ramified ones the pullback can be singular. |\n| Semistable model | Proper and flat over S. The geometric fibers are reduced and have at most ordinary double points. | After a finite separable extension of K, over the normalization of S in it. | Kept by all dominant maps S′ → S of Dedekind schemes. |\n| Stable model, g ≥ 2 | Semistable, and every smooth rational component of a geometric fiber meets the other components in at least three points. | In the same way, and then unique. | Kept in the same way. |\n| Weierstrass model W of an elliptic curve with zero point O | Proper and flat over S. The geometric fibers are integral of arithmetic genus one, and O extends to a section through smooth points. Locally W is a cubic y²+a₁xy+a₃y = x³+a₂x²+a₄x+a₆. | Always. It is minimal if its discriminant has the least valuation at every closed point of S, and the minimal one is unique. | Kept by all dominant maps. Minimality can be lost after ramified ones. |\n| Néron model N | Smooth, separated and of finite type over S. For every smooth Y over S each map Y_K → C over K extends to a unique map Y → N. | For g ≥ 1. None for ℙ¹. At a closed point with uniformizer π it would be ℙ¹ over the local ring, and the automorphism x ↦ πx of the generic fiber does not extend to it. | Kept by étale maps, in general lost after ramified ones. |\n\nSome authors ask in addition that a smooth rational component of a fiber of a semistable model meets the others in at least two points. Near a node a semistable model is étale locally xy = a with a in the base, and it is regular there exactly if a has valuation one. A node with v(a) = n is replaced by a chain of n−1 projective lines when the singularity is resolved. [DG14](OBJECTS_14_LOG.md#dg14) treats the case xy = t over a field.\n\nFor a prime p ≥ 5 the four equations below are minimal over ℤ_p. They show that regular and semistable are independent conditions on W.\n\n| Equation over ℤ_p | Valuation of the discriminant | W regular | W semistable | Closed fiber of X | Closed fiber of N |\n|---|---|---|---|---|---|\n| y² = x³+x²+p | 1 | yes | yes | nodal cubic | one copy of 𝔾_m |\n| y² = x³+x²+p² | 2 | no | yes | two projective lines meeting in two points | two copies of 𝔾_m |\n| y² = x³+p | 2 | yes | no | cuspidal cubic | one copy of 𝔾_a |\n| y² = x³+p² | 4 | no | no | three projective lines through one point | three copies of 𝔾_a |",
+   "paras": [
+    [
+     "Evidence",
+     "Liu, *Algebraic Geometry and Arithmetic Curves* (2002), chapters 8–10. Stacks Project, tag 0C2R, for minimal models. Lichtenbaum, *Curves over discrete valuation rings* (1968), and Shafarevich, *Lectures on minimal models and birational transformations of two dimensional schemes* (1966), for uniqueness. Deligne and Mumford, *The irreducibility of the space of curves of given genus* (1969), for stable curves and semistable reduction. Bosch, Lütkebohmert and Raynaud, *Néron Models* (1990). Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (1994), chapter IV, for elliptic curves and the algorithm of Tate. Liu and Tong, [Néron models of algebraic curves](https://arxiv.org/abs/1312.4822), for the Néron model as the smooth locus of X."
+    ],
+    [
+     "Loss",
+     "N forgets the points of X at which the map to S is not smooth. The minimal W forgets the components of fibers that miss O. For g = 0 the curve C alone singles out no regular model in general."
+    ],
+    [
+     "Check",
+     "Let p ≥ 5 and E: y² = x³+p² over ℚ_p. The discriminant is −432p⁴, so the equation is minimal. At p = x = y = 0 put u = y−p and v = y+p. The equation becomes uv = x³, where u, v and x generate the maximal ideal of the ambient regular ring, so W is not regular. Resolving this point adds two projective lines. The closed fiber of X consists of three lines through one point, each with self-intersection −2, and is not semistable. The points (0,p) and (0,−p) have order three. Both reduce to the cusp of W, and in N they lie on the two components that do not contain O. Over ℤ_p[p^(1/3)] put x = p^(2/3)x′ and y = py′. Then y′² = x′³+1 has good reduction, and its Néron model is proper. So it is not the base change of N."
+    ]
+   ],
+   "link": {
+    "to": "U04",
+    "type": "ET01.subclass-of",
+    "text": "Each standard model is a marked integral model of a curve with an extra condition on regularity, smoothness or fibers.",
+    "reverse": "For genus at least one, regularity and minimality single out one proper model among all marked models."
+   },
+   "why": "No section defined minimal regular, semistable, Weierstrass or Néron models over an arithmetic base. They are different choices for the same curve, and U04 and U17 use the word model for all of them.",
+   "witness": "Discriminants: for y² = x³+a₂x²+a₆ one has Δ = −64a₂³a₆−432a₆², which gives −16a₆(4+27a₆) for a₂ = 1 and −432a₆² for a₂ = 0. For a double point of the reduction at x = y = 0 the total space is regular exactly if v(a₆) = 1. The tangent cone y² = x² has two lines, y² = 0 one. In the last equation the reduced fiber F satisfies F·E = 0 for each component E, and E meets each of the other two once, so E² = −2. The formula v(Δ) = f+m−1 of Ogg holds with f = 1 and m = 1, 2 for the first two rows and f = 2 and m = 1, 3 for the last two. If ℙ¹ had a Néron model over a discrete valuation ring R, the universal property for Y = ℙ¹ over R would give a surjective proper birational map from it with irreducible closed fiber, so the model would be ℙ¹ over R. But x ↦ πx is not defined at x = ∞ in the closed fiber. For stable curves of genus two whose closed fiber is a union of two elliptic curves meeting in a point inertia acts trivially on H¹. A definition of Néron model by smooth and proper would exist only at good reduction.",
+   "source": "Liu (2002), chapters 8–10. Deligne and Mumford, Publ. Math. IHÉS 36 (1969). Lichtenbaum, Amer. J. Math. 90 (1968). Bosch, Lütkebohmert and Raynaud (1990). Silverman (1994), chapter IV. Liu and Tong, Trans. Amer. Math. Soc. 368 (2016), arXiv 1312.4822. Derivation for the four equations."
+  },
+  {
+   "id": "U23",
+   "row": "O12-005",
+   "page": "OBJECTS_12_MODELS",
+   "model": "Arithmetic varieties with a Kähler metric at infinity, and degrees of Hermitian bundles",
+   "families": [
+    "T27",
+    "T17"
+   ],
+   "msc": [
+    "14G40",
+    "11G50",
+    "11H06"
+   ],
+   "scope": "Arakelov varieties after Gillet and Soulé, arithmetic Chow groups, degrees of Hermitian bundles",
+   "table": {
+    "Structure": "An Arakelov variety over the ring of integers 𝒪_F of a number field F is a pair (X,ω₀). X is a regular scheme, projective and flat over 𝒪_F. ω₀ is the Kähler form of a metric on X(ℂ), the disjoint union of the complex manifolds X_σ(ℂ) for all embeddings σ : F → ℂ, and complex conjugation is an isometry.",
+    "Symmetry": "Automorphisms of X over 𝒪_F that are isometries on X(ℂ). For ℙ¹ over ℤ with the Fubini–Study metric they form a group of order four in PGL₂(ℤ).",
+    "Dimension": "If the fibers of X over 𝒪_F have dimension n, then X has Krull dimension n+1 and X(ℂ) has complex dimension n. The metric does not change these numbers.",
+    "Classification": "Two pairs are the same if an isomorphism over 𝒪_F is an isometry on complex points. For n ≥ 1 the metrics on one X form a convex cone of infinite dimension.",
+    "Realization": "Cycles of codimension p with Green currents form the arithmetic Chow group ĈHᵖ(X), which does not use ω₀. The metric selects the subgroup CHᵖ(X,ω₀) of classes with harmonic curvature."
+   },
+   "G": "A point of X over the ring of integers of a finite extension F′ of F pulls a Hermitian line bundle on X back to Spec 𝒪_F′. Its degree divided by [F′ : ℚ] is the height of the point.",
+   "T": "Hermitian bundles have tensor products and duals. The maps of norm at most one between two of them over Spec 𝒪_F form a finite set that is in general not closed under addition. So they give no linear tensor category over a field.",
+   "Cn": "The metric gives Laplace operators on X(ℂ) with values in Hermitian bundles. Their regularized determinants define a metric on the determinant of cohomology.",
+   "Sch": "No site with the infinite places as points is used. The data at infinity are metrics and currents on complex manifolds.",
+   "extra": "A Green current for a cycle Z of codimension p is a real current g of type (p−1,p−1) on X(ℂ), multiplied by (−1)^(p−1) under complex conjugation, such that dd^c g + δ_Z is a smooth form. This form is the curvature of the pair (Z,g). ĈHᵖ(X) is the group of all pairs modulo the pairs (div f, −log |f|²) for rational functions f ≠ 0 on integral subschemes of codimension p−1 and the pairs (0, ∂u+∂̄v). These groups have products after tensoring with ℚ. The subgroups CHᵖ(X,ω₀) are closed under products if products of harmonic forms are harmonic, for example on arithmetic surfaces. In general this fails.\n\nA Hermitian vector bundle on Spec 𝒪_F is a projective 𝒪_F-module E of finite rank r with a Hermitian scalar product on E ⊗_σ ℂ for every σ, compatible with complex conjugation. For F = ℚ this is a Euclidean lattice. Its degree is log #(E/Σ 𝒪_F sᵢ) − ½ Σ_σ log det(⟨sᵢ,sⱼ⟩_σ) for elements s₁,…,s_r of E that form a basis over F. By the product formula the choice of the sᵢ does not matter. For F = ℚ the degree is minus the logarithm of the covolume. It is additive in exact sequences with the induced metrics, and deg(E⊗E′) = rk E′·deg E + rk E·deg E′. A submodule E″ of finite index with the same metric has deg E″ = deg E − log #(E/E″). So the lattice of [AC08](CLASSIFIERS_11_COEFFICIENTS.md#ac08) with orthonormal e₁ and e₂ has degree 0, and the sublattice spanned by e₁+e₂ and e₁−e₂ has degree −log 2. The isometry classes of rank one form the group ĈH¹(Spec 𝒪_F), an extension of the class group of F by ℝ^(r₁+r₂) modulo the logarithms of units.\n\nThe name has further uses. [U05](OBJECTS_12_MODELS.md#u05) fixes one Hermitian line bundle and no Kähler metric. If the curvature form of the line bundle is positive, it is a possible ω₀. On arithmetic surfaces Arakelov and Faltings take ω₀ of volume one on every X_σ(ℂ) and line bundles whose curvature is a multiple of ω₀. Zhang replaces X and the smooth metrics by an adelic metric on a line bundle over the generic fiber: a norm at every place of F that comes from one model at almost all finite places.",
+   "paras": [
+    [
+     "Evidence",
+     "Gillet and Soulé, *Arithmetic intersection theory* (1990), for Green currents, arithmetic Chow groups and Arakelov varieties, as quoted in Tamvakis, [Bott–Chern forms and arithmetic intersections](https://arxiv.org/abs/alg-geom/9611005). Arakelov, *Intersection theory of divisors on an arithmetic surface* (1974), and Faltings, *Calculus on arithmetic surfaces* (1984). Soulé et al., *Lectures on Arakelov Geometry* (1992). Bost, Gillet and Soulé, *Heights of projective varieties and positive Green forms* (1994). Zhang, *Small points and adelic metrics* (1995)."
+    ],
+    [
+     "Loss",
+     "X without metrics has no degrees. Every line bundle on Spec ℤ is trivial, while Hermitian line bundles on Spec ℤ are classified by their degree, which can be any real number. The complex manifold X(ℂ) alone forgets all finite places."
+    ],
+    [
+     "Check",
+     "On ℙ¹ over ℤ give 𝒪(1) the Fubini–Study metric with ‖x₀‖² = |x₀|²/(|x₀|²+|x₁|²). The divisor of x₀ is the integral point (0:1). There ‖x₁‖ = 1, so 𝒪(1) has degree 0 on it. For the curvature form of 𝒪(1) the function t = ‖x₀‖² is uniformly distributed on [0,1], so the integral of −log ‖x₀‖ is −½∫₀¹ log t dt = ½. The arithmetic self-intersection number of 𝒪(1) is 0+½ = ½. If the norm is multiplied by e^(−c), both terms grow by c and the number becomes ½+2c. So it belongs to the metric and not to ℙ¹ over ℤ alone."
+    ]
+   ],
+   "link": {
+    "to": "U03",
+    "type": "ET03.forget-structure",
+    "text": "Forgetting the metric leaves an arithmetic scheme that is regular, flat and projective.",
+    "reverse": "A projective embedding of such a scheme restricts the Fubini–Study metric to a conjugation-invariant Kähler metric."
+   },
+   "why": "U05 works one Hermitian line bundle. The object that Gillet and Soulé call an Arakelov variety, Green currents and the degree of Hermitian bundles of any rank had no definition.",
+   "witness": "Changing the sᵢ by a matrix A over 𝒪_F multiplies the index by the absolute value of the norm of det A and the Gram determinant at σ by the square of the absolute value of σ(det A). The two changes cancel. For e₁+e₂ and e₁−e₂ the Gram matrix is diag(2,2), so −½ log 4 = −log 2. For a tensor product det(A⊗B) = det(A)^(rk B) det(B)^(rk A). The integer matrices that preserve the Fubini–Study metric up to scalars are the 8 signed permutation matrices, and modulo ±1 there are 4. On the unit sphere the curvature form is the normalized area and t is linear in the height, so it is uniform by the theorem of Archimedes. A definition of degree without the factor ½ would give −2 log ‖e‖ for a free line on Spec ℤ, against U05.",
+   "source": "Gillet and Soulé, Publ. Math. IHÉS 72 (1990), 93–174. Tamvakis, arXiv alg-geom/9611005. Arakelov, Math. USSR Izv. 8 (1974). Faltings, Ann. of Math. 119 (1984). Bost, Gillet and Soulé, J. Amer. Math. Soc. 7 (1994). Derivation for the degrees and the number ½."
+  },
+  {
+   "id": "U24",
+   "row": "O12-006",
+   "page": "OBJECTS_12_QUOTIENTS",
+   "model": "Adelic quotient as a stack on topological spaces",
+   "families": [
+    "T32",
+    "T23",
+    "T27"
+   ],
+   "msc": [
+    "22E55",
+    "22A22",
+    "57R18"
+   ],
+   "scope": "The stack of G(ℚ) acting on G(𝔸)/K for the site of topological spaces with open covers",
+   "table": {
+    "Structure": "G is a linear algebraic group over ℚ and K = K∞ × K_f with K∞ closed in G(ℝ) and K_f closed in G(𝔸_f). On the site of topological spaces with open covers 𝒳(S) is the groupoid of principal G(ℚ)-bundles Q → S, with G(ℚ) discrete, together with a continuous G(ℚ)-equivariant map Q → G(𝔸)/K.",
+    "Symmetry": "The automorphism group of the point gK is G(ℚ) ∩ gKg⁻¹. The normalizer of K in G(𝔸) acts on 𝒳 by right translation.",
+    "Dimension": "If K_f is compact open and K∞ is compact, 𝒳 is an orbifold of real dimension dim G(ℝ) − dim K∞.",
+    "Classification": "If K_f is compact open, 𝒳 is the finite disjoint union of the stacks [Γᵢ∖G(ℝ)/K∞] with Γᵢ = G(ℚ) ∩ gᵢK_fgᵢ⁻¹. The gᵢ represent the finite set G(ℚ)∖G(𝔸_f)/K_f.",
+    "Realization": "The isomorphism classes of objects over a point form the double coset space of [U21](OBJECTS_12_QUOTIENTS.md#u21). With the quotient topology it is the coarse space of 𝒳."
+   },
+   "G": "Equivalently an object over S is a principal bundle P → S under G(ℚ) × K with an equivariant map P → G(𝔸), where (γ,k) acts on G(𝔸) by g ↦ γgk⁻¹. Here Q = P/K, and P is recovered by pullback because G(𝔸) → G(𝔸)/K has local sections.",
+   "T": "A representation V of G over ℚ gives the local system (Q × V)/G(ℚ) on every S and so on 𝒳. It comes from a local system on the coarse space only if all stabilizers act trivially on V.",
+   "Cn": "The crossed product C₀(G(𝔸)/K) ⋊ G(ℚ) is an algebra of the stack. It is Morita equivalent to C₀(G(𝔸)) ⋊ (G(ℚ) × K), with full crossed products on both sides.",
+   "Sch": "Sheaves on 𝒳 are G(ℚ)-equivariant sheaves on G(𝔸)/K. If K∞ is maximal compact and K_f compact open, G(ℝ)/K∞ is contractible, and the cohomology of 𝒳 with values in the local system of a G(ℚ)-module V is the sum of the group cohomologies H*(Γᵢ,V).",
+   "extra": "The site is a choice. Here all principal bundles are locally trivial for open covers. The same recipe works on every site on which G(ℚ), G(𝔸) and K define sheaves of groups: an object over S is a torsor for that site under G(ℚ) × K with an equivariant map to G(𝔸). On smooth manifolds one takes K_f open. Then G(𝔸)/K_f is the manifold G(ℝ) × G(𝔸_f)/K_f, and an object is a torsor under G(ℚ) × K∞ with an equivariant smooth map to it. On profinite sets with finite jointly surjective families one uses the condensed groups of G(ℚ), G(𝔸) and K.\n\nThe stabilizers are finite if K is compact. In general they need not be. For a real quadratic field F take G = Res_{F/ℚ} GL₁, K∞ = G(ℝ) and for K_f the units of the ring of integral finite adeles of F. Then G(𝔸)/K is the group of fractional ideals, and 𝒳 is a disjoint union of copies of B𝒪_F^×, one for each ideal class. If K = 1, then G(ℚ) acts freely and properly on G(𝔸), and 𝒳 is the space G(ℚ)∖G(𝔸).",
+   "paras": [
+    [
+     "Evidence",
+     "Noohi, [Foundations of Topological Stacks I](https://arxiv.org/abs/math/0503247), for stacks on topological spaces and quotients by topological groups. Borel, *Some finiteness properties of adele groups over number fields* (1963), for the finite set of double cosets. The comparison of the two descriptions and the decomposition follow from the local sections of G(𝔸) → G(𝔸)/K and from the discreteness of G(𝔸_f)/K_f for open K_f."
+    ],
+    [
+     "Loss",
+     "The double coset space forgets the stabilizers. With them it forgets nontrivial bundles Q over spaces S whose map to it is constant."
+    ],
+    [
+     "Check",
+     "Take G = GL₁ and for K_f the units of the ring of integral finite adeles. Every finite idele is a unique positive rational number times an element of K_f. For K∞ = {±1} the space G(𝔸)/K is ℝ>0 × ℚ>0. The positive rationals permute the second factor simply transitively, and −1 acts trivially. So 𝒳 is ℝ>0 × B{±1}. For K∞ = 1 it is the space ℝ>0. The coarse space is ℝ>0 both times. A constant map from a circle to it lifts to the first stack in two ways up to isomorphism, with the trivial and with the connected double cover. For G = GL₂ at standard finite level and K∞ = ℝ>0·SO(2) the stack is [SL₂(ℤ)∖ℍ], with stabilizer of order four at i as in [U06](OBJECTS_12_QUOTIENTS.md#u06)."
+    ]
+   ],
+   "link": {
+    "to": "U21",
+    "type": "ET03.forget-structure",
+    "text": "Isomorphism classes of points give the double coset space of U21 and forget the stabilizers.",
+    "reverse": "The action of G(ℚ) on G(𝔸)/K, which gives the double coset space, also gives the stack."
+   },
+   "why": "The manuscript writes the adelic group quotient as a stack in a chosen geometric site. U21 stops at double cosets with stabilizers and names neither the site nor the torsors.",
+   "witness": "An object (Q,f) over a point is a torsor with an equivariant map, that is an orbit G(ℚ)y with y = gK, and its automorphisms are the γ with γgK = gK. P ↦ P/K and Q ↦ Q ×_(G(𝔸)/K) G(𝔸) are inverse equivalences, because the pullback of a principal K-bundle is one. G(ℝ) → G(ℝ)/K∞ has local sections for a closed subgroup, and so has the map for a closed subgroup of a totally disconnected locally compact group. For open K_f the orbits of G(ℚ) on the discrete set G(𝔸_f)/K_f split 𝒳. In GL₂(ℤ) the elements of negative determinant exchange the half-planes in G(ℝ)/K∞, which leaves SL₂(ℤ) on ℍ. A definition by functions to the double coset space would give one object over the circle for GL₁ and K∞ = {±1}, where there are two.",
+   "source": "Noohi, arXiv math/0503247. Borel, Publ. Math. IHÉS 16 (1963), 5–30. Derivation."
+  },
+  {
+   "id": "Z21",
+   "row": "O13-003",
+   "page": "OBJECTS_13_AFFINOIDS",
+   "model": "Berkovich spectrum of a commutative Banach ring",
+   "families": [
+    "T28",
+    "T29"
+   ],
+   "msc": [
+    "14G22",
+    "46J05",
+    "13A18"
+   ],
+   "scope": "Bounded multiplicative seminorms on a commutative Banach ring, the spectrum of ℤ, analytic spaces over it",
+   "table": {
+    "Structure": "A is a commutative ring with 1, complete for a norm with ‖a+b‖ ≤ ‖a‖+‖b‖, ‖ab‖ ≤ ‖a‖‖b‖ and ‖1‖ ≤ 1. ℳ(A) is the set of maps x from A to ℝ≥0 with x(0) = 0, x(1) = 1, x(ab) = x(a)x(b), x(a+b) ≤ x(a)+x(b) and x(a) ≤ ‖a‖. Its topology is the weakest for which every map x ↦ x(a) is continuous.",
+    "Symmetry": "An automorphism φ of A that is bounded together with its inverse gives the homeomorphism x ↦ x∘φ.",
+    "Dimension": "ℳ(A) is a compact Hausdorff space, and it is nonempty if A ≠ 0. Every compact Hausdorff space X occurs, as the spectrum of the ring of complex continuous functions on X. ℳ(ℤ) has covering dimension one.",
+    "Classification": "The kernel of x is a closed prime ideal. x extends to an absolute value on the fraction field of A modulo this ideal, with completion ℋ(x). Equivalent norms on A give the same space. The space alone does not determine A, since every field that is complete for an absolute value has a one-point spectrum.",
+    "Realization": "A bounded homomorphism from A to a field k that is complete for an absolute value gives a point. Each point x comes from A → ℋ(x) in this way."
+   },
+   "G": "A bounded homomorphism A → B gives a continuous map ℳ(B) → ℳ(A), compatibly with composition. A point x comes from a homomorphism to k exactly if ℋ(x) embeds isometrically into k.",
+   "T": "The category of finitely generated projective A-modules does not see the norm of A. Such a module has a fiber over every ℋ(x), and its rank is a locally constant function of x.",
+   "Cn": "For a commutative complex Banach algebra with unit ℋ(x) = ℂ by the theorem of Gelfand and Mazur, and ℳ(A) is the space of characters A → ℂ. For a real Banach algebra it is the space of these characters modulo complex conjugation.",
+   "Sch": "Finitely many maps A → Bᵢ for which the images of the ℳ(Bᵢ) together fill ℳ(A) form a cover for the arc-topology in [DC12](OBJECTS_16_ANALYTIC.md#dc12).",
+   "extra": "The bound x(a) ≤ C‖a‖ with any constant C gives the same points, because x(a)ⁿ = x(aⁿ) ≤ C‖a‖ⁿ for all n. If A ≠ 0, the maximum of x(a) over ℳ(A) is the spectral radius lim ‖aⁿ‖^(1/n). An element a is a unit exactly if x(a) ≠ 0 for all x. This uses that A is complete: in the ring of real polynomials in T with the maximum norm on [0,1] the element T−2 has no zero and is not a unit.\n\nLet A be ℤ with the usual absolute value. By the theorem of Ostrowski ℳ(ℤ) has the following points: the trivial absolute value x₀, the powers of the usual absolute value with exponent ε for 0 < ε ≤ 1, the powers of the p-adic absolute value with exponent ε for 0 < ε < ∞ and each prime p, and for each p the seminorm with value 0 on pℤ and value 1 on all other integers. The last one is the limit of the p-adic powers for ε → ∞, and x₀ is the limit of each family for ε → 0. So ℳ(ℤ) consists of one segment for every place of ℚ, and all segments meet in x₀. Each neighborhood of x₀ contains all but finitely many of them. If ℤ carries the trivial norm instead, x(2) ≤ 1 holds at every point and the segment of the usual absolute value shrinks to x₀.\n\nAffine n-space over A is the set of all multiplicative seminorms on A[T₁,…,T_n] whose restriction to A is bounded. Its topology is again the weakest for which the values x(f) are continuous. The sections of its structure sheaf are locally uniform limits of fractions of polynomials whose denominators have no zero. An analytic space over A is locally the zero set of finitely many sections in an open part of an affine space, with the quotient sheaf. For A = ℂ this gives the complex spaces of [Z13](OBJECTS_13_CLASSICAL.md#z13). For a complete non-Archimedean field it gives the spaces of [Z03](OBJECTS_13_AFFINOIDS.md#z03) without boundary, so the closed disc does not occur. For A = ℤ the fibers over the points of ℳ(ℤ) are of both kinds.",
+   "paras": [
+    [
+     "Evidence",
+     "Berkovich, *Spectral Theory and Analytic Geometry over Non-Archimedean Fields* (1990), chapter 1, with Theorem 1.2.1 that ℳ(A) is nonempty and compact for A ≠ 0. Poineau, *La droite de Berkovich sur Z* (2010), for spaces over ℤ. Lemanissier and Poineau, [Espaces de Berkovich globaux](https://arxiv.org/abs/2010.08858), for other Banach rings."
+    ],
+    [
+     "Loss",
+     "ℳ(A) forgets nilpotent elements, since x(a) = 0 for each of them. The points remember exponents, so they separate the powers of one absolute value that the valuation classes of [PR06](CLASSIFIERS_05_TESTS.md#pr06) identify. Valuations of higher rank give no point."
+    ],
+    [
+     "Check",
+     "Take a = 6 in ℤ. At the usual absolute value x(6) = 6, at its power with exponent ε the value is 6^ε, and at all other points it is at most 1. So the maximum 6 is the spectral radius, attained at one point. The zeros of 6 are the ends of the segments of 2 and 3. An integer without zeros in ℳ(ℤ) is divisible by no prime, so it is 1 or −1, a unit. For the trivial norm the spectral radius of 6 is 1. It is attained at x₀ and on the segments of all primes p ≥ 5."
+    ]
+   ],
+   "link": {
+    "to": "Z14",
+    "type": "ET02.bind-parameters",
+    "text": "A strict affinoid algebra over K with a residue norm in the place of A gives the spectrum of Z14.",
+    "reverse": "The same definition for every commutative Banach ring. No base field is needed, and seminorms can be Archimedean."
+   },
+   "why": "The arc-topology and the table of points in the manuscript use the spectrum of a Banach ring. The reviews defined it for affinoid algebras over a non-Archimedean field only.",
+   "witness": "A multiplicative bounded x on ℤ satisfies x(n) ≤ n for n ≥ 1. If x(p) < 1 for a prime p, then x is non-Archimedean and x(n) = 1 for all n prime to p, so x is a power of the p-adic absolute value, or zero on pℤ. If x(n) > 1 for some n, comparison of expansions in two bases gives x(n) = n^ε with ε ≤ 1. A set given by finitely many conditions on x(n₁),…,x(n_r) with all nᵢ ≠ 0 contains the segments of all primes that divide no nᵢ. For the constant C the n-th root of C tends to 1. A field k complete for an absolute value has one point, because the bounds for c and 1/c give x(c) = ‖c‖. If the definition asked for the strong triangle inequality, ℳ(ℤ) would lose the segment of the infinite place and the maximum of x(6) would be 1, against the spectral radius 6.",
+   "source": "Berkovich (1990), chapter 1. Poineau, Astérisque 334 (2010). Lemanissier and Poineau, arXiv 2010.08858. Derivation from the theorem of Ostrowski."
+  },
+  {
+   "id": "Z22",
+   "row": "O13-011",
+   "page": "OBJECTS_13_PERIODS",
+   "model": "Griffiths domains and Mumford–Tate domains",
+   "families": [
+    "T17",
+    "T23"
+   ],
+   "msc": [
+    "32G20",
+    "14D07",
+    "32M10"
+   ],
+   "scope": "Polarized Hodge structures of any weight on a fixed space, horizontal maps, Mumford–Tate domains",
+   "table": {
+    "Structure": "Fix a finite-dimensional vector space H over ℚ, an integer k, numbers h^(p,q) = h^(q,p) for p+q = k with sum dim H, and a nondegenerate bilinear form Q on H, symmetric for even k and alternating for odd k. D is the set of decreasing filtrations F of H_ℂ with three properties. H_ℂ is the direct sum of the spaces H^(p,q) = Fᵖ ∩ F̄^q, and these have dimension h^(p,q). Q vanishes on Fᵖ × F^(k−p+1). For v ≠ 0 in H^(p,q) the number i^(p−q)Q(v,v̄) is positive.",
+    "Symmetry": "The automorphisms of (H,Q) form an algebraic group G over ℚ, and G(ℝ) acts transitively on D. The stabilizer V of a point is the product of the groups U(h^(p,q)) for p > q and, if k = 2m, of O(h^(m,m)). V is compact, so every arithmetic group Γ ⊂ G(ℚ) acts properly on D.",
+    "Dimension": "D is a complex manifold of dimension (dim G(ℝ) − dim V)/2. The horizontal tangent vectors at F are the first-order changes that move each Fᵖ inside F^(p−1).",
+    "Classification": "For a lattice H_ℤ in H the points of D modulo Aut(H_ℤ,Q) are the isomorphism classes of Hodge structures on lattices with form isomorphic to (H_ℤ,Q), with the given Hodge numbers and polarized by the form. D is nonempty if k is odd. If k is even, it is nonempty exactly if Q has signature (a,b) with a the sum of the h^(p,q) for p−q divisible by 4.",
+    "Realization": "D is open in its compact dual, the projective variety of all filtrations with these dimensions for which F^(k−p+1) is the orthogonal space of Fᵖ."
+   },
+   "G": "A polarized variation of Hodge structure on a complex manifold S whose local system is trivialized by (H,Q) is a holomorphic map S → D with horizontal derivative. If the monodromy lies in Γ, a variation is a map S → Γ∖D that locally lifts to such maps.",
+   "T": "Let U(1) act on H^(p,q) by z^(p−q). The smallest algebraic subgroup M of G over ℚ whose real points contain the image is the Mumford–Tate group of the point. Its invariants in tensor products of copies of H and its dual are the rational tensors of type (p,p). Some authors call M the Hodge group and add the scalars to the Mumford–Tate group.",
+   "Cn": "If V is a torus, L² harmonic forms on D with values in homogeneous line bundles realize discrete series representations of G(ℝ) by a theorem of Schmid.",
+   "Sch": "The p-adic analog is [Z23](OBJECTS_13_PERIODS.md#z23). A point of D alone gives no p-adic filtration.",
+   "extra": "All tangent directions are horizontal for k = 1, the case of [Z11](OBJECTS_13_PERIODS.md#z11), and for k = 2 with h^(2,0) = 1. In both cases D is a Hermitian symmetric space, with two components in the second, and Γ∖D is a quasi-projective variety by the theorem of Baily and Borel. In general let K be a maximal compact subgroup of G(ℝ) that contains V. D is called classical if the projection D → G(ℝ)/K is holomorphic for an invariant complex structure on G(ℝ)/K. If G(ℝ) is simple and D is not classical, then Γ∖D carries no structure of an algebraic variety for any infinite, finitely generated discrete subgroup Γ of G(ℝ) (Griffiths, Robles and Toledo). The case k = 3 with Hodge numbers 1,1,1,1 is of this kind.\n\nLet φ be a point of D with Mumford–Tate group M. The orbit M(ℝ)φ is a Mumford–Tate domain. It is a closed complex submanifold of D, and all its points have Mumford–Tate groups inside M. It is one point exactly if M is a torus, and then φ has complex multiplication.\n\nWithout a polarization the stabilizer can be noncompact. For marked K3 surfaces with the cup product on all of H², of signature (3,19), the lines spanned by v with Q(v,v) = 0 and Q(v,v̄) > 0 form a space of dimension 20 with stabilizer SO(2) × O(1,19). An arithmetic group does not act properly on it. Mixed Hodge structures with a fixed weight filtration and polarized graded parts have classifying spaces of their own (Pearlstein). Such a space maps onto the product of the domains of the graded parts, and each fiber is isomorphic to some ℂ^m.",
+   "paras": [
+    [
+     "Evidence",
+     "Griffiths, *Periods of integrals on algebraic manifolds* (1968), and Carlson, Müller-Stach and Peters, *Period Mappings and Period Domains* (second edition 2017), for D, horizontal maps and the compact dual. Green, Griffiths and Kerr, *Mumford–Tate Groups and Domains* (2012). Griffiths, Robles and Toledo, [Quotients of non-classical flag domains are not algebraic](https://arxiv.org/abs/1303.0252). Pearlstein, [Variations of mixed Hodge structure, Higgs fields, and quantum cohomology](https://arxiv.org/abs/math/9808106). Schmid, *L²-cohomology and the discrete series* (1976). Baily and Borel, *Compactification of arithmetic quotients of bounded symmetric domains* (1966)."
+    ],
+    [
+     "Loss",
+     "A point of D forgets the variety from which the Hodge structure comes, and the lattice unless H_ℤ is fixed. The map from D to the symmetric space of G(ℝ) forgets the position in the fiber K/V."
+    ],
+    [
+     "Check",
+     "The complexified Lie algebra of G is Sym² of H_ℂ for odd k and Λ² for even k, with types shifted by (−k,−k). Its parts of type (−r,r) with r ≥ 1 add up to the tangent space of D, and r = 1 is the horizontal part. For k = 3 and Hodge numbers 1,1,1,1 take vectors eₚ of type (p,3−p). The products eₚe_q have type (−r,r) for p+q = 3−r. There are 2, 1 and 1 of them for r = 1, 2, 3. So D has dimension 4 = (10−2)/2, with 2 horizontal directions. For k = 2 the Hodge numbers 1,n,1 give the parts n and 0. The numbers 2,n,2 give 2n and 1, so one direction is not horizontal."
+    ]
+   ],
+   "link": {
+    "to": "Z11",
+    "type": "ET02.bind-parameters",
+    "text": "Weight one with Hodge numbers g, g and a unimodular lattice gives the Siegel space of Z11.",
+    "reverse": "The same filtrations for any weight and Hodge numbers. Horizontality becomes a condition on families."
+   },
+   "why": "The manuscript says period domains without a weight. Z11 has weight one only, where every direction is horizontal and the quotients are algebraic, so it cannot stand for the general case.",
+   "witness": "On H^(p,q) the form Q(v,v̄) has the sign of i^(q−p), which is + for p−q divisible by 4 and − for p−q ≡ 2 modulo 4. This gives the signature for even k. For odd k all nondegenerate alternating forms are equivalent. The isotropy group of a line with Q(v,v) = 0 and Q(v,v̄) > 0 in signature (3,19) contains O(1,19), which is not compact, and a lattice in O(3,19) acts on the quotient by a noncompact subgroup with recurrent orbits by the theorem of Moore, so not properly. For k = 3 and Hodge numbers 1,1,1,1 let the circle act with weights 3, 1, −1, −3. The noncompact roots in the tangent space of D are −2e₁, −2e₂ and e₂−e₁, while the tangent space of the Siegel space at the image is spanned by 2e₁, −2e₂ and e₁−e₂ or by their negatives, so the projection is neither holomorphic nor antiholomorphic. Two filtrations with the same weight filtration and the same graded parts differ by a unipotent automorphism, because each splits compatibly with the weight filtration, so a fiber over the graded parts is a quotient of a complex unipotent group and isomorphic to ℂ^m. If M(ℝ)φ is a point, φ commutes with M(ℝ), so the image of U(1) lies in the center of M, and M is commutative by minimality. With the right dimensions of the Fᵖ the first property follows from the other two by downward induction on p, because H^(p,q) is the orthogonal space of F^(p+1) in Fᵖ for the form Q(v,w̄). Without the factor i^(p−q) the form Q would be definite for even k, G(ℝ) would be compact, and the domains for k = 2 would be lost.",
+   "source": "Griffiths, Amer. J. Math. 90 (1968). Carlson, Müller-Stach and Peters (2017). Green, Griffiths and Kerr, Annals of Mathematics Studies 183 (2012). Griffiths, Robles and Toledo, arXiv 1303.0252. Derivation for dimensions, signature and roots."
+  },
+  {
+   "id": "Z23",
+   "row": "O13-011",
+   "page": "OBJECTS_13_PERIODS",
+   "model": "p-adic period domains of a triple (G,b,μ)",
+   "families": [
+    "T29",
+    "T23"
+   ],
+   "msc": [
+    "14G22",
+    "14F30",
+    "14M15"
+   ],
+   "scope": "Weakly admissible and admissible loci in the flag variety of local data (G,b,μ)",
+   "table": {
+    "Structure": "ℚ̆_p is the completed maximal unramified extension of ℚ_p with Frobenius σ. G is a connected reductive group over ℚ_p, b an element of G(ℚ̆_p), and μ a conjugacy class of cocharacters of G over an algebraic closure of ℚ_p, with field of definition E. 𝓕 is the flag variety of filtrations of type μ, as an analytic space over Ĕ = Eℚ̆_p. A point x of 𝓕 makes V ⊗ ℚ̆_p with the Frobenius bσ a filtered isocrystal for every representation V of G. The domain 𝓕^wa consists of the points for which all of them are weakly admissible.",
+    "Symmetry": "The group J_b(ℚ_p) of all g in G(ℚ̆_p) with g⁻¹bσ(g) = b acts on 𝓕^wa.",
+    "Dimension": "𝓕 is projective, and its dimension is the number of roots α of G with ⟨α,μ⟩ > 0. 𝓕^wa is open in 𝓕, so it is empty or has the same dimension.",
+    "Classification": "Replacing b by gbσ(g)⁻¹ gives an isomorphic domain. 𝓕^wa is nonempty exactly if the class of b is acceptable for μ: its Newton point is at most the Galois average of μ in the dominance order. For GL_n this means that the Newton polygon of b lies on or above the Hodge polygon of μ and has the same end point.",
+    "Realization": "For G = GL₂ and μ = (1,0) the space 𝓕 is the projective line of all lines F¹. The part 𝓕^wa depends on b, as the Check shows."
+   },
+   "G": "On the curve of [Z12](OBJECTS_13_CURVES.md#z12) b defines a G-bundle E_b. For minuscule μ a point x of 𝓕 over a complete algebraically closed field C changes E_b at the point of the curve that belongs to C into a G-bundle E_(b,x). The point x is admissible if E_(b,x) is trivial.",
+   "T": "A weakly admissible point over a finite extension L of Ĕ gives a tensor functor from the representations of G to crystalline representations of the Galois group of L, by the theorem of Colmez and Fontaine.",
+   "Cn": "The data contain no Hilbert space. The locally profinite group J_b(ℚ_p) acts on the étale cohomology of 𝓕^wa.",
+   "Sch": "For minuscule μ the admissible points form an open part 𝓕^a, and the trivializations of the bundles E_(b,x) form a G(ℚ_p)-torsor over it. For compact open K in G(ℚ_p) its quotient by K is the local Shimura variety of level K, étale over 𝓕^a.",
+   "extra": "A filtered isocrystal N has a Newton number t_N(N), the p-adic valuation of the determinant of its Frobenius, and a Hodge number t_H(N) = Σ i·dim grⁱ of its filtration. It is weakly admissible if t_H(N) = t_N(N) and t_H(N′) ≤ t_N(N′) for every subspace N′ over ℚ̆_p that is stable under Frobenius, with the induced filtration. For 𝓕^wa it is enough to test one faithful representation of G.\n\nLet μ be minuscule. A trivial bundle E_(b,x) occurs only if b lies in the set B(G,μ) of Kottwitz, which for GL_n is the set of acceptable classes. For such b every admissible point is weakly admissible, and over finite extensions of Ĕ the two conditions agree by the theorem of Colmez and Fontaine. Over larger fields they can differ. For the basic b in B(G,μ) Chen, Fargues and Shen prove that 𝓕^a = 𝓕^wa holds exactly if (G,μ) is fully Hodge–Newton decomposable. For GL_n and μ = (1,…,1,0,…,0) with d ones, 0 < d < n, this means d(n−d) ≤ n, so d = 1 or d = n−1 or n = 4 with d = 2. For n = 5 and d = 2 the isocrystal is simple, so all points of 𝓕 are weakly admissible, and some of them are not admissible. If μ is not minuscule, a filtration does not determine a change of E_b, and the admissible locus is defined in an affine Grassmannian instead of 𝓕.\n\nTwo classical domains lie in projective space of dimension n−1. For GL_n, basic b of slope 1/n and μ = (1,0,…,0) the domain is the whole space, the target of the period map of Lubin and Tate. For the trivial isocrystal and μ = (n−1,−1,…,−1) it is the complement of all hyperplanes defined over ℚ_p, the space of Drinfeld. The analog over a finite field 𝔽_q uses no Frobenius. For a vector space V over 𝔽_q a filtration of V ⊗ L over an extension field L is semistable if the number (Σ i·dim grⁱ)/dim of every subspace V′ ≠ 0 of V is at most that of V. The semistable filtrations form an open part of the flag variety, for lines in 𝔽_qⁿ the complement of all hyperplanes defined over 𝔽_q.",
+   "paras": [
+    [
+     "Evidence",
+     "Rapoport and Zink, *Period Spaces for p-divisible Groups* (1996), chapter 1, for the weakly admissible domains. Rapoport and Viehmann, [Towards a theory of local Shimura varieties](https://arxiv.org/abs/1401.2849), Proposition 3.1, with the theorem of Fontaine and Rapoport on nonemptiness. Colmez and Fontaine, *Construction des représentations p-adiques semi-stables* (2000). Chen, Fargues and Shen, [On the structure of some p-adic period domains](https://arxiv.org/abs/1710.06935), and Görtz, He and Nie, [Fully Hodge–Newton decomposable Shimura varieties](https://arxiv.org/abs/1610.05381), for the comparison of the loci. Dat, Orlik and Rapoport, *Period Domains over Finite and Local Fields*, and Orlik, [The fundamental group of period domains over finite fields](https://arxiv.org/abs/0711.3728), for finite fields."
+    ],
+    [
+     "Loss",
+     "The isocrystal and the filtration forget lattices, so a point gives a p-divisible group at most up to isogeny. Weak admissibility at a point over a large field does not produce a Galois representation."
+    ],
+    [
+     "Check",
+     "Take G = GL₂. For b of slope 1/2 and μ = (1,0) no line is stable, so 𝓕^wa = ℙ¹, and J_b(ℚ_p) is the group of units of the quaternion division algebra over ℚ_p. For b = diag(1,p) and μ = (1,0) the two stable lines have Newton numbers 0 and 1, and only the first condition excludes a point. So 𝓕^wa is ℙ¹ without one point, as in [Z16](OBJECTS_13_PERIODS.md#z16), and J_b(ℚ_p) is the group of diagonal matrices. For b = 1 and μ = (1,−1) the stable lines are those defined over ℚ_p, all with Newton number 0. So 𝓕^wa = ℙ¹∖ℙ¹(ℚ_p), and J_b(ℚ_p) = GL₂(ℚ_p)."
+    ]
+   ],
+   "link": {
+    "to": "Z16",
+    "type": "ET02.bind-parameters",
+    "text": "G = GL(D), the Frobenius of D as b and the type of the filtration as μ give the domain of Z16.",
+    "reverse": "Any connected reductive group in place of GL(D), a semilinear Frobenius, and the admissible locus beside the weakly admissible one."
+   },
+   "why": "The manuscript names period domains in general. Z16 has a linear Frobenius over ℚ_p, no group other than GL(D) and no admissible locus.",
+   "witness": "For GL_n, basic b and μ with d ones the bundles that occur as E_(b,x) have degree 0 and a Harder–Narasimhan polygon with integral break points on or below the polygon min(j,d) − jd/n. Its largest value is d(n−d)/n at j = d. If d(n−d) < n, no break point is possible and all points are admissible. If d(n−d) = n, then (d−1)(n−d−1) = 1 and n = 4, d = 2. There the only break point (2,1) lies on the bound, which means a stable plane with Hodge number 2 and Newton number 1, so these points are not weakly admissible. For n = 5, d = 2 the point (2,1) lies below the bound 6/5, and the bundle 𝒪(1/2) ⊕ 𝒪(−1/3) occurs although the isocrystal has no stable subspace. For μ = (n−1,−1,…,−1) a rational subspace W that contains the line of Fil^(n−1) has Hodge number n − dim W > 0 and Newton number 0, the others have −dim W < 0. Over 𝔽_q and for a line in V ⊗ L the number is 1/n for V and 1/dim V′ for a subspace V′ that contains the line after extension, so exactly the lines in a proper rational subspace fail. If stable meant stable under the matrix b and not under the semilinear map bσ, every line over ℚ̆_p would count for b = 1, and the domain would lose all of ℙ¹(ℚ̆_p), more than ℙ¹(ℚ_p).",
+   "source": "Rapoport and Zink (1996), chapter 1. Rapoport and Viehmann, arXiv 1401.2849. Chen, Fargues and Shen, Cambridge J. Math. 9 (2021), 213–267, arXiv 1710.06935. Görtz, He and Nie, arXiv 1610.05381. Derivation for GL_n, the projective spaces and GL₂."
+  }
+ ],
+ "points": {
+  "P000": {
+   "state": "settled",
+   "how": "U23 defines the degree of a Hermitian bundle over a ring of integers, with −log of the covolume for Euclidean lattices, additivity, tensor products and the change under finite index. It computes the lattice of AC08 and its sublattice."
+  },
+  "P030": {
+   "state": "settled",
+   "how": "The Range line of U01 includes Spec ℤ[1/2] as a regular open curve and Spec ℤ[√−3] as an order that is not normal."
+  },
+  "P031": {
+   "state": "settled",
+   "how": "U22 defines the minimal regular, semistable, stable, Weierstrass and Néron models over a Dedekind base and compares them for four curves over ℤ_p."
+  },
+  "P032": {
+   "state": "settled",
+   "how": "U23 defines the pair (X,ω₀) of Gillet and Soulé with Green currents and arithmetic Chow groups."
+  },
+  "P033": {
+   "state": "settled",
+   "how": "The Range line of U21 defines Γ∖G(ℝ)/M for every arithmetic group Γ, with torsion and without the congruence condition."
+  },
+  "P034": {
+   "state": "settled",
+   "how": "U24 defines the stack on topological spaces with open covers, its torsors under G(ℚ) and G(ℚ) × K, and says how the recipe reads on other sites."
+  },
+  "P035": {
+   "state": "settled",
+   "how": "The Range line of U18 describes the closed points of schemes locally of finite type over any field. Over an algebraically closed field they are the rational points."
+  },
+  "P036": {
+   "state": "settled",
+   "how": "The Range line of Z01 defines real analytic spaces with a chosen ideal. The book of Guaraldo, Macrì and Tancredi is added as source."
+  },
+  "P037": {
+   "state": "settled",
+   "how": "The word reduced is removed from the subject line and the Structure row of Z02, and the Range line names the double point as an example."
+  },
+  "P038": {
+   "state": "settled",
+   "how": "Z21 defines ℳ(A) for every commutative Banach ring and describes ℳ(ℤ). PR05 and Z14 link to it."
+  },
+  "P039": {
+   "state": "settled",
+   "how": "The Range line of Z06 defines perfectoid spaces without a base field and states that Perf in Z07 contains all of them in characteristic p."
+  },
+  "P040": {
+   "state": "settled",
+   "how": "Z22 defines the domains of Griffiths and Mumford–Tate domains, Z23 the p-adic domains of a triple (G,b,μ)."
+  },
+  "P115": {
+   "state": "settled",
+   "how": "The source paragraph of the page of U08 now cites Neukirch, Algebraic Number Theory, chapter III, section 2, for the theorem of Minkowski and says how it enters U08."
+  },
+  "P116": {
+   "state": "settled",
+   "how": "The source paragraph of the page of Z03 now cites Berkovich, Publ. Math. IHÉS 78 (1993), for good spaces and for gluing along analytic domains."
+  }
+ },
+ "questions": {
+  "threefold": {
+   "state": "answered",
+   "how": "The Range line of U02 and the row in FL05 define the wide meaning with the same conditions. Proper, regular and projective are named as extra conditions, so no choice is needed."
+  },
+  "specialization": {
+   "state": "needed",
+   "how": "This is a rule for the display of arrows. No definition in U15, U18 or Z05 depends on it, so the proposal from the generic to the special point can be adopted without a change of a review."
+  },
+  "slopes": {
+   "state": "answered",
+   "how": "The Check of Z19 now states that an isocrystal of slope λ gives a bundle of slope −λ. LC05 stands on another page and can repeat the clause. Its statements are correct without it."
+  },
+  "src-scholze": {
+   "state": "answered",
+   "how": "Three independent searches agree that arXiv 1111.4914 is Scholze, Perfectoid spaces, and arXiv 1205.3463 his p-adic Hodge theory for rigid-analytic varieties."
+  },
+  "src-seminar": {
+   "state": "answered",
+   "how": "The source paragraph of PR06 now names Huber, Continuous valuations (1993), and Berkovich (1990) for the two kinds of points. The link to the seminar notes is additional reading, and no definition rests on it."
+  }
+ },
+ "implications": [
+  {
+   "review": "U17",
+   "if": "X is regular",
+   "then": "X is normal",
+   "on": "arithmetic surfaces X over an integral Dedekind scheme of dimension one",
+   "converse": "fails",
+   "witness": "Regular local rings are factorial, hence normal. For a prime p ≥ 5 the closure of y² = x³+p² over ℤ_p is normal, and its local ring at p = x = y = 0 is not regular, because y²−x³−p² lies in the square of the maximal ideal of ℤ_p[x,y] at this point."
+  },
+  {
+   "review": "U18",
+   "if": "the point x is closed in the scheme X",
+   "then": "x is closed in every open part U of X that contains it",
+   "on": "points of schemes",
+   "converse": "fails",
+   "witness": "A closed point of X stays closed in U by restriction. The generic point of the spectrum of a discrete valuation ring is closed in the open part that consists of this point alone, and it is not closed in the whole spectrum. For Jacobson schemes one open part is enough."
+  },
+  {
+   "review": "U21",
+   "if": "Γ is a congruence group",
+   "then": "Γ is an arithmetic group",
+   "on": "subgroups Γ of G(ℚ) for a linear algebraic group G over ℚ",
+   "converse": "fails",
+   "witness": "Compact open subgroups of G(𝔸_f) are commensurable, so G(ℚ) ∩ K_f is commensurable with G(ℚ) ∩ GL_n(ℤ). In PSL₂(ℤ) the subgroups of index 7 whose parabolic generator has cycle lengths 6 and 1 have level 6 by Wohlfahrt, and 7 does not divide the order 144 of SL₂(ℤ/6)."
+  },
+  {
+   "review": "U22",
+   "if": "C has a smooth proper model over S",
+   "then": "inertia at every closed point of S acts trivially on H¹ of C with ℚ_ℓ coefficients",
+   "on": "smooth projective geometrically connected curves C of genus at least one over the function field of S, with ℓ invertible at the point",
+   "converse": "fails",
+   "witness": "Smooth and proper base change gives the statement. For genus one with a rational point the converse is the criterion of Néron, Ogg and Shafarevich. A stable curve of genus two whose closed fiber consists of two elliptic curves meeting in one point has a Jacobian with good reduction, so inertia acts trivially, and the curve has no smooth proper model."
+  },
+  {
+   "review": "Z02",
+   "if": "X is a Stein space",
+   "then": "the reduction of X is a Stein space",
+   "on": "complex spaces with countable topology",
+   "converse": "holds",
+   "witness": "Theorem of Grauert and Remmert. Holomorphic convexity and separation of points pass to the closed subspace. For the converse the ideal of nilpotent elements is filtered by its powers, whose quotients are coherent on the reduction, so cohomology vanishes step by step. The double point z² = 0 is an example."
+  },
+  {
+   "review": "Z03",
+   "if": "X is the analytification of a scheme locally of finite type over K",
+   "then": "X is good",
+   "on": "Berkovich spaces over a complete non-Archimedean field K",
+   "converse": "fails",
+   "witness": "Analytic affine space is a union of open polydiscs, and each point has a closed polydisc as neighborhood, which passes to closed subspaces. The closed disc is affinoid, hence good. It is compact, and a scheme with compact analytification is proper and has a finite-dimensional space of functions, while the powers of T are linearly independent."
+  },
+  {
+   "review": "Z05",
+   "if": "A is a strongly Noetherian Tate ring",
+   "then": "the pair (A,A⁺) is sheafy",
+   "on": "complete Huber pairs",
+   "converse": "fails",
+   "witness": "Theorem of Huber. For a perfectoid field K the ring of the perfectoid closed disc is sheafy as a perfectoid ring. It is not Noetherian, because the ideals generated by T, T^(1/p), T^(1/p²) and so on increase strictly."
+  },
+  {
+   "review": "Z06",
+   "if": "X is a perfectoid space over a perfectoid field K as in the table",
+   "then": "X is covered by Spa(R,R⁺) for perfectoid Tate rings R",
+   "on": "adic spaces",
+   "converse": "fails",
+   "witness": "The closed subset t = u = 0 removed from Spa of 𝔽_p[[t^(1/p^∞),u^(1/p^∞)]] leaves a perfectoid space whose global functions are this local ring. Its topologically nilpotent elements lie in the maximal ideal, so there is no map from any perfectoid field K."
+  },
+  {
+   "review": "Z22",
+   "if": "the weight is k = 1",
+   "then": "every holomorphic map from a complex manifold to D has horizontal derivative",
+   "on": "domains D of polarized Hodge structures",
+   "converse": "fails",
+   "witness": "For k = 1 the only step that moves is F¹, and F⁰ is everything. For k = 2 with h^(2,0) = 1 the tangent space of D is Hom(F²,F¹/F²), since the part Λ² of a line vanishes, so all directions are horizontal as well. For h^(2,0) = 2 one direction is not horizontal."
+  },
+  {
+   "review": "Z23",
+   "if": "x is admissible",
+   "then": "x is weakly admissible",
+   "on": "points of 𝓕 for minuscule μ over complete algebraically closed fields",
+   "converse": "fails",
+   "witness": "A stable subspace N′ gives a subbundle of the trivial bundle of degree t_H(N′) − t_N(N′), which is at most 0 because the trivial bundle is semistable. For GL₅, μ = (1,1,0,0,0) and slope 2/5 the isocrystal is simple, so every point is weakly admissible, and for some points the bundle is 𝒪(1/2) ⊕ 𝒪(−1/3)."
+  }
+ ],
+ "tests": [
+  {
+   "review": "U22",
+   "title": "Four Weierstrass equations over ℤ_p: regular and semistable are independent, and a point of order three",
+   "code": "from fractions import Fraction as F\ndef v(n, p):                                  # p-adic valuation of a nonzero integer\n    k = 0\n    while n % p == 0: n //= p; k += 1\n    return k\ndef row(a, c, p):                             # y^2 = x^3 + a x^2 + c with p | c: v(disc), regular, semistable\n    disc = -16 * c * (4 * a**3 + 27 * c)\n    return v(disc, p), c % p**2 != 0, a % p != 0\nfor p in (5, 7, 11, 13):\n    rows = [row(1, p, p), row(1, p*p, p), row(0, p, p), row(0, p*p, p)]\n    assert rows == [(1, True, True), (2, False, True), (2, True, False), (4, False, False)]\n    # Ogg: v(disc) = f + m - 1 with conductor exponent f and m components of the regular model\n    assert [f + m - 1 for f, m in ((1, 1), (1, 2), (2, 1), (2, 3))] == [r[0] for r in rows]\n    # tempting but wrong: a semistable Weierstrass model is regular\n    assert any(s and not r for _, r, s in rows)\ndef double(P):                                # on y^2 = x^3 + c\n    m = F(3 * P[0]**2) / (2 * P[1]); x = m*m - 2 * P[0]\n    return x, m * (P[0] - x) - P[1]\nfor p in (5, 7, 11):\n    P = (F(0), F(p)); assert double(P) == (0, -p)     # 2P = -P, so P has order three\n    n = lambda c: sum((y*y - x**3 - c) % p == 0 for x in range(p) for y in range(p))\n    assert n(p*p) == p                        # cuspidal fiber of W, while the Neron fiber has 3p points\n"
+  },
+  {
+   "review": "U23",
+   "title": "Degrees of Euclidean lattices: finite index, tensor products and the factor one half",
+   "code": "from fractions import Fraction as F\nfrom itertools import product\ndef det(M):\n    M = [[F(x) for x in r] for r in M]; d = F(1); n = len(M)\n    for i in range(n):\n        k = next((r for r in range(i, n) if M[r][i] != 0), None)\n        if k is None: return F(0)\n        if k != i: M[i], M[k] = M[k], M[i]; d = -d\n        d *= M[i][i]\n        for r in range(i + 1, n):\n            q = M[r][i] / M[i][i]; M[r] = [a - q * b for a, b in zip(M[r], M[i])]\n    return d\nmul = lambda A, B: [[sum(a * b for a, b in zip(r, c)) for c in zip(*B)] for r in A]\nT = lambda A: [list(c) for c in zip(*A)]\nkron = lambda A, B: [[a * b for a in r for b in s] for r in A for s in B]\ng, h = [[2, 1], [1, 3]], [[1, 0, 0], [0, 2, 1], [0, 1, 5]]       # Gram matrices, exp(-2 deg) = det\nS = [[1, 1], [1, -1]]                                              # e1+e2, e1-e2, index 2\nassert det(mul(mul(T(S), g), S)) == det(g) * det(S)**2             # deg drops by log of the index\nassert det(mul(T(S), S)) == 4                                      # degree -log 2 for orthonormal e1, e2\nassert det(kron(g, h)) == det(g)**3 * det(h)**2                    # rk E'.deg E + rk E.deg E'\n# tempting but wrong: degrees add under tensor products, as for line bundles\nassert det(kron(g, h)) != det(g) * det(h)\nisom = [A for A in product((-1, 0, 1), repeat=4) if mul(T([A[:2], A[2:]]), [A[:2], A[2:]]) == [[1, 0], [0, 1]]]\nassert len(isom) == 8                                              # modulo sign: 4 isometries of P^1 over Z\n"
+  },
+  {
+   "review": "U21",
+   "title": "Subgroups of index seven in PSL₂(ℤ): torsion in all, and orders that show noncongruence",
+   "code": "from itertools import permutations\nX = range(7); one = tuple(X)\nmul = lambda a, b: tuple(a[b[i]] for i in X)\ndef closure(s, step):\n    while (t := s | {y for x in s for y in step(x)}) != s: s = t\n    return len(s)\norbit = lambda i, *g: closure({i}, lambda x: [a[x] for a in g])\ngroup = lambda *g: closure({one}, lambda x: [mul(a, x) for a in g])\norder = lambda N: sum((a*d - b*c) % N == 1 for a in range(N) for b in range(N) for c in range(N) for d in range(N))\nthirds = [b for b in permutations(X) if b != one and mul(b, mul(b, b)) == one]\nhalves = [(1, 0, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 5, 4, 6)]      # involutions up to conjugation\ntypes = {}\nfor a in halves:\n    for b in thirds:\n        if orbit(0, a, b) == 7:               # a subgroup of index 7, the stabilizer of a point\n            assert any(a[i] == i for i in X)  # it contains a conjugate of the generator of order two\n            types.setdefault(frozenset(orbit(i, mul(a, b)) for i in X), []).append((a, b))\nassert set(types) == {frozenset(t) for t in ((7,), (1, 6), (2, 5), (3, 4))}\n# levels 6, 10, 12 by Wohlfahrt: 7 does not divide the order of SL2(Z/N), so these are no congruence groups\nassert [order(N) for N in (6, 10, 12)] == [144, 720, 1152] and all(order(N) % 7 for N in (6, 10, 12))\n# tempting but wrong: no subgroup of index 7 is a congruence group\nassert {group(a, b) for a, b in types[frozenset((7,))]} == {order(7) // 2}      # they come from PSL2(F_7)\n"
+  },
+  {
+   "review": "Z22",
+   "title": "Dimension and horizontal directions of the domains of Griffiths",
+   "code": "def parts(k, h):                              # h[p] = h^(p,k-p); dimensions of the parts of type (-r,r), r >= 1\n    out = {}\n    for p in range(k + 1):\n        for q in range(p, k + 1):\n            n = h[p] * h[q] if p != q else h[p] * (h[p] + (1 if k % 2 else -1)) // 2   # Sym^2 or exterior square\n            r = k - p - q\n            if r > 0 and n: out[r] = out.get(r, 0) + n\n    return out\ndef dims(k, h):\n    N = sum(h); G = N * (N + 1) // 2 if k % 2 else N * (N - 1) // 2\n    V = sum(h[p]**2 for p in range(k + 1) if 2 * p > k) + (h[k // 2] * (h[k // 2] - 1) // 2 if k % 2 == 0 else 0)\n    P = parts(k, h)\n    assert 2 * sum(P.values()) == G - V       # half the real dimension of G(R)/V\n    return sum(P.values()), P.get(1, 0)\nassert parts(3, [1, 1, 1, 1]) == {1: 2, 2: 1, 3: 1} and dims(3, [1, 1, 1, 1]) == (4, 2)\nassert all(dims(1, [g, g]) == (g * (g + 1) // 2,) * 2 for g in range(1, 7))\nassert all(dims(2, [1, n, 1]) == (n, n) for n in range(0, 21))\nassert all(dims(2, [2, n, 2]) == (2 * n + 1, 2 * n) for n in range(0, 9))\n# tempting but wrong: every holomorphic map to a period domain is horizontal\nassert dims(3, [1, 1, 1, 1])[0] != dims(3, [1, 1, 1, 1])[1]\n"
+  },
+  {
+   "review": "Z23",
+   "title": "When the weakly admissible points of a Grassmannian are all admissible",
+   "code": "from math import gcd\ndef polygons(n, d):\n    \"\"\"Break points of the concave polygons of degree 0 and rank n on or below min(j,d) - j d/n.\"\"\"\n    out = []\n    def go(j, m, slope, br):\n        if j == n:\n            if m == 0: out.append(br)\n            return\n        for a in range(1, n - j + 1):\n            for e in range(-n * a, n * a + 1):\n                if slope and e * slope[0] >= slope[1] * a: continue\n                J, M = j + a, m + e\n                if n * M <= n * min(J, d) - J * d and (J == n or M > 0): go(J, M, (a, e), br + [(J, M)] * (J < n))\n    go(0, 0, None, [])\n    return out\ndef equal(n, d):                              # every nontrivial bundle has a break point on the bound\n    return all(any(n * m == n * min(j, d) - j * d for j, m in br) for br in polygons(n, d) if br)\nfor n in range(2, 8):\n    for d in range(1, n):\n        assert equal(n, d) == (d * (n - d) <= n)\n        assert any(polygons(n, d)) == (d * (n - d) >= n)\nassert sorted(polygons(4, 2)) == sorted(polygons(5, 2)) == [[], [(2, 1)]]      # on the bound 1, below the bound 6/5\n# tempting but wrong: a simple isocrystal has no points that fail to be admissible\nassert gcd(5, 2) == 1 and not equal(5, 2)\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "X10-008",
+    "A11",
+    "SC09",
+    "U21"
+   ],
+   "text": "U24 defines the adelic group quotient as a stack on topological spaces with its torsors and says how the recipe reads on manifolds and on profinite sets. A11 and SC09 can link to it and keep their double cosets."
+  },
+  {
+   "refs": [
+    "Q11-005",
+    "AC08",
+    "AC09",
+    "MA22",
+    "U05"
+   ],
+   "text": "U23 defines the degree of a Hermitian bundle over a ring of integers. It computes the lattice of AC08 with orthonormal e₁, e₂ as degree 0 and the sublattice spanned by e₁+e₂ and e₁−e₂ as degree −log 2, in agreement with the area 2 in the Check of AC08."
+  },
+  {
+   "refs": [
+    "O22-008",
+    "MA08",
+    "MA14",
+    "ST16"
+   ],
+   "text": "The Range line of U07 defines arithmetic sites for every idempotent semiring with an action of ℕ^×. MA08 keeps ℤ_max and stays correct. It can link to U07 for the general definition."
+  },
+  {
+   "refs": [
+    "DC12",
+    "Z21"
+   ],
+   "text": "Z21 defines the Berkovich spectrum of a Banach ring, which DC12 uses for its covers. DC12 can link to Z21 where it writes ℳ(A)."
+  },
+  {
+   "refs": [
+    "LC05",
+    "Z19",
+    "Z12",
+    "Z16"
+   ],
+   "text": "Z19 now says that an isocrystal of slope λ gives a bundle of slope −λ. LC05 can repeat the clause. No sentence of LC05 is wrong."
+  },
+  {
+   "refs": [
+    "DG14",
+    "U22",
+    "MD10"
+   ],
+   "text": "U22 defines semistable and stable models of curves over a Dedekind base with the local form xy = a. DG14 treats xy = t over k[t] and can link to U22 for the arithmetic case."
+  },
+  {
+   "refs": [
+    "AM16",
+    "Z23",
+    "Z22"
+   ],
+   "text": "Z22 and Z23 define the archimedean and the p-adic period domains for a group with a type of filtration. Sections on Shimura data and local Shimura varieties can link to them."
+  },
+  {
+   "refs": [
+    "U24",
+    "SX40"
+   ],
+   "text": "SX40 is planned as the general definition of sites of test objects. When it stands in the register, U24 can link to it where it says that the site is a choice."
+  },
+  {
+   "refs": [
+    "T27",
+    "T28",
+    "T29"
+   ],
+   "text": "The model sentences of these three families are narrower than the reviews that link to them. The Range lines of Z01, Z03, Z05 and Z06 and the sections U23 and Z21 add further cases: metrics at infinite places, real analytic spaces, and spaces without a base field."
+  }
+ ]
+}

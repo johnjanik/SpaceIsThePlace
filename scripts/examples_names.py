@@ -941,3 +941,471 @@ def zd26_1():
     def maps(g, n, c1): return (1 - g) * (n - 3) + c1
     assert all(maps(0, n, n + 1) == 2 * (n - 1) for n in range(2, 7))    # lines in projective n-space
     assert maps(2, 4, 0) == -1
+
+
+def w19_1():
+    """Alcoves of B₃ and C₃: the translations are the coroot lattice."""
+    from fractions import Fraction as F
+    from itertools import product, combinations
+    from math import gcd, ceil, floor
+    def det(a, b, c): return a[0]*(b[1]*c[2]-b[2]*c[1]) - a[1]*(b[0]*c[2]-b[2]*c[0]) + a[2]*(b[0]*c[1]-b[1]*c[0])
+    def dot(a, b): return sum(x*y for x, y in zip(a, b))
+    def system(n):                                # n=1: B3, n=2: C3
+        axes = [tuple(s*n*(i == j) for j in range(3)) for i in range(3) for s in (1, -1)]
+        return axes + [v for v in product((-1, 0, 1), repeat=3) if dot(v, v) == 2]
+    def covolume(vs):
+        g = 0
+        for t in combinations(vs, 3): g = gcd(g, int(det(*t)))
+        return g
+    h = F(1, 2)
+    alcove = {1: [(1, 0, 0), (h, h, 0), (h, h, h)], 2: [(h, 0, 0), (h, h, 0), (h, h, h)]}      # and the vertex 0
+    vol = {n: abs(det(*alcove[n]))/6 for n in alcove}
+    for n in (1, 2):
+        R = system(n); coroots = [tuple(F(2*x, dot(a, a)) for x in a) for a in R]
+        for a in R:                               # no hyperplane a=m cuts the alcove
+            v = [0] + [dot(a, p) for p in alcove[n]]
+            assert ceil(max(v)) - floor(min(v)) <= 1
+        assert vol[n] == F(covolume(coroots), 48)  # both Weyl groups have order 48
+    assert [sum(dot(a, p) % 1 == 0 for a in system(1)) for p in [(0, 0, 0)] + alcove[1]] == [18, 18, 6, 12]
+    # tempting but wrong: translations by the root lattice, which gives the volume for C3
+    assert vol[1] != F(covolume(system(1)), 48) == vol[2]
+
+
+def w14_1():
+    """Isotropic lines over fields with 4 and 9 elements: valencies in the tree of SU₃."""
+    from itertools import product
+    mult = {2: lambda a, b: ((a[0]*b[0] + a[1]*b[1]) % 2, (a[0]*b[1] + a[1]*b[0] + a[1]*b[1]) % 2),
+            3: lambda a, b: ((a[0]*b[0] - a[1]*b[1]) % 3, (a[0]*b[1] + a[1]*b[0]) % 3)}
+    def isotropic_lines(q, n):                    # of the Hermitian form with value N(x1)+...+N(xn)
+        K = list(product(range(q), repeat=2)); norm = {}
+        for a in K:
+            r = (1, 0)
+            for _ in range(q + 1): r = mult[q](r, a)
+            assert r[1] == 0; norm[a] = r[0]
+        zeros = sum(sum(norm[a] for a in v) % q == 0 for v in product(K, repeat=n)) - 1
+        assert zeros % (q*q - 1) == 0
+        return zeros // (q*q - 1)
+    for q in (2, 3):
+        valencies = isotropic_lines(q, 3), isotropic_lines(q, 2)
+        assert valencies == (q**3 + 1, q + 1)
+        # tempting but wrong: every Bruhat-Tits tree is regular, of valency q+1 or q*q+1
+        assert valencies[0] not in (q + 1, q*q + 1)
+
+
+def w21_1():
+    """Restricted root multiplicities of SO(n,1), SU(n,1) and Sp(n,1)."""
+    from collections import Counter
+    def adjoint(w, kind):                         # weights of S on Lie(G) from its weights w on the standard module
+        n = len(w)
+        pairs = {"SU": [(i, j) for i in range(n) for j in range(n)], "SO": [(i, j) for i in range(n) for j in range(i)],
+                 "Sp": [(i, j) for i in range(n) for j in range(i + 1)]}[kind]
+        c = Counter(w[i] - w[j] if kind == "SU" else w[i] + w[j] for i, j in pairs)
+        if kind == "SU": c[0] -= 1                # trace zero
+        return c
+    for n in range(2, 8):
+        so = adjoint([1] + [0]*(n - 1) + [-1], "SO"); su = adjoint([1] + [0]*(n - 1) + [-1], "SU")
+        sp = adjoint([1, 1] + [0]*(2*n - 2) + [-1, -1], "Sp")
+        assert (so[1], so[2]) == (n - 1, 0) and so[0] == (n - 1)*(n - 2)//2 + 1
+        assert (su[1], su[2]) == (2*n - 2, 1) and su[0] == (n - 1)**2 + 1
+        assert (sp[1], sp[2]) == (4*n - 4, 3) and sp[0] == (n - 1)*(2*n - 1) + 4
+        for c, d in ((so, 1), (su, 2), (sp, 4)): assert c[1] + c[2] == d*n - 1      # dimension of the sphere G/P
+        # tempting but wrong: relative roots are always reduced
+        assert sum(su.values()) == (n + 1)**2 - 1 != su[0] + 2*su[1]
+
+
+def fl16_1():
+    """Quotients of dimension 16 by parabolic subgroups of exceptional groups."""
+    from itertools import combinations
+    def cartan(n, edges):
+        A = [[2*(i == j) for j in range(n)] for i in range(n)]
+        for i, j, x, y in edges: A[i-1][j-1] = -x; A[j-1][i-1] = -y
+        return A
+    def positive(A):                              # positive roots in coordinates of the simple roots
+        n = len(A); new = {tuple(int(i == j) for j in range(n)) for i in range(n)}; R = set()
+        while new:
+            R |= new
+            new = {tuple(c[j] - (j == i)*sum(A[i][k]*c[k] for k in range(n)) for j in range(n)) for c in new for i in range(n)}
+            new = {c for c in new if min(c) >= 0} - R
+        return R
+    E = lambda n: cartan(n, [(1, 3, 1, 1), (3, 4, 1, 1), (2, 4, 1, 1)] + [(k, k + 1, 1, 1) for k in range(4, n)])
+    types = {"G2": cartan(2, [(1, 2, 3, 1)]), "F4": cartan(4, [(1, 2, 1, 1), (2, 3, 1, 2), (3, 4, 1, 1)]), "E6": E(6), "E7": E(7), "E8": E(8)}
+    found = []
+    for name, A in types.items():
+        R, n = positive(A), len(A)
+        assert 2*len(R) + n == {"G2": 14, "F4": 52, "E6": 78, "E7": 133, "E8": 248}[name]
+        for J in (J for k in range(1, n + 1) for J in combinations(range(n), k)):
+            if sum(any(c[j] for j in J) for c in R) == 16: found.append((name, J))
+    assert found == [("E6", (0,)), ("E6", (5,))]
+    # tempting but wrong: these are all exceptional homogeneous varieties of dimension 16, but F4/Spin9 is affine
+    assert 52 - 9*8//2 == 16 and "F4" not in [name for name, J in found]
+
+
+def w20_1():
+    """Neighbors of a self-dual lattice in the building of Sp₄."""
+    from itertools import product, combinations
+    def geometry(q):                              # points and planes of the symplectic space L/πL over F_q
+        pts = [v for v in product(range(q), repeat=4) if any(v) and next(x for x in v if x) == 1]
+        def omega(x, y): return (x[0]*y[2] - x[2]*y[0] + x[1]*y[3] - x[3]*y[1]) % q
+        def normal(v):
+            d = pow(next(x for x in v if x), -1, q); return tuple(d*x % q for x in v)
+        planes = {frozenset([x] + [normal(tuple((a*t + b) % q for a, b in zip(x, y))) for t in range(q)]) for x, y in combinations(pts, 2)}
+        return pts, planes, [P for P in planes if all(omega(x, y) == 0 for x in P for y in P)]
+    for q in (2, 3):
+        pts, planes, isotropic = geometry(q)
+        assert len(pts) == len(isotropic) == (q + 1)*(q*q + 1)
+        assert all(len(P) == q + 1 for P in isotropic) and all(sum(x in P for P in isotropic) == q + 1 for x in pts)
+        # tempting but wrong: all planes of L/πL count, as in the building of GL4
+        assert len(planes) == (q*q + 1)*(q*q + q + 1) > len(isotropic)
+
+
+def u22_1():
+    """Four Weierstrass equations over ℤ_p: regular and semistable are independent, and a point of order three."""
+    from fractions import Fraction as F
+    def v(n, p):                                  # p-adic valuation of a nonzero integer
+        k = 0
+        while n % p == 0: n //= p; k += 1
+        return k
+    disc = lambda a, c: -16 * c * (4 * a**3 + 27 * c)                 # of y^2 = x^3 + a x^2 + c
+    assert disc(3, -4) == disc(-3, 4) == 0 and disc(0, 1) == -432     # x^3+3x^2-4 = (x-1)(x+2)^2 has a double root
+    def row(a, c, p):                             # p | c: v(disc), regular, semistable
+        return v(disc(a, c), p), c % p**2 != 0, a % p != 0
+    for p in (5, 7, 11, 13):
+        rows = [row(1, p, p), row(1, p*p, p), row(0, p, p), row(0, p*p, p)]
+        assert rows == [(1, True, True), (2, False, True), (2, True, False), (4, False, False)]
+        # Ogg: v(disc) = f + m - 1 with conductor exponent f and m components of the regular model
+        assert [f + m - 1 for f, m in ((1, 1), (1, 2), (2, 1), (2, 3))] == [r[0] for r in rows]
+        # tempting but wrong: a semistable Weierstrass model is regular
+        assert any(s and not r for _, r, s in rows)
+    def double(P):                                # on y^2 = x^3 + c
+        m = F(3 * P[0]**2) / (2 * P[1]); x = m*m - 2 * P[0]
+        return x, m * (P[0] - x) - P[1]
+    for p in (5, 7, 11):
+        P = (F(0), F(p)); assert double(P) == (0, -p)     # 2P = -P, so P has order three
+        n = lambda c: sum((y*y - x**3 - c) % p == 0 for x in range(p) for y in range(p))
+        assert n(p*p) == p                        # cuspidal fiber of W, while the Neron fiber has 3p points
+
+
+def u23_1():
+    """Degrees of Euclidean lattices: finite index, tensor products and the factor one half."""
+    from fractions import Fraction as F
+    from itertools import product
+    def det(M):
+        M = [[F(x) for x in r] for r in M]; d = F(1); n = len(M)
+        for i in range(n):
+            k = next((r for r in range(i, n) if M[r][i] != 0), None)
+            if k is None: return F(0)
+            if k != i: M[i], M[k] = M[k], M[i]; d = -d
+            d *= M[i][i]
+            for r in range(i + 1, n):
+                q = M[r][i] / M[i][i]; M[r] = [a - q * b for a, b in zip(M[r], M[i])]
+        return d
+    mul = lambda A, B: [[sum(a * b for a, b in zip(r, c)) for c in zip(*B)] for r in A]
+    T = lambda A: [list(c) for c in zip(*A)]
+    kron = lambda A, B: [[a * b for a in r for b in s] for r in A for s in B]
+    g, h = [[2, 1], [1, 3]], [[1, 0, 0], [0, 2, 1], [0, 1, 5]]       # Gram matrices, exp(-2 deg) = det
+    S = [[1, 1], [1, -1]]                                              # e1+e2, e1-e2, index 2
+    assert det(mul(mul(T(S), g), S)) == det(g) * det(S)**2             # deg drops by log of the index
+    assert det(mul(T(S), S)) == 4                                      # degree -log 2 for orthonormal e1, e2
+    assert det(kron(g, h)) == det(g)**3 * det(h)**2                    # rk E'.deg E + rk E.deg E'
+    # tempting but wrong: degrees add under tensor products, as for line bundles
+    assert det(kron(g, h)) != det(g) * det(h)
+    isom = [A for A in product((-1, 0, 1), repeat=4) if mul(T([A[:2], A[2:]]), [A[:2], A[2:]]) == [[1, 0], [0, 1]]]
+    assert len(isom) == 8                                              # modulo sign: 4 isometries of P^1 over Z
+
+
+def u21_1():
+    """Subgroups of index seven in PSL₂(ℤ): torsion in all, and orders that show noncongruence."""
+    from itertools import permutations
+    X = range(7); one = tuple(X)
+    mul = lambda a, b: tuple(a[b[i]] for i in X)
+    def closure(s, step):
+        while (t := s | {y for x in s for y in step(x)}) != s: s = t
+        return len(s)
+    orbit = lambda i, *g: closure({i}, lambda x: [a[x] for a in g])
+    group = lambda *g: closure({one}, lambda x: [mul(a, x) for a in g])
+    order = lambda N: sum((a*d - b*c) % N == 1 for a in range(N) for b in range(N) for c in range(N) for d in range(N))
+    thirds = [b for b in permutations(X) if b != one and mul(b, mul(b, b)) == one]
+    halves = [(1, 0, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 5, 4, 6)]      # involutions up to conjugation
+    types = {}
+    for a in halves:
+        for b in thirds:
+            if orbit(0, a, b) == 7:               # a subgroup of index 7, the stabilizer of a point
+                assert any(a[i] == i for i in X)  # it contains a conjugate of the generator of order two
+                types.setdefault(frozenset(orbit(i, mul(a, b)) for i in X), []).append((a, b))
+    assert set(types) == {frozenset(t) for t in ((7,), (1, 6), (2, 5), (3, 4))}
+    # levels 6, 10, 12 by Wohlfahrt: 7 does not divide the order of SL2(Z/N), so these are no congruence groups
+    assert [order(N) for N in (6, 10, 12)] == [144, 720, 1152] and all(order(N) % 7 for N in (6, 10, 12))
+    # tempting but wrong: no subgroup of index 7 is a congruence group
+    assert {group(a, b) for a, b in types[frozenset((7,))]} == {order(7) // 2}      # they come from PSL2(F_7)
+
+
+def z22_1():
+    """Dimension and horizontal directions of the domains of Griffiths, and a Tate twist of weight three to weight
+    one."""
+    def parts(k, h):                              # h[p] = dim of type (p,k-p) for any integers p; parts of type (-r,r), r >= 1
+        out = {}
+        for p in h:
+            for q in h:
+                n = h[p] * h[q] if p != q else h[p] * (h[p] + (1 if k % 2 else -1)) // 2   # Sym^2 or exterior square
+                r = k - p - q
+                if p <= q and r > 0 and n: out[r] = out.get(r, 0) + n
+        return out
+    def dims(k, h):
+        N = sum(h.values()); G = N * (N + 1) // 2 if k % 2 else N * (N - 1) // 2
+        m = h.get(k // 2, 0) if k % 2 == 0 else 0
+        V = sum(h[p]**2 for p in h if 2 * p > k) + m * (m - 1) // 2
+        P = parts(k, h)
+        assert 2 * sum(P.values()) == G - V       # half the real dimension of G(R)/V
+        return sum(P.values()), P.get(1, 0)
+    H = lambda *n: dict(enumerate(n))             # types with p, q >= 0
+    assert parts(3, H(1, 1, 1, 1)) == {1: 2, 2: 1, 3: 1} and dims(3, H(1, 1, 1, 1)) == (4, 2)
+    assert all(dims(1, H(g, g)) == (g * (g + 1) // 2,) * 2 for g in range(1, 7))
+    assert all(dims(2, H(1, n, 1)) == (n, n) for n in range(0, 21))
+    assert all(dims(2, H(2, n, 2)) == (2 * n + 1, 2 * n) for n in range(0, 9))
+    # tempting but wrong: in weight one every direction is horizontal. The types (2,-1), (1,0), (0,1), (-1,2)
+    # are the twist of weight three by (1,1), with 2 horizontal directions of 4, so p, q >= 0 is needed
+    assert dims(1, {p - 1: 1 for p in range(4)}) == dims(3, H(1, 1, 1, 1)) == (4, 2)
+
+
+def z23_1():
+    """When the weakly admissible points of a Grassmannian are all admissible."""
+    from math import gcd
+    def polygons(n, d):
+        """Break points of the concave polygons of degree 0 and rank n on or below min(j,d) - j d/n."""
+        out = []
+        def go(j, m, slope, br):
+            if j == n:
+                if m == 0: out.append(br)
+                return
+            for a in range(1, n - j + 1):
+                for e in range(-n * a, n * a + 1):
+                    if slope and e * slope[0] >= slope[1] * a: continue
+                    J, M = j + a, m + e
+                    if n * M <= n * min(J, d) - J * d and (J == n or M > 0): go(J, M, (a, e), br + [(J, M)] * (J < n))
+        go(0, 0, None, [])
+        return out
+    def equal(n, d):                              # every nontrivial bundle has a break point on the bound
+        return all(any(n * m == n * min(j, d) - j * d for j, m in br) for br in polygons(n, d) if br)
+    for n in range(2, 8):
+        for d in range(1, n):
+            assert equal(n, d) == (d * (n - d) <= n)
+            assert any(polygons(n, d)) == (d * (n - d) >= n)
+    assert sorted(polygons(4, 2)) == sorted(polygons(5, 2)) == [[], [(2, 1)]]      # on the bound 1, below the bound 6/5
+    # tempting but wrong: a simple isocrystal has no points that fail to be admissible
+    assert gcd(5, 2) == 1 and not equal(5, 2)
+
+
+def dg18_1():
+    """The Fano fan is balanced, and the realizability determinant vanishes only in characteristic two."""
+    L=[(0,1,2),(0,3,4),(0,5,6),(1,3,5),(1,4,6),(2,3,6),(2,4,5)]
+    def e(S): return tuple(1 if i in S else 0 for i in range(7))
+    def add(u,v): return tuple(a+b for a,b in zip(u,v))
+    def on_ray(v,r):  # v lies in Z r + Z(1,...,1)
+        return any(all(v[i]-k*r[i]-t==0 for i in range(7)) for k in range(-9,10) for t in range(-9,10))
+    def balanced(lines):
+        ok=True
+        for l in lines:
+            s=(0,)*7
+            for p in l: s=add(s,e({p}))
+            ok=ok and on_ray(s,e(set(l)))
+        for p in range(7):
+            s=(0,)*7
+            for l in lines:
+                if p in l: s=add(s,e(set(l)))
+            ok=ok and on_ray(s,e({p}))
+        return ok
+    assert balanced(L)
+    assert not balanced(L[:-1])
+    m=[(1,1,0),(1,0,1),(0,1,1)]
+    d=m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])+m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0])
+    assert d==-2 and d%2==0 and d%3!=0
+
+
+def dg03_1():
+    """Boolean 2×2 matrices form an idempotent semiring with noncommutative multiplication."""
+    from itertools import product
+    M=[((a,b),(c,d)) for a,b,c,d in product((0,1),repeat=4)]
+    add=lambda x,y: tuple(tuple(x[i][j]|y[i][j] for j in range(2)) for i in range(2))
+    mul=lambda x,y: tuple(tuple(max(x[i][k]&y[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+    Z=((0,0),(0,0)); I=((1,0),(0,1))
+    for x in M:
+        assert add(x,x)==x and mul(x,I)==x==mul(I,x) and mul(x,Z)==Z==mul(Z,x)
+        for y in M:
+            for z in M:
+                assert mul(x,add(y,z))==add(mul(x,y),mul(x,z)) and mul(add(x,y),z)==add(mul(x,z),mul(y,z))
+                assert mul(mul(x,y),z)==mul(x,mul(y,z))
+    E12=((0,1),(0,0)); E21=((0,0),(1,0))
+    assert mul(E12,E21)==((1,0),(0,0)) and mul(E21,E12)==((0,0),(0,1))
+    assert not all(mul(x,y)==mul(y,x) for x in M for y in M)
+
+
+def st25_1():
+    """Order of H₁ of Seifert manifolds over the sphere and Euler characteristics of the bases."""
+    from fractions import Fraction as F
+    from math import prod
+    def det(M):
+        M=[[F(x) for x in r] for r in M]; n=len(M); d=F(1)
+        for i in range(n):
+            j=next((r for r in range(i,n) if M[r][i]!=0),None)
+            if j is None: return F(0)
+            if j!=i: M[i],M[j]=M[j],M[i]; d=-d
+            d*=M[i][i]
+            for r in range(i+1,n):
+                f=M[r][i]/M[i][i]; M[r]=[a-f*b for a,b in zip(M[r],M[i])]
+        return d
+    def H1(inv):  # base of genus 0: generators c_1..c_r and h
+        r=len(inv)
+        return abs(det([[a if j==i else 0 for j in range(r)]+[b] for i,(a,b) in enumerate(inv)]+[[1]*r+[0]]))
+    e=lambda inv: -sum(F(b,a) for a,b in inv)
+    P=((2,1),(3,1),(5,-4))
+    assert H1(P)==1 and e(P)==F(-1,30) and H1(P)!=30
+    assert H1(((2,1),(3,1),(5,1)))==31
+    assert e(((2,1),(3,1),(7,-6)))==F(1,42) and H1(((2,1),(3,1),(7,-6)))==1
+    for inv in (P,((2,1),(2,1),(3,-2)),((3,1),(3,1),(3,1)),((2,1),(3,-1))):
+        assert H1(inv)==abs(e(inv))*prod(a for a,b in inv)
+    chi=lambda o: 2-sum(1-F(1,a) for a in o)
+    assert chi((2,3,5))==F(1,30) and chi((2,3,7))==F(-1,42)
+
+
+def st14_1():
+    """Q₈ × C₂ and the central product of Q₈ with C₄ both split over C₂ and are not isomorphic."""
+    T={}
+    for x in '1ijk': T[('1',x)]=(1,x); T[(x,'1')]=(1,x)
+    for a,b,c in (('i','j','k'),('j','k','i'),('k','i','j')):
+        T[(a,b)]=(1,c); T[(b,a)]=(-1,c); T[(a,a)]=(-1,'1')
+    def qm(x,y):
+        s,u=T[(x[1],y[1])]; return (x[0]*y[0]*s,u)
+    Q=[(s,u) for s in (1,-1) for u in '1ijk']
+    one=(1,'1')
+    D=[(q,c) for q in Q for c in (0,1)]
+    dm=lambda x,y:(qm(x[0],y[0]),(x[1]+y[1])%2)
+    def norm(q,k):  # (q,k) ~ (-q,k+2) in the central product with C4
+        k%=4
+        return (q,k) if k<2 else ((-q[0],q[1]),k-2)
+    C=[(q,k) for q in Q for k in (0,1)]
+    cm=lambda x,y: norm(qm(x[0],y[0]),x[1]+y[1])
+    assert all(cm(x,y) in C for x in C for y in C)
+    inv=lambda G,m:[g for g in G if g!=(one,0) and m(g,g)==(one,0)]
+    assert len(inv(D,dm))==3 and len(inv(C,cm))==7
+    assert any(g[1]==1 for g in inv(D,dm)) and any(g[1]==1 for g in inv(C,cm))
+
+
+def dg19_1():
+    """Λ-maps from ℤ[t] to ℤ×ℤ outnumber the monoid maps, and t ↦ −t is no Λ-endomorphism."""
+    from itertools import product
+    lam=[(a,b) for a in range(-3,4) for b in range(-3,4) if all((a**p,b**p)==(a,b) for p in (2,3,5,7))]
+    img={'0':(0,0),'1':(1,1),'e':(1,0)}  # t -> 0, 1 or e in N={0,1,e}, with e=(1,0) in Z x Z
+    assert len(lam)==4 and len(img)==3 and (0,1) in lam and (0,1) not in img.values()
+    def sq(a):
+        r=[0]*(2*len(a)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(a): r[i+j]+=x*y
+        return r
+    def sub2(a):
+        r=[0]*(2*len(a)-1)
+        for i,x in enumerate(a): r[2*i]=x
+        return r
+    sols=[a for a in product(range(-2,3),repeat=3) if sq(list(a))==sub2(list(a))]
+    assert sorted(sols)==sorted([(0,0,0),(1,0,0),(0,1,0),(0,0,1)])
+    assert (0,-1,0) not in sols
+
+
+def dc10_1():
+    """Adding a null sequence of real numbers in pairs returns the sequence."""
+    from fractions import Fraction as F
+    def seq(K): return [F(1, 2**k) for k in range(K) for _ in range(2**k)]        # 2^k terms 2^-k for k < K
+    def pairs(s): return [s[i] + s[i + 1] for i in range(0, len(s), 2)]
+    for K in range(2, 11):
+        s = seq(K)
+        assert pairs(s[1:]) == seq(K - 1)                   # the terms after the first, added in pairs
+        assert sum(s) - sum(seq(K - 1)) == 1                # so a sum that allows pairing has S = 1 + S
+        assert set(s[2**(K - 1) - 1:]) == {F(1, 2**(K - 1))}    # the terms tend to 0
+    assert sum(seq(10)) == 10                               # the partial sums are unbounded
+    # tempting wrong versions: pairs from the first term on, and a summable sequence
+    assert pairs(seq(5)[:-1])[:4] != seq(4)[:4]
+    g = [F(1, 2**k) for k in range(13)]
+    assert pairs(g[1:])[:3] != g[:3] and abs(sum(g) - 2) < F(1, 1000)
+
+
+def dc20_1():
+    """The loci of modules solid over T and over its inverse cover, one of them alone does not."""
+    N = 8                                                   # power series in U and V, cut off at degree N in each
+    def mul(p, q):
+        r = {}
+        for (a, b), x in p.items():
+            for (c, d), y in q.items():
+                if a + c < N and b + d < N: r[a + c, b + d] = r.get((a + c, b + d), 0) + x * y
+        return {m: c for m, c in r.items() if c}
+    one = {(0, 0): 1}
+    geometric = {(n, n): 1 for n in range(N)}
+    assert mul({(0, 0): 1, (1, 1): -1}, geometric) == one   # 1 - UV is a unit, so the product of the algebras is 0
+    # tempting wrong version: the locus for T taken twice. The relation is V - W in Z[[V,W]]
+    def diagonal(p):                                        # the ring map to Z[[V]] with W = V
+        r = {}
+        for (a, b), x in p.items(): r[a + b] = r.get(a + b, 0) + x
+        return {n: c for n, c in r.items() if c}
+    assert diagonal(one) == {0: 1} and diagonal({(1, 0): 1, (0, 1): -1}) == {}     # V - W goes to 0 and is no unit
+
+
+def zd27_1():
+    """The endomorphism algebra of a resolution of Z/2 and the sign in its differential."""
+    delta = {-1: 2}                                         # C is Z --2--> Z in degrees -1 and 0
+    def d(f, n, sign=True):                                 # f of degree n, stored as {i: number} for C^i to C^(i+n)
+        s = -(-1) ** abs(n) if sign else -1
+        g = {i: delta.get(i + n, 0) * f.get(i, 0) + s * f.get(i + 1, 0) * delta.get(i, 0)
+             for i in (-1, 0) if i + n + 1 in (-1, 0)}
+        return {i: x for i, x in g.items() if x}
+    R = range(-6, 7)
+    assert d({0: 1}, -1) == {-1: 2, 0: 2} and d({-1: 5, 0: 3}, 0) == {-1: 4}
+    assert all(d(d({0: h}, -1), 0) == {} for h in R)        # d squared is 0
+    assert [h for h in R if d({0: h}, -1) == {}] == [0]     # cohomology 0 in degree -1
+    cocycles = [(a, b) for a in R for b in R if d({-1: a, 0: b}, 0) == {}]
+    bounds = [d({0: h}, -1) for h in R]
+    bounds = {(x.get(-1, 0), x.get(0, 0)) for x in bounds}
+    assert cocycles == [(a, a) for a in R]
+    assert all((z in bounds) == (z[0] % 2 == 0) for z in cocycles)                 # Z/2 in degree 0
+    assert {d({-1: a, 0: b}, 0).get(-1, 0) for a in R for b in R} == set(range(-24, 25, 2))   # Z/2 in degree 1
+    # tempting wrong version: the commutator with delta without the sign
+    assert d(d({0: 1}, -1, False), 0, False) == {-1: -8}
+
+
+def sx42_1():
+    """Fibered categories against homotopy lifting, and the Euler numbers of an elliptic fibration."""
+    def fibered(E, B, p):                                   # monotone map p of ordered sets of integers, seen as categories
+        def cartesian(x, e): return x <= e and all(y <= x for y in E if y <= e and p[y] <= p[x])
+        return all(any(p[x] == b and cartesian(x, e) for x in E) for e in E for b in B if b <= p[e])
+    assert fibered([0], [0, 1], {0: 0})                     # a point at the start of an interval, no Serre fibration
+    assert not fibered([1], [0, 1], {1: 1})                 # no arrow over 0 -> 1 ends at 1
+    assert fibered([0, 1, 2, 3], [0, 1], {0: 0, 1: 0, 2: 1, 3: 1})
+    for n in range(1, 30):                                  # lifts for the triangle 0 <= y <= x <= 1
+        x = [(n * t * t + 3) % 17 / 16 for t in range(12)]
+        y0 = x[0] / 2
+        y = [min(y0, v) for v in x]
+        assert y[0] == y0 and all(0 <= b <= a for a, b in zip(x, y))
+    sphere, torus, nodal_cubic = 2, 0, 2 - 1
+    assert (sphere - 12) * torus + 12 * nodal_cubic == 3 + 9    # the plane blown up in nine points
+    # tempting wrong version: all fibers equal, as over a path-connected base for a Serre fibration
+    assert sphere * torus != 3 + 9
+
+
+def sx40_1():
+    """The sheaf condition on finite sets for all functions and for constant functions."""
+    from itertools import product, combinations
+    def subsets(T): return [c for r in range(len(T) + 1) for c in combinations(T, r)]
+    def functions(T): return [dict(zip(T, v)) for v in product((0, 1), repeat=len(T))]
+    def constant(T): return [f for f in functions(T) if len(set(f.values())) <= 1]
+    def restrict(f, U): return {t: f[t] for t in U}
+    def sheaf(F, S):
+        for T in subsets(S):
+            for U in subsets(T):
+                for V in subsets(T):
+                    if set(U) | set(V) != set(T): continue
+                    meet = [t for t in U if t in V]
+                    glued = [(f, g) for f in F(U) for g in F(V) if restrict(f, meet) == restrict(g, meet)]
+                    given = [(restrict(h, U), restrict(h, V)) for h in F(T)]
+                    if len(glued) != len(given) or any(x not in given for x in glued): return False
+        return True
+    assert sheaf(functions, (0, 1, 2))
+    # tempting wrong version: constant functions are preserved by restriction and do not glue
+    assert not sheaf(constant, (0, 1))
+    assert (len(functions((0, 1))), len(constant((0, 1)))) == (4, 2)

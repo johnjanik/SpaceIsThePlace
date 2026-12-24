@@ -1,0 +1,1031 @@
+{
+ "batch": "A11",
+ "names": [
+  {
+   "key": "O14-001#dg01",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DG18",
+     "defines"
+    ],
+    [
+     "DG12",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of DG01 defines the tropicalization of every closed subscheme of a torus over every valued field, the one of DG12 extends it to toric varieties, and DG18 defines tropical cycles and abstract tropical curves without an algebraic variety."
+  },
+  {
+   "key": "O14-002#dg02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG02 admits infinite complexes, arbitrary slopes and abstract complexes glued from polyhedra, with maps, isomorphisms and the condition under which the topology is the one of the ambient space."
+  },
+  {
+   "key": "O14-003#dg03",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG03 defines idempotent semirings without commutativity, with matrices over ℝ_max, relations and finite languages as examples and the changes this brings to the readings G and T."
+  },
+  {
+   "key": "O14-004#dg04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG04 defines log structures on the étale site in general, orders the conditions quasi-coherent, coherent, fine and fs with examples between them, and says where constructions depend on the class."
+  },
+  {
+   "key": "O14-005#dg05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG05 defines both meanings of log stacks, algebraic stacks with any log structure and stacks on fs log schemes, says how the first embeds in the second, and gives a functor that lies only in the second."
+  },
+  {
+   "key": "O14-006#dg06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG06 defines Kato fans glued from spectra of arbitrary monoids, with maps and the affine case, and says where the Dimension row fails."
+  },
+  {
+   "key": "O14-008#dg08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG08 defines log structures on complex, rigid, Berkovich and adic spaces and says which statements of the table need the complex numbers."
+  },
+  {
+   "key": "O14-009#dg09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG09 defines both versions of monoid schemes, with and without zero, embeds the second in the first and describes the image, so the table defines the wider version and no choice is needed."
+  },
+  {
+   "key": "O14-010#dg10",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of DG10 defines blueprints and both kinds of blue schemes, the geometric ones of the table and those relative to blueprints in the sense of Toën and Vaquié, with an example that separates them."
+  },
+  {
+   "key": "O14-011#dg11",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "DG19",
+     "defines"
+    ],
+    [
+     "DG11",
+     "defines"
+    ],
+    [
+     "DG17",
+     "defines"
+    ],
+    [
+     "DG09",
+     "compares"
+    ],
+    [
+     "DG10",
+     "compares"
+    ]
+   ],
+   "covers": "DG19 states six inequivalent definitions with their objects, maps and extension to ℤ, and DG09, DG10, DG11 and DG17 work the first three. The author can settle the name with one word.",
+   "reason": "Inequivalent definitions, each in the register: monoid schemes (DG09, DG11), Λ-schemes (DG17), blue schemes (DG10), and those of Soulé, of Connes and Consani, and of Durov (DG19). The manuscript names none, so the author has to choose."
+  },
+  {
+   "key": "O15-007#stacks",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of ST07 defines [X/G] for a sheaf of groups on any site, gives algebraicity for flat groups of finite presentation, the role of the topology for groups that are not smooth, and sameness of quotient stacks, and points to ST04, S03 and R03."
+  },
+  {
+   "key": "O15-008#st08",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST24",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of ST08 defines ℙ(a,b) over every base and separates it from the lines of Geigle and Lenzing, which ST24 defines together with all stacky curves with any finite set of points and orders."
+  },
+  {
+   "key": "O15-009#st09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST09",
+     "defines"
+    ],
+    [
+     "ST10",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of ST09 defines stacky intervals in general, with isotropy along the whole length and one or two mirror ends, and treats every quotient [S¹/ℤₙ] by a reflection."
+  },
+  {
+   "key": "O15-010#curves",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST24",
+     "defines"
+    ]
+   ],
+   "covers": "ST24 defines stacky curves over any field with any finite set of points and orders, says how generic isotropy and wild points enter, and gives their invariants, while ST10 keeps the stacky circles."
+  },
+  {
+   "key": "O15-012#st12",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST25",
+     "defines"
+    ]
+   ],
+   "covers": "ST25 defines Seifert fibrations over every two-dimensional orbifold, including total spaces with isotropy and nonorientable cases, with Seifert invariants, Euler number, fundamental group and geometry."
+  },
+  {
+   "key": "O15-013#st13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of ST13 defines BG for every group object of an ∞-topos, with crossed modules and the 2-group of a nonabelian sheaf of groups, and says when B²G exists."
+  },
+  {
+   "key": "O15-014#st14",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST26",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of ST14 defines gerbes with nonabelian band and their classification, and ST26 defines gerbes with connection and curving with their classification by differential characters."
+  },
+  {
+   "key": "Q04-003#intervals",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST09",
+     "defines"
+    ],
+    [
+     "ST10",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of ST09 covers all stacky intervals of the family [S¹/ℤₙ], including those with isotropy along the whole length and those with one mirror end, and ST10 covers the stacky circles."
+  },
+  {
+   "key": "Q04-004#weighted-lines",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST24",
+     "defines"
+    ]
+   ],
+   "covers": "ST08 defines ℙ(a,b), and ST24 defines the weighted projective lines of Geigle and Lenzing with any finite number of points and says which of them are of the form ℙ(a,b)."
+  },
+  {
+   "key": "Q04-005#seifert",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST25",
+     "defines"
+    ]
+   ],
+   "covers": "ST25 defines Seifert fibered stacks over all two-dimensional orbifolds, with any number of exceptional fibers, every Euler number, nonorientable cases and total spaces with isotropy."
+  },
+  {
+   "key": "X08-018#st08",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST24",
+     "defines"
+    ]
+   ],
+   "covers": "ST08 defines ℙ(a,b), and ST24 defines the lines of Geigle and Lenzing with orbifold weights at finitely many points, with their relation to ℙ(a,b)."
+  },
+  {
+   "key": "X10-015#dg11",
+   "how": "open",
+   "status": "partial",
+   "maps": [
+    [
+     "DG19",
+     "compares"
+    ]
+   ],
+   "covers": "The boundary paragraph after DG17 says which properties are asked of Spec ℤ over 𝔽₁ and what its self-product is in every framework of DG19.",
+   "reason": "DG11 and DG17 give Spec ℤ as extension of a point and as terminal Λ-scheme. The manuscript means a base under ℤ over which Spec ℤ is a curve with a self-product of dimension two (tex:124-126, tex:1253-1258). No category with these properties is known."
+  }
+ ],
+ "edits": [
+  {
+   "at": "DG01",
+   "range": "In general K is a field with a valuation v: K× → ℝ, possibly trivial, and X is a closed subscheme of a split torus 𝔾_mⁿ with ideal I. Its tropicalization is the set of w ∈ ℝⁿ such that for every nonzero Σc_u x^u in I the minimum of v(c_u)+⟨u,w⟩ occurs at least twice. Extensions of valued fields do not change the set. If K is algebraically closed and v is nontrivial, it is the closure of the coordinate valuations of the K-points. It is the support of a finite polyhedral complex with rational slopes, and of a fan if v is trivial. The multiplicity of a top cell is the sum of the lengths of the initial degeneration at its components, over an algebraically closed residue field. The Dimension row needs every component of X to have dimension d: the line 1+x+y=0 together with a point of valuation (1,1) gives three rays and an isolated point. Balanced complexes without X and abstract curves, also called tropical varieties, stand in [DG18](OBJECTS_14_TROPICAL.md#dg18), toric varieties in [DG12](OBJECTS_14_TROPICAL.md#dg12). The table keeps integral X over an algebraically closed complete K.",
+   "why": "The table takes integral X over special fields. The line defines the tropicalization of every closed subscheme of a torus over every valued field and names the sections for cycles, abstract curves and toric varieties.",
+   "witness": "Take a trivially valued field of characteristic other than two. The ideal generated by 1+x+y and 1+x+2y contains y, so X and its tropicalization are empty. Both generators have ties along the same three rays, so a definition that tests generators only would give a tropical line. For two closed subschemes with ideals I₁ and I₂ the set of the union is the union of the sets: if f ∈ I₁ and g ∈ I₂ have no tie at w, then neither has fg, because the initial form of fg is the product of the two initial monomials. At (1,1) the minimum of 0, 1, 1 occurs once, so the added point does not lie on the tropical line.",
+   "source": "Maclagan and Sturmfels, Introduction to Tropical Geometry (2015), chapter 3, for the fundamental theorem, the structure theorem and multiplicities. Derivation for the two examples."
+  },
+  {
+   "at": "DG12",
+   "range": "In general the target is a toric variety Y with lattice N and fan Σ as in [Y08](OBJECTS_10_GROUPS.md#y08), over a complete non-Archimedean field K. For σ ∈ Σ let S_σ be the monoid of characters that are regular on the chart of σ, and give the set Hom(S_σ,ℝ∪{∞}) of monoid maps into (ℝ∪{∞},+) the topology of pointwise convergence. Faces give open subsets, and gluing gives a space Trop(Y). As a set it is the disjoint union of the vector spaces N_ℝ/span σ. Sending a seminorm to u ↦ −log|x^u| defines a continuous, proper and surjective map Y^an → Trop(Y). For a closed subscheme X of Y the image of X^an is closed. It is the union of the tropicalizations of X in the torus orbits. If X is the closure of its part in the torus, it is the closure of the tropicalization of that part. A line in ℙ² through no fixed point of the torus gives three rays with a point at infinity on each. For quasiprojective X over an algebraically closed K, X^an is the limit of these images over all closed embeddings in quasiprojective toric varieties (Payne). The table keeps a torus as target.",
+   "why": "Closures in toric varieties and the theorem of Payne cited on this page need an extended target. The line defines it and says how the image relates to the tropicalizations in the orbits.",
+   "witness": "For the cone ℝ≥0 one has S_σ=ℕ and Hom(ℕ,ℝ∪{∞})=ℝ∪{∞}, and the map is −log|t| with the origin going to ∞. For ℙ¹ two such charts glue to [−∞,∞]. The preimage of a compact subset of a chart is closed in a set |x^u| ≤ c_u for finitely many generators u, which is compact, so the map is proper and closed. The part of X^an over the torus is dense if X is the closure of its part in the torus, so the image of X^an is contained in the closure of the image of that part, and it is closed. The line x+y+z=0 meets z=0 in (1:−1:0) only, whose coordinate has valuation 0, and this is the end of the ray in which the valuation of z grows. A version without the orbits at infinity would make the image noncompact, although X^an is compact.",
+   "source": "Payne, Analytification is the limit of all tropicalizations (2009), arXiv 0805.1916, for the extended space and the limit theorem. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields (1990), for the density. Derivation for the example."
+  },
+  {
+   "at": "DG02",
+   "range": "In general a polyhedral complex in a finite-dimensional real vector space V is a set of polyhedra, the intersections of finitely many closed half-spaces. It contains every nonempty face of its members, and two members are disjoint or meet in a common face. It may be infinite. Slopes and constants are arbitrary, and a lattice in V or a group that contains the constants is extra data. The unit cubes with integer corners in ℝⁿ form a complex. So do lattice-periodic decompositions of ℝⁿ, as in degenerations of abelian varieties. An abstract complex is glued from polyhedra by affine isomorphisms of faces, with the same condition on intersections. The unit cubes modulo (3ℤ)ⁿ give one on a torus. Some authors also glue faces of one cell. Maps are continuous and send each cell affinely into a cell. The glued topology of the Realization row is the one induced by V exactly if every point of the support has a neighborhood that meets finitely many cells. For infinitely many rays from one point it is finer. The table keeps finite complexes in ℝⁿ with integral slopes.",
+   "why": "Finiteness, integral slopes and an ambient ℝⁿ are restrictions of the worked model. The line gives the general notion, the abstract one, and the condition under which the Realization row holds.",
+   "witness": "If finitely many cells meet a neighborhood of a point, a set that is closed in every cell is closed near that point, so both topologies agree there. If infinitely many cells meet every ball around p, choose points x_k → p, different from p, in the relative interiors of different cells. A cell contains x_k only if it has the cell of x_k as a face, so it contains finitely many of them. The set of all x_k is then closed in the glued topology and not in V. The unit cubes modulo (2ℤ)ⁿ fail the condition on intersections for n ≥ 1, since two edges of a circle with two edges meet in both vertices, and three edges suffice.",
+   "source": "Ziegler, Lectures on Polytopes (1995), for polyhedra and complexes. Mumford, An analytic construction of degenerating abelian varieties over complete rings, Compositio Math. 24 (1972), for the periodic case. Derivation for the topologies."
+  },
+  {
+   "at": "DG03",
+   "range": "In general multiplication need not commute. An idempotent semiring is a set S with a commutative monoid law + with neutral element 0 and a+a=a, and a monoid law with unit 1, such that a(b+c)=ab+ac, (a+b)c=ac+bc and 0a=a0=0. Given the other laws, a+a=a for all a says that 1+1=1. Equivalently S is an ordered set in which every finite subset has a join, with a monoid law that preserves these joins in each variable. Maps preserve 0, 1 and both operations. Examples are the n×n matrices over ℝ_max, the relations on a set under union and composition, and the finite languages over an alphabet, which form the free idempotent semiring on it. They do not commute for n ≥ 2, for a set with at least two elements and for at least two letters. In the reading G finite languages then replace polynomials, and in the reading T the tensor product of a right with a left semimodule is only a commutative idempotent monoid. The semiring with 0=1 is allowed. Some authors omit 1, and a quantale has joins of all subsets. The table keeps commutative multiplication.",
+   "why": "The manuscript speaks of idempotent semirings without asking for commutativity, and matrices over ℝ_max are used everywhere. The line defines the general notion and says what changes in the readings G and T.",
+   "witness": "a+a = a(1+1), so 1+1=1 gives a+a=a. Matrix units over the Boolean semifield give E₁₂E₂₁=E₁₁ and E₂₁E₁₂=E₂₂. All axioms were checked on the 16 Boolean 2×2 matrices, which are the relations on a set with two elements. The free semiring on a set A is ℕ⟨A⟩, and the relation 1+1=1 identifies all positive coefficients, which leaves the finite sets of words. A definition with commuting products would exclude these semirings, and one without 0a=a0=0 would admit the set {0,1} with a+b=max(a,b) and constant product 1 up to the unit law, where joins of the empty set are not preserved.",
+   "source": "Golan, Semirings and their Applications (1999). Derivation for the examples."
+  },
+  {
+   "at": "DG04",
+   "range": "In general a log structure on a scheme X is a sheaf of commutative monoids M on its étale site with a homomorphism α: M → (𝒪_X,·) that maps α⁻¹(𝒪_X×) isomorphically to 𝒪_X×. A map (X,M) → (Y,N) is a map f of schemes with a homomorphism f⁻¹N → M over f⁻¹𝒪_Y → 𝒪_X. A chart is a monoid P with a homomorphism P → M that generates the log structure. M is quasi-coherent if it has charts étale locally, coherent if these can be finitely generated, fine if they can also be integral, that is, cancellative, and fs if also saturated. Each condition is strictly stronger. The cusp Spec k[t²,t³] with chart ⟨2,3⟩ ⊂ ℕ is fine and not fs, and its saturation is Spec k[t] with chart ℕ. The nonzero elements of a valuation ring with value group ℚ form a chart, and no chart there is finitely generated. Fiber products depend on the class. For the map t ↦ tⁿ of marked lines over k the product of the source with itself over the target is the curve xⁿ=yⁿ for fine structures, with M̄ᵍᵖ ≅ ℤ⊕ℤ/n at the origin, and μₙ×𝔸¹ for fs ones. The table keeps fs structures.",
+   "why": "The name is used without the words fine and saturated. The line defines log structures in general, orders the usual conditions by strength and shows that a construction depends on the choice.",
+   "witness": "The monoid ⟨x,y | x+y=x⟩ is finitely generated and not cancellative, so it gives a coherent structure that is not fine. The pushout of ℕ ← ℕ → ℕ with both maps multiplication by n is Q=⟨a,b | na=nb⟩. Its elements have the form ia+jb with 0 ≤ i < n, and (i+j, i mod n) embeds Q in ℤ⊕ℤ/n, so Q is integral. n(a−b)=0 lies in Q and a−b does not, so Q is not saturated. The saturation is ℕ×ℤ/n, and Spec k[ℕ×ℤ/n]=𝔸¹×μₙ. For the cusp, k[t²,t³]⊗k[ℕ] over k[⟨2,3⟩] is k[t]. For the valuation ring M modulo units is ℚ≥0 at the closed point, which has no finite set of generators, while a finitely generated chart would give one.",
+   "source": "Kato, Logarithmic structures of Fontaine–Illusie (1989). Ogus, Lectures on Logarithmic Algebraic Geometry (2018), for coherence and saturation. Derivation for the examples."
+  },
+  {
+   "at": "DG05",
+   "range": "In general the name has two meanings. (a) An algebraic stack X with a log structure as in [DG04](OBJECTS_14_LOG.md#dg04) on its lisse-étale site, or equivalently on a smooth atlas with descent data. It need not be fine or saturated. (b) A stack in groupoids on the category of fs log schemes with the strict étale topology, with equivalences of such stacks. An X as in (a) with an fs log structure M gives a stack (b). Its objects over (T,N) are the maps f: T → X with a map f*M → N of log structures. This embeds (a) fully faithfully in (b). A stack (b) lies in the image if every object is pulled back from a minimal one over the same T, minimality is stable under base change, and the minimal objects form an algebraic stack (Gillam). The functor T ↦ Γ(T,M_Tᵍᵖ) is a stack (b) and fails this: over a log point with M̄=ℕ² the element a−b, for the two generators a and b, comes from no minimal object. Molcho and Wise treat the logarithmic Picard group as a stack (b) with a log smooth cover by a log scheme. The table keeps (a) with fs structures.",
+   "why": "Moduli problems on log schemes, such as the logarithmic Picard group, are called log stacks and need not come from an algebraic stack with a log structure. The line defines both meanings, says how one contains the other and separates them by an example.",
+   "witness": "Suppose (Q,q) over the log point were minimal and the object (ℕ²,a−b) were pulled back from it along χ: Q → ℕ². With ψ(a)=2a and ψ(b)=a+b one has ψ(a−b)=a−b, so the object is also pulled back along ψχ, and uniqueness gives χ=ψχ=ψⁿχ for all n. ψⁿ sends a to 2ⁿa and b to b+(2ⁿ−1)a, so every nonzero element in its image has a coefficient at a of at least 2ⁿ−1. Maps of log points send nonzero elements to nonzero ones, since α kills exactly the nonzero elements. So Q=0, and then χ(q)=0 differs from a−b. In a stack (a) the minimal objects are the strict ones, with f*M ≅ N, and every object is pulled back from one. A definition by (a) alone would exclude this functor.",
+   "source": "Olsson, Logarithmic geometry and algebraic stacks (2003). Gillam, Logarithmic stacks and minimality, arXiv 1103.2140. Molcho and Wise, The logarithmic Picard group and its tropicalization, Compositio Math. 158 (2022), arXiv 1807.11364. Derivation for the functor."
+  },
+  {
+   "at": "DG06",
+   "range": "In general a Kato fan is a space F with a sheaf of sharp commutative monoids that is covered by open subspaces of the form Spec P for monoids P. The points of Spec P are the prime ideals of P, ∅ included. The sections over the set of primes that do not contain f are the localization of P at f modulo its units, so P and its sharpening give the same fan. Maps are continuous maps with maps of sheaves that are local on stalks. The fans Spec P form the opposite of the category of sharp monoids. P need not be finitely generated, cancellative or saturated. The monoids ⟨2,3⟩ ⊂ ℕ and ℕ give homeomorphic fans with two points and different stalks at the closed point, and ℝ≥0 also gives two points. The Dimension row holds for sharp cancellative finitely generated P. It fails for the nonnegative elements of ℤ+ℤ√2, which has rank two and two faces, and for {0,x} with x+x=x, which has rank zero and two faces. For fine P the cones Hom(P,ℝ≥0) glue to a cone complex as in [DG07](OBJECTS_14_CONES.md#dg07). The table keeps sharp fs monoids.",
+   "why": "The definition of Kato glues spectra of arbitrary monoids. The line states it, with maps and the affine case, and says where the Dimension row fails.",
+   "witness": "A face G of P=(ℤ+ℤ√2)∩ℝ≥0 with an element x > 0 contains every y in P, because nx−y ≥ 0 lies in P for some n. So the faces are {0} and P, while the group completion is ℤ². In {0,x} the relation x+x=x makes the group completion trivial, and {0} is a face since a+b=0 forces a=b=0. Each open set D(f) of Spec P has one closed point, the complement of the face of elements that become invertible, and this point lies in no smaller D(g). So the sections over D(f) agree with the stalk there. A definition with fs monoids would exclude the fan of the cusp in DG04.",
+   "source": "Kato, Toric singularities (1994), for monoidal spaces and fans. Derivation for the examples."
+  },
+  {
+   "at": "DG07",
+   "range": "In general one takes the colimit of a diagram of rational polyhedral cones with lattices in which every arrow is an isomorphism onto a face that respects the lattices. The result is a cone complex as in the table if every face of every cone is the image of exactly one arrow and the diagram is a partially ordered set. Without this condition it is a generalized cone complex. Two faces of one cone may then be glued, and a cone may be divided by automorphisms. The swap in [DG05](OBJECTS_14_LOG.md#dg05) gives the quadrant modulo (a,b) ↦ (b,a). Maps are continuous maps that lift on each cone to an integral linear map into a cone of the target. The map to it from the cone a ≥ b ≥ 0 is a homeomorphism and no isomorphism, since its inverse (max,min) is not linear on the quadrant. Cone stacks also keep the automorphisms, and they are equivalent to the Artin fans of [DG15](OBJECTS_14_CONES.md#dg15) (Cavalieri, Chan, Ulirsch and Wise). Stable tropical curves in [DG18](OBJECTS_14_TROPICAL.md#dg18) form a generalized cone complex. The table keeps ordinary cone complexes.",
+   "why": "The quotient of the quadrant by the swap of its axes is used on two pages and had no definition. The line defines generalized cone complexes, their maps, and the finer notion of a cone stack.",
+   "witness": "A map from the quotient to the cone a ≥ b ≥ 0 would lift on the quadrant to an integral linear map g with g(a,b)=g(b,a), so g factors through a+b and is not injective on unordered pairs. The two spaces are therefore not isomorphic, although they are homeomorphic. The swap is an automorphism of the quadrant, so the diagram with one cone, its faces and the swap has two arrows onto the same face, which the first condition excludes. For the diagonal and the point (1,0) the stabilizers in the group of order two differ, and only the cone stack records this.",
+   "source": "Kempf, Knudsen, Mumford and Saint-Donat, Toroidal Embeddings I (1973), chapter II, for cone complexes. Abramovich, Caporaso and Payne, The tropicalization of the moduli space of curves (2015), arXiv 1212.0373, for generalized ones. Cavalieri, Chan, Ulirsch and Wise, A moduli stack of tropical curves (2020), arXiv 1704.03806. Derivation for the quotient."
+  },
+  {
+   "at": "DG08",
+   "range": "In general a log structure on an analytic space X is a sheaf of commutative monoids M with a homomorphism to (𝒪_X,·) that is an isomorphism over 𝒪_X×, on the analytic topology over ℂ and on the étale site for the rigid, Berkovich and adic spaces of [Z04, Z14 and Z05](OBJECTS_13_AFFINOIDS.md) over a complete non-Archimedean field. For adic spaces 𝒪_X has to be a sheaf on that site. Maps, charts and the words fine and saturated are those of [DG04](OBJECTS_14_LOG.md#dg04). The perfectoid cover of the marked disc with all roots z^(1/pᵐ) has M̄=ℤ[1/p]≥0 at the origin and no finitely generated chart. The arguments of z in the reading Cn, the group ℤ of the punctured disc in the reading T and the phases in [DG16](OBJECTS_14_LOG.md#dg16) need ℂ. Over ℂ_p the cover yᵖ=1+cz of 0 < |z| ≤ 1 with p^(−p/(p−1)) ≤ |c| < 1 is connected and étale and is no cover z ↦ zⁿ. On a smaller disc every finite étale cover of the punctured disc in characteristic zero becomes a union of covers z ↦ zⁿ (Lütkebohmert). The table keeps fs structures over ℂ.",
+   "why": "The manuscript lists rigid, Berkovich, adic and perfectoid spaces as analytic. The line defines log structures on all of them and says which statements of the table use the complex numbers.",
+   "witness": "Put y=1+πw with π^(p−1)=−p, so |π|=p^(−1/(p−1)). Then yᵖ=1+cz becomes wᵖ−w = cz/πᵖ up to terms of smaller norm, and |πᵖ|=p^(−p/(p−1)). On the disc where |cz| ≤ |πᵖ| the reduction is wᵖ−w = c̄z with c̄ ≠ 0, which is irreducible, so the cover is connected there and hence on the whole disc. For |c| below the bound the binomial series for (1+cz)^(1/p) converges and the cover splits. The cover extends over z=0 without ramification, so it is not z ↦ zᵖ. A definition with the analytic topology only would leave out all non-Archimedean spaces.",
+   "source": "Kato and Nakayama, Log Betti cohomology, log étale cohomology, and log de Rham cohomology of log schemes over ℂ (1999). Diao, Lan, Liu and Zhu, Logarithmic adic spaces: some foundational results, arXiv 1912.09836. Lütkebohmert, Riemann's existence problem for a p-adic field, Invent. Math. 111 (1993). Derivation for the cover."
+  },
+  {
+   "at": "DG09",
+   "range": "Two versions of the definition are in use. The table takes monoids with an absorbing zero, which all maps preserve. Kato and Deitmar take commutative monoids M without this condition, all prime ideals with ∅ included, and ℤ[M] as integral extension. In both versions a monoid scheme is a space with a sheaf of monoids that is locally isomorphic to a spectrum, and maps are local on stalks. Adding a new zero, M ↦ M∪{0}, turns a scheme of the second version into one of the first. It keeps the space and the integral extension. It is faithful, and two schemes are isomorphic before exactly if they are isomorphic after. It is not full. With t ↦ 0 the monoid {0,1,t,t²,…} has a map to {0,1}, the origin of the line, and no map without zero gives this point. The image consists of the schemes covered by spectra of monoids in which products of nonzero elements are nonzero, with the maps that send nonzero elements of stalks to nonzero ones. The two axes xy=0 and {0,1,ε} with ε²=0 lie outside of it. The table is the wider version.",
+   "why": "The two conventions have different maps and the manuscript names none. The line defines both, embeds one in the other and says what the wider one adds, so that no choice is needed.",
+   "witness": "𝔭 ↦ 𝔭∪{0} is a bijection from the primes of M to those of M∪{0}, and ℤ₀[M∪{0}]=ℤ[M]. If M has no zero divisors, a localization M_S with 0 ∉ S sends nonzero elements to nonzero ones, since s·t=0 with t ∈ S forces s=0. So the sections that vanish in no stalk form a subsheaf of monoids, which is the structure sheaf of the second version. An isomorphism of monoids with zero sends nonzero elements to nonzero ones, so it comes from the second version. In the monoid of the axes xy=0 with x,y ≠ 0. A statement that the two categories are equivalent would fail on the point t=0 of the line.",
+   "source": "Kato, Toric singularities (1994). Deitmar, Schemes over 𝔽₁ (2005), arXiv math/0404185. Connes and Consani, Schemes over 𝔽₁ and zeta functions (2010), arXiv 0903.2024, for monoids with zero. Derivation for the comparison."
+  },
+  {
+   "at": "DG10",
+   "range": "In general a blueprint is a commutative monoid A with unit, written multiplicatively, with an equivalence relation on the finite formal sums of its elements that is closed under sums and products. In the table A has an absorbing element equal to the empty sum, and a ≡ b implies a=b. Monoids with zero and commutative semirings are examples. Lorscheid distinguishes two kinds of blue schemes. The geometric ones are those of the table, glued from spectra of the prime ideals that respect the relations. The subcanonical ones are schemes in the sense of Toën and Vaquié relative to modules over blueprints. There localizations at h₁,…,hₙ cover only if some hᵢ is invertible, and the points are all prime ideals of the monoid. For x+y ≡ 1 the opens where x or y is invertible cover the first spectrum and do not cover in the second sense. Rings give their usual schemes in the first sense only. Monoids with zero and the smallest relation give the monoid schemes of [DG09](OBJECTS_14_ABSOLUTE.md#dg09) in both. The table keeps affine blue schemes of the first kind.",
+   "why": "Two categories carry the name blue schemes. The line defines blueprints and both kinds, gives an example that separates them and says where they agree.",
+   "witness": "If x and y lay in an ideal I that respects x+y ≡ 1, then 1 would lie in I, so every prime of the table misses x or y. For the second sense let h₁,…,hₙ be elements of B that are not invertible, and let 𝔪 be the set of all elements that are not invertible, a submodule of B with the induced relation. After localization at hᵢ the inclusion 𝔪 → B is an isomorphism, since b/1=bhᵢ/hᵢ, and it is no isomorphism before, as 1 ∉ 𝔪. So the localizations at the hᵢ do not detect isomorphisms of modules, which a cover in the sense of Toën and Vaquié has to do. For ℤ the opens D(2) and D(3) cover the usual spectrum, and they cover in the first sense only. A single definition for both kinds would fail on x+y ≡ 1.",
+   "source": "Lorscheid, The geometry of blueprints, Part I (2012), arXiv 1103.1745, and Blue schemes, semiring schemes, and relative schemes after Toën and Vaquié, arXiv 1212.3261, for the two kinds. Toën and Vaquié, Au-dessous de Spec ℤ (2009), arXiv math/0509684. Derivation for the covers."
+  },
+  {
+   "at": "DG11",
+   "range": "The name has several inequivalent definitions, which [DG19](OBJECTS_14_ABSOLUTE.md#dg19) states side by side with their maps, their extension to ℤ and what separates them. The table takes the reading by monoids with zero. In this reading an 𝔽₁-scheme is the same as a monoid scheme of [DG09](OBJECTS_14_ABSOLUTE.md#dg09), because each of these has exactly one map to the spectrum of {0,1}. Maps, products and isomorphisms are those of DG09. In the version of Kato and Deitmar the base is the monoid {1}, and the same holds there. The integral extension of an 𝔽₁-scheme need not be toric. The monoid {0}∪μₙ, written 𝔽_{1ⁿ} by Kapranov and Smirnov, gives Spec ℤ[x]/(xⁿ−1), and the axes xy=0 give a reducible scheme.",
+   "why": "Several definitions share the name. The line says which one the table takes, that it agrees with DG09, and where the others stand.",
+   "witness": "A map of monoids with zero from {0,1} to M sends 0 to 0 and 1 to 1, so there is exactly one, and it is compatible with localization. The same holds for {1} without zero. ℤ₀[{0}∪μₙ] has the basis 1,x,…,xⁿ⁻¹ with xⁿ=1. A reader who took every 𝔽₁-scheme to be toric would have to find a fan for the two crossing axes.",
+   "source": "Deitmar, Schemes over 𝔽₁ (2005), arXiv math/0404185. Connes and Consani, Schemes over 𝔽₁ and zeta functions (2010), arXiv 0903.2024. Derivation."
+  },
+  {
+   "at": "DG17",
+   "range": "In general a Λ-ring is a commutative ring A with a ring homomorphism s: A → W(A) to its ring of big Witt vectors that is a section of the first component W(A) → A and compatible with the comultiplication W(A) → W(W(A)). The operations ψ_p are then the components of s for the primes. They are commuting endomorphisms of A that reduce to a ↦ aᵖ modulo p, and maps of Λ-rings commute with s. If A is torsion-free, every commuting family of such lifts comes from exactly one s (Wilkerson). With torsion the lifts do not suffice. On 𝔽_p the identity satisfies all congruences, and 𝔽_p has no Λ-structure, because the operation λᵖ would send p·1 to 1 and 0 to 0. A Λ-structure on a scheme X that is flat over ℤ is a commuting family of endomorphisms ψ_p of X that restrict to the Frobenius map on X⊗𝔽_p. For other X Borger uses big Witt vectors of schemes. In his reading these are the schemes over 𝔽₁, and forgetting the Λ-structure is base change to ℤ. The table keeps torsion-free rings.",
+   "why": "The table covers torsion-free rings only. The line defines Λ-structures on all commutative rings and on schemes flat over ℤ and shows why the congruences alone are too weak in the presence of torsion.",
+   "witness": "In a Λ-ring the operations λⁿ satisfy λⁿ(m·1)=(m choose n)·1, so λᵖ(p·1)=1, while λᵖ(0)=0 for p ≥ 1. If p·1=0 this gives 1=0. On 𝔽_p the congruence at p is Fermat's, and at a prime q ≠ p the ideal generated by q is the whole ring, so the identity passes every test. On ℤ₀[M] the maps [m] ↦ [mᵖ] commute and satisfy the congruences, since the pth power of a sum is congruent to the sum of the pth powers. A definition by the congruences alone would admit 𝔽_p.",
+   "source": "Borger, Lambda-rings and the field with one element, arXiv 0906.3146, and The basic geometry of Witt vectors, II: Spaces (2011), arXiv 1006.0092. Wilkerson, Lambda-rings, binomial domains, and vector bundles over CP(∞), Comm. Algebra 10 (1982). Derivation for 𝔽_p."
+  },
+  {
+   "at": "DG17",
+   "old": "Neither computation identifies a unique base for the proposed absolute self-product or supplies a global shtuka.",
+   "new": "Neither computation identifies a unique base for the proposed absolute self-product or supplies a global shtuka. What is asked for is a category of spaces over a base 𝔽₁ below ℤ in which Spec ℤ, completed by its Archimedean place, behaves like a smooth proper curve over a finite field. Its self-product over 𝔽₁ should be a surface with an intersection theory in which an inequality like the one of Castelnuovo and Severi holds, as in Weil's proof for curves over finite fields. In each framework of [DG19](OBJECTS_14_ABSOLUTE.md#dg19) in which Spec ℤ has a model, the product of that model with itself over 𝔽₁ has extension Spec ℤ, of dimension one. In DG11 the model is the base point. In DG17 Spec ℤ with its only Λ-structure is the terminal object. For blueprints and generalized rings 2⊗1 = 1⊗1+1⊗1 = 1⊗2, and ℤ⊗ℤ over 𝔽₁ is ℤ. No framework with all the properties asked for is known.",
+   "kind": "definition",
+   "why": "The row Spec(ℤ) over 𝔽₁ names an open problem. The text now says which properties are asked for and what the self-product of Spec ℤ is in every framework in which Spec ℤ has a model.",
+   "witness": "Monoid schemes: {0,1}⊗{0,1}={0,1}, whose extension is ℤ. Λ-rings: ℤ is the initial Λ-ring, since ψ_p is the identity on multiples of 1 and the structure on ℤ is unique, so ℤ⊗ℤ, the coproduct of two initial objects, is ℤ. Proper blueprints: 1⊗1+1⊗1 ≡ 2⊗1 and 1⊗1+1⊗1 ≡ 1⊗2, so 2⊗1=1⊗2, and in the same way n⊗m=nm⊗1 for all integers, using x ≡ z whenever x+y ≡ 0 ≡ z+y. Generalized rings: two commuting additions with the same zero agree, a+′d=(a+0)+′(0+d)=(a+′0)+(0+′d)=a+d, so both copies of ℤ share one addition. A claim that one of these frameworks yields a product of dimension two fails in each calculation.",
+   "source": "Manin, Lectures on zeta functions and motives (according to Deninger and Kurokawa), Astérisque 228 (1995), for the analogy and the wish for Spec ℤ ×_𝔽₁ Spec ℤ. Borger, Lambda-rings and the field with one element, arXiv 0906.3146. Lorscheid, The geometry of blueprints, Part I, arXiv 1103.1745. Durov, New approach to Arakelov geometry, arXiv 0704.2030. Derivation for the products."
+  },
+  {
+   "at": "page:OBJECTS_14_TROPICAL",
+   "old": "DG12 uses a single embedding. The inverse-limit theorem uses a system of embeddings.",
+   "new": "DG12 uses a single embedding. The inverse-limit theorem uses a system of embeddings. That balancing does not guarantee realizability in DG01 follows from Katz and Payne, [Realization spaces for tropical fans](https://arxiv.org/abs/0909.4582), applied to the fan of a matroid without a representation over K. For periodic decompositions see Mumford, *An analytic construction of degenerating abelian varieties over complete rings* (1972), for polyhedral complexes Ziegler, *Lectures on Polytopes*, and for semirings Golan, *Semirings and their Applications*.",
+   "kind": "source",
+   "why": "The statement on realizability in DG01 had no source, and the new Range lines rest on three further works.",
+   "witness": "Their main theorem says that the realizations of the fan of a matroid 𝔐 over K form a torsor under a torus over the space of representations of 𝔐. So a realization exists over K exactly if 𝔐 has a representation over K. The Fano plane has none over ℂ, and its fan is balanced, as the Check of DG18 verifies.",
+   "source": "Katz and Payne, Realization spaces for tropical fans (2011), arXiv 0909.4582, seen in search results. Mumford, Compositio Math. 24 (1972), 239–272. Ziegler (1995). Golan (1999)."
+  },
+  {
+   "at": "page:OBJECTS_14_CONES",
+   "old": "**References.** Ulirsch, [Functorial tropicalization",
+   "new": "**References.** Kato, *Toric singularities*, Amer. J. Math. 116 (1994), 1073–1099, for Kato fans, Kempf, Knudsen, Mumford and Saint-Donat, *Toroidal Embeddings I* (1973), for cone complexes, Abramovich, Caporaso and Payne, [The tropicalization of the moduli space of curves](https://arxiv.org/abs/1212.0373), for generalized cone complexes, Cavalieri, Chan, Ulirsch and Wise, [A moduli stack of tropical curves](https://arxiv.org/abs/1704.03806), for cone stacks, and Ulirsch, [Functorial tropicalization",
+   "kind": "source",
+   "why": "The definitions of DG06 and DG07 go back to Kato and to Kempf, Knudsen, Mumford and Saint-Donat, whom the references did not name.",
+   "witness": "The paper of Kato defines monoidal spaces and fans, and the book of 1973 defines conical polyhedral complexes with integral structure. The two papers of Ulirsch use both notions.",
+   "source": "Kato, Toric singularities (1994), title and pages confirmed by search. Kempf, Knudsen, Mumford and Saint-Donat, Toroidal Embeddings I, Lecture Notes in Mathematics 339 (1973)."
+  },
+  {
+   "at": "page:OBJECTS_14_CONES",
+   "old": "It requires retaining the action or using a generalized cone complex.",
+   "new": "It requires retaining the action or using a generalized cone complex, which the Range line of [DG07](OBJECTS_14_CONES.md#dg07) defines.",
+   "kind": "reference",
+   "why": "The sentence named generalized cone complexes without a definition.",
+   "witness": "The quotient of the quadrant by the swap is the example in the Range line of DG07, with the same action as in DG05.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_14_CONES",
+   "old": "Use additive notation for sharp fine saturated monoids P.",
+   "new": "In the tables below P is a sharp fine saturated monoid, written additively. The Range lines of DG06 and DG07 say what changes for other monoids and other gluings.",
+   "kind": "convention",
+   "why": "The introduction stated the convention for the whole page, while the Range lines now allow other monoids.",
+   "witness": "The tables of DG06, DG07 and DG15 use sharp fs monoids, as before. The Range line of DG06 has the monoids ⟨2,3⟩ and ℝ≥0.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_14_LOG",
+   "old": "**References.** Kato, *Logarithmic structures of Fontaine–Illusie*, Olsson, *Logarithmic geometry and algebraic stacks*, and Kato and Nakayama,",
+   "new": "**References.** Kato, *Logarithmic structures of Fontaine–Illusie*, Ogus, *Lectures on Logarithmic Algebraic Geometry*, for the conditions on log structures, Olsson, *Logarithmic geometry and algebraic stacks*, Gillam, [Logarithmic stacks and minimality](https://arxiv.org/abs/1103.2140), and Molcho and Wise, [The logarithmic Picard group and its tropicalization](https://arxiv.org/abs/1807.11364), for stacks on log schemes, Diao, Lan, Liu and Zhu, [Logarithmic adic spaces: some foundational results](https://arxiv.org/abs/1912.09836), and Lütkebohmert, *Riemann's existence problem for a p-adic field* (1993), for the non-Archimedean case, and Kato and Nakayama,",
+   "kind": "source",
+   "why": "The Range lines of DG04, DG05 and DG08 use these works.",
+   "witness": "The works treat coherence and saturation (Ogus), minimal objects (Gillam), a log stack without underlying algebraic stack (Molcho and Wise), log structures on adic spaces (Diao, Lan, Liu and Zhu) and covers of the punctured disc (Lütkebohmert).",
+   "source": "Titles and authors confirmed by search for all except the book of Ogus (Cambridge University Press, 2018)."
+  },
+  {
+   "at": "page:OBJECTS_14_ABSOLUTE",
+   "old": "Here 𝔽₁ names a choice of framework. DG09 and DG11 use commutative pointed monoids with absorbing 0 and identity 1.",
+   "new": "Here 𝔽₁ names a choice of framework, and [DG19](OBJECTS_14_ABSOLUTE.md#dg19) compares the frameworks. DG09 and DG11 use commutative pointed monoids with absorbing 0 and identity 1.",
+   "kind": "reference",
+   "why": "The page now has a section that states all definitions side by side.",
+   "witness": "DG19 lists six readings with their objects, maps and extension to ℤ.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_14_ABSOLUTE",
+   "old": "and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146). DG11 uses",
+   "new": "and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146). That commuting lifts of Frobenius determine a Λ-structure on a torsion-free ring is a theorem of Wilkerson, *Lambda-rings, binomial domains, and vector bundles over CP(∞)*, Comm. Algebra 10 (1982). The two kinds of blue schemes are separated in Lorscheid, [Blue schemes, semiring schemes, and relative schemes after Toën and Vaquié](https://arxiv.org/abs/1212.3261). DG11 uses",
+   "kind": "source",
+   "why": "The theorem behind the Structure row of DG17 and the two kinds of blue schemes had no source on the page.",
+   "witness": "For torsion-free A the operations λⁿ are polynomials in the ψ_p with rational coefficients, and the congruences are what makes their values lie in A. So the lifts determine the structure, and the theorem says that they suffice.",
+   "source": "Wilkerson (1982), named with this title in search results on λ-rings. Lorscheid, arXiv 1212.3261, abstract seen in search results."
+  },
+  {
+   "at": "ST07",
+   "range": "In general G is a sheaf of groups acting on a sheaf X on a site, and the objects of [X/G] over T are pairs (P,f) of a G-torsor P over T, trivial locally in the topology, and a map f: P → X as in the reading G. It is the stack associated with the action groupoid. If X is an algebraic space and G a group algebraic space that is flat and locally of finite presentation over a base scheme, the fppf stack [X/G] is algebraic, and G need not be smooth or affine. For smooth G étale torsors give the same stack. For μ_p in characteristic p they do not: over 𝔽_p(t) the torsor yᵖ=t is nontrivial, while μ_p-torsors over a field that are trivial étale locally are trivial. [X/G] ≅ [Y/H] exactly if some Z with commuting actions of G and H is an H-torsor over X and a G-torsor over Y, equivariantly. Lie groups on manifolds are in [ST04](OBJECTS_15_GROUPOIDS.md#st04), continuous actions in [S03 and R03](FOUNDATIONS.md). Some algebraic stacks are no quotient of an algebraic space by a linear algebraic group (Edidin, Hassett, Kresch and Vistoli). The table keeps smooth affine groups over a field.",
+   "why": "The table takes smooth affine groups over a field, while the manuscript names quotient stacks in general. The line defines them on any site, says when they are algebraic and when the topology matters, and states when two of them agree.",
+   "witness": "μ_p-torsors over a field K in the fppf topology are classified by K×/K×ᵖ through the Kummer sequence, and t is no pth power in 𝔽_p(t). A torsor that is trivial étale locally becomes trivial over the separable closure, where t is still no pth power, and μ_p(K^sep) is trivial, so H¹ of the Galois group with these coefficients is a point. For the sameness criterion take Z = X ×_[X/G] Y: it is a G-torsor over Y and an H-torsor over X, and conversely Z gives [X/G] ≅ [Z/(G×H)] ≅ [Y/H]. A definition with étale torsors alone would make Bμ_p over 𝔽_p(t) have one isomorphism class of objects over the base field.",
+   "source": "Stacks Project, chapter Criteria for Representability, for algebraicity of [X/G] with G flat and locally of finite presentation. Edidin, Hassett, Kresch and Vistoli, Brauer groups and quotient stacks, Amer. J. Math. 123 (2001), arXiv math/9905049. Derivation for μ_p and for the criterion."
+  },
+  {
+   "at": "ST08",
+   "range": "In general ℙ(a,b) is the quotient of 𝔸² minus the origin by 𝔾_m acting with weights a and b, over any base scheme and for all positive integers a and b, and it depends only on the unordered pair. If a prime p divides a and is not invertible on the base, the stabilizer μ_a is not étale, and ℙ(a,b) is an Artin stack with finite linearly reductive stabilizers that is not Deligne–Mumford. For d = gcd(a,b) the map ℙ(a,b) → ℙ(a/d,b/d) is the gerbe of dth roots of 𝒪(1). The same name is standard for the lines of Geigle and Lenzing, the projective line with any finite number of points of chosen orders, which [ST24](OBJECTS_15_ORBIFOLDS.md#st24) defines. The two meanings share exactly the ℙ(a,b) with coprime a and b, which have at most two special points. ℙ(4,6) has generic stabilizer μ₂, and a line with three points of order at least two is no ℙ(a,b). The table works over ℂ.",
+   "why": "The name stands for two families, and the table defines one of them over ℂ only. The line gives ℙ(a,b) over every base, says what changes in positive characteristic and where the lines of Geigle and Lenzing differ.",
+   "witness": "An object of ℙ(a,b) over T is a line bundle L with sections of L^a and L^b without common zero. For a = da′ and b = db′ the map sends it to M = L^d with the same sections of M^{a′} and M^{b′}, so the fiber over (M,s,t) is the groupoid of dth roots of M. For coprime a, b the grading group ⟨x,y | ax = by⟩ of a line with weights a and b at two points is ℤ, via x ↦ b and y ↦ a, so that line is ℙ(a,b). For a = b = 2 it is ℤ⊕ℤ/2, and that line has trivial generic stabilizer, unlike ℙ(2,2). A definition that identified the two families would fail on ℙ(4,6) and on three points.",
+   "source": "Geigle and Lenzing, A class of weighted projective curves arising in representation theory of finite dimensional algebras (1987). Derivation for the gerbe and the grading groups."
+  },
+  {
+   "at": "ST09",
+   "range": "In general a stacky interval is a connected orbifold of dimension one, possibly ineffective as in the Range line of [L13](OBJECTS_04_FOLIATIONS.md#l13), whose coarse space is an interval. The group K at interior points acts trivially. An end has a chart [(−ε,ε)/H] with K ⊂ H of index two, where the elements outside K act by the reflection. A compact interval with two such ends is given by H₀ ⊃ K ⊂ H₁, up to isomorphisms that agree on K up to conjugation, and its fundamental group is H₀ *_K H₁. ℝ modulo ±1 has one mirror end, and an open interval times BK has none. In the family [S¹/ℤₙ] of the manuscript, ℤₙ acting through rotations gives a stacky circle as in [ST10](OBJECTS_15_ORBIFOLDS.md#st10). Otherwise n is even, a generator acts by a reflection, K = ℤ_{n/2} and H₀ = H₁ = ℤₙ. This is the interval of the table times BK exactly if n/2 is odd, and not for n = 4. The table keeps K = 1 and two mirror ends.",
+   "why": "The manuscript writes stacky intervals as [S¹/ℤₙ]. The line defines stacky intervals with isotropy along the whole length and with one or two mirror ends, and places every quotient of the circle by a reflection.",
+   "witness": "A homomorphism ℤₙ → O(2) sends a generator g to a rotation or to a reflection r. In the second case r² = 1 and rⁿ = 1, so n is even, the image has order two and the kernel is ⟨g²⟩ ≅ ℤ_{n/2}. The two fixed points of r are fixed by all of ℤₙ. ℤ₂ × ℤ_{n/2} ≅ ℤₙ exactly if n/2 is odd, and then ℤₙ acts through the factor ℤ₂, which gives the product. For n = 4 the end groups ℤ₄ and ℤ₂ × ℤ₂ differ. A definition with trivial generic isotropy would exclude [S¹/ℤ₄].",
+   "source": "Adem, Leida and Ruan, Orbifolds and Stringy Topology (2007), for orbifold fundamental groups. Derivation for the cyclic actions."
+  },
+  {
+   "at": "ST12",
+   "range": "In general the base is any orbifold B of dimension two, possibly with mirrors or ineffective, and the total space is a stack M with a bundle M → B of circles with structure group O(2), see [ST25](OBJECTS_15_ORBIFOLDS.md#st25). Over a chart [U/Γ] it is [(U×S¹)/Γ] for a homomorphism Γ → O(2). M is a manifold exactly if every stabilizer of B acts freely on its fiber. An action of S¹ on M with quotient B exists exactly if the structure group reduces to SO(2), so the readings G and T need this. ST25 has the Seifert invariants, any number of exceptional fibers, every Euler number, nonorientable cases and total spaces with isotropy. The table keeps S³ over ℙ(a,b) with coprime a and b, with base of genus zero, two exceptional fibers of orders a and b and Euler number ±1/(ab).",
+   "why": "The table works one family. The line states the general notion and names the section that classifies it.",
+   "witness": "Γ acts on U × S¹ by γ(u,θ) = (γu, ρ(γ)θ), so γ fixes (u,θ) exactly if γ ∈ Γ_u and ρ(γ) fixes θ, and the action is free exactly if each Γ_u acts freely on S¹. For S³ with weights a, b the Seifert invariants over S²(a,b) satisfy |H₁| = ab·|e| = 1, so |e| = 1/(ab).",
+   "source": "Neumann and Raymond, Seifert manifolds, plumbing, μ-invariant and orientation reversing maps (1978). Derivation."
+  },
+  {
+   "at": "ST13",
+   "range": "In general let G be a group object of an ∞-topos. BG is pointed and connected with loop object G, and B is an equivalence from group objects to pointed connected objects (Lurie). Map(T,BG) is the space of G-torsors over T, and the homotopy sheaves of BG are those of G shifted up by one. A crossed module ∂: H → P of sheaves of groups gives a 2-group with π₁ = coker ∂ and π₂ = ker ∂. For a sheaf of groups N the crossed module N → Aut N has π₁ = Out N and π₂ = Z(N), and it classifies the gerbes that are locally equivalent to BN, as in [ST14](OBJECTS_15_GERBES.md#st14). For nonabelian G the set H¹(T,G) is only a pointed set. B²G needs a group structure on BG, which amounts to a braiding on G, and for a sheaf of ordinary groups it exists exactly if G is abelian. Complexes of abelian sheaves give further examples, as for gerbes with connection in [ST26](OBJECTS_15_GERBES.md#st26). The table keeps abelian A, for which all BⁿA exist.",
+   "why": "The table takes an abelian sheaf. The line defines classifying objects of arbitrary group objects, with crossed modules and the 2-group of a nonabelian sheaf of groups, and says when a second delooping exists.",
+   "witness": "For the crossed module N → Aut N, n ↦ conjugation by n, the cokernel is Aut N modulo inner automorphisms and the kernel is the center. If BG carries a group structure for a sheaf of groups G, the two products on π₁ = G commute with each other and share a unit, so they agree and are commutative by the argument of Eckmann and Hilton. For G = S₃ and the circle as T, H¹(T,G) is the set of the three conjugacy classes of S₃, a pointed set.",
+   "source": "Lurie, Higher Topos Theory (2009), §7.2.2. Breen, Notes on 1- and 2-gerbes, arXiv math/0611317. Derivation for the crossed module and the braiding."
+  },
+  {
+   "at": "ST14",
+   "range": "In general a gerbe on a site is a stack in groupoids that has objects locally and whose objects over a test are locally isomorphic. The automorphism sheaves of local objects, taken up to inner automorphisms, glue to its band L. For a global object x the gerbe is the stack of Aut(x)-torsors. If L is a single abelian sheaf A, as in the table, the classes form H²(X,A). For a nonabelian band the set H²(X,L) can be empty, and if it is not, H²(X,Z(L)) acts on it simply transitively (Giraud). Then several classes can have global objects. Over BΓ for a finite group Γ a gerbe with band a group N with an outer action is an extension 1 → N → E → Γ → 1, and a global object is a splitting. For N = Q₈, Γ = C₂ and the trivial outer action, Q₈ × C₂ and the central product of Q₈ with C₄ give two classes, and both split. Gerbes that are locally equivalent to BN are classified by the 2-group of [ST13](OBJECTS_15_GERBES.md#st13), and [ST26](OBJECTS_15_GERBES.md#st26) adds connections. The table keeps an abelian band.",
+   "why": "The table and the references set nonabelian bands aside. The line defines gerbes and bands in general, states the classification for a nonabelian band and gives an example where it differs from the abelian case.",
+   "witness": "The center of Q₈ is {±1}, so H²(C₂,Z) = ℤ/2 has two elements and acts simply transitively on the classes with trivial outer action. In the central product, with ι² = −1 for the generator ι of C₄, the element iι has square i²ι² = 1 and lies outside Q₈, so the extension splits, and conjugation by iι is inner on Q₈. The two groups differ: Q₈ × C₂ has three involutions and the central product has seven, the elements −1 and qι for q = ±i, ±j, ±k. A text that called a gerbe with a global object trivial, as for an abelian band, would fail on the central product.",
+   "source": "Giraud, Cohomologie non abélienne (1971). Breen, Notes on 1- and 2-gerbes, arXiv math/0611317. Derivation for the extensions."
+  },
+  {
+   "at": "PR07",
+   "old": "Without spatiality distinct opens can have identical point evaluations.",
+   "new": "Without spatiality distinct opens can have identical point evaluations. The regular open subsets of ℝ, those U equal to the interior of their closure, form a nontrivial complete Boolean algebra and hence a frame without points: a point p of a Boolean frame gives an atom, the complement of the join of all x with p(x) = 0, and every nonempty regular open set contains a smaller one. So every open has the empty evaluation. The same frame appears in [P25](OBJECTS_02_LOCALES.md#p25).",
+   "kind": "definition",
+   "why": "No section worked a locale without points, although the Loss paragraph speaks of them.",
+   "witness": "In a Boolean frame p(x) ∨ p(¬x) = p(1) = 1 and p(x) ∧ p(¬x) = 0. Let a be the join of all x with p(x) = 0, so p(a) = 0 and p(¬a) = 1. If 0 < y < ¬a, then p(y) = 0 gives y ≤ a ∧ ¬a = 0, and p(y) = 1 gives p(¬a ∧ ¬y) = 0, so ¬a ∧ ¬y ≤ a and ¬a ≤ y. So ¬a is an atom. A nonempty regular open set contains an open interval and that a smaller one, which is again regular, so there are no atoms.",
+   "source": "Johnstone, Stone Spaces (1982), for regular open algebras and points of locales. Derivation."
+  },
+  {
+   "at": "PR08",
+   "old": "Even enough points need not retain gluing in an unstructured list of fibers.",
+   "new": "Even enough points need not retain gluing in an unstructured list of fibers. Sheaves on the locale of regular open subsets of ℝ in [PR07](CLASSIFIERS_05_DESCENT.md#pr07) form a nondegenerate Grothendieck topos without points, since the points of the topos of sheaves on a locale are the points of the locale. There no family of stalks detects isomorphisms.",
+   "kind": "definition",
+   "why": "No section worked a topos without points.",
+   "witness": "Geometric morphisms from Set to the sheaves on a locale X correspond to maps of locales from the point to X, which are the points of X. The frame of PR07 has none. The topos is nondegenerate, since its subterminal objects are the opens and 0 ≠ 1 in the frame. The map from the initial sheaf to the terminal one is no isomorphism, and no stalk exists to detect that.",
+   "source": "Mac Lane and Moerdijk, Sheaves in Geometry and Logic (1992), chapter IX, for points of localic topoi. Derivation."
+  },
+  {
+   "at": "page:OBJECTS_15_ALGEBRAIC",
+   "old": "and Laumon and Moret-Bailly, *Champs algébriques*.",
+   "new": "Laumon and Moret-Bailly, *Champs algébriques*, the chapter [Criteria for Representability](https://stacks.math.columbia.edu/download/criteria.pdf) of the Stacks Project, for quotients by flat groups of finite presentation, and Edidin, Hassett, Kresch and Vistoli, [Brauer groups and quotient stacks](https://arxiv.org/abs/math/9905049), Amer. J. Math. 123 (2001), for algebraic stacks that are no quotients by linear groups.",
+   "kind": "source",
+   "why": "The Range line of ST07 uses these two sources.",
+   "witness": "The chapter proves that [X/G] is algebraic for a group algebraic space G that is flat and locally of finite presentation. Edidin, Hassett, Kresch and Vistoli relate quotient stacks to Brauer groups and give algebraic stacks that are no such quotients.",
+   "source": "Titles confirmed by search. Derivation."
+  },
+  {
+   "at": "page:OBJECTS_15_GERBES",
+   "old": "A denotes an abelian sheaf, regarded as a discrete group object.",
+   "new": "In the tables A denotes an abelian sheaf, regarded as a discrete group object. The Range lines of ST13 and ST14 treat other group objects and nonabelian bands.",
+   "kind": "convention",
+   "why": "The convention of the page is now the one of the tables, while the Range lines go beyond it.",
+   "witness": "The Range line of ST13 treats crossed modules and the one of ST14 the band Q₈.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_15_GERBES",
+   "old": "No connection or differential refinement is implicit.",
+   "new": "No connection or differential refinement is implicit in ST13 and ST14. [ST26](OBJECTS_15_GERBES.md#st26) treats gerbes with connection on manifolds.",
+   "kind": "reference",
+   "why": "Gerbes with connection now have a section on this page.",
+   "witness": "ST26 defines connective structures and curvings on gerbes with band U(1).",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_15_GERBES",
+   "old": "General nonabelian gerbes require additional conventions.",
+   "new": "General nonabelian gerbes require additional conventions, which the Range line of ST14 states. See Breen, [Notes on 1- and 2-gerbes](https://arxiv.org/abs/math/0611317), and for principal ∞-bundles Nikolaus, Schreiber and Stevenson, [Principal ∞-bundles: general theory](https://arxiv.org/abs/1207.0248), J. Homotopy Relat. Struct. 10 (2015). Gerbes with connection go back to Brylinski, *Loop Spaces, Characteristic Classes and Geometric Quantization* (1993), and Murray, [Bundle gerbes](https://arxiv.org/abs/dg-ga/9407015), J. London Math. Soc. 54 (1996).",
+   "kind": "source",
+   "why": "The Range lines of ST13 and ST14 and the section ST26 rest on these works.",
+   "witness": "Breen treats nonabelian gerbes and their 2-groups, Nikolaus, Schreiber and Stevenson torsors under group objects of ∞-topoi, Brylinski connective structures and curvings, and Murray bundle gerbes.",
+   "source": "Titles, authors and years confirmed by search."
+  },
+  {
+   "at": "page:OBJECTS_15_ORBIFOLDS",
+   "old": "ST08 and ST19 use complex algebraic stacks.",
+   "new": "ST08 and ST19 use complex algebraic stacks, and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) stacky curves over any field.",
+   "kind": "reference",
+   "why": "The page now has a section on stacky curves in general.",
+   "witness": "ST24 defines stacky curves with any finite set of points and orders.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_15_ORBIFOLDS",
+   "old": "The Seifert model specifies both the three-dimensional total space and the orbifold base.",
+   "new": "The Seifert model specifies both the three-dimensional total space and the orbifold base, in ST12 for one family and in [ST25](OBJECTS_15_ORBIFOLDS.md#st25) in general.",
+   "kind": "reference",
+   "why": "The page now has a section on Seifert fibrations in general.",
+   "witness": "ST25 classifies Seifert fibrations over two-dimensional orbifolds.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_15_ORBIFOLDS",
+   "old": "and Adem, Leida and Ruan, *Orbifolds and Stringy Topology*.",
+   "new": "Adem, Leida and Ruan, *Orbifolds and Stringy Topology*, Watts, [The differential structure of an orbifold](https://arxiv.org/abs/1503.01740), Rocky Mountain J. Math. 47 (2017), for the smooth functions in ST11, and the correction of Geiges and Lange, [arXiv 2009.08767](https://arxiv.org/abs/2009.08767), Abh. Math. Semin. Univ. Hambg. 91 (2021), which concerns nonorientable bases.",
+   "kind": "source",
+   "why": "The statement on smooth functions in ST11 had no source, and the paper of Geiges and Lange has a correction.",
+   "witness": "Watts shows that the smooth functions of an effective orbifold, as a diffeological space, determine its local groups. The correction concerns Seifert fibrations of lens spaces over nonorientable bases, such as the oriented one over the projective plane with one exceptional fiber (α,1), whose fundamental group is ℤ/4α.",
+   "source": "Watts, The differential structure of an orbifold, arXiv 1503.01740, Rocky Mountain J. Math. 47 (2017), 289–327. Geiges and Lange, correction, arXiv 2009.08767. Both seen in search results."
+  }
+ ],
+ "new": [
+  {
+   "id": "DG18",
+   "row": "O14-001",
+   "page": "OBJECTS_14_TROPICAL",
+   "model": "Tropical cycles and abstract tropical curves",
+   "families": [
+    "T30",
+    "T03"
+   ],
+   "msc": [
+    "14T15",
+    "14T10",
+    "14T20"
+   ],
+   "scope": "Balanced weighted complexes, spaces glued from them, and metric graphs with a genus at each vertex",
+   "table": {
+    "Structure": "Let N be a lattice of rank n. A weighted complex of dimension d in N_ℝ is a polyhedral complex as in [DG02](OBJECTS_14_TROPICAL.md#dg02) with rational slopes, of which every bounded set meets finitely many cells. Its maximal cells have dimension d and carry integers m(σ). For a cell τ let N_τ ⊂ N be the lattice of its directions. For a d-cell σ with a face τ of dimension d−1 let v_σ be the generator of N_σ/N_τ that points from τ into σ. The complex is balanced if Σm(σ)v_σ = 0 in N/N_τ for every such τ, with the sum over the d-cells σ that contain τ",
+    "Symmetry": "Maps x ↦ Ax+b with A ∈ GL(N) and b ∈ N_ℝ carry cycles to cycles. An abstract curve has the group of isometries that preserve the genera",
+    "Dimension": "A d-cycle is pure of dimension d. A stable abstract curve of genus g ≥ 2 without marked points has at most 3g−3 edges, with equality exactly if every vertex has valence three and genus zero",
+    "Classification": "A tropical d-cycle is a balanced complex up to subdivision and up to cells of weight zero. The d-cycles in N_ℝ form an abelian group, with the union as sum and with added weights. Two abstract curves are the same if an isometry matches the genera, where a vertex of genus zero and valence two counts as an interior point of an edge",
+    "Realization": "A closed integral subvariety of dimension d in a torus over an algebraically closed field gives a d-cycle with positive weights, see [DG01](OBJECTS_14_TROPICAL.md#dg01). A smooth projective curve over a non-Archimedean field gives an abstract curve, see below"
+   },
+   "G": "A continuous map from an abstract curve Γ without its points at infinity to N_ℝ that is affine with integral slopes on every edge and has outgoing slopes with sum zero at every vertex is called a parametrized tropical curve. Its image is a 1-cycle, with weights the lattice lengths of the slopes.",
+   "T": "On a compact Γ with finite edges and all genera zero, divisors of degree zero modulo divisors of piecewise linear functions with integral slopes form the real torus H₁(Γ,ℝ)/H₁(Γ,ℤ) of dimension b₁(Γ). No tensor category with a fiber functor is specified.",
+   "Cn": "The edge lengths give a measure and a Laplacian on Γ. The algebra of continuous functions retains neither the lengths nor the genera.",
+   "Sch": "On a curve the continuous functions with integral slopes on the edges and slopes of sum zero at every vertex form a sheaf. It takes the place of the invertible functions, and its first cohomology group classifies tropical line bundles.",
+   "extra": "**Abstract varieties.** An abstract tropical cycle is a Hausdorff space with a weighted polyhedral structure and an atlas whose charts identify open subsets with open subsets of cycles in spaces ℝⁿ. Coordinate changes are restrictions of maps x ↦ Ax+b with an integral matrix A and real b. If all weights are positive, many authors call it a tropical variety. The quotient of N_ℝ by a lattice of rank n, with weight one, is an example that has no embedding in any ℝᵐ by such maps, because affine functions on it are constant.\n\n**Abstract curves.** An abstract tropical curve is a finite connected graph Γ with a length in (0,∞] for every edge and an integer g(v) ≥ 0 for every vertex. An edge of infinite length ends in a vertex of valence one and genus zero, its point at infinity. The genus of Γ is b₁(Γ)+Σg(v). Γ is stable if 2g(v)−2+val(v) > 0 at every other vertex, where loops count twice in the valence val(v). If g(v)=0 and val(v)=k ≥ 2, a neighborhood of v has the chart of the k rays spanned by the unit vectors in ℝᵏ/ℝ(1,…,1). So Γ without its vertices of valence one is an abstract cycle of dimension one if all genera are zero. The stable curves of genus g with n marked points at infinity form a generalized cone complex as in [DG07](OBJECTS_14_CONES.md#dg07), of dimension 3g−3+n for 2g−2+n > 0.\n\n**From algebraic curves.** Let K be an algebraically closed field, complete for a nontrivial non-Archimedean absolute value, and X a smooth projective connected curve of genus g ≥ 2 over K. X has a unique stable model over the valuation ring. The graph with one vertex for each component of the special fiber and one edge for each node is an abstract tropical curve of genus g. Here g(v) is the genus of the normalized component, and a node with local equation uv=f gives an edge of length −log|f|.",
+   "paras": [
+    [
+     "Evidence",
+     "Allermann and Rau, [First steps in tropical intersection theory](https://arxiv.org/abs/0709.3705), for cycles, their sums and abstract cycles. Mikhalkin and Zharkov, [Tropical curves, their Jacobians and theta functions](https://arxiv.org/abs/math/0612267), for metric graphs and Jacobians. Brannetti, Melo and Viviani, [On the tropical Torelli map](https://arxiv.org/abs/0907.3324), and Chan, [Combinatorics of the tropical Torelli map](https://arxiv.org/abs/1012.4539), for genera at vertices. Abramovich, Caporaso and Payne, [The tropicalization of the moduli space of curves](https://arxiv.org/abs/1212.0373), for the moduli space. Katz and Payne, [Realization spaces for tropical fans](https://arxiv.org/abs/0909.4582), for the Check. For curves of genus one Speyer, [Uniformizing tropical curves I](https://arxiv.org/abs/0711.2677), studies which parametrized tropical curves come from algebraic curves."
+    ],
+    [
+     "Check",
+     "In ℝ⁷/ℝ(1,…,1) with the lattice ℤ⁷/ℤ(1,…,1) let e_p be the image of the unit vector for a point p of the Fano plane and e_ℓ the sum of the three e_p with p on the line ℓ. The 21 cones spanned by e_p and e_ℓ with p ∈ ℓ form a 2-cycle with weights one. Around e_ℓ the neighbors add up to e_ℓ. Around e_p the three lines through p add up to 3e_p plus the other six vectors, which is 2e_p. Both sums vanish modulo the ray. By the theorem of Katz and Payne this cycle comes from a surface over K exactly if the Fano plane has a representation over K, that is, in characteristic two. Otherwise move four points, no three on a line, to (1,0,0), (0,1,0), (0,0,1) and (1,1,1). The other three points are then (1,1,0), (1,0,1) and (0,1,1), with determinant −2, and they do not lie on a line."
+    ]
+   ],
+   "link": {
+    "to": "DG02",
+    "type": "ET08.equips",
+    "text": "A tropical cycle is a polyhedral complex with rational slopes and balanced integer weights, up to subdivision.",
+    "reverse": "Forgetting the weights of a tropical cycle leaves a polyhedral complex with rational slopes."
+   },
+   "why": "Tropical varieties are also defined without an algebraic variety, as balanced complexes, as spaces glued from them and as metric graphs. No review defined these objects.",
+   "witness": "Balancing of the Fano fan was computed in exact integers for all 14 rays, and it fails when one line is removed. For a stable graph with E edges and V vertices the sum of 2g(v)−2+val(v) is 2g−2, so V ≤ 2g−2, and g=E−V+1+Σg(v) gives E ≤ 3g−3−Σg(v). Equality forces genus zero and valence three at every vertex. The rays spanned by the unit vectors in ℝᵏ/ℝ(1,…,1) have sum zero, which is the balancing condition at a vertex. A definition that asks for an algebraic variety would exclude the Fano fan over ℂ.",
+   "source": "Allermann and Rau, arXiv 0709.3705. Mikhalkin and Zharkov, arXiv math/0612267. Brannetti, Melo and Viviani, arXiv 0907.3324. Chan, arXiv 1012.4539. Katz and Payne, arXiv 0909.4582. Derivation for the counts."
+  },
+  {
+   "id": "DG19",
+   "row": "O14-011",
+   "page": "OBJECTS_14_ABSOLUTE",
+   "model": "Definitions of schemes over 𝔽₁ side by side",
+   "families": [
+    "T26",
+    "T27"
+   ],
+   "msc": [
+    "14A23",
+    "18C15",
+    "14M25"
+   ],
+   "scope": "Six readings of the name scheme over 𝔽₁, with objects, maps, extension to ℤ and what separates them",
+   "table": {
+    "Structure": "No field has one element. Each reading names a category of objects and a functor X ↦ X_ℤ, the extension to ℤ, into schemes. In the readings 1, 2, 3 and 6 a base object Spec 𝔽₁ has extension Spec ℤ. The six readings stand in the table below",
+    "Symmetry": "In the readings 1, 3 and 6, and in reading 2 with ψ_p(t)=tᵖ, the affine line with coordinate t has the identity as its only automorphism. Over ℤ it has the automorphisms t ↦ ±t+b",
+    "Dimension": "In reading 1 affine n-space has chains of n+1 points and 𝔾_mⁿ has a single point, and both have dimension n+1 over ℤ. In reading 2 the base is Spec ℤ with its only Λ-structure and has dimension one",
+    "Classification": "The six categories are not equivalent. Monoid schemes with zero embed fully faithfully in 3 and 6. The functor M ↦ ℤ₀[M] with ψ_p[m]=[mᵖ] from monoids with zero to Λ-rings is faithful and not full. For N={0,1,e} with e²=e the Λ-map ℤ[t] → ℤ₀[N] with t ↦ 1−e comes from no map of monoids",
+    "Realization": "X_ℤ is an ordinary scheme in every reading. In 3 and 6 each scheme over ℤ is itself an object over 𝔽₁ with X_ℤ=X. In 1 and 2 many schemes have no model. ℤ[i] has no Λ-structure, because ψ₂(i) would be i or −i, and neither is congruent to i²=−1 modulo 2"
+   },
+   "G": "For a monoid M with zero and a commutative ring R the R-points of ℤ₀[M] are the maps of monoids with zero M → (R,·). A field enters only through its multiplicative monoid.",
+   "T": "No reading comes with a tensor category and a fiber functor from which groups over 𝔽₁ are recovered. Following Tits, several authors take the Weyl group of a split reductive group as its group of points over 𝔽₁.",
+   "Cn": "Reading 4 contains a complex algebra and the first version of reading 5 a complex variety among its data. No operator algebra is attached to an object.",
+   "Sch": "Toën and Vaquié define schemes relative to the category of sets as sheaves for a Zariski topology on commutative monoids. Vezzani proved that these are the monoid schemes without zero of reading 1.",
+   "extra": "| Reading | Objects over 𝔽₁ | X_ℤ |\n|---|---|---|\n| 1. Monoid schemes. Kato and Deitmar without zero, Connes and Consani with zero | Spaces with a sheaf of monoids, locally the spectrum of a monoid, see [DG09](OBJECTS_14_ABSOLUTE.md#dg09) and [DG11](OBJECTS_14_ABSOLUTE.md#dg11) | glued from ℤ[M] or ℤ₀[M] |\n| 2. Λ-schemes. Borger | Schemes with a Λ-structure, which for schemes flat over ℤ is a commuting family of lifts of Frobenius, see [DG17](OBJECTS_14_ABSOLUTE.md#dg17) | the scheme without its Λ-structure |\n| 3. Blue schemes. Lorscheid | Locally the spectrum of a blueprint, in two versions, see [DG10](OBJECTS_14_ABSOLUTE.md#dg10) | glued from the universal rings |\n| 4. Varieties of Soulé | Points in finite flat rings with a complex algebra and a universal scheme, defined below | the universal scheme |\n| 5. Schemes of Connes and Consani | A monoid scheme with zero, a scheme and a comparison map, defined below with an earlier version | the scheme in the data |\n| 6. Generalized schemes. Durov | Locally the spectrum of a generalized ring with a constant, defined below | glued after an addition is adjoined |\n\n**Reading 4.** A gadget is a functor X from the commutative rings that are finite and flat over ℤ to sets, a complex algebra 𝒜 and for every x ∈ X(R) a homomorphism 𝒜 → R⊗ℂ, natural in R. A map of gadgets is a natural transformation X → X′ with a homomorphism 𝒜′ → 𝒜 that respects the homomorphisms to R⊗ℂ. An affine scheme V of finite type over ℤ gives a gadget with the sets V(R) and the algebra 𝒪(V)⊗ℂ. An affine variety over 𝔽₁ is a gadget X with finite sets X(R) for which there are an affine scheme X_ℤ of finite type over ℤ and a map i from X to the gadget of X_ℤ with two properties. It is injective on the sets X(R) and on the algebras. Every map from X to the gadget of an affine scheme V of finite type over ℤ is i followed by a unique map X_ℤ → V.\n\n**Reading 5.** The earlier version replaces the rings R by finite abelian groups D, with ℂ[D] in place of R⊗ℂ, and 𝒜 by a complex variety. It asks for the same universal property and for a grading of the sets X(D). In the later version a scheme over 𝔽₁ is a triple of a monoid scheme with zero Y, a scheme Z over ℤ and a map Y_ℤ → Z that is bijective on K-points for every field K. Maps are pairs of maps that commute with it. If Z is the disjoint union of locally closed subschemes T₁,…,T_r, each isomorphic to a split torus, then Y = ⊔Tᵢ with the inclusions is an example, as for ℙ¹ = 𝔾_m ∪ {0} ∪ {∞}.\n\n**Reading 6.** A generalized ring consists of sets Σ(n) of operations with n arguments for n ≥ 0 that contain the projections, are closed under substitution and commute with each other. This is a commutative monad on sets that preserves filtered colimits. A commutative ring R has Σ(n)=Rⁿ, the linear forms, and a monoid M without zero has Σ(n)=M×{1,…,n}, the operations x ↦ m·xᵢ. Two constants commute only if they are equal, so there is at most one, and Σ lies over 𝔽₁ if it has one. 𝔽₁ itself has the projections and the constant 0. An ideal is a subset of Σ(1) that contains t(a₁,…,aₙ) for every t ∈ Σ(n) and all aᵢ in it. Prime ideals are proper ideals with multiplicatively closed complement, and the spectrum is glued from them with localizations. X_ℤ arises by adjoining an operation + with neutral element 0 that commutes with all others. Every operation is then a sum of operations with one argument, so the result is an ordinary commutative ring.",
+   "paras": [
+    [
+     "Evidence",
+     "Deitmar, [Schemes over 𝔽₁](https://arxiv.org/abs/math/0404185), Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146), Lorscheid, [The geometry of blueprints, Part I](https://arxiv.org/abs/1103.1745), Soulé, *Les variétés sur le corps à un élément* (2004), Connes and Consani, [On the notion of geometry over 𝔽₁](https://arxiv.org/abs/0809.2926) and [Schemes over 𝔽₁ and zeta functions](https://arxiv.org/abs/0903.2024), and Durov, [New approach to Arakelov geometry](https://arxiv.org/abs/0704.2030), for the six readings. Toën and Vaquié, [Au-dessous de Spec ℤ](https://arxiv.org/abs/math/0509684), and Vezzani, [Deitmar's versus Toën–Vaquié's schemes over 𝔽₁](https://arxiv.org/abs/1005.0287). López Peña and Lorscheid compare the definitions in [Mapping 𝔽₁-land](https://arxiv.org/abs/0909.0069) and treat SL₂ and unions of tori in [Torified varieties and their geometries over 𝔽₁](https://arxiv.org/abs/0903.2173). Haran, and Connes and Consani with [Γ-rings](https://arxiv.org/abs/1502.05585), give further frameworks."
+    ],
+    [
+     "Check",
+     "ℙⁿ has 1+q+…+qⁿ points over 𝔽_q, and the value of this polynomial at q=1 is n+1. In reading 1 with zero there are 2ⁿ⁺¹−1 maps from Spec 𝔽₁ to ℙⁿ, one for every point of the monoid scheme. This is the value at q=2, since {0,1} is also the multiplicative monoid of 𝔽₂. Without zero there is one map, to the open point. The number n+1 counts the closed points of the monoid scheme, which are the fixed points of the torus."
+    ]
+   ],
+   "link": {
+    "to": "DG11",
+    "type": "ET07.choose-model",
+    "text": "Choosing reading 1 with zero gives the model of DG11, where a scheme over 𝔽₁ is a pointed monoid scheme.",
+    "reverse": "The monoid reading of DG11 is one of six inequivalent definitions of schemes over 𝔽₁ compared in DG19."
+   },
+   "why": "The manuscript names 𝔽₁-schemes without a definition. The literature has inequivalent ones, of which the register treated three. Stating all of them lets the author settle the name with one word.",
+   "witness": "A map from Spec {0,1} to ℙⁿ is a point x with a local map from its stalk to {0,1}, and exactly one such map exists, which sends the units to 1 and the other elements to 0. ℙⁿ has one point for every nonempty subset of its n+1 coordinates, so there are 2ⁿ⁺¹−1. A local map to {1} exists only where all elements are units. For ℤ₀[N] with N={0,1,e} one has ℤ₀[N]=ℤ×ℤ with ψ_p the identity, and the elements a with aᵖ=a for all p are the four idempotents, of which 1−e is not in N. For t ↦ a(t) to commute with all ψ_p one needs a(tᵖ)=a(t)ᵖ, and for p=2 comparing the two highest terms gives a=0 or a=tᵐ, so t ↦ −t is excluded. In ℤ[i] neither 1+i nor 1−i is divisible by 2. A text that identified the readings would have to produce a Λ-structure on ℤ[i], which reading 3 admits as a blueprint.",
+   "source": "The works in Evidence. The definitions of readings 4 and 5 follow the recollections in López Peña and Lorscheid, arXiv 0903.2173, and in Lorscheid, arXiv 1103.1745, seen in search results. Derivation for the examples."
+  },
+  {
+   "id": "ST24",
+   "row": "O15-010",
+   "page": "OBJECTS_15_ORBIFOLDS",
+   "model": "Stacky curves with any finite set of points and orders",
+   "families": [
+    "T32",
+    "T26"
+   ],
+   "msc": [
+    "14D23",
+    "14H30",
+    "14A20"
+   ],
+   "scope": "Stacky curves over a field with any finite set of points and orders, Geigle–Lenzing lines, uniformization",
+   "table": {
+    "Structure": "A stacky curve over a field k is a smooth separated Deligne–Mumford stack 𝒳 of finite type over k, geometrically connected and of dimension one, with a dense open substack that is a scheme. Its coarse space X is a smooth curve. 𝒳 is tame if its stabilizers have order prime to the characteristic of k. A tame stacky curve is the iterated root stack of X, as in [ST19](OBJECTS_15_ORBIFOLDS.md#st19), along distinct closed points P₁,…,P_r with separable residue fields and orders e₁,…,e_r ≥ 2 prime to the characteristic",
+    "Symmetry": "An isomorphism of tame stacky curves is an isomorphism of the coarse curves that matches the points and their orders. It is unique up to a unique 2-isomorphism, since the identity has only the trivial 2-automorphism when the generic stabilizer is trivial",
+    "Dimension": "Dimension one. For proper X of genus g the orbifold Euler characteristic is χ(𝒳) = 2 − 2g − Σ(1 − 1/eᵢ)·deg Pᵢ with deg Pᵢ = [κ(Pᵢ):k], and the canonical divisor of 𝒳 has degree −χ(𝒳)",
+    "Classification": "Tame stacky curves correspond to the data (X; P₁,e₁; …; P_r,e_r) up to isomorphisms of X that match points and orders. For proper X over ℂ the topological type is (g; e₁,…,e_r), and 𝒳 is spherical, Euclidean or hyperbolic as χ(𝒳) is positive, zero or negative",
+    "Realization": "Over ℂ a proper stacky curve is the quotient [Y/G] of a smooth proper curve by a finite group, unless it is ℙ¹ with one stacky point or with two of different orders. Its analytic space is a closed orientable orbifold of dimension two without mirrors"
+   },
+   "G": "Over a test T a map to 𝒳 is a map f: T → X with line bundles Mᵢ, sections sᵢ and isomorphisms Mᵢ^{eᵢ} ≅ f*𝒪(Pᵢ) that carry sᵢ^{eᵢ} to the canonical section, for i = 1,…,r.",
+   "T": "Vector bundles on 𝒳 correspond to parabolic bundles on X with weights in (1/eᵢ)ℤ at Pᵢ (Borne). At a stacky point the fiber is a representation of μ_{eᵢ}, and its characters record the weights.",
+   "Cn": "For a presentation [Y/G] over ℂ the crossed product C(Y) ⋊ G represents 𝒳 up to Morita equivalence. For proper X of genus g its K-theory has rank 2 + Σ(eᵢ − 1) in even degree and 2g in odd degree.",
+   "Sch": "Coherent sheaves on 𝒳 are μ_{eᵢ}-equivariant coherent sheaves in the charts of ST19. Pushforward to X is exact for tame 𝒳 and forgets the weights.",
+   "extra": "**Lines of Geigle and Lenzing.** Let λ₁,…,λ_n be distinct points of ℙ¹(k), with λ₁ = ∞, λ₂ = 0 and λᵢ ∈ k× for i ≥ 3, and let p₁,…,p_n ≥ 1. Let L be the abelian group generated by x₁,…,x_n with p₁x₁ = … = p_nx_n, and S the L-graded algebra k[X₁,…,X_n] modulo Xᵢ^{pᵢ} − X₂^{p₂} + λᵢX₁^{p₁} for i ≥ 3, with deg Xᵢ = xᵢ. The weighted projective line is the quotient stack of Spec S minus the origin by Spec k[L]. Its coherent sheaves are the finitely generated L-graded S-modules modulo those of finite length. It is the root stack of ℙ¹ at the λᵢ with orders pᵢ, its Picard group is L, and its derived category of coherent sheaves is equivalent to that of modules over the canonical algebra of Ringel with the same data (Geigle and Lenzing). For n ≤ 2 and coprime weights it is ℙ(p₁,p₂) of [ST08](OBJECTS_15_ORBIFOLDS.md#st08). With three points of order at least two it is no ℙ(a,b).\n\n**Generic stabilizer and wild points.** If the generic stabilizer is a nontrivial group H, rigidification along H (Abramovich, Corti and Vistoli) gives a gerbe over a stacky curve as above. For example ℙ(4,6) → ℙ(2,3) is the μ₂-gerbe of square roots of 𝒪(1). If p = char k divides the order of a stabilizer, the stacky point is wild, and its order no longer determines it: Kobin finds infinitely many pairwise nonisomorphic stacky curves over ℙ¹ with one point with stabilizer ℤ/p. A root stack of an order divisible by p is a tame Artin stack with stabilizer μ_e and no Deligne–Mumford stack.\n\n**Uniformization.** Over ℂ the orbifold fundamental group of a proper stacky curve is ⟨a₁,b₁,…,a_g,b_g,c₁,…,c_r | c₁^{e₁} = … = c_r^{e_r} = [a₁,b₁]⋯[a_g,b_g]c₁⋯c_r = 1⟩. Unless 𝒳 is ℙ¹ with one stacky point or with two of different orders, its universal cover is ℙ¹, ℂ or the upper half plane as χ(𝒳) is positive, zero or negative, and 𝒳 is the quotient by this group. The modular stack of level 13 in [U06](OBJECTS_12_QUOTIENTS.md#u06) has generic stabilizer ±1. Its rigidification has genus zero, two punctures and points of orders 2, 2, 3 and 3, so χ = 2 − 2 − 2·(1/2) − 2·(2/3) = −7/3.",
+   "paras": [
+    [
+     "Evidence",
+     "Behrend and Noohi, [Uniformization of Deligne–Mumford curves](https://arxiv.org/abs/math/0504309), Voight and Zureick-Brown, [The canonical ring of a stacky curve](https://arxiv.org/abs/1501.04657), and Geraschenko and Satriano, [A \"bottom up\" characterization of smooth Deligne–Mumford stacks](https://arxiv.org/abs/1503.05478), for stacky curves and root stacks. Geigle and Lenzing, *A class of weighted projective curves arising in representation theory of finite dimensional algebras* (1987). Borne, [Fibrés paraboliques et champ des racines](https://arxiv.org/abs/math/0604458). Kobin, [Artin–Schreier root stacks](https://arxiv.org/abs/1910.03146). Abramovich, Corti and Vistoli, *Twisted bundles and admissible covers* (2003), for rigidification."
+    ],
+    [
+     "Check",
+     "For the orders (2,3,7) over ℂ, χ = 2 − 1/2 − 2/3 − 6/7 = −1/42. The group PSL₂(𝔽₇) of order 168 has elements x and y of orders 2 and 3 whose product has order 7, and they generate it. Sending c₁, c₂, c₃ to x, y, (xy)⁻¹ gives a surjection with torsion-free kernel, so the corresponding cover is a smooth curve Y with χ(Y) = 168·(−1/42) = −4, of genus three. It is the Klein quartic. For the orders (2,3,5), χ = 1/30, and the icosahedral group of order 60 gives χ(Y) = 2, so Y = ℙ¹."
+    ]
+   ],
+   "link": {
+    "to": "ST19",
+    "type": "ET05.specializes-to",
+    "text": "One stacky point over ℂ specializes the stacky curves of ST24 to the root stack of ST19.",
+    "reverse": "The root stack of ST19 is the case of ST24 with one stacky point over ℂ."
+   },
+   "why": "The manuscript names stacky curves, weighted projective lines with several weighted points and orbifold bases of Seifert fibrations. No review defined a stacky curve with any finite set of points and orders.",
+   "witness": "The Euler characteristics were computed exactly. In PSL₂(𝔽₇) an enumeration of its 168 elements found x of order 2 and y of order 3 with xy of order 7 that generate the group. Torsion in the orbifold fundamental group is conjugate into some ⟨cᵢ⟩, so the kernel is torsion-free when each cᵢ maps to an element of order eᵢ. Separability is needed: over k = 𝔽_p(a) with p odd the root of order two at the point xᵖ = a is the chart u² = xᵖ − a, which is singular over the algebraic closure at u = 0, x = a^{1/p}, since the derivative in x vanishes. For coprime a, b the grading group ⟨x₁,x₂ | ax₁ = bx₂⟩ is ℤ, so the line with two points is ℙ(a,b). For a = b = 2 it is ℤ⊕ℤ/2, which a definition through ℙ(a,b) alone would miss.",
+   "source": "Behrend and Noohi, arXiv math/0504309. Voight and Zureick-Brown, arXiv 1501.04657. Geraschenko and Satriano, arXiv 1503.05478. Geigle and Lenzing (1987). Borne, arXiv math/0604458. Kobin, arXiv 1910.03146. Derivation for the examples."
+  },
+  {
+   "id": "ST25",
+   "row": "O15-012",
+   "page": "OBJECTS_15_ORBIFOLDS",
+   "model": "Seifert fibrations over two-dimensional orbifolds",
+   "families": [
+    "T32",
+    "T23",
+    "T08"
+   ],
+   "msc": [
+    "55R55",
+    "57K30",
+    "57R18"
+   ],
+   "scope": "Circle bundles over orbifolds of dimension two: Seifert invariants, Euler number, π₁ and geometry",
+   "table": {
+    "Structure": "A Seifert fibration is a map p: M → B of smooth stacks onto an orbifold B of dimension two that is a bundle with fiber S¹ and structure group O(2). Over a chart [U/Γ] of B it is [(U×S¹)/Γ] for a homomorphism Γ → O(2). B may have mirrors or be ineffective, and M may have isotropy. M is a three-manifold exactly if every stabilizer Γ_u acts freely on S¹, that is, injectively through rotations, so that Γ_u is cyclic",
+    "Symmetry": "Isomorphisms are isomorphisms of M that carry fibers to fibers and cover an isomorphism of B. Reversing the orientation of M replaces every βᵢ below by −βᵢ and e by −e",
+    "Dimension": "M has dimension three, B dimension two and the fibers dimension one. Near an exceptional fiber of a manifold M with stabilizer of order α the regular fibers wind α times around it",
+    "Classification": "Let M be a closed oriented three-manifold fibered over a base without mirrors whose surface is orientable of genus g. Its data are coprime pairs (α₁,β₁),…,(α_r,β_r) with αᵢ ≥ 1, where the αᵢ ≥ 2 are the orders of the stabilizers, and its Euler number is e = −Σβᵢ/αᵢ. Two data give fibrations that are isomorphic by a map preserving both orientations exactly if they have the same g, the same classes βᵢ/αᵢ modulo ℤ with αᵢ ≥ 2, counted with multiplicity, and the same e (Neumann and Raymond). Every datum occurs",
+    "Realization": "One manifold can carry several fibrations: S³ fibers over the orbifold of [ST08](OBJECTS_15_ORBIFOLDS.md#st08) for every coprime pair a, b, as in ST12. The unit tangent bundle of a closed orientable orbifold B of dimension two without mirrors is fibered over B with e = ±χ(B)"
+   },
+   "G": "A test map T → B pulls p back to a bundle of circles over T with structure group O(2). It is a principal S¹-bundle exactly if the structure group reduces to SO(2), which an action of S¹ on M with quotient B provides.",
+   "T": "If the structure group reduces to SO(2), M is the unit circle bundle of an orbifold line bundle on B whose degree is e up to sign. Otherwise characters of S¹ give no line bundles on B.",
+   "Cn": "If S¹ acts on M with quotient B, the crossed product C(M) ⋊ S¹ is Morita equivalent to the groupoid C∗-algebra of B, so it forgets e.",
+   "Sch": "If M and B are orientable, the class h of a regular fiber is central in π₁(M), and local systems on M restrict to representations of h. Over a nonorientable surface with M orientable, loops that reverse the orientation of the base invert h.",
+   "extra": "**Fundamental group and homology.** With the data above π₁(M) = ⟨a₁,b₁,…,a_g,b_g,c₁,…,c_r,h | h central, cᵢ^{αᵢ}h^{βᵢ} = 1, [a₁,b₁]⋯[a_g,b_g]c₁⋯c_r = 1⟩. For an orientable M over a nonorientable surface with crosscaps v₁,…,v_k the relations are vⱼhvⱼ⁻¹ = h⁻¹, cᵢh = hcᵢ, cᵢ^{αᵢ}h^{βᵢ} = 1 and v₁²⋯v_k²c₁⋯c_r = 1. For an orientable surface b₁(M) is 2g if e ≠ 0 and 2g + 1 if e = 0. For g = 0 and e ≠ 0 the group H₁(M) is finite of order α₁⋯α_r·|e|.\n\n**Geometry and examples.** A closed Seifert manifold has the geometry S³ if χ(B) > 0 and e ≠ 0, S²×ℝ if χ(B) > 0 and e = 0, Nil if χ(B) = 0 and e ≠ 0, 𝔼³ if χ(B) = 0 and e = 0, the universal cover of SL₂(ℝ) if χ(B) < 0 and e ≠ 0, and ℍ²×ℝ if χ(B) < 0 and e = 0 (Scott), see [SX23](SUPPLEMENTAL_08_THREE.md#sx23). The Brieskorn sphere Σ(2,3,7) fibers over the sphere with orders 2, 3 and 7 with data (2,1), (3,1), (7,−6) and e = 1/42. Over the projective plane with one exceptional fiber (α,1) the oriented total space has π₁ ≅ ℤ/4α and is a lens space. The correction of Geiges and Lange concerns such fibrations of lens spaces over nonorientable bases.\n\n**Stacks and orbifolds.** The same charts apply if B has mirrors or is ineffective or if M has isotropy. Where Γ_u reflects U and rotates the fiber by π, a manifold M contains a solid Klein bottle, so an orientable manifold has a base without mirrors. Bonahon and Siebenmann classify Seifert fibered 3-orbifolds, whose fibers are circles or intervals, the quotient of a circle by a reflection. Kollár's Seifert 𝔾_m-bundles over normal varieties are the algebraic counterpart.",
+   "paras": [
+    [
+     "Evidence",
+     "Seifert, *Topologie dreidimensionaler gefaserter Räume* (1933). Neumann and Raymond, *Seifert manifolds, plumbing, μ-invariant and orientation reversing maps* (1978), for the invariants. Scott, *The geometries of 3-manifolds* (1983). Bonahon and Siebenmann, *The classification of Seifert fibred 3-orbifolds* (1985). Geiges and Lange, [Seifert fibrations of lens spaces](https://arxiv.org/abs/1608.06844), with the correction arXiv 2009.08767. Kollár, [Seifert 𝔾_m-bundles](https://arxiv.org/abs/math/0404386)."
+    ],
+    [
+     "Check",
+     "The Poincaré homology sphere fibers over the sphere with orders 2, 3 and 5 with data (2,1), (3,1), (5,−4), so e = −1/30. The relation matrix of H₁ in c₁, c₂, c₃, h has rows (2,0,0,1), (0,3,0,1), (0,0,5,−4), (1,1,1,0) and determinant ±1, so H₁ = 0. The data (2,1), (3,1), (5,1) give determinant ±31, so the orders alone do not determine M. Here χ(B) = 1/30 > 0 and e ≠ 0, so the geometry is S³, and π₁ is the binary icosahedral group of order 120, an extension of the icosahedral group of order 60 by the group of order two generated by h."
+    ]
+   ],
+   "link": {
+    "to": "ST12",
+    "type": "ET02.bind-parameters",
+    "text": "Binding the base to ℙ(a,b) with coprime a, b and e = ±1/(ab) gives the fibration of S³ in ST12.",
+    "reverse": "The fibration of S³ in ST12 is the case of ST25 with base ℙ(a,b) and two exceptional fibers."
+   },
+   "why": "The manuscript names Seifert fibered stacks in general. ST12 works one family, and no review gave the invariants, other bases, nonorientable cases or total spaces with isotropy.",
+   "witness": "The orders of H₁ were computed as determinants for several data and agree with α₁⋯α_r·|e|. For the projective plane with one fiber (α,1): c = v⁻², h = c^{−α} = v^{2α}, and vhv⁻¹ = h⁻¹ gives h² = 1, so π₁ is cyclic of order 4α. For Σ(2,3,7), e = −(1/2 + 1/3 − 6/7) = 1/42 and |H₁| = 42·(1/42) = 1. A statement that classified M by the orders αᵢ alone would fail on the two data with orders 2, 3, 5.",
+   "source": "Neumann and Raymond (1978). Scott (1983). Bonahon and Siebenmann (1985). Geiges and Lange, arXiv 1608.06844 and 2009.08767. Derivation for the examples."
+  },
+  {
+   "id": "ST26",
+   "row": "O15-014",
+   "page": "OBJECTS_15_GERBES",
+   "model": "Gerbes with connection",
+   "families": [
+    "T32",
+    "T08"
+   ],
+   "msc": [
+    "53C08",
+    "55R65"
+   ],
+   "scope": "U(1)-gerbes on manifolds with connective structure and curving, classified by differential characters",
+   "table": {
+    "Structure": "Let M be a smooth manifold and 𝒢 a gerbe on M with band the sheaf U(1) of smooth circle-valued functions, as in [ST14](OBJECTS_15_GERBES.md#st14). A connective structure assigns to each local object x a torsor Co(x) under the sheaf iΩ¹ of imaginary one-forms, compatibly with restriction and isomorphisms, such that an automorphism g of x acts on Co(x) by adding g⁻¹dg. A curving assigns to each ∇ ∈ Co(x) an imaginary two-form B(∇) with B(∇+a) = B(∇)+da. The three-form H = dB(∇) is then global and closed",
+    "Symmetry": "Isomorphisms are equivalences of gerbes that carry connective structures and curvings to each other. The automorphisms of a gerbe with connective structure and curving, up to 2-isomorphism, are the circle bundles with flat connection",
+    "Dimension": "Fiber dimension zero over M. The class has degree two in the hypercohomology of the Classification row, and the curvature H is a three-form",
+    "Classification": "Isomorphism classes form the hypercohomology Ȟ²(M; U(1) → iΩ¹ → iΩ²), with d log as first map (Brylinski). It is the group of differential characters of degree three of [PH18](CLASSIFIERS_08_GRAVITY.md#ph18). Forgetting connection and curving maps it onto H³(M;ℤ), and the kernel is iΩ²(M) modulo the closed forms with periods in 2πiℤ",
+    "Realization": "For a closed oriented surface Σ and a smooth map φ: Σ → M the pullback gerbe has an object x, and the holonomy exp ∫_Σ B(∇) for ∇ ∈ Co(x) does not depend on the choices. Bundle gerbes of Murray with connection and curving give the same classes up to stable isomorphism"
+   },
+   "G": "Over a test manifold T an object x with ∇ ∈ Co(x) gives the two-form B(∇) on T. Two such choices differ by a circle bundle with connection, whose curvature changes B(∇).",
+   "T": "Twisted vector bundles of rank n, on which the band acts by scalars, exist only if n times the class in H³(M;ℤ) vanishes, since their determinant trivializes the nth power of the gerbe. No fiber functor is specified.",
+   "Cn": "The underlying gerbe determines a continuous trace algebra over M with Dixmier–Douady class in H³(M;ℤ), up to Morita equivalence. It retains neither the connective structure nor the curving.",
+   "Sch": "The complex U(1) → iΩ¹ → iΩ² satisfies descent for open covers, so gerbes with connective structure and curving form a 2-stack on the site of manifolds.",
+   "extra": "**Cocycles.** On a good open cover {Uᵢ} choose objects xᵢ, isomorphisms xⱼ → xᵢ over Uᵢⱼ and ∇ᵢ ∈ Co(xᵢ). On triple overlaps the isomorphisms differ by gᵢⱼₖ: Uᵢⱼₖ → U(1), the connections give imaginary one-forms Aᵢⱼ with Aⱼₖ − Aᵢₖ + Aᵢⱼ = gᵢⱼₖ⁻¹dgᵢⱼₖ, and the curvings give two-forms Bᵢ = B(∇ᵢ) with Bⱼ − Bᵢ = dAᵢⱼ. Then H = dBᵢ on each Uᵢ, and (g,A,B) is a Čech cocycle of the complex of the Classification row.\n\n**Higher degrees.** The complex U(1) → iΩ¹ → ⋯ → iΩⁿ⁺¹ classifies n-gerbes with connection, the differential characters of degree n+2. For n = 2 these are the 2-gerbes with connection, with the characters of degree four used in [PH18](CLASSIFIERS_08_GRAVITY.md#ph18), and bundle 2-gerbes of Stevenson give them. Breen and Messing define connections on gerbes with nonabelian band, which this section does not treat.",
+   "paras": [
+    [
+     "Evidence",
+     "Brylinski, *Loop Spaces, Characteristic Classes and Geometric Quantization* (1993), for connective structures, curvings and Deligne cohomology. Murray, [Bundle gerbes](https://arxiv.org/abs/dg-ga/9407015) (1996), and Murray and Stevenson, *Bundle gerbes: stable isomorphism and local theory* (2000). Cheeger and Simons, *Differential characters and geometric invariants* (1985). Stevenson, *Bundle 2-gerbes* (2004). Breen and Messing, *Differential geometry of gerbes* (2005)."
+    ],
+    [
+     "Check",
+     "Glue S³ from two balls D₊ and D₋ along a neighborhood of S², and take the gerbe that is trivial on each ball with transition the circle bundle of degree k on S². With a connection of curvature F on that bundle choose curvings B₊ and B₋ with B₊ − B₋ = F on the overlap. By Stokes ∫ H over S³ is ∫ (B₊ − B₋) over S², which is ∫ F = ±2πik. For k ≠ 0 there is no global B with H = dB, since then ∫ H over S³ would vanish. For k = 1 this is the basic gerbe on S³ = SU(2)."
+    ]
+   ],
+   "link": {
+    "to": "ST14",
+    "type": "ET08.equips",
+    "text": "A gerbe with connection equips a gerbe with band U(1) as in ST14 with a connective structure and a curving.",
+    "reverse": "Forgetting connective structure and curving leaves a gerbe with band U(1) as in ST14."
+   },
+   "why": "The manuscript names gerbes in general, and the field of tex:1103 uses a differential refinement. ST14 excludes connections, and no review defined them.",
+   "witness": "∫ over S³ of H equals ∫ over D₊ of dB₊ plus ∫ over D₋ of dB₋, which by Stokes is ∫ over S² of B₊ − B₋ = ∫ F, and the Chern class of the bundle of degree k gives ±2πik. Two curvings on one object differ by a two-form, and two objects with connection differ by a circle bundle with connection, so the holonomy over a closed surface changes by exp of an element of 2πiℤ. A definition that took a global two-form B would miss every gerbe with nonzero class.",
+   "source": "Brylinski (1993). Murray (1996). Murray and Stevenson, J. London Math. Soc. 62 (2000). Derivation for the example."
+  }
+ ],
+ "points": {
+  "P041": {
+   "state": "settled",
+   "how": "DG18 defines tropical cycles and abstract tropical curves. The Range line of DG12 defines tropicalization in toric varieties, and the one of DG01 defines it for all closed subschemes of a torus."
+  },
+  "P042": {
+   "state": "settled",
+   "how": "The Range line of DG07 defines generalized cone complexes, with the quadrant modulo the swap of DG05 as example, and names cone stacks."
+  },
+  "P043": {
+   "state": "settled",
+   "how": "ST24 defines stacky curves with any finite set of points and orders over any field, including the lines of Geigle and Lenzing. ST25 uses them as bases of Seifert fibrations."
+  },
+  "P044": {
+   "state": "settled",
+   "how": "The Range line of ST09 treats [S¹/ℤₙ] for every even n with ℤₙ acting through a reflection, with generic isotropy ℤ_{n/2}."
+  },
+  "P051": {
+   "state": "open",
+   "how": "No section on these pages defines groupoid C∗-algebras, and the point belongs with row O19-011. A definition has to treat the full and the reduced algebra of a groupoid with Haar system and the non-Hausdorff case of L16. Best sources: Renault, A Groupoid Approach to C∗-Algebras (1980), and Connes for non-Hausdorff groupoids."
+  },
+  "P085": {
+   "state": "settled",
+   "how": "The Loss paragraphs of PR07 and PR08 now work the locale of regular open subsets of ℝ, which has no points, and its topos of sheaves, which has none either."
+  },
+  "P117": {
+   "state": "settled",
+   "how": "The references of OBJECTS_14_TROPICAL now cite Katz and Payne, Realization spaces for tropical fans (2011)."
+  },
+  "P118": {
+   "state": "settled",
+   "how": "The references of OBJECTS_14_CONES now cite Kato, Toric singularities (1994), and Kempf, Knudsen, Mumford and Saint-Donat, Toroidal Embeddings I (1973), with Abramovich, Caporaso and Payne and Cavalieri, Chan, Ulirsch and Wise."
+  },
+  "P119": {
+   "state": "settled",
+   "how": "The references of OBJECTS_14_ABSOLUTE now cite Wilkerson, Lambda-rings, binomial domains, and vector bundles over CP(∞), Comm. Algebra 10 (1982)."
+  },
+  "P120": {
+   "state": "settled",
+   "how": "The references of OBJECTS_15_ORBIFOLDS now cite Watts, The differential structure of an orbifold, for the smooth functions in ST11."
+  },
+  "P155": {
+   "state": "open",
+   "how": "Every reading now has a definition: DG09 and DG11 for monoid schemes, DG17 for Λ-schemes, DG10 for blue schemes and DG19 for the readings of Soulé, of Connes and Consani and of Durov. The author has to say which one the entry means."
+  }
+ },
+ "questions": {
+  "log": {
+   "state": "answered",
+   "how": "The Range lines of DG04, DG05, DG06 and DG08 define log structures, log stacks and Kato fans in general and say what fine and saturated add. The convention only narrows the meaning and needs no decision."
+  },
+  "f1": {
+   "state": "needed",
+   "how": "The boundary paragraph after DG17 says what is asked of Spec ℤ over 𝔽₁ and what DG11, DG17 and the other frameworks of DG19 give. If the entry means the open geometry, it stays partial. If it means one of the models, that model resolves it."
+  },
+  "f1-schemes": {
+   "state": "needed",
+   "how": "DG19 defines all six readings side by side, and DG09, DG10, DG11 and DG17 work four of them. One word of the author settles the entry."
+  },
+  "st12-erratum": {
+   "state": "answered",
+   "how": "The references of OBJECTS_15_ORBIFOLDS now name the correction of Geiges and Lange, Abh. Math. Semin. Univ. Hambg. 91 (2021), arXiv 2009.08767. ST25 treats nonorientable bases."
+  },
+  "l-st11": {
+   "state": "answered",
+   "how": "Settled in R07. The references of OBJECTS_15_ORBIFOLDS now name Watts as source for the smooth functions in ST11."
+  }
+ },
+ "implications": [
+  {
+   "review": "DG18",
+   "if": "X is a closed integral subvariety of dimension d of a torus over an algebraically closed nontrivially valued field",
+   "then": "its tropicalization with multiplicities is a tropical d-cycle with positive weights",
+   "on": "DG01 and DG18, tropical cycles in ℝⁿ",
+   "converse": "fails",
+   "witness": "The cone over the Fano plane in ℝ⁷/ℝ(1,…,1) is balanced with weights one and comes from a surface over K exactly if the Fano plane has a representation over K, that is, in characteristic two (Katz and Payne)."
+  },
+  {
+   "review": "DG04",
+   "if": "a log structure is fs",
+   "then": "it is fine",
+   "on": "log structures on schemes",
+   "converse": "fails",
+   "witness": "The cusp Spec k[t²,t³] with chart ⟨2,3⟩ is fine, and 1 = 3 − 2 lies in the group completion with 2·1 in the monoid while 1 is not in it, so it is not saturated."
+  },
+  {
+   "review": "DG05",
+   "if": "X is an algebraic stack with an fs log structure",
+   "then": "its functor on fs log schemes is a stack in the strict étale topology",
+   "on": "the two meanings of log stacks",
+   "converse": "fails",
+   "witness": "T ↦ Γ(T,M_Tᵍᵖ) is such a stack, and over a log point with M̄ = ℕ² the section a−b is pulled back from no minimal object, while every object of a stack of the first kind is pulled back from a strict one."
+  },
+  {
+   "review": "DG09",
+   "if": "X is a monoid scheme without zero",
+   "then": "adding a zero to all stalks gives a monoid scheme with zero with the same space and the same integral extension",
+   "on": "monoid schemes in both versions",
+   "converse": "fails",
+   "witness": "The monoid {0,1,ε} with ε² = 0 has a zero divisor, so its spectrum lies outside the image, and the map t ↦ 0 to the origin of the line comes from no map without zero."
+  },
+  {
+   "review": "DG06",
+   "if": "P is a sharp cancellative finitely generated monoid",
+   "then": "the longest chain of faces of P has length rank Pᵍᵖ",
+   "on": "Kato fans",
+   "converse": "fails",
+   "witness": "ℚ≥0 has the faces {0} and ℚ≥0 and group completion ℚ of rank one, so the conclusion holds while ℚ≥0 is not finitely generated."
+  },
+  {
+   "review": "ST24",
+   "if": "a and b are coprime positive integers",
+   "then": "ℙ(a,b) is a line of Geigle and Lenzing with at most two weighted points",
+   "on": "weighted projective lines",
+   "converse": "fails",
+   "witness": "The grading group ⟨x,y | ax = by⟩ is ℤ for coprime a, b. A line of Geigle and Lenzing with three points of orders 2, 2 and 2 has three stacky points, and ℙ(a,b) has at most two."
+  },
+  {
+   "review": "ST25",
+   "if": "M is a three-manifold Seifert fibered over B",
+   "then": "every stabilizer of B is cyclic",
+   "on": "Seifert fibrations",
+   "converse": "fails",
+   "witness": "The product of the sphere with two points of orders 2 and 3 with S¹, with trivial action on the fiber, has cyclic stabilizers on the base, and its total space has isotropy, so it is no manifold."
+  },
+  {
+   "review": "ST26",
+   "if": "a gerbe with connective structure and curving has H = 0",
+   "then": "its class in H³(M;ℤ) is torsion",
+   "on": "gerbes with connection on manifolds",
+   "converse": "fails",
+   "witness": "H/2πi represents the image of the class in real cohomology, so H = 0 forces a torsion class. The trivial gerbe with curving B and dB ≠ 0 has class zero and H ≠ 0."
+  },
+  {
+   "review": "ST13",
+   "if": "G is a sheaf of abelian groups on a site",
+   "then": "BG is again a group object, so that B²G exists",
+   "on": "classifying objects of sheaves of ordinary groups",
+   "converse": "holds",
+   "witness": "For abelian G the multiplication G × G → G is a homomorphism and deloops. Conversely a group structure on BG gives two products on G = ΩBG with a common unit that commute with each other, so G is abelian by the argument of Eckmann and Hilton."
+  }
+ ],
+ "tests": [
+  {
+   "review": "DG18",
+   "title": "The Fano fan is balanced, and the realizability determinant vanishes only in characteristic two",
+   "code": "L=[(0,1,2),(0,3,4),(0,5,6),(1,3,5),(1,4,6),(2,3,6),(2,4,5)]\ndef e(S): return tuple(1 if i in S else 0 for i in range(7))\ndef add(u,v): return tuple(a+b for a,b in zip(u,v))\ndef on_ray(v,r):  # v lies in Z r + Z(1,...,1)\n    return any(all(v[i]-k*r[i]-t==0 for i in range(7)) for k in range(-9,10) for t in range(-9,10))\ndef balanced(lines):\n    ok=True\n    for l in lines:\n        s=(0,)*7\n        for p in l: s=add(s,e({p}))\n        ok=ok and on_ray(s,e(set(l)))\n    for p in range(7):\n        s=(0,)*7\n        for l in lines:\n            if p in l: s=add(s,e(set(l)))\n        ok=ok and on_ray(s,e({p}))\n    return ok\nassert balanced(L)\nassert not balanced(L[:-1])\nm=[(1,1,0),(1,0,1),(0,1,1)]\nd=m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])+m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0])\nassert d==-2 and d%2==0 and d%3!=0\n"
+  },
+  {
+   "review": "DG03",
+   "title": "Boolean 2×2 matrices form an idempotent semiring with noncommutative multiplication",
+   "code": "from itertools import product\nM=[((a,b),(c,d)) for a,b,c,d in product((0,1),repeat=4)]\nadd=lambda x,y: tuple(tuple(x[i][j]|y[i][j] for j in range(2)) for i in range(2))\nmul=lambda x,y: tuple(tuple(max(x[i][k]&y[k][j] for k in range(2)) for j in range(2)) for i in range(2))\nZ=((0,0),(0,0)); I=((1,0),(0,1))\nfor x in M:\n    assert add(x,x)==x and mul(x,I)==x==mul(I,x) and mul(x,Z)==Z==mul(Z,x)\n    for y in M:\n        for z in M:\n            assert mul(x,add(y,z))==add(mul(x,y),mul(x,z)) and mul(add(x,y),z)==add(mul(x,z),mul(y,z))\n            assert mul(mul(x,y),z)==mul(x,mul(y,z))\nE12=((0,1),(0,0)); E21=((0,0),(1,0))\nassert mul(E12,E21)==((1,0),(0,0)) and mul(E21,E12)==((0,0),(0,1))\nassert not all(mul(x,y)==mul(y,x) for x in M for y in M)\n"
+  },
+  {
+   "review": "ST25",
+   "title": "Order of H₁ of Seifert manifolds over the sphere and Euler characteristics of the bases",
+   "code": "from fractions import Fraction as F\nfrom math import prod\ndef det(M):\n    M=[[F(x) for x in r] for r in M]; n=len(M); d=F(1)\n    for i in range(n):\n        j=next((r for r in range(i,n) if M[r][i]!=0),None)\n        if j is None: return F(0)\n        if j!=i: M[i],M[j]=M[j],M[i]; d=-d\n        d*=M[i][i]\n        for r in range(i+1,n):\n            f=M[r][i]/M[i][i]; M[r]=[a-f*b for a,b in zip(M[r],M[i])]\n    return d\ndef H1(inv):  # base of genus 0: generators c_1..c_r and h\n    r=len(inv)\n    return abs(det([[a if j==i else 0 for j in range(r)]+[b] for i,(a,b) in enumerate(inv)]+[[1]*r+[0]]))\ne=lambda inv: -sum(F(b,a) for a,b in inv)\nP=((2,1),(3,1),(5,-4))\nassert H1(P)==1 and e(P)==F(-1,30) and H1(P)!=30\nassert H1(((2,1),(3,1),(5,1)))==31\nassert e(((2,1),(3,1),(7,-6)))==F(1,42) and H1(((2,1),(3,1),(7,-6)))==1\nfor inv in (P,((2,1),(2,1),(3,-2)),((3,1),(3,1),(3,1)),((2,1),(3,-1))):\n    assert H1(inv)==abs(e(inv))*prod(a for a,b in inv)\nchi=lambda o: 2-sum(1-F(1,a) for a in o)\nassert chi((2,3,5))==F(1,30) and chi((2,3,7))==F(-1,42)\n"
+  },
+  {
+   "review": "ST14",
+   "title": "Q₈ × C₂ and the central product of Q₈ with C₄ both split over C₂ and are not isomorphic",
+   "code": "T={}\nfor x in '1ijk': T[('1',x)]=(1,x); T[(x,'1')]=(1,x)\nfor a,b,c in (('i','j','k'),('j','k','i'),('k','i','j')):\n    T[(a,b)]=(1,c); T[(b,a)]=(-1,c); T[(a,a)]=(-1,'1')\ndef qm(x,y):\n    s,u=T[(x[1],y[1])]; return (x[0]*y[0]*s,u)\nQ=[(s,u) for s in (1,-1) for u in '1ijk']\none=(1,'1')\nD=[(q,c) for q in Q for c in (0,1)]\ndm=lambda x,y:(qm(x[0],y[0]),(x[1]+y[1])%2)\ndef norm(q,k):  # (q,k) ~ (-q,k+2) in the central product with C4\n    k%=4\n    return (q,k) if k<2 else ((-q[0],q[1]),k-2)\nC=[(q,k) for q in Q for k in (0,1)]\ncm=lambda x,y: norm(qm(x[0],y[0]),x[1]+y[1])\nassert all(cm(x,y) in C for x in C for y in C)\ninv=lambda G,m:[g for g in G if g!=(one,0) and m(g,g)==(one,0)]\nassert len(inv(D,dm))==3 and len(inv(C,cm))==7\nassert any(g[1]==1 for g in inv(D,dm)) and any(g[1]==1 for g in inv(C,cm))\n"
+  },
+  {
+   "review": "DG19",
+   "title": "Λ-maps from ℤ[t] to ℤ×ℤ outnumber the monoid maps, and t ↦ −t is no Λ-endomorphism",
+   "code": "from itertools import product\nlam=[(a,b) for a in range(-3,4) for b in range(-3,4) if all((a**p,b**p)==(a,b) for p in (2,3,5,7))]\nimg={'0':(0,0),'1':(1,1),'e':(1,0)}  # t -> 0, 1 or e in N={0,1,e}, with e=(1,0) in Z x Z\nassert len(lam)==4 and len(img)==3 and (0,1) in lam and (0,1) not in img.values()\ndef sq(a):\n    r=[0]*(2*len(a)-1)\n    for i,x in enumerate(a):\n        for j,y in enumerate(a): r[i+j]+=x*y\n    return r\ndef sub2(a):\n    r=[0]*(2*len(a)-1)\n    for i,x in enumerate(a): r[2*i]=x\n    return r\nsols=[a for a in product(range(-2,3),repeat=3) if sq(list(a))==sub2(list(a))]\nassert sorted(sols)==sorted([(0,0,0),(1,0,0),(0,1,0),(0,0,1)])\nassert (0,-1,0) not in sols\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "T30",
+    "DG01",
+    "DG02",
+    "DG03",
+    "DG18"
+   ],
+   "text": "T30 names idempotent semirings and rational polyhedral complexes in a narrow form. The Range lines of DG01, DG02 and DG03 and the section DG18 now define tropicalization over every valued field, infinite and abstract complexes, noncommutative idempotent semirings and tropical cycles, so the Structure row of T30 could point to them."
+  },
+  {
+   "refs": [
+    "T31",
+    "DG04",
+    "DG05",
+    "DG06",
+    "DG08"
+   ],
+   "text": "T31 names fine saturated log structures in its first words. The Range lines of DG04, DG05, DG06 and DG08 define the general notions and say what fine and saturated add, so the scope of T31 can stay as a worked model."
+  },
+  {
+   "refs": [
+    "T32",
+    "ST24",
+    "ST25",
+    "ST26"
+   ],
+   "text": "ST24, ST25 and ST26 lie within T32 and go beyond its Structure row in the same way as ST01, ST02 and ST04: stacky curves over any field, Seifert fibrations with isotropy and gerbes with connection."
+  },
+  {
+   "refs": [
+    "FL03",
+    "FL04",
+    "FL05",
+    "ST09",
+    "ST24",
+    "ST25"
+   ],
+   "text": "FL03 can link to the Range line of ST09 for stacky intervals with isotropy along their length, FL04 to ST24 for weighted projective lines with any number of points, and FL05 to ST25 for Seifert fibered stacks over all bases."
+  },
+  {
+   "refs": [
+    "PH18",
+    "FL13",
+    "X09-038",
+    "ST26"
+   ],
+   "text": "ST26 defines gerbes with connection and names 2-gerbes with connection as the case n = 2 of its higher degrees. PH18 and the row X09-038 can link to it for the differential characters of degrees three and four."
+  },
+  {
+   "refs": [
+    "MD08",
+    "U06",
+    "AM03",
+    "ST24"
+   ],
+   "text": "The modular stacks of U06 and AM03 are gerbes with band ±1 over stacky curves in the sense of ST24. For N = 13 the rigidification has genus zero, two punctures and points of orders 2, 2, 3, 3, with χ = −7/3. MD08 can link to ST24 for the general notion."
+  },
+  {
+   "refs": [
+    "SX23",
+    "SX26",
+    "ST12",
+    "ST25"
+   ],
+   "text": "ST25 lists the geometries of closed Seifert manifolds by χ(B) and e with a link to SX23. Surgery descriptions in SX26 of Seifert manifolds can use its invariants."
+  },
+  {
+   "refs": [
+    "X10-013",
+    "X10-014",
+    "DG13",
+    "DG19"
+   ],
+   "text": "The rows X10-013 and X10-014 take the Boolean and tropical semifields from DG13. DG19 does not change them, and the frameworks it compares do not depend on these semifields."
+  },
+  {
+   "refs": [
+    "O19-011",
+    "X03-004",
+    "ST02",
+    "ST03",
+    "L16"
+   ],
+   "text": "Point P051 stays open: no section defines the full and the reduced C∗-algebra of a groupoid with Haar system, with the non-Hausdorff case of L16. Renault, A Groupoid Approach to C∗-Algebras (1980), is the standard source for such a section."
+  }
+ ]
+}

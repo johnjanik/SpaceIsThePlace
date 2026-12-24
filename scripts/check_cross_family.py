@@ -69,7 +69,10 @@ def owners(text):
     """Every open point has an owner, a place in the register and a packet that explains it."""
     known, rows, count = reviews(), matrix(), 0
     for title in ('Names in the manuscript without a review', 'Statements without a source', 'Ambiguous names'):
-        for owner, where, point, note in table(text, title, 4):
+        lines, head = table(text, title, 4), text.split(f'\n## {title}\n\n')[1].split('\n')[0]
+        said = [1 if n == 'one' else int(n) for n in re.findall(r'\b(\d+|one) (?:points?|names?|remarks?)\b', head)]
+        check(sum(said) == len(lines), f'{title}: the text counts {sum(said)} and the table has {len(lines)} lines')
+        for owner, where, point, note in lines:
             check(owner and point, f'{where} owner')
             for key in re.findall(r'\[(\w+)\]\(', where) + re.findall(r'\b[OQX]\d\d-\d{3}\b|\bT\d\d\b(?!\])', where):
                 check(key in known or key in rows, f'{key} is not in the register')

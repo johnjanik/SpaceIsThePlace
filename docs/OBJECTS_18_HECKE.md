@@ -56,7 +56,7 @@ One-leg Hecke stack on a smooth projective curve C · [T26](FAMILIES_16_30.md#t2
 
 **G** On tests the line must be a subbundle with locally free quotient. **T** The determinant gains the divisor x. **Cn** Over finite fields the correspondence gives a summation operator with chosen counting convention. **Sch** Pull back along source, tensor with a kernel and push forward along target.
 
-**Check.** For n=1 there is a unique upward modification at x with source identified. The target is E(x), of degree one higher for a geometric point.
+**Check.** For n=1 there is a unique upward modification at x with source identified. The target is E(x), of degree one higher for a geometric point. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the upward step has type (0,…,0,−1), and its kernel belongs to the dual of the standard representation.
 
 ## AM14
 

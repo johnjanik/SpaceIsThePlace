@@ -17,12 +17,12 @@ Second-order dynamics on a smooth configuration manifold Q · [T08](FAMILIES_01_
 | Structure | Use position and velocity in TQ |
 | Symmetry | Coordinate changes lift by differentiation |
 | Dimension | n coordinates give 2n initial data for unconstrained motion |
-| Classification | An autonomous force law defines a second-order vector field |
+| Classification | With a kinetic metric fixed, an autonomous force law defines a second-order vector field on TQ |
 | Realization | Integral curves project to trajectories |
 
 **G** Vary initial conditions. **T** No tensor reconstruction assumed. **Cn** Observables pull back along a flow. **Sch** Sections encode velocities.
 
-**Scope.** Model. Smooth regular equations give local evolution. Global completeness needs proof.
+**Scope.** Model. Smooth regular equations give local evolution. Global completeness needs proof. In an inertial frame N particles obey mᵢẍᵢ = Fᵢ(x,ẋ,t), and Galilean transformations pass to every other inertial frame. A constraint on velocities, as for a rolling body, restricts the motion to a subset of TQ.
 
 **Loss.** Projection to Q forgets velocity.
 
@@ -44,7 +44,7 @@ Canonical symplectic phase space · [T18](FAMILIES_16_30.md#t18) · [T41](FAMILI
 
 **G** Vary covectors. **T** Cotangent duality uses linear fibers. **Cn** Quantization requires extra choices. **Sch** Track the differential forms.
 
-**Scope.** Model. A hyperregular Lagrangian identifies velocities with momenta by an invertible Legendre map.
+**Scope.** Model. A hyperregular Lagrangian identifies velocities with momenta by an invertible Legendre map. On any symplectic or Poisson manifold an observable f evolves by ḟ = {f,H} + ∂f/∂t, also for a Hamiltonian H that depends on time. On a symplectic manifold {f,g} = ω(X_f,X_g).
 
 **Loss.** A singular fiber derivative may collapse velocities.
 
@@ -88,7 +88,7 @@ Real Klein–Gordon field on globally hyperbolic spacetime with compact Cauchy s
 
 **G** Vary sections. **T** Use bilinear pairings. **Cn** Quantized observables require a representation. **Sch** Local jets and global sections differ.
 
-**Scope.** Model. For smooth solutions the current is conserved and the slice integral is independent of the Cauchy surface.
+**Scope.** Model. For smooth solutions the current is conserved and the slice integral is independent of the Cauchy surface. In general fields are sections of a fiber bundle E, and the k-jet bundle JᵏE records their Taylor polynomials of order k. A section of it is the jet of a section of E exactly if it pulls the contact forms back to zero. A Lagrangian on JᵏE gives the Euler–Lagrange equations, and each continuous symmetry of its action a conserved Noether current. The covariant phase space is the space of solutions with the closed two-form of Lee and Wald, the integral of the symplectic current over a Cauchy surface that is compact or on which the fields decay fast enough. In gauge theories the form is degenerate along the gauge transformations that are trivial at infinity.
 
 **Loss.** One jet cannot specify arbitrary global Cauchy data.
 
@@ -110,15 +110,15 @@ Energy representation at fixed particle number · [T19](FAMILIES_16_30.md#t19) �
 
 **G** Vary equilibrium states. **T** No fiber functor assumed. **Cn** No dynamics follows. **Sch** Restrict forms to the graph.
 
-**Scope.** Model. Set T = ∂SU and P = −∂VU on a smooth branch.
+**Scope.** Model. Set T = ∂U/∂S and P = −∂U/∂V on a smooth branch. Along reversible changes dU = T dS − P dV, the first law with heat T dS and work −P dV. Each particle species whose number N varies adds a term μ dN, with μ its chemical potential. In an isolated system the entropy cannot decrease, which is the second law.
 
 **Loss.** Contact geometry alone supplies no equation of state.
 
-**Check.** Pulling α back gives dU−∂SU dS−∂VU dV = 0.
+**Check.** Pulling α back gives dU−(∂U/∂S) dS−(∂U/∂V) dV = 0.
 
 ## PH05
 
-**Statistical mechanics — Probability spaces, Gibbs states, information geometry** · Q08-005 · MSC2020 82B05 82B03
+**Statistical mechanics — Probability spaces, Gibbs states, information geometry** · Q08-005 · MSC2020 82B05 62B11
 
 Finite canonical ensemble in units with Boltzmann constant one · [T12](FAMILIES_01_15.md#t12) · [T40](FAMILIES_31_45.md#t40)
 
@@ -132,15 +132,15 @@ Finite canonical ensemble in units with Boltzmann constant one · [T12](FAMILIES
 
 **G** Vary β. **T** Independent systems multiply partition functions. **Cn** Diagonal observables give expectations. **Sch** Keep the reference counting measure.
 
-**Scope.** Model. The negative log partition function is concave in β.
+**Scope.** Model. The negative log partition function is concave in β. For a quantum system with trace-class exp(−βH) the Gibbs state is ρ = exp(−βH)/Z. In an infinite classical system a Gibbs measure satisfies the DLR equations: the law in each finite region, conditioned on the configuration outside, is the finite ensemble with that boundary condition. In an infinite quantum system an equilibrium state φ of the C*-algebra of observables satisfies the KMS condition φ(A α(iβ)(B)) = φ(BA) of [I14](OBJECTS_06_STATES.md#i14) for the dynamics α and analytic B. Several equilibrium states at one β mark a phase transition. The microcanonical ensemble fixes the energy in place of β. The grand canonical one lets the particle number N vary with weight exp(−β(E−μN)) for a chemical potential μ. Out of equilibrium the law of a classical system evolves by the Liouville equation, and the Boltzmann equation follows the one-particle density of a dilute gas.
 
-**Loss.** Probabilities alone forget a common energy shift.
+**Loss.** Probabilities return only the products β(Eᵢ−Eⱼ). At a known β ≠ 0 a common energy shift is lost, at β = 0 all energies are.
 
 **Check.** Energies 0 and 1 at β = 0 have equal probability and variance 1/4.
 
 ## PH06
 
-**Special relativity — Minkowski spacetime, Lorentz groups** · Q08-006 · MSC2020 83A05 53B30
+**Special relativity — Minkowski spacetime, Lorentz groups** · Q08-006 · MSC2020 83A05 22E43 53B30
 
 Minkowski spacetime · [T14](FAMILIES_01_15.md#t14) · [T23](FAMILIES_16_30.md#t23)
 
@@ -154,7 +154,7 @@ Minkowski spacetime · [T14](FAMILIES_01_15.md#t14) · [T23](FAMILIES_16_30.md#t
 
 **G** Vary inertial frames. **T** Representations encode fields. **Cn** Unitary state actions require additional data. **Sch** Fields are sections.
 
-**Scope.** Model. Proper orthochronous transformations preserve the chosen orientations.
+**Scope.** Model. Proper orthochronous transformations preserve the chosen orientations. A particle of mass m has a four-momentum p with η(p,p) = −m². Its total is conserved in collisions, and a free particle moves along a straight timelike line, or a null line if m = 0.
 
 **Loss.** The interval alone does not distinguish future from past.
 
@@ -176,7 +176,7 @@ Oriented time-oriented Lorentzian four-manifold · [T14](FAMILIES_01_15.md#t14) 
 
 **G** Vary metrics and lifts. **T** Spinors use a lifted frame representation. **Cn** Dirac operators require domain data. **Sch** Track gluing of local frames.
 
-**Scope.** Model. A spin choice is extra structure for spinorial matter.
+**Scope.** Model. A spin choice is extra structure for spinorial matter. The equations are Ric − ½Rg + Λg = 8πG T with c = 1. Freely falling test bodies follow timelike geodesics, and initial data on a three-manifold that satisfy the vacuum constraint equations determine a maximal globally hyperbolic vacuum development up to isometry. In an asymptotically flat spacetime a black hole is the region outside the causal past of future null infinity.
 
 **Loss.** Curvature alone can miss global spin choices.
 
@@ -198,11 +198,11 @@ Electromagnetic connection on a principal U(1)-bundle · [T08](FAMILIES_01_15.md
 
 **G** Use local potentials with transition functions. **T** Charges label characters. **Cn** Wilson loops give observables. **Sch** Differential cohomology retains integral data.
 
-**Scope.** Model. The image of the first Chern class in real cohomology is represented by F/(2π).
+**Scope.** Model. The image of the first Chern class in real cohomology is represented by F/(2π). The field equations are dF = 0 and d⋆F = ⋆J for a current J, up to units and the sign convention of ⋆, and a charge q feels the Lorentz force q(E + v × B).
 
 **Loss.** Curvature misses flat holonomy.
 
-**Check.** On a circle of period 2π the flat potential a dθ gives phase exp(2πia) in the positive convention.
+**Check.** On a circle of period 2π the flat potential a dθ gives phase exp(2πia) for the covariant derivative d−iA. The sign of F/(2π) above belongs to the same derivative.
 
 ## PH09
 
@@ -220,7 +220,7 @@ Classical SU(2) gauge theory on a closed Riemannian four-manifold · [T08](FAMIL
 
 **G** Test families of connections. **T** Representations give associated bundles. **Cn** Traced holonomies give observables. **Sch** Retain descent for the quotient.
 
-**Scope.** Model. The Yang–Mills equation restricts the configuration stack to solutions.
+**Scope.** Model. The Yang–Mills equation restricts the configuration stack to solutions. The theory has the same form for every compact gauge group with an invariant inner product on its Lie algebra, in every dimension and signature, with matter fields as sections of associated bundles. The gauge orbit stack assigns to a test manifold T the groupoid of G-bundles on T × M with connection along M. For a compact simple group it is an open problem whether the quantum theory on ℝ⁴ exists with a mass gap.
 
 **Loss.** Orbit sets discard residual symmetries.
 
@@ -228,4 +228,4 @@ Classical SU(2) gauge theory on a closed Riemannian four-manifold · [T08](FAMIL
 
 ### Sources and related records
 
-Arnold, *Mathematical Methods of Classical Mechanics* · Lee and Wald, *Local symmetries and constraints* (1990) · Callen, *Thermodynamics and an Introduction to Thermostatistics* · Wald, *General Relativity* · Lawson and Michelsohn, *Spin Geometry* · [Dimension conventions](COVERAGE_MATRIX.md#dimension-conventions).
+Arnold, *Mathematical Methods of Classical Mechanics* · Lee and Wald, *Local symmetries and constraints* (1990) · Callen, *Thermodynamics and an Introduction to Thermostatistics* · Kobayashi and Nomizu, *Foundations of Differential Geometry*, volume I · Atiyah, Hitchin and Singer, *Self-duality in four-dimensional Riemannian geometry* (1978) · Amari and Nagaoka, *Methods of Information Geometry* · Wald, *General Relativity* · Lawson and Michelsohn, *Spin Geometry* · Marsden and Ratiu, *Introduction to Mechanics and Symmetry* · Bloch, *Nonholonomic Mechanics and Control* · Olver, *Applications of Lie Groups to Differential Equations* · Saunders, *The Geometry of Jet Bundles* (1989) · Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* · Georgii, *Gibbs Measures and Phase Transitions* · Cercignani, Illner and Pulvirenti, *The Mathematical Theory of Dilute Gases* (1994) · Taylor and Wheeler, *Spacetime Physics* · Jackson, *Classical Electrodynamics* · Freed and Uhlenbeck, *Instantons and Four-Manifolds* · Benini, Schenkel and Schreiber, *The stack of Yang–Mills fields on Lorentzian manifolds* (2018) · Jaffe and Witten, *Quantum Yang–Mills Theory* · [Dimension conventions](COVERAGE_MATRIX.md#dimension-conventions).

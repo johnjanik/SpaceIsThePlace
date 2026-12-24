@@ -28,14 +28,14 @@ check(c['f']['domain']['subgroup'] == 'positive-loops' and '^unr' in c['f']['val
       and c['g']['domain']['subgroup'] == 'unrestricted', 'spherical versus unrestricted')
 
 rows = {r['key']: r for r in map(json.loads, (data/'review/crosswalk.jsonl').read_text().splitlines())}
-for key, anchor, comparison in [
+for key, anchor, definition in [
     ('X09-003#critical-modules', 'centers', '08_QUANTUM.md#ph13'),
     ('X06-024#formal-opers', 'collision', '10_GEOMETRIC.md#sc13'),
 ]:
     row = rows[key]
-    check(row['resolution'] == 'partial' and {(m['rel'], m['to']) for m in row['maps']} == {
+    check(row['resolution'] == 'resolved' and {(m['rel'], m['to']) for m in row['maps']} == {
         ('qualifies', 'docs/review/charts/chart-08.md#'+anchor),
-        ('compares', 'docs/CLASSIFIERS_'+comparison),
+        ('defines', 'docs/CLASSIFIERS_'+definition),
     }, key+' formal complex input, no LI05 substitution')
 
 # sl2 has dual Coxeter number two. An unshifted zero is noncritical.

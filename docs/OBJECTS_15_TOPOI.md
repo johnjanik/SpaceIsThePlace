@@ -90,7 +90,7 @@ Grothendieck ∞-topos · [T34](FAMILIES_31_45.md#t34) · [T33](FAMILIES_31_45.m
 | Classification | Compare by equivalences preserving the ∞-categorical structure. Hypercompletion is a further localization and need not be automatic. |
 | Realization | Sheaves of spaces on a topological space give an example. Its 0-truncated objects recover ordinary sheaves of sets. |
 
-**G** Evaluate by mapping spaces out of tests. A point is a geometric morphism from the ∞-topos of spaces. **T** Linearization and a fiber functor require additional data. **Cn** An operator-algebraic realization is extra structure. **Sch** For an effective epimorphism the Čech nerve computes descent by a limit of spaces. Stabilization gives spectrum-valued coefficients.
+**G** Evaluate by mapping spaces out of tests. A point is a geometric morphism from the ∞-topos of spaces. **T** Linearization and a fiber functor require additional data. **Cn** An operator-algebraic realization is extra structure. **Sch** For an effective epimorphism the Čech nerve computes descent by a limit of spaces. A diagram of shape J in an ∞-category is a map from the nerve of J. It carries a homotopy for each composable pair of arrows, a homotopy between these for each triple and so on, and this is its coherence. Stabilization gives spectrum-valued coefficients.
 
 **Check.** On the point site the ∞-topos is spaces. The connected object B C₂ has the same set of components as a point but has loop space C₂. The 0-truncation forgets this distinction. See [ST13](OBJECTS_15_GERBES.md#st13).
 

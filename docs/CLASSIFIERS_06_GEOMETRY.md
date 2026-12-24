@@ -22,11 +22,11 @@ Affine Grassmannian at a fixed point with coordinate t · [T26](FAMILIES_16_30.m
 
 **G** Test families of lattices for GLₙ. **T** Coweights become dual weights. **Cn** Convolution requires coefficients. **Sch** Keep the ind-scheme filtration.
 
-**Comparison.** Construction. A local trivialization of the incoming bundle gives the Grassmannian model for a fixed-leg Hecke fiber.
+**Comparison.** Construction. A local trivialization of the incoming bundle gives the Grassmannian model for a fixed-leg Hecke fiber. For every connected reductive G over a field the étale quotient LG/L⁺G is an ind-projective ind-scheme. For a p-adic field E with residue field 𝔽_q and a reductive group over 𝒪_E the Witt vectors over 𝒪_E of perfect 𝔽_q-algebras in place of power series give the Witt vector Grassmannian (Zhu, Bhatt and Scholze). For a reductive group over E the ring B_dR⁺ of an untilt gives the B_dR⁺ Grassmannian (Scholze and Weinstein). A center that moves on a curve gives the Beilinson–Drinfeld Grassmannian.
 
 **Loss.** Relative position forgets the individual lattice.
 
-**Check.** For GL₂ index-one sublattices containing t times the standard lattice correspond to lines in ℂ². This gives ℙ¹ and dimension one for (1,0).
+**Check.** For GL₂ colength-one sublattices containing t times the standard lattice correspond to lines in ℂ². This gives ℙ¹ and dimension one for (1,0).
 
 ## LC07
 
@@ -36,7 +36,7 @@ Classical complex geometric Satake with characteristic-zero coefficients · [T26
 
 | Principle | Langlands component |
 |---|---|
-| Structure | Use positive-loop-equivariant perverse sheaves of finite support in the Schubert filtration |
+| Structure | Use positive-loop-equivariant perverse sheaves with support in finitely many Schubert cells |
 | Symmetry | Fusion supplies the symmetry with the Satake sign convention |
 | Dimension | The dimension of a representation counts total cohomology |
 | Classification | Simple intersection complexes correspond to irreducible representations of the dual group |
@@ -44,7 +44,7 @@ Classical complex geometric Satake with characteristic-zero coefficients · [T26
 
 **G** Vary points for fusion. **T** Total cohomology is the fiber functor. **Cn** Function convolution requires a separate finite-field model. **Sch** Keep the equivariance and perverse normalization.
 
-**Comparison.** Theorem. Geometric Satake identifies this tensor category with representations of the dual group.
+**Comparison.** Theorem. Geometric Satake identifies this tensor category with representations of the dual group. Mirković and Vilonen prove it over ℂ for coefficients in every commutative Noetherian ring of finite global dimension. Over other algebraically closed fields take ℓ-adic sheaves with ℓ invertible. Over 𝔽_q the trace of Frobenius turns these sheaves into functions of the spherical Hecke algebra. Fargues and Scholze prove a version for the B_dR⁺ Grassmannian.
 
 **Loss.** Total dimension alone loses the highest weight.
 
@@ -66,11 +66,11 @@ One-leg Hecke correspondence · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_1
 
 **G** Track families over X. **T** Satake supplies the kernel. **Cn** A correspondence can induce an operator. **Sch** Specify shifts and pushforward convention.
 
-**Comparison.** Construction. Fixing x and a bound gives a span on Bun_G. For the sheaf operation use ordinary pullback, tensor and !-pushforward in a compatible constructible setting.
+**Comparison.** Construction. Fixing x and a bound gives a span on Bun_G. For the sheaf operation use ordinary pullback, tensor and !-pushforward in a compatible constructible setting. For all D-modules, as in [C09](review/charts/chart-09.md), take the external product of the D-module on the source with the kernel, twisted by the torsor of frames at x, and push it forward along the outgoing projection. This needs no constructibility, since the bounded Hecke stack is locally trivial over the source bundles and its outgoing projection is proper. A Hecke eigensheaf for a local system σ of the dual group is an object F with isomorphisms H_V(F) ≅ V(σ) ⊠ F over X × Bun_G for all representations V, compatible with tensor products, where the leg x of H_V moves over X. The same definition works over every field and for several legs, with the isomorphism given away from their union. On the formal disc alone it gives the local Hecke stack L⁺G∖LG/L⁺G.
 
 **Loss.** The two endpoints alone can lose the identifying map off the leg.
 
-**Check.** For Gₘ choose the convention L ↦ L(x). Degree rises by one. Reversing the modification subtracts one.
+**Check.** For Gₘ the step L ↦ L(x) raises the degree by one and its reverse lowers it by one. In the convention of [LC06](CLASSIFIERS_06_GEOMETRY.md#lc06) the lattice tᵃL₀ has type a. So L ↦ L(−x) has type 1 and belongs to the standard character, and L ↦ L(x) has type −1.
 
 ## LC09
 
@@ -86,9 +86,9 @@ Automorphic bundle stack · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30
 | Classification | The deformation complex at E is RΓ(X,ad E)[1] |
 | Realization | The de Rham automorphic category uses D-modules with twisting convention specified |
 
-**G** Use the groupoid of families. **T** Representations give associated bundles. **Cn** Function spaces require another realization. **Sch** Use sheaf categories on the stack.
+**G** Use the groupoid of families. The same functor is an algebraic stack, locally of finite type, for every smooth affine algebraic group G over a field and every projective scheme X over it. A parabolic structure at a marked point adds a reduction of the bundle to a parabolic subgroup there. **T** Representations give associated bundles. **Cn** Function spaces require another realization. **Sch** Use sheaf categories on the stack.
 
-**Comparison.** Construction. The Hecke span acts on coefficients. Its two projections do not define a single preferred map of bundles.
+**Comparison.** Construction. The Hecke span acts on coefficients. Its two projections do not define a single preferred map of bundles. A D-module on a smooth variety over ℂ is a quasi-coherent sheaf with an action of the differential operators. On a smooth stack take the limit of the DG categories of complexes of D-modules over the varieties with a smooth map to it. The half-twisted version uses the differential operators on a square root of the canonical bundle of the stack. On a closed subvariety Z of a smooth variety the D-modules are those supported on Z, and on the affine Grassmannian one takes the union over its Schubert varieties.
 
 **Loss.** A coarse moduli space loses stabilizers and can require stability conditions.
 
@@ -110,7 +110,7 @@ Derived de Rham local systems for the dual group · [T34](FAMILIES_31_45.md#t34)
 
 **G** Test derived families. **T** Representations evaluate local systems. **Cn** No Hilbert structure is implied. **Sch** Singular support constrains coefficients.
 
-**Comparison.** Construction. The geometric Langlands functor compares automorphic and spectral categories. Its existence gives no pointwise bijection of the two stacks.
+**Comparison.** Construction. The geometric Langlands functor compares automorphic and spectral categories. Its existence gives no pointwise bijection of the two stacks. The stack of local systems is quasi-smooth, which means that its tangent complexes have no cohomology above degree one. IndCoh is the ind-completion of the category of bounded coherent complexes on it. Locally the functions on the space of pairs (σ,A) of a local system and a horizontal section A of its coadjoint bundle act on Ext*(F,F) for such a complex F, and linear functions of A raise the degree by two. The singular support of F is the support of this module, a closed conical subset of the space of pairs. The spectral category is generated by the complexes for which A is nilpotent at every pair in this subset.
 
 **Loss.** Classical truncation can discard obstruction directions.
 
@@ -132,7 +132,7 @@ GLₙ Hitchin map for g ≥ 2 · [T26](FAMILIES_16_30.md#t26) · [T18](FAMILIES_
 
 **G** Vary the spectral curve. **T** Invariant polynomials select the base. **Cn** Quantization requires further choices. **Sch** Pushforward probes singular fibers.
 
-**Comparison.** Theorem. Smooth spectral correspondence sends spectral line bundles to Higgs bundles by finite pushforward with tautological action.
+**Comparison.** Theorem. Smooth spectral correspondence sends spectral line bundles to Higgs bundles by finite pushforward with tautological action. For a connected reductive group G the base is the sum of H⁰(X,Kᵈ) over the degrees d of homogeneous generators of the invariant polynomials on its Lie algebra. For poles along a divisor D replace K by K(D). The total space is then Poisson, and fixing the adjoint orbits of the residues along a reduced D gives the symplectic systems. For a simple group and its dual Donagi and Pantev identify the bases and show that over general points the fibers in the neutral components are dual abelian varieties.
 
 **Loss.** The characteristic polynomial forgets the spectral line bundle.
 
@@ -140,7 +140,7 @@ GLₙ Hitchin map for g ≥ 2 · [T26](FAMILIES_16_30.md#t26) · [T18](FAMILIES_
 
 ## LC12
 
-**Character varieties — Monodromy and representation geometry** · Q06-012 · MSC2020 14H30 14D20
+**Character varieties — Monodromy and representation geometry** · Q06-012 · MSC2020 14M35 14H30 14D20
 
 Betti GLₙ character variety · [T26](FAMILIES_16_30.md#t26) · [T06](FAMILIES_01_15.md#t06)
 
@@ -148,13 +148,13 @@ Betti GLₙ character variety · [T26](FAMILIES_16_30.md#t26) · [T06](FAMILIES_
 |---|---|
 | Structure | Use the affine quotient of representations of the fundamental group |
 | Symmetry | Change of basis acts by conjugation |
-| Dimension | Rank one gives a complex torus of algebraic dimension 2g in the sense of (ℂ×)²ᵍ |
+| Dimension | Rank one gives the algebraic torus (ℂ×)²ᵍ of complex dimension 2g |
 | Classification | Closed orbits classify semisimple representations |
 | Realization | Monodromy gives the analytic Riemann–Hilbert comparison |
 
 **G** Keep the quotient stack to retain stabilizers. **T** Tensor operations act on representations. **Cn** Unitarity requires extra conditions. **Sch** Distinguish Betti and de Rham algebraic structures.
 
-**Comparison.** Theorem. Flat complex bundles correspond analytically to local systems before passing to the coarse quotient.
+**Comparison.** Theorem. Flat complex bundles correspond analytically to local systems before passing to the coarse quotient. For every finitely generated group Γ and complex reductive group G the homomorphisms form an affine scheme Hom(Γ,G), closed in Gʳ for r generators, and the character variety is its affine quotient by conjugation, the spectrum of the invariant functions. Its points are the closed orbits, the classes of homomorphisms whose image has reductive Zariski closure. For a surface group and GLₙ the central value exp(2πid/n) for the product of commutators gives the twisted variety of degree d.
 
 **Loss.** Nonclosed orbits can have the same quotient point as their semisimplification.
 
@@ -162,4 +162,4 @@ Betti GLₙ character variety · [T26](FAMILIES_16_30.md#t26) · [T06](FAMILIES_
 
 ### Sources and related records
 
-[Mirković–Vilonen](https://arxiv.org/abs/math/0401222) · [Geometric Langlands functor, Part I](https://arxiv.org/abs/2405.03599) · [Local systems](OBJECTS_17_SYSTEMS.md) · [Hitchin and character models](OBJECTS_17_GAUGE.md)
+[Mirković–Vilonen](https://arxiv.org/abs/math/0401222) · [Gaitsgory and Raskin, *Proof of the geometric Langlands conjecture I*](https://arxiv.org/abs/2405.03599) · [Zhu on the Witt vector Grassmannian](https://arxiv.org/abs/1407.8519) · [Bhatt and Scholze](https://arxiv.org/abs/1507.06490) · Scholze and Weinstein, *Berkeley Lectures on p-adic Geometry* (2020) · [Fargues–Scholze](https://arxiv.org/abs/2102.13459) · [Wang on the stack of G-bundles](https://arxiv.org/abs/1104.4828) · [Drinfeld and Gaitsgory on D-modules on stacks](https://arxiv.org/abs/1108.5351) · Hotta, Takeuchi and Tanisaki, *D-Modules, Perverse Sheaves, and Representation Theory* · [Arinkin and Gaitsgory on singular support](https://arxiv.org/abs/1201.6343) · [Donagi and Pantev](https://arxiv.org/abs/math/0604617) · Markman, *Spectral curves and integrable systems* (1994) · Richardson, *Conjugacy classes of n-tuples in Lie algebras and algebraic groups* (1988) · [Character varieties and local systems](OBJECTS_17_SYSTEMS.md) · [Higgs bundles and the Hitchin system](OBJECTS_17_GAUGE.md)

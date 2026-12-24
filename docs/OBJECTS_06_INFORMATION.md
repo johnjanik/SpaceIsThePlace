@@ -54,7 +54,7 @@ Fisher–Rao metric on the positive simplex · [T40](FAMILIES_31_45.md#t40) · [
 | Classification | The square-root map p ↦ 2√p identifies this model isometrically with the positive orthant of the radius-two sphere |
 | Realization | Intrinsic distance is 2 arccos(Σ √(pᵢqᵢ)). The shorter great-circle arc stays in the positive orthant |
 
-**G** The second derivative at t=0 of D(p+tu∥p) equals gₚ(u,u). **T** Independent observations add Fisher information. **Cn** The square roots are positive unit vectors before rescaling by two. **Sch** At every boundary face some coefficient 1/pᵢ of g blows up. In the coordinates 2√pᵢ the metric extends.
+**G** The second derivative at t=0 of D(p+tu∥p) equals gₚ(u,u). **T** Independent observations add Fisher information. **Cn** The square roots are positive unit vectors before rescaling by two. **Sch** At every boundary face some coefficient 1/pᵢ of g blows up. In the coordinates 2√pᵢ the metric extends. For a family of laws with densities p(x;θ) the Fisher metric is g_ij = E[∂ᵢ log p ∂ⱼ log p]. The normal laws on ℝ give a hyperbolic plane. By Chentsov’s theorem the Fisher metric is, up to a factor, the only one on finite models that is invariant under sufficient statistics. The exponential and the mixture connection on the simplex are flat and dual to each other for this metric.
 
 **Check.** For a Bernoulli parameter s, g=ds²/(s(1−s)). Integrating gives coordinate 2 arcsin √s. Thus its Hausdorff dimension is one, whereas [I06](OBJECTS_06_TRANSPORT.md#i06) gives two for W₂ on the same interval.
 

@@ -67,7 +67,7 @@ Common refinement and the four project criteria · [T44](FAMILIES_31_45.md#t44) 
 
 | Principle | Absolute candidate review |
 |---|---|
-| Structure | Require a common category and explicitly typed comparison functors |
+| Structure | A conjectural comparison names its two sides, the relation expected between them, its hypotheses and its evidence, and only a proof turns it into a theorem. Require a common category and explicitly typed comparison functors |
 | Symmetry | The comparisons must be natural in coefficient morphisms |
 | Dimension | No total dimension follows from the six components |
 | Classification | Distinguish existence of a realization from conservativity or reconstruction |

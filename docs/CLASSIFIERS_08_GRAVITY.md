@@ -22,7 +22,7 @@ Closed perturbative string with Euclidean worldsheet · [T17](FAMILIES_16_30.md#
 
 **G** Vary curves and maps. **T** Tensor sectors depend on the theory. **Cn** States require quantization. **Sch** Keep spin data when required.
 
-**Scope.** Model. Critical dimension assumes the specified worldsheet matter and ghosts.
+**Scope.** Model. Critical dimension assumes the specified worldsheet matter and ghosts. The worldsheet is the surface that the string sweeps out, here after continuation to Euclidean signature. The perturbative amplitude of n closed strings sums over the genus g with weight g_s^(2g−2+n) and for 2g−2+n > 0 integrates over the moduli of stable curves with n marked points, genus zero and one included. Open strings need surfaces with boundary, unoriented strings nonorientable ones, superstrings super Riemann surfaces. A target carries a metric G, a B-field, locally a two-form B with H = dB, and a dilaton Φ, for type II strings also Ramond–Ramond fields. Where the Ramond–Ramond fields vanish, conformal invariance asks at leading order for R_{ij} + 2∇ᵢ∇ⱼΦ = ¼HᵢₖₗHⱼᵏˡ, together with equations for B and Φ. Ramond–Ramond flux adds a source, as on AdS₅ × S⁵ in [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33).
 
 **Loss.** Curve moduli forget the map to Y.
 
@@ -44,7 +44,7 @@ A-model branes in an elliptic mirror example · [T18](FAMILIES_16_30.md#t18) · 
 
 **G** Vary branes. **T** Products count polygons. **Cn** No universal Hilbert norm follows. **Sch** Retain higher compositions.
 
-**Scope.** Framework. This row describes the input geometry to homological mirror symmetry.
+**Scope.** Framework. This row describes the input geometry to homological mirror symmetry. The Fukaya category of a compact symplectic manifold has as objects closed Lagrangians with spin structure and local system whose counts of holomorphic discs are unobstructed. For 2c₁ = 0 they also have to carry a grading, and the morphisms are graded by ℤ. Otherwise the morphisms are graded by ℤ/2, the disc count of an object may be a multiple λ of the unit, and each λ has a category of its own. Morphisms are Floer complexes over a Novikov field, and counts of holomorphic polygons give the A∞ operations. The split-closed derived category adds cones and direct summands. Exact Lagrangians in an exact manifold bound no nonconstant holomorphic discs and need no Novikov field (Seidel). The A-branes of physics also include coisotropic submanifolds of larger dimension with a suitable curved line bundle, which this category leaves out. On a surface there are none.
 
 **Loss.** The support alone forgets the local system.
 
@@ -58,7 +58,7 @@ Low-energy eleven-dimensional supergravity · [T14](FAMILIES_01_15.md#t14) · [T
 
 | Principle | Physics review |
 |---|---|
-| Structure | Locally use a three-form potential with four-form field strength |
+| Structure | Use a Lorentzian metric, a gravitino and locally a three-form potential with four-form field strength |
 | Symmetry | Higher gauge transformations glue local potentials |
 | Dimension | Circle reduction leaves ten dimensions, compactification on seven internal dimensions leaves four |
 | Classification | Use shifted degree-four differential cohomology for the C-field on a spin background |
@@ -66,7 +66,7 @@ Low-energy eleven-dimensional supergravity · [T14](FAMILIES_01_15.md#t14) · [T
 
 **G** Keep higher transition data. **T** Spinors constrain supersymmetry. **Cn** A potential is not a quantum state. **Sch** Higher gerbe data can retain holonomy.
 
-**Scope.** Model. On a spin background the flux quantization includes the gravitational shift λ/2 with λ = p₁/2. Use units with flux G₄/(2π).
+**Scope.** Model. On a spin background the flux quantization includes the gravitational shift λ/2 with λ = p₁/2. Use units with flux G₄/(2π). Cheeger and Simons describe differential cohomology of degree k by characters h of smooth (k−1)-cycles with values in ℝ/ℤ such that h(∂c) = ∫_c F modulo ℤ for a closed form F, the curvature. F has integral periods, so for a U(1) gauge field it is the field strength divided by 2π. Each h has an integral class with real image that of F, and F = 0 leaves the flat characters H^(k−1)(M;ℝ/ℤ). Degree two classifies circle bundles with connection, degree three gerbes with connection, such as the B-field, and degree four 2-gerbes with connection. Type IIA is the closed superstring whose two ten-dimensional supersymmetries have opposite chirality. Reduction on a circle of radius R gives it with g_s = R/√α′ and the massless bosonic fields g, B, Φ, C₁ and C₃. The membrane wrapped on the circle is the string, and the D-branes have an even number p of spatial dimensions.
 
 **Loss.** A global three-form alone misses nontrivial flux sectors.
 
@@ -80,7 +80,7 @@ BFSS matrix quantum mechanics · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_
 
 | Principle | Physics review |
 |---|---|
-| Structure | Use nine Hermitian N by N matrices and superpartners |
+| Structure | Use nine Hermitian N by N matrices Xⁱ in time and sixteen fermionic partners. The bosonic energy is ½ Σ Tr (Ẋⁱ)² − ½ Σ Tr [Xⁱ,Xʲ]² over i < j, up to scale |
 | Symmetry | Unitary conjugation is gauge redundancy |
 | Dimension | Matrix size N is distinct from the single time dimension |
 | Classification | Commuting tuples admit simultaneous diagonalization |
@@ -88,7 +88,7 @@ BFSS matrix quantum mechanics · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_
 
 **G** Vary matrix tuples. **T** Adjoint actions organize fields. **Cn** Quantize matrix degrees of freedom. **Sch** Retain gauge stabilizers.
 
-**Scope.** Conjecture. The BFSS large-N identification with M-theory requires the specified limit and kinematics.
+**Scope.** Conjecture. The BFSS large-N identification with M-theory requires the specified limit and kinematics. The limit is N → ∞ with the radius R of the longitudinal circle and the momentum N/R both growing without bound, in the infinite momentum frame. It differs from the ’t Hooft limit of [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33), which fixes g²N.
 
 **Loss.** Eigenvalues omit off-diagonal fluctuations.
 
@@ -103,7 +103,7 @@ Causal set approach · [T02](FAMILIES_01_15.md#t02) · [T03](FAMILIES_01_15.md#t
 | Principle | Physics review |
 |---|---|
 | Structure | Use a locally finite partial order |
-| Symmetry | Relabelings preserve causal order |
+| Symmetry | Relabelings transport the causal order, automorphisms preserve it |
 | Dimension | Counting elements measures volume only with a density convention |
 | Classification | Classify up to order isomorphism |
 | Realization | Interval counts probe causal structure |
@@ -124,7 +124,7 @@ Spectral geometry as candidate gravitational data · [T36](FAMILIES_31_45.md#t36
 
 | Principle | Physics review |
 |---|---|
-| Structure | Choose a represented algebra and Dirac-type operator with compact resolvent and bounded commutators on the chosen algebra |
+| Structure | Choose a represented algebra and a self-adjoint Dirac-type operator with compact resolvent and bounded commutators on the chosen algebra |
 | Symmetry | Unitary equivalence preserves represented data |
 | Dimension | Spectral growth requires its own convention |
 | Classification | A spectral triple supplies kinematics |
@@ -148,7 +148,7 @@ Three-dimensional Turaev–Viro state sums · [T06](FAMILIES_01_15.md#t06) · [T
 |---|---|
 | Structure | Use a spherical fusion category over ℂ with the usual nonzero normalization |
 | Symmetry | Pachner moves preserve normalized invariants |
-| Dimension | Three refers to bordism dimension |
+| Dimension | Three refers to the dimension of oriented bordisms |
 | Classification | Label edges using simple objects |
 | Realization | A triangulation presents a topological amplitude |
 
@@ -174,9 +174,9 @@ Asymptotically AdS geometry and boundary observables · [T14](FAMILIES_01_15.md#
 | Classification | Retain the conformal class and distinguish the choice of state |
 | Realization | A proposed dictionary assigns bulk data to boundary observables |
 
-**G** Vary boundary sources. **T** Symmetry constrains correlators. **Cn** Boundary algebras require a representation. **Sch** Keep the boundary map separate from duality.
+**G** Vary boundary sources. **T** Symmetry constrains correlators. **Cn** Von Neumann algebras of boundary observables require a representation. **Sch** Keep the boundary map separate from duality.
 
-**Scope.** Model. The conformal boundary is geometric. The AdS/CFT comparison in PH33 is a further claim.
+**Scope.** Model. The conformal boundary is geometric. The AdS/CFT comparison in PH33 is a further claim. The holographic principle of ’t Hooft and Susskind bounds the entropy of an isolated, stable system inside a sphere of area A by A/4G_N, so that a theory on the sphere could describe it. For arbitrary spatial regions the bound fails, and in Bousso’s covariant form light sheets of the surface replace the region. The bulk is the gravitating spacetime, with its horizons and interior, the boundary theory a quantum field theory without gravity on its conformal boundary. For AdS itself this theory is conformal, and other asymptotics can break conformal symmetry.
 
 **Loss.** Boundary conformal structure alone need not determine the bulk state.
 
@@ -184,4 +184,4 @@ Asymptotically AdS geometry and boundary observables · [T14](FAMILIES_01_15.md#
 
 ### Sources and related records
 
-[Worldsheet and target dimensions](CLASSIFIERS_04_PHYSICS.md) · [M-theory flux shift](https://arxiv.org/abs/hep-th/9609122) · [BFSS](https://arxiv.org/abs/hep-th/9610043) · Bombelli et al., *Space-Time as a Causal Set* · Turaev and Viro, *State sum invariants of 3-manifolds and quantum 6j-symbols* · [AdS/CFT proposal](https://arxiv.org/abs/hep-th/9711200).
+[Worldsheet and target dimensions](CLASSIFIERS_04_PHYSICS.md) · [M-theory flux shift](https://arxiv.org/abs/hep-th/9609122) · Diaconescu, Freed and Moore, [The M-theory 3-form and E8 gauge theory](https://arxiv.org/abs/hep-th/0312069) · [BFSS](https://arxiv.org/abs/hep-th/9610043) · Bombelli et al., *Space-Time as a Causal Set* · Polchinski, *String Theory* · Fukaya, Oh, Ohta and Ono, *Lagrangian Intersection Floer Theory* · Seidel, *Fukaya Categories and Picard–Lefschetz Theory* · Sheridan, [On the Fukaya category of a Fano hypersurface in projective space](https://arxiv.org/abs/1306.4143) · Cheeger and Simons, *Differential characters and geometric invariants* (1985) · Brylinski, *Loop Spaces, Characteristic Classes and Geometric Quantization* (1993) · Brylinski and McLaughlin, *The geometry of degree-four characteristic classes and of line bundles on loop spaces I* (1994) · ’t Hooft, [Dimensional reduction in quantum gravity](https://arxiv.org/abs/gr-qc/9310026) · Susskind, [The world as a hologram](https://arxiv.org/abs/hep-th/9409089) · Bousso, [The holographic principle](https://arxiv.org/abs/hep-th/0203101) · Turaev and Viro, *State sum invariants of 3-manifolds and quantum 6j-symbols* · Barrett and Westbury, [Invariants of Piecewise-Linear 3-Manifolds](https://arxiv.org/abs/hep-th/9311155) · Polishchuk and Zaslow, [Categorical mirror symmetry: the elliptic curve](https://arxiv.org/abs/math/9801119) · [AdS/CFT proposal](https://arxiv.org/abs/hep-th/9711200).

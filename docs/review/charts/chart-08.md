@@ -10,12 +10,12 @@ Paths refer to [localgeom.json](../../../data/charts/localgeom.json). The chart 
 
 | Occurrence | Inputs and purpose | Reverse reading and boundary |
 |---|---|---|
-| worlds.loop · Affine Kac–Moody modules | X09-003#critical-modules, c08-a–c. Smooth modules for a central extension. [PH13](../../CLASSIFIERS_08_QUANTUM.md#ph13) supplies chiral context. MSC2020 17B67 for affine Lie algebras, 17B35 for enveloping algebras and 17B69 for the vacuum vertex algebra. | Smoothness does not assert integration to the loop group. The spherical condition adds positive-loop integrability. |
-| worlds.opers · Opers and local systems | X06-024#formal-opers, c08-d–e. MSC2020 14F10 for differential systems and 22E67 for the loop-group setting. [SC13](../../CLASSIFIERS_10_GEOMETRIC.md#sc13) compares a different analytic problem with reality conditions. | Forget the Borel reduction. There is no unique lift back, even for a trivial local system. |
+| worlds.loop · Affine Kac–Moody modules | X09-003#critical-modules, c08-a–c. Smooth modules for a central extension. [PH13](../../CLASSIFIERS_08_QUANTUM.md#ph13) defines the affine algebra and its level with the form used here. MSC2020 17B67 for affine Lie algebras, 17B35 for enveloping algebras and 17B69 for the vacuum vertex algebra. | Smoothness does not assert integration to the loop group. The spherical condition adds positive-loop integrability. |
+| worlds.opers · Opers and local systems | X06-024#formal-opers, c08-d–e. MSC2020 14F10 for differential systems and 22E67 for the loop-group setting. [SC13](../../CLASSIFIERS_10_GEOMETRIC.md#sc13) defines opers on a curve and on the punctured formal disc. Its spectral problem has reality conditions that do not occur here. | Forget the Borel reduction. There is no unique lift back, even for a trivial local system. |
 | edges[0] · ffcenter | c08-a–d. Read the solid stroke as a scoped algebra isomorphism. Evaluation sends an oper to a central character contravariantly. | The inverse algebra map does not choose a module. The vacuum and completed centers use different bases. |
 | edges[1] · locprog | c08-e–g. The spherical equivalence has a quasi-inverse in its specified categories. The dashed two-ended drawing denotes the wider proposal. | A chosen isomorphism of local systems can be reversed. Transport of arbitrary module categories along it is the conjectural step. Never use this edge alone as a theorem path. |
 
-Both crosswalk links are partial. [Manuscript line 1128](../../SpaceIsThePlace.tex#L1128) names affine examples in conformal theory and [line 1342](../../SpaceIsThePlace.tex#L1342) names opers in the analytic discussion. Neither occurrence states the local center theorem. [LI05](../../CLASSIFIERS_07_GEOMETRIC.md#li05) uses the Fargues–Fontaine curve and an ℓ-adic spectral action. Substitution by the word “local” would change the base and coefficients.
+Both names of the crosswalk have a defining review, [PH13](../../CLASSIFIERS_08_QUANTUM.md#ph13) for the affine algebra at a level and [SC13](../../CLASSIFIERS_10_GEOMETRIC.md#sc13) for opers. The center theorem has none. [Manuscript line 1128](../../SpaceIsThePlace.tex#L1128) names affine examples in conformal theory and [line 1342](../../SpaceIsThePlace.tex#L1342) names opers in the analytic discussion. Neither occurrence states the local center theorem. [LI05](../../CLASSIFIERS_07_GEOMETRIC.md#li05) uses the Fargues–Fontaine curve and an ℓ-adic spectral action. Substitution by the word “local” would change the base and coefficients.
 
 ## Levels
 
@@ -31,14 +31,14 @@ For $\mathfrak{sl}_2$, $k=-2$ is critical and $k=0$ gives $u=2$. Only the former
 
 ## Centers
 
-Use the affine central extension of $\mathfrak g((t))$ without the degree derivation. Let $U_k$ denote the enveloping algebra with central charge fixed at $k$ in the basic normalization. Smooth means every vector is annihilated by $t^N\mathfrak g[[t]]$ for some sufficiently large $N$. The completion acting on such modules uses the left ideals $U_k\,t^N\mathfrak g[[t]]$. Take the inverse limit as vector spaces with its continuous multiplication. The individual left-ideal quotients need no algebra structure.
+Use the affine central extension of $\mathfrak g((t))$ without the degree derivation. Let $U_k$ denote the quotient of the enveloping algebra in which the central element equals the level $k$ in the basic normalization. Smooth means every vector is annihilated by $t^N\mathfrak g[[t]]$ for some sufficiently large $N$. The completion acting on such modules uses the left ideals $U_k\,t^N\mathfrak g[[t]]$. Take the inverse limit as vector spaces with its continuous multiplication. The individual left-ideal quotients need no algebra structure.
 
 | Algebra at the critical level | Spectral functions | Source |
 |---|---|---|
 | Center of the completed enveloping algebra | $\operatorname{Fun}\operatorname{Op}_{\check G}(D^\times)$ with the ind-scheme topology | [Frenkel, Theorem 12.4](https://arxiv.org/pdf/math/0210029#page=80) |
 | Center of the vacuum vertex algebra | $\operatorname{Fun}\operatorname{Op}_{\check G}(D)$ | [Frenkel, Theorem 11.3](https://arxiv.org/pdf/math/0210029#page=75) |
 
-These are the two forms of the Feigin–Frenkel identification used here. Evaluation at a complex punctured-disc oper gives a continuous central character. A module on which the center acts by that character belongs to the corresponding fiber. The entire smooth category need not consist of such eigenobjects.
+These are the two forms of the identification of Feigin and Frenkel, *Affine Kac–Moody algebras at the critical level and Gelfand–Dikii algebras* (1992), used here. Evaluation at a complex punctured-disc oper gives a continuous central character. A module on which the center acts by that character belongs to the corresponding fiber. The entire smooth category need not consist of such eigenobjects.
 
 ## Collision
 
@@ -61,7 +61,7 @@ Their [§1.2, equation (1.7)](https://arxiv.org/pdf/0711.1132#page=3) formulates
 
 | Principle | Check |
 |---|---|
-| Structure | Fix charge, completion, disc and reduction before assigning a central character. |
+| Structure | Fix level, completion, disc and reduction before assigning a central character. |
 | Symmetry | Distinguish changes of trivialization, coordinate changes and positive-loop equivariance. |
 | Dimension | The formal disc has a one-dimensional complete local ring. The Laurent field has Krull dimension zero. Level, pole order and module rank are separate labels. No new floor follows. |
 | Classification | The oper remembers a reduction. A central character does not classify all modules in a fiber. |

@@ -22,7 +22,7 @@ Kubota–Leopoldt p-adic zeta function on the trivial branch for odd p · [T27](
 
 **G** Vary the weight. **T** Twists change interpolation factors. **Cn** A measure description requires normalization and treatment of the pole. **Sch** Cohomological constructions require additional data.
 
-**Comparison.** Theorem. Rational special values supply the stated interpolation in ℚₚ. This uses no map taking arbitrary complex values into ℚₚ.
+**Comparison.** Theorem. Rational special values supply the stated interpolation in ℚₚ. This uses no map taking arbitrary complex values into ℚₚ. In general a p-adic L-function is a p-adic measure, or a p-adic meromorphic function on a space of p-adic characters, whose values at the locally algebraic characters in its range of interpolation are critical values of a complex L-function, divided by a period and multiplied by a modified Euler factor at p.
 
 **Loss.** An isolated value cannot recover the analytic family.
 
@@ -44,7 +44,7 @@ Betti–de Rham comparison for a smooth variety over ℚ · [T44](FAMILIES_31_45
 
 **G** Pull back forms and push forward cycles. **T** Tensor compatibility constrains periods. **Cn** A cycle integral alone specifies no spectral triple. **Sch** The comparison uses extension of scalars.
 
-**Comparison.** Theorem. Algebraic de Rham comparison identifies the complexified cohomologies. A period is an entry in chosen coordinates.
+**Comparison.** Theorem. Algebraic de Rham comparison identifies the complexified cohomologies. A period is an entry in chosen coordinates. The ℓ-adic étale cohomology of a variety over ℚ is the limit over n of the cohomology of the sheaves ℤ/ℓⁿ on the étale site of its base change to ℚ̄, tensored with ℚ. The coverings of this site are the jointly surjective families of étale maps. The cohomology carries a continuous Galois action, and an embedding of ℚ̄ in ℂ identifies it with Betti cohomology tensored with ℚ_ℓ. For a smooth proper variety over ℚₚ and ℓ = p it becomes isomorphic to de Rham cohomology over Fontaine’s field B_dR. Deligne’s periods c⁺ and c⁻ are determinants, in rational bases, of the comparison between an eigenspace of complex conjugation on Betti cohomology and a quotient of de Rham cohomology by a step of the Hodge filtration.
 
 **Loss.** A single entry omits the rest of the comparison and its rational structures.
 
@@ -52,19 +52,19 @@ Betti–de Rham comparison for a smooth variety over ℚ · [T44](FAMILIES_31_45
 
 ## LC20
 
-**Periods and regulators — Motivic realizations and special values** · Q06-019 · MSC2020 19F27 11R42
+**Periods and regulators — Motivic realizations and special values** · Q06-019 · MSC2020 11R27 11R42 19F27
 
 Dirichlet regulator of a number field F · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIES_31_45.md#t44)
 
 | Principle | Langlands component |
 |---|---|
 | Structure | Use units modulo torsion and one coordinate per Archimedean place |
-| Symmetry | Embeddings permute coordinates with conjugate pairs counted once |
+| Symmetry | Automorphisms of F permute coordinates, indexed by embeddings with conjugate pairs counted once |
 | Dimension | The logarithmic hyperplane has real dimension r₁+r₂−1 |
 | Classification | Use log absolute value at real places and twice log modulus at complex places |
 | Realization | Take absolute determinant after deleting one coordinate from a fundamental unit log matrix |
 
-**G** Norms explain the sum-zero constraint. **T** Multiplication becomes addition. **Cn** No operator determinant is assumed. **Sch** Higher regulators require different targets.
+**G** Norms explain the sum-zero constraint. **T** Multiplication becomes addition. **Cn** No operator determinant is assumed. **Sch** Beilinson’s regulators map motivic cohomology to Deligne cohomology. For the units, motivic cohomology of degree and weight one, they give these logarithms. For the higher odd K-groups of 𝒪_F Borel proves the analog of the unit theorem.
 
 **Comparison.** Theorem. The unit theorem gives a full lattice in the hyperplane. The analytic class number formula relates its regulator to the zeta residue with additional factors.
 
@@ -88,7 +88,7 @@ Relative prismatic cohomology for a smooth p-adic formal scheme over A/I of a bo
 
 **G** Vary the prism with the formal scheme. **T** Products constrain comparisons. **Cn** No Archimedean dynamics follows. **Sch** Derived base change retains torsion information.
 
-**Comparison.** Theorem. In the crystalline case compare with crystalline cohomology using the Frobenius base change of Bhatt–Scholze. Frobenius on W(k) is an automorphism here.
+**Comparison.** Theorem. In the crystalline case compare with crystalline cohomology using the Frobenius base change of Bhatt–Scholze. Frobenius on W(k) is an automorphism here. Without a base prism use the absolute prismatic site of a p-adic formal scheme X, which is glued from the formal spectra Spf R of p-adically complete rings R. Its objects are the bounded prisms (B,J) with a map from Spf(B/J) to X. For singular X take the derived functor of the smooth case.
 
 **Loss.** Inverting p can kill torsion and loses the choice of integral lattice.
 
@@ -118,4 +118,4 @@ Proposed absolute shtuka over Spec ℤ · [T27](FAMILIES_16_30.md#t27) · [T36](
 
 ### Sources and related records
 
-Kubota–Leopoldt, *Eine p-adische Theorie der Zetawerte* (1964) · Grothendieck, *On the de Rham cohomology of algebraic varieties* (1966) · Neukirch, *Algebraic Number Theory*, Chapters I and VII · [Bhatt–Scholze, Theorem 1.8](https://arxiv.org/abs/1905.08229) · [Arithmetic pilot M01–M06](ARITHMETIC.md) · [Absolute proposal MA07](OBJECTS_22_SHTUKAS.md#ma07).
+Kubota–Leopoldt, *Eine p-adische Theorie der Zetawerte* (1964) · Grothendieck, *On the de Rham cohomology of algebraic varieties* (1966) · Neukirch, *Algebraic Number Theory*, Chapters I and VII · Coates and Perrin-Riou, *On p-adic L-functions attached to motives over ℚ* (1989) · Deligne, *Valeurs de fonctions L et périodes d’intégrales* (1979) · Faltings, *Crystalline cohomology and p-adic Galois-representations* (1989) · Beilinson, *Higher regulators and values of L-functions* (1985) · Borel, *Cohomologie de SLₙ et valeurs de fonctions zêta aux points entiers* (1977) · [Bhatt–Scholze, Theorem 1.8](https://arxiv.org/abs/1905.08229) · [Arithmetic pilot M01–M06](ARITHMETIC.md) · [Absolute proposal MA07](OBJECTS_22_SHTUKAS.md#ma07).

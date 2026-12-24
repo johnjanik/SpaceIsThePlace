@@ -2,21 +2,22 @@
 
 22 December 2026 · [Inventory](review/CHART_INVENTORY.md) · [Coverage](COVERAGE_MATRIX.md) · [Parent plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
-## Batch 5 handoff · 23 December 2026
+## Batch 5 handoff · 24 December 2026
 
-The owner asked to work through the open packets first and to review once at the end. Everything below is proposed. No claim is accepted, no record registered and no relation typed. The drafts that need a signature change no live data.
+The owner asked to work through the open packets first and to review once at the end. Everything below is proposed. No claim is accepted, no record registered and no relation typed. The drafts that need a signature change no live data. The [review queue](review/REVIEW_QUEUE.md) lists every open question once, with a recommendation.
 
 | Packet | Result | Next review |
 |---|---|---|
 | [R06](review/charts/r-06.md) | 185 intake rows of O01 to O09, 185 new components. 66 corrections in 56 reviews and 6 outside them, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-06.md#open-questions-for-a-person). |
 | [R07](review/charts/r-07.md) | 180 intake rows of O10 to O18, 197 new components. 91 corrections in 73 reviews and 2 outside them, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-07.md#open-questions-for-a-person). |
 | [R08](review/charts/r-08.md) | 172 intake rows of O19 to O22 and Q09 to Q11, 176 new components. 62 corrections in 46 reviews and 3 outside them, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-08.md#open-questions-for-a-person). |
+| [R09](review/charts/r-09.md) | 140 intake rows of Q06 to Q08 and the remaining supplementary names, 180 new components. 172 corrections in 86 reviews and 74 outside them, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-09.md#open-questions-for-a-person). |
 | [R03b](review/charts/r-03b.md) | 73 intake rows of Q01 to Q05, 122 new components. 56 corrections in 33 reviews and 4 outside them, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-03b.md#open-questions-for-a-person). |
 | [R02b](review/charts/r-02b.md) | 45 intake rows of T01 to T45, 0 new components. 18 corrections in 13 reviews, each with a reason and a check. | Read the corrections and decide the [open questions](review/charts/r-02b.md#open-questions-for-a-person). |
 | [R05 contract](review/AMENDMENT_DRAFT_R05_APPLICATIONS.md) | A format for typed applications, tried on all six relations, with a broken copy for every rule. | Owner: the format. Mathematical reviewer: each application. |
 | [R04 roster](review/PROPOSAL_R04_MANIFESTATIONS.md) | A rule and a list of manifestations from which breadth can be counted. | Owner: the rule and the list. |
 | [R07 registration](review/PROPOSAL_R07_CUBICS.md) | The nodal and the cuspidal cubic, drafted as records with exact limits. | Owner: the registration. Mathematical reviewer: the statements. |
-| [R10](review/RELEASE_REPORT.md) | Release report, [matrix per ID](review/RELEASE_IDS.md) and a test that removes witnesses, all generated. | Name the accepted subset. |
+| [R10](review/RELEASE_REPORT.md) | Release report and [matrix per ID](review/RELEASE_IDS.md), both generated, a test that removes witnesses, and [one page with every open question](review/REVIEW_QUEUE.md) and a recommendation for each. | Owner: answer the questions by ID, then name the accepted subset. |
 
 ## Batch 4 handoff · 22 December 2026
 

@@ -20,13 +20,13 @@ Homological mirror symmetry for an elliptic curve and its mirror torus · [T18](
 | Classification | Compare the bounded derived category of coherent sheaves with the corresponding enlarged Fukaya category |
 | Realization | Floer morphisms match algebraic morphism spaces |
 
-**G** Vary objects on each side. **T** Track composition beyond dimensions. **Cn** No unitary transform is asserted. **Sch** Use the category conventions of Polishchuk and Zaslow.
+**G** Vary objects on each side. **T** Track composition beyond dimensions. **Cn** No unitary transform is asserted. **Sch** Use the category conventions of Polishchuk and Zaslow as completed by Kreussler.
 
-**Scope.** Theorem. In their elliptic-curve model there is a categorical equivalence with a quasi-inverse up to isomorphism. See [PH17](CLASSIFIERS_08_GRAVITY.md#ph17).
+**Scope.** Theorem. In their elliptic-curve model there is a categorical equivalence with a quasi-inverse up to isomorphism. See [PH17](CLASSIFIERS_08_GRAVITY.md#ph17). Kontsevich’s conjecture asks for a Calabi–Yau manifold X with mirror X∨ that the bounded derived category of coherent sheaves on X be equivalent to the split-closed derived Fukaya category of X∨. For dimension n the mirror exchanges h^(p,q) and h^(n−p,q). For threefolds the periods of X∨ predict the genus-zero Gromov–Witten invariants of X, the virtual counts of its rational curves. In physics both give the same superconformal theory with the A-model and the B-model exchanged. For Fano varieties the mirror is a function on a noncompact space, a Landau–Ginzburg model.
 
 **Loss.** A match of object counts or ranks does not verify composition.
 
-**Check.** The structure sheaf maps to a skyscraper sheaf at a point with one-dimensional Hom. Horizontal and vertical mirror circles meet once, giving one Floer generator.
+**Check.** Hom from the structure sheaf to the skyscraper sheaf at a point is one-dimensional. Horizontal and vertical mirror circles meet once, giving one Floer generator.
 
 ## PH31
 
@@ -44,7 +44,7 @@ Free closed-string compact boson on a circle of radius R with α′ positive · 
 
 **G** Vary R above zero. **T** Track left and right sectors. **Cn** Compare paired spectra. **Sch** Keep the charge lattice.
 
-**Scope.** Theorem. The free compact-boson transformation preserves the spectrum and squares to the identity with this convention.
+**Scope.** Theorem. The free compact-boson transformation preserves the spectrum and squares to the identity on radius, labels and oscillators. At R = √α′ a lift to vertex operators that fixes the left-moving ones squares to (−1)ⁿ⁺ʷ. On a circle bundle with flux H T-duality exchanges the first Chern class with the integral of H over the fiber (Bouwknegt, Evslin and Mathai). The string coupling changes to g_s√α′/R, and an odd number of T-dualities exchanges types IIA and IIB.
 
 **Loss.** Dropping winding destroys the symmetry. General backgrounds need additional conditions.
 
@@ -59,14 +59,14 @@ Montonen–Olive comparison for four-dimensional N = 4 supersymmetric Yang–Mil
 | Principle | Physics review |
 |---|---|
 | Structure | Record gauge group, line lattice, discrete data and complex coupling τ |
-| Symmetry | Exchange electric and magnetic charges and dualize the group |
+| Symmetry | Exchange electric and magnetic charges and, at zero discrete theta angle, dualize the group |
 | Dimension | Four-dimensional coupling is distinct from the complex structure parameter of an auxiliary torus even when identified by compactification |
 | Classification | Compare theories with compatible choices of global form |
 | Realization | The six-dimensional (2,0) construction on a torus motivates cycle exchange |
 
 **G** Vary couplings. **T** Weights exchange with coweights. **Cn** Track line operators. **Sch** Twisting and compactifying enter [LI10](CLASSIFIERS_07_DUALITIES.md#li10).
 
-**Scope.** Physical prediction. S acts by τ ↦ −1/τ and (e,m) ↦ (−m,e) in the chosen conventions. The inverse reverses the charge rotation.
+**Scope.** Physical prediction. S acts by τ ↦ −1/τ and (e,m) ↦ (−m,e) for τ = θ/2π + 4πi/g². The inverse reverses the charge rotation. At θ = 0 S replaces g²/4π by its inverse and so exchanges strong and weak coupling. The theory has a connection, six adjoint scalars and four adjoint Weyl fermions, and its action is the reduction of ten-dimensional super Yang–Mills theory together with a θ-term. Its vacua on flat space are the commuting sextuples of constant scalars up to conjugation. If the algebra has roots of two lengths with lacing number r, S acts by τ ↦ −1/(rτ) and passes to the dual algebra. The (2,0) theory in six dimensions is a superconformal theory with sixteen Poincaré supercharges of one chirality, whose reduction on a torus of modulus τ gives the N = 4 theory with coupling τ. It is labeled by a simply laced algebra, or is a free tensor multiplet, and has no known Lagrangian in the interacting case. Free Maxwell theory has the duality F ↦ ⋆F, type IIB strings and the N = 2 theory with group SU(2) and four flavors have an action of SL₂(ℤ).
 
 **Loss.** The coupling alone forgets charge conjugation and global form.
 
@@ -80,7 +80,7 @@ Type IIB on AdS₅ × S⁵ with flux N and the four-dimensional N = 4 gauge theo
 
 | Principle | Physics review |
 |---|---|
-| Structure | Choose boundary conditions and the interacting SU(N) sector in the standard example |
+| Structure | Both factors have the radius L with L⁴ = 4πg_sNα′², and S⁵ carries N units of flux of the self-dual five-form. Take the universal cover of AdS₅, boundary conditions and the interacting SU(N) sector |
 | Symmetry | SO(4,2) and SO(6) match conformal and R-symmetries up to covers |
 | Dimension | Ten bulk dimensions split into five plus five with four boundary dimensions |
 | Classification | The proposed dictionary matches states and observables |
@@ -88,7 +88,7 @@ Type IIB on AdS₅ × S⁵ with flux N and the four-dimensional N = 4 gauge theo
 
 **G** Vary boundary sources. **T** Match symmetry representations. **Cn** Keep the observable algebra. **Sch** Distinguish the boundary construction in [PH20](CLASSIFIERS_08_GRAVITY.md#ph20).
 
-**Scope.** Conjecture. Full duality would allow reconstruction on the matched sector. Classical supergravity alone supplies no inverse for all finite-N observables.
+**Scope.** Conjecture. Full duality would allow reconstruction on the matched sector. Classical supergravity alone supplies no inverse for all finite-N observables. The dictionary equates the string partition function with boundary value φ₀ with the generating function ⟨exp ∫ φ₀𝒪⟩ of the gauge theory. In the ’t Hooft limit N grows at fixed λ = g²N with g² = 4πg_s. Then the five-dimensional Newton constant has G_N/L³ = π/(2N²) and measures quantum corrections, so that perturbation theory in G_N around a classical solution is the bulk side of the 1/N expansion, and α′/L² = λ^(−1/2) measures string corrections. At finite N the observables of the theory on S³ act irreducibly on its Hilbert space, so the global algebra has type I, while algebras of smaller regions are expected to have type III₁. In general the conjecture pairs quantum gravity on spacetimes asymptotic to AdS in d+1 dimensions times a compact factor with a conformal theory in d dimensions. Further pairs are M-theory on AdS₄ × S⁷ and AdS₇ × S⁴ with the theories on M2-branes and M5-branes.
 
 **Loss.** A leading large-N limit discards subleading terms. String-scale and loop corrections involve distinct parameters.
 
@@ -96,7 +96,7 @@ Type IIB on AdS₅ × S⁵ with flux N and the four-dimensional N = 4 gauge theo
 
 ## PH34
 
-**Langlands duality — Reductive groups and dual root data** · Q08-034 · MSC2020 20G05 17B22 14D24
+**Langlands duality — Reductive groups and dual root data** · Q08-034 · MSC2020 20G07 17B22 14D24
 
 Connected split reductive group with chosen split maximal torus · [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
 
@@ -106,11 +106,11 @@ Connected split reductive group with chosen split maximal torus · [T23](FAMILIE
 | Symmetry | Exchange roots and coroots and transpose the perfect lattice pairing |
 | Dimension | Rank is preserved |
 | Classification | The dual datum specifies the complex Langlands dual group up to isomorphism |
-| Realization | Dual representations enter geometric Satake |
+| Realization | Representations of the dual group enter geometric Satake |
 
 **G** Track torus homomorphisms. **T** See [LC07](CLASSIFIERS_06_GEOMETRY.md#lc07). **Cn** Root data alone give no Hilbert representation. **Sch** A tensor category requires coefficients.
 
-**Scope.** Theorem. Dualizing the based root datum twice recovers it. This statement does not assert every Langlands correspondence.
+**Scope.** Theorem. Dualizing the based root datum twice recovers it. For a reductive group over a field that need not split, the absolute Galois group acts on the based root datum of the split form through a finite quotient. A pinning lifts this action to the dual group, and the L-group is their semidirect product. This statement does not assert every Langlands correspondence.
 
 **Loss.** The Lie algebra alone omits the isogeny type. Nonsplit L-groups also require Galois action.
 
@@ -118,4 +118,4 @@ Connected split reductive group with chosen split maximal torus · [T23](FAMILIE
 
 ### Sources and related records
 
-[Elliptic mirror theorem](https://arxiv.org/abs/math/9801119) · [Target-space duality](https://arxiv.org/abs/hep-th/9401139) · [Kapustin–Witten](https://arxiv.org/abs/hep-th/0604151) · [Maldacena](https://arxiv.org/abs/hep-th/9711200) · [Geometric Satake](https://arxiv.org/abs/math/0401222).
+[Elliptic mirror theorem](https://arxiv.org/abs/math/9801119) and [its completed proof](https://arxiv.org/abs/math/0012018) · [Target-space duality](https://arxiv.org/abs/hep-th/9401139) · [Order of T-duality on states](https://arxiv.org/abs/1707.08888) · [Line operators and discrete theta angles](https://arxiv.org/abs/1305.0318) · [Kapustin–Witten](https://arxiv.org/abs/hep-th/0604151) · [Maldacena](https://arxiv.org/abs/hep-th/9711200) · Kontsevich, *Homological algebra of mirror symmetry* (1995) · Candelas, de la Ossa, Green and Parkes, *A pair of Calabi–Yau manifolds as an exactly soluble superconformal theory* (1991) · Hori and Vafa, [Mirror symmetry](https://arxiv.org/abs/hep-th/0002222) · [T-duality with H-flux](https://arxiv.org/abs/hep-th/0306062) · Polchinski, *String Theory*, volume II · Argyres, Kapustin and Seiberg, [On S-duality for non-simply-laced gauge groups](https://arxiv.org/abs/hep-th/0603048) · Witten, *Geometric Langlands from six dimensions* (2009) · Seiberg and Witten, *Monopoles, duality and chiral symmetry breaking in N=2 supersymmetric QCD* (1994) · Witten, *Anti-de Sitter space and holography* (1998) · Aharony, Gubser, Maldacena, Ooguri and Oz, *Large N field theories, string theory and gravity* (2000) · Witten, [Gravity and the crossed product](https://arxiv.org/abs/2112.12828) · Buchholz, D’Antoni and Fredenhagen, *The universal structure of local algebras* (1987) · Borel, *Automorphic L-functions* (1979) · [Geometric Satake](https://arxiv.org/abs/math/0401222).

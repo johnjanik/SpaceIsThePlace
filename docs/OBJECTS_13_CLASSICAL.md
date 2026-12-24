@@ -34,7 +34,7 @@ Complex analytic spaces allowing nilpotents · [T28](FAMILIES_16_30.md#t28) · [
 | Symmetry | Biholomorphisms preserve the structure sheaf including nilpotents. |
 | Dimension | Local complex dimension is the Krull dimension of the analytic local ring. A smooth complex d-fold has real dimension 2d. |
 | Classification | Compare analytic locally ringed spaces with holomorphic maps. |
-| Realization | Analytification sends separated finite-type complex schemes to analytic spaces. |
+| Realization | Analytification sends separated finite-type complex schemes to analytic spaces. Maps from an analytic space S to Xᵃⁿ are the maps S → X of locally ringed spaces over ℂ. This makes it a functor, and the points of Xᵃⁿ are X(ℂ). In general a realization is a functor from one kind of geometry, or from motives, to another geometry or to a coefficient category. A Weil cohomology is one on the Chow motives of [MA03](OBJECTS_22_MOTIVES.md#ma03). |
 
 **G** Tests by nonreduced spaces can distinguish maps agreeing on all classical points. **T** Local systems on the reduced space miss nilpotent directions. **Cn** Functions on the underlying Hausdorff point set lose infinitesimal structure. **Sch** Coherent modules retain the local algebra and its nilpotent ideal.
 

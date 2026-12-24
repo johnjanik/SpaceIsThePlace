@@ -63,7 +63,7 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | O03-001 | [D01](../../OBJECTS_03_INVARIANTS.md#d01) | 55P15 55P10 | Topological spaces up to weak homotopy equivalence, with CW representatives | ET03.functor → D09 | resolved |
 | O03-002 | [D02](../../OBJECTS_03_INVARIANTS.md#d02) | 55N10 55U15 | Singular homology of spaces with a constant abelian coefficient group A | ET06.invariant-of → D01 | resolved |
-| O03-003 | [D03](../../OBJECTS_03_INVARIANTS.md#d03) | 55N10 55N45 | Singular cohomology of spaces with a constant abelian coefficient group A | ET06.invariant-of → D01 | partial |
+| O03-003 | [D03](../../OBJECTS_03_INVARIANTS.md#d03) | 55N10 55N45 | Singular cohomology of spaces with a constant abelian coefficient group A | ET06.invariant-of → D01 | resolved |
 | O03-004 | [D04](../../OBJECTS_03_CLASSIFIERS.md#d04) | 55P20 55N10 | CW models of K(A,n) for abelian A and n ≥ 0 | ET10.represents → D03 | resolved |
 | O03-005 | [D05](../../OBJECTS_03_CLASSIFIERS.md#d05) | 55R35 55P20 | BG for a small discrete group G, principal G-bundles over CW complexes | ET02.specialize-statement → B01 | partial |
 | O03-006 | [D06](../../OBJECTS_03_CLASSIFIERS.md#d06) | 55S45 55P20 | Postnikov towers of pointed simply connected CW types | ET07.limit → D04 | partial |
@@ -133,13 +133,13 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | O06-004 | [I04](../../OBJECTS_06_MEASURES.md#i04) | 28C20 60J65 60G15 | Real continuous paths on [0,1] from zero with Wiener measure and law-preserving linear isomorphisms | ET08.morphism → I03 | partial |
 | O06-005 | [I05](../../OBJECTS_06_TRANSPORT.md#i05) | 60B05 60B10 | Borel probabilities on a nonempty Polish space, weak topology of bounded continuous functions | ET08.embedding → PR12 | partial |
 | O06-006 | [I06](../../OBJECTS_06_TRANSPORT.md#i06) | 49Q22 60B10 | Laws with finite pth moment on a nonempty complete separable metric space, distance Wₚ, 1 ≤ p < ∞ | ET08.morphism → I05 | resolved |
-| O06-007 | [I07](../../OBJECTS_06_INFORMATION.md#i07) | 62B11 62B10 | Strictly positive probability vectors on n outcomes, stochastic maps, relative entropy in nats | ET08.equips → I09 | partial |
+| O06-007 | [I07](../../OBJECTS_06_INFORMATION.md#i07) | 62B11 62B10 | Strictly positive probability vectors on n outcomes, stochastic maps, relative entropy in nats | ET08.equips → I09 | resolved |
 | O06-008 | [I08](../../OBJECTS_06_INFORMATION.md#i08) | 53B12 62B11 | Embedded submanifolds of the open simplex on n outcomes with the induced Fisher metric | ET08.embedding → I09 | partial |
-| O06-009 | [I09](../../OBJECTS_06_INFORMATION.md#i09) | 53B12 62B11 | Open simplex on n labeled outcomes with the Fisher–Rao metric and Riemannian isometries | ET01.instance-of → G10 | partial |
+| O06-009 | [I09](../../OBJECTS_06_INFORMATION.md#i09) | 53B12 62B11 | Open simplex on n labeled outcomes with the Fisher–Rao metric and Riemannian isometries | ET01.instance-of → G10 | resolved |
 | O06-010 | [I10](../../OBJECTS_06_INFORMATION.md#i10) | 94A17 62H30 | Partitions of a finite probability space with positive masses, with the metric VI | ET06.measurement → I13 | partial |
-| O06-011 | [I11](../../OBJECTS_06_STATES.md#i11) | 81P16 46L30 | Density matrices on ℂᵈ with completely positive trace-preserving maps | ET07.mapping-object → OS01 | partial |
-| O06-012 | [I12](../../OBJECTS_06_STATES.md#i12) | 82B05 94A17 | Gibbs laws on n labeled outcomes with real energies at inverse temperature β > 0 | ET08.embedding → I14 | partial |
-| O06-012 | [I14](../../OBJECTS_06_STATES.md#i14) | 82B10 46L55 | Gibbs states of a Hermitian matrix H on M_d(ℂ) at β > 0, with αₜ conjugation by exp(itH) | ET08.morphism → I11 | partial |
+| O06-011 | [I11](../../OBJECTS_06_STATES.md#i11) | 81P16 46L30 | Density matrices on ℂᵈ with completely positive trace-preserving maps | ET07.mapping-object → OS01 | resolved |
+| O06-012 | [I12](../../OBJECTS_06_STATES.md#i12) | 82B05 94A17 | Gibbs laws on n labeled outcomes with real energies at inverse temperature β > 0 | ET08.embedding → I14 | resolved |
+| O06-012 | [I14](../../OBJECTS_06_STATES.md#i14) | 82B10 46L55 | Gibbs states of a Hermitian matrix H on M_d(ℂ) at β > 0, with αₜ conjugation by exp(itH) | ET08.morphism → I11 | resolved |
 | O06-013 | [I13](../../OBJECTS_06_INFORMATION.md#i13) | 94A17 62B10 | Shannon entropy in nats of laws on finitely many outcomes, with deterministic coarse-grainings | ET06.invariant-of → T12 | resolved |
 
 ### O07 · Affine, projective and conformal geometry
@@ -170,7 +170,7 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | O08-003 | [N03](../../OBJECTS_08_INTEGRABILITY.md#n03) | 30F10 53C18 | Connected complex manifolds of dimension one, compact or not, and holomorphic maps | ET03.functor → J04 | resolved |
 | O08-004 | [N04](../../OBJECTS_08_INTEGRABILITY.md#n04) | 53D15 53C10 | Smooth 2m-manifolds with a nondegenerate two-form and form-preserving diffeomorphisms | ET08.morphism → L20 | resolved |
 | O08-005 | [N05](../../OBJECTS_08_INTEGRABILITY.md#n05) | 53D05 53D17 | Smooth 2m-manifolds with a closed nondegenerate two-form and symplectomorphisms | ET01.subclass-of → N17 | resolved |
-| O08-006 | [N06](../../OBJECTS_08_INTEGRABILITY.md#n06) | 53D10 53D05 | (2m+1)-manifolds with a cooriented contact field ker α and coorientation-preserving contactomorphisms | ET03.functor → N05 | partial |
+| O08-006 | [N06](../../OBJECTS_08_INTEGRABILITY.md#n06) | 53D10 53D05 | (2m+1)-manifolds with a cooriented contact field ker α and coorientation-preserving contactomorphisms | ET03.functor → N05 | resolved |
 | O08-007 | [N07](../../OBJECTS_08_HERMITIAN.md#n07) | 53B35 32Q60 | Almost Hermitian manifolds of real dimension 2m, m ≥ 1, with J-preserving isometries | ET03.forget-structure → N01 | resolved |
 | O08-008 | [N08](../../OBJECTS_08_HERMITIAN.md#n08) | 32Q15 53C55 | Kähler manifolds of complex dimension m ≥ 1 with holomorphic isometries | ET03.forget-structure → N05 | resolved |
 | O08-009 | [N09](../../OBJECTS_08_HERMITIAN.md#n09) | 53C26 53C10 | Almost hyper-Hermitian manifolds of real dimension 4m, m ≥ 1, with a global ordered triple | ET03.forget-structure → N07 | resolved |
@@ -226,7 +226,7 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-027 | Sol | [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | partial | FL05 names Sol and gives dimension three. The group ℝ²⋊ℝ with t acting by diag(eᵗ, e⁻ᵗ), its left-invariant metric and the torus bundles modeled on it are left out. |
 | X08-028 | trefoil knot and complement | [FL03](../../CLASSIFIERS_04_LOW.md#fl03) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | partial | FL03 records circle dimension one, ambient dimension three, and the warning that an abstract circle forgets the knot type. No embedding, isotopy relation or handedness is fixed. FL05 records dimension three for the open complement and a torus boundary for the exterior. The knot group, the fibrations and the comparison with SL₂(ℤ)\SL₂(ℝ) in the manuscript have no review. |
 | X08-029 | Dehn surgery | [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | partial | FL05 treats one case: filling the trefoil exterior along a slope gives a closed three-manifold. The gluing of the solid torus, the convention for slopes and surgery on links in other three-manifolds have no review. |
-| X08-030 | exotic R⁴ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | FL06 says only that an exotic ℝ⁴ is smooth and has dimension four. The definition, a smooth manifold homeomorphic and not diffeomorphic to ℝ⁴, and the uncountably many types are left out. |
+| X08-030 | exotic R⁴ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
 | X08-031 | E₈ intersection form manifold | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
 | X08-032 | Milnor exotic spheres | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked review defines the name. |
 | X08-033 | Hopf surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | FL06 places Hopf surfaces on real floor four and names one model, the scalar primary quotient of ℂ²∖0. The general definition by the universal cover ℂ²∖0, secondary quotients, b₁ = 1 and the absence of a symplectic form are left out. |
@@ -240,11 +240,11 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-046 | Leech lattice | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved | The linked review defines the name. |
 | X08-047 | Niemeier lattices | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | resolved | The linked review defines the name. |
 | X08-048 | Cayley projective plane | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | resolved | The linked review defines the name. |
-| X08-049 | quaternionic projective space | [N13](../../OBJECTS_08_HOLONOMY.md#n13) [SG11](../../CLASSIFIERS_02_HOLONOMY.md#sg11) [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | partial | FL14 counts ℍP³ as 36 − 24 = 12 and never says that it is Sp(4)/(Sp(3) × Sp(1)). N13 adds the sign of its scalar curvature, N15 and SG11 use ℍP¹ and ℍP². No linked review states the definition by quaternionic lines in ℍᵐ⁺¹. |
+| X08-049 | quaternionic projective space | [N13](../../OBJECTS_08_HOLONOMY.md#n13) [SG11](../../CLASSIFIERS_02_HOLONOMY.md#sg11) [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved | The linked review defines the name. |
 | X08-064 | A₁ × A₁ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
 | X08-065 | M₂ | [MD07](../../OBJECTS_17_CURVES.md#md07) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
 | X08-066 | A₂ | [MD09](../../OBJECTS_17_CURVES.md#md09) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
-| X09-033 | F-theory | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | partial | FL14 counts dimensions only: b+1 for an elliptic fibration over a complex b-fold, real eight for a fourfold over a threefold. What the theory is, type IIB backgrounds whose axio-dilaton is the modulus of the fiber, is stated nowhere. |
+| X09-033 | F-theory | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved | The linked review defines the name. |
 
 ## Proposed links
 

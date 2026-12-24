@@ -37,7 +37,7 @@ Locally compact Hausdorff abelian groups · [T23](FAMILIES_16_30.md#t23) · [T04
 | Principle | Physics review |
 |---|---|
 | Structure | Use continuous circle characters with compact-open topology |
-| Symmetry | Homomorphisms induce pullback of characters |
+| Symmetry | Continuous homomorphisms induce pullback of characters |
 | Dimension | Dimension need not be preserved |
 | Classification | Evaluation identifies the group with its double dual |
 | Realization | Compact and discrete groups exchange |
@@ -74,7 +74,7 @@ Compact Hausdorff spaces and unital commutative complex C*-algebras · [T04](FAM
 
 ## PH24
 
-**Poincaré — Homology and cohomology with orientation hypotheses** · Q08-024 · MSC2020 55N10 55N45
+**Poincaré — Homology and cohomology with orientation hypotheses** · Q08-024 · MSC2020 55M05 55N10 55N45
 
 Closed connected oriented n-manifold with field coefficients · [T04](FAMILIES_01_15.md#t04) · [T06](FAMILIES_01_15.md#t06)
 
@@ -88,7 +88,7 @@ Closed connected oriented n-manifold with field coefficients · [T04](FAMILIES_0
 
 **G** Choose an orientation. **T** Dualize finite-dimensional spaces. **Cn** No metric is required. **Sch** Track degree reversal.
 
-**Scope.** Theorem. Cap product is an isomorphism here. Its inverse assigns the Poincaré dual cohomology class.
+**Scope.** Theorem. Cap product is an isomorphism here. Its inverse assigns the Poincaré dual cohomology class. For an R-oriented n-manifold M without boundary cap product with the fundamental class gives H_cᵏ(M;R) ≅ Hₙ₋ₖ(M;R) for every commutative ring R. If M is not compact, this class lies in homology with locally finite chains. For compact R-oriented M with boundary Hᵏ(M;R) is Hₙ₋ₖ(M,∂M;R). Without an orientation twist one side by the orientation local system.
 
 **Loss.** Boundaries require a relative formulation and nonorientability can require local coefficients.
 
@@ -110,9 +110,9 @@ Vector bundle E on a smooth projective n-fold X over a field · [T26](FAMILIES_1
 
 **G** Vary the bundle. **T** Use the tensor dual. **Cn** No Hilbert completion is required. **Sch** The canonical twist is essential.
 
-**Scope.** Theorem. Perfectness and finite-dimensional biduality give the reverse identification.
+**Scope.** Theorem. Perfectness and finite-dimensional biduality give the reverse identification. The same duality holds for holomorphic vector bundles on compact complex manifolds. On a proper Cohen–Macaulay scheme of pure dimension n the dualizing sheaf replaces ω_X, in general the dualizing complex does.
 
-**Loss.** Omitting the canonical twist changes the dual.
+**Loss.** Omitting the canonical twist changes the dual for some E unless ω_X is trivial.
 
 **Check.** On ℙ¹ the one-dimensional H⁰(O) pairs with H¹(O(−2)), whereas H¹(O) vanishes.
 
@@ -132,7 +132,7 @@ Bounded constructible complexes over a field on a finite triangulated space · [
 
 **G** Test locally closed inclusions. **T** Use derived Hom. **Cn** No spectral measure is needed. **Sch** Keep exceptional pullback.
 
-**Scope.** Theorem. Constructible biduality identifies F with D(D(F)) under these hypotheses.
+**Scope.** Theorem. Constructible biduality identifies F with D(D(F)) under these hypotheses. For a map f of locally compact spaces of finite cohomological dimension Rf_! is left adjoint to f^!, so that Rf_* RHom(F,f^!G) ≅ RHom(Rf_!F,G). The dualizing complex is the pullback f^! of the coefficients from a point. Étale sheaves on separated schemes of finite type over a field, with ℓ-power torsion or ℓ-adic coefficients and ℓ invertible in the field, have the same formalism.
 
 **Loss.** Naive stalkwise dualization misses support conditions.
 
@@ -140,21 +140,21 @@ Bounded constructible complexes over a field on a finite triangulated space · [
 
 ## PH27
 
-**Tannakian — Tensor category and affine group scheme** · Q08-027 · MSC2020 18M05 14L15
+**Tannakian — Tensor category and affine group scheme** · Q08-027 · MSC2020 18M25 14L15
 
 Neutral Tannakian category over a field k · [T45](FAMILIES_31_45.md#t45) · [T23](FAMILIES_16_30.md#t23)
 
 | Principle | Physics review |
 |---|---|
-| Structure | Fix an exact faithful k-linear symmetric tensor fiber functor to finite-dimensional vector spaces |
+| Structure | On a rigid abelian symmetric tensor category with End(1) = k, fix an exact faithful k-linear symmetric tensor fiber functor to finite-dimensional vector spaces |
 | Symmetry | Take its tensor automorphism group functor |
 | Dimension | Object rank is the fiber dimension |
-| Classification | Recover an affine group scheme and its finite-dimensional representations |
+| Classification | Recover an affine group scheme and its finite-dimensional representations. Tensor isomorphisms between two fiber functors over k form an fpqc torsor, and the group can change with the functor |
 | Realization | Evaluation gives the comparison functor |
 
 **G** Test automorphisms after scalar extension. **T** Retain the fiber functor. **Cn** No positivity is assumed. **Sch** Use tensor naturality over all k-algebras.
 
-**Scope.** Theorem. Neutral reconstruction gives a tensor equivalence compatible with the fiber functor. Representations with the forgetful functor recover the group.
+**Scope.** Theorem. Neutral reconstruction gives a tensor equivalence compatible with the fiber functor. Representations with the forgetful functor recover the group. For pure motives over ℚ defined by absolute Hodge cycles, with Betti cohomology as fiber functor, the group is the motivic Galois group. For the category generated by h¹(E) its identity component is GL₂ if E has no complex multiplication and a torus of rank two if it has.
 
 **Loss.** Forgetting the tensor constraints changes the automorphism problem.
 
@@ -176,7 +176,7 @@ Closed oriented Riemannian manifold · [T13](FAMILIES_01_15.md#t13) · [T38](FAM
 
 **G** Vary the metric. **T** Use the form pairing. **Cn** Zero modes realize cohomology. **Sch** Retain the differential.
 
-**Scope.** Theorem. The inverse assigns the unique harmonic representative for the chosen metric.
+**Scope.** Theorem. The inverse assigns the unique harmonic representative for the chosen metric. On a compact Kähler manifold the Laplacian preserves the types (p,q), so Hᵏ with complex coefficients is the direct sum of the spaces H^(p,q) with p+q = k, and conjugation exchanges H^(p,q) and H^(q,p).
 
 **Loss.** A cohomology class alone does not select a metric.
 
@@ -198,7 +198,7 @@ Quadratic Koszul algebra A = Sym(V) for finite-dimensional V over a characterist
 
 **G** Vary V by isomorphism. **T** Use annihilators of quadratic relations. **Cn** No operator dual is assumed. **Sch** Retain grading conventions.
 
-**Scope.** Theorem. Quadratic double duality returns A here. A derived equivalence of module categories would require further specifications.
+**Scope.** Theorem. Quadratic double duality returns A here. A derived equivalence of module categories would require further specifications. In general a graded algebra A with A₀ = k generated by a finite-dimensional A₁ is Koszul if Extⁱ_A(k,k) lives in internal degree −i only. It is then quadratic, its quadratic dual is the Ext algebra up to the order of products, and under further finiteness conditions the derived categories of graded modules of both are equivalent (Beilinson, Ginzburg and Soergel). For Lie algebras the dual side is the cochain algebra, and Ginzburg and Kapranov extend the notion to operads.
 
 **Loss.** An ungraded presentation loses degree information.
 
@@ -206,4 +206,4 @@ Quadratic Koszul algebra A = Sym(V) for finite-dimensional V over a characterist
 
 ### Sources and related records
 
-Rudin, *Fourier Analysis on Groups* · Gelfand and Naimark, *On the imbedding of normed rings into the ring of operators in Hilbert space* · Hatcher, *Algebraic Topology*, §3.3 · Hartshorne, *Algebraic Geometry*, III.7 · Kashiwara and Schapira, *Sheaves on Manifolds* · Deligne and Milne, *Tannakian Categories* · Warner, *Foundations of Differentiable Manifolds and Lie Groups* · Beilinson, Ginzburg and Soergel, *Koszul duality patterns in representation theory*.
+Rudin, *Fourier Analysis on Groups* · Gelfand and Naimark, *On the imbedding of normed rings into the ring of operators in Hilbert space* · Hatcher, *Algebraic Topology*, §3.3 · Hartshorne, *Algebraic Geometry*, III.7 · Kashiwara and Schapira, *Sheaves on Manifolds* · Serre, *Un théorème de dualité* (1955) · Hartshorne, *Residues and Duality* (1966) · Deligne, *La formule de dualité globale*, SGA 4, exposé XVIII (1973) · Griffiths and Harris, *Principles of Algebraic Geometry* · Ginzburg and Kapranov, *Koszul duality for operads* (1994) · Deligne and Milne, *Tannakian Categories* · Warner, *Foundations of Differentiable Manifolds and Lie Groups* · Beilinson, Ginzburg and Soergel, *Koszul duality patterns in representation theory*.

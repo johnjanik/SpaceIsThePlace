@@ -48,7 +48,7 @@ Smooth action groupoid G ⋉ M · [T32](FAMILIES_31_45.md#t32) · [T23](FAMILIES
 
 | Principle | Model under review |
 |---|---|
-| Structure | Arrows (g,x) go from x to gx. Compose (h,gx) after (g,x) to obtain (hg,x). |
+| Structure | A group G acts on M by a map G × M → M with ex = x and (hg)x = h(gx), which is smooth, continuous or algebraic when G and M are. The action is free when every stabilizer is trivial and proper when (g,x) ↦ (gx,x) is a proper map. Arrows (g,x) go from x to gx. Compose (h,gx) after (g,x) to obtain (hg,x). |
 | Symmetry | The isotropy at x is G_x. Its conjugacy class is constant along an orbit. |
 | Dimension | The arrow dimension is dim G + dim M. The orbit dimension is dim G − dim G_x. |
 | Classification | An equivariant diffeomorphism induces an isomorphism of the corresponding presentations for fixed G. |

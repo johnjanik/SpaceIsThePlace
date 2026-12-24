@@ -14,7 +14,7 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q01-006 | [CL06](../../CLASSIFIERS_01_TOPOLOGY.md#cl06) | 55R35 55R15 | Principal bundles of a Lie group G over a CW complex, up to isomorphism over the base | ET03.functor → CL02 | partial |
 | Q01-006 | [CL16](../../CLASSIFIERS_01_MODULI.md#cl16) | 14D23 18F20 | fppf torsors under a smooth affine algebraic group of finite type over ℂ | ET03.apply-functor → CL06 | partial |
 | Q01-007 | [CL07](../../CLASSIFIERS_01_TOPOLOGY.md#cl07) | 55P20 55N10 | Unreduced singular cohomology of CW complexes with constant coefficients A, n ≥ 0 | ET10.classifying-map → D04 | resolved |
-| Q01-008 | [CL08](../../CLASSIFIERS_01_MODULI.md#cl08) | 14H10 14D23 | Smooth proper families of connected complex curves of genus g ≥ 2 without marked points | ET08.morphism → CL10 | partial |
+| Q01-008 | [CL08](../../CLASSIFIERS_01_MODULI.md#cl08) | 14H10 14D23 | Smooth proper families of connected complex curves of genus g ≥ 2 without marked points | ET08.morphism → CL10 | resolved |
 | Q01-009 | [CL09](../../CLASSIFIERS_01_MODULI.md#cl09) | 14H52 14H10 14D23 | Smooth proper genus-one families with a section over complex test schemes | ET09.base-change → E04 | resolved |
 | Q01-010 | [CL10](../../CLASSIFIERS_01_MODULI.md#cl10) | 14K10 14D23 | Principally polarized abelian schemes of relative dimension g ≥ 1 over complex test schemes | ET02.bind-parameters → CL09 | resolved |
 | Q01-011 | [CL11](../../CLASSIFIERS_01_MODULI.md#cl11) | 14K30 14D23 | Line bundles of degree d on a fixed smooth connected projective complex curve, with all isomorphisms | ET09.lies-over → CL17 | partial |
@@ -25,9 +25,9 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q01-013 | [CL13](../../CLASSIFIERS_01_COEFFICIENTS.md#cl13) | 14H60 14D20 14D23 | Stack of semistable rank-r Higgs bundles of degree zero on a projective curve with g ≥ 2 | ET09.lies-over → CL22 | partial |
 | Q01-013 | [CL22](../../CLASSIFIERS_01_COEFFICIENTS.md#cl22) | 14D22 14H60 14H70 | Coarse space of semistable rank-r Higgs bundles of degree zero on a curve with g ≥ 2 | ET04.sameness-witness → MD18 | partial |
 | Q01-014 | [CL14](../../CLASSIFIERS_01_MODULI.md#cl14) | 14C05 14D22 | Flat families of closed subschemes of a projective X → S over ℂ with fixed Hilbert polynomial | ET02.bind-parameters → MD02 | partial |
-| Q01-015 | [CL15](../../CLASSIFIERS_01_SHTUKAS.md#cl15) | 11G09 14G15 14D23 | GL₁ shtukas on ℙ¹ over 𝔽_q with two distinct ordered legs of orders +1 and −1, no level | ET03.functor → CL20 | partial |
-| Q01-015 | [CL20](../../CLASSIFIERS_01_SHTUKAS.md#cl20) | 11G09 14G15 | Rank-one local shtukas over 𝔽_q-algebras at a fixed rational leg with image lattice zM | ET01.instance-of → AM15 | partial |
-| Q01-015 | [CL21](../../CLASSIFIERS_01_SHTUKAS.md#cl21) | 14G45 14L05 14D20 | Framed GL_n shtukas over ℚ_p with one leg, a downward step of length one and level GL_n(ℤ_p) | ET03.forget-structure → Z20 | partial |
+| Q01-015 | [CL15](../../CLASSIFIERS_01_SHTUKAS.md#cl15) | 11G09 14G15 14D23 | GL₁ shtukas on ℙ¹ over 𝔽_q with two distinct ordered legs of orders +1 and −1, no level | ET03.functor → CL20 | resolved |
+| Q01-015 | [CL20](../../CLASSIFIERS_01_SHTUKAS.md#cl20) | 11G09 14G15 | Rank-one local shtukas over 𝔽_q-algebras at a fixed rational leg with image lattice zM | ET01.instance-of → AM15 | resolved |
+| Q01-015 | [CL21](../../CLASSIFIERS_01_SHTUKAS.md#cl21) | 14G45 14L05 14D20 | Framed GL_n shtukas over ℚ_p with one leg, a downward step of length one and level GL_n(ℤ_p) | ET03.forget-structure → Z20 | resolved |
 
 ### Q02 · Structure groups
 
@@ -92,8 +92,8 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q04-009 | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | 53C29 53C10 57R60 55R25 22F30 22E15 58H05 58B34 46L67 | Dimension seven for G₂ manifolds, Milnor spheres, the Berger space and quotients of a seven-manifold | ET08.reduces-structure → N16 | ambiguous |
 | Q04-010 | [FL10](../../CLASSIFIERS_04_MIDDLE.md#fl10) | 53C29 53C26 14J32 22E15 14D23 14G35 58B34 | Real dimension eight for Spin(7) manifolds, complex fourfolds, SU(3) and torus deformations of S⁸ | ET03.forget-structure → SG13 | partial |
 | Q04-011 | [FL11](../../CLASSIFIERS_04_PHYSICS.md#fl11) | 22E15 53D10 22F30 14A15 | Real dimension nine for U(3) and the contact sphere S⁹, Krull dimension nine for projective ninefolds | ET01.instance-of → G18 | partial |
-| Q04-012 | [FL12](../../CLASSIFIERS_04_PHYSICS.md#fl12) | 81T30 83E50 22E15 14A15 | Real dimension ten for the RNS target, AdS₅ × S⁵ and Sp(2), complex dimension five for smooth fivefolds | ET07.choose-model → PH33 | partial |
-| Q04-013 | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) | 83E50 81T30 | Eleven real Lorentzian dimensions of supergravity backgrounds, with the degree of the field C₃ kept apart | ET08.equips → PH18 | partial |
+| Q04-012 | [FL12](../../CLASSIFIERS_04_PHYSICS.md#fl12) | 81T30 83E50 22E15 14A15 | Real dimension ten for the RNS target, AdS₅ × S⁵ and Sp(2), complex dimension five for smooth fivefolds | ET07.choose-model → PH33 | resolved |
+| Q04-013 | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) | 83E50 81T30 | Eleven real Lorentzian dimensions of supergravity backgrounds, with the degree of the field C₃ kept apart | ET08.equips → PH18 | resolved |
 | Q04-014 | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | 53C35 22F30 14J27 81T30 | Real dimension twelve of ℍP³, and elliptic fibrations of complex dimension b+1 with the twelve of F-theory | ET01.instance-of → N13 | resolved |
 | Q04-015 | [FL15](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl15) | 22E15 17A75 20G41 | Real dimension 14 of compact G₂ and algebraic dimension 14 of the split group | ET04.sameness-witness → H01 | partial |
 | Q04-016 | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | 53C35 17C40 14M17 20G41 | Real dimension 16 of F₄/Spin(9) and complex dimension 16 of E₆/P₁ | ET01.instance-of → W06 | partial |

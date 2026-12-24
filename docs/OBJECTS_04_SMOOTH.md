@@ -88,7 +88,7 @@ Nonnegatively graded manifolds · [T09](FAMILIES_01_15.md#t09)
 | Symmetry | Degree-preserving automorphisms |
 | Dimension | Body dimension and generator count in each degree |
 | Classification | Transition maps may mix monomials of the same total degree |
-| Realization | Reducing degrees modulo two keeps parity. The result lies in L10 exactly when every generator has odd degree |
+| Realization | Reducing degrees modulo two keeps parity. The result lies in L10 exactly when every generator has odd degree. Over the empty manifold it always does |
 
 **G** Graded probes test homogeneous coordinates. **T** Koszul signs govern tensor products. **Cn** Ordinary scalar points forget positive degrees. **Sch** Graded modules retain all shifts.
 

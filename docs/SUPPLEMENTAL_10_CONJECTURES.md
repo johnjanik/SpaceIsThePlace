@@ -22,7 +22,7 @@ Artin holomorphy for nontrivial irreducible complex representations · [T27](FAM
 
 **G** Vary the finite extension and representation. **T** Direct sums multiply L-functions. **Cn** Local unitary matrices alone imply no global pole cancellation. **Sch** Keep the representation with its inertia action.
 
-**Evidence.** Unverified target. The one-dimensional nontrivial case follows from abelian class field theory and Hecke L-functions. General meromorphic continuation does not by itself establish holomorphy.
+**Evidence.** Unverified target. The one-dimensional nontrivial case follows from abelian class field theory and Hecke L-functions. For two-dimensional ρ the target is proved when the image is solvable (Langlands, Tunnell) and, for K = ℚ, when complex conjugation has determinant −1 (Khare and Wintenberger). General meromorphic continuation does not by itself establish holomorphy.
 
 **Loss.** The trivial representation gives the Dedekind zeta function of K, with a pole at 1. Omitting the nontriviality hypothesis changes the claim.
 
@@ -44,7 +44,7 @@ abc over the rational integers · [T27](FAMILIES_16_30.md#t27)
 
 **G** Vary the triple while holding ε fixed. **T** Tensor estimates need a separate uniformity argument. **Cn** No trace formula is assumed. **Sch** Keep the dependence of constants explicit.
 
-**Evidence.** Unverified target. A proof by the proposed numerical route would have to establish uniform estimates over triples and justify every limiting step. The restricted split inequality in [AC09](CLASSIFIERS_11_COEFFICIENTS.md#ac09) has different hypotheses.
+**Evidence.** Unverified target. A proof by the proposed numerical route would have to establish uniform estimates over triples and justify every limiting step. The restricted split inequality in [MA23](OBJECTS_22_GAUSSIAN.md#ma23) has different hypotheses.
 
 **Loss.** The radical discards valuation multiplicities. A bound with a separate constant for each triple is vacuous.
 
@@ -74,4 +74,4 @@ Riemann hypothesis for Dedekind zeta functions · [T27](FAMILIES_16_30.md#t27) �
 
 ### Sources and related records
 
-Project paper *Shtukas over Spec Z: Definition, Calculus and Use*, introduction, §§11–13 and Appendix D · [Manuscript](SpaceIsThePlace.tex), discussion of the arithmetic Gaussian reconstruction · [AC12 and research criteria](CLASSIFIERS_11_DIFFERENTIAL.md#ac12) · Neukirch, *Algebraic Number Theory*, chapter VII · Tate, *Number theoretic background*, Corvallis proceedings.
+Project paper *Shtukas over Spec Z: Definition, Calculus and Use*, introduction, §§11–13 and Appendix D · [Manuscript](SpaceIsThePlace.tex), discussion of the arithmetic Gaussian reconstruction · [AC12 and research criteria](CLASSIFIERS_11_DIFFERENTIAL.md#ac12) · Neukirch, *Algebraic Number Theory*, chapter VII · Tate, *Number theoretic background*, Corvallis proceedings · Langlands, *Base Change for GL(2)* (1980) · Tunnell, *Artin’s conjecture for representations of octahedral type* (1981) · Khare and Wintenberger, *Serre’s modularity conjecture* (2009) · Granville and Tucker, *It’s as easy as abc* (2002) · Bombieri and Gubler, *Heights in Diophantine Geometry*, chapter 12.

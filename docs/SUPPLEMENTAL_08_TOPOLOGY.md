@@ -36,7 +36,7 @@ Classifying space of the discrete symmetric group Sₙ · [T06](FAMILIES_01_15.m
 
 | Principle | Supplemental review |
 |---|---|
-| Structure | Use a contractible free Sₙ-space modulo Sₙ |
+| Structure | Use a contractible free Sₙ-CW complex modulo Sₙ |
 | Symmetry | Relabeling a fiber conjugates monodromy |
 | Dimension | n counts sheets. The fundamental group is Sₙ and higher homotopy groups vanish |
 | Classification | Unbased maps up to homotopy correspond to conjugacy classes of actions of the base fundamental group on n letters |
@@ -103,7 +103,7 @@ Finite-dimensional unital real normed division algebras · [T01](FAMILIES_01_15.
 | Principle | Supplemental review |
 |---|---|
 | Structure | Use a positive definite multiplicative quadratic norm and bilinear multiplication |
-| Symmetry | Norm-one elements act by orthogonal left multiplication |
+| Symmetry | Norm-one elements act by orthogonal left multiplication. On 𝕆 the trilinear form Re((xy)z) does not change when x, y, z are permuted cyclically. The triples (A,B,C) in SO(8) that preserve it form Spin(8), and permuting the three entries cyclically is an automorphism of order three, the octonionic triality |
 | Dimension | ℝ, ℂ, ℍ and 𝕆 have real dimensions 1, 2, 4 and 8 respectively |
 | Classification | Hurwitz classification gives these four up to isomorphism under the stated assumptions |
 | Realization | Unit spheres are S⁰, S¹, S³ and S⁷ |

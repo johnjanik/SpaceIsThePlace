@@ -1,5 +1,6 @@
 """Checks shared by the intake packets R06 to R09 and by the second readings R02b and R03b. The packet and its ledger are the input."""
 import json
+import os
 import re
 
 from chart_packet import check, data, root
@@ -78,15 +79,37 @@ def coverage(text, families):
     return len(seen), len(named), listed
 
 
+def anchors(path):
+    """Heading anchors as GitHub makes them, and explicit ones."""
+    text = path.read_text(encoding='utf-8')
+    found, times = set(re.findall(r'<a id="([\w-]+)"></a>', text)), {}
+    for title in re.findall(r'^#+ (.+)$', re.sub(r'^```.*?^```', '', text, flags=re.S | re.M), re.M):
+        plain = re.sub(r'<[^>]+>', '', re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', title)).strip().lower()
+        name = re.sub(r'\s', '-', re.sub(r'[^\w\s-]', '', plain))
+        found.add(f'{name}-{times[name]}' if name in times else name)
+        times[name] = times.get(name, 0) + 1
+    return found
+
+
+def from_packet(text, path):
+    """A page as a packet quotes it: its relative links start in the packet folder."""
+    def link(match):
+        target = (path.parent / match[1]).resolve() if match[1] else path
+        return f"]({os.path.relpath(target, charts)}{match[2] or ''})"
+    return re.sub(r'\]\((?!\w+:)([^)\s#]*)(#[^)\s]*)?\)', link, text)
+
+
 def corrections(text):
     """Each published correction must be the text that now stands in the review."""
     known, count = reviews(), 0
     for key, new in re.findall(r'^- \*\*(\w+)\*\* .*\n  Now: “(.*)”$', text, re.M):
-        section = (docs / known[key][0]).read_text(encoding='utf-8').split(f'\n## {key}\n')[1].split('\n## ')[0]
-        check(new in section, f'{key} correction is not in the review')
+        path = docs / known[key][0]
+        section = path.read_text(encoding='utf-8').split(f'\n## {key}\n')[1].split('\n## ')[0]
+        check(new in from_packet(section, path), f'{key} correction is not in the review')
         count += 1
-    for path, new in re.findall(r'^- \[.+?\]\(\.\./\.\./([\w/-]+\.md)(?:#[\w-]+)?\) .*\n  Now: “(.*)”$', text, re.M):
-        check(new in (docs / path).read_text(encoding='utf-8'), f'{path} correction is not in the text')
+    for name, new in re.findall(r'^- \[.+?\]\(((?:\.\./)*[\w/-]+\.md)(?:#[\w-]+)?\) .*\n  Now: “(.*)”$', text, re.M):
+        path = (charts / name).resolve()
+        check(new in from_packet(path.read_text(encoding='utf-8'), path), f'{path.name} correction is not in the text')
         count += 1
     check(count == len(re.findall(r'^  Now: “', text, re.M)), 'a correction was not compared with the reviews')
     return count

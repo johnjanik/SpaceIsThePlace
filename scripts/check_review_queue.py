@@ -2,21 +2,11 @@
 import re
 
 from chart_packet import check, root
-from intake_packet import charts, crosswalk, matrix, must_fail, worst
+from intake_packet import anchors, charts, crosswalk, matrix, must_fail, worst
 
 page = root / 'docs/review/REVIEW_QUEUE.md'
 PACKETS = ['r-02b.md', 'r-03b.md', 'r-06.md', 'r-07.md', 'r-08.md', 'r-09.md']
 ASKS = ['Contradictions between sections', 'Decisions', 'Ambiguous names']
-
-
-def anchors(path):
-    """Heading anchors as GitHub makes them, and explicit ones."""
-    text = path.read_text(encoding='utf-8')
-    found = set(re.findall(r'<a id="([\w-]+)"></a>', text))
-    for title in re.findall(r'^#+ (.+)$', text, re.M):
-        plain = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', title).lower()
-        found.add(re.sub(r'\s', '-', re.sub(r'[^\w\s-]', '', plain)))
-    return found
 
 
 def entries(text):

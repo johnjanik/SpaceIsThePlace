@@ -235,9 +235,13 @@ set -eu
 git rev-parse HEAD
 git status --short
 python3 scripts/build_review_view.py
+python3 scripts/build_evidence_view.py
 python3 scripts/build_bundle.py
+python3 scripts/check_visualization_manifest.py --write
+python3 scripts/check_pilot_05.py --write
 python3 scripts/check_data.py
 python3 scripts/check_chart_inventory.py --write
+python3 scripts/build_release_report.py --write
 for check in scripts/check*.py; do
     python3 "$check"
 done

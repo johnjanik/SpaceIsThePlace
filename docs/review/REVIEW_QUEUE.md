@@ -205,3 +205,11 @@ Nothing to decide. The packets still show these questions, and the table says wh
 | <a id="l-sato"></a>l-sato | Both models define the name. | [R08](charts/r-08.md#open-questions-for-a-person) |
 | <a id="l-families"></a>l-families | Family links are navigation. R02b reads the families and settles their working scopes. | [R06](charts/r-06.md#open-questions-for-a-person), [R07](charts/r-07.md#open-questions-for-a-person), [R08](charts/r-08.md#open-questions-for-a-person) |
 | <a id="l-14m35"></a>l-14m35 | R09 and R03b give [LC12](../CLASSIFIERS_06_GEOMETRY.md#lc12) and [FL07](../CLASSIFIERS_04_MIDDLE.md#fl07) the code 14M35. | [R07](charts/r-07.md#open-questions-for-a-person) |
+
+## 11. After an answer
+
+1. Change the review, card or claim that the recommendation names. An accepted claim carries the name of the reviewer, the date and the revision.
+2. Set the resolution of the rows in the [crosswalk](../../data/review/crosswalk.jsonl). The reason goes when a name is resolved.
+3. When a packet quotes a changed sentence under Now, change the quotation too. The check scripts name the packet.
+4. Move the question to section 10 and say where the answer stands.
+5. Follow the [publication checklist](../POST_PILOT_WORK_PLAN.md#publication-checklist). It regenerates the derived files and runs every check.

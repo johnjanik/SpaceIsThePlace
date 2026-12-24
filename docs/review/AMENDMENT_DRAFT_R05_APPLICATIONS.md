@@ -90,7 +90,7 @@ To undo a move, delete the line and regenerate. The relation keeps its ID, ends,
 
 ## Text for the freeze document
 
-> **[date of the owner's signature] · Typed applications on a relation (schema 0.1.3).** Accepted by the owner. Additive. What changed: a relation may carry applications in `data/relations/applications.jsonl`, each with scoped steps, typed roles, intermediate terms, witnesses, a result, a reverse reading and limits. Why: a relation with two ends has no place for the curve, the choice or the test object between them, and cannot say which claim supports which step. Display direction stays navigation. An application without a named reviewer appears only as a preview and licenses no inference. The four views, the semantic commands and all counts are unchanged. Evidence: [draft](review/AMENDMENT_DRAFT_R05_APPLICATIONS.md), [R05](review/charts/r-05.md), `scripts/check_application_contract.py`.
+> **[date of the owner's signature] · Typed applications on a relation (schema 0.1.3).** Accepted by the owner. Additive. What changed: a relation may carry applications in `data/relations/applications.jsonl`, each with scoped steps, typed roles, intermediate terms, witnesses, a result, a reverse reading and limits. Why: a relation with two ends has no place for the curve, the choice or the test object between them, and cannot say which claim supports which step. Display direction stays navigation. An application without a named reviewer appears only as a preview and licenses no inference. The four views, the semantic commands and all counts are unchanged. Evidence: [draft](AMENDMENT_DRAFT_R05_APPLICATIONS.md), [R05](charts/r-05.md), `scripts/check_application_contract.py`.
 
 ## Text for the schema
 

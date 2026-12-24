@@ -113,6 +113,9 @@ The [manuscript](../SpaceIsThePlace.tex) is unchanged.
 | <a id="am10"></a>am10 | Does [AM10](../OBJECTS_18_SHTUKAS.md#am10) state the dimension for GLₙ? | Yes: Σ(1+⟨2ρ,μᵢ⟩) for distinct legs of exact types μᵢ, so 2n for the two legs of Drinfeld. | [R07](charts/r-07.md#open-questions-for-a-person) |
 | <a id="st12-erratum"></a>st12-erratum | Do the references of [ST12](../OBJECTS_15_ORBIFOLDS.md#st12) name the correction to the paper of Geiges and Lange? | Yes. It concerns nonorientable bases only, so nothing else changes. | [R07](charts/r-07.md#open-questions-for-a-person) |
 | <a id="regime-selector"></a>regime-selector | Does the schema document list the domain selector regime? | Yes, one sentence. CLM-0307 to CLM-0309 carry the value physical and CLM-0312 the value general-program, and the check of C12 keeps the physical ones out of every theorem path. The format does not change. | [C12](charts/chart-12.md) |
+| <a id="instance-or-map"></a>instance-or-map | May a curve with an origin be drawn as an instance of the class E04(ℚ), while the packet R05 types the same fact as a classifying map? | Yes. The membership says that the pair has a property. The classifying map Spec ℚ → E04 also recovers the family. The two arrows describe one fact and support different conclusions. | [VI01](visualization/VI01_SIGNATURES.md#questions-for-the-reviewer) |
+| <a id="class-records"></a>class-records | Do the classes of the inclusions get records of their own: genus one, smooth projective curve, finite type? | Not now. The baseline of 44 records stays. Register a class when a second packet needs a claim about it. Until then the claims stand on E01 and E04 and name the class in their domain. | [VI01](visualization/VI01_SIGNATURES.md#questions-for-the-reviewer) |
+| <a id="forgetful-depth"></a>forgetful-depth | The lane LN-S01 expects the value 2 for E01, from the chain scheme → Top → Set. Is this chain right? | No. The step from ℚ-schemes to spaces is not faithful: conjugation on Spec ℚ(i) is a second map over ℚ and moves no point. The lane ends a chain at such a step. Forgetting the origin is a step that counts, by CLM-0337 and CLM-0338, and with it alone the value is 1. The points over ℚ̄ give a faithful functor to sets on reduced separated ℚ-schemes of finite type. With that step the value is 2 again, for another reason. The card stays as it is until you choose. | [VI01](visualization/VI01_SIGNATURES.md#questions-for-the-reviewer) |
 | <a id="dc10-check"></a>dc10-check | Does [DC10](../OBJECTS_16_ANALYTIC.md#dc10) get a check that can fail? | Yes, the draft in the note of R07: completion for the solid structure on ℤ sends ℝ to 0. | [R07](charts/r-07.md#open-questions-for-a-person) |
 
 ## 6. Drafts to sign
@@ -124,14 +127,16 @@ The [manuscript](../SpaceIsThePlace.tex) is unchanged.
 | [Nodal and cuspidal cubic](PROPOSAL_R07_CUBICS.md) | Two new records, seven claims and three degenerations | Records E07 and E08, then the first ET05 relations |
 | [Signatures of the cohomology branches](visualization/VI03_SIGNATURES.md) | Two questions on the type of a single realization | The viewer can drop its preview marks there |
 | [Signatures of the elliptic circuit](visualization/VI06_SIGNATURES.md) | Four typed rows | The same for the second route |
+| [Signatures of the inclusions](visualization/VI01_SIGNATURES.md) | Seven typed rows and three questions | The same for the classes around E01 |
 
 ## 7. Readers
 
-No mathematician has read the packets yet. 307 claims are ready for a reviewer and 29 are blocked with a reason. [Claims to read](RELEASE_CLAIMS.md) has them all in words. A reviewer accepts a claim with name, date and revision. [R10](charts/r-10.md#a-first-release) proposes a first set. Ten claims come in pairs: CLM-0251, 0254, 0255, 0283 and 0258 say on the abelian chart what CLM-0115 to 0119, in this order, say for M04 on the global chart. One reading decides both of a pair.
+No mathematician has read the packets yet. 322 claims are ready for a reviewer and 29 are blocked with a reason. [Claims to read](RELEASE_CLAIMS.md) has them all in words. A reviewer accepts a claim with name, date and revision. [R10](charts/r-10.md#a-first-release) proposes a first set. Ten claims come in pairs: CLM-0251, 0254, 0255, 0283 and 0258 say on the abelian chart what CLM-0115 to 0119, in this order, say for M04 on the global chart. One reading decides both of a pair.
 
 | Packets | Who should read them | What to look at first |
 |---|---|---|
 | [C01](charts/chart-01.md) to [C03](charts/chart-03.md), [C05](charts/chart-05.md), [C06](charts/chart-06.md), the twist and the elliptic circuit | A number theorist | The Frobenius convention of C06, then the claims CLM-0316 to CLM-0332 |
+| [Inclusions around E01](visualization/VI01_SIGNATURES.md) | An algebraic geometer or a number theorist | CLM-0337 to CLM-0340 on the functor that forgets the origin, then the descent for CLM-0346 |
 | [C04](charts/chart-04.md), [C07](charts/chart-07.md) to [C11](charts/chart-11.md) | Somebody who works in geometric Langlands | The level convention of C08 and C11 and the sign of a Hecke step |
 | [C12](charts/chart-12.md) and the reviews of Q08 | A mathematical physicist | Which arrows are physical arguments |
 | [C13](charts/chart-13.md) | Somebody who works in absolute geometry | The six conjectural claims |

@@ -2,7 +2,7 @@
 """Generate data/views/evidence.json, the viewer's evidence projection (VI00b).
 
 Inputs: docs/review/applications/*.json (proposed typed applications),
-docs/review/comparisons/*.json (dimension table, observations, chart circuit),
+docs/review/comparisons/*.json (dimension table, observations, chart circuit, inclusions),
 the claim stream, the charts, records, relations, the edge-type registry, docs/LANES.md and the
 signature table each application names. Output: only what those reach. Each
 claim comes with its prerequisite closure, hypotheses, source and both statuses.
@@ -158,8 +158,9 @@ def scaling(a1, a2, d=None):
     return None if x is None else ("" if x.numerator == 1 else str(x.numerator)) + f"√{d}" + ("" if x.denominator == 1 else f"/{x.denominator}")
 
 
-def pilot():
-    spec = importlib.util.spec_from_file_location("check_pilot_05", ROOT / "scripts/check_pilot_05.py")
+def script(name):
+    """A check script as a module, for its exact arithmetic."""
+    spec = importlib.util.spec_from_file_location(name, ROOT / f"scripts/{name}.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -177,7 +178,7 @@ def observe(obs, examples, ctx):
         keys = [examples[0]["id"], examples[0]["id"] if u else examples[1]["id"]]
         return [{"key": k, "text": f"≅ by u = {u}" if u else f"class of {e['name']}"} for k, e in zip(keys, examples)]
     need(obs["recipe"] == "trace", f"{ctx}: unknown recipe {obs['recipe']}")
-    p, count, out = obs["prime"], pilot().example, []
+    p, count, out = obs["prime"], script("check_pilot_05").example, []
     for e in examples:
         try:
             counts, poly = count(e["a"], p)
@@ -277,7 +278,7 @@ def polynomial(b, c):
 
 def check_newforms(cmp, twist, claims, cite, ctx):
     """The newform of each worked curve, from its conductor and an eta quotient. Point counts play no part here."""
-    calc, below = pilot().newforms, None
+    calc, below = script("check_pilot_05").newforms, None
     need([f["example"] for f in cmp["newforms"]] == [e["id"] for e in twist["examples"]], f"{ctx}: needs one newform for each worked curve, in order")
     for f, e in zip(cmp["newforms"], twist["examples"]):
         at, parts = f"{ctx} newform {f['example']}", {int(d): r for d, r in f["eta"].items()}
@@ -403,6 +404,185 @@ def check_circuit(cmp, records, chart, twist, types, principles, claims, cite):
             seen.add(i)
             need(whose(i) in (None, bind["identity"]), f"{ctx}: rests on {i}, which is about {whose(i)}")
             queue += claims[i].get("dependsOn", [])
+    return cmp
+
+
+def above(pairs, start):
+    """Everything that contains a class, by the given inclusions (smaller, larger)."""
+    seen, queue = set(), [start]
+    while queue:
+        at = queue.pop()
+        queue += [b for a, b in pairs if a == at and b not in seen]
+        seen |= {b for a, b in pairs if a == at}
+    return seen
+
+
+# What a claim must say before a link of this type may be drawn.
+STATES_INCLUSION = {"ET01.subclass-of": "class-inclusion", "ET01.subcategory-of": "subcategory", "ET01.full-subcategory-of": "full-subcategory"}
+
+
+def check_inclusions(cmp, records, types, principles, claims, cite):
+    """Classes of objects of one universe, and a functor that leads there from outside.
+    A boundary is drawn only for a property. A functor or a classifying map never supplies one."""
+    ctx, classes = f"inclusions {cmp['id']}", cmp["classes"]
+    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    need(cmp["anchor"] in records, f"{ctx}: anchor unresolved")
+    need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
+    locator(cmp["source"], ctx)
+    need([k for k, c in classes.items() if c["kind"] == "universe"] == [cmp["universe"]], f"{ctx}: needs one common universe")
+    for k, c in classes.items():
+        need(c["kind"] in ("universe", "predicate", "groupoid") and ("on" in c) == (c["kind"] == "predicate"), f"{ctx}: {k} has the wrong kind")
+        need("on" not in c or classes.get(c["on"], {}).get("kind") in ("universe", "predicate"), f"{ctx}: {k} is a property of nothing in the universe")
+    inside = {k for k, c in classes.items() if c["kind"] != "groupoid"}
+
+    def states(i, at, predicate, domain, ref=None):
+        need(i in claims, f"{at}: claim {i} unresolved")
+        c = claims[i]
+        need(c["predicate"] == predicate, f"{at}: needs a claim that states {predicate}, {i} states {c['predicate']}")
+        need(c["subject"] == {"type": "record", "ref": ref or cmp["anchor"]} and c.get("domain") == domain, f"{at}: {i} is about {', '.join(map(str, c.get('domain', {}).values()))}, not {', '.join(map(str, domain.values()))}")
+        return c
+
+    # Links: a member and a functor, the value of the functor at that member, then inclusions up to the universe.
+    links, rows, fun = cmp["links"], signature_rows(cmp["signature"]), cmp["functor"]
+    forget = next((l for l in links if l["steps"][0] == "ET03.forget-structure"), None)
+    need(fun["value"] not in classes, f"{ctx}: the value of a functor is an object and no class")
+    pairs = [(l["from"], l["to"]) for l in links if l["steps"][0] in STATES_INCLUSION]
+    for a, _ in pairs:
+        need(a not in above(pairs, a), f"{ctx}: the inclusions run in a circle through {a}")
+    for l in links:
+        at, slots, kind = f"{ctx} link {l['over']}", l["slots"], l["steps"][0]
+        need(len(l["steps"]) == 1 and kind in types, f"{at}: unknown edge type")
+        need(l["witness"], f"{at}: needs a witness")
+        # What is said about the value of the functor at the anchor follows from what the anchor is.
+        about = all(i in claims and claims[i]["subject"] == {"type": "record", "ref": cmp["anchor"]} for i in l["witness"])
+        if kind == "ET01.instance-of":
+            need((slots["object"], slots["class"], l["result"]) == (l["from"], l["to"], l["to"]), f"{at}: ends differ from its slots")
+            need({cmp["anchor"]: l["to"] in classes and l["to"] not in inside, fun["value"]: l["to"] in inside}.get(l["from"], False),
+                 f"{at}: {cmp['anchor']} with its origin is no object of the universe, and {fun['value']} is no object outside of it")
+            need(forget is None or l["to"] == forget["from" if l["from"] == cmp["anchor"] else "to"], f"{at}: the four links around {fun['name']} must close a square")
+            need(about, f"{at}: the witness is not about {cmp['anchor']}")
+        elif kind == "ET03.apply-functor":
+            need(slots == {"functor": fun["name"], "input": cmp["anchor"]} and (l["from"], l["to"], l["result"]) == (cmp["anchor"], fun["value"], fun["value"]), f"{at}: must be the value of {fun['name']} at {cmp['anchor']}")
+            need(about, f"{at}: the witness is not about {cmp['anchor']}")
+        elif kind == "ET03.forget-structure":
+            need((slots["source"], slots["target"], l["result"]) == (l["from"], l["to"], l["to"]) and l["from"] not in inside and l["to"] in inside, f"{at}: must lead from outside into the universe")
+            need(slots["variance"] == "covariant", f"{at}: forgetting keeps the direction of maps")
+            facts = fun["facts"]
+            need(slots["functor"] == fun["name"] and list(facts) == ["faithful-on", "full-on", "essentially-injective-on", "essentially-surjective-on"] and l["witness"] == list(facts.values()), f"{at}: the witness must state the four facts about {fun['name']}")
+            value = {p: states(i, at, p, {"functor": slots["functor"]}, claims.get(i, {}).get("subject", {}).get("ref"))["value"] for p, i in facts.items()}
+            need(value["faithful-on"] == "true" and value["full-on"] == "false", f"{at}: a functor forgets structure when it is faithful and not full")
+        else:
+            need(kind in STATES_INCLUSION, f"{at}: {kind} draws no link here")
+            need((slots["smaller"], slots["larger"], l["result"]) == (l["from"], l["to"], l["to"]), f"{at}: ends differ from its slots")
+            need({l["from"], l["to"]} <= inside, f"{at}: {', '.join({l['from'], l['to']} - inside)} is no class of the universe and has no boundary there")
+            need(len(l["witness"]) == 1, f"{at}: needs one witness")
+            states(l["witness"][0], at, STATES_INCLUSION[kind], slots)
+        cite(l["witness"], at)
+        row = rows.get(l["over"])
+        need(row is not None, f"{at}: no signature row in {cmp['signature']}")
+        need(row[0] == f"{l['from']}→{l['to']}" and row[1].split() == l["steps"] and dict(s.split("=") for s in row[2].split()) == slots
+             and row[3] == l["result"] and row[4] == l["scope"]["key"] and [f"CLM-{int(i):04d}" for i in row[5].split()] == l["witness"], f"{at}: differs from its signature row in {cmp['signature']}")
+    need([l["steps"][0] for l in links if l["steps"][0] not in STATES_INCLUSION] == ["ET01.instance-of", "ET03.forget-structure", "ET03.apply-functor", "ET01.instance-of"],
+         f"{ctx}: needs the anchor in its class, the functor, its value there and the class of the value, in this order")
+    path = [l for l in links if l["steps"][0] in STATES_INCLUSION]
+    need(path and path[0]["from"] == forget["to"] and path[-1]["to"] == cmp["universe"] and all(a["to"] == b["from"] for a, b in zip(path, path[1:])), f"{ctx}: the inclusions must lead from the target of {fun['name']} to the universe, in order")
+
+    # Examples: a statement about a class needs an object the class speaks about, and larger classes keep their members.
+    known = pairs + [(k, classes[k]["on"]) for k in classes if "on" in classes[k]]
+    examples = {e["id"]: e["in"] for e in cmp["examples"]}
+    need(len(examples) == len(cmp["examples"]), f"{ctx}: duplicate example")
+    for e, has in examples.items():
+        need(set(has) <= inside and has.get(cmp["universe"]) is True, f"{ctx}: {e} must be an object of the universe")
+        for k, yes in has.items():
+            need("on" not in classes[k] or has.get(classes[k]["on"]) is True, f"{ctx}: {k} says nothing about {e}")
+            need(not yes or all(has.get(b) is True for b in above(known, k)), f"{ctx}: {e} lies in {k} but not in a larger class")
+    is_in = lambda e, k: examples.get(e, {}).get(k)
+    for l in links:
+        if l["steps"][0] in STATES_INCLUSION:
+            need(is_in(l.get("outside"), l["to"]) is True and is_in(l["outside"], l["from"]) is False, f"{ctx} link {l['over']}: needs an example that lies only in {l['to']}")
+
+    # Overlaps: a joint witness decides one. Without a witness it stays open, and the claim says unknown.
+    overlaps = {o["id"]: o for o in cmp["overlaps"]}
+    need(len(overlaps) == len(cmp["overlaps"]) and not set(overlaps) & set(classes), f"{ctx}: duplicate overlap")
+    for o in cmp["overlaps"]:
+        at, a, b = f"{ctx} overlap {o['id']}", o["first"], o["second"]
+        need(a != b and {a, b} <= inside and classes[a].get("on") == classes[b].get("on") is not None, f"{at}: needs two properties of the same objects")
+        unknown = states(o["claim"], at, "class-overlap", {"first": a, "second": b})["mathStatus"] == "unknown"
+        need(unknown == (o["both"] is None), f"{at}: {'nobody has decided it, so it has no joint witness' if unknown else 'a decided overlap needs a joint witness'}")
+        need(not unknown or not any(is_in(e, a) and is_in(e, b) for e in examples), f"{at}: an example lies in both, so it is not open")
+        for role, want in (("both", (True, True)), ("firstOnly", (True, False)), ("secondOnly", (False, True)), ("neither", (False, False))):
+            need(o[role] is None if role == "both" and unknown else (is_in(o[role], a), is_in(o[role], b)) == want, f"{at}: {o[role]} is no example for {role}")
+        cite([o["claim"]], at)
+    decided = {i: o for i, o in overlaps.items() if o["both"]}
+    target = forget["to"]
+    lands = decided.get(fun["lands"])
+    need(lands is not None and lands["first"] == target and fun["misses"] == lands["firstOnly"], f"{ctx}: {fun['name']} must reach a decided overlap in {target} and miss its other example")
+
+    # The order: verified inclusions without their transitive duplicates, and a place for every overlap of two classes in it.
+    order = [tuple(p) for p in cmp["order"]]
+    nodes = {n for p in order for n in p}
+    known += [(i, o[k]) for i, o in decided.items() for k in ("first", "second")]
+    need(nodes <= inside | set(decided), f"{ctx}: {', '.join(sorted(nodes - inside - set(decided)))} has no place in the order")
+    need({n for p in pairs for n in p} | set(decided) <= nodes, f"{ctx}: the order leaves out a class")
+    for a, b in order:
+        need(b in above(known, a), f"{ctx}: nothing verifies that {a} lies in {b}")
+    for a, b in order:
+        need(b not in above([p for p in order if p != (a, b)], a), f"{ctx}: {a} in {b} already follows from the rest of the order")
+    for a in sorted(nodes):
+        need(above(known, a) & nodes == above(order, a), f"{ctx}: the order leaves out an inclusion of {a}")
+        for b in sorted(nodes):
+            need(a >= b or b in above(known, a) or a in above(known, b) or any({o["first"], o["second"]} == {a, b} for o in decided.values()), f"{ctx}: the overlap of {b} and {a} is not decided, so the order cannot hold both")
+
+    # The drawing says the same: a point lies in a rectangle exactly when the example lies in the class.
+    boxes, dots = cmp["layout"]["regions"], cmp["layout"]["examples"]
+    need(set(boxes) == set(classes) and set(dots) == set(examples), f"{ctx}: the layout must place every class and every example")
+    holds = lambda box, x, y: box[0] < x < box[2] and box[1] < y < box[3]
+    for a, b in known:
+        if a in boxes:
+            need(holds(boxes[b], *boxes[a][:2]) and holds(boxes[b], *boxes[a][2:]), f"{ctx}: the drawing puts {a} outside of {b}")
+    for k in set(classes) - inside:
+        x0, y0, x1, y1 = boxes[k]
+        u = boxes[cmp["universe"]]
+        need(x1 < u[0] or u[2] < x0 or y1 < u[1] or u[3] < y0, f"{ctx}: the drawing puts {k} into the universe")
+    for e, has in examples.items():
+        for k, yes in has.items():
+            need(holds(boxes[k], *dots[e]) == yes, f"{ctx}: the drawing puts {e} on the wrong side of {k}")
+    for o in cmp["overlaps"]:
+        (a0, b0, a1, b1), (c0, d0, c1, d1) = boxes[o["first"]], boxes[o["second"]]
+        need(max(a0, c0) < min(a1, c1) and max(b0, d0) < min(b1, d1), f"{ctx}: the drawing leaves no room for the overlap {o['id']}")
+
+    # The worked curve, calculated again.
+    calc, worked = script("check_inclusions"), cmp["worked"]
+    need(any(e["id"] == worked["example"] for e in cmp["examples"]), f"{ctx}: example {worked['example']} unresolved")
+    equation = next(e["text"] for e in cmp["examples"] if e["id"] == worked["example"])
+    need((worked["a"], equation) == (-1, "y² = x³ − x"), f"{ctx}: the calculation covers y² = x³ − x only")
+    points, kept, free = [calc.label(P) for P in calc.POINTS], *calc.automorphisms()
+    need(worked["shift"] in points[1:], f"{ctx}: {worked['shift']} is no rational point other than O")
+    for key, predicate, domain, value in (("pointsClaim", "rational-points", {}, ", ".join(points)), ("shiftClaim", "translation", {"point": worked["shift"]}, None),
+                                          ("kept", "automorphism-order", {"base": "ℚ", "origin": "kept"}, str(kept)), ("free", "automorphism-order", {"base": "ℚ", "origin": "free"}, str(free))):
+        c = states(worked[key], f"{ctx} worked curve", predicate, {"example": equation, **domain})
+        need(value is None or c["value"] == value, f"{ctx} worked curve: {worked[key]} says {c['value']}, the calculation gives {value}")
+        cite([worked[key]], ctx)
+    worked.update(points=points, moves=calc.permutation(calc.POINTS[points.index(worked["shift"])]), counts={"kept": kept, "free": free})
+
+    stops = {s["id"]: s for s in cmp["stops"]}
+    need(len(stops) == len(cmp["stops"]), f"{ctx}: duplicate stop")
+    need([k for s in cmp["stops"] for k in s.get("links", [])] == [l["over"] for l in links], f"{ctx}: the stops must follow the links in order")
+    need([s["overlap"] for s in cmp["stops"] if "overlap" in s] == [o["id"] for o in cmp["overlaps"]], f"{ctx}: every overlap needs its stop")
+    by = {l["over"]: l for l in links}
+    for s in cmp["stops"]:
+        at = f"{ctx} stop {s['id']}"
+        need(s["picture"] in ("regions", "curve", "order") and s["origin"] in ("kept", "gone"), f"{at}: unknown picture")
+        need(s["toggle"] in stops and stops[s["toggle"]]["origin"] != s["origin"], f"{at}: its switch must change the origin")
+        rest = list(dict.fromkeys(i for k in s["links"] for i in by[k]["witness"])) if "links" in s else [overlaps[s["overlap"]]["claim"]] if "overlap" in s \
+            else [l["witness"][0] for l in links if l["steps"][0] in STATES_INCLUSION] + [o["claim"] for o in decided.values()] if s["picture"] == "order" \
+            else [worked["kept"]] if s["origin"] == "kept" else [worked["shiftClaim"], worked["free"]]
+        need(s["claims"] == rest, f"{at}: must rest on {', '.join(rest)}")
+        need(s["picture"] == "curve" or (s["origin"] == "kept") == ("links" in s and by[s["links"][0]]["to"] not in inside), f"{at}: nothing in the universe has an origin")
+        cite(s["claims"] + s.get("cites", []), at)
+        need(("path" in s) == ("links" in s), f"{at}: a link, and only a link, says what it keeps and what leads back")
+        if "path" in s:
+            check_stop(s["path"], principles, at, False)
     return cmp
 
 
@@ -556,6 +736,8 @@ def build(data_dir=None, apps_dir=None):
             chart = f"charts/{cmp['binding']['chart']}.json"
             need((data / chart).is_file(), f"circuit {cmp['id']}: {chart} not found")
             check_circuit(cmp, records, load(chart), comparisons.get(cmp["examples"]), types, principles, claims, cite)
+        elif cmp["kind"] == "inclusions":
+            check_inclusions(cmp, records, types, principles, claims, cite)
         else:
             check_comparison(cmp, records, edges, principles, claims, lanes, cite)
         comparisons[cmp["id"]] = cmp

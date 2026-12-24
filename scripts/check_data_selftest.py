@@ -3,7 +3,8 @@
 deliberately broken copies and confirm the expected error names the offending
 ID). Each case copies data/ to a temp directory, mutates it, runs the validator
 with ATLAS_DATA_DIR pointed there, and checks the outcome. Extend this file
-with a case for every validator added to check_data.py."""
+with a case for every validator added to check_data.py.
+With an argument, only the cases whose name contains it run."""
 import json, os, shutil, subprocess, sys, tempfile, pathlib
 from concurrent.futures import ThreadPoolExecutor
 
@@ -11,6 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 CHECK = ROOT / "scripts" / "check_data.py"
 PROP = {"kind": "script", "name": "selftest", "date": "2026-12-20"}
 REV = {"name": "selftest-human", "date": "2026-12-20"}
+ONLY = " ".join(sys.argv[1:])
 pending, pool = [], ThreadPoolExecutor(max_workers=os.cpu_count() or 2)
 
 
@@ -74,6 +76,8 @@ def case(name, mutate, expect=None, apps=None):
     """expect=None: must pass. expect=str: must fail and print that substring.
     apps mutates a copy of the application packets before the data.
     Copies are mutated here, in order; only the validator runs are concurrent."""
+    if ONLY not in name:
+        return
     td = pathlib.Path(tempfile.mkdtemp(prefix="atlas-selftest-"))
     dst, app_dir = td / "data", td / "applications"
     try:
@@ -510,6 +514,60 @@ evidence_case("the old form offered at level 64", lambda a: a["newforms"][1].upd
 evidence_case("an eta quotient of the wrong weight", lambda a: a["newforms"][0].update(eta={"8": 3}), "not a cusp form of weight 2 and level 32", CIRCUIT)
 evidence_case("the newforms of the two curves exchanged", lambda a: a["newforms"].reverse(), "needs one newform for each worked curve, in order", CIRCUIT)
 evidence_case("an expansion that stops too early", lambda a: a["newforms"][0].update(terms=4), "CLM-0331 states another expansion", CIRCUIT)
+
+# The inclusions around E01 (VI01)
+NEST = "../comparisons/inclusions.json"
+
+def link(cmp, over):
+    return next(l for l in cmp["links"] if l["over"] == over)
+
+def turn(cmp, over):
+    """Reverse an inclusion, ends and slots alike."""
+    l = link(cmp, over)
+    l.update({"from": l["to"], "to": l["from"], "result": l["from"], "slots": {"smaller": l["to"], "larger": l["from"]}})
+
+def loop(cmp):
+    cmp["links"].append(dict(link(cmp, "scheme"), over="loop", result="curves", slots={"smaller": "schemes", "larger": "curves"}, **{"from": "schemes", "to": "curves"}))
+
+evidence_case("a reversed inclusion", lambda a: turn(a, "genus"), "CLM-0341 is about genus-one, curves, not curves, genus-one", NEST)
+evidence_case("a containment cycle", loop, "the inclusions run in a circle through", NEST)
+evidence_case("a full subcategory nobody claimed", lambda a: link(a, "genus").update(steps=["ET01.full-subcategory-of"]),
+              "needs a claim that states full-subcategory, CLM-0341 states class-inclusion", NEST)
+evidence_case("a functor drawn as a boundary", lambda a: link(a, "forget").update(steps=["ET01.subclass-of"], slots={"smaller": "pointed", "larger": "genus-one"}),
+              "pointed is no class of the universe and has no boundary there", NEST)
+evidence_case("a classifying map drawn as a boundary", lambda a: link(a, "genus").update(steps=["ET10.classifying-map"]), "ET10.classifying-map draws no link here", NEST)
+evidence_case("a converse without a counterexample", lambda a: link(a, "genus").update(outside="D"), "needs an example that lies only in curves", NEST)
+evidence_case("a fact about the functor left out", lambda a: link(a, "forget")["witness"].pop(), "the witness must state the four facts about forget-origin", NEST)
+evidence_case("an inclusion with another scope", lambda a: link(a, "proper")["scope"].update(key="ℂ-schemes"), "link proper: differs from its signature row", NEST)
+evidence_case("a duplicate line in the order", lambda a: a["order"].append(["genus-one", "schemes"]), "genus-one in schemes already follows from the rest of the order", NEST)
+evidence_case("a line nobody verified", lambda a: a["order"].append(["rational-point", "genus-one"]), "nothing verifies that rational-point lies in genus-one", NEST)
+evidence_case("a line missing from the order", lambda a: a["order"].remove(["cases", "rational-point"]), "the order leaves out an inclusion of cases", NEST)
+evidence_case("an open overlap hidden in the order", lambda a: a["order"].append(["rank-100", "curves"]), "is not decided, so the order cannot hold both", NEST)
+evidence_case("curves with an origin put into the order", lambda a: a["order"].append(["pointed", "genus-one"]), "pointed has no place in the order", NEST)
+evidence_case("an overlap without a joint witness", lambda a: a["overlaps"][0].update(both=None), "a decided overlap needs a joint witness", NEST)
+evidence_case("an open overlap drawn as decided", lambda a: a["overlaps"][1].update(both="E"), "nobody has decided it, so it has no joint witness", NEST)
+evidence_case("a witness for an open overlap", lambda a: a["examples"][0]["in"].update({"rank-100": True}), "an example lies in both, so it is not open", NEST)
+evidence_case("an example in the wrong corner", lambda a: a["overlaps"][0].update(firstOnly="N"), "N is no example for firstOnly", NEST)
+evidence_case("an example that leaves a larger class", lambda a: a["examples"][1]["in"].update({"curves": False}), "genus-one says nothing about D", NEST)
+evidence_case("an example drawn on the wrong side", lambda a: a["layout"]["examples"].update(D=[60, 20]), "the drawing puts D on the wrong side of rational-point", NEST)
+evidence_case("a class drawn across its boundary", lambda a: a["layout"]["regions"].update(curves=[-240, -200, 285, 150]), "the drawing puts curves outside of finite-type", NEST)
+evidence_case("the pair counted among the curves", lambda a: link(a, "member").update({"to": "genus-one", "result": "genus-one", "slots": {"object": "E01", "class": "genus-one"}}),
+              "E01 with its origin is no object of the universe", NEST)
+evidence_case("the functor applied to its own value", lambda a: link(a, "curve")["slots"].update(input="C"), "link curve: must be the value of forget-origin at E01", NEST)
+evidence_case("the value of the functor in a smaller class", lambda a: link(a, "under").update({"to": "rational-point", "result": "rational-point", "slots": {"object": "C", "class": "rational-point"}}),
+              "the four links around forget-origin must close a square", NEST)
+evidence_case("a class in the place of the value", lambda a: a["functor"].update(value="genus-one"), "the value of a functor is an object and no class", NEST)
+evidence_case("a square with a side missing", lambda a: a["links"].remove(link(a, "under")), "needs the anchor in its class, the functor, its value there", NEST)
+evidence_case("a functor that turns maps around", lambda a: link(a, "forget")["slots"].update(variance="contravariant"), "forgetting keeps the direction of maps", NEST)
+evidence_case("curves with an origin drawn into the universe", lambda a: a["layout"]["regions"].update(pointed=[-660, -135, -200, 105]), "the drawing puts pointed into the universe", NEST)
+evidence_case("an origin on a scheme", lambda a: a["stops"][4].update(origin="kept", toggle="forget"), "nothing in the universe has an origin", NEST)
+evidence_case("a link without its answers", lambda a: a["stops"][4].pop("path"), "a link, and only a link, says what it keeps", NEST)
+evidence_case("a stop on another claim", lambda a: a["stops"][8].update(claims=["CLM-0344"]), "stop open: must rest on CLM-0345", NEST)
+evidence_case("inclusions accepted without a reviewer", lambda a: a.update(status="accepted"), "inclusions inclusions: only a named reviewer lifts the preview status", NEST)
+case("evidence: a claim with the wrong number of automorphisms", claims_change(lambda c: c["CLM-0349"].update(value="4")), "CLM-0349 says 4, the calculation gives 8")
+case("evidence: a claim with a rational point too few", claims_change(lambda c: c["CLM-0346"].update(value="O, (0, 0), (1, 0)")), "CLM-0346 says O, (0, 0), (1, 0), the calculation gives")
+case("evidence: a full functor that forgets structure", claims_change(lambda c: c["CLM-0338"].update(value="true")), "forgets structure when it is faithful and not full")
+case("evidence: an open question declared settled", claims_change(lambda c: c["CLM-0345"].update(mathStatus="established")), "a decided overlap needs a joint witness")
 
 def fill_dyn(d):
     g = jread(d, "charts/global.json")

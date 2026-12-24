@@ -11,7 +11,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 <!-- snapshot -->
 **[Component crosswalk](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. By row: 486 resolved, 287 partial, 21 ambiguous, 1 out of scope, 0 without a component. These are mapping counts, independent of acceptance.
 
-**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · [claims to read](review/RELEASE_CLAIMS.md) · 336 claims: 0 accepted, 307 proposed, 29 blocked.
+**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · [claims to read](review/RELEASE_CLAIMS.md) · 351 claims: 0 accepted, 322 proposed, 29 blocked.
 <!-- /snapshot -->
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.

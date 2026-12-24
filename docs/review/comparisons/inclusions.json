@@ -1,0 +1,363 @@
+{
+  "id": "inclusions",
+  "kind": "inclusions",
+  "anchor": "E01",
+  "label": "What kind of object is E?",
+  "status": "proposed",
+  "proposer": {
+    "kind": "llm",
+    "name": "Claude",
+    "date": "2026-12-24"
+  },
+  "reviewer": null,
+  "source": "docs/review/visualization/VI01_SIGNATURES.md#conventions",
+  "signature": "docs/review/visualization/VI01_SIGNATURES.md",
+  "check": "scripts/check_inclusions.py",
+  "text": "Naming a larger class says less about the same object. Forgetting the origin changes the object: the curve keeps all its points, and none of them is marked any more. The picture draws the two steps differently.",
+  "universe": "schemes",
+  "classes": {
+    "pointed": {"kind": "groupoid", "label": "curves with an origin", "text": "Pairs of a genus-one curve over ℚ and a rational point O on it. A map of pairs is an isomorphism over ℚ that carries origin to origin."},
+    "genus-one": {"kind": "predicate", "on": "curves", "label": "genus one", "text": "Smooth projective curves over ℚ with dim H¹(C, 𝒪) = 1."},
+    "rational-point": {"kind": "predicate", "on": "curves", "label": "rational point", "text": "Smooth projective curves C over ℚ with C(ℚ) not empty."},
+    "rank-100": {"kind": "predicate", "on": "curves", "label": "Jacobian of rank ≥ 100", "text": "Smooth projective curves over ℚ whose Jacobian has at least 100 independent rational points of infinite order."},
+    "curves": {"kind": "predicate", "on": "schemes", "label": "smooth projective curves", "text": "Smooth projective geometrically connected schemes of dimension one over ℚ."},
+    "finite-type": {"kind": "predicate", "on": "schemes", "label": "finite type", "text": "Schemes over ℚ covered by finitely many spectra of finitely generated ℚ-algebras."},
+    "schemes": {"kind": "universe", "label": "schemes over ℚ", "text": "All schemes over ℚ with all maps over ℚ. Every class on this side is a property of these objects."}
+  },
+  "examples": [
+    {"id": "E", "label": "E", "text": "y² = x³ − x", "in": {"genus-one": true, "rational-point": true, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "D", "label": "D", "text": "ut = z², w² + u² + 4t² = 0 in ℙ³", "in": {"genus-one": true, "rational-point": false, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "P1", "label": "ℙ¹", "text": "the projective line", "in": {"genus-one": false, "rational-point": true, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "N", "label": "N", "text": "the conic x² + y² + z² = 0 in ℙ²", "in": {"genus-one": false, "rational-point": false, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "G", "label": "Γ", "text": "a curve cut from the hundredth power of y² = x³ − 2", "in": {"genus-one": false, "rank-100": true, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "A1", "label": "𝔸¹", "text": "the affine line", "in": {"curves": false, "finite-type": true, "schemes": true}},
+    {"id": "Qt", "label": "Spec ℚ(t)", "text": "the generic point of the affine line", "in": {"finite-type": false, "schemes": true}}
+  ],
+  "links": [
+    {
+      "over": "member",
+      "from": "E01",
+      "to": "pointed",
+      "label": "is one of",
+      "steps": ["ET01.instance-of"],
+      "slots": {"object": "E01", "class": "pointed"},
+      "result": "pointed",
+      "scope": {"key": "pointed/ℚ", "text": "Pairs of a scheme over ℚ and a rational point on it."},
+      "witness": ["CLM-0054"]
+    },
+    {
+      "over": "forget",
+      "from": "pointed",
+      "to": "genus-one",
+      "label": "forget the origin",
+      "steps": ["ET03.forget-structure"],
+      "slots": {"functor": "forget-origin", "source": "pointed", "target": "genus-one", "variance": "covariant"},
+      "result": "genus-one",
+      "scope": {"key": "isomorphisms/ℚ", "text": "A covariant functor between two groupoids over ℚ. Maps of pairs go to the same maps of curves."},
+      "witness": ["CLM-0337", "CLM-0338", "CLM-0339", "CLM-0340"]
+    },
+    {
+      "over": "curve",
+      "from": "E01",
+      "to": "C",
+      "label": "its curve",
+      "steps": ["ET03.apply-functor"],
+      "slots": {"functor": "forget-origin", "input": "E01"},
+      "result": "C",
+      "scope": {"key": "isomorphisms/ℚ", "text": "The value of the functor at one pair."},
+      "witness": ["CLM-0054"]
+    },
+    {
+      "over": "under",
+      "from": "C",
+      "to": "genus-one",
+      "label": "is one of",
+      "steps": ["ET01.instance-of"],
+      "slots": {"object": "C", "class": "genus-one"},
+      "result": "genus-one",
+      "scope": {"key": "ℚ-schemes", "text": "Properties of schemes over ℚ. The object stays the same."},
+      "witness": ["CLM-0054"]
+    },
+    {
+      "over": "genus",
+      "from": "genus-one",
+      "to": "curves",
+      "label": "is a special case of",
+      "steps": ["ET01.subclass-of"],
+      "slots": {"smaller": "genus-one", "larger": "curves"},
+      "result": "curves",
+      "scope": {"key": "ℚ-schemes", "text": "Properties of schemes over ℚ. The object stays the same."},
+      "witness": ["CLM-0341"],
+      "outside": "P1"
+    },
+    {
+      "over": "proper",
+      "from": "curves",
+      "to": "finite-type",
+      "label": "is a special case of",
+      "steps": ["ET01.subclass-of"],
+      "slots": {"smaller": "curves", "larger": "finite-type"},
+      "result": "finite-type",
+      "scope": {"key": "ℚ-schemes", "text": "Properties of schemes over ℚ. The object stays the same."},
+      "witness": ["CLM-0342"],
+      "outside": "A1"
+    },
+    {
+      "over": "scheme",
+      "from": "finite-type",
+      "to": "schemes",
+      "label": "is a special case of",
+      "steps": ["ET01.subclass-of"],
+      "slots": {"smaller": "finite-type", "larger": "schemes"},
+      "result": "schemes",
+      "scope": {"key": "ℚ-schemes", "text": "Properties of schemes over ℚ. The object stays the same."},
+      "witness": ["CLM-0343"],
+      "outside": "Qt"
+    }
+  ],
+  "overlaps": [
+    {"id": "cases", "label": "genus one with a rational point", "first": "genus-one", "second": "rational-point", "claim": "CLM-0344", "both": "E", "firstOnly": "D", "secondOnly": "P1", "neither": "N"},
+    {"id": "open", "label": "genus one and rank ≥ 100", "first": "genus-one", "second": "rank-100", "claim": "CLM-0345", "both": null, "firstOnly": "E", "secondOnly": "G", "neither": "P1"}
+  ],
+  "functor": {
+    "name": "forget-origin",
+    "value": "C",
+    "facts": {
+      "faithful-on": "CLM-0337",
+      "full-on": "CLM-0338",
+      "essentially-injective-on": "CLM-0339",
+      "essentially-surjective-on": "CLM-0340"
+    },
+    "lands": "cases",
+    "misses": "D"
+  },
+  "worked": {
+    "example": "E",
+    "a": -1,
+    "pointsClaim": "CLM-0346",
+    "shift": "(0, 0)",
+    "shiftClaim": "CLM-0347",
+    "kept": "CLM-0348",
+    "free": "CLM-0349"
+  },
+  "order": [
+    ["cases", "genus-one"],
+    ["cases", "rational-point"],
+    ["genus-one", "curves"],
+    ["rational-point", "curves"],
+    ["curves", "finite-type"],
+    ["finite-type", "schemes"]
+  ],
+  "layout": {
+    "regions": {
+      "pointed": [-660, -135, -410, 105],
+      "schemes": [-220, -310, 650, 290],
+      "finite-type": [-190, -255, 455, 220],
+      "curves": [-160, -200, 285, 150],
+      "genus-one": [-130, -135, 100, 80],
+      "rational-point": [10, -100, 260, 68],
+      "rank-100": [10, -188, 260, -86]
+    },
+    "examples": {
+      "E": [55, 12],
+      "D": [-70, -45],
+      "P1": [192, -45],
+      "N": [-60, -167],
+      "G": [150, -125],
+      "A1": [370, -45],
+      "Qt": [555, -45]
+    }
+  },
+  "stops": [
+    {
+      "id": "member",
+      "group": "the object",
+      "picture": "regions",
+      "links": ["member"],
+      "origin": "kept",
+      "toggle": "forget",
+      "short": "with origin",
+      "label": "E with its origin",
+      "claims": ["CLM-0054"],
+      "says": "E01 is a pair: a smooth projective curve of genus one over ℚ, and a rational point O on it. It is one object in the class of all such pairs.",
+      "limit": "E01 stands for any curve with an origin. The drawing shows the worked example y² = x³ − x.",
+      "path": {
+        "same": "The curve, the point O and all maps of pairs.",
+        "forgot": "Nothing. Saying which class the pair belongs to changes nothing about it.",
+        "back": "Nothing is needed.",
+        "chips": [
+          ["S", "kept", "a curve and a point O"],
+          ["Sy", "kept", "maps that keep O"],
+          ["D", "kept", "dimension 1"],
+          ["C", "kept", "one object of E04(ℚ)"],
+          ["R", "kept", "every realization of E01"]
+        ]
+      }
+    },
+    {
+      "id": "forget",
+      "group": "the object",
+      "picture": "regions",
+      "links": ["forget", "curve", "under"],
+      "origin": "gone",
+      "toggle": "member",
+      "short": "without origin",
+      "label": "Forget the origin",
+      "claims": ["CLM-0337", "CLM-0338", "CLM-0339", "CLM-0340", "CLM-0054"],
+      "cites": ["CLM-0350", "CLM-0351"],
+      "says": "The curve keeps all its points, O among them. Only the mark on O is gone. Different maps of pairs stay different, and pairs that are not isomorphic give curves that are not isomorphic. The curve can have more maps than the pair, and some curves of genus one have no rational point to mark.",
+      "limit": "This step changes the object. The steps after it only say less about it.",
+      "path": {
+        "same": "The curve and its equation. The curve still decides the pair up to isomorphism.",
+        "forgot": "Which point is O. Adding points needs that choice.",
+        "back": "A rational point of the curve. Each of them gives a pair isomorphic to the first one. The curve D has no rational point, so nothing leads back from there.",
+        "chips": [
+          ["S", "lost", "the marked point O"],
+          ["Sy", "gained", "maps that move O"],
+          ["D", "kept", "dimension 1"],
+          ["C", "changed", "curves without a rational point join"],
+          ["R", "changed", "a complex torus without a marked zero"]
+        ]
+      }
+    },
+    {
+      "id": "keep",
+      "group": "its maps",
+      "picture": "curve",
+      "origin": "kept",
+      "toggle": "move",
+      "short": "maps that keep O",
+      "label": "Maps that keep the origin",
+      "claims": ["CLM-0348"],
+      "says": "The worked curve has exactly two automorphisms over ℚ that keep O: the identity and (x, y) ↦ (x, −y).",
+      "limit": "The count is over ℚ. Over an algebraic closure there are four."
+    },
+    {
+      "id": "move",
+      "group": "its maps",
+      "picture": "curve",
+      "origin": "gone",
+      "toggle": "keep",
+      "short": "maps that move O",
+      "label": "Maps that move the origin",
+      "claims": ["CLM-0347", "CLM-0349"],
+      "cites": ["CLM-0338"],
+      "says": "Adding the point (0, 0) gives (x, y) ↦ (−1/x, y/x²). This map carries the curve to itself and O to (0, 0). While O is marked it is no map of pairs. Without the mark it is an automorphism like any other. With the other translations and the map (x, y) ↦ (x, −y) there are eight over ℚ.",
+      "limit": "The map exchanges the two real pieces of the curve, so the points jump. No path of real translations leads from it to the identity."
+    },
+    {
+      "id": "genus",
+      "group": "its classes",
+      "picture": "regions",
+      "links": ["genus"],
+      "origin": "gone",
+      "toggle": "member",
+      "short": "genus one",
+      "label": "Genus one is a special case",
+      "claims": ["CLM-0341"],
+      "says": "Every curve of genus one is a smooth projective curve. The converse fails: the projective line ℙ¹ has genus zero.",
+      "limit": "Smooth projective curves are geometrically connected here.",
+      "path": {
+        "same": "The curve and all its maps.",
+        "forgot": "Nothing about the curve. The larger class no longer says that the genus is one.",
+        "back": "Computing the genus. It is a property, so there is nothing to choose.",
+        "chips": [
+          ["S", "kept", "the same curve"],
+          ["Sy", "kept", "the same maps"],
+          ["D", "kept", "dimension 1"],
+          ["C", "changed", "every genus is allowed"],
+          ["R", "kept", "the same realizations"]
+        ]
+      }
+    },
+    {
+      "id": "proper",
+      "group": "its classes",
+      "picture": "regions",
+      "links": ["proper"],
+      "origin": "gone",
+      "toggle": "member",
+      "short": "finite type",
+      "label": "Projective curves have finite type",
+      "claims": ["CLM-0342"],
+      "says": "Finitely many equations in finitely many variables describe a projective scheme over ℚ, so it is of finite type. The converse fails: the affine line 𝔸¹ is of finite type and is not projective.",
+      "limit": "The point at infinity is missing from 𝔸¹.",
+      "path": {
+        "same": "The scheme and all its maps.",
+        "forgot": "Nothing about the scheme. The larger class allows every finite dimension, singular points and missing points.",
+        "back": "Checking that the scheme is a smooth projective curve. That is a property.",
+        "chips": [
+          ["S", "kept", "the same scheme"],
+          ["Sy", "kept", "the same maps"],
+          ["D", "changed", "every finite dimension is allowed"],
+          ["C", "changed", "a much larger class"],
+          ["R", "kept", "the same realizations"]
+        ]
+      }
+    },
+    {
+      "id": "scheme",
+      "group": "its classes",
+      "picture": "regions",
+      "links": ["scheme"],
+      "origin": "gone",
+      "toggle": "member",
+      "short": "any scheme",
+      "label": "Finite type is a condition on schemes",
+      "claims": ["CLM-0343"],
+      "says": "All schemes over ℚ form the universe of this picture. Spec ℚ(t), the generic point of the affine line, belongs to it and is not of finite type.",
+      "limit": "Every class on this side is a property of objects of one universe. That is why one region may lie inside another.",
+      "path": {
+        "same": "The scheme and all its maps.",
+        "forgot": "Nothing about the scheme. The universe allows schemes that finitely many equations cannot describe.",
+        "back": "Checking that the scheme is of finite type. That is a property.",
+        "chips": [
+          ["S", "kept", "the same scheme"],
+          ["Sy", "kept", "the same maps"],
+          ["D", "changed", "the dimension may be infinite"],
+          ["C", "changed", "all schemes over ℚ"],
+          ["R", "kept", "the same realizations"]
+        ]
+      }
+    },
+    {
+      "id": "cases",
+      "group": "overlaps",
+      "picture": "regions",
+      "overlap": "cases",
+      "origin": "gone",
+      "toggle": "member",
+      "short": "rational point",
+      "label": "Genus one and a rational point",
+      "claims": ["CLM-0344"],
+      "cites": ["CLM-0340", "CLM-0350"],
+      "says": "Both are properties of smooth projective curves, so their regions can overlap. All four cases occur. E has both properties. D has genus one only. ℙ¹ has a rational point only. The conic N has neither.",
+      "limit": "The overlap holds the curves that have some rational point. A curve with an origin has one chosen. Forgetting the origin leads into the overlap, and the two classes still differ."
+    },
+    {
+      "id": "open",
+      "group": "overlaps",
+      "picture": "regions",
+      "overlap": "open",
+      "origin": "gone",
+      "toggle": "member",
+      "short": "rank 100",
+      "label": "An overlap nobody has decided",
+      "claims": ["CLM-0345"],
+      "says": "Does some curve of genus one over ℚ have a Jacobian of rank at least 100? As of December 2026 nobody knows. E has genus one and rank 0. The curve Γ has a Jacobian of rank at least 100 and a higher genus. The overlap itself stays open.",
+      "limit": "An open overlap says neither that it is empty nor that something lies in it."
+    },
+    {
+      "id": "order",
+      "group": "the order",
+      "picture": "order",
+      "origin": "gone",
+      "toggle": "member",
+      "short": "order",
+      "label": "The same classes as an order",
+      "claims": ["CLM-0341", "CLM-0342", "CLM-0343", "CLM-0344"],
+      "says": "A line leads from a class up to the next larger one. A line that would follow from two others is left out. Beside each line stands an example that lies only in the upper class.",
+      "limit": "Heights and distances mean nothing else. Curves with an origin stand outside, because a functor leads from them into the order. The order has a place for every overlap of two of its classes. For rank at least 100 nobody knows whether that place would be empty, so this class is left out."
+    }
+  ]
+}

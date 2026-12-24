@@ -22,6 +22,8 @@ INTAKE_MSC = {'h1E': ('docs/OBJECTS_22_MOTIVES.md', 'MA12'),
 # term, meaning, packets, locator (file | text that must appear there)
 LOCAL = [
     ('E_ℂ', 'E01 pulled back to ℂ, still algebraic, origin retained', 'VI03', 'docs/review/charts/r-05.md', 'EC is the origin-preserving algebraic pullback'),
+    ('Curves with an origin, genus one, smooth projective curves, finite type, schemes', 'The five classes of the inclusions. They have no records of their own', 'VI01', 'docs/review/visualization/VI01_SIGNATURES.md', '`pointed` means the curves with an origin'),
+    ('C, the curve of E01', 'Value of the functor that forgets the origin', 'VI01', 'docs/review/visualization/VI01_SIGNATURES.md', '| curve | E01→C |'),
     ('E(ℝ)', 'Real locus of E01, real dimension 1', 'VI04', 'data/claims/claims.jsonl', 'CLM-0087'),
     ('H¹ Betti of E02', 'First singular cohomology, a rank rather than a floor', 'VI03 VI04', 'data/claims/claims.jsonl', 'CLM-0063'),
     ('S = Spec ℚ', 'Test base of the pointed family', 'VI02', 'docs/review/classif.json', 'SpecQ'),
@@ -34,12 +36,14 @@ LOCAL = [
     ('Generic fiber of E03', 'Compared with E01 by a chosen identification', 'VI03', 'data/claims/claims.jsonl', 'CLM-0075'),
 ]
 EXAMPLES = [
-    ('y² = x³ − x', 'VI02 VI05 VI06', 'docs/review/PILOT_05.md', 'E:y^2=x^3-x'),
+    ('y² = x³ − x', 'VI01 VI02 VI05 VI06', 'docs/review/PILOT_05.md', 'E:y^2=x^3-x'),
     ('y² = x³ − 4x', 'VI05 VI06', 'docs/review/PILOT_05.md', "E':y^2=x^3-4x"),
+    ('ut = z², w² + u² + 4t² = 0', 'VI01', 'docs/review/visualization/VI01_SIGNATURES.md', 'Let D be the curve ut = z²'),
     ('Weierstrass lift (−16, 0)', 'VI02', 'docs/review/classif.json', '"lift": [-16, 0]'),
 ]
 MISSING = [
-    ('VI01', 'No claim states the predicate inclusions, the failed converses or the functor forgetting the origin.', 'Draft claims before drawing', 'docs/VISUALIZATION_INTEGRATION_WORK_PLAN.md', 'Draft the missing predicate and functor claims'),
+    ('VI01', 'The seven signature rows of the inclusions are proposals. Nobody has reviewed them.', 'Independent signature review', 'docs/review/visualization/VI01_SIGNATURES.md', '| genus | genus-one→curves |'),
+    ('VI01', 'CLM-0337 to CLM-0351 state the inclusions, the failed converses, the functor and the worked curves. Nobody has accepted them.', 'Mathematical reviewer', 'data/claims/claims.jsonl', 'CLM-0351'),
     ('VI02', 'The five square obligations are stated by CLM-0077 and CLM-0333 to CLM-0336. Nobody has reviewed them.', 'Independent R05 review', 'data/claims/claims.jsonl', 'CLM-0336'),
     ('VI03', 'What analytification loses (rational form, preferred lattice basis) rests on R05 prose and the Pilot 5 twist pair. No claim on the relation says it.', 'Draft a claim on `analytify`', 'docs/review/charts/r-05.md', 'Neither rational descent nor a period basis follows'),
     ('VI03', 'E01 → E05 and E01 → E06 have no live relation. Their signature rows are proposals outside R05.', 'Independent signature review, then a relation', 'docs/review/visualization/VI03_SIGNATURES.md', 'derham'),

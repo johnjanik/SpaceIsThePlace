@@ -5,6 +5,7 @@
 import type { AtlasData, RecordEntry } from './types.js';
 import { computeOutputs, type ObservationSet } from './observation.js';
 import { circuitProblems, type CircuitSet } from './circuit.js';
+import { inclusionProblems, type InclusionSet } from './inclusions.js';
 
 export type EvidenceFilter = 'reviewed' | 'accepted';
 export type ParkState = 'undefined' | 'na' | 'infinite' | 'unreviewed';
@@ -172,7 +173,7 @@ export interface EvidenceView {
   signatures: Record<string, Signature>;
   lanes: Record<string, { name: string; rank: string; domain: string }>;
   applications: Record<string, Application>;
-  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet | CircuitSet>;
+  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet | CircuitSet | InclusionSet>;
   measurements: Measurement[];
   claims: Record<string, ClaimView>;
 }
@@ -186,8 +187,9 @@ export interface Verdict {
 
 const POSITIVE = new Set(['reviewer-ready', 'accepted']);
 
-/** Whether a claim may support a result, checking everything it depends on. */
-export function claimVerdict(view: EvidenceView, id: string, filter: EvidenceFilter = 'reviewed'): Verdict {
+/** Whether a claim may support a result, checking everything it depends on.
+    With want 'unknown' the claim itself may say that a question is open; what it rests on must be established all the same. */
+export function claimVerdict(view: EvidenceView, id: string, filter: EvidenceFilter = 'reviewed', want: 'established' | 'unknown' = 'established'): Verdict {
   const seen = new Set<string>();
   const visit = (cid: string): string | null => {
     if (seen.has(cid)) return null;
@@ -195,7 +197,8 @@ export function claimVerdict(view: EvidenceView, id: string, filter: EvidenceFil
     const c = view.claims[cid];
     if (!c) return `${cid} is missing`;
     if (c.editStatus === 'blocked') return `${cid} is blocked${c.reason ? ': ' + c.reason : ''}`;
-    if (c.mathStatus !== 'established') return `${cid} is ${c.mathStatus}, not established`;
+    const need = cid === id ? want : 'established';
+    if (c.mathStatus !== need) return `${cid} is ${c.mathStatus}, not ${need}`;
     if (!POSITIVE.has(c.editStatus)) return `${cid} is ${c.editStatus}`;
     if (filter === 'accepted' && c.editStatus !== 'accepted') return `${cid} is not accepted yet`;
     for (const d of c.dependsOn ?? []) {
@@ -288,6 +291,7 @@ export function validateEvidence(data: AtlasData): string[] {
   }
   for (const c of Object.values(view.comparisons)) {
     if (c.kind === 'circuit') fails.push(...circuitProblems(data, c));
+    if (c.kind === 'inclusions') fails.push(...inclusionProblems(data, c));
     if (c.kind !== 'observation') continue;
     for (const o of c.observations) {
       if (JSON.stringify(computeOutputs(o, c.examples).map((r) => [r.key, r.text, r.counts])) !== JSON.stringify(o.outputs.map((r) => [r.key, r.text, r.counts])))

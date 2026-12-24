@@ -1,0 +1,297 @@
+{
+ "batch": "A04",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "J14 is placed on this page, and the heading then names J01, J02, J12, J13 and J14."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "In general K is a field or skew field and V a vector space over K of any dimension, with scalars on a fixed side. An affine space is a nonempty set on which the additive group V acts simply transitively. A map f is affine if f(p+v)=f(p)+L(v) with L linear over K. This holds exactly if f preserves every finite combination Σtᵢpᵢ with Σtᵢ=1, and for K≠𝔽₂ combinations of two points suffice. The rows of the table hold over K, with dimensions compared as cardinals. [J14](OBJECTS_07_AFFINE.md#j14) uses points, lines and parallelism instead. For dim V ≥ 2 a bijection preserves these in both directions exactly if it is semiaffine, where L may be twisted by an automorphism of K, as in complex conjugation on ℂ². For K≠𝔽₂ the lines alone determine parallelism. Over 𝔽₂ every pair of points is a line, so all 40320 permutations of the eight points of 𝔽₂³ preserve lines, and only 1344 of them are affine. Affine planes given by axioms need not come from a skew field. The scheme 𝔸ⁿ of [Y19](OBJECTS_10_SCHEMES.md#y19) has all polynomial maps as morphisms. The table takes K=ℝ and finite dimension.",
+   "why": "Derived: additivity and homogeneity of L from combinations with t ≠ 0, 1 over any skew field, the failure for 𝔽₂, the counts 40320 and 1344, and parallelism as coplanar and disjoint for K ≠ 𝔽₂. One sentence was false as written: semiaffine maps need not be bijective, a constant map is one. The new sentence states the equivalence for bijections. The theorem without 𝔽₂ is confirmed by the abstract of Chubarev and Pinelis."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "In general V ≠ 0 is a right vector space of any dimension over a field or skew field K. The points of ℙ(V) are its one-dimensional subspaces, the lines its two-dimensional ones, and the dimension is dim V − 1. Linear isomorphisms induce the projective ones, so dim V classifies ℙ(V) for fixed K. For dim V ≥ 2 a linear automorphism acts trivially exactly if it multiplies by an element of the center of K. Thus ℍP³=ℙ(ℍ⁴) has the group GL(4,ℍ)/ℝˣ and real dimension 12. For noncommutative K and dim V ≥ 2 the stabilizer of a hyperplane is larger than the affine group. On ℍP¹ without one point it contains x ↦ xd for d ∈ ℍˣ. For dim V ≥ 3 the bijections that carry lines onto lines come from semilinear isomorphisms. A projective Hilbert space is ℙ(H) for a complex Hilbert space H ≠ 0 with the transition probability of [PH10](CLASSIFIERS_08_QUANTUM.md#ph10), whose symmetries come from unitary and antiunitary maps. The plane 𝕆P² is no ℙ(V), see [J14](OBJECTS_07_AFFINE.md#j14). [Y20](OBJECTS_10_SCHEMES.md#y20) uses quotients in place of subspaces. The table takes K=ℝ and finite dimension.",
+   "why": "Derived again: f(v)=vλ(v) forces a central constant for dim V ≥ 2, the stabilizer of a hyperplane acts by w ↦ (Aw+b)d⁻¹, which is affine only for central d, and ij=k, ji=−k confirm the example. “This cardinal decides” did not say that K is fixed and what is decided, so the sentence now names dim V as what classifies ℙ(V) for fixed K. The group GL(n+1,ℍ)/ℝˣ was found in papers on quaternionic projective spaces."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "In general a projective structure on a smooth n-manifold, n ≥ 2, is a class of torsion-free connections on TM with the same geodesics up to parametrization. Two such connections ∇ and ∇′ are in one class exactly if ∇′ₓY=∇ₓY+θ(X)Y+θ(Y)X for a one-form θ. Maps are the diffeomorphisms that carry class to class. An atlas as in the table gives the class that in every affine chart contains the standard connection. A class comes from an atlas, unique up to enlargement, exactly if it is locally the class of a flat torsion-free connection. The obstruction is the projective Weyl tensor for n ≥ 3 and the projective Cotton tensor for n=2. For the class of a metric it vanishes exactly if the sectional curvature is constant on each component, so the product metric on S² × S¹ gives a curved structure. The Classification and Realization rows need a flat one. On a curve only the atlas carries information. Atlases into ℂPⁿ give the complex version. In complex geometry a projective manifold is a smooth projective variety over ℂ, see [Y21](OBJECTS_10_VARIETIES.md#y21). The table takes flat structures.",
+   "why": "Derived again: polarization of A(X,X)=2θ(X)X, the equation of unparametrized geodesics, the partition of unity that joins the affine charts, and W(e₁,e₂)e₂=½e₁ for S² × S¹. The projective Weyl tensor for n ≥ 3, the Cotton tensor for n=2 and Beltrami’s theorem in every signature agree with search results. The name is also standard for atlases into ℂPⁿ with changes in PGL(n+1,ℂ), and no review said so. One sentence is added, and the remark on curves is shortened."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The Range line defines the curved structures, so the table may point to it."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "In a wider use every smooth manifold with a linear connection ∇ on its tangent bundle is called affine, often with ∇ torsion-free. Its maps are the diffeomorphisms that carry ∇ to ∇′. Charts as in the table, with ∇ the standard connection in each of them, exist exactly if ∇ has zero curvature and zero torsion, and ∇ then determines them up to enlargement. Both conditions are needed. The connection of the round metric on S² has zero torsion and nonzero curvature. The connection on S³ for which left-invariant fields are parallel has zero curvature and nonzero torsion. Neither sphere has an atlas as in the table, because the developing map of a nonempty compact simply connected manifold into ℝⁿ, n ≥ 1, would have an open and compact image. Charts into ℂⁿ with complex affine changes give the complex version. In algebraic geometry an affine manifold is a smooth affine variety, see [Y01](OBJECTS_10_VARIETIES.md#y01). The table takes flat torsion-free connections.",
+   "why": "Derived again: flat and torsion-free gives parallel frames with closed coframes, S² and S³ separate the two conditions, and a developing map of a compact simply connected manifold would have an open and compact image, which excludes n ≥ 1 only. Atlases into ℂⁿ are a further standard meaning, parallel to the sentence in J13, so one sentence is added."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Searches confirm authors, titles and years. The library entry for Baer lists Projectivities as Chapter III, and Artin’s Chapter II is Affine and Projective Geometry."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": "In general g is a nondegenerate metric of fixed signature, with p positive and q negative directions and p+q=n, and [g] consists of the metrics exp(2f)g. Maps are the diffeomorphisms φ with φ*g′ in [g]. The conformal frame group becomes ℝ₊ × O(p,q). [SG03](CLASSIFIERS_02_FRAMES.md#sg03) treats the metrics themselves, and the boundary of AdS₅ in [J08](OBJECTS_07_BOUNDARIES.md#j08) carries a Lorentzian class. Angles need a definite metric, so the Realization row changes. For p, q ≥ 1 the class retains the null vectors, and they determine it up to sign: a metric with the same null vectors as g is hg with a smooth function h without zeros. On a connected manifold it therefore lies in [g] or in [−g]. For p ≠ q the signature tells these two apart. For p=q it does not, as dx dy and −dx dy on ℝ² show. For n=1 all metrics of one sign form one class. The table takes positive-definite metrics and n ≥ 2.",
+   "why": "Derived again: equal null vectors make two forms proportional by restriction to planes of signature (1,1), h has constant sign on a connected manifold, and −g has signature (q,p). The clause “constant on each component” allowed a signature that changes between components, and then neither the frame group ℝ₊ × O(p,q) nor the comparison of p and q makes sense. The amended text fixes the signature, as SG03 does."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Recomputed Dg=−2θ⊗g for signatures (3,0), (2,1), (1,1) and (2,2). The abstract of Čap and Slovák states that Weyl structures form an affine space modeled on one-forms and that each determines a linear connection on M. Existence of global sections holds for smooth geometries, as the text says. Papers on Weyl structures found by search use the same convention Dg=−2θ⊗g with θ′=θ−df."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The arXiv number, the journal reference Math. Scand. 93 (2003), 53–90 and the paper of Folland in J. Differential Geometry 4 (1970) are confirmed by search."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived again: rank of T¹⁰ and dimension 2(dim X−k)+k for a generic submanifold, the Levi form a abs(z)²+b abs(w)² on S³ × S³, and the two complex tangent lines of the sphere in ℂ × ℝ. The cases m=0 and k=0 are treated correctly."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "new": "Several constructions share the name. In the first two the points are complex structures on the tangent spaces of a manifold M. For an oriented Riemannian M of dimension 2m take all orthogonal ones compatible with the orientation. The fiber SO(2m)/U(m) has real dimension m(m−1). The space and its almost complex structure depend only on the conformal class, and for m ≥ 3 this structure is integrable exactly if M is locally conformally flat. For a quaternionic-Kähler manifold of dimension 4m, m ≥ 2, take the sphere bundle of [N13](OBJECTS_08_HOLONOMY.md#n13). It is always a complex manifold of dimension 2m+1, and for ℍPᵐ it is ℂP²ᵐ⁺¹. Maps preserve orientation and conformal class in the first case, metric and sphere bundle in the second. For Minkowski space Penrose takes ℂP³=ℙ(ℂ⁴) with a Hermitian form of signature (2,2) on ℂ⁴, and maps preserve the form. The lines of ℂP³ are the points of the complexified and compactified space. The lines on which the form vanishes are the real points, and the points on which it vanishes are the light rays. The table takes the first case with m=2.",
+   "why": "The first sentence spoke about every twistor space, and the third case of the same paragraph contradicts it, since the points of ℂP³ over Minkowski space are no complex structures on tangent spaces. The new opening restricts it to the first two cases, and the third case now names its maps. Derived again: dim SO(2m)/U(m), and local conformal flatness for m ≥ 3, because the condition on all maximal null subspaces is invariant under SO(2m) and the Weyl tensors form an irreducible representation there. A survey found by search states the same equivalence for real dimension at least six."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Recomputed: the form −Ω²du²+2du dΩ+dσ² of Minkowski space, dΩ null on Ω=0, exp(−(ξ,η)₀) as half the chord in the disc and the change of base point by Poisson kernels. The logarithmic terms in even boundary dimension d ≥ 4 agree with Fefferman and Graham. That the metrics of a CAT(−1) space for different base points are conformal to each other is attributed to Bourdon in several papers, and quasisymmetry of visual metrics is confirmed for proper geodesic hyperbolic spaces."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "Every author, title and year was confirmed by search: Dragomir and Tomassini 2006 with CR manifolds in Chapter 1, Atiyah, Hitchin and Singer in Proc. Roy. Soc. London A 362 (1978), Ward and Wells 1990, van Coevering arXiv 1101.0186, Ortíz arXiv 1110.4451, Graham and Lee in Adv. Math. 87 (1991), O’Brian and Rawnsley in Ann. Global Anal. Geom. 3 (1985), Salamon in Invent. Math. 67 (1982), Penrose 1965, Geroch 1977 and Bourdon 1995."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "−dt²+dΩ₃² has signature (3,1), and the Range line of J04 covers it."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "J15 and J16 are placed on this page."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "new": "In general a convex set is a subset C of a real vector space E of any dimension that contains (1−t)x+ty for all x, y ∈ C and 0 ≤ t ≤ 1. It may be empty, unbounded or not closed. Maps preserve these combinations. Two convex sets are the same if a bijection does so, and for nonempty sets it extends to an affine isomorphism of the affine hulls. The Classification row needs closed sets. For nonempty C in a locally convex Hausdorff space and continuous linear u let h(u) be the supremum of u on C, with values in (−∞,+∞]. The half-spaces u ≤ h(u) intersect in the closure of C, and an open disc has the same h as its closure. In ℝⁿ the function h is finite exactly if C is bounded, and then it is continuous. The sum of the closed sets {xy ≥ 1, x > 0} and {y=0} is not closed, while h of a sum is always the sum of both functions. In a metric space shortest paths between any two points of C must exist and all lie in C. A weaker version asks for one path in C and admits a closed hemisphere of S². For abstract mixing see [J16](OBJECTS_07_CONVEX.md#j16). The table takes nonempty compact sets in ℝⁿ.",
+   "why": "Derived again: extension of mixture-preserving bijections to affine hulls, the closure as intersection of half-spaces, finiteness of h exactly for bounded sets in ℝⁿ, and the sum of {xy ≥ 1, x>0} and {y=0}, which is y>0. The sentence on metric spaces gave one of two inequivalent definitions as the only one. A reference entry on geodesic spaces found by search asks for all shortest paths, a paper on metric convexity (math/0609491) for one path in the set. A closed hemisphere of S² satisfies the weaker one only, because of its antipodal boundary points. The text now states both."
+  },
+  {
+   "index": 17,
+   "verdict": "amend",
+   "new": "In general a valuation is a function V from a family 𝒮 of sets with ∅ ∈ 𝒮 to a commutative monoid, with V(∅)=0 and V(K∪L)+V(K∩L)=V(K)+V(L) whenever K, L, K∪L and K∩L lie in 𝒮. Two are the same if they agree on 𝒮. Usual families are the compact convex sets in ℝⁿ, the convex polytopes, and their finite unions. Continuity and invariance are extra conditions, and Hadwiger’s theorem needs both. Continuous real translation-invariant valuations on compact convex sets are sums of homogeneous parts of degree 0 to n, by a theorem of McMullen. For n ≥ 2 they form a space of infinite dimension, since the widths in nonparallel directions are linearly independent. Without continuity let V(P) be the sum of ℓ(e)⊗α(e) over the edges e of a convex polytope P in ℝ³, with length ℓ and dihedral angle α, in the tensor product ℝ ⊗ ℝ/πℤ of abelian groups, and zero for dim P < 3. This Dehn invariant is a valuation invariant under motions. It is zero on all boxes and nonzero on the regular tetrahedron, so it is no combination of V₀ to V₃. The table requires continuity and invariance under all motions.",
+   "why": "Derived again: the identity for widths and their linear independence, the valuation property of the Dehn invariant by densities, its values on boxes and on the regular tetrahedron, and 3ⁿcos(nα) mod 3. “Invariant under translations only” could be read as excluding motion-invariant valuations, and then the set is no vector space, since it misses zero. The word “only” is gone. The text also did not say when two valuations are the same, so a short sentence is added, and the tensor product is named as one of abelian groups. McMullen’s theorem of 1977 is credited in this form by later papers."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Recomputed: dt dθ is π times the normalized measure, and half the integral of the count is ℓ for a segment while perimeters tend to 2ℓ."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "The works exist with these authors, titles and years. The introduction of Neumann’s paper has the cube and the regular simplex as its example."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "Derived again: Legendrian graph for r pairs, and local concavity of S against local convexity of U when ∂S/∂U>0. The entropy log V+(3/2)log U and the energy exp(2S/3)V^(−2/3) confirm it. The abstract of Baez, Lynch and Moeller defines a thermostatic system as a convex space of states with a concave entropy, and the paper says that its convex spaces need not lie in a vector space."
+  },
+  {
+   "index": 21,
+   "verdict": "accept",
+   "why": "The arXiv number, the authors and the year are confirmed by search."
+  }
+ ],
+ "new": [
+  {
+   "id": "J14",
+   "verdict": "amend",
+   "fix": {
+    "extra": "**Desargues and Pappus.** Let o be a point and let aᵢ ≠ bᵢ for i=1, 2, 3 be points different from o such that the lines aᵢbᵢ are three distinct lines through o. The theorem of Desargues says that the three points where aᵢaⱼ meets bᵢbⱼ lie on one line. Now let two lines meet in one point, and let a₁, a₂, a₃ be distinct points of the first and b₁, b₂, b₃ distinct points of the second, all different from the common point. The theorem of Pappus says that the three points where aᵢbⱼ meets aⱼbᵢ lie on one line. Pappus implies Desargues, and ℍP² shows that the converse fails.\n\n**Affine geometries.** A hyperplane H is a proper subspace that meets every line. The points outside H with the sets l∖H for the lines l not contained in H form an affine geometry. Two such sets are parallel if their lines meet H in the same point. A bijection between two affine geometries that preserves lines and parallelism in both directions extends to exactly one collineation. An affine plane is also given directly by three axioms on sets with at least two points, called lines. Two points lie on exactly one line, for a line l and a point p outside l exactly one line through p does not meet l, and some three points lie on no common line. Two lines are then called parallel if they are equal or disjoint. The four points of 𝔽₂² with their six pairs satisfy the axioms. From dimension three on every affine geometry is an affine space of [J01](OBJECTS_07_AFFINE.md#j01) over a skew field with its lines and parallelism.\n\n**The octonionic plane.** The points of 𝕆P² are the pairs (x,y) of octonions and the points of one further line, namely one point for each slope m ∈ 𝕆 and one vertical point. The other lines are y=mx+k together with the point of slope m, and x=c together with the vertical point. Two points have one line and two lines have one point because (mx)x⁻¹=m and m⁻¹(mx)=x for nonzero m and x in [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19). This is the plane F₄/Spin(9) of [FL16](CLASSIFIERS_04_EXCEPTIONAL.md#fl16). It lies in no geometry of dimension three, since every plane in such a geometry satisfies the theorem of Desargues.",
+    "witness": "In ℙ(V) the condition on four points holds because a, b, c, d with ab meeting cd span at most three dimensions, and two planes in a three-dimensional space share a line. The condition of three points on a line cannot be dropped, since any set with all its pairs as lines satisfies the other axioms. In 𝕆P² the points (x₁,y₁), (x₂,y₂) with x₁≠x₂ have the slope m=(y₁−y₂)(x₁−x₂)⁻¹, unique by (mx)x⁻¹=m, and lines of slopes m≠m′ meet at x=(m−m′)⁻¹(k′−k), unique by m⁻¹(mx)=x. The slopes in the Check follow from (e₁e₂)(e₂e₄)=e₁e₄ and were computed exactly with the Cayley–Dickson product. The same computation with e₃=e₁e₂ in place of e₄ stays in the quaternions, and all three pairs agree. A version that calls every projective plane a ℙ(V) fails this test. For the affine part let p lie outside H, let h, h′, h″ be three points of H, and choose a on the line ph outside H and different from p. Then h″ lies on the line hh′ exactly if ph″ meets ah′ outside H, so the lines in H are recovered from the lines outside H and parallelism. The third axiom of an affine plane has to ask for three points on no common line. One point without lines satisfies the other two axioms, and no line contains all its points."
+   },
+   "why": "The third axiom for affine planes admitted a degenerate geometry. One point without lines satisfies “not all points lie on one line”, because no line exists. A search over all systems of lines on at most four points found exactly this case and the empty set besides the plane of order two. The standard axiom asks for three points on no common line, and parallelism is now defined for this description. All other statements were derived again: the axiom on four points in ℙ(V) and in planes, the reconstruction of the lines inside H, and the slopes of the Check with a second multiplication table of 𝕆 for all 168 ordered triples of units with (ab)c=−a(bc). The two sections of Beutelspacher and Rosenbaum, the collineation group of dimension 78 and the counts for orders at most nine agree with search results."
+  },
+  {
+   "id": "J15",
+   "verdict": "accept",
+   "why": "Recomputed: the Crofton constant for planes in ℝ³ on a box, π/4 times V₂, and the kinematic constants in the plane for a rectangle and a triangle by random motions, against Blaschke’s formula 2π(A+A′)+PP′ after normalization. The stabilizer of a line in the area-preserving affine group has a nontrivial modular function, trace 3, which agrees with the Jacobian s⁻³. The constancy statement on homogeneous spaces holds, because a compact group that is transitive on a Grassmannian has only one invariant probability measure there. The factor −1/(8π²) returns 1 and 0 for the ball. Search confirms Theorem 5.1.1 and 5.1.3 of Schneider and Weil, the hypotheses in Howard’s memoir, Zalcman’s example and the result of Santaló on lines under area-preserving maps."
+  },
+  {
+   "id": "J16",
+   "verdict": "accept",
+   "why": "Derived again: the weights of the third axiom, the step from t to t/(2−t), the embedding by pairs (a,x), the reflection onto cancellative spaces, and the free space on a set. The cases st=1, t=0 and X empty are covered. Exchanging the roles of +∞ and −∞ gives a second structure on the extended line, which the text does not exclude. Search confirms Stone (1949), Neumann (1970), Fritz (2009), Świrszcz (1974) and the example {0,1} as a convex space that lies in no vector space."
+  }
+ ],
+ "names": [
+  {
+   "key": "O07-001#affine",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-001#projective",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-002#projective",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-004#j04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-005#j05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-006#j06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-007#j07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-008#j08",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-009#j09",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-010#j10",
+   "verdict": "accept"
+  },
+  {
+   "key": "O07-011#j11",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-004#convex-spaces",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P014",
+   "verdict": "accept"
+  },
+  {
+   "id": "P015",
+   "verdict": "accept"
+  },
+  {
+   "id": "P016",
+   "verdict": "accept"
+  },
+  {
+   "id": "P106",
+   "verdict": "accept"
+  },
+  {
+   "id": "P167",
+   "verdict": "accept"
+  },
+  {
+   "id": "P169",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "fix": {
+    "if": "M has an atlas with locally affine changes, as in the table of J02",
+    "then": "M is an affine manifold in the wider sense, a manifold with a torsion-free linear connection",
+    "witness": "Affine maps preserve the standard connection of ℝⁿ, so the charts give a connection on M without torsion. S² with the connection of the round metric is an affine manifold in the wider sense. It has no atlas with locally affine changes, because its developing map into ℝ² would have an open and compact image."
+   },
+   "why": "The conclusion contained the words “the standard one in every chart”. With them the converse holds, and the verdict “fails” was wrong. Without them the converse fails on S²."
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The slopes agree with a computation by a second multiplication table. A changed vertex, a wrong conjugation in the product and an inverse without conjugation are all noticed."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "A definition of affine by two-point sums, the count 40320 and a wrong third point on a line are all noticed."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "A wrong power of κₙ, a wrong degree and the factor −1/4 in place of −1/8 are all noticed. The factor π² is taken out of both numbers correctly."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "A wrong weight, a wrong step for t and a sum in place of the product are noticed. Exchanging +∞ and −∞ passes, and it should, because that is a convex space as well."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "A wrong coefficient in the equation, a change by θ(X)Y alone and a wrong normalization are all noticed."
+  }
+ ],
+ "added": [],
+ "disputes": []
+}

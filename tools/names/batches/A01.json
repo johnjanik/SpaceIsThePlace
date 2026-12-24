@@ -1,0 +1,653 @@
+{
+ "batch": "A01",
+ "names": [
+  {
+   "key": "O01-004#k04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "PR01",
+     "defines"
+    ],
+    [
+     "PR02",
+     "defines"
+    ],
+    [
+     "K13",
+     "compares"
+    ],
+    [
+     "PR03",
+     "compares"
+    ],
+    [
+     "PR04",
+     "compares"
+    ],
+    [
+     "PR05",
+     "compares"
+    ],
+    [
+     "PR06",
+     "compares"
+    ],
+    [
+     "PR07",
+     "compares"
+    ],
+    [
+     "PR08",
+     "compares"
+    ],
+    [
+     "PR09",
+     "compares"
+    ],
+    [
+     "PR10",
+     "compares"
+    ],
+    [
+     "PR11",
+     "compares"
+    ]
+   ],
+   "covers": "K04 defines a point of an object as a map from the terminal object and names the review that defines each other meaning of the word, from incidence geometries to stacks. The one-point space stays as the model."
+  },
+  {
+   "key": "O01-005#k05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "K05",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of K05 defines graphs with arbitrary vertex and edge sets, loops and parallel edges, their maps and isomorphisms, compares the definition of Serre and says which rows need simple or finite graphs."
+  },
+  {
+   "key": "O01-006#k06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "K06",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of K06 allows any vertex set with finite faces, defines the realization with the weak topology and says when it is metrizable. Infinite Coxeter complexes and infinite trees are included."
+  },
+  {
+   "key": "O01-008#k08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "K08 defines cubical sets for a chosen category of cubes, lists connections, symmetries, reversals and diagonals, and says what each choice does to products. The minimal category remains the model of the table."
+  },
+  {
+   "key": "O01-012#k12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "K12 allows vertex and arrow sets of any size, so infinite quivers such as Auslander–Reiten quivers are included. The path algebra is the only place where finiteness matters, and the Check says so."
+  },
+  {
+   "key": "O01-013#k13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of K13 defines incidence geometries over any set of types, finite or infinite, with maps and isomorphisms, and states the two narrower uses of the name with their conditions."
+  },
+  {
+   "key": "O01-015#k15",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "K15 allows any set of types and any set of chambers. Coxeter groups with infinitely many generators are included as an example."
+  },
+  {
+   "key": "O01-016#k16",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of K16 defines fans in a real vector space without a lattice, finite or infinite, with cones that may contain lines, gives maps and sameness and says which hypotheses the toric realization needs."
+  },
+  {
+   "key": "O01-020#k20",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "P10",
+     "compares"
+    ]
+   ],
+   "covers": "K20 defines domains as dcpos and lists every other usage in order theory with its condition, the implications between them and an example against each converse. The continuous dcpos of Gierz et al. remain the model."
+  },
+  {
+   "key": "O02-018#p18",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of P18 defines continua as nonempty compact connected Hausdorff spaces and says what metrizability adds, with a continuum that is not metrizable."
+  },
+  {
+   "key": "O02-019#p19",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX10",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of P19 defines compactifications of any space without a separation condition, says when a Hausdorff one exists and names the two rows that need it. The one-point compactification of ℚ is included."
+  },
+  {
+   "key": "O02-020#p20",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of P20 gives the axioms of Bourbaki without separation, the smallest space that is not separated and the separated quotient."
+  },
+  {
+   "key": "O02-023#p23",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "P25",
+     "defines"
+    ]
+   ],
+   "covers": "P25 states the axioms of formal topologies, their maps as relations, formal points and the positivity predicate, and P23 compares them by their frames. The Range line of P23 names the other uses of the word."
+  },
+  {
+   "key": "Q04-003#graphs",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "K05",
+     "defines"
+    ]
+   ],
+   "covers": "K05 defines graphs in general, including infinite ones, loops and parallel edges, with the realization that carries the dimension one. FL03 supplies the covering dimension."
+  },
+  {
+   "key": "Q04-003#trees",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "K05",
+     "defines"
+    ]
+   ],
+   "covers": "K05 defines a tree as a nonempty connected graph without cycles, finite or infinite. W14 works an infinite regular tree and G09 compares real trees."
+  }
+ ],
+ "edits": [
+  {
+   "at": "K04",
+   "range": "In a category with a terminal object 1 a point of X is a map 1 → X, and two points are the same if the maps are equal. For sets and spaces this is an element of X, see [PR01](CLASSIFIERS_05_TESTS.md#pr01) and PR02. Other uses of the word have their own definitions: points of an incidence geometry in [K13](OBJECTS_01_INCIDENCE.md#k13), of schemes in PR03 and PR04, of Berkovich and adic spaces in PR05 and PR06, of locales in [PR07](CLASSIFIERS_05_DESCENT.md#pr07), of topoi in PR08, of groupoids and stacks in PR09 to PR11. What takes the place of points in noncommutative, continuous, motivic and Gestalt geometry stands in [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17. The Realization row fails for schemes and locales. The scheme Spec ℚ has one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ. The frame of regular open subsets of ℝ has no point. Points of a topos, a groupoid or a stack are the objects of a category and are compared by isomorphisms. The table keeps the one-point space.",
+   "why": "The section defined the one-point space and the maps from it. The other meanings of the word have reviews of their own, and each of them can be found from here.",
+   "witness": "Spec ℚ: a map Spec ℤ → Spec ℚ is a ring map ℚ → ℤ, and 1/2 has no image. A definition of points by maps from the terminal object alone would give a scheme with one underlying point none at all. Regular open sets: let F be a completely prime filter in a complete Boolean algebra and u the join of all elements outside of F. Then u is outside of F and its complement a lies in F. An element b ≤ a outside of F lies below u, hence b = 0. An element b ≤ a in F has its complement outside of F, hence below u, hence a ≤ b. So a is an atom. A nonempty regular open subset of ℝ contains a smaller nonempty one, so there are no atoms and no points.",
+   "source": "Mac Lane, Categories for the Working Mathematician, I.5, cited on the page, and derivation for the two examples"
+  },
+  {
+   "at": "K05",
+   "range": "In general a graph has a set V of vertices, a set E of edges, both of any size, and a map that gives every edge its ends, a set of one or two vertices. A map is a pair V → V′, E → E′ that respects ends. An edge with one end is a loop, and edges with the same ends are parallel. A graph with neither is simple, and maps into it are determined on V. An automorphism preserves adjacency both ways, unlike the shift by 1 on ℤ with the edges {n,n+1} for n ≥ 0. Directed graphs are the quivers of K12. Serre gives each edge two orientations, exchanged by a free involution. This is equivalent for graphs without loops, and a loop gains a reversal. A cycle is a closed walk of length at least 1 that repeats no edge, and no vertex but the first at its end. A tree is a nonempty connected graph without cycles, finite or infinite. It is simple, and exactly one path joins any two vertices. The realization glues one interval per edge, and only simple graphs give complexes in [K06](OBJECTS_01_CELLS.md#k06). Adjacency is bounded on ℓ²(V) exactly for bounded degrees. The table keeps finite simple graphs.",
+   "why": "Infinite graphs, loops, parallel edges and trees had no definition, although floor one uses them. The rows on symmetry, realization and operators need the added conditions there.",
+   "witness": "Trees: a loop is a cycle of length 1 and a pair of parallel edges gives one of length 2, so a tree has neither. A definition by one path between any two vertices alone would accept a vertex with a loop, because a path repeats no vertex. Simple target: an edge goes to the only edge with the given ends. Serre: an edge with two different ends has two orientations, given by the choice of a first vertex, and every map between graphs without loops carries them along. One vertex with one loop has automorphism group 1 in the first sense and ℤ/2 in the second. Shift: the inverse sends {0,1} to {−1,0}, which is no edge. Adjacency A: the square of the norm of Aδᵥ is at least the number of edges at v, and the Schur test bounds the norm of A by the largest degree.",
+   "source": "Diestel, Graph Theory, Ch. 1 (graphs, trees, multigraphs), Serre, Trees, Ch. I (oriented edges, trees), derivation for the comparison, the shift and the operator bound"
+  },
+  {
+   "at": "K05",
+   "old": "For graph conventions see Diestel, *Graph Theory*, §1.1.",
+   "new": "For graph conventions, trees and multigraphs see Diestel, *Graph Theory*, Ch. 1, and for oriented edges and infinite trees Serre, *Trees*, Ch. I.",
+   "kind": "source",
+   "why": "The general definition needs sources for multigraphs, trees and the version of Serre.",
+   "witness": "Diestel defines a multigraph by a map from edges to sets of one or two vertices, the ends, and a tree as a connected graph without cycles, where connected graphs are nonempty. Serre defines a graph by oriented edges with an inversion that fixes no edge.",
+   "source": "Diestel, Graph Theory, Ch. 1, and Serre, Trees, Ch. I"
+  },
+  {
+   "at": "K06",
+   "range": "In general an abstract simplicial complex is a set V of vertices, of any size, with a family of finite subsets, the faces, that contains ∅, all singletons and with each face all its subsets. A map sends faces to faces and may identify vertices of one face. An isomorphism is a bijection that matches the faces both ways. For infinite V a permutation that preserves faces need not be one. The dimension is the supremum of card F − 1 over all faces F, which is infinite for the complex of all finite subsets of ℕ. The realization consists of the functions V → [0,1] with sum 1 whose support is a face. A set is closed if it meets the closed simplex of every face in a closed set. This weak topology comes from a metric exactly when every vertex lies in finitely many faces. One vertex joined to infinitely many others is the smallest failure. Infinite trees and the Coxeter complexes of infinite groups in [K14](OBJECTS_01_INCIDENCE.md#k14) are examples. Some authors leave out ∅, or allow elements of V that lie in no face. The table keeps V finite.",
+   "why": "Nothing in the definition needs a finite vertex set, and the manuscript lists Coxeter complexes, which are infinite for infinite groups. Dimension, automorphisms and the topology of the realization need the stated care.",
+   "witness": "Automorphisms: on V = ℤ with the faces ∅, all {n}, and {n,n+1} for n ≥ 0 the shift by 1 preserves faces and its inverse sends {0,1} to {−1,0}, which is no face. Topology: take the star with center v and edges to w₁, w₂, …, and neighborhoods U₁, U₂, … of v. Choose in Uₙ a point different from v on the edge to wₙ. These points meet every closed simplex in a finite set, so their complement is a neighborhood of v that contains no Uₙ. Hence v has no countable base of neighborhoods. If every vertex lies in finitely many faces, every point has a neighborhood inside a finite subcomplex, and the metric of coordinates gives the weak topology. Coxeter complexes: the cosets of the maximal standard parabolic subgroups are the vertices, and if all these subgroups had finite index, their intersection, the trivial group, would have finite index in W, so W would be finite.",
+   "source": "Munkres, Elements of Algebraic Topology (1984), §§2–3, and derivation"
+  },
+  {
+   "at": "K08",
+   "range": "In general a cubical set is a presheaf of sets on a category of cubes that is fixed in advance, and a map is a natural transformation. The objects are the powers Iⁿ of an interval, n ≥ 0. The maps are generated under composition and juxtaposition by the endpoints I⁰ → I, the projection I → I⁰ and a chosen list of operations, with chosen relations, usually those of functions on [0,1]. Connections are max and min from I² to I, symmetries permute coordinates, reversals send t to 1 − t, and diagonals send t to (t,t). Two cubical sets are the same if they are isomorphic over the same category of cubes. A cube obtained by a projection or a connection is degenerate. With the empty list, or with symmetries and reversals only, realization does not preserve products. The product of two 1-cubes has a diagonal edge that bounds no square and gives a loop. With connections only, it preserves products up to weak equivalence. With symmetries and diagonals the product of Iᵐ and Iⁿ is Iᵐ⁺ⁿ, and realization preserves finite products in compactly generated spaces. The table takes the empty list.",
+   "why": "Cubical sets are presheaves on one of several categories of cubes, and the manuscript names none. The definition has the category as a parameter and says what each usual choice changes.",
+   "witness": "Empty list: the product of two 1-cubes has 4 vertices, the 5 edges (x,0), (x,1), (0,x), (1,x), (x,x) and the squares (x,y), (y,x), both with the first four edges as boundary. So it realizes to a sphere with an arc attached, with Betti numbers 1, 1, 1, while a square is contractible. A symmetry identifies the two squares, a reversal adds the other diagonal, and a loop remains in each case. Connections: with max the square (x, max(x,y)) has (x,x) in its boundary. The count gives 4, 5, 6, 12 nondegenerate cubes in degrees 0 to 3 for max or min alone and 4, 5, 12, 126 for both, with first and second Betti number 0 in each case. In general the categories of cubes with one or both connections are strict test categories, so the homotopy type of the category of elements preserves products, and they are Eilenberg–Zilber Reedy categories, so the realization has that homotopy type. Symmetries and diagonals: a map Iᵏ → Iⁿ is an arbitrary n-tuple of maps Iᵏ → I, so cubes are products. Realization preserves colimits, and products of compactly generated spaces preserve them in each variable, so the comparison for cubes extends to all finite products.",
+   "source": "Buchholtz and Morehouse, Varieties of cubical sets (2017), for the list of strict test categories, Maltsiniotis, La catégorie cubique avec connexions est une catégorie test stricte (2009), Doherty, Kapulkin, Lindsey and Sattler, Cubical models of (∞,1)-categories (2024), and the computation in the witness"
+  },
+  {
+   "at": "K09",
+   "old": "and [Cubical models of higher categories without connections](https://www.sciencedirect.com/science/article/pii/S0022404923000567) for the cube convention.",
+   "new": "and Doherty, [Cubical models of higher categories without connections](https://www.sciencedirect.com/science/article/pii/S0022404923000567), [arXiv 2207.03636](https://arxiv.org/abs/2207.03636), for the cube convention of the table in K08. For the other categories of cubes see Grandis and Mauri, *Cubical sets and their site* (2003), and Buchholtz and Morehouse, *Varieties of cubical sets* (2017). Products of cubical sets with connections are treated in Maltsiniotis, *La catégorie cubique avec connexions est une catégorie test stricte* (2009), and in Doherty, Kapulkin, Lindsey and Sattler, *Cubical models of (∞,1)-categories*. For infinite simplicial complexes see Munkres, *Elements of Algebraic Topology* (1984), §§2–3.",
+   "kind": "source",
+   "why": "The citation gets its author and a second address, and the general definitions of K06 and K08 get their sources.",
+   "witness": "The arXiv entry 2207.03636 has the author Brandon Doherty and exactly the title that the page cites, and its cubical sets have faces and degeneracies only. The code in the journal link begins with 0022-4049, the ISSN of the Journal of Pure and Applied Algebra.",
+   "source": "Search results for arXiv 2207.03636, 1701.08189 and 2005.04853, Theory and Applications of Categories 11 (2003), no. 8, and Homology, Homotopy and Applications 11 (2009), no. 2"
+  },
+  {
+   "at": "K12",
+   "old": "Finite quivers",
+   "new": "Quivers",
+   "kind": "hypothesis",
+   "why": "No row uses finiteness, and the usual definition does not ask for it.",
+   "witness": "Read row by row: maps, automorphisms, the path category and its representations make sense for sets of any size. A map that is bijective on vertices and arrows has an inverse that commutes with source and target, so isomorphisms need no extra condition. The Auslander–Reiten quiver of an algebra of infinite representation type has infinitely many vertices and is now included.",
+   "source": "Assem, Simson and Skowroński, Elements of the Representation Theory of Associative Algebras I, Ch. II, and derivation"
+  },
+  {
+   "at": "K12",
+   "old": "Vertices and arrows with source and target maps.",
+   "new": "A set of vertices and a set of arrows, each of any size, with source and target maps.",
+   "kind": "hypothesis",
+   "why": "The table says that both sets may be infinite.",
+   "witness": "One vertex with infinitely many loops and infinitely many vertices without arrows are both quivers. The first has the free monoid on the loops as path category, the second only identities.",
+   "source": "Assem, Simson and Skowroński, Elements of the Representation Theory of Associative Algebras I, Ch. II, and derivation"
+  },
+  {
+   "at": "K12",
+   "old": "Scalar representations of the former specify two linear maps.",
+   "new": "Scalar representations of the former specify two linear maps. The path category needs no finiteness. The path algebra, spanned by all paths, has a unit exactly when there are finitely many vertices.",
+   "kind": "definition",
+   "why": "This is the one statement about quivers that a reader could carry over from the finite case by mistake.",
+   "witness": "For finitely many vertices the sum of the trivial paths is a unit. A unit u in general is a finite combination of paths and touches finitely many vertices. For a vertex v outside of these the trivial path eᵥ has u eᵥ = 0, so u is no unit.",
+   "source": "derivation, compare Assem, Simson and Skowroński, Elements of the Representation Theory of Associative Algebras I, Ch. II"
+  },
+  {
+   "at": "K13",
+   "range": "In general an incidence geometry over a set I of types is a set X of elements with a type map X → I and a symmetric reflexive relation, called incidence, in which incident elements of the same type are equal. X and I may be infinite, and the rank is card I. Maps preserve type and incidence, and isomorphisms are bijections that preserve them in both directions. A flag is a set of pairwise incident elements. Points, lines and planes of a projective 3-space give rank 3. The incidence graph with colored vertices still retains everything. Two narrower uses add conditions. Buekenhout and Cohen call the wide notion an incidence system, and a geometry only if every maximal flag has an element of each type, which excludes a point on no line. Axiomatic geometry has points and lines and asks for exactly one line through two distinct points, at least two points on every line and three points on no common line. In the real projective plane infinitely many lines pass through a point, so the matrix of the table does not act on all line functions. The table keeps two types and finite sets.",
+   "why": "Geometries with three or more types and infinite ones had no definition. The two narrower uses of the name are stated with their conditions.",
+   "witness": "Rank two: a relation between a set of points and a set of lines gives X as their union, and the reflexive symmetric relation adds only the pairs (x,x), so the definition agrees with the table. Without the condition on equal types two different points could be incident. A point on no line is a maximal flag without a line. The triangle with three points and three lines satisfies all axioms named last, and two points on one line satisfy the first narrower use and fail the second, because all points are collinear. Matrix: the value at a point p of the image of f is the sum of f over the lines through p, which needs finitely many lines through p or a condition on f.",
+   "source": "Buekenhout and Cohen, Diagram Geometry (2013), Hartshorne, Geometry: Euclid and Beyond, Ch. 2, for the axioms with points and lines, and derivation"
+  },
+  {
+   "at": "K15",
+   "old": "A nonempty chamber set with one equivalence relation per type in a finite set I. Maps preserve each relation",
+   "new": "A set of chambers and a set I of types, each of any size, with one equivalence relation on the chambers per type. Maps preserve each relation",
+   "kind": "hypothesis",
+   "why": "No row uses that I is finite or that a chamber exists.",
+   "witness": "Read row by row: panels, colored cliques and the rank card(I) make sense for every I, and the operators ask for finite panels already. Isomorphisms preserve the relations in both directions, as the Symmetry row says.",
+   "source": "Ronan, Lectures on Buildings, Tits, A local approach to buildings (1981), and derivation"
+  },
+  {
+   "at": "K15",
+   "old": "Building axioms would impose further conditions.",
+   "new": "Building axioms would impose further conditions. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s.",
+   "kind": "definition",
+   "why": "The example lies outside of K14, which asks for finite rank, and inside the general definition.",
+   "witness": "For each generator s the pairs {w, ws} are the cosets of the subgroup {1, s}. They partition the group, so each s gives an equivalence relation.",
+   "source": "derivation"
+  },
+  {
+   "at": "K16",
+   "range": "In general a fan in a finite-dimensional real vector space V is a collection of polyhedral cones, the sets of nonnegative combinations of finitely many vectors. It contains all faces of its cones, and any two cones meet in a common face. No lattice is needed, the collection may be infinite, and the cones may contain lines, with the same largest linear subspace in all of them. Maps are linear and carry each cone into a cone of the target, and two fans are the same if a linear isomorphism carries one onto the other. With a lattice it must preserve the lattice, which separates the cone spanned by (1,0) and (1,2) from the quadrant. Five lines in the plane at equal angles cut out ten sectors. This fan is rational for no lattice, since four of the lines have cross ratio (1+√5)/2. Realization needs the toric hypotheses. The dual monoid of an irrational cone need not be finitely generated, a rational cone containing a line gives a chart of dimension below dim V, and an infinite toric fan gives a scheme that is not quasi-compact. The table keeps finite rational fans of strongly convex cones.",
+   "why": "Fans without a lattice, infinite fans and fans whose cones contain lines had no definition. The Realization row is the only one that needs the toric hypotheses.",
+   "witness": "Largest subspace: the largest linear subspace L(C) of a cone C is its smallest face. The common face of C and D contains L(C) and L(D), so each lies in the other cone and both agree. Lattice: the vectors (1,0) and (1,2) span a sublattice of index 2 in ℤ² and (1,0), (0,1) one of index 1, while a linear map carries one cone onto the other. Cross ratio of the lines at angles 0, a, 2a, 3a with a = π/m: it is sin²2a/(sin a · sin 3a), which is 2 for m = 4, 3/2 for m = 6 and (1+√5)/2 for m = 5. Lines spanned by lattice vectors have a rational cross ratio, so equal angles alone do not exclude a lattice, and m = 5 does. Monoid: for the cone spanned by (1,√2) the dual monoid is the set of integral (a,b) with a+b√2 ≥ 0. It has arbitrarily small positive values, and finitely many generators would give a least one. Dimension: the dual of a cone C spans the annihilator of L(C). Quasi-compactness: each chart contains finitely many torus orbits, and different cones have different orbits.",
+   "source": "Ewald and Ishida, Completion of real fans and Zariski–Riemann spaces (2006), for fans without a lattice, Cox, Little and Schenck, Toric Varieties, §§3.1–3.3, for the toric case, and derivation"
+  },
+  {
+   "at": "K16",
+   "old": "See Oxley, *Matroid Theory*, §1.1, Assem–Simson–Skowroński, *Elements of the Representation Theory of Associative Algebras* I, Ch. II, [Chambers and the Coxeter complex](https://www.maths.usyd.edu.au/u/gaston/buildingsI.pdf), and Cox–Little–Schenck, *Toric Varieties*, §§3.1–3.3.",
+   "new": "See Oxley, *Matroid Theory*, §1.1 and Ch. 6 on representable matroids, Assem–Simson–Skowroński, *Elements of the Representation Theory of Associative Algebras* I, Ch. II on quivers and Ch. III on representations, Buekenhout and Cohen, *Diagram Geometry*, on incidence systems, Hartshorne, *Geometry: Euclid and Beyond*, Ch. 2, on incidence axioms, Ronan, *Lectures on Buildings*, on chamber systems, [Chambers and the Coxeter complex](https://www.maths.usyd.edu.au/u/gaston/buildingsI.pdf), Cox–Little–Schenck, *Toric Varieties*, §§3.1–3.3, and Ewald and Ishida, *Completion of real fans and Zariski–Riemann spaces*, on fans without a lattice.",
+   "kind": "source",
+   "why": "K11 says that a representation may fail to exist and K12 uses dimension vectors. The chapters cited so far cover neither, and the general definitions of K13, K15 and K16 need sources.",
+   "witness": "K11: U₂,₄ has no representation over 𝔽₂, because its four elements would be pairwise independent vectors in a plane, and a plane over 𝔽₂ has only three nonzero vectors. K12: the dimension vector of a representation lists the dimensions of its vector spaces.",
+   "source": "Oxley, Matroid Theory, Ch. 6 (Representable matroids), Assem, Simson and Skowroński, Ch. III (Representations and modules), titles and chapters confirmed by a search"
+  },
+  {
+   "at": "K20",
+   "range": "In general a domain is a directed-complete partial order (dcpo), a poset in which every nonempty directed subset has a supremum. Maps are the Scott-continuous ones, which preserve order and these suprema, and two domains are the same if they are isomorphic as ordered sets. Most authors add conditions and keep the word, while texts on semantics may ask only for suprema of increasing sequences. The list after the four readings gives each usage with its condition, what it implies and an example against the converse. The rows on symmetry, classification and Scott opens hold for every dcpo. Only the approximation of x by the elements way below it needs a continuous one. In the poset of two unrelated strictly increasing sequences with a common supremum no element is way below any element. Domains in ring theory and connected open sets in analysis are unrelated notions with the same name. The table takes the continuous dcpos of Gierz et al.",
+   "why": "The word has several inequivalent meanings in order theory. The definition takes the wide one and says what the others add.",
+   "witness": "Two sequences: let P consist of a₀ < a₁ < …, b₀ < b₁ < … and a supremum ⊤ of both. Directed subsets lie in one sequence or contain ⊤, so P is a dcpo. If x ≪ y, then some aₘ and some bₙ lie above x, because both sequences have the supremum ⊤ ≥ y. No element lies below members of both sequences, so ≪ is empty. So P is a domain in the wide sense, and the approximation in the Structure row fails for it at every x.",
+   "source": "Gierz et al., Continuous Lattices and Domains, Ch. I, Abramsky and Jung, Domain Theory (1994), and derivation"
+  },
+  {
+   "at": "K20",
+   "old": "**Check.** In the inclusion order on subsets of ℕ,",
+   "new": "**Usages.** Each row implies the rows named in its third column. The poset in the last column has those properties and lacks the one of its row.\n\n| Usage of the word | Condition on a poset | Implies | Converse fails for |\n|---|---|---|---|\n| ω-complete poset, called cpo in texts on semantics | Every increasing sequence has a supremum | No other row | Not applicable |\n| Domain in texts on semantics | ω-complete with a least element | ω-complete | Two incomparable points |\n| Dcpo | Every nonempty directed subset has a supremum | ω-complete | The countable subsets of ℝ under inclusion, where the finite ones form a directed subset without an upper bound |\n| Pointed dcpo | Dcpo with a least element | Dcpo | Two incomparable points |\n| Continuous domain, the model of the table | Dcpo in which every x is the directed supremum of the elements a ≪ x | Dcpo | Two unrelated strictly increasing sequences with a common supremum |\n| Algebraic domain | Dcpo in which every x is the directed supremum of the compact elements c ≤ x, those with c ≪ c | Continuous domain | The interval [0,1], where only 0 is compact |\n| Scott domain | Algebraic domain with a least element in which two elements with an upper bound have a supremum. Many authors also ask for countably many compact elements | Algebraic domain, pointed dcpo | The five elements ⊥ < a, b < c, d with a and b both below c and d |\n\nA pointed dcpo is a domain in the sense of semantics, and the countable subsets of ℝ show that the converse fails. A least element and approximation are independent. Two incomparable points are continuous without a least element. The two sequences with their supremum and an added least element form a pointed dcpo that is not continuous.\n\n**Check.** In the inclusion order on subsets of ℕ,",
+   "kind": "definition",
+   "why": "Each usage of the word gets its condition, the implications between them and a counterexample to every converse.",
+   "witness": "Countable subsets of ℝ: a countable union of countable sets is countable, so increasing sequences have suprema. An upper bound of all finite subsets contains ℝ. [0,1]: a ≪ x means a < x or a = 0, so every x is the supremum of the elements way below it, and c ≪ c only for c = 0. Five elements: a finite poset is a dcpo in which every element is compact, and the upper bounds c, d of the pair a, b have no least member. A definition of Scott domains without the condition on pairs would accept it. Added least element ⊥: only ⊥ is way below a member of the two sequences, and its supremum is ⊥. Algebraic implies continuous: c ≪ c ≤ x gives c ≪ x, and the compact elements below x are cofinal among the elements way below x.",
+   "source": "Abramsky and Jung, Domain Theory (1994), Gierz et al., Continuous Lattices and Domains, Pitts, Winskel and Fiore, Denotational Semantics (lecture notes, Cambridge), for the usage in semantics, and derivation for the examples"
+  },
+  {
+   "at": "K21",
+   "old": "For a type II₁ factor normalized trace gives projection dimensions in [0,1]",
+   "new": "An irreducible continuous geometry with 0 ≠ 1 has exactly one function D to [0,1] with D(0) = 0, D(1) = 1 and D(a ∨ b) + D(a ∧ b) = D(a) + D(b), and its range is [0,1] or {0,1/n,…,1} for some n ≥ 1. On the four-element Boolean algebra, which is reducible, D can take any value at an atom. For a type II₁ factor normalized trace gives projection dimensions in [0,1]",
+   "kind": "definition",
+   "why": "The dimension function was stated for II₁ factors only, and the manuscript speaks of a rank with real values on continuous geometries.",
+   "witness": "Existence and range are von Neumann’s theorem, together with the fact that D(a) = D(b) holds exactly for perspective elements, those with a common complement. Uniqueness: let f be another such function. If a and b have the common complement c, then f(a) = 1 − f(c) = f(b), so f is a function g of D. Independent elements show g(x+y) = g(x) + g(y), g is nonnegative, hence monotone, and g(1) = 1, so g(x) = x. Boolean algebra {0, a, a′, 1}: the only condition is D(a) + D(a′) = 1. For the subspaces of an n-dimensional vector space D is the dimension divided by n.",
+   "source": "von Neumann, Continuous Geometry, Part I, and derivation of uniqueness from the theorem on perspectivity"
+  },
+  {
+   "at": "K21",
+   "old": "Gierz et al., *Continuous Lattices and Domains*, Chs. I–II,",
+   "new": "Gierz et al., *Continuous Lattices and Domains*, Chs. I–II, Abramsky and Jung, *Domain Theory* (1994), on the conditions listed in K20,",
+   "kind": "source",
+   "why": "The list of usages in K20 needs a source besides Gierz et al.",
+   "witness": "Abramsky and Jung treat dcpos, pointed dcpos, continuous and algebraic domains and bounded completeness in the first chapters.",
+   "source": "Abramsky and Jung, Domain Theory, Handbook of Logic in Computer Science 3 (1994)"
+  },
+  {
+   "at": "P07",
+   "old": "See Munkres, *Topology*, §§12–13, 17–18 and 22.",
+   "new": "See Munkres, *Topology*, §§12–13, 17–18 and 22. For the recovery of X from C(X) in P07 see Gelfand and Naimark, *On the imbedding of normed rings into the ring of operators in Hilbert space* (1943), the source given with [PH23](CLASSIFIERS_08_DUALITIES.md#ph23).",
+   "kind": "source",
+   "why": "The theorem on C(X) lies outside of the cited sections of Munkres.",
+   "witness": "A character χ of C(X) that is no evaluation has for every x a function f with χ(f) = 0 and f(x) ≠ 0. By compactness finitely many of them have no common zero, and the sum of the products of each with its conjugate is invertible and lies in the kernel of χ, a contradiction. Urysohn’s lemma separates points, so evaluation is a continuous bijection from a compact space onto a Hausdorff space.",
+   "source": "Gelfand and Naimark (1943), the source given for PH23, and derivation"
+  },
+  {
+   "at": "P10",
+   "old": "and the [Stacks Project on spectral spaces](https://stacks.math.columbia.edu/tag/08YF).",
+   "new": "and the [Stacks Project on spectral spaces](https://stacks.math.columbia.edu/tag/08YF). Johnstone, *Stone Spaces*, Ch. II, treats sober spaces and recovers a spectral space from its lattice of quasi-compact opens, as P24 states.",
+   "kind": "source",
+   "why": "The recovery of a spectral space is Stone duality for distributive lattices, which the cited Stacks section does not name.",
+   "witness": "In a spectral space every open is a union of quasi-compact opens, so opens correspond to ideals of the lattice of quasi-compact opens. By sobriety the points are the prime filters of this lattice.",
+   "source": "Johnstone, Stone Spaces, Ch. II on coherent locales, already cited on the page of P23"
+  },
+  {
+   "at": "P18",
+   "range": "In general a continuum is a nonempty compact connected Hausdorff space. Maps are continuous, and two continua are the same if they are homeomorphic. Continuum theory often adds that the space is metrizable, as the table does. For these spaces this means a countable basis, or equally a separable algebra C(X). The product of uncountably many copies of [0,1] is a continuum that is not metrizable. All rows of the table hold without metrizability, apart from the mention of a metric. Some authors also exclude the one-point space. A continuum with more than one point has at least as many points as ℝ, because a continuous function to [0,1] separates two points and its image is an interval. The Hausdorff condition is needed here. The Sierpiński space is compact and connected with two points and is no continuum in any of these uses. The table takes metrizable continua.",
+   "why": "The definition takes the wide meaning and says what the usual convention adds, so no choice is left open.",
+   "witness": "Product: it is compact by Tychonoff, connected and Hausdorff. A point of it has no countable base of neighborhoods, since countably many basic neighborhoods restrict countably many coordinates only. Rows: a clopen subset of a connected space is trivial, which gives the statements on maps to a discrete pair, on projections in C(X) and on the terminal sheaf. A continuous image of a compact connected space in a Hausdorff space is compact, connected and Hausdorff. Points: Urysohn’s lemma gives a continuous function with the values 0 and 1 at two given points, and its image is connected.",
+   "source": "Encyclopedia of Mathematics, entry Continuum, for the wide definition, Nadler, Continuum Theory: An Introduction (1992), for the metric one, and derivation"
+  },
+  {
+   "at": "P19",
+   "range": "In general a compactification of a space X is a homeomorphism j of X onto a dense subspace of a compact space K. Compact means that every open cover has a finite subcover, and K need not be Hausdorff. Arrows are continuous maps that commute with the embeddings, and two compactifications are the same if some arrow between them is a homeomorphism. Every space has one. A compact X is its own, and otherwise one keeps the open sets of X and adds a point ∞ whose open neighborhoods are the complements of the closed compact subsets of X. The result is Hausdorff exactly when X is Hausdorff and locally compact, so for ℚ it is not. A Hausdorff compactification exists exactly when X is completely regular and Hausdorff, the class of the table. The Symmetry and Classification rows need a Hausdorff K. For X={x} and K={x,a,b} with open sets ∅, {x} and K the exchange of a and b fixes the dense image. A Hausdorff K receives exactly one arrow from βX, and it is onto. Otherwise such an arrow can fail to be unique or onto. The table keeps Hausdorff K.",
+   "why": "The definition takes the wide meaning and says which rows need a Hausdorff K, so no choice is left open.",
+   "witness": "The point ∞: a cover of X ∪ {∞} has a member containing ∞, and its complement is compact. X is dense because it is not compact. Not onto: for X={x} the space βX is X, and its arrow to K={x,a,b} misses a and b. Not unique: let K be ℕ with two added points a and b, whose neighborhoods are the sets that contain them and almost all of ℕ. Split ℕ into two infinite subsets A and B. Sending the added points of βℕ to a, or those in the closure of A to a and those in the closure of B to b, gives two arrows, because every open set around a or b omits only finitely many n. Hausdorff K: two arrows agree on a dense subset, hence everywhere, and the image is compact and dense.",
+   "source": "Kelley, General Topology, Ch. 5, for the definition without separation and the one-point compactification, Munkres, Topology, §38, and derivation for the examples"
+  },
+  {
+   "at": "P20",
+   "range": "In general a uniform space is a set X with a nonempty family of subsets of X × X, the entourages, closed under supersets and finite intersections. Every entourage contains the diagonal, its inverse is an entourage, and it contains V∘V for some entourage V. Maps, isomorphisms and the topology are those of the table. The intersection of all entourages is an equivalence relation. The space is called separated or Hausdorff if this relation is equality, which holds exactly when the topology is Hausdorff. The quotient by the relation is separated, and every uniformly continuous map to a separated space factors through it in exactly one way. The two-point set with the single entourage X × X is the smallest space that is not separated. Its topology is indiscrete, every map into it is uniformly continuous, and its quotient is one point. The table keeps separated spaces, so that limits and completions are unique.",
+   "why": "The definition takes the wide meaning of Bourbaki and says what separation adds, so no choice is left open.",
+   "witness": "Let R be the intersection of all entourages. It is reflexive and symmetric by the axioms, and R∘R lies in V∘V for every V, hence in every entourage. If R is equality and x ≠ y, choose V symmetric with (x,y) outside of V∘V. Then the neighborhoods V(x) and V(y) are disjoint. If (x,y) lies in R, every neighborhood of x contains y. A uniformly continuous map sends R into the corresponding relation of the target, which gives the factorization. A definition that asks only for a T₀ topology describes the same separated spaces.",
+   "source": "Bourbaki, General Topology, Ch. II, and derivation"
+  },
+  {
+   "at": "P20",
+   "old": "and Bourbaki, *General Topology*, Ch. II.",
+   "new": "and Bourbaki, *General Topology*, Ch. II. For compactifications without a separation condition see Kelley, *General Topology*, Ch. 5, for metric continua Nadler, *Continuum Theory*, and for the wider convention the entry [Continuum](https://encyclopediaofmath.org/wiki/Continuum) in the Encyclopedia of Mathematics.",
+   "kind": "source",
+   "why": "The wide definitions of P18 and P19 need sources.",
+   "witness": "Kelley defines a compactification as a pair of a compact space and a homeomorphism onto a dense subspace and calls it Hausdorff if the space is. The encyclopedia defines a continuum as a nonempty connected compact Hausdorff space.",
+   "source": "Kelley, General Topology, Ch. 5, Nadler, Continuum Theory: An Introduction (1992), Encyclopedia of Mathematics, entry Continuum, confirmed by search results"
+  },
+  {
+   "at": "P23",
+   "range": "In general a formal space is given by a formal topology, a set S of basic opens with a cover relation a ◁ U. [P25](OBJECTS_02_LOCALES.md#p25) states the axioms, the maps as relations between basic opens, the formal points and the positivity predicate that Sambin’s first definition contains. The table compares formal topologies by their frames of saturated subsets. Where power sets are available this is an equivalence with locales and loses nothing. Without them the saturated subsets need not form a set, and the relations of P25 replace frame maps. Some authors use the name for the space of formal points. Its open sets give back the frame only in the spatial case. Formal spaces of rational homotopy theory and formal schemes are other notions. The table keeps the comparison of frames.",
+   "why": "The table leaves out maps on basic opens and positivity. P25 supplies both, and the Range line says how the two descriptions are related.",
+   "witness": "Equivalence: a locale with frame L is presented by S = L with a ◁ U if a lies below the join of U, and maps of formal topologies correspond to frame maps in the other direction, as P25 shows. Space of points: the regular open subsets of ℝ with their joins as covers have no formal point, and neither has the empty set of basic opens, while the two frames differ.",
+   "source": "Sambin, Intuitionistic formal spaces (1987), Coquand, Sambin, Smith and Valentini, Inductively generated formal topologies (2003), and derivation"
+  },
+  {
+   "at": "page:OBJECTS_02_LOCALES",
+   "old": "# P21–P23 · Locales, frames and formal spaces",
+   "new": "# P21–P23 and P25 · Locales, frames and formal spaces",
+   "kind": "reference",
+   "why": "The page holds the section P25 as well.",
+   "witness": "The title lists the sections of the page, as on the page of P08 to P10 and P24.",
+   "source": "derivation"
+  }
+ ],
+ "new": [
+  {
+   "id": "P25",
+   "row": "O02-023",
+   "page": "OBJECTS_02_LOCALES",
+   "model": "Formal topologies with maps, points and positivity",
+   "families": [
+    "T05",
+    "T33"
+   ],
+   "msc": [
+    "18F70",
+    "03F65"
+   ],
+   "scope": "cover axioms, maps as relations, formal points, positivity predicate",
+   "table": {
+    "Structure": "A set S of basic opens and a relation a ◁ U between elements and subsets of S, read as a is covered by U. If a ∈ U then a ◁ U. If a ◁ U and u ◁ V for all u ∈ U then a ◁ V. If a ◁ U and a ◁ V then a ◁ U ↓ V, the set of all c with c ◁ {u} and c ◁ {v} for some u ∈ U and v ∈ V. Maps are the relations defined below",
+    "Symmetry": "Invertible maps. They need not come from permutations of S",
+    "Dimension": "No numerical dimension specified",
+    "Classification": "Two formal topologies are the same if there are mutually inverse maps between them. Where power sets are available this holds exactly when the frames of saturated subsets are isomorphic",
+    "Realization": "A subset is saturated if it contains every a that it covers. The saturated subsets form a frame. Where power sets are available this gives an equivalence with the locales of P21"
+   },
+   "G": "A formal point is a map from the one-element topology, that is an inhabited α ⊆ S that meets {a} ↓ {b} for all a, b ∈ α and meets U whenever a ∈ α and a ◁ U.",
+   "T": "No tensor input.",
+   "Cn": "Real functions are the maps to the formal topology of rational intervals. Constant ones exist even without formal points.",
+   "Sch": "Sheaves on the presented locale glue along the covers a ◁ U, with a ◁ {b} as the order on S.",
+   "extra": "**Maps.** For a relation r between S and T and V ⊆ T let r⁻V be the set of all a with a r b for some b ∈ V. A map S → T is a relation r with four properties. Every a has a ◁ r⁻T. If a r b and a r c then a ◁ r⁻({b} ↓ {c}). If a r b and b ◁ V then a ◁ r⁻V. If a ◁ r⁻{b} then a r b. The identity relates a and b if a ◁ {b}. The composite of r: S → T with s: T → R relates a and c if a ◁ r⁻(s⁻{c}). Maps S → T correspond to frame maps in the other direction, which send a saturated V to the saturation of r⁻V.\n\n**Positivity.** A positivity predicate is a subset Pos of S such that U meets Pos whenever a ∈ Pos and a ◁ U, and such that a ◁ {a} ∩ Pos for every a. A formal topology has at most one. Sambin’s first definition contains it, which restricts the presented locales to the overt ones, those whose map to the point is open. With excluded middle every formal topology has one, and a ∈ Pos means that ∅ does not cover a. Positive topologies have a relation between elements and subsets in its place, which is additional structure even then.",
+   "paras": [
+    [
+     "Evidence",
+     "See Sambin, *Intuitionistic formal spaces* (1987), Coquand, Sambin, Smith and Valentini, *Inductively generated formal topologies* (2003), Maietti and Valentini, *A structural investigation on formal topology* (2004), and Ciraulo and Sambin, *Embedding locales and formal topologies into positive topologies* (2018). An earlier use of the name is Fourman and Grayson, *Formal spaces* (1982). The inverse of the correspondence of maps sends a frame map φ to the relation with a r b if a lies in φ of the saturation of {b}."
+    ],
+    [
+     "Loss",
+     "The formal points forget every cover relation that no point detects. Let S be the regular open subsets of ℝ, with a ◁ U if a lies in the interior of the closure of the union of U. There is no formal point, and ℝ is not covered by ∅."
+    ],
+    [
+     "Check",
+     "On S = {a,b,c} let x ◁ U if x ∈ U or U has at least two elements. The first two laws hold. The saturated subsets ∅, {a}, {b}, {c}, S form a lattice that is not distributive, and the third law fails, since a ◁ {a} and a ◁ {b,c}, while {a} ↓ {b,c} is empty and does not cover a."
+    ]
+   ],
+   "link": {
+    "to": "P21",
+    "type": "ET03.functor",
+    "text": "The saturated subsets of a formal topology form the frame of a locale, an equivalence where power sets are available.",
+    "reverse": "The opens of a locale, with a ◁ U if a lies below the join of U, form a formal topology."
+   },
+   "why": "P23 compares presentations by their frames and leaves out maps on basic opens and the positivity predicate, which belong to the definition of formal spaces in constructive mathematics.",
+   "witness": "Third law and frames: {u} ↓ {v} is the intersection of the saturations of {u} and {v}, so the law says that saturated subsets have finite meets that distribute over joins. On a set with three elements 61 closure operators exist, and exactly the 48 with the third law have a distributive lattice of closed sets. Maps: given r, the map V ↦ saturation of r⁻V preserves joins by the third property, the largest element by the first, and binary meets by the second and fourth, since c ◁ r⁻{b} and c ◁ r⁻{b′} give c r b and c r b′. Given a frame map φ, the relation a ∈ φ(saturation of {b}) has the four properties, and the two constructions are inverse to each other because r⁻{b} is saturated. For 533 pairs of formal topologies on sets with at most three elements the number of relations with the four properties equals the number of frame maps. Positivity: for two predicates Pos and Pos′ and a ∈ Pos the cover a ◁ {a} ∩ Pos′ meets Pos, so a ∈ Pos′. With excluded middle take the a that ∅ does not cover. Regular open sets: a formal point would be a completely prime filter and give an atom, and there is none.",
+   "source": "Coquand, Sambin, Smith and Valentini (2003), Maietti and Valentini (2004), Ciraulo and Sambin (2018), Ciraulo and Vickers, Positivity relations on a locale (2016), found by search with abstracts, and derivation of every statement"
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P002": {
+   "state": "settled",
+   "how": "The Range lines of K05 and K06 define infinite graphs, trees and infinite simplicial complexes, with the realization in the weak topology."
+  },
+  "P003": {
+   "state": "settled",
+   "how": "K12 and K15 no longer ask for finite sets of vertices, arrows or types."
+  },
+  "P004": {
+   "state": "settled",
+   "how": "The Range line of K13 defines incidence geometries over an arbitrary set of types and names Buekenhout and Cohen as source."
+  },
+  "P005": {
+   "state": "settled",
+   "how": "K20 defines domains as dcpos and lists pointed, continuous, algebraic and Scott domains and the usage in semantics with implications and counterexamples."
+  },
+  "P073": {
+   "state": "settled",
+   "how": "The Dimension row of K21 states the unique normalized dimension function of an irreducible continuous geometry, its range and the failure of uniqueness in the reducible case."
+  },
+  "P092": {
+   "state": "settled",
+   "how": "The source paragraph after K16 names Oxley, Ch. 6, for representable matroids and Assem, Simson and Skowroński, Ch. III, for representations of quivers."
+  },
+  "P093": {
+   "state": "settled",
+   "how": "The source paragraph after P07 names Gelfand and Naimark (1943) for the recovery of X from C(X), as PH23 does."
+  },
+  "P094": {
+   "state": "settled",
+   "how": "The source paragraph after P10 names Johnstone, Stone Spaces, Ch. II, for sober spaces and the recovery of a spectral space from its lattice of quasi-compact opens."
+  }
+ },
+ "questions": {
+  "spaces": {
+   "state": "answered",
+   "how": "P18, P19 and P20 define the wide meaning in their Range lines and say what the usual convention adds. P23 and P25 define formal spaces with maps and positivity and relate them to frames."
+  },
+  "cubes": {
+   "state": "answered",
+   "how": "K08 has the category of cubes as a parameter and says what connections, symmetries, reversals and diagonals change. A choice is needed only where the manuscript uses products of cubical sets, and it does not."
+  },
+  "continuous": {
+   "state": "answered",
+   "how": "K21 keeps the wide class without irreducibility, and its Dimension row says what irreducibility adds, namely exactly one normalized dimension function."
+  },
+  "src-cubes": {
+   "state": "answered",
+   "how": "K09 names the author Brandon Doherty and arXiv 2207.03636 next to the journal link. The arXiv entry has the cited title and cubical sets with faces and degeneracies only, so nothing depends on opening the journal page."
+  },
+  "src-sambin": {
+   "state": "answered",
+   "how": "P25 rests on printed papers of Sambin and coauthors, and P10 on Johnstone. The title of Sambin’s page agrees with search results and tag 08YF is in the tag list of the repository, so no definition depends on opening the two links."
+  }
+ },
+ "implications": [
+  {
+   "review": "K20",
+   "if": "a dcpo is algebraic",
+   "then": "it is continuous",
+   "on": "dcpos",
+   "converse": "fails",
+   "witness": "A compact c ≤ x satisfies c ≪ x, and the compact elements below x are cofinal among the elements way below x. In [0,1] the elements way below x > 0 are those smaller than x, so it is continuous, and only 0 is compact."
+  },
+  {
+   "review": "K20",
+   "if": "a poset is a Scott domain",
+   "then": "it is an algebraic dcpo with a least element",
+   "on": "posets",
+   "converse": "fails",
+   "witness": "The five elements ⊥ < a, b < c, d with a and b both below c and d form a finite poset, so every element is compact. The pair a, b has the upper bounds c and d and no supremum."
+  },
+  {
+   "review": "K20",
+   "if": "every nonempty directed subset of a poset has a supremum",
+   "then": "every increasing sequence has a supremum",
+   "on": "posets",
+   "converse": "fails",
+   "witness": "The members of an increasing sequence form a directed subset. In the countable subsets of ℝ increasing sequences have their union as supremum, and the directed family of finite subsets has no upper bound."
+  },
+  {
+   "review": "K20",
+   "if": "a poset is a continuous domain",
+   "then": "it is a dcpo",
+   "on": "posets",
+   "converse": "fails",
+   "witness": "Part of the definition. Two increasing sequences with a common supremum ⊤ form a dcpo in which no element is way below any element, since each sequence alone has the supremum ⊤."
+  },
+  {
+   "review": "K05",
+   "if": "a graph is a tree",
+   "then": "it is connected and simple",
+   "on": "graphs with loops and parallel edges allowed",
+   "converse": "fails",
+   "witness": "A loop is a cycle of length 1 and two parallel edges give a cycle of length 2, so a tree has neither. The triangle is connected and simple and has a cycle of length 3."
+  },
+  {
+   "review": "P18",
+   "if": "a space is a metrizable continuum",
+   "then": "it is a nonempty compact connected Hausdorff space",
+   "on": "topological spaces",
+   "converse": "fails",
+   "witness": "Metrizable spaces are Hausdorff. The product of uncountably many copies of [0,1] is compact, connected and Hausdorff, and its points have no countable base of neighborhoods."
+  },
+  {
+   "review": "P19",
+   "if": "a space has a Hausdorff compactification",
+   "then": "it is completely regular and Hausdorff",
+   "on": "topological spaces",
+   "converse": "holds",
+   "witness": "A compact Hausdorff space is normal, hence completely regular, and both properties pass to subspaces. Conversely the bounded continuous functions embed a completely regular Hausdorff space into a product of intervals, and the closure of the image is a compactification."
+  },
+  {
+   "review": "P20",
+   "if": "the intersection of all entourages is the diagonal",
+   "then": "the topology of the uniform space is Hausdorff",
+   "on": "uniform spaces",
+   "converse": "holds",
+   "witness": "For x ≠ y take a symmetric entourage V with (x,y) outside of V∘V. Then V(x) and V(y) are disjoint. Conversely, if (x,y) lies in every entourage, every neighborhood of x contains y, so x = y in a Hausdorff space."
+  },
+  {
+   "review": "K13",
+   "if": "every maximal flag has a point and a line",
+   "then": "every point lies on a line and every line has a point",
+   "on": "nonempty point-line structures with incidence",
+   "converse": "holds",
+   "witness": "A point on no line is a maximal flag by itself, and so is a line without points. Conversely every flag is ∅, one element or an incident pair, and extends to an incident pair. The empty structure has to be excluded, because its only flag ∅ is maximal."
+  },
+  {
+   "review": "P25",
+   "if": "a reflexive and transitive cover relation satisfies the law for U ↓ V",
+   "then": "its saturated subsets form a frame",
+   "on": "sets with a relation between elements and subsets that satisfies the first two laws",
+   "converse": "holds",
+   "witness": "The law says that the intersection of the saturations of U and V is the saturation of U ↓ V, the union of the intersections of the saturations of {u} and {v}. This is distributivity of finite meets over joins. On {a,b,c} with all sets of two elements covering everything both sides fail."
+  }
+ ],
+ "tests": [
+  {
+   "review": "K05",
+   "title": "A tree has no loop and no parallel edges, and one path joins any two vertices",
+   "code": "from itertools import combinations_with_replacement as cwr\ndef parts(n, E):\n    c = list(range(n))\n    for a, b in E: c = [c[a] if x == c[b] else x for x in c]\n    return len(set(c))\ndef tree(n, E):  # nonempty, connected, no cycle: removing any edge disconnects its ends\n    return n > 0 and parts(n, E) == 1 and all(parts(n, E[:i] + E[i+1:]) == 2 for i in range(len(E)))\ndef paths(n, E, v, w, seen=()):  # walks from v to w that repeat no vertex\n    if v == w: return 1\n    step = [b if v == a else a for a, b in E if v in (a, b)]\n    return sum(paths(n, E, u, w, seen + (v,)) for u in step if u != v and u not in seen)\ndef simple(E): return len(set(E)) == len(E) and all(a != b for a, b in E)\ndef unique(n, E): return n > 0 and all(paths(n, E, v, w) == 1 for v in range(n) for w in range(n))\nG = [(n, E) for n in range(5) for m in range(5) for E in cwr([(a, b) for a in range(n) for b in range(a, n)], m)]\nassert all(tree(n, E) == (unique(n, E) and all(a != b for a, b in E)) for n, E in G)\nassert all(simple(E) and len(E) == n - 1 for n, E in G if tree(n, E))\nloop, triangle_and_point = (1, ((0, 0),)), (4, ((0, 1), (0, 2), (1, 2)))\nassert unique(*loop) and not tree(*loop)      # one path between any two vertices alone would accept a loop\nn, E = triangle_and_point\nassert len(E) == n - 1 and not tree(n, E)     # counting edges alone would accept a disconnected graph"
+  },
+  {
+   "review": "K08",
+   "title": "The product of two 1-cubes has a loop on the minimal category and none with max",
+   "code": "from itertools import combinations, product\nQ = 1000003\ndef rank(M):\n    M, r = [row[:] for row in M], 0\n    for c in range(len(M[0])):\n        p = next((i for i in range(r, len(M)) if M[i][c] % Q), None)\n        if p is None: continue\n        M[r], M[p] = M[p], M[r]; inv = pow(M[r][c], -1, Q)\n        for i in range(r + 1, len(M)):\n            f = M[i][c] * inv; M[i] = [(a - f * b) % Q for a, b in zip(M[i], M[r])]\n        r += 1\n    return r\ndef b1(top):  # first Betti number of the realized product of two 1-cubes, top: max is among the operations\n    maps = lambda n: [0, 1] + [frozenset(s) for k in range(1, n + 1) for s in combinations(range(n), k) if top or k == 1]\n    use = lambda c, n: [tuple(not isinstance(f, int) and i in f for f in c) for i in range(n)]\n    good = lambda c, n: all(map(any, use(c, n))) and not (top and any(a == b for a, b in zip(use(c, n), use(c, n)[1:])))\n    face = lambda f, i, e: f if isinstance(f, int) else 1 if e and i in f else frozenset(j - (j > i) for j in f if j != i) or 0\n    C = [[c for c in product(maps(n), repeat=2) if good(c, n)] for n in range(3)]\n    d = lambda c, n: [sum((-1) ** (i + e + 1) * (tuple(face(f, i, e) for f in c) == b) for i in range(n) for e in (0, 1)) for b in C[n - 1]]\n    assert [len(x) for x in C] == [4, 5, 6 if top else 2]\n    return len(C[1]) - sum(rank([d(c, n) for c in C[n]]) for n in (1, 2))\nassert b1(True) == 0\nassert b1(False) == 1   # a realization that preserves products would give 0, the square being contractible"
+  },
+  {
+   "review": "K16",
+   "title": "Five lines at equal angles have an irrational cross ratio, four and six lines a rational one",
+   "code": "def mul(p, q):\n    r = [0] * (len(p) + len(q) - 1)\n    for i, a in enumerate(p):\n        for j, b in enumerate(q): r[i + j] += a * b\n    return r\ndef mod(p, phi):  # remainder modulo a monic polynomial, coefficients from low to high degree\n    p = p + [0] * len(phi)\n    while len(p) >= len(phi):\n        c = p.pop()\n        for i, a in enumerate(phi[:-1]): p[len(p) - len(phi) + 1 + i] -= c * a\n    return p\n# Lines at angles 0, a, 2a, 3a with a = pi/m are the points 1, w, w^2, w^3 of the circle, w = exp(2 pi i/m).\n# Their cross ratio is A/B with\nA = mul([1, 0, -1], [0, 1, 0, -1])   # (1 - w^2)(w - w^3)\nB = mul([1, 0, 0, -1], [0, 1, -1])   # (1 - w^3)(w - w^2)\ncomb = lambda phi, *t: mod([sum(k * (P[i] if i < len(P) else 0) for k, P in t) for i in range(12)], phi)\nzero = lambda v: not any(v)\ngolden = lambda phi: zero(comb(phi, (1, mul(A, A)), (-1, mul(A, B)), (-1, mul(B, B))))   # q^2 = q + 1\nassert golden([1, 1, 1, 1, 1]) and not zero(mod(B, [1, 1, 1, 1, 1]))          # m = 5\nassert all(q * q != q + 1 for q in (1, -1))     # no rational root, so no lattice makes the five lines rational\nassert zero(comb([1, 0, 1], (1, A), (-2, B)))   # m = 4 has cross ratio 2\nassert zero(comb([1, -1, 1], (2, A), (-3, B)))  # m = 6 has cross ratio 3/2, so equal angles alone do not exclude a lattice"
+  },
+  {
+   "review": "K20",
+   "title": "A finite pointed algebraic dcpo need not be a Scott domain",
+   "code": "from itertools import combinations, product\ndef order(P, pairs):\n    le = {(p, p) for p in P} | set(pairs)\n    while True:\n        new = {(a, d) for (a, b), (c, d) in product(le, le) if b == c} - le\n        if not new: return le\n        le |= new\ndef report(P, pairs):\n    \"\"\"(dcpo, least element, algebraic, bounded pairs have suprema) for a finite poset\"\"\"\n    le = order(P, pairs)\n    def sup(D):\n        ub = [x for x in P if all((d, x) in le for d in D)]\n        return next((x for x in ub if all((x, y) in le for y in ub)), None)\n    sub = [D for k in range(1, len(P) + 1) for D in combinations(P, k)]\n    dire = [D for D in sub if all(any((a, d) in le and (b, d) in le for d in D) for a in D for b in D)]\n    way = lambda a, x: all(any((a, d) in le for d in D) for D in dire if (x, sup(D)) in le)\n    compact = [c for c in P if way(c, c)]\n    alg = all(tuple(c for c in compact if (c, x) in le) in dire and sup([c for c in compact if (c, x) in le]) == x for x in P)\n    bounded = all(sup(p) is not None for p in combinations(P, 2) if any((p[0], x) in le and (p[1], x) in le for x in P))\n    return all(sup(D) is not None for D in dire), any(all((p, x) in le for x in P) for p in P), alg, bounded\nbow = ['0a', '0b', 'ac', 'ad', 'bc', 'bd']\nassert report('0abcd', [tuple(p) for p in bow]) == (True, True, True, False)   # pointed and algebraic, no Scott domain\nassert report('0abecd', [tuple(p) for p in ('0a', '0b', 'ae', 'be', 'ec', 'ed')]) == (True, True, True, True)\nassert report('ab', []) == (True, False, True, True)   # an algebraic domain needs no least element"
+  },
+  {
+   "review": "P25",
+   "title": "The third law of a cover separates frames from other closure operators",
+   "code": "from itertools import combinations\nS = 'abc'; subsets = [frozenset(c) for k in range(4) for c in combinations(S, k)]\ndef laws(cov):\n    one = lambda c, U: any(cov(c, frozenset(u)) for u in U)\n    both = lambda U, V: frozenset(c for c in S if one(c, U) and one(c, V))   # U down V\n    reflexive = all(cov(a, U) for U in subsets for a in U)\n    transitive = all(cov(a, V) for U in subsets for V in subsets if all(cov(u, V) for u in U) for a in S if cov(a, U))\n    localized = all(cov(a, both(U, V)) for U in subsets for V in subsets for a in S if cov(a, U) and cov(a, V))\n    return reflexive, transitive, localized\ndef frame(cov):\n    sat = lambda U: frozenset(a for a in S if cov(a, U))\n    L = {sat(U) for U in subsets}\n    return all(A & sat(B | C) == sat((A & B) | (A & C)) for A in L for B in L for C in L)\nplain = lambda a, U: a in U\nthree = lambda a, U: a in U or len(U) > 1\nchain = lambda a, U: any(a <= u for u in U)\nassert laws(plain) == laws(chain) == (True, True, True) and frame(plain) and frame(chain)\nassert laws(three) == (True, True, False) and not frame(three)   # the first two laws alone do not give a frame"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "K21",
+    "PR15",
+    "Q05-009",
+    "T39"
+   ],
+   "text": "The Dimension row of K21 states the dimension function of every irreducible continuous geometry. The component on lattice elements with dimension of Q05-009 and the words real-valued rank at tex:1184-1185 can rest on it. T39 and PR15 keep the case of II₁ factors."
+  },
+  {
+   "refs": [
+    "FL03",
+    "K05"
+   ],
+   "text": "FL03 gives the covering dimension one for locally finite graphs with an edge. K05 allows every graph with the weak topology. FL03 can keep its condition, since it only qualifies the dimension."
+  },
+  {
+   "refs": [
+    "T03",
+    "T15",
+    "K05",
+    "K13"
+   ],
+   "text": "The family rows T03 (finite simple graphs) and T15 (the two real models) are narrower than the general definitions of K05 and K13. They need no change for the names here, but their scope could point to these sections."
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "batch": "A01",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "In a category with a terminal object 1 a point of X is a map 1 → X, and two points are the same if the maps are equal. For sets and spaces this is an element of X, see [PR01](CLASSIFIERS_05_TESTS.md#pr01) and PR02, and for locales a frame map from the opens to {0,1}, see [PR07](CLASSIFIERS_05_DESCENT.md#pr07). Other uses of the word have their own definitions: points of an incidence geometry in [K13](OBJECTS_01_INCIDENCE.md#k13), of schemes in PR03 and PR04, of Berkovich and adic spaces in PR05 and PR06, of topoi in PR08, of groupoids and stacks in PR09 to PR11. What takes the place of points in noncommutative, continuous, motivic and Gestalt geometry stands in [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17. The Realization row fails for schemes and locales. The scheme Spec ℚ has one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ. The frame of regular open subsets of ℝ has no point. Points of a topos, a groupoid or a stack are the objects of a category and are compared by isomorphisms. The table keeps the one-point space.",
+   "why": "A point of a locale is a map from the terminal locale, so it belongs to the first definition and is no other use of the word, compare P21. The sentence now says so. The rest was derived again: 1/2 has no image under a ring map ℚ → ℤ, and a completely prime filter in a complete Boolean algebra gives an atom."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "In general a graph has sets V of vertices and E of edges, of any size, and a map giving every edge its ends, a set of one or two vertices. A map is a pair V → V′, E → E′ that respects ends, and an isomorphism is a pair of bijections. An edge with one end is a loop, and edges with the same ends are parallel. A graph with neither is simple. Maps into it are determined on V, and an automorphism preserves adjacency both ways, unlike the shift by 1 on ℤ with the edges {n,n+1} for n ≥ 0. Directed graphs are the quivers of [K12](OBJECTS_01_INCIDENCE.md#k12). Serre gives each edge two orientations, exchanged by a free involution. Without loops this is equivalent, and a loop gains a reversal. A cycle is a closed walk of positive length that repeats no edge, and no vertex but the first at its end. A tree is a nonempty connected graph without cycles. It is simple, and exactly one path joins any two vertices. The realization glues one interval per edge, which agrees with K06 only for simple graphs. Adjacency is bounded on ℓ²(V) exactly for bounded degrees. The table keeps finite simple graphs.",
+   "why": "The text defined maps and did not say when two graphs are the same. The matrix in the table does not settle this for parallel edges. An isomorphism is a pair of bijections, and its inverse respects ends automatically. The shift is bijective on vertices and misses the edge {0,1}, so it is excluded. The other sentences were derived again: a nonloop edge has one orientation for each choice of a first vertex, the comparison with Serre is an equivalence on graphs without loops, and boundedness of adjacency follows from the norm of Aδᵥ and the Schur test. For graphs with loops or parallel edges K06 still gives a complex that forgets them, so the sentence now compares the two realizations. The circle of one loop is homeomorphic to a triangle, but it is no realization in the sense of K06 on one vertex. K12 is linked because it stands on another page."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "A search result with the first chapter of Diestel shows multigraphs with loops, parallel edges and ends. Trees belong to the same chapter, and oriented edges with an inversion without fixed edges are the definition at the start of the book of Serre. The exact wording was not visible in the search."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "In general an abstract simplicial complex is a set V of vertices, of any size, with a family of finite subsets, the faces, that contains ∅, all singletons and with each face all its subsets. A map sends faces to faces and may identify vertices of one face. An isomorphism is a bijection that matches the faces both ways. For infinite V a permutation that preserves faces need not be one. The dimension is the supremum of card F − 1 over all faces F, which is infinite for the complex of all finite subsets of ℕ. The realization consists of the functions V → [0,1] with sum 1 whose support is a face. A set is closed if it meets the closed simplex of every face in a closed set. This weak topology comes from a metric exactly when every vertex lies in finitely many faces, so it does not for one vertex joined to infinitely many others. Infinite trees and the Coxeter complexes of infinite groups in [K14](OBJECTS_01_INCIDENCE.md#k14) are complexes with infinite V. Some authors leave out ∅, or allow elements of V that lie in no face. The table keeps V finite.",
+   "why": "The sentence on infinite trees and Coxeter complexes followed the example of a space without a metric and could be read as further examples of that failure. An infinite tree with finite degrees is metrizable. The text now says that these complexes have infinite V. The remaining statements were derived again, and a search confirms that a complex is metrizable exactly if it is locally finite."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Recomputed with a separate program. Nondegenerate cubes and Betti numbers of the product of two 1-cubes: empty list 4, 5, 2 and 1, 1, 1, symmetries 4, 5, 1 and 1, 1, 0, reversals 4, 6, 2 and 1, 2, 1, both 4, 6, 1 and 1, 2, 0, max or min alone 4, 5, 6, 12 and max with min 4, 5, 12, 126, both with first and second Betti number 0. The product statement for connections was derived: the maps (s,t) ↦ (max(s,t₁),t₂,…) contract cubes coordinate by coordinate, □¹⊗(A×B) maps to (□¹⊗A)×(□¹⊗B), so products of cubes have contractible realization, and induction over skeleta gives all X and Y, because every cube comes from one nondegenerate cube in one way. A search result confirms that the paper of Doherty, Kapulkin, Lindsey and Sattler calls this category strict test and EZ-Reedy, and that any cube category with one of the two connections is strict test. With symmetries and diagonals maps Iᵏ → Iⁿ are arbitrary n-tuples, so cubes are products, and both sides preserve colimits in each variable."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Titles, authors and years of Doherty, Grandis and Mauri (Theory and Applications of Categories 11, no. 8), Buchholtz and Morehouse, Maltsiniotis and Doherty, Kapulkin, Lindsey and Sattler confirmed by search. The search did not name the journal behind the ScienceDirect link."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Every row reads the same for infinite sets of vertices and arrows. A morphism that is bijective on both sets has an inverse that commutes with source and target."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Agrees with the model line. The empty quiver is allowed and has the empty path category."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again. The trivial paths of finitely many vertices add up to a unit. With infinitely many vertices a finite combination u of paths misses a vertex v, and u eᵥ = 0 while eᵥ ≠ 0. The empty quiver has the zero algebra, which is unital, so the statement holds there too."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "new": "In general an incidence geometry over a set I of types is a set X of elements with a type map X → I and a symmetric reflexive relation, called incidence, in which incident elements of the same type are equal. X and I may be infinite, and the rank is card I. Maps preserve type and incidence, and isomorphisms are bijections that do so both ways. A flag is a set of pairwise incident elements. Points, lines and planes of a projective 3-space give rank 3. The incidence graph with colored vertices still retains everything. Buekenhout and Cohen call this an incidence system, and a geometry only if every maximal flag has an element of each type, which excludes a point on no line. Axiomatic geometry asks for exactly one line through two distinct points, at least two points on every line and three points on no common line. This implies the condition on flags, and one line with two points shows that the converse fails. In the real projective plane a point lies on infinitely many lines, so the matrix of the table does not act on all line functions. The table keeps two types and finite sets.",
+   "why": "The relation between the two narrower uses was missing. The axioms give at least three points, two points have a common line and every line has a point. So every point lies on a line, and the axioms imply the condition on flags. All structures with at most four points and four lines were checked, 102 of them satisfy the axioms. One line with two points satisfies the condition on flags and has no three points off a line. The definitions of incidence system, flag, chamber and geometry are confirmed by papers that cite Buekenhout and Cohen, and Hartshorne’s Ch. 2 names a set of points and lines with his three axioms an incidence geometry."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Read row by row for infinite I and for the empty set. Panels, colored cliques and the rank need neither condition, and the averaging operators already ask for finite panels."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "The pairs {w,ws} are the cosets of {1,s} and partition W for every s. K14 asks for finite positive rank, so the example is new."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Derived again. The smallest face of a cone is its largest linear subspace, and a common face of C and D contains both, so they agree. Cross ratio sin²2a/(sin a · sin 3a) with a = π/m gives 2, (1+√5)/2 and 3/2 for m = 4, 5, 6. Lines through lattice vectors have a rational cross ratio. The dual of C spans the annihilator of its largest subspace, so the chart loses that dimension. An affine chart holds finitely many orbits and different cones have different orbits, so an infinite fan gives no quasi-compact scheme."
+  },
+  {
+   "index": 13,
+   "verdict": "amend",
+   "new": "See Oxley, *Matroid Theory*, §1.1 and Ch. 6 on representable matroids, Assem–Simson–Skowroński, *Elements of the Representation Theory of Associative Algebras* I, Ch. II on quivers and Ch. III on representations, Buekenhout and Cohen, *Diagram Geometry*, on incidence systems, Hartshorne, *Geometry: Euclid and Beyond*, Ch. 2, on incidence axioms, Ronan, *Lectures on Buildings*, on chamber systems, [Chambers and the Coxeter complex](https://www.maths.usyd.edu.au/u/gaston/buildingsI.pdf), Cox–Little–Schenck, *Toric Varieties*, §§3.1–3.3, Ewald and Ishida, *Completion of real fans and Zariski–Riemann spaces*, on fans without a lattice, Ziegler, *Lectures on Polytopes*, Lecture 7, on fans whose cones may contain lines, and Cox, *Recent developments in toric geometry* (1997), on infinite fans.",
+   "why": "The chapters of Oxley and of Assem, Simson and Skowroński are confirmed by search, and so is the paper of Ewald and Ishida on fans of real convex polyhedral cones. Fans whose cones contain lines and infinite fans had no source. Ziegler does not ask for strongly convex cones and calls a fan pointed if {0} belongs to it. A search result quotes the remark of Cox that an infinite fan gives a scheme that is only locally of finite type."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Derived again. In the poset of two sequences x ≪ y would put x below a member of each sequence, and there is no such x. The rows on symmetry, classification and Scott opens use only directed suprema."
+  },
+  {
+   "index": 15,
+   "verdict": "amend",
+   "new": "**Usages.** Each row implies the rows named in its third column. The poset in the last column has those properties and lacks the one of its row.\n\n| Usage of the word | Condition on a poset | Implies | Converse fails for |\n|---|---|---|---|\n| ω-complete poset, called cpo in some texts on semantics | Every increasing sequence has a supremum | No other row | Not applicable |\n| Domain in the same texts | ω-complete with a least element | ω-complete | Two incomparable points |\n| Dcpo | Every nonempty directed subset has a supremum | ω-complete | The countable subsets of ℝ under inclusion, where the finite ones form a directed subset without an upper bound |\n| Pointed dcpo, called cpo by other authors | Dcpo with a least element | Dcpo | Two incomparable points |\n| Continuous domain, the model of the table | Dcpo in which every x is the directed supremum of the elements a ≪ x | Dcpo | Two unrelated strictly increasing sequences with a common supremum |\n| Algebraic domain | Dcpo in which every x is the directed supremum of the compact elements c ≤ x, those with c ≪ c | Continuous domain | The interval [0,1], where only 0 is compact |\n| Scott domain | Algebraic domain with a least element in which two elements with an upper bound have a supremum. Many authors also ask for countably many compact elements | Algebraic domain, pointed dcpo | The five elements ⊥ < a, b < c, d with a and b both below c and d |\n\nMaps of ω-complete posets preserve order and the suprema of increasing sequences. Between dcpos this is weaker than Scott continuity. The map from the subsets of ℝ to {0 < 1} with value 1 exactly on the uncountable ones has this property, and it sends every finite subset to 0 and their directed union ℝ to 1. A pointed dcpo satisfies the condition of the second row, and the countable subsets of ℝ show that the converse fails. A least element and approximation are independent. Two incomparable points are continuous without a least element. The two sequences with their supremum and an added least element form a pointed dcpo that is not continuous.\n\n**Check.** In the inclusion order on subsets of ℕ,",
+   "why": "All conditions, implications and counterexamples were derived again and hold. Three points were missing or too broad. Texts on semantics do not agree on the word cpo, which other authors use for a dcpo with a least element. The maps of the ω-complete usage are weaker than Scott-continuous maps, and the example shows it: a countable union of countable sets is countable, so the map to {0 < 1} preserves suprema of increasing sequences, while the finite subsets of ℝ have value 0 and their union has value 1."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "Uniqueness derived again: f(b) = f(a) + f(c) for a complement c of a in b, so f is monotone. Perspective elements have equal f, so f = g(D) with g additive and monotone, and g(1) = 1 gives g(x) = x. A linear system over the subspace lattices of 𝔽₂, 𝔽₂² and 𝔽₂³ leaves one free parameter, and over Boolean algebras with 1, 2 and 3 atoms 1, 2 and 3. Existence and uniqueness of the dimension function of an irreducible continuous geometry are confirmed by search as the theorem of von Neumann."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "The chapter exists with these authors and this year in volume 3 of the Handbook of Logic in Computer Science, and its section 2.2 treats continuous and algebraic domains."
+  },
+  {
+   "index": 18,
+   "verdict": "amend",
+   "new": "See Munkres, *Topology*, §§12–13, 17–18 and 22. For the recovery of X from C(X) in P07 see Gelfand and Kolmogoroff, *On rings of continuous functions on topological spaces* (1939), and Gelfand and Naimark, *On the imbedding of normed rings into the ring of operators in Hilbert space* (1943), the source given with [PH23](CLASSIFIERS_08_DUALITIES.md#ph23).",
+   "why": "The theorem that a compact Hausdorff space is determined by its ring of continuous functions is due to Gelfand and Kolmogoroff (1939), confirmed by search. The paper of 1943 proves the representation of algebras and stays as the source shared with PH23. The proof in the witness is complete."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "Search results place the duality of distributive lattices and coherent locales and the spatiality of coherent locales in Ch. II of the book. The witness is right: opens correspond to ideals and points to prime filters."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "Derived again. Metrizable, second countable and separable C(X) are equivalent for compact Hausdorff spaces. A power of [0,1] with uncountable exponent is compact, connected and Hausdorff and has no countable base at any point. Urysohn’s lemma and connectedness give a surjection to [0,1] for two different points. The encyclopedia entry has the wide definition with nonempty."
+  },
+  {
+   "index": 21,
+   "verdict": "amend",
+   "new": "In general a compactification of a space X is a homeomorphism j of X onto a dense subspace of a compact space K, where compact does not include Hausdorff. Arrows are continuous maps that commute with the embeddings, and two compactifications are the same if some arrow between them is a homeomorphism. For compact X take K=X. Otherwise keep the open sets of X and add a point ∞ whose open neighborhoods are the complements of the closed compact subsets of X. This K is Hausdorff exactly when X is Hausdorff and locally compact, so not for ℚ. A Hausdorff compactification exists exactly when X is completely regular and Hausdorff. Weaker uses ask only for a continuous map with dense image, as X → βX for every X. The Symmetry and Classification rows and the Cn reading need a Hausdorff K. For X={x} and K={x,a,b} with open sets ∅, {x} and K the exchange of a and b fixes the dense image, and K has the same continuous functions as X. A Hausdorff K receives exactly one arrow from βX, and it is onto. Otherwise there can be none, several, or one that is not onto. The table keeps Hausdorff K.",
+   "why": "Three additions. An arrow from βX to a compactification that is not Hausdorff can fail to exist. Let X be completely regular and Hausdorff and not normal, and let K be its Wallman compactification. Two disjoint closed sets that no continuous function separates have disjoint closures in K and a common point in the closures in βX, and an arrow would send that point into both closures. The Cn reading fails as well, since every continuous function on K={x,a,b} is constant. The name is also used for maps with dense image that are no embeddings, as X → βX for every X. The examples for several arrows and for one that is not onto were checked and hold."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "Derived again. R∘R lies in V∘V for every V, so the intersection is transitive. Entourages of the form R∘V∘R are a base, which gives a separated quotient and the factorization. On the empty set the only uniformity is {∅}, which the axioms allow. A space with at most one point is separated, so two points are the smallest example."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "The encyclopedia entry is confirmed by search. Kelley treats compactifications in Ch. 5, pp. 149–156, and the pair of a compact space and a homeomorphism onto a dense subspace is the definition that secondary sources take from him. Nadler’s book is confirmed with this title and year."
+  },
+  {
+   "index": 24,
+   "verdict": "accept",
+   "why": "Agrees with P25. The frame of saturated subsets determines a formal topology up to the maps of P25, which was checked by brute force on 320 pairs. Regular open sets and the empty basis have no formal points and different frames."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "The page holds P25, and the title of the page of P08 to P10 and P24 has the same form."
+  }
+ ],
+ "new": [
+  {
+   "id": "P25",
+   "verdict": "amend",
+   "fix": {
+    "G": "A formal point is a map from the topology on one element ∗ in which ∗ ◁ U only for ∗ ∈ U. That is an inhabited α ⊆ S that meets {a} ↓ {b} for all a, b ∈ α and meets U whenever a ∈ α and a ◁ U.",
+    "extra": "**Maps.** For a relation r between S and T and V ⊆ T let r⁻V be the set of all a with a r b for some b ∈ V. A map S → T is a relation r with four properties. Every a has a ◁ r⁻T. If a r b and a r c then a ◁ r⁻({b} ↓ {c}). If a r b and b ◁ V then a ◁ r⁻V. If a ◁ r⁻{b} then a r b. The identity relates a and b if a ◁ {b}. The composite of r: S → T with s: T → R relates a and c if a ◁ r⁻(s⁻{c}). Maps S → T correspond to frame maps in the other direction, which send a saturated V to the saturation of r⁻V.\n\n**Positivity.** A positivity predicate is a subset Pos of S such that U meets Pos whenever a ∈ Pos and a ◁ U, and such that a ◁ {a} ∩ Pos for every a. A formal topology has at most one. Maps respect it, since a ∈ Pos and a r b give b ∈ Pos by the cover b ◁ {b} ∩ Pos. Sambin’s first definition contains it, which restricts the presented locales to the overt ones, those whose map to the point is open. Maietti and Valentini keep the name formal topology for this version and call S with the cover relation alone a formal cover. With excluded middle every formal topology has one, and a ∈ Pos means that ∅ does not cover a. Positive topologies have a relation between elements and subsets in its place, which is additional structure even then.",
+    "witness": "Third law and frames: {u} ↓ {v} is the intersection of the saturations of {u} and {v}, so the law says that saturated subsets have finite meets that distribute over joins. On a set with three elements 61 closure operators exist, and exactly the 48 with the third law have a distributive lattice of closed sets. Maps: given r, the map V ↦ saturation of r⁻V preserves joins by the third property, the largest element by the first, and binary meets by the second and fourth, since c ◁ r⁻{b} and c ◁ r⁻{b′} give c r b and c r b′. Given a frame map φ, the relation a ∈ φ(saturation of {b}) has the four properties, and the two constructions are inverse to each other because r⁻{b} is saturated. For 533 pairs of formal topologies on sets with at most three elements the number of relations with the four properties equals the number of frame maps. Positivity: for two predicates Pos and Pos′ and a ∈ Pos the cover a ◁ {a} ∩ Pos′ meets Pos, so a ∈ Pos′. With excluded middle take the a that ∅ does not cover. Regular open sets: a formal point would be a completely prime filter and give an atom, and there is none. Positivity and maps: a r b and b ◁ {b} ∩ Pos give a ◁ r⁻({b} ∩ Pos). For a ∈ Pos this set meets Pos, so it is inhabited and b ∈ Pos. Points: on one element ∗ the second cover, in which ∅ covers ∗, presents the frame with 0 = 1. It has exactly one map to every formal topology, so the cover on ∗ has to be named."
+   },
+   "why": "Axioms, maps, composition, points and positivity were derived again and checked by brute force: 61 closure operators on three elements, 48 with the third law, exactly the distributive ones, and for 320 pairs of formal topologies the relations with the four properties correspond to the frame maps in both directions. Three amendments. On one element there are two formal topologies, and the one in which ∅ covers ∗ has exactly one map to every other, so the text now names the right one. Maietti and Valentini reserve the name formal topology for the version with Pos and call the pair without it a formal cover, confirmed by search, so the two uses are now separated. Maps respect Pos: b is covered by {b} ∩ Pos, so a is covered by its preimage, which is inhabited if a ∈ Pos. This was missing and completes the definition of maps for that version."
+  }
+ ],
+ "names": [
+  {
+   "key": "O01-004#k04",
+   "verdict": "accept",
+   "why": "PR01 to PR11 were read and define what the Range line attributes to them."
+  },
+  {
+   "key": "O01-005#k05",
+   "verdict": "accept",
+   "why": "Infinite graphs, loops, parallel edges, maps and isomorphisms are defined. Directed graphs are K12."
+  },
+  {
+   "key": "O01-006#k06",
+   "verdict": "accept",
+   "why": "Infinite Coxeter complexes and trees satisfy the definition, since their faces are finite."
+  },
+  {
+   "key": "O01-008#k08",
+   "verdict": "accept",
+   "why": "The category of cubes is a parameter of the definition, so the manuscript needs no choice."
+  },
+  {
+   "key": "O01-012#k12",
+   "verdict": "accept",
+   "why": "Definition holds for sets of any size."
+  },
+  {
+   "key": "O01-013#k13",
+   "verdict": "accept",
+   "why": "The wide definition and both narrower uses are defined."
+  },
+  {
+   "key": "O01-015#k15",
+   "verdict": "accept",
+   "why": "Agrees with the usual definition over an arbitrary set of types."
+  },
+  {
+   "key": "O01-016#k16",
+   "verdict": "accept",
+   "why": "Real, infinite and not strongly convex fans are defined with maps and sameness."
+  },
+  {
+   "key": "O01-020#k20",
+   "verdict": "amend",
+   "covers": "K20 defines domains as dcpos and lists the common usages in order theory and the one of texts on semantics with their conditions, the maps where they differ, the implications between them and an example against each converse. The continuous dcpos of Gierz et al. remain the model.",
+   "why": "The old sentence claimed that every other usage is listed. Further compounds such as bifinite domain exist, and the maps of the ω-complete usage are now included. The manuscript pairs domain theory with the Scott topology (tex:830), which rests on directed suprema, so dcpos reach what it means and the name stays resolved."
+  },
+  {
+   "key": "O02-018#p18",
+   "verdict": "accept",
+   "why": "Both usual meanings are defined and separated by an example."
+  },
+  {
+   "key": "O02-019#p19",
+   "verdict": "amend",
+   "covers": "The Range line of P19 defines compactifications of any space without a separation condition, names the weaker use without an embedding, says when a Hausdorff compactification exists and which statements need it. The one-point compactification of ℚ is included.",
+   "why": "The amended Range line also covers maps with dense image and the Cn reading."
+  },
+  {
+   "key": "O02-020#p20",
+   "verdict": "accept",
+   "why": "The axioms are those of Bourbaki, Ch. II."
+  },
+  {
+   "key": "O02-023#p23",
+   "verdict": "accept",
+   "why": "P25 defines objects, maps and sameness, with and without positivity."
+  },
+  {
+   "key": "Q04-003#graphs",
+   "verdict": "accept",
+   "why": "K05 defines the graphs, FL03 the dimension."
+  },
+  {
+   "key": "Q04-003#trees",
+   "verdict": "accept",
+   "why": "K05 defines trees of any size. The Bruhat–Tits tree of W14 is one."
+  }
+ ],
+ "points": [
+  {
+   "id": "P002",
+   "verdict": "accept"
+  },
+  {
+   "id": "P003",
+   "verdict": "accept"
+  },
+  {
+   "id": "P004",
+   "verdict": "accept"
+  },
+  {
+   "id": "P005",
+   "verdict": "accept"
+  },
+  {
+   "id": "P073",
+   "verdict": "accept"
+  },
+  {
+   "id": "P092",
+   "verdict": "accept"
+  },
+  {
+   "id": "P094",
+   "verdict": "accept"
+  },
+  {
+   "id": "P093",
+   "verdict": "amend",
+   "state": "settled",
+   "how": "The source paragraph after P07 names Gelfand and Kolmogoroff (1939) and Gelfand and Naimark (1943) for the recovery of X from C(X). PH23 cites the second.",
+   "why": "The paper of 1939 is the source for the recovery of the space."
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "A compact c ≤ x is way below x, and the compact elements are cofinal in the set of a ≪ x, so that set is directed with supremum x. [0,1] separates."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The five elements were recomputed with the test."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The union of an increasing sequence of countable sets is countable, and no countable set contains all finite subsets of ℝ."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Holds by definition, and ≪ is empty on the two sequences."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Loops and pairs of parallel edges are cycles. The triangle separates."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "A countable base at a point of the uncountable power would restrict only countably many coordinates."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Subspaces of compact Hausdorff spaces are completely regular and Hausdorff, and the embedding into a cube gives the converse."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived in both directions."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Holds in both directions, and the empty structure is excluded correctly."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Proved again and confirmed on all 61 closure operators on three elements."
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Runs. Dropping connectedness, the loop condition or the edge count makes it fail."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Runs. Removing max from the generators, keeping degenerate cubes or changing the signs makes it fail."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Runs. Exchanging the cyclotomic polynomials or the ratios makes it fail."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Runs. Removing one relation of the five elements or expecting a Scott domain makes it fail."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Runs. Replacing U ↓ V by the intersection or changing the cover makes it fail."
+  }
+ ],
+ "added": [
+  {
+   "at": "P19",
+   "old": "so these compactifications are inequivalent.",
+   "new": "so these compactifications are inequivalent. The Wallman compactification of a completely regular Hausdorff space X that is not normal, such as the Sorgenfrey plane, receives no arrow from βX. Disjoint closed subsets of X have disjoint closures in it, while two of them that no continuous function separates have a common closure point in βX.",
+   "kind": "hypothesis",
+   "why": "The Range line says that a compactification that is not Hausdorff can receive no arrow from βX. This is the example.",
+   "witness": "The points of the Wallman compactification are the maximal filters of closed subsets of X. For closed A the filters that contain A form the closure of A, and no filter contains two disjoint sets, so disjoint closed sets have disjoint closures. If X is not normal, Urysohn’s lemma gives disjoint closed sets A and B that no continuous function separates. Their closures in βX meet in some p, since otherwise a function on the normal space βX would separate them. An arrow f with f(x) = x on X would send p into the closures of A and of B in the Wallman compactification, which are disjoint.",
+   "source": "Encyclopedia of Mathematics, entry Wallman compactification, for the construction on T₁ spaces and the agreement with βX for normal X, Munkres, Topology, §31, for the Sorgenfrey plane, and derivation"
+  }
+ ],
+ "disputes": [
+  "K16: a search confirms only that Ziegler, §7.1, treats fans. That his definition admits cones with lines is cited from knowledge of the book, so a person should look at the page.",
+  "src-cubes: searches confirm the arXiv entry of Doherty and do not name the journal behind the ScienceDirect link, so a person should open that link once."
+ ]
+}

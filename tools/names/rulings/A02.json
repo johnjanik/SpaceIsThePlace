@@ -1,0 +1,23 @@
+[
+ {
+  "in": "names",
+  "id": "O04-005#branching-spaces",
+  "set": {
+   "status": "ambiguous",
+   "how": "readings",
+   "reason": "No standard definition exists. L05 fixes one for this atlas: conical strata of full dimension, with at least three sheets at some point. It names the other uses: branched manifolds (L24), non-Hausdorff manifolds (L04) and branching geodesics. The author chooses."
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "L05 models a stratified branching space. Further definitions of branched manifolds remain open.",
+   "new": "L05 fixes a stratified branching space, L04 defines the non-Hausdorff one and L24 the branched manifolds of Williams. L25 defines branching space-times by the causal order alone.",
+   "kind": "reference",
+   "why": "The note called definitions open that the reviews now have.",
+   "witness": "The four sections stand on the pages of O04, and the rows O04-005 and O04-006 link them.",
+   "source": "Derivation"
+  }
+ }
+]

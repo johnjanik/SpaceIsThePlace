@@ -1,0 +1,915 @@
+{
+ "batch": "A03",
+ "names": [
+  {
+   "key": "O05-002#g02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of G02 defines spaces with any locally finite Borel measure, with their arrows and with sameness through the supports. Infinite mass and small supports are included, and the text says which rows need total mass one or full support."
+  },
+  {
+   "key": "O05-003#g03",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "G20",
+     "defines"
+    ],
+    [
+     "G04",
+     "illustrates"
+    ]
+   ],
+   "covers": "G03 now defines lower curvature bounds in every dimension through four points, so Hilbert spaces are included, and G20 defines upper bounds for every real κ. G04 is the case κ=0 of G20."
+  },
+  {
+   "key": "O05-006#g06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of G06 defines hyperbolicity of any metric space by four points, compares it with thin triangles and defines the boundary by sequences. A hyperbolic group with a word metric on its elements is included."
+  },
+  {
+   "key": "O05-008#g08",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "G21",
+     "defines"
+    ]
+   ],
+   "covers": "G21 defines the four uses of the word: Hausdorff dimension above covering dimension, attractors of contractions with the self-affine case, random sets, and Julia and limit sets. It says how they relate, and G08 works the self-similar case."
+  },
+  {
+   "key": "O05-014#g14",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of G14 defines sub-Riemannian structures through a bundle map with bracket-generating image. Ranks that jump along the flag, as for the Martinet field, and ranks of the horizontal space that vary, as on the Grushin plane, are included, with their dimensions."
+  },
+  {
+   "key": "O05-015#heisenberg",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "G15",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of G19 defines the Heisenberg group of every dimension 2n+1 with all left-invariant sub-Riemannian and Riemannian metrics and says when two of them are isometric. G19 and G15 work the case n=1."
+  },
+  {
+   "key": "O05-016#g16",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "G16 now defines the wide meaning, locally shortest curves of constant speed or curves of zero acceleration, and says that a metric segment adds a global condition. The table Settings gives the condition for metric spaces, connections, Riemannian, Lorentzian, Finsler and sub-Riemannian metrics."
+  },
+  {
+   "key": "O06-002#i02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of I02 defines measure algebras of any total mass by axioms, with their arrows and the theorem that all of them come from measure spaces. The Borel sets of ℝ modulo null sets are included, and the narrower uses are named."
+  },
+  {
+   "key": "O06-003#i03",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "I15",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of I03 defines Gaussian laws on ℝⁿ with any mean and covariance and their affine maps. I15 defines Gaussian measures on locally convex spaces and Gaussian Hilbert spaces of random variables, each with maps and sameness."
+  },
+  {
+   "key": "O06-004#i04",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "I04",
+     "defines"
+    ],
+    [
+     "I15",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of I04 covers paths in ℝᵈ, bounded and unbounded time and the usual path norms. I15 defines abstract Wiener spaces by Gross’s condition, with the Cameron–Martin space as invariant."
+  },
+  {
+   "key": "O06-005#i05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of I05 defines P(X) for a measurable space with its σ-algebra and total variation, and for completely regular spaces with Radon laws and the weak topology. It says which rows of the table fail there."
+  },
+  {
+   "key": "O06-008#i08",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "I16",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of I08 defines regular statistical models on any sample space with their Fisher metric. I16 defines the second standard meaning, a manifold with a metric and a torsion-free connection whose derivative of the metric is symmetric, and relates the two."
+  },
+  {
+   "key": "O06-010#i10",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "I13",
+     "defines"
+    ]
+   ],
+   "covers": "I10 defines four uses of the name with their objects and maps: partitions with VI in general, the space of joint entropies, laws with their entropy, and thermodynamic state spaces. The manuscript itself asks for an object and a morphism (tex:359-360), so one word of the author settles the entry.",
+   "reason": "Four inequivalent uses, all defined in I10: partitions with VI, joint entropies of n variables in ℝ^(2ⁿ−1), laws with their entropy (also I13), thermodynamic state spaces. tex:359-360 leaves object and maps open, so the author has to name one."
+  },
+  {
+   "key": "Q03-009#zd09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of ZD09 defines the spectral dimension of nonunital triples, with ordinary or semifinite trace, by localization with the elements of the algebra. The unital exponent is the special case, and NQ07 and FL06 have a definition to refer to."
+  },
+  {
+   "key": "Q03-012#zd12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "ZD12 now takes every random vector whose integer part has finite entropy, so all normal laws in several variables are included, with rank Σ as value. The Range line says when the condition holds and what happens without it."
+  },
+  {
+   "key": "Q03-012#zd24",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "ZD12 now takes every random vector whose integer part has finite entropy, so all normal laws in several variables are included, with rank Σ as value. The Range line says when the condition holds and what happens without it. ZD24 keeps the separate Fisher rank of a family of laws."
+  }
+ ],
+ "edits": [
+  {
+   "at": "G02",
+   "range": "In general the measure is a nonzero Borel measure on a complete separable metric space that is finite on some ball around every point. Its total mass may be infinite, as for Lebesgue measure on ℝⁿ. Its support, the set of points all of whose balls have positive mass, carries all of the mass and may be smaller than the space. Arrows are nonexpanding maps between the supports that push one measure to the other. Two spaces are the same if a measure-preserving isometry exists between the supports. Compact sets have finite mass. A bounded set may have infinite mass, as ℕ with distance 1 between any two different points and counting measure shows, and many theorems exclude this. The exponent of the Dimension row has a meaning only at points of the support. Integration is a state, and forgetting the distance gives a probability space, only if the total mass is one. The table takes total mass one and full support.",
+   "why": "The table asks for total mass one and full support, which excludes ℝⁿ with Lebesgue measure, the standard example. The general definition asks only that small balls have finite mass.",
+   "witness": "Compact sets are covered by finitely many balls of finite mass. By separability the complement of the support is a countable union of open balls of mass zero. On ℕ with all distances 1 the balls of radius 1/2 are points, so the measure is finite on them, and the ball of radius 2 is the whole space with infinite mass. A definition with finite mass of all bounded sets would exclude this space. A comparison by isometries of the whole spaces would separate ℝ with Lebesgue measure restricted to [0,1] from the interval [0,1], and the supports agree.",
+   "source": "Sturm, On the geometry of metric measure spaces I (2006), for complete separable spaces with locally finite measures and isomorphisms between supports, and derivation for the examples"
+  },
+  {
+   "at": "G02",
+   "old": "This convention excludes infinite-volume examples.",
+   "new": "The total mass one of the table excludes infinite-volume examples, which the general definition allows.",
+   "kind": "convention",
+   "why": "The sentence spoke about the convention of the table only and would contradict the general definition above the table.",
+   "witness": "Lebesgue measure on ℝⁿ gives the ball of radius r mass c rⁿ, which is finite, and total mass ∞.",
+   "source": "derivation"
+  },
+  {
+   "at": "G03",
+   "range": "In general the space is a complete length space as in G05, of any dimension. Two points need not be joined by a shortest curve then, so the bound is a condition on four points. For all p, x, y, z the comparison angles at p of the pairs (x,y), (y,z) and (z,x) have sum at most 2π, unless one is undefined. The angle of (x,y) is taken in the triangle with sides d(p,x), d(p,y), d(x,y) on the surface of curvature κ. It is defined if p differs from x and y and, for κ>0, the perimeter is below 2π/√κ. If every point has a neighborhood with this property, the space has it. For the spaces of the table it is equivalent to the condition there. Every Hilbert space satisfies it for κ=0, since the pairwise angles of three vectors have sum at most 2π. For κ>0 it also holds for ℝ, half-lines, segments longer than π/√κ and circles longer than 2π/√κ, which many authors exclude. All other examples have diameter at most π/√κ. Arrows are nonexpanding maps. Upper bounds are defined in [G20](OBJECTS_05_COMPARISON.md#g20). The table keeps finite dimension.",
+   "why": "Finite dimension and local compactness are not part of the notion. Without them shortest curves may be missing, so the general definition uses four points.",
+   "witness": "Tripod with center p and unit legs: the three comparison angles between the leaves are π, with sum 3π, so the condition fails for every κ with 2π/√κ above the perimeter 4 and for all κ ≤ 0. On a line a comparison angle that is defined is 0 or π, and among x, y, z at most two pairs lie on different sides of p, so the sum is at most 2π for every κ. Missing segments: on the ellipsoid Σ xₙ²/aₙ²=1 in ℓ² with a₁=1 and aₙ>1 decreasing to 1 the map x ↦ (xₙ/aₙ) to the unit sphere shortens every curve between the two points ±e₁, so all of them are longer than π, while half ellipses in the planes of e₁ and eₙ have lengths tending to π. The distance on this surface is the limit of the distances on its sections by the spaces of e₁,…,e_N, which are convex surfaces, so it satisfies the condition for κ=0. A definition by triangles with chosen shortest sides would say nothing about these two points.",
+   "source": "Alexander, Kapovitch and Petrunin, Alexandrov geometry: foundations, arXiv 1903.08539, for the condition on four points in complete length spaces, Burago, Gromov and Perelman, A. D. Alexandrov spaces with curvature bounded below (1992), for the passage from local to global and the one-dimensional exceptions, and derivation for the examples"
+  },
+  {
+   "at": "G06",
+   "range": "In general a metric space is Gromov hyperbolic if one δ ≥ 0 satisfies d(x,y)+d(z,w) ≤ max(d(x,z)+d(y,w), d(x,w)+d(y,z))+2δ for any four points. Subsets inherit the condition, for example the elements of a hyperbolic group with a word metric inside the Cayley graph. Every such space embeds isometrically into a complete geodesic one with the same δ. For geodesic spaces the condition is equivalent to that of the table, with another constant. Arrows are nonexpanding maps, or quasi-isometric embeddings if only large distances matter. The invariance under quasi-isometry in the Classification row fails without geodesics. The graph of y=abs(x) with the distance of the plane is bi-Lipschitz equivalent to ℝ and not hyperbolic. The boundary consists in general of sequences with d(xᵢ,w)+d(xⱼ,w)−d(xᵢ,xⱼ) → ∞ for i,j → ∞, two of them being identified if the same holds with yⱼ in place of xⱼ. For proper geodesic spaces this agrees with the Realization row. The table keeps geodesic spaces.",
+   "why": "Hyperbolicity needs no geodesics. The condition on four points is the general definition, and one statement of the table fails there.",
+   "witness": "For the points (t,t), (−t,t), (2t,2t), (−2t,2t) of the graph the three sums are 6t, 2√2·t and 2√10·t. The two largest differ by (2√10−6)t, about 0.32t, so no δ works, while abs(x−x′) ≤ distance ≤ √2·abs(x−x′). All segments of the graph lie on one of its two half-lines, so a definition by thin triangles with segments as sides would accept it. In terms of the products (x·y)=(d(x,w)+d(y,w)−d(x,y))/2 the condition reads (x·y) ≥ min((x·z),(z·y))−δ. The square with corners (0,0), (t,0), (0,t), (t,t) in ℤ² with the word metric has sums 4t, 2t, 2t, so ℤ² is not hyperbolic.",
+   "source": "Bridson–Haefliger, Metric Spaces of Non-Positive Curvature, III.H.1 and III.H.3, for the comparison with thin triangles and for the boundary, Bonk and Schramm, Embeddings of Gromov hyperbolic spaces (2000), §4, for the embedding, and derivation for the examples"
+  },
+  {
+   "at": "page:OBJECTS_05_METRICS",
+   "old": "II.1 and III.H.1, covers comparison and hyperbolicity.",
+   "new": "II.1, III.H.1 and III.H.3, covers comparison, hyperbolicity and the boundary of geodesic rays with its invariance under quasi-isometry. Bonk and Schramm, *Embeddings of Gromov hyperbolic spaces* (2000), §4, embed every hyperbolic space into a complete geodesic one. De Groot, *Non-Archimedean metrics in topology* (1956), shows that a metrizable space has a compatible ultrametric iff its covering dimension is zero.",
+   "kind": "source",
+   "why": "The boundary in G06, the embedding in its Range line and the covering dimension in G07 had no source on the page.",
+   "witness": "III.H.1 treats thin triangles, III.H.3 the boundary at infinity. For G07 directly: any two balls of radius r of an ultrametric space are equal or disjoint, so the balls of radius r refine a uniform cover by disjoint clopen sets, and de Groot treats all open covers.",
+   "source": "Bridson–Haefliger, Metric Spaces of Non-Positive Curvature, III.H.3, Bonk and Schramm, Embeddings of Gromov hyperbolic spaces, Geom. Funct. Anal. 10 (2000), 266–306, and de Groot, Non-Archimedean metrics in topology, Proc. Amer. Math. Soc. 7 (1956), 948–953"
+  },
+  {
+   "at": "page:OBJECTS_05_METRICS",
+   "old": "# G06–G09 · Hyperbolicity, ultrametrics, fractals and trees",
+   "new": "# G06–G09 and G21 · Hyperbolicity, ultrametrics, fractals and trees",
+   "kind": "reference",
+   "why": "The page gets the section G21.",
+   "witness": "G21 stands on this page.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_05_COMPARISON",
+   "old": "# G01–G05 · Distances, length and triangle comparison",
+   "new": "# G01–G05 and G20 · Distances, length and triangle comparison",
+   "kind": "reference",
+   "why": "The page gets the section G20.",
+   "witness": "G20 stands on this page.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_05_COMPARISON",
+   "old": "See Burago–Burago–Ivanov, *A Course in Metric Geometry*, Chs. 1–2 and 4, and Alexander–Kapovitch–Petrunin,",
+   "new": "See Sturm, *On the geometry of metric measure spaces* I (2006), for locally finite measures, Burago–Burago–Ivanov, *A Course in Metric Geometry*, Chs. 1–2 and 4, Burago–Gromov–Perelman, *A. D. Alexandrov spaces with curvature bounded below* (1992), for lower bounds in any dimension, and Alexander–Kapovitch–Petrunin,",
+   "kind": "source",
+   "why": "The general definitions in G02 and G03 need their sources on the page.",
+   "witness": "Sturm takes complete separable metric spaces with measures that are finite on small balls and compares them by isometries of the supports. Burago, Gromov and Perelman pass from the local to the global condition for complete spaces.",
+   "source": "Sturm, On the geometry of metric measure spaces I, Acta Math. 196 (2006), and Burago, Gromov and Perelman, A. D. Alexandrov spaces with curvature bounded below, Russian Math. Surveys 47 (1992)"
+  },
+  {
+   "at": "G08",
+   "range": "In general contractions f₁,…,fₘ, m ≥ 1, of a nonempty complete metric space have exactly one nonempty compact set K with K=⋃ fᵢ(K), their attractor. The open set condition asks for a nonempty bounded open set V that contains all fᵢ(V), these being pairwise disjoint. Without it the number s of the Dimension row is only an upper bound for both dimensions. The maps x/3, (x+2)/3 and x/9 on ℝ give s=log(1+√2)/log 3 ≈ 0.80, and their attractor is the middle-thirds set of dimension log 2/log 3 ≈ 0.63. For affine contractions the two dimensions may differ, see [G21](OBJECTS_05_METRICS.md#g21). That section defines the other uses of the word: spaces whose Hausdorff dimension exceeds the covering dimension, random sets, Julia sets and limit sets. Arrows are nonexpanding maps, and two fractals are the same if they are isometric. Bi-Lipschitz maps keep both dimensions and forget the similarities. The table keeps similarities of Euclidean space with the open set condition.",
+   "why": "The table works one class of attractors. The line gives the general attractor, says what the open set condition is and which row fails without it, and leads to the other uses.",
+   "witness": "With u=3^(−s) the equation 2u+u²=1 has the positive solution u=√2−1. The map x/9 is x/3 applied twice, so the middle-thirds set K satisfies K=K/3 ∪ (K+2)/3 ∪ K/9, and uniqueness makes it the attractor. Upper bound: stop every word at the first moment where its ratio is at most ε. The ratios of these words satisfy Σ r^s=1 and r ≥ ε·min rᵢ, so there are at most (ε·min rᵢ)^(−s) of them, and their images cover K. A reader who applies the formula without the open set condition gets the wrong value 0.80.",
+   "source": "Hutchinson, Fractals and self-similarity (1981), for the attractor and the dimension formula, and derivation"
+  },
+  {
+   "at": "G14",
+   "range": "In general a sub-Riemannian structure on a connected smooth manifold M is a vector bundle U with inner products on its fibers and a smooth bundle map f: U → TM such that the fields f∘σ, for sections σ of U, and their iterated brackets span every tangent space. A horizontal vector v=f(u) has the least norm of such u as its length. Arrows are smooth maps that send horizontal curves to horizontal curves without increasing length. Two structures are the same if a diffeomorphism matches the fields f∘σ and the lengths. Many authors ask that f is injective, so that U is a subbundle D. Distances are always finite and give the manifold topology. The sum in the Dimension row needs constant ranks. For span(∂x, ∂y+x²∂z) the ranks are (2,2,3) on the plane x=0 and (2,3) off it, with sums 5 and 4, and the Hausdorff dimension is 4. On the Grushin plane, with fields ∂x and x∂y, the sums are 3 and 2 and the Hausdorff dimension is 2. The group O(d₁) and the flag of subbundles need constant ranks too. The table keeps these and injective f.",
+   "why": "Constant ranks along the flag exclude the Martinet field, and a subbundle D excludes the Grushin plane. Both belong to the notion.",
+   "witness": "With X=∂x, Y=∂y+x²∂z one has [X,Y]=2x∂z and [X,[X,Y]]=2∂z, so the ranks are 2, 3 for x≠0 and 2, 2, 3 for x=0. The sums are 2+2·1=4 and 2+3·1=5. Translations in y and z preserve lengths and (rx,ry,r³z) multiplies them by r. On the plane x=0 the distance is therefore comparable with abs(y−y′)+abs(z−z′)^(1/3), of Hausdorff dimension 1+3=4, and the open rest has dimension 4 as well. On the Grushin plane the line x=0 has a distance comparable with abs(y−y′)^(1/2), of dimension 2, and the rest is a Riemannian surface. A reader who applies the sum at x=0 to the whole space gets the wrong values 5 and 3.",
+   "source": "Agrachev, Barilari and Boscain, A Comprehensive Introduction to Sub-Riemannian Geometry (2019), Ch. 3, for the definition by bundle maps, Ghezzi and Jean, Hausdorff volume in non equiregular sub-Riemannian manifolds, arXiv 1501.05342, for varying ranks, and derivation for the dimensions"
+  },
+  {
+   "at": "page:OBJECTS_05_TENSORS",
+   "old": "and Mitchell, *On Carnot–Carathéodory metrics* (1985).",
+   "new": "and Mitchell, *On Carnot–Carathéodory metrics* (1985). That bracket-generating fields join any two points of a connected manifold is the theorem of Rashevskii (1938) and Chow, *Über Systeme von linearen partiellen Differentialgleichungen erster Ordnung* (1939). Agrachev, Barilari and Boscain, *A Comprehensive Introduction to Sub-Riemannian Geometry* (2019), Ch. 3, define structures by bundle maps U → TM, and Ghezzi and Jean, [Hausdorff volume in non equiregular sub-Riemannian manifolds](https://arxiv.org/abs/1501.05342), treat ranks that jump.",
+   "kind": "source",
+   "why": "The finite distance in the Realization row of G14 had no source, and the general definition needs one.",
+   "witness": "Mitchell treats the dimension formula and tangent cones. Finiteness of the distance follows from the theorem of Chow and Rashevskii: the points that can be reached from a given point form an open set, and the classes of mutually reachable points partition M.",
+   "source": "Chow, Math. Ann. 117 (1939), 98–105, Rashevskii (1938), and the two works named in the text"
+  },
+  {
+   "at": "G19",
+   "range": "In general let V be a real vector space of dimension 2n ≥ 2 with a symplectic form ω. The Heisenberg group is V × ℝ with product (v,s)·(w,t)=(v+w, s+t+ω(v,w)/2). For n=1 the coordinate s=z−xy/2 gives the product above. An inner product on V, moved by left translations, gives a sub-Riemannian metric with horizontal curves ds=ω(v,dv)/2. An inner product on V ⊕ ℝ gives a left-invariant Riemannian metric, as in [G15](OBJECTS_05_HOMOGENEOUS.md#g15). Write ω(v,w)=⟨Jv,w⟩ and let ±iλⱼ be the eigenvalues of J, with λ₁ ≥ … ≥ λₙ > 0. Two of the sub-Riemannian metrics are isometric iff their λ agree up to a common factor. So up to isometry there is one for n=1, and there are infinitely many for n ≥ 2, the standard one having equal λⱼ. An automorphism and a rescaling of s make (0,1) a unit vector orthogonal to V. Then the λⱼ themselves classify the Riemannian metrics. The dimension is 2n+1, the horizontal rank 2n and the Hausdorff dimension 2n+2, but 2n+1 for Riemannian metrics. Arrows are nonexpanding maps. Horizontal frames have group O(2n). The table keeps n=1.",
+   "why": "The table treats the group of dimension three. The name covers the groups of all dimensions 2n+1, and for n ≥ 2 the metric is no longer unique.",
+   "witness": "For n=1 put s=z−xy/2. The displayed product gives z+c+xb−(x+a)(y+b)/2=(z−xy/2)+(c−ab/2)+(xb−ya)/2, which is the general product for ω((x,y),(a,b))=xb−ya. The dilation (rv,r²s) has Jacobian r^(2n+2), so balls of radius r have volume proportional to r^(2n+2). An isometry that fixes the identity is an automorphism, by Kishimoto in the sub-Riemannian case and by Kivioja and Le Donne in general. It acts on V by a linear isometry A with ω′(Av,Aw)=c·ω(v,w), so λ′=abs(c)λ, and conversely a common factor c comes from (v,s) ↦ (Av,cs). In the Riemannian case it also preserves the unit vector (0,1) up to sign, so abs(c)=1. For n=2 the values λ=(1,1) and (1,1/2) have different ratios, so a claim of uniqueness as for n=1 fails. Riemannian case n=1: orthonormal X, Y, Z with [X,Y]=λZ give the metric of G15 multiplied by a constant, since the lengths c·abs(v) belong to λ=1/c.",
+   "source": "Biggs and Nagy, A classification of sub-Riemannian structures on the Heisenberg groups (2013), Vukmirović, Classification of left-invariant metrics on the Heisenberg group (2015), Kishimoto, Geodesics and isometries of Carnot groups (2003), Kivioja and Le Donne, Isometries of nilpotent metric groups (2017), and derivation"
+  },
+  {
+   "at": "G16",
+   "range": "In general a geodesic is a curve c on an interval that is locally shortest and has constant speed. Every parameter then has a neighborhood on which d(c(s),c(t))=v·abs(s−t) with one v ≥ 0. Where only a connection or an indefinite metric is given, the condition is zero covariant acceleration, and on a Riemannian manifold the two agree. This wide meaning includes closed geodesics and full great circles. A metric segment, also called a minimizing geodesic, is the narrower notion in which the equation holds for all s and t of the interval. Geodesics are the same if an isometry matches them as parametrized curves, or if they differ by t ↦ at+b with a>0. That initial point and velocity determine a geodesic holds for every smooth connection. It fails in metric spaces, where segments branch in a tripod, and for the horizontal curves of [G19](OBJECTS_05_HOMOGENEOUS.md#g19), where curves of different curvature start with the same velocity. The table Settings below gives the condition in each geometry. The principle table keeps segments and Riemannian geodesics.",
+   "why": "The two uses of the word are a wide and a narrow meaning, and the setting decides which form the wide one takes. With both stated and all settings defined no choice is left.",
+   "witness": "Riemannian manifolds: short arcs of solutions of ∇ċ ċ=0 are the unique shortest curves between their ends, and a locally shortest curve of constant speed solves the equation. The great circle of length 2π satisfies the local condition on arcs shorter than π and ends at distance 0 from its start, so a definition by segments alone would exclude it. In a tripod two segments that start in one leg and continue in different legs agree near the start. In G19 the curves over the circles through the origin with velocity (1,0) and any curvature are geodesics with the same initial velocity. A definition by the metric alone would say nothing about Lorentzian manifolds, and one by zero acceleration nothing about trees.",
+   "source": "do Carmo, Riemannian Geometry, Ch. 3, and Bridson–Haefliger, Metric Spaces of Non-Positive Curvature, I.1, and derivation for the examples"
+  },
+  {
+   "at": "G16",
+   "old": "**Check.** A full unit-speed great circle of the unit sphere",
+   "new": "**Settings.** Here ċ is the velocity and v ≥ 0 a constant.\n\n| Setting | Condition on c | What holds there |\n|---|---|---|\n| Metric space | Every parameter has a neighborhood on which d(c(s),c(t))=v·abs(s−t) | A segment satisfies this for all s and t. Two points need not be joined by a geodesic, see [G05](OBJECTS_05_COMPARISON.md#g05) |\n| Connection ∇ on the tangent bundle | ∇ċ ċ=0 | No length is needed. The torsion of ∇ has no influence |\n| Riemannian metric | ∇ċ ċ=0 for the Levi-Civita connection | Equivalent to the condition of the first row |\n| Pseudo-Riemannian or Lorentzian metric g | ∇ċ ċ=0 for the Levi-Civita connection | g(ċ,ċ) is constant, so c stays timelike, null or spacelike. Timelike geodesics of a Lorentzian manifold locally maximize proper time. There is no path distance, so the first row does not apply |\n| Finsler metric F | F(ċ)=v and c is locally shortest for the forward distance. Equivalently c solves the Euler–Lagrange equation of F²/2 | If F is not reversible, the reversed curve need not be a geodesic |\n| Sub-Riemannian metric | c is horizontal of constant speed and locally shortest | The projections of the solutions of Hamilton’s equations for half the squared dual norm, called normal, are geodesics. Some authors keep only these. There are shortest curves of another kind |\n\n**Check.** A full unit-speed great circle of the unit sphere",
+   "kind": "definition",
+   "why": "The name is used in six settings, and each one needs its own condition.",
+   "witness": "Torsion: the equation contains only the symmetric part of the connection coefficients. Lorentzian: d/dt g(ċ,ċ)=2g(∇ċ ċ,ċ)=0. In flat Minkowski space the broken timelike path from (0,0) through (1/2,1/4) to (1,0) has proper time 2·√(1/4−1/16)=√3/2, less than 1 along the geodesic, so a definition by shortest curves would pick the wrong ones. Finsler: for F(v)=abs(v)+β(v) with a small one-form β that is not closed, reversing a geodesic of F gives a geodesic of abs(v)−β(v), which is another equation. Sub-Riemannian: Montgomery gave a shortest curve that is no projection of a normal solution.",
+   "source": "O’Neill, Semi-Riemannian Geometry, Chs. 3 and 5, Bao, Chern and Shen, An Introduction to Riemann–Finsler Geometry, Chs. 5 and 6, Montgomery, Abnormal minimizers (1994), and derivation"
+  },
+  {
+   "at": "page:OBJECTS_05_HOMOGENEOUS",
+   "old": "[Heisenberg scaling and dimension](https://arxiv.org/abs/1311.1972)",
+   "new": "Seuret and Vigneron, [Multifractal analysis of functions on Heisenberg and Carnot groups](https://arxiv.org/abs/1311.1972), for Heisenberg scaling and dimension",
+   "kind": "source",
+   "why": "The link had a descriptive text in place of authors and title.",
+   "witness": "The numbers used in G19 are derived there: the dilation has Jacobian r⁴, so balls have volume c r⁴ and the Hausdorff dimension is 4.",
+   "source": "Seuret and Vigneron, arXiv 1311.1972, seen in search results, and derivation"
+  },
+  {
+   "at": "page:OBJECTS_05_HOMOGENEOUS",
+   "old": "Ch. IV. Central-coordinate conventions differ across references.",
+   "new": "Ch. IV. For geodesics see do Carmo, *Riemannian Geometry*, Ch. 3, Bridson–Haefliger, *Metric Spaces of Non-Positive Curvature*, I.1, O’Neill, *Semi-Riemannian Geometry*, Chs. 3 and 5, Bao–Chern–Shen, *An Introduction to Riemann–Finsler Geometry*, Chs. 5 and 6, and Montgomery, *Abnormal minimizers* (1994). For the Heisenberg groups of all dimensions see Capogna, Danielli, Pauls and Tyson, *An Introduction to the Heisenberg Group and the Sub-Riemannian Isoperimetric Problem* (2007), Biggs and Nagy, *A classification of sub-Riemannian structures on the Heisenberg groups* (2013), Vukmirović, *Classification of left-invariant metrics on the Heisenberg group* (2015), Kishimoto, *Geodesics and isometries of Carnot groups* (2003), and Kivioja and Le Donne, *Isometries of nilpotent metric groups* (2017). Central-coordinate conventions differ across references.",
+   "kind": "source",
+   "why": "G16 had no source, and the general statements on Heisenberg groups need theirs.",
+   "witness": "Do Carmo treats the geodesic equation and the local minimizing property in Ch. 3. Biggs and Nagy normalize 1=λ₁ ≥ … ≥ λₙ > 0 and show that different values are not isometric.",
+   "source": "The works named in the text, confirmed by search"
+  },
+  {
+   "at": "I02",
+   "range": "In general a measure algebra is a Boolean algebra in which every sequence has a supremum, with a function μ to [0,∞] that is zero only at 0 and satisfies μ(sup aₙ)=Σ μ(aₙ) for pairwise disjoint aₙ. The events of any measure space of I01, compared up to null sets, form one, and every measure algebra is isomorphic to one of these. The Borel sets of ℝ modulo Lebesgue null sets have infinite total mass. Arrows are Boolean homomorphisms that preserve μ and suprema of sequences. For finite total mass the second condition follows from the first. For infinite mass it does not. Send A ⊆ ℕ to A, but to A ∪ {∗} if A lies in a fixed nonprincipal ultrafilter. This preserves counting measure, and the images of the singletons do not have supremum ℕ ∪ {∗}. The number μ(A △ B) may be ∞ and is a metric on the classes of finite measure. Some authors ask for total mass one, or only that some finite μ of this kind exists, which excludes the subsets of an uncountable set. The convolution algebra of measures on a group has the same name and is unrelated. The table keeps total mass one.",
+   "why": "The table takes probability spaces. The measure spaces of I01 may have infinite mass, and their classes of events are measure algebras in the usual sense.",
+   "witness": "Finite mass: if a is the supremum of disjoint aₙ and π preserves μ, then π(a) minus the supremum of the π(aₙ) has measure μ(a)−Σ μ(aₙ)=0. Counting measure: A and A ∪ {∗} differ only for infinite A, where both have measure ∞, and the ultrafilter makes the map a Boolean homomorphism. The subsets of an uncountable set contain uncountably many disjoint nonzero elements, and a finite measure is positive on at most countably many of them. A definition of arrows by preservation of μ alone would admit the map with the ultrafilter, which does not come from a map of measure spaces.",
+   "source": "Fremlin, Measure Theory, vol. 3, 321A for the definition and 321J for the representation by measure spaces, and derivation for the examples"
+  },
+  {
+   "at": "I03",
+   "range": "In general a Gaussian space is a real vector space with a Gaussian law. On ℝⁿ these are the laws N(m,Σ) of m+Σ^(1/2)Z, where Z has independent standard normal coordinates, m is any vector and Σ any symmetric positive semidefinite matrix. For Σ=0 the law is a point mass. Arrows are affine maps x ↦ Ax+b, which send N(m,Σ) to N(Am+b,AΣAᵀ). Mean and covariance determine the law. Up to invertible affine maps only the dimension and the rank of Σ remain, and a translation leads to the case m=0 of the table. A law on ℝⁿ is Gaussian iff every linear function uᵀx is normal or constant. Normal coordinates alone do not suffice. If Z is standard normal and S an independent fair sign, the coordinates of (Z,SZ) are normal and their sum is zero with probability 1/2. Laws on infinite-dimensional spaces and Gaussian Hilbert spaces, which are closed spaces of centered normal variables in L², stand in [I15](OBJECTS_06_MEASURES.md#i15). The table keeps centered laws on ℝⁿ.",
+   "why": "The table takes mean zero and finite dimension. The line adds the mean and the affine maps, gives a test for Gaussian laws and leads to the infinite-dimensional case.",
+   "witness": "If uᵀx is normal or constant for every u, its mean is uᵀm and its variance uᵀΣu, so the characteristic function is exp(i uᵀm−uᵀΣu/2), which is that of N(m,Σ). For (Z,SZ) the sum Z(1+S) vanishes for S=−1 and is not constant, so it is neither normal nor constant. A definition by normal coordinates would admit this law, for which the coordinates are uncorrelated and dependent.",
+   "source": "Bogachev, Gaussian Measures (1998), Ch. 1, and derivation"
+  },
+  {
+   "at": "I04",
+   "range": "In general the paths run in ℝᵈ, start at a fixed point and are defined on [0,T] or [0,∞). Subtracting the starting point leads to paths from zero. The law is standard Brownian motion, with covariance min(s,t) times the identity matrix. On [0,∞) the space carries uniform convergence on bounded intervals. One can also use the norm sup abs(ω(t))/(1+t) on the paths from zero with ω(t)/t → 0 for t → ∞, which have full measure. On [0,T] the closure of the smooth paths from zero in a Hölder norm of exponent below 1/2 also has full measure. For paths from zero the Cameron–Martin space is the same for all these norms: the absolutely continuous paths from zero with square-integrable derivative. Arrows are continuous affine maps that push law to law. An abstract Wiener space is a separable Banach space with a centered Gaussian law of full support. [I15](OBJECTS_06_MEASURES.md#i15) defines it, together with Gaussian measures on other spaces. The table keeps d=1, the interval [0,1] and the uniform norm.",
+   "why": "The table works one path space. The name also covers paths in ℝᵈ, unbounded time, other norms and abstract Wiener spaces.",
+   "witness": "Law of large numbers: ω(t)/t → 0 almost surely, so the weighted norm is finite, and the paths with this limit form a separable space, because ω(t)/(1+t) tends to 0 at both ends. Hölder norms: Brownian paths on [0,T] are Hölder continuous with every exponent β<1/2, and for α<β such paths are limits of smooth paths in the norm of exponent α. For exponent 1/2 the norm is almost surely infinite, so the bound is needed. The space with the uniform norm on all of [0,∞) would have measure zero, since Brownian paths are unbounded.",
+   "source": "Bogachev, Gaussian Measures (1998), Chs. 2 and 3, Stroock, Probability Theory: An Analytic View, Ch. 8, for the weighted norm, and derivation"
+  },
+  {
+   "at": "I04",
+   "old": "General abstract Wiener triples require additional specifications",
+   "new": "General abstract Wiener spaces are defined in [I15](OBJECTS_06_MEASURES.md#i15)",
+   "kind": "reference",
+   "why": "The sentence said that a definition was missing. It now stands on the same page.",
+   "witness": "I15 gives the condition on the norm under which the law exists and names classical Wiener space as a case.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_06_MEASURES",
+   "old": "# I01–I04 · Measures, Gaussian laws and Wiener paths",
+   "new": "# I01–I04 and I15 · Measures, Gaussian laws and Wiener paths",
+   "kind": "reference",
+   "why": "The page gets the section I15.",
+   "witness": "I15 stands on this page.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_06_MEASURES",
+   "old": "chapters 1–3, on Gaussian laws and Cameron–Martin spaces.",
+   "new": "chapters 1–3, on Gaussian laws and Cameron–Martin spaces. For the weighted norm on paths over [0,∞) see Stroock, *Probability Theory: An Analytic View*, Ch. 8.",
+   "kind": "source",
+   "why": "The Range line of I04 uses a norm for unbounded time that the cited chapters do not name.",
+   "witness": "Stroock takes the continuous paths from zero with ω(t)/t → 0 and shows that they form an abstract Wiener space.",
+   "source": "Stroock, Probability Theory: An Analytic View, Ch. 8, seen in search results that restate it"
+  },
+  {
+   "at": "I05",
+   "range": "In general P(X) is the set of probability laws on a measurable space (X,Σ), with the smallest σ-algebra for which every evaluation μ ↦ μ(A) is measurable. Measurable maps X → Y push laws forward, and an isomorphism X ≅ Y identifies P(X) with P(Y). The total variation distance sup abs(μ(A)−ν(A)) over A in Σ needs no topology. The weak topology does. For completely regular Hausdorff X one takes Radon laws, the Borel laws that are inner regular for compact sets, and tests them by bounded continuous functions. On compact Hausdorff X these are the regular laws of the Cn reading, and on Polish X all Borel laws. Total variation is strictly finer: the point masses at 1/n converge weakly to δ₀ at distance 1. The Classification row fails for Borel laws that are not Radon. On the compact space [0,ω₁] the law with value 1 on every Borel set that contains a closed unbounded subset of [0,ω₁), and 0 on the others, has the same continuous expectations as δ at ω₁. Without a topology an extreme point is a law with values 0 and 1, which need not be a point mass. The table keeps Polish X.",
+   "why": "The table fixes a Polish space and the weak topology. Laws on measurable spaces, regular laws on compact spaces and total variation are usual meanings of the same name.",
+   "witness": "A continuous function on [0,ω₁] is constant from some countable ordinal on, with the value at ω₁, so both laws give f(ω₁), while {ω₁} has mass 0 and 1. On an uncountable set with the σ-algebra of countable sets and their complements the law that is 0 on countable sets takes only the values 0 and 1 and gives every point mass zero. If μ takes only these values and μ=tα+(1−t)β with 0<t<1, then α and β agree with μ on every set, so μ is extreme. A definition for compact X by all Borel laws would not give the states on C(X), since the first example is a second law for the state f ↦ f(ω₁).",
+   "source": "Giry, A categorical approach to probability theory (1982), for measurable spaces, Rudin, Real and Complex Analysis, Theorem 6.19, for compact spaces, Billingsley, Convergence of Probability Measures, Ch. 1, for Polish spaces, and derivation for the examples"
+  },
+  {
+   "at": "page:OBJECTS_06_TRANSPORT",
+   "old": "Ch. 6, especially Theorem 6.9.",
+   "new": "Ch. 6, especially Theorem 6.9. The correspondence of regular Borel laws on a compact Hausdorff space with the states on C(X) is the Riesz representation theorem, Rudin, *Real and Complex Analysis*, Theorem 6.19. For laws on measurable spaces see Giry, *A categorical approach to probability theory* (1982).",
+   "kind": "source",
+   "why": "The correspondence in the Cn reading of I05 had no source on the page, and the general definition needs one.",
+   "witness": "A state is a positive functional with value 1 on the constant 1. The theorem gives a unique regular complex measure, and positivity makes it a probability.",
+   "source": "Rudin, Real and Complex Analysis, Theorem 6.19, and Giry, Lecture Notes in Mathematics 915 (1982)"
+  },
+  {
+   "at": "page:OBJECTS_06_STATES",
+   "old": "See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4, and",
+   "new": "See Nielsen–Chuang, *Quantum Computation and Quantum Information*, §2.4 for density operators and partial trace and §8.2 for completely positive trace-preserving maps, and",
+   "kind": "source",
+   "why": "The arrows of I11 are quantum operations, and §2.4 treats only the states.",
+   "witness": "§2.4 has the density operator and the reduced density operator, §8.2 the quantum operations and their operator sums.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information (2000), §2.4 and §8.2"
+  },
+  {
+   "at": "I08",
+   "range": "In general a statistical model is a family of probability densities p_θ for a σ-finite measure ν on a measurable space, indexed by the points θ of a smooth k-manifold, with different laws for different θ. It is regular if θ ↦ √p_θ is a smooth immersion into the real space L²(ν). The Fisher metric is four times the pullback of the inner product of L²(ν), with entries ∫ ∂ᵢp ∂ⱼp/p dν. Two models are the same if a diffeomorphism of the parameters and an isomorphism of the sample spaces up to null sets match the laws. The normal laws on ℝ have the metric (dm²+2dσ²)/σ² for mean m and σ>0. The uniform laws on [0,θ] are not regular, since the squared distance from √p_θ to √p_(θ+h) is of order h. The simplex and the bound k ≤ n−1 belong to finite sample spaces. In a second meaning a statistical manifold has a metric g and a torsion-free connection ∇ with ∇g symmetric. [I16](OBJECTS_06_INFORMATION.md#i16) defines it, and models whose scores have smooth third moments give examples. The table keeps finite sample spaces and positive laws.",
+   "why": "The table takes submanifolds of a finite simplex. Normal laws and most models of statistics live on infinite sample spaces, and the name has a second meaning that forgets the laws.",
+   "witness": "4∂ᵢ√p ∂ⱼ√p=∂ᵢp ∂ⱼp/p where p>0. On the set where p_θ=0 the derivative of √p vanishes almost everywhere, because √p ≥ 0 is minimal there, so this set adds nothing. Normal laws: the scores (x−m)/σ² and ((x−m)²−σ²)/σ³ have second moments 1/σ² and 2/σ² and are orthogonal. Uniform laws: ∫ √(p_θ p_(θ+h)) dx=√(θ/(θ+h)), so the squared distance is 2−2√(θ/(θ+h)), about h/θ, while a differentiable map would give order h². A definition that only asks for densities differentiable in θ at almost every x would accept the uniform laws, although their score −1/θ has nonzero mean.",
+   "source": "Ay, Jost, Lê and Schwachhöfer, Information Geometry (2017), Amari and Nagaoka, Methods of Information Geometry, Ch. 2, and derivation"
+  },
+  {
+   "at": "I08",
+   "old": "An abstract manifold with an independently chosen statistical connection requires further data",
+   "new": "An abstract manifold with an independently chosen statistical connection is defined in [I16](OBJECTS_06_INFORMATION.md#i16)",
+   "kind": "reference",
+   "why": "The sentence left the second meaning undefined.",
+   "witness": "I16 states the condition on the connection and the relation to models.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_06_INFORMATION",
+   "old": "# I07–I10 and I13 · Information, Fisher geometry and entropy",
+   "new": "# I07–I10, I13 and I16 · Information, Fisher geometry and entropy",
+   "kind": "reference",
+   "why": "The page gets the section I16.",
+   "witness": "I16 stands on this page.",
+   "source": "derivation"
+  },
+  {
+   "at": "I10",
+   "range": "The name has several uses, which Usages below defines. In the use of the table the points are in general the countable measurable partitions of finite entropy of a probability space, two of them being equal if their blocks agree up to null sets. The formula VI is a complete metric on them, and it is separable if the probability space is standard. Arrows are the pullbacks of partitions along measure-preserving maps. They preserve VI. Two of these spaces are the same if they correspond under an isomorphism of the measure algebras in [I02](OBJECTS_06_MEASURES.md#i02). The Dimension row fails for infinite probability spaces. On [0,1] with Lebesgue measure the partitions into [0,t] and (t,1] for 0 ≤ t ≤ 1/2 form an arc, so the space contains a homeomorphic copy of an interval and its covering dimension is positive. The table keeps finite spaces with positive masses.",
+   "why": "The reading of the table extends to all probability spaces. The line states it with maps and sameness and shows which row changes.",
+   "witness": "A measure-preserving map keeps the masses of all intersections, hence all conditional entropies. For t<u the partitions into [0,t], (t,1] and [0,u], (u,1] differ by an interval of mass u−t, and VI is at most twice the entropy of the law (u−t, 1−u+t), which tends to 0 with u−t, so t ↦ partition is continuous. It is injective for t ≤ 1/2, and an injective continuous image of a compact interval is an arc. Partitions of infinite entropy have to be left out, since VI to the trivial partition would be ∞. Completeness on any probability space follows from the standard case: the partitions of a Cauchy sequence generate a countably generated σ-algebra, its measure algebra is that of a standard probability space, and the limit partition there consists of classes of events of the given space.",
+   "source": "Rokhlin, Lectures on the entropy theory of measure-preserving transformations (1967), for the metric on partitions of finite entropy, Meilă, Comparing clusterings (2007), for the finite case, and derivation"
+  },
+  {
+   "at": "I10",
+   "old": "**Check.** The conditional chain rule and conditioning inequality give",
+   "new": "**Usages.** The four rows are of different kinds: a metric space, a region in a vector space, a category with a function on its arrows, and a preordered set.\n\n| Usage | Objects | Maps and sameness |\n|---|---|---|\n| Partitions with VI, the use of the table | The countable partitions of finite entropy of one probability space | Pullbacks along measure-preserving maps |\n| Joint entropies of n random variables | The space ℝ^(2ⁿ−1) with one coordinate for every nonempty S ⊆ {1,…,n}, and in it the region of the vectors S ↦ H(X_S) for jointly distributed discrete variables X₁,…,Xₙ of finite entropy. The closure of this region is a convex cone | Permutations of the variables. Two systems give the same point iff all their joint entropies agree |\n| Laws with their entropy | Finite sets with a probability law p and the number H(p) of [I13](OBJECTS_06_INFORMATION.md#i13) | Measure-preserving maps p → q with the loss H(p)−H(q) ≥ 0, which adds up under composition. The isomorphisms are the relabellings that match the masses |\n| Thermodynamic state spaces | A set Γ of states with scaled copies tΓ for t>0, finite products of these and a preorder ≺, read as adiabatic accessibility. Lieb and Yngvason give axioms under which a function S on Γ exists such that (t₁X₁,…) ≺ (u₁Y₁,…) iff Σ tᵢS(Xᵢ) ≤ Σ uⱼS(Yⱼ), whenever Σ tᵢ=Σ uⱼ | Bijections Γ → Γ′ that preserve and reflect ≺ after extension to scaled copies and products. The function S is unique up to aS+b with a>0 |\n\n**Check.** The conditional chain rule and conditioning inequality give",
+   "kind": "definition",
+   "why": "The manuscript leaves open which space is meant. Each use now has objects, maps and sameness, so one word settles the entry.",
+   "witness": "For two fair bits, X₁ and X₂ independent give the point (1,1,2)·log 2 and X₁=X₂ gives (1,1,1)·log 2, so the second use separates systems with equal single laws. The loss of the map from four equiprobable outcomes to two is log 2, and losses add since H(p)−H(r)=(H(p)−H(q))+(H(q)−H(r)). Scaling: (X,X) and 2X are equivalent under ≺ and both sides give 2S(X). A definition as spaces of laws alone would leave out the first, second and fourth use.",
+   "source": "Yeung, A framework for linear information inequalities (1997), Baez, Fritz and Leinster, A characterization of entropy in terms of information loss (2011), and Lieb and Yngvason, The physics and mathematics of the second law of thermodynamics (1999)"
+  },
+  {
+   "at": "page:OBJECTS_06_INFORMATION",
+   "old": "I10 is one explicit interpretation of the inventory label. No identification with thermodynamic state spaces or gravitational entropy is assumed.",
+   "new": "The table of I10 works one use of the name entropy spaces, and its Usages define three others. For partitions of finite entropy see Rokhlin, *Lectures on the entropy theory of measure-preserving transformations* (1967), for joint entropies Yeung, *A framework for linear information inequalities* (1997), and Zhang and Yeung, *A non-Shannon-type conditional inequality of information quantities* (1997), for the loss of entropy Baez, Fritz and Leinster, *A characterization of entropy in terms of information loss* (2011), and for thermodynamic state spaces Lieb and Yngvason, *The physics and mathematics of the second law of thermodynamics* (1999). No identification of the four with each other or with gravitational entropy is assumed.",
+   "kind": "source",
+   "why": "The sentence said that I10 has one interpretation and leaves thermodynamic state spaces out. I10 now defines four uses, and they need sources.",
+   "witness": "The four uses are listed in I10 with their objects and maps.",
+   "source": "The works named in the text, confirmed by search"
+  },
+  {
+   "at": "ZD09",
+   "range": "In general a spectral triple consists of an algebra 𝒜 of bounded operators on a Hilbert space, with or without unit, and a self-adjoint D such that every a in 𝒜 preserves the domain of D, [D,a] is bounded and a(1+D²)^(−1/2) is compact. The spectral dimension is the infimum of the s>0 for which a(1+D²)^(−s/2) is trace class for every a in 𝒜, and ∞ if there is no such s. In the semifinite version the trace is τ, and compact means in the closed ideal generated by the projections of finite trace. If 𝒜 contains the identity, this is the exponent of the table. For the Schwartz functions on ℝⁿ and the Dirac operator the value is n, although (1+D²)^(−s/2) alone has infinite trace for every s. For the Moyal planes of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) it is 2m. The value depends on 𝒜. If the function (1+abs(x)²)^(−1/4) is added to the Schwartz functions, it is ∞. The Realization row counts eigenvalues and needs the unital case. Two triples are the same if a unitary map carries 𝒜, D and the trace over. The table keeps unital algebras.",
+   "why": "The exponent of the table is infinite for every noncompact example. The definition with an element of the algebra in front agrees with it for unital algebras and gives the expected value for ℝⁿ and the Moyal planes.",
+   "witness": "If 1 ∈ 𝒜, take a=1 in one direction, and in the other note that a times a trace class operator is trace class. If s works, every larger s works, because the additional factor is bounded. On ℝⁿ the operator a(x)(1+D²)^(−s/2) is trace class for Schwartz a and s>n. For a ≥ 0 its trace would be a constant times ∫ a(x) dx · ∫ (1+abs(p)²)^(−s/2) dp, and the second integral diverges for s ≤ n. For a=(1+abs(x)²)^(−1/4) the first integral diverges for every n ≥ 1, while [D,a] is bounded and a(1+D²)^(−1/2) is compact. A definition without a gives ∞ for ℝⁿ.",
+   "source": "Carey, Gayral, Rennie and Sukochev, Index theory for locally compact noncommutative geometries, arXiv 1107.0805, for the definition in the nonunital and semifinite case, and derivation for ℝⁿ"
+  },
+  {
+   "at": "ZD09",
+   "old": "For noncompact examples a localized definition may be needed",
+   "new": "For an algebra without unit use a(1+D²)^(−s/2) for every a in the algebra, as stated above the table",
+   "kind": "definition",
+   "why": "The sentence left the nonunital case undefined.",
+   "witness": "For the Schwartz functions on ℝⁿ the localized exponent is n, and the exponent without a is ∞.",
+   "source": "Carey, Gayral, Rennie and Sukochev, arXiv 1107.0805"
+  },
+  {
+   "at": "ZD12",
+   "old": "Take a bounded random vector X in Euclidean space.",
+   "new": "Take a random vector X in Euclidean space whose integer part has finite Shannon entropy, for example a bounded one.",
+   "kind": "hypothesis",
+   "why": "Boundedness excludes the normal laws. The condition on the integer part is what the definition needs.",
+   "witness": "floor(X) is a function of floor(mX) for integers m ≥ 1, and given floor(X) there are at most m^d values of floor(mX). So H(floor(X)) ≤ H(floor(mX)) ≤ H(floor(X))+d log m, and all entropies are finite together.",
+   "source": "Rényi, On the dimension and entropy of probability distributions (1959), and derivation"
+  },
+  {
+   "at": "ZD12",
+   "old": "Pushforward to grid cells yields finite distributions.",
+   "new": "Pushforward to grid cells yields countable distributions of finite entropy.",
+   "kind": "hypothesis",
+   "why": "An unbounded vector charges infinitely many cells.",
+   "witness": "A normal law gives positive mass to every cell of the grid. Its entropy at scale m is finite by the bound H(floor(X))+d log m.",
+   "source": "derivation"
+  },
+  {
+   "at": "ZD12",
+   "range": "In general X is any random vector in ℝᵈ whose integer part floor(X) has finite Shannon entropy. This holds if log(1+abs(X)) has finite mean, so for bounded vectors and for all normal laws. It fails for the law on the integers n ≥ 2 with weights proportional to 1/(n log² n). For integers m ≥ 1 the entropy H(floor(mX)) lies between H(floor(X)) and H(floor(X))+d log m. So lower and upper value lie in [0,d], and without the condition every entropy is infinite and there is no value. A law with a density has the value d. The normal law N(a,Σ) has the value rank Σ, also for singular Σ. The value is an invariant under bi-Lipschitz changes of coordinates. It is no invariant of the probability space, since the Cantor law and the uniform law on [0,1] are isomorphic up to null sets and have the values log 2/log 3 and 1. All rows of the table hold in this generality.",
+   "why": "The line states the condition under which the dimension is defined, a simple test for it, the bounds and the value for normal laws.",
+   "witness": "With q(n) proportional to (1+abs(n))^(−2) the entropy of an integer variable N is at most −E log q(N), which is a constant plus 2E log(1+abs(N)), and one adds this over the coordinates. For the weights 1/(n log² n) the entropy contains Σ 1/(n log n)=∞. For N(a,Σ) with rank r write X=a+LZ with an injective linear L on ℝʳ. L is bi-Lipschitz onto its image, so cells of side 1/m correspond up to bounded overlap, and Z has a density on ℝʳ. For Z=(U,U√2) with U standard normal the numbers H(floor(mZ))−log m stay bounded, so the value is 1 and not 2, as a formula by the ambient dimension would say.",
+   "source": "Rényi, On the dimension and entropy of probability distributions (1959), and derivation"
+  },
+  {
+   "at": "page:CLASSIFIERS_03_GROWTH",
+   "old": "Rényi, *On the dimension and entropy of probability distributions*, and Amari and Nagaoka, *Methods of Information Geometry*.",
+   "new": "Rényi, *On the dimension and entropy of probability distributions*, and Amari and Nagaoka, *Methods of Information Geometry*. For spectral triples without unit see Carey, Gayral, Rennie and Sukochev, [Index theory for locally compact noncommutative geometries](https://arxiv.org/abs/1107.0805), and for the Moyal planes Gayral, Gracia-Bondía, Iochum, Schücker and Várilly, [Moyal planes are spectral triples](https://arxiv.org/abs/hep-th/0307241).",
+   "kind": "source",
+   "why": "The definition of the exponent for nonunital triples in ZD09 needs its source on the page.",
+   "witness": "The first paper defines the spectral dimension with the elements of the algebra in front of the resolvent, for semifinite traces. The second shows that Moyal planes are nonunital spectral triples.",
+   "source": "The two papers named in the text"
+  },
+  {
+   "at": "ZD05",
+   "old": "Fix a metric d.",
+   "new": "Fix a nonempty metric space with distance d.",
+   "kind": "hypothesis",
+   "why": "For the empty space the infimum gives the number 0, while the other dimension notions of the page ask for a nonempty space.",
+   "witness": "The empty cover has cost 0 for every s ≥ 0, so the definition would give dimension 0 to the empty space, the value of a point.",
+   "source": "derivation"
+  }
+ ],
+ "new": [
+  {
+   "id": "G20",
+   "row": "O05-003",
+   "page": "OBJECTS_05_COMPARISON",
+   "model": "Upper curvature bounds and CAT(κ) spaces",
+   "families": [
+    "T10"
+   ],
+   "msc": [
+    "53C23",
+    "51K05"
+   ],
+   "scope": "Upper curvature bounds for every real κ, global and local, with circles as test case",
+   "table": {
+    "Structure": "Let κ be real, and D=π/√κ for κ>0, D=∞ for κ ≤ 0. A metric space is CAT(κ) if any two points at distance below D are joined by a segment, and if in every geodesic triangle of perimeter below 2D the distances between points on the sides are at most the comparison distances on the complete simply connected surface of curvature κ. It has curvature ≤ κ if every point is the center of a ball of positive radius that is CAT(κ). Maps are nonexpanding",
+    "Symmetry": "Isometries",
+    "Dimension": "No finite dimension assumed. Every Hilbert space is CAT(0), and a real tree is CAT(κ) for every κ",
+    "Classification": "Compare by isometry. CAT(κ) implies CAT(κ′) for every κ′ ≥ κ. Multiplying all distances by c>0 turns the bound κ into κ/c². Completeness is an additional property",
+    "Realization": "κ=0 gives [G04](OBJECTS_05_COMPARISON.md#g04). A connected Riemannian manifold with its path distance has curvature ≤ κ iff all sectional curvatures are ≤ κ. For κ ≤ 0 the universal covering of a complete connected space of curvature ≤ κ is CAT(κ) with the induced length metric"
+   },
+   "G": "Geodesic triangles of perimeter below 2D test the bound. Points at distance D or more need not be joined by any curve.",
+   "T": "No tensor input.",
+   "Cn": "For κ ≤ 0 the distance to p is convex along segments. For κ>0 the function cos(√κ d(p,·)) is concave along segments in the open ball of radius D/2 around p.",
+   "Sch": "Curvature ≤ κ can be tested on the members of an open cover. CAT(κ) cannot, as circles show.",
+   "paras": [
+    [
+     "Evidence",
+     "Bridson–Haefliger, *Metric Spaces of Non-Positive Curvature*, II.1 with its appendix and II.4, has the definitions and the theorems of the table. Alexander, Kapovitch and Petrunin, [Alexandrov geometry: foundations](https://arxiv.org/abs/1903.08539), define the bound by a condition on four points. Lower bounds stand in [G03](OBJECTS_05_COMPARISON.md#g03)."
+    ],
+    [
+     "Check",
+     "A circle of length ℓ with arc distance is locally a segment, so its curvature is ≤ κ for every κ. It is CAT(κ) exactly for κ ≥ 4π²/ℓ². For smaller κ>0 three arcs of length ℓ/3 form a triangle of perimeter below 2D, and the midpoint of one arc has distance ℓ/2 from the opposite corner, which exceeds the comparison distance. For κ ≤ 0 two segments join antipodes, which CAT(κ) excludes. Two points at distance π form a CAT(1) space, although no curve joins them."
+    ]
+   ],
+   "link": {
+    "to": "G04",
+    "type": "ET02.bind-parameters",
+    "text": "κ=0 gives the CAT(0) spaces, with no bound on distances and perimeters",
+    "reverse": "a CAT(0) space is CAT(κ) for every κ ≥ 0"
+   },
+   "why": "The name covers upper bounds for every κ. G04 is the case κ=0, and for κ>0 the condition has a length scale D and a local version that G04 does not show.",
+   "witness": "Circle: if ℓ<2D, the comparison triangle with sides ℓ/3 is nondegenerate, so the distance from a corner to the opposite midpoint is below ℓ/3+ℓ/6=ℓ/2, the distance in the circle. If ℓ ≥ 2D, a triangle of perimeter below 2D cannot go around and is degenerate. Concavity: on the unit sphere f(t)=cos d(p,c(t)) satisfies f″=−f, which is ≤ 0 on the ball of radius π/2, and CAT(1) puts the value of f at an inner point of a segment above the value of the comparison triangle. A definition that asks for a segment between all pairs of points would exclude the two points at distance π. A definition without the bound on the perimeter would test triangles with antipodal corners, whose comparison triangle is not unique.",
+   "source": "Bridson and Haefliger, Metric Spaces of Non-Positive Curvature (1999), II.1 with appendix and II.4, and derivation for the examples"
+  },
+  {
+   "id": "G21",
+   "row": "O05-008",
+   "page": "OBJECTS_05_METRICS",
+   "model": "Fractals by dimension and by construction",
+   "families": [
+    "T10",
+    "T11"
+   ],
+   "msc": [
+    "28A80",
+    "28A78",
+    "54F45"
+   ],
+   "scope": "Four uses of the word fractal, their relations, self-affine, random, Julia and limit sets",
+   "table": {
+    "Structure": "The word has no standard definition. It names the metric spaces with condition (a) below and the sets that the constructions (b), (c) and (d) produce. A statement about fractals has to say which of the four it uses. Maps are nonexpanding, or bi-Lipschitz if only dimensions matter",
+    "Symmetry": "Isometries. Bi-Lipschitz bijections keep the covering, Hausdorff and box dimensions and condition (a). Homeomorphisms need not, since [0,1] with the distance √abs(x−y) has Hausdorff dimension 2",
+    "Dimension": "Covering dimension ≤ Hausdorff dimension for every nonempty separable metric space, and Hausdorff dimension ≤ lower box dimension for every nonempty totally bounded one. They are defined in [ZD04](CLASSIFIERS_03_SPACES.md#zd04), [ZD05](CLASSIFIERS_03_SPACES.md#zd05) and [ZD16](CLASSIFIERS_03_SPACES.md#zd16)",
+    "Classification": "Sets are compared by isometry or by bi-Lipschitz maps, random sets by their laws. A set does not determine the maps that produce it. The interval [0,1] is the attractor of x/2, (x+1)/2 and also of x/3, (x+1)/3, (x+2)/3",
+    "Realization": "Finitely many contractions of a nonempty complete metric space have exactly one nonempty compact set K with K=⋃ fᵢ(K). Similarities of ℝⁿ with the open set condition give [G08](OBJECTS_05_METRICS.md#g08)"
+   },
+   "G": "Covers by sets of one size test the box dimensions, covers by sets of varying size the Hausdorff dimension.",
+   "T": "No tensor structure is given.",
+   "Cn": "For compact X the algebra C(X) determines the covering dimension. The Hausdorff dimension needs the distance.",
+   "Sch": "The finite words in the maps fᵢ form a projective system of finite sets. Its limit maps onto the attractor of (b).",
+   "extra": "**Usages.** None of the constructions (b), (c), (d) implies (a).\n\n| Usage | Condition | Relation to (a) |\n|---|---|---|\n| (a) By dimension, proposed by Mandelbrot | A nonempty separable metric space whose Hausdorff dimension is larger than its covering dimension | Holds if the Hausdorff dimension is finite and no integer. The converse fails for the Sierpiński tetrahedron, with four maps of ratio 1/2 toward the corners of a regular tetrahedron and the dimensions 2 and 1. The irrational numbers have (a) with 1 and 0 |\n| (b) Attractor | The nonempty compact set K with K=⋃ fᵢ(K) for finitely many contractions fᵢ of a complete metric space. It is self-similar, self-affine or self-conformal if the fᵢ are similarities, affine maps or conformal maps | [0,1] with the maps x/2 and (x+1)/2 does not have (a) |\n| (c) Random set | A random variable with values in the nonempty compact subsets of ℝᵈ with the Hausdorff distance, for example a Brownian path or a random subdivision | The Brownian path over the time interval [0,1] has almost surely the dimensions 2 and 1 for d ≥ 2. For d=1 it is an interval and does not have (a) |\n| (d) Limit of a conformal dynamical system | The Julia set of a rational map f of degree at least 2, which consists of the points of the Riemann sphere without a neighborhood on which the iterates of f are equicontinuous, or the limit set of an infinite discrete group of isometries of hyperbolic space, which consists of the accumulation points of an orbit on the sphere at infinity | The Julia set of z² is the unit circle and does not have (a) |\n\n**Affine maps.** The points (Σ xₖ3^(−k), Σ yₖ2^(−k)), summed over k ≥ 1 with all pairs (xₖ,yₖ) among (0,0), (1,1) and (2,0), form the attractor of three affine maps of the plane. Its Hausdorff dimension is log₂(1+2^(log₃2)) ≈ 1.350 and its box dimension is 2−log₃2 ≈ 1.369.",
+   "paras": [
+    [
+     "Evidence",
+     "Mandelbrot, *The Fractal Geometry of Nature* (1982), for (a), Hutchinson, *Fractals and self-similarity* (1981), for (b), Falconer, *Random fractals* (1986), and Mauldin and Williams, *Random recursive constructions: asymptotic geometric and topological properties* (1986), for (c), and Falconer, *Fractal Geometry*, for self-affine sets, Brownian paths and Julia sets. The inequality between covering and Hausdorff dimension is due to Szpilrajn, *La dimension et la mesure* (1937), and the formula for the affine example to McMullen, *The Hausdorff dimension of general Sierpiński carpets* (1984)."
+    ],
+    [
+     "Check",
+     "The graph of the Cantor function is the attractor of the affine maps (x/3,y/2), ((x+1)/3,1/2) and ((x+2)/3,(y+1)/2) of the point (x,y). It is a curve of length 2, so its Hausdorff and covering dimensions are both 1. It belongs to (b) and does not have (a)."
+    ]
+   ],
+   "link": {
+    "to": "G08",
+    "type": "ET02.bind-parameters",
+    "text": "take usage (b) with similarities of Euclidean space and the open set condition",
+    "reverse": "the attractors of G08 are one of four classes, and [0,1] is among them"
+   },
+   "why": "The word covers four notions that do not imply each other. The attractors of G08 are a part of one of them, and a name in a list of geometries means all of them.",
+   "witness": "(a) from a noninteger: the covering dimension is an integer or ∞ and at most the Hausdorff dimension. Tetrahedron: s solves 4·2^(−s)=1, so s=2, and the pieces of level k meet in single points, so every point has small neighborhoods with finite boundary and the covering dimension is 1. Irrational numbers: they have full Lebesgue measure and a countable base of clopen sets. Brownian path, d ≥ 2: its two-dimensional Hausdorff measure is almost surely zero, which bounds the covering dimension by 1, and it is connected with more than one point. Cantor function: step k has horizontal pieces of total length 1−(2/3)^k and 2^k slanted pieces of total length √(1+(2/3)^(2k)), with limit 2. Affine example: the rows y=0 and y=1 contain 2 and 1 digits, so the Hausdorff dimension is log₂(2^a+1^a) with a=log₃2, and the box dimension is log₂2+log₃(3/2). A definition by a noninteger dimension would exclude the tetrahedron, and (a) alone would exclude the graph of the Cantor function.",
+   "source": "Mandelbrot (1982), Hutchinson (1981), Falconer (1986), Mauldin and Williams (1986), Szpilrajn (1937) and McMullen (1984) as named in the section, and derivation"
+  },
+  {
+   "id": "I15",
+   "row": "O06-003",
+   "page": "OBJECTS_06_MEASURES",
+   "model": "Gaussian measures on vector spaces, abstract Wiener spaces and Gaussian Hilbert spaces",
+   "families": [
+    "T12",
+    "T42"
+   ],
+   "msc": [
+    "28C20",
+    "60G15",
+    "46G12"
+   ],
+   "scope": "Radon Gaussian laws, Cameron–Martin space, Gross’s condition and closed spaces of normal variables",
+   "table": {
+    "Structure": "A real locally convex Hausdorff space E with a Borel probability γ that is inner regular for compact sets, such that every continuous linear f: E → ℝ is normal or almost surely constant. On separable Fréchet spaces the regularity is automatic. Arrows are continuous affine maps that push one law to the other. Up to null sets one also uses affine maps that are measurable and defined on affine subspaces of full measure",
+    "Symmetry": "For mean zero the invertible linear maps defined almost everywhere that preserve γ form the orthogonal group O(H) of the Cameron–Martin space H below",
+    "Dimension": "dim H, which is finite or countably infinite. The support of γ is m plus the closure of H, for the mean m. If H has infinite dimension, the set m+H has measure zero",
+    "Classification": "On a given E the mean and the covariance determine the law. Up to translations and linear maps defined almost everywhere dim H is the only invariant",
+    "Realization": "On ℝⁿ these are the laws of [I03](OBJECTS_06_MEASURES.md#i03), and H is the image of Σ. Brownian path spaces are in [I04](OBJECTS_06_MEASURES.md#i04)"
+   },
+   "G": "Finitely many continuous linear functions send γ to a law of I03, and these images determine γ.",
+   "T": "For a Gaussian Hilbert space 𝓗 the space L² of the σ-algebra that it generates is the Hilbert sum of the symmetric powers of 𝓗. Orthogonal sums become tensor products.",
+   "Cn": "On complex L²(γ) the multiplications by exp(ig) for g in the space K below and the translations by H, corrected by the square root of the density, satisfy the Weyl relations.",
+   "Sch": "The images on finite-dimensional quotients of E form a projective system. Whether such a system comes from a countably additive law depends on E as well as on H.",
+   "extra": "**Mean, covariance and Cameron–Martin space.** There is one m in E with f(m)=∫ f dγ for every continuous linear f. The covariance is R(f,g)=∫ (f−f(m))(g−g(m)) dγ, and ∫ exp(if) dγ=exp(if(m)−R(f,f)/2). Let K be the closure of the functions f−f(m) in the real space L²(γ). For g in K the integral ∫ g(x)(x−m) dγ(x) is a vector h of E, which means f(h)=∫ g·(f−f(m)) dγ for all f. These vectors form H, and h gets the norm of g. This makes H a separable Hilbert space. Translation by h in E preserves the null sets of γ iff h lies in H. Otherwise the translated law and γ are mutually singular. If the vectors eₙ form an orthonormal basis of H, the corresponding gₙ in K are independent standard normal variables, and x=m+Σ gₙ(x)eₙ almost surely.\n\n**Abstract Wiener spaces.** This is the case m=0 of a separable Banach space E=B with support B. Gross starts from an injective continuous linear map j: H → B with dense image, for a separable real Hilbert space H. A Borel law on B with ∫ exp(if) dγ=exp(−‖f∘j‖²/2) for all f in the dual of B exists iff the norm ‖jx‖ on H is measurable in his sense: for every ε>0 there is an orthogonal projection P₀ of finite rank such that, for every orthogonal projection P of finite rank with PP₀=0, the standard normal vector G of the space PH satisfies ‖jG‖>ε with probability below ε. The Cameron–Martin space is then j(H). If B is a Hilbert space, the condition says that j is a Hilbert–Schmidt map.\n\n**Gaussian Hilbert spaces.** This name means a closed linear subspace 𝓗 of the real space L²(Ω,P) of a probability space in which every element is normal with mean zero, the constant 0 included. Arrows are linear isometries, and they preserve all joint laws. Two such spaces are the same iff their Hilbert dimensions agree, and every cardinal occurs. The space K above is an example of dimension dim H.",
+   "paras": [
+    [
+     "Evidence",
+     "Bogachev, *Gaussian Measures* (1998), Chs. 2 and 3, for the measures and their Cameron–Martin spaces, Gross, *Abstract Wiener spaces* (1967), and Dudley, Feldman and Le Cam, *On seminorms and probabilities, and abstract Wiener spaces* (1971), for the condition on the norm, and Janson, *Gaussian Hilbert Spaces* (1997), Chs. 1, 2 and 4, for spaces of random variables and symmetric powers."
+    ],
+    [
+     "Check",
+     "On an infinite-dimensional Hilbert space H no law satisfies ∫ exp(i⟨h,x⟩) dγ(x)=exp(−‖h‖²/2) for all h. For orthonormal eₙ the numbers ⟨eₙ,x⟩ tend to 0 for every x, so the integrals tend to 1, and the right side is exp(−1/2). For H=ℓ² let B be the completion for the norm with square Σ xₙ²/n². With independent standard normal gₙ the sum Σ gₙ²/n² has mean π²/6, so it is almost surely finite, and the law exists on B. The sum Σ gₙ² is almost surely infinite, since the mean of exp(−Σ gₙ²) over n ≤ N is 3^(−N/2)."
+    ]
+   ],
+   "link": {
+    "to": "I04",
+    "type": "ET02.bind-parameters",
+    "text": "take E the continuous paths on [0,1] from zero with uniform norm and γ the Brownian law",
+    "reverse": "classical Wiener space is one case, with H the paths of square-integrable derivative"
+   },
+   "why": "Gaussian spaces and Wiener spaces mean infinite-dimensional spaces as well. No review defined the measures, the abstract Wiener spaces or the Hilbert spaces of normal variables.",
+   "witness": "Invariant: x=m+Σ gₙ(x)eₙ writes γ as the law of a series in independent normal variables, and sending eₙ to an orthonormal basis of a second Cameron–Martin space gives the isomorphism almost everywhere. An invertible map that preserves γ acts on K by f ↦ f∘T, which preserves the L² norm. Without invertibility the shift (x₁,x₂,…) ↦ (x₂,x₃,…) on ℝ^ℕ preserves the product of standard normal laws and is not orthogonal on H=ℓ². Condition of Gross: if the law exists, the tails Rₙ of the series satisfy E‖Rₙ‖ → 0, and for a projection P orthogonal to e₁,…,eₙ the vector PG is a conditional mean of Rₙ, so E‖PG‖ ≤ E‖Rₙ‖. A definition by the law exp(−‖h‖²/2) on H itself describes nothing in infinite dimension, as the Check shows. Joint laws in 𝓗 are determined by inner products, because linear combinations are normal.",
+   "source": "Bogachev, Gaussian Measures (1998), Chs. 2 and 3, Gross, Abstract Wiener spaces (1967), Janson, Gaussian Hilbert Spaces (1997), and derivation"
+  },
+  {
+   "id": "I16",
+   "row": "O06-008",
+   "page": "OBJECTS_06_INFORMATION",
+   "model": "Manifolds with a metric, a connection and a symmetric cubic form",
+   "families": [
+    "T13",
+    "T40"
+   ],
+   "msc": [
+    "53B12",
+    "62B11",
+    "53A15"
+   ],
+   "scope": "Metric, torsion-free connection and symmetric cubic form, dual connections, relation to models",
+   "table": {
+    "Structure": "A smooth manifold M with a Riemannian metric g and a torsion-free connection ∇ on its tangent bundle such that C(X,Y,Z)=(∇_X g)(Y,Z) is symmetric in X, Y, Z. The pair (g,C) with any symmetric cubic form C is the same information, by g(∇_X Y,Z)=g(∇⁰_X Y,Z)−C(X,Y,Z)/2 with the Levi-Civita connection ∇⁰. Maps are smooth immersions that pull metric and cubic form back to metric and cubic form",
+    "Symmetry": "Diffeomorphisms that preserve g and C, and hence ∇ and its dual",
+    "Dimension": "Real dimension k. At a point the metrics form an open cone in dimension k(k+1)/2 and the cubic forms a space of dimension k(k+1)(k+2)/6",
+    "Classification": "Two are the same iff a diffeomorphism matches g and C. For C=0 this is Riemannian geometry with ∇=∇⁰. The connection ∇ is flat iff its dual is flat, and then g has the entries ∂ᵢ∂ⱼψ for a function ψ in local affine coordinates of ∇",
+    "Realization": "A regular model of [I08](OBJECTS_06_INFORMATION.md#i08) whose scores have smooth third moments gives g_ij=E[∂ᵢl ∂ⱼl] and C_ijk=E[∂ᵢl ∂ⱼl ∂ₖl] with l=log p. By a theorem of Lê every M is induced by an immersion into the positive laws on a countable set, and on a finite set if M is compact"
+   },
+   "G": "Tangent vectors test g(v,v) and C(v,v,v), which determine both forms by polarization. A submanifold inherits both.",
+   "T": "Products of manifolds carry the sums of the metrics and of the cubic forms, as independent experiments do.",
+   "Cn": "For a model the scores are vectors in L² of the law. The forms g and C alone determine no algebra of observables.",
+   "Sch": "g and C are tensor fields, so structures on the members of an open cover glue if they agree on overlaps.",
+   "extra": "**Dual connections.** The dual ∇′ of ∇ is defined by X g(Y,Z)=g(∇_X Y,Z)+g(Y,∇′_X Z). It is torsion-free, its cubic form is −C, and (∇+∇′)/2=∇⁰. The connection ∇^(α) with cubic form αC gives ∇⁰ for α=0, ∇ for α=1 and ∇′ for α=−1. For a model these are the Levi-Civita, the exponential and the mixture connection. Signs of C and α differ in the literature. In affine differential geometry g may be any nondegenerate symmetric form. For the laws equivalent to a given one Pistone and Sempi construct a Banach manifold in place of M.",
+   "paras": [
+    [
+     "Evidence",
+     "Lauritzen, *Statistical manifolds*, in *Differential Geometry in Statistical Inference* (1987), and Kurose, *Dual connections and affine geometry* (1990), for the definition, Amari and Nagaoka, *Methods of Information Geometry*, Chs. 2–3, for the connections of a model, Lê, [Monotone invariants and embeddings of statistical manifolds](https://arxiv.org/abs/math/0506163), and Ay, Jost, Lê and Schwachhöfer, *Information Geometry* (2017), for the realization by models, and Pistone and Sempi, *An infinite-dimensional geometric structure on the space of all the probability measures equivalent to a given one* (1995)."
+    ],
+    [
+     "Check",
+     "For the Bernoulli laws with success probability s the moments give g=1/(s(1−s)) and C=(1−2s)/(s²(1−s)²) in the coordinate s. Here C=−dg/ds, so s is an affine coordinate for ∇^(−1). In the coordinate θ=log(s/(1−s)) they give g=s(1−s) and C=dg/dθ, so θ is an affine coordinate for ∇^(1). On the Euclidean plane let ∇ be the connection whose only nonzero derivative of constant basis fields is ∇_{e₁}e₁=e₂. It is torsion-free, but (∇_{e₁}g)(e₁,e₂)=−1 and (∇_{e₂}g)(e₁,e₁)=0, so C is not symmetric."
+    ]
+   ],
+   "link": {
+    "to": "I08",
+    "type": "ET07.choose-model",
+    "text": "an immersion into the positive laws on a countable set realizes g and C by a statistical model",
+    "reverse": "a regular model with smooth third moments of the scores gives g and C and forgets the laws"
+   },
+   "why": "The name has two standard meanings. I08 defines families of laws, and this one keeps only the metric and the connection, which exist without any laws.",
+   "witness": "Put ∇=∇⁰+D with a symmetric tensor D. Then (∇_X g)(Y,Z)=−g(D(X,Y),Z)−g(Y,D(X,Z)). For g(D(X,Y),Z)=−C(X,Y,Z)/2 this is C, and the solution is unique, since a form that is symmetric in the first two and antisymmetric in the last two arguments is zero. The dual connection has D′=−D. In one dimension ∇ with cubic form αC has the coefficient (g′−αC)/(2g), which vanishes for α=−1 if C=−g′ and for α=1 if C=g′. A definition that only asks for a torsion-free connection would admit the example on the plane, whose dual connection has torsion.",
+   "source": "Lauritzen (1987), Kurose (1990), Amari and Nagaoka, Lê, arXiv math/0506163, and derivation for the formulas"
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P011": {
+   "state": "settled",
+   "how": "The Range line of G03 defines lower bounds in every dimension, with Hilbert spaces for κ=0. G20 defines upper bounds for every real κ, and G04 is its case κ=0."
+  },
+  "P099": {
+   "state": "settled",
+   "how": "The Evidence paragraph after G09 now names III.H.3 of Bridson–Haefliger for the boundary of geodesic rays and its invariance."
+  },
+  "P100": {
+   "state": "settled",
+   "how": "The Evidence paragraph after G09 now cites de Groot, Non-Archimedean metrics in topology (1956), for the covering dimension of ultrametric spaces. A search confirms author, title and year and the theorem that a metrizable space has a compatible ultrametric iff its covering dimension is zero."
+  },
+  "P012": {
+   "state": "settled",
+   "how": "The Range line of G14 contains structures whose ranks jump, with the Martinet field and the Grushin plane as examples and their Hausdorff dimensions 4 and 2."
+  },
+  "P101": {
+   "state": "settled",
+   "how": "The Evidence paragraph after G14 now names Chow (1939) and Rashevskii (1938) for the finite distance."
+  },
+  "P103": {
+   "state": "settled",
+   "how": "The page now names the authors and the title of arXiv 1311.1972. The dilation, the volume r⁴ and the Hausdorff dimension 4 are derived in the Check of G19, so no statement depends on the paper."
+  },
+  "P102": {
+   "state": "settled",
+   "how": "The Evidence paragraph after G18 now cites do Carmo, Ch. 3, for Riemannian geodesics and a source for every other setting."
+  },
+  "P152": {
+   "state": "settled",
+   "how": "G16 takes the locally shortest curve of constant speed, or zero acceleration where no distance is given, as the general meaning and defines the metric segment as the narrower one. Its table Settings covers Lorentzian, Finsler and horizontal geodesics."
+  },
+  "P013": {
+   "state": "settled",
+   "how": "I15 defines Gaussian measures on locally convex spaces, abstract Wiener spaces with the condition of Gross, and Gaussian Hilbert spaces. I03 and I04 point to it."
+  },
+  "P104": {
+   "state": "settled",
+   "how": "The Evidence paragraph after I06 now cites Rudin, Real and Complex Analysis, Theorem 6.19, for the correspondence between regular laws and states."
+  },
+  "P105": {
+   "state": "settled",
+   "how": "The Evidence paragraph after I14 now names §8.2 of Nielsen–Chuang for the arrows of I11."
+  },
+  "P072": {
+   "state": "settled",
+   "how": "The Range line of ZD09 defines the spectral dimension of nonunital triples, which NQ07 and FL06 use."
+  },
+  "P074": {
+   "state": "settled",
+   "how": "ZD12 takes every random vector whose integer part has finite entropy, and its Range line gives the values for normal laws."
+  }
+ },
+ "questions": {
+  "metric-spaces": {
+   "state": "answered",
+   "how": "G06 defines hyperbolicity by four points for every metric space, and G02 allows every locally finite measure with any support. Both say what the tables add, so no convention has to be chosen."
+  },
+  "geodesic": {
+   "state": "answered",
+   "how": "The Range line of G16 defines the local notion as the general meaning and the metric segment as the narrower one, and the table Settings gives the condition for every geometry of the row. One entry suffices."
+  },
+  "laws": {
+   "state": "answered",
+   "how": "The Range line of I05 defines laws on measurable spaces with total variation and Radon laws with the weak topology, and says that the table keeps the Polish case. No choice is needed."
+  },
+  "entropy": {
+   "state": "needed",
+   "how": "The manuscript asks for an object and a morphism. I10 now defines partitions with VI, the space of joint entropies, laws with their entropy and thermodynamic state spaces, each with its maps, so the author can answer with one word."
+  },
+  "unbounded-cases": {
+   "state": "answered",
+   "how": "ZD09 defines the exponent for algebras without unit and ZD12 takes every random vector whose integer part has finite entropy. The earlier definitions are special cases, so nothing has to be decided."
+  },
+  "empty-dimension": {
+   "state": "answered",
+   "how": "ZD05 now asks for a nonempty space, as ZD02, ZD04, ZD13 and ZD16 do, so it assigns no number to the empty space. ZD03 and ZD08 stand on another page and need the same clause."
+  }
+ },
+ "implications": [
+  {
+   "review": "G20",
+   "if": "X is CAT(κ)",
+   "then": "X is CAT(κ′)",
+   "on": "metric spaces, for fixed real numbers κ<κ′",
+   "converse": "fails",
+   "witness": "The unit sphere of dimension two is CAT(1). It is not CAT(0), because antipodal points are joined by infinitely many segments and CAT(0) spaces are uniquely geodesic."
+  },
+  {
+   "review": "G20",
+   "if": "X is CAT(κ)",
+   "then": "X has curvature ≤ κ",
+   "on": "metric spaces, κ real",
+   "converse": "fails",
+   "witness": "The circle of length 1 with arc distance is locally a segment, so it has curvature ≤ 1. It is CAT(1) only if its length is at least 2π. The three arcs of length 1/3 violate the comparison."
+  },
+  {
+   "review": "G06",
+   "if": "every geodesic triangle of X is δ-thin for one δ",
+   "then": "one δ′ satisfies the condition on four points",
+   "on": "geodesic metric spaces",
+   "converse": "holds",
+   "witness": "Both constants bound each other by a fixed factor on geodesic spaces. Without geodesics the statement fails: the graph of y=abs(x) with the distance of the plane has only degenerate triangles, and the points (±t,t), (±2t,2t) violate the condition for every δ′."
+  },
+  {
+   "review": "G21",
+   "if": "the Hausdorff dimension of X is finite and no integer",
+   "then": "the Hausdorff dimension of X is larger than its covering dimension",
+   "on": "nonempty separable metric spaces",
+   "converse": "fails",
+   "witness": "The Sierpiński tetrahedron, the attractor of four similarities of ratio 1/2 toward the corners of a regular tetrahedron, has Hausdorff dimension log 4/log 2=2 and covering dimension 1."
+  },
+  {
+   "review": "G16",
+   "if": "c is a metric segment",
+   "then": "c is a geodesic",
+   "on": "metric spaces",
+   "converse": "fails",
+   "witness": "A great circle of the unit sphere traversed once with unit speed is locally shortest. Its ends coincide after length 2π, so the equation d(c(s),c(t))=abs(s−t) fails for s=0 and t=2π."
+  },
+  {
+   "review": "G16",
+   "if": "c is the projection of a normal solution of Hamilton’s equations",
+   "then": "c is horizontal of constant speed and locally shortest",
+   "on": "sub-Riemannian manifolds",
+   "converse": "fails",
+   "witness": "Montgomery, Abnormal minimizers (1994), constructs a rank two field on a three-dimensional manifold with a shortest horizontal curve that is no such projection."
+  },
+  {
+   "review": "I02",
+   "if": "the total mass of the measure algebra is finite",
+   "then": "every Boolean homomorphism out of it that preserves μ also preserves suprema of sequences",
+   "on": "measure algebras",
+   "converse": "fails",
+   "witness": "The algebra {0,1} with μ(1)=∞ has infinite mass, and every homomorphism out of it preserves suprema of sequences, since a sequence has only two possible values. For counting measure on ℕ the conclusion fails, as the map with a nonprincipal ultrafilter shows."
+  },
+  {
+   "review": "I05",
+   "if": "μₙ converges to μ in total variation",
+   "then": "μₙ converges weakly to μ",
+   "on": "Radon laws on a completely regular Hausdorff space",
+   "converse": "fails",
+   "witness": "On ℝ the point masses at 1/n converge weakly to δ₀, because f(1/n) → f(0) for continuous f. Their total variation distance to δ₀ is 1 for every n, as the set {0} shows."
+  },
+  {
+   "review": "I16",
+   "if": "∇ is flat",
+   "then": "the dual connection ∇′ is flat",
+   "on": "statistical manifolds (M,g,∇)",
+   "converse": "holds",
+   "witness": "The curvatures satisfy g(R(X,Y)Z,W)=−g(Z,R′(X,Y)W), and the dual of ∇′ is ∇. For the positive laws on n outcomes both the exponential and the mixture connection are flat. The mean ∇⁰ of two flat dual connections need not be flat: for the normal laws it has constant curvature −1/2."
+  },
+  {
+   "review": "ZD12",
+   "if": "log(1+abs(X)) has finite mean",
+   "then": "floor(X) has finite Shannon entropy",
+   "on": "random vectors in ℝᵈ",
+   "converse": "fails",
+   "witness": "Let X take the value 2^(2^k) with probability 2^(−k) for k ≥ 1. The entropy is Σ k·2^(−k)·log 2=2 log 2, and the mean of log X is Σ 2^(−k)·2^k·log 2=∞."
+  }
+ ],
+ "tests": [
+  {
+   "review": "G06",
+   "title": "Four points: a free group passes, the square grid and the graph of the absolute value fail",
+   "code": "from itertools import product\nfrom math import isqrt\ndef gap(d,P):\n    \"largest difference of the two largest sums over four points, which has to stay below 2*delta\"\n    best=0\n    for x,y,z,w in product(P,repeat=4):\n        s=sorted((d(x,y)+d(z,w),d(x,z)+d(y,w),d(x,w)+d(y,z)))\n        best=max(best,s[2]-s[1])\n    return best\ninv={'a':'A','A':'a','b':'B','B':'b'}\nW=['']+list(inv)+[u+v for u in inv for v in inv if v!=inv[u]]\ndef word(u,v):\n    k=0\n    while k<min(len(u),len(v)) and u[k]==v[k]: k+=1\n    return len(u)+len(v)-2*k\nassert gap(word,W)==0                                    # free group, elements only, no geodesics\ngrid=lambda u,v:abs(u[0]-v[0])+abs(u[1]-v[1])\nassert [gap(grid,[(0,0),(t,0),(0,t),(t,t)]) for t in (1,5,20)]==[2,10,40]\n# Tempting: every space that is quasi-isometric to the line satisfies the condition.\nplane=lambda u,v:isqrt(10**12*((u[0]-v[0])**2+(u[1]-v[1])**2))   # millionths, rounded down\ng=[gap(plane,[(t,t),(-t,t),(2*t,2*t),(-2*t,2*t)]) for t in (1,10,100)]\nassert g[1]>3*10**6 and g[2]>32*10**6 and not max(g)<=g[0]"
+  },
+  {
+   "review": "G14",
+   "title": "Weighted sums of the bracket flag jump for the Martinet and the Grushin fields",
+   "code": "from fractions import Fraction as F\ndef mul(p,q):\n    r=[0]*(len(p)+len(q)-1)\n    for i,a in enumerate(p):\n        for j,b in enumerate(q): r[i+j]+=a*b\n    return r\ndef der(p): return [i*a for i,a in enumerate(p)][1:] or [0]\ndef sub(p,q): n=max(len(p),len(q)); return [a-b for a,b in zip(p+[0]*(n-len(p)),q+[0]*(n-len(q)))]\ndef br(V,W): return [sub(mul(V[0],der(w)),mul(W[0],der(v))) for v,w in zip(V,W)]  # coefficients depend on x only\ndef rank(M):\n    M=[[F(a) for a in r] for r in M]; k=0\n    for c in range(len(M[0])):\n        p=next((i for i in range(k,len(M)) if M[i][c]),None)\n        if p is None: continue\n        M[k],M[p]=M[p],M[k]\n        for i in range(k+1,len(M)): f=M[i][c]/M[k][c]; M[i]=[a-f*b for a,b in zip(M[i],M[k])]\n        k+=1\n    return k\ndef total(D,x):\n    new=L=D; d=[0]\n    while d[-1]<len(D[0]): d.append(rank([[sum(c*x**i for i,c in enumerate(p)) for p in V] for V in L])); new=[br(V,W) for V in D for W in new]; L=L+new\n    return sum(i*(d[i]-d[i-1]) for i in range(1,len(d)))\nmartinet=[[[1],[0],[0]],[[0],[1],[0,0,1]]]; grushin=[[[1],[0]],[[0],[0,1]]]; heisenberg=[[[1],[0],[0]],[[0],[1],[0,1]]]\nassert [total(martinet,x) for x in (3,0)]==[4,5] and [total(grushin,x) for x in (3,0)]==[2,3]\nassert total(heisenberg,0)==total(heisenberg,3)==4 and not total(martinet,0)==total(martinet,3)  # tempting: one sum for the whole space"
+  },
+  {
+   "review": "I16",
+   "title": "The mixture connection has cubic form −C and is flat in the probabilities",
+   "code": "from fractions import Fraction as F\nclass D:                                   # dual numbers a+b*e, e*e=0, give exact derivatives\n    def __init__(s,a,b=0): s.a,s.b=F(a),F(b)\n    def __add__(s,o): return D(s.a+o.a,s.b+o.b)\n    def __mul__(s,o): return D(s.a*o.a,s.a*o.b+s.b*o.a)\n    def inv(s): return D(1/s.a,-s.b/s.a**2)\ndef moment(p,idx):                         # E of the product of the scores, laws p0,p1,p2, coordinates p1,p2\n    t=D(0)\n    for o in range(3):\n        f=p[o]\n        for i in idx: f=f*(p[o].inv() if o==i else D(-1)*p[0].inv() if o==0 else D(0))\n        t=t+f\n    return t\nP=[F(1,2),F(1,3),F(1,6)]\ndef at(k): return [D(P[0],-1 if k else 0)]+[D(P[i],1 if i==k else 0) for i in (1,2)]\ndg=lambda k,i,j: moment(at(k),(i,j)).b\nC=lambda i,j,k: moment(at(0),(i,j,k)).a\nR=[(i,j,k) for i in (1,2) for j in (1,2) for k in (1,2)]\ndef coeff(al,i,j,k): return (dg(i,j,k)+dg(j,i,k)-dg(k,i,j))/2-F(al)*C(i,j,k)/2\nassert all(dg(k,i,j)==-C(i,j,k) for i,j,k in R)\nassert all(coeff(-1,*t)==0 for t in R)      # the mixture connection is flat in the coordinates p1,p2\nassert any(coeff(1,*t)!=0 for t in R) and any(coeff(0,*t)!=0 for t in R)  # tempting: the other sign"
+  },
+  {
+   "review": "I15",
+   "title": "A sum of squares of normal variables with weights 1/n² is finite, with weights 1 it is not",
+   "code": "from fractions import Fraction as F\n# E exp(-sum g_n^2 w_n) = prod (1+2 w_n)^(-1/2) for independent standard normal g_n.\ndef product_of(w,N):\n    p=F(1)\n    for n in range(1,N+1): p*=1+2*w(n)\n    return p\n# Weights 1/n^2: the product stays bounded, so the sum is finite with positive probability.\nP=[product_of(lambda n:F(1,n*n),N) for N in (10,50,200)]\nassert P[0]<P[1]<P[2]<10\nassert sum(F(1,n*n) for n in range(1,201))<2          # mean of the sum over n<=200\n# Tempting: the same law lives on l^2 itself. Weights 1 give 3^N, so E exp(-sum) tends to 0.\nQ=[product_of(lambda n:F(1),N) for N in (10,50,200)]\nassert Q==[3**10,3**50,3**200] and not Q[2]<10**90"
+  },
+  {
+   "review": "G08",
+   "title": "Overlapping maps: the equation for s counts words, the attractor has fewer pieces",
+   "code": "from fractions import Fraction as F\n# maps x/3, (x+2)/3 and x/9: images of 0 under all words with total ratio 3^-k\nL=[[F(0)]]\nfor k in range(1,11):\n    L.append([y/3 for y in L[k-1]]+[(y+2)/3 for y in L[k-1]]+([y/9 for y in L[k-2]] if k>1 else []))\nwords=[len(l) for l in L]; pieces=[len(set(l)) for l in L]\nassert pieces==[2**k for k in range(11)]                       # growth 2, dimension log 2/log 3\nassert all(words[k]==2*words[k-1]+words[k-2] for k in range(2,11))  # growth 1+sqrt(2), the number s\n# Tempting: the equation for s counts the pieces of the attractor.\nassert (words[10],pieces[10])==(5741,1024) and not words[10]==pieces[10]"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "O05-008",
+    "G21",
+    "Q03-005"
+   ],
+   "text": "G21 lists four uses of the word fractal and a text has to name the one it means. The entry counts as resolved because the manuscript lists fractals as a kind of metric space and every use is now defined. If one meaning is wanted, condition (a) is the only one that applies to a metric space without a construction."
+  },
+  {
+   "refs": [
+    "O05-002",
+    "O05-008",
+    "G02",
+    "G21"
+   ],
+   "text": "The paragraph on O05 in COVERAGE_MATRIX.md says that the metric-measure model uses full-support probability measures and the fractal model self-similar sets with the open set condition. It should now add the Range line of G02 and the section G21, and name G20 for upper curvature bounds."
+  },
+  {
+   "refs": [
+    "NQ07",
+    "FL06",
+    "ZD09"
+   ],
+   "text": "NQ07 speaks of the localized spectral dimension 2m, and the last row of the table in FL06 cites ZD09 for the localized flat Moyal convention. Both can now link to the Range line of ZD09, which defines it."
+  },
+  {
+   "refs": [
+    "T12",
+    "I04",
+    "I05",
+    "I15",
+    "ZD12"
+   ],
+   "text": "T12 takes finite probability spaces as its working scope. I15 is linked to it and lives on infinite-dimensional spaces, as I04, I05 and ZD12 do on infinite ones. The Structure row of T12 could speak of probability spaces with measurable maps that push law to law and keep the finite ones as worked model."
+  },
+  {
+   "refs": [
+    "O06-003",
+    "O06-004",
+    "O06-010",
+    "I10",
+    "I15"
+   ],
+   "text": "The paragraph on O06 in COVERAGE_MATRIX.md says that the Gaussian and Wiener examples use a finite-dimensional centered law and classical real paths, and that I10 interprets entropy spaces by partitions. It should now name I15 and I16 and say that I10 lists four uses."
+  },
+  {
+   "refs": [
+    "ZD03",
+    "ZD08",
+    "ZD05"
+   ],
+   "text": "ZD03 and ZD08 take a supremum or a difference that is not defined for the empty object. One clause that asks for a nonempty scheme or stack would make the table of dimensions uniform with ZD02, ZD04, ZD05, ZD13 and ZD16."
+  },
+  {
+   "refs": [
+    "T40",
+    "I08",
+    "I16"
+   ],
+   "text": "T40 takes the positive simplex on n outcomes as its working scope. I16 has no sample space, and the Range line of I08 allows infinite ones. A wider Structure row of T40 could name families of laws together with manifolds that carry the Fisher metric and the cubic form."
+  }
+ ]
+}

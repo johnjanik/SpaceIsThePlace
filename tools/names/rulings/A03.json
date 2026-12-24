@@ -1,0 +1,26 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "The metric-measure model uses full-support probability measures and the fractal model uses self-similar sets satisfying the open set condition.",
+   "new": "The table of G02 takes probability measures of full support, and its Range line every locally finite measure. G04 and G20 treat upper curvature bounds. G08 works self-similar sets with the open set condition, and G21 defines the other uses of the word fractal.",
+   "kind": "reference",
+   "why": "The note described the worked models only, and G20 and G21 were missing.",
+   "witness": "Lebesgue measure on ℝⁿ satisfies the Range line of G02 and not the table. The Julia set of z² belongs to use (d) of G21 and is no example of G08 with the Euclidean similarities named there.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "I10 interprets entropy spaces using variation of information on finite partitions. I13 treats Shannon entropy as an invariant. Gaussian and Wiener examples use a finite-dimensional centered law and classical real Brownian paths respectively.",
+   "new": "I10 works partitions with variation of information and defines three other uses of the name entropy spaces. I13 treats Shannon entropy as an invariant. The tables of the Gaussian and Wiener reviews use a finite-dimensional centered law and classical real Brownian paths, and I15 defines Gaussian measures on vector spaces of any dimension. I08 defines statistical models and I16 manifolds with a metric, a connection and a cubic form.",
+   "kind": "reference",
+   "why": "The note named one reading of entropy spaces and only the finite-dimensional Gaussian case.",
+   "witness": "The four usages stand in I10 with their maps. Wiener measure is a Gaussian measure in the sense of I15 and has no density on a finite-dimensional space.",
+   "source": "Derivation"
+  }
+ }
+]

@@ -1,0 +1,348 @@
+{
+ "batch": "A07",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again: a Hopf surface has universal cover ℂ²∖{0} and b₁ = 1, a primary Kodaira surface has universal cover ℂ² and b₁ = 3. A principal bundle with Chern class zero is a complex torus, so the condition in the row is needed. Kodaira I and II were found for the two classes, and Barth, Hulek, Peters and Van de Ven for the names in this sense."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Exact ranks of d on the invariant forms give the Betti numbers 1, 3, 4, 3, 1. The commutator (0,0,1) generates the center of the integer lattice, so H₁ = ℤ³, while the lattices Γₙ×ℤ give ℤ³⊕ℤ/n. Thurston (1976) was found for this example."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "53C26 is the MSC2020 code for hyperkähler and quaternionic Kähler geometry, and the changed row uses it."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "S⁴, the Riemannian Schwarzschild metric and Eguchi–Hanson separate the uses as stated. The use with a constant Λ is that of Gibbons and Hawking (1979), and Gibbons and Pope apply the name to ℂℙ² with Λ > 0. The hyperkähler use with finite energy is that of Sun and Zhang."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "A gravitational instanton is a connected oriented four-manifold M with a complete Riemannian metric g that satisfies Ric = Λg for a constant Λ. This is the widest use of the name for solutions without matter fields. The narrower uses add conditions, and in the table each use implies the one above it. Two instantons are the same if an isometry that preserves the orientation identifies them, in (c) an isometry that respects the ordered triple of complex structures.\n\n| Use | Conditions on the complete metric g | Example that satisfies it and not the next |\n|---|---|---|\n| (a) | Ric = Λg for a constant Λ, and M may be compact | The round S⁴ with Λ > 0 |\n| (b) | M is noncompact, Ric = 0, and the integral of ‖Rm‖², the energy, is finite | The Riemannian Schwarzschild metric on ℝ²×S² |\n| (c) | (b), and g is hyperkähler as in [N10](OBJECTS_08_HERMITIAN.md#n10) | Taub–NUT on ℝ⁴ and Eguchi–Hanson on the cotangent bundle of S² satisfy all three |\n\nThe usual meaning in mathematics is (c), and a text has to say which use it follows. Some authors also exclude flat metrics, leave out the integral in (b), or ask in (c) for curvature that decays faster than r⁻². The phrase self-dual and Ricci-flat is weaker than hyperkähler if M is not simply connected, because it gives the parallel triple only on the universal cover. Instantons of gauge theory are connections and not metrics, see [MD21](OBJECTS_17_GAUGE.md#md21).\n\nThe nonflat metrics in (c) have ends of six kinds (Sun and Zhang). The volume of a ball of large radius r grows like a power of r with exponent 4 for ALE, 3 for ALF, 2 for ALG and ALG∗, 4/3 for ALH∗ and 1 for ALH. An ALE end looks like ℝ⁴/Γ for a finite subgroup Γ of SU(2), an ALF end is a circle bundle over the end of ℝ³ or of ℝ³ modulo ±1, and an ALH end is a half line times a flat three-torus. Many examples come from the ansatz of Gibbons and Hawking. Take k ≥ 1 different points p₁, …, p_k in ℝ³, a constant ε ≥ 0 and V = ε + Σ 1/(2‖x−pᵢ‖). On the circle bundle over ℝ³∖{p₁, …, p_k} with connection form dθ+A, where θ has period 2π and dA = ★dV, the metric V‖dx‖² + V⁻¹(dθ+A)² extends over one more point for each pᵢ. For ε = 0 the end is ALE with Γ cyclic of order k, flat ℝ⁴ for k = 1 and Eguchi–Hanson for k = 2. For ε > 0 it is ALF, and k = 1 is the Taub–NUT metric.\n\nThe Schwarzschild metric is g = f dτ²+f⁻¹dr²+r²g_S with f = 1−2m/r, r ≥ 2m > 0, the round metric g_S of the unit sphere and τ of period 8πm, the only period for which it is smooth at r = 2m. It is complete and Ricci-flat with ‖Rm‖² = 48m²/r⁶, and the integral of ‖Rm‖² is 64π², which is 32π² times the Euler number 2. The isometry τ ↦ −τ reverses the orientation and exchanges the two halves of the Weyl curvature. For a hyperkähler metric one half vanishes. Then both would vanish and g would be flat, so g does not satisfy (c).\n\n**Placement.** The 19 and 38 measurements",
+   "why": "Two gaps are closed. The objects are oriented, so sameness in (a) and (b) needs isometries that preserve the orientation. The ansatz needs the period 2π for θ: with V = 1/(2ρ) and ρ = R²/2 the metric is dR²+R²(g_S/4+(dθ+A)²), the fibers of the unit three-sphere have length 2π, and every other period leaves cone points. The rest was derived again: the period 8πm, the integral 64π² = 32π²·2, the flux −2π, and the growth exponents 4, 3, 2, 4/3 and 1, which the literature on the six kinds of ends confirms."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "From z₁z₂ = λz₂z₁ and z₁z̄₂ = λ̄z̄₂z₁ the elements z₁z̄₁ and z₂z̄₂ commute with all generators, while the Moyal algebra with invertible θ has trivial center. Brain and van Suijlekom treat the two planes in separate sections."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again: 3·2−3+2 = 5 for 𝓜₂,₂, dimension 5 for (ℂ×)⁵, and 5−1 = 4 for its quotient stack by GL₁, which acts trivially. The general definition is in LC12 as the row says."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": "The words higher moduli have at least three meanings in use. First, moduli spaces and stacks of dimension five and above, where a moduli problem is as in [MD01](OBJECTS_17_FUNCTORS.md#md01) and the dimension as in [ZD08](CLASSIFIERS_03_MODULI.md#zd08). For algebraic moduli over ℂ this is the complex dimension, for instance five for 𝓜₂,₂ and six for 𝒜₃, and smooth analytic charts have twice as many real coordinates. The moduli space of SU(2) instantons of charge one on the round S⁴ in [MD21](OBJECTS_17_GAUGE.md#md21) has real dimension five.\n\nSecond, moduli of varieties of higher dimension. Fix n ≥ 2 and a polynomial P. The objects over a base S are smooth proper morphisms X → S with geometrically connected fibers of dimension n, together with a polarization, which is a section of the relative Picard sheaf of X over S that is étale locally on S the class of a relatively ample line bundle with Hilbert polynomial P. The arrows are isomorphisms over S that respect the polarizations. Conditions on the fibers give polarized K3 surfaces ([MD10](OBJECTS_17_POLARIZED.md#md10)), hyperkähler fourfolds ([MD16](OBJECTS_17_POLARIZED.md#md16)) and sextic fourfolds ([MD17](OBJECTS_17_POLARIZED.md#md17)). For abelian varieties of dimension g ≥ 2 one adds a zero section and replaces the polarization by the homomorphism to the dual abelian variety that it defines, as in [MD09](OBJECTS_17_CURVES.md#md09).\n\nThird, moduli problems with higher symmetries. They assign to a ring an ∞-groupoid in place of a groupoid and satisfy descent for étale covers, as in [PR11](CLASSIFIERS_05_DESCENT.md#pr11), so automorphisms have automorphisms of their own. The object K(𝔾ₘ,2) of [ST13](OBJECTS_15_GERBES.md#st13), which classifies gerbes banded by 𝔾ₘ, is an example.\n\nThe meanings are independent. 𝓜₂,₂ is higher only in the first sense, 𝒜₂ with complex dimension three only in the second, and K(𝔾ₘ,2) only in the third. Polarized K3 surfaces with dimension 19 satisfy the first and the second. In each sense two moduli problems are the same if there is an equivalence between them that is natural in the base.\n\n**Placement.** Use five for the specified bases.",
+   "why": "The sentence about floors contradicts FL08, where 𝓜₂ and 𝒜₂ of complex dimension three stand on floor six because their charts have six real coordinates. The new text says which dimension is counted and adds the real case 8·1−3 = 5 of MD21. The three definitions, the numbers 5, 6 and 3 and the separating examples were derived again and hold."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "new": "| Quintic and rigid Calabi–Yau threefolds | 14J32 14J70 | ZD02 | A smooth quintic in ℙ⁴ has dimension 4−1 over ℂ, see [SX34](SUPPLEMENTAL_08_COMPLEX.md#sx34). A rigid Calabi–Yau threefold has H¹ of the tangent sheaf zero, hence only trivial small deformations, and still real dimension six, see [SX33](SUPPLEMENTAL_08_COMPLEX.md#sx33). |",
+   "why": "H¹(X,T_X) = 0 makes every small deformation trivial. The words no deformations claim more, because every manifold has trivial ones. The dimensions 101 for every smooth quintic and 0 for a rigid threefold were derived again."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The row now announces the three uses that the paragraphs below define. The rest of the row is unchanged."
+  },
+  {
+   "index": 10,
+   "verdict": "amend",
+   "new": "The words noncommutative threefold have at least three uses. First, a noncommutative projective scheme in the sense of Artin and Zhang: the category of finitely generated graded right modules over a noetherian connected graded algebra A of Gelfand–Kirillov dimension four, modulo the finite-dimensional ones, with the image of A and the shift of the grading. A noetherian Artin–Schelter regular algebra A of global dimension four with the Hilbert series (1−t)⁻⁴ gives a quantum ℙ³, and polynomials in four variables give the coherent sheaves on ℙ³.\n\nSecond, a smooth proper dg category over ℂ whose Serre functor is the shift [3], also called a noncommutative Calabi–Yau threefold. For a smooth projective threefold X the category Perf(X) has the Serre functor E ↦ E⊗K_X[3], so it is an example exactly when K_X is trivial. The part of Perf(X) that is orthogonal to 𝒪, 𝒪(1), …, 𝒪(5) for a smooth cubic sevenfold X is an example too (Kuznetsov), and it is Perf(Y) for no smooth projective threefold Y.\n\nThird, a spectral triple of dimension six, the real dimension of a complex threefold, for instance an isospectral deformation of a closed spin six-manifold with an isometric torus action as in [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10).\n\nThe uses differ. ℙ³ belongs to the first one, and Perf(ℙ³) has the Serre functor E ↦ E(−4)[3], so ℙ³ does not belong to the second. The first two have neither a metric nor a Dirac operator. Two objects are the same if there is an equivalence of categories that respects the image of A and the shift in the first use, a Morita equivalence of dg categories in the second, and a unitary equivalence of spectral triples in the third.\n\n**Placement.** Six applies to the underlying real charts.",
+   "why": "The first sentence asks for a noetherian algebra. It is not known that every Artin–Schelter regular algebra of global dimension four is noetherian, so the example needs the word. Derived again: the Serre functor of the orthogonal part for a cubic sevenfold is [3], its Hochschild homology in degree zero has dimension 8−6 = 2, and a projective threefold with trivial canonical bundle gives at least 4. Iliev and Manivel also treat this category as a noncommutative Calabi–Yau threefold."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "The values h(h−1)/2 modulo 28 were listed: ten nonzero classes up to sign, and 2, 5, 9, 12 are missing. Kervaire and Milnor for the order 28, Eells and Kuiper for the invariant and Grove and Ziller for 10 of 14 were found with these numbers."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "The row names the three uses that the paragraphs define, and the first two are NQ16 and NQ24. Woronowicz (1987) and Podleś (1995) were found."
+  },
+  {
+   "index": 13,
+   "verdict": "amend",
+   "new": "Octonionic geometry studies manifolds whose tangent spaces are modeled on the octonions 𝕆 of [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19). The usual linear models are the imaginary octonions with the group G₂ = Aut(𝕆) in dimension seven, 𝕆 with the group Spin(7), which the left multiplications by imaginary units generate, in dimension eight, and 𝕆² with the group Spin(9), which consists of the rotations that permute the octonionic lines, in dimension sixteen. The split octonions give corresponding models with indefinite metrics. An object is a smooth manifold with a smooth identification of its tangent spaces with the model up to its group, which is a reduction of the frame bundle to this group. Maps are local diffeomorphisms that respect these identifications, and two structures on M are the same if a diffeomorphism of M carries one to the other. That the structure is parallel for its metric is an extra condition.\n\nIn dimension seven the structure is a smooth family of products on the fibers ℝ ⊕ TₓM such that each fiber is isomorphic to 𝕆 with real part ℝ and imaginary part TₓM. For tangent vectors v·w = −⟨v,w⟩+v×w, and φ(u,v,w) = ⟨u×v,w⟩ is a positive three-form. It determines the product, because the stabilizer of the model form in GL₇(ℝ) is G₂. So these are the structures of [N16](OBJECTS_08_HOLONOMY.md#n16), and M has one exactly when it is orientable and spin. Dimension eight is [N27](OBJECTS_08_HOLONOMY.md#n27), and the Cayley plane of [FL16](CLASSIFIERS_04_EXCEPTIONAL.md#fl16) is the main example in dimension sixteen.\n\nThe name quantum G₂ space has at least three uses. First, a deformation of a seven-manifold with a G₂ structure along a torus of symmetries of this structure, as in [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16). Second, the compact quantum group of type G₂ in [NQ24](OBJECTS_19_QUANTUM.md#nq24), whose classical dimension is fourteen. Third, a quantum homogeneous space of this quantum group: a unital C∗-algebra with a coaction of the quantum group that is ergodic, which means that only the scalars are invariant. Two of these are the same if an isomorphism of the algebras respects the coactions. For the classical group G₂ and commutative algebras these are the quotients G₂/K by closed subgroups K, for instance S⁶ = G₂/SU(3). Only the first use gives dimension seven, because G₂ has no closed subgroup of dimension seven.\n\n**Placement.** Keep the seven-dimensional representation",
+   "why": "The classical group G₂ also acts ergodically on noncommutative algebras, for instance by conjugation on the complex matrices of size seven, because its representation on ℂ⁷ is irreducible. So the quotients G₂/K are the case of commutative algebras. Derived again: product and three-form determine each other, the left multiplications by imaginary units generate Spin(7), and a compact group of rank at most two has dimension 0, 1, 2, 3, 4, 6, 8, 10 or 14, so 7 does not occur. The description of Spin(9) by octonionic lines is the theorem of Gluck, Warner and Ziller."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Every work that this edit adds was found with this author, title and year, and each treats the subject beside which it stands. The arXiv numbers 2310.14387, 2108.12991, 2110.06498, math/0404373, 1509.07657, 1005.2820, math/0303153 and 1810.06288 belong to these titles."
+  }
+ ],
+ "new": [
+  {
+   "id": "SX30",
+   "verdict": "accept",
+   "why": "Derived again: the extension over 0, Aut(X) = N(G)/G and GL₂(ℂ) for a scalar, b₁ = 1 and b₂ = 0 also for secondary surfaces, Pic(X) = Hom(G,ℂ×) with the five lemma, the centralizers of dimension 2 and 4 with χ(T_X) = 0, the invariant function zᵏ/wˡ, and the orbits of (2z,w/2). S¹×ℝP³, Inoue surfaces and secondary Kodaira surfaces do not break the definition, and the text treats all three. All sources were found, among them the erratum of Kato (1989) and the theorem on surfaces with b₂ = 0."
+  },
+  {
+   "id": "SX31",
+   "verdict": "accept",
+   "why": "Recomputed exactly: the Betti numbers 1, 3, 4, 3, 1, dφ₂ = −(i/2)φ₁∧φ̄₁, σ∧σ̄ ≠ 0 and ω = −Im σ. The complex structure equals the normal form of SX32 with n = 1, the fiber lattice spanned by 2i and 2 and the base ℂ/ℤ[i]. Lattices of H×ℝ are Γₙ×ℤ with H₁ = ℤ³⊕ℤ/n. The use of the name for all n was found in the literature. The other pairing e₁∧e₂+e₃∧e₄ is not closed, as the text says."
+  },
+  {
+   "id": "SX32",
+   "verdict": "amend",
+   "fix": {
+    "Cn": "For every Hermitian metric the ∂̄-harmonic forms of type (1,0) have dimension 1 and those of type (0,1) dimension 2, so complex conjugation does not exchange these spaces."
+   },
+   "why": "Complex conjugation carries forms of type (1,0) to type (0,1), so the claim that the dimensions 1 and 2 refute is that it exchanges the two spaces. Derived again: the classification by n, the j-invariant of B and q, the commutator nβ₁, the Hodge numbers 1, 2 and 1, h¹(T_X) = 2 and the secondary surfaces with b₁ = 1. Borcea (1984) was found for the moduli."
+  },
+  {
+   "id": "SX33",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "A rigid Calabi–Yau threefold is a compact connected Kähler threefold X with c₁(X) = 0 in H²(X,ℝ) and H¹(X,T_X) = 0. It then has trivial canonical bundle, and every Ricci-flat Kähler metric on it has holonomy equal to SU(3), so the five conditions of [N29](OBJECTS_08_HERMITIAN.md#n29) for the word Calabi–Yau agree here. Maps are holomorphic maps"
+    },
+    "extra": "[N29](OBJECTS_08_HERMITIAN.md#n29) lists five conditions (a) to (e) for compact Kähler manifolds, from c₁ = 0 in real cohomology to holonomy equal to SU(m), and each implies the ones before it. For threefolds with H¹(X,T_X) = 0 the weakest one implies the strongest. By Beauville's theorem X has a finite unramified Galois cover Y, with group G, that is a complex torus, a product of an elliptic curve and a K3 surface, or simply connected with holonomy SU(3), and H¹(X,T_X) is the G-invariant part of H¹(Y,T_Y). In the first two cases a finite group that acts freely always leaves a nonzero invariant class, so only the third case remains. There the volume form is invariant under G as well. If K_X is trivial, the Euler number excludes the first two cases at once: it is 2(h¹·¹−h²·¹) = 2h¹·¹ > 0 for X, and a torus and the product of an elliptic curve and a K3 surface have Euler number 0.\n\nThe condition H¹(X,T_X) = 0 excludes first-order deformations. By the theorem of Bogomolov, Tian and Todorov the space of small deformations is smooth of dimension h¹(X,T_X), so the condition holds exactly when every small deformation of X is trivial.\n\nIn the example ζ has three fixed points on E, hence 27 on E³. One blows up these points of E³ and divides afterwards. The quotient Z is smooth and projective, and each singular point is replaced by ℙ² with normal bundle 𝒪(−3). The form dz₁∧dz₂∧dz₃ is invariant because ζ³ = 1, and on Z it has neither zeros nor poles. Z is simply connected, because each element of the group of affine maps that defines the quotient and has linear part ζ fixes a point. The group GL₃(ℤ[ζ]) acts on E³ and commutes with ζ, so Aut(Z) is infinite.\n\nSimple connectivity, which many authors add to the definition of a Calabi–Yau manifold, is an extra condition here. Let s = (1+2ζ)/3, a point of order three on E that ζ fixes. The map (z₁,z₂,z₃) ↦ (z₁+s, ζz₂+s, ζ²z₃+s) of E³ commutes with ζ and gives an automorphism g of order three of Z without fixed points. It preserves the volume form, so the quotient of Z by the powers of g is a rigid Calabi–Yau threefold with fundamental group ℤ/3, h¹·¹ = 12 and Euler number 24.\n\nNo compact Kähler threefold can have the Hodge numbers of X with h¹·¹ and h²·¹ exchanged, because h¹·¹ = 0 leaves no Kähler class. In this sense a rigid threefold has no mirror threefold.",
+    "paras": [
+     [
+      "Evidence",
+      "Definition. The condition h²·¹ = 0 is the usual one, see Gouvêa and Yui, [Rigid Calabi–Yau threefolds over ℚ are modular](https://arxiv.org/abs/0902.1466) (2011). The example is treated by Candelas, Derrick and Parkes, [Generalized Calabi–Yau manifolds and the mirror of a rigid manifold](https://arxiv.org/abs/hep-th/9304045) (1993), and by Filippini and Garbagnati, [A rigid Calabi–Yau 3-fold](https://arxiv.org/abs/1102.1854) (2011), who credit Beauville. Schoen, *On fiber products of rational elliptic surfaces with section* (1988), has further ones. For smooth deformation spaces see Tian (1987) and Todorov (1989). The agreement of the five conditions is derived from the covering theorem of Beauville, *Variétés kähleriennes dont la première classe de Chern est nulle* (1983). It fits the result of Bauer and Gleissner, [Towards a classification of rigid product quotient varieties of Kodaira dimension 0](https://arxiv.org/abs/2101.06925) (2021), that free rigid diagonal actions on products of elliptic curves need dimension at least four."
+     ],
+     [
+      "Check",
+      "On H^{p,q}(E³) the scalar ζ acts by ζ^{p−q} up to conjugation. Invariant classes have p−q divisible by three: dimension 1 for (0,0), (3,3), (3,0) and (0,3), dimension 9 for (1,1) and (2,2), and nothing for (2,1). Each of the 27 planes adds one class of type (1,1) and one of type (2,2). So h¹·¹ = 9+27 = 36, h²·¹ = 0 and the Euler number is 72. A direct count agrees: (0−27)/3+27·3 = 72. For the group of order four that changes the signs of two coordinates at a time, the forms dzᵢ∧dzⱼ∧dz̄ₖ with three different indices are invariant, so h²·¹ ≥ 3 and the resolution is not rigid. The automorphism g above keeps three of the nine classes of type (1,1) on E³, those of dzᵢ∧dz̄ᵢ, and permutes the 27 planes in nine orbits. So the quotient by g has h¹·¹ = 3+9 = 12 and Euler number 72/3 = 24."
+     ]
+    ],
+    "source": "Gouvêa and Yui, Rigid Calabi–Yau threefolds over ℚ are modular (2011). Candelas, Derrick and Parkes, Generalized Calabi–Yau manifolds and the mirror of a rigid manifold (1993). Filippini and Garbagnati, A rigid Calabi–Yau 3-fold (2011). Beauville, Variétés kähleriennes dont la première classe de Chern est nulle (1983). Derivation for the agreement of the five conditions, the free quotient and the numbers.",
+    "witness": "Let G act freely on Y with H¹(Y,T_Y) without invariants. Y = E×S, S a K3 surface: automorphisms are pairs, and g acts on H¹(E,T_E) by the square of its linear part χ(g) on E. So χ(g) ≠ ±1 for some g, and g and g² have fixed points on E, hence none on S. The holomorphic Lefschetz number of a map of S without fixed points is 1+ε̄ = 0, with ε its action on the two-form. So ε(g) = ε(g²) = −1, against ε(g²) = ε(g)². Y = V/Λ: divide by the translations in G, then G ⊂ GL(V), and freeness gives each g ≠ 1 the eigenvalue 1. As H¹(Y,T_Y) ≅ V⊗V, no two constituents of V are dual, and none is self-dual. If V is irreducible, det(1−g) = 0 for all g gives 1+Λ²V = V+det V, so det V = 1 and V ≅ V∗⊗det V = V∗. If V = W⊕χ with dim W = 2, the function 1−W+det W vanishes where χ ≠ 1, so {χ, χ det W} = {1, det W} and χ² = 1. If V is a sum of three characters, G is the union of their kernels, which then have index two, and the characters are real. Each case is a contradiction. If Y has holonomy SU(3), then 1−tr(g on H³(Y,𝒪)) = 0 for g ≠ 1, so K_X is trivial. Countability: Hilbert schemes have countably many components, defined over ℚ, and all fibers near X are isomorphic to X, among them one over a number field. Wrong versions: h²·¹ = 0 without c₁ = 0 admits ℙ³, and holonomy SU(3) alone admits the quintic with h²·¹ = 101. Free quotient: for b ≠ 0 the element ζᵃgᵇ has linear part 1 in exactly one coordinate and moves it by bs ≠ 0, so g acts on Z without fixed points."
+   },
+   "why": "The sentence that all usual conventions agree is false. N29 itself records that many authors add π₁(X) = 1, and the free quotient of Z by a group of order three is rigid and has fundamental group ℤ/3. It was checked exactly: of the nine elements ζᵃgᵇ only the three powers of ζ have fixed points, the volume form is invariant, h¹·¹ = 12 and h²·¹ = 0. The five conditions of N29 do agree. The proof of the author was derived again, also for a torsion canonical bundle, and a short argument with the Euler number is added for trivial K_X. Schoen (1988) is confirmed for further rigid examples."
+  },
+  {
+   "id": "SX34",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Classification": "Two smooth quintics are isomorphic over k exactly when a linear change of coordinates over k carries one to the other. Over ℂ all smooth quintics are diffeomorphic. The smooth quintics over ℂ with their isomorphisms form a stack of complex dimension 101"
+    }
+   },
+   "why": "The sentence named neither the smoothness nor the field, although the line on the stack takes the open part of smooth quintics and a complex dimension needs the base ℂ. A stack keeps the isomorphisms, so the words up to isomorphism are replaced. Derived again: Chern classes 1, 0, 10, −40, Euler number −200, 125−24 = 101, 2875 lines, 125 nodes, the order 75000 and the descent of the isomorphism to k. H⁰(X,T_X) = H⁰(X,Ω²_X) = 0 holds in every characteristic, so the number 101 in the last line does as well. The invariants −200, 1 and 101 and the 125 nodes were found in the literature."
+  },
+  {
+   "id": "SX35",
+   "verdict": "accept",
+   "why": "Recomputed: 28μ(M_h) = h(h−1)/2 with 15 nonzero values for a fixed orientation, 19 with both orientations and 10 up to sign, the Brieskorn signatures 8k for k = 1, …, 28 up to a common sign, and the solutions 0 and 14 of 2c = 0. The literature gives the same numbers: 28 for the equations with exponents 6k−1, 15 of 27 and 10 of 14 for the bundles. Smale (1961), Cerf (1970), Eells and Kuiper (1962) and Goette, Kerin and Shankar (2020) were found and treat what the text cites them for."
+  },
+  {
+   "id": "SX36",
+   "verdict": "amend",
+   "fix": {
+    "Cn": "With one lattice chosen in each class, the groupoid algebra of the first problem is the direct sum of the 24 finite-dimensional group algebras ℂ[O(N)].",
+    "extra": "The groupoid has the Niemeier lattices as objects and isometries as arrows. If N has roots, #O(N) is the order of the Weyl group of its root system times a number g. The 23 root systems with their g are D₂₄: 1, D₁₆E₈: 1, E₈³: 6, A₂₄: 2, D₁₂²: 2, A₁₇E₇: 2, D₁₀E₇²: 2, A₁₅D₉: 2, D₈³: 6, A₁₂²: 4, A₁₁D₇E₆: 2, E₆⁴: 48, A₉²D₆: 4, D₆⁴: 24, A₈³: 12, A₇²D₅²: 8, A₆⁴: 24, A₅⁴D₄: 48, D₄⁶: 2160, A₄⁶: 240, A₃⁸: 2688, A₂¹²: 190080, A₁²⁴: 244823040. The Leech lattice has #O(N) = 8315553613086720000.\n\nFor the second problem let L = II₂,₂₆ be the even unimodular lattice of signature (2,26). It is isometric to U⊕U⊕N(−1) for every N, where U is the hyperbolic plane and N(−1) is N with the negative form. Put 𝒟 = {[ω] in the projective space of L⊗ℂ: (ω,ω) = 0, (ω,ω̄) > 0}. The points of 𝒟 are the Hodge structures of weight two on L with (2,0)-part ℂω that the form of L polarizes up to sign, and the points of the quotient O(L)∖𝒟 are the isomorphism classes of such structures. This quotient has complex dimension 26. Its one-dimensional cusps are the orbits of primitive isotropic sublattices P of rank two, and P ↦ P^⊥/P gives the 24 classes N(−1). Each cusp is a copy of SL₂(ℤ)∖ℍ. For a primitive isotropic vector v the lattice v^⊥/v is the unique even unimodular lattice of signature (1,25), so there is one zero-dimensional cusp, and all 24 curves meet in it.\n\nFor the third problem let T be an even lattice of signature (2,r) with r ≤ 18 that is primitive in the K3 lattice U³⊕E₈(−1)², and let M be its orthogonal complement. Complex K3 surfaces with a primitive embedding of M in the Picard lattice whose image contains an ample class form a family of dimension r = 20−rank M. There is a negative definite even lattice T₀ of rank r+6 with the same discriminant form as T. If T₀ embeds primitively in some N(−1) with complement W, then M ≅ U⊕W, and the summand U gives an elliptic fibration with a section on the members with Picard lattice M. The roots of W give its reducible fibers, and every elliptic fibration with a section arises in this way (Nishiyama).\n\nThe 24 classes of the first problem appear in the second one as its one-dimensional cusps. The third problem depends on the choice of T, and for a given T a lattice N can give no fibration or several. No reading gives a moduli space of dimension 24."
+   },
+   "why": "Two gaps are closed. The groupoid of all Niemeier lattices has infinitely many objects in each class, so its groupoid algebra is the stated direct sum only after one lattice is chosen in each class. The second problem was called a moduli problem without saying what it classifies. Recomputed: the 23 root systems with equal Coxeter numbers, the mass, the dimensions 26 and 20−rank M, the ranks and discriminant forms of T₀ and W, and the example with E₈³ and D₁₆E₈. Gritsenko for the 24 cusps, Nishiyama, Dolgachev, Nikulin and the two fibrations of the example were found."
+  }
+ ],
+ "names": [
+  {
+   "key": "Q04-006#hopf",
+   "verdict": "accept",
+   "why": "No Hopf surface falls outside SX30: primary and secondary surfaces and those without meromorphic functions are covered."
+  },
+  {
+   "key": "Q04-006#kodaira-thurston",
+   "verdict": "accept",
+   "why": "The quotients by the lattices Γₙ×ℤ, for which the name is also used, are named in SX31."
+  },
+  {
+   "key": "X08-033#hopf",
+   "verdict": "accept",
+   "why": "The missing symplectic form is derived for secondary surfaces as well."
+  },
+  {
+   "key": "X08-034#kodaira-thurston",
+   "verdict": "accept",
+   "why": "Lattice, form, complex structure and b₁ = 3 are in SX31."
+  },
+  {
+   "key": "X08-035#primary-kodaira",
+   "verdict": "accept",
+   "why": "The two descriptions, principal bundle with nonzero class and trivial canonical bundle with b₁ = 3, are equivalent."
+  },
+  {
+   "key": "Q04-006#instantons",
+   "verdict": "accept",
+   "why": "Compact examples with Λ ≠ 0 such as ℂℙ² and S⁴ fall under use (a), the hyperkähler ones under (c)."
+  },
+  {
+   "key": "X08-039#fl08",
+   "verdict": "amend",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX33",
+     "defines"
+    ],
+    [
+     "N29",
+     "compares"
+    ],
+    [
+     "N11",
+     "compares"
+    ]
+   ],
+   "covers": "SX33 defines rigid Calabi–Yau threefolds, shows that the five conditions of N29 agree for them while simple connectivity is an extra condition, and works out the resolution of E³ modulo ℤ/3 with h¹·¹ = 36 and h²·¹ = 0 and a free quotient of it with fundamental group ℤ/3.",
+   "why": "The status stays resolved. The statement that all usual conventions agree was false, because some of them ask for a simply connected threefold."
+  },
+  {
+   "key": "X08-040#fl08",
+   "verdict": "accept",
+   "why": "Smooth quintics over every field, their maps, sameness and invariants are covered, and singular ones are named as such."
+  },
+  {
+   "key": "Q04-008#quintic",
+   "verdict": "accept",
+   "why": "Same object as X08-040, defined in SX34."
+  },
+  {
+   "key": "Q04-009#exotic-spheres",
+   "verdict": "accept",
+   "why": "The definition covers all 27 oriented types, also the four unoriented types that are no bundles."
+  },
+  {
+   "key": "Q04-009#octonionic",
+   "verdict": "accept",
+   "why": "The seven-dimensional case, which the floor asks for, is defined with objects, maps and sameness, and the other models are named."
+  },
+  {
+   "key": "Q04-007#higher-moduli",
+   "verdict": "accept",
+   "why": "The three meanings are independent, and the line of the manuscript does not choose between them."
+  },
+  {
+   "key": "Q04-017#moduli",
+   "verdict": "accept",
+   "why": "The three problems have different dimensions, and the line of the manuscript does not choose between them."
+  }
+ ],
+ "points": [
+  {
+   "id": "P079",
+   "verdict": "amend",
+   "state": "settled",
+   "how": "SX33 defines rigid Calabi–Yau threefolds, derives that the five conditions of N29 agree for them, shows by a free quotient that simple connectivity is an extra condition, and works out the resolution of E³ modulo ℤ/3 with h¹·¹ = 36 and h²·¹ = 0.",
+   "why": "The point stays settled. The former wording repeated the false statement that all usual conventions agree."
+  },
+  {
+   "id": "P080",
+   "verdict": "accept"
+  },
+  {
+   "id": "P081",
+   "verdict": "accept"
+  },
+  {
+   "id": "P159",
+   "verdict": "accept"
+  },
+  {
+   "id": "P160",
+   "verdict": "accept"
+  },
+  {
+   "id": "P161",
+   "verdict": "accept"
+  },
+  {
+   "id": "P162",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived for a torsion canonical bundle too. The free quotient of Z with fundamental group ℤ/3 also has holonomy SU(3), so it is consistent with the statement."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Holonomy in SU(2) kills the Ricci tensor. The reflection of the Schwarzschild metric exchanges the halves of the Weyl tensor, so the converse fails."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived from the finite primary cover. Inoue surfaces refute the converse."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Re(dz₁∧dz₂) is symplectic and b₁ = 3 is odd. The blow-up at a point refutes the converse."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The pullback of 𝒪(1) is 𝒪(1) over the algebraic closure and hence over k, because Pic(X) injects into the Picard group over the closure."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Gysin sequence and Smale. The classes 2, 5, 9 and 12 refute the converse."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "The proof with the h-cobordism theorem in dimension seven was followed, and the converse is immediate."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The 23 nonempty root systems are pairwise different, and only the Leech lattice has none."
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Another pair of forms in de₃, the wrong symplectic form and the abelian case in place of KT are all noticed."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "title": "Hodge numbers of the resolution of E³ modulo ℤ/3 and of its free quotient",
+    "code": "from itertools import combinations, product\ndef invariant(group, order, p, q):                 # characters of a diagonal group on dz_I ^ dzbar_J\n    return sum(all((sum(g[i] for i in I) - sum(g[j] for j in J)) % order == 0 for g in group)\n               for I in combinations(range(3), p) for J in combinations(range(3), q))\nz3 = [(1, 1, 1)]\nh = {(p, q): invariant(z3, 3, p, q) for p, q in product(range(4), repeat=2)}\nassert h[1, 0] == h[2, 0] == h[2, 1] == 0 and h[3, 0] == 1 and h[1, 1] == 9\nfixed = 3 ** 3                                     # |1 - zeta|^2 = 3 fixed points on each factor\nh11, h21 = h[1, 1] + fixed, h[2, 1]\nassert (h11, h21) == (36, 0) and 2 * (h11 - h21) == 72 == (0 - fixed) // 3 + 3 * fixed\nsigns = [(0, 1, 1), (1, 1, 0)]                     # two signs at a time: the volume form survives, but so do three (2,1)-forms\nassert invariant(signs, 2, 3, 0) == 1 and invariant(signs, 2, 2, 1) == 3\npair = [(1, 1, 1), (0, 1, 2)]                      # zeta, and g with exponents 0, 1, 2 and the translation s of order three\nassert all(any((a + k * b) % 3 == 0 for k in range(3)) for a in range(3) for b in (1, 2))     # zeta^a g^b translates one coordinate by b s\nassert (invariant(pair, 3, 1, 1) + fixed // 3, invariant(pair, 3, 2, 1), invariant(pair, 3, 3, 0)) == (12, 0, 1) and 72 // 3 == 2 * 12\n"
+   },
+   "why": "Three lines check the new example: g has no fixed points, and the quotient has h¹·¹ = 12, h²·¹ = 0 and Euler number 24. Wrong characters, a wrong number of fixed points and a wrong sign group were noticed in the original part, a wrong exponent of g in the new part."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Degree four, exponents up to four, a wrong Vandermonde factor and a wrong binomial number are all noticed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "A wrong modulus, h² in place of h(h−1)/2, wrong exponents and a wrong denominator are all noticed."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "A changed group order, a missing lattice, a wrong Weyl group and a missing factor of the mass formula are all noticed."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Dropping the conjugation, dropping the twist and a wrong expected commutator are all noticed."
+  }
+ ],
+ "added": [],
+ "disputes": []
+}

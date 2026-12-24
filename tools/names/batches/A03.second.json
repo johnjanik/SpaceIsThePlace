@@ -1,0 +1,451 @@
+{
+ "batch": "A03",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again. Compact sets lie in finitely many finite balls, the complement of the support is a countable union of null balls, and ℕ with all distances 1 has balls of radius 1/2 of mass 1 and infinite mass in the ball of radius 2. A search confirms locally finite measures on complete separable spaces in Sturm (2006)."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Lebesgue measure on ℝⁿ is allowed by the Range line and excluded by total mass one."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived again. Three vectors of a Hilbert space span at most dimension three, where pairwise angles have sum at most 2π. On lines and circles longer than 2π/√κ a defined angle is 0 or π and at most two pairs lie on different sides of p. The tripod gives 3π. Search results confirm the passage from local to global for complete length spaces and the exceptions of dimension one to the diameter bound."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "why": "The point w was not introduced. The rest holds: the sums for the four points are 6t, 2√2·t and 2√10·t, and a search confirms the embedding theorem of Bonk and Schramm with the same δ.",
+   "new": "In general a metric space is Gromov hyperbolic if one δ ≥ 0 satisfies d(x,y)+d(z,w) ≤ max(d(x,z)+d(y,w), d(x,w)+d(y,z))+2δ for any four points. Subsets inherit the condition, for example the elements of a hyperbolic group with a word metric inside the Cayley graph. Every such space embeds isometrically into a complete geodesic one with the same δ. For geodesic spaces the condition is equivalent to that of the table, with another constant. Arrows are nonexpanding maps, or quasi-isometric embeddings if only large distances matter. The invariance under quasi-isometry in the Classification row fails without geodesics. The graph of y=abs(x) with the distance of the plane is bi-Lipschitz equivalent to ℝ and not hyperbolic. The boundary consists in general of the sequences with d(xᵢ,w)+d(xⱼ,w)−d(xᵢ,xⱼ) → ∞ for i,j → ∞, where w is any fixed point. Two sequences are identified if the same holds with yⱼ in place of xⱼ. For proper geodesic spaces this agrees with the Realization row. The table keeps geodesic spaces."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "A search confirms de Groot (1956, 948–953) with this theorem and Bonk and Schramm (2000, 266–306), section 4, with the embedding."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The heading names the new section of the page."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "The heading names the new section of the page."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The works exist with these titles and years and treat what the sentence says."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "why": "The page uses nonexpanding maps as arrows, so a contraction needs its constant below 1 in words, and the use for random sets now has a condition in G21. The numbers hold: 2u+u²=1 gives u=√2−1 and s=0.802.",
+   "new": "In general let f₁,…,fₘ, m ≥ 1, be contractions of a nonempty complete metric space, that is, maps with Lipschitz constants below 1. They have exactly one nonempty compact set K with K=⋃ fᵢ(K), their attractor. The open set condition asks for a nonempty bounded open set V that contains all fᵢ(V), these being pairwise disjoint. Without it the number s of the Dimension row is only an upper bound for both dimensions. The maps x/3, (x+2)/3 and x/9 on ℝ give s=log(1+√2)/log 3 ≈ 0.80, and their attractor is the middle-thirds set of dimension log 2/log 3 ≈ 0.63. For affine contractions the two dimensions may differ, see [G21](OBJECTS_05_METRICS.md#g21). That section defines the other uses of the word: spaces whose Hausdorff dimension exceeds the covering dimension, statistically self-similar random sets, Julia sets and limit sets. Arrows are nonexpanding maps, and two fractals are the same if they are isometric. Bi-Lipschitz maps keep both dimensions and forget the similarities. The table keeps similarities of Euclidean space with the open set condition."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "why": "Bundle, inner products and sections have to be smooth, otherwise brackets and distance have no meaning. Ranks and sums were derived again from [X,Y]=2x∂z and [X,[X,Y]]=2∂z, the dimensions 4 and 2 from the dilations (rx,ry,r³z) and from the distance abs(y−y′)^(1/2) on the Grushin line.",
+   "new": "In general a sub-Riemannian structure on a connected smooth manifold M is a smooth vector bundle U with smooth inner products on its fibers and a smooth bundle map f: U → TM such that the fields f∘σ, for smooth sections σ of U, and their iterated brackets span every tangent space. A horizontal vector v=f(u) has the least norm of such u as its length. Arrows are smooth maps that send horizontal curves to horizontal curves without increasing length. Two structures are the same if a diffeomorphism matches the fields f∘σ and the lengths. Many authors ask that f is injective, so that U is a subbundle D. Distances are always finite and give the manifold topology. The sum in the Dimension row needs constant ranks. For span(∂x, ∂y+x²∂z) the ranks are (2,2,3) on the plane x=0 and (2,3) off it, with sums 5 and 4, and the Hausdorff dimension is 4. On the Grushin plane, with fields ∂x and x∂y, the sums are 3 and 2 and the Hausdorff dimension is 2. The group O(d₁) and the flag of subbundles need constant ranks too. The table keeps these and injective f."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "A search confirms Ghezzi and Jean under this arXiv number, the book of Agrachev, Barilari and Boscain with a chapter on these structures, and Chow (1939) and Rashevskii (1938) for finite distance."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Derived again: the product for n=1, ds=ω(v,dv)/2 from left translation, λ → λ/c² under a multiple c² of the inner product, which the dilation makes isometric, and λ′=abs(c)λ under an isomorphism. A generating subspace of the Lie algebra projects onto V, so there are no further cases. The four classification papers are confirmed by search."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "The local condition with one constant v is equivalent to locally shortest with constant speed. Segments satisfy it, solutions of zero acceleration are the smooth curves with it, and the tripod and G19 show the failure of uniqueness."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "Each row derived again. The antisymmetric part of a connection drops out of ∇ċ ċ, g(ċ,ċ) is constant, and the broken timelike path has proper time √3/2 < 1. A search confirms the shortest curve of Montgomery that is no normal projection."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Authors and title replace a descriptive text. The numbers of G19 are derived on the page."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "A search confirms Biggs and Nagy (2013), Vukmirović (2015), Kishimoto (2003) and Kivioja and Le Donne (2017) with these results, the book of Capogna, Danielli, Pauls and Tyson (2007), and the subjects of chapters 5 and 6 of Bao, Chern and Shen and of chapters 3 and 5 of O’Neill."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "why": "The words zero only at 0 leave open whether μ(0) is zero. The example with the ultrafilter was checked: it is a Boolean homomorphism, preserves counting measure and does not preserve the supremum of the singletons. A search confirms 321A and 321J of Fremlin.",
+   "new": "In general a measure algebra is a Boolean algebra in which every sequence has a supremum, with a function μ to [0,∞] that is zero exactly at 0 and satisfies μ(sup aₙ)=Σ μ(aₙ) for pairwise disjoint aₙ. The events of any measure space of I01, compared up to null sets, form one, and every measure algebra is isomorphic to one of these. The Borel sets of ℝ modulo Lebesgue null sets have infinite total mass. Arrows are Boolean homomorphisms that preserve μ and suprema of sequences. For finite total mass the second condition follows from the first. For infinite mass it does not. Send A ⊆ ℕ to A, but to A ∪ {∗} if A lies in a fixed nonprincipal ultrafilter. This preserves counting measure, and the images of the singletons do not have supremum ℕ ∪ {∗}. The number μ(A △ B) may be ∞ and is a metric on the classes of finite measure. Some authors ask for total mass one, or only that some finite μ of this kind exists, which excludes the subsets of an uncountable set. The convolution algebra of measures on a group has the same name and is unrelated. The table keeps total mass one."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "The characteristic function gives the test by linear functions, and (Z,SZ) has normal coordinates and a sum that vanishes with probability 1/2."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Brownian paths have ω(t)/t → 0 and Hölder exponents below 1/2, so both spaces have full measure, and the Cameron–Martin space depends only on the law."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "I15 contains the definition."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "The heading names the new section of the page."
+  },
+  {
+   "index": 21,
+   "verdict": "amend",
+   "why": "The chapter number belongs to the second edition, where a search shows the chapter on Gaussian measures on a Banach space with the classical Wiener space. A third edition exists with other pages.",
+   "new": "chapters 1–3, on Gaussian laws and Cameron–Martin spaces. For the weighted norm on paths over [0,∞) see Stroock, *Probability Theory: An Analytic View*, second edition, Ch. 8."
+  },
+  {
+   "index": 22,
+   "verdict": "amend",
+   "why": "On a discrete space total variation and the weak topology agree, so total variation is strictly finer only for some X, for example ℝ. The example on [0,ω₁] and the extreme laws were derived again.",
+   "new": "In general P(X) is the set of probability laws on a measurable space (X,Σ), with the smallest σ-algebra for which every evaluation μ ↦ μ(A) is measurable. Measurable maps X → Y push laws forward, and an isomorphism X ≅ Y identifies P(X) with P(Y). The total variation distance sup abs(μ(A)−ν(A)) over A in Σ needs no topology. The weak topology does. For completely regular Hausdorff X one takes Radon laws, the Borel laws that are inner regular for compact sets, and tests them by bounded continuous functions. On compact Hausdorff X these are the regular laws of the Cn reading, and on Polish X all Borel laws. Total variation is finer, on ℝ strictly: the point masses at 1/n converge weakly to δ₀ at distance 1. The Classification row fails for Borel laws that are not Radon. On the compact space [0,ω₁] the law with value 1 on every Borel set that contains a closed unbounded subset of [0,ω₁), and 0 on the others, has the same continuous expectations as δ at ω₁. Without a topology an extreme point is a law with values 0 and 1, which need not be a point mass. The table keeps Polish X."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "Theorem 6.19 of Rudin is the representation theorem for complex regular measures, and Giry (1982) treats laws on measurable spaces."
+  },
+  {
+   "index": 24,
+   "verdict": "accept",
+   "why": "Section 8.2 of the book treats quantum operations."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "Derived again: 4∂√p∂√p=∂p∂p/p, the metric (dm²+2dσ²)/σ², and 2−2√(θ/(θ+h)) for the uniform laws."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "I16 contains the definition."
+  },
+  {
+   "index": 27,
+   "verdict": "accept",
+   "why": "The heading names the new section of the page."
+  },
+  {
+   "index": 28,
+   "verdict": "amend",
+   "why": "The row says finite and of covering dimension zero. For an infinite measure algebra only the first part fails in every case, and the condition concerns the algebra, since a point mass on an infinite set gives a finite space. With masses 2^(−n) two partitions that agree on 1,…,n have VI at most twice the entropy of the partition into {1,…,n} and single points, so VI gives the compact topology of equivalence relations inside a Cantor space, of dimension zero. Completeness and the arc on [0,1] were derived again.",
+   "new": "The name has several uses, which Usages below defines. In the use of the table the points are in general the countable measurable partitions of finite entropy of a probability space, two of them being equal if their blocks agree up to null sets. The formula VI is a complete metric on them, and it is separable if the probability space is standard. Arrows are the pullbacks of partitions along measure-preserving maps. They preserve VI. Two of these spaces are the same if they correspond under an isomorphism of the measure algebras in [I02](OBJECTS_06_MEASURES.md#i02). The Dimension row needs a finite measure algebra. Otherwise the space is infinite, and its covering dimension may be zero or positive. On the integers n ≥ 1 with masses 2^(−n) the space is compact of covering dimension zero. On [0,1] with Lebesgue measure the partitions into [0,t] and (t,1] for 0 ≤ t ≤ 1/2 form an arc, so the space contains a homeomorphic copy of an interval and its covering dimension is positive. The table keeps finite spaces with positive masses."
+  },
+  {
+   "index": 29,
+   "verdict": "amend",
+   "why": "The order of real numbers is total, so the function S forces any two states of equal total scale to be comparable. The axioms alone do not give this, and Lieb and Yngvason assume it as comparison hypothesis. The other rows hold.",
+   "new": "**Usages.** The four rows are of different kinds: a metric space, a region in a vector space, a category with a function on its arrows, and a preordered set.\n\n| Usage | Objects | Maps and sameness |\n|---|---|---|\n| Partitions with VI, the use of the table | The countable partitions of finite entropy of one probability space | Pullbacks along measure-preserving maps |\n| Joint entropies of n random variables | The space ℝ^(2ⁿ−1) with one coordinate for every nonempty S ⊆ {1,…,n}, and in it the region of the vectors S ↦ H(X_S) for jointly distributed discrete variables X₁,…,Xₙ of finite entropy. The closure of this region is a convex cone | Permutations of the variables. Two systems give the same point iff all their joint entropies agree |\n| Laws with their entropy | Finite sets with a probability law p and the number H(p) of [I13](OBJECTS_06_INFORMATION.md#i13) | Measure-preserving maps p → q with the loss H(p)−H(q) ≥ 0, which adds up under composition. The isomorphisms are the relabellings that match the masses |\n| Thermodynamic state spaces | A set Γ of states with scaled copies tΓ for t>0, finite products of these and a preorder ≺, read as adiabatic accessibility. Lieb and Yngvason show that their axioms, together with the hypothesis that any two states of equal total scale are comparable, give a function S on Γ such that (t₁X₁,…) ≺ (u₁Y₁,…) iff Σ tᵢS(Xᵢ) ≤ Σ uⱼS(Yⱼ), whenever Σ tᵢ=Σ uⱼ | Bijections Γ → Γ′ that preserve and reflect ≺ after extension to scaled copies and products. The function S is unique up to aS+b with a>0 |\n\n**Check.** The conditional chain rule and conditioning inequality give"
+  },
+  {
+   "index": 30,
+   "verdict": "accept",
+   "why": "A search confirms Rokhlin (1967) with a section on spaces of partitions, Yeung (1997) and Zhang and Yeung (1997) for joint entropies, Baez, Fritz and Leinster (2011) and Lieb and Yngvason (1999)."
+  },
+  {
+   "index": 31,
+   "verdict": "amend",
+   "why": "The definition in the source asks for a ∗-algebra, and one function does not form an algebra with the Schwartz functions without the products. The values n, 2m and ∞ were derived again. Papers that quote the source give the same infimum.",
+   "new": "In general a spectral triple consists of a ∗-algebra 𝒜 of bounded operators on a Hilbert space, with or without unit, and a self-adjoint D such that every a in 𝒜 preserves the domain of D, [D,a] is bounded and a(1+D²)^(−1/2) is compact. The spectral dimension is the infimum of the s>0 for which a(1+D²)^(−s/2) is trace class for every a in 𝒜, and ∞ if there is no such s. In the semifinite version the trace is τ, and compact means in the closed ideal generated by the projections of finite trace. If 𝒜 contains the identity, this is the exponent of the table. For the Schwartz functions on ℝⁿ and the Dirac operator the value is n, although (1+D²)^(−s/2) alone has infinite trace for every s. For the Moyal planes of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) it is 2m. The value depends on 𝒜. For the algebra generated by the Schwartz functions and (1+abs(x)²)^(−1/4) it is ∞. The Realization row counts eigenvalues and needs the unital case. Two triples are the same if a unitary map carries 𝒜, D and the trace over. The table keeps unital algebras."
+  },
+  {
+   "index": 32,
+   "verdict": "accept",
+   "why": "Agrees with the Range line."
+  },
+  {
+   "index": 33,
+   "verdict": "accept",
+   "why": "floor(X) is a function of floor(mX), which has at most m^d values for given floor(X), so all entropies are finite together."
+  },
+  {
+   "index": 34,
+   "verdict": "accept",
+   "why": "A normal law charges every cell."
+  },
+  {
+   "index": 35,
+   "verdict": "accept",
+   "why": "Bounds, the condition with log(1+abs(X)), the law with weights 1/(n log² n) and the value rank Σ were derived again."
+  },
+  {
+   "index": 36,
+   "verdict": "accept",
+   "why": "Both papers exist under these numbers and treat triples without unit."
+  },
+  {
+   "index": 37,
+   "verdict": "accept",
+   "why": "The empty cover has cost zero, so the infimum would give the value 0 to the empty space."
+  }
+ ],
+ "new": [
+  {
+   "id": "G20",
+   "verdict": "accept",
+   "why": "Derived again: the circle of length ℓ is CAT(κ) iff ℓ ≥ 2π/√κ, κ → κ/c² under scaling, concavity of cos on the ball of radius D/2, and two points at distance π. The definition is that of Bridson–Haefliger II.1."
+  },
+  {
+   "id": "G21",
+   "verdict": "amend",
+   "why": "Condition (c) allowed every random compact set, so every compact set would be a fractal as a constant one. It now asks for the law of ⋃ fᵢ(Kᵢ). Contractions need a constant below 1 and at least one map, and homeomorphisms do keep the covering dimension. The Mandelbrot set was missing. The dimensions of the tetrahedron, the affine carpet (1.350 and 1.369), the Brownian path and the graph of the Cantor function were derived again. A search confirms all works of the Evidence with title and year.",
+   "fix": {
+    "table": {
+     "Structure": "The word has no standard definition. Its common uses are the metric spaces with condition (a) below and the sets that the constructions (b), (c) and (d) produce. A statement about fractals has to say which of the four it uses. Maps are nonexpanding, or bi-Lipschitz if only dimensions matter",
+     "Symmetry": "Isometries. Bi-Lipschitz bijections keep the covering, Hausdorff and box dimensions and condition (a). Homeomorphisms keep only the covering dimension, since [0,1] with the distance √abs(x−y) has Hausdorff dimension 2",
+     "Realization": "Let f₁,…,fₘ, m ≥ 1, be maps of a nonempty complete metric space with Lipschitz constants below 1, called contractions. They have exactly one nonempty compact set K with K=⋃ fᵢ(K). Similarities of ℝⁿ with the open set condition give [G08](OBJECTS_05_METRICS.md#g08)"
+    },
+    "extra": "**Usages.** None of the constructions (b), (c), (d) implies (a). The Mandelbrot set is called a fractal because of its boundary. The set has interior points, so its Hausdorff and covering dimensions are both 2, while its boundary has (a) with 2 and 1 by a theorem of Shishikura.\n\n| Usage | Condition | Relation to (a) |\n|---|---|---|\n| (a) By dimension, proposed by Mandelbrot | A nonempty separable metric space whose Hausdorff dimension is larger than its covering dimension | Holds if the Hausdorff dimension is finite and no integer. The converse fails for the Sierpiński tetrahedron, with four maps of ratio 1/2 toward the corners of a regular tetrahedron and the dimensions 2 and 1. The irrational numbers have (a) with 1 and 0 |\n| (b) Attractor | The nonempty compact set K with K=⋃ fᵢ(K) for finitely many contractions fᵢ of a complete metric space. It is self-similar, self-affine or self-conformal if the fᵢ are similarities, affine maps or conformal maps | [0,1] with the maps x/2 and (x+1)/2 does not have (a) |\n| (c) Statistically self-similar set | A random variable K with values in the nonempty compact subsets of ℝᵈ, with the Hausdorff distance, that has the same law as ⋃ fᵢ(Kᵢ). Here (f₁,…,fₘ) is a random finite nonempty family of contractions of ℝᵈ, and the Kᵢ have the law of K and are independent of each other and of the family. The constant ones are the attractors of (b) in ℝᵈ. The path of a Brownian motion over the time interval [0,1] is counted here too. It consists of two independent copies of itself scaled by 1/√2, but the second one is moved to the end of the first, so the second map depends on the first copy | The Brownian path has almost surely the dimensions 2 and 1 for d ≥ 2. For d=1 it is an interval and does not have (a) |\n| (d) Limit of a conformal dynamical system | The Julia set of a rational map f of degree at least 2, which consists of the points of the Riemann sphere without a neighborhood on which the iterates of f are equicontinuous, or the limit set of an infinite discrete group of isometries of hyperbolic space, which consists of the accumulation points of an orbit on the sphere at infinity | The Julia set of z² is the unit circle and does not have (a) |\n\n**Affine maps.** The points (Σ xₖ3^(−k), Σ yₖ2^(−k)), summed over k ≥ 1 with all pairs (xₖ,yₖ) among (0,0), (1,1) and (2,0), form the attractor of three affine maps of the plane. Its Hausdorff dimension is log₂(1+2^(log₃2)) ≈ 1.350 and its box dimension is 2−log₃2 ≈ 1.369.",
+    "paras": [
+     [
+      "Evidence",
+      "Mandelbrot, *The Fractal Geometry of Nature* (1982), for (a), Hutchinson, *Fractals and self-similarity* (1981), for (b), Falconer, *Random fractals* (1986), Mauldin and Williams, *Random recursive constructions: asymptotic geometric and topological properties* (1986), and Graf, *Statistically self-similar fractals* (1987), for (c), and Falconer, *Fractal Geometry*, for self-affine sets, Brownian paths and Julia sets. The inequality between covering and Hausdorff dimension is due to Szpilrajn, *La dimension et la mesure* (1937), and the formula for the affine example to McMullen, *The Hausdorff dimension of general Sierpiński carpets* (1984). For the boundary of the Mandelbrot set see Shishikura, *The Hausdorff dimension of the boundary of the Mandelbrot set and Julia sets* (1998)."
+     ]
+    ],
+    "link": {
+     "reverse": "the attractors of G08 are a part of use (b), and [0,1] is among them"
+    },
+    "why": "The word covers four notions, and none of the three constructions implies the condition on dimensions. The attractors of G08 are a part of one of them.",
+    "witness": "(a) from a noninteger: the covering dimension is an integer or ∞ and at most the Hausdorff dimension. Tetrahedron: s solves 4·2^(−s)=1, so s=2, and the pieces of level k meet in single points, so every point has small neighborhoods with finite boundary and the covering dimension is 1. Irrational numbers: they have full Lebesgue measure and a countable base of clopen sets. Brownian path, d ≥ 2: its two-dimensional Hausdorff measure is almost surely zero, which bounds the covering dimension by 1, and it is connected with more than one point. Cantor function: step k has horizontal pieces of total length 1−(2/3)^k and 2^k slanted pieces of total length √(1+(2/3)^(2k)), with limit 2. Affine example: the rows y=0 and y=1 contain 2 and 1 digits, so the Hausdorff dimension is log₂(2^a+1^a) with a=log₃2, and the box dimension is log₂2+log₃(3/2). A definition by a noninteger dimension would exclude the tetrahedron, and (a) alone would exclude the graph of the Cantor function. If (c) allowed every random compact set, every compact set would be a fractal, as a constant random set. A constant K satisfies the condition in (c) iff K=⋃ fᵢ(K) for almost every choice of the family, so K is then an attractor. Boundary of the Mandelbrot set: it is compact without interior points, so its covering dimension is at most 1, and as the boundary of a connected compact set with connected complement it is connected with more than one point.",
+    "source": "Mandelbrot (1982), Hutchinson (1981), Falconer (1986), Mauldin and Williams (1986), Graf (1987), Shishikura (1998), Szpilrajn (1937) and McMullen (1984) as named in the section, and derivation"
+   }
+  },
+  {
+   "id": "I15",
+   "verdict": "accept",
+   "why": "Derived again: the mean lies in E by symmetry of a compact set of mass above 1/2, Gross’s condition is necessary because PG is a conditional mean of the tail of the series, and 3^(−N/2) in the Check. Search results confirm the support as closure of H and the dichotomy of translations in Bogachev, and the chapters of Janson on Gaussian Hilbert spaces, chaos and Fock space."
+  },
+  {
+   "id": "I16",
+   "verdict": "accept",
+   "why": "Derived again: D=−C/2 is the only solution, dual D′=−D, the Bernoulli values and the counterexample on the plane. A search confirms Lauritzen, Kurose, Pistone and Sempi (1995) and the theorem of Lê, with positive laws on a countable set in general and on a finite set for compact manifolds."
+  }
+ ],
+ "names": [
+  {
+   "key": "O05-002#g02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-003#g03",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-006#g06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-014#g14",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-015#heisenberg",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-016#g16",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-002#i02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-003#i03",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-004#i04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-005#i05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-008#i08",
+   "verdict": "accept"
+  },
+  {
+   "key": "O06-010#i10",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q03-009#zd09",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q03-012#zd12",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q03-012#zd24",
+   "verdict": "accept"
+  },
+  {
+   "key": "O05-008#g08",
+   "verdict": "amend",
+   "status": "ambiguous",
+   "how": "readings",
+   "maps": [
+    [
+     "G21",
+     "defines"
+    ]
+   ],
+   "reason": "No standard definition exists. G21 defines the common uses: Hausdorff dimension above covering dimension, attractors of contractions (G08 for similarities), statistically self-similar random sets, Julia and limit sets. The author chooses.",
+   "covers": "G21 defines the common uses of the word: Hausdorff dimension above covering dimension, attractors of contractions with the self-affine case, statistically self-similar random sets, and Julia and limit sets. It says how they relate, and G08 works the self-similar case. One word of the author settles the entry.",
+   "why": "G21 itself says that no standard definition exists and that a statement has to name its use. The uses are inequivalent, and no general definition contains the others as special cases. For the same reason the entries on branching spaces, branched manifolds and higher moduli are ambiguous, although their meanings are defined."
+  }
+ ],
+ "points": [
+  {
+   "id": "P011",
+   "verdict": "accept"
+  },
+  {
+   "id": "P099",
+   "verdict": "accept"
+  },
+  {
+   "id": "P100",
+   "verdict": "accept"
+  },
+  {
+   "id": "P012",
+   "verdict": "accept"
+  },
+  {
+   "id": "P101",
+   "verdict": "accept"
+  },
+  {
+   "id": "P103",
+   "verdict": "accept"
+  },
+  {
+   "id": "P102",
+   "verdict": "accept"
+  },
+  {
+   "id": "P152",
+   "verdict": "accept"
+  },
+  {
+   "id": "P013",
+   "verdict": "accept"
+  },
+  {
+   "id": "P104",
+   "verdict": "accept"
+  },
+  {
+   "id": "P105",
+   "verdict": "accept"
+  },
+  {
+   "id": "P072",
+   "verdict": "accept"
+  },
+  {
+   "id": "P074",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Passes, and fails after a change of its mathematical input."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Passes, and fails after a change of its mathematical input."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Passes, and fails after a change of its mathematical input."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Passes, and fails after a change of its mathematical input."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Passes, and fails after a change of its mathematical input."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "O05-008 fractals: the author counts the name as resolved because all uses are defined, and this reading sets it to ambiguous with readings, as for branched manifolds and higher moduli, because the uses are inequivalent and no general definition contains them as it does for domains in K20. If it stays ambiguous, the first note of the author has to change.",
+  "Empty objects: ZD05 now excludes the empty space, while the text of A08 for ZD03 and ZD08 gives the empty scheme and the empty stack the value −∞, so one rule has to be chosen for the table of dimensions. The sixth note of the author, which asks for a nonempty clause there, is overtaken by A08."
+ ]
+}

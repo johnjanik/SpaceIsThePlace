@@ -1,0 +1,859 @@
+{
+ "batch": "A02",
+ "names": [
+  {
+   "key": "O03-005#d05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "D10",
+     "defines"
+    ]
+   ],
+   "covers": "Classifying spaces of homotopy functors on CW complexes, BG for every topological group, and realizations of nerves of small and topological categories and monoids."
+  },
+  {
+   "key": "O03-006#d06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "D03",
+     "qualifies"
+    ]
+   ],
+   "covers": "Towers of arbitrary spaces, connected or not, with any action of the fundamental group, through k-invariants with local coefficients."
+  },
+  {
+   "key": "Q01-005#cl05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Spin structures on oriented Euclidean bundles of every rank n ≥ 1 over any space, so also on circles and surfaces."
+  },
+  {
+   "key": "Q01-006#bundles",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "PR10",
+     "defines"
+    ]
+   ],
+   "covers": "Numerable principal bundles of every topological group over every space, all principal bundles over paracompact Hausdorff spaces, and torsors of group schemes on a site."
+  },
+  {
+   "key": "Q01-006#classifier",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "D10",
+     "compares"
+    ]
+   ],
+   "covers": "The topological classifying space of every topological group with its universal property, and the algebraic stack BG."
+  },
+  {
+   "key": "X08-007#b01",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "CL06",
+     "defines"
+    ]
+   ],
+   "covers": "Topological BG for every topological group, unique up to homotopy equivalence by the classification of numerable bundles."
+  },
+  {
+   "key": "X08-015#sx17",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "BSpin(n) for every n ≥ 1, with Spin(1) of order two and the squaring map of the circle for n = 2."
+  },
+  {
+   "key": "O04-004#l04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Locally Euclidean spaces without a separation axiom, with topological, PL or smooth atlases, second countable or not."
+  },
+  {
+   "key": "O04-005#branching-manifolds",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "L24",
+     "defines"
+    ],
+    [
+     "L05",
+     "defines"
+    ],
+    [
+     "L04",
+     "defines"
+    ],
+    [
+     "L06",
+     "compares"
+    ]
+   ],
+   "covers": "Each of the three meanings has a definition: L24 for branched manifolds of Williams, L05 for stratified branching, L04 and L06 for inseparable points.",
+   "reason": "Three inequivalent meanings, each defined: branched manifolds of Williams with one tangent space at each branch point (L24), Hausdorff stratified spaces with three or more arms (L05), non-Hausdorff manifolds with inseparable points (L04). The author has to choose."
+  },
+  {
+   "key": "O04-005#branching-spaces",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "L05",
+     "defines"
+    ],
+    [
+     "L24",
+     "compares"
+    ],
+    [
+     "L04",
+     "compares"
+    ]
+   ],
+   "covers": "Hausdorff stratified spaces with a branch locus of codimension one and any numbers of arms, with the other uses of the name listed and linked."
+  },
+  {
+   "key": "O04-006#branching-spacetimes",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "L06",
+     "defines"
+    ],
+    [
+     "L25",
+     "defines"
+    ]
+   ],
+   "covers": "Any number of Lorentzian histories glued along open sets, with any curvature and any shared region, and models defined by the causal order alone."
+  },
+  {
+   "key": "O04-006#topology-change",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "L23",
+     "defines"
+    ]
+   ],
+   "covers": "Cobordisms between closed manifolds of every dimension, the criterion for Lorentzian metrics and Geroch's theorem."
+  },
+  {
+   "key": "O04-009#l09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "L07",
+     "compares"
+    ],
+    [
+     "L08",
+     "compares"
+    ]
+   ],
+   "covers": "The three definitions in the literature: the ringed spaces of Spallek with their reduced case, Chen's plots on convex sets, and the function sheaves of Smith and Mostow."
+  },
+  {
+   "key": "O04-011#l11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "L10",
+     "compares"
+    ]
+   ],
+   "covers": "Graded manifolds with generators of any nonzero integer degrees, and the ℤ/2-graded use of the name through L10."
+  },
+  {
+   "key": "O04-012#l12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Supermanifolds with an odd homological vector field, and graded manifolds of positive or negative degrees with Q of degree one."
+  },
+  {
+   "key": "O04-013#l13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Effective and ineffective orbifolds as stacks of proper étale Lie groupoids, with maps and equivalence."
+  },
+  {
+   "key": "O04-022#l22",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Connections on smooth fiber bundles and submersions without structure group, with completeness, curvature and the principal case."
+  },
+  {
+   "key": "O15-011#st11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Three-dimensional orbifolds, effective or not, as the case of dimension three of L13."
+  },
+  {
+   "key": "Q04-005#orbifolds",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "Three-dimensional orbifolds, effective or not, as the case of dimension three of L13."
+  }
+ ],
+ "edits": [
+  {
+   "at": "D05",
+   "range": "In general a classifying space of a contravariant homotopy functor F from CW complexes to sets is a CW complex B with a class u in F(B) such that f ↦ f*u is a bijection [X,B] → F(X) for every CW complex X. It is unique up to homotopy equivalence. Brown's theorem gives one on pointed connected complexes with pointed maps if F satisfies the wedge and Mayer–Vietoris axioms. When F(X) is the set of isomorphism classes of principal G-bundles, B is BG up to weak equivalence, for every topological group G as in [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06). The classifying space of a small category or a monoid is the realization of its nerve, see [D10](OBJECTS_03_CLASSIFIERS.md#d10). For a discrete group the two definitions agree. The table takes G discrete. Its Classification row holds for every G. For other groups BG need not be a 1-type or a K(G,1), and Aut(G) need not count the based self-equivalences: BU(1) is a K(ℤ,2), and Bℝ is contractible although Aut(ℝ) is the group of nonzero real numbers.",
+   "why": "The section fixed discrete groups, so general groups, categories and monoids were missing under the name.",
+   "witness": "If B and B′ represent the same functor, Yoneda in the homotopy category of CW complexes gives mutually inverse homotopy classes between them. Bℝ is contractible because ℝ is, and π₂(BU(1)) = π₁(U(1)) = ℤ.",
+   "source": "tom Dieck, Algebraic Topology, 2008; Hatcher, Algebraic Topology, 2002, §4.E on Brown representability"
+  },
+  {
+   "at": "CL06",
+   "range": "In general G is any topological group. A principal G-bundle over a space X is a space P over X with a continuous right action of G over X such that X is covered by open sets U over which P is equivariantly homeomorphic to U × G. It is numerable if such a cover has a subordinate locally finite partition of unity. Over a paracompact Hausdorff space, such as a CW complex or a manifold, every principal bundle is numerable. Milnor's infinite join EG = G ∗ G ∗ ⋯ is contractible and numerable over BG = EG/G, and pullback is a bijection from [X,BG] to the isomorphism classes of numerable bundles over every space X. A numerable bundle has this property exactly when its total space is contractible, so BG is unique up to homotopy equivalence. Without numerability the bijection fails: two copies of ℝ glued away from 0 carry a nontrivial principal ℝ-bundle with transition function 1/x, although Bℝ is contractible. Some authors replace local triviality by a free action with a continuous translation function, which is weaker. The table takes X to be a CW complex. Its rows hold for every G.",
+   "why": "The section and the head of its page asked for a Lie group, while the classification holds for every topological group with numerable bundles.",
+   "witness": "EG → BG and the path fibration of BG are Hurewicz fibrations with contractible total space, so they are fiber homotopy equivalent and the loop space of BG is homotopy equivalent to G for every G. On the glued line a trivialization would be a pair of continuous functions on ℝ with difference 1/x off 0, which is unbounded. Squaring on a countable product of circles is the quotient by a free action of a countable product of groups of order two with continuous translation function, and it has no local section, because an open set contains whole circles in almost all factors.",
+   "source": "Milnor, Construction of Universal Bundles II, 1956; Dold, Partitions of Unity in the Theory of Fibrations, 1963; tom Dieck, Algebraic Topology, 2008, §14.4"
+  },
+  {
+   "at": "page:CLASSIFIERS_01_TOPOLOGY",
+   "old": "For principal bundles take a Lie group G and numerable locally trivial bundles.",
+   "new": "For principal bundles take any topological group G and numerable locally trivial bundles.",
+   "kind": "hypothesis",
+   "why": "No statement about principal bundles on the page uses a Lie group.",
+   "witness": "The classification by [X,BG] is proved for Milnor's bundle of an arbitrary topological group. Lie groups, discrete groups and homeomorphism groups are cases.",
+   "source": "Milnor, Construction of Universal Bundles II, 1956; Dold, Partitions of Unity in the Theory of Fibrations, 1963"
+  },
+  {
+   "at": "page:CLASSIFIERS_01_TOPOLOGY",
+   "old": "See Milnor, *Construction of Universal Bundles II*, and Lawson and Michelsohn, *Spin Geometry*, chapter II.",
+   "new": "See Milnor, *Construction of Universal Bundles II*, Dold, *Partitions of Unity in the Theory of Fibrations* (1963), and tom Dieck, *Algebraic Topology* (2008), §14.4, for numerable bundles of a topological group, and Lawson and Michelsohn, *Spin Geometry*, chapter II.",
+   "kind": "source",
+   "why": "The general statement needs its sources.",
+   "witness": "tom Dieck's Theorem 14.4.1 gives the classification of numerable bundles and 14.4.12 the criterion by contractibility, as cited in later papers.",
+   "source": "Dold, Partitions of Unity in the Theory of Fibrations, 1963; tom Dieck, Algebraic Topology, 2008"
+  },
+  {
+   "at": "CL05",
+   "old": "Spin structures on a fixed oriented Euclidean bundle, n ≥ 3",
+   "new": "Spin structures on a fixed oriented Euclidean bundle, n ≥ 1",
+   "kind": "hypothesis",
+   "why": "Every row holds in ranks one and two, and circles and surfaces are the first cases of the name.",
+   "witness": "For n = 1 the classifying map goes to a point and the fiber is BSpin(1) = K(ℤ/2,1). For n = 2 it is multiplication by two on π₂, with fiber K(ℤ/2,1), and a lift exists exactly when the Euler class is even, which means w₂ = 0.",
+   "source": "Lawson and Michelsohn, Spin Geometry, 1989, chapter II"
+  },
+  {
+   "at": "CL05",
+   "range": "In general a spin structure on an oriented Euclidean bundle E of rank n ≥ 1 over any space X is a principal Spin(n)-bundle P with a map over X from P to the bundle SO(E) of oriented orthonormal frames, equivariant along Spin(n) → SO(n). Isomorphisms commute with the maps to SO(E). Over a CW complex this is the same as a lift in the table. A spin structure on an oriented manifold is one on its tangent bundle for a Riemannian metric, and the choice of the metric does not matter. The homomorphism is {±1} → 1 for n = 1, the squaring map of the circle for n = 2 and the universal cover for n ≥ 3. In rank one a spin structure is a double cover of X, so the circle has two, and the disk induces the connected one on its boundary. In rank two one exists exactly when the Euler class is divisible by two, and a closed connected oriented surface of genus g has 2²ᵍ of them. Every row of the table holds for n ≥ 1. The loss stated below needs n ≥ 2, since for n = 1 the classes in [X,BSpin(1)] = H¹(X,ℤ/2) are the lifts.",
+   "why": "The definition is stated for every rank and every base, with the two exceptional low ranks named.",
+   "witness": "For n = 1 the frame bundle is X itself. On the boundary of the disk the frame made of tangent and normal vector turns once in SO(2), and its lift to Spin(2) ends at the other sheet, so the induced double cover of the circle is connected.",
+   "source": "Lawson and Michelsohn, Spin Geometry, 1989, chapter II; Milnor, Spin Structures on Manifolds, 1963"
+  },
+  {
+   "at": "SX17",
+   "old": "For n ≥ 3 use BSpin(n) → BSO(n) induced by the double cover",
+   "new": "For n ≥ 1 use BSpin(n) → BSO(n) induced by the double cover",
+   "kind": "hypothesis",
+   "why": "The entry names no bound and all rows hold for n = 1 and n = 2.",
+   "witness": "The homotopy fiber of B{±1} → point is K(ℤ/2,1), and so is the fiber of the map of ℂP^∞ that doubles π₂.",
+   "source": "Lawson and Michelsohn, Spin Geometry, 1989, chapter II"
+  },
+  {
+   "at": "SX17",
+   "range": "In general n ≥ 1 and BSpin(n) is the classifying space of the topological group Spin(n) as in [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06). For n = 1 it is ℝP^∞ = B{±1} over the point BSO(1). For n = 2 the map BSpin(2) → BSO(2) is a map from ℂP^∞ to itself that pulls a generator of H² back to twice a generator. For n ≥ 3 the group Spin(n) is simply connected and BSpin(n) is 3-connected. This last statement fails below three, since π₁(BSpin(1)) = ℤ/2 and π₂(BSpin(2)) = ℤ. The homotopy fiber of BSpin(n) → BSO(n) is B(ℤ/2) for every n ≥ 1, so all rows of the table hold. Lifts of a given classifying map are the spin structures of [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05). The stable space BSpin is the union of the BSpin(n) over n.",
+   "why": "Ranks one and two belong to the name and were excluded by the bound.",
+   "witness": "The homotopy groups of BSpin(n) are those of Spin(n) shifted by one. Spin(1) has two points, Spin(2) is a circle, and Spin(n) for n ≥ 3 is a simply connected compact Lie group, whose π₂ vanishes.",
+   "source": "Lawson and Michelsohn, Spin Geometry, 1989, chapters I and II"
+  },
+  {
+   "at": "D06",
+   "range": "In general every space X has universal maps X → PₙX to n-truncated spaces as in [ZD14](CLASSIFIERS_03_DEGREES.md#zd14), and they form its tower. P₀X is the set π₀X and P₁X is the classifying space of the fundamental groupoid. For n ≥ 2 the homotopy fiber of PₙX → Pₙ₋₁X over the image of x is K(πₙ(X,x),n). These groups form a local system on Pₙ₋₁X, and the stage is classified by a k-invariant in Hⁿ⁺¹(Pₙ₋₁X,πₙX) with local coefficients, defined in [D03](OBJECTS_03_INVARIANTS.md#d03) for connected X. For connected X the stages n ≥ 2 can be chosen as principal fibrations exactly when π₁ acts trivially on every πₙ with n ≥ 2. The real projective plane needs the twist: π₁ = ℤ/2 acts by −1 on π₂ = ℤ, and the k-invariant is the nonzero element of H³(ℝP^∞,ℤ⁻) = ℤ/2 with twisted integers ℤ⁻, while H³(ℝP^∞,ℤ) = 0. The map from X to the homotopy limit of its tower is a weak equivalence for every X. The table takes X pointed and simply connected, where the local systems are constant and P₁X is a point.",
+   "why": "The table covers simply connected types. The general tower needs the fundamental groupoid and local coefficients.",
+   "witness": "ℝP² = SU(2)/N with N the normalizer of U(1), and N → SU(2) → ℝP² → BN → BSU(2) shows that ℝP² → BN is P₂. Elements of N outside U(1) have square −1, so the extension of ℤ/2 by U(1) does not split and its class in H²(ℤ/2,U(1)⁻) = H³(ℤ/2,ℤ⁻) is nonzero. The twisted cochain complex has differentials −2, 0, −2, 0 and the untwisted one 0, 2, 0, 2.",
+   "source": "Hatcher, Algebraic Topology, 2002, Theorem 4.69; Robinson, Moore–Postnikov systems for non-simple fibrations, 1972"
+  },
+  {
+   "at": "page:OBJECTS_03_CLASSIFIERS",
+   "old": "For spaces with nontrivial fundamental group the action on higher homotopy groups may require local coefficients.",
+   "new": "For spaces with nontrivial fundamental group the k-invariants have local coefficients, see Robinson, *Moore–Postnikov systems for non-simple fibrations* (1972). Hatcher's Theorem 4.69 says when a tower of principal fibrations exists.",
+   "kind": "source",
+   "why": "The general statement in the Range of D06 needs a source.",
+   "witness": "For ℝP² the group H³(ℝP^∞,ℤ) is zero while the tower does not split, so constant coefficients cannot describe the stage.",
+   "source": "Robinson, Moore–Postnikov systems for non-simple fibrations, 1972; Hatcher, Algebraic Topology, 2002"
+  },
+  {
+   "at": "page:OBJECTS_03_STABLE",
+   "old": "and [*Kerodon*, §3.1.5](https://kerodon.net/tag/00TR).",
+   "new": "and *Kerodon*, [§3.1.5](https://kerodon.net/tag/00TR) for the homotopy category of Kan complexes and [§3.6](https://kerodon.net/tag/012Y) for the comparison with topological spaces. There Theorem 3.6.4.1 of Milnor says that S → Sing|S| is a weak homotopy equivalence for every simplicial set S, and Corollary 3.6.4.2 that |Sing(Y)| → Y is one for every space Y.",
+   "kind": "source",
+   "why": "The statement of D09 on realization and singular complex had no source.",
+   "witness": "The two natural maps are the unit and the counit of the adjunction, so both functors become inverse equivalences after localization.",
+   "source": "Lurie, Kerodon, §3.6; Goerss and Jardine, Simplicial Homotopy Theory, 1999, Chapter I"
+  },
+  {
+   "at": "L01",
+   "range": "In general a manifold of dimension n ≥ 1 may have a boundary. Then its charts are homeomorphisms onto open subsets of ℝⁿ⁻¹ × [0,∞), and the boundary ∂M is the set of points that some chart, and then every chart, sends to ℝⁿ⁻¹ × {0}. It is an (n−1)-manifold without boundary, homeomorphisms preserve it, and it has an open neighborhood homeomorphic to ∂M × [0,1), called a collar. Two manifolds are glued along a homeomorphism between unions of components of their boundaries, and collars show that the result is a manifold. For smooth manifolds the gluing uses a diffeomorphism, and the smooth structure of the result is unique up to diffeomorphism. Reviews that use manifolds with boundary say so, as [L17](OBJECTS_04_BUNDLES.md#l17), [L21](OBJECTS_04_BUNDLES.md#l21) and [L23](OBJECTS_04_MANIFOLDS.md#l23) do. The table and every review that does not mention a boundary take manifolds without boundary, and a compact one is called closed. Some authors ask for paracompact in place of second countable. Then each component is a manifold as in the table, and there may be uncountably many components.",
+   "why": "Reviews of bundles, bands and cobordisms use manifolds with boundary, and no review fixed the convention.",
+   "witness": "Invariance of domain separates boundary points from interior points: a point of ∂M has local homology zero in degree n, an interior point has ℤ. Hence a homeomorphism preserves ∂M and gluing along whole components gives interior points.",
+   "source": "Brown, Locally flat imbeddings of topological manifolds, 1962; Hirsch, Differential Topology, 1976, chapter 8"
+  },
+  {
+   "at": "L04",
+   "range": "In general a non-Hausdorff manifold of dimension n is a space in which every point has an open neighborhood homeomorphic to an open subset of ℝⁿ, with no separation axiom required. It may carry a maximal PL or smooth atlas. Maps are continuous, PL or smooth in charts, and sameness is homeomorphism, PL homeomorphism or diffeomorphism. Such a space is T₁ and locally Hausdorff. Many authors also drop second countability, which already fails for the étalé space of the sheaf of smooth functions on ℝ. Some authors reserve the name for spaces that fail to be Hausdorff, while here Hausdorff manifolds are a special case. Theorems of low-dimensional topology need the Hausdorff axiom: two copies of ℝ glued away from 0 by x ↦ x and by x ↦ x³ are homeomorphic smooth non-Hausdorff manifolds that are not diffeomorphic, although ℝ has one smooth structure up to diffeomorphism. The table takes second-countable spaces with a smooth atlas. Its rows hold for topological and PL atlases with the maps of that category.",
+   "why": "The name is not restricted to smooth atlases or to second-countable spaces.",
+   "witness": "A diffeomorphism between the two glued lines would give germs h₁, h₂ of diffeomorphisms of ℝ at 0 with h₂ = h₁³ or h₁ = h₂³, but the derivative of a cube of a germ vanishing at 0 is zero. The stalks of the étalé space are uncountable discrete subspaces, so it has no countable base.",
+   "source": "Haefliger and Reeb, Variétés (non séparées) à une dimension et structures feuilletées du plan, 1957; Lysynskyi and Maksymenko, Classification of differentiable structures on the non-Hausdorff line with two origins, 2024"
+  },
+  {
+   "at": "L05",
+   "range": "In general a branching space of dimension n ≥ 1 is a Hausdorff space that admits a conical stratification as in [V03](OBJECTS_09_STRATA.md#v03) with dense n-dimensional strata, such that some point has a neighborhood homeomorphic to ℝⁿ⁻¹ × C(k), where C(k) is the cone on k ≥ 3 points. The branch locus is the closure of the set of these points, and k may vary along it. Maps are continuous and sameness is homeomorphism. It preserves the locus, and it preserves k because the local homology in degree n has rank k−1 there. A locally finite simplicial complex in which every simplex lies in an n-simplex branches exactly when some (n−1)-simplex lies in at least three n-simplices. Pseudomanifolds [V02](OBJECTS_09_STRATA.md#v02) never branch. Other uses of the name are the branched manifolds [L24](OBJECTS_04_MANIFOLDS.md#l24) with a tangent space at every point, non-Hausdorff manifolds [L04](OBJECTS_04_MANIFOLDS.md#l04), and in metric geometry geodesic spaces in which two geodesics agree at first and then part, such as ℝ² with the maximum norm. The table takes k = 3 and n = m+1.",
+   "why": "One local type stood for the whole name, and nothing said which stratified spaces branch.",
+   "witness": "At a point of ℝⁿ⁻¹ × {vertex} the local homology in degree n is the reduced H₀ of k points. An (n−1)-dimensional set of such points cannot lie in the (n−2)-skeleton, so it meets the interior of an (n−1)-simplex with k cofaces.",
+   "source": "Friedman, Singular Intersection Homology, 2020, chapter 2; Hatcher, Algebraic Topology, 2002, §2.1 on local homology"
+  },
+  {
+   "at": "L06",
+   "range": "In general take any family of connected time-oriented Lorentzian manifolds of equal dimension, called histories, with any curvature. Glue them along open subsets by isometries that preserve time orientation and satisfy the cocycle law. The result is a Lorentzian manifold in the wide sense of [L04](OBJECTS_04_MANIFOLDS.md#l04). Two histories branch at a pair of points, one in each, without disjoint neighborhoods. Branching is toward the future if each shared region contains the causal past of its points. Sameness is an isometry preserving time orientation and permuting the histories. The histories belong to the data: the table's model has other maximal connected Hausdorff open subsets, such as one that enters the first copy at t = 0, x < 0 and the second at t = 0, x > 0. In Minkowski space the shared region can also be the complement of the causal future J⁺(c) of an event c, and the histories branch along the light cone of c. For a definition by causal order see [L25](OBJECTS_04_MANIFOLDS.md#l25). The table takes two flat histories that share t < 0, and its Realization row needs this.",
+   "why": "The section covered two flat histories, while the name allows any number of curved histories and other shared regions.",
+   "witness": "In Minkowski space y ≤ x and x outside J⁺(c) give y outside J⁺(c), so the complement of J⁺(c) is an open set that contains the past of its points. In the table's model only the pairs of points with t = 0 are inseparable, so an open set that contains at most one point of each pair is Hausdorff.",
+   "source": "Hájíček, Causality in non-Hausdorff space-times, 1971; Luc and Placek, Interpreting Non-Hausdorff (Generalized) Manifolds in General Relativity, 2020"
+  },
+  {
+   "at": "L23",
+   "range": "In general a topology change is a compact smooth manifold W of dimension d+1 whose boundary is the disjoint union of closed d-manifolds M₀ and M₁ that are not diffeomorphic. Sameness is diffeomorphism compatible with the identification of the boundary. A Morse function slices W, and the type of its level sets changes only at critical values. A connected W has a time-oriented Lorentzian metric with spacelike boundary, M₀ in the past and M₁ in the future, exactly when χ(W) = χ(M₀). This means χ(W) = 0 for odd d and χ(M₀) = χ(M₁) for even d. By Geroch's theorem such a metric without closed timelike curves forces W ≅ M₀ × [0,1]. A topology change with a time-oriented metric therefore has closed timelike curves, unless the metric degenerates somewhere, for instance at a saddle, or the spacetime is noncompact. Any two closed oriented 3-manifolds bound a connected W with such a metric, since every closed oriented 3-manifold bounds and connected sums with ℂP² and S¹ × S³ change χ(W) by 1 and −2. The table takes d = 1 and one saddle and keeps the height function as part of the data.",
+   "why": "One cobordism stood for the whole name. The general notion and the theorems on Lorentzian metrics were missing.",
+   "witness": "By Poincaré and Hopf a vector field that points inward on M₀ and outward on M₁ has index sum χ(W) − χ(M₀), and on a connected W the zeros cancel when the sum is 0. A timelike curve that never leaves the compact W accumulates at an interior point and closes up to a timelike loop, so without such loops the flow of a timelike field gives the product.",
+   "source": "Reinhart, Cobordism and the Euler number, 1963; Geroch, Topology in General Relativity, 1967; Borde, Topology change in classical general relativity, 1994"
+  },
+  {
+   "at": "page:OBJECTS_04_MANIFOLDS",
+   "old": "McCabe, [The Topology of Branching Universes](https://arxiv.org/abs/gr-qc/0505150), and Milnor, *Morse Theory*, §§2–3. L05, L06 and L23 are scoped examples rather than a classification of physical histories.",
+   "new": "McCabe, [The Topology of Branching Universes](https://arxiv.org/abs/gr-qc/0505150), and Milnor, *Morse Theory*, §§2–3. On boundaries and collars see Brown, *Locally flat imbeddings of topological manifolds* (1962). On non-Hausdorff manifolds see Haefliger and Reeb, *Variétés (non séparées) à une dimension et structures feuilletées du plan* (1957), Lysynskyi and Maksymenko, [Classification of differentiable structures on the non-Hausdorff line with two origins](https://arxiv.org/abs/2406.09576), and Hájíček, *Causality in non-Hausdorff space-times* (1971). On Lorentzian metrics on cobordisms see Reinhart, *Cobordism and the Euler number* (1963), Geroch, *Topology in General Relativity* (1967), and Borde, [Topology Change in Classical General Relativity](https://arxiv.org/abs/gr-qc/9406053). The tables of L05, L06 and L23 are scoped examples rather than a classification of physical histories.",
+   "kind": "source",
+   "why": "The criterion for Lorentzian metrics, collars and non-Hausdorff smooth structures had no source on the page.",
+   "witness": "Reinhart's Euler number condition and Geroch's theorem give the two statements of L23 on metrics, and Borde restates both.",
+   "source": "Reinhart, Cobordism and the Euler number, 1963; Geroch, Topology in General Relativity, 1967; Brown, Locally flat imbeddings of topological manifolds, 1962"
+  },
+  {
+   "at": "L02",
+   "old": "A triangulation used here must be compatible with the PL atlas",
+   "new": "A triangulation used here must be compatible with the PL atlas. Existence and uniqueness of PL and smooth structures stand in [L26](OBJECTS_04_MANIFOLDS.md#l26)",
+   "kind": "reference",
+   "why": "The comparison with topological and smooth manifolds has its own review.",
+   "witness": "L26 lists by dimension when a topological manifold has a PL structure and when a PL manifold has a smoothing.",
+   "source": "Kirby and Siebenmann, Foundational Essays on Topological Manifolds, Smoothings, and Triangulations, 1977"
+  },
+  {
+   "at": "L09",
+   "range": "In general three definitions share the name. The first, Spallek's, is in the table: ringed spaces locally modeled on closed subsets of Euclidean opens. Its reduced spaces are those where the ideal contains every smooth function vanishing on the subset. The second is Chen's: a set X with plots C → X on convex sets C with nonempty interior in any ℝⁿ, containing the constant maps, closed under smooth precomposition and local for open convex covers. Maps preserve plots. The third is that of Smith and Mostow: a topological space with a sheaf of continuous real functions closed under composition with smooth functions, close to [L08](OBJECTS_04_SMOOTH.md#l08). Sameness is an invertible map. The definitions are inequivalent. Plots do not separate the point with functions ℝ[x]/(x²) from the ordinary point, and real functions do not separate the quotient ℝ/(ℤ+√2ℤ) from a point. The plots of a Chen space on open convex sets generate a diffeology as in [L07](OBJECTS_04_SMOOTH.md#l07), and two Chen structures on [0,1] can have the same diffeology. The table keeps the first definition.",
+   "why": "The name has three definitions in the literature and the section gave one.",
+   "witness": "Every plot into ℝ/(ℤ+√2ℤ) that lifts to ℝ is allowed, while a smooth function on it is a function on ℝ with two incommensurable periods, so constant. On [0,1] compare all smooth maps from convex sets with those that locally factor through smooth maps from open sets: the second family omits the identity, since a smooth nonnegative function on an open set has zero derivative where it vanishes.",
+   "source": "Navarro González and Sancho de Salas, C∞-Differentiable Spaces, 2003; Baez and Hoffnung, Convenient Categories of Smooth Spaces, 2011; Mostow, The differentiable space structures of Milnor classifying spaces, simplicial complexes, and geometric realizations, 1979"
+  },
+  {
+   "at": "L11",
+   "range": "In general a graded manifold has finitely many local generators of any nonzero integer degrees next to coordinates of degree zero. It is a Hausdorff second-countable space with a sheaf of ℤ-graded algebras, commutative with the sign rule of the degree, that is locally isomorphic to the functions on a Euclidean open set with such generators. Maps are maps of locally ringed spaces of degree zero, and isomorphisms are the invertible ones. A function of degree k is a sum over the monomials of degree k with smooth coefficients. The sum is finite unless even generators of both signs occur, and then it is a formal power series. Series are needed there: x ↦ x+uv with u of degree 2 and v of degree −2 sends f(x) to its Taylor series in uv. The functions of nonzero degree generate an ideal, and the quotient by it is the sheaf of smooth functions of the body. Some authors let a parity independent of the degree govern the signs. Kostant's graded manifolds are graded by ℤ/2 and are the supermanifolds [L10](OBJECTS_04_SMOOTH.md#l10). The table takes positive degrees.",
+   "why": "Generators of negative degree and the ℤ/2-graded use of the name were missing.",
+   "witness": "With u of degree 2 and v of degree −2 the monomials (uv)ᵏ all have degree zero, so degree-zero functions form C^∞(x)[[uv]] locally. The element 1+uv must be invertible in a stalk because its value on the body is 1, and its inverse is an infinite series.",
+   "source": "Kotov and Salnikov, The category of ℤ-graded manifolds: what happens if you do not stay positive, 2024; Kostant, Graded manifolds, graded Lie theory, and prequantization, 1977"
+  },
+  {
+   "at": "L12",
+   "range": "In general a Q-manifold is a supermanifold [L10](OBJECTS_04_SMOOTH.md#l10) with an odd vector field Q such that Q² = ½[Q,Q] = 0. Maps are maps of supermanifolds whose pullback commutes with Q, and isomorphisms are the invertible ones. In the graded version the space is a graded manifold as in the Range of [L11](OBJECTS_04_SMOOTH.md#l11), with generators of any nonzero integer degrees, and Q has degree one. The condition Q² = 0 is an extra demand: with one even coordinate t and one odd coordinate θ the odd field ∂/∂θ + θ ∂/∂t has square ∂/∂t. The prefix N in NQ-manifold means that all degrees are nonnegative. Then Q vanishes at every point of the body, since it sends every function into the ideal of the generators. With generators ξᵢ of degree −1 over coordinates xᵢ and with Qξᵢ = ∂S/∂xᵢ and Qxᵢ = 0, it vanishes only at the critical points of S, as in the local models of [DC16](OBJECTS_16_DERIVED.md#dc16) and [PH15](CLASSIFIERS_08_QUANTUM.md#ph15). In infinite-dimensional topology the word means a manifold modeled on the Hilbert cube, which is unrelated. The table takes NQ-manifolds.",
+   "why": "Super Q-manifolds had one sentence, and generators of negative degree were missing.",
+   "witness": "On a+bθ the field ∂/∂θ + θ ∂/∂t gives b+a′θ, and applying it twice gives a′+b′θ. For Q = Σ ∂S/∂xᵢ ∂/∂ξᵢ one has Q²ξᵢ = Q(∂S/∂xᵢ) = 0, and Q at a body point is the vector with entries ∂S/∂xᵢ.",
+   "source": "Alexandrov, Kontsevich, Schwarz and Zaboronsky, The Geometry of the Master Equation and Topological Quantum Field Theory, 1997; Schwarz, Geometry of Batalin–Vilkovisky quantization, 1993"
+  },
+  {
+   "at": "page:OBJECTS_04_SMOOTH",
+   "old": "L09 and L11 specify conventions because usage varies.",
+   "new": "For Chen's plots see Baez and Hoffnung, [Convenient Categories of Smooth Spaces](https://arxiv.org/abs/0807.1704), and Stacey, [Comparative Smootheology](https://arxiv.org/abs/0802.2225). For supermanifolds see Kostant, *Graded manifolds, graded Lie theory, and prequantization* (1977), Leites, *Introduction to the theory of supermanifolds* (1980), and Varadarajan, *Supersymmetry for Mathematicians* (2004). For graded manifolds with degrees of both signs see Kotov and Salnikov, [The category of ℤ-graded manifolds](https://arxiv.org/abs/2108.13496), and Vysoký, [Global theory of graded manifolds](https://arxiv.org/abs/2105.02534). For Q-manifolds see Alexandrov, Kontsevich, Schwarz and Zaboronsky, [The Geometry of the Master Equation and Topological Quantum Field Theory](https://arxiv.org/abs/hep-th/9502010). L09 and L11 specify conventions because usage varies.",
+   "kind": "source",
+   "why": "L10 and L11 had no source, and the wider definitions of L09, L11 and L12 need theirs.",
+   "witness": "The cited papers define supermanifolds, graded manifolds with degrees of both signs and Q-manifolds as the reviews state them.",
+   "source": "Kostant, Graded manifolds, graded Lie theory, and prequantization, 1977; Kotov and Salnikov, The category of ℤ-graded manifolds: what happens if you do not stay positive, 2024"
+  },
+  {
+   "at": "L13",
+   "range": "In general an orbifold is a differentiable stack [ST04](OBJECTS_15_GROUPOIDS.md#st04) presented by a proper étale Lie groupoid. Near each point it is a quotient stack [U/Γ] with a finite group Γ acting smoothly on an open set U ⊂ ℝⁿ, and elements of Γ other than 1 may act trivially. Maps are maps of stacks with their 2-isomorphisms, and sameness is equivalence, which for presentations is Morita equivalence. The orbifold is effective if every Γ acts faithfully on connected charts. Satake and Thurston require this, and Satake also excludes fixed sets of codimension one. On a connected orbifold the groups of trivially acting elements are isomorphic at all points. Dividing them out gives an effective orbifold, and the first orbifold is a gerbe over it. Faithful stabilizers, and the recovery of the orbifold from the invariant smooth functions on its quotient space, need effectiveness: a point and BC₂ have the same quotient space, and so do S³ and S³ × BC₂. The stack behind [U06](OBJECTS_12_QUOTIENTS.md#u06), where ±I acts trivially, is ineffective. The table takes effective orbifolds.",
+   "why": "The section excluded ineffective orbifolds, which the name includes and which the stack behind U06 needs.",
+   "witness": "An element of Γ that fixes an open subset of a connected chart fixes the whole chart, because it is an isometry of an invariant metric. So the group of trivially acting elements is locally constant along the orbifold.",
+   "source": "Moerdijk, Orbifolds as groupoids: an introduction, 2002; Adem, Leida and Ruan, Orbifolds and Stringy Topology, 2007; Henriques and Metzler, Presentations of noneffective orbifolds, 2004"
+  },
+  {
+   "at": "page:OBJECTS_04_FOLIATIONS",
+   "old": "and Calegari, [§3.1, Reeb components](https://arxiv.org/pdf/math/0210148).",
+   "new": "and Calegari, [§3.1, Reeb components](https://arxiv.org/pdf/math/0210148). Horiuchi and Mitsumatsu, [Reeb components with complex leaves and their symmetries I](https://arxiv.org/abs/1605.08977), paste two Reeb components along the boundary torus and assume there that the holonomy is infinitely tangent to the identity, which L16 requires. For ineffective orbifolds see Moerdijk, [Orbifolds as groupoids: an introduction](https://arxiv.org/abs/math/0203100), Henriques and Metzler, [Presentations of noneffective orbifolds](https://arxiv.org/abs/math/0302182), and Adem, Leida and Ruan, *Orbifolds and Stringy Topology* (2007).",
+   "kind": "source",
+   "why": "The flat boundary holonomy of L16 and the wide definition of L13 had no source.",
+   "witness": "A one-sided holonomy germ h at the torus leaf glues smoothly with the identity on the other side exactly when h′(0) = 1 and all higher derivatives vanish at 0. On S³ each generator of the fundamental group of the torus has trivial holonomy on one side, so both sides must be flat.",
+   "source": "Horiuchi and Mitsumatsu, Reeb components with complex leaves and their symmetries I, 2016; Moerdijk, Orbifolds as groupoids: an introduction, 2002"
+  },
+  {
+   "at": "L17",
+   "range": "In general a fiber bundle with fiber F is a continuous map p: E → B such that B is covered by open sets U with a homeomorphism from p⁻¹(U) to U × F over U. Here F is any space, and some authors let it vary with the component of B. Maps are commutative squares, and an isomorphism of bundles over B is a homeomorphism over B. Transition functions are homeomorphisms of (U ∩ V) × F over U ∩ V. If F is compact and Hausdorff they are the continuous maps from U ∩ V to Homeo(F) with the compact-open topology, and numerable bundles are classified by [B,BHomeo(F)] as in [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06). A bundle with structure group G is P ×ᴳ F for a principal G-bundle P, and then P belongs to the data, as in Steenrod's definition. A surjective submersion need not be locally trivial: on ℝ² without the origin the map (x,y) ↦ x has a connected fiber over x ≠ 0 and a disconnected one over 0. A proper surjective submersion of manifolds with connected base is a bundle by Ehresmann's theorem. The Dimension row needs manifolds. The table takes manifolds and smooth maps.",
+   "why": "The section read the name as smooth, and topological bundles with an arbitrary fiber had no review.",
+   "witness": "For compact Hausdorff F a map W × F → F is continuous exactly when W → Map(F,F) is, and Homeo(F) is a topological group, so cocycles of the bundle are cocycles of a principal Homeo(F)-bundle.",
+   "source": "Steenrod, The Topology of Fibre Bundles, 1951; Husemoller, Fibre Bundles, 1994; Ehresmann, Les connexions infinitésimales dans un espace fibré différentiable, 1950"
+  },
+  {
+   "at": "L18",
+   "old": "On CW bases the topological classification uses [B01](DIMENSIONS.md)",
+   "new": "On CW bases the topological classification uses [B01](DIMENSIONS.md). Over a manifold every continuous principal G-bundle is isomorphic to a smooth one, and smooth bundles that are continuously isomorphic are smoothly isomorphic, so the two classifications agree",
+   "kind": "reference",
+   "why": "The sentence joins the smooth and the topological reading of principal bundles for a Lie group.",
+   "witness": "Approximate a classifying map or a transition cocycle by smooth ones. The theorem holds for every Lie group modeled on a locally convex space over finite-dimensional paracompact manifolds.",
+   "source": "Müller and Wockel, Equivalences of smooth and continuous principal bundles with infinite-dimensional structure group, 2009"
+  },
+  {
+   "at": "L22",
+   "range": "In general a connection on a smooth fiber bundle [L17](OBJECTS_04_BUNDLES.md#l17), or on any surjective submersion π: E → B, is a smooth subbundle H of TE with TE = H ⊕ ker dπ. Maps are bundle maps whose differential carries H into H, and sameness is an isomorphism of this kind. Two connections differ by a section over E of Hom(π*TB, ker dπ). The curvature, the vertical part of the bracket of horizontal lifts of two vector fields on B, vanishes exactly when H is integrable. A curve in B has a horizontal lift through each point over its start, at first for a short time. H is complete if every lift exists as long as the curve. This holds for compact fibers, principal connections and linear connections. It fails for dy = y² dx on ℝ × ℝ → ℝ, where the lift through (0,1) is y = 1/(1−x). Transport along whole curves needs completeness, which Ehresmann's definition includes. Flat complete connections with fiber F over a connected B correspond to homomorphisms π₁(B) → Diff(F) up to conjugation. The table takes principal connections, the G-invariant H on [L18](OBJECTS_04_BUNDLES.md#l18).",
+   "why": "Connections on bundles without structure group belong to the name and had no review.",
+   "witness": "The equation y′ = y² with y(0) = 1 has the solution 1/(1−x), which leaves every compact set at x = 1. Over a compact curve the preimage in a bundle with compact fibers is compact, so a lift cannot escape. For a flat complete connection transport depends on the homotopy class of the curve, and E is the quotient of the universal cover of B times F by π₁(B).",
+   "source": "Ehresmann, Les connexions infinitésimales dans un espace fibré différentiable, 1950; Kolář, Michor and Slovák, Natural Operations in Differential Geometry, 1993, chapter III; del Hoyo, Complete connections on fiber bundles, 2016"
+  },
+  {
+   "at": "page:OBJECTS_04_BUNDLES",
+   "old": "and Kobayashi–Nomizu, *Foundations of Differential Geometry* I, Ch. II.",
+   "new": "and Kobayashi–Nomizu, *Foundations of Differential Geometry* I, Ch. II. Steenrod, *The Topology of Fibre Bundles* (1951), treats topological bundles with structure group. For connections without structure group see Ehresmann, *Les connexions infinitésimales dans un espace fibré différentiable* (1950), Kolář, Michor and Slovák, *Natural Operations in Differential Geometry* (1993), and del Hoyo, [Complete connections on fiber bundles](https://arxiv.org/abs/1512.03847), who proves that every smooth fiber bundle has a complete one. Müller and Wockel, [Equivalences of smooth and continuous principal bundles with infinite-dimensional structure group](https://arxiv.org/abs/math/0604142), compare smooth and continuous principal bundles.",
+   "kind": "source",
+   "why": "The wider definitions of L17 and L22 and the added sentence of L18 need sources.",
+   "witness": "The abstract of del Hoyo states the existence of complete connections, and that of Müller and Wockel states both comparison theorems.",
+   "source": "del Hoyo, Complete connections on fiber bundles, 2016; Müller and Wockel, Equivalences of smooth and continuous principal bundles with infinite-dimensional structure group, 2009"
+  }
+ ],
+ "new": [
+  {
+   "id": "D10",
+   "row": "O03-005",
+   "page": "OBJECTS_03_CLASSIFIERS",
+   "model": "Classifying space of a small category or a monoid",
+   "families": [
+    "T06",
+    "T45"
+   ],
+   "msc": [
+    "55R35",
+    "18N50",
+    "18B40"
+   ],
+   "scope": "Realizations of nerves of small categories and monoids, and what they classify",
+   "table": {
+    "Structure": "BC is the geometric realization of the nerve of a small category C. A functor gives a map, and a natural transformation gives a homotopy between the maps of its two functors. A monoid M is a category with one object, and BM is its classifying space",
+    "Symmetry": "An equivalence of categories, or a functor with an adjoint, gives a homotopy equivalence. The spaces BC and BCᵒᵖ are homeomorphic",
+    "Dimension": "The n-cells are the strings of n composable arrows without identities. For a monoid with an element m ≠ 1 the strings (m,…,m) give cells in every dimension, even when BM is homotopy equivalent to a circle",
+    "Classification": "π₁(BC,x) is the automorphism group of x after all arrows are inverted. Covering spaces of BC correspond to the functors from C to sets that send every arrow to a bijection. For CW X the set [X,BC] corresponds to concordance classes of sheaves of C-sets on X with representable stalks, where a C-set is a contravariant functor from C to sets",
+    "Realization": "The order complex of a poset is the case of a thin category. Every CW complex is homotopy equivalent to BC for a poset C, and every connected one to BM for a discrete monoid M"
+   },
+   "G": "Functors from the ordered sets [n] to C are the n-simplices of the nerve.",
+   "T": "Local systems of vector spaces on BC are the functors from C to vector spaces that invert every arrow, and they are closed under tensor products.",
+   "Cn": "The monoid algebras ℂ[t] of ℕ and ℂ[t,t⁻¹] of ℤ differ, although Bℕ and Bℤ are homotopy equivalent.",
+   "Sch": "Derived limits over C accept every diagram of coefficients. For diagrams that invert all arrows they give the cohomology of BC with local coefficients.",
+   "paras": [
+    [
+     "Evidence",
+     "Segal, *Classifying spaces and spectral sequences* (1968), Quillen, *Higher algebraic K-theory I* (1973), §1, on natural transformations, adjoint functors and coverings, Weiss, [What does the classifying space of a category classify?](https://projecteuclid.org/euclid.hha/1139839512) (2005), on concordance classes, and McDuff, *On the classifying spaces of discrete monoids* (1979), on connected homotopy types. For a topological category or monoid one realizes the simplicial space of composable strings, and the usual homotopy statements ask that the identities are included by a closed cofibration. For a topological group with this property the result is homotopy equivalent to the BG of [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06), see tom Dieck, *On the homotopy type of classifying spaces* (1974). For such a monoid M the map M → ΩBM is a weak equivalence exactly when π₀(M) is a group, see McDuff and Segal, *Homology fibrations and the group-completion theorem* (1976)."
+    ],
+    [
+     "Loss",
+     "BC forgets the direction of arrows. The monoids ℕ and ℤ both give a circle, and every category with an initial or a terminal object gives a contractible space."
+    ],
+    [
+     "Check",
+     "Let M = {1,e} with e² = e. The element e is a natural transformation from the identity functor of M to the functor that sends both elements to 1, because em = e for both m. So BM is contractible. The group of order two also has one cell in each dimension and gives ℝP^∞. In the normalized chains the boundary of the 2-cell is once the 1-cell for M and twice the 1-cell for the group."
+    ]
+   ],
+   "link": {
+    "to": "D01",
+    "type": "ET03.functor",
+    "text": "The realization of the nerve is a functor from small categories to homotopy types that sends natural transformations to homotopies.",
+    "reverse": "Every homotopy type is the classifying space of a small category, for example of the poset of simplices of a simplicial complex."
+   },
+   "why": "The name covers classifying spaces of categories and monoids, and the reviews of BG for groups do not contain them.",
+   "witness": "A natural transformation between functors C → D is a functor C × [1] → D, and realization turns it into a map BC × [0,1] → BD. For M = {1,e} the faces of (e,e) are (e), (e), (e) with alternating signs, so the boundary is (e). For the group of order two the middle face is degenerate and the boundary is twice the 1-cell.",
+   "source": "Quillen, Higher algebraic K-theory I, 1973; Segal, Classifying spaces and spectral sequences, 1968; Weiss, What does the classifying space of a category classify?, 2005; McDuff, On the classifying spaces of discrete monoids, 1979"
+  },
+  {
+   "id": "L24",
+   "row": "O04-005",
+   "page": "OBJECTS_04_MANIFOLDS",
+   "model": "Branched manifolds in the sense of Williams",
+   "families": [
+    "T08",
+    "T25"
+   ],
+   "msc": [
+    "57N80",
+    "37C70"
+   ],
+   "scope": "Branched manifolds with one tangent space at every point, as they occur for expanding attractors",
+   "table": {
+    "Structure": "A metrizable space K with closed sets Uᵢ whose interiors cover K, and maps πᵢ from Uᵢ onto closed n-disks Cᵢ of class Cᵏ, k ≥ 1. Each Uᵢ is a finite union of closed sheets, and πᵢ maps each sheet homeomorphically onto Cᵢ. On overlaps πₘ = αₘᵢ ∘ πᵢ for a cocycle of Cᵏ diffeomorphisms αₘᵢ. There is no boundary when every point lies in the interior of some Uᵢ over the interior of Cᵢ, which is assumed here",
+    "Symmetry": "Cᵏ diffeomorphisms. They act on the tangent bundle TK, the vector bundle of rank n glued from the pullbacks of the TCᵢ by the derivatives of the cocycle",
+    "Dimension": "n, for every sheet and for TK. The branch set consists of the points where no sheet is a neighborhood. It is closed and nowhere dense, and its complement is a Cᵏ manifold. Two disks glued along a closed set A branch along the frontier of A, so the codimension of the branch set can be any number from 1 to n",
+    "Classification": "Cᵏ diffeomorphism. A compact connected K with n = 1 and finitely many branch points is a finite graph whose half-edges at each vertex are divided into two nonempty sides, or a circle, and this division determines K up to Cᵏ diffeomorphism",
+    "Realization": "The underlying space forgets which sheets share a tangent direction. The inverse limit of an expanding immersion K → K can be an expanding attractor, locally a product of a Cantor set and ℝⁿ"
+   },
+   "G": "Disks in single sheets probe K, and πᵢ reads them in Euclidean coordinates.",
+   "T": "Tensor bundles and differential forms are built from TK and are defined at branch points.",
+   "Cn": "Continuous functions agree where sheets are glued.",
+   "Sch": "Functions of class Cᵏ form a sheaf. Where two sheets meet, the two restrictions have the same derivatives up to order k.",
+   "paras": [
+    [
+     "Evidence",
+     "Williams, [Expanding attractors](https://www.numdam.org/item/PMIHES_1974__43__169_0/) (1974), for the axioms, the tangent bundle and the presentation of expanding attractors as inverse limits under his hypotheses. He also states a weaker axiom that lets a sheet cover a smaller disk in Cᵢ. Here a map between branched manifolds is of class Cᵏ if it is continuous, of class Cᵏ on every sheet, and has the same derivatives up to order k along all sheets through a common point. It is an immersion if the induced map of tangent bundles is injective on fibers. The solenoid of [DY04](OBJECTS_21_SYSTEMS.md#dy04) is the inverse limit for K a circle, where no branching occurs."
+    ],
+    [
+     "Loss",
+     "The underlying topological space does not determine the structure, and some branching spaces [L05](OBJECTS_04_MANIFOLDS.md#l05) have none, see the Check."
+    ],
+    [
+     "Check",
+     "Let K be the tripod with half-open arms. The chart map sends one arm to one side of the image of the vertex and the other two arms to the other side, so there are three structures, one for each choice of the single arm. All three pairs of arms cannot be sheets, because an interval has two sides. A diffeomorphism that fixes the vertex keeps the single arm, so the permutation group of order six in [L05](OBJECTS_04_MANIFOLDS.md#l05) is reduced to order two. A bundle of tripods over the circle whose monodromy permutes the arms cyclically is a branching space in the sense of L05 without any such structure, since the single arm would have to be preserved."
+    ]
+   ],
+   "link": {
+    "to": "L05",
+    "type": "ET03.forget-structure",
+    "text": "Forgetting charts and tangent bundle leaves a space. It is a branching space when sheets part along a hypersurface.",
+    "reverse": "A branched smooth structure divides the arms at each branch point into two sides. It may be missing, and it need not be unique."
+   },
+   "why": "This is one of the inequivalent meanings of the name, and no review defined it.",
+   "witness": "At a branch point of the form ℝⁿ⁻¹ × C(3) every sheet through the point is a union of two of the three half-spaces by invariance of domain, and the projection puts them on opposite sides. So one half-space is alone on its side, and this choice is locally constant along the branch locus. A monodromy of order three preserves no such choice.",
+   "source": "Williams, Expanding attractors, Publ. Math. IHÉS 43, 1974"
+  },
+  {
+   "id": "L25",
+   "row": "O04-006",
+   "page": "OBJECTS_04_MANIFOLDS",
+   "model": "Branching space-times in the sense of Belnap",
+   "families": [
+    "T02",
+    "T14"
+   ],
+   "msc": [
+    "06A06",
+    "83A05"
+   ],
+   "scope": "Branching histories defined by the causal order of possible events",
+   "table": {
+    "Structure": "A nonempty set W of point events with a strict partial order <, dense and without maximal elements. A history is a maximal directed subset. Every chain with a lower bound has an infimum, and every chain with an upper bound has a supremum in each history that contains it. Prior choice principle of 1992: if a chain with a lower bound lies in h₁ and outside h₂, some maximal element of h₁ ∩ h₂ lies below the whole chain. It is called a choice point",
+    "Symmetry": "Order automorphisms, which permute the histories",
+    "Dimension": "None is part of the definition. Further axioms can make every history locally Euclidean",
+    "Classification": "Order isomorphism. Between Minkowski spaces of equal dimension at least three an order isomorphism is composed of a Poincaré transformation and a dilation, so the order fixes the metric up to a constant factor",
+    "Realization": "Copies of Minkowski space glued along a common past, for instance along the complement of the set of events after one event c. The gluing along open sets in [L06](OBJECTS_04_MANIFOLDS.md#l06) gives manifolds and needs the axioms of 2021"
+   },
+   "G": "Chains and their suprema probe events.",
+   "T": "No tensor category is chosen.",
+   "Cn": "No algebra of observables is part of the data.",
+   "Sch": "Histories are closed under passing to earlier events, so the sets of histories through e shrink as e grows and form a presheaf on the order.",
+   "paras": [
+    [
+     "Evidence",
+     "Belnap, *Branching space-time* (1992), and Wroński and Placek, [On Minkowskian Branching Structures](https://arxiv.org/abs/0706.1572) (2009). Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://link.springer.com/article/10.1007/s11225-020-09905-2) (2021), replace choice points by choice sets, whose elements are minimal in the difference of two histories, and keep the other axioms. Later lists of axioms add that the order of two suprema does not depend on the history, called Weiner's postulate."
+    ],
+    [
+     "Loss",
+     "The order forgets the scale of the metric and all fields on the events. A spacetime whose causal order is not directed is not a single history: in de Sitter space two antipodal events have no common later event."
+    ],
+    [
+     "Check",
+     "Glue two copies of Minkowski space along t ≤ 0. Each event with t = 0 is maximal in the overlap, and a chain in the first copy with t > 0 and a lower bound has one of these events below it. The principle of 1992 holds. The space is no manifold at t = 0, where three half-spaces meet. Glue instead along t < 0 as in [L06](OBJECTS_04_MANIFOLDS.md#l06). The overlap has no maximal element, so the principle of 1992 fails, while the two copies of each event at t = 0 form a choice set. This model is a non-Hausdorff manifold."
+    ]
+   ],
+   "link": {
+    "to": "K10",
+    "type": "ET01.subclass-of",
+    "text": "The models are posets that satisfy these axioms, compared by order isomorphism.",
+    "reverse": "Density, directed histories, infima, suprema and prior choice single out the posets that model branching histories."
+   },
+   "why": "The name is also used for models defined by the causal order alone, which the Lorentzian models do not contain.",
+   "witness": "For the gluing along t ≤ 0 let i be the infimum of the chain. If i has t = 0 it is a common event below the chain, and otherwise the event at t = 0 on the vertical line through i is. In de Sitter space, the set of x with ⟨x,x⟩ = 1, an event after both p and −p would satisfy ⟨x,p⟩ ≥ 1 and ⟨x,−p⟩ ≥ 1.",
+   "source": "Belnap, Branching space-time, Synthese 92, 1992; Belnap, Müller and Placek, New Foundations for Branching Space-Times, Studia Logica, 2021; Zeeman, Causality implies the Lorentz group, 1964"
+  },
+  {
+   "id": "L26",
+   "row": "O04-002",
+   "page": "OBJECTS_04_MANIFOLDS",
+   "model": "Comparison of topological, PL and smooth manifolds",
+   "families": [
+    "T07",
+    "T08",
+    "T04"
+   ],
+   "msc": [
+    "57Q25",
+    "57R10",
+    "57R55"
+   ],
+   "scope": "Existence and uniqueness of PL and smooth structures on a topological manifold, by dimension",
+   "table": {
+    "Structure": "A topological manifold M of dimension n as in [L01](OBJECTS_04_MANIFOLDS.md#l01), without boundary, with the PL structures [L02](OBJECTS_04_MANIFOLDS.md#l02) and the smooth structures [L03](OBJECTS_04_MANIFOLDS.md#l03) on it. A smooth structure is a smoothing of a PL structure if some triangulation of the PL structure is smooth on every closed simplex. Every smooth structure is a smoothing of a PL structure that is unique up to PL homeomorphism",
+    "Symmetry": "Homeomorphisms of M act on both sets of structures. The orbits are the isomorphism classes, and the stabilizers are the PL homeomorphisms and the diffeomorphisms",
+    "Dimension": "The dimension n decides which structures exist and how many there are, as listed below",
+    "Classification": "For n ≥ 5 a PL structure exists exactly when the class ks(M) in H⁴(M,ℤ/2) is zero, and then H³(M,ℤ/2) acts simply transitively on PL structures up to concordance. Smoothings of a PL manifold have obstructions in Hⁱ⁺¹(M,Γᵢ) and choices in Hⁱ(M,Γᵢ), with Γᵢ = 0 for i ≤ 6 and Γ₇ = ℤ/28",
+    "Realization": "The closed simply connected four-manifold with intersection form E₈ has no PL structure. ℝ⁴ has uncountably many smooth structures up to diffeomorphism. The 28 oriented smooth structures on S⁷ are smoothings of one PL sphere"
+   },
+   "G": "Smooth simplices of a triangulation relate PL charts to smooth charts.",
+   "T": "The tangent bundle of a smooth manifold has linear structure group. A topological manifold has a tangent microbundle. For n ≥ 5 its stable PL and linear reductions correspond to PL and smooth structures up to concordance.",
+   "Cn": "The algebra C₀(M) is the same for all structures on M.",
+   "Sch": "Smooth functions form a different sheaf on M for each smooth structure.",
+   "extra": "| Dimension | Existence | Uniqueness up to isomorphism |\n|---|---|---|\n| n ≤ 3 | Every topological manifold has PL and smooth structures | Holds for both |\n| n = 4 | Every PL manifold has a smoothing. For closed M the condition ks(M) = 0 is necessary for a PL structure and not sufficient | Smoothings of a PL manifold are unique. PL structures are not, as ℝ⁴ shows |\n| n = 5, 6 | A PL structure exists exactly when ks(M) = 0. Every PL manifold has a smoothing | Smoothings of a PL manifold are unique. PL structures can differ by H³(M,ℤ/2) |\n| n = 7 | As for n = 5, 6 | PL structures as for n = 5, 6. Smoothings can differ by Γ₇, as on S⁷ |\n| n ≥ 8 | A PL structure exists exactly when ks(M) = 0. Some PL manifolds have no smooth structure | Both kinds can fail to be unique |",
+   "paras": [
+    [
+     "Evidence",
+     "Radó (1925) and Moise (1952) for n ≤ 3, Whitehead, *On C¹-complexes* (1940), Cerf (1968) for Γ₄ = 0, Kervaire and Milnor, *Groups of homotopy spheres I* (1963), Hirsch and Mazur, *Smoothings of Piecewise Linear Manifolds* (1974), Freedman (1982), Donaldson (1983) and Taubes (1987) for n = 4, and Kirby and Siebenmann, *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations* (1977). Rudyak, [Piecewise linear structures on topological manifolds](https://arxiv.org/abs/math/0105047), surveys the statements on ks. Every connected noncompact four-manifold has a smooth structure (Quinn, 1982)."
+    ],
+    [
+     "Loss",
+     "The passage from smooth to PL manifolds is defined on isomorphism classes and is no functor on maps. The smooth homeomorphism x ↦ x³ of ℝ is not PL, and a PL homeomorphism with a corner is not smooth. A simplicial complex homeomorphic to a manifold need not be a PL manifold: the double suspension of a homology three-sphere with nontrivial fundamental group is S⁵, and the link of each edge of the suspension circle is the homology sphere itself."
+    ],
+    [
+     "Check",
+     "The form E₈ is even, positive definite and unimodular of rank 8. For a closed simply connected four-manifold with an even form, ks is one eighth of the signature modulo 2. So the manifold with form E₈ ⊕ E₈ has ks = 0. It has no smooth structure, because Donaldson's theorem makes a definite form of a smooth closed four-manifold diagonal, and an even form is not. In dimension 8 plumb eight copies of the tangent disk bundle of S⁴ along the graph E₈ and attach the cone over the boundary, a homotopy sphere. This PL manifold has signature 8 and p₁ = 0. A smooth structure would give 8 = (7p₂ − p₁²)/45, so p₂ = 360/7, which is not an integer."
+    ]
+   ],
+   "link": {
+    "to": "L01",
+    "type": "ET03.forget-structure",
+    "text": "Forgetting PL or smooth structures maps isomorphism classes to topological manifolds. From dimension four on it is neither injective nor surjective.",
+    "reverse": "A topological manifold carries PL and smooth structures subject to obstructions that depend on the dimension."
+   },
+   "why": "The manuscript compares the three categories by dimension, and no review contained the comparison.",
+   "witness": "The plumbing is parallelizable, the closed manifold is 3-connected with torsion-free H⁴, and rational Pontryagin classes are topological invariants, so p₁ = 0 for every smooth structure. The intersection form is E₈ with signature 8, and 45·8/7 = 360/7 is no integer. The other statements are quoted theorems.",
+   "source": "Kirby and Siebenmann, Foundational Essays, 1977; Hirsch and Mazur, Smoothings of Piecewise Linear Manifolds, 1974; Kervaire and Milnor, Groups of homotopy spheres I, 1963; Donaldson, An application of gauge theory to four-dimensional topology, 1983; Rudyak, Piecewise linear structures on topological manifolds, 2001"
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P006": {
+   "state": "settled",
+   "how": "L26 compares topological, PL and smooth manifolds by dimension, with the Kirby–Siebenmann class, the smoothing obstructions and the examples in dimensions four, seven and eight."
+  },
+  "P007": {
+   "state": "settled",
+   "how": "The Range of L09 defines Chen's spaces by plots on convex sets, separates them from ringed spaces and compares them with the diffeologies of L07."
+  },
+  "P008": {
+   "state": "settled",
+   "how": "The Ranges of L11 and L12 define graded manifolds and Q-manifolds with generators of negative degree, with formal power series when even generators of both signs occur."
+  },
+  "P009": {
+   "state": "settled",
+   "how": "The Range of L17 defines locally trivial bundles of topological spaces with any fiber and says when they are classified by a homeomorphism group."
+  },
+  "P010": {
+   "state": "settled",
+   "how": "The Range of L22 defines connections as horizontal complements on a fiber bundle or submersion, with completeness and the example whose lifts end in finite time."
+  },
+  "P069": {
+   "state": "settled",
+   "how": "CL05 and SX17 take n ≥ 1, and their Ranges describe ranks one and two."
+  },
+  "P070": {
+   "state": "settled",
+   "how": "The Range of CL06 treats numerable principal bundles of every topological group with Milnor's universal bundle, and the head of its page no longer asks for a Lie group."
+  },
+  "P095": {
+   "state": "settled",
+   "how": "The Evidence of D09 cites Kerodon §3.6, with Theorem 3.6.4.1 and Corollary 3.6.4.2 for the unit and the counit. The numbers were read in search excerpts."
+  },
+  "P096": {
+   "state": "settled",
+   "how": "The page cites Reinhart (1963), Geroch (1967) and Borde for the Euler number criterion and the product theorem, and the Range of L23 states both with a proof in the witness."
+  },
+  "P097": {
+   "state": "settled",
+   "how": "The page of L07 to L12 cites Kostant, Leites and Varadarajan for supermanifolds and Kotov and Salnikov and Vysoký for graded manifolds."
+  },
+  "P098": {
+   "state": "settled",
+   "how": "Horiuchi and Mitsumatsu (arXiv 1605.08977) paste two Reeb components and assume holonomy infinitely tangent to the identity on the torus. Their text was read in search excerpts."
+  },
+  "P151": {
+   "state": "open",
+   "how": "All three meanings have definitions, L24, L05 and L04. The author has to say which of them the entry lists."
+  }
+ },
+ "questions": {
+  "bundle-groups": {
+   "state": "answered",
+   "how": "Yes to both. CL05 and SX17 hold for every rank n ≥ 1, and CL06 holds for every topological group with numerable bundles. The restrictions are gone."
+  },
+  "branching": {
+   "state": "needed",
+   "how": "The definitions stand ready: L24 for one tangent space at each branch point, L05 for arms that meet along a branch locus, L04 for inseparable points. One word of the author settles the entry, and listing all three is possible."
+  },
+  "boundary": {
+   "state": "answered",
+   "how": "The Range of L01 defines manifolds with boundary, collars and gluing and states the convention: a review that does not mention a boundary takes manifolds without boundary."
+  }
+ },
+ "implications": [
+  {
+   "review": "CL06",
+   "if": "The space X is paracompact and Hausdorff.",
+   "then": "Every principal G-bundle over X is numerable.",
+   "on": "principal bundles of a topological group G over a space X",
+   "converse": "fails",
+   "witness": "A space with two points and only the trivial open sets is not Hausdorff. Every principal bundle over it is trivial, because the only open set that contains a given point is the whole space, so it is numerable."
+  },
+  {
+   "review": "D05",
+   "if": "The topological group G is discrete.",
+   "then": "BG is a 1-type.",
+   "on": "topological groups",
+   "converse": "fails",
+   "witness": "For G = ℝ with its usual topology the space BG is contractible, so it is a 1-type, and G is not discrete."
+  },
+  {
+   "review": "L13",
+   "if": "The orbifold is effective.",
+   "then": "Every stabilizer acts faithfully on the tangent space of its chart.",
+   "on": "orbifolds presented by proper étale Lie groupoids",
+   "converse": "holds",
+   "witness": "A stabilizer acts by isometries of an invariant metric, and an isometry of a connected chart that fixes a point is determined by its differential there. So an element with trivial differential acts trivially, and an element that acts trivially has trivial differential."
+  },
+  {
+   "review": "L22",
+   "if": "The fibers of the bundle are compact.",
+   "then": "Every connection on the bundle is complete.",
+   "on": "smooth fiber bundles over a connected base",
+   "converse": "fails",
+   "witness": "The covering ℝ → S¹ has the noncompact fiber ℤ. Its only connection is the whole tangent bundle, and every lift of a curve exists as long as the curve."
+  },
+  {
+   "review": "L23",
+   "if": "W carries a time-oriented Lorentzian metric with spacelike boundary, M₀ in the past and M₁ in the future, without closed timelike curves.",
+   "then": "W is diffeomorphic to M₀ × [0,1].",
+   "on": "compact smooth cobordisms W from M₀ to M₁",
+   "converse": "holds",
+   "witness": "On M₀ × [0,1] the metric −dt² + h with a Riemannian metric h on M₀ has these properties, because t increases along every future directed timelike curve."
+  },
+  {
+   "review": "L26",
+   "if": "M has a PL structure.",
+   "then": "The class ks(M) in H⁴(M,ℤ/2) is zero.",
+   "on": "closed topological manifolds of dimension at least four",
+   "converse": "fails",
+   "witness": "In dimension four the closed simply connected manifold with form E₈ ⊕ E₈ has signature 16 and ks = 0. A PL structure would have a smoothing, which Donaldson excludes for a definite even form. From dimension five on the converse holds."
+  },
+  {
+   "review": "L26",
+   "if": "M has a smooth structure.",
+   "then": "M has a PL structure.",
+   "on": "topological manifolds without boundary",
+   "converse": "fails",
+   "witness": "The E₈ plumbing of dimension eight with a cone attached to its boundary is a closed PL manifold with signature 8 and p₁ = 0. A smooth structure would need p₂ = 360/7."
+  },
+  {
+   "review": "L12",
+   "if": "All generators have positive degree.",
+   "then": "Q vanishes at every point of the body.",
+   "on": "graded manifolds with a vector field Q of degree one and Q² = 0",
+   "converse": "fails",
+   "witness": "On a graded manifold with one generator of degree −1 the field Q = 0 vanishes everywhere, and the generator has negative degree."
+  },
+  {
+   "review": "L24",
+   "if": "The bundle carries the structure of a branched manifold in the sense of L24.",
+   "then": "Its monodromy fixes one of the three arms.",
+   "on": "bundles over the circle whose fiber is the open tripod",
+   "converse": "holds",
+   "witness": "If the monodromy fixes an arm, send this arm to the negative and the other two to the positive half-line. The map is invariant up to isotopy and gives a projection of the bundle to a cylinder with the required sheets. A cyclic permutation of the arms fixes none."
+  }
+ ],
+ "tests": [
+  {
+   "review": "D10",
+   "title": "An idempotent gives a contractible classifying space, an involution gives infinite real projective space",
+   "code": "def boundary(n, square):\n    \"\"\"n-cell (a,...,a) of the nerve of {1,a}: coefficient of the (n-1)-cell in the normalized chains\"\"\"\n    faces = [i for i in range(n + 1) if i in (0, n) or square == 'a']   # inner faces multiply a*a\n    return sum((-1) ** i for i in faces)\nidem = [boundary(n, 'a') for n in range(1, 8)]\ngroup = [boundary(n, '1') for n in range(1, 8)]\nassert idem == [0, 1, 0, 1, 0, 1, 0]      # every even boundary is an isomorphism, no homology is left\nassert group == [0, 2, 0, 2, 0, 2, 0]     # homology of order two in odd degrees\n# a is a natural transformation from the identity to the constant functor when a*m = a for all m\nnatural = lambda square: all({('a', '1'): 'a', ('a', 'a'): square}['a', m] == 'a' for m in '1a')\nassert natural('a') and not natural('1')\n# tempting and wrong: equally many cells in every dimension give the same homotopy type\nassert len(idem) == len(group) and idem != group\n"
+  },
+  {
+   "review": "D06",
+   "title": "The k-invariant of the real projective plane needs twisted coefficients",
+   "code": "def differentials(sign, top=6):\n    \"\"\"Hom over Z[C2] from the periodic resolution into Z, where the generator acts by sign\"\"\"\n    return [(sign - 1) if k % 2 == 0 else (1 + sign) for k in range(top)]\ndef order(d, n):\n    \"\"\"order of the cohomology group in degree n >= 1, None if it is infinite\"\"\"\n    if d[n] != 0:\n        return 1\n    return abs(d[n - 1]) or None\ntwisted, constant = differentials(-1), differentials(1)\nassert twisted == [-2, 0, -2, 0, -2, 0] and constant == [0, 2, 0, 2, 0, 2]\nassert order(twisted, 3) == 2             # room for a nonzero k-invariant\n# tempting and wrong: compute the k-invariant with constant coefficients\nassert order(constant, 3) == 1\n# in the normalizer of U(1) in SU(2) an element outside U(1) has square -1, so the extension does not split\nj = ((0, 1), (-1, 0))\nsquare = tuple(tuple(sum(j[a][c] * j[c][b] for c in (0, 1)) for b in (0, 1)) for a in (0, 1))\nassert square == ((-1, 0), (0, -1))\n"
+  },
+  {
+   "review": "CL05",
+   "title": "In rank two a spin structure exists exactly for an even Euler number",
+   "code": "from cmath import exp, pi\ndef lifts(e, steps=2000):\n    \"\"\"does z -> z**e on the circle lift through the squaring map of the circle?\"\"\"\n    w = 1 + 0j\n    for k in range(1, steps + 1):\n        root = exp(2j * pi * e * k / steps) ** 0.5\n        w = root if abs(root - w) < abs(root + w) else -root\n    return abs(w - 1) < 1e-9\n# plane bundles over the sphere are glued along the equator by z**e\nassert [e for e in range(-4, 5) if lifts(e)] == [-4, -2, 0, 2, 4]\n# tempting and wrong: every oriented plane bundle has a spin structure\nassert not lifts(1)\n# tangent bundles of closed oriented surfaces have Euler number 2 - 2g\nassert all(lifts(2 - 2 * g) for g in range(6))\n# trivial line over the circle: two double covers, connected and disconnected\nassert len({m % 2 for m in range(10)}) == 2\n"
+  },
+  {
+   "review": "L26",
+   "title": "The form E8 excludes smooth structures in dimensions four and eight",
+   "code": "from fractions import Fraction\nedges = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (2, 7)]\nA = [[2 if i == j else 0 for j in range(8)] for i in range(8)]\nfor i, j in edges:\n    A[i][j] = A[j][i] = 1\nM = [[Fraction(x) for x in row] for row in A]\npivots, det = [], 1\nfor k in range(8):\n    pivots.append(M[k][k]); det *= M[k][k]\n    for i in range(k + 1, 8):\n        f = M[i][k] / M[k][k]\n        M[i] = [a - f * b for a, b in zip(M[i], M[k])]\nassert det == 1 and all(p > 0 for p in pivots)          # unimodular, signature 8\nassert all(A[i][i] % 2 == 0 for i in range(8))          # even, so no vector has square 1\n# tempting and wrong: ks = 0 is enough for a smooth structure on a closed four-manifold\nassert (16 // 8) % 2 == 0 and all(A[i][i] != 1 for i in range(8))\n# dimension eight: signature 8 and p1 = 0 in 45*signature = 7*p2 - p1**2\nassert Fraction(45 * 8, 7).denominator == 7\n# 28 oriented smooth structures on the seven-sphere, 15 when the orientation is forgotten\nassert len({min(x, -x % 28) for x in range(28)}) == 15\n"
+  },
+  {
+   "review": "L24",
+   "title": "A smooth branching divides the arms into two sides",
+   "code": "from itertools import combinations, permutations\ndef divisions(r):\n    \"\"\"ways to divide r arms into two nonempty sides\"\"\"\n    arms = frozenset(range(r))\n    return {frozenset([frozenset(s), arms - frozenset(s)]) for k in range(1, r) for s in combinations(arms, k)}\ndef act(p, d):\n    return frozenset(frozenset(p[i] for i in side) for side in d)\nassert [len(divisions(r)) for r in (2, 3, 4)] == [1, 3, 7]\nfor d in divisions(3):\n    assert sum(act(p, d) == d for p in permutations(range(3))) == 2\n# tempting and wrong: all six permutations of the arms respect the smooth structure\nassert len(list(permutations(range(3)))) == 6\n# a bundle of tripods with cyclic monodromy has no such structure, one with a transposition has\nassert not any(act((1, 2, 0), d) == d for d in divisions(3))\nassert any(act((0, 2, 1), d) == d for d in divisions(3))\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "B01",
+    "CL06"
+   ],
+   "text": "B01 in DIMENSIONS.md takes a Lie group and CW bases. Its statements hold for every topological group, as the Range of CL06 says, and a link from B01 to CL06 would show this."
+  },
+  {
+   "refs": [
+    "L09",
+    "L07"
+   ],
+   "text": "The name differentiable spaces covers three definitions. If the author means Chen's spaces alone, L07 is the closest review with a full table."
+  },
+  {
+   "refs": [
+    "V03",
+    "L05",
+    "L24"
+   ],
+   "text": "The tripod is conical in the sense of V03 and branching in the sense of L05. A bundle of tripods over the circle with cyclic monodromy separates L05 from L24."
+  },
+  {
+   "refs": [
+    "DC16",
+    "PH15",
+    "L11",
+    "L12"
+   ],
+   "text": "The local models of DC16 and PH15 have generators of degree −1. They are covered by the Ranges of L11 and L12 in the smooth case. With ghosts of degree 1 and their antifields of degree −2 all even generators have negative degree, so functions stay polynomial in the generators."
+  },
+  {
+   "refs": [
+    "L16",
+    "O04-016"
+   ],
+   "text": "Calegari's quotient of a punctured half-space by a dilation has linear boundary holonomy, so two copies do not glue to a smooth foliation of S³. The added source assumes flat holonomy, as L16 does."
+  },
+  {
+   "refs": [
+    "L25",
+    "L06"
+   ],
+   "text": "The axioms of 1992 and 2021 were compared through search excerpts of later papers. The full lists should be checked against the two originals before L25 is signed."
+  }
+ ]
+}

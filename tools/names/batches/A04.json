@@ -1,0 +1,715 @@
+{
+ "batch": "A04",
+ "names": [
+  {
+   "key": "O07-001#affine",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "J01",
+     "defines"
+    ],
+    [
+     "J14",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of J01 defines affine spaces over every field and skew field in every dimension, with affine maps. J14 gives the description by points, lines and parallelism, including affine planes without coordinates, and J01 treats 𝔽₂ apart."
+  },
+  {
+   "key": "O07-001#projective",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "J12",
+     "defines"
+    ],
+    [
+     "J14",
+     "defines"
+    ],
+    [
+     "PH10",
+     "illustrates"
+    ],
+    [
+     "FL14",
+     "illustrates"
+    ],
+    [
+     "FL16",
+     "illustrates"
+    ]
+   ],
+   "covers": "J12 defines ℙ(V) over every field and skew field in every dimension and names ℍP³ and projective Hilbert spaces. J14 defines geometries by axioms, constructs 𝕆P² and states the theorem that separates them from ℙ(V). Quotients in place of subspaces stand in Y20."
+  },
+  {
+   "key": "O07-002#projective",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "J13",
+     "defines"
+    ],
+    [
+     "Y21",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of J13 defines a projective structure as a class of torsion-free connections with the same geodesics, with maps and sameness, and says when a class comes from an atlas. The meaning in complex geometry is Y21."
+  },
+  {
+   "key": "O07-004#j04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "J04",
+     "defines"
+    ],
+    [
+     "J08",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of J04 defines conformal classes of every signature with their maps and says how far null vectors determine them. The Lorentzian class on the boundary of AdS₅ in J08 is an instance."
+  },
+  {
+   "key": "O07-005#j05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of J05 admits every signature, translates the sign conventions and defines Weyl structures for all parabolic geometries, with the conformal and the projective case identified."
+  },
+  {
+   "key": "O07-006#j06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of J06 defines CR structures of every CR dimension and codimension with CR maps, separates almost CR structures and states when a real submanifold of any codimension carries one."
+  },
+  {
+   "key": "O07-007#j07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of J07 defines the twistor spaces of oriented Riemannian manifolds of even dimension, of quaternionic-Kähler manifolds and of Minkowski space, with the condition for integrability in each case."
+  },
+  {
+   "key": "O07-008#j08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "G06",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of J08 admits a null differential of Ω, computes null infinity of Minkowski space and defines the conformal structure on the boundary of a CAT(−1) space, with the weaker statement for Gromov-hyperbolic spaces."
+  },
+  {
+   "key": "O07-009#j09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "J16",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of J09 defines convex subsets of every real vector space, open, unbounded and empty ones included, with maps and sameness, and says how the support function changes. J16 treats the abstract notion."
+  },
+  {
+   "key": "O07-010#j10",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of J10 defines valuations on any family of sets with values in a commutative monoid. Translation-invariant valuations and the Dehn invariant on polytopes are treated as separate cases."
+  },
+  {
+   "key": "O07-011#j11",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "J15",
+     "defines"
+    ]
+   ],
+   "covers": "J15 defines the data of integral geometry and states the Crofton formulas for k-planes, the kinematic formula in ℝⁿ and on homogeneous spaces, and the Radon transform with inversion and with its limits. J11 is the planar case."
+  },
+  {
+   "key": "Q08-004#convex-spaces",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "J16",
+     "defines"
+    ],
+    [
+     "J09",
+     "defines"
+    ],
+    [
+     "PH04",
+     "illustrates"
+    ]
+   ],
+   "covers": "J16 defines convex spaces by an operation of mixing. Convex subsets of vector spaces in J09 are exactly the cancellative ones, a full subcategory, so no choice between the two meanings is left. PH04 says that the states of a thermodynamic system form such a space with concave entropy."
+  }
+ ],
+ "edits": [
+  {
+   "at": "page:OBJECTS_07_AFFINE",
+   "old": "# J01–J02 and J12–J13 · Affine and projective spaces and atlases",
+   "new": "# J01–J02 and J12–J14 · Affine and projective spaces, incidence geometries and atlases",
+   "kind": "wording",
+   "why": "The page gets the section J14.",
+   "witness": "The page holds J01, J12, J13, J02 and J14 afterwards.",
+   "source": "sections on this page"
+  },
+  {
+   "at": "J01",
+   "range": "In general K is a field or skew field and V a vector space over K of any dimension, with scalars on a fixed side. An affine space is a nonempty set on which the additive group V acts simply transitively. A map f is affine if f(p+v)=f(p)+L(v) with L linear over K. This holds exactly if f preserves every finite combination Σtᵢpᵢ with Σtᵢ=1, and for K≠𝔽₂ combinations of two points suffice. The rows of the table hold over K, with dimensions compared as cardinals. [J14](OBJECTS_07_AFFINE.md#j14) uses points, lines and parallelism instead. For dim V ≥ 2 the bijections that preserve these in both directions are the semiaffine maps, where L may be twisted by an automorphism of K, as in complex conjugation on ℂ². For K≠𝔽₂ the lines alone determine parallelism. Over 𝔽₂ every pair of points is a line, so all 40320 permutations of the eight points of 𝔽₂³ preserve lines, and only 1344 of them are affine. Affine planes given by axioms need not come from a skew field. The scheme 𝔸ⁿ of [Y19](OBJECTS_10_SCHEMES.md#y19) has all polynomial maps as morphisms. The table takes K=ℝ and finite dimension.",
+   "why": "The name stands for affine spaces over any field or skew field and for their description by points, lines and parallelism. The table treats finite-dimensional real spaces only.",
+   "witness": "If f preserves combinations, L is additive because p+v+w is the combination of p+v, p+w, p with coefficients 1, 1, −1, and it is homogeneous because p+tv is the combination of p and p+v with coefficients 1−t and t, with scalars on the fixed side. For t ≠ 0, 1 one has p+v+w=(1−t)(p+(1−t)⁻¹v)+t(p+t⁻¹w), so two-point combinations suffice for K≠𝔽₂. Over 𝔽₂ the count was made by computer: 40320 permutations of 𝔽₂³, 1344=8·7·6·4 affine ones, and exactly these preserve parallelism. In AG(2,3) the permutations that fix 0 and preserve lines are the 48 elements of GL(2,3). A definition by lines alone fails on 𝔽₂³, and the restriction to linear L in the statement on lines fails for complex conjugation on ℂ². The shear (x,y) ↦ (x,y+x²) is a morphism of 𝔸² and moves the midpoint of (−1,0) and (1,0) off (0,0).",
+   "source": "Artin, Geometric Algebra (1957), Chapter II; Baer, Linear Algebra and Projective Geometry (1952); Chubarev and Pinelis, Fundamental theorem of geometry without the 1-to-1 assumption (1999), for K ≠ 𝔽₂; derivation"
+  },
+  {
+   "at": "J12",
+   "range": "In general V ≠ 0 is a right vector space of any dimension over a field or skew field K. The points of ℙ(V) are its one-dimensional subspaces, the lines its two-dimensional ones, and the dimension is dim V − 1. Linear isomorphisms induce the projective ones, so this cardinal decides. For dim V ≥ 2 a linear automorphism acts trivially exactly if it multiplies by an element of the center of K. Thus ℍP³=ℙ(ℍ⁴) has the group GL(4,ℍ)/ℝˣ and real dimension 12. If K is not commutative and dim V ≥ 2, the stabilizer of a hyperplane is larger than the affine group. On ℍP¹ without one point it contains x ↦ xd for d ∈ ℍˣ. For dim V ≥ 3 the bijections that carry lines onto lines come from semilinear isomorphisms. A projective Hilbert space is ℙ(H) for a complex Hilbert space H ≠ 0 with the transition probability of [PH10](CLASSIFIERS_08_QUANTUM.md#ph10), whose symmetries come from unitary and antiunitary maps. The plane 𝕆P² is no ℙ(V) and stands in [J14](OBJECTS_07_AFFINE.md#j14). [Y20](OBJECTS_10_SCHEMES.md#y20) uses quotients in place of subspaces. The table takes K=ℝ and finite dimension.",
+   "why": "The manuscript uses ℍP³, projective Hilbert spaces and spaces over other fields. The table treats real finite-dimensional ones only.",
+   "witness": "If a linear map f sends every line to itself, f(v)=vλ(v), additivity makes λ constant for dim V ≥ 2, and f(va)=f(v)a gives λa=aλ. On ℍP¹ diag(1,d) sends [x:1] to [x:d]=[xd⁻¹:1], and x ↦ xd is not of the form ax+b for d=i, since it would need a=i and jd=aj fails. Scalars that are not central act nontrivially: diag(i,i) sends [j:1] to [−j:1]. The version with GL(4,ℍ)/ℍˣ as group fails on this example. For dim V=2 every bijection of the points preserves the only line, so the statement on lines needs dim V ≥ 3. Wigner’s theorem is stated in PH10.",
+   "source": "Baer, Linear Algebra and Projective Geometry (1952), Chapter III; Artin, Geometric Algebra (1957), Chapter II; Beutelspacher and Rosenbaum, Projective Geometry: From Foundations to Applications (1998), Section 3.4; derivation"
+  },
+  {
+   "at": "J13",
+   "range": "In general a projective structure on a smooth n-manifold, n ≥ 2, is a class of torsion-free connections on TM with the same geodesics up to parametrization. Two such connections ∇ and ∇′ are in one class exactly if ∇′ₓY=∇ₓY+θ(X)Y+θ(Y)X for a one-form θ. Maps are the diffeomorphisms that carry class to class. An atlas as in the table gives the class that in every affine chart contains the standard connection. A class comes from an atlas, unique up to enlargement, exactly if it is locally the class of a flat torsion-free connection. The obstruction is the projective Weyl tensor for n ≥ 3 and the projective Cotton tensor for n=2. For the class of a metric it vanishes exactly if the sectional curvature is constant on each component, so the product metric on S² × S¹ gives a curved structure. The Classification and Realization rows need a flat one. On a curve there is only one class, and only the atlas carries information. In complex geometry a projective manifold is a smooth projective variety over ℂ, see [Y21](OBJECTS_10_VARIETIES.md#y21). The table takes flat structures.",
+   "why": "The wider standard meaning is a class of torsion-free connections with the same geodesics up to parametrization. The table treats the flat case only.",
+   "witness": "If ∇ and ∇′ have the same geodesics up to parametrization, the symmetric tensor A=∇′−∇ satisfies A(X,X) ∈ ℝX for all X, so A(X,X)=2θ(X)X with θ linear, and polarization gives the formula. On a surface the geodesics satisfy y″=−Γ²₁₁+(Γ¹₁₁−2Γ²₁₂)y′+(2Γ¹₁₂−Γ²₂₂)y′²+Γ¹₂₂y′³, whose coefficients do not change under θ(X)Y+θ(Y)X and determine the class. This was computed. For S² × S¹ with unit vectors e₁, e₂ tangent to S² the projective Weyl tensor W(X,Y)Z=R(X,Y)Z−½(Ric(Y,Z)X−Ric(X,Z)Y) gives W(e₁,e₂)e₂=½e₁ ≠ 0, so this class has no atlas. The statement for metrics is Beltrami’s theorem, in every signature. A definition by atlases alone misses the class of S² × S¹. The formula with an additional term −g(X,Y)θ♯ belongs to J05 and changes the geodesics.",
+   "source": "Eastwood, Notes on projective differential geometry (2008); Kobayashi and Nomizu, Foundations of Differential Geometry, volume I; Goldman, Geometric Structures on Manifolds; derivation"
+  },
+  {
+   "at": "J13",
+   "old": "Curved projective connections remain a separate generalization",
+   "new": "Curved structures are defined in the Range line",
+   "kind": "convention",
+   "why": "The sentence excluded the wider meaning, which the Range line defines.",
+   "witness": "The Range line contains the class of S² × S¹, which no atlas of the table gives.",
+   "source": "Eastwood, Notes on projective differential geometry (2008)"
+  },
+  {
+   "at": "J02",
+   "range": "In a wider use every smooth manifold with a linear connection ∇ on its tangent bundle is called affine, often with ∇ torsion-free. Its maps are the diffeomorphisms that carry ∇ to ∇′. Charts as in the table, with ∇ the standard connection in each of them, exist exactly if ∇ has zero curvature and zero torsion, and ∇ then determines them up to enlargement. Both conditions are needed. The connection of the round metric on S² has zero torsion and nonzero curvature. The connection on S³ for which left-invariant fields are parallel has zero curvature and nonzero torsion. Neither sphere has an atlas as in the table, because the developing map of a nonempty compact simply connected manifold into ℝⁿ, n ≥ 1, would have an open and compact image. In algebraic geometry an affine manifold is a smooth affine variety, see [Y01](OBJECTS_10_VARIETIES.md#y01). The table takes flat torsion-free connections.",
+   "why": "Affine manifold also means a manifold with any linear connection, and in algebraic geometry a smooth affine variety. The text now says what flatness adds, so nobody has to choose.",
+   "witness": "Zero curvature gives local parallel frames, zero torsion makes the dual coframe closed, and its primitives are the charts. On S³ with a left-invariant frame the torsion is −[X,Y] ≠ 0 and the curvature is zero. On S² the round metric has curvature 1. A nonempty compact simply connected n-manifold with such charts has a developing local diffeomorphism into ℝⁿ, whose image is open, compact and nonempty, which is impossible for n ≥ 1. A definition that asks for zero curvature only fails on S³, one that asks for zero torsion only fails on S².",
+   "source": "Kobayashi and Nomizu, Foundations of Differential Geometry, volume I; Goldman, Geometric Structures on Manifolds; derivation"
+  },
+  {
+   "at": "page:OBJECTS_07_AFFINE",
+   "old": "See Goldman, *Geometric Structures on Manifolds*, on affine and projective models, developing maps and holonomy.",
+   "new": "See Goldman, *Geometric Structures on Manifolds*, on affine and projective models, developing maps and holonomy, Baer, *Linear Algebra and Projective Geometry* (1952), and Artin, *Geometric Algebra* (1957), on spaces over skew fields, Kobayashi and Nomizu, *Foundations of Differential Geometry*, volume I, on affine connections, and Eastwood, *Notes on projective differential geometry* (2008), on classes of connections with the same geodesics.",
+   "kind": "source",
+   "why": "The Range lines use facts on skew fields and on connections that Goldman’s book does not carry alone.",
+   "witness": "Authors, titles and years agree with catalog entries and citations found by search. Baer treats semilinear maps in Chapter III and coordinates in Chapter VII, Artin affine planes in Chapter II.",
+   "source": "works named in the text"
+  },
+  {
+   "at": "J04",
+   "range": "In general g is a nondegenerate metric with p positive and q negative directions, p+q=n, constant on each component, and [g] consists of the metrics exp(2f)g. Maps are the diffeomorphisms φ with φ*g′ in [g]. The conformal frame group becomes ℝ₊ × O(p,q). [SG03](CLASSIFIERS_02_FRAMES.md#sg03) treats the metrics themselves, and the boundary of AdS₅ in [J08](OBJECTS_07_BOUNDARIES.md#j08) carries a Lorentzian class. Angles need a definite metric, so the Realization row changes. For p, q ≥ 1 the class retains the null vectors, and they determine it up to sign: a metric with the same null vectors as g is hg with a smooth function h without zeros. On a connected manifold it therefore lies in [g] or in [−g]. For p ≠ q the signature tells these two apart. For p=q it does not, as dx dy and −dx dy on ℝ² show. For n=1 all metrics of one sign form one class. The table takes positive-definite metrics and n ≥ 2.",
+   "why": "The manuscript also needs indefinite classes, as on the boundary of AdS. The table treats positive-definite ones only.",
+   "witness": "Two symmetric bilinear forms on ℝⁿ, n ≥ 2, one of them indefinite and nondegenerate, with the same null vectors are proportional, by restriction to the planes spanned by a positive and a negative vector. Locally h=g′(X,Y)/g(X,Y) for fields with g(X,Y) ≠ 0, so h is smooth. Its sign is constant on a connected manifold, and −g has signature (q,p). For dx dy and −dx dy the null vectors and the signature agree, and no factor exp(2f) relates them. So the version null vectors determine the class fails for p=q. A definite metric has no null vector except zero, so the statement needs p, q ≥ 1.",
+   "source": "derivation, compare the Loss line of SG03"
+  },
+  {
+   "at": "J05",
+   "range": "The definition applies to classes of any signature, see the Range line of [J04](OBJECTS_07_CONFORMAL.md#j04). For a fixed metric g in the class every one-form θ belongs to exactly one D, given by the formula in the Check. Authors who write Dg=2φ⊗g or Dg=φ⊗g have φ=−θ or φ=−2θ for the same D. Čap and Slovák use the name more widely. Take a Cartan geometry P → M of [J03](OBJECTS_07_CONFORMAL.md#j03) whose type is a semisimple Lie group G with a parabolic subgroup Q, let Q₊ be the unipotent radical of Q and G₀ ≅ Q/Q₊ a Levi subgroup. A Weyl structure is a smooth G₀-equivariant section of P → P/Q₊. Maps are isomorphisms of Cartan geometries that carry section to section. Such sections always exist, they form an affine space modeled on the one-forms of M, and each defines a linear connection on TM. For the normal Cartan geometry of a conformal class with n ≥ 3 one gets the connections D of the table. For a projective structure with n ≥ 2 one gets the connections in its class, see [J13](OBJECTS_07_AFFINE.md#j13). The table takes positive-definite conformal classes.",
+   "why": "J05 took its class from the positive-definite J04, and Weyl structures of other parabolic geometries were not mentioned.",
+   "witness": "For fixed g the formula in the Check gives (Dₓg)(Y,Z)=−2θ(X)g(Y,Z) by (θ(X)Y+θ(Y)X−g(X,Y)θ♯) paired with Z plus the same with Y and Z exchanged, for every signature. This was computed for signature (2,1). Two torsion-free D with the same θ agree by the argument for the Levi-Civita connection. For the general notion the abstract of Čap and Slovák states existence, the affine structure over one-forms and the linear connection. In the conformal and the projective case both the sections and the connections form affine spaces over one-forms and the change by a one-form is θ(X)Y+θ(Y)X−g(X,Y)θ♯ and θ(X)Y+θ(Y)X, which gives the last two statements. A sign error in the convention fails Dg=−2θ⊗g.",
+   "source": "Folland, Weyl manifolds (1970); Čap and Slovák, Weyl structures for parabolic geometries, Math. Scand. 93 (2003), 53–90; derivation for the signs and signatures"
+  },
+  {
+   "at": "page:OBJECTS_07_CONFORMAL",
+   "old": "for the Cartan geometries of J03, and [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404) for Weyl connections.",
+   "new": "for the Cartan geometries of J03. For Weyl connections see Folland, *Weyl manifolds* (1970), and Belgun, [Geodesics and submanifold structures in conformal geometry](https://arxiv.org/abs/1411.4404). The wider definition of Weyl structures is due to Čap and Slovák, [Weyl structures for parabolic geometries](https://arxiv.org/abs/math/0001166) (2003).",
+   "kind": "source",
+   "why": "The Range line of J05 uses the definition of Čap and Slovák, and a published source for Weyl connections was missing.",
+   "witness": "The abstract of the paper of 2003 names sections, the affine space over one-forms and the induced linear connection. Folland’s paper appeared in J. Differential Geometry 4.",
+   "source": "works named in the text"
+  },
+  {
+   "at": "J06",
+   "range": "In general a CR structure of type (m,k), m, k ≥ 0, on a smooth manifold of real dimension 2m+k is a complex rank m subbundle T¹⁰ of the complexified tangent bundle that meets its conjugate only in zero and is closed under Lie brackets of sections. Without the bracket condition it is called almost CR. CR maps have differentials that send T¹⁰ into T¹⁰. The number k is the CR codimension. For m=0 there is no further structure, and k=0 gives complex manifolds by the theorem of Newlander and Nirenberg. The Levi form takes values in a quotient bundle of rank k, so for k ≥ 2 a signature needs the choice of a real covector that vanishes on T¹⁰. A real submanifold M of codimension k in a complex manifold X is generic if TM+J(TM)=TX along M. Then it has type (dim X − k, k) with the complex dimension of X. An example is S³ × S³ in ℂ⁴, where some covectors give the signature (2,0) and others (1,1). If M is not generic, the dimension of the complex tangent spaces can jump. The unit sphere of ℂ × ℝ ⊂ ℂ² has a complex tangent line at two points only. The table takes k=1.",
+   "why": "CR manifolds of higher codimension, such as generic submanifolds of ℂᴺ, were left out by the restriction to hypersurface type.",
+   "witness": "For S³ × S³ ⊂ ℂ² × ℂ² the tangent vectors of type (1,0) are one complex direction in each factor, so the type is (2,2), and a covector (a,b) gives the Levi form a abs(z)²+b abs(w)², with signature (2,0) for a, b > 0 and (1,1) for a > 0 > b. For the sphere abs(z)²+t²=1 in ℂ × ℝ a tangent plane that is a complex line has to be ℂ × 0, which happens for z=0, t=±1 only. A version without the word generic claims constant rank and fails there. A version without the bracket condition would make every almost complex manifold a complex one for k=0. The dimension count 2m+k with m=dim X−k is real dim M=2 dim X−k.",
+   "source": "Dragomir and Tomassini, Differential Geometry and Analysis on CR Manifolds (2006), Chapter 1; derivation for the examples"
+  },
+  {
+   "at": "J07",
+   "range": "In general the points of a twistor space over M are complex structures on tangent spaces of M. For an oriented Riemannian manifold of dimension 2m take all orthogonal ones compatible with the orientation. The fiber SO(2m)/U(m) has real dimension m(m−1). The space and its almost complex structure depend only on the conformal class, and for m ≥ 3 this structure is integrable exactly if M is locally conformally flat. For a quaternionic-Kähler manifold of dimension 4m, m ≥ 2, take the sphere bundle of [N13](OBJECTS_08_HOLONOMY.md#n13). It is always a complex manifold, of complex dimension 2m+1, and for ℍPᵐ it is ℂP²ᵐ⁺¹. Maps preserve orientation and conformal class in the first case, metric and sphere bundle in the second. For Minkowski space Penrose takes ℂP³=ℙ(ℂ⁴) with a Hermitian form of signature (2,2) on ℂ⁴. The lines of ℂP³ are the points of the complexified and compactified space. The lines on which the form vanishes are the real points, and the points on which it vanishes are the light rays. The table takes the first case with m=2.",
+   "why": "The name also covers twistor spaces of even-dimensional manifolds, of quaternionic-Kähler manifolds and of Minkowski space.",
+   "witness": "dim SO(2m)−dim U(m)=m(2m−1)−m²=m(m−1), which is 2 for m=2 and 6 for m=3. For ℍPᵐ a complex line in ℂ²ᵐ⁺² spans a quaternionic line, so ℂP²ᵐ⁺¹ → ℍPᵐ has fiber ℂP¹ and real dimension 4m+2. The planes in ℂ⁴ on which a form of signature (2,2) vanishes are graphs of unitary maps ℂ² → ℂ² and form U(2), the compactified Minkowski space of real dimension four, and the points of ℂP³ on which the form vanishes form a real hypersurface of dimension five, which is the dimension of the space of light rays. The version integrable exactly if W₊=0 holds for m=2 only. For m ≥ 3 the whole Weyl tensor has to vanish.",
+   "source": "Atiyah, Hitchin and Singer, Self-duality in four-dimensional Riemannian geometry (1978); O’Brian and Rawnsley, Twistor spaces (1985); Salamon, Quaternionic Kähler manifolds (1982); Ward and Wells, Twistor Geometry and Field Theory"
+  },
+  {
+   "at": "J08",
+   "range": "In general Ω²g only has to extend as a nondegenerate metric with finitely many derivatives, and dΩ, nonzero on the boundary, may be null there. For even d ≥ 4 the rescaled form of an Einstein metric can contain terms Ωᵈ log Ω, which a smooth extension excludes. The induced form on the boundary is defined up to positive functions. It is degenerate exactly where dΩ is null, as at null infinity. For Minkowski space put u=t−r and Ω=1/r. Then Ω²g=−Ω²du²+2du dΩ+dσ² with the round metric dσ², and Ω=0 is ℝ × S² with the degenerate form dσ². This is no class as in [J04](OBJECTS_07_CONFORMAL.md#j04), and the maps that preserve it up to positive functions form an infinite-dimensional group. For Gromov-hyperbolic spaces the boundary of [G06](OBJECTS_05_METRICS.md#g06) has this role. On a proper CAT(−1) space the metrics exp(−(ξ,η)ₓ), with the Gromov product at x, are conformal to each other for all x, so isometries act conformally. Hyperbolic space gives the round sphere of the table. In general only a class up to quasisymmetric maps remains. The table takes smooth extensions and dΩ not null.",
+   "why": "Null infinity and the boundaries of hyperbolic spaces in the sense of Gromov also carry conformal structures and were left out.",
+   "witness": "With t=u+r and r=1/Ω one gets −dt²+dr²=−du²−2du dr and dr=−dΩ/Ω², hence Ω²g=−Ω²du²+2du dΩ+dσ². The inverse metric gives dΩ the square Ω², which is zero on Ω=0, and the form induced on Ω=0 has the kernel ∂/∂u. All diffeomorphisms (u,x) ↦ (F(u,x),x) of ℝ × S² preserve the degenerate form. On the hyperbolic plane exp(−(ξ,η)₀) is half the chordal distance, and a change of base point multiplies it by the square root of the product of the Poisson kernels at ξ and η, which was computed. A definition that keeps nondegeneracy of the boundary metric excludes Minkowski space. For d=2 no logarithmic terms occur.",
+   "source": "Penrose, Zero rest-mass fields including gravitation: asymptotic behaviour (1965); Geroch, Asymptotic structure of space-time (1977); Fefferman and Graham, The Ambient Metric (arXiv 0710.0919); Bourdon, Structure conforme au bord et flot géodésique d’un CAT(−1)-espace (1995); derivation for Minkowski space"
+  },
+  {
+   "at": "page:OBJECTS_07_BOUNDARIES",
+   "old": "See [§2 on hypersurface CR geometry](https://arxiv.org/abs/1101.0186), Atiyah–Hitchin–Singer, *Self-duality in four-dimensional Riemannian geometry*, and [global coordinates and conformal infinity](https://arxiv.org/abs/1110.4451).",
+   "new": "On CR structures see Dragomir and Tomassini, *Differential Geometry and Analysis on CR Manifolds* (2006), Chapter 1, and van Coevering, [Kähler–Einstein metrics on strictly pseudoconvex domains](https://arxiv.org/abs/1101.0186), §2. On twistor spaces see Atiyah, Hitchin and Singer, *Self-duality in four-dimensional Riemannian geometry* (1978), O’Brian and Rawnsley, *Twistor spaces* (1985), Salamon, *Quaternionic Kähler manifolds* (1982), and Ward and Wells, *Twistor Geometry and Field Theory*. On conformal infinity see Graham and Lee, *Einstein metrics with prescribed conformal infinity on the ball* (1991), Fefferman and Graham, [The Ambient Metric](https://arxiv.org/abs/0710.0919), and Ortíz, [Hawking temperature in the eternal BTZ black hole](https://arxiv.org/abs/1110.4451). On null infinity see Penrose, *Zero rest-mass fields including gravitation: asymptotic behaviour* (1965), and Geroch, *Asymptotic structure of space-time* (1977). On boundaries of CAT(−1) spaces see Bourdon, *Structure conforme au bord et flot géodésique d’un CAT(−1)-espace* (1995).",
+   "kind": "source",
+   "why": "The two papers cited for J06 and J08 were indirect. The textbook on CR manifolds and the paper of Graham and Lee treat the definitions themselves, and the Range lines need sources of their own.",
+   "witness": "Authors, titles and years agree with catalog entries and citations found by search.",
+   "source": "works named in the text"
+  },
+  {
+   "at": "page:OBJECTS_07_BOUNDARIES",
+   "old": "[J04](OBJECTS_07_CONFORMAL.md#j04) uses positive signature, whereas the cylinder here is Lorentzian.",
+   "new": "The Range line of [J04](OBJECTS_07_CONFORMAL.md#j04) covers the Lorentzian class of the cylinder.",
+   "kind": "reference",
+   "why": "J04 now defines classes of every signature.",
+   "witness": "−dt²+dΩ₃² has signature (3,1) in the notation of J04.",
+   "source": "J04"
+  },
+  {
+   "at": "page:OBJECTS_07_CONVEX",
+   "old": "# J09–J11 · Convex sets, valuations and integral geometry",
+   "new": "# J09–J11 and J15–J16 · Convex sets and spaces, valuations and integral geometry",
+   "kind": "wording",
+   "why": "The page gets the sections J15 and J16.",
+   "witness": "The page holds J09, J10, J11, J15 and J16 afterwards.",
+   "source": "sections on this page"
+  },
+  {
+   "at": "J09",
+   "range": "In general a convex set is a subset C of a real vector space E of any dimension that contains (1−t)x+ty for all x, y ∈ C and 0 ≤ t ≤ 1. It may be empty, unbounded or not closed. Maps preserve these combinations. Two convex sets are the same if a bijection does so, and for nonempty sets it extends to an affine isomorphism of the affine hulls. The Classification row needs closed sets. For nonempty C in a locally convex Hausdorff space and continuous linear u let h(u) be the supremum of u on C, with values in (−∞,+∞]. The half-spaces u ≤ h(u) intersect in the closure of C, and an open disc has the same h as its closure. For C ⊂ ℝⁿ the function h is finite and continuous on the unit sphere exactly if C is bounded. The sum of the closed sets {xy ≥ 1, x > 0} and {y=0} is not closed, while h of a sum is always the sum of both functions. In a metric space convex means that shortest paths between any two points of the set exist and all lie in it. Sets with an abstract operation of mixing are treated in [J16](OBJECTS_07_CONVEX.md#j16). The table takes nonempty compact sets in ℝⁿ.",
+   "why": "Unbounded, open and infinite-dimensional convex sets were left out by the restriction to nonempty compact subsets of ℝⁿ.",
+   "witness": "A map that preserves mixtures extends to finite affine combinations by writing Σtᵢxᵢ with Σtᵢ=1 as a difference of two multiples of convex combinations, and the extension is well defined by convexity. The closure statement is the separation theorem in locally convex Hausdorff spaces. For an unbounded C ⊂ ℝⁿ some coordinate is unbounded in one direction, so h=+∞ there, and a finite convex function on ℝⁿ is continuous. The set xy ≥ 1, x>0 plus the line y=0 is the open half-plane y>0, which is not closed, and both sides have h(0,−1)=0 and h(0,1)=+∞. The version closed convex sets are closed under addition fails there. The version of the Classification row for all convex sets fails for an open disc.",
+   "source": "Rockafellar, Convex Analysis (1970); Schneider, Convex Bodies: The Brunn–Minkowski Theory; Bridson and Haefliger, Metric Spaces of Non-Positive Curvature, Chapter I.1, for metric spaces; derivation"
+  },
+  {
+   "at": "J10",
+   "range": "In general a valuation assigns to the sets of a family 𝒮 with ∅ ∈ 𝒮 elements of a commutative monoid, with V(∅)=0 and V(K∪L)+V(K∩L)=V(K)+V(L) whenever K, L, K∪L and K∩L lie in 𝒮. Usual families are the compact convex sets in ℝⁿ, the convex polytopes, and their finite unions. Continuity and invariance are extra conditions, and Hadwiger’s theorem needs both. Continuous real valuations on compact convex sets that are invariant under translations only are sums of homogeneous parts of degree 0 to n, by a theorem of McMullen. For n ≥ 2 they form a space of infinite dimension, since the widths in nonparallel directions are linearly independent. Without continuity let V(P) be the sum of ℓ(e)⊗α(e) in ℝ ⊗ ℝ/πℤ over the edges e of a convex polytope P in ℝ³, with length ℓ and dihedral angle α, and zero for dim P < 3. This Dehn invariant is a valuation and invariant under motions. It is zero on all boxes and nonzero on the regular tetrahedron, so it is no combination of V₀ to V₃. The table requires continuity and invariance under all motions.",
+   "why": "The name is not restricted to continuous motion-invariant real valuations. Translation-invariant ones, valuations on polytopes and the Dehn invariant were left out.",
+   "witness": "The width satisfies w(K∪L)+w(K∩L)=w(K)+w(L) for convex K∪L because the support functions are the maximum and the minimum. On segments with direction v the widths are abs(u·v), and these functions are linearly independent for nonparallel u, as each fails to be differentiable along its own hyperplane u·v=0. For the Dehn invariant give a point x the angle 2π times the density of P at x. The densities of K, L, K∪L and K∩L satisfy the valuation identity at every point, and only points on edges contribute modulo π, so V is a valuation, on finite unions as well. Boxes have ℓ⊗π/2=(ℓ/2)⊗π=0. If V were ΣcⱼVⱼ, evaluation on the boxes of side t would give cⱼ=0 for all j. For the regular tetrahedron V=6ℓ⊗arccos(1/3), and arccos(1/3)/π is irrational, since 3ⁿcos(nα) is an integer prime to 3. So the version of Hadwiger’s theorem without continuity fails on polytopes.",
+   "source": "McMullen, Valuations and Euler-type relations on certain classes of convex polytopes (1977); Klain and Rota, Introduction to Geometric Probability (1997); Neumann, Hilbert’s 3rd Problem and invariants of 3-manifolds (arXiv math/9712226); derivation"
+  },
+  {
+   "at": "J11",
+   "range": "In general integral geometry integrates quantities of M ∩ ξ over all members ξ of a family of subsets with a measure on the family, and it studies the transform that integrates a function over each ξ. [J15](OBJECTS_07_CONVEX.md#j15) defines these data and says when two of them are the same. It states the Crofton formulas for k-planes in ℝⁿ, the kinematic formula for moving bodies and the inversion of the Radon transform. The table is the case of lines in the plane. Its measure dt dθ is π times the measure used in J15, where directions have total mass one. The interior of K is needed. For a segment of length ℓ half the integral of the count is ℓ, while the perimeters of bodies that shrink to the segment tend to 2ℓ. The table takes one convex body in the plane.",
+   "why": "J11 is one formula for lines in the plane. The general subject stands in J15, and the line says how the two normalizations are related.",
+   "witness": "A total mass of one for directions θ ∈ [0,π) means the measure dt dθ/π. For a segment of length ℓ the lines with normal angle θ that meet it have offsets in an interval of length ℓ abs(cos θ) after a rotation, the integral over θ is 2ℓ, and almost every such line has one point in common with it. A thin rectangle with sides ℓ and ε has perimeter 2ℓ+2ε. The formula perimeter equals half the integral of the count therefore needs interior points, and V₁=ℓ holds in both cases.",
+   "source": "Santaló, Integral Geometry and Geometric Probability (1976); Schneider and Weil, Stochastic and Integral Geometry (2008); derivation"
+  },
+  {
+   "at": "page:OBJECTS_07_CONVEX",
+   "old": "See Schneider, *Convex Bodies: The Brunn–Minkowski Theory*, on support functions, Hadwiger, *Vorlesungen über Inhalt, Oberfläche und Isoperimetrie*, on invariant valuations, and Santaló, *Integral Geometry and Geometric Probability*, on planar Crofton formulas.",
+   "new": "See Schneider, *Convex Bodies: The Brunn–Minkowski Theory*, on support functions, Rockafellar, *Convex Analysis* (1970), on unbounded convex sets, Hadwiger, *Vorlesungen über Inhalt, Oberfläche und Isoperimetrie*, on invariant valuations, McMullen, *Valuations and Euler-type relations on certain classes of convex polytopes* (1977), and Klain and Rota, *Introduction to Geometric Probability* (1997), on valuations in general, Neumann, [Hilbert’s 3rd Problem and invariants of 3-manifolds](https://arxiv.org/abs/math/9712226), on the Dehn invariant, and Santaló, *Integral Geometry and Geometric Probability*, on planar Crofton formulas.",
+   "kind": "source",
+   "why": "The Range lines of J09 and J10 use facts on unbounded sets, translation-invariant valuations and the Dehn invariant.",
+   "witness": "Authors, titles and years agree with catalog entries and citations found by search. Neumann states that the Dehn invariant is zero for the cube and nonzero for the regular simplex.",
+   "source": "works named in the text"
+  },
+  {
+   "at": "PH04",
+   "range": "In general a system with r pairs of conjugate variables has the contact space ℝ²ʳ⁺¹ with α = dU−Σpᵢdqᵢ, and its equilibrium states form a Legendrian submanifold of dimension r. Variable particle number adds the pair (μ,N). The states also form a convex space in the sense of [J16](OBJECTS_07_CONVEX.md#j16). Mixing is its operation, and the entropy S is a concave function on it, S(tx+(1−t)y) ≥ tS(x)+(1−t)S(y) for 0 < t < 1. For the extensive coordinates U, V, N this space is a convex subset of ℝ³ as in [J09](OBJECTS_07_CONVEX.md#j09). The abstract notion is needed when values of S in [−∞,+∞] are mixed as well, since this set with its mixtures lies in no vector space. Where S is smooth and ∂S/∂U > 0, S is locally concave in (U,V) exactly if U is locally convex in (S,V), because the graph is the same surface and the points with smaller S are those with larger U. This is the stability condition of the Realization row. The table takes r = 2.",
+   "why": "The manuscript names convex spaces beside contact geometry, and PH04 used only the convexity of one function. The line says which convex space is meant and how it is related to that function.",
+   "witness": "dU−T dS+P dV is the case r=2 with p=(T,−P) and q=(S,V). The entropy of an ideal gas S=N log(V U^(3/2)/N^(5/2)) is concave and homogeneous of degree one in (U,V,N), so S(x+y) ≥ S(x)+S(y), which is the mixing inequality. For S′ in the range of S(·,V) near a point the condition S′ ≤ S(U,V) means U(S′,V) ≤ U, so the set below the graph of S is the set above the graph of U, and one is locally convex exactly if the other is. The equivalence is local. For S=1−exp(−U)−V² on the convex set U>0 the function S is concave, while U=−log(1−S−V²) is defined for −V²<S<1−V², which is no convex set. The claim that every space of states is a convex subset of a vector space fails when entropies ±∞ are mixed, see J16.",
+   "source": "Callen, Thermodynamics and an Introduction to Thermostatistics; Baez, Lynch and Moeller, Compositional Thermostatics (arXiv 2111.10315, 2021); derivation for the local equivalence"
+  },
+  {
+   "at": "page:CLASSIFIERS_08_CLASSICAL",
+   "old": "Callen, *Thermodynamics and an Introduction to Thermostatistics*",
+   "new": "Callen, *Thermodynamics and an Introduction to Thermostatistics* · Baez, Lynch and Moeller, [Compositional Thermostatics](https://arxiv.org/abs/2111.10315) (2021)",
+   "kind": "source",
+   "why": "The Range line of PH04 uses convex spaces of states with a concave entropy.",
+   "witness": "The abstract defines a thermostatic system as a convex space of states with a concave function that gives the entropy.",
+   "source": "work named in the text"
+  }
+ ],
+ "new": [
+  {
+   "id": "J14",
+   "row": "O07-001",
+   "page": "OBJECTS_07_AFFINE",
+   "model": "Projective and affine geometries given by incidence axioms",
+   "families": [
+    "T15",
+    "T03"
+   ],
+   "msc": [
+    "51A05",
+    "51A30",
+    "51A35",
+    "51A15"
+   ],
+   "scope": "incidence axioms, theorems of Desargues and Pappus, coordinates over a skew field, the octonionic plane",
+   "table": {
+    "Structure": "A set of points with a family of subsets called lines. Two distinct points a, b lie on exactly one line ab. If a, b, c, d are distinct and ab meets cd, then ac meets bd. Every line has at least three points. The geometry is a projective plane if it has at least two lines and any two lines meet. Maps are the collineations, the bijections that carry lines onto lines",
+    "Symmetry": "For ℙ(V) with dim V ≥ 3 the collineations are the semilinear automorphisms of V modulo the maps x ↦ xλ with λ ∈ Kˣ. The collineations of 𝕆P² form a Lie group of dimension 78, a real form of E₆. Its subgroup F₄ is transitive on the points with stabilizer Spin(9)",
+    "Dimension": "One less than the least number of points that lie together in no proper subspace, where a subspace contains the line through any two of its points. The plane 𝕆P² has dimension two in this sense and real dimension sixteen as a manifold",
+    "Classification": "In dimension at least three every such geometry is isomorphic to ℙ(V) of [J12](OBJECTS_07_AFFINE.md#j12) for a right vector space V over a skew field K. A plane has this form exactly if the theorem of Desargues holds in it. Then K is unique up to isomorphism and V up to semilinear isomorphism. K is commutative exactly if the theorem of Pappus holds",
+    "Realization": "Removing a hyperplane leaves an affine geometry, defined below. Every affine plane arises in this way from exactly one projective plane with a marked line, up to isomorphism"
+   },
+   "G": "Finite configurations test the axioms. The theorem of Desargues concerns ten points and ten lines.",
+   "T": "No tensor category is attached. With the theorem of Desargues a geometry of dimension at least two returns V up to semilinear isomorphism.",
+   "Cn": "The subspaces of a finite-dimensional Hilbert space form such a geometry with orthogonal complements. The plane 𝕆P² has a map from points to lines with the same formal properties, and no Hilbert space realizes it.",
+   "Sch": "Pairs of a point and a hyperplane through it project to both factors. Sheaf coefficients need a topology or a site, which the axioms do not supply.",
+   "extra": "**Desargues and Pappus.** Let o be a point and let aᵢ ≠ bᵢ for i=1, 2, 3 be points different from o such that the lines aᵢbᵢ are three distinct lines through o. The theorem of Desargues says that the three points where aᵢaⱼ meets bᵢbⱼ lie on one line. Now let two lines meet in one point, and let a₁, a₂, a₃ be distinct points of the first and b₁, b₂, b₃ distinct points of the second, all different from the common point. The theorem of Pappus says that the three points where aᵢbⱼ meets aⱼbᵢ lie on one line. Pappus implies Desargues, and ℍP² shows that the converse fails.\n\n**Affine geometries.** A hyperplane H is a proper subspace that meets every line. The points outside H with the sets l∖H for the lines l not contained in H form an affine geometry. Two such sets are parallel if their lines meet H in the same point. A bijection between two affine geometries that preserves lines and parallelism in both directions extends to exactly one collineation. An affine plane is also given directly by three axioms on sets with at least two points, called lines. Two points lie on exactly one line, for a line l and a point p outside l exactly one line through p does not meet l, and not all points lie on one line. The four points of 𝔽₂² with their six pairs satisfy them. From dimension three on every affine geometry is an affine space of [J01](OBJECTS_07_AFFINE.md#j01) over a skew field with its lines and parallelism.\n\n**The octonionic plane.** The points of 𝕆P² are the pairs (x,y) of octonions and the points of one further line, namely one point for each slope m ∈ 𝕆 and one vertical point. The other lines are y=mx+k together with the point of slope m, and x=c together with the vertical point. Two points have one line and two lines have one point because (mx)x⁻¹=m and m⁻¹(mx)=x for nonzero m and x in [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19). This is the plane F₄/Spin(9) of [FL16](CLASSIFIERS_04_EXCEPTIONAL.md#fl16). It lies in no geometry of dimension three, since every plane in such a geometry satisfies the theorem of Desargues.",
+   "paras": [
+    [
+     "Evidence",
+     "Beutelspacher and Rosenbaum, *Projective Geometry: From Foundations to Applications* (1998), Sections 2.2 and 3.4, for the two theorems and the representation by vector spaces. Baer, *Linear Algebra and Projective Geometry* (1952), for every dimension and for semilinear maps. Artin, *Geometric Algebra* (1957), Chapter II, for affine planes and their coordinates. Salzmann and others, *Compact Projective Planes* (1995), and Baez, [The Octonions](https://arxiv.org/abs/math/0105155) (2002), for 𝕆P². In a finite projective plane all lines have the same number q+1 of points, and q is called the order. All planes of order at most eight have the form ℙ(V), and three of the four planes of order nine do not."
+    ],
+    [
+     "Loss",
+     "A line is only a set with at least three points. In dimension one the axioms therefore lose K, the cross-ratio and the group PGL(2,K), since every bijection between two lines is a collineation. A topology is extra data as well, because a discontinuous automorphism of ℂ gives a discontinuous collineation of ℂP²."
+    ],
+    [
+     "Check",
+     "Let e₁, e₂, e₄ be anticommuting units of 𝕆 with square −1 and (e₁e₂)e₄=−e₁(e₂e₄). The triangles (1,0), (0,e₁), (e₂,e₂) and (e₄,0), (0,e₁e₄), (−e₂e₄,−e₂e₄) have corresponding vertices on the lines y=0, x=0 and y=x through (0,0). The sides through the first two vertices have slope −e₁ in both triangles, and the sides through the last two have slope 1+e₁e₂ in both. These two pairs of sides meet on the line at infinity. The remaining sides have the slopes (1−e₂)/2 and (1+e₂)/2 and meet elsewhere, so the theorem of Desargues fails. Over a skew field two equal pairs of slopes force the third."
+    ]
+   ],
+   "link": {
+    "to": "J12",
+    "type": "ET12.reconstructs",
+    "text": "with the theorem of Desargues and dimension at least two the axioms return K and V up to semilinear isomorphism",
+    "reverse": "points and lines of ℙ(V) satisfy the axioms, which see a projective line only as a set"
+   },
+   "why": "𝕆P² is no space of lines of a vector space, and projective or affine planes given by axioms need not have coordinates in a skew field. The Range lines of J01 and J12 cannot cover them, so the axioms and the theorem that separates them from ℙ(V) need a section.",
+   "witness": "In ℙ(V) the condition on four points holds because a, b, c, d with ab meeting cd span at most three dimensions, and two planes in a three-dimensional space share a line. The condition of three points on a line cannot be dropped, since any set with all its pairs as lines satisfies the other axioms. In 𝕆P² the points (x₁,y₁), (x₂,y₂) with x₁≠x₂ have the slope m=(y₁−y₂)(x₁−x₂)⁻¹, unique by (mx)x⁻¹=m, and lines of slopes m≠m′ meet at x=(m−m′)⁻¹(k′−k), unique by m⁻¹(mx)=x. The slopes in the Check follow from (e₁e₂)(e₂e₄)=e₁e₄ and were computed exactly with the Cayley–Dickson product. The same computation with e₃=e₁e₂ in place of e₄ stays in the quaternions, and all three pairs agree. A version that calls every projective plane a ℙ(V) fails this test. For the affine part let p lie outside H, let h, h′, h″ be three points of H, and choose a on the line ph outside H and different from p. Then h″ lies on the line hh′ exactly if ph″ meets ah′ outside H, so the lines in H are recovered from the lines outside H and parallelism.",
+   "source": "Beutelspacher and Rosenbaum, Projective Geometry: From Foundations to Applications (1998); Baer, Linear Algebra and Projective Geometry (1952), Chapters III and VII; Artin, Geometric Algebra (1957), Chapter II; Salzmann, Betten, Grundhöfer, Hähl, Löwen and Stroppel, Compact Projective Planes (1995); Baez, The Octonions (2002); derivation for the Check"
+  },
+  {
+   "id": "J15",
+   "row": "O07-011",
+   "page": "OBJECTS_07_CONVEX",
+   "model": "Invariant measures, kinematic formulas and Radon transforms",
+   "families": [
+    "T24",
+    "T23"
+   ],
+   "msc": [
+    "53C65",
+    "52A22",
+    "44A12"
+   ],
+   "scope": "integrals over families of subsets, Crofton and kinematic formulas in ℝⁿ, inversion of the Radon transform",
+   "table": {
+    "Structure": "Spaces X and Ξ with an incidence relation, a measure dξ on Ξ and for each ξ a measure on the points of X incident with ξ. For M ⊂ X integrate over Ξ a quantity of M ∩ ξ, such as the Euler characteristic, a volume or a valuation of [J10](OBJECTS_07_CONVEX.md#j10). A function f on X has the transform f̂, where f̂(ξ) is the integral of f over ξ. Isomorphisms are bijections of X and of Ξ that match incidence and measures",
+    "Symmetry": "In the homogeneous case a locally compact group G acts transitively on X and on Ξ and preserves all data. The map f ↦ f̂ then commutes with G",
+    "Dimension": "The k-planes in ℝⁿ form a manifold of dimension (k+1)(n−k), which is two for the lines of [J11](OBJECTS_07_CONVEX.md#j11) and four for lines in ℝ³. The group of Euclidean motions has dimension n(n+1)/2",
+    "Classification": "The formulas depend on the normalization of the measures. In the formulas below a measure on k-planes or motions is the product of total mass one for directions or rotations and Lebesgue measure for translations",
+    "Realization": "Crofton and kinematic formulas express the integrals by intrinsic volumes. The Radon transform returns an integrable function on ℝⁿ, n ≥ 2, from its integrals over hyperplanes"
+   },
+   "G": "The incidence relation is a subset of X × Ξ with two projections. A function on X is pulled back to it and integrated along the fibers over Ξ.",
+   "T": "In the homogeneous case the transform is an intertwining map between function representations of G. No fiber functor is fixed.",
+   "Cn": "For n ≥ 2 the mean of Rf over the hyperplanes through x is the convolution of f with a multiple of 1/∥x∥, an elliptic pseudodifferential operator of order 1−n.",
+   "Sch": "Pullback and proper pushforward along the two projections act in the same way on constructible functions and sheaves, with the Euler characteristic in place of the measure.",
+   "extra": "**Invariant measures.** Let Ξ=G/H for a closed subgroup H of a locally compact group G. A nonzero G-invariant Radon measure on Ξ exists exactly if the modular functions of G and H agree on H, and it is unique up to a factor. For Euclidean motions the lines of the plane have one. For all area-preserving affine maps they have none. On the lines y=ax+b the maps (x,y) ↦ (x,y+cx+d) leave only the multiples of da db, and (x,y) ↦ (sx,y/s) sends (a,b) to (a/s²,b/s) with Jacobian s⁻³.\n\n**Formulas in ℝⁿ.** Let κᵢ be the volume of the unit ball in ℝⁱ and c(j;p,r)=p!κₚ r!κᵣ/(j!κⱼ n!κₙ). Let K and L be compact convex sets with the intrinsic volumes Vⱼ of [J10](OBJECTS_07_CONVEX.md#j10), and let 0 ≤ j ≤ k ≤ n. The Crofton formula over the k-planes E is ∫Vⱼ(K∩E)dE = c(j;p,k)Vₚ(K) with p=n+j−k. The principal kinematic formula over the motions g is ∫Vⱼ(K∩gL)dg = Σ c(j;p,r)Vₚ(K)Vᵣ(L), summed over p+r=n+j with p, r ≤ n. Both extend by additivity to finite unions of compact convex sets. On a homogeneous space G/K₀ let G be unimodular and K₀ compact, and take an invariant Riemannian metric and compact submanifolds M and N with dim M+dim N ≥ dim G/K₀. The integral of vol(M∩gN) over G is then the integral over M × N of a function of the two tangent spaces. This function is constant if K₀ acts transitively on the tangent subspaces of dimension dim M, as for spaces of constant curvature.\n\n**Radon transform.** For an integrable function f on ℝⁿ, n ≥ 2, and a unit vector u let Rf(u,t) be the integral of f over the hyperplane u·x=t. It exists for almost all t. Its Fourier transform in t is the restriction of the Fourier transform of f to the line ℝu, so Rf determines f almost everywhere. For n=3 and smooth f with compact support f(x)=−(1/8π²)Δ∫Rf(u,u·x)du over the unit sphere. Integrability is needed. By Zalcman there is a nonzero continuous function on ℝ² that has integral zero over every line. On S² the integrals over great circles determine only the even part of a continuous function. The geodesics of a Riemannian manifold give a transform of the same kind without a group.",
+   "paras": [
+    [
+     "Evidence",
+     "Santaló, *Integral Geometry and Geometric Probability* (1976), for invariant measures. Schneider and Weil, *Stochastic and Integral Geometry* (2008), Section 5.1, for the formulas in ℝⁿ with this normalization. Howard, *The Kinematic Formula in Riemannian Homogeneous Spaces* (1993). Helgason, *Integral Geometry and Radon Transforms* (2011). Zalcman, *Uniqueness and Nonuniqueness for the Radon Transform* (1982). Schapira, *Tomography of constructible functions* (1995), for the transform with Euler characteristic."
+    ],
+    [
+     "Loss",
+     "The integrals in the Crofton and kinematic formulas depend on intrinsic volumes only, and these do not determine a convex body. The unit square has perimeter 4 and area 1. Some ellipse has the same two values, since the perimeters of the ellipses of area 1 take every value from 2√π on."
+    ],
+    [
+     "Check",
+     "For balls of radii r and s in ℝⁿ the motions g with rB ∩ gsB ≠ ∅ have measure κₙ(r+s)ⁿ. With Vₚ(rB)=C(n,p)κₙrᵖ/κₙ₋ₚ and the binomial coefficients C(n,p) the kinematic formula for j=0 gives the binomial expansion of this number. The indicator function of the unit ball in ℝ³ has Rf(u,t)=π(1−t²) for −1 ≤ t ≤ 1 and zero elsewhere. The integral over u is 4π²(1−r²/3) for r=∥x∥<1 and 8π²/(3r) for r>1, with Laplacians −8π² and 0, so the inversion formula returns 1 and 0."
+    ]
+   ],
+   "link": {
+    "to": "J11",
+    "type": "ET02.bind-parameters",
+    "text": "n=2, k=1 and j=0 give the lines of the plane, and dt dθ is π times the measure used here",
+    "reverse": "the planar formula fixes neither the constants for k-planes in ℝⁿ nor the kinematic formula"
+   },
+   "why": "J11 is one formula for lines in the plane. Integral geometry also contains Crofton formulas for k-planes, kinematic formulas on homogeneous spaces and the Radon transform, whose objects are functions and families of subsets. They do not fit into one Range line.",
+   "witness": "The left side of the Crofton formula is a continuous motion-invariant valuation of degree p=n+j−k in K, so Hadwiger’s theorem makes it a multiple of Vₚ(K). For the unit ball it is Vⱼ of the k-ball times the integral of (1−∥y∥²)^(j/2) over the unit ball of ℝⁿ⁻ᵏ, that is Vⱼ(Bᵏ)κₙ₋ₖ₊ⱼ/κⱼ, and this equals c(j;p,k)Vₚ(Bⁿ). The identity was computed exactly for all 0 ≤ j ≤ k ≤ n ≤ 8. For the kinematic formula apply the theorem in K and in L, and let L be a cube in an r-plane whose side grows, which reduces each constant to a Crofton constant. The case n=3, j=1 was integrated numerically for two unit balls. Replacing all constants by 1 fails for two discs. For invariant measures on lines the stabilizer of a line in the group of area-preserving affine maps has diag(1,−1) acting on its Lie algebra with trace 3, while the group itself is unimodular. For the Radon transform integrate f exp(−iσ u·x) first over hyperplanes.",
+   "source": "Schneider and Weil, Stochastic and Integral Geometry (2008), Section 5.1; Santaló, Integral Geometry and Geometric Probability (1976); Howard, The Kinematic Formula in Riemannian Homogeneous Spaces, Memoirs AMS 509 (1993); Helgason, Integral Geometry and Radon Transforms (2011); Zalcman, Bull. London Math. Soc. 14 (1982), 241–245; Schapira, Tomography of constructible functions (1995); derivation for the constants and the Check"
+  },
+  {
+   "id": "J16",
+   "row": "O07-009",
+   "page": "OBJECTS_07_CONVEX",
+   "model": "Convex spaces with an abstract operation of mixing",
+   "families": [
+    "T24",
+    "T12"
+   ],
+   "msc": [
+    "52A01",
+    "08C15",
+    "18C15"
+   ],
+   "scope": "sets with mixtures tx+(1−t)y, cancellation, embedding into real vector spaces",
+   "table": {
+    "Structure": "A set X with a binary operation +ₜ for every real t with 0 ≤ t ≤ 1, read as x +ₜ y = tx+(1−t)y. Require x +₁ y = x, x +ₜ x = x, x +ₜ y = y +₁₋ₜ x and (x +ₛ y) +ₜ z = x +ₛₜ (y +ᵣ z) with r=t(1−s)/(1−st) for st<1. Maps preserve all operations",
+    "Symmetry": "Bijections that preserve all operations. Preserving midpoints alone is weaker, since an additive map ℝ → ℝ that is not linear does so",
+    "Dimension": "For a convex subset of a vector space the dimension of its affine hull. For other convex spaces no dimension is fixed. The largest cancellative quotient has one, and it can be a point although X has two elements",
+    "Classification": "X is isomorphic to a convex subset of a real vector space exactly if it is cancellative, so that x +ₜ y = x +ₜ z with 0<t<1 implies y=z. The embedding is unique up to an affine isomorphism of the affine hulls. Every set with an associative, commutative and idempotent product is a convex space with x +ₜ y = xy for 0<t<1",
+    "Realization": "The probability measures with finite support on a set S form the simplex on S, and its maps to X are the maps S → X. For S=X the identity gives the mean value map onto X, so every X is a quotient of a convex subset of a vector space"
+   },
+   "G": "The interval [0,1] represents pairs of points, and the simplex with k+1 vertices represents (k+1)-tuples.",
+   "T": "Maps of two variables that preserve mixtures in each variable are represented by a tensor product with the one-point space as unit. No fiber functor to vector spaces is fixed.",
+   "Cn": "The states of a unital C*-algebra form a cancellative convex space, for M₂(ℂ) a closed ball in ℝ³.",
+   "Sch": "The axioms are equations, so limits and sheaves of convex spaces are formed on the underlying sets. A topology is extra data.",
+   "extra": "**Cancellation.** If x +ₜ y = x +ₜ z holds for one t with 0<t<1, it holds for every such t. Mixing both sides with x gives all larger values. For smaller ones let w be the common value, s=1/(2−t) and u=st=t/(2−t)<t. Then x +ᵤ y = w +ₛ y and x +ᵤ z = w +ₛ z, and both are the mixture of x, y, z with weights u, (1−t)/(2−t), (1−t)/(2−t). So equality holds for u, and repetition reaches every smaller value.\n\n**Embedding.** For cancellative X take 0 and the pairs (a,x) with a real and positive, and put (a,x)+(b,y)=(a+b, x +ₜ y) with t=a/(a+b). This is a commutative monoid with cancellation on which the positive real numbers act. It lies in its group of differences, a real vector space, and x ↦ (1,x) is the embedding.\n\n**Examples.** The extended real line is a convex space if for 0<t<1 every mixture with −∞ is −∞ and every other mixture with +∞ is +∞. It is not cancellative. The algebras of the monad of Radon probability measures on compact Hausdorff spaces are the compact convex subsets of locally convex Hausdorff spaces, by a theorem of Świrszcz.",
+   "paras": [
+    [
+     "Evidence",
+     "Stone, *Postulates for the barycentric calculus* (1949), Neumann, *On the quasivariety of convex subsets of affine spaces* (1970), and Fritz, [Convex spaces I: Definition and examples](https://arxiv.org/abs/0903.5522) (2009), for the axioms and the embedding. Barycentric algebra is another name for the structure. Świrszcz, *Monadic functors and convexity* (1974), for the compact case. Baez, Lynch and Moeller, [Compositional Thermostatics](https://arxiv.org/abs/2111.10315) (2021), use convex spaces as spaces of thermodynamic states."
+    ],
+    [
+     "Loss",
+     "The family of all convex subsets of X does not determine the operations. On [0,1] the map x ↦ x² carries convex subsets to convex subsets in both directions and moves the midpoint 1/2 of 0 and 1 to 1/4. Axiomatic theories of convexity that keep only a family of subsets closed under intersections and unions of chains are therefore a different notion."
+    ],
+    [
+     "Check",
+     "On {0,1} put x +ₜ y = xy for 0<t<1, x +₁ y = x and x +₀ y = y. The axioms hold, and 0 +ₜ 0 = 0 +ₜ 1 = 0, so this convex space lies in no vector space. It is the quotient of [0,1] that sends 1 to 1 and every t<1 to 0. Its largest cancellative quotient is a point."
+    ]
+   ],
+   "link": {
+    "to": "J09",
+    "type": "ET12.adjunction",
+    "text": "the largest cancellative quotient is left adjoint to the inclusion of convex subsets of real vector spaces",
+    "reverse": "convex subsets of real vector spaces are, up to isomorphism, the cancellative convex spaces, a full subcategory"
+   },
+   "why": "The name convex spaces also stands for sets with an abstract operation of mixing, which need not lie in a vector space. This meaning contains convex subsets of vector spaces as the cancellative case, so defining it makes a choice between the two unnecessary.",
+   "witness": "The weights in the third axiom agree on ℝ: r(1−st)=t(1−s) and (1−r)(1−st)=1−t. With r=t(1−s) the axiom fails on ℝ. In the paragraph on cancellation st=t/(2−t) and s(1−t)=1−s, so exchanging y and z does not change the mixture. In the pairs (a,x) the common first entry and cancellation in X give cancellation, and (r+s)(a,x)=r(a,x)+s(a,x) uses x +ₜ x = x. The axioms were computed on rational numbers, on {0,1} with the product and on the extended line, and the map [0,1] → {0,1} was checked to preserve mixtures. A version that calls every convex space a convex subset of a vector space fails on {0,1}, because a convex subset with two points has infinitely many.",
+   "source": "Stone, Postulates for the barycentric calculus (1949); Neumann, On the quasivariety of convex subsets of affine spaces, Arch. Math. 21 (1970), 11–16; Fritz, Convex spaces I (arXiv 0903.5522, 2009); Baez, Lynch and Moeller, Compositional Thermostatics (arXiv 2111.10315, 2021); Świrszcz, Monadic functors and convexity (1974); derivation for cancellation and embedding"
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P014": {
+   "state": "settled",
+   "how": "The Range line of J12 defines projective spaces over every field and skew field, and J14 defines planes by incidence axioms, constructs 𝕆P² and shows that it violates the theorem of Desargues."
+  },
+  "P015": {
+   "state": "settled",
+   "how": "The Range line of J13 defines curved projective structures as classes of torsion-free connections with the same geodesics up to parametrization."
+  },
+  "P016": {
+   "state": "settled",
+   "how": "The Range line of J04 defines conformal classes of every signature. The Lorentzian class in J08 is an instance."
+  },
+  "P106": {
+   "state": "settled",
+   "how": "Dragomir and Tomassini (2006), Chapter 1, and Graham and Lee (1991) stand in the source paragraph of the page, and the two older references carry their authors and titles."
+  },
+  "P167": {
+   "state": "settled",
+   "how": "J16 defines the wide meaning, and convex subsets of vector spaces in J09 are its cancellative case. PH04 links both."
+  },
+  "P169": {
+   "state": "settled",
+   "how": "The Range lines of J02 and J13 define manifolds with a linear connection and classes of such connections, say what flatness adds, and send the algebraic meanings to Y01 and Y21."
+  }
+ },
+ "questions": {
+  "projective": {
+   "state": "answered",
+   "how": "J13 defines projective structures as classes of connections and says when they are flat. J02 does the same for affine manifolds. The table keeps the flat case, and the text needs no choice."
+  },
+  "convex-spaces": {
+   "state": "answered",
+   "how": "Abstract convex spaces contain convex subsets of vector spaces as the cancellative ones. J16 defines the wide meaning, J09 the narrow one, and PH04 says that the states form such a space with concave entropy."
+  },
+  "src-belgun": {
+   "state": "answered",
+   "how": "The equation in J05 fixes the sign, and it was checked by calculation in definite and indefinite signature. The Range line translates the other conventions in use, so nothing depends on the convention of the paper."
+  }
+ },
+ "implications": [
+  {
+   "review": "J14",
+   "if": "A geometry that satisfies the axioms has dimension at least three",
+   "then": "The theorem of Desargues holds in it",
+   "on": "geometries of points and lines as in J14",
+   "converse": "fails",
+   "witness": "Two triangles in different planes have the common line of these planes as axis, and a triangle pair in one plane is a projection of such a pair. ℝP² satisfies the theorem and has dimension two."
+  },
+  {
+   "review": "J14",
+   "if": "The theorem of Pappus holds in a projective plane",
+   "then": "The theorem of Desargues holds in it",
+   "on": "projective planes as in J14",
+   "converse": "fails",
+   "witness": "The implication is Hessenberg’s theorem. ℍP² satisfies Desargues, and Pappus fails there because ij ≠ ji in ℍ."
+  },
+  {
+   "review": "J13",
+   "if": "A projective structure on M is given by an atlas into ℝPⁿ as in the table",
+   "then": "It is given by a class of torsion-free connections with the same geodesics up to parametrization",
+   "on": "smooth manifolds of dimension n ≥ 2",
+   "converse": "fails",
+   "witness": "The connections of the affine charts fit together to one class by a partition of unity. The class of the product metric on S² × S¹ has projective Weyl tensor W(e₁,e₂)e₂=½e₁ ≠ 0 and comes from no atlas."
+  },
+  {
+   "review": "J02",
+   "if": "M has an atlas with locally affine transition maps",
+   "then": "M has a torsion-free linear connection that is the standard one in every chart",
+   "on": "smooth manifolds with structures compared by diffeomorphisms",
+   "converse": "fails",
+   "witness": "Affine maps preserve the standard connection of ℝⁿ. The connection of the round metric on S² is torsion-free with curvature 1 and is standard in no chart."
+  },
+  {
+   "review": "J16",
+   "if": "X is a convex subset of a real vector space with x +ₜ y = tx+(1−t)y",
+   "then": "X is a convex space",
+   "on": "sets with an operation +ₜ for every 0 ≤ t ≤ 1",
+   "converse": "fails",
+   "witness": "The set {0,1} with x +ₜ y = xy for 0<t<1 satisfies the axioms. A convex subset of a vector space with two points has infinitely many."
+  },
+  {
+   "review": "J10",
+   "if": "V is a real linear combination of the intrinsic volumes V₀ to Vₙ",
+   "then": "V is a valuation that is continuous on nonempty sets and invariant under all motions",
+   "on": "real functions on the compact convex subsets of ℝⁿ",
+   "converse": "holds",
+   "witness": "The converse is Hadwiger’s theorem. Without continuity it fails for polytopes in ℝ³ by the Dehn invariant, and without rotations it fails for the width in one direction, n ≥ 2."
+  },
+  {
+   "review": "J06",
+   "if": "M is a generic real submanifold of codimension k in a complex manifold X",
+   "then": "M has a CR structure of type (dim X − k, k)",
+   "on": "smooth manifolds",
+   "converse": "fails",
+   "witness": "The vectors of type (1,0) tangent to M have constant rank and are closed under brackets. Nirenberg (1974) gives a smooth strictly pseudoconvex CR structure of type (1,1) on an open subset of ℝ³ that has no local embedding into a complex manifold."
+  },
+  {
+   "review": "J07",
+   "if": "The conformal class of M is locally flat",
+   "then": "The standard almost complex structure on the space of orthogonal complex structures compatible with the orientation is integrable",
+   "on": "oriented Riemannian manifolds of dimension 2m with m ≥ 3",
+   "converse": "holds",
+   "witness": "O’Brian and Rawnsley. For m=2 the condition is W₊=0 only, so ℂP² with one of its orientations has an integrable structure and is not locally conformally flat."
+  },
+  {
+   "review": "J04",
+   "if": "Two metrics lie in one conformal class",
+   "then": "They have the same null vectors",
+   "on": "metrics of one signature (p,q) with p, q ≥ 1 and p ≠ q on a connected manifold",
+   "converse": "holds",
+   "witness": "Equal null vectors give g′=hg with h ≠ 0 of constant sign, and h<0 would exchange p and q. For p=q the converse fails for dx dy and −dx dy on ℝ²."
+  },
+  {
+   "review": "J09",
+   "if": "C is compact",
+   "then": "Its support function is finite in every direction",
+   "on": "nonempty closed convex subsets of ℝⁿ",
+   "converse": "holds",
+   "witness": "If h is finite at ±eᵢ for all i, then C lies in a box. The set xy ≥ 1, x>0 is closed and unbounded, and its h is +∞ at (1,0). In an infinite-dimensional Hilbert space the closed unit ball has finite h and is not compact, so ℝⁿ is needed."
+  }
+ ],
+ "tests": [
+  {
+   "review": "J14",
+   "title": "The theorem of Desargues fails over the octonions and holds over the quaternions",
+   "code": "from fractions import Fraction as F\ndef conj(a): return [a[0]]+[-x for x in a[1:]]\ndef mul(a,b):  # Cayley-Dickson product, length 4 gives the quaternions and length 8 the octonions\n    if len(a)==1: return [a[0]*b[0]]\n    h=len(a)//2; p,q,r,s=a[:h],a[h:],b[:h],b[h:]\n    return [x-y for x,y in zip(mul(p,r),mul(conj(s),q))]+[x+y for x,y in zip(mul(s,p),mul(q,conj(r)))]\ndef sub(a,b): return [x-y for x,y in zip(a,b)]\ndef inv(a): n=sum(x*x for x in a); return [x/n for x in conj(a)]\ndef slope(P,Q): return mul(sub(P[1],Q[1]),inv(sub(P[0],Q[0])))  # m in y=mx+k\ne=[[F(i==j) for j in range(8)] for i in range(8)]; o=[F(0)]*8\ndef pairs(w):  # two triangles on the lines y=0, x=0, y=x, seen from (0,0), sides 12 and 23 parallel\n    a=[(e[0],o),(o,e[1]),(e[2],e[2])]; v=mul(e[1],w)\n    z=mul(inv(sub(e[0],slope(a[1],a[2]))),v); b=[(w,o),(o,v),(z,z)]\n    return [slope(a[i],a[j])==slope(b[i],b[j]) for i,j in ((0,1),(1,2),(0,2))]\na,b,c=e[1],e[2],e[4]\nassert mul(mul(a,b),c)==[-x for x in mul(a,mul(b,c))]\nassert pairs(e[3])==[True,True,True]    # inside the quaternions the third pair is parallel as well\nassert pairs(e[4])==[True,True,False]   # over the octonions the theorem of Desargues fails\nz=[-x for x in mul(b,c)]; half=[F(1,2)]+[F(0)]*7\nassert slope((e[0],o),(b,b))==mul(half,sub(e[0],b)) and slope((c,o),(z,z))==[F(1,2),0,F(1,2),0,0,0,0,0]"
+  },
+  {
+   "review": "J01",
+   "title": "Lines over the field with two elements do not determine affine maps",
+   "code": "from itertools import permutations, combinations\n# AG(3,2): points 0..7, addition is xor, the line through a and b is {a,b}\nP=list(permutations(range(8)))\naffine=sum(all(p[a^b^c]==p[a]^p[b]^p[c] for a,b,c in ((0,1,2),(0,1,4),(0,2,4),(1,2,4))) for p in P)\npairs={frozenset(x) for x in combinations(range(8),2)}\nassert len(P)==40320 and affine==8*7*6*4==1344\nassert all({frozenset((p[a],p[b])) for a,b in pairs}==pairs for p in P[::101])\n# over F_2 lines do not determine the affine maps, parallelism does\npar=lambda p: all(p[a]^p[b]==p[c]^p[d] for a,b,c,d in combinations(range(8),4) if a^b==c^d)\nassert affine!=len(P) and sum(par(p) for p in P)==affine\n# AG(2,3): permutations that fix 0 and keep the twelve lines are exactly the linear ones\npt=[(x,y) for x in range(3) for y in range(3)]; no={q:i for i,q in enumerate(pt)}\nthird=[[no[(-a[0]-b[0])%3,(-a[1]-b[1])%3] for b in pt] for a in pt]\ndef keeps(p): return all(p[third[a][b]]==third[p[a]][p[b]] for a,b in combinations(range(9),2))\nlin=sum(keeps((0,)+p) for p in permutations(range(1,9)))\nassert lin==(9-1)*(9-3)==48"
+  },
+  {
+   "review": "J15",
+   "title": "Constants of the Crofton and kinematic formulas and of Radon inversion",
+   "code": "from fractions import Fraction as F\nfrom math import comb, factorial as f\ndef k(n):  # volume of the unit ball in R^n as (rational, power of pi)\n    m=n//2; return (F(1,f(m)),m) if n%2==0 else (F(2**n*f(m),f(n)),m)\ndef pr(*a):  # product of (value, exponent)\n    q,p=F(1),0\n    for (x,y),s in a: q*=F(x)**s; p+=s*y\n    return q,p\nN=lambda x:(F(x),0)\ndef V(j,n): return pr((N(comb(n,j)),1),(k(n),1),(k(n-j),-1))  # intrinsic volume of the unit ball\ndef c(j,p,r,n): return pr((N(f(p)*f(r)),1),(k(p),1),(k(r),1),(N(f(j)*f(n)),-1),(k(j),-1),(k(n),-1))\nfor n in range(1,9):\n    for m in range(n+1):  # measure of the motions g for which rB meets g(sB): coefficient of r^m s^(n-m)\n        assert pr((c(0,m,n-m,n),1),(V(m,n),1),(V(n-m,n),1))==pr((N(comb(n,m)),1),(k(n),1))\n        for j in range(m+1):  # sections of B by m-planes: V_j(B^m) times the integral of (1-t^2)^(j/2)\n            left=pr((V(j,m),1),(k(n-m+j),1),(k(j),-1)); q=n+j-m\n            assert left==pr((c(j,q,m,n),1),(V(q,n),1))\nassert pr((V(1,2),1),(V(1,2),1))!=pr((N(2),1),(k(2),1))  # without the constant the formula is false for n=2\nassert c(0,1,1,2)==(2,-1) and c(1,2,2,3)==(F(1,4),1)\n# Radon inversion in R^3 on the unit ball, with the Laplacian p(p+1) r^(p-2) of r^p\nlap=lambda p:p*(p+1); g=F(-1,8)  # the integral over u is 4 pi^2 (1-r^2/3) inside and 8 pi^2/(3r) outside\nassert g*4*F(-1,3)*lap(2)==1 and g*F(8,3)*lap(-1)==0 and 2*g*4*F(-1,3)*lap(2)!=1"
+  },
+  {
+   "review": "J16",
+   "title": "Axioms of convex spaces and two examples without cancellation",
+   "code": "from fractions import Fraction as F\nts=[F(i,6) for i in range(7)]; inf=float('inf')\ndef line(x,t,y): return t*x+(1-t)*y\ndef meet(x,t,y): return x if t==1 else y if t==0 else x*y\ndef ext(x,t,y):  # extended real line, -inf absorbs everything and +inf every finite value\n    return x if t==1 else y if t==0 else -inf if -inf in (x,y) else inf if inf in (x,y) else t*x+(1-t)*y\ndef axioms(m,X,r=lambda s,t:t*(1-s)/(1-s*t)):\n    return all(m(x,F(1),y)==x and m(x,t,x)==x and m(x,t,y)==m(y,1-t,x) for x in X for y in X for t in ts) and all(\n        m(m(x,s,y),t,z)==m(x,s*t,m(y,r(s,t),z)) for x in X for y in X for z in X for s in ts for t in ts if s*t<1)\ndef cancels(m,X): return all(y==z or m(x,t,y)!=m(x,t,z) for x in X for y in X for z in X for t in ts[1:6])\nQ=[F(0),F(1),F(2,7)]; E=[-inf,F(0),F(1),inf]\nassert axioms(line,Q) and cancels(line,Q)\nassert axioms(meet,[0,1]) and not cancels(meet,[0,1])      # a convex space that lies in no vector space\nassert axioms(ext,E) and not cancels(ext,E)\nassert not axioms(line,Q,lambda s,t:t*(1-s))               # the weight without the denominator is wrong\nlow=lambda x:int(x==1)                                     # quotient [0,1] -> {0,1} that sends 1 to 1 and the rest to 0\nassert all(low(line(x,t,y))==meet(low(x),t,low(y)) for x in ts for y in ts for t in ts)\nfor t in ts[1:6]:                                          # equality for t gives equality for t/(2-t)\n    s=1/(2-t); assert s*t==t/(2-t)<t and s*(1-t)==1-s"
+  },
+  {
+   "review": "J13",
+   "title": "The equation of unparametrized geodesics and the change of connection",
+   "code": "from random import Random\nR=Random(7); D=lambda i,j:int(i==j); I=(0,1)\ndef ode(G):  # y''=A+By'+Cy'^2+Dy'^3 for the geodesics of the connection G[k][i][j] on the plane\n    return (-G[1][0][0],G[0][0][0]-2*G[1][0][1],2*G[0][0][1]-G[1][1][1],G[0][1][1])\ndef change(G,a,c=0):  # c=0: projective change by the one-form a, c=1: the change of a Weyl connection\n    return [[[G[k][i][j]+a[i]*D(j,k)+a[j]*D(i,k)-c*D(i,j)*a[k] for j in I] for i in I] for k in I]\ndef rnd():\n    G=[[[0,0],[0,0]] for _ in I]\n    for k in I:\n        for i,j in ((0,0),(0,1),(1,1)): G[k][i][j]=G[k][j][i]=R.randint(-9,9)\n    return G\nfor _ in range(200):\n    G,a=rnd(),[R.randint(-9,9),R.randint(1,9)]\n    assert ode(change(G,a))==ode(G) and ode(change(G,a,1))!=ode(G)\n    # connections with the same equation differ by a one-form\n    A=[G[0][0][0]/2,G[1][1][1]/2]; H=change(G,[-x for x in A])\n    assert H[0][0][0]==H[1][1][1]==0 and ode(H)==ode(G)\n    assert (H[1][0][0],H[1][0][1],H[0][0][1],H[0][1][1])==(-ode(G)[0],-ode(G)[1]/2,ode(G)[2]/2,ode(G)[3])"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "T15",
+    "J01",
+    "J12",
+    "J14"
+   ],
+   "text": "T15 names only the two real models. J01 and J12 define the spaces over every field and skew field, and J14 the geometries given by axioms. A Structure sentence that covers them: Affine and projective spaces over a field or skew field and geometries of points and lines given by incidence axioms, with maps preserving incidence and parallelism, the real spaces as worked model."
+  },
+  {
+   "refs": [
+    "T16",
+    "J04",
+    "J05",
+    "J08"
+   ],
+   "text": "J04 defines conformal classes of every signature. The Structure sentence of T16 should admit nondegenerate metrics, and its statements on angles need the definite case."
+  },
+  {
+   "refs": [
+    "T24",
+    "J09",
+    "J10",
+    "J11",
+    "J15",
+    "J16",
+    "PH04"
+   ],
+   "text": "T24 names compact bodies in ℝⁿ with congruences. A Structure sentence that covers all linked reviews: Convex subsets of real vector spaces with affine maps or congruences, valuations on families of them, and integral transforms over families of subsets."
+  },
+  {
+   "refs": [
+    "O07-002",
+    "J13"
+   ],
+   "text": "The matrix note to O07 says that curved projective connections need a further review and that affine and projective manifolds are flat. The Range line of J13 defines the curved classes, and J02 names manifolds with an arbitrary connection, so the note can be shortened to a pointer."
+  },
+  {
+   "refs": [
+    "FL16",
+    "FL14",
+    "J12",
+    "J14"
+   ],
+   "text": "FL16 can link to J14 for the points and lines of 𝕆P², and FL14 to J12 for ℍP³=ℙ(ℍ⁴)."
+  },
+  {
+   "refs": [
+    "FL08",
+    "N13",
+    "J07"
+   ],
+   "text": "FL08 says that integrability needs extra curvature conditions. J07 states them for every even dimension. N13 names the sphere bundle, and J07 adds that it is a complex manifold of complex dimension 2m+1 for m ≥ 2."
+  },
+  {
+   "refs": [
+    "G06",
+    "J08"
+   ],
+   "text": "G06 describes the boundary by geodesic rays without a metric. J08 names the metrics exp(−(ξ,η)ₓ) for CAT(−1) spaces and the weaker statement for all proper geodesic hyperbolic spaces. One sentence on visual metrics in G06 would complete the picture."
+  },
+  {
+   "refs": [
+    "PH10",
+    "J12"
+   ],
+   "text": "PH10 takes separable Hilbert spaces. J12 defines ℙ(H) for every complex Hilbert space H ≠ 0. The two agree on the transition probability and on Wigner’s theorem."
+  }
+ ]
+}

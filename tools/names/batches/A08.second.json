@@ -1,0 +1,429 @@
+{
+ "batch": "A08",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "In general an elliptic surface over a field k is a smooth projective surface X with a map f onto a smooth projective curve C whose generic fiber is a smooth geometrically connected curve of genus one. Maps respect f. Some authors ask only that f exists. No section is required, and (−1)-curves may lie in the fibers. Contracting them in turn gives the unique relatively minimal model. A section excludes multiple fibers. The converse fails: divide E × E′ by a point (p,p′) with p and p′ of order two, for elliptic curves E and E′ that are not isogenous. The map to E′/p′ has smooth fibers and no section. Every Enriques surface over an algebraically closed field of characteristic other than two is elliptic over ℙ¹, with exactly two double fibers and hence no section. Without a section the generic fiber is a nontrivial torsor under its Jacobian, so the Realization row needs one. If the generic fiber has arithmetic genus one and is not smooth, f is quasi-elliptic, which occurs only in characteristics two and three. Holomorphically X is any compact complex surface. The table marks a section.",
+   "why": "With a section the generic fiber is a torsor too, the trivial one, so the sentence on the missing section needed the word nontrivial. Derived again: the images of E and E′ in the quotient share two points, so no curve is a section. For an Enriques surface outside characteristic two h¹(𝒪)=0 excludes wild fibers, and Σ(1−1/mᵢ)=1 has the single solution (2,2). In characteristic three the multiplicities of a quasi-elliptic fibration divide 3, so every fibration of genus one on an Enriques surface is elliptic. The paper arXiv 2406.18407 states the two double fibers. No search confirmed the chapter number given for Cossec and Dolgachev."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again: Noether’s formula gives b₁=0 and χ(𝒪)=1 from K numerically trivial and b₂=10. The Cartier duals of ℤ/2, μ₂ and α₂ are μ₂, ℤ/2 and α₂, so only the type μ₂ has an étale cover. Covers over a field with nonsquares differ by classes in k*/k*². A compact complex surface with these properties has geometric genus zero and b₁=0, so it is projective, and the attempt to find another one fails."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived again: cohomology of K^m commutes with extension of k, so bigness and finite generation of the canonical ring pass both ways. The Fermat surface of degree p+1 has K=𝒪(p−3), which is ample exactly for p ≥ 5. The theorem of Shioda and the failure of Kodaira vanishing were found in search results. Smooth proper surfaces are projective, so the word proper changes nothing."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Derived again: Riemann–Roch makes a multiple of L or of its dual effective and big if L²>0, a projective Kummer surface forces a projective torus, and the period domain has dimension 20, or 19 for a fixed polarization. The Picard number is at most h¹¹=20 in characteristic zero and can be 22 in characteristic p. Yau and Siu were confirmed."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Derived again: the theorem of Lang and Nishimura for proper surfaces, and the sign of (x²−1)(4−x²), which is nonnegative only on [−2,−1] and [1,2], so the real locus has two components. The number of components is a birational invariant of smooth projective surfaces over ℝ. Over ℂ the surface is a conic bundle with a section. The survey of Mangolte was confirmed."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "Over any field k an integral surface is ruled if it is birational over k to C × ℙ¹ for a curve C over k, which can be taken smooth and projective if k is perfect. A narrower use reserves the word for the bundles ℙ(E) of the table. They are ruled, and ℙ² shows that the converse fails. In a wider use X is ruled if it becomes so over an algebraic closure. For smooth projective X this is equivalent to κ=−∞, in every characteristic. Over ℝ let A be an elliptic curve and Q the conic x²+y²+z²=0 without real points. Then κ(A × Q)=−∞. The rational curves of A × Q lie in fibers over A, so a ruling over ℝ would have base A and give Q a point over the function field of A. This field embeds in ℝ((t)), where x²+y²+z²=0 has no nonzero solution. So A × Q is ruled only in the wider sense. The map A × Q → A is smooth with fibers ℙ¹ over ℂ and is no bundle ℙ(E). Over an algebraically closed field every smooth proper map onto C with fibers ℙ¹ has the form ℙ(E) → C. The table takes k=ℂ.",
+   "why": "The first sentence asked for a smooth curve C. Over an imperfect field a curve need not be birational to a smooth projective one, and C × ℙ¹ would then not count as ruled. Derived again: over an algebraically closed field κ=−∞ is equivalent to ruled, a ruling of A × Q over ℝ would have base A and give Q a point over ℝ((t)), where the equation has only the zero solution, and Tsen’s theorem gives the statement on smooth maps with fibers ℙ¹."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again: the Lie algebras of μ_p and α_p, equality of dim Lie(G) and dim G as criterion for smoothness, the kernel of x ↦ xᵖ, and the reduced subgroup. The last statement fails over imperfect fields, and the text asks for a perfect field."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived again: the three descriptions agree because every affine group of finite type has a faithful finite-dimensional representation. Representations of μ_p are graded by ℤ/p, and μ_p(k) is trivial, so tensor automorphisms over k alone do not recover the group. The Hopf algebra of ℤ_p is an infinite union of finite-dimensional ones and is not finitely generated. The five rows were read again for groups that are not smooth, and they hold."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "new": "In general a toric variety over a field k is a variety X with an open subvariety T that is a torus, such that the multiplication of T extends to an action on X. A torus is a group scheme that becomes a power of 𝔾_m over a separable closure. Maps restrict to homomorphisms of tori. The table takes T split and X normal, and fans classify only these. For split T the affine ones are the spectra of k[S] for finitely generated submonoids S that generate the character lattice, normal exactly if S is saturated. The curve t ↦ (t²,t³) has S={0,2,3,…}. The nodal cubic is toric, and no invariant affine open set contains its node. Some authors ask for a cover by such sets, which normal X with split T have. For other T and normal X the fan lives over a separable closure with a Galois action. A Galois-stable fan comes from X over k exactly if the translates of each cone span a subfan with quasi-projective variety. Over ℝ the conic x²+y²=z² is toric for the circle x²+y²=1. Some authors replace T by an open orbit that is a torsor under T. This admits x²+y²+z²=0 over ℝ, which has no real point.",
+   "why": "The line spoke of a further condition for Galois-stable fans without naming it, and it left out the authors who ask for a cover by invariant affine open sets. The condition was derived: a descent datum for a finite Galois group is effective exactly if each orbit of points lies in an affine open set, and by Sumihiro the translates of one affine open set by the torus form a quasi-projective open set. Huruguen has such a condition and an example in dimension three where it fails. González Pérez and Teissier put the invariant affine cover into the definition, so for them the nodal cubic is not toric. The monoid statements, the two conics and the node were derived again."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again: a twist by a power of L makes E globally generated, finitely many sections suffice on a quasi-compact base, and the union over infinitely many points separates the two notions. The Stacks Project, section Projective morphisms, has the same comparison for a base with an ample invertible sheaf. Hironaka’s example separates the local notion."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived again: a locally Noetherian normal scheme is a disjoint union of integral ones, and a Noetherian normal local domain of dimension one is a discrete valuation ring. The ring ℤ[√−3] has index two in its normalization with conductor (2,1+√−3). Search results show all restricted versions in use, and they quote section 1.1 of Néron Models for dimension at most one."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Derived again: a continuous map from A to a discrete ring has an open kernel, so Spf A is the colimit of the Spec(A/J) on affine tests. In the ring of integers of ℂ_p each ideal |x| ≤ r with 0<r<1 is an ideal of definition and the maximal ideal is not, so no largest one exists."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Derived again: the formula for maps needs only quasi-compact X_i, since finitely many affine open sets cover X_i and the transition maps are monomorphisms. The spectrum of k[a₀,a₁,…] is quasi-compact and not of finite type, so it would lie in one stage, and no presentation of the additive loop group has stages of finite type. Lecture notes of Zhu and of Richarz give the same definition."
+  },
+  {
+   "index": 13,
+   "verdict": "amend",
+   "new": "In general let φ: E → F be a map of vector bundles of ranks e and f on a scheme S, and 0 ≤ r ≤ min(e,f). The determinantal locus D_r(φ) is the closed subscheme of S where Λʳ⁺¹φ vanishes, locally given by the minors of size r+1. It commutes with base change. If S lies over k, it is locally the preimage of the table's locus. On ℙ³ the matrix with rows (x₀,x₁,x₂) and (x₁,x₂,x₃) gives the twisted cubic for r=1. In general the Dimension row is a bound: for Noetherian S every component of D_r has codimension at most (e−r)(f−r), and φ=0 gives codimension zero. Some authors use the name only if equality holds. D_r need not be integral: diag(x,y) gives xy=0 for r=1. For symmetric matrices of size n the generic codimension is (n−r)(n−r+1)/2. Alternating matrices have even rank. For rank at most 2s one takes the Pfaffians of size 2s+2, with generic codimension (n−2s)(n−2s−1)/2. For n=4 and s=1 the minors of size 3 give the same set and a smaller ideal, generated by the Pfaffian times the entries. The table takes the generic matrix over k.",
+   "why": "The locus of the table lives over k, so for a scheme S without a map to Spec k the sentence on the preimage had no meaning. Derived again: the generators of the twisted cubic, the codimensions for symmetric and alternating matrices, and the minors of size three for n=4, which are the products of the Pfaffian with the entries. The bound (e−r)(f−r) is a theorem of Eagon and Northcott."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Derived again: Σ(i_j−j) equals the number of inversions, computed for all coset representatives with n ≤ 6. The loci of (1,4) and (2,3) in Gr(2,4) are both projective planes. The definition agrees with Y30."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "Derived again: a proper quasi-projective variety is projective, so Hironaka’s threefolds are not quasi-projective. The plane without the origin, xy=0 and x²+y²=0 over ℝ separate the conventions as stated. All three conventions are in use."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "new": "In general let X be a derived scheme or derived Artin stack over a field, locally of finite presentation in the derived sense, so that its cotangent complex is perfect. At a point x the virtual dimension is Σ(−1)ⁱ dim Hⁱ(T_x) for the tangent complex T_x. This number is locally constant. Degree −1 holds infinitesimal automorphisms, degree 0 tangent directions, and positive degrees obstructions. For a smooth Artin stack it is the dimension of [ZD08](CLASSIFIERS_03_MODULI.md#zd08), so −dim G for BG. A classical scheme has such a number by itself exactly if it is a local complete intersection, by a theorem of Avramov, and it is then the local dimension. Otherwise one chooses a perfect obstruction theory. [ZD26](CLASSIFIERS_03_MODULI.md#zd26) defines it on a scheme or Deligne–Mumford stack, and the virtual dimension is its rank. Negative values come from automorphisms, as for B𝔾_m, or from excess equations, as for the origin of the line met with itself in [DC01](OBJECTS_16_DERIVED.md#dc01). Both have the value −1 and are nonempty. The table takes the derived zero locus of a section.",
+   "why": "A classical scheme that is locally of finite presentation has a perfect cotangent complex only if it is a local complete intersection. So finite presentation has to be meant in the derived sense, and the statement on classical schemes is an equivalence. The hard direction is a theorem of Avramov, confirmed in search results. Derived again: the values −dim G for BG, 0 for Bμ_p and −1 for the origin of the line met with itself."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "The title names the new section Y29 on the same page, and the text above the sections says which classes it means."
+  },
+  {
+   "index": 18,
+   "verdict": "amend",
+   "new": "The tables of Y03 and Y23 to Y28 take smooth connected projective surfaces over ℂ. The Range lines state the definitions over other fields and, where it is in use, for compact complex surfaces. Abelian surfaces over every field are the case g=2 of [Y04](OBJECTS_10_GROUPS.md#y04). The seven labels overlap and do not exhaust surface classification. [Y29](OBJECTS_10_SURFACES.md#y29) defines surfaces in general and says what the labels leave out.",
+   "why": "The sentence claimed a Range line for each of Y23 to Y28, and Y26 has none. The definition for abelian surfaces is the case g=2 of Y04, as the next sentence says. The seven tables were read again, and all of them take ℂ."
+  },
+  {
+   "index": 19,
+   "verdict": "amend",
+   "new": "and Huybrechts, *Lectures on K3 Surfaces*, Ch. 1. The Ricci-flat metrics of Y24 are due to Yau, *On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I* (1978). They exist on every complex K3 surface by Siu, *Every K3 surface is Kähler* (1983). For other base fields see Bombieri and Mumford, *Enriques' classification of surfaces in char. p, II* (1977) and *III* (1976), with Enriques surfaces in characteristic two, Cossec and Dolgachev, *Enriques Surfaces I* (1989), and Martin, Mezzedimi and Veniani, [Enriques surfaces of zero entropy](https://arxiv.org/abs/2406.18407) (2024), for the double fibers in Y27, Shioda, *An example of unirational surfaces in characteristic p* (1974), for the Fermat surfaces in Y28, and Mangolte, [Real rational surfaces](https://arxiv.org/abs/1503.01248), for ℝ.",
+   "why": "Search results show the parts and sections of the book of Cossec and Dolgachev and no chapter number for the double fibers, so the number is removed. Lemma 2.1 of arXiv 2406.18407 states two double fibers outside characteristic two. Yau, Siu, Bombieri and Mumford, Shioda and Mangolte were confirmed."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "The chapter titles of Milne’s book were confirmed: chapter 3 has affine algebraic groups and Hopf algebras, chapter 4 linear representations. Later papers cite Proposition 2.8 of Deligne and Milne for the recovery of the group."
+  },
+  {
+   "index": 21,
+   "verdict": "amend",
+   "new": "and Fulton, *Introduction to Toric Varieties*, chapters 1 to 3. For Y04 the Stacks Project, chapter Groupoid Schemes, section Abelian varieties, proves commutativity and projectivity, and Mukai, *Duality between D(X) and D(X̂) with its application to Picard sheaves*, Nagoya Math. J. 81 (1981), 153–175, the equivalence with the derived category of the dual. Toric varieties that are not normal are in the appendix to chapter 3 of Cox, Little and Schenck, *Toric Varieties* (2011), and, with the cover by invariant affine open sets as part of the definition, in González Pérez and Teissier, [Toric geometry and the Semple–Nash modification](https://arxiv.org/abs/0912.0593). Nonsplit tori are in Huruguen, [Toric varieties and spherical embeddings over an arbitrary field](https://arxiv.org/abs/0912.0676), section 1, and torsors in Elizondo, Lima-Filho, Sottile and Teitler, [Arithmetic toric varieties](https://arxiv.org/abs/1003.5141).",
+   "why": "The appendix to chapter 3 of Cox, Little and Schenck has the case without normality, and González Pérez and Teissier have the definition with a cover by invariant affine open sets. The paragraph named neither place. Huruguen treats nonsplit tori in section 1. The article of Mukai and the section of the Stacks Project on abelian varieties were confirmed."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "Confirmed: EGA II, 5.5, for the definition, the article of Brandenburg and Chirvasitu with the hypotheses that Y09 states, and exposé 221 of the Séminaire Bourbaki."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "Confirmed: the notes of Zhu, the article of Frenkel and Gaitsgory on opers, section 1.1 of Néron Models as later papers cite it, and Theorem 9.3 of Atiyah and Macdonald, which is the affine case in dimension one."
+  },
+  {
+   "index": 24,
+   "verdict": "accept",
+   "why": "The wide notion stands in the Range line, so the sentence has to speak of the table alone. The rest of the paragraph stays true."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "Confirmed: Eagon and Northcott (1962) for the bound, and Harris and Tu, Topology 23 (1984), for symmetric and alternating matrices. Y30 treats the closures in affine Grassmannians, so the link is right."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "Hartshorne II.4 has proper morphisms and abstract varieties, and Appendix B has the example of Hironaka. The Range line of Y01 uses both."
+  },
+  {
+   "index": 27,
+   "verdict": "accept",
+   "why": "The title names the new section Y31 on the same page."
+  },
+  {
+   "index": 28,
+   "verdict": "accept",
+   "why": "The supremum over no chain had no value. With −∞ the formula dim(X × Y)=dim X+dim Y over a field holds for empty X as well, while 0 and −1 would break it."
+  },
+  {
+   "index": 29,
+   "verdict": "accept",
+   "why": "For empty R the difference dim R − dim G is −∞, so the clause agrees with the formula of the section and with ZD03."
+  }
+ ],
+ "new": [
+  {
+   "id": "Y29",
+   "verdict": "accept",
+   "why": "Each row and each line of the second table was derived again. In a smooth projective family exceptional curves spread over the base and K² is constant, so κ is constant, while h⁰(K) jumps for Enriques surfaces of type μ₂ and α₂. The projection of a bielliptic surface to B/G has a form of the smooth curve A as generic fiber, so it is elliptic in characteristics two and three as well. The plurigenera of products of curves and of surfaces in ℙ³ were computed again and agree with the Check. Schröer, Katsura and Ueno, Liedtke, Donaldson and Orlov were confirmed, and later papers attribute the invariance of the canonical ring to Orlov."
+  },
+  {
+   "id": "Y30",
+   "verdict": "amend",
+   "why": "The mathematics is right. No search showed the corollary number given for the paper of Haines, Lourenço and Richarz, so the number is removed. The case of PGL₂ was derived again, and the derivation now stands in the witness. The lengths for Sp₄, the counts 1+q+q² and the quadric cone at F₂ were confirmed by calculation. Brion, Jantzen, Ramanathan, and Richmond and Slofstra were confirmed.",
+   "fix": {
+    "source": "Brion, Lectures on the geometry of flag varieties, arXiv math/0410240. Jantzen, Representations of Algebraic Groups, part II, chapters 13 and 14. Haines, Lourenço and Richarz, arXiv 1806.11001, for affine Grassmannians. Derivation for Sp₄ and PGL₂.",
+    "witness": "The lengths of the shortest representatives were computed in the group of signed permutations of two letters and are 0, 1, 2, 3 for both parabolic subgroups. The Lagrangian planes over 𝔽₂ and 𝔽₃ were listed: 15 and 40, of which 7 and 13 meet F₂. The equation ac−b²=0 has no linear part, so all three tangent directions at F₂ are allowed, while the plane has two. A rule that reads off the variety from its cells would make the two surfaces isomorphic. For PGL₂ in characteristic two the closures on each component form a chain with one of each dimension, and the two components are exchanged by an element that normalizes the Iwahori subgroup. The map from the closure for SL₂ is finite, birational and a homeomorphism. From dimension two on the tangent space at the base point contains t⁻¹sl₂, so it contains the scalar matrix t⁻¹, which dies in pgl₂. So the map is no isomorphism although its source is normal."
+   }
+  },
+  {
+   "id": "Y31",
+   "verdict": "accept",
+   "why": "Derived again: a Noetherian scheme with closed points only has finitely many of them, is discrete and affine, and its local rings have finite length, so the three descriptions agree. Infinitely many points give a locally Artinian scheme that is not affine, as the text says. EGA I, 6.2.1, was confirmed for the definition and Poonen for the bound n ≤ 6. The three fibers of x ↦ x² were computed again."
+  },
+  {
+   "id": "ZD26",
+   "verdict": "amend",
+   "why": "The definition left out the condition of Behrend and Fantechi that hⁱ(E) is zero for i>0 and coherent for i=0 and −1. Without it the sum of L_X and 𝒪 placed in degree 1 would count as an obstruction theory by projection. Several authors use the truncation of L_X, and the two versions agree for perfect E on affine X, since E has no maps to complexes in degrees at most −2. The local form, the criterion for smoothness, the ranks and the torsor of extensions were derived again.",
+   "fix": {
+    "table": {
+     "Structure": "X is a scheme or Deligne–Mumford stack locally of finite type over a field k, with cotangent complex L_X. An obstruction theory is a map φ: E → L_X in the derived category, with hⁱ(E) zero for i > 0 and coherent for i = 0 and −1, such that h⁰(φ) is an isomorphism and h⁻¹(φ) is surjective. It is perfect if E is locally a complex of vector bundles E⁻¹ → E⁰ in degrees −1 and 0"
+    },
+    "Sch": "E lives on X and sees only the first two cohomology sheaves of L_X. Some authors map E to the truncation of L_X in degrees −1 and 0 only. For perfect E this is the same datum on affine X, and the virtual class uses no more. The first cohomology of the dual of E vanishes exactly if X is smooth of dimension rk E."
+   }
+  }
+ ],
+ "names": [
+  {
+   "key": "O10-003#elliptic",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#enriques",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#general-type",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#k3",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#rational",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#ruled",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-003#surfaces",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-006#y06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-007#y07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-008#y08",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-010#projective",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-011#y11",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-013#y13",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-014#y14",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-016#y16",
+   "verdict": "accept"
+  },
+  {
+   "key": "O10-017#y17",
+   "verdict": "accept"
+  },
+  {
+   "key": "O11-002#y06",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-002#artin-ring",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-006#k3",
+   "verdict": "accept"
+  },
+  {
+   "key": "X08-036#y24",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-011#varieties",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-021#varieties",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q03-007#zd07",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-001#virtual",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P022",
+   "verdict": "accept"
+  },
+  {
+   "id": "P023",
+   "verdict": "accept"
+  },
+  {
+   "id": "P024",
+   "verdict": "accept"
+  },
+  {
+   "id": "P025",
+   "verdict": "accept"
+  },
+  {
+   "id": "P071",
+   "verdict": "accept"
+  },
+  {
+   "id": "P109",
+   "verdict": "accept"
+  },
+  {
+   "id": "P110",
+   "verdict": "accept"
+  },
+  {
+   "id": "P111",
+   "verdict": "accept"
+  },
+  {
+   "id": "P112",
+   "verdict": "accept"
+  },
+  {
+   "id": "P113",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "It fails if the dual numbers are replaced by 𝔽_p × 𝔽_p, if the length of ℤ/12 is taken to be the number of points, and if 𝔽₃ replaces 𝔽₂."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "It fails if μ_p is claimed to have one tangent vector at the unit, and if ε²=0 is replaced by ε²=ε."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "It fails for a wrong sign in the Pfaffian, for entries whose product is zero, and for the count q⁵ of a hyperplane."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "It fails for an alternating form in which the chosen plane is not Lagrangian, and for the smooth surface a=b² in place of the cone."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "It fails with a third equation that is zero, for x=xy=0 in place of x²=xy=0, and for a wrong constant in the dimension for stable maps."
+  }
+ ],
+ "added": [
+  {
+   "at": "Y08",
+   "old": "Glue affine monoid charts for a nonempty finite rational fan in the cocharacter lattice.",
+   "new": "Glue affine monoid charts for a nonempty finite rational fan of strongly convex cones in the cocharacter lattice.",
+   "kind": "hypothesis",
+   "why": "The Range line of K16 admits cones that contain lines, and the row links to K16. With such cones the Dimension row fails, so the row has to name the hypothesis.",
+   "witness": "In rank one the single cone ℝ is a fan in the wide sense of K16. Its dual monoid is {0} and gives one point, while the torus has dimension one.",
+   "source": "Cox, Little and Schenck, Toric Varieties (2011), section 3.1. Derivation."
+  },
+  {
+   "at": "ZD21",
+   "old": "Behrend and Fantechi, [The intrinsic normal cone](https://arxiv.org/abs/alg-geom/9601010), and the [arithmetic and bundle examples](DIMENSIONS.md).",
+   "new": "Behrend and Fantechi, [The intrinsic normal cone](https://arxiv.org/abs/alg-geom/9601010), Toën and Vezzosi, [Homotopical algebraic geometry II](https://arxiv.org/abs/math/0404373) (2008), for derived stacks, Avramov, [Locally complete intersection homomorphisms and a conjecture of Quillen on the vanishing of cotangent homology](https://arxiv.org/abs/math/9909192) (1999), for perfect cotangent complexes, and the [arithmetic and bundle examples](DIMENSIONS.md).",
+   "kind": "source",
+   "why": "The Range line of ZD07 speaks of derived stacks and uses a theorem of Avramov, and the page had no source for either.",
+   "witness": "For x²=0 on the line the cotangent complex has a free term in degrees −1 and 0 and is perfect. For x²=xy=y²=0 in the plane, which is no complete intersection, the theorem says that it is not perfect.",
+   "source": "Avramov, Annals of Mathematics 150 (1999), 455–487, arXiv math/9909192. Toën and Vezzosi, Homotopical algebraic geometry II (2008), arXiv math/0404373."
+  }
+ ],
+ "disputes": [
+  "The dimension of an empty object: ZD03 and ZD08 now count it as −∞, and ZD05 still gives 0 as an infimum over s ≥ 0. The owner has to choose the convention for the dimension table.",
+  "Y08: the condition on Galois-stable fans was derived, and the papers could be read in search excerpts only. It should be compared once with the condition (ii) in section 1 of Huruguen, arXiv 0912.0676.",
+  "The change records at Y27 and Y28 name chapter V of Cossec and Dolgachev (1989) for the double fibers, and the record at Y08 names González Pérez and Teissier for the nodal cubic. No search confirmed either place. The pages themselves no longer depend on them."
+ ]
+}

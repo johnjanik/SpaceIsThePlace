@@ -14,13 +14,13 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Symmetry | Conformal group of the chosen class |
 | Dimension | Real n≥2 |
 | Classification | Metrics differing by a smooth positive factor represent one class on a fixed base |
-| Realization | T13 forgets length scale but keeps angles |
+| Realization | The class of a metric from T13 forgets length scale but keeps angles |
 
 **G** Tangent planes test angles. **T** Conformal frames admit weighted representations. **Cn** A metric representative fixes a volume density. **Sch** Coefficient comparison open.
 
 ## T17
 
-**Complex geometry** · MSC2020 32Q57 32C15
+**Complex geometry** · MSC2020 32Q99 32C15
 
 | Principle | Working scope |
 |---|---|
@@ -55,7 +55,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Structure | Cooriented hyperplane fields locally ker α with α∧(dα)ⁿ nowhere zero, coorientation-preserving contactomorphisms |
 | Symmetry | Pullback changes a defining form by a positive factor |
 | Dimension | Real 2n+1, distribution rank 2n |
-| Classification | Same cooriented field iff global defining forms differ by positive scaling |
+| Classification | Same cooriented field iff global defining forms differ by a smooth positive factor |
 | Realization | A chosen α yields symplectization with form d(eᵗα) on ℝ×M |
 
 **G** Curves test tangency. **T** No fiber functor selected. **Cn** Reeb dynamics depend on α. **Sch** Microlocal coefficients open.
@@ -98,9 +98,9 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Symmetry | Holonomy lies in the stabilizer, equality needs proof |
 | Dimension | G₂ case 7, Spin(7) case 8, see H01–H04 |
 | Classification | Classify the chosen reduction and connection up to compatible isometry |
-| Realization | Forgetting the parallel form yields T13. Flat tori can have trivial holonomy |
+| Realization | Forgetting the parallel form yields T13. Flat tori have trivial holonomy |
 
-**G** Parallel transport around loops tests holonomy. **T** Invariant tensors constrain the holonomy representation. **Cn** Dirac data need spin choices. **Sch** Coefficient comparison open.
+**G** Parallel transport around loops tests holonomy. **T** Invariant tensors constrain the holonomy representation. **Cn** Dirac data need spin choices, which a G₂ or Spin(7) reduction fixes. **Sch** Coefficient comparison open.
 
 ## T23
 
@@ -164,11 +164,11 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 | Principle | Working scope |
 |---|---|
-| Structure | Finite type flat schemes over Spec ℤ with base-preserving maps |
+| Structure | Finite type schemes over Spec ℤ with base-preserving maps. Integral models of ℚ-schemes are taken flat |
 | Symmetry | Automorphisms over ℤ |
 | Dimension | For E03 total Krull 2, generic fiber 1 |
 | Classification | Compare integral models over the base, retaining special fibers |
-| Realization | Base change to ℚ forgets bad fibers. Reduction modulo p gives a different functor |
+| Realization | Base change to ℚ forgets the fibers over all primes, good or bad. Reduction modulo p gives a different functor |
 
 **G** ℤp-points test integral lifting. **T** Galois actions on cohomology give representation data. **Cn** Adelic observables need a specified construction. **Sch** Étale coefficients distinguish generic and special fibers.
 
@@ -178,11 +178,11 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 | Principle | Working scope |
 |---|---|
-| Structure | Complex analytic spaces locally cut out by holomorphic ideals, with analytic morphisms |
+| Structure | Hausdorff complex analytic spaces locally cut out by holomorphic ideals, with analytic morphisms |
 | Symmetry | Analytic automorphisms |
 | Dimension | Local complex dimension given by the local analytic ring |
 | Classification | Isomorphism uses the structure sheaf including nilpotents |
-| Realization | Complex analytification of finite type ℂ-schemes maps T26 here. Analytic rings in T35 need separate data |
+| Realization | Complex analytification of separated finite type ℂ-schemes maps T26 here. Analytic rings in T35 need separate data |
 
 **G** Analytic test spaces can carry nilpotents. **T** Tensor reconstruction open. **Cn** Global functions can fail to distinguish points. **Sch** Analytic sheaves glue on open covers.
 

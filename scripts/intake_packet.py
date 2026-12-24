@@ -40,7 +40,7 @@ def crosswalk():
 def ledger(text):
     """One line with six cells per review, one line with five cells per name read through other reviews."""
     own, named = [], []
-    for line in text.splitlines():
+    for line in text.split('\n## Proposed links')[0].splitlines():
         if re.match(ROW, line):
             cells = [cell.strip() for cell in re.split(r'(?<!\\)\|', line)[1:-1]]
             check(len(cells) in (5, 6), f'{cells[0]} ledger line')

@@ -14,9 +14,9 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Symmetry | All bijections of a set |
 | Dimension | Cardinality, including zero |
 | Classification | Bijections identify exactly equinumerous sets |
-| Realization | Discrete topology embeds sets fully faithfully into T04, see F01 for finite sets |
+| Realization | Discrete topology embeds sets fully faithfully into T04, see F01 for nonempty finite sets |
 
-**G** Maps from a singleton recover elements. **T** Linearization needs a field. **Cn** Finite discrete functions give F02. **Sch** A discrete set gives a condensed set via locally constant maps.
+**G** Maps from a singleton recover elements. **T** Linearization needs a chosen commutative ring. **Cn** Complex functions on a nonempty finite set give F02. **Sch** A discrete set gives a condensed set via locally constant maps.
 
 ## T02
 
@@ -24,7 +24,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 | Principle | Working scope |
 |---|---|
-| Structure | Posets with monotone maps, lattice homomorphisms additionally preserve finite binary joins and meets |
+| Structure | Posets with monotone maps, lattice homomorphisms additionally preserve binary joins and meets |
 | Symmetry | Order automorphisms |
 | Dimension | Finite height here counts strict steps in a longest chain |
 | Classification | Order isomorphism preserves and reflects comparison |
@@ -90,7 +90,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 
 ## T07
 
-**Piecewise-linear geometry** · MSC2020 57Q05 57R05
+**Piecewise-linear geometry** · MSC2020 57Q05 57Q25
 
 | Principle | Working scope |
 |---|---|
@@ -98,7 +98,7 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Symmetry | PL homeomorphisms |
 | Dimension | Maximum simplex dimension for nonempty finite complexes |
 | Classification | PL homeomorphism permits subdivision |
-| Realization | Forgetting the triangulation gives T04 and then a homotopy type in T06 |
+| Realization | Forgetting the PL structure gives T04 and then a homotopy type in T06 |
 
 **G** Affine simplices probe gluing. **T** No tensor category specified. **Cn** Continuous functions lose triangulation. **Sch** Face diagrams encode cellular coefficients.
 
@@ -111,14 +111,14 @@ Each T-ID indexes an overlapping family. The chosen model fixes the scope of the
 | Structure | Hausdorff second-countable smooth real manifolds and smooth maps |
 | Symmetry | Diffeomorphisms |
 | Dimension | Real chart dimension n on each component |
-| Classification | Compatible maximal atlases modulo diffeomorphism |
+| Classification | Maximal atlases of compatible charts, modulo diffeomorphism |
 | Realization | Tangent functor sends a smooth map to its derivative on tangent bundles |
 
 **G** Smooth plots on Euclidean opens. **T** Frame representations produce associated bundles. **Cn** Smooth functions pull back contravariantly. **Sch** Sheaf of smooth functions satisfies open descent.
 
 ## T09
 
-**Generalized smooth geometry** · MSC2020 58A05 18F20
+**Generalized smooth geometry** · MSC2020 58A40 18F20
 
 | Principle | Working scope |
 |---|---|

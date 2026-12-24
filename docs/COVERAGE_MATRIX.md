@@ -9,7 +9,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
 
 <!-- snapshot -->
-**[Component crosswalk](review/CROSSWALK.md)** · [949 components](../data/review/crosswalk.jsonl) for 685 of 795 rows. By row: 332 resolved, 336 partial, 16 ambiguous, 1 out of scope, 110 without a component. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [949 components](../data/review/crosswalk.jsonl) for 685 of 795 rows. By row: 301 resolved, 367 partial, 16 ambiguous, 1 out of scope, 110 without a component. These are mapping counts, independent of acceptance.
 
 **[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · 336 claims: 0 accepted, 307 proposed, 29 blocked.
 <!-- /snapshot -->
@@ -25,6 +25,8 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **[R08 · Operators, absolute families and motives](review/charts/r-08.md)** · 172 rows, 129 reviews read twice. 176 new components, 65 corrections, 10 code changes. By row 67 resolved, 102 partial and 3 ambiguous. No claims, relations or decisions. Independent review pending.
 
 **[R03b · Classifiers, second reading](review/charts/r-03b.md)** · 73 rows, 99 reviews read twice. 122 new components, 60 corrections, 15 code changes. By row 38 resolved, 1 out of scope, 28 partial and 6 ambiguous. No claims, relations or decisions. Independent review pending.
+
+**[R02b · Families, second reading](review/charts/r-02b.md)** · 45 rows, 45 reviews read twice. 0 new components, 18 corrections, 5 code changes. By row 14 resolved and 31 partial. No claims, relations or decisions. Independent review pending.
 
 **[C03 · Automorphic forms](review/charts/chart-03.md)** · One new parent, three partial components, three proposed claims and three newly supported edges. No new blocks. No decisions. Independent review pending.
 
@@ -241,7 +243,7 @@ Pilot cells · 1 blocked · 27 reviewer-ready. Presentation review remains open.
 
 **Family review** · [T01–T15](FAMILIES_01_15.md) · [T16–T30](FAMILIES_16_30.md) · [T31–T45](FAMILIES_31_45.md)
 
-All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 43 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 29 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 57 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 54 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 54 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 52 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 58 assignments. Q04 adds 22 records and 139 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Q09 adds 11 records and 30 assignments. Q10 adds 14 records and 39 assignments. Q11 adds 12 records and 36 assignments. Direct supplemental reviews add 22 records and 48 assignments. Together these are 758 records with 1729 assignments across 524 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
+All 45 master families have a scoped model and language notes, with 85 MSC2020 assignments. The eight M1 cases add 48 draft records and 82 assignments. O01 adds 21 records and 38 assignments. O02 adds 24 records and 46 assignments. O03 adds 9 records and 18 assignments. O04 adds 23 records and 43 assignments. O05 adds 19 records and 38 assignments. O06 adds 14 records and 29 assignments. O07 adds 13 records and 24 assignments. O08 adds 28 records and 57 assignments. O09 adds 6 records and 12 assignments. O10 adds 28 records and 54 assignments. O11 adds 18 records and 37 assignments. O12 adds 21 records and 44 assignments. O13 adds 20 records and 43 assignments. O14 adds 17 records and 36 assignments. O15 adds 23 records and 48 assignments. O16 adds 19 records and 44 assignments. O17 adds 22 records and 54 assignments. O18 adds 17 records and 41 assignments. O19 adds 24 records and 54 assignments. O20 adds 21 records and 50 assignments. O21 adds 22 records and 52 assignments. O22 adds 25 records and 69 assignments. Q01 adds 22 records and 53 assignments. Q02 adds 13 records and 33 assignments. Q03 adds 25 records and 58 assignments. Q04 adds 22 records and 139 assignments. Q05 adds 17 records and 28 assignments. Q06 adds 22 records and 51 assignments. Q07 adds 11 records and 30 assignments. Q08 adds 40 records and 86 assignments. Q09 adds 11 records and 30 assignments. Q10 adds 14 records and 39 assignments. Q11 adds 12 records and 36 assignments. Direct supplemental reviews add 22 records and 48 assignments. Together these are 758 records with 1729 assignments across 523 distinct codes. All 334 O01–O22 source rows have draft links. T-IDs identify families only. Individual objects need their own tags and review. In the Review column, each linked ID is followed by its primary code and any secondary codes. Scope is limited to the named record, especially for compound rows. Principle marks remain draft pending human review. Run `python3 scripts/check_coverage.py` with Poppler installed to check links and code membership. Mathematical appropriateness requires separate review.
 
 ## Supplemental review index
 
@@ -277,9 +279,9 @@ S = structure, Sy = symmetry, D = typed dimension, C = classification, R = reali
 | T04 | Topological geometry — Open sets and continuity | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T04](FAMILIES_01_15.md#t04) 54A05 54D10 | Not assessed |
 | T05 | Point-free geometry — Locales and frames | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T05](FAMILIES_01_15.md#t05) 18F70 06D22 | Not assessed |
 | T06 | Homotopy geometry — Homotopy types and higher paths | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T06](FAMILIES_01_15.md#t06) 55P15 18N60 | Not assessed |
-| T07 | Piecewise-linear geometry — Simplices and linear gluing | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T07](FAMILIES_01_15.md#t07) 57Q05 57R05 | Not assessed |
+| T07 | Piecewise-linear geometry — Simplices and linear gluing | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T07](FAMILIES_01_15.md#t07) 57Q05 57Q25 | Not assessed |
 | T08 | Differential geometry — Differentiable structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T08](FAMILIES_01_15.md#t08) 58A05 58C25 | Not assessed |
-| T09 | Generalized smooth geometry — Smooth plots, generalized functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T09](FAMILIES_01_15.md#t09) 58A05 18F20 | Not assessed |
+| T09 | Generalized smooth geometry — Smooth plots, generalized functions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T09](FAMILIES_01_15.md#t09) 58A40 18F20 | Not assessed |
 | T10 | Metric geometry — Distances | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T10](FAMILIES_01_15.md#t10) 54E35 51F30 | Not assessed |
 | T11 | Measure-theoretic geometry — Measures and integration | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T11](FAMILIES_01_15.md#t11) 28A12 28A25 | Not assessed |
 | T12 | Probability geometry — Probability distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T12](FAMILIES_01_15.md#t12) 60A10 60A05 | Not assessed |
@@ -287,7 +289,7 @@ S = structure, Sy = symmetry, D = typed dimension, C = classification, R = reali
 | T14 | Pseudo-Riemannian geometry — Nondegenerate indefinite metrics | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T14](FAMILIES_01_15.md#t14) 53C50 53B30 | Not assessed |
 | T15 | Affine and projective geometry — Affine/projective incidence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T15](FAMILIES_01_15.md#t15) 51A05 51A15 | Not assessed |
 | T16 | Conformal geometry — Metrics up to local scaling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T16](FAMILIES_16_30.md#t16) 53C18 | Not assessed |
-| T17 | Complex geometry — Holomorphic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T17](FAMILIES_16_30.md#t17) 32Q57 32C15 | Not assessed |
+| T17 | Complex geometry — Holomorphic structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T17](FAMILIES_16_30.md#t17) 32Q99 32C15 | Not assessed |
 | T18 | Symplectic geometry — Closed nondegenerate 2-forms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T18](FAMILIES_16_30.md#t18) 53D05 | Not assessed |
 | T19 | Contact geometry — Maximally nonintegrable distributions | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T19](FAMILIES_16_30.md#t19) 53D10 | Not assessed |
 | T20 | Poisson geometry — Poisson brackets | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T20](FAMILIES_16_30.md#t20) 53D17 | Not assessed |
@@ -307,12 +309,12 @@ S = structure, Sy = symmetry, D = typed dimension, C = classification, R = reali
 | T34 | Higher and derived geometry — Higher morphisms, derived intersections | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T34](FAMILIES_31_45.md#t34) 14A30 18N60 | Not assessed |
 | T35 | Condensed and analytic categorical geometry — Sheaf-theoretic analytic structure | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T35](FAMILIES_31_45.md#t35) 18F20 46M15 | Not assessed |
 | T36 | Noncommutative geometry — Noncommutative algebras | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T36](FAMILIES_31_45.md#t36) 58B34 46L05 | Not assessed |
-| T37 | Quantum geometry — Quantization, quantum symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T37](FAMILIES_31_45.md#t37) 46L67 53D50 | Not assessed |
+| T37 | Quantum geometry — Quantization, quantum symmetry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T37](FAMILIES_31_45.md#t37) 46L67 20G42 | Not assessed |
 | T38 | Spectral geometry — Operators and spectral invariants | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T38](FAMILIES_31_45.md#t38) 58J50 58J53 | Not assessed |
 | T39 | Continuous geometry — Modular lattices and real-valued rank | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T39](FAMILIES_31_45.md#t39) 06C20 46L10 | Not assessed |
 | T40 | Information geometry — Statistical models, entropy, divergence | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T40](FAMILIES_31_45.md#t40) 53B12 62B11 | Not assessed |
 | T41 | Dynamical geometry — Flows, actions and evolution | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T41](FAMILIES_31_45.md#t41) 37B02 37C27 | Not assessed |
-| T42 | Infinite-dimensional geometry — Function spaces, infinite-dimensional manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T42](FAMILIES_31_45.md#t42) 58B10 58B05 | Not assessed |
+| T42 | Infinite-dimensional geometry — Function spaces, infinite-dimensional manifolds | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T42](FAMILIES_31_45.md#t42) 58B10 46T05 | Not assessed |
 | T43 | Synthetic geometry — Axiomatic, categorical and internal geometry | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T43](FAMILIES_31_45.md#t43) 18F40 51K10 | Not assessed |
 | T44 | Motivic geometry — Cohomological coefficient structures | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T44](FAMILIES_31_45.md#t44) 14C15 18M25 | Not assessed |
 | T45 | Categorical geometry — Categories and functorial reconstruction | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [T45](FAMILIES_31_45.md#t45) 18A25 18M25 | Not assessed |

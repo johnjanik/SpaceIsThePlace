@@ -36,9 +36,9 @@ A row counts once, with its least settled component. Resolved identifies what th
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objects | 334 | 383 | 151 | 177 | 6 | 0 | 0 | 0 |
 | Classifiers and comparisons | 152 | 318 | 42 | 60 | 6 | 0 | 1 | 43 |
-| Families | 45 | 45 | 45 | 0 | 0 | 0 | 0 | 0 |
+| Families | 45 | 45 | 14 | 31 | 0 | 0 | 0 | 0 |
 | Further names | 264 | 203 | 94 | 99 | 4 | 0 | 0 | 67 |
-| All | 795 | 949 | 332 | 336 | 16 | 0 | 1 | 110 |
+| All | 795 | 949 | 301 | 367 | 16 | 0 | 1 | 110 |
 
 ## Decisions
 
@@ -57,5 +57,5 @@ Start: `45034b28de8c2e45b30a61b027db17c710eceed52900d03b1661ef575f511c94`. Chang
 | Decisions | 2 | 2 | 0 | 0 | 0 |
 | Claims | 282 | 336 | 54 | 0 | 0 |
 | Chart arrows with claims | 23 | 40 | 17 | 0 | 0 |
-| Name components | 172 | 949 | 777 | 0 | 104 |
-| Register reviews | 710 | 710 | 0 | 0 | 237 |
+| Name components | 172 | 949 | 777 | 0 | 135 |
+| Register reviews | 710 | 710 | 0 | 0 | 252 |

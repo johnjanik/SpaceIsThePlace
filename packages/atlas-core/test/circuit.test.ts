@@ -182,8 +182,8 @@ test('circuit state: entered by binding, left to where the reader was', () => {
   const from = compareAt(data, real, 'langlands', 'etale').nav;
   assert.deepEqual([from.anchor, from.focus, from.crossing], ['E01', 'E06', null]);
   assert.deepEqual([origin(from).view, origin(from).focus, origin(open).focus], ['scaffold', 'E06', 'E01']);
-  assert.deepEqual([visit(from, 'scaffold').focus, visit(from, 'route').focus], ['E01', 'E06']);
-  for (const n of [open, from, visit(from, 'route'), compareAt(data, start, 'langlands', 'factor-5').nav]) {
+  assert.deepEqual([visit(data, from, 'scaffold').focus, visit(data, from, 'route').focus], ['E01', 'E06']);
+  for (const n of [open, from, visit(data, from, 'route'), compareAt(data, start, 'langlands', 'factor-5').nav]) {
     assert.deepEqual(decodeNav(data, encodeNav(n)), { nav: n, problems: [] });
     assert.deepEqual(reviveNav(data, n), { nav: n, problems: [] });
   }

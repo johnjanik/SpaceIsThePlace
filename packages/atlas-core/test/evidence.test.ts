@@ -353,13 +353,13 @@ test('twist: a tampered output is caught by the second calculation', () => {
 
 test('twist as a path: Worlds and Route share one state, and a path has two ends', () => {
   const at = (id: string, from = HOME) => compareAt(data, pick(data, from, 'E01'), 'twist', id).nav;
-  const route = visit(at('trace-3'), 'route');
+  const route = visit(data, at('trace-3'), 'route');
   assert.deepEqual([route.view, route.compare, route.observe], ['route', 'twist', 'trace-3']);
-  assert.deepEqual(visit(route, 'worlds'), at('trace-3'));
+  assert.deepEqual(visit(data, route, 'worlds'), at('trace-3'));
   assert.equal(at('j', { ...HOME, view: 'route' }).view, 'route', 'a reader in Route stays there');
   assert.equal(at('j', { ...HOME, view: 'wheel' }).view, 'worlds');
-  assert.equal(stepObservation(data, visit(at('trace-2'), 'route'), 1).observe, 'trace-2');
-  assert.equal(stepObservation(data, visit(at('q-iso'), 'route'), -1).observe, 'q-iso');
+  assert.equal(stepObservation(data, visit(data, at('trace-2'), 'route'), 1).observe, 'trace-2');
+  assert.equal(stepObservation(data, visit(data, at('q-iso'), 'route'), -1).observe, 'q-iso');
   assert.equal(encodeNav(route), 'view=route&anchor=E01&compare=twist&observe=trace-3');
   assert.deepEqual(decodeNav(data, encodeNav(route)), { nav: route, problems: [] });
 });
@@ -389,9 +389,9 @@ test('comparison state: opens at E01, steps through observations, closes elsewhe
   assert.deepEqual(stepObservation(data, stepObservation(data, at3, 1), -1), at3, '3, 5, 3 comes back to the same state');
   assert.equal(stepObservation(data, compareAt(data, start, 'twist', 'trace-2').nav, 1).observe, 'q-iso');
   assert.match(compareAt(data, pick(data, HOME, 'E02'), 'twist').problem, /starts at E01/);
-  assert.equal(visit(at3, 'wheel').compare, null);
-  assert.equal(visit(at3, 'scaffold').compare, null);
-  assert.equal(visit(at3, 'worlds').compare, 'twist');
+  assert.equal(visit(data, at3, 'wheel').compare, null);
+  assert.equal(visit(data, at3, 'scaffold').compare, null);
+  assert.equal(visit(data, at3, 'worlds').compare, 'twist');
   assert.equal(pick(data, at3, 'E02').compare, null);
   assert.deepEqual(decodeNav(data, encodeNav(at3)), { nav: at3, problems: [] });
   const held = hold(at3, 'model', false);
@@ -408,7 +408,7 @@ test('a place remembered by an earlier build is completed, and names that are go
   assert.equal(compareAt(data, reviveNav(data, first).nav, 'twist').problem, '');
   const walk = follow(data, start, 'analytify').nav;
   const at5 = compareAt(data, start, 'twist', 'trace-5').nav;
-  for (const s of [HOME, walk, hold(walk, 'embedding', false), { ...walk, filter: 'accepted' as const }, pick(data, HOME, 'floor:2'), pick(data, walk, 'floor:2'), at5, visit(at5, 'route'), hold(at5, 'model', false)])
+  for (const s of [HOME, walk, hold(walk, 'embedding', false), { ...walk, filter: 'accepted' as const }, pick(data, HOME, 'floor:2'), pick(data, walk, 'floor:2'), at5, visit(data, at5, 'route'), hold(at5, 'model', false)])
     assert.deepEqual(reviveNav(data, s), { nav: s, problems: [] }, 'a current place comes back unchanged');
   const gone = reviveNav(data, { ...walk, crossing: 'renamed' });
   assert.deepEqual([gone.nav.focus, gone.nav.crossing], ['E01', null]);

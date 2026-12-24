@@ -11,6 +11,7 @@ import {
   dimensionReading,
   dimensionTable,
   explainMove,
+  inclusionsAt,
   observationSetsAt,
   principleAnswers,
   readingsOf,
@@ -46,8 +47,8 @@ const QUESTION = {
   back: 'What would lead back?',
 } as const;
 
-const num = (id: string) => id.replace('CLM-', '');
-const cites = (claims: string[], source?: string) =>
+export const num = (id: string) => id.replace('CLM-', '');
+export const cites = (claims: string[], source?: string) =>
   claims.length
     ? (claims.length > 1 ? 'claims ' : 'claim ') + claims.map(num).join(', ')
     : source ? 'review note, ' + source.split('/').pop()!.replace(/\.md.*/, '') : '';
@@ -78,14 +79,16 @@ function status(data: AtlasData, x: { claims: string[]; accepted: number; previe
   );
 }
 
-const unavailable = (v: Verdict) => (v.ok ? '' : '<div class="xoff">Unavailable: ' + esc(v.reason) + '</div>');
+export const unavailable = (v: Verdict) => (v.ok ? '' : '<div class="xoff">Unavailable: ' + esc(v.reason) + '</div>');
 
-const act = (what: string, label: string, more = '') => '<button type="button" data-act="' + esc(what) + '"' + more + '>' + label + '</button>';
+export const act = (what: string, label: string, more = '') => '<button type="button" data-act="' + esc(what) + '"' + more + '>' + label + '</button>';
 
 /** Where a record leads: its branches, the choices they need and any comparison. */
 export function offersHTML(data: AtlasData, recordId: string, s: { filter: EvidenceFilter; withheld: string[] }): string {
   const offers = crossingsAt(data, recordId, s.filter, s.withheld);
-  let h = offers
+  /* What the object is comes before what can be done with it. */
+  let h = inclusionsAt(data, recordId).map((c) => '<div class="xoffer">' + act('compare:' + c.id, esc(c.label) + ' &rarr;') + '</div>').join('');
+  h += offers
     .map((o) =>
       o.reading === 'construction'
         ? '<div class="xoffer">' + act('follow:' + o.id, 'Follow ' + esc(lower(o.label)) + ' to ' + esc(o.target) + ' &rarr;', o.verdict.ok ? '' : ' disabled') + unavailable(o.verdict) + '</div>'
@@ -210,7 +213,7 @@ function structureHTML(co: NonNullable<ReturnType<typeof coefficientsOf>>): stri
     row('acting', co.action ? '<b>' + esc(co.action.label) + '</b> <span class="ref">claim ' + num(co.action.claim) + '</span>' : 'nothing recorded') + '</table>';
 }
 
-function evidenceHTML(data: AtlasData, claims: string[], foot: string): string {
+export function evidenceHTML(data: AtlasData, claims: string[], foot: string): string {
   return '<details data-key="evidence"><summary>Evidence: ' + claims.length + ' claims</summary>' + claims.map((cid) => {
     const c = data.evidence!.claims[cid];
     return '<div class="claim"><b>' + esc(cid) + '</b> ' + esc(c.predicate) + ' of ' + esc(String(c.subject.ref)) + (c.domain ? ', ' + esc(Object.entries(c.domain).map(([k, v]) => (k === 'example' || k === 'pair' ? v : `${k} ${v}`)).join(', ')) : '') + ': ' + esc(c.value) +
@@ -226,7 +229,7 @@ const NOTION = {
 
 /** The three traversal answers and five principle chips of one stop, as on every route card. */
 /** Where nothing is compared, nothing was kept or forgotten either: one question is left. */
-function stopHTML(data: AtlasData, s: Stop, absent = false): string {
+export function stopHTML(data: AtlasData, s: Stop, absent = false): string {
   return (absent ? '<div class="qa"><div class="q">What would fill it?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">' : '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + esc(s.same) + '</div>' +
     '<div class="q">What was forgotten?</div><div class="a">' + esc(s.forgot) + '</div>' +
     '<div class="q">What extra choice would let me go back?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">') +

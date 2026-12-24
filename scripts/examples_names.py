@@ -1,0 +1,943 @@
+"""Exact examples for the packet R09b, the second round on the names of the manuscript.
+
+Each function belongs to the review in its name. It calculates something that the review now says
+and shows that a tempting wrong version fails. Finite computations only. They prove nothing about
+infinite cases beyond the argument given in the review.
+"""
+
+
+def k05_1():
+    """A tree has no loop and no parallel edges, and one path joins any two vertices."""
+    from itertools import combinations_with_replacement as cwr
+    def parts(n, E):
+        c = list(range(n))
+        for a, b in E: c = [c[a] if x == c[b] else x for x in c]
+        return len(set(c))
+    def tree(n, E):  # nonempty, connected, no cycle: removing any edge disconnects its ends
+        return n > 0 and parts(n, E) == 1 and all(parts(n, E[:i] + E[i+1:]) == 2 for i in range(len(E)))
+    def paths(n, E, v, w, seen=()):  # walks from v to w that repeat no vertex
+        if v == w: return 1
+        step = [b if v == a else a for a, b in E if v in (a, b)]
+        return sum(paths(n, E, u, w, seen + (v,)) for u in step if u != v and u not in seen)
+    def simple(E): return len(set(E)) == len(E) and all(a != b for a, b in E)
+    def unique(n, E): return n > 0 and all(paths(n, E, v, w) == 1 for v in range(n) for w in range(n))
+    G = [(n, E) for n in range(5) for m in range(5) for E in cwr([(a, b) for a in range(n) for b in range(a, n)], m)]
+    assert all(tree(n, E) == (unique(n, E) and all(a != b for a, b in E)) for n, E in G)
+    assert all(simple(E) and len(E) == n - 1 for n, E in G if tree(n, E))
+    loop, triangle_and_point = (1, ((0, 0),)), (4, ((0, 1), (0, 2), (1, 2)))
+    assert unique(*loop) and not tree(*loop)      # one path between any two vertices alone would accept a loop
+    n, E = triangle_and_point
+    assert len(E) == n - 1 and not tree(n, E)     # counting edges alone would accept a disconnected graph
+
+
+def k08_1():
+    """The product of two 1-cubes has a loop on the minimal category and none with max."""
+    from itertools import combinations, product
+    Q = 1000003
+    def rank(M):
+        M, r = [row[:] for row in M], 0
+        for c in range(len(M[0])):
+            p = next((i for i in range(r, len(M)) if M[i][c] % Q), None)
+            if p is None: continue
+            M[r], M[p] = M[p], M[r]; inv = pow(M[r][c], -1, Q)
+            for i in range(r + 1, len(M)):
+                f = M[i][c] * inv; M[i] = [(a - f * b) % Q for a, b in zip(M[i], M[r])]
+            r += 1
+        return r
+    def b1(top):  # first Betti number of the realized product of two 1-cubes, top: max is among the operations
+        maps = lambda n: [0, 1] + [frozenset(s) for k in range(1, n + 1) for s in combinations(range(n), k) if top or k == 1]
+        use = lambda c, n: [tuple(not isinstance(f, int) and i in f for f in c) for i in range(n)]
+        good = lambda c, n: all(map(any, use(c, n))) and not (top and any(a == b for a, b in zip(use(c, n), use(c, n)[1:])))
+        face = lambda f, i, e: f if isinstance(f, int) else 1 if e and i in f else frozenset(j - (j > i) for j in f if j != i) or 0
+        C = [[c for c in product(maps(n), repeat=2) if good(c, n)] for n in range(3)]
+        d = lambda c, n: [sum((-1) ** (i + e + 1) * (tuple(face(f, i, e) for f in c) == b) for i in range(n) for e in (0, 1)) for b in C[n - 1]]
+        assert [len(x) for x in C] == [4, 5, 6 if top else 2]
+        return len(C[1]) - sum(rank([d(c, n) for c in C[n]]) for n in (1, 2))
+    assert b1(True) == 0
+    assert b1(False) == 1   # a realization that preserves products would give 0, the square being contractible
+
+
+def k16_1():
+    """Five lines at equal angles have an irrational cross ratio, four and six lines a rational one."""
+    def mul(p, q):
+        r = [0] * (len(p) + len(q) - 1)
+        for i, a in enumerate(p):
+            for j, b in enumerate(q): r[i + j] += a * b
+        return r
+    def mod(p, phi):  # remainder modulo a monic polynomial, coefficients from low to high degree
+        p = p + [0] * len(phi)
+        while len(p) >= len(phi):
+            c = p.pop()
+            for i, a in enumerate(phi[:-1]): p[len(p) - len(phi) + 1 + i] -= c * a
+        return p
+    # Lines at angles 0, a, 2a, 3a with a = pi/m are the points 1, w, w^2, w^3 of the circle, w = exp(2 pi i/m).
+    # Their cross ratio is A/B with
+    A = mul([1, 0, -1], [0, 1, 0, -1])   # (1 - w^2)(w - w^3)
+    B = mul([1, 0, 0, -1], [0, 1, -1])   # (1 - w^3)(w - w^2)
+    comb = lambda phi, *t: mod([sum(k * (P[i] if i < len(P) else 0) for k, P in t) for i in range(12)], phi)
+    zero = lambda v: not any(v)
+    golden = lambda phi: zero(comb(phi, (1, mul(A, A)), (-1, mul(A, B)), (-1, mul(B, B))))   # q^2 = q + 1
+    assert golden([1, 1, 1, 1, 1]) and not zero(mod(B, [1, 1, 1, 1, 1]))          # m = 5
+    assert all(q * q != q + 1 for q in (1, -1))     # no rational root, so no lattice makes the five lines rational
+    assert zero(comb([1, 0, 1], (1, A), (-2, B)))   # m = 4 has cross ratio 2
+    assert zero(comb([1, -1, 1], (2, A), (-3, B)))  # m = 6 has cross ratio 3/2, so equal angles alone do not exclude a lattice
+
+
+def k20_1():
+    """A finite pointed algebraic dcpo need not be a Scott domain."""
+    from itertools import combinations, product
+    def order(P, pairs):
+        le = {(p, p) for p in P} | set(pairs)
+        while True:
+            new = {(a, d) for (a, b), (c, d) in product(le, le) if b == c} - le
+            if not new: return le
+            le |= new
+    def report(P, pairs):
+        """(dcpo, least element, algebraic, bounded pairs have suprema) for a finite poset"""
+        le = order(P, pairs)
+        def sup(D):
+            ub = [x for x in P if all((d, x) in le for d in D)]
+            return next((x for x in ub if all((x, y) in le for y in ub)), None)
+        sub = [D for k in range(1, len(P) + 1) for D in combinations(P, k)]
+        dire = [D for D in sub if all(any((a, d) in le and (b, d) in le for d in D) for a in D for b in D)]
+        way = lambda a, x: all(any((a, d) in le for d in D) for D in dire if (x, sup(D)) in le)
+        compact = [c for c in P if way(c, c)]
+        alg = all(tuple(c for c in compact if (c, x) in le) in dire and sup([c for c in compact if (c, x) in le]) == x for x in P)
+        bounded = all(sup(p) is not None for p in combinations(P, 2) if any((p[0], x) in le and (p[1], x) in le for x in P))
+        return all(sup(D) is not None for D in dire), any(all((p, x) in le for x in P) for p in P), alg, bounded
+    bow = ['0a', '0b', 'ac', 'ad', 'bc', 'bd']
+    assert report('0abcd', [tuple(p) for p in bow]) == (True, True, True, False)   # pointed and algebraic, no Scott domain
+    assert report('0abecd', [tuple(p) for p in ('0a', '0b', 'ae', 'be', 'ec', 'ed')]) == (True, True, True, True)
+    assert report('ab', []) == (True, False, True, True)   # an algebraic domain needs no least element
+
+
+def p25_1():
+    """The third law of a cover separates frames from other closure operators."""
+    from itertools import combinations
+    S = 'abc'; subsets = [frozenset(c) for k in range(4) for c in combinations(S, k)]
+    def laws(cov):
+        one = lambda c, U: any(cov(c, frozenset(u)) for u in U)
+        both = lambda U, V: frozenset(c for c in S if one(c, U) and one(c, V))   # U down V
+        reflexive = all(cov(a, U) for U in subsets for a in U)
+        transitive = all(cov(a, V) for U in subsets for V in subsets if all(cov(u, V) for u in U) for a in S if cov(a, U))
+        localized = all(cov(a, both(U, V)) for U in subsets for V in subsets for a in S if cov(a, U) and cov(a, V))
+        return reflexive, transitive, localized
+    def frame(cov):
+        sat = lambda U: frozenset(a for a in S if cov(a, U))
+        L = {sat(U) for U in subsets}
+        return all(A & sat(B | C) == sat((A & B) | (A & C)) for A in L for B in L for C in L)
+    plain = lambda a, U: a in U
+    three = lambda a, U: a in U or len(U) > 1
+    chain = lambda a, U: any(a <= u for u in U)
+    assert laws(plain) == laws(chain) == (True, True, True) and frame(plain) and frame(chain)
+    assert laws(three) == (True, True, False) and not frame(three)   # the first two laws alone do not give a frame
+
+
+def d10_1():
+    """An idempotent gives a contractible classifying space, an involution gives infinite real projective space."""
+    def boundary(n, square):
+        """n-cell (a,...,a) of the nerve of {1,a}: coefficient of the (n-1)-cell in the normalized chains"""
+        faces = [i for i in range(n + 1) if i in (0, n) or square == 'a']   # inner faces multiply a*a
+        return sum((-1) ** i for i in faces)
+    idem = [boundary(n, 'a') for n in range(1, 8)]
+    group = [boundary(n, '1') for n in range(1, 8)]
+    assert idem == [0, 1, 0, 1, 0, 1, 0]      # every even boundary is an isomorphism, no homology is left
+    assert group == [0, 2, 0, 2, 0, 2, 0]     # homology of order two in odd degrees
+    # a is a natural transformation from the identity to the constant functor when a*m = a for all m
+    natural = lambda square: all({('a', '1'): 'a', ('a', 'a'): square}['a', m] == 'a' for m in '1a')
+    assert natural('a') and not natural('1')
+    # tempting and wrong: equally many cells in every dimension give the same homotopy type
+    assert len(idem) == len(group) and idem != group
+
+
+def d06_1():
+    """The k-invariant of the real projective plane needs twisted coefficients."""
+    def differentials(sign, top=6):
+        """Hom over Z[C2] from the periodic resolution into Z, where the generator acts by sign"""
+        return [(sign - 1) if k % 2 == 0 else (1 + sign) for k in range(top)]
+    def order(d, n):
+        """order of the cohomology group in degree n >= 1, None if it is infinite"""
+        if d[n] != 0:
+            return 1
+        return abs(d[n - 1]) or None
+    twisted, constant = differentials(-1), differentials(1)
+    assert twisted == [-2, 0, -2, 0, -2, 0] and constant == [0, 2, 0, 2, 0, 2]
+    assert order(twisted, 3) == 2             # room for a nonzero k-invariant
+    # tempting and wrong: compute the k-invariant with constant coefficients
+    assert order(constant, 3) == 1
+    # in the normalizer of U(1) in SU(2) an element outside U(1) has square -1, so the extension does not split
+    j = ((0, 1), (-1, 0))
+    square = tuple(tuple(sum(j[a][c] * j[c][b] for c in (0, 1)) for b in (0, 1)) for a in (0, 1))
+    assert square == ((-1, 0), (0, -1))
+
+
+def cl05_1():
+    """In rank two a spin structure exists exactly for an even Euler number."""
+    from cmath import exp, pi
+    def lifts(e, steps=2000):
+        """does z -> z**e on the circle lift through the squaring map of the circle?"""
+        w = 1 + 0j
+        for k in range(1, steps + 1):
+            root = exp(2j * pi * e * k / steps) ** 0.5
+            w = root if abs(root - w) < abs(root + w) else -root
+        return abs(w - 1) < 1e-9
+    # plane bundles over the sphere are glued along the equator by z**e
+    assert [e for e in range(-4, 5) if lifts(e)] == [-4, -2, 0, 2, 4]
+    # tempting and wrong: every oriented plane bundle has a spin structure
+    assert not lifts(1)
+    # tangent bundles of closed oriented surfaces have Euler number 2 - 2g
+    assert all(lifts(2 - 2 * g) for g in range(6))
+    # trivial line over the circle: two double covers, connected and disconnected
+    assert len({m % 2 for m in range(10)}) == 2
+
+
+def l26_1():
+    """The form E8 excludes smooth structures in dimensions four and eight."""
+    from fractions import Fraction
+    edges = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (2, 7)]
+    A = [[2 if i == j else 0 for j in range(8)] for i in range(8)]
+    for i, j in edges:
+        A[i][j] = A[j][i] = 1
+    M = [[Fraction(x) for x in row] for row in A]
+    pivots, det = [], 1
+    for k in range(8):
+        pivots.append(M[k][k]); det *= M[k][k]
+        for i in range(k + 1, 8):
+            f = M[i][k] / M[k][k]
+            M[i] = [a - f * b for a, b in zip(M[i], M[k])]
+    assert det == 1 and all(p > 0 for p in pivots)          # unimodular, signature 8
+    assert all(A[i][i] % 2 == 0 for i in range(8))          # even, so no vector has square 1
+    # tempting and wrong: ks = 0 is enough for a smooth structure on a closed four-manifold
+    assert (16 // 8) % 2 == 0 and all(A[i][i] != 1 for i in range(8))
+    # dimension eight: signature 8 and p1 = 0 in 45*signature = 7*p2 - p1**2
+    assert Fraction(45 * 8, 7).denominator == 7
+    # 28 oriented smooth structures on the seven-sphere, 15 when the orientation is forgotten
+    assert len({min(x, -x % 28) for x in range(28)}) == 15
+
+
+def l24_1():
+    """A nonsingular branching divides the arms into two nonempty sides."""
+    from itertools import combinations, permutations
+    def divisions(r, least=1):
+        """ways to divide r arms into two sides with at least `least` arms on each"""
+        arms = frozenset(range(r))
+        return {frozenset([frozenset(s), arms - frozenset(s)]) for k in range(least, r + 1 - least) for s in combinations(arms, k)}
+    def act(p, d):
+        return frozenset(frozenset(p[i] for i in side) for side in d)
+    assert [len(divisions(r)) for r in (2, 3, 4)] == [1, 3, 7]
+    for d in divisions(3):
+        assert sum(act(p, d) == d for p in permutations(range(3))) == 2
+    # tempting and wrong: all six permutations of the arms respect a nonsingular structure
+    assert not any(all(act(p, d) == d for p in permutations(range(3))) for d in divisions(3))
+    # a bundle of tripods with cyclic monodromy has no nonsingular structure, one with a transposition has
+    assert not any(act((1, 2, 0), d) == d for d in divisions(3))
+    assert any(act((0, 2, 1), d) == d for d in divisions(3))
+    # in the general definition one side may be empty, and this division survives every monodromy
+    general = divisions(3, 0) - divisions(3)
+    assert len(general) == 1
+    assert all(act(p, d) == d for d in general for p in permutations(range(3)))
+
+
+def n29_1():
+    """The free quotient of three elliptic curves has (d) and not (e)."""
+    from itertools import combinations
+    from fractions import Fraction as F
+    from math import prod
+    h, o = F(1, 2), F(0)
+    # an entry (s, t) is the map z -> s*z + t on C/(Z + Z tau), with t a multiple of 1/2 modulo 1
+    def comp(g, k): return tuple((s*u, (s*v + t) % 1) for (s, t), (u, v) in zip(g, k))
+    def free(g): return any(s == 1 and t != 0 for s, t in g)   # z -> -z + t always has a fixed point
+    def invariants(G): return [sum(all(prod(g[i][0] for i in I) == 1 for g in G) for I in combinations(range(3), p)) for p in range(4)]
+    e = ((1, o),)*3
+    a, b = ((1, h), (-1, o), (-1, o)), ((-1, o), (1, h), (-1, h))
+    G = {e, a, b, comp(a, b)}
+    assert len(G) == 4 and all(comp(x, y) in G for x in G for y in G)
+    assert all(free(g) for g in G - {e})
+    assert invariants(G) == [1, 0, 0, 1]      # h^0 of the i-forms: condition (d)
+    assert invariants({e}) == [1, 3, 3, 1]    # the torus cover has one-forms, so (e) fails
+    wrong_b = ((-1, o), (1, h), (-1, o))      # without the shift of the third coordinate
+    assert not free(comp(a, wrong_b))
+
+
+def n23_1():
+    """The operation with H satisfies the Leibniz identity exactly for closed H."""
+    from itertools import product
+    # polynomials in x0..x3 as {exponents: coefficient}, three-forms as {(i<j<k): polynomial}
+    def d(p, i):
+        return {m[:i] + (m[i]-1,) + m[i+1:]: c*m[i] for m, c in p.items() if m[i]}
+    def add(*terms):
+        r = {}
+        for s, p in terms:
+            for m, c in p.items(): r[m] = r.get(m, 0) + s*c
+        return {m: c for m, c in r.items() if c}
+    def val(H, i, j, k):
+        if len({i, j, k}) < 3: return {}
+        s = (-1)**((i > j) + (i > k) + (j > k))
+        return {m: s*c for m, c in H.get(tuple(sorted((i, j, k))), {}).items()}
+    # for coordinate fields [i,j] = H(i,j,.), [i,beta] = L_i beta and [beta,k] = -i_k d beta
+    def defect(H, i, j, k, l):
+        first = d(val(H, j, k, l), i)
+        second = add((-1, d(val(H, i, j, l), k)), (1, d(val(H, i, j, k), l)))
+        third = d(val(H, i, k, l), j)
+        return add((1, first), (-1, second), (-1, third))   # dx_l part of [i,[j,k]] - [[i,j],k] - [j,[i,k]]
+    def leibniz(H): return not any(defect(H, *t) for t in product(range(4), repeat=4))
+    x2, x3 = {(0, 0, 1, 0): 1}, {(0, 0, 0, 1): 1}
+    assert leibniz({(0, 1, 3): x2, (0, 1, 2): x3})   # closed, the two terms of dH cancel
+    assert not leibniz({(0, 1, 3): x2, (0, 1, 2): {(0, 0, 0, 1): -1}})   # wrong sign, they add up
+    assert not leibniz({(0, 1, 2): x3})              # not closed
+
+
+def n28_1():
+    """The bi-Hermitian condition on SU(2) × U(1) with nonzero three-form."""
+    from itertools import product
+    R = range(4); E = [[int(i == j) for j in R] for i in R]
+    def br(u, v): return [0, u[2]*v[3]-u[3]*v[2], u[3]*v[1]-u[1]*v[3], u[1]*v[2]-u[2]*v[1]]   # [e1,e2]=e3, cyclic
+    def g(u, v): return sum(x*y for x, y in zip(u, v))
+    def I(u): return [-u[3], -u[2], u[1], u[0]]      # e0 -> e3, e1 -> e2
+    def dc_omega(s):                                 # s=1 left-invariant, s=-1 right-invariant fields
+        def B(u, v): return [s*x for x in br(u, v)]
+        def w(u, v): return g(I(u), v)
+        def dw(u, v, z): return -w(B(u, v), z) + w(B(u, z), v) - w(B(v, z), u)
+        for u, v in product(E, repeat=2):            # the Nijenhuis tensor vanishes
+            assert [p+q+r-t for p, q, r, t in zip(I(B(I(u), v)), I(B(u, I(v))), B(u, v), B(I(u), I(v)))] == [0]*4
+        return {t: -dw(*(I(E[i]) for i in t)) for t in product(R, repeat=3)}
+    plus, minus = dc_omega(1), dc_omega(-1)
+    H = {t: g(br(E[t[0]], E[t[1]]), E[t[2]]) for t in product(R, repeat=3)}
+    assert all(plus[t] == -minus[t] for t in H)      # left- and right-invariant structures form a pair
+    assert plus == H and H[1, 2, 3] == 1             # the three-form is the volume form of S^3
+    assert not all(plus[t] == -plus[t] for t in H)   # two left-invariant structures do not form a pair
+
+
+def n30_1():
+    """Ranks and generalized metrics for d = 3 to 7, and the failure at d = 8."""
+    from math import comb as C
+    dim_G = {3: 8+3, 4: 24, 5: 45, 6: 78, 7: 133, 8: 248}
+    dim_H = {3: 3+1, 4: 10, 5: 20, 6: 36, 7: 63, 8: 120}
+    rank = {3: 6, 4: 10, 5: 16, 6: 27, 7: 56, 8: 248}
+    def m_theory(d): return d + C(d, 2) + C(d, 5) + d*C(d, 7)
+    def type_two(d, parity):                 # base of dimension d-1, parity 0 for IIA and 1 for IIB
+        n = d - 1
+        return 2*n + sum(C(n, k) for k in range(parity, n+1, 2)) + C(n, 5) + n*C(n, 6)
+    def fields(d): return d*(d+1)//2 + C(d, 3) + C(d, 6) + 1   # metric, three-form, six-form, scale
+    for d in range(3, 8):
+        assert m_theory(d) == type_two(d, 0) == type_two(d, 1) == rank[d]
+        assert dim_G[d] + 1 - dim_H[d] == fields(d)
+    assert [fields(d) for d in range(3, 8)] == [8, 15, 26, 43, 71]
+    assert m_theory(8) == 156 and rank[8] == 156 + 56 + 28 + 8
+    assert dim_G[8] + 1 - dim_H[8] == 129 and fields(8) == 121   # the recipe does not extend to d = 8
+
+
+def v07_1():
+    """The cone distance needs the minimum with π."""
+    from itertools import product
+    # circle of length 4 pi with the points k*pi/3, k modulo 12, and 2*cos(j*pi/3) for j = 0..5
+    two_cos = [2, 1, -1, -2, -1, 1]
+    def arc(j, k): return min((j-k) % 12, (k-j) % 12)            # distance on the circle in units of pi/3
+    def square(p, q, cut=True):                                  # squared cone distance, an integer
+        (j, s), (k, t) = p, q
+        a = min(arc(j, k), 3) if cut else arc(j, k)
+        return s*s + t*t - s*t*two_cos[a % 6]
+    def triangle(a, b, c): return a <= b+c or (a-b-c)**2 <= 4*b*c   # sqrt(a) <= sqrt(b) + sqrt(c)
+    P = [(k, s) for k in range(12) for s in (1, 2, 3)] + [(0, 0)]
+    D = {(p, q): square(p, q) for p in P for q in P}
+    assert all((D[p, q] == 0) == (p == q) for p in P for q in P)
+    assert all(triangle(D[p, r], D[p, q], D[q, r]) for p, q, r in product(P, repeat=3))
+    assert D[(0, 1), (6, 1)] == 4                                # opposite points: the path through the tip has length 2
+    assert square((0, 1), (6, 1), cut=False) == 0                # without the minimum they have distance zero
+
+
+def sx23_1():
+    """The listed metrics on Sol and on the universal cover of SL₂(ℝ) are invariant, the stabilizer in Sol has
+    order eight, and the opposite signs fail."""
+    from fractions import Fraction as F
+    from itertools import permutations, product
+    # Sol: u=e^t, left translation by (a,b,s) with v=e^s sends (x,y,t) to (a+v x, b+y/v, t+s)
+    def sol(e,u,v): return (u*v)**(-2*e)*v**2==u**(-2*e) and (u*v)**(2*e)*v**-2==u**(2*e)
+    assert all(sol(1,F(u),F(v)) for u in (2,3) for v in (5,7))     # e^-2t dx^2+e^2t dy^2 is invariant
+    assert not sol(-1,F(2),F(5))                                   # e^2t dx^2+e^-2t dy^2 is not
+    g=lambda u:(u**-2,u**2,F(1))                                   # coefficients of dx^2, dy^2, dt^2 at e^t=u
+    def isometry(p,s):                                             # new i-th coordinate = s[i] * old p[i]-th coordinate
+        return p[2]==2 and all(g(u**s[2])[i]==g(u)[p[i]] for u in (F(2),F(3)) for i in range(3))
+    K=[(p,s) for p in permutations(range(3)) for s in product((1,-1),repeat=3) if isometry(p,s)]
+    assert len(K)==8 and ((1,0,2),(1,1,-1)) in K and ((1,0,2),(1,1,1)) not in K   # exchanging x and y needs t -> -t
+    do=lambda k,c:tuple(k[1][i]*c[k[0][i]] for i in range(3)); r=((1,0,2),(1,-1,-1)); c=(1,2,3)
+    assert r in K and do(r,do(r,c))!=c==do(r,do(r,do(r,do(r,c))))                 # an element of order 4: K is dihedral
+    # U: z=x+iy goes to (az+b)/(cz+d), dz to dz/(cz+d)^2, theta to theta-2arg(cz+d)
+    mul=lambda p,q:(p[0]*q[0]-p[1]*q[1],p[0]*q[1]+p[1]*q[0])
+    def form(e,m,x,y,dx,dy,dt):                                    # is dtheta+e*dx/y invariant under m?
+        a,b,c,d=m; n=(c*x+d)**2+(c*y)**2; w=((c*x+d)/n,-c*y/n)
+        dz=mul((dx,dy),mul(w,w)); darg=mul((c*dx,c*dy),w)[1]
+        return dt-2*darg+e*dz[0]/(y/n)==dt+e*dx/y
+    P=(F(1,3),F(5,2),F(2),F(-7),F(4)); M=[(2,1,1,1),(1,0,3,1),(0,-1,1,0)]
+    assert all(form(1,m,*P) for m in M)
+    assert not form(-1,M[0],*P)
+
+
+def sx23_2():
+    """Ricci eigenvalues of ℝ²⋊ℝ exclude the exponents (1,2) as a geometry with closed quotients and do not exclude
+    ℍ³."""
+    from fractions import Fraction as F
+    R=range(3)
+    def ricci(br):                              # orthonormal left-invariant frame with brackets br[i,j]=[e_i,e_j]
+        c=[[[F(0)]*3 for _ in R] for _ in R]
+        for (i,j),v in br.items():
+            for k in R: c[i][j][k]+=v[k]; c[j][i][k]-=v[k]
+        G=[[[(c[i][j][k]-c[j][k][i]+c[k][i][j])/2 for k in R] for j in R] for i in R]   # <nabla_i e_j,e_k>
+        nab=lambda i,v:[sum(v[j]*G[i][j][k] for j in R) for k in R]
+        def Rm(i,j,v):
+            p,q,r=nab(i,nab(j,v)),nab(j,nab(i,v)),[nab(l,v) for l in R]
+            return [p[k]-q[k]-sum(c[i][j][l]*r[l][k] for l in R) for k in R]
+        E=[[F(i==j) for j in R] for i in R]
+        return [[sum(Rm(k,i,E[j])[k] for k in R) for j in R] for i in R],[sum(c[i][k][k] for k in R) for i in R]
+    diag=lambda *d:[[F(d[i]) if i==j else 0 for j in R] for i in R]
+    near=ricci({(2,0):(1,0,0),(2,1):(0,2,0)})   # t acts by diag(e^t,e^2t)
+    assert near==(diag(-3,-6,-5),[0,0,3])       # three eigenvalues, so finite stabilizers, and not unimodular
+    hyp=ricci({(2,0):(1,0,0),(2,1):(0,1,0)})    # t acts by diag(e^t,e^t), a metric of curvature -1
+    assert hyp==(diag(-2,-2,-2),[0,0,2])        # also not unimodular, but H^3 has compact quotients:
+    assert hyp[1][2]!=0 and len({hyp[0][i][i] for i in R})==1    # without the Ricci step the argument would be wrong
+    assert ricci({(2,0):(1,0,0),(2,1):(0,-1,0)})==(diag(0,0,-2),[0,0,0])                     # Sol
+    assert ricci({(0,1):(0,0,1),(1,2):(4,0,0),(2,0):(0,4,0)})[0]==diag('7/2','7/2','1/2')    # a Berger sphere
+
+
+def sx25_1():
+    """The center of the trefoil group in SL₂(ℤ) and PSL₂(ℤ), and the fiber as a torus without one point."""
+    mul=lambda p,q:(p[0]*q[0]+p[1]*q[2],p[0]*q[1]+p[1]*q[3],p[2]*q[0]+p[3]*q[2],p[2]*q[1]+p[3]*q[3])
+    def word(*w):
+        r=(1,0,0,1)
+        for g in w: r=mul(r,g)
+        return r
+    x,y=(1,1,0,1),(1,0,-1,1)                    # images in SL2(Z) of the generators with xyx=yxy
+    c,d=word(x,y,x),word(x,y)
+    assert c==word(y,x,y) and word(c,c)==word(d,d,d)==(-1,0,0,-1)      # z=(xy)^3 goes to -1
+    assert word(*[d]*6)==(1,0,0,1) and word(*[d]*3)!=(1,0,0,1)         # z^2 dies in SL2(Z), z only in PSL2(Z)
+    def cycles(p):                              # number of cycles of a permutation
+        seen=set(); n=0
+        for i in range(len(p)):
+            n+=i not in seen
+            while i not in seen: seen.add(i); i=p[i]
+        return n
+    genus=lambda index,cusps:(2+index//6-cusps)//2                     # 2-2g-cusps = -index/6, no elliptic points
+    ab=lambda c_,d_:(d_-c_)%6                   # PSL2(Z) -> Z/6 with c -> 3, d -> 2, so c^-1 d is parabolic
+    assert (genus(6,cycles([(i+ab(3,2))%6 for i in range(6)])),cycles([(i+ab(3,2))%6 for i in range(6)]))==(1,1)
+    G=[(a,b,e,f) for a in (0,1) for b in (0,1) for e in (0,1) for f in (0,1) if (a*f-b*e)%2]    # PSL2(Z)/Gamma(2)
+    p=[G.index(tuple(t%2 for t in mul(g,x))) for g in G]
+    assert len(G)==6 and (genus(6,cycles(p)),cycles(p))==(0,3)         # same index, but a sphere with three punctures
+
+
+def sx26_1():
+    """Slopes 1 and −1 on the right-handed trefoil give different groups."""
+    from itertools import product
+    def mul(p,q,m): return ((p[0]*q[0]+p[1]*q[2])%m,(p[0]*q[1]+p[1]*q[3])%m,(p[2]*q[0]+p[3]*q[2])%m,(p[2]*q[1]+p[3]*q[3])%m)
+    def word(m,w):
+        r=(1,0,0,1)
+        for g in w: r=mul(r,g,m)
+        return r
+    SL=lambda m:[g for g in product(range(m),repeat=4) if (g[0]*g[3]-g[1]*g[2])%m==1]
+    def images(m,slope,X,Y,signs=(1,)):    # nontrivial pairs with xyx=yxy and (xyx)^2=x^(6-slope), up to the given signs
+        same=lambda p,q:any(all((a-e*b)%m==0 for a,b in zip(p,q)) for e in signs); out=[]
+        for x in X:
+            power=word(m,[x]*(6-slope))
+            for y in Y:
+                c=word(m,(x,y,x))
+                if same(c,word(m,(y,x,y))) and same(mul(c,c,m),power) and not same(x,(1,0,0,1)): out.append((x,y))
+        return out
+    def generated(m,gens):
+        S={(1,0,0,1)}; new=S
+        while new: new={mul(s,g,m) for s in new for g in gens}-S; S=S|new
+        return len(S)
+    A=SL(5); one=images(5,1,A,A)
+    assert one and generated(5,one[0])==120        # slope 1 on the right-handed trefoil: the group maps onto SL2(F5)
+    assert not images(5,-1,A,A)                    # slope -1 has no nontrivial map to SL2(F5), so the sign matters
+    seven=images(7,-1,[(1,1,0,1)],SL(7),(1,-1))
+    assert seven and generated(7,seven[0])//2==168 # slope -1: the group maps onto PSL2(F7), larger than 120
+
+
+def sx26_2():
+    """H₁ of a surgery uses the linking numbers."""
+    from fractions import Fraction as F
+    def h1(slopes,lk):                      # order of H1 after surgery in S^3, 0 stands for an infinite group
+        n=len(slopes); M=[[F(p) if i==j else F(q*lk.get((min(i,j),max(i,j)),0)) for j in range(n)] for i,(p,q) in enumerate(slopes)]
+        d=F(1)
+        for i in range(n):
+            k=next((r for r in range(i,n) if M[r][i]),None)
+            if k is None: return 0
+            if k!=i: M[i],M[k]=M[k],M[i]; d=-d
+            d*=M[i][i]
+            for r in range(i+1,n):
+                f=M[r][i]/M[i][i]; M[r]=[a-f*b for a,b in zip(M[r],M[i])]
+        return abs(d)
+    hopf={(0,1):1}
+    assert h1([(2,1),(3,1)],hopf)==5!=2*3                       # the product of the numerators ignores the linking number
+    assert h1([(0,1),(0,1)],hopf)==1 and h1([(0,1),(0,1)],{})==0  # S^3 against the connected sum of two S^2 x S^1
+    for n in range(-4,5):                                       # a meridian with slope p/q changes slope n to n-q/p
+        for p,q in ((2,1),(3,2),(5,-3),(7,4)): assert h1([(n,1),(p,q)],hopf)==h1([(n*p-q,p)],{})
+    chain=lambda k:{(i,i+1):1 for i in range(k-1)}
+    E8=dict(chain(7)); E8[(2,7)]=1
+    assert h1([(-2,1)]*8,E8)==1 and h1([(-2,1)]*8,chain(8))==9  # E8 gives a homology sphere, the chain A8 does not
+
+
+def g06_1():
+    """Four points: a free group passes, the square grid and the graph of the absolute value fail."""
+    from itertools import product
+    from math import isqrt
+    def gap(d,P):
+        "largest difference of the two largest sums over four points, which has to stay below 2*delta"
+        best=0
+        for x,y,z,w in product(P,repeat=4):
+            s=sorted((d(x,y)+d(z,w),d(x,z)+d(y,w),d(x,w)+d(y,z)))
+            best=max(best,s[2]-s[1])
+        return best
+    inv={'a':'A','A':'a','b':'B','B':'b'}
+    W=['']+list(inv)+[u+v for u in inv for v in inv if v!=inv[u]]
+    def word(u,v):
+        k=0
+        while k<min(len(u),len(v)) and u[k]==v[k]: k+=1
+        return len(u)+len(v)-2*k
+    assert gap(word,W)==0                                    # free group, elements only, no geodesics
+    grid=lambda u,v:abs(u[0]-v[0])+abs(u[1]-v[1])
+    assert [gap(grid,[(0,0),(t,0),(0,t),(t,t)]) for t in (1,5,20)]==[2,10,40]
+    # Tempting: every space that is quasi-isometric to the line satisfies the condition.
+    plane=lambda u,v:isqrt(10**12*((u[0]-v[0])**2+(u[1]-v[1])**2))   # millionths, rounded down
+    g=[gap(plane,[(t,t),(-t,t),(2*t,2*t),(-2*t,2*t)]) for t in (1,10,100)]
+    assert g[1]>3*10**6 and g[2]>32*10**6 and not max(g)<=g[0]
+
+
+def g14_1():
+    """Weighted sums of the bracket flag jump for the Martinet and the Grushin fields."""
+    from fractions import Fraction as F
+    def mul(p,q):
+        r=[0]*(len(p)+len(q)-1)
+        for i,a in enumerate(p):
+            for j,b in enumerate(q): r[i+j]+=a*b
+        return r
+    def der(p): return [i*a for i,a in enumerate(p)][1:] or [0]
+    def sub(p,q): n=max(len(p),len(q)); return [a-b for a,b in zip(p+[0]*(n-len(p)),q+[0]*(n-len(q)))]
+    def br(V,W): return [sub(mul(V[0],der(w)),mul(W[0],der(v))) for v,w in zip(V,W)]  # coefficients depend on x only
+    def rank(M):
+        M=[[F(a) for a in r] for r in M]; k=0
+        for c in range(len(M[0])):
+            p=next((i for i in range(k,len(M)) if M[i][c]),None)
+            if p is None: continue
+            M[k],M[p]=M[p],M[k]
+            for i in range(k+1,len(M)): f=M[i][c]/M[k][c]; M[i]=[a-f*b for a,b in zip(M[i],M[k])]
+            k+=1
+        return k
+    def total(D,x):
+        new=L=D; d=[0]
+        while d[-1]<len(D[0]): d.append(rank([[sum(c*x**i for i,c in enumerate(p)) for p in V] for V in L])); new=[br(V,W) for V in D for W in new]; L=L+new
+        return sum(i*(d[i]-d[i-1]) for i in range(1,len(d)))
+    martinet=[[[1],[0],[0]],[[0],[1],[0,0,1]]]; grushin=[[[1],[0]],[[0],[0,1]]]; heisenberg=[[[1],[0],[0]],[[0],[1],[0,1]]]
+    assert [total(martinet,x) for x in (3,0)]==[4,5] and [total(grushin,x) for x in (3,0)]==[2,3]
+    assert total(heisenberg,0)==total(heisenberg,3)==4 and not total(martinet,0)==total(martinet,3)  # tempting: one sum for the whole space
+
+
+def i16_1():
+    """The mixture connection has cubic form −C and is flat in the probabilities."""
+    from fractions import Fraction as F
+    class D:                                   # dual numbers a+b*e, e*e=0, give exact derivatives
+        def __init__(s,a,b=0): s.a,s.b=F(a),F(b)
+        def __add__(s,o): return D(s.a+o.a,s.b+o.b)
+        def __mul__(s,o): return D(s.a*o.a,s.a*o.b+s.b*o.a)
+        def inv(s): return D(1/s.a,-s.b/s.a**2)
+    def moment(p,idx):                         # E of the product of the scores, laws p0,p1,p2, coordinates p1,p2
+        t=D(0)
+        for o in range(3):
+            f=p[o]
+            for i in idx: f=f*(p[o].inv() if o==i else D(-1)*p[0].inv() if o==0 else D(0))
+            t=t+f
+        return t
+    P=[F(1,2),F(1,3),F(1,6)]
+    def at(k): return [D(P[0],-1 if k else 0)]+[D(P[i],1 if i==k else 0) for i in (1,2)]
+    dg=lambda k,i,j: moment(at(k),(i,j)).b
+    C=lambda i,j,k: moment(at(0),(i,j,k)).a
+    R=[(i,j,k) for i in (1,2) for j in (1,2) for k in (1,2)]
+    def coeff(al,i,j,k): return (dg(i,j,k)+dg(j,i,k)-dg(k,i,j))/2-F(al)*C(i,j,k)/2
+    assert all(dg(k,i,j)==-C(i,j,k) for i,j,k in R)
+    assert all(coeff(-1,*t)==0 for t in R)      # the mixture connection is flat in the coordinates p1,p2
+    assert any(coeff(1,*t)!=0 for t in R) and any(coeff(0,*t)!=0 for t in R)  # tempting: the other sign
+
+
+def i15_1():
+    """A sum of squares of normal variables with weights 1/n² is finite, with weights 1 it is not."""
+    from fractions import Fraction as F
+    # E exp(-sum g_n^2 w_n) = prod (1+2 w_n)^(-1/2) for independent standard normal g_n.
+    def product_of(w,N):
+        p=F(1)
+        for n in range(1,N+1): p*=1+2*w(n)
+        return p
+    # Weights 1/n^2: the product stays bounded, so the sum is finite with positive probability.
+    P=[product_of(lambda n:F(1,n*n),N) for N in (10,50,200)]
+    assert P[0]<P[1]<P[2]<10
+    assert sum(F(1,n*n) for n in range(1,201))<2          # mean of the sum over n<=200
+    # Tempting: the same law lives on l^2 itself. Weights 1 give 3^N, so E exp(-sum) tends to 0.
+    Q=[product_of(lambda n:F(1),N) for N in (10,50,200)]
+    assert Q==[3**10,3**50,3**200] and not Q[2]<10**90
+
+
+def g08_1():
+    """Overlapping maps: the equation for s counts words, the attractor has fewer pieces."""
+    from fractions import Fraction as F
+    # maps x/3, (x+2)/3 and x/9: images of 0 under all words with total ratio 3^-k
+    L=[[F(0)]]
+    for k in range(1,11):
+        L.append([y/3 for y in L[k-1]]+[(y+2)/3 for y in L[k-1]]+([y/9 for y in L[k-2]] if k>1 else []))
+    words=[len(l) for l in L]; pieces=[len(set(l)) for l in L]
+    assert pieces==[2**k for k in range(11)]                       # growth 2, dimension log 2/log 3
+    assert all(words[k]==2*words[k-1]+words[k-2] for k in range(2,11))  # growth 1+sqrt(2), the number s
+    # Tempting: the equation for s counts the pieces of the attractor.
+    assert (words[10],pieces[10])==(5741,1024) and not words[10]==pieces[10]
+
+
+def j14_1():
+    """The theorem of Desargues fails over the octonions and holds over the quaternions."""
+    from fractions import Fraction as F
+    def conj(a): return [a[0]]+[-x for x in a[1:]]
+    def mul(a,b):  # Cayley-Dickson product, length 4 gives the quaternions and length 8 the octonions
+        if len(a)==1: return [a[0]*b[0]]
+        h=len(a)//2; p,q,r,s=a[:h],a[h:],b[:h],b[h:]
+        return [x-y for x,y in zip(mul(p,r),mul(conj(s),q))]+[x+y for x,y in zip(mul(s,p),mul(q,conj(r)))]
+    def sub(a,b): return [x-y for x,y in zip(a,b)]
+    def inv(a): n=sum(x*x for x in a); return [x/n for x in conj(a)]
+    def slope(P,Q): return mul(sub(P[1],Q[1]),inv(sub(P[0],Q[0])))  # m in y=mx+k
+    e=[[F(i==j) for j in range(8)] for i in range(8)]; o=[F(0)]*8
+    def pairs(w):  # two triangles on the lines y=0, x=0, y=x, seen from (0,0), sides 12 and 23 parallel
+        a=[(e[0],o),(o,e[1]),(e[2],e[2])]; v=mul(e[1],w)
+        z=mul(inv(sub(e[0],slope(a[1],a[2]))),v); b=[(w,o),(o,v),(z,z)]
+        return [slope(a[i],a[j])==slope(b[i],b[j]) for i,j in ((0,1),(1,2),(0,2))]
+    a,b,c=e[1],e[2],e[4]
+    assert mul(mul(a,b),c)==[-x for x in mul(a,mul(b,c))]
+    assert pairs(e[3])==[True,True,True]    # inside the quaternions the third pair is parallel as well
+    assert pairs(e[4])==[True,True,False]   # over the octonions the theorem of Desargues fails
+    z=[-x for x in mul(b,c)]; half=[F(1,2)]+[F(0)]*7
+    assert slope((e[0],o),(b,b))==mul(half,sub(e[0],b)) and slope((c,o),(z,z))==[F(1,2),0,F(1,2),0,0,0,0,0]
+
+
+def j01_1():
+    """Lines over the field with two elements do not determine affine maps."""
+    from itertools import permutations, combinations
+    # AG(3,2): points 0..7, addition is xor, the line through a and b is {a,b}
+    P=list(permutations(range(8)))
+    affine=sum(all(p[a^b^c]==p[a]^p[b]^p[c] for a,b,c in ((0,1,2),(0,1,4),(0,2,4),(1,2,4))) for p in P)
+    pairs={frozenset(x) for x in combinations(range(8),2)}
+    assert len(P)==40320 and affine==8*7*6*4==1344
+    assert all({frozenset((p[a],p[b])) for a,b in pairs}==pairs for p in P[::101])
+    # over F_2 lines do not determine the affine maps, parallelism does
+    par=lambda p: all(p[a]^p[b]==p[c]^p[d] for a,b,c,d in combinations(range(8),4) if a^b==c^d)
+    assert affine!=len(P) and sum(par(p) for p in P)==affine
+    # AG(2,3): permutations that fix 0 and keep the twelve lines are exactly the linear ones
+    pt=[(x,y) for x in range(3) for y in range(3)]; no={q:i for i,q in enumerate(pt)}
+    third=[[no[(-a[0]-b[0])%3,(-a[1]-b[1])%3] for b in pt] for a in pt]
+    def keeps(p): return all(p[third[a][b]]==third[p[a]][p[b]] for a,b in combinations(range(9),2))
+    lin=sum(keeps((0,)+p) for p in permutations(range(1,9)))
+    assert lin==(9-1)*(9-3)==48
+
+
+def j15_1():
+    """Constants of the Crofton and kinematic formulas and of Radon inversion."""
+    from fractions import Fraction as F
+    from math import comb, factorial as f
+    def k(n):  # volume of the unit ball in R^n as (rational, power of pi)
+        m=n//2; return (F(1,f(m)),m) if n%2==0 else (F(2**n*f(m),f(n)),m)
+    def pr(*a):  # product of (value, exponent)
+        q,p=F(1),0
+        for (x,y),s in a: q*=F(x)**s; p+=s*y
+        return q,p
+    N=lambda x:(F(x),0)
+    def V(j,n): return pr((N(comb(n,j)),1),(k(n),1),(k(n-j),-1))  # intrinsic volume of the unit ball
+    def c(j,p,r,n): return pr((N(f(p)*f(r)),1),(k(p),1),(k(r),1),(N(f(j)*f(n)),-1),(k(j),-1),(k(n),-1))
+    for n in range(1,9):
+        for m in range(n+1):  # measure of the motions g for which rB meets g(sB): coefficient of r^m s^(n-m)
+            assert pr((c(0,m,n-m,n),1),(V(m,n),1),(V(n-m,n),1))==pr((N(comb(n,m)),1),(k(n),1))
+            for j in range(m+1):  # sections of B by m-planes: V_j(B^m) times the integral of (1-t^2)^(j/2)
+                left=pr((V(j,m),1),(k(n-m+j),1),(k(j),-1)); q=n+j-m
+                assert left==pr((c(j,q,m,n),1),(V(q,n),1))
+    assert pr((V(1,2),1),(V(1,2),1))!=pr((N(2),1),(k(2),1))  # without the constant the formula is false for n=2
+    assert c(0,1,1,2)==(2,-1) and c(1,2,2,3)==(F(1,4),1)
+    # Radon inversion in R^3 on the unit ball, with the Laplacian p(p+1) r^(p-2) of r^p
+    lap=lambda p:p*(p+1); g=F(-1,8)  # the integral over u is 4 pi^2 (1-r^2/3) inside and 8 pi^2/(3r) outside
+    assert g*4*F(-1,3)*lap(2)==1 and g*F(8,3)*lap(-1)==0 and 2*g*4*F(-1,3)*lap(2)!=1
+
+
+def j16_1():
+    """Axioms of convex spaces and two examples without cancellation."""
+    from fractions import Fraction as F
+    ts=[F(i,6) for i in range(7)]; inf=float('inf')
+    def line(x,t,y): return t*x+(1-t)*y
+    def meet(x,t,y): return x if t==1 else y if t==0 else x*y
+    def ext(x,t,y):  # extended real line, -inf absorbs everything and +inf every finite value
+        return x if t==1 else y if t==0 else -inf if -inf in (x,y) else inf if inf in (x,y) else t*x+(1-t)*y
+    def axioms(m,X,r=lambda s,t:t*(1-s)/(1-s*t)):
+        return all(m(x,F(1),y)==x and m(x,t,x)==x and m(x,t,y)==m(y,1-t,x) for x in X for y in X for t in ts) and all(
+            m(m(x,s,y),t,z)==m(x,s*t,m(y,r(s,t),z)) for x in X for y in X for z in X for s in ts for t in ts if s*t<1)
+    def cancels(m,X): return all(y==z or m(x,t,y)!=m(x,t,z) for x in X for y in X for z in X for t in ts[1:6])
+    Q=[F(0),F(1),F(2,7)]; E=[-inf,F(0),F(1),inf]
+    assert axioms(line,Q) and cancels(line,Q)
+    assert axioms(meet,[0,1]) and not cancels(meet,[0,1])      # a convex space that lies in no vector space
+    assert axioms(ext,E) and not cancels(ext,E)
+    assert not axioms(line,Q,lambda s,t:t*(1-s))               # the weight without the denominator is wrong
+    low=lambda x:int(x==1)                                     # quotient [0,1] -> {0,1} that sends 1 to 1 and the rest to 0
+    assert all(low(line(x,t,y))==meet(low(x),t,low(y)) for x in ts for y in ts for t in ts)
+    for t in ts[1:6]:                                          # equality for t gives equality for t/(2-t)
+        s=1/(2-t); assert s*t==t/(2-t)<t and s*(1-t)==1-s
+
+
+def j13_1():
+    """The equation of unparametrized geodesics and the change of connection."""
+    from random import Random
+    R=Random(7); D=lambda i,j:int(i==j); I=(0,1)
+    def ode(G):  # y''=A+By'+Cy'^2+Dy'^3 for the geodesics of the connection G[k][i][j] on the plane
+        return (-G[1][0][0],G[0][0][0]-2*G[1][0][1],2*G[0][0][1]-G[1][1][1],G[0][1][1])
+    def change(G,a,c=0):  # c=0: projective change by the one-form a, c=1: the change of a Weyl connection
+        return [[[G[k][i][j]+a[i]*D(j,k)+a[j]*D(i,k)-c*D(i,j)*a[k] for j in I] for i in I] for k in I]
+    def rnd():
+        G=[[[0,0],[0,0]] for _ in I]
+        for k in I:
+            for i,j in ((0,0),(0,1),(1,1)): G[k][i][j]=G[k][j][i]=R.randint(-9,9)
+        return G
+    for _ in range(200):
+        G,a=rnd(),[R.randint(-9,9),R.randint(1,9)]
+        assert ode(change(G,a))==ode(G) and ode(change(G,a,1))!=ode(G)
+        # connections with the same equation differ by a one-form
+        A=[G[0][0][0]/2,G[1][1][1]/2]; H=change(G,[-x for x in A])
+        assert H[0][0][0]==H[1][1][1]==0 and ode(H)==ode(G)
+        assert (H[1][0][0],H[1][0][1],H[0][0][1],H[0][1][1])==(-ode(G)[0],-ode(G)[1]/2,ode(G)[2]/2,ode(G)[3])
+
+
+def sx31_1():
+    """Betti numbers and the symplectic form of the Kodaira–Thurston manifold."""
+    from fractions import Fraction as F
+    from itertools import combinations as C
+    def wedge(a, b):
+        if set(a) & set(b): return 0, ()
+        l = a + b
+        return (-1) ** sum(x > y for i, x in enumerate(l) for y in l[i+1:]), tuple(sorted(l))
+    def d(m, r):                       # d e3 = -r e1^e2, the other three forms are closed
+        if 3 not in m: return {}
+        s, w = wedge((1, 2), tuple(x for x in m if x != 3))
+        return {w: -r * s * (-1) ** m.index(3)} if s else {}
+    def rank(M):
+        r = 0
+        for c in range(len(M[0]) if M else 0):
+            p = next((i for i in range(r, len(M)) if M[i][c]), None)
+            if p is None: continue
+            M[r], M[p] = M[p], M[r]
+            for i in range(r + 1, len(M)): M[i] = [x - F(M[i][c]) / M[r][c] * y for x, y in zip(M[i], M[r])]
+            r += 1
+        return r
+    def betti(r):
+        B = [list(C((1, 2, 3, 4), p)) for p in range(5)]
+        k = [0] + [rank([[d(m, r).get(w, 0) for w in B[p+1]] for m in B[p]]) for p in range(4)] + [0]
+        return [len(B[p]) - k[p] - k[p+1] for p in range(5)]
+    assert betti(1) == [1, 3, 4, 3, 1] and betti(0) == [1, 4, 6, 4, 1]      # KT, and the torus without the term xy'
+    assert not d((1, 4), 1) and not d((2, 3), 1) and d((3, 4), 1)           # dt^dx + dz^dy is closed, e1^e2 + e3^e4 is not
+
+
+def sx33_1():
+    """Hodge numbers of the resolution of E³ modulo ℤ/3 and of its free quotient."""
+    from itertools import combinations, product
+    def invariant(group, order, p, q):                 # characters of a diagonal group on dz_I ^ dzbar_J
+        return sum(all((sum(g[i] for i in I) - sum(g[j] for j in J)) % order == 0 for g in group)
+                   for I in combinations(range(3), p) for J in combinations(range(3), q))
+    z3 = [(1, 1, 1)]
+    h = {(p, q): invariant(z3, 3, p, q) for p, q in product(range(4), repeat=2)}
+    assert h[1, 0] == h[2, 0] == h[2, 1] == 0 and h[3, 0] == 1 and h[1, 1] == 9
+    fixed = 3 ** 3                                     # |1 - zeta|^2 = 3 fixed points on each factor
+    h11, h21 = h[1, 1] + fixed, h[2, 1]
+    assert (h11, h21) == (36, 0) and 2 * (h11 - h21) == 72 == (0 - fixed) // 3 + 3 * fixed
+    signs = [(0, 1, 1), (1, 1, 0)]                     # two signs at a time: the volume form survives, but so do three (2,1)-forms
+    assert invariant(signs, 2, 3, 0) == 1 and invariant(signs, 2, 2, 1) == 3
+    pair = [(1, 1, 1), (0, 1, 2)]                      # zeta, and g with exponents 0, 1, 2 and the translation s of order three
+    assert all(any((a + k * b) % 3 == 0 for k in range(3)) for a in range(3) for b in (1, 2))     # zeta^a g^b translates one coordinate by b s
+    assert (invariant(pair, 3, 1, 1) + fixed // 3, invariant(pair, 3, 2, 1), invariant(pair, 3, 3, 0)) == (12, 0, 1) and 72 // 3 == 2 * 12
+
+
+def sx34_1():
+    """Euler number, 101 parameters and 2875 lines of quintic threefolds."""
+    from itertools import product
+    from math import comb
+    def euler(n, d):                                   # top Chern number of a smooth hypersurface of degree d in P^n
+        return d * sum(comb(n + 1, i) * (-d) ** (n - 1 - i) for i in range(n))
+    def lines(n, d):                                   # integral of the top Chern class of Sym^d S* over the Grassmannian of lines
+        p = {(0, 0): 1}
+        for f in [{(1, 0): i, (0, 1): d - i} for i in range(d + 1)] + [{(2, 0): 1, (1, 1): -2, (0, 2): 1}]:
+            q = {}
+            for (a, b), c in p.items():
+                for (e, g), h in f.items(): q[a+e, b+g] = q.get((a+e, b+g), 0) + c * h
+            p = q
+        return -p[n, n] // 2
+    assert euler(4, 5) == -200 and lines(4, 5) == 2875
+    jacobian = sum(1 for m in product(range(4), repeat=5) if sum(m) == 5)     # exponents at most three
+    assert jacobian == comb(9, 4) - 1 - 24 == 101 and 2 * (1 - jacobian) == -200
+    assert euler(3, 5) == 55 and lines(3, 3) == 27                            # a quintic surface is a different object
+
+
+def sx35_1():
+    """Sphere bundles over S⁴ do not give all exotic 7-spheres, Brieskorn spheres do."""
+    from fractions import Fraction as F
+    from itertools import product
+    up = lambda c: min(c % 28, -c % 28)                                       # forget the orientation
+    bundles = {h * (h - 1) // 2 % 28 for h in range(56)}
+    assert len(bundles - {0}) == 15 and len({up(c) for c in bundles} - {0}) == 10    # 15 of 27 for one orientation, 10 of 14 without
+    assert len({s * c % 28 for c in bundles for s in (1, -1)} - {0}) == 19    # both orientations of each bundle
+    assert set(range(1, 15)) - {up(c) for c in bundles} == {2, 5, 9, 12}      # so the bundles miss four types
+    def signature(a):
+        s = [sum(F(j, x) for j, x in zip(t, a)) % 2 for t in product(*[range(1, x) for x in a])]
+        return sum(1 if 0 < x < 1 else -1 for x in s)
+    found = [signature((2, 2, 2, 3, 6 * k - 1)) for k in range(1, 5)]
+    assert found == [8, 16, 24, 32]
+    assert {up(k) for k in range(1, 29)} == set(range(15))                    # the equations reach every type
+    mu = lambda h: F(4 * (2 * h - 1) ** 2 - 4, 896)                           # (p1^2 - 4 sigma)/896 of the disk bundle
+    assert all(28 * mu(h) == F(h * (h - 1), 2) for h in range(-9, 9)) and mu(2) % 1 != 0 == mu(8) % 1
+
+
+def sx36_1():
+    """The mass formula counts the 24 Niemeier lattices."""
+    from fractions import Fraction as F
+    from math import comb, factorial as f, prod
+    import re
+    E = {6: 51840, 7: 2903040, 8: 696729600}
+    def weyl(t, n): return f(n + 1) if t == 'A' else 2 ** (n - 1) * f(n) if t == 'D' else E[n]
+    N = """D24:1 D16E8:1 E8^3:6 A24:2 D12^2:2 A17E7:2 D10E7^2:2 A15D9:2 D8^3:6 A12^2:4 A11D7E6:2 E6^4:48 A9^2D6:4 D6^4:24 A8^3:12
+    A7^2D5^2:8 A6^4:24 A5^4D4:48 D4^6:2160 A4^6:240 A3^8:2688 A2^12:190080 A1^24:244823040""".split()
+    total = F(1, 8315553613086720000)                                         # the Leech lattice
+    for name in N:
+        roots, g = name.split(':'); order, rank = int(g), 0
+        for t, n, m in re.findall(r'([ADE])(\d+)(?:\^(\d+))?', roots):
+            order *= weyl(t, int(n)) ** int(m or 1); rank += int(n) * int(m or 1)
+        assert rank == 24
+        total += F(1, order)
+    B = [F(1)]
+    for n in range(1, 24): B.append(-sum(comb(n + 1, k) * B[k] for k in range(n)) / (n + 1))
+    mass = abs(B[12]) / 24 * prod(abs(B[2 * j]) / (4 * j) for j in range(1, 12))
+    assert len(N) + 1 == 24 and total == mass
+    assert total - F(1, 8315553613086720000) != mass                          # without the Leech lattice the list is not complete
+
+
+def sx32_1():
+    """The commutator in the normal form of primary Kodaira surfaces."""
+    def conj(a): return (a[0], -a[1])
+    def mul(a, b): return (a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0])
+    def add(*t): return tuple(map(sum, zip(*t)))
+    def neg(a): return (-a[0], -a[1])
+    def g(alpha, twist):                               # (z1, z2) -> (z1 + alpha, z2 + twist(alpha) z1), Gaussian integers
+        return lambda z: (add(z[0], alpha), add(z[1], mul(twist(alpha), z[0])))
+    def commutator(a, b, twist, z):                    # difference of the two compositions in the second coordinate
+        p, q = g(a, twist)(g(b, twist)(z)), g(b, twist)(g(a, twist)(z))
+        assert p[0] == q[0]
+        return add(p[1], neg(q[1]))
+    points = [((x, y), (0, 0)) for x in range(-2, 3) for y in range(-2, 3)]
+    one, i = (1, 0), (0, 1)
+    assert {commutator(one, i, conj, z) for z in points} == {(0, 2)}                  # the translation by 2i, so c is not zero
+    assert {commutator(one, i, lambda a: a, z) for z in points} == {(0, 0)}           # without the bar the group is abelian: a torus
+    assert {commutator((1, 0), (0, n), conj, points[0]) for n in (1, 2, 3)} == {(0, 2), (0, 4), (0, 6)}   # torsion grows with n
+
+
+def y31_1():
+    """Lengths and points of small Artinian rings, and two rings with the same data."""
+    from itertools import product
+    def study(R, add, mul):                       # length of the ring and number of its maximal ideals
+        R = list(R)
+        I = {frozenset(add(mul(r, a), mul(s, b)) for r in R for s in R) for a in R for b in R}
+        top = max(I, key=len); memo = {}
+        def height(i):
+            if i not in memo: memo[i] = max([1 + height(j) for j in I if j < i], default=0)
+            return memo[i]
+        maximal = [i for i in I if i != top and not any(i < j < top for j in I)]
+        return height(top), len(maximal)
+    def Z(n): return range(n), lambda a, b: (a + b) % n, lambda a, b: a * b % n
+    def dual(p):                                  # F_p[e] with e*e = 0
+        return (product(range(p), repeat=2), lambda a, b: ((a[0] + b[0]) % p, (a[1] + b[1]) % p),
+                lambda a, b: (a[0] * b[0] % p, (a[0] * b[1] + a[1] * b[0]) % p))
+    assert study(*Z(12)) == (3, 2) and study(*Z(8)) == (3, 1) and study(*Z(30)) == (3, 3)
+    assert study(*Z(4)) == study(*dual(2)) == (2, 1)
+    # tempting but wrong: points, residue fields and lengths determine the ring
+    two = {"Z/4": (1 + 1) % 4 == 0, "dual": dual(2)[1]((1, 0), (1, 0)) == (0, 0)}
+    assert two["Z/4"] != two["dual"]
+
+
+def y06_1():
+    """Tangent vectors of the groups given by x to the n = 1 and x to the p = 0."""
+    def power(x, n, p):                           # x = a + b*e over F_p with e*e = 0
+        r = (1, 0)
+        for _ in range(n): r = (r[0] * x[0] % p, (r[0] * x[1] + r[1] * x[0]) % p)
+        return r
+    for p in (2, 3, 5, 7):
+        D = [(a, b) for a in range(p) for b in range(p)]
+        def tangent(n): return [x for x in D if x[0] == 1 and power(x, n, p) == (1, 0)]
+        def points(n): return [a for a in range(p) if pow(a, n, p) == 1]
+        assert len(tangent(p + 1)) == 1 and len(tangent(1)) == 1       # smooth of dimension 0
+        assert len(tangent(p)) == p                                    # mu_p: one tangent direction in dimension 0
+        alpha = [x for x in D if power(x, p, p) == (0, 0)]
+        assert len(alpha) == p and all(x[0] == 0 for x in alpha)       # the same for alpha_p
+        # tempting but wrong: points in fields determine the group scheme
+        assert points(p) == points(1) == [1] and len(tangent(p)) != len(tangent(1))
+
+
+def y16_1():
+    """Pfaffian, minors of size three and the codimension for alternating matrices of size four."""
+    from itertools import product, combinations
+    def det(M):
+        if len(M) == 1: return M[0][0]
+        return sum((-1) ** j * M[0][j] * det([r[:j] + r[j + 1:] for r in M[1:]]) for j in range(len(M)))
+    def alt(v):
+        a, b, c, d, e, f = v
+        return [[0, a, b, c], [-a, 0, d, e], [-b, -d, 0, f], [-c, -e, -f, 0]]
+    def pf(v): return v[0] * v[5] - v[1] * v[4] + v[2] * v[3]
+    def minors(v, k):
+        M, S = alt(v), list(combinations(range(4), k))
+        return [det([[M[i][j] for j in J] for i in I]) for I in S for J in S]
+    for v in product((0, 1, 2), (0, 1), (-1, 1), (0, 3), (1, 2), (0, 1)):
+        assert det(alt(v)) == pf(v) ** 2
+        assert sorted(map(abs, minors(v, 3))) == sorted(abs(pf(v) * x) for r in alt(v) for x in r)
+    v = (2, 0, 0, 0, 0, 2)                        # entries t with t*t*t = 0 in Z/8, t = 2
+    assert all(m % 8 == 0 for m in minors(v, 3)) and pf(v) % 8 != 0   # the two ideals differ
+    for q in (2, 3):
+        n = sum(pf(v) % q == 0 for v in product(range(q), repeat=6))
+        assert n == q ** 5 + q ** 3 - q ** 2      # codimension (4-2)(4-2-1)/2 = 1
+        assert n != q ** 2 and n > 2 * q ** 3     # tempting but wrong: (4-2)(4-2) = 4 as for a general matrix
+
+
+def y30_1():
+    """The two Schubert surfaces of Sp4: equal point counts, different tangent spaces."""
+    from itertools import product
+    def form(u, v, q): return (u[0] * v[3] + u[1] * v[2] - u[2] * v[1] - u[3] * v[0]) % q
+    for q in (2, 3):
+        V = list(product(range(q), repeat=4)); L = set()
+        for u in V:
+            for v in V:
+                if form(u, v, q) == 0:
+                    S = frozenset(tuple((a * x + b * y) % q for x, y in zip(u, v)) for a in range(q) for b in range(q))
+                    if len(S) == q * q: L.add(S)
+        F2 = {v for v in V if v[2] == v[3] == 0}
+        surface = [S for S in L if len(S & F2) > 1]
+        lines = lambda W: (sum(1 for v in V if W(v)) - 1) // (q - 1)
+        assert len(L) == lines(lambda v: True) == 1 + q + q ** 2 + q ** 3
+        assert len(surface) == lines(lambda v: v[3] == 0) == 1 + q + q ** 2
+        # tangent vectors at F2: symmetric matrices e*(a,b;b,c) with e*e = 0 and determinant zero
+        cone = [(a, b, c) for a, b, c in product(range(0, q * q, q), repeat=3) if (a * c - b * b) % (q * q) == 0]
+        plane = [t for t in product(range(q), repeat=2)]
+        assert len(cone) == q ** 3 and len(plane) == q ** 2      # singular point against smooth point
+        # tempting but wrong: equal cell dimensions give isomorphic varieties
+        assert len(cone) != len(plane)
+
+
+def zd26_1():
+    """Virtual dimension from equations: tangent and obstruction spaces jump, their difference does not."""
+    def rank(M):
+        M, r = [list(map(int, x)) for x in M], 0
+        for c in range(len(M[0])):
+            p = next((i for i in range(r, len(M)) if M[i][c]), None)
+            if p is None: continue
+            M[r], M[p] = M[p], M[r]
+            for i in range(r + 1, len(M)): M[i] = [M[i][j] * M[r][c] - M[r][j] * M[i][c] for j in range(len(M[0]))]
+            r += 1
+        return r
+    def spaces(J): return len(J[0]) - rank(J), len(J) - rank(J)          # dim T, dim Ob for a Jacobian matrix J
+    data = {y: spaces([[0, 0], [y, 0]]) for y in range(-3, 4)}           # x*x = x*y = 0 at the points (0, y)
+    assert data[0] == (2, 2) and all(data[y] == (1, 1) for y in data if y)
+    assert {t - o for t, o in data.values()} == {0}                      # rank 2 - 2 at every point
+    assert len({t for t, o in data.values()}) == 2                       # tempting but wrong: use dim T alone
+    for r in range(5): assert (lambda s: s[0] - s[1])(spaces([[0]] * r) if r else (1, 0)) == 1 - r   # the line, r zero equations
+    def maps(g, n, c1): return (1 - g) * (n - 3) + c1
+    assert all(maps(0, n, n + 1) == 2 * (n - 1) for n in range(2, 7))    # lines in projective n-space
+    assert maps(2, 4, 0) == -1

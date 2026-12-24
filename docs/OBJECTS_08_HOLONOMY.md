@@ -94,4 +94,4 @@ Admissible Cayley forms and torsion-free Spin(7) structures · [T22](FAMILIES_16
 
 **Check.** The model orbit has dimension 64−21=43 whereas four-forms in eight dimensions form a 70-dimensional vector space. Closure alone cannot establish admissibility. A constant Cayley form on a flat torus again gives proper holonomy containment.
 
-**Evidence.** See Boyer–Galicki, *Sasakian Geometry*, the [cone definition of 3-Sasakian geometry](https://arxiv.org/pdf/1204.1630), and Joyce, *Compact Manifolds with Special Holonomy*, chapters on G₂ and Spin(7). The dimensions of groups, form orbits, manifolds and cones describe different objects.
+**Evidence.** See Boyer–Galicki, *Sasakian Geometry*, their survey [3-Sasakian manifolds](https://arxiv.org/abs/hep-th/9810250) for the definition by a hyperkähler metric cone, and Joyce, *Compact Manifolds with Special Holonomy*, chapters on G₂ and Spin(7). The dimensions of groups, form orbits, manifolds and cones describe different objects.

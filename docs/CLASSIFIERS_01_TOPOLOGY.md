@@ -4,7 +4,7 @@
 
 CL records state a classification claim with its domain and equivalence relation. The first MSC2020 code is primary. Each row uses the five principles. G tests families, T examines tensor reconstruction, Cn operator models and Sch categorical coefficients. Loss refers only to the indicated comparison.
 
-Fix a CW complex X. Write [X,Y] for unbased homotopy classes. Pullback along X′ → X acts contravariantly. For principal bundles take a Lie group G and numerable locally trivial bundles. For vector bundles metrics exist and their space is contractible. A classifier for isomorphism classes records less than the full mapping space.
+Fix a CW complex X. Write [X,Y] for unbased homotopy classes. Pullback along X′ → X acts contravariantly. For principal bundles take any topological group G and numerable locally trivial bundles. For vector bundles metrics exist and their space is contractible. A classifier for isomorphism classes records less than the full mapping space.
 
 ## CL01
 
@@ -90,7 +90,9 @@ Oriented real bundles of rank n ≥ 1 · [T04](FAMILIES_01_15.md#t04) · [T06](F
 
 **Spin structures — Lifts of oriented frame classifier to $B\operatorname{Spin}(n)$** · Q01-005 · MSC2020 55R37 57R15 55R40
 
-Spin structures on a fixed oriented Euclidean bundle, n ≥ 3 · [T06](FAMILIES_01_15.md#t06) · [T13](FAMILIES_01_15.md#t13)
+Spin structures on a fixed oriented Euclidean bundle, n ≥ 1 · [T06](FAMILIES_01_15.md#t06) · [T13](FAMILIES_01_15.md#t13)
+
+**Range.** In general a spin structure on an oriented Euclidean bundle E of rank n ≥ 1 over any space X is a principal Spin(n)-bundle P with a map over X from P to the bundle SO(E) of oriented orthonormal frames, equivariant along Spin(n) → SO(n). Isomorphisms commute with the maps to SO(E). Over a CW complex this is the same as a lift in the table. A spin structure on an oriented manifold is one on its tangent bundle for a Riemannian metric, and the choice of the metric does not matter. The homomorphism is {±1} → 1 for n = 1, the squaring map of the circle for n = 2 and the universal cover for n ≥ 3. In rank one a spin structure is a double cover of X, so the circle has two, and the disk induces the connected one on its boundary. In rank two one exists exactly when the Euler class is divisible by two, and a closed connected oriented surface of genus g has 2²ᵍ of them. Every row of the table holds for n ≥ 1. The loss stated below needs n ≥ 2, since for n = 1 the classes in [X,BSpin(1)] = H¹(X,ℤ/2) are the lifts.
 
 | Principle | Classification claim |
 |---|---|
@@ -111,6 +113,8 @@ Spin structures on a fixed oriented Euclidean bundle, n ≥ 3 · [T06](FAMILIES_
 **Principal $G$-bundles — $BG$** · Q01-006 · MSC2020 55R35 55R15
 
 Topological principal bundles · [T04](FAMILIES_01_15.md#t04) · [T06](FAMILIES_01_15.md#t06)
+
+**Range.** In general G is any topological group. A principal G-bundle over a space X is a space P over X with a continuous right action of G over X such that X is covered by open sets U over which P is equivariantly homeomorphic to U × G by a map over U. It is numerable if such a cover has a subordinate locally finite partition of unity. Over a paracompact Hausdorff space, such as a CW complex or manifold, every principal bundle is numerable. Milnor's infinite join EG = G ∗ G ∗ ⋯ is contractible and numerable over BG = EG/G, and pullback is a bijection from [X,BG] to isomorphism classes of numerable bundles over every space X. A numerable bundle has this property exactly when its total space is contractible, so BG is unique up to homotopy equivalence. Without numerability the bijection fails: two copies of ℝ glued away from 0 carry a nontrivial principal ℝ-bundle with transition function 1/x, although Bℝ is contractible. Some authors replace local triviality by a free action with continuous translation function, which is weaker. The table takes a CW complex X. Its rows hold for every G.
 
 | Principle | Classification claim |
 |---|---|
@@ -146,4 +150,4 @@ Ordinary cohomology with fixed abelian coefficients A, n ≥ 0 · [T06](FAMILIES
 
 **Check.** For n=0 maps from a two-point space give A × A. For n=2 and A=ℤ the isomorphism recovers the line classification in CL03.
 
-**References.** Hatcher, [Vector Bundles and K-Theory](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf), §1.2, and *Algebraic Topology*, §§1.3 and 4.3. See Milnor, *Construction of Universal Bundles II*, and Lawson and Michelsohn, *Spin Geometry*, chapter II.
+**References.** Hatcher, [Vector Bundles and K-Theory](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf), §1.2, and *Algebraic Topology*, §§1.3 and 4.3. See Milnor, *Construction of Universal Bundles II*, Dold, *Partitions of Unity in the Theory of Fibrations* (1963), and tom Dieck, *Algebraic Topology* (2008), §14.4, for numerable bundles of a topological group, and Lawson and Michelsohn, *Spin Geometry*, chapter II.

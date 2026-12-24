@@ -142,6 +142,15 @@ await way.selectOption('#routeSel', 'twist');
 await way.selectOption('#routeSel', '');
 const plainTour = await stop(way);
 ok(plainTour.view === 'route' && plainTour.compare === null && plainTour.pos === 'Step 5 of 9', 'choosing the prime route closes the comparison and stays in Route');
+/* The menu can lead from one comparison to another, and Return then has a long name to show. */
+await way.selectOption('#routeSel', 'twist');
+await way.selectOption('#routeSel', 'langlands');
+const label = await way.$eval('.trail [data-act="return"]', (b) => {
+  const [r, box] = [b, b.parentElement].map((e) => e.getBoundingClientRect());
+  return { text: b.textContent, fits: r.left >= box.left && r.right <= box.right && b.scrollWidth <= b.clientWidth };
+});
+ok(/Two curves, one shadow/.test(label.text) && label.fits, 'a long name on Return stays inside its box', label);
+await way.selectOption('#routeSel', '');
 await way.uncheck('#previewOn');
 ok(j(await way.$$eval('#routeSel option', (l) => l.map((o) => o.value))) === j(['']), 'with the preview off the menu holds only the prime route');
 await way.close();

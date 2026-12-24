@@ -64,6 +64,8 @@ Profinite spaces · [T04](FAMILIES_01_15.md#t04) · [T35](FAMILIES_31_45.md#t35)
 
 Metric continua · [T04](FAMILIES_01_15.md#t04) · [T10](FAMILIES_01_15.md#t10)
 
+**Range.** In general a continuum is a nonempty compact connected Hausdorff space. Maps are continuous, and two continua are the same if they are homeomorphic. Continuum theory often adds that the space is metrizable, as the table does. For these spaces this means a countable basis, or equally a separable algebra C(X). The product of uncountably many copies of [0,1] is a continuum that is not metrizable. All rows of the table hold without metrizability, apart from the mention of a metric. Some authors also exclude the one-point space. A continuum with more than one point has at least as many points as ℝ, because a continuous function to [0,1] separates two points and its image is an interval. The Hausdorff condition is needed here. The Sierpiński space is compact and connected with two points and is no continuum in any of these uses. The table takes metrizable continua.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Here a continuum is a nonempty compact connected metrizable space, singleton allowed, with continuous maps. Broader conventions drop metrizability |
@@ -82,6 +84,8 @@ Metric continua · [T04](FAMILIES_01_15.md#t04) · [T10](FAMILIES_01_15.md#t10)
 
 Hausdorff compactifications · [T04](FAMILIES_01_15.md#t04)
 
+**Range.** In general a compactification of a space X is a homeomorphism j of X onto a dense subspace of a compact space K, where compact does not include Hausdorff. Arrows are continuous maps that commute with the embeddings, and two compactifications are the same if some arrow between them is a homeomorphism. For compact X take K=X. Otherwise keep the open sets of X and add a point ∞ whose open neighborhoods are the complements of the closed compact subsets of X. This K is Hausdorff exactly when X is Hausdorff and locally compact, so not for ℚ. A Hausdorff compactification exists exactly when X is completely regular and Hausdorff. Weaker uses ask only for a continuous map with dense image, as X → βX for every X. The Symmetry and Classification rows and the Cn reading need a Hausdorff K. For X={x} and K={x,a,b} with open sets ∅, {x} and K the exchange of a and b fixes the dense image, and K has the same continuous functions as X. A Hausdorff K receives exactly one arrow from βX, and it is onto. Otherwise there can be none, several, or one that is not onto. The table keeps Hausdorff K.
+
 | Principle | Model under review |
 |---|---|
 | Structure | For fixed completely regular Hausdorff X, dense embeddings j into compact Hausdorff K. Arrows commute with the embeddings |
@@ -92,13 +96,15 @@ Hausdorff compactifications · [T04](FAMILIES_01_15.md#t04)
 
 **G** Extension of maps into compact Hausdorff targets characterizes βX. **T** No tensor input. **Cn** Different compactifications select different extendable functions. **Sch** Sheaf restriction to X can lose boundary data.
 
-**Check.** The real line embeds as the interior of a closed interval or as a punctured circle. Their remainders have two points and one point respectively, so these compactifications are inequivalent.
+**Check.** The real line embeds as the interior of a closed interval or as a punctured circle. Their remainders have two points and one point respectively, so these compactifications are inequivalent. The Wallman compactification of a completely regular Hausdorff space X that is not normal, such as the Sorgenfrey plane, receives no arrow from βX. Disjoint closed subsets of X have disjoint closures in it, while two of them that no continuous function separates have a common closure point in βX.
 
 ## P20
 
 **uniform spaces** · O02-020 · MSC2020 54E15 54E35
 
 Separated uniform spaces · [T04](FAMILIES_01_15.md#t04) · [T10](FAMILIES_01_15.md#t10)
+
+**Range.** In general a uniform space is a set X with a nonempty family of subsets of X × X, the entourages, closed under supersets and finite intersections. Every entourage contains the diagonal, its inverse is an entourage, and it contains V∘V for some entourage V. Maps, isomorphisms and the topology are those of the table. The intersection of all entourages is an equivalence relation. The space is called separated or Hausdorff if this relation is equality, which holds exactly when the topology is Hausdorff. The quotient by the relation is separated, and every uniformly continuous map to a separated space factors through it in exactly one way. The two-point set with the single entourage X × X is the smallest space that is not separated. Its topology is indiscrete, every map into it is uniformly continuous, and its quotient is one point. The table keeps separated spaces, so that limits and completions are unique.
 
 | Principle | Model under review |
 |---|---|
@@ -112,4 +118,4 @@ Separated uniform spaces · [T04](FAMILIES_01_15.md#t04) · [T10](FAMILIES_01_15
 
 **Check.** On ℝ compare usual distance and distance after applying arctan. Both induce the usual topology. The positive integers in order are Cauchy only for the second, whose completion adds two endpoints.
 
-**Evidence.** See the [Stacks Project](https://stacks.math.columbia.edu/download/book.pdf), Topology §5.22 on profinite spaces, Munkres, *Topology*, §§23, 37–38, and Bourbaki, *General Topology*, Ch. II. P15 is a presentation of C01. P16 and P17 describe the same classical category through different constructions.
+**Evidence.** See the [Stacks Project](https://stacks.math.columbia.edu/download/book.pdf), Topology §5.22 on profinite spaces, Munkres, *Topology*, §§23, 37–38, and Bourbaki, *General Topology*, Ch. II. For compactifications without a separation condition see Kelley, *General Topology*, Ch. 5, for metric continua Nadler, *Continuum Theory*, and for the wider convention the entry [Continuum](https://encyclopediaofmath.org/wiki/Continuum) in the Encyclopedia of Mathematics. P15 is a presentation of C01. P16 and P17 describe the same classical category through different constructions.

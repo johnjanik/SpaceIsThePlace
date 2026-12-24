@@ -10,6 +10,8 @@ V-IDs identify models. O-IDs index source mentions. The first MSC2020 code is pr
 
 Effective cyclic rotation quotient of the plane · [T25](FAMILIES_16_30.md#t25) · [T32](FAMILIES_31_45.md#t32) · [T10](FAMILIES_01_15.md#t10)
 
+**Range.** In general the name covers quotients M/Γ of a connected Riemannian n-manifold M, n ≥ 2, by a discrete group Γ, finite or infinite, that acts properly by isometries. The stabilizer of a point acts on its tangent space through a finite group G ⊂ O(n). The image in M/Γ is a cone point if G ≠ 1 and no g ≠ 1 in G fixes a unit vector. It is then conical as in [V07](OBJECTS_09_STRATA.md#v07) with link Sⁿ⁻¹/G. For n=2 the group G consists of m ≥ 2 rotations and the angle is 2π/m. PSL₂(ℤ) on the hyperbolic plane gives two cone points, with angles π and 2π/3. For n ≥ 3 the Classification and Realization rows change. The link has fundamental group G, so the topology determines G and no neighborhood is a ball, as for ℂ²/±1 with link ℝP³. If some g ≠ 1 in G fixes a unit vector, points with nontrivial stabilizer accumulate there. A sphere with a single cone point of angle 2π/m is locally of this kind and is no quotient M/Γ. It is an orbifold in the sense of [L13](OBJECTS_04_FOLIATIONS.md#l13). Stack, orbit space and metric compare as in the table, which takes M=ℂ and Γ the mth roots of unity.
+
 | Principle | Model under review |
 |---|---|
 | Structure | For integer m ≥ 2 let the mth roots of unity act on ℂ by multiplication. Compare the action groupoid, its quotient stack, its orbit space and the Euclidean quotient metric. Use equivalence of stacks, homeomorphism or isometry as appropriate |
@@ -30,4 +32,4 @@ The complex algebraic invariant ring is ℂ[zᵐ], a polynomial algebra in one g
 
 The [topological cone in V03](OBJECTS_09_STRATA.md#v03) retains a circle link without its length. The [orbifold model in L13](OBJECTS_04_FOLIATIONS.md#l13) retains isotropy. This comparison concerns one effective rotation action. More general quotients can have additional orbit types and ineffective stabilizers.
 
-**Evidence.** The power-map, length and invariant-ring calculations are explicit above. For the stack model see Moerdijk, [Orbifolds as groupoids](https://arxiv.org/abs/math/0203100), §§1–3.
+**Evidence.** The power-map, length and invariant-ring calculations are explicit above. For cone points on quotients of surfaces and for the sphere with one cone point see Scott, *The geometries of 3-manifolds* (1983), the section on two-dimensional orbifolds. For the stack model see Moerdijk, [Orbifolds as groupoids](https://arxiv.org/abs/math/0203100), §§1–3.

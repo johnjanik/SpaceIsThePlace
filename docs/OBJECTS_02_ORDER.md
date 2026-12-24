@@ -76,5 +76,5 @@ Scott topology on dcpos · [T02](FAMILIES_01_15.md#t02) · [T04](FAMILIES_01_15.
 
 **Check.** On subsets of ℕ ordered by inclusion, sets containing a fixed finite subset form Scott opens. The singleton containing ℕ is upper but fails the directed finite-subset test. See [K20](OBJECTS_01_ORDER.md#k20).
 
-**Evidence.** See Gierz et al., *Continuous Lattices and Domains*, Ch. II, and the [Stacks Project on spectral spaces](https://stacks.math.columbia.edu/tag/08YF). P08 and P24 share O02-008 because their hypotheses and morphisms differ.
+**Evidence.** See Gierz et al., *Continuous Lattices and Domains*, Ch. II, and the [Stacks Project on spectral spaces](https://stacks.math.columbia.edu/tag/08YF). Johnstone, *Stone Spaces*, Ch. II, treats sober spaces and recovers a spectral space from its lattice of quasi-compact opens, as P24 states. P08 and P24 share O02-008 because their hypotheses and morphisms differ.
 

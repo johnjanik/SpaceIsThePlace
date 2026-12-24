@@ -9,28 +9,31 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O10-001 | [Y01](../../OBJECTS_10_VARIETIES.md#y01) | 14A10 14R05 | Integral affine schemes of finite type over a field k, with regular maps | ET08.embedding → Y19 | resolved |
 | O10-001 | [Y21](../../OBJECTS_10_VARIETIES.md#y21) | 14A10 14N05 | Integral closed subvarieties of some ℙⁿ over a field k, with regular maps and optional embedding | ET08.embedding → Y20 | resolved |
 | O10-002 | [Y02](../../OBJECTS_10_VARIETIES.md#y02) | 14H05 14H10 | Integral curves over a field k, for moduli smooth proper geometrically connected of genus g ≥ 2 | ET10.classifying-map → CL08 | resolved |
-| O10-003 | [Y03](../../OBJECTS_10_SURFACES.md#y03) | 14J26 14E08 | Smooth connected projective surfaces over ℂ that are birational to ℙ² | ET01.subclass-of → Y23 | partial |
-| O10-003 | [Y23](../../OBJECTS_10_SURFACES.md#y23) | 14J26 14H60 | Smooth connected projective surfaces over ℂ birational to C × ℙ¹, with ℙ(E) → C as marked model | ET09.lies-over → Y02 | partial |
-| O10-003 | [Y24](../../OBJECTS_10_SURFACES.md#y24) | 14J28 14J42 | Smooth connected projective surfaces over ℂ with trivial canonical bundle and q = 0 | ET08.equips → N10 | partial |
-| O10-003 | [Y25](../../OBJECTS_10_SURFACES.md#y25) | 14J28 | Smooth connected projective surfaces over ℂ with q = 0 and canonical bundle of order exactly two | ET07.quotient → Y24 | partial |
-| O10-003 | [Y26](../../OBJECTS_10_SURFACES.md#y26) | 14K05 14K10 | Abelian varieties of dimension two over ℂ with homomorphisms, polarization recorded separately | ET01.subclass-of → Y04 | partial |
-| O10-003 | [Y27](../../OBJECTS_10_SURFACES.md#y27) | 14J27 14H52 | Relatively minimal elliptic fibrations with marked section on smooth projective surfaces over ℂ | ET09.base-change → Y05 | partial |
-| O10-003 | [Y28](../../OBJECTS_10_SURFACES.md#y28) | 14J29 14J70 | Smooth connected projective surfaces over ℂ with big canonical bundle, minimal or not | ET03.functor → Y21 | partial |
+| O10-003 | [Y03](../../OBJECTS_10_SURFACES.md#y03) | 14J26 14E08 | Smooth connected projective surfaces over ℂ that are birational to ℙ² | ET01.subclass-of → Y23 | resolved |
+| O10-003 | [Y23](../../OBJECTS_10_SURFACES.md#y23) | 14J26 14H60 | Smooth connected projective surfaces over ℂ birational to C × ℙ¹, with ℙ(E) → C as marked model | ET09.lies-over → Y02 | resolved |
+| O10-003 | [Y24](../../OBJECTS_10_SURFACES.md#y24) | 14J28 14J42 | Smooth connected projective surfaces over ℂ with trivial canonical bundle and q = 0 | ET08.equips → N10 | resolved |
+| O10-003 | [Y25](../../OBJECTS_10_SURFACES.md#y25) | 14J28 | Smooth connected projective surfaces over ℂ with q = 0 and canonical bundle of order exactly two | ET07.quotient → Y24 | resolved |
+| O10-003 | [Y26](../../OBJECTS_10_SURFACES.md#y26) | 14K05 14K10 | Abelian varieties of dimension two over ℂ with homomorphisms, polarization recorded separately | ET01.subclass-of → Y04 | resolved |
+| O10-003 | [Y27](../../OBJECTS_10_SURFACES.md#y27) | 14J27 14H52 | Relatively minimal elliptic fibrations with marked section on smooth projective surfaces over ℂ | ET09.base-change → Y05 | resolved |
+| O10-003 | [Y28](../../OBJECTS_10_SURFACES.md#y28) | 14J29 14J70 | Smooth connected projective surfaces over ℂ with big canonical bundle, minimal or not | ET03.functor → Y21 | resolved |
+| O10-003 | [Y29](../../OBJECTS_10_SURFACES.md#y29) | 14J10 14E30 14J25 14G17 | Surfaces over any field in general, with the place of the seven classes by Kodaira dimension | ET01.subclass-of → Y01 | resolved |
 | O10-004 | [Y04](../../OBJECTS_10_GROUPS.md#y04) | 14K05 14K10 | Abelian varieties over a field, with a polarization as extra data | ET10.classifying-map → MD09 | resolved |
 | O10-005 | [Y05](../../OBJECTS_10_GROUPS.md#y05) | 14H52 14H10 | Smooth proper genus-one curves with a chosen origin over a field, families with a section | ET03.apply-functor → E02 | resolved |
-| O10-006 | [Y06](../../OBJECTS_10_GROUPS.md#y06) | 14L15 14L10 | Smooth group schemes of finite type over a field, affine or not | ET03.functor → Y07 | partial |
-| O10-007 | [Y07](../../OBJECTS_10_GROUPS.md#y07) | 14L17 20G05 | Smooth affine group schemes of finite type over a field | ET07.quotient → B02 | partial |
-| O10-008 | [Y08](../../OBJECTS_10_GROUPS.md#y08) | 14M25 14L30 | Normal toric varieties with a marked split torus over a field, from nonempty finite fans | ET03.functor → K16 | partial |
+| O10-006 | [Y06](../../OBJECTS_10_GROUPS.md#y06) | 14L15 14L10 | Smooth group schemes of finite type over a field, affine or not | ET03.functor → Y07 | resolved |
+| O10-007 | [Y07](../../OBJECTS_10_GROUPS.md#y07) | 14L17 20G05 | Smooth affine group schemes of finite type over a field | ET07.quotient → B02 | resolved |
+| O10-008 | [Y08](../../OBJECTS_10_GROUPS.md#y08) | 14M25 14L30 | Normal toric varieties with a marked split torus over a field, from nonempty finite fans | ET03.functor → K16 | resolved |
 | O10-009 | [Y09](../../OBJECTS_10_SCHEMES.md#y09) | 14A15 | Schemes over a fixed base S with S-morphisms | ET03.forget-structure → P08 | resolved |
+| O10-009 | [Y31](../../OBJECTS_10_SCHEMES.md#y31) | 13E10 14A15 14B10 | Spectra of Artinian rings: points, local rings, length, nilpotents, and what finite over a field adds | ET01.full-subcategory-of → Y09 | resolved |
 | O10-010 | [Y10](../../OBJECTS_10_SCHEMES.md#y10) | 14A15 14A05 | Affine schemes over Spec R, dual to commutative R-algebras | ET01.full-subcategory-of → Y09 | resolved |
-| O10-010 | [Y22](../../OBJECTS_10_SCHEMES.md#y22) | 14A15 14N05 | Closed subschemes of ℙⁿ over S, up to S-isomorphism or with the embedding marked | ET08.embedding → Y20 | partial |
-| O10-011 | [Y11](../../OBJECTS_10_LIMITS.md#y11) | 13F05 14G40 | Integral normal Noetherian schemes of dimension one | ET02.bind-parameters → U08 | partial |
+| O10-010 | [Y22](../../OBJECTS_10_SCHEMES.md#y22) | 14A15 14N05 | Closed subschemes of ℙⁿ over S, up to S-isomorphism or with the embedding marked | ET08.embedding → Y20 | resolved |
+| O10-011 | [Y11](../../OBJECTS_10_LIMITS.md#y11) | 13F05 14G40 | Integral normal Noetherian schemes of dimension one | ET02.bind-parameters → U08 | resolved |
 | O10-012 | [Y12](../../OBJECTS_10_LIMITS.md#y12) | 14A20 18F20 | Algebraic spaces over S as fppf sheaves with an étale atlas | ET01.full-subcategory-of → ST05 | resolved |
-| O10-013 | [Y13](../../OBJECTS_10_LIMITS.md#y13) | 14D15 13J10 | Locally Noetherian adic formal schemes | ET03.functor → Y14 | partial |
-| O10-014 | [Y14](../../OBJECTS_10_LIMITS.md#y14) | 14A20 18A30 | Strict ind-schemes of ind-finite type over k, on affine tests | ET01.full-subcategory-of → DY15 | partial |
+| O10-013 | [Y13](../../OBJECTS_10_LIMITS.md#y13) | 14D15 13J10 | Locally Noetherian adic formal schemes | ET03.functor → Y14 | resolved |
+| O10-014 | [Y14](../../OBJECTS_10_LIMITS.md#y14) | 14A20 18A30 | Strict ind-schemes of ind-finite type over k, on affine tests | ET01.full-subcategory-of → DY15 | resolved |
 | O10-015 | [Y15](../../OBJECTS_10_LIMITS.md#y15) | 18A30 14A15 | Pro-objects of finite-type k-schemes, with scheme limits for affine transitions | ET07.limit → Y09 | resolved |
-| O10-016 | [Y16](../../OBJECTS_10_INCIDENCE.md#y16) | 14M12 13C40 | Rank loci in m × n matrices over a field for 0 ≤ r ≤ min(m,n), with the ideal of minors | ET08.embedding → Y17 | partial |
-| O10-017 | [Y17](../../OBJECTS_10_INCIDENCE.md#y17) | 14M15 14M12 | Schubert varieties in Gr(d,n) and in complete flags of kⁿ for a fixed flag F | ET08.embedding → W04 | partial |
+| O10-016 | [Y16](../../OBJECTS_10_INCIDENCE.md#y16) | 14M12 13C40 | Rank loci in m × n matrices over a field for 0 ≤ r ≤ min(m,n), with the ideal of minors | ET08.embedding → Y17 | resolved |
+| O10-017 | [Y17](../../OBJECTS_10_INCIDENCE.md#y17) | 14M15 14M12 | Schubert varieties in Gr(d,n) and in complete flags of kⁿ for a fixed flag F | ET08.embedding → W04 | resolved |
+| O10-017 | [Y30](../../OBJECTS_10_INCIDENCE.md#y30) | 14M15 20G05 14L30 | Closures of Borel orbits in G/P for split reductive G, with nonsplit forms and affine Grassmannians | ET02.bind-parameters → Y17 | resolved |
 | O10-018 | [Y18](../../OBJECTS_10_SCHEMES.md#y18) | 14A15 13B30 | Spectrum of a commutative unital ring as a locally ringed space | ET03.forget-structure → P24 | resolved |
 | O10-019 | [Y19](../../OBJECTS_10_SCHEMES.md#y19) | 14A15 14R10 | Affine n-space over any base scheme S, n ≥ 0 | ET08.embedding → Y20 | resolved |
 | O10-020 | [Y20](../../OBJECTS_10_SCHEMES.md#y20) | 14N05 14A15 | Projective n-space over S as the space of invertible quotients of 𝒪ⁿ⁺¹, n ≥ 0 | ET03.apply-functor → J12 | resolved |
@@ -41,7 +44,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | O11-001 | [W01](../../OBJECTS_11_GROUPS.md#w01) | 22E15 22E60 | Connected finite-dimensional real Lie groups and smooth homomorphisms | ET03.functor → N22 | partial |
 | O11-001 | [W18](../../OBJECTS_11_GROUPS.md#w18) | 22C05 22E15 | Compact connected groups SO(n), U(n), SU(n), Sp(n) and the compact exceptional types | ET03.functor → W02 | partial |
-| O11-002 | [W02](../../OBJECTS_11_GROUPS.md#w02) | 20G07 14L17 | Connected reductive algebraic groups over ℂ with algebraic homomorphisms | ET03.forget-structure → W01 | partial |
+| O11-002 | [W02](../../OBJECTS_11_GROUPS.md#w02) | 20G07 14L17 | Connected reductive algebraic groups over ℂ with algebraic homomorphisms | ET03.forget-structure → W01 | resolved |
 | O11-003 | [W03](../../OBJECTS_11_FLAGS.md#w03) | 14M15 14M17 | Complete flags of subspaces in ℂⁿ with the action of SL_n | ET01.instance-of → W06 | partial |
 | O11-004 | [W04](../../OBJECTS_11_FLAGS.md#w04) | 14M15 14M17 | Grassmannian Gr(d,n) of d-planes in ℂⁿ, 0 < d < n, with the action of GL_n | ET08.embedding → Y20 | partial |
 | O11-005 | [W05](../../OBJECTS_11_FLAGS.md#w05) | 20G07 14M17 | Parabolic subgroups P of a connected complex reductive group G, with P = G allowed | ET07.quotient → W06 | partial |
@@ -149,7 +152,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O15-009 | [ST09](../../OBJECTS_15_ORBIFOLDS.md#st09) | 57R18 57S17 | Quotient stack of the unit circle by complex conjugation, reflections allowed | ET01.instance-of → L13 | partial |
 | O15-010 | [ST10](../../OBJECTS_15_ORBIFOLDS.md#st10) | 57R18 57S17 | Circle modulo Cₙ acting through kth powers of the nth roots of unity | ET01.instance-of → ST03 | resolved |
 | O15-010 | [ST19](../../OBJECTS_15_ORBIFOLDS.md#st19) | 14D23 14H30 | rth root stack at one point of a smooth complex curve, r ≥ 2 | ET09.lies-over → Y02 | partial |
-| O15-011 | [ST11](../../OBJECTS_15_ORBIFOLDS.md#st11) | 57R18 57M60 | Quotient stack [ℝ³/Cₙ], n ≥ 2, for the rotation by 2π/n about an axis | ET01.instance-of → L13 | partial |
+| O15-011 | [ST11](../../OBJECTS_15_ORBIFOLDS.md#st11) | 57R18 57M60 | Quotient stack [ℝ³/Cₙ], n ≥ 2, for the rotation by 2π/n about an axis | ET01.instance-of → L13 | resolved |
 | O15-012 | [ST12](../../OBJECTS_15_ORBIFOLDS.md#st12) | 57K35 57S15 57R18 | S³ with coprime positive circle weights a, b as circle bundle over its orbifold quotient | ET07.quotient → ST08 | partial |
 | O15-013 | [ST13](../../OBJECTS_15_GERBES.md#st13) | 18N60 55P20 55N30 | Deloopings BⁿA, n ≥ 1, of an abelian sheaf A on a site with terminal object | ET02.bind-parameters → D04 | partial |
 | O15-014 | [ST14](../../OBJECTS_15_GERBES.md#st14) | 18F20 14F20 | Gerbes on a site banded by an abelian sheaf A, with root gerbes over ℂ as example | ET10.classifying-map → ST13 | partial |
@@ -232,6 +235,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O18-010 | [AM15](../../OBJECTS_18_SHTUKAS.md#am15) | 11G09 14G15 | Local GL_n shtukas over 𝔽_q-algebras at a rational place with parameter z | ET08.morphism → AM08 | resolved |
 | O18-010 | [AM16](../../OBJECTS_18_SHTUKAS.md#am16) | 14G45 14L05 | One-leg minuscule local shtukas for GL_n over ℚ_p, framed by b, with level K | ET08.morphism → AM13 | resolved |
 
+### X08 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X08-040 | [SX34](../../SUPPLEMENTAL_08_COMPLEX.md#sx34) | 14J32 14J70 14J50 14J33 | Smooth quintic threefolds over a field, with invariants, moduli, automorphisms and the pencil of the mirror | ET01.subclass-of → Y21 | resolved |
+
 ### Names read through other reviews
 
 | Row | Name | Reviews | Status | Covered and left out |
@@ -268,12 +277,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X08-008 | algebraic BG | B02 [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) [DC05](../../OBJECTS_16_DERIVED.md#dc05) [ZD08](../../CLASSIFIERS_03_MODULI.md#zd08) [FL01](../../CLASSIFIERS_04_LOW.md#fl01) [PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) | resolved | The linked review defines the name. |
 | X08-009 | Bun_GL₂ genus formula | B04 [ST22](../../OBJECTS_15_ALGEBRAIC.md#st22) [MD12](../../OBJECTS_17_CURVES.md#md12) [ZD20](../../CLASSIFIERS_03_MODULI.md#zd20) | resolved | The linked review defines the name. |
 | X08-010 | finite group BΓ | [ST06](../../OBJECTS_15_ALGEBRAIC.md#st06) [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) [ZD08](../../CLASSIFIERS_03_MODULI.md#zd08) [FL02](../../CLASSIFIERS_04_LOW.md#fl02) | resolved | The linked review defines the name. |
-| X08-025 | universal cover of SL₂(R) | [W01](../../OBJECTS_11_GROUPS.md#w01) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | partial | W01 fixes the group with covering kernel ℤ and dimension three. The manuscript (tex:757) lists it as a Thurston geometry. Its left-invariant metric and its isometry group of dimension four have no review. For Nil, G15 gives the metric. |
-| X08-036 | K3 surface | [Y24](../../OBJECTS_10_SURFACES.md#y24) [MD10](../../OBJECTS_17_POLARIZED.md#md10) [ZD02](../../CLASSIFIERS_03_SPACES.md#zd02) [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | partial | Y24 covers projective K3 surfaces over ℂ. Compact complex K3 surfaces without an ample class are left out. The manuscript includes them at tex:744, where K3 surfaces and complex two-tori carry hyperkähler metrics with no projectivity assumed. |
+| X08-025 | universal cover of SL₂(R) | [W01](../../OBJECTS_11_GROUPS.md#w01) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) [SX23](../../SUPPLEMENTAL_08_THREE.md#sx23) | resolved | The linked reviews define the name. |
+| X08-036 | K3 surface | [Y24](../../OBJECTS_10_SURFACES.md#y24) [MD10](../../OBJECTS_17_POLARIZED.md#md10) [ZD02](../../CLASSIFIERS_03_SPACES.md#zd02) [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked reviews define the name. |
 | X08-037 | abelian surface | [Y26](../../OBJECTS_10_SURFACES.md#y26) [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
-| X08-040 | quintic | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [Y28](../../OBJECTS_10_SURFACES.md#y28) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | partial | FL08 and N11 use the smooth quintic threefold in ℙ⁴ as an example, and Y28 contrasts it with the quintic surface in ℙ³. No review takes it as its model. Maps, sameness, e = −200 and h¹¹ = 1 are left out. |
+| X08-040 | quintic | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [Y28](../../OBJECTS_10_SURFACES.md#y28) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) [SX34](../../SUPPLEMENTAL_08_COMPLEX.md#sx34) | resolved | The linked reviews define the name. |
 | X08-041 | hyperkähler fourfold | [N10](../../OBJECTS_08_HERMITIAN.md#n10) [MD16](../../OBJECTS_17_POLARIZED.md#md16) [SG13](../../CLASSIFIERS_02_HOLONOMY.md#sg13) [FL10](../../CLASSIFIERS_04_MIDDLE.md#fl10) | resolved | The linked review defines the name. |
-| X08-042 | Calabi–Yau fourfold | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [MD17](../../OBJECTS_17_POLARIZED.md#md17) [FL10](../../CLASSIFIERS_04_MIDDLE.md#fl10) | partial | N11 at m = 4 covers compact fourfolds with a chosen metric and parallel volume form, MD17 smooth sextics. The manuscript fixes no convention between c₁ = 0 and holonomy SU(4) (tex:740-742). Elliptic fourfolds (tex:1106) get only a dimension in FL14. |
+| X08-042 | Calabi–Yau fourfold | [N11](../../OBJECTS_08_HERMITIAN.md#n11) [MD17](../../OBJECTS_17_POLARIZED.md#md17) [FL10](../../CLASSIFIERS_04_MIDDLE.md#fl10) [N29](../../OBJECTS_08_HERMITIAN.md#n29) | resolved | The linked reviews define the name. |
 | X08-051 | triality | [W15](../../OBJECTS_11_ROOTS.md#w15) [SX19](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx19) | resolved | The linked review defines the name. |
 | X08-053 | compact SO(n) | [W18](../../OBJECTS_11_GROUPS.md#w18) [SG13](../../CLASSIFIERS_02_HOLONOMY.md#sg13) | resolved | The linked review defines the name. |
 | X08-054 | U(n) | [W18](../../OBJECTS_11_GROUPS.md#w18) [SG06](../../CLASSIFIERS_02_COMPATIBILITY.md#sg06) [FL11](../../CLASSIFIERS_04_PHYSICS.md#fl11) | resolved | The linked review defines the name. |

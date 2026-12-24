@@ -130,4 +130,4 @@ Hausdorff spaces · [T04](FAMILIES_01_15.md#t04)
 
 **Check.** Outside the diagonal, disjoint neighborhoods give a product rectangle missing the diagonal and conversely. Separating a point from each other point makes its complement open, hence T₂ implies T₁.
 
-**Evidence.** See Munkres, *Topology*, §§12–13, 17–18 and 22. The witnesses above give T₂ ⇒ T₁ ⇒ T₀ and disprove both converses. See [S01](FOUNDATIONS.md) for the scaling quotient and [K03](OBJECTS_01_SETS.md#k03) for discrete spaces.
+**Evidence.** See Munkres, *Topology*, §§12–13, 17–18 and 22. For the recovery of X from C(X) in P07 see Gelfand and Kolmogoroff, *On rings of continuous functions on topological spaces* (1939), and Gelfand and Naimark, *On the imbedding of normed rings into the ring of operators in Hilbert space* (1943), the source given with [PH23](CLASSIFIERS_08_DUALITIES.md#ph23). The witnesses above give T₂ ⇒ T₁ ⇒ T₀ and disprove both converses. See [S01](FOUNDATIONS.md) for the scaling quotient and [K03](OBJECTS_01_SETS.md#k03) for discrete spaces.

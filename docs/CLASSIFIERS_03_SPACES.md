@@ -78,7 +78,7 @@ Hausdorff dimension · [T10](FAMILIES_01_15.md#t10) · [T11](FAMILIES_01_15.md#t
 
 | Principle | Dimension convention |
 |---|---|
-| Structure | Fix a metric d. Use countable covers with diameters at most δ and costs equal to diameter raised to s |
+| Structure | Fix a nonempty metric space with distance d. Use countable covers with diameters at most δ and costs equal to diameter raised to s |
 | Symmetry | Bi-Lipschitz maps preserve the exponent |
 | Dimension | Take the infimum of s ≥ 0 for which the limiting Hausdorff measure is zero as δ decreases to zero |
 | Classification | Cover sizes may vary within a single cover |

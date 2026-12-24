@@ -93,8 +93,11 @@ def accept(folder, ids):
 
 live = release.load(release.Source())
 demonstrated = set(json.loads((data / 'views/evidence.json').read_text(encoding='utf-8'))['claims'])
-subset = {c['id'] for c in live['claims'] if c['id'] in demonstrated and c['editStatus'] != 'blocked'}
-check(all(d in subset for c in live['claims'] if c['id'] in subset for d in c['dependsOn']), 'the first release needs a claim outside itself')
+subset = release.FIRST
+shown = {c['id'] for c in live['claims'] if c['id'] in demonstrated and c['editStatus'] != 'blocked'}
+check(len(subset) == 62 and subset <= shown, 'the first release differs from the list that readers got')
+for name, group in (('first release', subset), ('list of later claims', shown)):
+    check(all(d in group for c in live['claims'] if c['id'] in group for d in c['dependsOn']), f'the {name} needs a claim outside itself')
 signed = scratch(lambda folder: accept(folder, subset))
 check(not complaint(signed), complaint(signed))
 after = release.load(release.Source(signed))

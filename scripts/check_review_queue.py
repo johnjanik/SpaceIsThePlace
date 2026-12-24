@@ -5,7 +5,7 @@ from chart_packet import check, root
 from intake_packet import anchors, charts, crosswalk, matrix, must_fail, worst
 
 page = root / 'docs/review/REVIEW_QUEUE.md'
-PACKETS = ['r-02b.md', 'r-03b.md', 'r-06.md', 'r-07.md', 'r-08.md', 'r-09.md']
+PACKETS = ['r-02b.md', 'r-03b.md', 'r-06.md', 'r-07.md', 'r-08.md', 'r-09.md', 'r-09b.md']
 ASKS = ['Contradictions between sections', 'Decisions', 'Ambiguous names']
 
 

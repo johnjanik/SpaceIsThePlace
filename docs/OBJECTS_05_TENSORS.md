@@ -82,6 +82,8 @@ Finsler manifolds · [T10](FAMILIES_01_15.md#t10) · [T13](FAMILIES_01_15.md#t13
 
 Equiregular sub-Riemannian manifolds · [T10](FAMILIES_01_15.md#t10) · [T08](FAMILIES_01_15.md#t08)
 
+**Range.** In general a sub-Riemannian structure on a connected smooth manifold M is a smooth vector bundle U with smooth inner products on its fibers and a smooth bundle map f: U → TM such that the fields f∘σ, for smooth sections σ of U, and their iterated brackets span every tangent space. A horizontal vector v=f(u) has the least norm of such u as its length. Arrows are smooth maps that send horizontal curves to horizontal curves without increasing length. Two structures are the same if a diffeomorphism matches the fields f∘σ and the lengths. Many authors ask that f is injective, so that U is a subbundle D. Distances are always finite and give the manifold topology. The sum in the Dimension row needs constant ranks. For span(∂x, ∂y+x²∂z) the ranks are (2,2,3) on the plane x=0 and (2,3) off it, with sums 5 and 4, and the Hausdorff dimension is 4. On the Grushin plane, with fields ∂x and x∂y, the sums are 3 and 2 and the Hausdorff dimension is 2. The group O(d₁) and the flag of subbundles need constant ranks too. The table keeps these and injective f.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Connected smooth manifold, smooth horizontal distribution D with an inner product and bracket-generating flag of constant ranks dᵢ. Level i uses brackets of length at most i |
@@ -94,4 +96,4 @@ Equiregular sub-Riemannian manifolds · [T10](FAMILIES_01_15.md#t10) · [T08](FA
 
 **Check.** For growth (2,3) the new direction appears at bracket length two. Its weight gives 1·2+2·1=4 despite three manifold coordinates. See [G19](OBJECTS_05_HOMOGENEOUS.md#g19).
 
-**Evidence.** See do Carmo, *Riemannian Geometry*, Chs. 2–3 and 7, O’Neill, *Semi-Riemannian Geometry*, Chs. 3 and 14, Bao–Chern–Shen, *An Introduction to Riemann–Finsler Geometry*, Ch. 1, and Mitchell, *On Carnot–Carathéodory metrics* (1985). The weighted dimension formula uses equiregularity.
+**Evidence.** See do Carmo, *Riemannian Geometry*, Chs. 2–3 and 7, O’Neill, *Semi-Riemannian Geometry*, Chs. 3 and 14, Bao–Chern–Shen, *An Introduction to Riemann–Finsler Geometry*, Ch. 1, and Mitchell, *On Carnot–Carathéodory metrics* (1985). That bracket-generating fields join any two points of a connected manifold is the theorem of Rashevskii (1938) and Chow, *Über Systeme von linearen partiellen Differentialgleichungen erster Ordnung* (1939). Agrachev, Barilari and Boscain, *A Comprehensive Introduction to Sub-Riemannian Geometry* (2019), Ch. 3, define structures by bundle maps U → TM, and Ghezzi and Jean, [Hausdorff volume in non equiregular sub-Riemannian manifolds](https://arxiv.org/abs/1501.05342), treat ranks that jump. The weighted dimension formula uses equiregularity.

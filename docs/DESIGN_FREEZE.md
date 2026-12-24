@@ -46,6 +46,17 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**24 December 2026 · Three arrows for three relations (visualization plan VI01).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *A picture in place of the scaffold.* From E01 the classes of the curve open where the floors stand. Return brings the floors back as they were. Worlds, Route and Wheel have no place for this picture, so changing the view closes it.
+- *Three arrows.* A dotted line with ∈ is membership. The open side of the sign faces the class. A thin arrow with a hook is an inclusion of classes. A double arrow is the functor that forgets the origin. Only the double arrow changes the object. A line in the picture and one in the card say what each mark means, and the path in words names the kind of every arrow.
+- *A switch for the origin.* The card and the stage have one switch, “O is marked” and “O is forgotten”. Between the first two steps, and between the two steps about maps, it leads to the other one. From every later step it leads to the first. Used again there, it leads back to the step it came from.
+- *Regions only for properties of one universe.* The curves with an origin stand outside of the nested regions, because a functor gives no boundary. Along the inclusions the dot of the curve stays where it is and the frame around it grows.
+- *An open overlap.* Where nobody has decided whether two classes meet, the common region is hatched and has a question mark. No example is drawn into it.
+- *An order without repeated lines.* The last step draws the same classes as a diagram. A line that follows from two others is left out, and each line has an example that lies only in the larger class.
+
+The four views, four semantic commands, floors, detents, routes and all counts are unchanged. Evidence: [signatures and proofs](review/visualization/VI01_SIGNATURES.md), [checklist](review/visualization/CHECKLIST.md), `test/inclusions.mjs`, `test/inclusions.test.ts`, `scripts/check_inclusions.py`.
+
 **23 December 2026 · Both sides of a factor (visualization plan VI06, second part).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *Two columns for two routes.* At 3 and 5 the card shows the number from the point count beside the coefficient of the newform. Each has its own claim, and each can be unavailable without the other. A line on the stage repeats both.

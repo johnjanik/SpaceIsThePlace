@@ -22,7 +22,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 |---|---|---|---|
 | Algebraic BG | 14D23 | ZD08 | −dim G for smooth algebraic G of finite type over a field. |
 | Derived zero locus | 14A30 | ZD07 | Ambient dimension minus bundle rank in this model. |
-| Graded noncommutative algebra | 18G80 14A22 | ZD23 | Negative degree is a grading only. |
+| Derived or graded noncommutative algebra | 18G80 14A22 | ZD23 | A derived noncommutative algebra is a unital associative dg algebra over a commutative ring, up to quasi-isomorphism. Over a field [NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules and inverts derived Morita equivalences. A graded algebra is a direct sum of pieces Aₙ, n ∈ ℤ, with AₘAₙ ⊂ Aₘ₊ₙ and 1 ∈ A₀. Negative degree is a grading only. |
 
 **G** Test stabilizers and square-zero extensions. **T** Ranks add with signs in complexes. **Cn** Operator gradings need their own index. **Sch** Shifts change cohomological degrees.
 
@@ -51,7 +51,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Point, nonempty discrete set with discrete metric | 54F45 | ZD04 | Covering dimension zero, independently of cardinality. |
 | Middle-thirds Cantor set | 54F45 28A80 | ZD04 ZD05 | Zero for covers and log 2/log 3 for Euclidean Hausdorff dimension. |
 | Sierpiński space | 54D10 | ZD04 | Outside its scope, since the space is not Hausdorff. Under the open refinement definition every cover contains the whole space, giving zero. Its specialization chain has length one. |
-| Spec k, nonzero Artinian affine schemes, nonempty finite étale schemes over k | 14A15 | ZD03 | Krull zero, even in the presence of nilpotents in the Artinian case. |
+| Spec k, nonzero Artinian affine schemes, nonempty finite étale schemes over k | 14A15 | ZD03 | Krull zero, even in the presence of nilpotents in the Artinian case. An Artinian scheme is the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings. Its topological space is finite and discrete. |
 | Classifying stack BΓ of a finite étale group | 14D23 | ZD08 | Stack zero over the field. |
 | Artin motive | 14C15 | ZD03 | Zero belongs to the finite étale source. Realization rank is separate. |
 | Matrix algebra with finite spectral data | 46L05 58B34 | ZD09 | Zero summability threshold for a finite-dimensional representation with finite trace and self-adjoint D. |
@@ -81,7 +81,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
 | ℝ and S¹=U(1) | 22E15 | ZD02 | One real coordinate locally. |
-| Trefoil in S³ | 57K10 | ZD02 | Embedded circle dimension one, ambient dimension three. |
+| Trefoil in S³ | 57K10 | ZD02 | Embedded circle dimension one, ambient dimension three. [SX24](SUPPLEMENTAL_08_THREE.md#sx24) defines knots up to isotopy and gives both trefoils by explicit embeddings. |
 | Graphs and trees | 05C05 54F45 | ZD04 | Locally finite geometric realizations with an edge have covering dimension one. Vertex sets alone may be discrete. |
 | Bruhat–Tits tree of PGL₂ over ℚ_p | 20E42 | ZD04 | The edge realization is one-dimensional. |
 | Spec ℤ and integral algebraic curves | 13C15 14H05 | ZD03 | Krull one. |
@@ -143,14 +143,14 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| Eight Thurston geometries | 57K35 | ZD02 | S³, Euclidean 3-space, hyperbolic 3-space, S² × ℝ, hyperbolic plane × ℝ, universal cover of SL₂(ℝ), Nil and Sol all have real dimension three. |
+| Eight Thurston geometries | 57K35 | ZD02 | S³, Euclidean 3-space, hyperbolic 3-space, S² × ℝ, hyperbolic plane × ℝ, universal cover of SL₂(ℝ), Nil and Sol all have real dimension three. [SX23](SUPPLEMENTAL_08_THREE.md#sx23) defines a model geometry and lists groups, stabilizers, metrics and closed quotients. |
 | SU(2) and SL₂(ℝ) | 22E15 | ZD02 | Both real three. SU(2) is diffeomorphic to S³. |
-| Trefoil complement and Dehn surgery | 57K10 57K30 | ZD02 | The open complement is three-dimensional. Filling its compact exterior along a slope produces a closed three-manifold. |
+| Trefoil complement and Dehn surgery | 57K10 57K30 | ZD02 | The open complement is three-dimensional. Filling its compact exterior along a slope produces a closed three-manifold. [SX24](SUPPLEMENTAL_08_THREE.md#sx24) defines complement and exterior, [SX26](SUPPLEMENTAL_08_THREE.md#sx26) defines slopes and surgery on links, and [SX25](SUPPLEMENTAL_08_THREE.md#sx25) compares the complement with SL₂(ℤ)∖SL₂(ℝ). |
 | Contact three-manifold | 53D10 | ZD02 | Three-dimensional base with a two-plane contact field. |
 | Orbifold and Seifert examples | 57R18 57K35 55R10 | ZD02 | A three-orbifold has three-dimensional charts. A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. |
 | Foliation algebra | 57R30 46L55 | ZD09 | An ambient three-manifold alone supplies no summability threshold. |
 | Quantum SU_q(2) and Podleś sphere | 58B32 58B34 | ZD09 | For 0<q<1 the isospectral SU_q(2) triple has dimension three. The indicated sphere triple has dimension two. |
-| Arithmetic threefold | 14G40 | ZD03 | Krull three when total dimension is meant, for example Spec ℤ[x,y]. |
+| Arithmetic threefold | 14G40 | ZD03 | Krull three as total dimension. The name means an integral scheme, separated, flat and of finite type over ℤ, with generic fiber of dimension two. Flatness excludes threefolds over a finite field. Regularity and properness are extra conditions. Spec ℤ[x,y] is affine, and [U02](OBJECTS_12_MODELS.md#u02) takes projective models. |
 
 **G** Use three-coordinate charts away from the removed knot. **T** The defining complex representation of SU(2) has rank two. **Cn** Spectral dimension requires an operator. **Sch** Orbifold charts retain isotropy.
 
@@ -160,4 +160,4 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Check.** SL₂(ℝ) has four matrix coordinates and one regular determinant equation. Quotient by SO(2) gives the two-dimensional hyperbolic plane.
 
-**Sources.** See [ZD01, ZD02, ZD04, ZD05 and ZD16](CLASSIFIERS_03_SPACES.md), [ZD07 and ZD08](CLASSIFIERS_03_MODULI.md), Scott, *The geometries of 3-manifolds*, [The Dirac operator on SU_q(2)](https://arxiv.org/abs/math/0411609) and [Dirac operators on all Podleś quantum spheres](https://arxiv.org/abs/math/0606480).
+**Sources.** See [ZD01, ZD02, ZD04, ZD05 and ZD16](CLASSIFIERS_03_SPACES.md), [ZD07 and ZD08](CLASSIFIERS_03_MODULI.md), Scott, *The geometries of 3-manifolds*, Grothendieck and Dieudonné, *Éléments de géométrie algébrique I*, 6.2.1, and Atiyah and Macdonald, *Introduction to Commutative Algebra*, chapter 8, for Artinian schemes, Keller, [On differential graded categories](https://arxiv.org/abs/math/0601185), Moriwaki, [Arithmetic height functions over finitely generated fields](https://arxiv.org/abs/math/9809016), for flat integral schemes over ℤ, [The Dirac operator on SU_q(2)](https://arxiv.org/abs/math/0411609) and [Dirac operators on all Podleś quantum spheres](https://arxiv.org/abs/math/0606480).

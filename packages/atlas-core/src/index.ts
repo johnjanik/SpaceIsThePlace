@@ -8,5 +8,6 @@ export * from './evidence.js';
 export * from './observation.js';
 export * from './newform.js';
 export * from './circuit.js';
+export * from './inclusions.js';
 export * from './navigation.js';
 export { validateAtlas, type ValidationResult } from './validate.js';

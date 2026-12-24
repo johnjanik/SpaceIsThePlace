@@ -10,6 +10,8 @@ L-IDs identify models. O-IDs index source mentions. The first MSC2020 code is pr
 
 Smooth locally trivial bundles · [T08](FAMILIES_01_15.md#t08) · [T32](FAMILIES_31_45.md#t32)
 
+**Range.** In general a fiber bundle with fiber F is a continuous map p: E → B such that B is covered by open sets U with a homeomorphism from p⁻¹(U) to U × F over U. Here F is any space, and some authors let it vary with the component of B. Maps are commutative squares, and an isomorphism of bundles over B is a homeomorphism over B. Transition functions are homeomorphisms of (U ∩ V) × F over U ∩ V. If F is compact and Hausdorff they are the continuous maps from U ∩ V to Homeo(F) with the compact-open topology, and numerable bundles are classified by [B,BHomeo(F)] as in [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06). A bundle with structure group G is P ×ᴳ F for a principal G-bundle P, and then P belongs to the data, as in Steenrod's definition. A surjective submersion need not be locally trivial: on ℝ² without the origin the map (x,y) ↦ x has a connected fiber over x ≠ 0 and a disconnected one over 0. A proper surjective submersion of manifolds with connected base is a bundle by Ehresmann's theorem. The Dimension row needs manifolds. The table takes manifolds and smooth maps.
+
 | Principle | Model under review |
 |---|---|
 | Structure | A smooth surjection E → B locally isomorphic over B to U × F. Compare by bundle isomorphisms over a fixed base |
@@ -33,7 +35,7 @@ Smooth principal G-bundles · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_
 | Structure | Fixed Lie group G, locally trivial right G-torsors over B with equivariant maps over B |
 | Symmetry | Gauge transformations over the identity |
 | Dimension | Total dimension dim B + dim G |
-| Classification | Use smooth transition cocycles modulo change of sections and refinement. On CW bases the topological classification uses [B01](DIMENSIONS.md) |
+| Classification | Use smooth transition cocycles modulo change of sections and refinement. On CW bases the topological classification uses [B01](DIMENSIONS.md). Over a manifold every continuous principal G-bundle is isomorphic to a smooth one, and smooth bundles that are continuously isomorphic are smoothly isomorphic, so the two classifications agree |
 | Realization | An action on F gives the associated bundle P ×ᴳ F |
 
 **G** Families of torsors define the smooth classifying stack. **T** A representation gives an associated vector bundle compatibly with tensor products. **Cn** Invariant functions descend to the base. **Sch** Descent retains gauge automorphisms.
@@ -100,6 +102,8 @@ Möbius band as a disk bundle · [T08](FAMILIES_01_15.md#t08) · [T04](FAMILIES_
 
 Principal connections · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_30.md#t23)
 
+**Range.** In general a connection on a smooth fiber bundle [L17](OBJECTS_04_BUNDLES.md#l17), or on any surjective submersion π: E → B, is a smooth subbundle H of TE with TE = H ⊕ ker dπ. Maps are bundle maps whose differential preserves H, and sameness is an isomorphism of this kind. Two connections differ by a section over E of Hom(π*TB, ker dπ). The curvature, the vertical part of the bracket of two lifted vector fields, vanishes exactly when H is integrable. A curve in B lifts for a short time through each point over its start. H is complete if every lift exists as long as the curve. This holds on bundles with compact fibers, for principal connections and for linear connections on vector bundles. It fails for dy = y² dx on ℝ × ℝ → ℝ, where the lift through (0,1) is y = 1/(1−x). Transport along whole curves needs completeness, which Ehresmann's definition includes. Flat complete connections with fiber F over a connected B correspond to homomorphisms π₁(B) → Diff(F) up to conjugation. The table takes principal connections, the G-invariant H on [L18](OBJECTS_04_BUNDLES.md#l18).
+
 | Principle | Model under review |
 |---|---|
 | Structure | A G-equivariant horizontal complement to vertical vectors on L18. Maps preserve the connection. Fix the principal bundle when comparing gauges |
@@ -112,4 +116,4 @@ Principal connections · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_30.md
 
 **Check.** On a trivial U(1)-bundle over a circle of period 2π use ∇=d+i a dθ with constant real a. Curvature vanishes, yet transport around the positive generator equals exp(−2πi a). Gauge classes therefore see a modulo integers. This models a gauge field without imposing field equations.
 
-**Evidence.** See Husemoller, *Fibre Bundles*, on local triviality and classification, Lee, *Introduction to Smooth Manifolds*, Chs. 3, 10–11 and 22, Milnor–Stasheff, *Characteristic Classes*, §4, and Kobayashi–Nomizu, *Foundations of Differential Geometry* I, Ch. II. Flat Betti data here do not address étale comparison or the classification of curved connections.
+**Evidence.** See Husemoller, *Fibre Bundles*, on local triviality and classification, Lee, *Introduction to Smooth Manifolds*, Chs. 3, 10–11 and 22, Milnor–Stasheff, *Characteristic Classes*, §4, and Kobayashi–Nomizu, *Foundations of Differential Geometry* I, Ch. II. Steenrod, *The Topology of Fibre Bundles* (1951), treats topological bundles with structure group. For connections without structure group see Ehresmann, *Les connexions infinitésimales dans un espace fibré différentiable* (1950), Kolář, Michor and Slovák, *Natural Operations in Differential Geometry* (1993), and del Hoyo, [Complete connections on fiber bundles](https://arxiv.org/abs/1512.03847), who proves that every smooth fiber bundle has a complete one. Müller and Wockel, [Equivalences of smooth and continuous principal bundles with infinite-dimensional structure group](https://arxiv.org/abs/math/0604142), compare smooth and continuous principal bundles. Flat Betti data here do not address étale comparison or the classification of curved connections.

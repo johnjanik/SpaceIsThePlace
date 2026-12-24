@@ -53,7 +53,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | Q08-002 | [PH02](../../CLASSIFIERS_08_CLASSICAL.md#ph02) | 70H05 53D05 | Hamiltonian systems on T*Q with the canonical form, Q a smooth manifold of dimension n | ET03.forget-structure → L20 | resolved |
 | Q08-002 | [PH35](../../CLASSIFIERS_08_CLASSICAL.md#ph35) | 53D17 70H05 | Lie–Poisson bracket on the dual of so(3), identified with ℝ³ by an invariant inner product | ET01.instance-of → N17 | resolved |
 | Q08-003 | [PH03](../../CLASSIFIERS_08_CLASSICAL.md#ph03) | 70S05 58A20 | Real scalar solutions of one mass on a globally hyperbolic spacetime with compact Cauchy slices | ET07.choose-model → PH02 | resolved |
-| Q08-004 | [PH04](../../CLASSIFIERS_08_CLASSICAL.md#ph04) | 80A10 53D10 | Simple thermodynamic system at fixed particle number, energy representation, smooth branch of U(S,V) | ET01.instance-of → N06 | ambiguous |
+| Q08-004 | [PH04](../../CLASSIFIERS_08_CLASSICAL.md#ph04) | 80A10 53D10 | Simple thermodynamic system at fixed particle number, energy representation, smooth branch of U(S,V) | ET01.instance-of → N06 | resolved |
 | Q08-005 | [PH05](../../CLASSIFIERS_08_CLASSICAL.md#ph05) | 82B05 62B11 | Canonical ensemble on finitely many states with real energies, β any real number, Boltzmann constant one | ET08.embedding → I09 | resolved |
 | Q08-006 | [PH06](../../CLASSIFIERS_08_CLASSICAL.md#ph06) | 83A05 22E43 53B30 | Flat ℝ⁴ with signature (−,+,+,+) and c = 1, with its Lorentz and Poincaré groups | ET01.instance-of → G12 | resolved |
 | Q08-007 | [PH07](../../CLASSIFIERS_08_CLASSICAL.md#ph07) | 83C05 53C27 | Einstein equations on oriented time-oriented Lorentzian four-manifolds, with spin structures where they exist | ET08.reduces-structure → CL05 | resolved |
@@ -120,7 +120,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | X08-013 | [SX15](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx15) | 55R35 55R25 55R40 | Complex vector bundles of rank n ≥ 1 on CW complexes, BU(n) as colimit of Grassmannians | ET05.stabilizes-to → SX18 | resolved |
 | X08-014 | [SX16](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx16) | 55R35 55R15 20B30 | Covers with n sheets of a connected CW complex, total space allowed to be disconnected | ET03.functor → CL02 | resolved |
-| X08-015 | [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | 55R35 57R15 57R20 | Oriented real vector bundles of rank n ≥ 3 on connected CW complexes and their spin structures | ET07.limit → D04 | partial |
+| X08-015 | [SX17](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx17) | 55R35 57R15 57R20 | Oriented real vector bundles of rank n ≥ 3 on connected CW complexes and their spin structures | ET07.limit → D04 | resolved |
 | X08-050 | [SX18](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx18) | 55R45 55N15 | Reduced complex and real topological K-theory on finite pointed CW complexes | ET01.instance-of → D07 | resolved |
 | X08-052 | [SX19](../../SUPPLEMENTAL_08_TOPOLOGY.md#sx19) | 17A75 17A35 | Finite-dimensional real algebras with unit and a positive definite multiplicative quadratic norm | ET12.reconstructs → SG09 | resolved |
 

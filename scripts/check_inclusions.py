@@ -30,6 +30,10 @@ def add(P, R, a=-1, inv=lambda q: 1 / q, norm=lambda q: q):
     return w, norm(s * (x - w) - y)
 
 
+# The one translation that the page draws, as it is written there.
+FORMULA = {"(0, 0)": "(x, y) ↦ (−1/x, y/x²)"}
+
+
 def translate(T, P, inv=lambda q: 1 / q, norm=lambda q: q):
     """The formulas of the page, away from the points where a denominator vanishes."""
     (x, y), t = P, T[0]
@@ -69,6 +73,10 @@ def worked_curve():
             X, ratio = translate((e, 0), (x, Q(1)))                 # y enters linearly, so y = 1 gives the factor
             check(X == f(x) / (x - e) ** 2 - x - e and ratio == -(X - e) / (x - e), f"translation by ({e}, 0) is the group law")
             check(f(x) * ratio ** 2 == f(X), f"translation by ({e}, 0) stays on E")
+    for T in POINTS[1:]:
+        if label(T) in FORMULA:
+            right = FORMULA[label(T)].split(" ↦ ")[1].replace("−", "-").replace("²", "**2")
+            check(all(eval(right, {"x": x, "y": Q(3)}) == translate(T, (x, Q(3))) for x in map(Q, (2, 3, 5, 7))), f"the written formula for the translation by {label(T)}")
     # The same at every point modulo several primes, with a separate addition.
     for p in (13, 17, 29):
         inv, norm = (lambda q: pow(int(q) % p, -1, p)), (lambda q: int(q) % p)
@@ -228,6 +236,19 @@ def curve_without_real_points():
     check(add(q, minus, -1, Gauss.inverse) == (Gauss(-1), Gauss(0)), "Q − Q̄ = (−1, 0)")
 
 
+def jacobian_of_D():
+    """D is w² = −z⁴ − 4. The Jacobian of w² = az⁴ + bz³ + cz² + dz + e is y² = x³ − 27Ix − 27J with the invariants I and J of the quartic."""
+    a, b, c, d, e = -1, 0, 0, 0, -4
+    I, J = 12 * a * e - 3 * b * d + c * c, 72 * a * c * e + 9 * b * c * d - 27 * a * d * d - 27 * e * b * b - 2 * c ** 3
+    check((I, J) == (48, 0) and 27 * I == 6 ** 4, "the Jacobian of D is y² = x³ − 1296x, and x = 36x′, y = 216y′ turns it into E")
+    # Over a finite field D has a point, so D and its Jacobian have equally many points there. Count both.
+    for p in (3, 5, 7, 11, 13, 17):
+        cube = lambda k: 1 + sum((y * y - x ** 3 - k * x) % p == 0 for x in range(p) for y in range(p))
+        there = sum((u * t - z * z) % p == 0 and (w * w + u * u + 4 * t * t) % p == 0 for t, u, z, w in product(range(p), repeat=4)) - 1
+        check(there == (p - 1) * cube(-1), f"D and E have equally many points modulo {p}")
+        check(p != 5 or there != (p - 1) * cube(1), "y² = x³ + x has another number of points modulo 5")
+
+
 def genus():
     plane = lambda d: (d - 1) * (d - 2) // 2
     space = lambda d, e: d * e * (d + e - 4) // 2 + 1
@@ -245,6 +266,7 @@ if __name__ == "__main__":
     worked_curve()
     descent()
     curve_without_real_points()
+    jacobian_of_D()
     genus()
     infinite_order()
-    print("OK: four rational points, translations, 2 and 8 automorphisms, rank 0 by descent, D without real points and its map to E over ℚ(i), a point of infinite order on y² = x³ − 2")
+    print("OK: four rational points, translations, 2 and 8 automorphisms, rank 0 by descent, D without real points, its map to E over ℚ(i) and its Jacobian E, a point of infinite order on y² = x³ − 2")

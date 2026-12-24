@@ -529,6 +529,16 @@ def turn(cmp, over):
 def loop(cmp):
     cmp["links"].append(dict(link(cmp, "scheme"), over="loop", result="curves", slots={"smaller": "schemes", "larger": "curves"}, **{"from": "schemes", "to": "curves"}))
 
+def between(cmp):
+    """One more class between the curves and the schemes, which the order leaves out."""
+    cmp["classes"]["mid"] = dict(cmp["classes"]["curves"], label="mid")
+    cmp["classes"]["curves"]["on"] = "mid"
+    for e in cmp["examples"]:
+        e["in"]["mid"] = True
+
+evidence_case("a class of the order's middle left out", between, "the order leaves out a class between two of its classes", NEST)
+evidence_case("a class without a name", lambda a: a["classes"]["curves"].pop("label"), "curves has no name or no explanation", NEST)
+evidence_case("an overlap without a name", lambda a: a["overlaps"][1].pop("label"), "open has no name", NEST)
 evidence_case("a reversed inclusion", lambda a: turn(a, "genus"), "CLM-0341 is about genus-one, curves, not curves, genus-one", NEST)
 evidence_case("a containment cycle", loop, "the inclusions run in a circle through", NEST)
 evidence_case("a full subcategory nobody claimed", lambda a: link(a, "genus").update(steps=["ET01.full-subcategory-of"]),
@@ -563,10 +573,18 @@ evidence_case("curves with an origin drawn into the universe", lambda a: a["layo
 evidence_case("an origin on a scheme", lambda a: a["stops"][4].update(origin="kept", toggle="forget"), "nothing in the universe has an origin", NEST)
 evidence_case("a link without its answers", lambda a: a["stops"][4].pop("path"), "a link, and only a link, says what it keeps", NEST)
 evidence_case("a stop on another claim", lambda a: a["stops"][8].update(claims=["CLM-0344"]), "stop open: must rest on CLM-0345", NEST)
+evidence_case("a line of the order written twice", lambda a: a["order"].append(["genus-one", "curves"]), "the order repeats a line", NEST)
+evidence_case("a step without its limit", lambda a: a["stops"][4].pop("limit"), "stop genus: a text is missing", NEST)
+evidence_case("an open overlap drawn as an order", lambda a: a["stops"][8].update(picture="order"), "stop open: a link or an overlap, and nothing else, is drawn as regions", NEST)
+evidence_case("a translation without a formula", lambda a: a["worked"].update(shift="(1, 0)"), "no formula is written for the translation by (1, 0)", NEST)
 evidence_case("inclusions accepted without a reviewer", lambda a: a.update(status="accepted"), "inclusions inclusions: only a named reviewer lifts the preview status", NEST)
 case("evidence: a claim with the wrong number of automorphisms", claims_change(lambda c: c["CLM-0349"].update(value="4")), "CLM-0349 says 4, the calculation gives 8")
 case("evidence: a claim with a rational point too few", claims_change(lambda c: c["CLM-0346"].update(value="O, (0, 0), (1, 0)")), "CLM-0346 says O, (0, 0), (1, 0), the calculation gives")
 case("evidence: a full functor that forgets structure", claims_change(lambda c: c["CLM-0338"].update(value="true")), "forgets structure when it is faithful and not full")
+case("evidence: a functor that misses a curve and reaches all", claims_change(lambda c: c["CLM-0340"].update(value="true")), "forget-origin misses D, so it is not essentially surjective")
+case("evidence: a functor that tells isomorphic curves apart", claims_change(lambda c: c["CLM-0339"].update(value="false")), "the step says that pairs with isomorphic curves are isomorphic")
+case("evidence: a fact that is neither true nor false", claims_change(lambda c: c["CLM-0339"].update(value="yes")), "each fact about forget-origin is true or false")
+case("evidence: a translation with another formula", claims_change(lambda c: c["CLM-0347"].update(value="(x, y) ↦ (1/x, y/x²)")), "CLM-0347 says (x, y) ↦ (1/x, y/x²), the calculation gives (x, y) ↦ (−1/x, y/x²)")
 case("evidence: an open question declared settled", claims_change(lambda c: c["CLM-0345"].update(mathStatus="established")), "a decided overlap needs a joint witness")
 
 def fill_dyn(d):

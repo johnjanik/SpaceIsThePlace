@@ -57,7 +57,7 @@ Every value names the claim that states it. The claims are proposals until a per
 
 ## What kind of object is E
 
-On the E01 card press **What kind of object is E?**. The scaffold makes room for a picture with three kinds of arrow. A dotted line says that something belongs to a class. A thin arrow with a hook says that one class lies inside another. The double arrow forgets the origin O, and it is the only step that changes the object. The switch **O is marked / O is forgotten** sits at the top of the card and on the stage. Without the mark the curve has more automorphisms, and its classes grow around it: genus one, smooth projective curves, finite type, schemes. Two steps show overlaps. Nobody knows whether the second one is empty, so it has a question mark. **order** draws the same classes as a diagram without repeated lines. Sizes and distances mean nothing.
+On the E01 card press **What kind of object is E?**. The scaffold makes room for a picture with three kinds of arrow. A dotted line says that something belongs to a class. A thin arrow with a hook says that one class lies inside another. The double arrow forgets the origin O, and it is the only step that changes the object. The switch **O is marked / O is forgotten** sits at the top of the card and on the stage. Without the mark the worked curve y² = x³ − x has eight automorphisms over ℚ, with the mark two. The classes of the bare curve grow around it: genus one, smooth projective curves, finite type, schemes. Two steps show overlaps. Nobody knows whether the second one is empty, so it has a question mark. **order** draws the same classes as a diagram without repeated lines. Sizes and distances mean nothing.
 
     http://localhost:8082/#anchor=E01&compare=inclusions&observe=forget
 

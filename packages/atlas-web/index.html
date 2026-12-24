@@ -24,10 +24,13 @@ header .sub{color:var(--muted);font-size:12px}
 #side{position:absolute;right:0;top:0;bottom:0;width:330px;z-index:5;border-left:1px solid var(--line);background:var(--panel);
   overflow-y:auto;padding:13px 15px;display:flex;flex-direction:column;gap:13px}
 @media (max-width:760px){#side{width:min(330px,85vw)}}
+.upright{display:none}
+@media (max-width:480px){#insp .upright{display:block;margin:6px 0}}
 h2{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .group{display:flex;flex-direction:column;gap:6px}
 input,select{font:inherit;font-size:13px;color:var(--ink);background:#1c2330;border:1px solid var(--line);border-radius:7px;padding:6px 8px;width:100%}
 input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#insp:focus{outline:0}
 button{font:inherit;font-size:13px;color:var(--ink);background:#20273270;border:1px solid var(--line);border-radius:7px;padding:6px 12px;cursor:pointer}
 button:hover{border-color:var(--accent)}
 button.on{border-color:var(--accent);background:#20304a}
@@ -52,7 +55,7 @@ label.opt span{flex:1;text-align:left}
 #insp .ref{color:var(--muted);font-size:11px}
 #insp .xoff{color:#e08a97;font-size:11.5px}
 .trail{display:flex;gap:8px;align-items:center;justify-content:space-between;background:#1b2436;border:1px solid #2f4266;border-radius:8px;padding:6px 8px;margin-bottom:10px;font-size:12px}
-.trail button{flex:0 0 auto;border-color:var(--accent)}
+.trail button{flex:0 0 auto;max-width:65%;border-color:var(--accent)}
 .xoffer{margin:9px 0;display:flex;flex-direction:column;gap:3px;align-items:flex-start}
 .xoffer button{border-color:var(--accent);background:#20304a}
 .xoffer button:disabled{border-color:var(--line);background:none;color:var(--muted);cursor:not-allowed}
@@ -207,7 +210,7 @@ label.opt span{flex:1;text-align:left}
       <label class="opt"><input type="checkbox" id="acceptedOnly"><span>Count accepted claims only</span></label>
       <div class="note" id="evidenceNote">Proposed crossings and comparisons cite reviewed claims that no person has accepted yet.</div>
     </div>
-    <div class="group">
+    <div class="group" id="secLegend">
       <h2>Legend</h2>
       <div class="legend">
         Floors: typed-dimension values, rank spacing, labels carry the truth.<br>

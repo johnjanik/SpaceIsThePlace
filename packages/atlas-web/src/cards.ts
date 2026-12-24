@@ -23,6 +23,7 @@ export function labelSprite(text: string, px = 44, color = '#f3d9a0', h = 0.07):
   g.textAlign = 'center';
   g.textBaseline = 'middle';
   g.lineWidth = 10;
+  g.lineJoin = 'round'; // a sharp corner would leave spikes at M, N and v
   g.strokeStyle = 'rgba(10,13,18,0.9)';
   g.fillStyle = color;
   g.strokeText(text, c.width / 2, c.height / 2);

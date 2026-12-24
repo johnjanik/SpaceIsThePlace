@@ -161,9 +161,11 @@ export function decodeNav(data: AtlasData, text: string): { nav: NavState; probl
     /* An unusable crossing must not strand the reader at its far end. */
     if (nav.crossing === null) nav.focus = nav.anchor;
   } else if (nav.focus !== null && !nav.focus.startsWith('floor:')) nav.anchor = nav.focus;
-  if (cmp !== undefined && nav.crossing === null) {
+  if (cmp !== undefined && nav.crossing !== null) problems.push('This link names a crossing and a comparison. Only the crossing opens.');
+  else if (cmp !== undefined) {
     const step = compareAt(data, nav, cmp, got.get('observe'));
     if (step.problem) problems.push(step.problem);
+    else if ((VIEWS as readonly string[]).includes(view ?? '') && step.nav.view !== view) problems.push(`This comparison opens in the ${step.nav.view} view.`);
     nav = step.nav;
   }
   return { nav, problems };

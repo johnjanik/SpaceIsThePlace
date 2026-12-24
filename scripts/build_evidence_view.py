@@ -433,6 +433,10 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     for k, c in classes.items():
         need(c["kind"] in ("universe", "predicate", "groupoid") and ("on" in c) == (c["kind"] == "predicate"), f"{ctx}: {k} has the wrong kind")
         need("on" not in c or classes.get(c["on"], {}).get("kind") in ("universe", "predicate"), f"{ctx}: {k} is a property of nothing in the universe")
+    for k, x in [*classes.items(), *((e["id"], e) for e in cmp["examples"])]:
+        need(x.get("label") and x.get("text"), f"{ctx}: {k} has no name or no explanation")
+    for x in [*cmp["links"], *cmp["overlaps"]]:
+        need(x.get("label"), f"{ctx}: {x.get('over') or x.get('id')} has no name")
     inside = {k for k, c in classes.items() if c["kind"] != "groupoid"}
 
     def states(i, at, predicate, domain, ref=None):
@@ -470,7 +474,10 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
             facts = fun["facts"]
             need(slots["functor"] == fun["name"] and list(facts) == ["faithful-on", "full-on", "essentially-injective-on", "essentially-surjective-on"] and l["witness"] == list(facts.values()), f"{at}: the witness must state the four facts about {fun['name']}")
             value = {p: states(i, at, p, {"functor": slots["functor"]}, claims.get(i, {}).get("subject", {}).get("ref"))["value"] for p, i in facts.items()}
+            need(set(value.values()) <= {"true", "false"}, f"{at}: each fact about {fun['name']} is true or false")
             need(value["faithful-on"] == "true" and value["full-on"] == "false", f"{at}: a functor forgets structure when it is faithful and not full")
+            need(value["essentially-injective-on"] == "true", f"{at}: the step says that pairs with isomorphic curves are isomorphic")
+            need(value["essentially-surjective-on"] == "false", f"{at}: {fun['name']} misses {fun['misses']}, so it is not essentially surjective")
         else:
             need(kind in STATES_INCLUSION, f"{at}: {kind} draws no link here")
             need((slots["smaller"], slots["larger"], l["result"]) == (l["from"], l["to"], l["to"]), f"{at}: ends differ from its slots")
@@ -521,6 +528,8 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     # The order: verified inclusions without their transitive duplicates, and a place for every overlap of two classes in it.
     order = [tuple(p) for p in cmp["order"]]
     nodes = {n for p in order for n in p}
+    need(len(set(order)) == len(order), f"{ctx}: the order repeats a line")
+    need({classes[k]["on"] for k in nodes & inside if "on" in classes[k]} <= nodes, f"{ctx}: the order leaves out a class between two of its classes")
     known += [(i, o[k]) for i, o in decided.items() for k in ("first", "second")]
     need(nodes <= inside | set(decided), f"{ctx}: {', '.join(sorted(nodes - inside - set(decided)))} has no place in the order")
     need({n for p in pairs for n in p} | set(decided) <= nodes, f"{ctx}: the order leaves out a class")
@@ -558,10 +567,11 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     need((worked["a"], equation) == (-1, "y² = x³ − x"), f"{ctx}: the calculation covers y² = x³ − x only")
     points, kept, free = [calc.label(P) for P in calc.POINTS], *calc.automorphisms()
     need(worked["shift"] in points[1:], f"{ctx}: {worked['shift']} is no rational point other than O")
-    for key, predicate, domain, value in (("pointsClaim", "rational-points", {}, ", ".join(points)), ("shiftClaim", "translation", {"point": worked["shift"]}, None),
+    need(worked["shift"] in calc.FORMULA, f"{ctx}: no formula is written for the translation by {worked['shift']}")
+    for key, predicate, domain, value in (("pointsClaim", "rational-points", {}, ", ".join(points)), ("shiftClaim", "translation", {"point": worked["shift"]}, calc.FORMULA[worked["shift"]]),
                                           ("kept", "automorphism-order", {"base": "ℚ", "origin": "kept"}, str(kept)), ("free", "automorphism-order", {"base": "ℚ", "origin": "free"}, str(free))):
         c = states(worked[key], f"{ctx} worked curve", predicate, {"example": equation, **domain})
-        need(value is None or c["value"] == value, f"{ctx} worked curve: {worked[key]} says {c['value']}, the calculation gives {value}")
+        need(c["value"] == value, f"{ctx} worked curve: {worked[key]} says {c['value']}, the calculation gives {value}")
         cite([worked[key]], ctx)
     worked.update(points=points, moves=calc.permutation(calc.POINTS[points.index(worked["shift"])]), counts={"kept": kept, "free": free})
 
@@ -573,6 +583,8 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     for s in cmp["stops"]:
         at = f"{ctx} stop {s['id']}"
         need(s["picture"] in ("regions", "curve", "order") and s["origin"] in ("kept", "gone"), f"{at}: unknown picture")
+        need((s["picture"] == "regions") == ("links" in s or "overlap" in s), f"{at}: a link or an overlap, and nothing else, is drawn as regions")
+        need(all(s.get(k) for k in ("group", "short", "label", "says", "limit")), f"{at}: a text is missing")
         need(s["toggle"] in stops and stops[s["toggle"]]["origin"] != s["origin"], f"{at}: its switch must change the origin")
         rest = list(dict.fromkeys(i for k in s["links"] for i in by[k]["witness"])) if "links" in s else [overlaps[s["overlap"]]["claim"]] if "overlap" in s \
             else [l["witness"][0] for l in links if l["steps"][0] in STATES_INCLUSION] + [o["claim"] for o in decided.values()] if s["picture"] == "order" \

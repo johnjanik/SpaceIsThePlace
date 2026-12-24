@@ -30,7 +30,7 @@ import {
   TubeGeometry,
   Vector3,
 } from 'three';
-import { addHalfPoint, arrowKind, className, realPieces, type InclusionSet, type InclusionView, type PlanePoint } from '@atlas/core';
+import { arrowKind, className, realPieces, type InclusionSet, type InclusionView, type PlanePoint } from '@atlas/core';
 import { nodeCardTexture } from './cards';
 import { clearGroup, pathLabel } from './crossing-layer';
 
@@ -129,16 +129,22 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
     rail.add(chip);
     return chip;
   });
+  /* The regions are the widest picture. A hidden bar spans them on every step, so all steps are framed alike. */
+  const [left, right] = [Math.min(...Object.values(boxes).map((r) => r[0])) - 5, Math.max(...Object.values(boxes).map((r) => r[2])) + 5];
+  const span = new Mesh(new BoxGeometry((right - left) * MM, 0.001, 0.001), new MeshBasicMaterial({ visible: false }));
+  span.position.set(((left + right) / 2) * MM, -0.4, 0);
+  rail.add(span);
   const picks: Object3D[] = [...chips];
   /* The origin has a switch of its own. Its text says what is, and a click changes it. */
   const lever = new Mesh(new BoxGeometry(0.21, 0.046, 0.01), new MeshStandardMaterial({ color: 0x20273a }));
   lever.position.set(-0.545, 0.345, 0);
-  const leverText = { kept: pathLabel('◉ O is marked', 0.028, '#ffffff'), gone: pathLabel('○ O is forgotten', 0.028, '#c9d4ea') };
+  const leverText = { kept: pathLabel('O is marked', 0.028, '#ffffff'), gone: pathLabel('O is forgotten', 0.028, '#c9d4ea') };
   for (const sp of Object.values(leverText)) {
     sp.position.z = 0.007;
     lever.add(sp);
   }
   rail.add(lever);
+  lever.userData.origin = true;
   picks.push(lever);
   const hit = <T extends Object3D>(o: T, stop: string | undefined): T => {
     if (stop) {
@@ -162,7 +168,7 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
   }
   /* The tile stands low on its plate, so that the dotted line up to the name of the class has room. */
   const tileAt = at((boxes[member.to][0] + boxes[member.to][2]) / 2, boxes[member.to][1] + 88, 0.03);
-  const tile = new Mesh(new BoxGeometry(0.075, 0.03, 0.05), new MeshStandardMaterial({ color: AMBER }));
+  const tile = new Mesh(new BoxGeometry(0.075, 0.03, 0.05), new MeshStandardMaterial({ color: AMBER, transparent: true }));
   tile.position.copy(tileAt);
   pictures.regions.add(hit(tile, stopOf(member.over)));
   const origin = new Group();
@@ -177,6 +183,8 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
     const m = ball(own ? 0.0125 : 0.009, own ? AMBER : 0xd6dcea);
     const home = Object.keys(boxes).filter((k) => set.examples.find((e) => e.id === id)!.in[k]).map(depth);
     m.position.copy(at(x, y, Math.max(...home) + 0.012));
+    /* Said once at birth: a compiled material takes no notice of a later change. */
+    if (own) (m.material as MeshStandardMaterial).transparent = true;
     const name = pathLabel(set.examples.find((e) => e.id === id)!.label, 0.032, own ? '#f3d9a0' : '#e8eaf0');
     /* In the lowest band the names stand beside their points, clear of the borders. */
     if (y < -100) name.position.set(0.012 + name.scale.x / 2, 0, 0.004);
@@ -229,10 +237,8 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
     m.add(text);
     pictures.curve.add(m);
   }
-  const samples = [oval[20], oval[70], branch[30]];
-  const jumpers = samples.map(() => ball(0.009, TEAL));
   const marker = ring(0.024, 0.0028, 0xffffff);
-  pictures.curve.add(...jumpers, marker);
+  pictures.curve.add(marker);
   const maps = new Group();
   pictures.curve.add(maps);
 
@@ -326,7 +332,7 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
       look.transparent = true;
       look.opacity = kept ? 1 : 0.35;
     }
-    say(dynamic, 'dotted: is one of · double: forgets the origin · hooked: lies inside · sizes and distances mean nothing', 0.024, '#98a2b3', new Vector3(0, -0.334, 0));
+    say(dynamic, 'white frame: the class of this step · dotted: is one of · double: forgets the origin · hooked: lies inside · sizes and distances mean nothing', 0.024, '#98a2b3', new Vector3(0, -0.334, 0));
 
     arrows = [];
     const quiet = !!over;
@@ -338,13 +344,14 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
         const pair = l.from === set.anchor;
         if (quiet && !pair) continue;
         const b = boxes[l.to];
-        const [a, c, sign] = pair
-          ? [tileAt.clone().add(new Vector3(-0.014, 0.022, 0.01)), at((p[0] + p[2]) / 2 - 14, p[3] - 48, 0.012), at((p[0] + p[2]) / 2 - 36, (tileAt.y / MM + 22 + p[3] - 48) / 2, 0.012)]
-          : [dots.get(set.worked.example)!.position.clone().add(new Vector3(-0.009, 0.013, 0)), at(b[0] + 100, b[3] - 30, depth(l.to) + 0.006), at((spots[set.worked.example][0] + b[0] + 100) / 2 + 12, (spots[set.worked.example][1] + b[3] - 30) / 2 + 18, depth(l.to) + 0.01)];
+        const [a, c] = pair
+          ? [tileAt.clone().add(new Vector3(-0.028, 0.015, 0.026)), at((p[0] + p[2]) / 2 - 14, p[3] - 48, 0.012)]
+          : [dots.get(set.worked.example)!.position.clone().add(new Vector3(-0.009, 0.013, 0)), at(b[0] + 100, b[3] - 30, depth(l.to) + 0.006)];
         const line = new Line(new BufferGeometry().setFromPoints([a, c]), new LineDashedMaterial({ color: l.verdict.ok ? 0xd5c8f0 : OFF, dashSize: 0.004, gapSize: 0.005 }));
         line.computeLineDistances();
         dynamic.add(line);
-        say(dynamic, '∈', 0.034, l.verdict.ok ? (lit ? '#ffffff' : '#d5c8f0') : '#98a2b3', sign);
+        /* The open side of the sign faces the name of the class above it. Beside the curve the hook stands too close for a second sign. */
+        if (pair) say(dynamic, '∈', 0.034, l.verdict.ok ? (lit ? '#ffffff' : '#d5c8f0') : '#98a2b3', at((p[0] + p[2]) / 2 - 52, (tileAt.y / MM + 22 + p[3] - 48) / 2, 0.012)).material.rotation = Math.PI / 2;
         arrows.push({ over: l.over, look: 'dotted', lit, ok: l.verdict.ok });
       } else if (l.arrow === 'forget') continue; // it leads from class to class, and the order draws it
       else if (l.arrow === 'value') {
@@ -364,11 +371,12 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
       const box = boxes[over.second];
       const z = depth(over.second);
       const plate = slab(over.second, TEAL, 0.2);
-      dynamic.add(plate, border(box, z + 0.0015, TEAL, true));
+      dynamic.add(plate, border(box, z + 0.0015, v.verdict.ok ? TEAL : OFF, v.verdict.ok));
+      regions.push({ id: over.second, solid: v.verdict.ok });
       const own = at(box[2] - 10, over.open ? box[1] + 18 : box[3] - 18, z + 0.01);
       say(dynamic, className(set, over.second), 0.026, '#a9ece6', own, -1);
       const cut = common(boxes[over.first], box);
-      if (over.open) {
+      if (over.open && v.verdict.ok) {
         const hatch: Vector3[] = [];
         const [x0, y0, x1, y1] = cut;
         for (let c = x0 + y0; c < x1 + y1; c += 13) hatch.push(at(Math.max(x0, c - y1), Math.min(y1, c - x0), z + 0.002), at(Math.min(x1, c - y0), Math.max(y0, c - x1), z + 0.002));
@@ -376,9 +384,10 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
         say(dynamic, '?', 0.055, '#ffe39a', at((x0 + x1) / 2, (y0 + y1) / 2, z + 0.012));
       }
     }
-    for (const [id, m] of dots) m.visible = v.shown.includes(id);
+    /* Where the four cases are not verified, their examples have no place to stand. */
+    const cases = over && !v.verdict.ok ? [over.both, over.firstOnly, over.secondOnly, over.neither] : [];
+    for (const [id, m] of dots) m.visible = v.shown.includes(id) && !cases.includes(id);
     dots.get(set.worked.example)!.visible = !kept || reducedMotion();
-    (tile.material as MeshStandardMaterial).transparent = !kept;
     (tile.material as MeshStandardMaterial).opacity = kept ? 1 : 0.35;
   }
 
@@ -386,7 +395,9 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
     clearGroup(maps);
     const kept = v.stop.origin === 'kept';
     const w = set.worked;
-    const count = kept ? w.counts.kept : w.counts.free;
+    say(maps, `The real points of ${set.examples.find((e) => e.id === w.example)!.text}. The origin O is at infinity, and the plane is bent to show it.`, 0.026, '#98a2b3', new Vector3(0.2, -0.317, 0));
+    /* The maps and their number are what the claims state. Without them the curve stands alone. */
+    if (!v.verdict.ok) return;
     if (kept) {
       for (const p of [oval[24], branch[18], branch[41]]) {
         const a = bend(p);
@@ -409,9 +420,8 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
       });
       say(maps, v.map, 0.04, '#cfdcff', new Vector3(0.28, 0.036, 0.02));
     }
-    say(maps, `${count} automorphisms over ℚ` + (kept ? ' keep O' : ''), 0.034, '#8fb3ff', new Vector3(0.28, -0.04, 0.02));
-    say(maps, 'O is the point at infinity. The plane is bent to bring it into view.', 0.026, '#98a2b3', new Vector3(0, -0.317, 0));
-    jumpers.forEach((m) => { m.visible = !kept; });
+    say(maps, kept ? `${w.counts.kept} automorphisms over ℚ keep O` : `${w.counts.free} automorphisms over ℚ, ${w.counts.free - w.counts.kept} move O`, 0.034, '#8fb3ff', new Vector3(0.28, -0.04, 0.02));
+    say(maps, kept ? 'this one and the identity' : `this one sends O to ${w.points[w.moves[0]]}`, 0.028, '#8fb3ff', new Vector3(0.28, -0.084, 0.02));
   }
   const strokes = new Group();
   orderGroup.add(strokes);
@@ -430,7 +440,7 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
       lines++;
       const mid = low.clone().add(high).multiplyScalar(0.5);
       const e = set.examples.find((x) => x.id === l.outside);
-      if (!e) continue;
+      if (!e || !l.verdict.ok) continue;
       const left = b.x > a.x || (b.x === a.x && a.x < 0.2);
       const side = a.x === b.x ? 1 : left === b.y > a.y ? -1 : 1;
       const m = ball(0.0075, 0xd6dcea);
@@ -438,13 +448,21 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
       strokes.add(m);
       say(strokes, e.label, 0.03, '#e8eaf0', m.position.clone().add(new Vector3(side * 0.016, 0, 0.004)), side);
     }
+    /* The curve of the question stands in the lowest class. */
+    const lands = v.order.lines.filter((l) => l.from === set.functor.lands);
+    if (lands.every((l) => l.verdict.ok)) {
+      const m = ball(0.0125, AMBER);
+      m.position.copy(cardAt.get(set.functor.lands)!).add(new Vector3(0.155, 0, 0.004));
+      strokes.add(m);
+      say(strokes, set.examples.find((e) => e.id === set.worked.example)!.label, 0.034, '#f3d9a0', m.position.clone().add(new Vector3(0.022, 0, 0.004)), 1);
+    }
     const [a, b] = [cardAt.get(forget.from)!, cardAt.get(forget.to)!];
     const link = v.links.find((l) => l.over === forget.over)!;
     const c = new QuadraticBezierCurve3(a.clone().add(new Vector3(0.13, 0, 0.004)), a.clone().add(b).multiplyScalar(0.5).add(new Vector3(0, 0.03, 0.06)), b.clone().add(new Vector3(-0.13, 0, 0.004)));
     drawForget(strokes, c, link.verdict.ok, true);
     arrows = [{ over: link.over, look: 'double', lit: link.verdict.ok, ok: link.verdict.ok }];
     say(strokes, link.label, 0.032, '#cfdcff', a.clone().add(b).multiplyScalar(0.5).add(new Vector3(0, 0.052, 0.04)));
-    say(strokes, 'larger class above · beside each line an example that lies only in the upper class', 0.026, '#98a2b3', new Vector3(0, -0.335, 0));
+    say(strokes, 'larger class above · ' + (v.order.lines.every((l) => l.verdict.ok) ? 'beside each line an example that lies only in the upper class' : 'a dashed line is not verified'), 0.026, '#98a2b3', new Vector3(0, -0.335, 0));
   }
 
   const target = (v: InclusionView): { rect: Rect; z: number } => {
@@ -488,22 +506,15 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
         traveller.visible = along;
         if (along) traveller.position.copy(forgetCurve.getPointAt(t));
         dots.get(set.worked.example)!.visible = s.origin === 'gone' ? !along : true;
-        const dim = s.origin === 'kept' ? 0.4 : 1;
-        const m = dots.get(set.worked.example)!.material as MeshStandardMaterial;
-        m.transparent = dim < 1;
-        m.opacity = dim;
+        (dots.get(set.worked.example)!.material as MeshStandardMaterial).opacity = s.origin === 'kept' ? 0.4 : 1;
       }
       if (s.picture === 'curve') {
         const kept = s.origin === 'kept';
-        /* The translation exchanges the two real pieces, so nothing slides along the curve: a point goes out here and comes up there. */
+        /* The translation exchanges the two real pieces, so nothing slides along the curve: the ring goes out at O and comes up where O lands. There it goes out again, because no point is marked any more. */
         const half = x < 0.5;
-        const size = kept ? 1 : Math.max(0.001, Math.abs(1 - 2 * x));
+        marker.visible = kept || (current.verdict.ok && x < 1);
         marker.position.copy(spot(set.worked.points[kept || half ? 0 : set.worked.moves[0]]));
-        marker.scale.setScalar(size);
-        jumpers.forEach((m, i) => {
-          m.position.copy(bend(half ? samples[i] : addHalfPoint(set.worked.a, samples[i])));
-          m.scale.setScalar(size);
-        });
+        marker.scale.setScalar(kept ? 1 : Math.max(0.001, half ? 1 - 2 * x : Math.sin((2 * x - 1) * Math.PI)));
       }
       moving = x < 1;
     },

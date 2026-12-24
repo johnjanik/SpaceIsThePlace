@@ -1,8 +1,10 @@
 /* The classes an object lies in, and the functor that leads there from outside
    (VI01). A boundary is drawn only for a property of the objects of one common
    universe. A functor is an arrow between two worlds and never a boundary.
-   scripts/build_evidence_view.py checks the packet; inclusionProblems checks it
-   again, from the claims and with its own arithmetic. */
+   scripts/build_evidence_view.py checks the whole packet. inclusionProblems
+   checks the inclusions, the functor, the overlaps, the order, the drawing and
+   the worked curve again, with its own arithmetic. Slots, scopes and the claims
+   and texts of the steps are checked in the build only. */
 import type { AtlasData } from './types.js';
 import { claimClosure, claimVerdict, type EvidenceFilter, type Verdict } from './evidence.js';
 import type { Stop } from './observation.js';
@@ -158,18 +160,13 @@ export function realPieces(a: number, steps = 96): [PlanePoint[], PlanePoint[]] 
   ];
 }
 
-/** Adding (0, 0) on y² = x³ + ax: the third point on the line through both, with the sign of y turned. */
-export function addHalfPoint(a: number, [x, y]: PlanePoint): PlanePoint {
-  if (x === Infinity) return [0, 0];
-  if (x === 0) return [Infinity, Infinity];
-  return [a / x, (-a * y) / x ** 2];
-}
-
 /* ---------------- queries ---------------- */
 
 /** Membership, the functor, its value at one object, and inclusion. */
 export type ArrowKind = 'member' | 'forget' | 'value' | 'inside';
-const ARROW: Record<string, ArrowKind> = { 'ET01.instance-of': 'member', 'ET03.forget-structure': 'forget', 'ET03.apply-functor': 'value', 'ET01.subclass-of': 'inside' };
+/** The three inclusions, each with what its claim has to state. */
+const STATES: Record<string, string> = { 'ET01.subclass-of': 'class-inclusion', 'ET01.subcategory-of': 'subcategory', 'ET01.full-subcategory-of': 'full-subcategory' };
+const ARROW: Record<string, ArrowKind> = { 'ET01.instance-of': 'member', 'ET03.forget-structure': 'forget', 'ET03.apply-functor': 'value', ...Object.fromEntries(Object.keys(STATES).map((t) => [t, 'inside'])) };
 export const arrowKind = (l: InclusionLink): ArrowKind | undefined => ARROW[l.steps[0]];
 
 export const inclusionSet = (data: AtlasData, id: string): InclusionSet | null => {
@@ -195,9 +192,13 @@ export interface InclusionView {
   shown: string[];
   /** The translation, as its claim states it. */
   map: string;
+  /** The two numbers of automorphisms, each under the claim that states it. */
+  counts: { kept: Verdict; free: Verdict };
   /** What the functor keeps and loses, each with its claim. */
   facts: { predicate: string; yes: boolean; claim: string; verdict: Verdict }[];
   order: { nodes: { id: string; label: string; level: number }[]; lines: { from: string; to: string; outside: string | null; verdict: Verdict }[] };
+  /** Whether every claim behind the table of examples counts: the inclusions and both kinds of overlap. */
+  table: Verdict;
   verdict: Verdict;
   preview: boolean;
   claims: string[];
@@ -230,8 +231,9 @@ export function inclusions(data: AtlasData, id: string, stopId: string, filter: 
   const check = (ids: readonly string[]) => ids.map((c) => claimVerdict(view, c, filter)).find((v) => !v.ok) ?? FINE;
   const links = set.links.map((l) => ({ ...l, arrow: arrowKind(l)!, verdict: check(l.witness) }));
   const inside = links.filter((l) => l.arrow === 'inside');
+  const judge = (o: Overlap) => (o.both === null ? claimVerdict(view, o.claim, filter, 'unknown') : check([o.claim]));
   const asked = set.overlaps.find((o) => o.id === stop.overlap);
-  const overlap = asked ? { ...asked, open: asked.both === null, verdict: asked.both === null ? claimVerdict(view, asked.claim, filter, 'unknown') : check([asked.claim]) } : null;
+  const overlap = asked ? { ...asked, open: asked.both === null, verdict: judge(asked) } : null;
   const depth = (n: string): number => Math.max(0, ...set.order.filter((p) => p[0] === n).map((p) => depth(p[1]) + 1));
   const nodes = [...new Set(set.order.flat())].map((n) => ({ id: n, label: className(set, n), level: depth(n) })).sort((a, b) => a.level - b.level);
   const lines = set.order.map(([from, to]) => {
@@ -239,7 +241,8 @@ export function inclusions(data: AtlasData, id: string, stopId: string, filter: 
     const o = set.overlaps.find((k) => k.id === from || (k.second === from && k.both !== null));
     return { from, to, outside: l?.outside ?? (o && (o.id !== from ? o.neither : to === o.first ? o.firstOnly : o.secondOnly)) ?? null, verdict: l?.verdict ?? (o ? check([o.claim]) : FINE) };
   });
-  const claims = claimClosure(view, [...stop.claims, ...(stop.cites ?? []), ...set.links.flatMap((l) => l.witness), ...set.overlaps.map((o) => o.claim), set.worked.pointsClaim]);
+  /* The card shows both numbers of automorphisms at either step about maps. */
+  const claims = claimClosure(view, [...stop.claims, ...(stop.cites ?? []), ...(stop.picture === 'curve' ? [set.worked.kept, set.worked.free] : []), ...set.links.flatMap((l) => l.witness), ...set.overlaps.map((o) => o.claim), set.worked.pointsClaim]);
   return {
     set,
     stop,
@@ -248,11 +251,13 @@ export function inclusions(data: AtlasData, id: string, stopId: string, filter: 
     regions: [...inside].reverse().map((l) => ({ id: l.to, label: className(set, l.to), verdict: l.verdict }))
       .concat(inside.slice(0, 1).map((l) => ({ id: l.from, label: className(set, l.from), verdict: l.verdict }))),
     overlap,
-    shown: [...new Set([set.worked.example, ...inside.map((l) => l.outside!), ...(set.links.some((l) => l.over === stop.links?.[0] && arrowKind(l) === 'forget') ? [set.functor.misses] : []),
+    shown: [...new Set([set.worked.example, ...inside.map((l) => l.outside!), ...(stop.origin === 'gone' ? [set.functor.misses] : []),
       ...(overlap ? [overlap.both, overlap.firstOnly, overlap.secondOnly, overlap.neither].flatMap((e) => e ?? []) : [])])],
     map: view.claims[set.worked.shiftClaim]?.value ?? '',
+    counts: { kept: check([set.worked.kept]), free: check([set.worked.free]) },
     facts: Object.entries(set.functor.facts).map(([predicate, claim]) => ({ predicate, claim, yes: view.claims[claim]?.value === 'true', verdict: check([claim]) })),
     order: { nodes, lines },
+    table: [...inside.map((l) => l.verdict), ...set.overlaps.map(judge)].find((v) => !v.ok) ?? FINE,
     verdict: overlap?.verdict ?? check(stop.claims),
     preview: !set.reviewer,
     claims,
@@ -274,10 +279,11 @@ export function inclusionProblems(data: AtlasData, set: InclusionSet): string[] 
   for (const l of set.links) {
     const arrow = arrowKind(l);
     if (!arrow || l.steps.length !== 1) fail(`${l.over}: ${l.steps.join(' ')} draws no link here`);
+    else if (!l.witness.length) fail(`${l.over}: needs a witness`);
     else if (arrow === 'inside') {
       pairs.push([l.from, l.to]);
       if (!inUniverse(l.from) || !inUniverse(l.to)) fail(`${l.over}: only a property of the common universe has a boundary`);
-      if (l.witness.length !== 1 || !about(l.witness[0], 'class-inclusion', { smaller: l.from, larger: l.to })) fail(`${l.over}: no claim puts ${l.from} inside ${l.to}`);
+      if (l.witness.length !== 1 || !about(l.witness[0], STATES[l.steps[0]], { smaller: l.from, larger: l.to })) fail(`${l.over}: no claim puts ${l.from} inside ${l.to}`);
       const e = set.examples.find((s) => s.id === l.outside);
       if (!e || e.in[l.to] !== true || e.in[l.from] !== false) fail(`${l.over}: needs an example that lies only in ${l.to}`);
     } else if (arrow === 'member') {
@@ -286,8 +292,11 @@ export function inclusionProblems(data: AtlasData, set: InclusionSet): string[] 
     } else if (arrow === 'value') {
       if (l.from !== set.anchor || l.to !== set.functor.value || set.classes[l.to]) fail(`${l.over}: must be the value of ${set.functor.name} at ${set.anchor}`);
     } else if (inUniverse(l.from) || !inUniverse(l.to)) fail(`${l.over}: leads to the wrong side`);
-    else if ( (claims[set.functor.facts['faithful-on']]?.value !== 'true' || claims[set.functor.facts['full-on']]?.value !== 'false')) fail(`${l.over}: a functor forgets structure when it is faithful and not full`);
+    else if (claims[set.functor.facts['faithful-on']]?.value !== 'true' || claims[set.functor.facts['full-on']]?.value !== 'false') fail(`${l.over}: a functor forgets structure when it is faithful and not full`);
   }
+  const facts = Object.entries(set.functor.facts);
+  for (const [p, i] of facts) if (!about(i, p, { functor: set.functor.name }) || !['true', 'false'].includes(claims[i].value)) fail(`${i} does not say whether ${set.functor.name} is ${p.replace(/-on$/, '')}`);
+  if (claims[set.functor.facts['essentially-surjective-on']]?.value !== 'false') fail(`${set.functor.name} misses ${set.functor.misses}, so it is not essentially surjective`);
   const kinds = set.links.map(arrowKind);
   if (['forget', 'value'].some((k) => kinds.filter((x) => x === k).length !== 1) || kinds.filter((k) => k === 'member').length !== 2) fail('needs one functor, its value at the anchor, and one class for each of the two');
   if (hasse(pairs) === null) return [...out, `${set.id}: the inclusions run in a circle`];
@@ -312,6 +321,8 @@ export function inclusionProblems(data: AtlasData, set: InclusionSet): string[] 
 
   const { regions, examples: dots } = set.layout;
   const holds = (k: string, x: number, y: number) => { const b = regions[k]; return !!b && b[0] < x && x < b[2] && b[1] < y && y < b[3]; };
+  const missing = Object.keys(set.classes).filter((k) => !regions[k]);
+  if (missing.length) return [...out, `${set.id}: the drawing leaves out ${missing.join(', ')}`];
   for (const [a, b] of verified) if (regions[a] && !(holds(b, regions[a][0], regions[a][1]) && holds(b, regions[a][2], regions[a][3]))) fail(`the drawing puts ${a} outside of ${b}`);
   if (functor) {
     const [a, b] = [regions[functor.from], regions[set.universe]];

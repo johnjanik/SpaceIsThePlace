@@ -13,23 +13,23 @@
   "source": "docs/review/visualization/VI01_SIGNATURES.md#conventions",
   "signature": "docs/review/visualization/VI01_SIGNATURES.md",
   "check": "scripts/check_inclusions.py",
-  "text": "Naming a larger class says less about the same object. Forgetting the origin changes the object: the curve keeps all its points, and none of them is marked any more. The picture draws the two steps differently.",
+  "text": "E01 is a curve of genus one together with one chosen rational point O, its origin. The steps first forget the choice of O, and this changes the object. Then they name larger and larger classes that hold the same curve. This changes nothing and only says less about it.",
   "universe": "schemes",
   "classes": {
     "pointed": {"kind": "groupoid", "label": "curves with an origin", "text": "Pairs of a genus-one curve over ℚ and a rational point O on it. A map of pairs is an isomorphism over ℚ that carries origin to origin."},
-    "genus-one": {"kind": "predicate", "on": "curves", "label": "genus one", "text": "Smooth projective curves over ℚ with dim H¹(C, 𝒪) = 1."},
-    "rational-point": {"kind": "predicate", "on": "curves", "label": "rational point", "text": "Smooth projective curves C over ℚ with C(ℚ) not empty."},
+    "genus-one": {"kind": "predicate", "on": "curves", "label": "genus one", "text": "Smooth projective curves over ℚ of genus one, which means dim H¹(C, 𝒪) = 1. The complex points of such a curve form a torus."},
+    "rational-point": {"kind": "predicate", "on": "curves", "label": "rational point", "text": "Smooth projective curves C over ℚ with at least one point whose coordinates are rational numbers. C(ℚ) is the set of these points."},
     "rank-100": {"kind": "predicate", "on": "curves", "label": "Jacobian of rank ≥ 100", "text": "Smooth projective curves over ℚ whose Jacobian has at least 100 independent rational points of infinite order."},
-    "curves": {"kind": "predicate", "on": "schemes", "label": "smooth projective curves", "text": "Smooth projective geometrically connected schemes of dimension one over ℚ."},
-    "finite-type": {"kind": "predicate", "on": "schemes", "label": "finite type", "text": "Schemes over ℚ covered by finitely many spectra of finitely generated ℚ-algebras."},
-    "schemes": {"kind": "universe", "label": "schemes over ℚ", "text": "All schemes over ℚ with all maps over ℚ. Every class on this side is a property of these objects."}
+    "curves": {"kind": "predicate", "on": "schemes", "label": "smooth projective curves", "text": "Smooth projective schemes of dimension one over ℚ that stay connected over every larger field."},
+    "finite-type": {"kind": "predicate", "on": "schemes", "label": "finite type", "text": "Schemes over ℚ glued from finitely many pieces, each given by finitely many polynomial equations in finitely many variables."},
+    "schemes": {"kind": "universe", "label": "schemes over ℚ", "text": "All schemes over ℚ with all maps over ℚ. Every class listed here except the curves with an origin is a property of these objects."}
   },
   "examples": [
     {"id": "E", "label": "E", "text": "y² = x³ − x", "in": {"genus-one": true, "rational-point": true, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
     {"id": "D", "label": "D", "text": "ut = z², w² + u² + 4t² = 0 in ℙ³", "in": {"genus-one": true, "rational-point": false, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
     {"id": "P1", "label": "ℙ¹", "text": "the projective line", "in": {"genus-one": false, "rational-point": true, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
     {"id": "N", "label": "N", "text": "the conic x² + y² + z² = 0 in ℙ²", "in": {"genus-one": false, "rational-point": false, "rank-100": false, "curves": true, "finite-type": true, "schemes": true}},
-    {"id": "G", "label": "Γ", "text": "a curve cut from the hundredth power of y² = x³ − 2", "in": {"genus-one": false, "rank-100": true, "curves": true, "finite-type": true, "schemes": true}},
+    {"id": "G", "label": "Γ", "text": "a curve inside the product of one hundred copies of y² = x³ − 2", "in": {"genus-one": false, "rank-100": true, "curves": true, "finite-type": true, "schemes": true}},
     {"id": "A1", "label": "𝔸¹", "text": "the affine line", "in": {"curves": false, "finite-type": true, "schemes": true}},
     {"id": "Qt", "label": "Spec ℚ(t)", "text": "the generic point of the affine line", "in": {"finite-type": false, "schemes": true}}
   ],
@@ -53,7 +53,7 @@
       "steps": ["ET03.forget-structure"],
       "slots": {"functor": "forget-origin", "source": "pointed", "target": "genus-one", "variance": "covariant"},
       "result": "genus-one",
-      "scope": {"key": "isomorphisms/ℚ", "text": "A covariant functor between two groupoids over ℚ. Maps of pairs go to the same maps of curves."},
+      "scope": {"key": "isomorphisms/ℚ", "text": "A covariant functor between two ordinary groupoids. The objects are curves of genus one over ℚ, with an origin on one side and without one on the other. The maps are the isomorphisms over ℚ. A map of pairs goes to the same map of curves."},
       "witness": ["CLM-0337", "CLM-0338", "CLM-0339", "CLM-0340"]
     },
     {
@@ -161,11 +161,11 @@
     "examples": {
       "E": [55, 12],
       "D": [-70, -45],
-      "P1": [192, -45],
+      "P1": [192, -20],
       "N": [-60, -167],
       "G": [150, -125],
-      "A1": [370, -45],
-      "Qt": [555, -45]
+      "A1": [370, -20],
+      "Qt": [555, -20]
     }
   },
   "stops": [
@@ -180,16 +180,16 @@
       "label": "E with its origin",
       "claims": ["CLM-0054"],
       "says": "E01 is a pair: a smooth projective curve of genus one over ℚ, and a rational point O on it. It is one object in the class of all such pairs.",
-      "limit": "E01 stands for any curve with an origin. The drawing shows the worked example y² = x³ − x.",
+      "limit": "E01 stands for any curve with an origin. In the picture its curve is E: y² = x³ − x, and O is its point at infinity.",
       "path": {
         "same": "The curve, the point O and all maps of pairs.",
         "forgot": "Nothing. Saying which class the pair belongs to changes nothing about it.",
-        "back": "Nothing is needed.",
+        "back": "The choice of one pair. The class alone does not say which one it is.",
         "chips": [
           ["S", "kept", "a curve and a point O"],
           ["Sy", "kept", "maps that keep O"],
           ["D", "kept", "dimension 1"],
-          ["C", "kept", "one object of E04(ℚ)"],
+          ["C", "kept", "one of the curves with an origin"],
           ["R", "kept", "every realization of E01"]
         ]
       }
@@ -205,18 +205,18 @@
       "label": "Forget the origin",
       "claims": ["CLM-0337", "CLM-0338", "CLM-0339", "CLM-0340", "CLM-0054"],
       "cites": ["CLM-0350", "CLM-0351"],
-      "says": "The curve keeps all its points, O among them. Only the mark on O is gone. Different maps of pairs stay different, and pairs that are not isomorphic give curves that are not isomorphic. The curve can have more maps than the pair, and some curves of genus one have no rational point to mark.",
-      "limit": "This step changes the object. The steps after it only say less about it.",
+      "says": "The curve keeps all its points, O among them. Only the mark on O is gone. Different maps of pairs stay different. The bare curve can have further automorphisms, which move O, as the next two steps show. Pairs whose curves are isomorphic are isomorphic. The curve D has genus one and no rational point, so no pair leads to it.",
+      "limit": "This is the only step that changes the object. Naming a larger class later says less about the curve and changes nothing.",
       "path": {
-        "same": "The curve and its equation. The curve still decides the pair up to isomorphism.",
+        "same": "The curve with all its points. The curve still decides the pair up to isomorphism.",
         "forgot": "Which point is O. Adding points needs that choice.",
         "back": "A rational point of the curve. Each of them gives a pair isomorphic to the first one. The curve D has no rational point, so nothing leads back from there.",
         "chips": [
           ["S", "lost", "the marked point O"],
-          ["Sy", "gained", "maps that move O"],
+          ["Sy", "gained", "maps that move O, if there is another rational point"],
           ["D", "kept", "dimension 1"],
           ["C", "changed", "curves without a rational point join"],
-          ["R", "changed", "a complex torus without a marked zero"]
+          ["R", "changed", "the complex torus loses its zero, H¹ stays the same"]
         ]
       }
     },
@@ -229,8 +229,8 @@
       "short": "maps that keep O",
       "label": "Maps that keep the origin",
       "claims": ["CLM-0348"],
-      "says": "The worked curve has exactly two automorphisms over ℚ that keep O: the identity and (x, y) ↦ (x, −y).",
-      "limit": "The count is over ℚ. Over an algebraic closure there are four."
+      "says": "Mark O again. The curve y² = x³ − x has exactly two automorphisms over ℚ that keep O: the identity and (x, y) ↦ (x, −y).",
+      "limit": "O is the point at infinity. The point (0, 0) is another point of the curve. The count is over ℚ. Over an algebraic closure there are four."
     },
     {
       "id": "move",
@@ -242,8 +242,8 @@
       "label": "Maps that move the origin",
       "claims": ["CLM-0347", "CLM-0349"],
       "cites": ["CLM-0338"],
-      "says": "Adding the point (0, 0) gives (x, y) ↦ (−1/x, y/x²). This map carries the curve to itself and O to (0, 0). While O is marked it is no map of pairs. Without the mark it is an automorphism like any other. With the other translations and the map (x, y) ↦ (x, −y) there are eight over ℚ.",
-      "limit": "The map exchanges the two real pieces of the curve, so the points jump. No path of real translations leads from it to the identity."
+      "says": "Take O as zero and add (0, 0) to every point. This gives (x, y) ↦ (−1/x, y/x²), which carries the curve to itself and O to (0, 0). It is an isomorphism from the pair (E, O) to the pair (E, (0, 0)), and no map from (E, O) to itself. Without the mark it is an automorphism like any other. There are four translations by rational points, the identity among them. Each can be followed by (x, y) ↦ (x, −y) or left alone. This makes eight automorphisms over ℚ, and six of them move O.",
+      "limit": "The map exchanges the two real pieces of the curve, so no path of real translations leads from it to the identity."
     },
     {
       "id": "genus",
@@ -252,11 +252,11 @@
       "links": ["genus"],
       "origin": "gone",
       "toggle": "member",
-      "short": "genus one",
+      "short": "any genus",
       "label": "Genus one is a special case",
       "claims": ["CLM-0341"],
-      "says": "Every curve of genus one is a smooth projective curve. The converse fails: the projective line ℙ¹ has genus zero.",
-      "limit": "Smooth projective curves are geometrically connected here.",
+      "says": "The class genus one holds only smooth projective curves, by definition. The converse fails: the projective line ℙ¹ is a smooth projective curve and has genus zero.",
+      "limit": "A line and a smooth conic in the plane have genus zero, and a smooth cubic has genus one.",
       "path": {
         "same": "The curve and all its maps.",
         "forgot": "Nothing about the curve. The larger class no longer says that the genus is one.",
@@ -289,7 +289,7 @@
         "chips": [
           ["S", "kept", "the same scheme"],
           ["Sy", "kept", "the same maps"],
-          ["D", "changed", "every finite dimension is allowed"],
+          ["D", "kept", "dimension 1, the class allows every finite dimension"],
           ["C", "changed", "a much larger class"],
           ["R", "kept", "the same realizations"]
         ]
@@ -305,16 +305,16 @@
       "short": "any scheme",
       "label": "Finite type is a condition on schemes",
       "claims": ["CLM-0343"],
-      "says": "All schemes over ℚ form the universe of this picture. Spec ℚ(t), the generic point of the affine line, belongs to it and is not of finite type.",
-      "limit": "Every class on this side is a property of objects of one universe. That is why one region may lie inside another.",
+      "says": "A scheme is glued from pieces, and each piece is given by a ring of functions. All schemes over ℚ form the universe of this picture. Spec ℚ(t) is a single point, and its functions are the fractions of polynomials in t. It lies in the universe and is not of finite type.",
+      "limit": "Every class in the right half of the picture is a property of objects of one universe. That is why one region may lie inside another.",
       "path": {
         "same": "The scheme and all its maps.",
-        "forgot": "Nothing about the scheme. The universe allows schemes that finitely many equations cannot describe.",
+        "forgot": "Nothing about the scheme. The universe allows schemes that need infinitely many variables or infinitely many pieces.",
         "back": "Checking that the scheme is of finite type. That is a property.",
         "chips": [
           ["S", "kept", "the same scheme"],
           ["Sy", "kept", "the same maps"],
-          ["D", "changed", "the dimension may be infinite"],
+          ["D", "kept", "dimension 1, the class allows infinite dimension"],
           ["C", "changed", "all schemes over ℚ"],
           ["R", "kept", "the same realizations"]
         ]
@@ -330,9 +330,9 @@
       "short": "rational point",
       "label": "Genus one and a rational point",
       "claims": ["CLM-0344"],
-      "cites": ["CLM-0340", "CLM-0350"],
-      "says": "Both are properties of smooth projective curves, so their regions can overlap. All four cases occur. E has both properties. D has genus one only. ℙ¹ has a rational point only. The conic N has neither.",
-      "limit": "The overlap holds the curves that have some rational point. A curve with an origin has one chosen. Forgetting the origin leads into the overlap, and the two classes still differ."
+      "cites": ["CLM-0340", "CLM-0350", "CLM-0346"],
+      "says": "Both are properties of smooth projective curves, so their regions can overlap. All four cases occur. E has genus one and a rational point. D has genus one and no rational point. ℙ¹ has rational points and genus zero. The conic N has genus zero and no rational point.",
+      "limit": "The overlap holds the curves of genus one that have some rational point. A curve with an origin has one chosen. Forgetting the origin leads from the pairs into the overlap. The pairs remain a class of their own: four pairs lie over the curve E, one for each of its rational points."
     },
     {
       "id": "open",
@@ -344,7 +344,7 @@
       "short": "rank 100",
       "label": "An overlap nobody has decided",
       "claims": ["CLM-0345"],
-      "says": "Does some curve of genus one over ℚ have a Jacobian of rank at least 100? As of December 2026 nobody knows. E has genus one and rank 0. The curve Γ has a Jacobian of rank at least 100 and a higher genus. The overlap itself stays open.",
+      "says": "Every smooth projective curve has a Jacobian, a group variety built from it. Its rank is the largest number of independent rational points of infinite order on it. Does some curve of genus one over ℚ have a Jacobian of rank at least 100? As of December 2026 nobody knows. For E the rank is 0. For Γ it is at least 100, and Γ has higher genus.",
       "limit": "An open overlap says neither that it is empty nor that something lies in it."
     },
     {
@@ -356,8 +356,8 @@
       "short": "order",
       "label": "The same classes as an order",
       "claims": ["CLM-0341", "CLM-0342", "CLM-0343", "CLM-0344"],
-      "says": "A line leads from a class up to the next larger one. A line that would follow from two others is left out. Beside each line stands an example that lies only in the upper class.",
-      "limit": "Heights and distances mean nothing else. Curves with an origin stand outside, because a functor leads from them into the order. The order has a place for every overlap of two of its classes. For rank at least 100 nobody knows whether that place would be empty, so this class is left out."
+      "says": "A line leads from a class up to the next larger one shown here. E lies in the lowest class, so it lies in all six. Beside each line stands an example that lies only in the upper class. A line that would follow from two others is left out.",
+      "limit": "Classes in between, such as the projective schemes, are left out. Apart from the order, heights and distances mean nothing. The curves with an origin stand outside, because a functor leads from them to the curves of genus one. Its values lie in the lowest class. The class of rank at least 100 is left out, because nobody knows whether it overlaps with genus one."
     }
   ]
 }

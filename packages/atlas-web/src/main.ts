@@ -133,7 +133,13 @@ if (!validation.ok) {
   throw new Error('atlas data failed validation');
 }
 /* A damaged projection switches the preview off; the viewer itself goes on. */
-const evidenceProblems = validateEvidence(data);
+const evidenceProblems = (() => {
+  try {
+    return validateEvidence(data);
+  } catch (e) {
+    return ['the projection is damaged: ' + (e as Error).message];
+  }
+})();
 if (evidenceProblems.length) {
   console.warn('[atlas-web] evidence preview off:', evidenceProblems.join(' · '));
   delete data.evidence;
@@ -145,6 +151,7 @@ const PANEL_COLOR: Record<string, number> = { cls: 0xcdb45e, base: 0x6fbf85, obs
 const laneSel = document.getElementById('lane') as HTMLSelectElement;
 const laneNote = document.getElementById('laneNote') as HTMLDivElement;
 const inspEl = document.getElementById('insp') as HTMLDivElement;
+inspEl.tabIndex = -1; // may take the focus, and is no stop of the Tab key
 const searchEl = document.getElementById('search') as HTMLInputElement;
 const resultsEl = document.getElementById('results') as HTMLDivElement;
 for (const l of data.lanes) {
@@ -202,7 +209,8 @@ function renderInspector(): void {
     const axes = wheelView.hud().axes.map((i) => (i === null ? null : data.principles[i]));
     inspEl.insertAdjacentHTML('afterbegin', questionsHTML(data, state.sel, axes, state.filter));
   }
-  if (act) (inspEl.querySelector('[data-act="' + act + '"]') as HTMLElement | null)?.focus({ preventScroll: true });
+  /* A control that is gone leaves the reader at the new card. */
+  if (act) (inspEl.querySelector<HTMLElement>('[data-act="' + act + '"]') ?? inspEl).focus({ preventScroll: true });
 }
 function renderCard(): void {
   const seen = observed();
@@ -597,8 +605,20 @@ function saveSoon(): void {
   clearTimeout(saveTimer);
   saveTimer = window.setTimeout(() => savePlace('replace'), 250);
 }
+/** A step is saved at once, so that Back right after it loses nothing. Steps in quick succession wait for a pause as well. */
+let lastStep = -Infinity;
+function saveStep(): void {
+  const t = performance.now();
+  if (t - lastStep > 250) savePlace('replace');
+  else saveSoon();
+  lastStep = t;
+}
 /** Enter a navigation state. Poses are the caller's business. */
 function enter(next: NavState): void {
+  if (!state.preview && (next.crossing || next.compare)) {
+    next = { ...next, focus: next.anchor, crossing: null, compare: null, observe: null };
+    notice = 'Proposed paths are switched off.';
+  }
   const was = stage();
   const pose = readPose();
   state.lane = next.lane;
@@ -701,6 +721,11 @@ function restore(entry: Entry): void {
   notice = problems.join(' ');
   Object.assign(poses, entry.place.poses);
   enter(next);
+  const own = entry.place.atStep ?? true;
+  if (atStep !== own) {
+    atStep = own; // a change of view shows the step first
+    renderInspector();
+  }
   if (!applyPose(entry.place.poses[stage()])) requestAnimationFrame(() => frameModel());
 }
 /** Open whatever the address bar says, naming the parts that make no sense. */
@@ -716,6 +741,7 @@ function openLink(): void {
 addEventListener('popstate', (e) => {
   const entry = e.state as Entry | null;
   clearTimeout(saveTimer);
+  leaving = 0;
   if (entry?.atlas === 1) restore(entry);
   else {
     depth = 0;
@@ -760,19 +786,22 @@ function openComparison(id: string, obs?: string, from: NavState = nav()): void 
 function setObservation(next: NavState): void {
   notice = '';
   enter(next);
-  saveSoon();
+  saveStep();
 }
 function setChoice(id: string): void {
   notice = '';
   state.before = null;
   enter(hold(nav(), id, state.withheld.includes(id)));
-  saveSoon();
+  saveStep();
 }
+/** One Back at a time: a second click before the browser has moved would lead one entry too far. */
+let leaving = 0;
 function returnToStart(): void {
-  if (!state.crossing && !state.compare) return;
+  if ((!state.crossing && !state.compare) || performance.now() < leaving) return;
   /* The entry behind this one holds the departure exactly as it was left. */
   if (depth > 0) {
     savePlace('replace'); // so that Forward finds the last lens or observation
+    leaving = performance.now() + 1000;
     history.back();
   } else {
     state.before = null;
@@ -860,6 +889,8 @@ function showView(v: ViewId): void {
   };
   sec('secScaffold', v === 'scaffold' && !state.compare);
   sec('secWorlds', v === 'worlds' && !state.compare);
+  /* The legend is that of the scaffold. The inclusions name their own marks. */
+  sec('secLegend', stage() !== 'nest');
   sec('secRoute', v === 'route');
   sec('secWheel', v === 'wheel');
   if (v === 'route') noteStep();
@@ -890,7 +921,8 @@ function frameModel(): void {
   const right = new Vector3().crossVectors(fwd, new Vector3(0, 1, 0)).normalize();
   const rect = container.getBoundingClientRect();
   const side = document.getElementById('side');
-  const sideW = side ? side.getBoundingClientRect().width : 0;
+  /* In a headset no side panel covers the picture. */
+  const sideW = side && !inXr() ? side.getBoundingClientRect().width : 0;
   const g = currentGroup();
   const box = visibleBounds(g);
   /* Desk distance, or as far back as a narrow stage needs to show the whole width. */
@@ -958,6 +990,15 @@ function fromAnchor(id: string): NavState {
   const set = comparisonStops(data, id);
   return !set || set.entries.includes(state.sel ?? '') ? nav() : pick(data, nav(), set.anchor);
 }
+/** The origin switch leads to another step. Used again right there, it leads back. */
+let switched: { from: string; to: string } | null = null;
+function switchOrigin(want?: string): void {
+  const s = nesting()?.stop;
+  if (!s || s.origin === want) return;
+  const to = switched?.to === s.id ? switched.from : s.toggle;
+  setObservation({ ...nav(), observe: to });
+  switched = { from: s.id, to };
+}
 function act(what: string): void {
   const [verb, arg] = what.split(/:(.*)/);
   if (verb === 'follow') followCrossing(arg);
@@ -968,16 +1009,21 @@ function act(what: string): void {
     const [id, stop] = arg.split(':');
     openComparison(id, stop, fromAnchor(id));
   }
-  else if (verb === 'observe' || verb === 'origin') setObservation({ ...nav(), observe: arg });
+  else if (verb === 'origin') switchOrigin(arg);
+  else if (verb === 'observe') setObservation({ ...nav(), observe: arg });
   else if (verb === 'select') selectRecord(arg);
   else if (verb === 'view') {
     setView(arg as ViewId);
     (inspEl.querySelector('[data-act^="view:"]') as HTMLElement | null)?.focus({ preventScroll: true });
   }
 }
+/* The card is built anew under the pointer. The second click of a double click counts only for the control of the first one. */
+let pressed = '';
 inspEl.addEventListener('click', (e) => {
   const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
-  if (b) act(b.dataset.act!);
+  if (!b || (e.detail > 1 && b.dataset.act !== pressed)) return;
+  pressed = b.dataset.act!;
+  act(pressed);
 });
 
 /* ---------- S4: XR spatial inspector panel ---------- */
@@ -1315,7 +1361,8 @@ function updateXrPanel(title: string, body: string): void {
     {
       if (state.compare) {
         const hit = ray.intersectObjects(openLayer()!.pickables(), false)[0];
-        if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
+        if (hit?.object.userData.origin) switchOrigin();
+        else if (hit) setObservation({ ...nav(), observe: hit.object.userData.observe as string });
       } else if (viewId === 'scaffold') {
         const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
         const plateHit = tileHit ? undefined : ray.intersectObjects(plates.pickables(), false)[0];
@@ -1369,7 +1416,7 @@ function updateXrPanel(title: string, body: string): void {
   );
 
   /** An observation's button on the board, or its stop on the path. */
-  const chipAt = (obs: string): Object3D | undefined => openLayer()?.pickables().find((o) => o.userData.observe === obs);
+  const chipAt = (obs: string): Object3D | undefined => openLayer()?.pickables().find((o) => (obs === 'origin' ? o.userData.origin : o.userData.observe === obs));
   const arcMiddle = (edge: string): Vector3 | null => {
     const line = edgeLines.find((l) => l.userData.edge === edge) ?? (plates.pickables().find((o) => (o as Line).isLine && o.userData.follow === edge) as Line | undefined);
     if (!line?.visible) return null;

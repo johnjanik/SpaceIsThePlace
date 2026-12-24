@@ -4,7 +4,7 @@
 import { strict as assert } from 'node:assert';
 import test from 'node:test';
 import {
-  HOME, above, addHalfPoint, claimVerdict, compareAt, comparisonStops, decodeNav, encodeNav, follow, hasse, inclusionSet, inclusions, inclusionsAt, liesIn, origin, pick,
+  HOME, above, claimVerdict, compareAt, comparisonStops, decodeNav, encodeNav, follow, hasse, inclusionSet, inclusions, inclusionsAt, liesIn, origin, pick,
   realPieces, reviveNav, stepObservation, validateEvidence, visit, workedCurve, type AtlasData, type InclusionSet, type PlanePoint,
 } from '../src/index.js';
 import { changed, load, sign } from './atlas.js';
@@ -58,7 +58,7 @@ test('inclusions: a decided overlap has a joint witness, an open one says so', (
 
 test('inclusions: a reversed inclusion, a borrowed boundary and a circle fail', () => {
   assert.match(broken((s) => { Object.assign(ROW(s, 'genus'), { from: 'curves', to: 'genus-one' }); }), /genus: no claim puts curves inside genus-one/);
-  assert.match(broken((s) => { ROW(s, 'genus').steps = ['ET01.full-subcategory-of']; }), /genus: ET01.full-subcategory-of draws no link here/);
+  assert.match(broken((s) => { ROW(s, 'genus').steps = ['ET01.full-subcategory-of']; }), /genus: no claim puts genus-one inside curves/);
   assert.match(broken((s) => { ROW(s, 'forget').steps = ['ET01.subclass-of']; }), /forget: only a property of the common universe has a boundary/);
   assert.match(broken((s) => { ROW(s, 'genus').outside = 'D'; }), /genus: needs an example that lies only in curves/);
   assert.match(broken((s) => { s.links.push({ ...ROW(s, 'scheme'), over: 'back', from: 'schemes', to: 'curves' }); }), /the inclusions run in a circle/);
@@ -68,16 +68,22 @@ test('inclusions: a reversed inclusion, a borrowed boundary and a circle fail', 
   assert.match(broken((s) => { ROW(s, 'curve').to = 'genus-one'; }), /curve: must be the value of forget-origin at E01/);
   assert.match(broken((s) => { s.links = s.links.filter((l) => l.over !== 'curve'); }), /needs one functor, its value at the anchor/);
   assert.match(broken((s, d) => { d.evidence!.claims['CLM-0338'].value = 'true'; }), /a functor forgets structure when it is faithful and not full/);
+  assert.match(broken((s) => { ROW(s, 'genus').steps = ['ET10.classifying-map']; }), /genus: ET10.classifying-map draws no link here/);
+  assert.match(broken((s) => { ROW(s, 'member').witness = []; }), /member: needs a witness/);
+  assert.match(broken((s) => { s.functor.facts['faithful-on'] = 'CLM-0340'; }), /CLM-0340 does not say whether forget-origin is faithful/);
+  assert.match(broken((s, d) => { d.evidence!.claims['CLM-0339'].value = 'yes'; }), /CLM-0339 does not say whether forget-origin is essentially-injective/);
+  assert.match(broken((s, d) => { d.evidence!.claims['CLM-0340'].value = 'true'; }), /forget-origin misses D, so it is not essentially surjective/);
   assert.match(broken((s) => { s.examples[1].in.curves = false; }), /D lies in genus-one but not in a larger class/);
   assert.match(broken((s) => { s.stops[0].toggle = 'keep'; }), /member: the switch does not change the origin/);
   assert.match(broken((s) => { s.stops[1].path!.chips.pop(); }), /forget: a stop has one chip per principle, in order/);
 });
 
 test('inclusions: the drawing says what the examples say', () => {
-  assert.deepEqual(STOPS.map((s) => at(s).shown.join(' ')), ['E P1 A1 Qt', 'E P1 A1 Qt D', 'E P1 A1 Qt', 'E P1 A1 Qt', 'E P1 A1 Qt', 'E P1 A1 Qt', 'E P1 A1 Qt', 'E P1 A1 Qt D N', 'E P1 A1 Qt G', 'E P1 A1 Qt']);
+  assert.deepEqual(STOPS.map((s) => at(s).shown.join(' ')), ['E P1 A1 Qt', 'E P1 A1 Qt D', 'E P1 A1 Qt', 'E P1 A1 Qt D', 'E P1 A1 Qt D', 'E P1 A1 Qt D', 'E P1 A1 Qt D', 'E P1 A1 Qt D N', 'E P1 A1 Qt D G', 'E P1 A1 Qt D'], 'D has no origin to mark, and it stays in sight once the origin is forgotten');
   assert.match(broken((s) => { s.layout.examples.D = [60, 20]; }), /the drawing puts D on the wrong side of rational-point/);
   assert.match(broken((s) => { s.layout.regions.curves[0] = -240; }), /the drawing puts curves outside of finite-type/);
   assert.match(broken((s) => { s.layout.regions.pointed[2] = -200; }), /the drawing puts pointed into the universe/);
+  assert.match(broken((s) => { s.layout.regions = { ...s.layout.regions, pointed: undefined! }; }), /the drawing leaves out pointed/);
 });
 
 test('inclusions: a point outside of a class lies outside of every smaller one, and nothing else is guessed', () => {
@@ -88,9 +94,17 @@ test('inclusions: a point outside of a class lies outside of every smaller one, 
     ['G', 'no · yes yes yes yes'], ['A1', 'no no no no yes yes'], ['Qt', 'no no no no no yes'],
   ]);
   assert.equal(liesIn(set, 'E', 'pointed'), null, 'a curve is no pair, and the question has no answer here');
+  /* The table counts when every claim behind it does, whatever the step is about. */
+  for (const s of STOPS) {
+    assert.deepEqual(at(s).table, { ok: true, reason: '' }, s);
+    assert.match(at(s, data, 'accepted').table.reason, /CLM-0341 is not accepted yet/, s);
+  }
+  assert.match(at('member', changed((d) => { d.evidence!.claims['CLM-0350'].mathStatus = 'unknown'; })).table.reason, /CLM-0350 is unknown/);
 });
 
 test('inclusions: the drawn points lie on the curve, and the translation exchanges its two real pieces', () => {
+  /* Adding (0, 0) on y² = x³ + ax: the third point on the line through both, with the sign of y turned. */
+  const addHalfPoint = (a: number, [x, y]: PlanePoint): PlanePoint => (x === Infinity ? [0, 0] : x === 0 ? [Infinity, Infinity] : [a / x, (-a * y) / x ** 2]);
   const on = ([x, y]: PlanePoint) => x === Infinity || Math.abs(y * y - (x ** 3 - x)) < 1e-9 * Math.max(1, Math.abs(x) ** 3);
   const [oval, branch] = realPieces(-1);
   assert.ok([...oval, ...branch].every(on));
@@ -164,6 +178,11 @@ test('inclusions: a blocked claim takes its boundary with it, and nothing counts
     assert.deepEqual(at(s, signed, 'accepted').links.map((l) => l.verdict), at(s, signed).links.map((l) => l.verdict), s);
     assert.ok(at(s, signed, 'accepted').verdict.ok && !at(s, data, 'accepted').verdict.ok, s);
   }
+  for (const s of ['keep', 'move']) assert.ok(['CLM-0348', 'CLM-0349'].every((c) => at(s).claims.includes(c)), 'the evidence list names every claim of the card');
+  /* Each number of automorphisms has a claim of its own, and the larger one rests on the smaller. */
+  const half = sign(load());
+  half.evidence!.claims['CLM-0349'].editStatus = 'reviewer-ready';
+  assert.deepEqual([at('keep', half, 'accepted').verdict.ok, at('keep', half, 'accepted').counts.kept.ok, at('keep', half, 'accepted').counts.free.ok], [true, true, false]);
   assert.ok(at('open', signed, 'accepted').overlap!.open && !claimVerdict(signed.evidence!, 'CLM-0345', 'accepted').ok, 'a signature does not decide an open question');
 });
 
@@ -190,9 +209,13 @@ test('inclusion state: opens on the scaffold at E01, switches the origin, closes
   assert.deepEqual(comparisonStops(data, 'inclusions')!.stops, STOPS);
   assert.match(compareAt(data, pick(data, HOME, 'E04'), 'inclusions').problem, /starts at E01/);
   assert.match(decodeNav(data, 'anchor=E01&compare=inclusions&observe=nowhere').problems.join(), /no observation nowhere/);
-  assert.match(decodeNav(data, 'view=wheel&anchor=E01&compare=inclusions').nav.view, /scaffold/);
+  const wheel = decodeNav(data, 'view=wheel&anchor=E01&compare=inclusions');
+  assert.deepEqual([wheel.nav.view, wheel.nav.observe, wheel.problems], ['scaffold', 'member', ['This comparison opens in the scaffold view.']]);
   /* From the far end of a crossing the reader first returns to E01. */
   const far = follow(data, start, 'analytify').nav;
   assert.match(compareAt(data, far, 'inclusions').problem, /starts at E01/);
+  const both = decodeNav(data, encodeNav(far) + '&compare=inclusions');
+  assert.deepEqual([both.nav.crossing, both.nav.compare], ['analytify', null]);
+  assert.match(both.problems.join(), /names a crossing and a comparison/);
   assert.deepEqual([origin(open).focus, origin(open).compare], ['E01', null]);
 });

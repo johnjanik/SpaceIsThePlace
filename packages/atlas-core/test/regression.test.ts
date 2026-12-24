@@ -2,8 +2,6 @@
    Expected values are the outputs the user accepted on 20 December 2026. */
 import { strict as assert } from 'node:assert';
 import test from 'node:test';
-import { fileURLToPath } from 'node:url';
-import { dirname, resolve } from 'node:path';
 import {
   chartProfile,
   constellation,
@@ -22,10 +20,9 @@ import {
   validateAtlas,
   wheelEntries,
 } from '../src/index.js';
-import { loadAtlasFromDir } from '../src/node.js';
+import { live } from './atlas.js';
 
-const here = dirname(fileURLToPath(import.meta.url));
-const data = loadAtlasFromDir(resolve(here, '../../../../data'));
+const data = live();
 const n = data.principles.length;
 const engine = createFrameEngine(n);
 

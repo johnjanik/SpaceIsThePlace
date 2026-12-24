@@ -17,6 +17,7 @@
     "test:branches": "node test/branches.mjs",
     "test:twist": "node test/twist.mjs",
     "test:circuit": "node test/circuit.mjs",
+    "test:signed": "node test/signed.mjs",
     "capture": "node test/capture.mjs"
   },
   "dependencies": {

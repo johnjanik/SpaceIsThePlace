@@ -169,6 +169,15 @@ const title = await page.evaluate(() => ATLAS_APP.stepTitle());
 ok(title.includes('Z20'), 'route step 9 is the Z20 comparison', title);
 const chips = await page.evaluate(() => document.querySelectorAll('#insp .chip5').length);
 ok(chips === 5, 'traversal diff carries five principle chips', String(chips));
+/* The prime route with its own buttons, there and back. */
+await page.evaluate(() => ATLAS_APP.routeStep(0));
+const stepNow = () => page.evaluate(() => [document.querySelector('#routePos').textContent, ATLAS_APP.stepTitle(), document.querySelector('#insp').textContent]);
+const there = [await stepNow()];
+while (!(await page.isDisabled('#routeNext'))) { await page.click('#routeNext'); there.push(await stepNow()); }
+const back = [await stepNow()];
+while (!(await page.isDisabled('#routePrev'))) { await page.click('#routePrev'); back.push(await stepNow()); }
+ok(there.length === 9 && new Set(there.map((s) => s[2])).size === 9, 'the prime route has nine different steps', there.map((s) => s[1]));
+ok(JSON.stringify(back.reverse()) === JSON.stringify(there), 'walked backwards, every step of the prime route says the same', back.map((s) => s[0]));
 
 // setTheta invalidates the wheel. Read the HUD after the render loop
 // has had a frame to recompute parked entries, even on a software GPU.

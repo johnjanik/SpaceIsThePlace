@@ -2,7 +2,7 @@
 
 Everything on this page waits for a person. Models have proposed it and none of it is accepted.
 
-[Coverage matrix](../COVERAGE_MATRIX.md) · [Release report](RELEASE_REPORT.md) · [Work plan](../POST_PILOT_WORK_PLAN.md)
+[Coverage matrix](../COVERAGE_MATRIX.md) · [Claims to read](RELEASE_CLAIMS.md) · [Release report](RELEASE_REPORT.md) · [Work plan](../POST_PILOT_WORK_PLAN.md)
 
 Each question has an ID and a recommendation. An answer can be as short as the ID and yes. Section 1 comes first because one sentence there settles a name: the 18 questions resolve 30 intake rows.
 
@@ -127,7 +127,7 @@ The [manuscript](../SpaceIsThePlace.tex) is unchanged.
 
 ## 7. Readers
 
-No mathematician has read the packets yet. 307 claims are ready for a reviewer and 29 are blocked with a reason. A reviewer accepts a claim with name, date and revision. Ten claims come in pairs: CLM-0251, 0254, 0255, 0283 and 0258 say on the abelian chart what CLM-0115 to 0119, in this order, say for M04 on the global chart. One reading decides both of a pair.
+No mathematician has read the packets yet. 307 claims are ready for a reviewer and 29 are blocked with a reason. [Claims to read](RELEASE_CLAIMS.md) has them all in words. A reviewer accepts a claim with name, date and revision. [R10](charts/r-10.md#a-first-release) proposes a first set. Ten claims come in pairs: CLM-0251, 0254, 0255, 0283 and 0258 say on the abelian chart what CLM-0115 to 0119, in this order, say for M04 on the global chart. One reading decides both of a pair.
 
 | Packets | Who should read them | What to look at first |
 |---|---|---|

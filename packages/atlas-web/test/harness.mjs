@@ -61,10 +61,18 @@ export const settle = (page, ids = ['E01', 'E02', 'C01', 'A05', 'H02']) => page.
   }
 }, ids);
 
-/** Open the app at a link and wait until it is at rest; page errors collect in one list. */
-export function opener(ctx, url) {
+/** Open the app at a link and wait until it is at rest; page errors collect in one list.
+    The claims in the built app are read as if nobody had signed them, or with `signed` as if somebody had
+    signed every one that is not blocked. So a real signature changes no expectation here. */
+export function opener(ctx, url, signed = false) {
   const errors = [];
+  const [from, to] = signed ? ['reviewer-ready', 'accepted'] : ['accepted', 'reviewer-ready'];
+  const status = ctx.route('**/assets/index-*.js', async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({ response, body: (await response.text()).replaceAll(`"editStatus":"${from}"`, `"editStatus":"${to}"`) });
+  });
   const open = async (hash = '') => {
+    await status;
     const p = await ctx.newPage();
     p.on('pageerror', (e) => errors.push(e.message));
     await p.goto(url + hash);

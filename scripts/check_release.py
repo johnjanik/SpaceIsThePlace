@@ -2,7 +2,8 @@
 
 Every case works on a scratch copy of data/. Deleting a claim that something
 still cites must fail and name the ID. Deleting it together with its citations
-must rebuild, and lower exactly the counts that rested on it."""
+must rebuild, and lower exactly the counts that rested on it. Accepting a named
+subset must validate and change nothing but the reports."""
 import json
 import os
 import shutil
@@ -11,8 +12,11 @@ import sys
 import tempfile
 from pathlib import Path
 
+import build_evidence_view
 import build_release_report as release
+import build_review_view
 from chart_packet import check, data, root
+from intake_packet import must_fail
 
 
 def scratch(change):
@@ -72,3 +76,39 @@ for ids, expected in cases:
     print(f"  without {', '.join(ids)}: {', '.join(f'{k} {v[0]} fewer' for k, v in lost.items())}")
     for folder in (dangling, clean):
         shutil.rmtree(folder.parent)
+
+
+def accept(folder, ids):
+    """What a signature changes: the status and the reviewer of the named claims, and the generated views."""
+    path = folder / 'claims/claims.jsonl'
+    claims = [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines()]
+    for c in claims:
+        if c['id'] in ids:
+            c.update(editStatus='accepted', reviewer=dict(kind='human', name='Test Person', date='2027-01-02'))
+    path.write_text(''.join(json.dumps(c, ensure_ascii=False) + '\n' for c in claims), encoding='utf-8')
+    for view, build in (('review', build_review_view.build), ('evidence', build_evidence_view.build)):
+        (folder / f'views/{view}.json').write_text(json.dumps(build(folder), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    (folder / 'bundle.js').unlink()
+
+
+live = release.load(release.Source())
+demonstrated = set(json.loads((data / 'views/evidence.json').read_text(encoding='utf-8'))['claims'])
+subset = {c['id'] for c in live['claims'] if c['id'] in demonstrated and c['editStatus'] != 'blocked'}
+check(all(d in subset for c in live['claims'] if c['id'] in subset for d in c['dependsOn']), 'the first release needs a claim outside itself')
+signed = scratch(lambda folder: accept(folder, subset))
+check(not complaint(signed), complaint(signed))
+after = release.load(release.Source(signed))
+page, words = release.report(after, start), release.reading(after, demonstrated)
+accepted = sorted(subset | {c['id'] for c in live['claims'] if release.bucket(c) == 'accepted'})
+pending = sum(release.bucket(c) == 'proposed' and c['id'] not in subset for c in live['claims'])
+check(f'and {len(accepted)} claims: {release.ranges(accepted)}.' in page and f'{pending} proposed and' in page, 'the report does not name the accepted subset')
+check(words.count('**Accepted** by Test Person.') == len(subset), 'the reading list does not show the acceptance')
+shutil.rmtree(signed.parent)
+
+check(release.ranges(['CLM-0001', 'CLM-0002', 'CLM-0004', 'CLM-0005', 'CLM-0006']) == '0001, 0002, 0004 to 0006', 'ranges')
+
+# A claim that needs a later page would break the reading order.
+early, late = live['claims'][0], live['claims'][-1]
+early['dependsOn'] = [late['id']]
+must_fail(f"{early['id']} needs {late['id']}", release.reading, live, demonstrated)
+print(f'  accepting {len(subset)} claims in a copy leaves {pending} proposed')

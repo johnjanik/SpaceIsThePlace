@@ -2,22 +2,13 @@
    routes, one empty position, good Euler factors and no inverse. No DOM. */
 import { strict as assert } from 'node:assert';
 import test from 'node:test';
-import { fileURLToPath } from 'node:url';
-import { dirname, resolve } from 'node:path';
 import {
-  HOME, circuit, circuitSet, circuitsAt, claimClosure, compareAt, comparisonStops, crossingsAt, decodeNav, encodeNav, eulerFactor, follow,
-  gaussianCoefficient, origin, pick, pointCount, reviveNav, stepObservation, stopAt, validateEvidence, visit, type AtlasData, type ClaimView,
+  HOME, circuit, circuitSet, circuitsAt, claimClosure, compareAt, comparisonStops, crossing, crossingsAt, decodeNav, encodeNav, eulerFactor, follow,
+  gaussianCoefficient, observeAll, origin, pick, pointCount, reviveNav, stepObservation, stopAt, validateEvidence, visit, type AtlasData, type ClaimView,
 } from '../src/index.js';
-import { loadAtlasFromDir } from '../src/node.js';
+import { changed, load, sign } from './atlas.js';
 
-const here = dirname(fileURLToPath(import.meta.url));
-const load = (): AtlasData => loadAtlasFromDir(resolve(here, '../../../../data'));
 const data = load();
-const changed = (f: (d: AtlasData) => void): AtlasData => {
-  const d = load();
-  f(d);
-  return d;
-};
 const at = (stop: string, d = data, filter: 'reviewed' | 'accepted' = 'reviewed') => circuit(d, 'langlands', stop, filter)!;
 const STOPS = ['motive', 'etale', 'modularity', 'explicit', 'hasseweil', 'factor-3', 'factor-5', 'theorem', 'empty'];
 /** What M04 has on the same arrow, put beside E's own claim. */
@@ -203,4 +194,14 @@ test('circuit state: entered by binding, left to where the reader was', () => {
   assert.deepEqual(comparisonStops(data, 'langlands')!.stops, STOPS);
   assert.equal(data.route.id, 'prime-to-adele');
   assert.match(decodeNav(data, 'anchor=E01&compare=langlands&observe=flow').problems.join(), /no observation flow/);
+});
+
+test('release: once the claims of the demonstrations are accepted, the stricter filter changes no verdict', () => {
+  const d = sign(load());
+  const same = <T>(read: (filter: 'reviewed' | 'accepted') => T, name: string) => assert.deepEqual(read('accepted'), read('reviewed'), name);
+  for (const id of Object.keys(d.evidence!.applications)) same((f) => crossing(d, id, f)!.steps.map((s) => s.verdict), id);
+  same((f) => observeAll(d, 'twist', f).map((o) => [o.same, o.groups]), 'twist');
+  for (const s of STOPS) same((f) => [at(s, d, f).verdict, at(s, d, f).links.map((l) => l.verdict), at(s, d, f).factors.map((x) => x.verdict)], s);
+  assert.ok(at('motive', d, 'accepted').links.every((l) => l.verdict.ok));
+  assert.ok(observeAll(d, 'twist', 'accepted').some((o) => o.same !== null));
 });

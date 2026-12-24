@@ -143,6 +143,7 @@ export function workedCurve(a: number): { points: string[]; moves: Record<string
 
 /** A point of the worked curve in the plane, or O with both coordinates infinite. */
 export type PlanePoint = [number, number];
+export const planePoint = (text: string): PlanePoint => (text === 'O' ? [Infinity, Infinity] : (text.replace(/[()]/g, '').replace(/−/g, '-').split(', ').map(Number) as PlanePoint));
 
 /** The real roots of x³ + ax + b in order, for a cubic without a double root. */
 function realRoots(a: number, b: number): number[] {

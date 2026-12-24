@@ -871,7 +871,7 @@
     "f": {
      "kind": "classifying-map",
      "label": "f_E",
-     "text": "The map from Spec ℚ to E04 that belongs to E."
+     "text": "The map from Spec ℚ to E04 that belongs to E. In the Langlands chart the letters f_E mean the newform of E."
     },
     "P/S": {
      "kind": "pointed-family",
@@ -1217,32 +1217,32 @@
    },
    "layout": {
     "E01": [
-     90,
-     440
+     -530,
+     165
     ],
     "P": [
-     350,
-     360
+     -215,
+     110
     ],
     "U": [
-     770,
-     360
+     220,
+     110
     ],
     "SpecQ": [
-     350,
-     110
+     -215,
+     -190
     ],
     "E04": [
-     770,
-     110
+     220,
+     -190
     ],
     "W": [
-     560,
-     215
+     45,
+     -65
     ],
     "line": [
-     770,
-     -60
+     220,
+     -290
     ]
    },
    "stops": [
@@ -1568,7 +1568,7 @@
     {
      "id": "extend",
      "group": "a closer look",
-     "picture": "chart",
+     "picture": "field",
      "short": "larger field",
      "label": "The same over a larger field",
      "claims": [

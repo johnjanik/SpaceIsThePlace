@@ -25,7 +25,7 @@
     "E01": {"kind": "pointed-family", "record": "E01", "label": "E", "text": "The curve E over Spec ℚ with its origin O."},
     "SN02": {"kind": "notion", "label": "isomorphism that keeps the origin", "text": "Isomorphism of curves with an origin over ℚ. Equal invariants do not suffice."},
     "U/M": {"kind": "universal-family", "label": "U", "text": "The family over E04. A point of U is a curve with an origin and one more point on it. The section e marks the origin."},
-    "f": {"kind": "classifying-map", "label": "f_E", "text": "The map from Spec ℚ to E04 that belongs to E."},
+    "f": {"kind": "classifying-map", "label": "f_E", "text": "The map from Spec ℚ to E04 that belongs to E. In the Langlands chart the letters f_E mean the newform of E."},
     "P/S": {"kind": "pointed-family", "label": "P", "text": "The pullback of U along f_E, a curve over Spec ℚ with the marked point f*e."},
     "alpha": {"kind": "pointed-isomorphism", "label": "α", "text": "The chosen isomorphism from E to P. It carries O to f*e."},
     "square-2-cell": {"kind": "cartesian-square", "label": "the square", "text": "The square with corners E, U, Spec ℚ and E04, and the identification of its two ways."}
@@ -74,13 +74,13 @@
     "points": "CLM-0346"
   },
   "layout": {
-    "E01": [90, 440],
-    "P": [350, 360],
-    "U": [770, 360],
-    "SpecQ": [350, 110],
-    "E04": [770, 110],
-    "W": [560, 215],
-    "line": [770, -60]
+    "E01": [-530, 165],
+    "P": [-215, 110],
+    "U": [220, 110],
+    "SpecQ": [-215, -190],
+    "E04": [220, -190],
+    "W": [45, -65],
+    "line": [220, -290]
   },
   "stops": [
     {
@@ -255,7 +255,7 @@
     {
       "id": "extend",
       "group": "a closer look",
-      "picture": "chart",
+      "picture": "field",
       "short": "larger field",
       "label": "The same over a larger field",
       "claims": ["CLM-0353"],

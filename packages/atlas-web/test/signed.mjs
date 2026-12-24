@@ -60,7 +60,21 @@ async function classes() {
   await p.close();
 }
 
-await Promise.all([branches(), twist(), circuit().then(classes)]);
+async function square() {
+  const p = await strict('#anchor=E04&compare=classifier&observe=square');
+  const now = async () => { await p.waitForFunction(() => !(ATLAS_APP.square() ?? ATLAS_APP.graph())?.moving, null, { timeout: 8000 }); return p.evaluate(() => ({ ...ATLAS_APP.square(), graph: ATLAS_APP.graph(), text: document.querySelector('#insp').textContent })); };
+  const s = await now();
+  ok(all(s.text) && s.cell === 'cartesian' && s.arrows.every((a) => a.look === 'whole' || a.look === 'none'), 'square: every arrow arrives and the square closes', s.arrows);
+  await p.click('[data-act="observe:doubling"]');
+  const d = await now();
+  ok(d.cell === 'commutes' && /The step “Comparison” fails: x ↦ 2x sends 4 rational points to O/.test(d.text) && !/not accepted yet/.test(d.text), 'square: a signature repairs no broken step', d.cell);
+  await p.click('[data-act="view:route"]');
+  await p.waitForFunction(() => ATLAS_APP.graph());
+  ok((await now()).graph.stations.map((x) => x.state).join() === 'ok,ok,ok,broken,waiting', 'square: nor on the route', (await now()).graph.stations);
+  await p.close();
+}
+
+await Promise.all([branches().then(square), twist(), circuit().then(classes)]);
 ok(errors.length === 0, 'zero page errors', errors.join(' | '));
 await browser.close();
 stop();

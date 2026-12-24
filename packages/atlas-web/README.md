@@ -61,13 +61,20 @@ On the E01 card press **What kind of object is E?**. The scaffold makes room for
 
     http://localhost:8082/#anchor=E01&compare=inclusions&observe=forget
 
+## What a point of the classifier means
+
+Select E04 and press **What does a point of the classifier mean?**, or follow the light red line between E04 and E01. That line is for the reader. The map behind it runs from Spec ℚ to E04. Six steps build a square from this map: the family U that E04 carries, the map f_E that belongs to E, the pullback P, the comparison α that keeps the origin, and the square that gives E back. Four steps look closer, at the three marks of the origin, at the j-line, at one example in numbers and at a larger field. The last five change one thing each, and the picture shows which step breaks and why. Equal j is one of them, and it closes no square. **Walk it as a route** shows the five steps with everything that goes in and comes out.
+
+    http://localhost:8082/#anchor=E04&compare=classifier&observe=tether
+    http://localhost:8082/#anchor=E04&focus=E01&compare=classifier&observe=square
+
 ## Following E through the Langlands chart
 
 On the E01 card press **E in the Langlands chart**. The global chart opens with two routes from h¹(E) to L(E,s): a solid one through E06 and the newform, a dashed one directly. The buttons, `[` and `]`, the stage and the right stick all step through it. **factor at 5** works out the Euler factor of both curves from the comparison above and sets the coefficient of the newform beside it. That comparison links back here. **empty** explains why nothing stands in the dynamical world. **Walk it as a route** shows the same nine steps in the Route view, where the prime route stays the default.
 
     http://localhost:8082/#anchor=E01&compare=langlands&observe=factor-5
 
-`npm run test:walkthrough`, `test:branches`, `test:twist`, `test:circuit` and `test:inclusions` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). Each one serves `dist/` on a port of its own, so they can run at the same time. A suite stops with an error when another server already answers on its port, because that server may show another build. These five read the claims as if nobody had signed them, so a signature changes no expectation. `npm run test:signed` reads every claim that is not blocked as signed and counts accepted claims only. `npm run capture -- --set=walkthrough`, `branches`, `twist`, `circuit` or `inclusions` writes the pictures and their numbers to `captures/`.
+`npm run test:walkthrough`, `test:branches`, `test:twist`, `test:circuit`, `test:inclusions` and `test:square` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). Each one serves `dist/` on a port of its own, so they can run at the same time. A suite stops with an error when another server already answers on its port, because that server may show another build. These six read the claims as if nobody had signed them, so a signature changes no expectation. `npm run test:signed` reads every claim that is not blocked as signed and counts accepted claims only. `npm run capture -- --set=walkthrough`, `branches`, `twist`, `circuit`, `inclusions` or `square` writes the pictures and their numbers to `captures/`.
 
 ## XR suite
 

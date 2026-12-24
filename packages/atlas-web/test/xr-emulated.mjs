@@ -242,6 +242,40 @@ const kinds = await page.evaluate(async () => {
 ok(kinds.stepped.join() === 'scaffold,forget,regions,false' && /O is forgotten/.test(kinds.panel) && /the object changes/.test(kinds.panel), 'right stick forgets the origin, and the panel names the arrow', JSON.stringify(kinds));
 ok(kinds.open.join() === 'open,true' && /nobody knows/.test(kinds.openPanel) && kinds.back.join() === 'E01,,scaffold', 'trigger opens the undecided overlap and B returns to E01', JSON.stringify(kinds));
 
+// the square over E04: its line opens it, the stick steps it, the trigger reaches a corner and a station
+const quad = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const press = async (id) => { ctl.updateButtonValue(id, 1); await wait(150); ctl.updateButtonValue(id, 0); await wait(200); };
+  const push = async (x) => { ctl.updateAxes('thumbstick', x, 0); await wait(200); ctl.updateAxes('thumbstick', 0, 0); await wait(1100); };
+  const point = async (at) => { ctl.position.set(at[0], at[1], at[2] + 0.12); ctl.quaternion.set(0, 0, 0, 1); await wait(250); await press('trigger'); };
+  const out = {};
+  ATLAS_APP.select('E04');
+  await wait(900);
+  out.hint = ATLAS_APP.xrPanelText();
+  await point(ATLAS_APP.arcPos('classif'));
+  await wait(1900);
+  out.opened = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.square()?.tether];
+  await push(1);
+  out.stepped = [ATLAS_APP.state().observe, ATLAS_APP.square().nodes.U];
+  out.panel = ATLAS_APP.xrPanelText();
+  await point(ATLAS_APP.chipPos('doubling'));
+  await wait(1500);
+  out.broken = [ATLAS_APP.state().observe, ATLAS_APP.square().cell];
+  out.brokenPanel = ATLAS_APP.xrPanelText();
+  ATLAS_APP.setView('route');
+  await wait(1200);
+  await point(ATLAS_APP.chipPos('square'));
+  await wait(1200);
+  out.route = [ATLAS_APP.view(), ATLAS_APP.state().observe, ATLAS_APP.graph().stations.length];
+  await press('b-button');
+  await wait(600);
+  out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
+  return out;
+});
+ok(/light red line/.test(quad.hint) && quad.opened.join() === 'scaffold,tether,true' && quad.stepped.join() === 'universal,ok' && /E04, curves with an origin give U/.test(quad.panel), 'the light line opens the square, and the right stick builds its first step', JSON.stringify(quad));
+ok(quad.broken.join() === 'doubling,commutes' && /The step Comparison fails/.test(quad.brokenPanel) && quad.route.join() === 'route,square,5' && quad.back.join() === 'E04,,scaffold', 'trigger breaks a step, the route is picked by chip, and B returns to E04', JSON.stringify(quad));
+
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());
 await page.waitForFunction(() => !ATLAS_APP.xrPresenting(), null, { timeout: 10000 });

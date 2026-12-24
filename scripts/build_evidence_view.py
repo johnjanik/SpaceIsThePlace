@@ -732,7 +732,7 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
     witness = {s["id"]: s["witness"] for s in steps}
     for s in stops:
         at = f"{ctx} stop {s['id']}"
-        need(s["picture"] in ("tether", "square", "origin", "line", "chart"), f"{at}: unknown picture")
+        need(s["picture"] in ("tether", "square", "origin", "line", "chart", "field"), f"{at}: unknown picture")
         need(all(s.get(k) for k in ("group", "short", "label", "says", "limit", "claims")), f"{at}: a text or a claim is missing")
         need(("path" in s) == ("step" in s or s["picture"] == "line"), f"{at}: a step, and only a step, says what it keeps and what leads back")
         if "path" in s:

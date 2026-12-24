@@ -82,7 +82,7 @@ export type Failure = 'kind' | 'direction' | 'origin' | 'scale' | 'input' | 'inv
 export interface SquareStop {
   id: string;
   group: string;
-  picture: 'tether' | 'square' | 'origin' | 'line' | 'chart';
+  picture: 'tether' | 'square' | 'origin' | 'line' | 'chart' | 'field';
   /** The step this stop builds. */
   step?: string;
   change?: SquareChange;
@@ -121,7 +121,7 @@ export interface SquareSet {
   /** Curves of the family that the picture shows. Their order and distance say nothing. */
   members: (CurveNumbers & { id: string; label: string })[];
   worked: { chart: string; comparison: string; doubling: string; twist: string; extended: string; j: [string, string]; points: string; numbers: SquareNumbers };
-  /** Corners in thousandths. */
+  /** Corners in millimetres. U and E04 are placed by the first curve of the family. */
   layout: Record<string, Pair>;
   stops: SquareStop[];
 }
@@ -193,11 +193,12 @@ function comparisonFails({ source, lift }: SquareNumbers, change?: SquareChange)
   return null;
 }
 
-/** The rational points x of y² = x³ + ax with 2x = O. */
-const doubled = (a: number): string[] => {
+/** Each rational point x of y² = x³ + ax with 2x. */
+const doubles = (a: number): [string, string][] => {
   const c = workedCurve(a);
-  return (c?.points ?? []).filter((p, i) => c!.moves[p][i] === 0);
+  return (c?.points ?? []).map((p, i) => [p, c!.points[c!.moves[p][i]]]);
 };
+const doubled = (a: number) => doubles(a).filter(([, q]) => q === 'O');
 
 /** The first step that fails when one thing is changed, and how. Null means that nothing fails. */
 export function trial(set: SquareSet, change?: SquareChange): { step: string; fails: Failure } | null {
@@ -241,8 +242,8 @@ export function squaresAt(data: AtlasData, recordId: string): SquareSet[] {
   return Object.values(data.evidence?.comparisons ?? {}).filter((c): c is SquareSet => c.kind === 'square' && c.entries.includes(recordId));
 }
 
-/** Not built yet, standing, failing by itself, waiting for a result that is gone, or left out by the reader. */
-export type StepState = 'ahead' | 'ok' | 'broken' | 'waiting' | 'omitted';
+/** Not built yet, standing, broken by the reader's change, waiting for a result that is gone, left out by the reader, or without evidence. */
+export type StepState = 'ahead' | 'ok' | 'broken' | 'waiting' | 'omitted' | 'unavailable';
 
 export type SquareStepView = SquareStep & { state: StepState; verdict: Verdict; inputs: (SquareTerm & { id: string })[]; output: SquareTerm };
 
@@ -258,8 +259,13 @@ export interface SquareView {
   nodes: Record<string, StepState>;
   /** One line for each input of a step, from the step that made it, or from null when it is given. */
   wires: { term: string; from: string | null; to: string }[];
-  /** The point of the chart in use. */
+  /** The point of the chart in use, and the curve of the family that it belongs to. */
   lift: CurveNumbers;
+  over: string | null;
+  /** Where the comparison in use sends the four rational points. */
+  sends: [string, string][];
+  /** Whether the two ways from E to the classifier agree, and whether that makes E the pullback. */
+  cell: 'none' | 'commutes' | 'cartesian';
   verdict: Verdict;
   preview: boolean;
   claims: string[];
@@ -277,13 +283,14 @@ export function square(data: AtlasData, id: string, stopId: string, filter: Evid
   const { change } = stop;
   const hit = change ? trial(set, change) : null;
   const reached = stop.step ? set.steps.findIndex((s) => s.id === stop.step) + 1 : stop.picture === 'tether' ? 0 : set.steps.length;
+  const verdict = check(stop.claims);
   const gone = new Set<string>();
   const steps = set.steps.map((s, i): SquareStepView => {
     const terms = Object.values(s.roles).flat();
     const evidence = check(s.witness);
     const lost = terms.find((t) => gone.has(t));
-    const [state, reason]: [StepState, string] = !evidence.ok ? ['broken', evidence.reason]
-      : hit?.step === s.id ? ['broken', because(set, s, hit.fails, change!)]
+    const [state, reason]: [StepState, string] = !evidence.ok ? ['unavailable', evidence.reason]
+      : hit?.step === s.id ? (verdict.ok ? ['broken', because(set, s, hit.fails, change!)] : ['unavailable', verdict.reason])
       : change?.kind === 'omit' && s.out === change.term ? ['omitted', 'you left it out']
       : lost ? ['waiting', `needs ${set.terms[lost].label}`]
       : ['ok', ''];
@@ -293,9 +300,11 @@ export function square(data: AtlasData, id: string, stopId: string, filter: Evid
   const arrows = set.arrows.map((a) => {
     const s = steps.find((x) => x.id === a.step);
     const verdict = s?.verdict ?? check(a.claims ?? []);
-    return { ...a, state: s?.state ?? (verdict.ok ? 'ok' as const : 'broken' as const), verdict };
+    return { ...a, state: s?.state ?? (verdict.ok ? 'ok' as const : 'unavailable' as const), verdict };
   });
   const claims = claimClosure(view, [...stop.claims, ...(stop.cites ?? []), ...set.steps.flatMap((s) => s.witness)]);
+  const { source, lift: chosen, points } = set.worked.numbers;
+  const lift = change?.kind === 'lift' ? curveNumbers(change.at) : chosen;
   return {
     set,
     stop,
@@ -304,8 +313,11 @@ export function square(data: AtlasData, id: string, stopId: string, filter: Evid
     arrows,
     nodes: Object.fromEntries(Object.keys(set.nodes).map((n) => [n, steps.find((s) => s.output.kind.endsWith('family') && arrows.find((a) => a.id === s.id)?.from === n)?.state ?? 'ok'])),
     wires: steps.flatMap((s) => s.inputs.map((t) => ({ term: t.id, from: set.steps.find((x) => x.out === t.id)?.id ?? null, to: s.id }))),
-    lift: change?.kind === 'lift' ? curveNumbers(change.at) : set.worked.numbers.lift,
-    verdict: check(stop.claims),
+    lift,
+    over: set.members.find((m) => m.at[1] === 0 && lift.at[1] === 0 && scaling(m.at[0], lift.at[0]) !== null)?.id ?? null,
+    sends: change?.kind === 'map' ? doubles(source.at[0]) : points,
+    cell: steps[steps.length - 1].state === 'ok' ? 'cartesian' : change?.kind === 'map' && verdict.ok ? 'commutes' : 'none',
+    verdict,
     preview: !set.reviewer,
     claims,
     accepted: claims.filter((c) => view.claims[c]?.editStatus === 'accepted').length,

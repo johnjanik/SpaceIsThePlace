@@ -103,6 +103,18 @@ test('square: the numbers of the example, calculated a second time', () => {
   assert.match(broken((s) => { s.members[2].discriminant = 432; }), /the picture shows other curves/);
 });
 
+test('square: what the picture draws comes from the calculation', () => {
+  /* The curve of the family that the point of the chart belongs to. */
+  assert.deepEqual(['example', 'extend', 'same-j', 'doubling'].map((s) => at(s).over), ['E', 'E', 'Et', 'E']);
+  /* Doubling collects all four rational points at the mark. The chosen comparison keeps them apart. */
+  const [first, last] = [at('example').sends, at('doubling').sends];
+  assert.deepEqual(first, [['O', 'O'], ['(0, 0)', '(0, 0)'], ['(1, 0)', '(4, 0)'], ['(−1, 0)', '(−4, 0)']]);
+  assert.deepEqual([last.map((p) => p[0]), last.map((p) => p[1])], [first.map((p) => p[0]), ['O', 'O', 'O', 'O']]);
+  /* Agreement of the two ways is weaker than a pullback. */
+  assert.deepEqual(STOPS.map((s) => at(s).cell), [...Array(5).fill('none'), ...Array(5).fill('cartesian'), 'none', 'none', 'none', 'none', 'commutes']);
+  assert.ok(STOPS.every((s) => at(s, data, 'accepted').cell === 'none'), 'nothing agrees before the claims count');
+});
+
 test('square: every arrow belongs to a step or to a claim', () => {
   assert.match(broken((s) => { Object.assign(arrowOf(s, 'classify'), { from: 'E04', to: 'SpecQ' }); }), /classify: its arrow must run from SpecQ to E04/);
   assert.match(broken((s) => { arrowOf(s, 'identify').to = 'U'; }), /identify: its arrow must run from E01 to P/);
@@ -120,10 +132,11 @@ test('square: every arrow belongs to a step or to a claim', () => {
 
 test('square: a blocked claim takes its step along, and nothing counts as accepted before a signature', () => {
   const d = changed((x) => Object.assign(x.evidence!.claims['CLM-0334'], { editStatus: 'blocked', reason: 'recount' }));
-  assert.equal(states('square', d), 'ok ok broken broken broken', 'the later claims rest on it as well');
+  assert.equal(states('square', d), 'ok ok unavailable unavailable unavailable', 'the later claims rest on it as well');
+  assert.equal(states('doubling', d), 'ok ok unavailable unavailable unavailable', 'a change is not blamed for what is only without evidence');
   assert.match(at('square', d).steps[2].verdict.reason, /CLM-0334 is blocked: recount/);
-  assert.deepEqual([at('restrict', d).nodes.P, at('restrict', d).nodes.U, at('restrict', d).verdict.ok], ['broken', 'ok', false]);
-  assert.ok(at('square', data, 'accepted').steps.every((s) => s.state === 'broken'));
+  assert.deepEqual([at('restrict', d).nodes.P, at('restrict', d).nodes.U, at('restrict', d).verdict.ok], ['unavailable', 'ok', false]);
+  assert.ok(at('square', data, 'accepted').steps.every((s) => s.state === 'unavailable'));
   const signed = sign(load());
   for (const s of STOPS) {
     assert.deepEqual(at(s, signed, 'accepted').steps.map((x) => x.state), at(s).steps.map((x) => x.state), s);

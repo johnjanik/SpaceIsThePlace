@@ -63,6 +63,12 @@ const SETS = {
     ['member', () => { ATLAS_APP.select('E01'); ATLAS_APP.compare('inclusions'); }],
     ...['forget', 'keep', 'move', 'genus', 'proper', 'scheme', 'cases', 'open', 'order'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
   ],
+  square: [
+    ['scaffold', () => ATLAS_APP.select('E04')],
+    ['tether', () => ATLAS_APP.compare('classifier')],
+    ...['universal', 'classify', 'restrict', 'identify', 'square', 'origin', 'coarse', 'example', 'extend', 'reversed', 'other-origin', 'same-j', 'no-comparison', 'doubling'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
+    ...['square', 'example', 'reversed', 'no-comparison'].map((o) => ['route-' + o, new Function(`if (ATLAS_APP.view() !== 'route') ATLAS_APP.setView('route'); document.querySelector('[data-act="observe:${o}"]').click();`)]),
+  ],
   circuit: [
     ['motive', () => { ATLAS_APP.select('E01'); ATLAS_APP.compare('langlands'); }],
     ...['etale', 'modularity', 'explicit', 'hasseweil', 'factor-3', 'factor-5', 'theorem', 'empty'].map((o) => [o, new Function(`document.querySelector('[data-act="observe:${o}"]').click();`)]),
@@ -95,7 +101,7 @@ for (const [name, act] of SETS[args.set || 'baseline']) {
       if (n > 600) throw new Error('tiles never settled');
       await new Promise((r) => requestAnimationFrame(r));
       const now = read();
-      still = now === last && !ATLAS_APP.circuit()?.moving && !ATLAS_APP.classes()?.moving ? still + 1 : 0;
+      still = now === last && ![ATLAS_APP.circuit(), ATLAS_APP.classes(), ATLAS_APP.square(), ATLAS_APP.graph()].some((l) => l?.moving) ? still + 1 : 0;
       last = now;
     }
   }, TILES);

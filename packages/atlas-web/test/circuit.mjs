@@ -157,6 +157,13 @@ await plain.check('input[name=ident][value=h1e]');
 await plain.mouse.click(...spots[0]);
 const gap = await now(plain);
 ok(/empty position/.test(gap.text) && /no evidence about this one/.test(gap.text), 'the empty position answers on the plain chart too', gap.text.slice(0, 120));
+const early = await plain.evaluate(([x, y]) => {
+  for (const v of ['m04', 'h1e']) document.querySelector(`input[name=ident][value=${v}]`).click();
+  document.querySelector('#insp').textContent = '';
+  for (const type of ['pointerdown', 'pointerup']) document.elementFromPoint(x, y).dispatchEvent(new PointerEvent(type, { bubbles: true, clientX: x, clientY: y }));
+  return document.querySelector('#insp').textContent;
+}, spots[0]);
+ok(/empty position/.test(early), 'a click counts even before the changed chart has drawn its first frame', early.slice(0, 120));
 await plain.click('[data-act="compare:langlands:empty"]');
 ok((await now(plain)).observe === 'empty', 'and leads into the circuit at that step');
 await plain.click('[data-act="return"]');

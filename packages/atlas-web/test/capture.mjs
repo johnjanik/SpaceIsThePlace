@@ -4,10 +4,11 @@
    Serves the built dist/, walks a fixed list of states and writes one PNG per
    state plus state.json with the numbers behind each picture. Pictures depend
    on the GPU and stay out of git; state.json is comparable across machines. */
-import { execFileSync, spawn } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { serve } from './harness.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {
@@ -65,12 +66,7 @@ const SETS = {
   ],
 };
 
-const server = spawn('npx', ['vite', 'preview', '--port', port, '--strictPort'], { cwd: root, stdio: 'ignore' });
-const url = `http://localhost:${port}/`;
-for (let i = 0; i < 60; i++) {
-  try { if ((await fetch(url)).ok) break; } catch { /* not up yet */ }
-  await new Promise((r) => setTimeout(r, 100));
-}
+const { url, stop } = await serve(port);
 const pw = await import('playwright');
 let browser;
 try { browser = await pw.chromium.launch(); }
@@ -121,4 +117,4 @@ writeFileSync(join(out, 'state.json'), JSON.stringify({
   states,
 }, null, 1) + '\n');
 await browser.close();
-server.kill();
+stop();

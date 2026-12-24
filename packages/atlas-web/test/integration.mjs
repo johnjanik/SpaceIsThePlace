@@ -4,10 +4,10 @@
    Without --url it serves the built dist/ itself on port 8099.
    WebKit: run `npx playwright install webkit` once, then --browser=webkit
    (intended for the macOS/iPad acceptance pass). */
-import { spawn } from 'node:child_process';
 import { readdirSync, statSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { serve } from './harness.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -36,12 +36,8 @@ const indexChunk = readdirSync(assets).filter((f) => f.startsWith('index-') && f
 ok(indexChunk && indexChunk.size < 8_000_000, 'bundle budget: eager index chunk under 8 MB',
   indexChunk ? indexChunk.f + ' = ' + indexChunk.size : 'missing');
 
-let server = null;
-if (!url) {
-  server = spawn('npx', ['vite', 'preview', '--port', '8099', '--strictPort'], { cwd: root, stdio: 'ignore' });
-  url = 'http://localhost:8099/';
-  await new Promise((r) => setTimeout(r, 2500));
-}
+let stop = () => {};
+if (!url) ({ url, stop } = await serve(8099));
 
 const pw = await import('playwright');
 let browser;
@@ -222,6 +218,6 @@ await page.evaluate(() => ATLAS_APP.setChart('global'));
 ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
 
 await browser.close();
-if (server) server.kill();
+stop();
 console.log(`# ${browserName}: ${passes} passed, ${fails} failed`);
 process.exit(fails ? 1 : 0);

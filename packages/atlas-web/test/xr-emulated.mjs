@@ -7,10 +7,10 @@
    trigger select, squeeze-drag reposition, right-stick lens wheel, exit.
    Usage: node test/xr-emulated.mjs [--url=http://host:port]
    Without --url it serves the built dist/ itself on port 8098. */
-import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { serve } from './harness.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -31,12 +31,8 @@ if (!existsSync(join(root, 'dist', 'assets'))) {
   process.exit(2);
 }
 
-let server = null;
-if (!url) {
-  server = spawn('npx', ['vite', 'preview', '--port', '8098', '--strictPort'], { cwd: root, stdio: 'ignore' });
-  url = 'http://localhost:8098/';
-  await new Promise((r) => setTimeout(r, 2500));
-}
+let stop = () => {};
+if (!url) ({ url, stop } = await serve(8098));
 
 const pw = await import('playwright');
 let browser;
@@ -231,6 +227,6 @@ ok(Array.isArray(floors) && floors.length === 10, 'app state intact after exit')
 ok(pageErrors.length === 0, 'zero page errors', pageErrors.join(' | '));
 
 await browser.close();
-if (server) server.kill();
+stop();
 console.log(`# xr-emulated: ${passes} passed, ${fails} failed`);
 process.exit(fails ? 1 : 0);

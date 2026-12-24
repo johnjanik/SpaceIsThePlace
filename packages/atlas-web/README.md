@@ -61,7 +61,7 @@ On the E01 card press **E in the Langlands chart**. The global chart opens with 
 
     http://localhost:8082/#anchor=E01&compare=langlands&observe=factor-5
 
-`npm run test:walkthrough`, `test:branches`, `test:twist` and `test:circuit` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). They use separate ports and can run at the same time. These four read the claims as if nobody had signed them, so a signature changes no expectation. `npm run test:signed` reads every claim that is not blocked as signed and counts accepted claims only. `npm run capture -- --set=walkthrough`, `branches`, `twist` or `circuit` writes the pictures and their numbers to `captures/`.
+`npm run test:walkthrough`, `test:branches`, `test:twist` and `test:circuit` run these with a real pointer and keyboard (add `-- --browser=webkit` on macOS). Each one serves `dist/` on a port of its own, so they can run at the same time. A suite stops with an error when another server already answers on its port, because that server may show another build. These four read the claims as if nobody had signed them, so a signature changes no expectation. `npm run test:signed` reads every claim that is not blocked as signed and counts accepted claims only. `npm run capture -- --set=walkthrough`, `branches`, `twist` or `circuit` writes the pictures and their numbers to `captures/`.
 
 ## XR suite
 

@@ -13,18 +13,24 @@ export function cliArgs() {
   }));
 }
 
+/** Serve dist/ of this checkout. A server that already answers on the port may belong to another one, so it is refused. */
 export async function serve(port) {
   if (!existsSync(join(root, 'dist', 'assets'))) {
     console.error('dist/ missing: run `npm run build` first');
     process.exit(2);
   }
-  const server = spawn('npx', ['vite', 'preview', '--port', String(port), '--strictPort'], { cwd: root, stdio: 'ignore' });
   const url = `http://localhost:${port}/`;
+  const answers = () => fetch(url).then(() => true, () => false);
+  if (await answers()) throw new Error(`port ${port} is taken: stop the server there, it may serve another build`);
+  // Started without npx, because a signal to npx leaves the server behind.
+  const server = spawn(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'preview', '--port', String(port), '--strictPort'], { cwd: root, stdio: 'ignore' });
+  const stop = () => server.kill();
+  process.on('exit', stop);
   for (let i = 0; i < 100; i++) {
-    try { if ((await fetch(url)).ok) return { url, stop: () => server.kill() }; } catch { /* not up yet */ }
+    if (await answers()) return { url, stop };
     await new Promise((r) => setTimeout(r, 100));
   }
-  server.kill();
+  stop();
   throw new Error('preview server did not start on ' + port);
 }
 

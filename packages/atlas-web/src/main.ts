@@ -1273,6 +1273,8 @@ function updateXrPanel(title: string, body: string): void {
         ? circuitOffersHTML(data, c.anchor, c.stops.find((s) => s.kind === 'empty')!.id) : '').join('');
   }
   function dispatchPick(): void {
+    // What a change has just drawn has no place in the world until the next frame. A click may come sooner.
+    worldRef?.scene.updateMatrixWorld();
     ray.params.Line = { threshold: 0.012 };
     {
       if (viewId === 'scaffold') {

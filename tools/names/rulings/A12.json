@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "DC04 takes the connective Deligne–Mumford case, DC10 the analytic affine input, and DC12 the Banach-ring arc-site.",
+   "new": "The table of DC04 takes the connective Deligne–Mumford case, and its Range line the stacks with a smooth atlas. DC10 gives the analytic affine input, DC20 the stacks glued from it, and DC12 the Banach-ring arc-site. DC14 states a six-functor formalism and DC21 its descent.",
+   "kind": "reference",
+   "why": "The note described the worked models only, and DC20 and DC21 were missing.",
+   "witness": "The projective line over a solid base ring is glued from two affine pieces. DC20 covers it and DC10 alone does not.",
+   "source": "Derivation"
+  }
+ }
+]

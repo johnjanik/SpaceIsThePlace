@@ -184,7 +184,7 @@ await way.keyboard.press('3');
 for (let i = 0; i < 4; i++) await way.keyboard.press('ArrowRight');
 const prime = await now(way);
 ok(prime.menu === '' && prime.pos === 'Step 5 of 9' && prime.compare === null, 'the prime route is still the default', prime.pos);
-ok(j(await way.$$eval('#routeSel option', (l) => l.map((o) => o.value))) === j(['', 'twist', 'langlands']), 'the menu holds the prime route, the twist and the circuit');
+ok(j(await way.$$eval('#routeSel option', (l) => l.map((o) => o.value))) === j(['', 'classifier', 'twist', 'langlands']), 'the menu holds the prime route, the square, the twist and the circuit');
 await way.focus('#routeSel');
 await way.selectOption('#routeSel', 'langlands');
 const walked = [];

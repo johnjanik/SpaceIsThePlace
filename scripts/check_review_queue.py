@@ -22,6 +22,11 @@ def queue(text):
         seen.add(key)
         for row in re.findall(r'\b(?:[OQX]\d\d-\d{3}|T\d\d)\b', cells[2] if len(cells) == 4 else ''):
             check(row in rows and worst(cross[row]) != 'resolved', f'{key} promises {row}')
+    first = [cells for _, cells in entries(text.split('\n## 1. ')[1].split('\n## ')[0])]
+    now = [len(first), len({row for cells in first for row in re.findall(r'\b(?:[OQX]\d\d-\d{3}|T\d\d)\b', cells[2])})]
+    said = re.search(r'the (\d+|one) questions? resolves? (\d+|one) intake rows?\.', text)
+    said = [1 if n == 'one' else int(n) for n in said.groups()] if said else [now[0], 0]
+    check(said == now, f'the head counts {said} questions and rows of section 1, and there are {now}')
     for target, anchor in re.findall(r'\]\((?!https?:)([^)#]*)(?:#([^)]+))?\)', text):
         path = (page.parent / target).resolve() if target else page
         check(path.exists(), f'{target} does not exist')

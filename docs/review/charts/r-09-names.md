@@ -6,7 +6,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 
 ## One object under several names
 
-189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 149 objects are resolved, 36 partial and 4 ambiguous. 19 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
+189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 157 objects are resolved, 28 partial and 4 ambiguous. 16 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
 
 | Object | Entries with their spelling | Defined in | Status |
 |---|---|---|---|
@@ -47,15 +47,15 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | candidate absolute shtuka | O22-007#a12 “candidate absolute shtukas” · X10-030#a12 “candidate absolute shtuka” · Q06-021#a12 “Absolute shtukas — Conjectural synthesis” · Q07-010#shtukas-over-spec-z “Shtukas over $\operatorname{Spec}\mathbb Z$” | none yet | partial |
 | groupoids | O15-001#st01 “Groupoids” · Q05-006#groupoid “Groupoid” | [ST01](../../OBJECTS_15_GROUPOIDS.md#st01) | resolved |
 | algebraic stacks | O15-005#st05 “algebraic stacks” · O15-006#artin “Artin stacks” · O17-001#stacks “stacks” | [ST05](../../OBJECTS_15_ALGEBRAIC.md#st05) | resolved |
-| weighted projective lines | X08-018#st08 “weighted projective line” · O15-008#st08 “weighted projective lines” · Q04-004#weighted-lines “weighted projective lines” | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) | partial |
-| stacky intervals | O15-009#st09 “stacky intervals” · Q04-003#intervals “stacky intervals” | none yet | partial |
+| weighted projective lines | X08-018#st08 “weighted projective line” · O15-008#st08 “weighted projective lines” · Q04-004#weighted-lines “weighted projective lines” | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) [ST24](../../OBJECTS_15_ORBIFOLDS.md#st24) | resolved |
+| stacky intervals | O15-009#st09 “stacky intervals” · Q04-003#intervals “stacky intervals” | [ST09](../../OBJECTS_15_ORBIFOLDS.md#st09) | resolved |
 | circles [S¹/ℤₙ] | O15-010#circles “circles” · Q04-003#circles “circles $[S^1/\mathbb Z_n]$” | [ST10](../../OBJECTS_15_ORBIFOLDS.md#st10) | resolved |
 | three-dimensional orbifolds | O15-011#st11 “3D orbifolds” · Q04-005#orbifolds “3D orbifolds” | [L13](../../OBJECTS_04_FOLIATIONS.md#l13) | resolved |
-| Seifert fibered stacks | O15-012#st12 “Seifert fibered stacks” · Q04-005#seifert “Seifert fibered stacks” | none yet | partial |
+| Seifert fibered stacks | O15-012#st12 “Seifert fibered stacks” · Q04-005#seifert “Seifert fibered stacks” | [ST25](../../OBJECTS_15_ORBIFOLDS.md#st25) | resolved |
 | sheaves on a site | O15-015#st15 “sheaves” · X01-004#st15 “sheaves” | [ST15](../../OBJECTS_15_TOPOI.md#st15) | resolved |
 | topoi | O15-016#st16 “topoi” · Q05-005#topos “Topos” | [ST16](../../OBJECTS_15_TOPOI.md#st16) | resolved |
 | shifted symplectic structures | O16-005#dc05 “shifted symplectic stacks” · Q08-015#shifted-symplectic “shifted symplectic structures” | [DC05](../../OBJECTS_16_DERIVED.md#dc05) | resolved |
-| analytic stacks | O16-010#dc10 “analytic stacks” · X04-002#dc10 “analytic stacks” | none yet | partial |
+| analytic stacks | O16-010#dc10 “analytic stacks” · X04-002#dc10 “analytic stacks” | [DC20](../../OBJECTS_16_ANALYTIC.md#dc20) | resolved |
 | Gestalten | O16-011#dc11 “Gestalten” · X04-005#dc11 “Gestalten” · Q05-011#pr17 “Gestalt — Categorified geometry associated to suitable coefficient formalisms” | [DC11](../../OBJECTS_16_OPERATIONS.md#dc11) | resolved |
 | arc-stacks | O16-012#dc12 “arc-stacks” · X04-003#dc12 “arc-stacks” | [DC12](../../OBJECTS_16_ANALYTIC.md#dc12) | resolved |
 | categories of kernels | O16-013#dc13 “categories of kernels” · X04-007#dc13 “kernels” | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) | resolved |
@@ -64,7 +64,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | finite sets | O01-002#f01 “finite sets” · Q04-002#finite “finite” | [K02](../../OBJECTS_01_SETS.md#k02) | resolved |
 | discrete spaces | O01-003#k03 “discrete spaces” · Q04-002#discrete “discrete sets” | [K03](../../OBJECTS_01_SETS.md#k03) | resolved |
 | graphs | O01-005#k05 “graphs” · Q04-003#graphs “graphs” | [K05](../../OBJECTS_01_SETS.md#k05) | resolved |
-| Bruhat–Tits trees | O11-007#trees “trees” · Q04-003#bruhat-tits “Bruhat--Tits trees” | [W14](../../OBJECTS_11_BUILDINGS.md#w14) | partial |
+| Bruhat–Tits trees | O11-007#trees “trees” · Q04-003#bruhat-tits “Bruhat--Tits trees” | [W14](../../OBJECTS_11_BUILDINGS.md#w14) | resolved |
 | continuous geometries | O01-021#k21 “continuous geometries” · Q05-009#continuous-geometry “Continuous geometry” | [K21](../../OBJECTS_01_ORDER.md#k21) | resolved |
 | topological spaces | O02-001#p01 “Topological spaces” · Q05-001#topological-space “topological space” | [P01](../../OBJECTS_02_SEPARATION.md#p01) | resolved |
 | Hausdorff spaces | O02-002#hausdorff “Hausdorff” · O02-007#p07 “$T_2$ (Hausdorff)” | [P07](../../OBJECTS_02_SEPARATION.md#p07) | resolved |
@@ -172,8 +172,8 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | Spec ℤ[x] | O12-009#u09 “$\operatorname{Spec}\mathbb Z[x]$” · X08-004#u09 “Spec Z[x]” · Q04-004#spec-zx “$\operatorname{Spec}\mathbb Z[x]$ Krull dim. 2” | [U09](../../OBJECTS_12_POINTS.md#u09) | resolved |
 | ℚₚ | O12-013#u13 “$\mathbb Q_p$” · X08-002#u13 “Qₚ” | [U13](../../OBJECTS_12_FIELDS.md#u13) | resolved |
 | integral models | O12-004#u04 “integral models” · X08-005#e03 “regular proper flat integral model” | [U04](../../OBJECTS_12_MODELS.md#u04) | resolved |
-| arithmetic threefolds | O12-002#u02 “arithmetic threefolds” · Q04-005#arithmetic-threefolds “arithmetic threefolds (Krull 3)” | [U02](../../OBJECTS_12_MODELS.md#u02) | partial |
-| Berkovich spaces | O13-003#spaces “Berkovich spaces” · Q05-003#berkovich-space “Berkovich space” | [Z03](../../OBJECTS_13_AFFINOIDS.md#z03) | partial |
+| arithmetic threefolds | O12-002#u02 “arithmetic threefolds” · Q04-005#arithmetic-threefolds “arithmetic threefolds (Krull 3)” | [U02](../../OBJECTS_12_MODELS.md#u02) | resolved |
+| Berkovich spaces | O13-003#spaces “Berkovich spaces” · Q05-003#berkovich-space “Berkovich space” | [Z03](../../OBJECTS_13_AFFINOIDS.md#z03) [Z21](../../OBJECTS_13_AFFINOIDS.md#z21) | resolved |
 | Fargues–Fontaine curve | O13-012#z12 “Fargues--Fontaine curves” · Q06-005#relative-curve “Fargues--Fontaine curve — Geometric base for local theory” · Q07-005#curve “Fargues--Fontaine curve” · X10-029#z12 “Fargues–Fontaine curve” | [Z12](../../OBJECTS_13_CURVES.md#z12) [Z17](../../OBJECTS_13_CURVES.md#z17) [LC05](../../CLASSIFIERS_06_ARITHMETIC.md#lc05) | resolved |
 | number fields | Q07-001#number-fields “Number fields” · Q07-002#number-fields “Number fields” | [LI01](../../CLASSIFIERS_07_ARITHMETIC.md#li01) | resolved |
 | L-functions | X06-004#sc05 “L-functions” · Q10-001#l-functions “$L$-functions” | [SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) | resolved |
@@ -192,7 +192,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | Riemann sector | X10-006#a07 “Riemann sector” · Q10-001#riemann-sector “Riemann sector” | record A07 [MA16](../../OBJECTS_22_SITES.md#ma16) | resolved |
 | dilation and its generator | X10-025#sc01 “dilation generator” · Q10-001#scaling-dilation “Scaling/dilation” | [SC01](../../CLASSIFIERS_10_SCALING.md#sc01) | resolved |
 | Berkovich motives | O22-005#ma05 “categories of Berkovich motives” · X04-004#ma05 “Berkovich motives” | [MA05](../../OBJECTS_22_MOTIVES.md#ma05) [DC17](../../OBJECTS_16_ANALYTIC.md#dc17) | resolved |
-| arithmetic sites | O12-007#u07 “arithmetic sites” · X10-011#ma08 “arithmetic site” · O22-008#arithmetic “arithmetic” | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [MA08](../../OBJECTS_22_SITES.md#ma08) | partial |
+| arithmetic sites | O12-007#u07 “arithmetic sites” · X10-011#ma08 “arithmetic site” · O22-008#arithmetic “arithmetic” | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [MA08](../../OBJECTS_22_SITES.md#ma08) | resolved |
 | scaling site | O22-008#scaling “scaling sites” · X10-012#ma14 “scaling site” | [U19](../../OBJECTS_12_QUOTIENTS.md#u19) [MA14](../../OBJECTS_22_SITES.md#ma14) | resolved |
 | motivic dynamical Gestalt | O22-010#ma10 “conjectural motivic dynamical Gestalt” · X10-031#ma10 “motivic dynamical Gestalt” | record MA10 [MA10](../../OBJECTS_22_ABSOLUTE.md#ma10) | resolved |
 | arithmetic rescaling Θ | Q11-003#ma10 “$\Theta$ — Arithmetic rescaling” · X10-042#ac04 “arithmetic rescaling” | none yet | partial |

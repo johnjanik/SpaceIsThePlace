@@ -1,0 +1,878 @@
+{
+ "batch": "A09",
+ "names": [
+  {
+   "key": "O11-001#spin7",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX23",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of W01 defines Lie groups with countably many components and their maps, with O(n), O(p,q) and discrete groups as examples, and says which row needs a connected group."
+  },
+  {
+   "key": "O11-003#w03",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W06",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W03 defines partial flags over every field, real flag manifolds and the convention K/C(S). W06 defines the G/P of the other reductive groups."
+  },
+  {
+   "key": "O11-004#w04",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of W04 defines Gr(d,V) over every field and Gr(d,E) for a vector bundle, the real, oriented and quaternionic Grassmannians, and the convention with quotients."
+  },
+  {
+   "key": "O11-005#w05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W21",
+     "qualifies"
+    ],
+    [
+     "W08",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of W05 defines parabolic subgroups of affine groups over every field, of real reductive groups and of Coxeter groups, and says when no Borel subgroup exists."
+  },
+  {
+   "key": "O11-006#w06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W05",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of W06 defines G/P over every field with its rational points, the real manifolds G(ℝ)/P(ℝ) such as spheres, and the forms without a rational point."
+  },
+  {
+   "key": "O11-007#buildings",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "W20",
+     "defines"
+    ],
+    [
+     "W19",
+     "qualifies"
+    ]
+   ],
+   "covers": "W20 defines the reduced and the enlarged building of every connected reductive group over a non-Archimedean local field and the buildings of a Coxeter type. W07 and W14 remain the worked cases of PGL_n and PGL₂."
+  },
+  {
+   "key": "O11-007#trees",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W20",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of W14 defines the trees of all groups of rank one, with the numbers of neighbors for SL₂(D) and for SU₃."
+  },
+  {
+   "key": "O11-008#coxeter",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W19",
+     "illustrates"
+    ],
+    [
+     "K14",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of W08 defines Coxeter diagrams on every set with labels up to ∞ and separates the finite and the affine ones from the others. W19 lists the affine diagrams."
+  },
+  {
+   "key": "O11-008#dynkin",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W21",
+     "defines"
+    ],
+    [
+     "W19",
+     "qualifies"
+    ],
+    [
+     "PH13",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of W15 defines the diagram of a generalized Cartan matrix, with finite and affine type. W21 defines the Satake diagram and the Tits index."
+  },
+  {
+   "key": "O11-009#w09",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W19",
+     "defines"
+    ],
+    [
+     "W21",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of W09 defines root systems without the condition that they are reduced, with BC_n, and names the systems without integrality. W19 defines affine root systems, and W21 gives the relative roots."
+  },
+  {
+   "key": "O11-010#w10",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "W19",
+     "defines"
+    ],
+    [
+     "W21",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W10 defines the finite group of a root system. W19 defines affine Weyl groups and W21 relative Weyl groups."
+  },
+  {
+   "key": "O11-011#w11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "PH27",
+     "compares"
+    ],
+    [
+     "SC10",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of W11 defines five categories with their objects and maps: algebraic representations of affine group schemes, representations of compact groups, unitary representations, smooth representations and (𝔤,K)-modules."
+  },
+  {
+   "key": "O11-013#compact",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W18",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of W13 defines real forms of all connected reductive groups and states that the compact form exists and is unique up to conjugation, with U(n) as example."
+  },
+  {
+   "key": "O11-013#noncompact",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W21",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of W13 defines real forms of connected reductive groups and of Lie algebras, compares the two, and lists the forms U(p,q), GL_n(ℝ) and GL_{n/2}(ℍ) of GL_n(ℂ)."
+  },
+  {
+   "key": "Q04-003#bruhat-tits",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W20",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of W14 defines the trees of all groups of rank one, which have dimension one, and gives the numbers of neighbors for SL₂(D) and for SU₃."
+  },
+  {
+   "key": "Q04-015#exceptional",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W21",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of FL15 defines exceptional algebraic groups over every field, says that dimension fourteen means type G₂, and describes all groups of this type by octonion algebras."
+  },
+  {
+   "key": "Q04-016#homogeneous-varieties",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "FL16",
+     "defines"
+    ],
+    [
+     "J14",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of FL16 defines homogeneous varieties of exceptional groups over every field, projective, affine or without a rational point, and names those of dimension sixteen."
+  },
+  {
+   "key": "Q04-019#algebraic",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "W21",
+     "qualifies"
+    ],
+    [
+     "W18",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of FL19 defines the groups of the four types over every field, gives both root data of E₆ and of E₇, and says which algebraic group corresponds to a compact one."
+  },
+  {
+   "key": "Q04-019#e6",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "W18",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W18 defines the two compact connected groups of type E₆ by center, fundamental group and the module ℂ²⁷ of the simply connected one.",
+   "reason": "W18 defines both compact connected groups of type E₆, the simply connected one with center ℤ/3, which acts faithfully on ℂ²⁷, and its adjoint quotient. The manuscript gives only the dimension 78, which both share. The author has to choose."
+  },
+  {
+   "key": "Q04-019#e7",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "W18",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W18 defines the two compact connected groups of type E₇ by center, fundamental group and the module ℂ⁵⁶ of the simply connected one.",
+   "reason": "W18 defines both compact connected groups of type E₇, the simply connected one with center ℤ/2, which acts faithfully on ℂ⁵⁶, and its adjoint quotient. The manuscript gives only the dimension 133, which both share. The author has to choose."
+  },
+  {
+   "key": "X08-060#w18",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "W18",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W18 defines the two compact connected groups of type E₆ by center, fundamental group and the module ℂ²⁷ of the simply connected one.",
+   "reason": "W18 defines both compact connected groups of type E₆, the simply connected one with center ℤ/3, which acts faithfully on ℂ²⁷, and its adjoint quotient. The manuscript gives only the dimension 78, which both share. The author has to choose."
+  },
+  {
+   "key": "X08-061#w18",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "W18",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of W18 defines the two compact connected groups of type E₇ by center, fundamental group and the module ℂ⁵⁶ of the simply connected one.",
+   "reason": "W18 defines both compact connected groups of type E₇, the simply connected one with center ℤ/2, which acts faithfully on ℂ⁵⁶, and its adjoint quotient. The manuscript gives only the dimension 133, which both share. The author has to choose."
+  }
+ ],
+ "edits": [
+  {
+   "at": "W01",
+   "range": "In general a Lie group is a group and a smooth real manifold of finite dimension, Hausdorff and second countable, with smooth multiplication and inversion. It has at most countably many components. O(n) has two for n ≥ 1, O(p,q) has four for p, q ≥ 1, and every countable discrete group is a Lie group of dimension zero. Maps are smooth homomorphisms. A continuous homomorphism is smooth, and a bijective one is an isomorphism. Without second countability this fails for the identity from discrete ℝ to ℝ. The component G⁰ of 1 is an open normal subgroup, and G/G⁰ is countable and discrete. The Classification row needs G connected, since G⁰ and G/G⁰ do not determine G. O(2) and SO(2) × ℤ/2 agree in both, and only the second is commutative. The other rows hold for every G. Complex Lie groups are complex manifolds with holomorphic operations. Lie groups of infinite dimension and p-adic ones are further classes. [SX23](SUPPLEMENTAL_08_THREE.md#sx23) gives the universal cover of SL₂(ℝ) with a metric, its isometry group and a closed quotient. The table takes G connected.",
+   "why": "The table asks for connected groups. The manuscript names structure groups such as O(n), which have several components, so the line gives the general definition and names the one row that needs connectedness.",
+   "witness": "The determinant separates the two components of O(n), and the signs of the determinants of the two diagonal blocks separate the four of O(p,q). O(2) contains reflections that invert rotations, while SO(2) × ℤ/2 is commutative, and both have identity component SO(2) and two components. The identity from discrete ℝ to ℝ is a continuous bijective homomorphism whose inverse is not continuous.",
+   "source": "Lee, Introduction to Smooth Manifolds (2013), chapter 7. Knapp, Lie Groups Beyond an Introduction, chapter I. Derivation for the examples."
+  },
+  {
+   "at": "W02",
+   "range": "In general a connected reductive group over a field k is a smooth connected affine group scheme over k whose unipotent radical over an algebraic closure is trivial. Maps are homomorphisms over k. Over an imperfect field the closure cannot be omitted. For an extension K of k that is purely inseparable of degree p the Weil restriction of 𝔾_m from K to k has no nontrivial smooth connected unipotent subgroup over k, and it is not reductive. G is split if it has a maximal torus isomorphic over k to a power of 𝔾_m. Over every k the split groups correspond, up to isomorphism, to root data [W16](OBJECTS_11_ROOTS.md#w16), so the Classification row holds for them. Every G becomes split over a finite separable extension of k. The circle x²+y²=1 over ℝ is a torus that is not split. [W21](OBJECTS_11_ROOTS.md#w21) describes groups that are not split. The Symmetry and Dimension rows hold for split maximal tori. Over ℂ algebraic representations are semisimple, and in characteristic p this can fail, see [W11](OBJECTS_11_DUALITY.md#w11). The table takes k=ℂ, where every G is split.",
+   "why": "Three rows of the table hold over every field for split groups, and W05, W06, W20 and W21 use reductive groups over arbitrary fields. The line says where the algebraic closure enters the definition.",
+   "witness": "Let R be the Weil restriction of 𝔾_m from K to k. Over an algebraic closure it is the unit group of k̄[ε]/(εᵖ), which is 𝔾_m times a unipotent group of dimension p−1, so R is not reductive. A homomorphism from a smooth connected unipotent group U over k to R is the same as a homomorphism from U over K to 𝔾_m, and these are trivial. So R has no nontrivial such subgroup over k.",
+   "source": "Conrad, Gabber and Prasad, Pseudo-reductive Groups, section 1.1. Milne, Reductive Groups, for split groups and root data over every field. Borel and Tits, Groupes réductifs (1965). Derivation for the example."
+  },
+  {
+   "at": "W18",
+   "range": "In general a compact connected Lie group is a quotient of T × K₁ × ⋯ × K_r by a finite central subgroup, with T a torus and each K_i compact and simply connected with simple Lie algebra. Each simple type has one simply connected compact group K. Its center Z is finite, and the compact connected groups of this type are the K/D, D ⊂ Z. For G₂, F₄ and E₈ the center is trivial and there is one group. For E₆ it is ℤ/3 and for E₇ ℤ/2, so there are exactly two groups of each type, the simply connected K and the adjoint group K/Z with fundamental group ℤ/3 or ℤ/2. Simply connected E₆ consists of the unitary maps of ℂ²⁷ that preserve the cubic determinant of the complexified Albert algebra, and simply connected E₇ of the unitary maps of ℂ⁵⁶ that preserve a certain symplectic form and quartic form. Z acts there by nontrivial scalars, so neither representation descends to K/Z. K/Z is the identity component of the automorphism group of the Lie algebra. The table gives rank, roots and dimension, 78 or 133, which agree for K and K/Z. The lattices of [W16](OBJECTS_11_ROOTS.md#w16) separate them.",
+   "why": "The table gives rank, number of roots and dimension of the exceptional types, and these numbers do not separate the two compact groups of type E₆ or E₇. The line defines both groups of each type.",
+   "witness": "The center of the simply connected group is the quotient of the coweight lattice by the coroot lattice, whose order is the determinant of the Cartan matrix. It is 3 for E₆, 2 for E₇ and 1 for G₂, F₄ and E₈. A cube root of unity preserves a cubic form on ℂ²⁷, and −1 preserves a symplectic and a quartic form on ℂ⁵⁶. These scalars lie in the center and act nontrivially, so the two representations separate K from K/Z.",
+   "source": "Yokota, Exceptional Lie groups, arXiv 0902.0431, for both simply connected groups and their centers. Knapp, Lie Groups Beyond an Introduction, chapter IV, for compact connected groups. Determinants computed from the Cartan matrices."
+  },
+  {
+   "at": "W13",
+   "range": "In general G is a connected reductive group over ℂ, tori included. A real form is a group G₀ over ℝ with an isomorphism G₀ ⊗ ℂ ≅ G, or equivalently an antiholomorphic involutive automorphism σ of G(ℂ) with fixed group G₀(ℝ). The rows of the table hold for all of them. A compact form, one with G₀(ℝ) compact, exists and is unique up to conjugation by G(ℂ), and its points form a maximal compact subgroup of G(ℂ). For σ_c compact and commuting with σ, sending σ to θ=σσ_c gives a bijection from classes of real forms to classes of algebraic θ with θ²=1. The compact form has θ=1, all others are noncompact. GL_n(ℂ) has the forms U(p,q) with p+q=n and p ≥ q, compact only for q=0, further GL_n(ℝ), and GL_{n/2}(ℍ) for even n. A real form of a complex Lie algebra is the fixed algebra of a conjugate-linear involutive automorphism. Real forms of G and of its Lie algebra correspond if G is semisimple and simply connected or adjoint. ℂˣ has two forms, U(1) and ℝˣ, and its Lie algebra one. The form 𝔰𝔩₂(ℂ) of 𝔰𝔩₂ × 𝔰𝔩₂ does not come from SL₂ × PGL₂. The table takes G semisimple.",
+   "why": "The table asks for semisimple groups and leaves out U(n), U(p,q) and GL_n(ℝ) in GL_n(ℂ). It does not say that a compact form exists and is unique, nor how forms of a group and of its Lie algebra compare.",
+   "witness": "For n=1 the involutions z ↦ 1/z̄ and z ↦ z̄ of ℂˣ have the fixed groups U(1) and ℝˣ, and both Lie algebras are ℝ. The form 𝔰𝔩₂(ℂ) of 𝔰𝔩₂ × 𝔰𝔩₂ is fixed by (X,Y) ↦ (Ȳ,X̄). An antiholomorphic involution of SL₂(ℂ) × PGL₂(ℂ) that induces it would exchange a simply connected factor and one with fundamental group ℤ/2. For U(p,q) the involution θ is conjugation by the diagonal matrix with p entries 1 and q entries −1, which is trivial exactly for q=0.",
+   "source": "Adams and Taïbi, Galois and Cartan cohomology of real groups, arXiv 1611.05956. Knapp, Lie Groups Beyond an Introduction, chapter VI. Derivation for GL_n, ℂˣ and SL₂ × PGL₂."
+  },
+  {
+   "at": "W03",
+   "range": "In general let V be a vector space of dimension n over a field k and 0 < d₁ < ⋯ < d_r < n. The flag variety of this type parametrizes the chains F₁ ⊂ ⋯ ⊂ F_r in V with dim F_i=d_i. It is smooth and projective over k of dimension Σ_{i<j} n_i n_j, where the n_i are the successive differences of 0, d₁, …, d_r, n. All dimensions 1, …, n−1 give complete flags, and r=1 gives [W04](OBJECTS_11_FLAGS.md#w04). B-orbits correspond to the words with n_i letters i. Flag varieties of another reductive group are the G/P of [W06](OBJECTS_11_FLAGS.md#w06), over every field. Lines and planes in a space of dimension three both give ℙ², and no isomorphism between the two commutes with GL(V). Real complete flags form the compact manifold O(n)/O(1)ⁿ of dimension n(n−1)/2. In differential geometry a flag manifold is often K/C(S) for a compact connected Lie group K and the centralizer of a torus S. These are the G/P with G complex. They are simply connected, so this excludes the real flag manifold ℝP². For affine flag varieties see [Y30](OBJECTS_10_INCIDENCE.md#y30). The table takes complete flags over ℂ.",
+   "why": "The table covers complete flags in ℂⁿ. The name also covers partial flags, flags over other fields, real flag manifolds, the quotients G/P of other groups and the convention of differential geometry.",
+   "witness": "The flags of type (1,3) in a space of dimension four over 𝔽₂ number 15·7=105, and Σ n_i n_j for the differences 1,2,1 is 2+1+2=5, the dimension. The stabilizers of a line and of a plane in GL₃ are not conjugate, so ℙ² carries two different actions of GL₃. The centralizer of a torus S in K contains a maximal torus T of K and is connected. The map from π₁(T) to π₁(K) is surjective, so K/C(S) is simply connected, and ℝP² is not.",
+   "source": "Brion, Lectures on the geometry of flag varieties, arXiv math/0410240. Borel, Kählerian coset spaces of semisimple Lie groups (1954), for K/C(S). Borel and Tits, Groupes réductifs (1965), for the orbits over every field. Derivation for the examples."
+  },
+  {
+   "at": "W04",
+   "range": "In general let V be a vector space of finite dimension n over a field k and 0 ≤ d ≤ n. Gr(d,V) represents the functor that sends a scheme S over k to the locally direct summands of rank d of V ⊗ 𝒪_S. It is smooth and projective of dimension d(n−d), and a point for d=0 and d=n. For a vector bundle E the same functor gives the Grassmann bundle Gr(d,E). Authors who parametrize quotients of rank d obtain Gr(n−d,V) by taking kernels. The rows of the table hold over every k with k in place of ℂ. The real Grassmannian is the compact manifold O(n)/(O(d) × O(n−d)) of dimension d(n−d), and the quaternionic one Sp(n)/(Sp(d) × Sp(n−d)) has dimension 4d(n−d). For 0<d<n the oriented d-planes in ℝⁿ form SO(n)/(SO(d) × SO(n−d)), a connected double cover of the real Grassmannian. It is simply connected for n ≥ 3 and a circle for n=2. For fixed d the real Grassmannians have the union BO(d), see [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02). Affine and Sato Grassmannians are other objects, see [AM08](OBJECTS_18_HECKE.md#am08) and [DY13](OBJECTS_21_LIMITS.md#dy13). The table takes k=ℂ and 0<d<n.",
+   "why": "The table covers Gr(d,n) over ℂ. The line gives the functor over every field and for vector bundles, the convention of quotients, and the real, oriented and quaternionic Grassmannians.",
+   "witness": "Gr(2,4) has 35 points over 𝔽₂, in agreement with 1+q+2q²+q³+q⁴. O(n) acts transitively on the d-planes of ℝⁿ with stabilizer O(d) × O(n−d), and its dimension n(n−1)/2 minus those of the factors is d(n−d). For n ≥ 3 one of d and n−d is at least two, and the loop in SO(2) maps onto π₁(SO(n))=ℤ/2. Since SO(d) × SO(n−d) is connected, the oriented Grassmannian is simply connected. For n=2 it is SO(2).",
+   "source": "Milnor and Stasheff, Characteristic Classes (1974), §5, for real Grassmannians. Brion, arXiv math/0410240. Derivation for fundamental groups and dimensions."
+  },
+  {
+   "at": "W05",
+   "range": "In general let G be a smooth connected affine group over a field k. A parabolic subgroup is a smooth closed subgroup P over k with G/P proper, hence projective. Equivalently P contains a Borel subgroup over an algebraic closure. Over a base scheme P is smooth with parabolic geometric fibers. In characteristic p smoothness is a condition: B·ker(Frobenius) in SL₂ is not smooth and has quotient ℙ¹. For reductive G the parabolic subgroups are the P(λ), the g for which λ(t)gλ(t)⁻¹ has a limit at t → 0, with λ a one-parameter subgroup over k. G need not have a Borel subgroup over k. For the norm-one quaternions over ℝ only P=G exists. Then minimal parabolic subgroups replace B, see [W21](OBJECTS_11_ROOTS.md#w21). For a real reductive Lie group one takes the closed subgroups that contain a conjugate of a minimal one, MAN. In G(ℝ) these are the P(ℝ). In a Coxeter system (W,S) the parabolic subgroups are the conjugates of the W_J generated by J ⊂ S. For split G one has P_J=BW_JB. The two maximal P ⊃ B in GL₃ are not conjugate, while their W_J in S₃ are. The table takes G reductive over ℂ.",
+   "why": "The table covers connected reductive groups over ℂ. The line defines parabolic subgroups over every field and in real Lie groups and Coxeter groups, where the same word is used.",
+   "witness": "The group of norm-one quaternions over ℝ has the compact group SU(2) as real points, and over ℂ it is SL₂. A nontrivial one-parameter subgroup over ℝ would give a closed copy of ℝˣ in SU(2). So λ is trivial and P(λ)=G. For the Frobenius kernel N of SL₂ the group BN has the dimension of B and the Lie algebra of SL₂, so it is not smooth. In S₃ the element s₁s₂ conjugates s₁ to s₂, while a line and a plane have nonconjugate stabilizers in GL₃.",
+   "source": "Borel and Tits, Groupes réductifs (1965). Borel, Linear Algebraic Groups (1991), chapter V. Knapp, Lie Groups Beyond an Introduction, chapter VII, for real groups. Wenzel (1993) for stabilizers that are not smooth. Bourbaki, chapter IV, for Coxeter groups."
+  },
+  {
+   "at": "W06",
+   "range": "In general G is a connected reductive group over a field k and P a parabolic subgroup over k, see [W05](OBJECTS_11_FLAGS.md#w05). G/P is a smooth projective geometrically integral variety over k of dimension dim G − dim P, and (G/P)(k)=G(k)/P(k) by Borel and Tits. In the Classification row conjugacy means conjugacy under G(k). For k=ℝ the manifold G(ℝ)/P(ℝ) is compact. It has real dimension dim G − dim P and equals K/(K ∩ P(ℝ)) for a maximal compact subgroup K of G(ℝ). This also holds for connected semisimple real Lie groups with finite center, such as SO₀(n,1) for n ≥ 2 with the sphere S^{n−1} for minimal P. A projective variety with an action of G that becomes a G/P over a separable closure of k is a twisted flag variety. It is a G/P over k exactly if it has a k-point. A smooth conic without a k-point is the smallest example, with G the norm-one group of its quaternion algebra. Quotients of loop groups, such as affine flag varieties, are in [Y30](OBJECTS_10_INCIDENCE.md#y30). The table takes k=ℂ.",
+   "why": "The table works over ℂ. The line gives G/P over every field, the real manifolds G(ℝ)/P(ℝ), and the varieties that become a G/P only after extension of the field.",
+   "witness": "SO₀(n,1) acts on the lines of the light cone in ℝⁿ⁺¹, which form S^{n−1}, and the stabilizer of a line is a minimal parabolic subgroup. Its dimension is n(n+1)/2−(n−1). The conic x²+y²+z²=0 over ℝ has no real point and is acted on by the norm-one quaternions through rotations. Over ℂ it is ℙ¹=SL₂/B. If X has a k-point, its stabilizer becomes parabolic over a separable closure, so it is a parabolic subgroup over k.",
+   "source": "Borel and Tits, Groupes réductifs (1965). Knapp, Lie Groups Beyond an Introduction, chapter VII. Brion, arXiv math/0410240. Derivation for the sphere and the conic."
+  },
+  {
+   "at": "W07",
+   "range": "In general the building of a connected reductive group over F, reduced and enlarged, is defined in [W20](OBJECTS_11_BUILDINGS.md#w20). The table is the case PGL_n. The groups GL_n(F) and SL_n(F) act on the same space through PGL_n(F). GL_n(F) is transitive on the vertices, and SL_n(F) has n orbits, separated by the valuation modulo n of the determinant of a basis of L. The enlarged building of GL_n is the set of norms on Fⁿ, the functions α from Fⁿ to ℝ ∪ {∞} with α(x+y) ≥ min(α(x),α(y)), α(cx)=v(c)+α(x), and α(x)=∞ only for x=0. A lattice L gives the norm that sends x ≠ 0 to the largest m with x ∈ πᵐL. Norms up to an additive constant are the points of the reduced building. For n=1 this is a point and the enlarged building is a line. For a central division algebra D over F the lattices over the valuation ring of D in Dᵐ give in the same way the building of GL_m(D), of dimension m−1. The table takes the reduced building.",
+   "why": "The table is the reduced building of PGL_n. The line points to the definition for every reductive group and says how GL_n, SL_n, GL_m(D) and the enlarged building are related to this case.",
+   "witness": "Multiplying L by π changes the valuation of the determinant by n, so only its residue class modulo n belongs to a vertex. If two lattices have bases with determinants of equal valuation, a matrix of GL_n(F) that maps one to the other has a unit as determinant, and a diagonal correction with unit entries brings it into SL_n(F). The norm of πL is that of L minus one, so homothety classes of lattices are classes of norms modulo constants.",
+   "source": "Goldman and Iwahori, The space of 𝔭-adic norms (1963). Bruhat and Tits (1972, 1984). Tits, Reductive groups over local fields (1979). Derivation for the orbits of SL_n."
+  },
+  {
+   "at": "W14",
+   "range": "In general the reduced building of a connected reductive group G over F ([W20](OBJECTS_11_BUILDINGS.md#w20)) has dimension one exactly if the derived group of G has F-rank one, and then it is a tree. The tree is locally finite. Its vertices have two types, neighbors have different types, and the vertices of the two types have qᵃ+1 and qᵇ+1 neighbors with integers a, b ≥ 1, where q is the number of elements of the residue field of F. The ends are the points of G(F)/P(F) for a minimal parabolic subgroup P. The pair (a,b) is (1,1) for SL₂ and PGL₂, (d,d) for SL₂(D) with a central division algebra D of dimension d², (3,1) for SU₃ of an unramified quadratic extension E, and (1,1) for a ramified one. For E unramified take a Hermitian form on E³ with unit determinant and let L^♯ be the dual of a lattice L. The vertices are the L with L=L^♯ and the L with πL^♯ ⊂ L ⊂ L^♯ and dim L^♯/L=2, joined by inclusion. SL₂(F) and SU₃ preserve the types, and elements of PGL₂(F) exchange them. The table takes PGL₂.",
+   "why": "The table is the (q+1)-regular tree of PGL₂(F). Trees of other groups of rank one need not be regular, and the name Bruhat–Tits tree covers them.",
+   "witness": "For E unramified over F the neighbors of L=L^♯ are the isotropic lines of a nondegenerate Hermitian form on a space of dimension three over the field with q² elements, and there are q³+1 of them. If dim L^♯/L=2, the neighbors are the isotropic lines of a form in dimension two, and there are q+1. A count by computer gives 9 and 3 for q=2 and 28 and 4 for q=3. The residue field of D has qᵈ elements, so the tree of SL₂(D) has qᵈ+1 neighbors at every vertex.",
+   "source": "Tits, Reductive groups over local fields (1979), for the pairs (a,b). Serre, Trees, II.1. Bruhat and Tits (1972). Derivation and count for SU₃."
+  },
+  {
+   "at": "W08",
+   "range": "In general a Coxeter diagram on a set S is given by m(s,t)=m(t,s) in {2,3,…,∞} for s ≠ t. An edge joins s and t if m(s,t) ≥ 3, with this label unless it is 3. The Coxeter group W has generators S and relations s²=1 and (st)^{m(s,t)}=1 for finite m(s,t). Then st has order m(s,t), so isomorphisms of diagrams are isomorphisms of pairs (W,S). W alone does not fix the diagram. An edge with label 6 and an edge with a separate vertex both give the dihedral group of order 12. W is finite exactly if S is finite and the matrix with entries −cos(π/m(s,t)) and diagonal 1 is positive definite. The connected diagrams with finite W are A_n, B_n, D_n, E₆, E₇, E₈, F₄, H₃, H₄ and I₂(m). If a finite connected diagram has a singular positive semidefinite matrix, W is an affine Weyl group [W19](OBJECTS_11_ROOTS.md#w19), as for a triangle or an edge with label ∞. All other connected diagrams have infinite groups that are not affine, as PGL₂(ℤ) with a path of labels 3, ∞. The complex [K14](OBJECTS_01_INCIDENCE.md#k14) is a sphere for finite W and contractible for infinite W. The table takes W finite.",
+   "why": "The table treats finite reflection groups. The line defines diagrams with label ∞ and diagrams of affine type, and separates the finite, affine and remaining connected diagrams.",
+   "witness": "For a triangle with unmarked edges the matrix has rows with entries 1, −½, −½, so the sum of each row is 0. It is singular and positive semidefinite, as its principal minors of order two are ¾. For the path with labels 3 and ∞ the determinant is 1−¼−1=−¼. The groups I₂(6) and A₂ × A₁ both have order 12 and are the dihedral group of the hexagon.",
+   "source": "Humphreys, Reflection Groups and Coxeter Groups (1990), chapters 2, 4, 5 and 6. Bourbaki, Lie Groups and Lie Algebras, chapters IV–VI. Derivation for the examples."
+  },
+  {
+   "at": "W15",
+   "range": "In general a Dynkin diagram encodes a generalized Cartan matrix. This is an integer matrix a_ij=⟨α_j,α_i∨⟩ on a finite set with a_ii=2, a_ij ≤ 0 for i ≠ j, and a_ij=0 exactly if a_ji=0. If a_ij a_ji ≤ 4, then i and j are joined by max(−a_ij,−a_ji) lines with an arrow toward i if a_ij<−1. Otherwise the edge carries both numbers. Isomorphisms are bijections of the index sets that preserve the matrix. Finite type, all principal minors positive, is the table. A connected matrix is of affine type if its determinant is 0 and all proper principal minors are positive. These diagrams come from the affine roots of [W19](OBJECTS_11_ROOTS.md#w19) and belong to the affine Kac–Moody algebras, untwisted in [PH13](CLASSIFIERS_08_QUANTUM.md#ph13). In A₁⁽¹⁾ the entries −2, −2 give two lines with arrows in both directions, so the number of lines differs from the product of the entries. In A₂⁽²⁾ the entries −4, −1 give four lines. Products ≥ 4 have Coxeter order ∞. For real forms and other nonsplit groups the diagram gets marks, see [W21](OBJECTS_11_ROOTS.md#w21). The table takes finite type.",
+   "why": "The table treats finite type. The manuscript names affine Kac–Moody algebras, whose diagrams are of affine type, and nonsplit groups need marked diagrams.",
+   "witness": "For A₁⁽¹⁾ the determinant is 4−(−2)(−2)=0 and for A₂⁽²⁾ it is 4−(−4)(−1)=0, and the proper principal minors are 2. For B₂ with entries −2 and −1 it is 4−2=2. In that case the arrow goes toward the index i with a_ij=−2, whose root is shorter, since a_ij=2(α_i,α_j)/(α_i,α_i). This is the direction of the table.",
+   "source": "Kac, Infinite-Dimensional Lie Algebras (1990), chapter 4. Bourbaki, chapter VI. Tits, Classification of algebraic semisimple groups (1966), for the marks. Derivation for ranks one and two."
+  },
+  {
+   "at": "W09",
+   "range": "In general a root system in a real vector space V of finite dimension is a finite set R of nonzero vectors that spans V, such that each α ∈ R has a coroot α∨ ∈ V* with ⟨α,α∨⟩=2 for which x ↦ x−⟨x,α∨⟩α maps R to R and ⟨β,α∨⟩ ∈ ℤ for all β ∈ R. The coroot is unique, and some inner product makes all these maps orthogonal. Isomorphisms are linear bijections that carry R to R′. They preserve the pairings. R may be empty. The multiples of α in R lie among ±α/2, ±α and ±2α, and R is reduced if only ±α occur. The irreducible nonreduced systems are BC_n for n ≥ 1, with the 2n(n+1) roots ±e_i, ±2e_i and ±e_i±e_j. BC_n and B_n have the same base and the same Weyl group, so a base determines R only among reduced systems. The relative roots of SU(2,1) form BC₁, see [W21](OBJECTS_11_ROOTS.md#w21). Without integrality one obtains root systems of all finite reflection groups, such as H₃ with 30 roots. Affine root systems are in [W19](OBJECTS_11_ROOTS.md#w19). Kac–Moody algebras that are not of finite type have infinitely many roots. The table takes R reduced.",
+   "why": "The table asks for reduced systems with integral pairings. The line gives the definition without the first condition, lists the nonreduced systems, and names the weaker and the affine notions.",
+   "witness": "If α and cα lie in R with c>0, then 2c and 2/c are integers, so c is ½, 1 or 2. BC_n has 2n+2n+2n(n−1)=2n(n+1) roots, and for n=1 these are ±e₁ and ±2e₁. For H₃ two roots of equal length at the angle 36° have the pairing 2cos(36°)=(1+√5)/2, which is no integer. H₃ has 15 reflections and so 30 roots.",
+   "source": "Bourbaki, Lie Groups and Lie Algebras, chapter VI, §1. Humphreys (1990), chapters 1 and 2. Derivation for BC_n and H₃."
+  },
+  {
+   "at": "W10",
+   "range": "In general the Weyl group of a root system R ([W09](OBJECTS_11_ROOTS.md#w09)) is the group generated by its reflections. It is finite and permutes R faithfully. For a split connected reductive group G over a field k with split maximal torus T it is N(T)(k)/T(k), and for a compact connected Lie group it is N(T)/T with a maximal torus T. For nonsplit G and a maximal split torus S the relative Weyl group N(S)(k)/Z(S)(k) is the Weyl group of the relative roots [W21](OBJECTS_11_ROOTS.md#w21). For the real form SU(2,1) of SL₃ it has order two, while SL₃ has S₃. The affine Weyl group, generated by the reflections in all hyperplanes α=m with m ∈ ℤ, is infinite for R ≠ ∅, see [W19](OBJECTS_11_ROOTS.md#w19). The Weyl group of a Kac–Moody algebra is generated by the simple reflections of its Cartan matrix [W15](OBJECTS_11_ROOTS.md#w15). All of these are Coxeter groups [W08](OBJECTS_11_ROOTS.md#w08). A finite Coxeter group is a Weyl group exactly if all orders m(s,t) lie in {2,3,4,6}, which excludes H₃. The table takes G over ℂ and its finite group.",
+   "why": "The table treats the finite group of a reductive group over ℂ. The same word names relative and affine Weyl groups and those of Kac–Moody algebras, and the line says how each is defined.",
+   "witness": "In H₃ the product of two simple reflections has order five. Its trace is 1+2cos(72°)=(1+√5)/2, and on an invariant lattice it would be an integer. So H₃ is no Weyl group. For SU(2,1) the relative roots are ±a and ±2a, so the relative Weyl group has order two, and over ℂ the roots of A₂ give S₃. A translation by a nonzero coroot has infinite order in the affine Weyl group.",
+   "source": "Bourbaki, Lie Groups and Lie Algebras, chapters V and VI. Humphreys (1990), chapters 2, 4 and 5. Borel and Tits, Groupes réductifs (1965). Kac (1990), chapter 3. Derivation for the examples."
+  },
+  {
+   "at": "W11",
+   "range": "In general the category depends on coefficients and on the class of representations, with intertwiners as maps. (a) For an affine group scheme G over a field k: finite-dimensional comodules of 𝒪(G). They form a neutral Tannakian category, which returns G ([PH27](CLASSIFIERS_08_DUALITIES.md#ph27)). It is semisimple for G reductive in characteristic 0. It is not for 𝔾_a, nor for SL₂ in characteristic p: xᵖ and yᵖ span a submodule without complement in the forms of degree p. (b) For a compact group: finite-dimensional continuous complex representations. They also return the group. (c) For a locally compact group: strongly continuous unitary representations, with bounded intertwiners. (d) For a reductive group over a non-Archimedean local field: smooth complex representations, in which every vector has an open stabilizer. (e) For a real reductive group with maximal compact K: admissible (𝔤,K)-modules, sums of irreducible representations of K, each finitely often, with a compatible action of 𝔤. The table takes (a) for G reductive over ℂ. Its reconstruction uses the tensor structure.",
+   "why": "The table covers algebraic representations of reductive groups over ℂ. The line lists the other categories that the name stands for, with their objects and maps, and says where semisimplicity and reconstruction hold.",
+   "witness": "In characteristic p the matrix with rows (a,b) and (c,d) sends xᵖ to (ax+cy)ᵖ=aᵖxᵖ+cᵖyᵖ, so xᵖ and yᵖ span a submodule. A complement would contain a nonzero form fixed by the subgroup 𝔾_a that adds multiples of x to y, and the only fixed forms of degree p are the multiples of xᵖ. 𝔾_a acts on k² by unipotent matrices and fixes only one line. The two nonabelian groups of order eight have five irreducible representations of degrees 1, 1, 1, 1, 2, so without the tensor structure their categories are equivalent.",
+   "source": "Deligne and Milne, Tannakian Categories. Jantzen, Representations of Algebraic Groups (2003), part II, chapter 2. Bernstein and Zelevinsky (1976) for smooth representations. Bernstein and Krötz, arXiv 0812.1684, for (𝔤,K)-modules. Derivation for the examples."
+  },
+  {
+   "at": "FL15",
+   "range": "In general an exceptional algebraic group over a field k is a smooth connected affine group over k that is semisimple of type G₂, F₄, E₆, E₇ or E₈ over an algebraic closure. Its dimension over k is 14, 52, 78, 133 or 248, so fourteen means type G₂. The groups of type G₂ over k are the automorphism groups Aut(C) of the octonion algebras C over k. These are the unital algebras of dimension eight, associativity not required, with a nondegenerate quadratic form N that satisfies N(xy)=N(x)N(y). Aut(C) and Aut(C′) are isomorphic exactly if C and C′ are. Aut(C) is split if C has zero divisors. Otherwise C is a division algebra and Aut(C) has no proper parabolic subgroup over k. Over algebraically closed, finite and non-Archimedean local fields only the split group occurs. Over ℝ and over ℚ there are two. Over ℝ the algebra 𝕆 of [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19) gives compact G₂ as group of real points, and the split octonions give the split group. For the other four types see [FL19](CLASSIFIERS_04_EXCEPTIONAL.md#fl19). The table takes the compact and the split group.",
+   "why": "The table takes the compact and the split group. Over other fields there are nonsplit groups of type G₂, the automorphism groups of octonion division algebras.",
+   "witness": "Over ℝ the norm of 𝕆 is a sum of eight squares, so 𝕆 is a division algebra and Aut(𝕆) has compact real points. The split octonions have a norm of signature (4,4) and zero divisors. A quadratic form in eight variables has a nontrivial zero over every finite and every non-Archimedean local field, so every octonion algebra has zero divisors there. G₂ has 12 roots and rank two, so the dimension is 14 over every field.",
+   "source": "Springer and Veldkamp, Octonions, Jordan Algebras and Exceptional Groups (2000), chapters 1 and 2. Knus, Merkurjev, Rost and Tignol, The Book of Involutions (1998), §33. Baez, The Octonions, for ℝ."
+  },
+  {
+   "at": "FL16",
+   "range": "In general an exceptional homogeneous variety over a field k is a variety with an action of an exceptional group G ([FL15](CLASSIFIERS_04_EXCEPTIONAL.md#fl15)) that is transitive over an algebraic closure. If it has a k-point with stabilizer H, a closed subgroup scheme, it is G/H. For smooth H it is projective exactly if H is parabolic ([W06](OBJECTS_11_FLAGS.md#w06)) and affine exactly if the identity component of H is reductive. Without a k-point it is a form of such a quotient. Over an algebraically closed field only E₆/P₁ and the dual E₆/P₆ are quotients of dimension 16 by parabolic subgroups. The affine variety F₄/Spin₉ also has dimension 16. Over ℂ it is the complexification of the compact plane 𝕆P², and it is the complement of the hyperplane section F₄/P₄ in E₆/P₁. So F₄ has two orbits on E₆/P₁, of dimensions 16 and 15. The plane 𝕆P² is also the set of real points of a real form of E₆/P₁. The group is then the real form of E₆ of real rank two with maximal compact subgroup F₄. The table takes 𝕆P² and E₆/P₁ over ℂ.",
+   "why": "The table takes 𝕆P² and E₆/P₁. The name also covers other fields, forms without a rational point and affine quotients such as F₄/Spin₉, which has the same dimension 16.",
+   "witness": "dim F₄−dim Spin₉=52−36=16. For all quotients by parabolic subgroups of the split groups of types G₂, F₄, E₆, E₇ and E₈ the dimension is the number of positive roots with a nonzero coefficient at a chosen simple root, and a count by computer gives 16 only for the first and the sixth simple root of E₆. For F₄ the closest value is 15, for F₄/P₁ and F₄/P₄. F₄ is the stabilizer of the unit element of the Albert algebra, and the trace vanishes on the closed orbit in E₆/P₁.",
+   "source": "Richardson, Affine coset spaces of reductive algebraic groups (1977). Pazourek, Tuček and Franek, arXiv 1006.3407. Qiu, arXiv 2401.07735. Baez, The Octonions, for 𝕆P². Count of roots by computer."
+  },
+  {
+   "at": "FL19",
+   "range": "In general an algebraic group of type F₄, E₆, E₇ or E₈ over a field k is a smooth connected affine group that is semisimple of this type over an algebraic closure. For each root datum ([W16](OBJECTS_11_ROOTS.md#w16)) there is exactly one split group over k. Types F₄ and E₈ have one datum. E₆ and E₇ have two, the simply connected one with center μ₃ or μ₂ and the adjoint one with trivial center. The split group that corresponds to a compact group K has the root datum of K. For k=ℂ it is the complexification of K. So a choice between the two compact groups of [W18](OBJECTS_11_GROUPS.md#w18) also fixes the algebraic group. All other groups of these types are forms of the split ones ([W21](OBJECTS_11_ROOTS.md#w21)) and have the same dimension over k. The groups of type F₄ are the automorphism groups of Albert algebras. Over a finite field each split group of type E₆ has one further form, and the other types have none. Over ℝ each root datum of type F₄, E₆, E₇, E₈ has 3, 5, 4, 3 forms, and exactly one of them is compact. The table takes the compact and the split groups.",
+   "why": "The table chooses a compact or a split group of each type. The line defines groups of these types over every field, separates the two root data of E₆ and of E₇, and says what corresponds to a compact group.",
+   "witness": "The Cartan matrices have determinants 1, 3, 2, 1 for F₄, E₆, E₇, E₈, so the weight lattice modulo the root lattice has order one or a prime, and no lattice lies strictly between the two. This gives one root datum for F₄ and E₈ and two for E₆ and E₇. The Dynkin diagram has a nontrivial symmetry only for E₆. Over a finite field the forms correspond to classes of homomorphisms from the Galois group to the symmetries, which gives two for E₆.",
+   "source": "Milne, Reductive Groups, and Tits, Classification of algebraic semisimple groups (1966). Springer and Veldkamp (2000), chapters 5 and 7, for F₄. Knapp, Lie Groups Beyond an Introduction, chapter VI, for the real forms. Derivation for root data and finite fields."
+  },
+  {
+   "at": "W13",
+   "old": "Knapp, *Lie Groups Beyond an Introduction*, and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf).",
+   "new": "Knapp, *Lie Groups Beyond an Introduction*, and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf). Lee, *Introduction to Smooth Manifolds* (2013), chapter 7, treats Lie groups with several components. Conrad, Gabber and Prasad, *Pseudo-reductive Groups*, has the example of W02 over an imperfect field. Yokota, [Exceptional Lie groups](https://arxiv.org/abs/0902.0431), constructs compact E₆ and E₇. Adams and Taïbi, [Galois and Cartan cohomology of real groups](https://arxiv.org/abs/1611.05956), compare the two kinds of involutions of W13.",
+   "kind": "source",
+   "why": "The Range lines of W01, W02, W18 and W13 make statements that the three books of the line do not all cover.",
+   "witness": "Each added source is named with the review it serves.",
+   "source": "Titles, authors and years of the four works were checked by search."
+  },
+  {
+   "at": "W06",
+   "old": "and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf). The right P-action on G is free.",
+   "new": "and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf). Borel and Tits, *Groupes réductifs* (1965), treat parabolic subgroups over every field, Knapp, *Lie Groups Beyond an Introduction*, chapter VII, those of real groups, and Wenzel, *Classification of all parabolic subgroup-schemes of a reductive linear algebraic group over an algebraically closed field* (1993), the subgroup schemes that are not smooth, in characteristic above three. The right P-action on G is free.",
+   "kind": "source",
+   "why": "The Range lines of W03 to W06 speak about every field, real groups and subgroup schemes that are not smooth.",
+   "witness": "Brion works over an algebraically closed field, so the statements over other fields need Borel and Tits.",
+   "source": "Titles, authors and years of the three works were checked by search."
+  },
+  {
+   "at": "W14",
+   "old": "and Abramenko and Brown, *Buildings: Theory and Applications*. These are reduced type A models. Other groups and enlarged buildings with extra central directions require separate records.",
+   "new": "and Abramenko and Brown, *Buildings: Theory and Applications* (2008). The tables of W07 and W14 are reduced buildings of type A. [W20](OBJECTS_11_BUILDINGS.md#w20) defines the buildings of all connected reductive groups and the enlarged buildings, with sources.",
+   "kind": "reference",
+   "why": "The last sentence asked for separate records of other groups and enlarged buildings, which W20 now gives.",
+   "witness": "W20 defines the reduced and the enlarged building of every connected reductive group over a non-Archimedean local field.",
+   "source": "W20."
+  },
+  {
+   "at": "W10",
+   "old": "and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf). The passage from W16 to W09 loses central and lattice data.",
+   "new": "and Milne, [Reductive Groups](https://www.jmilne.org/math/CourseNotes/RG.pdf). Humphreys, *Reflection Groups and Coxeter Groups* (1990), for Coxeter groups of every type, and Kac, *Infinite-Dimensional Lie Algebras* (1990), chapters 3 and 4, for generalized Cartan matrices. The passage from W16 to W09 loses central and lattice data.",
+   "kind": "source",
+   "why": "The Range lines of W08, W15 and W10 speak about infinite Coxeter groups and affine Dynkin diagrams.",
+   "witness": "Bourbaki treats affine Weyl groups and Kac the classification of generalized Cartan matrices into finite, affine and indefinite ones.",
+   "source": "Titles, authors and years of both books were checked by search."
+  },
+  {
+   "at": "W17",
+   "old": "W17 uses characteristic-zero coefficients.",
+   "new": "Borel, *Automorphic L-functions* (1979), defines the L-group with its Galois action and uses the Satake isomorphism in the unramified case, and Gross, *On the Satake isomorphism* (1998), treats this isomorphism for split groups, both for W12. Bernstein and Zelevinsky, *Representations of the group GL(n,F) where F is a non-Archimedean local field* (1976), define smooth representations, and Bernstein and Krötz, [Smooth Fréchet globalizations of Harish-Chandra modules](https://arxiv.org/abs/0812.1684) (2014), treat (𝔤,K)-modules, both for W11. W17 uses characteristic-zero coefficients.",
+   "kind": "source",
+   "why": "W12 names the L-group and the unramified Satake isomorphism without a source, and the Range line of W11 names smooth representations and (𝔤,K)-modules.",
+   "witness": "Section 7 of Borel has the title The Satake isomorphism and the L-group, with the local factors in the unramified case. W12 takes a split group, which is the case of Gross.",
+   "source": "Titles, authors and years of the four works were checked by search."
+  },
+  {
+   "at": "FL19",
+   "old": "chapter 16. Compare [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09).",
+   "new": "chapter 16. Springer and Veldkamp, *Octonions, Jordan Algebras and Exceptional Groups* (2000), for groups over a field. Yokota, [Exceptional Lie groups](https://arxiv.org/abs/0902.0431), for the compact groups. Pazourek, Tuček and Franek, [Hyperplane section of the complex Cayley plane as the homogeneous space F₄/P₄](https://arxiv.org/abs/1006.3407) (2011), and Qiu, [Plücker coordinates and the Rosenfeld planes](https://arxiv.org/abs/2401.07735) (2024), for the orbits of F₄ on E₆/P₁. Compare [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09).",
+   "kind": "source",
+   "why": "The Range lines of FL15, FL16 and FL19 speak about groups over arbitrary fields and about the two orbits of F₄.",
+   "witness": "Bourbaki and Baez, the sources so far, treat roots and the real case.",
+   "source": "Titles, authors and years of the four works were checked by search."
+  },
+  {
+   "at": "FL17",
+   "old": "The number 24 of classes counts points and gives no 24-dimensional moduli space.",
+   "new": "The number 24 of classes counts points and gives no 24-dimensional moduli space. [SX36](SUPPLEMENTAL_08_COMPLEX.md#sx36) defines three moduli problems attached to these lattices.",
+   "kind": "reference",
+   "why": "The manuscript adds associated moduli to the Niemeier lattices, and FL17 only says what they are not.",
+   "witness": "SX36 gives the groupoid of the lattices, the arithmetic quotient for II₂,₂₆ and families of polarized K3 surfaces.",
+   "source": "SX36."
+  }
+ ],
+ "new": [
+  {
+   "id": "W19",
+   "row": "O11-010",
+   "page": "OBJECTS_11_ROOTS",
+   "model": "Affine Weyl groups and affine root systems",
+   "families": [
+    "T23",
+    "T03"
+   ],
+   "msc": [
+    "20F55",
+    "17B22",
+    "51F15",
+    "17B67"
+   ],
+   "scope": "Groups generated by the reflections in the hyperplanes α=m, their diagrams, extensions and affine roots",
+   "table": {
+    "Structure": "Let R be a root system in V* for a Euclidean space V on which its Weyl group W acts by isometries, see [W09](OBJECTS_11_ROOTS.md#w09). For α ∈ R and m ∈ ℤ let s_{α,m} be the reflection x ↦ x−(α(x)−m)α∨ of V. The affine Weyl group W_a is generated by all s_{α,m}",
+    "Symmetry": "W_a=Q∨ ⋊ W, where the lattice Q∨ spanned by the coroots acts by translations. W_a permutes simply transitively the alcoves, the components of the complement of all hyperplanes α=m. The closure of an alcove is a fundamental domain",
+    "Dimension": "V has the rank n of R as dimension. W_a is discrete, and infinite for n ≥ 1. For irreducible R an alcove is a simplex with n+1 walls, and its volume is that of V/Q∨ divided by the order of W",
+    "Classification": "W_a with the reflections in the walls of one alcove is a Coxeter system, see [W08](OBJECTS_11_ROOTS.md#w08). For irreducible reduced R its diagram is listed below and determines R up to isomorphism. The finite group W does not, since B₃ and C₃ have the same W and different W_a",
+    "Realization": "W_a acts on each apartment of the building of a split group with root system R over a local field, with the chambers as alcoves, see [W20](OBJECTS_11_BUILDINGS.md#w20). For PGL_n the walls are those of [W07](OBJECTS_11_BUILDINGS.md#w07)"
+   },
+   "G": "For a split torus T over a non-Archimedean local field F with valuation ring 𝒪 the group T(F)/T(𝒪) is the lattice Y of cocharacters. So points of T over F supply the translations of the group W_e below.",
+   "T": "For a split group with cocharacter lattice Y the ring ℤ[Y]^W is the representation ring of the complex dual group in [W12](OBJECTS_11_DUALITY.md#w12).",
+   "Cn": "The C*-algebra of W_a is the crossed product of the continuous functions on the torus Hom(Q∨,U(1)) by W.",
+   "Sch": "For split G over k((t)) with k algebraically closed the simple perverse sheaves on the affine flag variety that are equivariant for an Iwahori subgroup are indexed by W_e, compare [Y30](OBJECTS_10_INCIDENCE.md#y30).",
+   "extra": "| R | Coxeter diagram of W_a | P∨/Q∨ |\n|---|---|---|\n| A₁ | an edge with label ∞ | ℤ/2 |\n| A_n, n ≥ 2 | a cycle of n+1 vertices | ℤ/(n+1) |\n| B_n, n ≥ 3 | a path with label 4 at one end and a fork at the other | ℤ/2 |\n| C_n, n ≥ 2 | a path of n edges with label 4 at both ends | ℤ/2 |\n| D_n, n ≥ 4 | a path with a fork at both ends, a star of four edges for n=4 | (ℤ/2)² for even n, ℤ/4 for odd n |\n| E₆, E₇, E₈ | a star with arms of 2,2,2 or 1,3,3 or 1,2,5 edges | ℤ/3, ℤ/2, 0 |\n| F₄, G₂ | paths with labels 3,3,4,3 and 3,6 | 0 |\n\nP∨ is the lattice of all x ∈ V with α(x) ∈ ℤ for every α ∈ R. A vertex of an alcove is special if its stabilizer in W_a is isomorphic to W. For irreducible reduced R the group P∨/Q∨ permutes the special vertices of an alcove simply transitively. BC_n has the same hyperplanes as C_n, with roots ±2e_i and ±e_i±e_j, and so the same W_a.\n\n**Extended groups.** For a root datum with cocharacter lattice Y ⊃ Q∨ ([W16](OBJECTS_11_ROOTS.md#w16)) the extended affine Weyl group is W_e=Y ⋊ W. It equals W_a ⋊ Ω, where Ω ≅ Y/Q∨ is the stabilizer of an alcove in Y ⊗ ℝ. For PGL_n the group Ω is cyclic of order n and rotates the alcove. For GL_n it is infinite cyclic. If G is split over F with split maximal torus T, W_e is N(F)/T(𝒪) for the normalizer N of T. For any reductive G over F the Iwahori–Weyl group N(F)/Z(F)₁ takes this place, with N and Z the normalizer and centralizer of a maximal split torus and Z(F)₁ the parahoric subgroup of Z(F). Many texts call W_e the affine Weyl group. Others take Q ⋊ W with the root lattice Q, which is the group W_a of the dual system R∨. In the representation theory of characteristic p the group pQ ⋊ W acts on the weights.\n\n**Affine roots.** An affine root system on a Euclidean affine space E of positive dimension is a set S of nonconstant affine functions with four properties. S spans the space of all affine functions on E, the reflection s_a in a=0 maps S to S for a ∈ S, the numbers 2(Da,Db)/(Da,Da) for the linear parts Da, Db of a, b ∈ S are integers, and the discrete group generated by all s_a acts properly on E. For reduced R the functions α−m on V form such a system S(R). For BC_n take the α−m with m odd if α/2 ∈ R. The functions 2a/(Da,Da) form the dual system S∨ with the same group. Every irreducible S that contains no multiples of a ∈ S except ±a is similar to some S(R) or S(R)∨. The elements of such an S that vanish on the walls of an alcove and are positive inside are the simple affine roots, and their integers form a generalized Cartan matrix of affine type, see [W15](OBJECTS_11_ROOTS.md#w15). S(R) for reduced R gives the untwisted diagrams. The duals for B_n, C_n, F₄, G₂ and S(BC_n) give the twisted ones.",
+   "paras": [
+    [
+     "Evidence",
+     "Bourbaki, *Lie Groups and Lie Algebras*, chapter VI, §2, and Humphreys, *Reflection Groups and Coxeter Groups* (1990), chapter 4, for W_a and its alcoves. Macdonald, *Affine root systems and Dedekind's η-function* (1972), for the axioms and the classification. Kac, *Infinite-Dimensional Lie Algebras* (1990), chapters 4 and 6, for affine Cartan matrices. Iwahori and Matsumoto, *On some Bruhat decomposition and the structure of the Hecke rings of p-adic Chevalley groups* (1965), for split groups, and Haines and Rapoport, [On parahoric subgroups](https://arxiv.org/abs/0804.3788) (2008), and Richarz, [On the Iwahori Weyl group](https://arxiv.org/abs/1310.4635), for the others. Jantzen, *Representations of Algebraic Groups* (2003), part II, chapter 6, for the group in characteristic p."
+    ],
+    [
+     "Check",
+     "Let R have type B₃ with roots ±e_i and ±e_i±e_j in ℝ³. The coroot of e_i is 2e_i, so Q∨ consists of the integer vectors with even sum. The alcove x₁ ≥ x₂ ≥ x₃ ≥ 0, x₁+x₂ ≤ 1 has the vertices 0, (1,0,0), (½,½,0), (½,½,½) and the volume 1/24=2/48. Their stabilizers have orders 48, 48, 8, 24, so two vertices are special and P∨/Q∨=ℤ³/Q∨ has order two. The root lattice ℤ³ in place of Q∨ would give the volume 1/48, which belongs to the alcove of C₃."
+    ]
+   ],
+   "link": {
+    "to": "W08",
+    "type": "ET01.instance-of",
+    "text": "The reflections in the walls of an alcove make an affine Weyl group a Coxeter group.",
+    "reverse": "A connected diagram gives an affine Weyl group if its cosine matrix is positive semidefinite and singular."
+   },
+   "why": "The affine Weyl group acts on the apartments of W07 and occurs in K14, and no review defined it or the affine root systems. The names Weyl groups, root systems and Dynkin diagrams all need it.",
+   "witness": "s_{α,m}s_{α,0} is the translation by mα∨, as one inserts α(s_{α,0}x)=−α(x). So W_a contains Q∨, and it is Q∨ ⋊ W because W permutes the coroots. All diagrams, the groups P∨/Q∨ and the volumes were recomputed from the simple roots and the highest root for every type of rank at most 6 and for D₇, E₇ and E₈. The number of special vertices was found as one plus the number of coefficients 1 in the highest root. A definition with the root lattice gives the diagram of C₃ for B₃ and fails the volume test in the Check.",
+   "source": "Bourbaki, Lie Groups and Lie Algebras, chapter VI, §2. Humphreys (1990), chapter 4. Macdonald (1972). Kac (1990), chapters 4 and 6. Haines and Rapoport, arXiv 0804.3788. Richarz, arXiv 1310.4635. Derivation for the table and the Check."
+  },
+  {
+   "id": "W20",
+   "row": "O11-007",
+   "page": "OBJECTS_11_BUILDINGS",
+   "model": "Buildings of reductive groups over local fields",
+   "families": [
+    "T23",
+    "T29",
+    "T10"
+   ],
+   "msc": [
+    "20G25",
+    "51E24",
+    "20E42"
+   ],
+   "scope": "Reduced and enlarged buildings of connected reductive groups over local fields, and buildings of Coxeter type",
+   "table": {
+    "Structure": "G is a connected reductive group ([W02](OBJECTS_11_GROUPS.md#w02)) over a non-Archimedean local field F, S a maximal split torus, N its normalizer and C the largest split central torus. Y(S) denotes the cocharacter lattice of S. The apartment A is an affine space under V=(Y(S)/Y(C)) ⊗ ℝ with the action of N(F) given below. The reduced building 𝔅(G) is the quotient of G(F) × A by the relation (g,x) ~ (h,y) that some n ∈ N(F) has y=nx and g⁻¹hn ∈ U_x",
+    "Symmetry": "G(F) acts by left multiplication. The translates gA are the apartments, one for each maximal split torus. Any two points lie in a common apartment, and G(F) is transitive on the pairs of an apartment and a chamber in it",
+    "Dimension": "dim V, the F-rank of the derived group of G. If it is 0 the building is a point. The enlarged building is 𝔅(G) × (Y(C) ⊗ ℝ), and its dimension is the F-rank of G",
+    "Classification": "Keep the action of G(F) with apartments and walls. G and its adjoint group have the same 𝔅, products of groups have products, and a group over a finite separable extension of F has the building of its Weil restriction to F. The complex alone does not determine F, as the equal trees of SL₂ over ℚ_p and 𝔽_p((t)) show",
+    "Realization": "The walls cut A into facets. 𝔅(G) is a locally finite complex of products of simplices, and of simplices if the relative root system is irreducible. An inner product on V invariant under the relative Weyl group makes it a complete CAT(0) space, see [G20](OBJECTS_05_COMPARISON.md#g20)"
+   },
+   "G": "The stabilizer in G(F) of a point of the enlarged building is the group of 𝒪-points of a smooth affine group scheme over the valuation ring 𝒪 with generic fiber G.",
+   "T": "The enlarged building of GL(M) is the set of norms on the vector space M, see [W07](OBJECTS_11_BUILDINGS.md#w07), and that of Sp(M) the set of norms equal to their dual for the symplectic form. This form is extra data on M.",
+   "Cn": "On the enlarged building the stabilizers of points are compact and open, and the points fixed by a compact subgroup of G(F) form a nonempty convex set. So it is a universal space for proper actions of G(F), and its equivariant K-homology maps to the K-theory of the reduced C*-algebra.",
+   "Sch": "Schneider and Stuhler attach to a smooth complex representation of finite length an equivariant coefficient system on 𝔅(G) whose chain complex resolves it.",
+   "extra": "**Action and groups U_x.** Let v be the valuation of F with value 1 on a uniformizer π and Z the centralizer of S. Then z ∈ Z(F) acts on A as the translation by ν(z) with χ(ν(z))=−v(χ(z)) for all characters χ of Z over F that are trivial on C. This extends to an action of N(F) by affine maps whose linear parts give the relative Weyl group, unique up to a translation of A. On the factor Y(C) ⊗ ℝ of the enlarged building g ∈ G(F) acts as the translation by θ(g) with χ(θ(g))=−v(χ(g)) for all characters χ of G over F. Let U_a be the root group of a relative root a, see [W21](OBJECTS_11_ROOTS.md#w21). For u ≠ 1 in U_a(F) the set U_{−a}(F)uU_{−a}(F) contains exactly one element m(u) of N(F). It acts on A as a reflection. Let α_u be the affine function with linear part a that vanishes on its mirror. The mirrors are the walls, and U_x is generated by all such u, for all a, with α_u(x) ≥ 0.\n\n**Facets.** The facets that are open in A, and their translates, are the chambers. A facet of codimension one lies in qᵈ+1 chambers, where q is the number of elements of the residue field and d ≥ 1 depends on the type of the facet. For split G always d=1. The elements of G(F) that fix a facet pointwise and lie in the kernel of the Kottwitz homomorphism form the parahoric subgroup of the facet, called an Iwahori subgroup for a chamber. If G is semisimple and simply connected, it is the whole stabilizer of the facet. The reflections in the walls of A generate an affine Weyl group, see [W19](OBJECTS_11_ROOTS.md#w19). The same construction works over every complete discretely valued field with perfect residue field. If the residue field is infinite, 𝔅(G) is not locally finite unless it is a point.\n\n**Symplectic groups.** Let G=Sp₂ₙ preserve the symplectic form ω on F²ⁿ, and for a lattice L let L^♯ consist of the x with ω(x,L) ⊂ 𝒪. The vertices of 𝔅(G) are the lattices with πL^♯ ⊂ L ⊂ L^♯ and the simplices are the chains of such lattices under inclusion. The dimension of L^♯/L over the residue field is 0, 2, …, 2n and gives n+1 types.\n\n**Change of field.** For a finite Galois extension E of F the building over F embeds in the fixed points of Gal(E/F) on the building over E. The two are equal if E is tamely ramified over F, and otherwise the fixed set can be larger.\n\n**Buildings of Coxeter type.** For a Coxeter system (W,S) a building is a nonempty set 𝒞 of chambers with a map δ: 𝒞 × 𝒞 → W such that δ(c,d)=1 exactly for c=d and the following holds if δ(c,d)=w and s ∈ S. Every c′ with δ(c′,c)=s has δ(c′,d) ∈ {w, sw}, and δ(c′,d)=sw if sw is longer than w. Some c′ has δ(c′,c)=s and δ(c′,d)=sw. The set W with δ(v,w)=v⁻¹w is the thin example [K14](OBJECTS_01_INCIDENCE.md#k14). The chambers of 𝔅(G) form such a building for the affine Weyl group of A. The minimal parabolic subgroups over k of a connected reductive group over any field k form one for the relative Weyl group. A building for an affine Weyl group need not come from a reductive group. The tree with seven edges at each vertex is an example, since 6 is no power of a prime, and others exist in dimension two. The irreducible ones of dimension at least three with at least three chambers at each panel are classified by Tits.",
+   "paras": [
+    [
+     "Evidence",
+     "Bruhat and Tits, *Groupes réductifs sur un corps local*, I (1972) and II (1984). Tits, *Reductive groups over local fields* (1979), and Rémy, Thuillier and Werner, [Bruhat–Tits buildings and analytic geometry](https://arxiv.org/abs/1110.1362), are surveys with the relation of the table. Kaletha and Prasad, *Bruhat–Tits Theory: A New Approach* (2023). Goldman and Iwahori, *The space of 𝔭-adic norms* (1963), for GL_n. Prasad, [Finite group actions on reductive groups and buildings and tamely-ramified descent in Bruhat–Tits theory](https://arxiv.org/abs/1705.02906), for fixed points. Schneider and Stuhler, *Representation theory and sheaves on the Bruhat–Tits building* (1997). Baum, Connes and Higson, *Classifying space for proper actions and K-theory of group C∗-algebras* (1994). Abramenko and Brown, *Buildings: Theory and Applications* (2008), chapter 5, for the map δ, and Weiss, *The Structure of Affine Buildings* (2009), for the classification of Tits. Haines and Rapoport, [On parahoric subgroups](https://arxiv.org/abs/0804.3788) (2008), for the parahoric subgroups."
+    ],
+    [
+     "Check",
+     "Let G=Sp₄. At a vertex L=L^♯ the neighbors correspond to the lines and to the Lagrangian planes of the symplectic space L/πL over 𝔽_q, (q+1)(q²+1) of each, and each line lies in q+1 of the planes. At a vertex with dim L^♯/L=2 there are q+1 neighbors from the lines of L^♯/L and q+1 from those of L/πL^♯, and all pairs are joined. So the three types have two different links, and every edge lies in q+1 triangles, as d=1 requires. Without the duality all lattices between πL and L would count, and the result would be the building of GL₄ of dimension three."
+    ]
+   ],
+   "link": {
+    "to": "W19",
+    "type": "ET07.glue",
+    "text": "Copies of the affine space with the walls of an affine Weyl group are glued along the groups U_x to form the building.",
+    "reverse": "Each apartment carries the affine Weyl group generated by the reflections in its walls."
+   },
+   "why": "W07 and W14 work the split groups PGL_n and PGL₂. The manuscript names Bruhat–Tits buildings without a group, so other reductive groups and the enlarged building need a definition.",
+   "witness": "For SL₂ let u(c) be the matrix with entry c above the diagonal. The product of the lower unipotent matrix with entry −1/c, of u(c) and of the same lower matrix has rows (0,c) and (−1/c,0), so m(u(c)) normalizes the diagonal torus. With a(x) the root on A this gives α_{u(c)}(x)=a(x)+v(c), and U_x at a(x)=0 contains exactly the u(c) with c ∈ 𝒪. The sign of ν fits: conjugation by t=diag(s,1/s) sends c to s²c and moves the zero of α_u by ν(t) with a(ν(t))=−2v(s). With the opposite sign of ν the relation would not be compatible with N(F). The counts for Sp₄ were compared with a list of the 15 points and 15 Lagrangian planes for q=2 and the 40 of each for q=3.",
+   "source": "Tits, Reductive groups over local fields (1979). Bruhat and Tits (1972, 1984). Rémy, Thuillier and Werner, arXiv 1110.1362 and 0903.1245. Kaletha and Prasad (2023). Abramenko and Brown (2008), chapter 5. Weiss (2009). Derivation for SL₂ and Sp₄."
+  },
+  {
+   "id": "W21",
+   "row": "O11-009",
+   "page": "OBJECTS_11_ROOTS",
+   "model": "Relative roots and indices of reductive groups over a field",
+   "families": [
+    "T23",
+    "T26"
+   ],
+   "msc": [
+    "20G15",
+    "17B22",
+    "20G20"
+   ],
+   "scope": "Maximal split tori, relative roots and Weyl groups, minimal parabolic subgroups, Tits index and Satake diagram",
+   "table": {
+    "Structure": "G is a connected reductive group ([W02](OBJECTS_11_GROUPS.md#w02)) over a field k, S a maximal split torus and Z(S) its centralizer. The relative roots are the nonzero weights of S on Lie(G). They form a root system Φ in their real span, which may be nonreduced, see [W09](OBJECTS_11_ROOTS.md#w09). For a maximal torus T ⊃ S over k they are the nonzero restrictions to S of the roots of T over a separable closure",
+    "Symmetry": "Maximal split tori are conjugate under G(k). The relative Weyl group N(S)(k)/Z(S)(k) is the Weyl group of Φ and permutes simply transitively the minimal parabolic subgroups over k that contain S",
+    "Dimension": "dim S is the k-rank of G, and dim G=dim Z(S)+Σ m_a over a ∈ Φ with the multiplicity m_a, the dimension of the weight space of a. G is split exactly if S is a maximal torus, and anisotropic if S is trivial",
+    "Classification": "Minimal parabolic subgroups over k are conjugate under G(k). Those that contain S have Z(S) as Levi subgroup and correspond to the bases of Φ. The parabolic subgroups over k that contain a given minimal one correspond to the subsets of its base",
+    "Realization": "For k=ℝ these are the restricted roots of the symmetric space of G(ℝ). A minimal parabolic subgroup has the real points MAN, with Z(S)(ℝ)=MA"
+   },
+   "G": "Extension of k can enlarge S, so Φ is not compatible with base change. SU(2,1) has four relative roots ±a, ±2a over ℝ and the six roots of A₂ over ℂ.",
+   "T": "The irreducible representations of G over k correspond to the orbits of the Galois group on the dominant weights, for the action λ ↦ wσ(λ) described below. For SU(2) over ℝ the weight 1 gives ℍ, of real dimension four.",
+   "Cn": "For k=ℝ an irreducible representation of the compact group M and a unitary character of A induce a unitary principal series representation of G(ℝ). Parameters in one orbit of the relative Weyl group give equivalent representations.",
+   "Sch": "The forms over k of a split group G₀ are classified by H¹(k,Aut(G₀)). The image in H¹(k,Out(G₀)) records the action of the Galois group on the based root datum.",
+   "extra": "**Root groups.** For a ∈ Φ the root group U_a is the smooth connected unipotent subgroup over k that Z(S) normalizes and whose Lie algebra is the sum of the weight spaces of a and of 2a, if 2a ∈ Φ. It is commutative if 2a ∉ Φ. A minimal parabolic subgroup is generated by Z(S) and the U_a for the positive a.\n\n**The index.** Let P be a minimal parabolic subgroup over k that contains S. Choose a base Δ of the roots of T over a separable closure whose positive root groups lie in P. Let Δ₀ ⊂ Δ be the simple roots with trivial restriction to S. For σ in the Galois group a unique w in the Weyl group has wσ(Δ)=Δ, and α ↦ wσ(α) is an action on the Dynkin diagram [W15](OBJECTS_11_ROOTS.md#w15) that preserves Δ₀. The restrictions of the other simple roots form the base of Φ that belongs to P, and two of them are equal exactly if the roots lie in one orbit. The Tits index is the Dynkin diagram with Δ₀ and this action. A semisimple G is determined up to isomorphism by its root datum over a separable closure, its index and its anisotropic kernel, the derived group of Z(S). G is called quasi-split if it has a Borel subgroup over k, which means Δ₀=∅. A semisimple G is split exactly if in addition the action is trivial. For k=ℝ the Satake diagram draws Δ₀ black, the other vertices white, and joins two white vertices with the same restriction by an arrow.\n\n| G(ℝ) of real rank one | Multiplicities of a and 2a | dim Z(S) | G(ℝ)/P(ℝ) |\n|---|---|---|---|\n| SO(n,1), n ≥ 2 | n−1 and 0 | (n−1)(n−2)/2+1 | S^{n−1} |\n| SU(n,1), n ≥ 2 | 2n−2 and 1 | (n−1)²+1 | S^{2n−1} |\n| Sp(n,1), n ≥ 2 | 4n−4 and 3 | (n−1)(2n−1)+4 | S^{4n−1} |\n| F₄₍₋₂₀₎ | 8 and 7 | 22 | S¹⁵ |\n\nFor p>q ≥ 1 SU(p,q) has Φ of type BC_q with multiplicities 2(p−q) for ±e_i, 1 for ±2e_i and 2 for ±e_i±e_j. SO(p,q) has type B_q with p−q for ±e_i and 1 for ±e_i±e_j. For a central division algebra D of dimension d² over any k the group SL_n(D) has type A_{n−1} with all multiplicities d², and Δ₀ contains all vertices of the diagram A_{nd−1} except every d-th one.",
+   "paras": [
+    [
+     "Evidence",
+     "Borel and Tits, *Groupes réductifs* (1965), and Borel, *Linear Algebraic Groups* (1991), chapter V, for tori, relative roots, root groups and parabolic subgroups over k. Tits, *Classification of algebraic semisimple groups* (1966), for the index and the determination of G. Tits, *Représentations linéaires irréductibles d'un groupe réductif sur un corps quelconque* (1971), for representations over k. Knapp, *Lie Groups Beyond an Introduction*, chapters VI and VII, for restricted roots, and Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces* (1978), chapter X, for Satake diagrams. Petrov and Stavrova, [Tits indices over semilocal rings](https://arxiv.org/abs/0807.2140), also recall the indices over a field."
+    ],
+    [
+     "Check",
+     "Take the Hermitian form x₁x̄₃+x₂x̄₂+x₃x̄₁ on ℂ³. In SU(2,1) the matrices diag(t,1,1/t) form a maximal split torus, and its centralizer has dimension two. The roots e₁−e₂ and e₂−e₃ restrict to a and e₁−e₃ to 2a, so the multiplicities are 2 and 1 and 8=2+2·2+2·1. Both vertices of the diagram A₂ are white and joined by an arrow, so the group is quasi-split and not split. SL₃(ℝ) has six relative roots and SU(3) none, although all three groups have the same roots over ℂ."
+    ]
+   ],
+   "link": {
+    "to": "W09",
+    "type": "ET01.instance-of",
+    "text": "The relative roots of a reductive group over a field form a root system, which can be nonreduced.",
+    "reverse": "A root system is a system of relative roots once a group over a field and a maximal split torus are chosen."
+   },
+   "why": "Restricted roots, relative Weyl groups, Satake and Tits diagrams and minimal parabolic subgroups over a field belong to four of the names, and no review defined them.",
+   "witness": "The weights of S on the standard modules are 1, 0, …, 0, −1 for SO(n,1) and SU(n,1) and 1, 1, 0, …, 0, −1, −1 for Sp(n,1). The adjoint modules are Λ², the traceless part of V ⊗ V* and Sym², and counting weights gives the multiplicities and dim Z(S) of the table. The sums are n(n+1)/2, (n+1)²−1 and (n+1)(2n+3). For F₄ the coefficient of the fourth simple root is 0, 1, 2 on 18, 8, 7 roots with nonnegative coefficient of it, and 22+2·8+2·7=52. A definition that keeps only one root on each line gives A₁ for SU(2,1) and misses dimension two.",
+   "source": "Borel and Tits, Groupes réductifs (1965). Tits, Classification of algebraic semisimple groups (1966). Tits (1971), J. reine angew. Math. 247. Knapp, Lie Groups Beyond an Introduction, chapters VI and VII. Helgason (1978), chapter X. Derivation for the table and the Check."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P026": {
+   "state": "settled",
+   "how": "SX23 gives an invariant metric on the universal cover of SL₂(ℝ), its isometry group and the unit tangent bundle of a hyperbolic surface as closed quotient. The Range line of W01 links to it."
+  },
+  "P027": {
+   "state": "settled",
+   "how": "O11-003 is now also linked to W06. The Range lines of W03 and W06 cover every field, the real flag manifolds and the forms without a rational point."
+  },
+  "P028": {
+   "state": "settled",
+   "how": "The Range line of W09 defines BC_n with its 2n(n+1) roots. W21 defines relative roots, has BC₁ for SU(2,1) in its Check and lists the systems BC_q of SU(p,q)."
+  },
+  "P029": {
+   "state": "settled",
+   "how": "W19 defines the affine Weyl group by its reflections and as Q∨ ⋊ W, with its diagrams, the extended groups and the affine root systems."
+  },
+  "P082": {
+   "state": "settled",
+   "how": "SX36 defines three moduli problems attached to the Niemeier lattices, and FL17 now links to it. Which of the three the manuscript means belongs to the name X08-047."
+  },
+  "P114": {
+   "state": "settled",
+   "how": "The References after W17 now name Borel, Automorphic L-functions (1979), for the L-group and the unramified case, and Gross, On the Satake isomorphism (1998), for the Satake isomorphism of the split groups in W12."
+  },
+  "P153": {
+   "state": "open",
+   "how": "W18 now defines both compact groups of type E₆. The author has to say which one is meant."
+  },
+  "P154": {
+   "state": "open",
+   "how": "W18 now defines both compact groups of type E₇. The author has to say which one is meant."
+  },
+  "P163": {
+   "state": "open",
+   "how": "Same choice as for X08-060. W18 defines both compact groups of type E₆."
+  },
+  "P164": {
+   "state": "open",
+   "how": "Same choice as for X08-061. W18 defines both compact groups of type E₇."
+  }
+ },
+ "questions": {
+  "diagrams": {
+   "state": "answered",
+   "how": "The Range lines of W15 and W10 define the wide meaning together with W19 and W21, and the tables keep the finite one. O11-008 and O11-010 are resolved in both readings, so no choice is needed."
+  },
+  "e6-e7": {
+   "state": "needed",
+   "how": "W18 now defines the simply connected and the adjoint compact group of types E₆ and E₇. One sentence of the author that names the simply connected ones would settle X08-060, X08-061 and the two components of Q04-019."
+  }
+ },
+ "implications": [
+  {
+   "review": "W05",
+   "if": "G has a Borel subgroup over k",
+   "then": "G has a proper parabolic subgroup over k",
+   "on": "connected reductive groups G over a field k that are not commutative",
+   "converse": "fails",
+   "witness": "A Borel subgroup is parabolic, and it is proper because G is not solvable. For the converse take SL₂(ℍ) over ℝ. Its upper triangular matrices form a proper parabolic subgroup, and this subgroup is minimal, since its Levi subgroup is compact up to the split torus. Over ℂ the Levi subgroup contains SL₂ × SL₂, so it is no torus and no Borel subgroup over ℝ exists."
+  },
+  {
+   "review": "W06",
+   "if": "X has a k-point",
+   "then": "X is isomorphic to G/P for a parabolic subgroup P over k, compatibly with G",
+   "on": "twisted flag varieties X of a connected reductive group G over a field k",
+   "converse": "holds",
+   "witness": "The stabilizer P of the point becomes parabolic over a separable closure, so it is parabolic, and the orbit map G/P → X is an isomorphism because it is one over the closure. Conversely the coset of 1 is a k-point of G/P. The conic x²+y²+z²=0 over ℝ has neither property."
+  },
+  {
+   "review": "W09",
+   "if": "R is reduced",
+   "then": "every root is the image of an element of Δ under the Weyl group",
+   "on": "finite root systems R with integral pairings and a base Δ",
+   "converse": "holds",
+   "witness": "Every root of a reduced system lies in some base, and the Weyl group is transitive on bases. If R contains α and 2α, then 2α is no image of a simple root, since no element of a base is twice a root and the Weyl group permutes R linearly. In BC₁ the base is e₁, and its images ±e₁ leave out ±2e₁."
+  },
+  {
+   "review": "W10",
+   "if": "W is the Weyl group of a root system",
+   "then": "W is a finite Coxeter group",
+   "on": "groups generated by finitely many reflections of a Euclidean space that fix the origin",
+   "converse": "fails",
+   "witness": "The Weyl group permutes the finite set R faithfully, and the reflections in the walls of a chamber are Coxeter generators. H₃, the symmetry group of the icosahedron, is a finite Coxeter group. It contains a rotation by 72° with trace 1+2cos(72°)=(1+√5)/2, which no integral matrix has, so it preserves no root lattice."
+  },
+  {
+   "review": "W11",
+   "if": "the identity component of G is reductive",
+   "then": "every finite-dimensional algebraic representation of G is a direct sum of irreducible ones",
+   "on": "affine algebraic groups G over a field of characteristic zero",
+   "converse": "holds",
+   "witness": "One direction is the theorem of Weyl with the action of the central torus and averaging over the components. For the converse let U be the unipotent radical. Its fixed vectors in an irreducible representation form a nonzero subrepresentation, so U acts trivially on every sum of irreducible ones, and some representation is faithful. In characteristic p the group SL₂ with the forms of degree p shows that the first direction fails."
+  },
+  {
+   "review": "W13",
+   "if": "G₀(ℝ) is compact",
+   "then": "no subgroup of G₀ is isomorphic to 𝔾_m over ℝ",
+   "on": "connected reductive groups G₀ over ℝ",
+   "converse": "holds",
+   "witness": "Such a subgroup would give a closed subgroup ℝˣ of G₀(ℝ). Conversely let G₀(ℝ)=K exp(𝔭) be a Cartan decomposition with X ≠ 0 in 𝔭. The Zariski closure of exp(ℝX) is a torus on which the Cartan involution is inversion, so it is split and contains a copy of 𝔾_m. SU(2) and SL₂(ℝ) are the two cases for SL₂."
+  },
+  {
+   "review": "W18",
+   "if": "K and K′ are isomorphic",
+   "then": "K and K′ have the same rank, number of roots and dimension",
+   "on": "compact connected Lie groups with simple Lie algebra",
+   "converse": "fails",
+   "witness": "The three numbers are read off from a maximal torus. Simply connected E₆ and its quotient by the center ℤ/3 have rank 6, 72 roots and dimension 78, and only one of them is simply connected. Spin(13) and Sp(6) have the same three numbers too, so even the type is not determined."
+  },
+  {
+   "review": "W19",
+   "if": "their affine Weyl groups are isomorphic as Coxeter systems",
+   "then": "their finite Weyl groups are isomorphic as Coxeter systems",
+   "on": "irreducible reduced root systems R and R′",
+   "converse": "fails",
+   "witness": "The affine diagram determines R up to isomorphism, hence also its finite diagram. B₃ and C₃ have the same finite Coxeter diagram, a path with labels 3 and 4. The affine diagram of B₃ is a star with labels 3, 3, 4, and that of C₃ is a path with labels 4, 3, 4."
+  },
+  {
+   "review": "W20",
+   "if": "T is the reduced building of a connected reductive group over a non-Archimedean local field",
+   "then": "the number of neighbors of each vertex of T is a prime power plus one",
+   "on": "trees in which every vertex has finitely many and at least three neighbors",
+   "converse": "fails",
+   "witness": "The numbers are qᵃ+1 and qᵇ+1 for the two types of vertices, with the same q. The tree in which vertices with three and with four neighbors alternate satisfies the conclusion, since 2 and 3 are prime powers. It belongs to no group, because 2 and 3 are no powers of one q. The tree with seven neighbors at each vertex already violates the conclusion."
+  },
+  {
+   "review": "W21",
+   "if": "G is split",
+   "then": "G is quasi-split",
+   "on": "connected reductive groups G over a field k",
+   "converse": "fails",
+   "witness": "A split maximal torus lies in a Borel subgroup over k. SU(2,1) over ℝ has a Borel subgroup over ℝ, the stabilizer of an isotropic line in ℂ³. Its maximal split tori have dimension one, and its rank over ℂ is two, so it is not split. Over a finite field every connected reductive group is quasi-split, and the unitary groups in at least three variables are not split."
+  }
+ ],
+ "tests": [
+  {
+   "review": "W19",
+   "title": "Alcoves of B₃ and C₃: the translations are the coroot lattice",
+   "code": "from fractions import Fraction as F\nfrom itertools import product, combinations\nfrom math import gcd, ceil, floor\ndef det(a, b, c): return a[0]*(b[1]*c[2]-b[2]*c[1]) - a[1]*(b[0]*c[2]-b[2]*c[0]) + a[2]*(b[0]*c[1]-b[1]*c[0])\ndef dot(a, b): return sum(x*y for x, y in zip(a, b))\ndef system(n):                                # n=1: B3, n=2: C3\n    axes = [tuple(s*n*(i == j) for j in range(3)) for i in range(3) for s in (1, -1)]\n    return axes + [v for v in product((-1, 0, 1), repeat=3) if dot(v, v) == 2]\ndef covolume(vs):\n    g = 0\n    for t in combinations(vs, 3): g = gcd(g, int(det(*t)))\n    return g\nh = F(1, 2)\nalcove = {1: [(1, 0, 0), (h, h, 0), (h, h, h)], 2: [(h, 0, 0), (h, h, 0), (h, h, h)]}      # and the vertex 0\nvol = {n: abs(det(*alcove[n]))/6 for n in alcove}\nfor n in (1, 2):\n    R = system(n); coroots = [tuple(F(2*x, dot(a, a)) for x in a) for a in R]\n    for a in R:                               # no hyperplane a=m cuts the alcove\n        v = [0] + [dot(a, p) for p in alcove[n]]\n        assert ceil(max(v)) - floor(min(v)) <= 1\n    assert vol[n] == F(covolume(coroots), 48)  # both Weyl groups have order 48\nassert [sum(dot(a, p) % 1 == 0 for a in system(1)) for p in [(0, 0, 0)] + alcove[1]] == [18, 18, 6, 12]\n# tempting but wrong: translations by the root lattice, which gives the volume for C3\nassert vol[1] != F(covolume(system(1)), 48) == vol[2]\n"
+  },
+  {
+   "review": "W14",
+   "title": "Isotropic lines over fields with 4 and 9 elements: valencies in the tree of SU₃",
+   "code": "from itertools import product\nmult = {2: lambda a, b: ((a[0]*b[0] + a[1]*b[1]) % 2, (a[0]*b[1] + a[1]*b[0] + a[1]*b[1]) % 2),\n        3: lambda a, b: ((a[0]*b[0] - a[1]*b[1]) % 3, (a[0]*b[1] + a[1]*b[0]) % 3)}\ndef isotropic_lines(q, n):                    # of the Hermitian form with value N(x1)+...+N(xn)\n    K = list(product(range(q), repeat=2)); norm = {}\n    for a in K:\n        r = (1, 0)\n        for _ in range(q + 1): r = mult[q](r, a)\n        assert r[1] == 0; norm[a] = r[0]\n    zeros = sum(sum(norm[a] for a in v) % q == 0 for v in product(K, repeat=n)) - 1\n    assert zeros % (q*q - 1) == 0\n    return zeros // (q*q - 1)\nfor q in (2, 3):\n    valencies = isotropic_lines(q, 3), isotropic_lines(q, 2)\n    assert valencies == (q**3 + 1, q + 1)\n    # tempting but wrong: every Bruhat-Tits tree is regular, of valency q+1 or q*q+1\n    assert valencies[0] not in (q + 1, q*q + 1)\n"
+  },
+  {
+   "review": "W21",
+   "title": "Restricted root multiplicities of SO(n,1), SU(n,1) and Sp(n,1)",
+   "code": "from collections import Counter\ndef adjoint(w, kind):                         # weights of S on Lie(G) from its weights w on the standard module\n    n = len(w)\n    pairs = {\"SU\": [(i, j) for i in range(n) for j in range(n)], \"SO\": [(i, j) for i in range(n) for j in range(i)],\n             \"Sp\": [(i, j) for i in range(n) for j in range(i + 1)]}[kind]\n    c = Counter(w[i] - w[j] if kind == \"SU\" else w[i] + w[j] for i, j in pairs)\n    if kind == \"SU\": c[0] -= 1                # trace zero\n    return c\nfor n in range(2, 8):\n    so = adjoint([1] + [0]*(n - 1) + [-1], \"SO\"); su = adjoint([1] + [0]*(n - 1) + [-1], \"SU\")\n    sp = adjoint([1, 1] + [0]*(2*n - 2) + [-1, -1], \"Sp\")\n    assert (so[1], so[2]) == (n - 1, 0) and so[0] == (n - 1)*(n - 2)//2 + 1\n    assert (su[1], su[2]) == (2*n - 2, 1) and su[0] == (n - 1)**2 + 1\n    assert (sp[1], sp[2]) == (4*n - 4, 3) and sp[0] == (n - 1)*(2*n - 1) + 4\n    for c, d in ((so, 1), (su, 2), (sp, 4)): assert c[1] + c[2] == d*n - 1      # dimension of the sphere G/P\n    # tempting but wrong: relative roots are always reduced\n    assert sum(su.values()) == (n + 1)**2 - 1 != su[0] + 2*su[1]\n"
+  },
+  {
+   "review": "FL16",
+   "title": "Quotients of dimension 16 by parabolic subgroups of exceptional groups",
+   "code": "from itertools import combinations\ndef cartan(n, edges):\n    A = [[2*(i == j) for j in range(n)] for i in range(n)]\n    for i, j, x, y in edges: A[i-1][j-1] = -x; A[j-1][i-1] = -y\n    return A\ndef positive(A):                              # positive roots in coordinates of the simple roots\n    n = len(A); new = {tuple(int(i == j) for j in range(n)) for i in range(n)}; R = set()\n    while new:\n        R |= new\n        new = {tuple(c[j] - (j == i)*sum(A[i][k]*c[k] for k in range(n)) for j in range(n)) for c in new for i in range(n)}\n        new = {c for c in new if min(c) >= 0} - R\n    return R\nE = lambda n: cartan(n, [(1, 3, 1, 1), (3, 4, 1, 1), (2, 4, 1, 1)] + [(k, k + 1, 1, 1) for k in range(4, n)])\ntypes = {\"G2\": cartan(2, [(1, 2, 3, 1)]), \"F4\": cartan(4, [(1, 2, 1, 1), (2, 3, 1, 2), (3, 4, 1, 1)]), \"E6\": E(6), \"E7\": E(7), \"E8\": E(8)}\nfound = []\nfor name, A in types.items():\n    R, n = positive(A), len(A)\n    assert 2*len(R) + n == {\"G2\": 14, \"F4\": 52, \"E6\": 78, \"E7\": 133, \"E8\": 248}[name]\n    for J in (J for k in range(1, n + 1) for J in combinations(range(n), k)):\n        if sum(any(c[j] for j in J) for c in R) == 16: found.append((name, J))\nassert found == [(\"E6\", (0,)), (\"E6\", (5,))]\n# tempting but wrong: these are all exceptional homogeneous varieties of dimension 16, but F4/Spin9 is affine\nassert 52 - 9*8//2 == 16 and \"F4\" not in [name for name, J in found]\n"
+  },
+  {
+   "review": "W20",
+   "title": "Neighbors of a self-dual lattice in the building of Sp₄",
+   "code": "from itertools import product, combinations\ndef geometry(q):                              # points and planes of the symplectic space L/πL over F_q\n    pts = [v for v in product(range(q), repeat=4) if any(v) and next(x for x in v if x) == 1]\n    def omega(x, y): return (x[0]*y[2] - x[2]*y[0] + x[1]*y[3] - x[3]*y[1]) % q\n    def normal(v):\n        d = pow(next(x for x in v if x), -1, q); return tuple(d*x % q for x in v)\n    planes = {frozenset([x] + [normal(tuple((a*t + b) % q for a, b in zip(x, y))) for t in range(q)]) for x, y in combinations(pts, 2)}\n    return pts, planes, [P for P in planes if all(omega(x, y) == 0 for x in P for y in P)]\nfor q in (2, 3):\n    pts, planes, isotropic = geometry(q)\n    assert len(pts) == len(isotropic) == (q + 1)*(q*q + 1)\n    assert all(len(P) == q + 1 for P in isotropic) and all(sum(x in P for P in isotropic) == q + 1 for x in pts)\n    # tempting but wrong: all planes of L/πL count, as in the building of GL4\n    assert len(planes) == (q*q + 1)*(q*q + q + 1) > len(isotropic)\n"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "K14",
+    "K15",
+    "W19",
+    "W20"
+   ],
+   "text": "K14 has the sentence that it admits infinite Coxeter groups. It can link to W19, whose groups act on Euclidean apartments, and K15 can link to the paragraph on buildings of Coxeter type in W20."
+  },
+  {
+   "refs": [
+    "Y30",
+    "AM08",
+    "LC06",
+    "W19"
+   ],
+   "text": "Y30 indexes Schubert varieties of affine flag varieties by cosets of the Iwahori–Weyl group. W19 now defines this group, so Y30 can link to it. AM08 and LC06 use the dominant cocharacters of the same lattice Y."
+  },
+  {
+   "refs": [
+    "PH13",
+    "W15",
+    "W19"
+   ],
+   "text": "PH13 defines the untwisted affine Kac–Moody algebras. Their diagrams are the affine ones of W15, and W19 says which affine root systems give the twisted diagrams. A link from PH13 to W15 would close the circle."
+  },
+  {
+   "refs": [
+    "SC10",
+    "LI04",
+    "W11"
+   ],
+   "text": "SC10 and LI04 use smooth and unitary representations of p-adic groups. The categories (c) and (d) in the Range line of W11 define them, with bounded or linear intertwiners as maps."
+  },
+  {
+   "refs": [
+    "J14",
+    "FL16",
+    "FL19"
+   ],
+   "text": "J14 names the collineation group of 𝕆P², a real form of E₆ of dimension 78, and FL16 says that 𝕆P² is the set of real points of a real form of E₆/P₁. The two statements agree. The group has real rank two, and F₄ is a maximal compact subgroup."
+  },
+  {
+   "refs": [
+    "T23",
+    "W01",
+    "W07",
+    "W09",
+    "W20"
+   ],
+   "text": "Many reviews link T23 beyond the case G/H, among them W01, W07, W09 and now W19, W20 and W21. The wider sentence for T23 that names Lie groups, algebraic groups, root data, buildings and orbit spaces would cover them."
+  },
+  {
+   "refs": [
+    "FL17",
+    "SX36",
+    "Q04-017"
+   ],
+   "text": "Q04-017 can link SX36 for the words associated moduli. SX36 defines the groupoid of the 24 classes, the arithmetic quotient for II₂,₂₆ and the families of K3 surfaces."
+  },
+  {
+   "refs": [
+    "W07",
+    "W14",
+    "W17",
+    "W18",
+    "COVERAGE_MATRIX"
+   ],
+   "text": "The paragraph on the reductive reviews in COVERAGE_MATRIX says that W07 and W14 use reduced buildings of split projective linear groups. It should add that W19, W20 and W21 treat affine Weyl groups, buildings of all connected reductive groups and groups that are not split."
+  }
+ ]
+}

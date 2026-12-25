@@ -94,6 +94,6 @@ The bundle stack on the relative Fargues–Fontaine curve · [T32](FAMILIES_31_4
 
 **G** Base change S′ → S pulls bundles back to X_S′. **T** A G-bundle yields an exact tensor functor from representations to associated vector bundles. **Cn** Automorphism groups of basic bundles lead to locally profinite representation theory. **Sch** Sheaves on the stack retain stabilizer actions and admit Hecke operations.
 
-**Check.** For GL₁, geometric line bundles are indexed by integral degree. Multiplication by ℚ_p× acts on each line, so the integer degree alone cannot describe the stack.
+**Check.** For GL₁, geometric line bundles are indexed by integral degree. An isocrystal of slope λ gives a bundle of slope −λ, so the class of b has degree −v(b) for the p-adic valuation v. Multiplication by ℚ_p× acts on each line, so the integer degree alone cannot describe the stack.
 
 **References.** Scholze, [Étale cohomology of diamonds](https://arxiv.org/abs/1709.07343), §§8–12 and 15, and Fargues–Scholze, [Geometrization of the Local Langlands Correspondence](https://arxiv.org/abs/2102.13459), Definition IV.1.1 and chapters III–V. Z19 concerns the local bundle stack. The global function-field bundle stack uses a different base.

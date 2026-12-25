@@ -27,6 +27,7 @@ CITATION = re.compile(
     rf"(?:stacks\.math\.columbia\.edu/tag/|\bTag\s+|\bStacks Project\s+)"
     rf"({TAG}(?:\s*(?:,\s*(?:and\s+)?|\band\s+){TAG})*)"
 )
+WORDS = ("stacks.math.columbia.edu/tag/", "Tag", "Stacks Project")  # every citation contains one of them
 
 
 def citation_sources(root, data):
@@ -37,7 +38,10 @@ def citation_sources(root, data):
                 continue
             if data / "corpus" in p.parents or p == root / "scripts/check_data_selftest.py":
                 continue
-            for match in CITATION.finditer(p.read_text(encoding="utf-8")):
+            text = p.read_text(encoding="utf-8")
+            if not any(w in text for w in WORDS):  # most files, and much faster than the expression
+                continue
+            for match in CITATION.finditer(text):
                 for tag in re.findall(TAG, match[1]):
                     sources.setdefault(tag, p)
     return sources

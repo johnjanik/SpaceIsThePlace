@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "W18 uses compact forms, W07 and W14 use reduced buildings of split projective linear groups, and W17 treats the classical complex affine Grassmannian.",
+   "new": "W18 uses compact forms. The tables of W07 and W14 use reduced buildings of split projective linear groups, and W20 defines the buildings of all connected reductive groups. W19 treats affine Weyl groups and affine root systems, and W21 relative roots and groups that are not split. W17 treats the classical complex affine Grassmannian.",
+   "kind": "reference",
+   "why": "The note named the worked models only, and W19, W20 and W21 were missing.",
+   "witness": "SU₃ of an unramified quadratic extension is covered by W20 and W21 and is no split projective linear group.",
+   "source": "Derivation"
+  }
+ }
+]

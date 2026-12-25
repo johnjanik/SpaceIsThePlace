@@ -100,6 +100,8 @@ Relative functor of points over S · [T26](FAMILIES_16_30.md#t26) · [T45](FAMIL
 
 Berkovich affinoid point · [T29](FAMILIES_16_30.md#t29)
 
+**Range.** In general a multiplicative seminorm on a commutative ring A is a map a ↦ |a| from A to ℝ≥0 with |0| = 0, |1| = 1, |ab| = |a||b| and |a+b| ≤ |a|+|b|. Its kernel is a prime ideal. A point of the spectrum of a Banach ring (A,‖·‖) is a multiplicative seminorm that is bounded, |a| ≤ C‖a‖ for some C, as in [Z21](OBJECTS_13_AFFINOIDS.md#z21). Then C = 1 also works, because |a|ⁿ = |aⁿ| ≤ C‖a‖ⁿ. No base field is needed, and the triangle inequality need not be the strong one: on ℤ the usual absolute value is a point beside the p-adic ones. If A contains a field k on which the norm of A is an absolute value, every bounded multiplicative seminorm extends it. The analytification of an affine scheme of finite type over k uses all multiplicative seminorms on its coordinate ring that extend the absolute value of k, with no bound. Powers of a non-Archimedean seminorm are in general different points here and one class of valuations in [PR06](CLASSIFIERS_05_TESTS.md#pr06). The table takes A affinoid over a complete non-Archimedean field.
+
 | Principle | Point or representation |
 |---|---|
 | Structure | Fix a k-affinoid algebra over a complete non-Archimedean field k |
@@ -140,4 +142,4 @@ Huber adic point · [T29](FAMILIES_16_30.md#t29)
 
 ### Reading
 
-See [scheme points](OBJECTS_12_POINTS.md), [affinoid models](OBJECTS_13_AFFINOIDS.md) and [Conrad’s seminar, Lecture 11](https://math.stanford.edu/~conrad/Perfseminar/Notes/L11.pdf) on absolute values and valuation classes.
+See [scheme points](OBJECTS_12_POINTS.md), [affinoid models](OBJECTS_13_AFFINOIDS.md) and [Conrad’s seminar, Lecture 11](https://math.stanford.edu/~conrad/Perfseminar/Notes/L11.pdf) on absolute values and valuation classes. The points of a Huber pair are defined in Huber, *Continuous valuations*, Math. Z. 212 (1993), and Berkovich points in Berkovich, *Spectral Theory and Analytic Geometry over Non-Archimedean Fields* (1990), chapter 1.

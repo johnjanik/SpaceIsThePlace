@@ -1,0 +1,26 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "DG11 and DG17 give two different interpretations of the link to X10-015. Neither settles the proposed absolute self-product.",
+   "new": "DG11 and DG17 give two different interpretations of the link to X10-015, and DG19 states six definitions of schemes over 𝔽₁ side by side. None settles the proposed absolute self-product.",
+   "kind": "reference",
+   "why": "DG19 compares the definitions, and the note named two of them.",
+   "witness": "In every reading of DG19 in which Spec ℤ has a model the product of that model with itself has extension Spec ℤ, of dimension one.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "ST22 covers GL_n on a smooth projective curve, ST14 fixes an abelian band without connection, and ST16 covers the underlying topos of the arithmetic site.",
+   "new": "ST22 covers GL_n on a smooth projective curve, and ST16 covers the underlying topos of the arithmetic site. The table of ST14 fixes an abelian band without connection, its Range line treats other bands, and ST26 defines connections. ST24 defines stacky curves with any points and orders, and ST25 Seifert fibrations over every orbifold of dimension two.",
+   "kind": "reference",
+   "why": "The note described the worked models only, and ST24, ST25 and ST26 were missing.",
+   "witness": "The Poincaré homology sphere fibers over the sphere with three points of orders 2, 3 and 5. ST25 covers it, and no ℙ(a,b) of ST12 is its base.",
+   "source": "Derivation"
+  }
+ }
+]

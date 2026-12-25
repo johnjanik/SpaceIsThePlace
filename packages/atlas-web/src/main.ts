@@ -55,6 +55,9 @@ import {
   readingsOf,
   reviveNav,
   scaffold,
+  square,
+  squareSet,
+  squaresAt,
   stepObservation,
   validateEvidence,
   visit,
@@ -76,6 +79,9 @@ import { createComparisonPath, type ComparisonPath } from './comparison-path';
 import { createCircuitLayer, routePlaces, type CircuitLayer } from './circuit-layer';
 import { createInclusionLayer, type InclusionLayer } from './inclusion-layer';
 import { inclusionCardHTML, inclusionText } from './inclusion-card';
+import { createSquareLayer, type SquareLayer } from './square-layer';
+import { createSquarePath, type SquarePath } from './square-path';
+import { squareCardHTML, squareText } from './square-card';
 import { createCrossingLayer, setTileStrength } from './crossing-layer';
 import { createWorldsView, type WorldsView } from './views/worlds';
 import { createRouteView, type RouteView } from './views/route';
@@ -189,6 +195,16 @@ const openCrossing = () => (state.crossing && state.preview ? crossing(data, sta
 const observed = () => (state.compare && state.observe ? observe(data, state.compare, state.observe, state.filter) : null);
 const touring = () => (state.compare && state.observe ? circuit(data, state.compare, state.observe, state.filter) : null);
 const nesting = () => (state.compare && state.observe ? inclusions(data, state.compare, state.observe, state.filter) : null);
+const squared = () => (state.compare && state.observe ? square(data, state.compare, state.observe, state.filter) : null);
+/** The open comparison as a card, in plain words, and what one push of the stick leads to. */
+function reading(): { html: () => string; text: { title: string; body: string }; next: string } | null {
+  const route = viewId === 'route';
+  const [seen, tour, kinds, sq] = [observed(), touring(), nesting(), squared()];
+  if (seen) return { html: () => comparisonCardHTML(data, seen, route, backTo()), text: comparisonText(seen, route), next: 'observation' };
+  if (tour) return { html: () => circuitCardHTML(data, tour, route, backTo()), text: circuitText(tour), next: 'step' };
+  if (kinds) return { html: () => inclusionCardHTML(data, kinds, backTo()), text: inclusionText(kinds), next: 'step' };
+  return sq && { html: () => squareCardHTML(data, sq, route, backTo()), text: squareText(sq), next: 'step' };
+}
 /** What Return leads back to: the record or the comparison an open comparison was entered from. */
 let cameFrom: string | null = null;
 const backTo = () => cameFrom ?? (state.sel ? data.records.get(state.sel)?.label ?? state.sel : 'the atlas');
@@ -213,19 +229,9 @@ function renderInspector(): void {
   if (act) (inspEl.querySelector<HTMLElement>('[data-act="' + act + '"]') ?? inspEl).focus({ preventScroll: true });
 }
 function renderCard(): void {
-  const seen = observed();
-  if (seen) {
-    inspEl.innerHTML = comparisonCardHTML(data, seen, viewId === 'route', backTo());
-    return;
-  }
-  const tour = touring();
-  if (tour) {
-    inspEl.innerHTML = circuitCardHTML(data, tour, viewId === 'route', backTo());
-    return;
-  }
-  const kinds = nesting();
-  if (kinds) {
-    inspEl.innerHTML = inclusionCardHTML(data, kinds, backTo());
+  const open = reading();
+  if (open) {
+    inspEl.innerHTML = open.html();
     return;
   }
   if (viewId === 'route' && routeView && atStep) {
@@ -454,13 +460,16 @@ function dressCrossing(): void {
   for (const [id, tile] of tiles) setTileStrength(tile, !x || id === x.from || id === x.to ? 1 : partners.includes(id) ? 0.7 : 0.16);
   const offers = offersNow();
   const offered = new Map(offers.map((o) => [crossing(data, o.id)!.edge, o.id]));
+  /* A line for the reader leads to the square that says what it stands for. */
+  const squares = state.preview && state.sel && !x && !state.compare ? squaresAt(data, state.sel) : [];
   for (const line of edgeLines) {
     const m = line.material as LineBasicMaterial;
     const mine = offered.has(line.userData.edge as string);
     line.visible = !(x && x.edge === line.userData.edge);
     line.userData.follow = mine ? offered.get(line.userData.edge as string) : null;
-    m.color.set(mine ? 0x7aa2ff : 0xb8503f);
-    m.opacity = x ? 0.12 : mine ? 1 : 0.85;
+    line.userData.compare = squares.find((s) => s.relation === line.userData.edge)?.id ?? null;
+    m.color.set(mine ? 0x7aa2ff : line.userData.compare ? 0xf0a392 : 0xb8503f);
+    m.opacity = x ? 0.12 : mine || line.userData.compare ? 1 : 0.85;
   }
   /* Plates stand to the right of the ruler, unless a tall gutter needs the room. */
   const roomy = 0.12 + layout.parked.length * 0.055 < (tileTargets.get(state.anchor ?? '')?.y ?? 0) + 0.06;
@@ -524,13 +533,19 @@ const tourGroup = new Group();
 /** The classes of an object, in place of its scaffold. Drawn when first needed. */
 let nest: InclusionLayer | null = null;
 const nestGroup = new Group();
+/** The pullback square over the classifier, and its five steps as a graph in Route. Drawn when first needed. */
+let quad: SquareLayer | null = null;
+const quadGroup = new Group();
+let graph: SquarePath | null = null;
+const graphGroup = new Group();
 /** In Route the inspector shows the step, until the reader picks a record. */
 let atStep = true;
 /** What fills the stage: one of the four views, or a comparison inside Scaffold, Worlds or Route. */
-type Stage = ViewId | 'board' | 'path' | 'tour' | 'nest';
+type Stage = ViewId | 'board' | 'path' | 'tour' | 'nest' | 'square' | 'graph';
 const stage = (): Stage =>
   !state.compare ? viewId
   : inclusionSet(data, state.compare) ? 'nest'
+  : squareSet(data, state.compare) ? (viewId === 'route' ? 'graph' : 'square')
   : circuitSet(data, state.compare) ? (viewId === 'route' ? 'tour' : viewId)
   : !board ? viewId : viewId === 'route' ? 'path' : 'board';
 let ctrlPhys = false;
@@ -542,6 +557,8 @@ function currentGroup(): Group {
   if (stage() === 'path') return path!.group;
   if (stage() === 'tour') return tourGroup;
   if (stage() === 'nest') return nestGroup;
+  if (stage() === 'square') return quadGroup;
+  if (stage() === 'graph') return graphGroup;
   if (viewId === 'worlds' && worldsView) return worldsView.group;
   if (viewId === 'route' && routeView) return routeView.group;
   if (viewId === 'wheel' && wheelView) return wheelView.group;
@@ -621,6 +638,7 @@ function enter(next: NavState): void {
   }
   const was = stage();
   const pose = readPose();
+  const left = was === 'scaffold' && !state.crossing ? standing() : undefined;
   state.lane = next.lane;
   state.anchor = next.anchor;
   state.sel = next.focus;
@@ -644,6 +662,7 @@ function enter(next: NavState): void {
   }
   dressTour();
   dressNest();
+  dressSquare(left);
   if (viewId === 'route') noteStep();
   applyLayout();
   drawRings();
@@ -695,6 +714,26 @@ function dressNest(): void {
   }
   nest.show(v);
 }
+/** Where the records of the scaffold stand in the world right now. */
+const standing = () => Object.fromEntries([...tiles].map(([id, t]) => [id, t.getWorldPosition(new Vector3())]));
+/** Coming from the scaffold, the two ends of the line move into the corners of the square. */
+function dressSquare(left?: Record<string, Vector3>): void {
+  const v = squared();
+  if (!v) return;
+  if (viewId === 'route') {
+    if (!graph) {
+      graph = createSquarePath(v.set, calm);
+      graphGroup.add(graph.group);
+    }
+    graph.show(v);
+    return;
+  }
+  if (!quad) {
+    quad = createSquareLayer(v.set, calm);
+    quadGroup.add(quad.group);
+  }
+  quad.show(v, v.set.entries.every((id) => left?.[id]) ? left : undefined);
+}
 /** Texts of the circuit on the global chart, clear of its lines and of the worlds' names. */
 const CHART_LABEL: Record<string, { t: number; off: Vector3; align: number }> = {
   etale: { t: 0.27, off: new Vector3(-0.03, 0.012, 0.02), align: -1 },
@@ -708,7 +747,7 @@ const CHART_NAME: Record<string, { off: Vector3; align: number }> = {
 };
 const openTour = () => (!touring() ? null : viewId === 'route' ? tourPath : overlay);
 /** The open comparison, whichever kind it is. */
-const openLayer = () => (stage() === 'nest' ? nest : openTour() ?? (stage() === 'path' ? path : board));
+const openLayer = () => ({ nest, square: quad, graph } as Partial<Record<Stage, InclusionLayer | SquareLayer | SquarePath | null>>)[stage()] ?? openTour() ?? (stage() === 'path' ? path : board);
 function restore(entry: Entry): void {
   clearTimeout(saveTimer);
   depth = entry.depth;
@@ -822,34 +861,23 @@ function setLens(id: string): void {
 /** Tell a screen reader and the headset what the picture just did. */
 function announce(): void {
   const x = openCrossing();
-  const seen = observed();
-  const tour = touring();
-  const kinds = nesting();
   const live = document.getElementById('live');
   if (live) {
-    const t = seen ? comparisonText(seen, viewId === 'route') : tour ? circuitText(tour) : kinds ? inclusionText(kinds) : null;
+    const t = reading()?.text;
     live.textContent = t ? t.title + '. ' + t.body : x ? whySentence(data, cardState(), x) : state.sel ? 'Selected ' + state.sel : '';
   }
   if (inXr()) mirrorToXr();
 }
 function mirrorToXr(): void {
-  const seen = observed();
-  const tour = touring();
-  if (seen) {
-    const t = comparisonText(seen, viewId === 'route');
-    updateXrPanel(t.title, t.body + ' Right stick: next observation. B returns.');
-  } else if (tour) {
-    const t = circuitText(tour);
-    updateXrPanel(t.title, t.body + ' Right stick: next step. B returns.');
-  } else if (nesting()) {
-    const t = inclusionText(nesting()!);
-    updateXrPanel(t.title, t.body + ' Right stick: next step. B returns.');
-  } else if (openCrossing()) {
+  const open = reading();
+  if (open) updateXrPanel(open.text.title, `${open.text.body} Right stick: next ${open.next}. B returns.`);
+  else if (openCrossing()) {
     const t = crossingText(data, cardState());
     updateXrPanel(t.title, t.body);
   } else {
     const offers = viewId === 'scaffold' ? offersNow() : [];
-    updateXrPanel(state.sel ?? 'Atlas', (offers.length ? `Point at a blue arc and pull the trigger to follow it to ${offers.map((o) => o.target).join(', ')}. ` : '') + (inspEl.textContent ?? '').slice(0, 640));
+    const line = viewId === 'scaffold' && edgeLines.some((l) => l.userData.compare);
+    updateXrPanel(state.sel ?? 'Atlas', (offers.length ? `Point at a blue arc and pull the trigger to follow it to ${offers.map((o) => o.target).join(', ')}. ` : '') + (line ? 'The light red line opens what it stands for. ' : '') + (inspEl.textContent ?? '').slice(0, 640));
   }
 }
 
@@ -873,6 +901,8 @@ function showView(v: ViewId): void {
   if (path) path.group.visible = stage() === 'path';
   tourGroup.visible = stage() === 'tour';
   nestGroup.visible = stage() === 'nest';
+  quadGroup.visible = stage() === 'square';
+  graphGroup.visible = stage() === 'graph';
   if (routeView) routeView.group.visible = stage() === 'route';
   if (wheelView) wheelView.group.visible = v === 'wheel';
   (
@@ -889,8 +919,8 @@ function showView(v: ViewId): void {
   };
   sec('secScaffold', v === 'scaffold' && !state.compare);
   sec('secWorlds', v === 'worlds' && !state.compare);
-  /* The legend is that of the scaffold. The inclusions name their own marks. */
-  sec('secLegend', stage() !== 'nest');
+  /* The legend is that of the scaffold. The inclusions and the square name their own marks. */
+  sec('secLegend', !['nest', 'square', 'graph'].includes(stage()));
   sec('secRoute', v === 'route');
   sec('secWheel', v === 'wheel');
   if (v === 'route') noteStep();
@@ -904,7 +934,7 @@ function visibleBounds(root: Object3D): Box3 {
   const box = new Box3();
   root.traverseVisible((o) => {
     const geo = (o as Mesh).geometry as BufferGeometry | undefined;
-    if (!geo?.attributes.position) return;
+    if (!geo?.attributes.position || o.userData.passing) return; // what is on its way does not count
     if (!geo.boundingBox) geo.computeBoundingBox();
     box.union(geo.boundingBox!.clone().applyMatrix4(o.matrixWorld));
   });
@@ -1146,6 +1176,11 @@ function updateXrPanel(title: string, body: string): void {
   nestGroup.position.set(0, 1.15, -1.35);
   nestGroup.visible = false;
   world.scene.add(nestGroup);
+  for (const g of [quadGroup, graphGroup]) {
+    g.position.set(0, 1.15, -1.35);
+    g.visible = false;
+    world.scene.add(g);
+  }
   buildWorldsHud();
   buildWheelHud();
   /* IWSDK sizes the canvas to the window; the stage starts below the header.
@@ -1250,6 +1285,8 @@ function updateXrPanel(title: string, body: string): void {
       board?.tick();
       openTour()?.tick();
       nest?.tick();
+      quad?.tick();
+      graph?.tick();
     }
     let moved = false;
     for (const [id, t] of tileTargets) {
@@ -1366,10 +1403,11 @@ function updateXrPanel(title: string, body: string): void {
       } else if (viewId === 'scaffold') {
         const tileHit = ray.intersectObjects([...tiles.values()], false)[0];
         const plateHit = tileHit ? undefined : ray.intersectObjects(plates.pickables(), false)[0];
-        const arcHit = tileHit || plateHit ? undefined : ray.intersectObjects(edgeLines.filter((l) => l.visible && l.userData.follow), false)[0];
-        const path = (plateHit ?? arcHit)?.object.userData as { follow?: string; recordId?: string } | undefined;
+        const arcHit = tileHit || plateHit ? undefined : ray.intersectObjects(edgeLines.filter((l) => l.visible && (l.userData.follow || l.userData.compare)), false)[0];
+        const path = (plateHit ?? arcHit)?.object.userData as { follow?: string; compare?: string; recordId?: string } | undefined;
         if (tileHit) selectRecord(tileHit.object.userData.recordId as string);
         else if (path?.follow) followCrossing(path.follow);
+        else if (path?.compare) openComparison(path.compare);
         else if (path?.recordId) selectRecord(path.recordId);
         else {
           const floorHit = ray.intersectObjects([...floorMeshes.values()].filter((m) => m.visible), false)[0];
@@ -1436,6 +1474,8 @@ function updateXrPanel(title: string, body: string): void {
     board: () => (observed() && board ? board.layout() : null),
     circuit: () => openTour()?.layout() ?? null,
     classes: () => (stage() === 'nest' ? nest!.layout() : null),
+    square: () => (stage() === 'square' ? quad!.layout() : null),
+    graph: () => (stage() === 'graph' ? graph!.layout() : null),
     /** What the comparison path draws, read back from its cards and lines. */
     path: () => (stage() === 'path' ? path!.layout() : null),
     /** Whether a coefficient space is drawn, and where; it has no tile. */
@@ -1507,8 +1547,8 @@ function updateXrPanel(title: string, body: string): void {
     screenPos: (id: string) => {
       const chip = id.startsWith('chip:') ? chipAt(id.slice(5)) : undefined;
       const plate = plates.position(id);
-      const dot = id.startsWith('dot:') && stage() === 'nest' ? nest!.layout().points[id.slice(4)] : undefined;
-      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : dot ? nestGroup.localToWorld(new Vector3(...dot)) : chip ? chip.getWorldPosition(new Vector3()) : plate ? model.localToWorld(plate.clone()) : tiles.get(id)?.getWorldPosition(new Vector3());
+      const dot = !id.startsWith('dot:') ? undefined : stage() === 'nest' ? nest!.layout().points[id.slice(4)] : stage() === 'square' ? quad!.layout().places[id.slice(4)] : undefined;
+      const at = id.startsWith('arc:') ? arcMiddle(id.slice(4)) : dot ? currentGroup().localToWorld(new Vector3(...dot)) : chip ? chip.getWorldPosition(new Vector3()) : plate ? model.localToWorld(plate.clone()) : tiles.get(id)?.getWorldPosition(new Vector3());
       if (!at) return null;
       const v = at.project(world.camera);
       const r = world.renderer.domElement.getBoundingClientRect();
@@ -1673,7 +1713,7 @@ function noteStep(): void {
 /** The curated tour first, then the comparisons, which stay in the preview. */
 function buildRouteMenu(): void {
   const sel = document.getElementById('routeSel') as HTMLSelectElement;
-  const sets = state.preview ? Object.values(data.evidence?.comparisons ?? {}).filter((c) => c.kind === 'observation' || c.kind === 'circuit') : [];
+  const sets = state.preview ? Object.values(data.evidence?.comparisons ?? {}).filter((c) => c.kind === 'observation' || c.kind === 'circuit' || c.kind === 'square') : [];
   sel.replaceChildren(new Option(data.route.name, ''), ...sets.map((c) => new Option(`${c.label} · ${c.anchor}, preview`, c.id)));
   sel.onchange = () => {
     sel.blur(); // the arrow keys belong to the route again

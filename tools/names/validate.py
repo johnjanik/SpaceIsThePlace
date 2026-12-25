@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """validate.py A01 [--second]   check an author's file or a second reader's file of the second round. Prints OK when nothing is wrong."""
 
-import sys, re, json, subprocess, tempfile, os, copy
+import sys, re, json, subprocess, tempfile, os, copy, textwrap
 from dossier import *
 
 et = json.load(open(R / 'data/entities/edgetypes.json', encoding='utf8'))
@@ -229,7 +229,7 @@ def check_edit(e, c):
 def run(code, c):
     with tempfile.TemporaryDirectory() as td:
         f = os.path.join(td, 't.py')
-        open(f, 'w', encoding='utf8').write(code)
+        open(f, 'w', encoding='utf8').write('def case():\n' + textwrap.indent(code, '    ') + '\n\n\ncase()\n')  # as in examples_names.py
         try:
             r = subprocess.run([sys.executable, '-I', f], capture_output=True, text=True, timeout=10)
         except subprocess.TimeoutExpired:
@@ -296,6 +296,16 @@ def author(b, d):
             bad(c, 'needs a paragraph Evidence with sources')
         if n['row'][0] == 'X' and ev and ev[0].split('. ')[0] not in STATUS:
             bad(c, 'Evidence must start with one of', sorted(STATUS))
+        first = {'Q06': 'Comparison', 'Q07': 'Bridge', 'Q08': 'Scope', 'Q09': 'Criterion', 'Q10': 'Spectrum', 'Q11': 'Evidence'}.get(
+            n['row'][:3]
+        )
+        word = dict(map(tuple, n['paras'])).get(first, '').split('. ')[0]
+        if first and (
+            len(word.split()) > 3
+            or first == 'Comparison'
+            and word not in (['Proposal'] if n['row'] == 'Q06-021' else ['Construction', 'Theorem'])
+        ):
+            bad(c, first, 'must start with a status and a period, see BRIEF.md, New sections')
         L = n['link']
         if L.get('type') not in TYPES or (L.get('to') not in KNOWN and L.get('to') not in newids) or L.get('to') == k:
             bad(c, 'link type or target unknown', L.get('type'), L.get('to'))
@@ -319,6 +329,11 @@ def author(b, d):
     for k, x in N.items():
         if k in OPEN:
             check_name(k, x, newids)
+    same = (R / 'docs/review/charts/r-09-names.md').read_text(encoding='utf8').split('\n## One object under several names\n')[1]
+    for line in same.split('\n## ')[0].splitlines():
+        have = {k: N[k].get('status') for k in re.findall(r'\b[OQX]\d\d-\d{3}#[\w-]+', line) if k in N}
+        if len(set(have.values())) > 1:
+            bad('names of one object need one status', have)
     pts = {f'P{i:03}' for i, (_, w, _) in enumerate(L_) if point_home(w) == b}
     if set(d.get('points', {})) != pts:
         bad('points must be exactly', sorted(pts), 'given', sorted(d.get('points', {})))
@@ -407,7 +422,9 @@ def merged(d, s):
         if x and x['verdict'] == 'reject':
             continue
         if x and x['verdict'] == 'amend':
-            e['range' if 'range' in e else 'new'] = x['new']
+            if 'new' in x:
+                e['range' if 'range' in e else 'new'] = x['new']
+            e.update(x.get('fix') or {})
             e['amended'] = True
         out.append(e)
     d['edits'] = out + [dict(e, by='second') for e in s.get('added', [])]
@@ -438,7 +455,7 @@ def merged(d, s):
             for f in ('status', 'reason', 'how', 'covers'):
                 if j.get(f):
                     x[f] = j[f]
-            if 'maps' in j and j['maps'] is not None and j['maps'] != []:
+            if j.get('maps') is not None:
                 x['maps'] = j['maps']
             if x['status'] == 'resolved':
                 x.pop('reason', None)
@@ -456,6 +473,23 @@ def merged(d, s):
         if j and j['verdict'] == 'amend':
             x.update({f: j[f] for f in ('state', 'how') if j.get(f)})
     return d
+
+
+# What an amendment can change. Every other field would have no effect.
+READ = {
+    'edits': {'new', 'fix'},
+    'names': {'status', 'reason', 'how', 'covers', 'maps'},
+    'points': {'state', 'how'},
+    'new': {'fix'},
+    'implications': {'fix'},
+    'tests': {'fix'},
+}
+FIX = {
+    'edits': {'why', 'witness', 'source', 'kind'},
+    'new': {'row', 'page', 'model', 'families', 'msc', 'scope', 'table', 'paras', 'extra', 'link', 'why', 'witness', 'source', *FOUR},
+    'implications': {'review', 'if', 'then', 'on', 'converse', 'witness'},
+    'tests': {'review', 'title', 'code'},
+}
 
 
 def second(b, s):
@@ -479,10 +513,16 @@ def second(b, s):
                 bad(f, 'needs why', x.get('index', x.get('id', x.get('key'))))
             if f in ('edits', 'new') and not x.get('why'):
                 bad(f, 'needs why', x.get('index', x.get('id')))
-            if f == 'edits' and x.get('verdict') == 'amend' and not x.get('new'):
-                bad(f, x.get('index'), 'amend needs "new"')
-            if f in ('new', 'implications', 'tests') and x.get('verdict') == 'amend' and not x.get('fix'):
-                bad(f, 'amend needs "fix"')
+            c = x.get('index', x.get('id', x.get('key')))
+            change = set(x) - {'index', 'id', 'key', 'verdict', 'why'}
+            if f in ('names', 'points') and x.get('verdict') == 'reject':
+                bad(f, c, 'reject has no effect here, use amend with the fields that change')
+            if x.get('verdict') == 'amend' and not change & READ[f]:
+                bad(f, c, 'amend needs one of', sorted(READ[f]))
+            if change - READ[f] or change and x.get('verdict') != 'amend':
+                bad(f, c, 'has fields without an effect:', sorted(change - READ[f] or change))
+            if set(x.get('fix') or {}) - FIX.get(f, set()):
+                bad(f, c, 'fix has fields without an effect:', sorted(set(x['fix']) - FIX.get(f, set())))
     for i, e in enumerate(s.get('added', [])):
         check_edit(e, f'added {i} ({e.get("at")})')
     if P:

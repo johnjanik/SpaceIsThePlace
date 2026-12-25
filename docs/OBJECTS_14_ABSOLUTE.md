@@ -4,13 +4,15 @@
 
 DG-IDs distinguish models of O14 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Here 𝔽₁ names a choice of framework. DG09 and DG11 use commutative pointed monoids with absorbing 0 and identity 1. DG10 allows additive relations. DG17 uses ordinary rings with extra operations. The Boolean and tropical semifields in [DG13](OBJECTS_14_TROPICAL.md#dg13) have their own specified additions.
+Here 𝔽₁ names a choice of framework, and [DG19](OBJECTS_14_ABSOLUTE.md#dg19) compares the frameworks. DG09 and DG11 use commutative pointed monoids with absorbing 0 and identity 1. DG10 allows additive relations. DG17 uses ordinary rings with extra operations. The Boolean and tropical semifields in [DG13](OBJECTS_14_TROPICAL.md#dg13) have their own specified additions.
 
 ## DG09
 
 **monoid schemes** · O14-009 · MSC2020 14A23 20M14
 
 Pointed commutative monoid scheme · [T26](FAMILIES_16_30.md#t26) · [T03](FAMILIES_01_15.md#t03)
+
+**Range.** Two versions of the definition are in use. The table takes monoids with an absorbing zero, which all maps preserve. Kato and Deitmar take commutative monoids M without this condition, all prime ideals with ∅ included, and ℤ[M] as integral extension. In both versions a monoid scheme is a space with a sheaf of monoids that is locally isomorphic to a spectrum, and maps are local on stalks. Adding a new zero, M ↦ M∪{0}, turns a scheme of the second version into one of the first. It keeps the space and the integral extension. It is faithful, and two schemes are isomorphic before exactly if they are isomorphic after. It is not full. With t ↦ 0 the monoid {0,1,t,t²,…} has a map to {0,1}, the origin of the line, and no map without zero gives this point. The image consists of the schemes covered by spectra of monoids in which products of nonzero elements are nonzero, with the maps that send nonzero elements of stalks to nonzero ones. The two axes xy=0 and {0,1,ε} with ε²=0 lie outside of it. The table is the wider version.
 
 | Principle | Model under review |
 |---|---|
@@ -30,6 +32,8 @@ Pointed commutative monoid scheme · [T26](FAMILIES_16_30.md#t26) · [T03](FAMIL
 
 Affine blue scheme in the blueprint framework · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general a blueprint is a commutative monoid A with unit, written multiplicatively, with an equivalence relation on the finite formal sums of its elements that is closed under sums and products. In the table A has an absorbing element equal to the empty sum, and a ≡ b implies a=b. Monoids with zero and commutative semirings are examples. Lorscheid distinguishes two kinds of blue schemes. The geometric ones are those of the table, glued from spectra of the prime ideals that respect the relations. The subcanonical ones are schemes in the sense of Toën and Vaquié relative to blue 𝔽₁-modules, that is, modules over the blueprint {0,1}. There localizations at h₁,…,hₙ cover only if some hᵢ is invertible, and the points are all prime ideals of the monoid. For x+y ≡ 1 the opens where x or y is invertible cover the first spectrum and do not cover in the second sense. Rings give their usual schemes in the first sense only. Monoids with zero and the smallest relation give the monoid schemes of [DG09](OBJECTS_14_ABSOLUTE.md#dg09) in both. The table keeps affine blue schemes of the first kind.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Start with a commutative multiplicative monoid and a compatible equivalence relation on formal finite sums called a pre-addition. Use proper blueprints with zero. Blue schemes glue spectra with their localized blueprint sheaves. |
@@ -47,6 +51,8 @@ Affine blue scheme in the blueprint framework · [T26](FAMILIES_16_30.md#t26) ·
 **$\mathbb F_1$-schemes** · O14-011 · MSC2020 14A23 14M25
 
 Monoid interpretation of schemes over 𝔽₁ · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
+
+**Range.** The name has several inequivalent definitions, which [DG19](OBJECTS_14_ABSOLUTE.md#dg19) states side by side with their maps, their extension to ℤ and what separates them. The table takes the reading by monoids with zero. In this reading an 𝔽₁-scheme is the same as a monoid scheme of [DG09](OBJECTS_14_ABSOLUTE.md#dg09), because each of these has exactly one map to the spectrum of {0,1}. Maps, products and isomorphisms are those of DG09. In the version of Kato and Deitmar the base is the monoid {1}, and the same holds there. The integral extension of an 𝔽₁-scheme need not be toric. The monoid {0}∪μₙ, written 𝔽_{1ⁿ} by Kapranov and Smirnov, gives Spec ℤ[x]/(xⁿ−1), and the axes xy=0 give a reducible scheme.
 
 | Principle | Model under review |
 |---|---|
@@ -66,6 +72,8 @@ Monoid interpretation of schemes over 𝔽₁ · [T26](FAMILIES_16_30.md#t26) ·
 
 Borger’s Λ-geometry in the torsion-free affine case · [T27](FAMILIES_16_30.md#t27) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general a Λ-ring is a commutative ring A with a ring homomorphism s: A → W(A) to its ring of big Witt vectors that is a section of the first component W(A) → A and compatible with the comultiplication W(A) → W(W(A)). The operation ψ_p is the ghost component of s at the prime p. These are commuting endomorphisms of A that reduce to a ↦ aᵖ modulo p, and maps of Λ-rings commute with s. If A is torsion-free, every commuting family of such lifts comes from exactly one s (Wilkerson). With torsion the lifts do not suffice. On 𝔽_p the identity satisfies all congruences, and 𝔽_p has no Λ-structure, because the operation λᵖ would send p·1 to 1 and 0 to 0. A Λ-structure on a scheme X that is flat over ℤ is a commuting family of endomorphisms ψ_p of X that restrict to the Frobenius map on X⊗𝔽_p. For other X Borger uses big Witt vectors of schemes. In his reading these are the schemes over 𝔽₁, and forgetting the Λ-structure is base change to ℤ. The table keeps torsion-free rings.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Equip a torsion-free commutative ring A with commuting unital endomorphisms ψ_p for all primes, satisfying ψ_p(a) ≡ a^p modulo pA. These specify the Λ-structure in this scope. |
@@ -78,6 +86,41 @@ Borger’s Λ-geometry in the torsion-free affine case · [T27](FAMILIES_16_30.m
 
 **Check.** On ℤ the only unital endomorphism is the identity. Fermat’s congruence makes it a lift for every prime. On ℤ[t] the pth-power substitution on t fixes integer coefficients, so it differs from raising every polynomial to its pth power in characteristic zero.
 
-**Boundary for Spec ℤ.** DG11 realizes Spec ℤ by integral extension of a monoid point. DG17 equips Spec ℤ itself with commuting lifts. Neither computation identifies a unique base for the proposed absolute self-product or supplies a global shtuka. The lifts on ℤ give no choice between the two Frobenius actions on coefficients in [U20](OBJECTS_12_COVERS.md#u20). See [A12](ARITHMETIC.md) for the open construction.
+**Boundary for Spec ℤ.** DG11 realizes Spec ℤ by integral extension of a monoid point. DG17 equips Spec ℤ itself with commuting lifts. Neither computation identifies a unique base for the proposed absolute self-product or supplies a global shtuka. What is asked for is a category of spaces over a base 𝔽₁ below ℤ in which Spec ℤ, completed by its Archimedean place, behaves like a smooth proper curve over a finite field. Its self-product over 𝔽₁ should be a surface with an intersection theory in which an inequality like the one of Castelnuovo and Severi holds, as in Weil's proof for curves over finite fields. In each framework of [DG19](OBJECTS_14_ABSOLUTE.md#dg19) the product over 𝔽₁ of a model of Spec ℤ with itself has extension Spec ℤ, of dimension one, because the extension carries this product to Spec ℤ ×_ℤ Spec ℤ. In DG11 the model is the base point. In DG17 Spec ℤ with its only Λ-structure is the terminal object. For blueprints and generalized rings 2⊗1 = 1⊗1+1⊗1 = 1⊗2, and ℤ⊗ℤ over 𝔽₁ is ℤ. Borger also places Spec ℤ over 𝔽₁ through the base map Spec ℤ → Spec 𝔽₁. Its self-product then has the big Witt vectors of ℤ as functions, and the stages of finite length are finite over ℤ, again of dimension one. No framework with all the properties asked for is known. The lifts on ℤ give no choice between the two Frobenius actions on coefficients in [U20](OBJECTS_12_COVERS.md#u20). See [A12](ARITHMETIC.md) for the open construction.
 
-**References.** Deitmar, [F₁-schemes and toric varieties](https://arxiv.org/abs/math/0608179), Lorscheid, [The geometry of blueprints, Part I](https://arxiv.org/abs/1103.1745), especially §1.6, and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146). DG11 uses the zero-adjoined convention explicitly.
+**References.** Deitmar, [F₁-schemes and toric varieties](https://arxiv.org/abs/math/0608179), Lorscheid, [The geometry of blueprints, Part I](https://arxiv.org/abs/1103.1745), especially §1.6, and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146). That commuting lifts of Frobenius determine a Λ-structure on a torsion-free ring is a theorem of Wilkerson, *Lambda-rings, binomial domains, and vector bundles over CP(∞)*, Comm. Algebra 10 (1982). The two kinds of blue schemes are separated in Lorscheid, [Blue schemes, semiring schemes, and relative schemes after Toën and Vaquié](https://arxiv.org/abs/1212.3261). DG11 uses the zero-adjoined convention explicitly.
+
+## DG19
+
+**$\mathbb F_1$-schemes** · O14-011 · MSC2020 14A23 18C15 14M25
+
+Definitions of schemes over 𝔽₁ side by side · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
+
+| Principle | Model under review |
+|---|---|
+| Structure | No field has one element. Each reading names a category of objects and a functor X ↦ X_ℤ, the extension to ℤ, into schemes. In every reading Spec 𝔽₁ is a terminal object, and its extension is Spec ℤ. The six readings stand in the table below |
+| Symmetry | In the readings 1, 3 and 6, and in reading 2 with ψ_p(t)=tᵖ, the affine line with coordinate t has the identity as its only automorphism. Over ℤ it has the automorphisms t ↦ ±t+b |
+| Dimension | In reading 1 affine n-space has chains of n+1 points and 𝔾_mⁿ has a single point, and after extension to ℤ both have Krull dimension n+1. In reading 2 the base is Spec ℤ with its only Λ-structure and has dimension one |
+| Classification | Monoid schemes with zero embed fully faithfully in 3 and 6. Every scheme over ℤ has a model in 3 and in 6, which add different data to a monoid, relations between sums in 3 and operations with several arguments in 6. The other readings have fewer models, and no two of them have the same. Spec ℤ[i] has a model in 4 and none in 1, 2 and 5. Spec ℚ has one in 2 and none in 1, 4 and 5. SL₂ has one in 5 and none in 1. The functor M ↦ ℤ₀[M] with ψ_p[m]=[mᵖ] from monoids with zero to Λ-rings is faithful and not full. For N={0,1,e} with e²=e the Λ-map ℤ[t] → ℤ₀[N] with t ↦ 1−e comes from no map of monoids |
+| Realization | X_ℤ is an ordinary scheme in every reading. In 6, and in 3 for the first kind of blue schemes, each scheme over ℤ is itself an object over 𝔽₁ with X_ℤ=X. In 1 and 2 many schemes have no model. ℤ[i] has no Λ-structure, because ψ₂(i) would be i or −i, and neither is congruent to i²=−1 modulo 2 |
+
+**G** For a monoid M with zero and a commutative ring R the R-points of ℤ₀[M] are the maps of monoids with zero M → (R,·). A field enters only through its multiplicative monoid. **T** No reading comes with a tensor category and a fiber functor from which groups over 𝔽₁ are recovered. Following Tits, several authors take the Weyl group of a split reductive group as its group of points over 𝔽₁. **Cn** Reading 4 contains a complex algebra and the first version of reading 5 a complex variety among its data. No operator algebra is attached to an object. **Sch** Toën and Vaquié define schemes relative to the category of sets as sheaves for a Zariski topology on commutative monoids. Vezzani proved that these are the monoid schemes without zero of reading 1.
+
+| Reading | Objects over 𝔽₁ | X_ℤ |
+|---|---|---|
+| 1. Monoid schemes. Kato and Deitmar without zero, Connes and Consani with zero | Spaces with a sheaf of monoids, locally the spectrum of a monoid, see [DG09](OBJECTS_14_ABSOLUTE.md#dg09) and [DG11](OBJECTS_14_ABSOLUTE.md#dg11) | glued from ℤ[M] or ℤ₀[M] |
+| 2. Λ-schemes. Borger | Schemes with a Λ-structure, which for schemes flat over ℤ is a commuting family of lifts of Frobenius, see [DG17](OBJECTS_14_ABSOLUTE.md#dg17) | the scheme without its Λ-structure |
+| 3. Blue schemes. Lorscheid | Locally the spectrum of a blueprint, in two versions, see [DG10](OBJECTS_14_ABSOLUTE.md#dg10) | glued from the universal rings |
+| 4. Varieties of Soulé | Points in finite flat rings with a complex algebra and a universal scheme, defined below | the universal scheme |
+| 5. Schemes of Connes and Consani | A monoid scheme with zero, a scheme and a comparison map, defined below with an earlier version | the scheme in the data |
+| 6. Generalized schemes. Durov | Locally the spectrum of a generalized ring with a constant, defined below | glued after the operations of ℤ are adjoined |
+
+**Reading 4.** A gadget is a functor X from the commutative rings that are finite and flat over ℤ to sets, a complex algebra 𝒜 and for every x ∈ X(R) a homomorphism 𝒜 → R⊗ℂ, natural in R. A map of gadgets is a natural transformation X → X′ with a homomorphism 𝒜′ → 𝒜 that respects the homomorphisms to R⊗ℂ. An affine scheme V of finite type over ℤ gives a gadget with the sets V(R) and the algebra 𝒪(V)⊗ℂ. An affine variety over 𝔽₁ is a gadget X with finite sets X(R) for which there are an affine scheme X_ℤ of finite type over ℤ and a map i from X to the gadget of X_ℤ with two properties. It is injective on the sets X(R) and on the algebras. Every map from X to the gadget of an affine scheme V of finite type over ℤ is i followed by a unique map X_ℤ → V. Soulé defines varieties that need not be affine in a second step.
+
+**Reading 5.** The earlier version replaces the rings R by finite abelian groups D, with ℂ[D] in place of R⊗ℂ, and 𝒜 by a complex variety. It asks for the same universal property and for a grading of the sets X(D). With these tests Spec ℤ[i] has no model, because every ring ℤ[D] has a map to ℤ and ℤ[i] has none. In the later version a scheme over 𝔽₁ is a triple of a monoid scheme with zero Y, a scheme Z over ℤ and a map Y_ℤ → Z that is bijective on K-points for every field K. Maps are pairs of maps that commute with it. If Z is the disjoint union of locally closed subschemes T₁,…,T_r, each isomorphic to a split torus, then Y = ⊔Tᵢ with the inclusions is an example, as for ℙ¹ = 𝔾_m ∪ {0} ∪ {∞}.
+
+**Reading 6.** A generalized ring consists of sets Σ(n) of operations with n arguments for n ≥ 0 that contain the projections, are closed under substitution and commute with each other. This is a commutative monad on sets that preserves filtered colimits. A commutative ring R has Σ(n)=Rⁿ, the linear forms, and a commutative monoid M without zero has Σ(n)=M×{1,…,n}, the operations x ↦ m·xᵢ. Two constants commute only if they are equal, so there is at most one, and Σ lies over 𝔽₁ if it has one. 𝔽₁ itself has the projections and the constant 0. An ideal is a subset of Σ(1) that contains t(a₁,…,aₙ) for every t ∈ Σ(n) and all aᵢ in it. Prime ideals are proper ideals with multiplicatively closed complement, and the spectrum is glued from them with localizations. X_ℤ arises by adjoining the operations of ℤ, an addition with neutral element 0 and a negation, which commute with all others. Every operation is then a sum of operations with one argument, so the result is an ordinary commutative ring.
+
+**Evidence.** Deitmar, [Schemes over 𝔽₁](https://arxiv.org/abs/math/0404185), Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146), Lorscheid, [The geometry of blueprints, Part I](https://arxiv.org/abs/1103.1745), Soulé, [Les variétés sur le corps à un élément](https://arxiv.org/abs/math/0304444) (2004), Connes and Consani, [On the notion of geometry over 𝔽₁](https://arxiv.org/abs/0809.2926) and [Schemes over 𝔽₁ and zeta functions](https://arxiv.org/abs/0903.2024), and Durov, [New approach to Arakelov geometry](https://arxiv.org/abs/0704.2030), for the six readings. Toën and Vaquié, [Au-dessous de Spec ℤ](https://arxiv.org/abs/math/0509684), and Vezzani, [Deitmar's versus Toën–Vaquié's schemes over 𝔽₁](https://arxiv.org/abs/1005.0287). López Peña and Lorscheid compare the definitions in [Mapping 𝔽₁-land](https://arxiv.org/abs/0909.0069) and treat unions of tori and split Chevalley groups in [Torified varieties and their geometries over 𝔽₁](https://arxiv.org/abs/0903.2173). Haran, and Connes and Consani with [Γ-rings](https://arxiv.org/abs/1502.05585), give further frameworks.
+
+**Check.** ℙⁿ has 1+q+…+qⁿ points over 𝔽_q, and the value of this polynomial at q=1 is n+1. In reading 1 with zero there are 2ⁿ⁺¹−1 maps from Spec 𝔽₁ to ℙⁿ, one for every point of the monoid scheme. This is the value at q=2, since {0,1} is also the multiplicative monoid of 𝔽₂. Without zero there is one map, to the open point. The number n+1 counts the closed points of the monoid scheme, which are the fixed points of the torus.

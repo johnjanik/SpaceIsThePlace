@@ -18,6 +18,7 @@
     "test:twist": "node test/twist.mjs",
     "test:circuit": "node test/circuit.mjs",
     "test:inclusions": "node test/inclusions.mjs",
+    "test:square": "node test/square.mjs",
     "test:signed": "node test/signed.mjs",
     "capture": "node test/capture.mjs"
   },

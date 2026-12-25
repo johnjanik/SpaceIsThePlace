@@ -30,6 +30,7 @@ import { stopAt, type CircuitView } from '@atlas/core';
 import { nodeCardTexture } from './cards';
 import { clearGroup, pathLabel } from './crossing-layer';
 import { COLOR, INK } from './comparison-board';
+import { cut } from './shapes';
 
 const LONG = 0xe8b25a;
 const DIRECT = 0x5fc9c0;
@@ -37,7 +38,6 @@ const OFF = 0x6b7280;
 const BLUE = 0x7aa2ff;
 const TRAVEL = 800; // milliseconds from one end to the other
 const SEGMENTS = 60;
-const SIDES = 8;
 
 /** Where the layer draws: chart positions and arrows, or the cards of a route. */
 export interface CircuitPlaces {
@@ -59,15 +59,6 @@ export interface CircuitLayer {
   pickables(): Object3D[];
   /** What is drawn, read back for tests. */
   layout(): { links: { over: string; reach: number; lit: boolean; dashed: boolean }[]; badges: number; empty: string | null; tokens: number[][]; notes: string[]; moving: boolean };
-}
-
-/** Leave out pieces of a tube: dashes for the direct route, the far end for a link without support. */
-function cut(curve: Curve<Vector3>, radius: number, keep: (segment: number) => boolean): TubeGeometry {
-  const g = new TubeGeometry(curve, SEGMENTS, radius, SIDES, false);
-  const all = Array.from(g.index!.array);
-  const each = SIDES * 6;
-  g.setIndex(all.filter((_, i) => keep(Math.floor(i / each))));
-  return g;
 }
 
 const beside = (text: Sprite, at: Vector3, align: number): Sprite => {
@@ -190,7 +181,7 @@ export function createCircuitLayer(places: CircuitPlaces, reducedMotion: () => b
     const curve = places.rail(over);
     const mat = new MeshBasicMaterial({ color: ok ? (l.dashed ? DIRECT : LONG) : OFF, transparent: !lit, opacity: lit ? 1 : 0.45 });
     const end = ok ? SEGMENTS : Math.floor(SEGMENTS * 0.4);
-    const tube = new Mesh(cut(curve, lit ? 0.0042 : 0.0024, (s) => s < end && (!l.dashed || s % 5 < 3)), mat);
+    const tube = new Mesh(cut(curve, lit ? 0.0042 : 0.0024, (s) => s < end && (!l.dashed || s % 5 < 3), SEGMENTS), mat);
     l.parts = [tube];
     if (ok) {
       const tip = new Mesh(new ConeGeometry(0.0105, 0.028, 14), mat.clone());

@@ -46,6 +46,17 @@ A change to anything in sections 1 to 3 is a dated entry appended to this docume
 
 ## Amendments
 
+**24 December 2026 · A square and what breaks it (visualization plan VI02).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
+
+- *A line that can be opened.* The line between E04 and E01 is lighter than the other red lines when one of its ends is selected. Selecting it opens the square behind it. Return brings the line back as it was.
+- *Two colors for two ways.* The way from E over Spec ℚ to E04 is blue, and the way over U is teal. The origins are white. Both ways end at the point of E04 that belongs to E. The two maps from P and the comparison α are gray, and the step that builds one of them lights it.
+- *A 2-cell with a word.* The double arrow in the middle says that the two ways agree. The word under it says how much follows: “commutes” or “cartesian”.
+- *What comes later is empty.* A family that no step has built yet is a dashed frame. An arrow that waits for a missing result is dotted.
+- *A change breaks one step.* Red is only for the step that a change breaks. Its reason stands under the title. A step without accepted evidence is gray and says “unavailable”, so nobody can take a missing signature for an error.
+- *Stations with inputs.* The Route view shows the five steps as cards with a wire for each of their fifteen inputs. A wire from a broken step ends after a short way.
+
+The four views, four semantic commands, floors, detents, routes and all counts are unchanged. Evidence: [signatures and audit](review/visualization/VI02_SIGNATURES.md), [checklist](review/visualization/CHECKLIST.md), `test/square.mjs`, `test/square.test.ts`, `scripts/check_square.py`.
+
 **24 December 2026 · Three arrows for three relations (visualization plan VI01).** Requested by the owner and effective on merge. No mathematics is accepted by it. What changed in the presentation:
 
 - *A picture in place of the scaffold.* From E01 the classes of the curve open where the floors stand. Return brings the floors back as they were. Worlds, Route and Wheel have no place for this picture, so changing the view closes it.

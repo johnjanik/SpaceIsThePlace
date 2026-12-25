@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""delta.py A03 [A04 ...]   print only what a finished batch adds or changes: Range lines, edits old -> new, new sections, verdicts on names that stay open, points, second reader's remarks."""
+"""delta.py A03 [A04 ...]   print only what a finished batch adds or changes: Range lines, edits old -> new, new sections, verdicts on names that stay open, points, implications and notes. wdiff.py prints the second reader's remarks."""
 
 import sys, json
 from validate import *

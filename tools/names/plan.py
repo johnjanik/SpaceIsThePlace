@@ -170,7 +170,7 @@ batch(
     'OBJECTS_16_ANALYTIC OBJECTS_16_CONDENSED OBJECTS_16_DERIVED OBJECTS_16_OPERATIONS OBJECTS_16_SPECTRAL CLASSIFIERS_03_DEGREES',
     'O16-001#dc01 O16-002#dc02 O16-004#dc04 O16-006#dc06 O16-008#dc08 O16-010#dc10 X04-001#dc07 X04-002#dc10 X01-005#st15 X01-006#dc07 Q04-001#derived-algebras Q04-001#graded-algebras X05-009#sx07 X05-024#dy10',
     'DC20 DC21 SX40 SX41 SX42 ZD27',
-    'DC01 and DC02 lose the base field: nothing in their tables uses it. The head of the page and T34 follow. Descent of a coefficient category with its operations (tex:475) and general sites of test objects need sections on the page SUPPLEMENTAL_01_DESCENT, at X01-005 and X01-006. X05-009 (duality) and X05-024 (fibration) wait for the author: each reading that tex:422-427 can mean should have a definition somewhere, a new section on the page SUPPLEMENTAL_05_MEANINGS may collect the readings with one definition and one example each.',
+    'DC01 and DC02 lose the base field: nothing in their tables uses it. The head of the page follows. T34 stands on a page of A22, so write a note for it. Descent of a coefficient category with its operations (tex:475) and general sites of test objects need sections on the page SUPPLEMENTAL_01_DESCENT, at X01-005 and X01-006. X05-009 (duality) and X05-024 (fibration) wait for the author: each reading that tex:422-427 can mean should have a definition somewhere, a new section on the page SUPPLEMENTAL_05_MEANINGS may collect the readings with one definition and one example each.',
 )
 batch(
     'A13',

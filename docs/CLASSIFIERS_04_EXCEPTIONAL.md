@@ -10,6 +10,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 [T23](FAMILIES_16_30.md#t23) · [T22](FAMILIES_16_30.md#t22) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general an exceptional algebraic group over a field k is a smooth connected affine group over k that is semisimple of type G₂, F₄, E₆, E₇ or E₈ over an algebraic closure. Its dimension over k is 14, 52, 78, 133 or 248, so fourteen means type G₂. The groups of type G₂ over k are the automorphism groups Aut(C) of the octonion algebras C over k. These are the unital algebras of dimension eight, associativity not required, that carry a quadratic form N with nondegenerate polar form and N(xy)=N(x)N(y). Aut(C) and Aut(C′) are isomorphic exactly if C and C′ are. Aut(C) is split if C has zero divisors. Otherwise C is a division algebra and Aut(C) has no proper parabolic subgroup over k. Over algebraically closed, finite and non-Archimedean local fields only the split group occurs. Over ℝ and over ℚ there are two. Over ℝ the algebra 𝕆 of [SX19](SUPPLEMENTAL_08_TOPOLOGY.md#sx19) gives compact G₂ as group of real points, and the split octonions give the split group. For the other four types see [FL19](CLASSIFIERS_04_EXCEPTIONAL.md#fl19). The table takes the compact and the split group.
+
 | Principle | Floor review |
 |---|---|
 | Structure | Use the compact automorphism group of the octonions or a smooth split group of type G₂ |
@@ -36,6 +38,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 **16 — Cayley/octonionic projective plane $\mathbb{OP}^2$ — Exceptional homogeneous varieties** · Q04-016 · MSC2020 53C35 17C40 14M17 20G41
 
 [T23](FAMILIES_16_30.md#t23) · [T13](FAMILIES_01_15.md#t13) · [T26](FAMILIES_16_30.md#t26)
+
+**Range.** In general an exceptional homogeneous variety over a field k is a smooth variety with an action of an exceptional group G ([FL15](CLASSIFIERS_04_EXCEPTIONAL.md#fl15)) that is transitive over an algebraic closure. If it has a k-point with stabilizer H, a closed subgroup scheme, it is G/H. For smooth H it is projective exactly if H is parabolic ([W06](OBJECTS_11_FLAGS.md#w06)) and affine exactly if the identity component of H is reductive. Without a k-point it is a form of such a quotient. Over an algebraically closed field only E₆/P₁ and the dual E₆/P₆ are quotients of dimension 16 by parabolic subgroups. The affine variety F₄/Spin₉ also has dimension 16. Over ℂ it is the complexification of the compact plane 𝕆P², and it is the complement of the hyperplane section F₄/P₄ in E₆/P₁. So F₄ has two orbits on E₆/P₁, of dimensions 16 and 15. The plane 𝕆P² is also the set of real points of a real form of E₆/P₁. The group is then the real form of E₆ of real rank two with maximal compact subgroup F₄. The table takes 𝕆P² and E₆/P₁ over ℂ.
 
 | Principle | Floor review |
 |---|---|
@@ -75,7 +79,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
 | Leech lattice | 11H31 11H06 | Ambient rank | Real span dimension 24, minimum nonzero squared norm four. |
-| Niemeier lattices and their classification | 11H55 11H56 | ZD04 | Each rank 24. The number 24 of classes counts points and gives no 24-dimensional moduli space. |
+| Niemeier lattices and their classification | 11H55 11H56 | ZD04 | Each rank 24. The number 24 of classes counts points and gives no 24-dimensional moduli space. [SX36](SUPPLEMENTAL_08_COMPLEX.md#sx36) defines three moduli problems attached to these lattices. |
 
 **G** Test for roots by looking for squared norm two. **T** Orthogonal sums add ranks. **Cn** Theta series count norm shells. **Sch** The isometry group retains data lost by the set of classes.
 
@@ -90,6 +94,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 **52, 78, 133, 248 — Compact $F_4,E_6,E_7,E_8$ Lie groups — Corresponding exceptional algebraic groups (dimension over base field)** · Q04-019 · MSC2020 20G41 22E15
 
 [T23](FAMILIES_16_30.md#t23) · [T26](FAMILIES_16_30.md#t26)
+
+**Range.** In general an algebraic group of type F₄, E₆, E₇ or E₈ over a field k is a smooth connected affine group that is semisimple of this type over an algebraic closure. For each root datum ([W16](OBJECTS_11_ROOTS.md#w16)) there is exactly one split group over k. Types F₄ and E₈ have one datum. E₆ and E₇ have two, the simply connected one with center μ₃ or μ₂ and the adjoint one with trivial center. The split group that corresponds to a compact group K has the root datum of K. For k=ℂ it is the complexification of K. So a choice between the two compact groups of [W18](OBJECTS_11_GROUPS.md#w18) also fixes the algebraic group. All other groups of these types are forms of the split ones ([W21](OBJECTS_11_ROOTS.md#w21)) and have the same dimension over k. The groups of type F₄ are the automorphism groups of Albert algebras. Over a finite field each split group of type E₆ has one further form, and the other types have none. Over ℝ each root datum of type F₄, E₆, E₇, E₈ has 3, 5, 4, 3 forms, and exactly one of them is compact. The table takes the compact and the split groups.
 
 | Principle | Floor review |
 |---|---|
@@ -114,4 +120,4 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Check.** For E₈ the adjoint representation has dimension 248. Its root lattice has rank eight, and a four-manifold carrying its intersection form is a third object.
 
-**Sources.** Bourbaki, *Lie Groups and Lie Algebras*, chapters IV–VI, Baez, [The Octonions](https://arxiv.org/abs/math/0105155), and Conway and Sloane, *Sphere Packings, Lattices and Groups*, chapter 16. Compare [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09).
+**Sources.** Bourbaki, *Lie Groups and Lie Algebras*, chapters IV–VI, Baez, [The Octonions](https://arxiv.org/abs/math/0105155), and Conway and Sloane, *Sphere Packings, Lattices and Groups*, chapter 16. Springer and Veldkamp, *Octonions, Jordan Algebras and Exceptional Groups* (2000), for groups over a field. Yokota, [Exceptional Lie groups](https://arxiv.org/abs/0902.0431), for the compact groups. Pazourek, Tuček and Franek, [Hyperplane section 𝕆ℙ²₀ of the complex Cayley plane as the homogeneous space F₄/P₄](https://arxiv.org/abs/1006.3407) (2011), and Qiu, [Plücker coordinates and the Rosenfeld planes](https://arxiv.org/abs/2401.07735) (2024), for the orbits of F₄ on E₆/P₁. Compare [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09).

@@ -587,6 +587,41 @@ case("evidence: a fact that is neither true nor false", claims_change(lambda c: 
 case("evidence: a translation with another formula", claims_change(lambda c: c["CLM-0347"].update(value="(x, y) ↦ (1/x, y/x²)")), "CLM-0347 says (x, y) ↦ (1/x, y/x²), the calculation gives (x, y) ↦ (−1/x, y/x²)")
 case("evidence: an open question declared settled", claims_change(lambda c: c["CLM-0345"].update(mathStatus="established")), "a decided overlap needs a joint witness")
 
+# The pullback square of the classifier (VI02)
+SQUARE = "../comparisons/classifier.json"
+
+def stop(cmp, name):
+    return next(s for s in cmp["stops"] if s["id"] == name)
+
+def swap(rows, i, k):
+    rows[i], rows[k] = rows[k], rows[i]
+
+evidence_case("a changed origin blamed on another step", lambda a: stop(a, "other-origin").update(breaks="square"), "stop other-origin: this change breaks identify, not square", SQUARE)
+evidence_case("a missing comparison that breaks nothing", lambda a: stop(a, "no-comparison").update(breaks="universal"), "stop no-comparison: this change breaks square, not universal", SQUARE)
+evidence_case("a reversed classifying map blamed on another step", lambda a: stop(a, "reversed").update(breaks="restrict"), "stop reversed: this change breaks classify, not restrict", SQUARE)
+evidence_case("a control that breaks nothing", lambda a: stop(a, "same-j")["change"].update(at=[-81, 0]), "stop same-j: this change breaks nothing", SQUARE)
+evidence_case("an origin off the curve", lambda a: stop(a, "other-origin")["change"].update(point=[2, 0]), "stop other-origin: FAIL: the new mark is a point of the curve", SQUARE)
+evidence_case("a control left out", lambda a: a["stops"].remove(stop(a, "no-comparison")), "needs each of the five changes once", SQUARE)
+evidence_case("the classifying map drawn backwards", lambda a: next(x for x in a["arrows"] if x["id"] == "classify").update({"from": "E04", "to": "SpecQ"}), "step classify: differs from its signature row", SQUARE)
+evidence_case("square steps out of order", lambda a: swap(a["steps"], 0, 1), "steps differ from those of docs/review/classif.json", SQUARE)
+evidence_case("a square stop out of order", lambda a: swap(a["stops"], 1, 2), "the stops must follow the steps in order", SQUARE)
+evidence_case("a pullback witnessed by the universal family", lambda a: a["steps"][2].update(witness=["CLM-0333"]), "needs a claim on classif that states family-pullback, CLM-0333 states universal-family", SQUARE)
+evidence_case("a step on the claim of another step", lambda a: stop(a, "restrict").update(claims=["CLM-0333"]), "stop restrict: must rest on CLM-0334", SQUARE)
+evidence_case("a square with another scope", lambda a: a["scope"].update(key="pointed/ℂ"), "step universal: differs from its signature row", SQUARE)
+evidence_case("a pullback of the wrong kind", lambda a: a["terms"]["P/S"].update(kind="scheme"), "output P/S is not a pointed-family", SQUARE)
+evidence_case("a square on another relation", lambda a: a.update(relation="analytify"), "must be entered at the two ends of analytify", SQUARE)
+evidence_case("an arrow that nothing supports", lambda a: next(x for x in a["arrows"] if x["id"] == "chart").pop("claims"), "arrow chart: needs a step or a claim", SQUARE)
+evidence_case("a fourth mark for the origin", lambda a: a["nodes"]["SpecQ"].update(mark="O"), "the origin has three marks", SQUARE)
+evidence_case("a corner without a place", lambda a: a["layout"].pop("P"), "the layout must place every corner", SQUARE)
+evidence_case("a value that nobody calculated", lambda a: stop(a, "example").update(says="{other}"), "no calculated value is called other", SQUARE)
+evidence_case("another curve in the place of E", lambda a: swap(a["members"], 0, 1), "the first two curves of the family must be those of the calculation", SQUARE)
+evidence_case("a square step without its answers", lambda a: stop(a, "square").pop("path"), "a step, and only a step, says what it keeps", SQUARE)
+evidence_case("a square accepted without a reviewer", lambda a: a.update(status="accepted"), "square classifier: only a named reviewer lifts the preview status", SQUARE)
+case("evidence: a square that does not rest on the comparison", claims_change(lambda c: c["CLM-0336"].update(dependsOn=["CLM-0334"])), "CLM-0336 does not rest on CLM-0335, which gives alpha")
+case("evidence: a claim with another comparison", claims_change(lambda c: c["CLM-0353"].update(value="(x, y) ↦ (8x, 4y)")), "CLM-0353 says (x, y) ↦ (8x, 4y), the calculation gives (x, y) ↦ (4x, 8y)")
+case("evidence: a claim with another discriminant", claims_change(lambda c: c["CLM-0353"].update(hypotheses=c["CLM-0353"]["hypotheses"].replace("2¹²", "2¹⁰"))), "CLM-0353 does not state 2¹²")
+case("evidence: a doubling map of another degree", claims_change(lambda c: c["CLM-0354"].update(hypotheses=c["CLM-0354"]["hypotheses"].replace("degree 4", "degree 2"))), "CLM-0354 does not state degree 4")
+
 def fill_dyn(d):
     g = jread(d, "charts/global.json")
     g["identities"]["h1e"]["dots"]["dyn"] = {"ref": "A10"}

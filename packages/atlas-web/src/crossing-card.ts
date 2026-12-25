@@ -15,6 +15,7 @@ import {
   observationSetsAt,
   principleAnswers,
   readingsOf,
+  squaresAt,
   stopAt,
   type AtlasData,
   type CircuitView,
@@ -95,7 +96,7 @@ export function offersHTML(data: AtlasData, recordId: string, s: { filter: Evide
         : '<div class="xoffer">' + act('select:' + o.target, 'Go to ' + esc(o.target) + ', where ' + esc(lower(o.label)) + ' starts') + '<span>navigation only, no inverse construction</span></div>',
     )
     .join('');
-  for (const c of observationSetsAt(data, recordId)) h += '<div class="xoffer">' + act('compare:' + c.id, esc(c.label) + ' &rarr;') + '</div>';
+  for (const c of [...observationSetsAt(data, recordId), ...squaresAt(data, recordId)]) h += '<div class="xoffer">' + act('compare:' + c.id, esc(c.label) + ' &rarr;') + '</div>';
   h += circuitOffersHTML(data, recordId);
   if (offers.some((o) => o.reading === 'construction')) h += '<div class="xmeta">Proposed paths, open to review.</div>' + choicesHTML(choicesAt(data, recordId), s.withheld);
   return h;

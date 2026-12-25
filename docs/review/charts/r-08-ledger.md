@@ -100,7 +100,7 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 | O22-007 | [MA07](../../OBJECTS_22_SHTUKAS.md#ma07) | 14G25 14C15 14F30 | Requirements on a proposed tensor functor from motives to coefficients over an unconstructed base | none | partial |
 | O22-007 | [MA17](../../OBJECTS_22_SHTUKAS.md#ma17) | 14G45 14F30 | Integral one-leg shtukas over a perfectoid field of characteristic p with a characteristic-zero untilt | ET08.equips → AM16 | partial |
 | O22-007 | [MA18](../../OBJECTS_22_SHTUKAS.md#ma18) | 14G40 06C20 60G15 | The numerical object of one source text, reported without verification | none | partial |
-| O22-008 | [MA08](../../OBJECTS_22_SITES.md#ma08) | 14A23 18B25 12K10 | Presheaf topos on ℕ× with structure semiring ℤ_max, its points and its points over ℝ_max | ET03.apply-functor → MA16 | partial |
+| O22-008 | [MA08](../../OBJECTS_22_SITES.md#ma08) | 14A23 18B25 12K10 | Presheaf topos on ℕ× with structure semiring ℤ_max, its points and its points over ℝ_max | ET03.apply-functor → MA16 | resolved |
 | O22-008 | [MA14](../../OBJECTS_22_SITES.md#ma14) | 14A23 18F10 15A80 | Half-line [0,∞) with dilations by ℕ× and convex piecewise affine functions with integral slopes | ET09.base-change → MA08 | resolved |
 | O22-009 | [MA09](../../OBJECTS_22_SITES.md#ma09) | 11R56 58B34 | Quotient ℚ×∖𝔸 of the adèle ring of ℚ, zero and all nonunits included, with its groupoid | ET07.quotient → MA16 | resolved |
 | O22-009 | [MA15](../../OBJECTS_22_SITES.md#ma15) | 11R56 11R37 | Idèle class group ℚ×∖𝔸× over ℚ with the restricted product topology | ET08.morphism → MA09 | resolved |
@@ -166,6 +166,12 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 | Q11-006 | [AC10](../../CLASSIFIERS_11_DIFFERENTIAL.md#ac10) | 14B10 13D03 14F10 | Requirements on a relative cotangent complex over the proposed base, tested on ordinary commutative rings | ET02.specialize-statement → AC11 | partial |
 | Q11-006 | [AC11](../../CLASSIFIERS_11_DIFFERENTIAL.md#ac11) | 13N05 13D03 11S15 | Cotangent complex of ℤ[i] = ℤ[t]/(t²+1) over ℤ and its base change to residue fields | ET06.measurement → U20 | partial |
 
+### X05 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X05-024 | [SX42](../../SUPPLEMENTAL_05_MEANINGS.md#sx42) | 55R05 14D06 18D30 18N40 | Homotopy lifting, model categories, algebraic families with singular fibers, fibered categories, bundles | ET02.specialize-statement → DY10 | ambiguous |
+
 ### Names read through other reviews
 
 | Row | Name | Reviews | Status | Covered and left out |
@@ -188,7 +194,7 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 | X05-020 | pullback | [DC01](../../OBJECTS_16_DERIVED.md#dc01) [DC14](../../OBJECTS_16_OPERATIONS.md#dc14) [DY10](../../OBJECTS_21_MAPPINGS.md#dy10) [CL05](../../CLASSIFIERS_01_TOPOLOGY.md#cl05) [SX08](../../SUPPLEMENTAL_05_RELATIONS.md#sx08) | resolved | The linked review defines the name. |
 | X05-022 | action | [ST03](../../OBJECTS_15_GROUPOIDS.md#st03) [DY01](../../OBJECTS_21_FLOWS.md#dy01) [DY11](../../OBJECTS_21_MAPPINGS.md#dy11) | resolved | The linked review defines the name. |
 | X05-023 | quotient | R01 [ST07](../../OBJECTS_15_ALGEBRAIC.md#st07) [DY20](../../OBJECTS_21_MAPPINGS.md#dy20) [ZD21](../../CLASSIFIERS_03_MODULI.md#zd21) [SX09](../../SUPPLEMENTAL_05_RELATIONS.md#sx09) | resolved | The linked review defines the name. |
-| X05-024 | fibration | [DY10](../../OBJECTS_21_MAPPINGS.md#dy10) [DY18](../../OBJECTS_21_MAPPINGS.md#dy18) | ambiguous | Inequivalent meanings: maps with homotopy lifting (DY10, DY18), algebraic families with degenerate fibers such as elliptic and Hitchin fibrations (tex:679-680, tex:916), and Grothendieck fibrations of categories. The list in tex:425-427 chooses none. |
+| X05-024 | fibration | [DY10](../../OBJECTS_21_MAPPINGS.md#dy10) [DY18](../../OBJECTS_21_MAPPINGS.md#dy18) [SX42](../../SUPPLEMENTAL_05_MEANINGS.md#sx42) | ambiguous | Five inequivalent readings, each defined in SX42: homotopy lifting (DY10, DY18), fibrations of a model category, algebraic families with singular fibers (Y27, LC11), fibered categories, fiber bundles (L17). tex:425-427 chooses none. |
 | X05-027 | naturality | [AC06](../../CLASSIFIERS_11_COEFFICIENTS.md#ac06) [SX05](../../SUPPLEMENTAL_05_RELATIONS.md#sx05) | resolved | The linked review defines the name. |
 | X05-030 | conjectural comparison | [AC12](../../CLASSIFIERS_11_DIFFERENTIAL.md#ac12) | resolved | The linked review defines the name. |
 | X06-001 | motivic world | [AC05](../../CLASSIFIERS_11_COEFFICIENTS.md#ac05) [MA03](../../OBJECTS_22_MOTIVES.md#ma03) [MA11](../../OBJECTS_22_MOTIVES.md#ma11) [LC19](../../CLASSIFIERS_06_REALIZATIONS.md#lc19) | resolved | The linked review defines the name. |
@@ -241,7 +247,7 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 | X10-008 | general G-adelic double-coset quotient | A11 [U21](../../OBJECTS_12_QUOTIENTS.md#u21) [SC09](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc09) | partial | A11 fixes the double cosets G(ℚ)∖G(𝔸)/K for reductive G and compact K, U21 the stabilizers at levels with maximal compact K∞. Left out are other algebraic groups and the quotient stack in a chosen geometric site, which tex:1232-1233 asks for. |
 | X10-009 | Bost–Connes system | [OS11](../../OBJECTS_20_ARITHMETIC.md#os11) [OS19](../../OBJECTS_20_ARITHMETIC.md#os19) [OS20](../../OBJECTS_20_ARITHMETIC.md#os20) [FT07](../../CLASSIFIERS_09_MODULAR.md#ft07) | resolved | The linked review defines the name. |
 | X10-010 | KMS states | [I14](../../OBJECTS_06_STATES.md#i14) [OS19](../../OBJECTS_20_ARITHMETIC.md#os19) | resolved | The linked review defines the name. |
-| X10-011 | arithmetic site | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [ST16](../../OBJECTS_15_TOPOI.md#st16) [MA08](../../OBJECTS_22_SITES.md#ma08) | partial | U07 and MA08 fix the structure semiring ℤ_max, which tex:1250 names only as an example. The first note of Connes and Consani takes ℕ ∪ {∞} with min and addition, and there are analogs for imaginary quadratic fields. Both are left out. |
+| X10-011 | arithmetic site | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [ST16](../../OBJECTS_15_TOPOI.md#st16) [MA08](../../OBJECTS_22_SITES.md#ma08) | resolved | The linked reviews define the name. |
 | X10-012 | scaling site | [U19](../../OBJECTS_12_QUOTIENTS.md#u19) [MA14](../../OBJECTS_22_SITES.md#ma14) | resolved | The linked review defines the name. |
 | X10-014 | tropical semifield | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [DG13](../../OBJECTS_14_TROPICAL.md#dg13) [MA08](../../OBJECTS_22_SITES.md#ma08) [MA14](../../OBJECTS_22_SITES.md#ma14) | resolved | The linked review defines the name. |
 | X10-016 | periodic prime orbit | A08 [U19](../../OBJECTS_12_QUOTIENTS.md#u19) [OS20](../../OBJECTS_20_ARITHMETIC.md#os20) [DY16](../../OBJECTS_21_FLOWS.md#dy16) [MA14](../../OBJECTS_22_SITES.md#ma14) [MA16](../../OBJECTS_22_SITES.md#ma16) [SC02](../../CLASSIFIERS_10_SCALING.md#sc02) | resolved | The linked review defines the name. |

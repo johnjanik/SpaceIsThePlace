@@ -76,13 +76,14 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q03-013 | [ZD13](../../CLASSIFIERS_03_GROWTH.md#zd13) | 51F30 20F65 20F69 | Nonempty metric spaces, finitely generated groups with a word metric | ET06.invariant-of → G01 | resolved |
 | Q03-014 | [ZD14](../../CLASSIFIERS_03_DEGREES.md#zd14) | 55S45 55P20 18N60 | Spaces up to weak equivalence, truncation levels n ≥ −2 | ET12.adjunction → D06 | resolved |
 | Q03-014 | [ZD23](../../CLASSIFIERS_03_DEGREES.md#zd23) | 18G80 55P42 | Cochain complexes of modules over a ring and spectra, with shifts by integers | ET03.functor → D07 | resolved |
+| Q03-014 | [ZD27](../../CLASSIFIERS_03_DEGREES.md#zd27) | 16E45 16W50 16E35 18G70 | Graded, dg and A∞ algebras over a commutative ring, with modules, maps and notions of sameness | ET03.forget-structure → NQ01 | resolved |
 | Q03-015 | [ZD15](../../CLASSIFIERS_03_RANKS.md#zd15) | 46C05 46L30 | Real or complex Hilbert spaces of any cardinality and their representations | ET06.measurement → OS17 | resolved |
 
 ### Q04 · Dimension floors
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| Q04-001 | [FL01](../../CLASSIFIERS_04_LOW.md#fl01) | 14D23 14A30 18G80 14A22 | Negative values: stack dimension of BG, virtual dimension of a derived zero locus, degree of a graded algebra | ET06.measurement → ZD07 | partial |
+| Q04-001 | [FL01](../../CLASSIFIERS_04_LOW.md#fl01) | 14D23 14A30 18G80 14A22 | Negative values: stack dimension of BG, virtual dimension of a derived zero locus, degree of a graded algebra | ET06.measurement → ZD07 | resolved |
 | Q04-002 | [FL02](../../CLASSIFIERS_04_LOW.md#fl02) | 54F45 28A80 54D10 14A15 14D23 14C15 46L05 58B34 | Dimension zero as covering, Krull, stack or spectral value for points, finite objects and matrix algebras | ET06.measurement → ZD04 | partial |
 | Q04-003 | [FL03](../../CLASSIFIERS_04_LOW.md#fl03) | 22E15 57K10 05C05 54F45 20E42 13C15 14H05 57R18 46L55 47L80 | Dimension one as real, covering or Krull value for curves, graphs, trees, orbit circles and Spec ℤ | ET08.embedding → FL05 | partial |
 | Q04-004 | [FL04](../../CLASSIFIERS_04_LOW.md#fl04) | 57K20 53D05 14H52 14G35 14D23 57R18 58B34 58B32 13C15 | Real dimension two and complex dimension one for surfaces, curves, orbifolds and two spectral triples | ET10.universal-family → MD08 | partial |
@@ -96,8 +97,8 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q04-012 | [FL12](../../CLASSIFIERS_04_PHYSICS.md#fl12) | 81T30 83E50 22E15 14A15 | Real dimension ten for the RNS target, AdS₅ × S⁵ and Sp(2), complex dimension five for smooth fivefolds | ET07.choose-model → PH33 | resolved |
 | Q04-013 | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) | 83E50 81T30 | Eleven real Lorentzian dimensions of supergravity backgrounds, with the degree of the field C₃ kept apart | ET08.equips → PH18 | resolved |
 | Q04-014 | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | 53C35 22F30 14J27 81T30 | Real dimension twelve of ℍP³, and elliptic fibrations of complex dimension b+1 with the twelve of F-theory | ET01.instance-of → N13 | resolved |
-| Q04-015 | [FL15](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl15) | 22E15 17A75 20G41 | Real dimension 14 of compact G₂ and algebraic dimension 14 of the split group | ET04.sameness-witness → H01 | partial |
-| Q04-016 | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | 53C35 17C40 14M17 20G41 | Real dimension 16 of F₄/Spin(9) and complex dimension 16 of E₆/P₁ | ET01.instance-of → W06 | partial |
+| Q04-015 | [FL15](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl15) | 22E15 17A75 20G41 | Real dimension 14 of compact G₂ and algebraic dimension 14 of the split group | ET04.sameness-witness → H01 | resolved |
+| Q04-016 | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | 53C35 17C40 14M17 20G41 | Real dimension 16 of F₄/Spin(9) and complex dimension 16 of E₆/P₁ | ET01.instance-of → W06 | resolved |
 | Q04-017 | [FL17](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl17) | 11H31 11H06 11H55 11H56 | Rank 24 of the Leech lattice and of the 24 classes of even unimodular lattices | ET03.functor → W09 | ambiguous |
 | Q04-018 | [FL18](../../CLASSIFIERS_04_PHYSICS.md#fl18) | 81T30 | Target dimension 26 of the flat bosonic string with reparametrization ghosts | ET01.instance-of → PH16 | resolved |
 | Q04-019 | [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | 20G41 22E15 | Dimensions 52, 78, 133 and 248 of compact and split simple groups of types F₄, E₆, E₇ and E₈ | ET09.base-change → W13 | ambiguous |
@@ -113,8 +114,8 @@ One line per review of [R03b](r-03b.md): its row, its codes, the scope it covers
 | Q05-001 | [PR02](../../CLASSIFIERS_05_TESTS.md#pr02) | 54A05 | Points of any topological space X together with the open sets that contain them | ET03.apply-functor → PR07 | resolved |
 | Q05-002 | [PR03](../../CLASSIFIERS_05_TESTS.md#pr03) | 14A15 | Primes of a commutative ring A as classes of field-valued points of Spec A | ET07.quotient → U14 | resolved |
 | Q05-002 | [PR04](../../CLASSIFIERS_05_TESTS.md#pr04) | 14A15 18A25 | Functor of points T ↦ X(T) of a scheme X over any base S, on all S-schemes T | ET07.quotient → PR03 | resolved |
-| Q05-003 | [PR05](../../CLASSIFIERS_05_TESTS.md#pr05) | 14G22 12J25 | Points of the Berkovich spectrum ℳ(A), A any k-affinoid algebra, k complete non-Archimedean | ET03.forget-structure → PR06 | partial |
-| Q05-003 | [PR06](../../CLASSIFIERS_05_TESTS.md#pr06) | 14G22 12J25 | Points of Spa(A,A⁺) for any Huber pair, as classes of valuations with equal comparisons | ET02.bind-parameters → Z05 | partial |
+| Q05-003 | [PR05](../../CLASSIFIERS_05_TESTS.md#pr05) | 14G22 12J25 | Points of the Berkovich spectrum ℳ(A), A any k-affinoid algebra, k complete non-Archimedean | ET03.forget-structure → PR06 | resolved |
+| Q05-003 | [PR06](../../CLASSIFIERS_05_TESTS.md#pr06) | 14G22 12J25 | Points of Spa(A,A⁺) for any Huber pair, as classes of valuations with equal comparisons | ET02.bind-parameters → Z05 | resolved |
 | Q05-004 | [PR07](../../CLASSIFIERS_05_DESCENT.md#pr07) | 06D22 | Points of any locale as frame maps L → 2, that is completely prime filters of opens | ET07.mapping-object → P21 | resolved |
 | Q05-005 | [PR08](../../CLASSIFIERS_05_DESCENT.md#pr08) | 18F10 18B25 | Points of any Grothendieck topos E as geometric morphisms Set → E | ET03.apply-functor → PR07 | resolved |
 | Q05-006 | [PR09](../../CLASSIFIERS_05_DESCENT.md#pr09) | 18B40 | Objects of a small groupoid H with all arrows between them | ET03.functor → K01 | resolved |

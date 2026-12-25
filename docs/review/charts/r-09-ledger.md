@@ -101,6 +101,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | X05-007 | [SX05](../../SUPPLEMENTAL_05_RELATIONS.md#sx05) | 18A22 46L05 | Contravariant equivalence of compact Hausdorff spaces and commutative unital C*-algebras | ET03.functor → T36 | resolved |
 | X05-008 | [SX06](../../SUPPLEMENTAL_05_RELATIONS.md#sx06) | 18A20 | Invertible morphisms in an ordinary category | ET03.apply-functor → ST01 | resolved |
 | X05-009 | [SX07](../../SUPPLEMENTAL_05_RELATIONS.md#sx07) | 18M10 15A03 | Finite-dimensional vector spaces over a fixed field with their linear duals | ET01.instance-of → PH27 | ambiguous |
+| X05-009 | [SX41](../../SUPPLEMENTAL_05_MEANINGS.md#sx41) | 18M10 18A22 43A40 55M05 | Dual and reflexive objects, antiequivalences, perfect pairings, dual combinatorial data, dual theories | ET02.specialize-statement → SX07 | ambiguous |
 | X05-019 | [SX08](../../SUPPLEMENTAL_05_RELATIONS.md#sx08) | 18A30 18B05 | Binary products in a category, with sets as the example | ET07.limit → K01 | resolved |
 | X05-021 | [SX09](../../SUPPLEMENTAL_05_RELATIONS.md#sx09) | 18A30 18B05 | Pushouts of a span B ← A → C, with sets as the example | ET07.glue → P13 | resolved |
 | X05-026 | [SX10](../../SUPPLEMENTAL_05_RELATIONS.md#sx10) | 54D35 54C25 | Dense embeddings of a space in compact Hausdorff spaces | ET08.embedding → P07 | ambiguous |

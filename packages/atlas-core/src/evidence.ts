@@ -6,6 +6,7 @@ import type { AtlasData, RecordEntry } from './types.js';
 import { computeOutputs, type ObservationSet } from './observation.js';
 import { circuitProblems, type CircuitSet } from './circuit.js';
 import { inclusionProblems, type InclusionSet } from './inclusions.js';
+import { squareProblems, type SquareSet } from './square.js';
 
 export type EvidenceFilter = 'reviewed' | 'accepted';
 export type ParkState = 'undefined' | 'na' | 'infinite' | 'unreviewed';
@@ -173,7 +174,7 @@ export interface EvidenceView {
   signatures: Record<string, Signature>;
   lanes: Record<string, { name: string; rank: string; domain: string }>;
   applications: Record<string, Application>;
-  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet | CircuitSet | InclusionSet>;
+  comparisons: Record<string, DimensionTable | PrincipleGrid | ObservationSet | CircuitSet | InclusionSet | SquareSet>;
   measurements: Measurement[];
   claims: Record<string, ClaimView>;
 }
@@ -292,6 +293,7 @@ export function validateEvidence(data: AtlasData): string[] {
   for (const c of Object.values(view.comparisons)) {
     if (c.kind === 'circuit') fails.push(...circuitProblems(data, c));
     if (c.kind === 'inclusions') fails.push(...inclusionProblems(data, c));
+    if (c.kind === 'square') fails.push(...squareProblems(data, c));
     if (c.kind !== 'observation') continue;
     for (const o of c.observations) {
       if (JSON.stringify(computeOutputs(o, c.examples).map((r) => [r.key, r.text, r.counts])) !== JSON.stringify(o.outputs.map((r) => [r.key, r.text, r.counts])))

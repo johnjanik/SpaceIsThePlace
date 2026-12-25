@@ -30,6 +30,8 @@ LOCAL = [
     ('f_E : S → M', 'Classifying map, opposite to the display tether', 'VI02', 'data/claims/claims.jsonl', 'CLM-0077'),
     ('(U → M, e)', 'Universal pointed family', 'VI02', 'docs/review/classif.json', 'tautological-section'),
     ('P/S and its 2-cell', 'Pulled-back family and pointed comparison', 'VI02', 'docs/review/classif.json', 'square-2-cell'),
+    ('W, the Weierstrass chart', 'The plane of pairs (a, b) without 4a³ + 27b² = 0, with its cover of E04', 'VI02', 'docs/review/visualization/VI02_SIGNATURES.md', 'Let W be the plane with coordinates a and b'),
+    ('The j-line', 'Coarse space of E04, one number for each geometric class', 'VI02', 'data/claims/claims.jsonl', 'CLM-0068'),
     ('E over ℚ̄', 'E01 pulled back to an algebraic closure, where étale H¹ is taken', 'VI03', 'docs/review/visualization/VI03_SIGNATURES.md', 'Q→Qbar'),
     ('F¹ and quotient of E05', 'The filtration drawn on the de Rham plate', 'VI03', 'data/claims/claims.jsonl', 'CLM-0223'),
     ('Identity h1e of the global chart', 'The positions and links of E there, bound to E01 by the circuit packet', 'VI06', 'docs/review/comparisons/langlands.json', '"identity": "h1e"'),
@@ -40,11 +42,14 @@ EXAMPLES = [
     ('y² = x³ − 4x', 'VI05 VI06', 'docs/review/PILOT_05.md', "E':y^2=x^3-4x"),
     ('ut = z², w² + u² + 4t² = 0', 'VI01', 'docs/review/visualization/VI01_SIGNATURES.md', 'Let D be the curve ut = z²'),
     ('Weierstrass lift (−16, 0)', 'VI02', 'docs/review/classif.json', '"lift": [-16, 0]'),
+    ('y² = x³ − 16x', 'VI02', 'docs/review/visualization/VI02_SIGNATURES.md', 'y² = x³ − 16x'),
 ]
 MISSING = [
     ('VI01', 'The seven signature rows of the inclusions are proposals. Nobody has reviewed them.', 'Independent signature review', 'docs/review/visualization/VI01_SIGNATURES.md', '| genus | genus-one→curves |'),
     ('VI01', 'CLM-0337 to CLM-0351 state the inclusions, the failed converses, the functor and the worked curves. Nobody has accepted them.', 'Mathematical reviewer', 'data/claims/claims.jsonl', 'CLM-0351'),
     ('VI02', 'The five square obligations are stated by CLM-0077 and CLM-0333 to CLM-0336. Nobody has reviewed them.', 'Independent R05 review', 'data/claims/claims.jsonl', 'CLM-0336'),
+    ('VI02', 'The five signature rows of the square repeat the draft application of R05. Nobody has reviewed them.', 'Independent R05 review', 'docs/review/visualization/VI02_SIGNATURES.md', '| square | E01→U |'),
+    ('VI02', 'CLM-0352 to CLM-0354 state the chart, the worked comparison and a square that only commutes. Nobody has accepted them.', 'Mathematical reviewer', 'data/claims/claims.jsonl', 'CLM-0354'),
     ('VI03', 'What analytification loses (rational form, preferred lattice basis) rests on R05 prose and the Pilot 5 twist pair. No claim on the relation says it.', 'Draft a claim on `analytify`', 'docs/review/charts/r-05.md', 'Neither rational descent nor a period basis follows'),
     ('VI03', 'E01 → E05 and E01 → E06 have no live relation. Their signature rows are proposals outside R05.', 'Independent signature review, then a relation', 'docs/review/visualization/VI03_SIGNATURES.md', 'derham'),
     ('VI04', 'LN-I02 (real = 2 × complex) is still marked evidence pending in the lane registry. CLM-0076 supports the E02 instance only.', 'Lane reviewer', 'docs/LANES.md', '| LN-I02 | LN-D01 = 2 · LN-D02 | smooth complex points | standard | 🔍 |'),

@@ -8,7 +8,6 @@ import {
   BoxGeometry,
   BufferGeometry,
   CatmullRomCurve3,
-  ConeGeometry,
   Curve,
   ExtrudeGeometry,
   Group,
@@ -23,22 +22,16 @@ import {
   Object3D,
   PlaneGeometry,
   QuadraticBezierCurve3,
-  Shape,
-  SphereGeometry,
   Sprite,
-  TorusGeometry,
   TubeGeometry,
   Vector3,
 } from 'three';
-import { arrowKind, className, realPieces, type InclusionSet, type InclusionView, type PlanePoint } from '@atlas/core';
+import { arrowKind, className, planePoint, realPieces, type InclusionSet, type InclusionView, type PlanePoint } from '@atlas/core';
 import { nodeCardTexture } from './cards';
 import { clearGroup, pathLabel } from './crossing-layer';
+import { AMBER, ball, bent, BLUE, CHIP, createRail, flat, OFF, ring, rounded, TEAL, tip, tube, write } from './shapes';
 
 const MM = 0.001;
-const AMBER = 0xe8b25a;
-const TEAL = 0x5fc9c0;
-const BLUE = 0x7aa2ff;
-const OFF = 0x5b6472;
 const TRAVEL = 700; // milliseconds
 /** Terraces from the universe inwards. */
 const FILL = [0x1a2438, 0x22324f, 0x2b426b, 0x385a8f];
@@ -64,38 +57,20 @@ export interface InclusionLayer {
 const at = (x: number, y: number, z = 0) => new Vector3(x * MM, y * MM, z);
 const mixed = (a: Rect, b: Rect, t: number) => a.map((v, i) => v + (b[i] - v) * t) as Rect;
 const common = (a: Rect, b: Rect): Rect => [Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])];
+const outline = (r: Rect, radius: number) => rounded(r.map((v) => v * MM) as Rect, radius);
 
-function rounded(r: Rect, radius: number): Shape {
-  const [x0, y0, x1, y1] = r.map((v) => v * MM);
-  const k = Math.min(radius, (x1 - x0) / 2, (y1 - y0) / 2);
-  const s = new Shape();
-  s.moveTo(x0 + k, y0).lineTo(x1 - k, y0).quadraticCurveTo(x1, y0, x1, y0 + k).lineTo(x1, y1 - k).quadraticCurveTo(x1, y1, x1 - k, y1);
-  s.lineTo(x0 + k, y1).quadraticCurveTo(x0, y1, x0, y1 - k).lineTo(x0, y0 + k).quadraticCurveTo(x0, y0, x0 + k, y0);
-  return s;
-}
 function border(r: Rect, z: number, color: number, solid: boolean): LineLoop {
-  const g = new BufferGeometry().setFromPoints(rounded(r, 0.022).getPoints(6).map((p) => new Vector3(p.x, p.y, z)));
+  const g = new BufferGeometry().setFromPoints(outline(r, 0.022).getPoints(6).map((p) => new Vector3(p.x, p.y, z)));
   const l = new LineLoop(g, solid ? new LineBasicMaterial({ color }) : new LineDashedMaterial({ color, dashSize: 0.013, gapSize: 0.01 }));
   l.computeLineDistances();
   return l;
 }
-const flat = (color: number, opacity = 1) => new MeshBasicMaterial({ color, transparent: opacity < 1, opacity });
-const tube = (c: Curve<Vector3>, radius: number, color: number, opacity = 1, parts = 40) => new Mesh(new TubeGeometry(c, parts, radius, 8), flat(color, opacity));
-function tip(c: Curve<Vector3>, t: number, size: number, color: number, opacity = 1): Mesh {
-  const m = new Mesh(new ConeGeometry(size, size * 2.6, 16), flat(color, opacity));
-  m.position.copy(c.getPointAt(t));
-  m.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), c.getTangentAt(t).normalize());
-  return m;
-}
-const ball = (radius: number, color: number) => new Mesh(new SphereGeometry(radius, 20, 14), new MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.25 }));
-const ring = (radius: number, thick: number, color: number, opacity = 1) => new Mesh(new TorusGeometry(radius, thick, 10, 40), flat(color, opacity));
 
 /* ---------------- the worked curve ---------------- */
 
-/** The plane, bent so that the point at infinity comes into view: O stands at the right end of the branch. */
-function bend([x, y]: PlanePoint): Vector3 {
-  const u = x === Infinity ? 1 : x / (Math.abs(x) + 2);
-  const v = x === Infinity ? 0 : y / (1 + Math.abs(y) ** (4 / 3));
+/** O stands at the right end of the branch. */
+function bend(p: PlanePoint): Vector3 {
+  const [u, v] = bent(p);
   return new Vector3(u * 0.85 - 0.283, v * 0.45, 0);
 }
 
@@ -118,25 +93,17 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
   const overlapStop = (k: string) => set.stops.find((s) => s.overlap && set.overlaps.find((o) => o.id === s.overlap)!.second === k)?.id;
 
   /* One rail of steps for hands and controllers, the same on every picture. It also keeps the framing still. */
-  const chips = set.stops.map((s, i) => {
-    const chip = new Mesh(new BoxGeometry(0.222, 0.046, 0.01), new MeshStandardMaterial({ color: 0x20273a }));
-    const row = Math.ceil(set.stops.length / 2);
-    chip.position.set(((i % row) - (row - 1) / 2) * 0.234, i < row ? -0.372 : -0.428, 0);
-    chip.userData.observe = s.id;
-    const text = pathLabel(s.short, 0.028, '#e8eaf0');
-    text.position.z = 0.007;
-    chip.add(text);
-    rail.add(chip);
-    return chip;
-  });
+  const half = Math.ceil(set.stops.length / 2);
+  const steps = createRail([{ stops: set.stops.slice(0, half) }, { stops: set.stops.slice(half) }], { top: -0.372, line: 0.056, pitch: 0.234, width: 0.222, text: 0.028 });
+  rail.add(steps.group);
   /* The regions are the widest picture. A hidden bar spans them on every step, so all steps are framed alike. */
   const [left, right] = [Math.min(...Object.values(boxes).map((r) => r[0])) - 5, Math.max(...Object.values(boxes).map((r) => r[2])) + 5];
   const span = new Mesh(new BoxGeometry((right - left) * MM, 0.001, 0.001), new MeshBasicMaterial({ visible: false }));
   span.position.set(((left + right) / 2) * MM, -0.4, 0);
   rail.add(span);
-  const picks: Object3D[] = [...chips];
+  const picks: Object3D[] = [...steps.chips];
   /* The origin has a switch of its own. Its text says what is, and a click changes it. */
-  const lever = new Mesh(new BoxGeometry(0.21, 0.046, 0.01), new MeshStandardMaterial({ color: 0x20273a }));
+  const lever = new Mesh(new BoxGeometry(0.21, 0.046, 0.01), new MeshStandardMaterial({ color: CHIP }));
   lever.position.set(-0.545, 0.345, 0);
   const leverText = { kept: pathLabel('O is marked', 0.028, '#ffffff'), gone: pathLabel('O is forgotten', 0.028, '#c9d4ea') };
   for (const sp of Object.values(leverText)) {
@@ -156,13 +123,13 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
 
   /* ---- regions ---- */
   const slab = (id: string, color: number, opacity: number) => {
-    const m = new Mesh(new ExtrudeGeometry(rounded(boxes[id], 0.022), { depth: 0.012, bevelEnabled: false, curveSegments: 6 }), new MeshStandardMaterial({ color, transparent: opacity < 1, opacity }));
+    const m = new Mesh(new ExtrudeGeometry(outline(boxes[id], 0.022), { depth: 0.012, bevelEnabled: false, curveSegments: 6 }), new MeshStandardMaterial({ color, transparent: opacity < 1, opacity }));
     m.position.z = depth(id) - 0.012;
     return m;
   };
   nest.forEach((id, i) => pictures.regions.add(slab(id, FILL[Math.min(i, FILL.length - 1)], 1)));
   {
-    const plate = new Mesh(new ExtrudeGeometry(rounded(boxes[member.to], 0.006), { depth: 0.012, bevelEnabled: false }), new MeshStandardMaterial({ color: 0x2a2433 }));
+    const plate = new Mesh(new ExtrudeGeometry(outline(boxes[member.to], 0.006), { depth: 0.012, bevelEnabled: false }), new MeshStandardMaterial({ color: 0x2a2433 }));
     plate.position.z = -0.012;
     pictures.regions.add(hit(plate, stopOf(member.over)));
   }
@@ -219,8 +186,7 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
   pictures.regions.add(traveller);
 
   /* ---- the curve ---- */
-  const marks = Object.fromEntries(set.worked.points.map((p): [string, PlanePoint] => [p, p === 'O' ? [Infinity, Infinity] : (p.replace(/[()]/g, '').replace(/−/g, '-').split(', ').map(Number) as PlanePoint)]));
-  const spot = (p: string) => bend(marks[p]);
+  const spot = (p: string) => bend(planePoint(p));
   const [oval, branch] = realPieces(set.worked.a);
   for (const piece of [oval, branch]) pictures.curve.add(tube(new CatmullRomCurve3(piece.map(bend), true), 0.0032, 0x9fb4dc, 1, 240));
   {
@@ -278,12 +244,9 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
   let since = 0;
   let moving = false;
 
-  const say = (g: Group, text: string, h: number, color: string, p: Vector3, align = 0): Sprite => {
-    const sp = pathLabel(text, h, color);
-    sp.position.copy(p).setX(p.x + (align * sp.scale.x) / 2);
-    g.add(sp);
-    notes.push(text);
-    return sp;
+  const say = (...to: Parameters<typeof write>): Sprite => {
+    notes.push(to[1]);
+    return write(...to);
   };
 
   function drawForget(g: Group, c: Curve<Vector3>, ok: boolean, lit: boolean): void {
@@ -488,7 +451,7 @@ export function createInclusionLayer(set: InclusionSet, reducedMotion: () => boo
         from = before && (before.rect === boxes[member.to]) === (to.rect === boxes[member.to]) ? before : to;
       } else if (v.stop.picture === 'curve') showCurve(v);
       else showOrder(v);
-      for (const c of chips) (c.material as MeshStandardMaterial).color.set(c.userData.observe === v.stop.id ? 0x3a62b8 : 0x20273a);
+      steps.show(v.stop.id);
       lever.userData.observe = v.stop.toggle;
       for (const [k, sp] of Object.entries(leverText)) sp.visible = k === v.stop.origin;
       since = performance.now() - (reducedMotion() ? TRAVEL : 0);

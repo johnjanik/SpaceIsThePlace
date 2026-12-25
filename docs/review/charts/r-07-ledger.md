@@ -42,39 +42,45 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O11-001 | [W01](../../OBJECTS_11_GROUPS.md#w01) | 22E15 22E60 | Connected finite-dimensional real Lie groups and smooth homomorphisms | ET03.functor → N22 | partial |
-| O11-001 | [W18](../../OBJECTS_11_GROUPS.md#w18) | 22C05 22E15 | Compact connected groups SO(n), U(n), SU(n), Sp(n) and the compact exceptional types | ET03.functor → W02 | partial |
+| O11-001 | [W01](../../OBJECTS_11_GROUPS.md#w01) | 22E15 22E60 | Connected finite-dimensional real Lie groups and smooth homomorphisms | ET03.functor → N22 | resolved |
+| O11-001 | [W18](../../OBJECTS_11_GROUPS.md#w18) | 22C05 22E15 | Compact connected groups SO(n), U(n), SU(n), Sp(n) and the compact exceptional types | ET03.functor → W02 | resolved |
 | O11-002 | [W02](../../OBJECTS_11_GROUPS.md#w02) | 20G07 14L17 | Connected reductive algebraic groups over ℂ with algebraic homomorphisms | ET03.forget-structure → W01 | resolved |
-| O11-003 | [W03](../../OBJECTS_11_FLAGS.md#w03) | 14M15 14M17 | Complete flags of subspaces in ℂⁿ with the action of SL_n | ET01.instance-of → W06 | partial |
-| O11-004 | [W04](../../OBJECTS_11_FLAGS.md#w04) | 14M15 14M17 | Grassmannian Gr(d,n) of d-planes in ℂⁿ, 0 < d < n, with the action of GL_n | ET08.embedding → Y20 | partial |
-| O11-005 | [W05](../../OBJECTS_11_FLAGS.md#w05) | 20G07 14M17 | Parabolic subgroups P of a connected complex reductive group G, with P = G allowed | ET07.quotient → W06 | partial |
-| O11-006 | [W06](../../OBJECTS_11_FLAGS.md#w06) | 14M17 14L30 | Quotient G/P of a complex reductive group by a parabolic subgroup, with the left action of G | ET07.quotient → ST21 | partial |
-| O11-007 | [W07](../../OBJECTS_11_BUILDINGS.md#w07) | 51E24 20G25 | Reduced building of the split group PGL_n over a non-Archimedean local field, n ≥ 2 | ET07.choose-model → K14 | partial |
-| O11-007 | [W14](../../OBJECTS_11_BUILDINGS.md#w14) | 51E24 22E50 | Tree of PGL₂ over a non-Archimedean local field with residue cardinality q | ET01.instance-of → W07 | partial |
-| O11-008 | [W08](../../OBJECTS_11_ROOTS.md#w08) | 20F55 51E24 | Coxeter diagrams of finite reflection groups with a marked set of simple reflections | ET03.functor → K14 | partial |
-| O11-008 | [W15](../../OBJECTS_11_ROOTS.md#w15) | 17B22 20F55 | Dynkin diagrams of finite type, for reduced crystallographic root systems with a base | ET03.forget-structure → W08 | partial |
-| O11-009 | [W09](../../OBJECTS_11_ROOTS.md#w09) | 17B22 17B05 | Finite reduced crystallographic root systems in their real span | ET07.choose-model → W15 | partial |
-| O11-009 | [W16](../../OBJECTS_11_ROOTS.md#w16) | 20G07 17B22 | Reduced root data of finite rank, the classifying data of complex connected reductive groups | ET03.forget-structure → W09 | partial |
-| O11-010 | [W10](../../OBJECTS_11_ROOTS.md#w10) | 20F55 17B22 | Finite Weyl group N(T)/T of a complex connected reductive group | ET07.choose-model → W08 | partial |
-| O11-011 | [W11](../../OBJECTS_11_DUALITY.md#w11) | 18M25 20G05 | Finite-dimensional algebraic representations of a complex reductive group with the forgetful functor | ET12.reconstructs → W02 | partial |
+| O11-003 | [W03](../../OBJECTS_11_FLAGS.md#w03) | 14M15 14M17 | Complete flags of subspaces in ℂⁿ with the action of SL_n | ET01.instance-of → W06 | resolved |
+| O11-004 | [W04](../../OBJECTS_11_FLAGS.md#w04) | 14M15 14M17 | Grassmannian Gr(d,n) of d-planes in ℂⁿ, 0 < d < n, with the action of GL_n | ET08.embedding → Y20 | resolved |
+| O11-005 | [W05](../../OBJECTS_11_FLAGS.md#w05) | 20G07 14M17 | Parabolic subgroups P of a connected complex reductive group G, with P = G allowed | ET07.quotient → W06 | resolved |
+| O11-006 | [W06](../../OBJECTS_11_FLAGS.md#w06) | 14M17 14L30 | Quotient G/P of a complex reductive group by a parabolic subgroup, with the left action of G | ET07.quotient → ST21 | resolved |
+| O11-007 | [W07](../../OBJECTS_11_BUILDINGS.md#w07) | 51E24 20G25 | Reduced building of the split group PGL_n over a non-Archimedean local field, n ≥ 2 | ET07.choose-model → K14 | resolved |
+| O11-007 | [W14](../../OBJECTS_11_BUILDINGS.md#w14) | 51E24 22E50 | Tree of PGL₂ over a non-Archimedean local field with residue cardinality q | ET01.instance-of → W07 | resolved |
+| O11-007 | [W20](../../OBJECTS_11_BUILDINGS.md#w20) | 20G25 51E24 20E42 | Reduced and enlarged buildings of connected reductive groups over local fields, and buildings of Coxeter type | ET07.glue → W19 | resolved |
+| O11-008 | [W08](../../OBJECTS_11_ROOTS.md#w08) | 20F55 51E24 | Coxeter diagrams of finite reflection groups with a marked set of simple reflections | ET03.functor → K14 | resolved |
+| O11-008 | [W15](../../OBJECTS_11_ROOTS.md#w15) | 17B22 20F55 | Dynkin diagrams of finite type, for reduced crystallographic root systems with a base | ET03.forget-structure → W08 | resolved |
+| O11-009 | [W09](../../OBJECTS_11_ROOTS.md#w09) | 17B22 17B05 | Finite reduced crystallographic root systems in their real span | ET07.choose-model → W15 | resolved |
+| O11-009 | [W16](../../OBJECTS_11_ROOTS.md#w16) | 20G07 17B22 | Reduced root data of finite rank, the classifying data of complex connected reductive groups | ET03.forget-structure → W09 | resolved |
+| O11-009 | [W21](../../OBJECTS_11_ROOTS.md#w21) | 20G15 17B22 20G20 | Maximal split tori, relative roots and Weyl groups, minimal parabolic subgroups, Tits index and Satake diagram | ET01.instance-of → W09 | resolved |
+| O11-010 | [W10](../../OBJECTS_11_ROOTS.md#w10) | 20F55 17B22 | Finite Weyl group N(T)/T of a complex connected reductive group | ET07.choose-model → W08 | resolved |
+| O11-010 | [W19](../../OBJECTS_11_ROOTS.md#w19) | 20F55 17B22 51F15 17B67 | Groups generated by the reflections in the hyperplanes α=m, their diagrams, extensions and affine roots | ET01.instance-of → W08 | resolved |
+| O11-011 | [W11](../../OBJECTS_11_DUALITY.md#w11) | 18M25 20G05 | Finite-dimensional algebraic representations of a complex reductive group with the forgetful functor | ET12.reconstructs → W02 | resolved |
 | O11-012 | [W12](../../OBJECTS_11_DUALITY.md#w12) | 20G07 11F70 | Connected complex dual group of a split connected reductive group | ET03.apply-functor → W16 | resolved |
 | O11-012 | [W17](../../OBJECTS_11_DUALITY.md#w17) | 14D24 20G05 32S60 | Satake category of a complex connected reductive group with complex coefficients | ET03.functor → W11 | resolved |
-| O11-013 | [W13](../../OBJECTS_11_GROUPS.md#w13) | 22E15 20G20 | Real structures on a connected complex semisimple group and their groups of real points | ET09.base-change → W02 | partial |
+| O11-013 | [W13](../../OBJECTS_11_GROUPS.md#w13) | 22E15 20G20 | Real structures on a connected complex semisimple group and their groups of real points | ET09.base-change → W02 | resolved |
 
 ### O12 · Arithmetic and tropical bases
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O12-001 | [U01](../../OBJECTS_12_MODELS.md#u01) | 14G40 11R04 | Spec of the full ring of integers of a number field K, over Spec ℤ | ET01.instance-of → Y11 | partial |
-| O12-001 | [U17](../../OBJECTS_12_MODELS.md#u17) | 14G40 11G30 | Regular integral proper flat models over 𝒪_K of smooth projective geometrically connected curves | ET09.lies-over → U01 | partial |
-| O12-002 | [U02](../../OBJECTS_12_MODELS.md#u02) | 14G40 14J20 | Integral projective flat models over ℤ of smooth geometrically integral surfaces over ℚ | ET01.subclass-of → U03 | partial |
+| O12-001 | [U01](../../OBJECTS_12_MODELS.md#u01) | 14G40 11R04 | Spec of the full ring of integers of a number field K, over Spec ℤ | ET01.instance-of → Y11 | resolved |
+| O12-001 | [U17](../../OBJECTS_12_MODELS.md#u17) | 14G40 11G30 | Regular integral proper flat models over 𝒪_K of smooth projective geometrically connected curves | ET09.lies-over → U01 | resolved |
+| O12-002 | [U02](../../OBJECTS_12_MODELS.md#u02) | 14G40 14J20 | Integral projective flat models over ℤ of smooth geometrically integral surfaces over ℚ | ET01.subclass-of → U03 | resolved |
 | O12-003 | [U03](../../OBJECTS_12_MODELS.md#u03) | 14G40 14A15 | Separated schemes of finite type over Spec ℤ, with flatness, regularity and properness stated separately | ET09.lies-over → U08 | resolved |
 | O12-004 | [U04](../../OBJECTS_12_MODELS.md#u04) | 14G40 14D06 | Flat separated finite type models over a Dedekind base with marked generic fiber | ET02.bind-parameters → E03 | resolved |
-| O12-005 | [U05](../../OBJECTS_12_MODELS.md#u05) | 14G40 11G50 | Regular projective flat arithmetic varieties with one smooth Hermitian line bundle | ET03.forget-structure → U03 | partial |
-| O12-006 | [U06](../../OBJECTS_12_QUOTIENTS.md#u06) | 11F06 14G35 | Quotients of the upper half-plane by Γ₀(N), N ≥ 1, as coarse curve and as stack | ET07.quotient → AM02 | partial |
-| O12-006 | [U21](../../OBJECTS_12_QUOTIENTS.md#u21) | 22E55 11R56 | G(ℚ)∖G(𝔸)/K∞K_f for connected reductive G over ℚ, K∞ maximal compact, K_f compact open | ET07.quotient → AM01 | partial |
-| O12-007 | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) | 14A23 18F10 58B34 | Presheaf topos on ℕ× with structure semiring ℤ_max, its points and its points over ℝ_max | ET03.apply-functor → A07 | partial |
-| O12-007 | [U19](../../OBJECTS_12_QUOTIENTS.md#u19) | 14A23 18F10 11R56 | Half-line [0,∞) with dilations by ℕ× and convex piecewise affine functions, compared on points | ET09.base-change → U07 | partial |
+| O12-004 | [U22](../../OBJECTS_12_MODELS.md#u22) | 14G40 14H25 11G07 | Minimal regular, semistable, stable, Weierstrass and Néron models of a smooth projective curve | ET01.subclass-of → U04 | resolved |
+| O12-005 | [U05](../../OBJECTS_12_MODELS.md#u05) | 14G40 11G50 | Regular projective flat arithmetic varieties with one smooth Hermitian line bundle | ET03.forget-structure → U03 | resolved |
+| O12-005 | [U23](../../OBJECTS_12_MODELS.md#u23) | 14G40 11G50 11H06 | Arakelov varieties after Gillet and Soulé, arithmetic Chow groups, degrees of Hermitian bundles | ET03.forget-structure → U03 | resolved |
+| O12-006 | [U06](../../OBJECTS_12_QUOTIENTS.md#u06) | 11F06 14G35 | Quotients of the upper half-plane by Γ₀(N), N ≥ 1, as coarse curve and as stack | ET07.quotient → AM02 | resolved |
+| O12-006 | [U21](../../OBJECTS_12_QUOTIENTS.md#u21) | 22E55 11R56 | G(ℚ)∖G(𝔸)/K∞K_f for connected reductive G over ℚ, K∞ maximal compact, K_f compact open | ET07.quotient → AM01 | resolved |
+| O12-006 | [U24](../../OBJECTS_12_QUOTIENTS.md#u24) | 22E55 22A22 57R18 | The stack of G(ℚ) acting on G(𝔸)/K for the site of topological spaces with open covers | ET03.forget-structure → U21 | resolved |
+| O12-007 | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) | 14A23 18F10 58B34 | Presheaf topos on ℕ× with structure semiring ℤ_max, its points and its points over ℝ_max | ET03.apply-functor → A07 | resolved |
+| O12-007 | [U19](../../OBJECTS_12_QUOTIENTS.md#u19) | 14A23 18F10 11R56 | Half-line [0,∞) with dilations by ℕ× and convex piecewise affine functions, compared on points | ET09.base-change → U07 | resolved |
 | O12-008 | [U08](../../OBJECTS_12_POINTS.md#u08) | 14G40 13F05 | The affine scheme Spec ℤ, terminal among schemes | ET03.apply-functor → U13 | resolved |
 | O12-009 | [U09](../../OBJECTS_12_POINTS.md#u09) | 14A15 13C15 | The affine line over ℤ with its structure map to Spec ℤ | ET09.lies-over → U08 | resolved |
 | O12-010 | [U10](../../OBJECTS_12_POINTS.md#u10) | 14A15 14F20 | Spectrum of an arbitrary field k, as a scheme | ET01.instance-of → Y18 | resolved |
@@ -82,8 +88,8 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O12-012 | [U12](../../OBJECTS_12_FIELDS.md#u12) | 14G25 11R56 | The field ℚ with its places and its absolute Galois group | ET08.embedding → A02 | resolved |
 | O12-013 | [U13](../../OBJECTS_12_FIELDS.md#u13) | 12J25 14G20 | ℚ_p as a complete valued field with ‖p‖ = 1/p, with its integer ring ℤ_p | ET07.quotient → U11 | resolved |
 | O12-014 | [U14](../../OBJECTS_12_POINTS.md#u14) | 14A15 13B30 | Residue field of a point x of a scheme X, with the map Spec κ(x) → X | ET08.morphism → Y18 | resolved |
-| O12-015 | [U15](../../OBJECTS_12_POINTS.md#u15) | 14A15 13C15 | Generic points of irreducible closed subsets of schemes, with specialization | ET05.specializes-to → U18 | partial |
-| O12-015 | [U18](../../OBJECTS_12_POINTS.md#u18) | 14G15 14A15 | Closed points of schemes of finite type over ℤ | ET09.lies-over → U11 | partial |
+| O12-015 | [U15](../../OBJECTS_12_POINTS.md#u15) | 14A15 13C15 | Generic points of irreducible closed subsets of schemes, with specialization | ET05.specializes-to → U18 | resolved |
+| O12-015 | [U18](../../OBJECTS_12_POINTS.md#u18) | 14G15 14A15 | Closed points of schemes of finite type over ℤ | ET09.lies-over → U11 | resolved |
 | O12-016 | [U16](../../OBJECTS_12_COVERS.md#u16) | 14F35 14F20 | Connected finite étale Galois covers of connected locally Noetherian schemes | ET07.quotient → MD20 | resolved |
 | O12-016 | [U20](../../OBJECTS_12_COVERS.md#u20) | 11R32 11S15 | Spec 𝒪_L → Spec 𝒪_K for finite Galois extensions L/K of number fields, ramified primes included | ET09.base-change → U16 | resolved |
 
@@ -91,22 +97,25 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O13-001 | [Z01](../../OBJECTS_13_CLASSICAL.md#z01) | 32C05 32C07 | Reduced real analytic sets with the sheaf of analytic functions modulo the vanishing ideal | ET03.functor → N26 | partial |
+| O13-001 | [Z01](../../OBJECTS_13_CLASSICAL.md#z01) | 32C05 32C07 | Reduced real analytic sets with the sheaf of analytic functions modulo the vanishing ideal | ET03.functor → N26 | resolved |
 | O13-001 | [Z13](../../OBJECTS_13_CLASSICAL.md#z13) | 32C15 32B05 | Hausdorff complex analytic spaces with coherent defining ideals, nilpotents allowed | ET03.forget-structure → Z01 | resolved |
-| O13-002 | [Z02](../../OBJECTS_13_CLASSICAL.md#z02) | 32E10 32C35 | Reduced Stein spaces with countable topology | ET01.full-subcategory-of → Z13 | partial |
-| O13-003 | [Z03](../../OBJECTS_13_AFFINOIDS.md#z03) | 14G22 12J25 | Good K-analytic Berkovich spaces, not necessarily Hausdorff | ET03.functor → Z04 | partial |
-| O13-003 | [Z14](../../OBJECTS_13_AFFINOIDS.md#z14) | 14G22 46S10 | Berkovich spectra of strict K-affinoid algebras, K complete non-Archimedean, nontrivially valued | ET01.full-subcategory-of → Z03 | partial |
+| O13-002 | [Z02](../../OBJECTS_13_CLASSICAL.md#z02) | 32E10 32C35 | Reduced Stein spaces with countable topology | ET01.full-subcategory-of → Z13 | resolved |
+| O13-003 | [Z03](../../OBJECTS_13_AFFINOIDS.md#z03) | 14G22 12J25 | Good K-analytic Berkovich spaces, not necessarily Hausdorff | ET03.functor → Z04 | resolved |
+| O13-003 | [Z14](../../OBJECTS_13_AFFINOIDS.md#z14) | 14G22 46S10 | Berkovich spectra of strict K-affinoid algebras, K complete non-Archimedean, nontrivially valued | ET01.full-subcategory-of → Z03 | resolved |
+| O13-003 | [Z21](../../OBJECTS_13_AFFINOIDS.md#z21) | 14G22 46J05 13A18 | Bounded multiplicative seminorms on a commutative Banach ring, the spectrum of ℤ, analytic spaces over it | ET02.bind-parameters → Z14 | resolved |
 | O13-004 | [Z04](../../OBJECTS_13_AFFINOIDS.md#z04) | 14G22 14G20 | Tate rigid analytic spaces over a complete nontrivially valued non-Archimedean field K | ET03.functor → Z05 | resolved |
-| O13-005 | [Z05](../../OBJECTS_13_AFFINOIDS.md#z05) | 14G22 12J25 | Adic spaces glued from Spa(A,A°) with A topologically of finite type over K | ET07.quotient → Z14 | partial |
-| O13-006 | [Z06](../../OBJECTS_13_PERFECTOID.md#z06) | 14G45 14G22 | Perfectoid spaces over a fixed perfectoid field K | ET07.limit → Z05 | partial |
-| O13-006 | [Z15](../../OBJECTS_13_PERFECTOID.md#z15) | 14G45 14F20 | Tilting over a fixed perfectoid field K, and untilts of a perfectoid space of characteristic p | ET03.functor → Z06 | partial |
+| O13-005 | [Z05](../../OBJECTS_13_AFFINOIDS.md#z05) | 14G22 12J25 | Adic spaces glued from Spa(A,A°) with A topologically of finite type over K | ET07.quotient → Z14 | resolved |
+| O13-006 | [Z06](../../OBJECTS_13_PERFECTOID.md#z06) | 14G45 14G22 | Perfectoid spaces over a fixed perfectoid field K | ET07.limit → Z05 | resolved |
+| O13-006 | [Z15](../../OBJECTS_13_PERFECTOID.md#z15) | 14G45 14F20 | Tilting over a fixed perfectoid field K, and untilts of a perfectoid space of characteristic p | ET03.functor → Z06 | resolved |
 | O13-007 | [Z07](../../OBJECTS_13_DESCENT.md#z07) | 14G45 18F20 | Diamonds: pro-étale sheaves X/R on Perf with X and R perfectoid of characteristic p | ET03.apply-functor → Z05 | resolved |
 | O13-008 | [Z08](../../OBJECTS_13_DESCENT.md#z08) | 18F20 14G45 | Sheaves of sets for the v-topology on perfectoid spaces of characteristic p | ET01.full-subcategory-of → Z09 | resolved |
 | O13-009 | [Z09](../../OBJECTS_13_DESCENT.md#z09) | 14D23 18F20 | Stacks in groupoids for the v-topology on Perf, with BH for a finite group H as example | ET03.forget-structure → Z08 | resolved |
 | O13-010 | [Z10](../../OBJECTS_13_DESCENT.md#z10) | 14G45 14D23 | Artin v-stacks of Fargues and Scholze over Perf, with ℓ different from p | ET07.quotient → Z07 | resolved |
 | O13-010 | [Z19](../../OBJECTS_13_DESCENT.md#z19) | 14D20 14G45 14D23 | Stack of G-bundles on relative Fargues–Fontaine curves, G connected reductive over ℚ_p | ET10.classifying-map → Z12 | resolved |
-| O13-011 | [Z11](../../OBJECTS_13_PERIODS.md#z11) | 32G20 14D07 | Siegel upper half-space as period domain of principally polarized weight-one Hodge structures | ET07.quotient → MD09 | partial |
-| O13-011 | [Z16](../../OBJECTS_13_PERIODS.md#z16) | 14F30 14G22 14M15 | Weakly admissible filtrations of fixed type on an isocrystal D over ℚ_p with linear Frobenius | ET03.functor → Z12 | partial |
+| O13-011 | [Z11](../../OBJECTS_13_PERIODS.md#z11) | 32G20 14D07 | Siegel upper half-space as period domain of principally polarized weight-one Hodge structures | ET07.quotient → MD09 | resolved |
+| O13-011 | [Z16](../../OBJECTS_13_PERIODS.md#z16) | 14F30 14G22 14M15 | Weakly admissible filtrations of fixed type on an isocrystal D over ℚ_p with linear Frobenius | ET03.functor → Z12 | resolved |
+| O13-011 | [Z22](../../OBJECTS_13_PERIODS.md#z22) | 32G20 14D07 32M10 | Polarized Hodge structures of any weight on a fixed space, horizontal maps, Mumford–Tate domains | ET02.bind-parameters → Z11 | resolved |
+| O13-011 | [Z23](../../OBJECTS_13_PERIODS.md#z23) | 14G22 14F30 14M15 | Weakly admissible and admissible loci in the flag variety of local data (G,b,μ) | ET02.bind-parameters → Z16 | resolved |
 | O13-012 | [Z12](../../OBJECTS_13_CURVES.md#z12) | 14G45 14H60 | Schematic Fargues–Fontaine curve for E = ℚ_p and F algebraically closed of characteristic p | ET07.quotient → Z15 | resolved |
 | O13-012 | [Z17](../../OBJECTS_13_CURVES.md#z17) | 14G45 14G22 | Adic Fargues–Fontaine curve Y/φ^ℤ for E = ℚ_p and F algebraically closed | ET08.morphism → Z12 | resolved |
 | O13-012 | [Z18](../../OBJECTS_13_CURVES.md#z18) | 14H60 14G45 14D20 | Modifications of vector bundles at one closed point x of the curve, F algebraically closed | ET10.classifying-map → AM13 | resolved |
@@ -116,23 +125,25 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O14-001 | [DG01](../../OBJECTS_14_TROPICAL.md#dg01) | 14T20 14T15 | Integral closed subvarieties of a split torus over a complete algebraically closed valued field K | ET07.choose-model → DG02 | partial |
-| O14-001 | [DG12](../../OBJECTS_14_TROPICAL.md#dg12) | 14T20 14G22 | Analytic points of an integral closed torus subvariety over K, with one fixed embedding | ET08.morphism → DG01 | partial |
-| O14-002 | [DG02](../../OBJECTS_14_TROPICAL.md#dg02) | 52B05 14T15 | Finite complexes of closed polyhedra in ℝⁿ with integral slopes and real constants | ET03.forget-structure → K10 | partial |
-| O14-003 | [DG03](../../OBJECTS_14_TROPICAL.md#dg03) | 16Y60 14T10 | Commutative unital semirings with a+a=a, maps preserving sums, products, 0 and 1 | ET03.forget-structure → K10 | partial |
-| O14-003 | [DG13](../../OBJECTS_14_TROPICAL.md#dg13) | 12K10 15A80 | The semifields ℝ_max, ℤ_max and {−∞,0}, with their min-plus forms under negation | ET08.equips → U07 | partial |
-| O14-004 | [DG04](../../OBJECTS_14_LOG.md#dg04) | 14A21 14D06 | Schemes with fine saturated log structures on the étale site, all log morphisms | ET03.forget-structure → T26 | partial |
-| O14-004 | [DG14](../../OBJECTS_14_LOG.md#dg14) | 14D06 14A21 14B05 | The affine family xy = t over the affine line of a field, with divisorial log structures | ET03.apply-functor → DG07 | partial |
-| O14-005 | [DG05](../../OBJECTS_14_LOG.md#dg05) | 14A21 14D23 | Algebraic stacks with a fine saturated log structure given by descent from a smooth atlas | ET03.forget-structure → T32 | partial |
-| O14-005 | [DG15](../../OBJECTS_14_CONES.md#dg15) | 14A21 14D23 14M25 | Artin cones over ℂ of sharp fine saturated monoids and Artin fans glued along face opens | ET07.quotient → Y08 | partial |
-| O14-006 | [DG06](../../OBJECTS_14_CONES.md#dg06) | 14A21 14M25 | Kato fans glued from spectra of sharp fine saturated monoids, whose points are monoid primes | ET03.functor → DG07 | partial |
+| O14-001 | [DG01](../../OBJECTS_14_TROPICAL.md#dg01) | 14T20 14T15 | Integral closed subvarieties of a split torus over a complete algebraically closed valued field K | ET07.choose-model → DG02 | resolved |
+| O14-001 | [DG12](../../OBJECTS_14_TROPICAL.md#dg12) | 14T20 14G22 | Analytic points of an integral closed torus subvariety over K, with one fixed embedding | ET08.morphism → DG01 | resolved |
+| O14-001 | [DG18](../../OBJECTS_14_TROPICAL.md#dg18) | 14T15 14T10 14T20 | Balanced weighted complexes, spaces glued from them, and metric graphs with a genus at each vertex | ET08.equips → DG02 | resolved |
+| O14-002 | [DG02](../../OBJECTS_14_TROPICAL.md#dg02) | 52B05 14T15 | Finite complexes of closed polyhedra in ℝⁿ with integral slopes and real constants | ET03.forget-structure → K10 | resolved |
+| O14-003 | [DG03](../../OBJECTS_14_TROPICAL.md#dg03) | 16Y60 14T10 | Commutative unital semirings with a+a=a, maps preserving sums, products, 0 and 1 | ET03.forget-structure → K10 | resolved |
+| O14-003 | [DG13](../../OBJECTS_14_TROPICAL.md#dg13) | 12K10 15A80 | The semifields ℝ_max, ℤ_max and {−∞,0}, with their min-plus forms under negation | ET08.equips → U07 | resolved |
+| O14-004 | [DG04](../../OBJECTS_14_LOG.md#dg04) | 14A21 14D06 | Schemes with fine saturated log structures on the étale site, all log morphisms | ET03.forget-structure → T26 | resolved |
+| O14-004 | [DG14](../../OBJECTS_14_LOG.md#dg14) | 14D06 14A21 14B05 | The affine family xy = t over the affine line of a field, with divisorial log structures | ET03.apply-functor → DG07 | resolved |
+| O14-005 | [DG05](../../OBJECTS_14_LOG.md#dg05) | 14A21 14D23 | Algebraic stacks with a fine saturated log structure given by descent from a smooth atlas | ET03.forget-structure → T32 | resolved |
+| O14-005 | [DG15](../../OBJECTS_14_CONES.md#dg15) | 14A21 14D23 14M25 | Artin cones over ℂ of sharp fine saturated monoids and Artin fans glued along face opens | ET07.quotient → Y08 | resolved |
+| O14-006 | [DG06](../../OBJECTS_14_CONES.md#dg06) | 14A21 14M25 | Kato fans glued from spectra of sharp fine saturated monoids, whose points are monoid primes | ET03.functor → DG07 | resolved |
 | O14-007 | [DG07](../../OBJECTS_14_CONES.md#dg07) | 14T15 14A21 | Cone complexes with lattices, charts Hom(P,ℝ≥0) for sharp fine saturated P, no self-gluing | ET08.equips → K16 | resolved |
-| O14-008 | [DG08](../../OBJECTS_14_LOG.md#dg08) | 14A21 32C15 | Complex analytic spaces with fine saturated log structures, analytic topology | ET03.apply-functor → DG16 | partial |
-| O14-008 | [DG16](../../OBJECTS_14_LOG.md#dg16) | 14A21 14F25 | Kato–Nakayama space of a complex manifold with simple normal crossings boundary | ET03.functor → T04 | partial |
-| O14-009 | [DG09](../../OBJECTS_14_ABSOLUTE.md#dg09) | 14A23 20M14 | Schemes glued from spectra of commutative monoids with identity and absorbing zero | ET03.functor → T26 | partial |
-| O14-010 | [DG10](../../OBJECTS_14_ABSOLUTE.md#dg10) | 14A23 16Y60 | Proper blueprints with zero and the blue schemes glued from their spectra | ET03.functor → T26 | partial |
+| O14-008 | [DG08](../../OBJECTS_14_LOG.md#dg08) | 14A21 32C15 | Complex analytic spaces with fine saturated log structures, analytic topology | ET03.apply-functor → DG16 | resolved |
+| O14-008 | [DG16](../../OBJECTS_14_LOG.md#dg16) | 14A21 14F25 | Kato–Nakayama space of a complex manifold with simple normal crossings boundary | ET03.functor → T04 | resolved |
+| O14-009 | [DG09](../../OBJECTS_14_ABSOLUTE.md#dg09) | 14A23 20M14 | Schemes glued from spectra of commutative monoids with identity and absorbing zero | ET03.functor → T26 | resolved |
+| O14-010 | [DG10](../../OBJECTS_14_ABSOLUTE.md#dg10) | 14A23 16Y60 | Proper blueprints with zero and the blue schemes glued from their spectra | ET03.functor → T26 | resolved |
 | O14-011 | [DG11](../../OBJECTS_14_ABSOLUTE.md#dg11) | 14A23 14M25 | 𝔽₁-schemes read as pointed monoid schemes, with integral extension to ℤ-schemes | ET09.base-change → Y08 | ambiguous |
 | O14-011 | [DG17](../../OBJECTS_14_ABSOLUTE.md#dg17) | 14A23 13F35 | Torsion-free commutative rings with commuting Frobenius lifts at all primes | ET12.adjunction → DG11 | ambiguous |
+| O14-011 | [DG19](../../OBJECTS_14_ABSOLUTE.md#dg19) | 14A23 18C15 14M25 | Six readings of the name scheme over 𝔽₁, with objects, maps, extension to ℤ and what separates them | ET07.choose-model → DG11 | ambiguous |
 
 ### O15 · Stacks and topoi
 
@@ -146,16 +157,19 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O15-005 | [ST22](../../OBJECTS_15_ALGEBRAIC.md#st22) | 14D20 14H60 | Rank-n bundles, n ≥ 1, on a smooth projective geometrically connected curve over a field | ET07.mapping-object → ST21 | resolved |
 | O15-006 | [ST06](../../OBJECTS_15_ALGEBRAIC.md#st06) | 14D23 14H10 | Algebraic stacks with an étale atlas from a scheme, equivalently with unramified diagonal | ET01.full-subcategory-of → ST05 | resolved |
 | O15-006 | [ST18](../../OBJECTS_15_ALGEBRAIC.md#st18) | 14D23 14A20 | Algebraic stacks with a smooth atlas, worked example [𝔸¹/𝔾_m] over a field | ET08.equips → DG15 | resolved |
-| O15-007 | [ST07](../../OBJECTS_15_ALGEBRAIC.md#st07) | 14L30 14D23 | [X/G] in the fppf topology, smooth affine group G over a field k acting on a k-scheme X | ET08.morphism → ST21 | partial |
-| O15-007 | [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) | 14D23 18F20 | BG for a smooth affine group G of finite type over a field k, with fppf torsors | ET12.reconstructs → PH27 | partial |
-| O15-008 | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) | 14D23 14M25 | Weighted projective stacks ℙ(a,b) over ℂ for all positive integers a and b | ET05.compactifies → MD08 | partial |
-| O15-009 | [ST09](../../OBJECTS_15_ORBIFOLDS.md#st09) | 57R18 57S17 | Quotient stack of the unit circle by complex conjugation, reflections allowed | ET01.instance-of → L13 | partial |
+| O15-007 | [ST07](../../OBJECTS_15_ALGEBRAIC.md#st07) | 14L30 14D23 | [X/G] in the fppf topology, smooth affine group G over a field k acting on a k-scheme X | ET08.morphism → ST21 | resolved |
+| O15-007 | [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) | 14D23 18F20 | BG for a smooth affine group G of finite type over a field k, with fppf torsors | ET12.reconstructs → PH27 | resolved |
+| O15-008 | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) | 14D23 14M25 | Weighted projective stacks ℙ(a,b) over ℂ for all positive integers a and b | ET05.compactifies → MD08 | resolved |
+| O15-009 | [ST09](../../OBJECTS_15_ORBIFOLDS.md#st09) | 57R18 57S17 | Quotient stack of the unit circle by complex conjugation, reflections allowed | ET01.instance-of → L13 | resolved |
 | O15-010 | [ST10](../../OBJECTS_15_ORBIFOLDS.md#st10) | 57R18 57S17 | Circle modulo Cₙ acting through kth powers of the nth roots of unity | ET01.instance-of → ST03 | resolved |
-| O15-010 | [ST19](../../OBJECTS_15_ORBIFOLDS.md#st19) | 14D23 14H30 | rth root stack at one point of a smooth complex curve, r ≥ 2 | ET09.lies-over → Y02 | partial |
+| O15-010 | [ST19](../../OBJECTS_15_ORBIFOLDS.md#st19) | 14D23 14H30 | rth root stack at one point of a smooth complex curve, r ≥ 2 | ET09.lies-over → Y02 | resolved |
+| O15-010 | [ST24](../../OBJECTS_15_ORBIFOLDS.md#st24) | 14D23 14H30 14A20 | Stacky curves over a field with any finite set of points and orders, Geigle–Lenzing lines, uniformization | ET05.specializes-to → ST19 | resolved |
 | O15-011 | [ST11](../../OBJECTS_15_ORBIFOLDS.md#st11) | 57R18 57M60 | Quotient stack [ℝ³/Cₙ], n ≥ 2, for the rotation by 2π/n about an axis | ET01.instance-of → L13 | resolved |
-| O15-012 | [ST12](../../OBJECTS_15_ORBIFOLDS.md#st12) | 57K35 57S15 57R18 | S³ with coprime positive circle weights a, b as circle bundle over its orbifold quotient | ET07.quotient → ST08 | partial |
-| O15-013 | [ST13](../../OBJECTS_15_GERBES.md#st13) | 18N60 55P20 55N30 | Deloopings BⁿA, n ≥ 1, of an abelian sheaf A on a site with terminal object | ET02.bind-parameters → D04 | partial |
-| O15-014 | [ST14](../../OBJECTS_15_GERBES.md#st14) | 18F20 14F20 | Gerbes on a site banded by an abelian sheaf A, with root gerbes over ℂ as example | ET10.classifying-map → ST13 | partial |
+| O15-012 | [ST12](../../OBJECTS_15_ORBIFOLDS.md#st12) | 57K35 57S15 57R18 | S³ with coprime positive circle weights a, b as circle bundle over its orbifold quotient | ET07.quotient → ST08 | resolved |
+| O15-012 | [ST25](../../OBJECTS_15_ORBIFOLDS.md#st25) | 55R55 57K30 57R18 | Circle bundles over orbifolds of dimension two: Seifert invariants, Euler number, π₁ and geometry | ET02.bind-parameters → ST12 | resolved |
+| O15-013 | [ST13](../../OBJECTS_15_GERBES.md#st13) | 18N60 55P20 55N30 | Deloopings BⁿA, n ≥ 1, of an abelian sheaf A on a site with terminal object | ET02.bind-parameters → D04 | resolved |
+| O15-014 | [ST14](../../OBJECTS_15_GERBES.md#st14) | 18F20 14F20 | Gerbes on a site banded by an abelian sheaf A, with root gerbes over ℂ as example | ET10.classifying-map → ST13 | resolved |
+| O15-014 | [ST26](../../OBJECTS_15_GERBES.md#st26) | 53C08 55R65 | U(1)-gerbes on manifolds with connective structure and curving, classified by differential characters | ET08.equips → ST14 | resolved |
 | O15-015 | [ST15](../../OBJECTS_15_TOPOI.md#st15) | 18F20 18F10 | Sheaves of sets on a site, with topological spaces as main example | ET03.functor → P14 | resolved |
 | O15-015 | [ST23](../../OBJECTS_15_TOPOI.md#st23) | 18F20 14D23 | Stack of line bundles on schemes for the Zariski topology | ET04.sameness-witness → ST21 | resolved |
 | O15-016 | [ST16](../../OBJECTS_15_TOPOI.md#st16) | 18F10 18B25 | Grothendieck topoi, sheaves of sets on a small site, with geometric morphisms | ET12.adjunction → P21 | resolved |
@@ -166,18 +180,19 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O16-001 | [DC01](../../OBJECTS_16_DERIVED.md#dc01) | 14A30 13D07 | Derived schemes over a field k, glued from spectra of simplicial commutative k-algebras on Zariski opens | ET03.forget-structure → DC03 | partial |
-| O16-002 | [DC02](../../OBJECTS_16_DERIVED.md#dc02) | 14A30 18N60 | Étale sheaves of spaces on simplicial commutative k-algebras, k a field, with BGL_n as the example | ET03.forget-structure → PR11 | partial |
+| O16-001 | [DC01](../../OBJECTS_16_DERIVED.md#dc01) | 14A30 13D07 | Derived schemes over a field k, glued from spectra of simplicial commutative k-algebras on Zariski opens | ET03.forget-structure → DC03 | resolved |
+| O16-002 | [DC02](../../OBJECTS_16_DERIVED.md#dc02) | 14A30 18N60 | Étale sheaves of spaces on simplicial commutative k-algebras, k a field, with BGL_n as the example | ET03.forget-structure → PR11 | resolved |
 | O16-003 | [DC03](../../OBJECTS_16_SPECTRAL.md#dc03) | 14A30 55P43 | Spectral schemes with connective structure sheaf, glued from spectra of connective E∞-rings | ET03.apply-functor → Y09 | resolved |
-| O16-004 | [DC04](../../OBJECTS_16_SPECTRAL.md#dc04) | 14A30 14D23 | Connective spectral Deligne–Mumford stacks with affine étale atlas, finite quotient [X/H] as the example | ET03.apply-functor → ST06 | partial |
+| O16-004 | [DC04](../../OBJECTS_16_SPECTRAL.md#dc04) | 14A30 14D23 | Connective spectral Deligne–Mumford stacks with affine étale atlas, finite quotient [X/H] as the example | ET03.apply-functor → ST06 | resolved |
 | O16-005 | [DC05](../../OBJECTS_16_DERIVED.md#dc05) | 14A30 53D05 | n-shifted symplectic derived Artin stacks, locally of finite presentation, in characteristic zero | ET07.mapping-object → MD19 | resolved |
 | O16-005 | [DC16](../../OBJECTS_16_DERIVED.md#dc16) | 14A30 53D05 | Derived critical locus of a regular function on a smooth variety over a field of characteristic zero | ET01.instance-of → DC05 | resolved |
-| O16-006 | [DC06](../../OBJECTS_16_DERIVED.md#dc06) | 18G80 13D09 | Derived category of modules over a commutative ring R, stable enhancement and homotopy category kept apart | ET12.reconstructs → Y18 | partial |
+| O16-006 | [DC06](../../OBJECTS_16_DERIVED.md#dc06) | 18G80 13D09 | Derived category of modules over a commutative ring R, stable enhancement and homotopy category kept apart | ET12.reconstructs → Y18 | resolved |
 | O16-007 | [DC07](../../OBJECTS_16_CONDENSED.md#dc07) | 18F20 18F60 | Sheaves of sets on profinite sets with a fixed size bound | ET12.adjunction → T04 | resolved |
 | O16-007 | [DC15](../../OBJECTS_16_CONDENSED.md#dc15) | 18F20 46M15 | Group objects in condensed sets, with abelian group objects as coefficients | ET03.forget-structure → DC07 | resolved |
-| O16-008 | [DC08](../../OBJECTS_16_CONDENSED.md#dc08) | 46M18 18F20 | Solid abelian groups inside condensed abelian groups | ET12.adjunction → DC15 | partial |
+| O16-008 | [DC08](../../OBJECTS_16_CONDENSED.md#dc08) | 46M18 18F20 | Solid abelian groups inside condensed abelian groups | ET12.adjunction → DC15 | resolved |
 | O16-009 | [DC09](../../OBJECTS_16_CONDENSED.md#dc09) | 46M15 46M18 | Condensed real vector spaces that are p-liquid, 0 < p ≤ 1 | ET03.forget-structure → DC15 | resolved |
-| O16-010 | [DC10](../../OBJECTS_16_ANALYTIC.md#dc10) | 18F20 46M15 18N60 | Affine analytic stacks given by analytic rings over light condensed rings (Clausen–Scholze) | ET03.apply-functor → DC11 | partial |
+| O16-010 | [DC10](../../OBJECTS_16_ANALYTIC.md#dc10) | 18F20 46M15 18N60 | Affine analytic stacks given by analytic rings over light condensed rings (Clausen–Scholze) | ET03.apply-functor → DC11 | resolved |
+| O16-010 | [DC20](../../OBJECTS_16_ANALYTIC.md#dc20) | 18F20 14A30 18N60 14G22 | Functors on analytic rings with descent for complete modules, their gluing and six operations | ET07.glue → DC10 | resolved |
 | O16-011 | [DC11](../../OBJECTS_16_OPERATIONS.md#dc11) | 18N65 18M05 | Gestalten as opposites of Stefanich rings, with the size cutoff of the lecture notes | ET12.reconstructs → DC14 | resolved |
 | O16-011 | [DC19](../../OBJECTS_16_OPERATIONS.md#dc19) | 14F42 18N65 14C15 | The Gestalt of SH on separated schemes of finite type over Spec ℤ | ET01.instance-of → DC11 | resolved |
 | O16-012 | [DC12](../../OBJECTS_16_ANALYTIC.md#dc12) | 18F10 14G22 18N60 | Small sheaves of spaces on Banach rings with the arc-topology (Scholze, Berkovich Motives) | ET03.forget-structure → Z14 | resolved |
@@ -185,6 +200,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O16-013 | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) | 18N65 18M05 14F08 | Kernels on products of bases for one six-functor formalism | ET11.integral-transform → DC14 | resolved |
 | O16-013 | [DC18](../../OBJECTS_16_OPERATIONS.md#dc18) | 18M05 18D20 | Kernels on finite sets with perfect complexes over a field | ET01.instance-of → DC13 | resolved |
 | O16-014 | [DC14](../../OBJECTS_16_OPERATIONS.md#dc14) | 14F08 18D15 18A40 | Six operations on a category of bases with a chosen class of maps for f_! | ET07.mapping-object → DC13 | resolved |
+| O16-014 | [DC21](../../OBJECTS_16_OPERATIONS.md#dc21) | 18F20 14F08 18N60 18A40 | Gluing of D(X) along covers by pullback and by exceptional pullback, and which operations glue | ET07.limit → DC14 | resolved |
 
 ### O17 · Moduli and gauge theory
 
@@ -235,6 +251,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | O18-010 | [AM15](../../OBJECTS_18_SHTUKAS.md#am15) | 11G09 14G15 | Local GL_n shtukas over 𝔽_q-algebras at a rational place with parameter z | ET08.morphism → AM08 | resolved |
 | O18-010 | [AM16](../../OBJECTS_18_SHTUKAS.md#am16) | 14G45 14L05 | One-leg minuscule local shtukas for GL_n over ℚ_p, framed by b, with level K | ET08.morphism → AM13 | resolved |
 
+### X01 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X01-006 | [SX40](../../SUPPLEMENTAL_01_DESCENT.md#sx40) | 18F10 18F20 18A25 18N60 | Topologies on test categories, functors of points and sheaves with values in any category with limits | ET02.bind-parameters → ST15 | resolved |
+
 ### X08 · supplementary names
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
@@ -249,12 +271,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X01-002 | Yoneda | [ST15](../../OBJECTS_15_TOPOI.md#st15) [MD01](../../OBJECTS_17_FUNCTORS.md#md01) [PR04](../../CLASSIFIERS_05_TESTS.md#pr04) | resolved | The linked review defines the name. |
 | X01-003 | representable functors | [ST15](../../OBJECTS_15_TOPOI.md#st15) [DC01](../../OBJECTS_16_DERIVED.md#dc01) [CL14](../../CLASSIFIERS_01_MODULI.md#cl14) [PR04](../../CLASSIFIERS_05_TESTS.md#pr04) | resolved | The linked review defines the name. |
 | X01-004 | sheaves | [ST15](../../OBJECTS_15_TOPOI.md#st15) | resolved | The linked review defines the name. |
-| X01-005 | descent | [ST02](../../OBJECTS_15_GROUPOIDS.md#st02) [ST15](../../OBJECTS_15_TOPOI.md#st15) [ST23](../../OBJECTS_15_TOPOI.md#st23) [ST17](../../OBJECTS_15_TOPOI.md#st17) [DC12](../../OBJECTS_16_ANALYTIC.md#dc12) [MD01](../../OBJECTS_17_FUNCTORS.md#md01) [PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) | partial | Sets (ST15), groupoids (ST23, PR10) and spaces (ST17) are covered. No review says that the categories D(X) glue along covers together with their six operations (tex:475). ST02 and ST05 state gluing for vector bundles and quasi-coherent modules. |
-| X01-006 | test spaces | [DC07](../../OBJECTS_16_CONDENSED.md#dc07) | partial | DC07 tests with profinite sets under finite jointly surjective covers, PR04 with schemes over a base S. T45 has the Yoneda embedding for a small category without a topology. General sites of tests and mapping spaces in place of Hom sets are left out. |
+| X01-005 | descent | [ST02](../../OBJECTS_15_GROUPOIDS.md#st02) [ST15](../../OBJECTS_15_TOPOI.md#st15) [ST23](../../OBJECTS_15_TOPOI.md#st23) [ST17](../../OBJECTS_15_TOPOI.md#st17) [DC12](../../OBJECTS_16_ANALYTIC.md#dc12) [MD01](../../OBJECTS_17_FUNCTORS.md#md01) [PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) [DC21](../../OBJECTS_16_OPERATIONS.md#dc21) [SX40](../../SUPPLEMENTAL_01_DESCENT.md#sx40) | resolved | The linked reviews define the name. |
+| X01-006 | test spaces | [DC07](../../OBJECTS_16_CONDENSED.md#dc07) [SX40](../../SUPPLEMENTAL_01_DESCENT.md#sx40) | resolved | The linked reviews define the name. |
 | X01-007 | atlases and diagonals | [ST05](../../OBJECTS_15_ALGEBRAIC.md#st05) [ST04](../../OBJECTS_15_GROUPOIDS.md#st04) [DC04](../../OBJECTS_16_SPECTRAL.md#dc04) | resolved | The linked review defines the name. |
 | X02-004 | torsors | [ST07](../../OBJECTS_15_ALGEBRAIC.md#st07) [ST21](../../OBJECTS_15_ALGEBRAIC.md#st21) [ST13](../../OBJECTS_15_GERBES.md#st13) [MD01](../../OBJECTS_17_FUNCTORS.md#md01) [CL16](../../CLASSIFIERS_01_MODULI.md#cl16) [CL01](../../CLASSIFIERS_01_TOPOLOGY.md#cl01) [CL06](../../CLASSIFIERS_01_TOPOLOGY.md#cl06) [PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) [PH27](../../CLASSIFIERS_08_DUALITIES.md#ph27) | resolved | The linked review defines the name. |
-| X04-001 | condensed mathematics | [DC07](../../OBJECTS_16_CONDENSED.md#dc07) [DC15](../../OBJECTS_16_CONDENSED.md#dc15) [DC08](../../OBJECTS_16_CONDENSED.md#dc08) [DC09](../../OBJECTS_16_CONDENSED.md#dc09) | partial | The name is a subject. The four reviews fix condensed sets, condensed groups, solid modules and p-liquid real spaces. Condensed rings and anima, general analytic rings and the comparison with classical cohomology are left out. |
-| X04-002 | analytic stacks | [DC10](../../OBJECTS_16_ANALYTIC.md#dc10) | partial | DC10 covers analytic affines, that is analytic rings with their complete modules. The descent topology, general analytic stacks glued from affines and their six operations are left out. |
+| X04-001 | condensed mathematics | [DC07](../../OBJECTS_16_CONDENSED.md#dc07) [DC15](../../OBJECTS_16_CONDENSED.md#dc15) [DC08](../../OBJECTS_16_CONDENSED.md#dc08) [DC09](../../OBJECTS_16_CONDENSED.md#dc09) [DC10](../../OBJECTS_16_ANALYTIC.md#dc10) | resolved | The linked reviews define the name. |
+| X04-002 | analytic stacks | [DC10](../../OBJECTS_16_ANALYTIC.md#dc10) [DC20](../../OBJECTS_16_ANALYTIC.md#dc20) | resolved | The linked reviews define the name. |
 | X04-005 | Gestalten | [DC11](../../OBJECTS_16_OPERATIONS.md#dc11) [DC19](../../OBJECTS_16_OPERATIONS.md#dc19) [PR17](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr17) | resolved | The linked review defines the name. |
 | X04-006 | six-functor formalism | [DC17](../../OBJECTS_16_ANALYTIC.md#dc17) [DC14](../../OBJECTS_16_OPERATIONS.md#dc14) | resolved | The linked review defines the name. |
 | X04-007 | kernels | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) [DC18](../../OBJECTS_16_OPERATIONS.md#dc18) | resolved | The linked review defines the name. |
@@ -291,13 +313,13 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X08-057 | SL₂(R) | [W13](../../OBJECTS_11_GROUPS.md#w13) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | resolved | The linked review defines the name. |
 | X08-058 | compact G₂ | H01 [W18](../../OBJECTS_11_GROUPS.md#w18) [SG09](../../CLASSIFIERS_02_HOLONOMY.md#sg09) [FL15](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl15) | resolved | The linked review defines the name. |
 | X08-059 | F₄ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | resolved | The linked review defines the name. |
-| X08-060 | E₆ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | ambiguous | Two compact connected groups have type E₆, the simply connected one with center ℤ/3 and its adjoint quotient. W18 and FL19 give rank, roots and dimension of the type, and the manuscript only the dimension 78. None chooses. |
-| X08-061 | E₇ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | ambiguous | Two compact connected groups have type E₇, the simply connected one with center ℤ/2 and its adjoint quotient. W18 and FL19 give rank, roots and dimension of the type, and the manuscript only the dimension 133. None chooses. |
+| X08-060 | E₆ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | ambiguous | W18 defines both compact connected groups of type E₆, the simply connected one with center ℤ/3, which acts faithfully on ℂ²⁷, and its adjoint quotient. The manuscript gives only the dimension 78, which both share. The author has to choose. |
+| X08-061 | E₇ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | ambiguous | W18 defines both compact connected groups of type E₇, the simply connected one with center ℤ/2, which acts faithfully on ℂ⁵⁶, and its adjoint quotient. The manuscript gives only the dimension 133, which both share. The author has to choose. |
 | X08-062 | E₈ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | resolved | The linked review defines the name. |
 | X08-063 | SL₃/B | [Y17](../../OBJECTS_10_INCIDENCE.md#y17) [W03](../../OBJECTS_11_FLAGS.md#w03) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
 | X09-038 | gerbes | [ST14](../../OBJECTS_15_GERBES.md#st14) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |
 | X10-013 | Boolean semifield | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [DG13](../../OBJECTS_14_TROPICAL.md#dg13) | resolved | The linked review defines the name. |
-| X10-015 | Spec(Z) over F₁ | [DG11](../../OBJECTS_14_ABSOLUTE.md#dg11) [DG17](../../OBJECTS_14_ABSOLUTE.md#dg17) | partial | DG11 gives Spec ℤ as integral extension of the one-point spectrum of {0,1}, DG17 as underlying scheme of the initial Λ-ring ℤ. Left out is Spec ℤ as a curve over 𝔽₁ with a self-product, the open problem of tex:124-126 and tex:1254-1258. |
+| X10-015 | Spec(Z) over F₁ | [DG11](../../OBJECTS_14_ABSOLUTE.md#dg11) [DG17](../../OBJECTS_14_ABSOLUTE.md#dg17) | partial | DG11 and DG17 give Spec ℤ as extension of a point and as terminal Λ-scheme. The manuscript means a base under ℤ over which Spec ℤ is a curve with a self-product of dimension two (tex:124-126, tex:1253-1258). No category with these properties is known. |
 
 ## Proposed links
 

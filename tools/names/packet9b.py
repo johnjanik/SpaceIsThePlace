@@ -267,7 +267,7 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             '',
             '## Open points of R09 that are settled now',
             '',
-            f"{len(gone)} points left the [lists](r-09-lists.md). {number(left['Names in the manuscript without a review'], 'name', 'names')} without a review, {number(left['Statements without a source'], 'statement', 'statements')} without a source and {number(left['Ambiguous names'], 'name that needs', 'names that need')} a choice remain there.",
+            f"{len(gone)} points left the [lists](r-09-lists.md). There remain {number(left['Names in the manuscript without a review'], 'name', 'names')} without a review, {number(left['Statements without a source'], 'statement', 'statements')} without a source and {number(left['Ambiguous names'], 'name that needs', 'names that need')} a choice.",
             '',
             '| Point | Answer |',
             '|---|---|',

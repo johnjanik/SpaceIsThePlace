@@ -65,6 +65,7 @@ def save(s, name, text, items, **more):
     new = PLAN.with_suffix('.tmp')  # a reader may be checking a file at this moment
     new.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     os.replace(new, PLAN)
+    OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f'{s}.md').write_text(f'# Dossier {s} · {name}\n\n{text}\n', encoding='utf8')
     print(s, name, len(text.encode()) // 1000, 'kB')
 

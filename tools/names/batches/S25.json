@@ -1,0 +1,42 @@
+{
+ "batch": "S25",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "page:review/charts/r-08-ledger",
+   "old": "the operator D is 2πc(v), with eigenvalues",
+   "new": "the operator D is 2πi c(v), with eigenvalues",
+   "kind": "convention",
+   "with": [
+    "OS07"
+   ],
+   "why": "OS07 takes [D,f]² = −abs(df)² and D = Σ c(eⱼ)∇ⱼ, so c(v)² = −‖v‖² and the eigenvalues of 2πc(v) are imaginary. With the factor i they are the real numbers ±2π‖v‖ of the same sentence.",
+   "witness": "For a constant spinor s the operator Σ c(eⱼ)∂ⱼ sends exp(2πi⟨v,x⟩)s to exp(2πi⟨v,x⟩)·2πi c(v)s. The square of 2πi c(v) is −4π²c(v)² = 4π²‖v‖². For v ≠ 0 its trace on the 256-dimensional spinors is 0, since a unit vector w orthogonal to v gives c(w)c(v)c(w)⁻¹ = −c(v). So 2π‖v‖ and −2π‖v‖ have multiplicity 128 each. The test does this in dimension two.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-06-ledger",
+   "old": "some formal star product on smooth functions has commutator ħπ to first order",
+   "new": "some formal star product on smooth complex functions has commutator iħπ to first order, as in T37",
+   "kind": "convention",
+   "with": [
+    "T37",
+    "N17"
+   ],
+   "why": "N17 takes its formal star products from T37, where the commutator is iħ{f,g}+O(ħ²). The line has ħπ without the factor i. Both forms are true and differ by the parameter ħ ↦ iħ.",
+   "witness": "With a parameter t Kontsevich’s product is fg+(t/2)π(df,dg)+O(t²) after an equivalence f ↦ f+ΣtⁿDₙf, and its commutator is tπ(df,dg)+O(t²). For t = iħ this is iħ{f,g}+O(ħ²), as T37 asks, and i makes the functions complex. Conversely, if the commutator is iħπ to first order, its Jacobi identity in order ħ² is −1 times the Jacobi identity of π, so the Witness cell stays as it is.",
+   "source": "Kontsevich, Deformation quantization of Poisson manifolds, Lett. Math. Phys. 66 (2003), 157–216, and derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [
+  {
+   "review": "OS07",
+   "title": "On a plane wave of a flat torus D = Σ c(eⱼ)∂ⱼ acts by 2πi c(v)",
+   "code": "from cmath import exp, pi\nv = (3, -1)  # a dual lattice vector of a flat two-torus, |v|² = 10\nc1, c2 = ((0, 1j), (1j, 0)), ((0, 1), (-1, 0))  # squares −1, anticommuting, as [D,f]² = −|df|² asks in OS07\napply = lambda A, s: [A[i][0] * s[0] + A[i][1] * s[1] for i in (0, 1)]\ncv = [[v[0] * c1[i][j] + v[1] * c2[i][j] for j in (0, 1)] for i in (0, 1)]  # c(v)\ndef D(psi, x, y, h=1e-5):  # c(e₁)∂₁ + c(e₂)∂₂\n    dx = [(p - q) / (2 * h) for p, q in zip(psi(x + h, y), psi(x - h, y))]\n    dy = [(p - q) / (2 * h) for p, q in zip(psi(x, y + h), psi(x, y - h))]\n    return [p + q for p, q in zip(apply(c1, dx), apply(c2, dy))]\ns = [1 + 2j, 0.5 - 1j]  # any spinor\nwave = lambda x, y: [exp(2j * pi * (v[0] * x + v[1] * y)) * t for t in s]\nsize = lambda a, b: max(abs(p - q) for p, q in zip(a, b))\nnow, got = apply(cv, wave(0.2, 0.7)), D(wave, 0.2, 0.7)\nassert size(got, [2j * pi * t for t in now]) < 1e-4  # D acts by 2πi c(v)\nassert size(got, [2 * pi * t for t in now]) > 1      # and not by 2πc(v)\nsquare = lambda z: z * z * cv[0][1] * cv[1][0]       # the square of z c(v) is this number\nassert abs(square(2j * pi) - 4 * pi ** 2 * 10) < 1e-9  # eigenvalues 2π|v| and −2π|v|\nassert square(2 * pi).real < 0                         # 2πc(v) has imaginary eigenvalues"
+  }
+ ]
+}

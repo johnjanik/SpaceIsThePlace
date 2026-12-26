@@ -46,6 +46,13 @@ def need(ok, why):
         raise EvidenceError(why)
 
 
+def check_status(x, ctx):
+    """A preview ends with the name of a person. An empty entry is no name."""
+    who = x.get("reviewer")
+    need(who is None or (isinstance(who, dict) and str(who.get("name") or "").strip() and who.get("kind") not in ("llm", "script")), f"{ctx}: the reviewer has no name")
+    need((x["status"] == "proposed") == (who is None), f"{ctx}: only a named reviewer lifts the preview status, and both entries change together")
+
+
 def unique(pairs):
     keys = [k for k, _ in pairs]
     for k in keys:
@@ -321,7 +328,7 @@ def euler_factors(stop, twist, forms, ctx):
 def check_circuit(cmp, records, chart, twist, types, principles, claims, cite):
     """One identity followed through one chart. Support for another identity on the same arrow never counts."""
     ctx, bind = f"circuit {cmp['id']}", cmp["binding"]
-    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    check_status(cmp, ctx)
     need(bind["record"] == cmp["anchor"] and cmp["anchor"] in records, f"{ctx}: the binding must start at the anchor")
     ident = chart["identities"].get(bind["identity"]) if chart and chart["id"] == bind["chart"] else None
     need(ident is not None, f"{ctx}: {bind['chart']} has no identity {bind['identity']}")
@@ -425,7 +432,7 @@ def check_inclusions(cmp, records, types, principles, claims, cite):
     """Classes of objects of one universe, and a functor that leads there from outside.
     A boundary is drawn only for a property. A functor or a classifying map never supplies one."""
     ctx, classes = f"inclusions {cmp['id']}", cmp["classes"]
-    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    check_status(cmp, ctx)
     need(cmp["anchor"] in records, f"{ctx}: anchor unresolved")
     need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
     locator(cmp["source"], ctx)
@@ -623,11 +630,16 @@ def fill(x, names, ctx):
     return re.sub(r"\{(\w+)\}", lambda m: names[m[1]], x)
 
 
+# The ten arrows of the picture. packages/atlas-web/src/square-layer.ts draws each of them in this direction.
+SQUARE_ARROWS = {"over": ("E01", "SpecQ"), "universal": ("U", "E04"), "classify": ("SpecQ", "E04"), "restrict": ("P", "SpecQ"), "second": ("P", "U"),
+                 "identify": ("E01", "P"), "square": ("E01", "U"), "lift": ("SpecQ", "W"), "chart": ("W", "E04"), "coarse": ("E04", "line")}
+
+
 def check_square(cmp, records, edges, types, principles, claims, cite):
     """The pullback square over a classifier, in the typed steps of its review fixture.
     A control changes one thing. The calculation must then fail at the step that the control names."""
     ctx, edge = f"square {cmp['id']}", edges.get(cmp["relation"])
-    need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+    check_status(cmp, ctx)
     need(edge is not None, f"{ctx}: relation {cmp['relation']} unresolved")
     need(cmp["anchor"] == edge["a"] and cmp["entries"] == [edge["a"], edge["b"]], f"{ctx}: must be entered at the two ends of {cmp['relation']}")
     need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
@@ -683,12 +695,14 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
 
     # The picture: every arrow belongs to a step or cites a claim, and the three marks are one origin.
     nodes, order = cmp["nodes"], [s["id"] for s in steps]
-    need(set(cmp["layout"]) == set(nodes), f"{ctx}: the layout must place every corner")
+    need(set(cmp["layout"]) == set(nodes) and all(isinstance(p, list) and [type(x) for x in p] == [int, int] for p in cmp["layout"].values()), f"{ctx}: the layout must place every corner")
+    need(len({tuple(p) for p in cmp["layout"].values()}) == len(nodes), f"{ctx}: two corners stand at one place")
     for a in cmp["arrows"]:
         need(a["from"] in nodes and a["to"] in nodes and a["from"] != a["to"], f"{ctx} arrow {a['id']}: its ends are no corners")
         need(a["step"] in order and "claims" not in a if "step" in a else a.get("claims"), f"{ctx} arrow {a['id']}: needs a step or a claim")
         cite(a.get("claims", []), f"{ctx} arrow {a['id']}")
     need(all(any(k in (a["from"], a["to"]) for a in cmp["arrows"]) for k in nodes), f"{ctx}: a corner has no arrow")
+    need({a["id"]: (a["from"], a["to"]) for a in cmp["arrows"]} == SQUARE_ARROWS and next(a for a in cmp["arrows"] if a["id"] == "second").get("step") == "restrict", f"{ctx}: the picture draws ten arrows, each in one direction")
     need([k for k, v in nodes.items() if "mark" in v] == ["E01", "P", "U"], f"{ctx}: the origin has three marks, on E01, P and U")
 
     # The numbers, each from the calculation and stated by its claim.
@@ -711,6 +725,7 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
            [w["inverse"], w["second"], f"{w['factor']} and", w["jump"], str(w["source"]["discriminant"]), str(w["lift"]["discriminant"]), calc.point(w["lift"]["at"])])
     states(by["twist"], "pointed-isomorphism", curve, {"pair": pair(w["twist"]), "base": "ℚ"}, "not isomorphic", [w["twist"]["needs"]])
     states(by["extended"], "pointed-isomorphism", curve, {"pair": pair(w["twist"]), "base": w["field"]}, "isomorphic by u = √2", [w["twist"]["map"]])
+    need(len(by["j"]) == 2, f"{ctx} calculation: needs the j-invariant of each of the two curves")
     for i, e in zip(by["j"], (w["source"], w["twist"])):
         states(i, "j-invariant", curve, {"example": e["equation"]}, e["j"])
     states(by["points"], "rational-points", curve, {"example": w["source"]["equation"]}, ", ".join(a for a, _ in w["points"]))
@@ -718,20 +733,30 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
     states(by["doubling"], "commuting-square", relation, None, None, ["multiplication by 2", "degree 4", "all four rational points to O"])
     by["numbers"] = w
     for m in cmp["members"]:
+        need(calc.classif.delta(*m["at"]) != 0, f"{ctx}: {m['id']} is a singular curve")
         m.update(calc.curve(*m["at"]))
+    need(len(cmp["members"]) == 4 and len({m["j"] for m in cmp["members"]}) == 3, f"{ctx}: the picture shows four curves, and only the first two share a j-invariant")
     need([m["at"] for m in cmp["members"][:2]] == [w["source"]["at"], w["twist"]["at"]], f"{ctx}: the first two curves of the family must be those of the calculation")
+    need([tuple(m["at"]) for m in cmp["members"]] == list(calc.MEMBERS), f"{ctx}: the family shows other curves than the calculation")
     need(len({tuple(m["at"]) for m in cmp["members"]}) == len({m["id"] for m in cmp["members"]}) == len(cmp["members"]), f"{ctx}: duplicate curve in the family")
     names = calc.names(w)
-    cmp["arrows"], cmp["stops"] = fill(cmp["arrows"], names, ctx), fill(cmp["stops"], names, ctx)
+    for part in ("text", "terms", "nodes", "arrows", "stops"):
+        cmp[part] = fill(cmp[part], names, ctx)
 
     stops = cmp["stops"]
     need(len({s["id"] for s in stops}) == len(stops), f"{ctx}: duplicate stop")
+    need(len({cmp["nodes"][k]["mark"] for k in ("E01", "P", "U")} - {""}) == 3, f"{ctx}: the three marks need three names")
     need([s["step"] for s in stops if "step" in s] == order, f"{ctx}: the stops must follow the steps in order")
     need(stops[0]["picture"] == "tether" and all(s["picture"] != "tether" for s in stops[1:]), f"{ctx}: must begin with the line for the reader")
     need(sorted(s["change"]["kind"] for s in stops if "change" in s) == ["lift", "map", "omit", "origin", "reverse"], f"{ctx}: needs each of the five changes once")
+    need({"origin", "line", "chart"} <= {s["picture"] for s in stops if "change" not in s}, f"{ctx}: a corner opens a closer look that no stop shows")
     witness = {s["id"]: s["witness"] for s in steps}
+    # A change and a closer look rest on the claims that state their numbers.
+    support = {"reverse": witness["classify"], "origin": [*witness["identify"], by["comparison"]], "lift": [by["twist"], *by["j"]], "omit": [*witness["square"], by["comparison"]], "map": [by["doubling"]],
+               "see line": [by["twist"], *by["j"]], "see chart": [by["chart"], by["comparison"]], "see field": [by["comparison"]]}
     for s in stops:
         at = f"{ctx} stop {s['id']}"
+        need("step" not in s or ("change" not in s and s["picture"] == "square"), f"{at}: a step builds the square and changes nothing")
         need(s["picture"] in ("tether", "square", "origin", "line", "chart", "field"), f"{at}: unknown picture")
         need(all(s.get(k) for k in ("group", "short", "label", "says", "limit", "claims")), f"{at}: a text or a claim is missing")
         need(("path" in s) == ("step" in s or s["picture"] == "line"), f"{at}: a step, and only a step, says what it keeps and what leads back")
@@ -740,7 +765,15 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
         rest = witness[s["step"]] if "step" in s else [i for k in ("universal", "restrict", "identify") for i in witness[k]] if s["picture"] == "origin" and "change" not in s else s["claims"]
         need(s["claims"] == rest, f"{at}: must rest on {', '.join(rest)}")
         cite(s["claims"] + s.get("cites", []), at)
+        want = support.get(s["change"]["kind"] if "change" in s else "see " + s["picture"], [])
+        need(set(want) <= set(s["claims"]), f"{at}: must rest on {', '.join(want)}")
+        # What the picture calls by another name, or draws in another way, on this step alone.
+        shown = s.get("shows", {})
+        need(set(shown) <= {"labels", "arrows"} and set(shown.get("labels", {})) <= set(nodes) and set(shown.get("arrows", {})) <= set(arrows), f"{at}: shows something that is not in the picture")
+        for i, x in shown.get("arrows", {}).items():
+            need(set(x) <= {"from", "to", "label", "text"} and {x.get("from", arrows[i]["from"]), x.get("to", arrows[i]["to"])} == {arrows[i]["from"], arrows[i]["to"]}, f"{at}: {i} must keep its two ends")
         need(("breaks" in s) == ("change" in s), f"{at}: a change, and only a change, breaks a step")
+        need("fails" not in s, f"{at}: the calculation says how a change fails")
         if "change" in s:
             try:
                 step, s["fails"] = calc.breaks(s["change"], fixture)
@@ -748,6 +781,10 @@ def check_square(cmp, records, edges, types, principles, claims, cite):
                 raise EvidenceError(f"{at}: {err}") from None
             need(step is not None, f"{at}: this change breaks nothing")
             need(step == s["breaks"], f"{at}: this change breaks {step}, not {s['breaks']}")
+            need(s["change"]["kind"] != "lift" or s["change"]["at"] == w["twist"]["at"], f"{at}: the text and the table are about {w['twist']['equation']}")
+            need(s["change"]["kind"] != "origin" or calc.point(s["change"]["point"]) in s["says"], f"{at}: the text names another point")
+    changed = {s["group"] for s in stops if "change" in s}
+    need(len(changed) == 1 and not any(s["group"] in changed for s in stops if "change" not in s), f"{ctx}: the changes, and nothing else, stand in one row")
     return cmp
 
 
@@ -785,7 +822,7 @@ def check_comparison(cmp, records, edges, principles, claims, lanes, cite):
         notes = []
     else:
         need(cmp["kind"] == "observation", f"{ctx}: unknown kind {cmp['kind']}")
-        need(cmp["status"] == "proposed" or cmp.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+        check_status(cmp, ctx)
         need((ROOT / cmp["check"]).is_file(), f"{ctx}: check {cmp['check']} not found")
         locator(cmp["source"], ctx)
         need(len({e["id"] for e in cmp["examples"]}) == len(cmp["examples"]) == 2, f"{ctx}: needs two distinct examples")
@@ -832,7 +869,7 @@ def build(data_dir=None, apps_dir=None):
         need(name == path.stem and name not in applications, f"{ctx}: id must match its file name")
         need(isinstance(app["order"], int) and app["order"] not in orders, f"{ctx}: order must be a distinct number")
         orders.add(app["order"])
-        need(app["status"] == "proposed" or app.get("reviewer"), f"{ctx}: only a named reviewer lifts the preview status")
+        check_status(app, ctx)
         if app["edge"] is None:
             # No live relation: nothing may pretend otherwise.
             need(not any({e["a"], e["b"]} == set(app["display"]) for e in edges.values()), f"{ctx}: a relation between its ends exists and must be named")

@@ -830,7 +830,7 @@
    "signature": "docs/review/visualization/VI02_SIGNATURES.md",
    "check": "scripts/check_square.py",
    "fixture": "docs/review/classif.json",
-   "text": "E04 classifies curves of genus one with an origin, together with their isomorphisms. So a map from Spec ℚ to E04 is the same as one such curve E over ℚ. The steps build the square that gives E back from its map: E is the pullback of the family U that E04 carries.",
+   "text": "E04 is the moduli stack of elliptic curves, written M₁,₁. An elliptic curve is a smooth projective curve of genus one with a chosen point, its origin. E04 holds these curves together with their isomorphisms. A point of E04 over ℚ is a map from Spec ℚ to E04, and such a map is the same as one elliptic curve E over ℚ. The steps build the square that gives E back from its map: E is the pullback of the family U that E04 carries.",
    "scope": {
     "key": "pointed/ℚ",
     "text": "Families of genus-one curves with an origin over schemes over ℚ. Isomorphisms keep the origin."
@@ -840,7 +840,7 @@
      "kind": "classifier",
      "record": "E04",
      "label": "E04",
-     "text": "The stack of elliptic curves with section over ℚ. It holds the curves and their isomorphisms."
+     "text": "The moduli stack of elliptic curves, taken over ℚ. An elliptic curve is a smooth projective curve of genus one with an origin. The stack holds the curves and their isomorphisms."
     },
     "pointed-elliptic": {
      "kind": "problem",
@@ -850,7 +850,7 @@
     "SpecQ": {
      "kind": "test-scheme",
      "label": "Spec ℚ",
-     "text": "The base of E, a single point. A family over it is one curve over ℚ."
+     "text": "The base of E, a single point. A family over it is one curve over its field."
     },
     "E01": {
      "kind": "pointed-family",
@@ -860,8 +860,8 @@
     },
     "SN02": {
      "kind": "notion",
-     "label": "isomorphism that keeps the origin",
-     "text": "Isomorphism of curves with an origin over ℚ. Equal invariants do not suffice."
+     "label": "the rule that isomorphisms keep the origin",
+     "text": "The comparison has to be an isomorphism over ℚ that carries origin to origin. Equal invariants do not suffice."
     },
     "U/M": {
      "kind": "universal-family",
@@ -994,11 +994,11 @@
     },
     "W": {
      "label": "W",
-     "text": "equations y² = x³ + ax + b"
+     "text": "equations y² = x³ + ax + b, discriminant not 0"
     },
     "line": {
      "label": "j-line",
-     "text": "one number for each curve"
+     "text": "one number j, shared by all twists of a curve"
     }
    },
    "arrows": [
@@ -1248,19 +1248,22 @@
    "stops": [
     {
      "id": "tether",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "tether",
      "short": "the line",
      "label": "A line for the reader",
      "claims": [
       "CLM-0077"
      ],
-     "says": "The line from E04 to E01 is for finding your way. The map of mathematics runs from Spec ℚ to E04: a curve E over ℚ with an origin is the same as one such map.",
+     "cites": [
+      "CLM-0066"
+     ],
+     "says": "E01 is the entry of the curve E in this atlas, and E04 is the entry of the classifier. The dashed line between the two entries is for finding your way. The mathematical map runs from Spec ℚ to E04: a curve E over ℚ with an origin is the same as one such map.",
      "limit": "How E comes back from its map is what the next five steps build."
     },
     {
      "id": "universal",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "square",
      "step": "universal",
      "short": "family U",
@@ -1269,11 +1272,11 @@
       "CLM-0333"
      ],
      "says": "E04 carries a family of curves, U. A point of U is a curve with an origin and one more point x on it. The map from U to E04 forgets x. The marked section e takes the origin itself for x.",
-     "limit": "The picture shows four of these curves over named points of E04. U is a stack like E04, and the space between the curves says nothing.",
+     "limit": "The picture shows the curves over four points of E04. They are E, the curve E′ with the equation y² = x³ − 4x, and the curves y² = x³ + 1 and y² = x³ − x + 1. The loops are the real points of each curve, in a plane that is bent so that the origin at infinity can be seen. Two loops can belong to one curve. U is a stack like E04, and the space between the curves says nothing.",
      "path": {
-      "same": "The curves with their origins, and the isomorphisms between them.",
+      "same": "The curves with their origins.",
       "forgot": "Nothing. Each curve gets one more point x.",
-      "back": "Forgetting x. This is the map from U to E04.",
+      "back": "None. The map from U to E04 forgets x.",
       "chips": [
        [
         "S",
@@ -1305,7 +1308,7 @@
     },
     {
      "id": "classify",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "square",
      "step": "classify",
      "short": "map f_E",
@@ -1313,12 +1316,15 @@
      "claims": [
       "CLM-0077"
      ],
+     "cites": [
+      "CLM-0066"
+     ],
      "says": "E with its origin O is a family over Spec ℚ. So it gives a map f_E from Spec ℚ to E04. An isomorphism of curves that keeps the origins is an isomorphism of their maps.",
-     "limit": "The map starts at the base of the family and ends at the classifier. No map runs from E04 to the one curve E.",
+     "limit": "The map starts at the base of the family and ends at the classifier. The square uses no map from E04 to E.",
      "path": {
-      "same": "The curve with its origin and all its automorphisms, now as a map.",
+      "same": "The curve with its origin and the automorphisms that keep the origin, now as a map.",
       "forgot": "The equation. Isomorphic curves have isomorphic maps.",
-      "back": "The pullback of U along f_E, which the next steps build.",
+      "back": "None. The pullback of U along f_E gives E back, up to an isomorphism that keeps the origin.",
       "chips": [
        [
         "S",
@@ -1328,7 +1334,7 @@
        [
         "Sy",
         "kept",
-        "automorphisms of E are those of f_E"
+        "automorphisms of E that keep O are those of f_E"
        ],
        [
         "D",
@@ -1343,14 +1349,14 @@
        [
         "R",
         "changed",
-        "they return with the pullback"
+        "the realizations of E return with the pullback"
        ]
       ]
      }
     },
     {
      "id": "restrict",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "square",
      "step": "restrict",
      "short": "pullback P",
@@ -1358,12 +1364,12 @@
      "claims": [
       "CLM-0334"
      ],
-     "says": "P is what lies over f_E in U. A point of P over a test scheme T is a curve F with an origin, an isomorphism φ from F to E over T, and a point x of F. The section e pulls back to the marked point f*e.",
-     "limit": "φ belongs to the point. Without it x and −x would count as one point, because −1 is an isomorphism from E to itself.",
+     "says": "P is what lies over f_E in U. Let T be any scheme over ℚ. A point of P over T is a triple (F, φ, x): a curve F over T with an origin, an isomorphism φ over T from F to E that keeps the origins, and a point x of F. The section e pulls back to the marked point of P, written f*e.",
+     "limit": "Two triples are the same point when an isomorphism of the curves carries one to the other. φ is part of the triple, and the double arrow stands for it. Without φ, x and −x would be one point, because −1 is an isomorphism from E to itself.",
      "path": {
       "same": "The curve that lies over f_E, with its marked point.",
       "forgot": "The curves of U that lie elsewhere.",
-      "back": "The map from P to U puts the curve back into the family.",
+      "back": "The family U and the map from P to U. P alone is one curve.",
       "chips": [
        [
         "S",
@@ -1395,20 +1401,23 @@
     },
     {
      "id": "identify",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "square",
      "step": "identify",
      "short": "comparison α",
-     "label": "E is the pullback",
+     "label": "Compare E with the pullback",
      "claims": [
       "CLM-0335"
+     ],
+     "cites": [
+      "CLM-0353"
      ],
      "says": "α sends a point x of E to the triple (E, id, x). It is an isomorphism from E to P over ℚ, and it carries the origin O to f*e. Its inverse sends (F, φ, x) to φ(x).",
      "limit": "α is part of the data. There are other isomorphisms from E to P, and the square uses this one.",
      "path": {
-      "same": "The curve, its origin and its points over every test scheme.",
+      "same": "The curve, its origin and its points over every scheme T over ℚ.",
       "forgot": "Nothing, because α has an inverse.",
-      "back": "(F, φ, x) ↦ φ(x).",
+      "back": "None. The inverse of α sends (F, φ, x) to φ(x).",
       "chips": [
        [
         "S",
@@ -1440,7 +1449,7 @@
     },
     {
      "id": "square",
-     "group": "the square",
+     "group": "how it is built",
      "picture": "square",
      "step": "square",
      "short": "the square",
@@ -1448,12 +1457,12 @@
      "claims": [
       "CLM-0336"
      ],
-     "says": "Two ways lead from E to E04: down to Spec ℚ and along f_E, or over to U and down. Both send a point x over T to the curve E over T. The 2-cell ⇒ is this agreement. Because α is an isomorphism, the square is cartesian: E is the pullback of U along f_E.",
+     "says": "Two ways lead from E to E04: down to Spec ℚ and along f_E, or over to U and down. Both send a point x over T to the curve E over T. The double arrow in the middle, the 2-cell, stands for this agreement. Because α is an isomorphism, the square is cartesian: E is the pullback of U along f_E.",
      "limit": "Agreement alone is weaker. The last of the five changes gives a square that commutes and is not cartesian.",
      "path": {
       "same": "E with its origin, its base and its points.",
       "forgot": "Nothing. The 2-cell and α stay part of the square.",
-      "back": "The square contains E, U and f_E, so each can be read off.",
+      "back": "None. The square contains E, U and f_E.",
       "chips": [
        [
         "S",
@@ -1494,7 +1503,7 @@
       "CLM-0334",
       "CLM-0335"
      ],
-     "says": "The origin appears three times: O on E, f*e on P and e on U. Pulling e back along f_E gives f*e, and α carries O there. Select one of the three marks and all of them light up.",
+     "says": "The origin appears three times: O on E, f*e on P and e on U. Pulling e back along f_E gives f*e. α carries O to f*e, and the map from P to U carries f*e to e.",
      "limit": "When one mark moves alone, the comparison fails. One of the five changes shows this."
     },
     {
@@ -1514,12 +1523,12 @@
       "CLM-0067",
       "CLM-0090"
      ],
-     "says": "U, E04 and the j-line are three different things. U has curves with a point. E04 has curves and their isomorphisms. The j-line has one number for each curve. E and E′: y² = x³ − 4x are two points of E04 over ℚ, because no isomorphism over ℚ keeps their origins. Both lie over j = 1728.",
-     "limit": "The j-line forgets automorphisms and does not tell rational twists apart. The number 1728 alone does not say which curve was meant.",
+     "says": "U, E04 and the j-line are three different things. U has curves with a point. E04 has curves and their isomorphisms. The j-line has one number j for a curve and all its twists. E and the curve E′ with the equation y² = x³ − 4x are two points of E04 over ℚ, because they are not isomorphic over ℚ. Both lie over j = 1728.",
+     "limit": "The j-line forgets automorphisms and does not tell rational twists apart, that is, curves over ℚ that become isomorphic over a larger field. The number 1728 alone does not say which curve was meant.",
      "path": {
       "same": "The number j. It tells curves apart after ℚ is replaced by an algebraic closure.",
       "forgot": "Automorphisms, and which form over ℚ was meant.",
-      "back": "No map. The number 1728 belongs to E, to E′ and to others.",
+      "back": "A curve over ℚ with this j. For j = 1728 that is the number a in y² = x³ + ax, up to rational fourth powers.",
       "chips": [
        [
         "S",
@@ -1529,7 +1538,7 @@
        [
         "Sy",
         "lost",
-        "automorphisms, already the map −1"
+        "automorphisms, even the map −1 that every curve has"
        ],
        [
         "D",
@@ -1544,7 +1553,7 @@
        [
         "R",
         "lost",
-        "no curve comes with the number"
+        "the number does not choose a curve"
        ]
       ]
      }
@@ -1562,8 +1571,8 @@
      "cites": [
       "CLM-0335"
      ],
-     "says": "The chart W holds the equations y² = x³ + ax + b, and E is y² = x³ − x. The point (−16, 0) of W lies over f_E. It gives P the equation y² = x³ − 16x. The comparison α is (x, y) ↦ (4x, 8y), and its inverse is (x, y) ↦ (x/4, y/8).",
-     "limit": "This checks one representative on one chart. The general statement for all test schemes also needs naturality and descent, and no calculation with one curve shows them."
+     "says": "A point (a, b) of the chart W stands for the equation y² = x³ + ax + b, whose discriminant is not 0. E is y² = x³ − x, the point (−1, 0). For every rational u ≠ 0 the point (−u⁴, 0) gives E in other coordinates, so it lies over f_E. The picture takes u = 2: the point (−16, 0) gives P the equation y² = x³ − 16x. The comparison α is (x, y) ↦ (4x, 8y), and its inverse is (x, y) ↦ (x/4, y/8).",
+     "limit": "This checks one representative on one chart. The general statement for all schemes T over ℚ also needs naturality and descent, and no calculation with one curve shows them."
     },
     {
      "id": "extend",
@@ -1572,13 +1581,21 @@
      "short": "larger field",
      "label": "The same over a larger field",
      "claims": [
+      "CLM-0317",
       "CLM-0353"
      ],
-     "cites": [
-      "CLM-0317"
-     ],
-     "says": "Replace ℚ by ℚ(√2). Scaling first and extending afterwards gives the point (−16, 0) of the chart. Extending first and scaling afterwards gives the same point. So α fits this change of the base.",
-     "limit": "One extension is one test. Over ℚ(√2) more curves become isomorphic: the scale √2 leads from E to E′. The square of E still needs a named comparison."
+     "shows": {
+      "labels": {
+       "SpecQ": "Spec ℚ(√2)"
+      },
+      "arrows": {
+       "over": {
+        "text": "E with the same equation, now over ℚ(√2)."
+       }
+      }
+     },
+     "says": "Replace ℚ by ℚ(√2). Scaling by u = 2 carries the point (−1, 0) of the chart W to (−16, 0). Scaling first and extending afterwards gives the same point as extending first and scaling afterwards. So α fits this change of the base.",
+     "limit": "One extension is one test. Over ℚ(√2) the points E and E′ are isomorphic: the scale √2 leads from one to the other. The square of E still needs a named comparison."
     },
     {
      "id": "reversed",
@@ -1589,13 +1606,22 @@
       "arrow": "f"
      },
      "breaks": "classify",
+     "shows": {
+      "arrows": {
+       "classify": {
+        "from": "E04",
+        "to": "SpecQ",
+        "text": "The one map from E04 to Spec ℚ. It is the same for every curve."
+       }
+      }
+     },
      "short": "arrow reversed",
      "label": "Reverse the classifying map",
      "claims": [
       "CLM-0077"
      ],
      "says": "Let f_E run from E04 to Spec ℚ. Over ℚ there is one such map, and it is the same for every curve. The map from U and this one now end in different places, so there is nothing to pull back, and the later steps fall away.",
-     "limit": "The line from E04 to E01 runs in this direction. So it counts as navigation only.",
+     "limit": "A map from Spec ℚ to E04 chooses one curve over ℚ. The map from E04 to Spec ℚ chooses none. The dashed line between the entries E04 and E01 stands for neither of the two.",
      "fails": "direction"
     },
     {
@@ -1619,8 +1645,8 @@
      "cites": [
       "CLM-0347"
      ],
-     "says": "Mark (0, 0) on E in the place of O and keep α. The map (x, y) ↦ (4x, 8y) sends (0, 0) to (0, 0), and f*e is the point at infinity. So α no longer carries mark to mark, and the comparison fails.",
-     "limit": "Another comparison repairs this: first the translation that carries (0, 0) to O, then α. It has to be given as well.",
+     "says": "Mark (0, 0) on E in the place of O and keep α. The map (x, y) ↦ (4x, 8y) sends (0, 0) to (0, 0), and f*e is the point at infinity. So α no longer carries mark to mark.",
+     "limit": "f_E stays the same up to an isomorphism, because the translation by (0, 0) carries the new mark to O. This translation followed by α is another comparison and repairs the step. That comparison has to be given as well.",
      "fails": "origin"
     },
     {
@@ -1634,7 +1660,15 @@
        0
       ]
      },
-     "breaks": "identify",
+     "breaks": "restrict",
+     "shows": {
+      "arrows": {
+       "lift": {
+        "label": "(−4, 0)",
+        "text": "A point of the chart that lies over the map of E′."
+       }
+      }
+     },
      "short": "equal j only",
      "label": "Rely on equal j",
      "claims": [
@@ -1646,7 +1680,7 @@
       "CLM-0317",
       "CLM-0352"
      ],
-     "says": "Take (−4, 0) as the point of the chart. P becomes y² = x³ − 4x, which has j = 1728 like E. An isomorphism over ℚ that keeps the origins would need u⁴ = 4, and no rational u satisfies this. Equal j does not close the square.",
+     "says": "Take (−4, 0) as the lift of f_E. Its curve y² = x³ − 4x has j = 1728 like E. The lifts of f_E are the points (−u⁴, 0) with a rational u ≠ 0, and u⁴ = 4 has no rational solution. So (−4, 0) does not lie over f_E, and its curve is not isomorphic to P over ℚ. Equal j does not close the square.",
      "limit": "The point (−4, 0) lies over the map of another curve, E′. After an extension to ℚ(√2) the scale √2 works.",
      "fails": "scale"
     },
@@ -1659,13 +1693,20 @@
       "term": "alpha"
      },
      "breaks": "square",
+     "shows": {
+      "arrows": {
+       "square": {
+        "label": ""
+       }
+      }
+     },
      "short": "no comparison",
      "label": "Leave out the comparison",
      "claims": [
       "CLM-0336",
       "CLM-0353"
      ],
-     "says": "E and P stand next to each other, and nothing says which point goes where. The last step has an empty input. Over ℚ two isomorphisms keep the origins, (x, y) ↦ (4x, 8y) and (x, y) ↦ (4x, −8y), so a choice is missing.",
+     "says": "E and P stand next to each other, and nothing says which point goes where. The map from E to U is α followed by the map from P to U, so it is missing as well. Over ℚ two isomorphisms from E to P keep the origins, (x, y) ↦ (4x, 8y) and (x, y) ↦ (4x, −8y), so a choice is missing.",
      "limit": "To know that some isomorphism exists is less than to have one.",
      "fails": "input"
     },
@@ -1678,6 +1719,18 @@
       "map": "double"
      },
      "breaks": "identify",
+     "shows": {
+      "arrows": {
+       "square": {
+        "label": "x ↦ (E, 2x)",
+        "text": "The map that takes the place of x ↦ (E, x). The two ways to E04 still agree."
+       },
+       "identify": {
+        "label": "x ↦ α(2x)",
+        "text": "The map from E to P that this square defines. A point x goes to (E, id, 2x)."
+       }
+      }
+     },
      "short": "only commutes",
      "label": "A square that only commutes",
      "claims": [
@@ -1686,7 +1739,7 @@
      "cites": [
       "CLM-0346"
      ],
-     "says": "Let the map from E to U send x to the curve E with the point 2x. Both ways from E to E04 still agree, and O still goes to e. The square commutes. But the map from E to P that it defines is multiplication by 2. It sends all four rational points of E to f*e and has no inverse.",
+     "says": "Let the map from E to U send x to the curve E with the point 2x. Both ways from E to E04 still agree, and O still goes to e. The square commutes. But the map from E to P that it defines sends x to α(2x). On y² = x³ − x all four rational points x have 2x = O, so they all go to f*e, and the map has no inverse.",
      "limit": "A square that commutes gives a map from E to P. The square is cartesian when this map is an isomorphism.",
      "fails": "inverse"
     }

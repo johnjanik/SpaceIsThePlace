@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = "docs/review/classif.json"
 O = [0, 1, 0]                                   # the point at infinity, in projective coordinates
+MEMBERS = ((-1, 0), (-4, 0), (0, 1), (-1, 1))   # the curves of the family that the picture shows
 
 
 def script(name):
@@ -117,8 +118,8 @@ def names(w):
     return {
         "source": w["source"]["equation"], "sourcePoint": point(w["source"]["at"]),
         "lift": w["lift"]["equation"], "liftPoint": point(w["lift"]["at"]),
-        "twist": w["twist"]["equation"], "twistPoint": point(w["twist"]["at"]), "needs": w["twist"]["needs"],
-        "map": w["map"], "inverse": w["inverse"], "second": w["second"], "field": w["field"], "j": w["source"]["j"],
+        "twist": w["twist"]["equation"], "third": equation(*MEMBERS[2]), "fourth": equation(*MEMBERS[3]), "twistPoint": point(w["twist"]["at"]), "needs": w["twist"]["needs"],
+        "map": w["map"], "inverse": w["inverse"], "second": w["second"], "scale": signed(w["scale"]), "field": w["field"], "j": w["source"]["j"],
     }
 
 
@@ -129,8 +130,9 @@ def fourth_power(q):
 
 
 # ---------- the changes that break a step ----------
-# What scripts/check_classif.py reports, the step it is about and a word for the failure.
-FAILS = {"classify": ("classify", "direction"), "section": ("identify", "origin"), "cubic": ("identify", "scale"), "square": ("square", "input")}
+# What scripts/check_classif.py reports, the step it is about and a word for the failure. The script meets a wrong lift
+# when it compares the curves. A point of the chart lies over f exactly when that comparison works, so the pullback fails first.
+FAILS = {"classify": ("classify", "direction"), "section": ("identify", "origin"), "cubic": ("restrict", "scale"), "square": ("square", "input")}
 
 
 def breaks(change, packet=None):
@@ -196,7 +198,7 @@ def main():
     check(classif.delta(0, 0) == classif.delta(-3, 2) == 0, "the chart leaves out the cusp and the nodes")
 
     # The four curves of the picture, and what the j-line does with them.
-    seen = [curve(*at) for at in ((-1, 0), (-4, 0), (0, 1), (-1, 1))]
+    seen = [curve(*at) for at in MEMBERS]
     check([c["j"] for c in seen] == ["1728", "1728", "0", "−6912/23"], "the j-invariants of the drawn curves")
     check(w["twist"] == {**seen[1], "needs": "u⁴ = 4", "map": "(x, y) ↦ (2x, 2√2 y)"} and not fourth_power(4), "the second curve with j = 1728 needs u⁴ = 4")
     # A rational p/q with p⁴ = 4q⁴ would have an even number of factors 2 on one side of 4 = 2² and a multiple of four on the other.
@@ -204,7 +206,7 @@ def main():
 
     # Five changes, each with the step that it breaks.
     want = [({"kind": "reverse", "arrow": "f"}, ("classify", "direction")), ({"kind": "origin", "point": [0, 0]}, ("identify", "origin")),
-            ({"kind": "lift", "at": [-4, 0]}, ("identify", "scale")), ({"kind": "omit", "term": "alpha"}, ("square", "input")),
+            ({"kind": "lift", "at": [-4, 0]}, ("restrict", "scale")), ({"kind": "omit", "term": "alpha"}, ("square", "input")),
             ({"kind": "map", "map": "double"}, ("identify", "inverse")), ({"kind": "lift", "at": [-81, 0]}, (None, ""))]
     for change, result in want:
         check(breaks(change) == result, f"the change {change['kind']} breaks {result[0]}")

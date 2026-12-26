@@ -63,7 +63,7 @@ On the E01 card press **What kind of object is E?**. The scaffold makes room for
 
 ## What a point of the classifier means
 
-Select E04 and press **What does a point of the classifier mean?**, or follow the light red line between E04 and E01. That line is for the reader. The map behind it runs from Spec ℚ to E04. Six steps build a square from this map: the family U that E04 carries, the map f_E that belongs to E, the pullback P, the comparison α that keeps the origin, and the square that gives E back. Four steps look closer, at the three marks of the origin, at the j-line, at one example in numbers and at a larger field. The last five change one thing each, and the picture shows which step breaks and why. Equal j is one of them, and it closes no square. **Walk it as a route** shows the five steps with everything that goes in and comes out.
+Select E04 and press **What does a point of the classifier mean?**, or follow the light red line between E04 and E01. That line is for the reader. The map behind it runs from Spec ℚ to E04. The first step explains the line. The next five build a square from this map: the family U that E04 carries, the map f_E that belongs to E, the pullback P, the comparison α that keeps the origin, and the square that gives E back. Four steps look closer, at the three marks of the origin, at the j-line, at one example in numbers and at a larger field. The last five change one thing each, and the picture shows which step breaks and why. Equal j is one of them, and it closes no square. **Walk it as a route** shows the five steps with everything that goes in and comes out.
 
     http://localhost:8082/#anchor=E04&compare=classifier&observe=tether
     http://localhost:8082/#anchor=E04&focus=E01&compare=classifier&observe=square

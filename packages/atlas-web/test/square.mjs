@@ -59,39 +59,45 @@ ok(await page.$eval('#secLegend', (e) => e.style.display) === 'none', 'the legen
 
 /* Five steps. Each needs what the ones before it have built. */
 const built = {
-  universal: ['U', 'E04, curves with an origin → U', 'over,universal'],
-  classify: ['E04', 'Spec ℚ, E04, E → fE', 'over,universal,classify'],
-  restrict: ['P', 'fE, U → P', 'over,universal,classify,restrict,second'],
-  identify: ['P', 'E, P, isomorphism that keeps the origin → α', 'over,universal,classify,restrict,second,identify'],
-  square: ['P', 'fE, U, E, P, α → the square', 'over,universal,classify,restrict,second,identify,square'],
+  universal: ['U', 'needs E04, curves with an origin · gives U', 'over,universal'],
+  classify: ['E04', 'needs Spec ℚ, E04, E · gives fE', 'over,universal,classify'],
+  restrict: ['P', 'needs fE, U · gives P', 'over,universal,classify,restrict,second'],
+  identify: ['P', 'needs E, P, the rule that isomorphisms keep the origin · gives α', 'over,universal,classify,restrict,second,identify'],
+  square: ['P', 'needs fE, U, E, P, α · gives the square', 'over,universal,classify,restrict,second,identify,square'],
 };
 for (const [i, stop] of STEPS.entries()) {
   const s = await see(page, stop);
   const [corner, flow, arrows] = built[stop];
   ok(s.drawn.nodes[corner] === 'ok' && s.drawn.nodes.P === (i < 2 ? 'ahead' : 'ok') && drawn(s, 'whole') === arrows && !s.drawn.tether, `${stop}: its arrows are added, and what comes later is still empty`, [s.drawn.nodes, drawn(s, 'whole')]);
   ok(states(s) === FIVE(i + 1) && s.steps[i].now && s.steps.filter((x) => x.now).length === 1 && s.said === flow && s.steps[i].text.includes(flow), `${stop}: the card names what goes in and what comes out`, [states(s), s.said]);
-  ok(s.asks === 3 && s.chips === 5, `${stop}: three answers and five principles`, [s.asks, s.chips]);
+  ok(s.asks === 3 && s.chips === 5 && !s.text.includes('f_E'), `${stop}: three answers and five principles, and f has a lowered letter everywhere`, [s.asks, s.chips]);
 }
 const whole = await now(page);
+await page.focus('#insp details[data-key="arrows"] summary');
+await page.keyboard.press(']');
+ok(await page.evaluate(() => document.activeElement.closest('details')?.dataset.key) === 'arrows', 'the next step keeps a keyboard reader at The picture in words');
+await see(page, 'square');
 ok(drawn(whole, 'whole', 'blue') === 'over,classify' && drawn(whole, 'whole', 'teal') === 'universal,square' && j(whole.drawn.ends) === j(['E']), 'two ways lead from E to E04, and both end at the point E', [drawn(whole, 'whole', 'blue'), drawn(whole, 'whole', 'teal'), whole.drawn.ends]);
 ok(whole.drawn.cell === 'cartesian' && whole.drawn.notes.includes('cartesian'), 'the square is cartesian');
-ok(/The picture in words/.test(whole.text) && await page.$$eval('#insp details[data-key="arrows"] li', (l) => l.length) === 10, 'every arrow is also a sentence');
+const sentences = () => page.$$eval('#insp details[data-key="arrows"] li b', (l) => l.map((e) => e.textContent));
+ok(/The square in words/.test(whole.text) && (await sentences()).length === whole.drawn.arrows.length && whole.drawn.arrows.length === 7, 'every arrow of the picture is also a sentence, and no other', await sentences());
+ok(/A right angle at P and at E marks a pullback\.The double arrow joins the two ways from E to E04\. They agree\./.test(whole.text) && whole.drawn.notes.some((n) => /right angle: a pullback · double arrow: the two ways agree/.test(n)), 'the two signs in the square are explained in the card and below the picture', whole.drawn.notes);
 
 /* The origin, one mark in three places. */
 await clickAt(page, 'dot:e');
 const mark = await now(page);
-ok(mark.observe === 'origin' && j(mark.drawn.marks) === j([['E01', 'O'], ['P', 'f*e'], ['U', 'e']].map(([on, label]) => ({ on, label, lit: true }))) && mark.said === 'O ↦ f*e ↦ e', 'one mark on the stage lights all three', [mark.observe, mark.drawn.marks]);
+ok(mark.observe === 'origin' && j(mark.drawn.marks) === j([['E01', 'O'], ['P', 'f*e'], ['U', 'e']].map(([on, label]) => ({ on, label, lit: true }))) && mark.said === 'O ↦ f*e ↦ e over E', 'one mark on the stage lights all three', [mark.observe, mark.drawn.marks]);
 /* The family, the classifier and the line of numbers. */
 await clickAt(page, 'dot:E04');
 const three = await now(page);
-ok(three.observe === 'coarse' && three.said === 'E and E′: two points of E04, one number' && ['curves with an origin and a point', 'curves with an origin', 'one number for each curve', '1728'].every((n) => three.drawn.notes.includes(n)), 'family, classifier and j-line are three things, and two curves share one number', [three.observe, three.drawn.notes]);
+ok(three.observe === 'coarse' && three.said === 'E and E′: two points of E04 over ℚ, one number' && ['curves with an origin and a point', 'curves with an origin', 'j-line: one number j, shared by all twists of a curve', '1728', '0', '−6912/23'].every((n) => three.drawn.notes.includes(n)), 'family, classifier and j-line are three things, and two curves share one number', [three.observe, three.drawn.notes]);
 
 /* The example, drawn and written from the calculation. */
 const eg = await see(page, 'example');
 ok(eg.drawn.equation === 'y² = x³ − 16x' && j(eg.drawn.chart) === j(['(−1, 0)', '(−16, 0)']) && j(eg.drawn.ladder) === j([['O', 'O'], ['(0, 0)', '(0, 0)'], ['(1, 0)', '(4, 0)'], ['(−1, 0)', '(−4, 0)']]), 'in numbers: the point of the chart, its equation, and where four points go', [eg.drawn.equation, eg.drawn.chart, eg.drawn.ladder]);
 ok(['(x, y) ↦ (4x, 8y)', '(x, y) ↦ (x/4, y/8)', '262144'].every((n) => eg.text.includes(n)) && /naturality and descent/.test(eg.text), 'the card gives the inverse, and says what one chart does not show');
 const wide = await see(page, 'extend');
-ok(wide.said === 'both orders give (−16, 0)' && wide.drawn.notes.includes('Spec ℚ(√2)') && /scale, then extend\(−16, 0\)extend, then scale\(−16, 0\)/.test(wide.text), 'over a larger field both orders give the same point', wide.said);
+ok(wide.said === 'both orders give (−16, 0)' && ['Spec ℚ(√2)', '√2'].every((n) => wide.drawn.notes.includes(n)) && (await sentences())[0] === 'E → Spec ℚ(√2)' && /scale, then extend\(−16, 0\)extend, then scale\(−16, 0\)/.test(wide.text), 'over a larger field both orders give the same point', wide.said);
 ok(!/formally|proof assistant|verified|proved/i.test(whole.text + eg.text + wide.text), 'nothing claims a formal proof');
 await page.close();
 }
@@ -116,7 +122,7 @@ const pose = (await now(page)).pose;
 await page.focus('#viewScaffold');
 await page.keyboard.press(']');
 const kb = await now(page);
-ok(kb.observe === 'restrict' && /Pull the family back/.test(kb.live) && /f_E, U give P\./.test(kb.live) && same(kb.pose, pose), 'the bracket keys step, the step is announced, the camera stays', kb.live.slice(0, 120));
+ok(kb.observe === 'restrict' && /Pull the family back/.test(kb.live) && /This step needs f E and U\. It gives P\./.test(kb.live) && !kb.live.includes('_') && same(kb.pose, pose), 'the bracket keys step, the step is announced, the camera stays', kb.live.slice(0, 120));
 
 /* Return. The line is there again, exactly as it was left. */
 await page.dblclick('[data-act="return"]');
@@ -136,7 +142,7 @@ const W = 'waits', H = 'holds', F = 'fails';
 const cases = {
   reversed: { at: 1, states: [H, F, W, W, W], why: /has to start at Spec ℚ and end at E04/, look: ['classify', 'whole'] },
   'other-origin': { at: 3, states: [H, H, H, F, W], why: /α sends \(0, 0\) to \(0, 0\), and the marked point of P is the point at infinity/ },
-  'same-j': { at: 3, states: [H, H, H, F, W], why: /u⁴ = 4 has no rational solution/, look: ['identify', 'cut'] },
+  'same-j': { at: 2, states: [H, H, F, W, W], why: /u⁴ = 4 has no rational solution, so \(−4, 0\) does not lie over f_?E/, look: ['restrict,second', 'cut'] },
   'no-comparison': { at: 4, states: [H, H, H, 'left out', F], why: /α is missing/, look: ['square', 'cut'] },
   doubling: { at: 3, states: [H, H, H, F, W], why: /x ↦ 2x sends 4 rational points to O, so it has no inverse/ },
 };
@@ -149,10 +155,10 @@ for (const stop of BREAKS) {
 }
 const { reversed, 'other-origin': moved, 'same-j': equal, 'no-comparison': none, doubling } = seen;
 const f = reversed.drawn.arrows.find((a) => a.id === 'classify');
-ok(f.from[0] > f.to[0] && reversed.drawn.nodes.P === 'waiting' && drawn(reversed, 'waiting') === 'restrict,second,identify,square' && reversed.drawn.notes.includes('needs f_E'), 'reversed: the arrow points the other way, P is empty, and four arrows wait', [f, drawn(reversed, 'waiting')]);
-ok(moved.drawn.ladder.length === 4 && j(moved.drawn.marks.map((m) => m.on)) === j(['E01', 'P', 'U']) && /on E\(0, 0\)on PO/.test(moved.text), 'other origin: the mark of E no longer goes to the mark of P', moved.drawn.marks);
-ok(equal.drawn.equation === 'y² = x³ − 4x' && j(equal.drawn.ends) === j(['E', 'Et']) && equal.drawn.cell === 'none' && /1728/.test(equal.text) && /over ℚneeds u⁴ = 4, so there is none/.test(equal.text), 'equal j: P is another curve, and the two maps end at different points', [equal.drawn.equation, equal.drawn.ends]);
-ok(none.drawn.notes.includes('?') && drawn(none, 'none') === 'identify' && /the other\(x, y\) ↦ \(4x, −8y\)/.test(none.text), 'no comparison: a question mark in its place, and two candidates in the card', [none.drawn.notes, drawn(none, 'none')]);
+ok(f.from[0] > f.to[0] && reversed.drawn.nodes.P === 'waiting' && drawn(reversed, 'waiting') === 'restrict,second,identify,square' && reversed.drawn.notes.includes('needs f_E') && reversed.drawn.ends.length === 0 && /E04 → Spec ℚ f_?E\s*The one map from E04 to Spec ℚ/.test(reversed.text), 'reversed: the arrow points the other way and to no curve, P is empty, and four arrows wait', [f, drawn(reversed, 'waiting'), reversed.drawn.ends]);
+ok(moved.drawn.ladder.length === 4 && j(moved.drawn.marks.map((m) => m.on)) === j(['E01', 'P', 'U']) && moved.drawn.marks[0].label === '(0, 0)' && moved.drawn.notes.includes('O') && /on E\(0, 0\)on Pf\*e, the point at infinity/.test(moved.text), 'other origin: the mark of E no longer goes to the mark of P, and O is still a point', moved.drawn.marks);
+ok(equal.drawn.equation === 'y² = x³ − 4x' && j(equal.drawn.ends) === j(['E', 'Et']) && equal.drawn.cell === 'none' && /1728/.test(equal.text) && equal.drawn.nodes.P === 'broken' && equal.drawn.notes.includes('no lift of f_E') && /An isomorphism from E to E′ that keeps the originsover ℚneeds u⁴ = 4, so there is none/.test(equal.text), 'equal j: the point leads to another curve, and P stays empty', [equal.drawn.equation, equal.drawn.ends, equal.drawn.nodes]);
+ok(none.drawn.notes.includes('?') && !none.drawn.notes.includes('x ↦ (E, x)') && drawn(none, 'none') === 'identify' && /the other\(x, y\) ↦ \(4x, −8y\)/.test(none.text), 'no comparison: a question mark in its place, and two candidates in the card', [none.drawn.notes, drawn(none, 'none')]);
 ok(doubling.drawn.cell === 'commutes' && doubling.drawn.notes.includes('commutes') && doubling.drawn.ladder.every(([, to]) => to === 'O') && drawn(doubling, 'whole', 'teal') === 'universal,square' && doubling.drawn.notes.includes('x ↦ (E, 2x)'), 'only commutes: the two ways agree, and four points fall on one', [doubling.drawn.cell, doubling.drawn.ladder]);
 ok(states(await see(page, 'square')) === FIVE(5), 'and without a change all five steps hold again');
 await page.close();
@@ -172,6 +178,8 @@ ok(j(await cut('reversed')) === j(['f restrict,f square', 'ok,broken,waiting,wai
 ok(j(await cut('no-comparison')) === j(['alpha square', 'ok,ok,ok,omitted,broken']), 'without a comparison one input of the square is missing', await cut('no-comparison'));
 await see(page, 'example');
 ok(j((await now(page)).graph.stations.map((x) => x.text)) === j(['gives U', 'y² = x³ − x', 'y² = x³ − 16x', '(x, y) ↦ (4x, 8y)', 'gives the square']), 'and each station can show its number', (await now(page)).graph.stations.map((x) => x.text));
+ok((await see(page, 'extend')).graph.notes.includes('Spec ℚ(√2)') && j(await cut('same-j')) === j(['P/S identify,P/S square', 'ok,ok,broken,waiting,waiting']), 'the base takes its new name here too, and a wrong lift gives no pullback', await cut('same-j'));
+await see(page, 'example');
 await page.click('[data-act="view:scaffold"]');
 await page.waitForFunction(() => ATLAS_APP.square());
 ok((await now(page)).observe === 'example' && (await now(page)).drawn.picture === 'chart', 'from the route to the square and the same step');
@@ -203,11 +211,18 @@ await e01.reload();
 await e01.waitForFunction(() => window.ATLAS_APP?.ready && ATLAS_APP.square());
 ok((await now(e01)).observe === 'restrict', 'a reload keeps it');
 await e01.close();
-for (const [hash, why] of [['#anchor=E04&compare=classifier&observe=nowhere', /nowhere/], ['#anchor=E02&compare=classifier', /starts at E04/], ['#view=worlds&anchor=E04&compare=classifier', /opens in/]]) {
+for (const [hash, why] of [['#anchor=E04&compare=classifier&observe=nowhere', /nowhere/], ['#anchor=E02&compare=classifier', /starts at E04/], ['#anchor=E04&observe=square', /needs the name of its comparison/], ['#view=worlds&anchor=E04&compare=classifier', /opens in/]]) {
   const bad = await open(hash);
   ok(why.test((await now(bad)).text), 'a bad link says why: ' + hash, (await now(bad)).text.slice(0, 120));
   await bad.close();
 }
+const plain = await open('#anchor=E01');
+await plain.click('[data-act^="compare:classifier"]');
+await plain.click('#viewRoute');
+await plain.selectOption('#routeSel', '');
+const after = await now(plain);
+ok(after.compare === null && after.sel === 'E01' && after.anchor === 'E01', 'the default route leaves nothing of the square behind', [after.sel, after.anchor]);
+await plain.close();
 const off = await open('#anchor=E04');
 await off.uncheck('#previewOn');
 await clickAt(off, 'arc:classif');
@@ -215,11 +230,18 @@ ok((await now(off)).compare === null && (await off.$$('[data-act^="compare:class
 await off.close();
 
 /* Accepted-only, leaks, portrait, reduced motion. */
+const twice = await open('#anchor=E04');
+const on = await twice.evaluate(() => ATLAS_APP.screenPos('arc:classif'));
+for (const clickCount of [1, 2]) { await twice.mouse.click(on[0] - 35, on[1] + 1, { clickCount }); await twice.waitForTimeout(100); }
+ok((await now(twice)).observe === 'tether', 'a double click on the line opens it at its first step', (await now(twice)).observe);
+await twice.close();
 const far = await open('#anchor=E04&compare=classifier&observe=square');
 await far.check('#acceptedOnly');
 const strict = await now(far);
 ok(strict.said === 'unavailable' && /not accepted yet/.test(strict.text) && strict.drawn.cell === 'none' && !(await far.$('#insp .why')) && strict.asks === 0 && states(strict) === Array(5).fill('unavailable').join(), 'accepted-only: the card states nothing and says why, and no step is said to fail', [strict.said, states(strict)]);
 ok(strict.drawn.arrows.every((a) => ['cut', 'waiting', 'none'].includes(a.look) && ['gray', 'quiet', 'blue', 'white'].includes(a.color)) && strict.drawn.nodes.P !== 'ok' && strict.drawn.nodes.U !== 'ok', 'accepted-only: no arrow arrives, and U and P are empty', [strict.drawn.nodes, strict.drawn.arrows]);
+const line = await see(far, 'tether');
+ok(drawn(line, 'cut') === 'over,classify' && !/the same as one such map/.test(line.text), 'accepted-only: the map that the line stands for does not arrive either', line.drawn.arrows);
 const eg = await see(far, 'example');
 ok(eg.drawn.equation === null && eg.drawn.chart === null && eg.drawn.ladder.length === 0 && !/8y/.test(eg.text.replace(/Evidence: .*/, '')), 'accepted-only: no number on the stage and none in the card', [eg.drawn.equation, eg.drawn.chart]);
 const broken = await see(far, 'reversed');

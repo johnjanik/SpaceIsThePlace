@@ -3,7 +3,7 @@
    the pullback P. Blue arrows go by way of Spec ℚ, teal ones by way of U or of
    the chart W. A step that a change breaks turns red and carries a cross, and
    whatever needed its result is an empty frame. A step without evidence is
-   gray. E04 is drawn as four named points, because no picture shows all of it. */
+   gray. E04 is drawn as four of its points, because no picture shows all of it. */
 import {
   BoxGeometry,
   BufferGeometry,
@@ -103,8 +103,8 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
   const frameM: [number, number, number, number] = [-66, -50, 434, 50];
   const frameP: [number, number, number, number] = [-78, -104, 78, 136];
   const frameW: [number, number, number, number] = [-100, -70, 100, 70];
-  /** The coordinates a and b of the chart, with the axis b = 0 through its middle. */
-  const inW = ([a, b]: [number, number]) => by(W, 68 + a * 9.1, b * 2.6, 0.004);
+  /** The point (a, b) of the chart. On these bent scales the curves without a smooth equation form two rays, and a scale u moves a point on its own ray by u². */
+  const inW = ([a, b]: [number, number]) => by(W, 68 + Math.sign(a) * Math.sqrt(Math.abs(a)) * 38, Math.cbrt(b) * 22, 0.004);
   const box = (p: Vector3, r: [number, number, number, number]) => rounded(r.map((x, i) => (i % 2 ? p.y : p.x) + x * MM) as [number, number, number, number], 0.02);
 
   const first = (f: (s: SquareSet['stops'][number]) => boolean) => set.stops.find(f)!.id;
@@ -244,18 +244,16 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
       rail.show(v.stop.id);
       const { stop, step } = v;
       const facts = v.verdict.ok;
+      const { corners, counted } = v;
       const change = stop.change?.kind;
-      const cited = [...stop.claims, ...(stop.cites ?? [])];
       const chart = pictures('chart', 'field');
-      /* Where the step speaks about equations, P is drawn by its own. */
-      const counted = facts && (cited.includes(set.worked.chart) || cited.includes(set.worked.comparison));
       const both = v.cell !== 'none' && (stop.step === 'square' || v.cell === 'commutes');
       const hue = (id: string) => (['square', 'universal', 'second', 'lift', 'chart', 'coarse'].includes(id) ? TEAL : id === 'identify' ? 0xffffff : BLUE);
       const lit = (a: SquareView['arrows'][number]) =>
         both ? ['over', 'classify', 'square', 'universal'].includes(a.id)
         : pictures('line') ? ['universal', 'coarse'].includes(a.id)
         : pictures('field') ? ['lift', 'chart'].includes(a.id)
-        : pictures('chart') ? ['lift', 'chart', 'classify', 'identify'].includes(a.id)
+        : pictures('chart') ? ['lift', 'chart', 'classify', ...(change ? [] : ['identify'])].includes(a.id)
         : pictures('origin') ? ['identify', 'second'].includes(a.id)
         : !!a.step && a.step === step?.id;
 
@@ -282,25 +280,23 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
       const own = counted ? v.lift.at : source.at;
       if (given.P === 'ok') {
         drawCurve(live, P, own, OWN, TEAL);
-        if (counted) equation = v.lift.equation;
       } else {
         live.add(outline(P, frameP, frameInk('P'), true));
-        if (given.P !== 'ahead') say(given.P === 'unavailable' ? 'not available' : v.steps.find((s) => s.output.kind === 'pointed-family')!.verdict.reason, 0.028, INK[OFF], by(P, 0, 40));
+        if (given.P !== 'ahead') say(given.P === 'unavailable' ? 'not available' : given.P === 'broken' ? `no lift of ${set.terms.f.label}` : v.steps.find((s) => s.output.kind === 'pointed-family')!.verdict.reason, 0.028, INK[OFF], by(P, 0, 40));
       }
       say(set.nodes.P.label, 0.05, given.P === 'ok' ? INK[TEAL] : INK[OFF], by(P, -58, change === 'map' ? -4 : 106), -1);
-      const wide = pictures('field') && facts;
-      say(wide ? 'Spec ' + set.worked.numbers.field : set.nodes.SpecQ.label, 0.036, '#e8eaf0', by(S, 0, -34));
+      say(corners.SpecQ.label, 0.036, '#e8eaf0', by(S, 0, -34));
 
       /* ---- the arrows ---- */
       const lift = inW(v.lift.at);
       const routes: Record<string, { c: Curve<Vector3>; name?: [Vector3, number] }> = {
-        over: { c: new QuadraticBezierCurve3(by(E, 42, -124), by(S, -175, 10), by(S, -22, 0)) },
+        over: { c: new QuadraticBezierCurve3(by(E, 52, -82), by(S, -175, 10), by(S, -22, 0)) },
         universal: { c: straight(by(U, 180, -102), by(M, 180, 56)), name: [by(M, 193, 127), 1] },
-        classify: { c: change === 'reverse' ? straight(by(M, -15, 0), by(S, 24, 0)) : straight(by(S, 24, 0), by(M, -15, 0)), name: [S.clone().add(M).multiplyScalar(0.5).add(new Vector3(0, -0.027, 0)), 0] },
+        classify: { c: change === 'reverse' ? straight(by(M, -70, 0), by(S, 24, 0)) : straight(by(S, 24, 0), by(M, -15, 0)), name: [S.clone().add(M).multiplyScalar(0.5).add(new Vector3(0, -0.027, 0)), 0] },
         restrict: { c: straight(by(P, 0, -160), by(S, 0, 22)) },
         second: { c: straight(by(P, 74, 0), by(U, -72, 0)) },
         identify: { c: straight(by(E, 78, -8), by(P, -78, 6)), name: [E.clone().add(P).multiplyScalar(0.5).add(new Vector3(0.004, 0.028, 0)), 0] },
-        square: { c: new QuadraticBezierCurve3(by(E, 60, 84), by(P, 60, 246), by(U, -13, 90)), name: [by(P, 74, 200), 0] },
+        square: { c: new QuadraticBezierCurve3(by(E, 60, 84), by(P, 60, 246), by(U, -38, 50)), name: [by(P, 74, 200), 0] },
         lift: { c: new QuadraticBezierCurve3(by(S, 15, 17), by(lift, -120, -14), by(lift, -13, -1)) },
         chart: { c: new QuadraticBezierCurve3(by(lift, 11, -7), by(dot(v.over), -52, 84), by(dot(v.over), -8, 13)), name: [by(W, 16, -92), 0] },
         coarse: { c: straight(by(M, 180, -54), by(J, 180, 9)), name: [by(J, 193, 22), 1] },
@@ -308,34 +304,35 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
       const ladders = given.P === 'ok' && facts && (stop.id === closer('chart') || change === 'origin' || change === 'map');
       for (const a of v.arrows) {
         const route = routes[a.id];
-        if (!route || (['lift', 'chart'].includes(a.id) && !(chart && facts)) || (a.id === 'coarse' && !pictures('line'))) continue;
+        if (!route || !a.drawn || (['lift', 'chart'].includes(a.id) && !facts)) continue;
         const on = lit(a);
         const wrong = a.state === 'broken';
         const look: Look =
-          a.state === 'ahead' ? (pictures('tether') && a.id === 'classify' ? 'pale' : 'none')
+          a.state === 'ahead' ? (facts ? 'pale' : 'cut')
           : a.state === 'omitted' || (a.id === 'identify' && ladders) ? 'none'
           : a.id === 'square' && v.cell === 'commutes' ? 'whole'
           : a.state === 'waiting' ? 'waiting'
           : a.state === 'unavailable' || (wrong && change !== 'reverse') ? 'cut' : 'whole';
-        /* On the pictures of the chart the long arrow over P would only be in the way. */
-        if (a.id === 'square' && (chart || pictures('line')) && look === 'whole') continue;
         const color = wrong ? RED : look === 'waiting' || look === 'cut' ? OFF : look === 'pale' ? BLUE : on ? hue(a.id) : QUIET;
         arrow(a.id, route.c, look, color, on);
         if (wrong && look === 'whole') cross(route.c.getPointAt(0.5), 11);
-        const text = change === 'map' ? a.label.replace(/(^|, )x\)?$/, (m) => m.replace('x', '2x')) : a.label;
         const seen = look !== 'none' || a.state === 'omitted';
-        if (route.name && seen && !(ladders && a.id === 'identify')) say(a.state === 'omitted' ? '?' : text, a.state === 'omitted' ? 0.09 : 0.036, a.state === 'omitted' ? '#ffe39a' : INK[color], ...route.name);
+        if (route.name && seen && !(ladders && a.id === 'identify')) say(a.state === 'omitted' ? '?' : a.label, a.state === 'omitted' ? 0.09 : 0.036, a.state === 'omitted' ? '#ffe39a' : INK[color], ...route.name);
       }
 
       /* ---- the origin in three places ---- */
       const big = pictures('origin');
       const moved = stop.change?.kind === 'origin' ? stop.change.point : null;
-      const mark = (on: string, p: Vector3, label: string, at: Vector3, align: number) => {
-        const b = ball(big ? 0.0105 : 0.0075, 0xffffff);
-        const r = ring(big ? 0.0195 : 0.0135, big ? 0.0026 : 0.0018, 0xffffff);
+      const spot = (p: Vector3, radius: number, color = 0xffffff) => {
+        const b = ball(radius, color);
         b.position.copy(p);
+        live.add(b);
+      };
+      const mark = (on: string, p: Vector3, label: string, at: Vector3, align: number) => {
+        const r = ring(big ? 0.0195 : 0.0135, big ? 0.0026 : 0.0018, 0xffffff);
+        spot(p, big ? 0.0105 : 0.0075);
         r.position.copy(p);
-        live.add(b, r);
+        live.add(r);
         say(label, big ? 0.044 : 0.036, '#ffffff', at, align);
         marks.push({ on, label, lit: big });
       };
@@ -343,19 +340,22 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
       const onP = (p: PlanePoint) => by(P, 0, 0, 0.006).add(bend(p, OWN));
       const O: PlanePoint = [Infinity, Infinity];
       const mE = onE(moved && facts ? moved : O);
-      mark('E01', mE, set.nodes.E01.mark!, by(mE, -22, moved && facts ? 0 : 14), -1);
+      if (moved && facts) {
+        /* The point at infinity is still a point of E. It is no longer the marked one. */
+        spot(onE(O), 0.006, 0x9fb4dc);
+        say(set.nodes.E01.mark!, 0.032, '#c9d4ea', by(onE(O), -16, 12), -1);
+        mark('E01', mE, pointText(moved), by(mE, -24, 0), -1);
+      } else mark('E01', mE, set.nodes.E01.mark!, by(mE, -22, 14), -1);
       if (given.P === 'ok') mark('P', onP(O), set.nodes.P.mark!, by(onP(O), 22, 14), 1);
       if (given.U === 'ok') {
         const line = straight(by(top(null), -34, 0), by(top(set.members[set.members.length - 1].id), 34, 0));
         live.add(tube(line, big || stop.step === 'universal' ? 0.0024 : 0.0014, 0xffffff, big || stop.step === 'universal' ? 1 : 0.55, 1));
-        set.members.forEach((m) => {
-          const b = ball(m.id === v.over && big ? 0.0105 : 0.006, 0xffffff);
-          b.position.copy(top(m.id));
-          live.add(b);
-        });
-        const r = ring(big ? 0.0195 : 0.0115, big ? 0.0026 : 0.0016, 0xffffff);
-        r.position.copy(top(v.over));
-        live.add(r);
+        for (const m of set.members) spot(top(m.id), m.id === v.over && big ? 0.0105 : 0.006);
+        if (v.over) {
+          const r = ring(big ? 0.0195 : 0.0115, big ? 0.0026 : 0.0016, 0xffffff);
+          r.position.copy(top(v.over));
+          live.add(r);
+        }
         say(set.nodes.U.mark!, big ? 0.044 : 0.036, '#ffffff', by(top(set.members[set.members.length - 1].id), 30, 0), 1);
         marks.push({ on: 'U', label: set.nodes.U.mark!, lit: big });
       }
@@ -376,10 +376,7 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
             live.add(d);
             if (!isMark) say(p, 0.029, INK[AMBER], by(E, -72, 0).setY(a.y), -1);
           }
-          if (isMark) {
-            cross(by(b, 0, 0), 9);
-            say(p, 0.029, INK[AMBER], by(E, -72, 0).setY(a.y - 0.031), -1);
-          }
+          if (isMark) cross(by(b, 0, 0), 9);
           if (![...image.values()].slice(0, [...image.keys()].indexOf(p)).includes(q) && q !== 'O') {
             if (!isMark) {
               const d = ball(0.0075, TEAL);
@@ -390,17 +387,20 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
           }
           if (!moved || isMark) run(change ? RED : 0xffffff, [c], change === 'map' ? TRAVEL + 200 : 0);
         }
-        say(change === 'map' ? 'α would be x ↦ 2x' : set.worked.numbers.map, 0.032, change ? INK[RED] : '#ffffff', change === 'map' ? by(E, 172, -106) : by(E, 154, 136));
+        say(change === 'map' ? v.arrows.find((a) => a.id === 'identify')!.label : set.worked.numbers.map, 0.032, change ? INK[RED] : '#ffffff', change === 'map' ? by(E, 178, -112) : by(E, 154, 136));
       }
       if (counted) {
         say(source.equation, 0.031, INK[AMBER], by(E, -8, -163));
-        say(v.lift.equation, 0.031, INK[TEAL], by(P, -14, -184), -1);
+        /* A point of the chart that is no lift of f_E has its curve in the family alone. */
+        if (given.P === 'ok') say(v.lift.equation, 0.031, INK[TEAL], by(P, -14, -184), -1);
+        else say(v.lift.equation, 0.031, INK[TEAL], by(U, column(v.over), 132));
+        equation = v.lift.equation;
       }
 
       /* ---- the two ways and what they come to ---- */
-      if (pictures('square') && given.P === 'ok' && facts && (!change || both)) {
+      if (v.joins) {
         /* φ belongs to P. The square of E has its own agreement. */
-        const whole = both;
+        const whole = v.joins === 'E01';
         const c = straight(by(middle, 40, 34, 0.004), by(middle, -34, -29, 0.004));
         const color = whole ? 0xffffff : QUIET;
         const aside = new Vector3(0.0045, -0.0053, 0);
@@ -413,8 +413,8 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
         const L = 26;
         live.add(tube(straight(by(p, 0, L), by(p, 0, 0)), 0.0018, 0xffffff, 1, 1), tube(straight(by(p, 0.9, 0), by(p, -L, 0)), 0.0018, 0xffffff, 1, 1));
       };
-      if (pictures('square') && given.P === 'ok') angle(by(P, 100, -76));
-      if (v.cell === 'cartesian' && pictures('square')) angle(by(E, 122, -84));
+      if (v.angles.includes('P')) angle(by(P, 100, -76));
+      if (v.angles.includes('E01')) angle(by(E, 122, -84));
 
       /* ---- the chart ---- */
       if (chart) {
@@ -423,9 +423,9 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
         if (facts) {
           const axis = new Line(new BufferGeometry().setFromPoints([by(W, -94, 0, 0), by(W, 94, 0, 0)]), new LineDashedMaterial({ color: 0x4a5672, dashSize: 0.006, gapSize: 0.006 }));
           axis.computeLineDistances();
-          /* 4a³ + 27b² = 0, drawn as a = −3t², b = 2t³ */
-          const cusp = new CatmullRomCurve3(Array.from({ length: 41 }, (_, i) => (i / 20 - 1) * 2.32).map((t) => inW([-3 * t * t, 2 * t ** 3])));
-          live.add(axis, tube(cusp, 0.0013, 0x7884a6, 1, 90));
+          live.add(axis);
+          /* 4a³ + 27b² = 0, that is a = −3t² and b = 2t³ */
+          for (const t of [-2.3, 2.3]) live.add(tube(straight(inW([0, 0]), inW([-3 * t * t, 2 * t ** 3])), 0.0013, 0x7884a6, 1, 1));
           const spots: [string, [number, number], number][] = [[pointText(source.at), source.at, AMBER], [pointText(v.lift.at), v.lift.at, TEAL]];
           points = spots.map(([t]) => t);
           const apart = inW(source.at).distanceTo(inW(v.lift.at)) > 0.06;
@@ -434,17 +434,21 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
             d.position.copy(inW(p));
             live.add(d);
             const near = p === source.at;
-            /* The arrow into M leaves below the axis, so a text stands above it where there is room. */
-            if (!pictures('field')) say(text, 0.028, INK[color], by(inW(p), near ? 6 : -4, near ? (apart ? 22 : -38) : apart ? 19 : 25), near ? 0 : 1);
+            /* The arrow into M leaves below the axis, so both texts stand above it. When the points are close, each text stands on its own side. */
+            if (!pictures('field')) say(text, 0.028, INK[color], by(inW(p), near ? 6 : apart ? -4 : 8, near ? 22 : 19), near ? (apart ? 0 : 1) : apart ? 1 : -1);
           }
           if (pictures('field')) {
             /* Two orders of the same two operations, and one point where both end. */
             for (const s of [1, -1]) {
               const [a, b] = [inW(source.at), inW(v.lift.at)];
               const c = new QuadraticBezierCurve3(by(a, -3, s * 10), a.clone().add(b).multiplyScalar(0.5).add(new Vector3(0, s * 0.105, 0)), by(b, 3, s * 10));
-              live.add(tube(c, 0.0018, s > 0 ? BLUE : TEAL), tip(c, 0.95, 0.0078, s > 0 ? BLUE : TEAL));
-              run(s > 0 ? BLUE : TEAL, [c]);
+              live.add(tube(c, 0.0018, 0xffffff), tip(c, 0.95, 0.0078, 0xffffff));
+              run(0xffffff, [c]);
             }
+            /* Over the larger field the two curves with one j are isomorphic. */
+            const [a, b] = set.members.map((m) => dot(m.id));
+            for (const y of [-3.2, 3.2]) live.add(tube(straight(by(a, 15, y), by(b, -15, y)), 0.0015, 0xffffff, 0.9, 1));
+            say('√2', 0.032, '#ffffff', by(a.clone().add(b).multiplyScalar(0.5), 0, -21));
           }
         }
       }
@@ -460,13 +464,14 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
           const d = ball(m.label ? 0.0082 : 0.006, m.label ? TEAL : 0xd6dcea);
           d.position.copy(down);
           live.add(d);
+          if (m.j !== source.j) say(m.j, 0.028, INK[QUIET], by(down, 0, -25));
         });
         say(source.j, 0.034, INK[TEAL], by(same, 0, -25));
       }
       /* What the corner is, where the step is about it. */
       const said = facts ? (stop.step === 'universal' ? ['U', 'E04'] : stop.step === 'classify' ? ['SpecQ', 'E04'] : stop.step === 'restrict' ? ['P'] : pictures('line') ? ['U', 'E04', 'line'] : []) : [];
-      const beside: Record<string, [Vector3, number]> = { U: [by(U, 184, 134), 0], E04: [by(M, -80, 28), -1], line: [by(J, -72, 0), -1], SpecQ: [by(S, 0, -64), 0], P: [by(P, 12, 166), 0] };
-      for (const k of said) say(set.nodes[k].text, 0.029, '#c9d4ea', ...beside[k]);
+      const beside: Record<string, [Vector3, number]> = { U: [by(U, 184, 134), 0], E04: [by(M, -136, -66), -1], line: [by(J, -72, 0), -1], SpecQ: [by(S, 0, -64), 0], P: [by(P, 12, 166), 0] };
+      for (const k of said) say((k === 'line' ? corners[k].label + ': ' : '') + corners[k].text, 0.029, '#c9d4ea', ...beside[k]);
 
       /* ---- where a map leads, and what travels along it ---- */
       const way = (id: string) => routes[id].c;
@@ -518,14 +523,25 @@ export function createSquareLayer(set: SquareSet, reducedMotion: () => boolean):
         say('a line for the reader, no map', 0.032, '#f0b3a5', by(middle, -44, -14), 1);
         run(BLUE, [way('classify')], from ? GLIDE : 0);
       }
-      say(
-        pictures('tether') ? 'dashed line: helps to find the way · arrow: a map of mathematics'
-        : pictures('line') ? 'E04 has no order and no distances. Four of its points are named by a curve.'
-        : pictures('field') && points ? `from ${points[0]} to ${points[1]} · upper way: scale, then extend · lower way: extend, then scale`
-        : points ? 'the bent line in W is left out, because its equations have a double root'
-        : 'blue: by way of Spec ℚ · teal: by way of U · white: the origins · shapes, order and distances mean nothing',
-        0.026, '#98a2b3', new Vector3(0, -0.343, 0),
-      );
+      /* What the colors and signs of this picture mean. Only what is there is explained, the most important first. */
+      const shown = (f: (a: (typeof drawn)[number]) => boolean) => drawn.some((a) => a.look !== 'none' && f(a));
+      const key = !facts ? ['gray with a cross: not available, the reason stands above']
+        : pictures('tether') ? ['dashed line: helps to find the way', 'arrow: a mathematical map', 'dashed frame: built in a later step']
+        : pictures('line') ? ['E04 and the j-line are drawn without order and distances', 'four points of E04 are shown']
+        : pictures('field') && points ? [`from ${points[0]} to ${points[1]}`, 'upper way: scale, then extend', 'lower way: extend, then scale']
+        : [
+          change === 'map' ? 'red: this map has no inverse' : step?.state === 'broken' ? 'red with a cross: this fails' : '',
+          v.steps.some((s) => s.state === 'omitted') ? 'question mark: the comparison that is missing' : change !== 'map' && shown((a) => a.look === 'waiting') ? 'dashed, no head: waits for the step that fails' : '',
+          points ? 'two rays: not in W, because a root repeats there' : '',
+          shown((a) => a.color === 'blue') ? 'blue: by way of Spec ℚ' : '',
+          shown((a) => a.color === 'teal') ? `teal: by way of ${points ? 'W' : 'U'}` : '',
+          v.angles.length ? 'right angle: a pullback' : '',
+          v.joins ? `double arrow: ${v.joins === 'P' ? 'φ' : 'the two ways agree'}` : '',
+          'white ring: the origin',
+          points ? 'W has bent scales' : '',
+          'each curve: its real points, bent so that infinity is at the top',
+        ].filter(Boolean).reduce((a, x) => (a.join(' · ').length + x.length < 140 ? [...a, x] : a), [] as string[]);
+      say(key.join(' · '), 0.026, '#98a2b3', new Vector3(0, -0.343, 0));
 
       glide = from && pictures('tether') && !reducedMotion() ? from : null;
       for (const t of tiles) t.mesh.position.copy(t.home);

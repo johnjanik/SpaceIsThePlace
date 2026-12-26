@@ -20,7 +20,7 @@ const PORT: Record<string, string[]> = {
 const LANE: Record<string, [number, number][]> = {
   'U/M square': [[-0.07, 0.235], [0.2, 0.235], [0.36, 0.19]],
   'f square': [[-0.05, 0.004], [0.2, 0.006], [0.36, 0.014]],
-  'E01 square': [[-0.1, -0.185], [0.2, -0.187], [0.4, -0.172], [0.438, -0.09]],
+  'E01 square': [[-0.1, -0.185], [0.2, -0.187], [0.4, -0.172], [0.447, -0.07]],
 };
 
 export interface SquarePath {
@@ -62,7 +62,7 @@ export function createSquarePath(set: SquareSet, reducedMotion: () => boolean): 
     const [a, b] = [leaves(w.from, w.term), port(w.to, w.term)];
     const lane = (LANE[`${w.term} ${w.to}`] ?? []).map(([x, y]) => new Vector3(x, y, 0));
     const dx = Math.min(0.03, (b.x - a.x) / 4);
-    return new CatmullRomCurve3([a, a.clone().setX(a.x + dx), ...lane, b.clone().setX(b.x - dx), b], false, 'centripetal');
+    return new CatmullRomCurve3([a, a.clone().setX(a.x + dx), ...lane, b.clone().setX(b.x - (lane.length ? 0.012 : dx)), b], false, 'centripetal');
   };
   const say = (text: string, h: number, color: string, p: Vector3, align = 0) => {
     if (!text) return;
@@ -82,8 +82,8 @@ export function createSquarePath(set: SquareSet, reducedMotion: () => boolean): 
       const { stop } = v;
       const w = set.worked.numbers;
       const facts = v.verdict.ok;
+      const { counted } = v;
       const cited = [...stop.claims, ...(stop.cites ?? [])];
-      const counted = facts && cited.some((c) => c === set.worked.comparison || c === set.worked.chart);
       const now = stop.step ?? stop.breaks;
       const lit = (s: SquareView['steps'][number]) => (now ? s.id === now : cited.includes(s.witness[0]) || (counted && s.id === 'identify'));
       const state = (id: string | null) => v.steps.find((s) => s.id === id)?.state ?? 'ok';
@@ -110,7 +110,7 @@ export function createSquarePath(set: SquareSet, reducedMotion: () => boolean): 
         }
       }
       for (const [term, [x, y]] of Object.entries(GIVEN)) {
-        const t = set.terms[term];
+        const t = v.terms[term];
         const d = ball(0.0085, t.record ? AMBER : 0xd6dcea);
         d.position.set(x, y, 0.004);
         live.add(d);
@@ -132,11 +132,10 @@ export function createSquarePath(set: SquareSet, reducedMotion: () => boolean): 
         live.add(card);
         cards.push(card);
         if (bad) for (const k of [-1, 1]) live.add(tube(new CatmullRomCurve3([new Vector3(x + 0.088 - 0.01, y + 0.034 - 0.01 * k, 0.012), new Vector3(x + 0.088 + 0.01, y + 0.034 + 0.01 * k, 0.012)]), 0.0024, RED, 1, 1));
-        if (s.id !== now && s.state === 'ok' && v.steps.some((q) => q.inputs.some((t) => t.id === s.out))) say(s.output.label, 0.034, '#e8eaf0', new Vector3(x + CARD.w / 2 + 0.02, y + 0.022, 0));
+        if (s.id !== now && s.state === 'ok' && v.steps.some((q) => q.inputs.some((t) => t.id === s.out))) say(s.output.label, 0.034, '#e8eaf0', new Vector3(x + CARD.w / 2 + 0.02, y + (s.id === 'identify' ? -0.026 : 0.022), 0));
         stations.push({ id: s.id, state: s.state, lit: on, text });
       }
-      const beside = stop.picture !== 'tether' && !v.steps.some(lit);
-      say(beside ? 'This step looks at E04 itself. The route stays as it is.' : 'Each line carries an input to the step that needs it. Dots on the left and below are given.', 0.026, '#98a2b3', new Vector3(0, -0.343, 0));
+      say(stop.picture === 'line' ? 'This step looks at E04 itself. The route stays as it is.' : 'Each line carries an input to the step that needs it and stands for no map. Dots on the left and below are given.', 0.026, '#98a2b3', new Vector3(0, -0.343, 0));
       since = 0;
       moving = runs.length > 0;
     },

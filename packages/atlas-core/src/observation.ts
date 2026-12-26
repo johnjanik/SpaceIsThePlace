@@ -193,5 +193,5 @@ export function observe(data: AtlasData, setId: string, obsId: string, filter: E
     else groups.push({ key: r.output.key, members: [r.example.id] });
   }
   const same = rows.some((r) => r.output.key === null) ? null : groups.length === 1;
-  return { set, observation, rows, groups, same, verdict, preview: !set.reviewer };
+  return { set, observation, rows, groups, same, verdict, preview: !set.reviewer?.name };
 }

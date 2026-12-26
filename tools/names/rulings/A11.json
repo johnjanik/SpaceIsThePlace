@@ -22,5 +22,13 @@
    "witness": "The Poincaré homology sphere fibers over the sphere with three points of orders 2, 3 and 5. ST25 covers it, and no ℙ(a,b) of ST12 is its base.",
    "source": "Derivation"
   }
+ },
+ {
+  "in": "points",
+  "id": "P051",
+  "set": {
+   "state": "settled",
+   "how": "NQ30 defines the full and the reduced C∗-algebra of a locally compact groupoid with Haar system, Hausdorff or not, and the algebras of a foliation."
+  }
  }
 ]

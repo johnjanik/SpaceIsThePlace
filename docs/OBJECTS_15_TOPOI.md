@@ -62,7 +62,7 @@ Grothendieck topos · [T33](FAMILIES_31_45.md#t33) · [T45](FAMILIES_31_45.md#t4
 
 **topoi** · O15-016 · MSC2020 18B25 03G30
 
-Elementary topos · [T33](FAMILIES_31_45.md#t33) · [T45](FAMILIES_31_45.md#t45)
+Elementary topos · [T33](FAMILIES_31_45.md#t33) · [T43](FAMILIES_31_45.md#t43) · [T45](FAMILIES_31_45.md#t45)
 
 | Principle | Model under review |
 |---|---|

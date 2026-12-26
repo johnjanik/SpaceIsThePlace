@@ -8,59 +8,59 @@ One line per family of [R02b](r-02b.md): its codes, the working scope, the main 
 |---|---|---|---|---|---|
 | T01 | [T01](../../FAMILIES_01_15.md#t01) | 18B05 03E20 | Small sets and all functions in a fixed universe, the empty set included | ET03.functor → T04 | resolved |
 | T02 | [T02](../../FAMILIES_01_15.md#t02) | 06A06 06B05 | Posets with monotone maps, lattices with maps preserving binary joins and meets | ET03.functor → T04 | resolved |
-| T03 | [T03](../../FAMILIES_01_15.md#t03) | 05C60 51A05 | Finite simple graphs with maps sending edges to edges, incidence geometries only named | ET03.functor → T07 | partial |
+| T03 | [T03](../../FAMILIES_01_15.md#t03) | 05C60 51A05 | Finite simple graphs with maps sending edges to edges, incidence geometries only named | ET03.functor → T07 | resolved |
 | T04 | [T04](../../FAMILIES_01_15.md#t04) | 54A05 54D10 | All topological spaces with continuous maps | ET03.functor → T05 | resolved |
 | T05 | [T05](../../FAMILIES_01_15.md#t05) | 18F70 06D22 | Locales, the opposite of the category of frames | ET03.functor → T33 | resolved |
 | T06 | [T06](../../FAMILIES_01_15.md#t06) | 55P15 18N60 | CW complexes localized at homotopy equivalences | ET03.functor → D09 | resolved |
-| T07 | [T07](../../FAMILIES_01_15.md#t07) | 57Q05 57Q25 | Finite simplicial polyhedra with piecewise linear maps | ET03.forget-structure → T04 | partial |
+| T07 | [T07](../../FAMILIES_01_15.md#t07) | 57Q05 57Q25 | Finite simplicial polyhedra with piecewise linear maps | ET03.forget-structure → T04 | resolved |
 | T08 | [T08](../../FAMILIES_01_15.md#t08) | 58A05 58C25 | Smooth real manifolds, Hausdorff and second countable, with smooth maps | ET01.full-subcategory-of → T09 | resolved |
-| T09 | [T09](../../FAMILIES_01_15.md#t09) | 58A40 18F20 | Diffeological spaces with maps carrying plots to plots | ET03.functor → T04 | partial |
+| T09 | [T09](../../FAMILIES_01_15.md#t09) | 58A40 18F20 | Diffeological spaces with maps carrying plots to plots | ET03.functor → T04 | resolved |
 | T10 | [T10](../../FAMILIES_01_15.md#t10) | 54E35 51F30 | Metric spaces with nonexpanding maps | ET03.functor → T04 | resolved |
-| T11 | [T11](../../FAMILIES_01_15.md#t11) | 28A12 28A25 | Measure spaces of finite total mass with maps pushing one measure to the other | ET01.full-subcategory-of → I01 | partial |
-| T12 | [T12](../../FAMILIES_01_15.md#t12) | 60A10 60A05 | Probability laws on finite nonempty sets with maps pushing one law to the other | ET01.full-subcategory-of → T11 | partial |
+| T11 | [T11](../../FAMILIES_01_15.md#t11) | 28A12 28A25 | Measure spaces of finite total mass with maps pushing one measure to the other | ET01.full-subcategory-of → I01 | resolved |
+| T12 | [T12](../../FAMILIES_01_15.md#t12) | 60A10 60A05 | Probability laws on finite nonempty sets with maps pushing one law to the other | ET01.full-subcategory-of → T11 | resolved |
 | T13 | [T13](../../FAMILIES_01_15.md#t13) | 53C20 53B20 | Connected Riemannian manifolds with isometries | ET03.functor → T10 | resolved |
 | T14 | [T14](../../FAMILIES_01_15.md#t14) | 53C50 53B30 | Manifolds with a nondegenerate metric of both signs, with isometries | ET03.forget-structure → T08 | resolved |
-| T15 | [T15](../../FAMILIES_01_15.md#t15) | 51A05 51A15 | Real affine and real projective n-space with invertible affine and projective maps | ET01.instance-of → T23 | partial |
+| T15 | [T15](../../FAMILIES_01_15.md#t15) | 51A05 51A15 | Real affine and real projective n-space with invertible affine and projective maps | ET01.instance-of → T23 | resolved |
 
 ### T16 to T30 · Differential, algebraic and arithmetic families
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| T16 | [T16](../../FAMILIES_16_30.md#t16) | 53C18 | Positive-definite conformal classes in dimension n ≥ 2 with conformal diffeomorphisms | ET07.choose-model → T13 | partial |
+| T16 | [T16](../../FAMILIES_16_30.md#t16) | 53C18 | Positive-definite conformal classes in dimension n ≥ 2 with conformal diffeomorphisms | ET07.choose-model → T13 | resolved |
 | T17 | [T17](../../FAMILIES_16_30.md#t17) | 32Q99 32C15 | Complex manifolds with holomorphic maps | ET03.forget-structure → T08 | resolved |
 | T18 | [T18](../../FAMILIES_16_30.md#t18) | 53D05 | Symplectic manifolds with symplectomorphisms | ET01.subclass-of → T20 | resolved |
-| T19 | [T19](../../FAMILIES_16_30.md#t19) | 53D10 | Cooriented contact manifolds with coorientation-preserving contactomorphisms | ET03.functor → T18 | partial |
+| T19 | [T19](../../FAMILIES_16_30.md#t19) | 53D10 | Cooriented contact manifolds with coorientation-preserving contactomorphisms | ET03.functor → T18 | resolved |
 | T20 | [T20](../../FAMILIES_16_30.md#t20) | 53D17 | Smooth Poisson manifolds with maps whose pullback preserves brackets | ET07.choose-model → T18 | resolved |
-| T21 | [T21](../../FAMILIES_16_30.md#t21) | 53D18 53C15 | Untwisted generalized complex manifolds up to diffeomorphisms and closed two-form shifts | ET03.forget-structure → N23 | partial |
+| T21 | [T21](../../FAMILIES_16_30.md#t21) | 53D18 53C15 | Untwisted generalized complex manifolds up to diffeomorphisms and closed two-form shifts | ET03.forget-structure → N23 | resolved |
 | T22 | [T22](../../FAMILIES_16_30.md#t22) | 53C29 53C10 | Riemannian manifolds with chosen parallel tensors and isometries preserving them | ET03.forget-structure → T13 | resolved |
-| T23 | [T23](../../FAMILIES_16_30.md#t23) | 22F30 22E15 | Homogeneous spaces G/H of a fixed Lie group G, H closed, with smooth equivariant maps | ET03.forget-structure → T08 | partial |
-| T24 | [T24](../../FAMILIES_16_30.md#t24) | 52A20 53C65 | Nonempty compact convex sets in ℝⁿ with Euclidean congruences | ET06.measurement → J10 | partial |
-| T25 | [T25](../../FAMILIES_16_30.md#t25) | 58A35 32S60 | Whitney stratified subsets of smooth manifolds with stratum-preserving ambient diffeomorphisms | ET03.functor → T02 | partial |
-| T26 | [T26](../../FAMILIES_16_30.md#t26) | 14A15 | Schemes over a fixed base S with S-morphisms | ET03.functor → T28 | partial |
-| T27 | [T27](../../FAMILIES_16_30.md#t27) | 14G40 14G25 | Schemes of finite type over Spec ℤ, flatness required only of integral models | ET09.base-change → T26 | partial |
-| T28 | [T28](../../FAMILIES_16_30.md#t28) | 32C15 32A10 | Hausdorff complex analytic spaces, nilpotents allowed, with analytic morphisms | ET03.forget-structure → T04 | partial |
-| T29 | [T29](../../FAMILIES_16_30.md#t29) | 14G22 12J25 | Affinoid spaces over a complete nontrivially valued non-Archimedean field K | ET03.functor → Z14 | partial |
-| T30 | [T30](../../FAMILIES_16_30.md#t30) | 14T10 15A80 | Min-plus tropical hypersurfaces in ℝⁿ with weights, up to integral affine changes | ET04.sameness-witness → DG01 | partial |
+| T23 | [T23](../../FAMILIES_16_30.md#t23) | 22F30 22E15 | Homogeneous spaces G/H of a fixed Lie group G, H closed, with smooth equivariant maps | ET03.forget-structure → T08 | resolved |
+| T24 | [T24](../../FAMILIES_16_30.md#t24) | 52A20 53C65 | Nonempty compact convex sets in ℝⁿ with Euclidean congruences | ET06.measurement → J10 | resolved |
+| T25 | [T25](../../FAMILIES_16_30.md#t25) | 58A35 32S60 | Whitney stratified subsets of smooth manifolds with stratum-preserving ambient diffeomorphisms | ET03.functor → T02 | resolved |
+| T26 | [T26](../../FAMILIES_16_30.md#t26) | 14A15 | Schemes over a fixed base S with S-morphisms | ET03.functor → T28 | resolved |
+| T27 | [T27](../../FAMILIES_16_30.md#t27) | 14G40 14G25 | Schemes of finite type over Spec ℤ, flatness required only of integral models | ET09.base-change → T26 | resolved |
+| T28 | [T28](../../FAMILIES_16_30.md#t28) | 32C15 32A10 | Hausdorff complex analytic spaces, nilpotents allowed, with analytic morphisms | ET03.forget-structure → T04 | resolved |
+| T29 | [T29](../../FAMILIES_16_30.md#t29) | 14G22 12J25 | Affinoid spaces over a complete nontrivially valued non-Archimedean field K | ET03.functor → Z14 | resolved |
+| T30 | [T30](../../FAMILIES_16_30.md#t30) | 14T10 15A80 | Min-plus tropical hypersurfaces in ℝⁿ with weights, up to integral affine changes | ET04.sameness-witness → DG01 | resolved |
 
 ### T31 to T45 · Combinatorial, categorical and operator families
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| T31 | [T31](../../FAMILIES_31_45.md#t31) | 14A21 14D06 | Fine saturated log schemes with log morphisms | ET03.forget-structure → T26 | partial |
-| T32 | [T32](../../FAMILIES_31_45.md#t32) | 14D23 22A22 | Algebraic stacks for the fppf topology with 1-morphisms and 2-isomorphisms | ET03.functor → T01 | partial |
+| T31 | [T31](../../FAMILIES_31_45.md#t31) | 14A21 14D06 | Fine saturated log schemes with log morphisms | ET03.forget-structure → T26 | resolved |
+| T32 | [T32](../../FAMILIES_31_45.md#t32) | 14D23 22A22 | Algebraic stacks for the fppf topology with 1-morphisms and 2-isomorphisms | ET03.functor → T01 | resolved |
 | T33 | [T33](../../FAMILIES_31_45.md#t33) | 18F10 18B25 | Grothendieck topoi with geometric morphisms | ET12.adjunction → T05 | resolved |
-| T34 | [T34](../../FAMILIES_31_45.md#t34) | 14A30 18N60 | Derived affine schemes over a field k, dual to simplicial commutative k-algebras | ET03.functor → T26 | partial |
-| T35 | [T35](../../FAMILIES_31_45.md#t35) | 18F20 46M15 | Condensed sets below a fixed size bound | ET12.adjunction → T04 | partial |
-| T36 | [T36](../../FAMILIES_31_45.md#t36) | 58B34 46L05 | Unital complex C*-algebras with unital *-homomorphisms, read in the opposite direction | ET03.functor → T04 | partial |
-| T37 | [T37](../../FAMILIES_31_45.md#t37) | 46L67 20G42 | Compact quantum groups as nonzero unital C*-algebras with coproduct | ET03.forget-structure → T36 | partial |
-| T38 | [T38](../../FAMILIES_31_45.md#t38) | 58J50 58J53 | Closed Riemannian manifolds with the scalar Laplacian and isometries | ET06.invariant-of → T13 | partial |
-| T39 | [T39](../../FAMILIES_31_45.md#t39) | 06C20 46L10 | Projection lattices of type II₁ factors with maps induced by normal *-isomorphisms | ET01.subclass-of → K21 | partial |
-| T40 | [T40](../../FAMILIES_31_45.md#t40) | 53B12 62B11 | Strictly positive probability laws on n ≥ 2 labelled outcomes with relabellings | ET08.embedding → T13 | partial |
-| T41 | [T41](../../FAMILIES_31_45.md#t41) | 37B02 37C27 | Continuous flows of the real line on topological spaces with equivariant maps | ET03.forget-structure → T04 | partial |
-| T42 | [T42](../../FAMILIES_31_45.md#t42) | 58B10 46T05 | Smooth Banach manifolds with smooth maps | ET02.bind-parameters → T08 | partial |
-| T43 | [T43](../../FAMILIES_31_45.md#t43) | 18F40 51K10 | Synthetic differential geometry in a topos with a line R satisfying Kock–Lawvere for D | ET03.forget-structure → ST20 | partial |
-| T44 | [T44](../../FAMILIES_31_45.md#t44) | 14C15 18M25 | Rational Artin motives over ℚ as finite-image Galois representations | ET04.sameness-witness → MA01 | partial |
-| T45 | [T45](../../FAMILIES_31_45.md#t45) | 18A25 18M25 | Small categories, functors and natural transformations, seen through set-valued presheaves | ET03.functor → T33 | partial |
+| T34 | [T34](../../FAMILIES_31_45.md#t34) | 14A30 18N60 | Derived affine schemes over a field k, dual to simplicial commutative k-algebras | ET03.functor → T26 | resolved |
+| T35 | [T35](../../FAMILIES_31_45.md#t35) | 18F20 46M15 | Condensed sets below a fixed size bound | ET12.adjunction → T04 | resolved |
+| T36 | [T36](../../FAMILIES_31_45.md#t36) | 58B34 46L05 | Unital complex C*-algebras with unital *-homomorphisms, read in the opposite direction | ET03.functor → T04 | resolved |
+| T37 | [T37](../../FAMILIES_31_45.md#t37) | 46L67 20G42 | Compact quantum groups as nonzero unital C*-algebras with coproduct | ET03.forget-structure → T36 | resolved |
+| T38 | [T38](../../FAMILIES_31_45.md#t38) | 58J50 58J53 | Closed Riemannian manifolds with the scalar Laplacian and isometries | ET06.invariant-of → T13 | resolved |
+| T39 | [T39](../../FAMILIES_31_45.md#t39) | 06C20 46L10 | Projection lattices of type II₁ factors with maps induced by normal *-isomorphisms | ET01.subclass-of → K21 | resolved |
+| T40 | [T40](../../FAMILIES_31_45.md#t40) | 53B12 62B11 | Strictly positive probability laws on n ≥ 2 labelled outcomes with relabellings | ET08.embedding → T13 | resolved |
+| T41 | [T41](../../FAMILIES_31_45.md#t41) | 37B02 37C27 | Continuous flows of the real line on topological spaces with equivariant maps | ET03.forget-structure → T04 | resolved |
+| T42 | [T42](../../FAMILIES_31_45.md#t42) | 58B10 46T05 | Smooth Banach manifolds with smooth maps | ET02.bind-parameters → T08 | resolved |
+| T43 | [T43](../../FAMILIES_31_45.md#t43) | 18F40 51K10 | Synthetic differential geometry in a topos with a line R satisfying Kock–Lawvere for D | ET03.forget-structure → ST20 | resolved |
+| T44 | [T44](../../FAMILIES_31_45.md#t44) | 14C15 18M25 | Rational Artin motives over ℚ as finite-image Galois representations | ET04.sameness-witness → MA01 | resolved |
+| T45 | [T45](../../FAMILIES_31_45.md#t45) | 18A25 18M25 | Small categories, functors and natural transformations, seen through set-valued presheaves | ET03.functor → T33 | resolved |
 
 ## Proposed links
 

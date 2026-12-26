@@ -1,0 +1,445 @@
+{
+ "batch": "A21",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "In general M is any manifold, and the assignment F takes values in complexes or in another symmetric monoidal category with homotopy colimits. A map F → G is a family of maps F(U) → G(U) that respects the operations, an equivalence if all of them are. The configurations of the Dimension row form the space Conf_k(M) of k-tuples of pairwise distinct points of M with the topology of Mᵏ, and Conf₀(M) is a point. It is open in Mᵏ and has dimension kd if M has dimension d. The symmetric group S_k acts freely, and the quotient is the space of unordered configurations. Injective maps M → N induce maps, other maps need not. The homotopy type of M does not determine that of Conf_k(M): Conf₂(ℝ) has two components, and Conf₂ of a point is empty. Closed examples for k = 2 are the lens spaces L(7,1) and L(7,2). In field theory the space of all fields has the same name, for example sections of a bundle in [DY14](OBJECTS_21_MAPPINGS.md#dy14) or connections in [DY20](OBJECTS_21_MAPPINGS.md#dy20). It has infinite dimension in general. The table takes a fixed M and ordered configurations.",
+   "why": "The dimension kd, the free action, the maps that injections induce and the examples ℝ, a point, L(7,1) and L(7,2) were derived again or found in the abstract of Longoni and Salvatore. The letter F had no noun, because the table only says that complexes are assigned to open sets. The line now says the assignment F."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The definition of a Weiss cover and of descent agrees with Costello and Gwilliam. The example holds: a product of two functions with supports near distinct points needs a member of the cover that contains both points, and small discs do not have one."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Each framework was compared with its source. The two examples of the witness hold: a functor on closed surfaces needs no Hilbert space, and a net on Minkowski space has no value on a compact spacetime. The sameness of nets agrees with the table."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "With fermions the algebras are ℤ/2-graded and odd elements anticommute at spacelike separation.\n\n**Frameworks.** (b) The Wightman axioms ask for a Hilbert space H with a unitary representation of the universal cover of the Poincaré group whose energy–momentum spectrum lies in the closed forward cone, an invariant unit vector Ω, unique up to phase, and fields φ(f). These are operators on a common dense domain that contains Ω and is mapped to itself. They depend linearly on the test function f, with tempered distributions as matrix elements, transform covariantly, and commute or anticommute if the supports are spacelike separated. The polynomials in the fields applied to Ω span a dense subspace. Two theories are the same if a unitary map carries representation, Ω and fields over, equivalently if all correlation functions ⟨Ω,φ(f₁)…φ(f_n)Ω⟩ agree. (c) The Osterwalder–Schrader axioms require of Euclidean correlation functions invariance under Euclidean motions, symmetry, reflection positivity, decay of correlations and a bound on their growth. Theories with equal functions are the same. In the probabilistic form the functions are the moments of a probability measure on the tempered distributions on ℝᵈ. The free field of mass m > 0 is the Gaussian measure μ with covariance (−Δ+m²)⁻¹, see [I15](OBJECTS_06_MEASURES.md#i15). The path integral for an interaction V is the limit of the normalized measures exp(−V)μ, with cutoffs and counterterms in V, when the cutoffs are removed, if this limit exists. (d) Epstein and Glaser construct time-ordered products inductively, first for distinct points and then on the diagonals, where each order leaves finitely many constants free. Costello defines a perturbative theory by effective actions I[L] for all length scales L > 0 that are related by the renormalization group flow and become local for L → 0. Without gauge symmetry the extensions from one order in ħ to the next form a torsor under the local functionals. Local changes of the fields lead to equivalent theories.\n\n**Relations.** Free fields exist in all of (a) to (d). In spacetime dimension two the models P(φ)₂ and in dimension three φ⁴₃ are constructed as measures as in (c). In dimension four the scaling limits of the critical nearest-neighbor Ising and φ⁴ lattice models are Gaussian (Aizenman and Duminil-Copin). Two constructions of pure Yang–Mills theory in dimension four were announced in 2026, in October by OpenAI and in November by Sussman and Alpöge. The first has a proof in the proof assistant Lean, and an assessment of it (Douglas, Jaffe, Nissim and Rajasekaran) finds for every compact simple gauge group a theory of kind (b) that is a scaling limit of lattice gauge theory. It is open whether the limit in infinite volume is unique and whether the theory has a mass gap. For nets as in (a) Buchholz and Fredenhagen construct C∗-algebras from every Lagrangian of a scalar field in every dimension, and in dimension four it is open whether those with interaction have vacuum states. Euclidean functions that satisfy the linear growth condition of Osterwalder and Schrader come from exactly one theory of kind (b). The condition is not necessary. For a free field φ of mass m > 0 in dimension two and real α ≠ 0 the field :exp(αφ): is of kind (b) (Jaffe), and at n coinciding points its Euclidean functions have a singularity of order α²n(n−1)/4π, which grows faster than linearly in n. Fields as in (b) generate a net as in (a) if they satisfy further conditions, and a net does not single out fields.",
+   "fix": {
+    "witness": "The free field shows that (b) and (c) fit together. The covariance (−Δ+m²)⁻¹ has the Fourier transform 1/(p₀²+q²+m²) with the spatial momentum q. Its poles p₀ = ±i√(q²+m²) give after continuation the two-point function on the mass shell with positive energy √(q²+m²). For the interaction in dimension two the difference of φ⁴ and its normal ordered form is infinite, so exp(−∫φ⁴) times the Gaussian measure is not defined without a cutoff, and a definition of the path integral without a limit fails. In dimension zero, where M is a point, all of this is a finite-dimensional integral. Growth: the field :exp(αφ): has the Euclidean functions S_n = exp(α² Σ_{i<j} C(xᵢ−xⱼ)) with C(x) = K₀(m abs(x))/2π, which is −(1/2π) log abs(x) up to a bounded term near 0. So S_n(λx) grows like λ^(−α²n(n−1)/4π) for λ → 0. The linear growth condition bounds S_n(f) by σ_n times a Schwartz norm of f of order s·n. For test functions f(x/λ) with support away from the diagonals this norm is of order λ^(−sn), and the condition would give α²(n−1)/4π ≤ s+2 for all n, which is false. The Wightman functions exp(α² Σ_{i<j} W(xᵢ−xⱼ)) are tempered, because abs(W(ξ−iη)) ≤ W(−iη) for η in the forward cone, and this bound grows only logarithmically at the edge of the cone. Positivity holds for the partial sums of the series in α and passes to the limit. Nets: every C∗-algebra has states, so the net alone does not give a vacuum.",
+    "source": "Streater and Wightman (1964). Osterwalder and Schrader, Axioms for Euclidean Green’s functions I and II, Commun. Math. Phys. 31 (1973) and 42 (1975). Glimm and Jaffe (1987). Epstein and Glaser, The role of locality in perturbation theory (1973). Costello (2011). Aizenman and Duminil-Copin, arXiv 1912.07973. Jaffe, Entire functions of the free field, Ann. Phys. 32 (1965), with the account of its result in arXiv math-ph/0010001. Buchholz and Fredenhagen, arXiv 1902.06062. Douglas, Jaffe, Nissim and Rajasekaran, Validation of the OpenAI Yang–Mills construction (10 November 2026), and Wood in Quanta Magazine (9 December 2026) for both constructions. These two are known from search excerpts, and neither the written proofs nor the Lean code were opened. The violation of the growth condition is derived in the witness."
+   },
+   "why": "Definitions (b) to (d) hold. Two sentences on relations were false. First, no interacting example in dimension four was said to be known. Nets of C∗-algebras for interacting Lagrangians exist in every dimension, and the table asks a net for no vacuum state. For kind (b) two constructions of Yang–Mills theory were announced in October and November 2026, and an assessment of the first by four authors confirms the existence and leaves the mass gap open. The text claims no more than this assessment. Second, the linear growth condition was said to be possibly necessary. The Wick exponential of the free field in dimension two satisfies the Wightman axioms and violates it."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The central charges 10+16 = 26 and 10·(1+1/2) = 15 and the exponent 2h−2+b+m = −χ were recomputed. The chirality rule for IIA and IIB, the two lattices and the divergence of the sum over h agree with the sources."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The field equation and the closed form ⋆G+½C∧G follow from the action by variation, with the signs as printed. The transverse spheres have dimensions 7 and 4. The boundaries with E₈ agree with the abstracts of Hořava and Witten."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "ST26 treats gerbes with connection by characters of degree three and names 2-gerbes as the next case, which is the case of the sentence."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Local finiteness was tested on ℤ and ℚ. The count 2^(n²/4) of orders with three levels agrees with Kleitman and Rothschild. Each of the four kinds has its own sameness, and the last statement claims only that no proof is known."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The factor 1/8πG was derived in dimension two and tested on the boundary of the tetrahedron, where four vertices with δ = π give 4π. Schläfli’s identity gives the field equations, for n = 3 the condition δ_e = 0. The basis of spin networks follows from the theorem of Peter and Weyl with the normalization that the text asks for."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The trace of a commutator vanishes, which separates the finite kind (b) from the kind (c). The statement on limits claims only that none is known, and the sources agree with it."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "The coefficient 4·(R/6−R/4)/(16π²) = −R/(48π²) was recomputed, so the sign of the second term is right. The spins 0 to N−1 give N² in total. The bracket of κ-Minkowski space satisfies the Jacobi identity. The measures agree with the abstract of Barrett and Glaser."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "For graded vector spaces the sum was evaluated as the number of homomorphisms π₁(M) → G divided by the order of G, and the representations of G have the same Drinfeld center. The theorem of Pachner and the two sums for n = 4 agree with the abstracts."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "The dependence on signature and Euler characteristic agrees with the formula κ^σ(W) N^(χ(W)/2) in arXiv hep-th/9309063 by the same three authors. The flatness in Ooguri’s sum, the restriction of the labels and the boundary states agree with the abstracts."
+  },
+  {
+   "index": 13,
+   "verdict": "amend",
+   "new": "In general M is a factor of type III₁ of observables in a region, with a KMS state at inverse temperature β for a one-parameter group with generator H. For the static patch, defined in [SX70](SUPPLEMENTAL_09_GRAVITY.md#sx70), this is the translation of time with β = 2πℓ. An observer adds an energy q and a clock variable conjugate to it, and gravity imposes the constraint H+q = 0. The operators that commute with H+q form the crossed product of M by the group, a factor of type II∞ as in [FT08](CLASSIFIERS_09_GRAVITY.md#ft08). The condition q ≥ 0 cuts it down by a projection Π. The trace weights q with β exp(−βq) dq, and the integral over q ≥ 0 is 1, so Π has finite trace and the algebra has type II₁. Models of closed universes use other clocks. For inflation driven by a scalar field Chen and Penington obtain factors of type II, and Kudler-Flam, Leutheusser and Satishchandran find no state of largest entropy, which excludes type II₁, since there the trace is such a state. Witten proposes the Hartle–Hawking state as a universal state of largest entropy. The table keeps the patch.",
+   "why": "The integral of β exp(−βq) over q ≥ 0 and the exclusion of type II₁ were derived again. The clause that the trace is one could be read as the value one. The argument needs that the normalized trace is itself a state of largest entropy, and the line now says so."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "The abstracts confirm both parts: type III₁ at infinite N is due to Leutheusser and Liu, and Witten adds the first correction in 1/N."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "The two-sided black hole has two ends that are asymptotically anti-de Sitter, and SX71 defines the energy of such an end."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "The divergence A/ε^(D−2), the side R for which the sum increases and the shift of the algebraic entropy under a change of scale were derived again. The proved and the conjectural cases agree with the abstracts of Kudler-Flam, Leutheusser and Satishchandran and of Jensen, Sorce and Speranza."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "Both reviews contain what the sentence says. The scaling of the trace by exp(−s) in OS16 has the sign that FT08 uses."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "The center of the core is L∞ of a measure class, so the flow fixes null sets and no measure. DY06 defines ergodicity in this generality, and OS14 has S(M) for states and weights and the invariant T(M)."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "SX60 defines the group for a Tannakian category of motives with a fiber functor. The example h¹(E) agrees in both reviews."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "For 𝔰𝔩₂ the coroots of the two simple roots pair to −2 with the other root, which is the matrix of the untwisted diagram in W15."
+  },
+  {
+   "index": 21,
+   "verdict": "amend",
+   "new": "Its normalized faithful normal trace is unique. The hyperfinite II₁ factor with separable predual is unique up to isomorphism, and other II₁ factors exist, see [OS12](OBJECTS_20_FACTORS.md#os12).",
+   "fix": {
+    "witness": "The factor of the free group on two generators has no nontrivial central sequences, and the hyperfinite one has them, so the two are not isomorphic although both have the trace range [0,1]. Without the type the sentence is false, since M₂(ℂ), the factor R⊗B(H) and the factors of Powers are hyperfinite as well."
+   },
+   "why": "The sentence left out the type. Hyperfinite factors with separable predual exist in every type, so only the factor of type II₁ among them is meant. The example of the free group on two generators was checked with central sequences."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "The remainders of 𝔸² are one line and two lines that meet. The closure of the diagonal dominates two given compactifications. The sequence of ideles tends to 1 in the adeles only. The general base agrees with the abstract of Conrad."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "Gelfand duality is an antiequivalence of two categories, which is reading (c)."
+  },
+  {
+   "index": 24,
+   "verdict": "accept",
+   "why": "Evaluation and coevaluation with the triangle identities are the data of reading (a)."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "The character functor is contravariant and its square is isomorphic to the identity by evaluation, which is reading (c)."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "Two contravariant functors that are inverse up to isomorphism form an antiequivalence, which is reading (c)."
+  },
+  {
+   "index": 27,
+   "verdict": "accept",
+   "why": "With field coefficients the pairing by cup product and integration is perfect, which is reading (d). With integer coefficients torsion would need a separate statement, so the restriction is right."
+  },
+  {
+   "index": 28,
+   "verdict": "accept",
+   "why": "T-duality identifies two descriptions of one theory with different parameters, which is reading (f)."
+  },
+  {
+   "index": 29,
+   "verdict": "accept",
+   "why": "Roots and coroots are exchanged together with their lattices, which is reading (e)."
+  },
+  {
+   "index": 30,
+   "verdict": "accept",
+   "why": "Authors, titles, years and numbers of all eleven works were found in abstracts or bibliographic records."
+  },
+  {
+   "index": 31,
+   "verdict": "accept",
+   "why": "Authors, titles, years and numbers were found in abstracts or bibliographic records. The printed papers without a link were confirmed from later citations."
+  },
+  {
+   "index": 32,
+   "verdict": "amend",
+   "new": "[Shifted symplectic structures](https://arxiv.org/abs/1111.3209) · Streater and Wightman, *PCT, Spin and Statistics, and All That* (1964) · Osterwalder and Schrader, *Axioms for Euclidean Green’s functions* I (1973) and II (1975) · Glimm and Jaffe, *Quantum Physics: A Functional Integral Point of View* (1987) · Epstein and Glaser, *The role of locality in perturbation theory* (1973) · Aizenman and Duminil-Copin, [Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models](https://arxiv.org/abs/1912.07973) (2021) · Jaffe and Witten, *Quantum Yang–Mills theory* (2006) · Fadell and Neuwirth, *Configuration spaces* (1962) · Longoni and Salvatore, [Configuration spaces are not homotopy invariant](https://arxiv.org/abs/math/0401075) (2005) · Jaffe, *Entire functions of the free field* (1965) · Buchholz and Fredenhagen, [A C∗-algebraic approach to interacting quantum field theories](https://arxiv.org/abs/1902.06062) (2020) · Douglas, Jaffe, Nissim and Rajasekaran, *Validation of the OpenAI Yang–Mills construction* (2026) · Wood, [AI Comes for Quantum Field Theory, Partially Solving Yang–Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (2026).",
+   "fix": {
+    "source": "The works listed in the text. Not opened: the printed works without a link, the assessment of 2026 and the article in Quanta Magazine, which are known from search excerpts."
+   },
+   "why": "Authors, titles and years agree with bibliographic records. The corrected paragraph on relations uses four more works, which are added."
+  },
+  {
+   "index": 33,
+   "verdict": "accept",
+   "why": "The scope of the three works agrees with the witness, and the records confirm authors, titles and years."
+  }
+ ],
+ "new": [
+  {
+   "id": "SX70",
+   "verdict": "amend",
+   "fix": {
+    "extra": "**Horizon.** The vector field ξ = (X₁∂₀+X₀∂₁)/ℓ generates the boosts and equals ∂ₜ in the patch. Since ⟨ξ,ξ⟩ = (X₀²−X₁²)/ℓ², it is timelike and future-directed in the patch, timelike and past-directed in the opposite patch, and spacelike where abs(X₀) > abs(X₁). No Killing field of dSₙ is timelike everywhere. The boundary of the patch in dSₙ is the set X₁ = abs(X₀). It consists of the sphere X₀ = X₁ = 0 of dimension n−2 and radius ℓ, called the bifurcation sphere, and of two Killing horizons of ξ, the future one X₁ = X₀ > 0 with κ = 1/ℓ and the past one X₁ = −X₀ > 0 with κ = −1/ℓ. The volume of the sphere is vol(Sⁿ⁻²)ℓⁿ⁻², for n = 4 the area 4πℓ². The horizon depends on the geodesic, and every event of dSₙ lies in some patch.\n\n**Temperature.** Bros, Epstein and Moschella state analyticity conditions for the correlation functions of a quantum field on dSₙ, which the Euclidean vacuum of a free field of positive mass satisfies. This is the state whose correlation functions continue those on the round n-sphere of radius ℓ. A state that satisfies the conditions and is invariant under SO₀(1,n) restricts to the patch as a KMS state for the translations of t at β = 2πℓ, the notion that [I14](OBJECTS_06_STATES.md#i14) states for matrices. So T = 1/(2πℓ) = κ/2π with the κ of the future horizon, measured by the clock at r = 0. A clock at rest at r measures T/√f. This equals √(a²+1/ℓ²)/2π, where a = r/(ℓ²√f) is the acceleration of its worldline. For t = −iτ the metric becomes f dτ²+dr²/f+r²dω². It is the round n-sphere of radius ℓ if τ has the period 2πℓ, and for other periods it has a conical singularity at r = ℓ. Invariance under SO₀(1,n) alone does not suffice: a free field of positive mass has further invariant states (Allen), and these are not thermal on the patch. A massless field with minimal coupling on dS₄ has no invariant Fock vacuum (Allen).\n\n**Closed universe.** A spacetime is called a closed universe if it has a compact Cauchy surface without boundary. dSₙ is one, with the round spheres X₀ = const as Cauchy surfaces. The patch has the open half sphere t = 0 as a Cauchy surface and is no closed universe. A closed universe has no infinity, so the energy of [SX71](SUPPLEMENTAL_09_GRAVITY.md#sx71) is not defined for it. For linearized gravity on dS₄ the constraint equations require quantum states that are invariant under SO₀(1,4) (Moncrief, Higuchi). Times and energies are then taken relative to an observer or another clock in the spacetime, as in [FT09](CLASSIFIERS_09_GRAVITY.md#ft09), and the type of the resulting algebra depends on this choice.",
+    "paras": [
+     [
+      "Evidence",
+      "Definition. Gibbons and Hawking, *Cosmological event horizons, thermodynamics, and particle creation* (1977), for the horizon and its temperature. Spradlin, Strominger and Volovich, [Les Houches Lectures on De Sitter Space](https://arxiv.org/abs/hep-th/0110007) (2001), for the coordinates. Bros, Epstein and Moschella, [Analyticity properties and thermal effects for general quantum field theory on de Sitter space-time](https://arxiv.org/abs/gr-qc/9801099) (1998), Borchers and Buchholz, [Global properties of vacuum states in de Sitter space](https://arxiv.org/abs/gr-qc/9803036) (1999), Allen, *Vacuum states in de Sitter space* (1985), Bousso, Maloney and Strominger, [Conformal vacua and entropy in de Sitter space](https://arxiv.org/abs/hep-th/0112218) (2002), and Kay and Wald, *Theorems on the uniqueness and thermal properties of stationary, nonsingular, quasifree states on spacetimes with a bifurcate Killing horizon* (1991), for the state. Moncrief, *Spacetime symmetries and linearization stability of the Einstein equations. I* (1975), and Higuchi, *Quantum linearization instabilities of de Sitter spacetime. II* (1991), for the constraints."
+     ]
+    ],
+    "source": "Gibbons and Hawking, Phys. Rev. D 15 (1977). Spradlin, Strominger and Volovich, arXiv hep-th/0110007. Bros, Epstein and Moschella, arXiv gr-qc/9801099. Borchers and Buchholz, arXiv gr-qc/9803036. Allen, Phys. Rev. D 32 (1985). Bousso, Maloney and Strominger, arXiv hep-th/0112218. Kay and Wald, Phys. Rep. 207 (1991). Moncrief, J. Math. Phys. 16 (1975). Higuchi, Class. Quantum Grav. 8 (1991). The geometry is derived in the witness.",
+    "witness": "Two points of dSₙ are timelike related exactly if ⟨X,Y⟩ > ℓ². With X₀ = ℓ tan η the metric is conformal to −dη²+dθ², and the inequality says that the angular distance is below the difference of η. Here ⟨X,γ(τ)⟩ = (ℓ/2)((X₁−X₀)e^(τ/ℓ)+(X₁+X₀)e^(−τ/ℓ)), which exceeds ℓ² for large τ exactly if X₁ > X₀ and for large −τ exactly if X₁ > −X₀. An isometry of a connected open subset agrees with the element of O(1,n) that has the same derivative at one point. ξ is linear, ξ = AX, and A² is the projection to (X₀,X₁) divided by ℓ², so ∇_ξξ = ±ξ/ℓ on the horizon. For A in so(1,n) with boost vector a and a unit vector e orthogonal to a, A(ℓe) has no time component, so no Killing field is timelike everywhere. A boost and a null rotation generate the group of maps x ↦ ax+b, whose representations have boost spectrum ℝ unless the translations act trivially. Einstein equations: Ric = (n−1)g/ℓ². The rule X₁ > X₀ alone fails for (−3,1,3) with ℓ = 1, an event that no signal from γ reaches. The further invariant states of the free field have a parameter q with 0 < abs(q) < 1 that mixes in the antipodal point, and the antipode of γ(τ) is γ(τ+iπℓ). So their weights at the frequencies ω and −ω along γ have the ratio abs(1+qe^(−πℓω))²/abs(q+e^(−πℓω))², which tends to 1/abs(q)² for ω → ∞. For a KMS state it is e^(βω)."
+   },
+   "why": "Geometry, isometries, surface gravity, temperature and the numbers of the Check were derived again and hold. The paragraph on temperature said that a free field satisfies the analyticity conditions. This holds for one of its invariant states, the Euclidean vacuum, and fails for the others, which Bousso, Maloney and Strominger find not to be thermal."
+  },
+  {
+   "id": "SX71",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "Initial data (M,g,k) of dimension n ≥ 3: a Riemannian metric g and a symmetric 2-tensor k on M. For a spacelike slice of a spacetime g is the induced metric and k(X,Y) = −⟨∇_X N,Y⟩ for the future unit normal N. Outside a compact set M is a finite union of ends, each with a chart onto the complement of a ball in ℝⁿ in which g−δ = O₂(r^(−p)) and k = O₁(r^(−p−1)) for some p > (n−2)/2, and the densities μ and J below are integrable. Each end has an energy E and a momentum P, the limits of two surface integrals"
+    },
+    "extra": "**Formulas.** On an end let x be the chart, r = abs(x), S_r the sphere of radius r with Euclidean normal ν and area element dA. O_j is a bound for a function whose derivatives of order i ≤ j gain i further powers of 1/r. With sums over repeated indices\n\nE = (1/16πG) lim ∫_{S_r} (∂ᵢgᵢⱼ−∂ⱼgᵢᵢ)νʲ dA and Pᵢ = (1/8πG) lim ∫_{S_r} (kᵢⱼ−(tr k)gᵢⱼ)νʲ dA for r → ∞,\n\n16πG μ = R+(tr k)²−abs(k)² and 8πG J = div(k−(tr k)g).\n\nThe integrals over two spheres differ by the integral of μ or J between them, up to terms quadratic in g−δ, k and their derivatives. These are O(r^(−2p−2)) and integrable for 2p+2 > n, so the limits exist. The mass is m = √(E²−abs(P)²) if E ≥ abs(P). In geometry one often writes the constant 1/(2(n−1)ω) in place of 1/16πG, with the volume ω of the unit sphere Sⁿ⁻¹. For n = 3 and G = 1 the two agree.\n\n**Positive energy.** If (M,g) is complete and μ ≥ abs(J), then E ≥ abs(P) at every end. This is proved for spin manifolds and for 3 ≤ n < 8 (Schoen and Yau, Witten, Eichmair, Huang, Lee and Schoen). For k = 0 the condition is R ≥ 0, and then E = 0 holds only for Euclidean space.\n\n**Decay.** The bound on p is sharp. In dimension three the Euclidean metric in the radial coordinate ρ with r = ρ+a√ρ has p = 1/2, and the limit is a²/8G (compare Denisov and Solov’ev). The coordinate with r = ρ+a has p = 1 and gives 0. The decay of k matters as well: Schwarzschild spacetime has slices with Euclidean g and k of order r^(−3/2), and there the formula gives E = 0 for a black hole of mass m.\n\n**Anti-de Sitter case.** Let b = dr²/V²+r²dω² with V = √(1+r²/ℓ²), the hyperbolic metric of curvature −1/ℓ², and let e = g−b. For data with k = 0\n\nE = (1/16πG) lim ∫_{S_r} (V(div e−d tr e)+(tr e)dV−e(grad V,·))(ν) dA for r → ∞\n\nwith all operations and ν taken for b. The limit exists if e = O(r^(−q)) with its first derivatives in b-orthonormal frames for some q > n/2 and V(R+n(n−1)/ℓ²) is integrable (Chruściel and Herzlich). An isometry of b mixes V with the functions xⁱ/ℓ, so E is one component of a vector of ℝ^{1,n}. For V = 1 and b = δ the formula is the flat one. The slice t = 0 of the Schwarzschild–AdS metric with −g_tt = 1+r²/ℓ²−2Gm/r has E = m. Balasubramanian and Kraus use a boundary stress tensor with local counterterms. It gives AdS₅ itself the energy 3πℓ²/(32G), while E = 0 there, so the two conventions differ by a constant.\n\n**Other energies.** For n = 3 and a stationary end in vacuum the Komar integral of the Killing field that tends to a unit translation of time equals m. The Bondi energy at null infinity depends on retarded time and decreases when radiation escapes. Compact regions have several inequivalent quasi-local energies. A spacetime with two ends has one energy for each, as H_L and H_R in [FT10](CLASSIFIERS_09_GRAVITY.md#ft10). A closed universe has none, see [SX70](SUPPLEMENTAL_09_GRAVITY.md#sx70).",
+    "witness": "With gᵢⱼ = Bδᵢⱼ+(A−B)nᵢnⱼ one finds ∂ᵢgᵢⱼ−∂ⱼgᵢᵢ = (2(A−B)/ρ−2B′)nⱼ. Multiplication by 4πρ²/16πG gives the expression of the Check. For r = ρ+a√ρ it is A−B−ρB′ = a²/(4ρ) and for r = ρ+a it is a²/ρ². In the AdS case let e = τν⊗ν with the unit covector ν = dr/V. Then div e(ν)−ν(τ) = (n−1)Vτ/r, the two terms with dV cancel, and τ is asymptotic to μ₀/(r^(n−2)V²) for −g_tt = V²−μ₀/r^(n−2). So the limit is (n−1)ωμ₀/(16πG), which is m for n = 3, μ₀ = 2Gm and 3πμ₀/(8G) for n = 4. A definition without the bound on p would give flat space the energy a²/8G. With ℓ³/G = 2N²/π the energy 3πℓ²/(32G) is 3N²/(16ℓ), the value that Balasubramanian and Kraus compare with the Casimir energy. Sign of k: the Codazzi equation gives div(∇N)−d tr(∇N) = 8πG T(N,·) on the slice, and T(N,·) is minus the density of momentum, so k = −∇N makes J this density. Komar: for −g_tt = f = 1−μ₀/r^(n−2) the integral (1/8πG)∫f′ dA is 2(n−2)m/(n−1), which is m only for n = 3."
+   },
+   "why": "The flux integrals, the falloff, the four charts, the values for Schwarzschild–AdS and for AdS₅ were recomputed and hold. The table did not say how k comes from a spacetime, and the sign of P depends on it. The statement on the Komar integral holds with the usual constant for n = 3 only."
+  },
+  {
+   "id": "SX72",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "A stationary solution of the Einstein equations with matter in spacetime dimension D ≥ 3, asymptotically flat or anti-de Sitter, whose event horizon is a Killing horizon with compact cross-sections. Its Killing field is ξ = ∂ₜ+ΩK, for D > 4 with one term ΩK for each independent rotation, where ∂ₜ is normalized at infinity, K generates a rotation of period 2π and Ω is the angular velocity of the horizon. A is the volume of a cross-section. T = κ/2π is the temperature and S = A/(4G) the Bekenstein–Hawking entropy"
+    },
+    "extra": "**First law.** For neighboring solutions dM = (κ/8πG)dA+Ω dJ+Φ dQ = T dS+Ω dJ+Φ dQ (Bardeen, Carter and Hawking), in D > 4 with one term Ω dJ for each independent rotation. T = κ/2π is the temperature of the radiation that Hawking computed for a black hole formed by collapse. With this T the first law determines S up to a constant, and S = A/(4G) is the choice without a constant. For the Kerr–Newman solutions with G = 1 and s = A/4π one has M² = s/4+Q²/2+(J²+Q⁴/4)/s. Differentiation gives the law, and M = 2TS+2ΩJ+ΦQ.\n\n**Examples.** Schwarzschild in D = 4: A = 16πG²M², S = 4πGM² and T = 1/(8πGM), so T decreases when M grows. The black hole of Bañados, Teitelboim and Zanelli in D = 3 with J = 0 and AdS radius ℓ: S = πr₊/(2G), M = r₊²/(8Gℓ²) and T = r₊/(2πℓ²).\n\n**Validity.** An extremal black hole has κ = 0 and can have A > 0, as Kerr–Newman for a²+Q² = M². The formulas then give T = 0 and S > 0. For a Lagrangian L built from the metric, its curvature and matter fields the entropy that satisfies the first law is −2π ∮ (∂L/∂R_abcd)ε_abε_cd with the binormal ε of the bifurcation surface (Wald), and L = R/16πG gives A/(4G). The area of an event horizon does not decrease in time if the matter satisfies the null energy condition and the spacetime has no naked singularities (Hawking). Evaporation violates the energy condition, and the sum with the entropy outside the horizon is the subject of [FT11](CLASSIFIERS_09_GRAVITY.md#ft11). For the cosmological horizon of [SX70](SUPPLEMENTAL_09_GRAVITY.md#sx70) the same formula gives S = πℓ²/G if n = 4 (Gibbons and Hawking). A/(4G) is the leading term for large A/G. Quantum corrections add a multiple of log A that depends on the massless fields (Sen). Calculations with the gravitational path integral give a space of states of dimension e^S for broad classes of black holes (Balasubramanian, Lawrence, Magán and Sasieta). This integral has no general definition. A count in a theory that defines the states is known only in special cases, such as those of Strominger and Vafa.",
+    "paras": [
+     [
+      "Evidence",
+      "Definition. Bekenstein, *Black holes and entropy* (1973). Bardeen, Carter and Hawking, *The four laws of black hole mechanics* (1973). Hawking, *Particle creation by black holes* (1975). Wald, [Black hole entropy is the Noether charge](https://arxiv.org/abs/gr-qc/9307038) (1993) and [The thermodynamics of black holes](https://arxiv.org/abs/gr-qc/9912119) (2001), for general Lagrangians, uniqueness and further literature. Kay and Wald, *Theorems on the uniqueness and thermal properties of stationary, nonsingular, quasifree states on spacetimes with a bifurcate Killing horizon* (1991). Bañados, Teitelboim and Zanelli, [The black hole in three-dimensional spacetime](https://arxiv.org/abs/hep-th/9204099) (1992). Strominger and Vafa, [Microscopic origin of the Bekenstein–Hawking entropy](https://arxiv.org/abs/hep-th/9601029) (1996). Emparan and Reall, [A rotating black ring in five dimensions](https://arxiv.org/abs/hep-th/0110260) (2002). Sen, [Logarithmic corrections to Schwarzschild and other non-extremal black hole entropy in different dimensions](https://arxiv.org/abs/1205.0971) (2013). Balasubramanian, Lawrence, Magán and Sasieta, [Microscopic origin of the entropy of black holes in general relativity](https://arxiv.org/abs/2212.02447) (2024)."
+     ]
+    ],
+    "source": "Bekenstein, Phys. Rev. D 7 (1973). Bardeen, Carter and Hawking, Commun. Math. Phys. 31 (1973). Hawking, Commun. Math. Phys. 43 (1975). Wald, arXiv gr-qc/9307038 and gr-qc/9912119. Kay and Wald, Phys. Rep. 207 (1991). Bañados, Teitelboim and Zanelli, arXiv hep-th/9204099. Strominger and Vafa, arXiv hep-th/9601029. Emparan and Reall, arXiv hep-th/0110260. Sen, arXiv 1205.0971. Balasubramanian, Lawrence, Magán and Sasieta, arXiv 2212.02447. The identities are derived in the witness."
+   },
+   "why": "The first law, the Smarr formula, the examples and Wald’s formula were recomputed and hold. The Killing field had one rotation although D ≥ 3 is allowed and D > 4 has several. The last sentence on a count of states passed over the calculations with the path integral of gravity since 2022, which give e^S for large classes."
+  },
+  {
+   "id": "SX73",
+   "verdict": "amend",
+   "fix": {
+    "extra": "(a) **Frontier.** The frontier of a subset A of a topological space X is cl(A) ∩ cl(X∖A), the set of points all of whose neighborhoods meet A and X∖A. It is empty exactly if A is open and closed in X.\n\n(b) **Boundary of a manifold.** ∂M is the set of points that a chart sends to the edge ℝⁿ⁻¹ × {0} of the half-space ℝⁿ⁻¹ × [0,∞), see [L01](OBJECTS_04_MANIFOLDS.md#l01). It is a manifold of dimension n−1 without boundary. For manifolds with corners, locally [0,∞)ᵏ × ℝⁿ⁻ᵏ, one takes the pairs of a point and a local boundary component there (Joyce). This ∂M is a manifold with corners, ∂M → M need not be injective, and ∂∂M need not be empty: for a square ∂M consists of four closed intervals.\n\n(c) **Boundary of a chain.** For a singular simplex σ of dimension n ≥ 1 the chain ∂σ is Σ(−1)ʲσ∘dⱼ over the faces d₀, …, dₙ, so ∂∂ = 0. The chains ∂c are the boundaries in [D02](OBJECTS_03_INVARIANTS.md#d02). If M is a compact oriented n-manifold and the chain c represents its fundamental class in Hₙ(M,∂M), then ∂c represents the fundamental class of ∂M with the induced orientation. On classes of relative cycles ∂ gives the connecting map Hₙ(X,A) → Hₙ₋₁(A).\n\n(d) **Boundary of a compactification.** The remainder X̄∖X of an embedding as in [P19](OBJECTS_02_COMPACT.md#p19) or [SX10](SUPPLEMENTAL_05_RELATIONS.md#sx10). If X̄ is a smooth proper variety over a field and X̄∖X a divisor with normal crossings, the boundary is the union of its components, and their intersections give its strata, see [DG04](OBJECTS_14_LOG.md#dg04). Over ℂ the space of [DG16](OBJECTS_14_LOG.md#dg16) replaces the divisor by the boundary of a manifold with corners whose interior is X.\n\n(e) **Conformal boundary.** The set Ω = 0 in a conformal completion with metric Ω²g, together with the conformal class that it inherits, see [J08](OBJECTS_07_BOUNDARIES.md#j08). For the universal cover of anti-de Sitter space of dimension d+1 it is ℝ × Sᵈ⁻¹ with a Lorentzian class, the boundary on which the field theory of [PH20](CLASSIFIERS_08_GRAVITY.md#ph20) lives.\n\n(f) **Boundary at infinity.** Classes of geodesic rays, or of sequences that tend to infinity in the same direction, see [G06](OBJECTS_05_METRICS.md#g06).\n\n**Relations.** Let X be a subspace of X̄. The remainder X̄∖X is the frontier of X exactly if X is open and dense in X̄. A compact manifold with boundary is a compactification of its interior with remainder ∂M. Not every open manifold arises in this way: the interior of a compact manifold has finitely generated homology, and a surface of infinite genus does not. If a closed subset M of an n-manifold N without boundary is an n-manifold with boundary, its frontier in N is ∂M. For smaller dimension this fails, since a closed disc in ℝ³ is its own frontier and its manifold boundary is a circle. The complement of a complex divisor has no manifold boundary along it, because the divisor has real codimension two. (e) needs a conformal completion, which a metric need not have, and (f) needs distances, which Lorentzian metrics do not give.",
+    "witness": "If X is open and dense, then cl(X) = X̄ and X̄∖X is closed, so the frontier is X̄∖X. Conversely, if the frontier is X̄∖X, then X̄∖X lies in cl(X), so X is dense, and X̄∖X is closed, so X is open. A definition of (d) by density alone fails for ℚ in ℝ with X = ℚ, whose frontier is ℝ and not the complement of ℚ. For the square Joyce’s boundary has 4 intervals and its boundary 8 points, two over each corner. In an n-manifold N a point of M∖∂M is interior by invariance of domain, and a point of ∂M cannot be interior, since boundary points are recognized by every chart. For the ball the conformal class of the round sphere and the geodesic rays of hyperbolic space give the same sphere, as J08 says. The hyperboloid of anti-de Sitter space has closed timelike curves and the boundary S¹ × Sᵈ⁻¹, and its universal cover replaces S¹ by ℝ."
+   },
+   "why": "The six readings, their relations and the interval in the Check were derived again and hold. The boundary ℝ × Sᵈ⁻¹ belongs to the universal cover of anti-de Sitter space, and d was not defined. The map on homology classes was missing in (c), although the word is used for it as well."
+  },
+  {
+   "id": "SX74",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "A theory with a metric among its fields in dimension D = d+q and a solution of its equations on M × X, where X is closed and connected of dimension q and g = e^(2A)g_M+g_X. M is Minkowski, anti-de Sitter or de Sitter space, A is a function on X, and the other fields are invariant under the connected isometry group of M up to gauge transformations. The compactification on X is the theory of the fluctuations around this solution, seen as a theory on M",
+     "Classification": "Two compactifications are the same if a diffeomorphism of X and an isometry of M carry the solutions into each other, up to gauge transformations. For a fixed smooth manifold X the solutions form families, whose parameters are called moduli and appear on M as massless scalar fields. If all other fields vanish and there is no cosmological constant, M is flat, A is constant and X is Ricci-flat"
+    },
+    "G": "Metrics on X that solve the equations vary in a moduli space. At low energies the massless scalar fields that come from the metric are a map from M to this space.",
+    "extra": "**Fixed and dynamical metric.** For a field theory without gravity the compactification on Y is the theory M ↦ Z(M × Y) of [LI10](CLASSIFIERS_07_DUALITIES.md#li10). There Y and its metric are part of the definition. In a theory with gravity the metric of X is a field, it has to solve the field equations, and its deformations are fields on M.\n\n**Zero modes.** Let A = 0, let M be Minkowski space and let all other background fields vanish, so X is Ricci-flat. A p-form field gives bⱼ(X) massless forms of degree p−j on M for each j, one for each harmonic j-form. The metric gives the metric of M, b₁(X) vector fields, one for each Killing field of X, and one scalar field for each infinitesimal Ricci-flat deformation of g_X up to diffeomorphisms, a change of scale included. A spinor field gives massless spinors from the zero modes of the Dirac operator. Dimensional reduction keeps only these fields. For a flat torus X every solution of the reduced equations gives a solution in dimension D. For other X this can fail, because products of zero modes need not be zero modes. On AdS₅ × S⁵ both factors have the same radius, so no energy separates finitely many light fields from the rest.\n\n**Supersymmetry.** Under the same assumptions a holonomy group G₂ for q = 7 leaves 4 of the 32 supercharges of eleven-dimensional supergravity, N = 1 in dimension four, and Spin(7) for q = 8 leaves 2, N = 1 in dimension three. SU(3) for q = 6 leaves 8 of 32 for type II strings, N = 2 in dimension four. For heterotic strings it leaves 4 of 16, N = 1, if a gauge field equal to the Levi-Civita connection of X is included. For eleven-dimensional supergravity on a closed X with holonomy G₂ the massless fields on M are gravity, b₂(X) vector fields and b₃(X) complex scalars with their superpartners. F-theory on an elliptic fibration is a compactification of type IIB theory on the base of the fibration with a scalar field that varies and has monodromy, see [FL14](CLASSIFIERS_04_PHYSICS.md#fl14).",
+    "witness": "For the warped metric Ric along M is Ric(g_M)−(1/d)e^((2−d)A)Δ(e^(dA))g_M. If all other fields vanish and Ric(g_M) = λg_M, then dλe^((d−2)A) = Δ(e^(dA)). The integral over X gives λ = 0, so e^(dA) is harmonic and A constant. On a closed Ricci-flat X Killing fields are parallel and dual to harmonic one-forms, which gives b₁(X). The Laplace operator of a product metric is a sum, so an eigenvalue ν on X is a mass squared on M. Supercharges: the 32 components are 4 times the eight-dimensional spinor of G₂, which is 7+1, and 2 times the sixteen-dimensional spinor of Spin(8) restricted to Spin(7), which is 8+7+1. For SU(3) the spinor 4 is 3+1. The polarizations are recomputed in a test for all tori of dimension 1 to 8. Invariance under all isometries of M would be too strong: the field strength dC of the solution on AdS₄ × S⁷ is a multiple of the volume form of AdS₄, which a reflection of AdS₄ changes in sign, and its potential C is invariant only up to gauge transformations."
+   },
+   "why": "The statement on the warp factor, the zero modes, the supercharges and all counts were derived again and hold. The table excluded its own standard examples: with flux the other fields are invariant only under the connected isometry group and up to gauge transformations. Not all scalar fields on M come from the metric, and deformations by diffeomorphisms are none."
+  }
+ ],
+ "names": [
+  {
+   "key": "Q08-012#configuration-spaces",
+   "verdict": "amend",
+   "maps": [
+    [
+     "PH36",
+     "defines"
+    ],
+    [
+     "DY14",
+     "defines"
+    ],
+    [
+     "DY20",
+     "illustrates"
+    ]
+   ],
+   "covers": "The Range line of PH36 defines ordered and unordered configurations of distinct points with their maps. DY14 defines fields as smooth sections of a fiber bundle, and DY20 works the case of connections on a circle bundle over the circle.",
+   "reason": "Two readings, each defined: configurations of k distinct points of a manifold in PH36, and spaces of fields, as in tex:349 and tex:1119, in DY14 with the example of connections in DY20. tex:1048 does not say which, so the author has to choose.",
+   "why": "The status stays. DY20 calculates one case, U(1) connections on the circle, and gives no general definition. The row O21-014 has the same relation illustrates for it."
+  },
+  {
+   "key": "Q08-012#quantum-field-theory",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-016#string-theory",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-018#m-theory",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-019#categorical",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-019#discrete",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-019#noncommutative",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q08-019#quantum-gravity",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-018#ft11",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-019#ft11",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-020#ft09",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-021#ft10",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-032#m-theory",
+   "verdict": "accept"
+  },
+  {
+   "key": "X05-025#dg04",
+   "verdict": "accept"
+  },
+  {
+   "key": "X05-026#sx10",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P062",
+   "verdict": "accept"
+  },
+  {
+   "id": "P063",
+   "verdict": "accept"
+  },
+  {
+   "id": "P136",
+   "verdict": "accept"
+  },
+  {
+   "id": "P137",
+   "verdict": "accept"
+  },
+  {
+   "id": "P149",
+   "verdict": "accept"
+  },
+  {
+   "id": "P150",
+   "verdict": "accept"
+  },
+  {
+   "id": "P168",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Both directions follow from the definition of the frontier, and ℚ in ℝ shows that density alone does not suffice."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The sign of ⟨ξ,ξ⟩ was recomputed in the patch and in the opposite patch."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The scalar curvature −8(1+φ)⁻⁵Δφ was recomputed, and E = 0 holds because the metric is Euclidean outside a compact set."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The formula κ = x/(2+2x−Q²) and the bound κ ≤ 1/4 were derived again."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The case k = 1 gives the implication. 2 = 3² mod 7 holds, and the abstract of Longoni and Salvatore confirms the pair."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The converse is the theorem of Pachner, confirmed by search."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Both lattices have the same theta series, and the multiplicity 128 is half of 2⁸."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The argument with the curvature was derived again. Searches found no closed simply connected Ricci-flat manifold with generic holonomy, also none of 2026."
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The test passes. It fails with the regions X₁ > X₀ or abs(X₁) > abs(X₀) and with the time log 2."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The test passes. It fails without the derivative of B, with twice the constant and with the value 0 for the slow chart."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The test passes. It fails for S = A/2 and for a wrong factor in κ, Ω or Φ."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The test passes. It fails if the frontier is compared with density alone or with openness alone."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The test passes. It fails without the two-forms, without the scalars of the metric and with a wrong count for the graviton."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "Four-dimensional Yang–Mills theory: PH12 now reports the two constructions of 2026 from an assessment and a press article that were not opened. The author decides whether results without a refereed paper belong in the atlas and how they are cited. PH09 calls existence together with a mass gap an open problem, which stays true, but existence alone is now reported as proved.",
+  "Several other results were announced between September and December 2026, partly without independent review, among them claims about exotic 4-spheres and about conjectures in number theory. The conjecture reviews SX20 to SX22 and every statement of the atlas that something is open or not known should be checked once against them, on all pages.",
+  "Q08-019#noncommutative is resolved with three model classes, while the similar name noncommutative space in Q05-008 stays ambiguous because its frameworks are inequivalent. The two decisions should follow one rule. The manuscript uses the name in Q08-019 for the whole class of models, which speaks for resolved."
+ ]
+}

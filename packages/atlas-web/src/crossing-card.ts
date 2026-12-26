@@ -183,7 +183,7 @@ export function crossingCardHTML(data: AtlasData, s: CardState): string {
   h += '<ol class="steps">' + x.steps.map((st) =>
     '<li><b>' + esc(st.label) + '</b> <span class="io">' + esc(st.inputs[0].label) + ' &rarr; ' + esc(st.output.label) +
     (st.output.local ? ' <i>local term</i>' : '') + '</span><br>' + esc(st.text) + unavailable(st.verdict) +
-    '<span class="ref">' + esc(st.type) + (st.variance ? ' · ' + esc(st.variance) : '') + ' · ' + cites(st.witness) + '</span></li>').join('') + '</ol>';
+    '<span class="ref">type ' + esc(st.type) + (st.variance ? ' · ' + esc(st.variance) : '') + ' · ' + cites(st.witness) + '</span></li>').join('') + '</ol>';
   for (const c of x.comparisons)
     h += '<div class="natural' + (c.removed ? ' gone' : '') + '"><b>' + esc(c.label) + '</b><br>' +
       (c.removed ? 'Gone. It needs ' + esc(c.removed) + ', which you set aside.' : esc(c.text) + unavailable(c.verdict) + ' <span class="ref">' + cites(c.claims) + '</span>') + '</div>';
@@ -228,15 +228,18 @@ const NOTION = {
   SN02: 'Equal here means an isomorphism over the stated field (SN02).',
 } as const;
 
+/** f_E with a lowered letter, as on the stage. */
+export const low = (t: string) => esc(t).replace(/_(\p{L})/gu, '<sub>$1</sub>');
+
 /** The three traversal answers and five principle chips of one stop, as on every route card. */
 /** Where nothing is compared, nothing was kept or forgotten either: one question is left. */
 export function stopHTML(data: AtlasData, s: Stop, absent = false): string {
-  return (absent ? '<div class="qa"><div class="q">What would fill it?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">' : '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + esc(s.same) + '</div>' +
-    '<div class="q">What was forgotten?</div><div class="a">' + esc(s.forgot) + '</div>' +
-    '<div class="q">What extra choice would let me go back?</div><div class="a">' + esc(s.back) + '</div></div><div class="chips">') +
+  return (absent ? '<div class="qa"><div class="q">What would fill it?</div><div class="a">' + low(s.back) + '</div></div><div class="chips">' : '<div class="qa"><div class="q">What stayed the same?</div><div class="a">' + low(s.same) + '</div>' +
+    '<div class="q">What was forgotten?</div><div class="a">' + low(s.forgot) + '</div>' +
+    '<div class="q">What extra choice would let me go back?</div><div class="a">' + low(s.back) + '</div></div><div class="chips">') +
     s.chips.map(([p, kind, note]) => {
       const pr = data.principles.find((q) => q.id === p)!;
-      return '<div class="chip5"><span style="color:' + pr.color + '">' + esc(pr.name) + '</span><span class="st ' + kind + '">' + (absent ? 'none' : kind) + '</span><span>' + esc(note) + '</span></div>';
+      return '<div class="chip5"><span style="color:' + pr.color + '">' + esc(pr.name) + '</span><span class="st ' + kind + '">' + (absent ? 'none' : kind) + '</span><span>' + low(note) + '</span></div>';
     }).join('') + '</div>';
 }
 

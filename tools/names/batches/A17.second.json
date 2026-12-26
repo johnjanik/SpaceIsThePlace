@@ -1,0 +1,373 @@
+{
+ "batch": "A17",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again. With a(1+D²)^(−1/2) compact and [D,a] bounded the integral formula for D(1+D²)^(−1/2) makes its commutator with a compact, and Cohen factorization covers a that are no products. With 1 in 𝒜 the condition is compact resolvent. The definition agrees with ZD09 and with the memoir of Carey, Gayral, Rennie and Sukochev, and Baaj and Julg treat the bounded transform."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "witness": "A positive x lies in 𝒦(N,τ) exactly if its spectral projections for (ε,∞) have finite trace for every ε>0: if a finite sum y=Σ aᵢpᵢbᵢ with projections pᵢ of finite trace has ‖x−y‖ < ε/2, the projection for (ε,∞) meets the kernel of y in 0, so it is equivalent to a subprojection of the range projection of y*, whose trace is at most Σ τ(pᵢ). Conversely x times these projections tends to x. For x=(1+D²)^(−1/2) they are the spectral projections of D for the intervals (−L,L). In the example of the table the one for [−L,L], L an integer, has trace 2L+1 and infinite rank, so the condition with 𝒦(N,τ) holds and the one with compact operators fails. If N is a II₁ factor, 𝒦(N,τ)=N and the last condition excludes no D affiliated with N, so N and τ have to be named."
+   },
+   "why": "The Range line is right: the criterion for 𝒦(N,τ), the trace 2L+1 and the scaling by c were derived again. In the witness only the last condition is empty for a II₁ factor. The commutators [D,a] still have to be bounded, and that excludes operators D."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "In general M is a Riemannian manifold without boundary, S ≠ 0 a Hermitian vector bundle on M and D a formally self-adjoint first-order differential operator on sections of S with [D,f]²=−abs(df)² for smooth real f, an operator of Dirac type. Four classes, each larger than the last: (a) the spin Dirac operator of the table. (b) The one of a spinᶜ structure with a unitary connection on its line bundle, as on ℂP², which is not spin. (c) Σ c(eⱼ)∇ⱼ in orthonormal frames, for a bundle of Clifford modules with a compatible connection, for example d+d* on the forms of any M. (d) All operators of Dirac type, such as (c) plus a self-adjoint bundle map. If M is complete, every such D is essentially self-adjoint on smooth sections with compact support and gives a spectral triple for the smooth functions of compact support, see [OS05](OBJECTS_20_SPECTRAL.md#os05). On (0,∞) −i d/dx has no self-adjoint extension. Two geometries are the same if an isometry covered by a unitary bundle map carries D over. The distance formula holds for (a) to (d) on closed connected M. The table takes (a) there.",
+   "why": "For S = 0 the condition on [D,f] is empty and the distance formula gives ∞, so S has to be different from 0. The rest was derived again: the four classes are strictly increasing, Chernoff’s theorem uses only that the symbol has norm abs(ξ) and that M is complete, and −i d/dx on (0,∞) has deficiency indices 1 and 0."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Derived again: Sunada’s condition gives equal traces on every representation, the lattice pairs have equal theta series, and unions of circles are determined by their spectrum, so dimension two is the first where the converse fails. Search results name Schiemann for flat tori up to dimension three and Conway and Sloane for a family in dimension four, which agrees with the text."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Derived again. The sources exist with these titles and years, and the text agrees with OS22 and OS24."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Derived again: over a commutative algebra HH¹ with values in the dual consists of derivations. On C([0,1]) an algebraic one that is not 0 comes from a prime ideal strictly below the maximal ideal of a point, while the continuous ones vanish. Johnson, Haagerup and Pflaum treat what is cited."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again: S(M) and T(M) for each type, the difference between states and weights for types I∞ and II∞, and T(M) from the eigenvalues of the flow of weights through a unitary z=u*λ(t) in the core. Search results give T(M)=(2π/log λ)ℤ for type IIIλ and {0} for type III₁."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived again: the KMS condition holds with F(t)=φ(σₜ(x)y) and F(t+i)=φ(yσₜ(x)), and the sign agrees with OS19. The modular group of Tr(ρ·) is conjugation by ρ^(it)."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again: the core does not depend on the weight, by Connes’ cocycle, and the dual action scales the trace by e^(−s). Both sources treat this."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again: the states are weak∗ compact exactly if there is a unit, norms of positive functionals add, so the pure states are the extreme points, and ℂ → M₂(ℂ), 1 ↦ e₁₁, does what is claimed. Catalogs confirm the sections of Murphy and chapter 2 of Bratteli and Robinson."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived again: the GNS construction without unit works with an approximate unit, every representation splits off its zero part, and the projection-valued measures give all nondegenerate representations of C₀(X). A library catalog confirms the sections of Murphy."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Derived again: a unit of R acts as an idempotent and splits M into 1M and a part with zero action, and modules over R are the unital modules over ℤ ⊕ R. The contents of the book confirm chapter 1 for modules and their homomorphisms."
+  },
+  {
+   "index": 12,
+   "verdict": "amend",
+   "fix": {
+    "source": "von Neumann, Continuous Geometry (1960), part I, for the dimension function and common complements. Iwamura, On continuous geometries I (1944), for reducible geometries. The examples are in the witness."
+   },
+   "why": "The Range line was derived again, with the reducible case M₂(ℂ) ⊕ M₂(ℂ) and the planes over small fields. A search gives the title of Iwamura’s paper and its content, continuous functions as values of the dimension, so the remark on a report is not needed."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "Murray and von Neumann IV (1943) proves both statements: approximately finite II₁ factors with separable predual are isomorphic, and the factor of a free group is another one, since it lacks property Γ. R in OS12 is diffuse, finite and hyperfinite, as the text says."
+  },
+  {
+   "index": 14,
+   "verdict": "amend",
+   "new": "Connes’ mixed complex uses b and B to connect Hochschild and cyclic theories. [OS23](OBJECTS_20_COHOMOLOGY.md#os23) defines cyclic cohomology for every algebra over a field of characteristic zero, with periodicity and the pairing with K₀.",
+   "why": "OS23 takes a field of characteristic zero, and in characteristic p its cyclic cochains can give other groups. The sentence promised more than the section holds."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "Confirmed: both papers of Rieffel (1974), section 5.4 of Murphy on primitive ideals, and chapter III of Davidson, where Theorem III.1.1 classifies finite-dimensional C∗-algebras."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "Confirmed: Johnson (1972), Haagerup (1983) and Pflaum (1998) exist with these titles and treat continuous Hochschild cohomology."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "Confirmed: Murray and von Neumann IV (1943), Connes (1973), Connes and Takesaki (1977), Krieger (1976) and Takesaki II."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Confirmed: Baaj and Julg (1983), Connes (1989) with the metric on the state space, Connes on the characterization of manifolds, Chernoff (1973), Sunada (1985), Gordon (1986) and Vignéras (1980)."
+  }
+ ],
+ "new": [
+  {
+   "id": "OS22",
+   "verdict": "amend",
+   "fix": {
+    "Sch": "The class of Δ modulo the functions b(r(γ))/b(s(γ)) lies in the first cohomology of G with values in the positive reals. It is trivial exactly if a σ-finite invariant measure with the null sets of μ exists.",
+    "paras": [
+     [
+      "Check",
+      "Let X be the set of sequences of 0 and 1 with the product measure μ that gives the digit 0 weight 2/3 and the digit 1 weight 1/3 in every place. Arrows are the pairs of sequences that differ in finitely many places. An arrow that changes one 0 to 1 has Δ=(1/3)/(2/3)=1/2. A σ-finite invariant measure with the null sets of μ would give a Borel function b>0 with Δ(γ)=b(r(γ))/b(s(γ)), so b is halved by such an arrow. Some set E={2ᵏ ≤ b < 2ᵏ⁺¹} has positive measure, and for every ε>0 it fills some cylinder set C up to a share ε. Let C₀ and C₁ be the parts of C where the next digit is 0 and 1, with shares 2/3 and 1/3 of C. Changing this digit from 0 to 1 takes C₀ to C₁, keeps relative sizes and moves the points of E out of E. But E fills at least 1−3ε/2 of C₀ and 1−3ε of C₁, which is impossible for ε below 2/9, since the sum would have to be at most 1. So there is no such measure. W*(G) is the Powers factor of type IIIλ with λ=1/2. With weights 1/2 and 1/2 the measure is invariant, and W*(G) is the hyperfinite II₁ factor of [OS12](OBJECTS_20_FACTORS.md#os12)."
+     ]
+    ]
+   },
+   "why": "The measure with the value ∞ on every set that is not null has the null sets of μ and is always invariant, so both statements need a σ-finite measure. The rest was derived again: Δ for actions, the modular flow and the weight on a weighted groupoid of permutations of three points, the bound 2/9 in the Check, and the criterion for semifinite algebras with countable fibers, also with stabilizers. Hahn’s two papers, Ramsay, Mackey, Feldman and Moore and the monograph on amenable groupoids exist as cited."
+  },
+  {
+   "id": "OS23",
+   "verdict": "amend",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Connes, *Non-commutative differential geometry* (1985), *Cohomologie cyclique et foncteurs Extⁿ* (1983) and *Noncommutative Geometry*, chapter III. Loday, *Cyclic Homology*, chapter 2. Goodwillie, *Cyclic homology, derivations, and the free loopspace* (1985), for maps A → B[t] and for nilpotent ideals. Khalkhali, [A short survey of cyclic cohomology](https://arxiv.org/abs/1008.1212), for the pairing with the factor 1/m!. Christensen and Sinclair, *On the vanishing of Hⁿ(𝒜,𝒜∗) for certain C∗-algebras* (1989), for nuclear C∗-algebras."
+     ]
+    ]
+   },
+   "why": "The statement on unital nuclear C∗-algebras had no source. Christensen and Sinclair prove it, and it also follows from the exact sequence, because the continuous HHⁿ(A,A*) vanish for n ≥ 1. The rest was calculated with independent code: S given by the faces agrees with Connes’ formula on cocycles of eight algebras, Sφ is a cyclic cocycle, the dimensions of HCⁿ in characteristic 0, 2 and 3 and the split for A⁺ are as stated, and the factor m+1 and the Loss were derived by hand."
+  },
+  {
+   "id": "OS24",
+   "verdict": "accept",
+   "why": "Derived again: product, involution and L¹ norm for groups that are not unimodular, associativity and f**=f on ℂ³ with S₃, amenability and the free group, whose closed walks tend to the norm 2√3. Raeburn proves Takai duality from universal properties, and Williams, Takesaki, Takai and Kesten exist as cited."
+  },
+  {
+   "id": "PR18",
+   "verdict": "accept",
+   "why": "Derived again: the operators K(E), the row vectors of the Check, the submodule f(0)=0 without complement and without adjoint of its inclusion, the functor E ⊗_A H, and the two algebras C([0,1]) and C([0,1]²) with equivalent categories of representations. Brown, Green and Rieffel prove the statement on stable isomorphism with countable approximate units, and Beer the agreement with Morita equivalence of rings for algebras with unit, as later papers report. Complex linear functors are needed, as the text says, since an algebra and its complex conjugate are the same ring."
+  },
+  {
+   "id": "PR19",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Realization": "The commutative cases are locally compact Hausdorff spaces in (a) and (b), localizable measure spaces up to null sets in (c) and, for algebras in degree 0, affine schemes in (e). In (d) they include closed Riemannian manifolds with an operator of Dirac type, and also the two points of [OS21](OBJECTS_20_SPECTRAL.md#os21). Under the further axioms of Connes’ reconstruction theorem only closed oriented manifolds remain"
+    },
+    "paras": [
+     [
+      "Evidence",
+      "Connes, *Noncommutative Geometry* (1994), for (a), (c) and (d), and [On the spectral characterization of manifolds](https://arxiv.org/abs/0810.2088) for the commutative case of (d). Rieffel (1974) as in PR18 for (b), and Echterhoff, Kaliszewski, Quigg and Raeburn, [A categorical approach to imprimitivity theorems for C∗-dynamical systems](https://arxiv.org/abs/math/0205322), for its maps. Woronowicz, *Unbounded elements affiliated with C∗-algebras and non-compact quantum groups* (1991), for the maps in (a). Keller, *On differential graded categories* (2006), for (e)."
+     ]
+    ],
+    "source": "Connes (1994, arXiv 0810.2088), Rieffel (1974), Echterhoff et al. (arXiv math/0205322), Keller (2006). The separating examples are derived."
+   },
+   "why": "Reading (d) allows every spectral triple. The two points of OS21 have a commutative algebra and are no Riemannian manifold with a Dirac operator, so the row was false for (d). Their triple fails the condition [[D,a],b]=0, one of the axioms with which Connes characterizes manifolds. In (e) the commutative dg algebras with several degrees are derived schemes. The other rows, the table of readings and the separating examples were derived again."
+  }
+ ],
+ "names": [
+  {
+   "key": "O20-005#os05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-006#os06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-007#os07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-008#os08",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-009#os09",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-010#cyclic",
+   "verdict": "accept"
+  },
+  {
+   "key": "O20-010#hochschild",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-005#pr12",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-006#pr13",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-007#pr14",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-008#os07",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-009#os05",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-010#os18",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-014#os15",
+   "verdict": "accept"
+  },
+  {
+   "key": "X09-017#os16",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-008#noncommutative-space",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-008#pr12",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-008#pr13",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-008#pr14",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-009#pr15",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P057",
+   "verdict": "accept"
+  },
+  {
+   "id": "P058",
+   "verdict": "accept"
+  },
+  {
+   "id": "P059",
+   "verdict": "accept"
+  },
+  {
+   "id": "P060",
+   "verdict": "accept"
+  },
+  {
+   "id": "P061",
+   "verdict": "accept"
+  },
+  {
+   "id": "P132",
+   "verdict": "accept"
+  },
+  {
+   "id": "P133",
+   "verdict": "accept"
+  },
+  {
+   "id": "P134",
+   "verdict": "accept"
+  },
+  {
+   "id": "P135",
+   "verdict": "accept"
+  },
+  {
+   "id": "P165",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Broken versions with Δ upside down, with a uniform state, with the uniform measure and without the inverse in the convolution are all noticed."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Broken versions with the wrong sign of S, without alternating signs, with m+1 in place of m!, with a matrix that is no idempotent and with the wrong last face are all noticed."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "fix": {
+    "title": "Crossing ℂ² and ℂ with ℤ/2 and then with the dual action",
+    "code": "from itertools import product\ndef crossed(mult, n, act):            # algebra on basis 0..n-1, act[g][i] = (sign, index) for g in Z/2\n    def m(p, q):                      # (a, r)(b, t) = (a act_r(b), r + t)\n        (a, r), (b, t) = p, q\n        c, j = act[r][b]\n        return {(k, (r + t) % 2): c * v for k, v in mult(a, j).items()}\n    B = [(a, r) for a in range(n) for r in (0, 1)]\n    return lambda i, j: {B.index(k): v for k, v in m(B[i], B[j]).items()}, B\ndef center(mult, n):                  # n minus the rank of x -> (x e_j - e_j x) for all j, over the field with 10007 elements\n    p, rank, rows = 10007, 0, [[0] * n for _ in range(n * n)]\n    for i, j in product(range(n), repeat=2):\n        for k, v in [*mult(i, j).items(), *((k, -v) for k, v in mult(j, i).items())]: rows[j * n + k][i] += v\n    for c in range(n):\n        piv = next((q for q in rows[rank:] if q[c] % p), None)\n        if piv is None: continue\n        rows.remove(piv); rows.insert(rank, [x * pow(piv[c], -1, p) % p for x in piv]); rank += 1\n        for q in rows[rank:]: q[:] = [(x - q[c] * y) % p for x, y in zip(q, rows[rank - 1])]\n    return n - rank\ndef chain(n, act, sign):              # centers of A = functions on n points, of A x Z/2 and of the second crossing\n    B1, b1 = crossed(lambda i, j: {i: 1} if i == j else {}, n, act)\n    B2, b2 = crossed(B1, 2 * n, [[(1, i) for i in range(2 * n)], [(sign ** r, i) for i, (a, r) in enumerate(b1)]])\n    return n, center(B1, 2 * n), center(B2, 4 * n)\nassert chain(2, [[(1, 0), (1, 1)], [(1, 1), (1, 0)]], -1) == (2, 1, 2)            # C^2, M_2, then M_2 + M_2\nassert [chain(1, [[(1, 0)]] * 2, s) for s in (-1, 1)] == [(1, 2, 1), (1, 2, 4)]   # C, C^2, then M_2, or C^4 if the second action is trivial"
+   },
+   "why": "The test also passed with the trivial action in place of the dual action, because the dual action on the first crossed product of ℂ² is inner. The new version crosses ℂ as well, where the second crossing gives M₂(ℂ) with the dual action and ℂ⁴ with the trivial one. Six broken versions are noticed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Broken versions with one lattice taken twice and with other weights are noticed."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Broken versions with a conjugate subgroup, with a subgroup of another kind and with H₂ = H₁ are noticed."
+  }
+ ],
+ "added": [
+  {
+   "at": "OS07",
+   "kind": "wording",
+   "old": "The Dirac structure in O08-018 concerns a different construction.",
+   "new": "The Dirac structure in O08-018 concerns a different construction, and so does the Dirac geometry of Hesselholt and Pstrągowski, which is the geometry of ℤ-graded rings that are commutative up to the sign (−1)ᵐⁿ.",
+   "why": "The name in O20-007 has this other use. The manuscript lists it between semifinite spectral triples and isospectral manifolds (tex:343-344), so it means operators of Dirac type, and the text now says which use is meant.",
+   "witness": "In a Dirac ring x·y=(−1)ᵐⁿ y·x for x of degree m and y of degree n. No operator, no metric and no Clifford multiplication occurs.",
+   "source": "Hesselholt and Pstrągowski, Dirac geometry I: Commutative algebra (arXiv 2207.09256)."
+  }
+ ],
+ "disputes": []
+}

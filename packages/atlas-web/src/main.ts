@@ -216,7 +216,9 @@ const offersNow = () =>
 
 function renderInspector(): void {
   /* Rebuilding the card must not drop a keyboard reader back to the page top. */
-  const act = (document.activeElement as HTMLElement | null)?.dataset?.act;
+  const held = document.activeElement as HTMLElement | null;
+  const act = held?.dataset?.act;
+  const fold = held?.matches('summary') ? held.closest('details')?.dataset.key : undefined;
   const openKeys = [...inspEl.querySelectorAll<HTMLDetailsElement>('details[open]')].map((d) => d.dataset.key);
   renderCard();
   if (notice) inspEl.insertAdjacentHTML('afterbegin', '<div class="xnotice" role="alert">' + esc(notice) + '</div>');
@@ -226,7 +228,8 @@ function renderInspector(): void {
     inspEl.insertAdjacentHTML('afterbegin', questionsHTML(data, state.sel, axes, state.filter));
   }
   /* A control that is gone leaves the reader at the new card. */
-  if (act) (inspEl.querySelector<HTMLElement>('[data-act="' + act + '"]') ?? inspEl).focus({ preventScroll: true });
+  const again = act ? '[data-act="' + act + '"]' : fold ? 'details[data-key="' + fold + '"] summary' : '';
+  if (again) (inspEl.querySelector<HTMLElement>(again) ?? inspEl).focus({ preventScroll: true });
 }
 function renderCard(): void {
   const open = reading();
@@ -797,6 +800,7 @@ function followCrossing(id: string): void {
     return;
   }
   savePlace('replace');
+  opened = performance.now();
   const before = dimensionReading(data, state.sel!, state.lane, state.filter);
   /* Both ends' readings stay on the ruler, whichever lens the reader left from. */
   const ends = [state.sel!, step.nav.focus!].flatMap((r) => readingsOf(data, r).map((m) => m.value!));
@@ -820,7 +824,10 @@ function openComparison(id: string, obs?: string, from: NavState = nav()): void 
   state.before = null;
   enter(step.nav);
   savePlace('push');
+  opened = performance.now();
 }
+/** When a line last opened something. The second click of a double click would land in the new picture. */
+let opened = -Infinity;
 /** Change only what is observed; both curves and the view stay where they are. */
 function setObservation(next: NavState): void {
   notice = '';
@@ -1324,16 +1331,17 @@ function updateXrPanel(title: string, body: string): void {
             if (viewId === 'wheel' && wheelView && Math.abs(x) > 0.25) wheelView.nudge(x * 0.03);
             /* On the scaffold the lens is a list, so one push is one lane. */
             const push = Math.abs(x) > 0.6 ? Math.sign(x) : Math.abs(x) < 0.3 ? 0 : stickWas;
-            if (push !== 0 && push !== stickWas) {
+            /* This runs inside a frame that still has the old picture on its list. A step frees that picture, so it waits for the end of the frame. */
+            if (push !== 0 && push !== stickWas) queueMicrotask(() => {
               if (state.compare) setObservation(stepObservation(data, nav(), push));
               else if (viewId === 'scaffold') stepLens(push);
-            }
+            });
             stickWas = push;
             const aPressed = !!gp.buttons[4]?.pressed;
             if (aPressed && !aWas) frameModel();
             aWas = aPressed;
             const bPressed = !!gp.buttons[5]?.pressed;
-            if (bPressed && !bWas) returnToStart();
+            if (bPressed && !bWas) queueMicrotask(returnToStart);
             bWas = bPressed;
           }
         }
@@ -1371,7 +1379,7 @@ function updateXrPanel(title: string, body: string): void {
     drag.y = e.clientY;
   });
   container.addEventListener('pointerup', (e) => {
-    if (drag && drag.moved < 6 && worldRef) {
+    if (drag && drag.moved < 6 && worldRef && performance.now() - opened > 500) {
       const rect = container.getBoundingClientRect();
       const ndc = new Vector2(
         ((e.clientX - rect.left) / rect.width) * 2 - 1,
@@ -1719,7 +1727,7 @@ function buildRouteMenu(): void {
     sel.blur(); // the arrow keys belong to the route again
     if (sel.value) openComparison(sel.value, undefined, fromAnchor(sel.value));
     else {
-      enter({ ...nav(), compare: null, observe: null });
+      enter({ ...nav(), anchor: state.sel, compare: null, observe: null }); // the square had moved the anchor to its own record
       saveSoon();
     }
   };

@@ -164,6 +164,7 @@ export function decodeNav(data: AtlasData, text: string): { nav: NavState; probl
     /* An unusable crossing must not strand the reader at its far end. */
     if (nav.crossing === null) nav.focus = nav.anchor;
   } else if (nav.focus !== null && !nav.focus.startsWith('floor:')) nav.anchor = nav.focus;
+  if (cmp === undefined && got.has('observe')) problems.push(`The step ${got.get('observe')} needs the name of its comparison.`);
   if (cmp !== undefined && nav.crossing !== null) problems.push('This link names a crossing and a comparison. Only the crossing opens.');
   else if (cmp !== undefined) {
     const step = compareAt(data, nav, cmp, got.get('observe'));

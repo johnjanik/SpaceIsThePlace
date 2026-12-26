@@ -206,22 +206,25 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O17-001 | [MD01](../../OBJECTS_17_FUNCTORS.md#md01) | 14D22 14D23 | Moduli problems over ℂ with their fine scheme, stack and coarse space | ET02.bind-parameters → MD08 | partial |
-| O17-002 | [MD02](../../OBJECTS_17_FUNCTORS.md#md02) | 14C05 14D22 | Closed subschemes of a fixed projective complex scheme with fixed Hilbert polynomial | ET01.instance-of → MD03 | partial |
-| O17-003 | [MD03](../../OBJECTS_17_FUNCTORS.md#md03) | 14D20 14C05 | Quotients of a fixed coherent sheaf on a projective complex scheme, fixed Hilbert polynomial | ET02.bind-parameters → W04 | partial |
-| O17-004 | [MD04](../../OBJECTS_17_FUNCTORS.md#md04) | 14K30 14H40 | Degree-d relative Picard scheme of a pointed smooth projective connected complex curve | ET01.instance-of → Y04 | partial |
-| O17-004 | [MD15](../../OBJECTS_17_FUNCTORS.md#md15) | 14K30 14D23 | Stack of degree-d line bundles on a pointed smooth projective connected complex curve | ET09.lies-over → MD04 | partial |
+| O17-001 | [MD01](../../OBJECTS_17_FUNCTORS.md#md01) | 14D22 14D23 | Moduli problems over ℂ with their fine scheme, stack and coarse space | ET02.bind-parameters → MD08 | resolved |
+| O17-001 | [MD23](../../OBJECTS_17_FUNCTORS.md#md23) | 14D22 14D23 14L24 58D27 | Fine, coarse, good, adequate and gauge-theoretic moduli spaces of a stack, with separating examples | ET10.corepresents → MD01 | resolved |
+| O17-002 | [MD02](../../OBJECTS_17_FUNCTORS.md#md02) | 14C05 14D22 | Closed subschemes of a fixed projective complex scheme with fixed Hilbert polynomial | ET01.instance-of → MD03 | resolved |
+| O17-003 | [MD03](../../OBJECTS_17_FUNCTORS.md#md03) | 14D20 14C05 | Quotients of a fixed coherent sheaf on a projective complex scheme, fixed Hilbert polynomial | ET02.bind-parameters → W04 | resolved |
+| O17-004 | [MD04](../../OBJECTS_17_FUNCTORS.md#md04) | 14K30 14H40 | Degree-d relative Picard scheme of a pointed smooth projective connected complex curve | ET01.instance-of → Y04 | resolved |
+| O17-004 | [MD15](../../OBJECTS_17_FUNCTORS.md#md15) | 14K30 14D23 | Stack of degree-d line bundles on a pointed smooth projective connected complex curve | ET09.lies-over → MD04 | resolved |
 | O17-005 | [MD05](../../OBJECTS_17_SYSTEMS.md#md05) | 14D20 14L30 | Homomorphisms from the group of a closed genus g ≥ 2 surface to GL_n, as a complex affine scheme | ET07.quotient → MD13 | resolved |
 | O17-005 | [MD18](../../OBJECTS_17_SYSTEMS.md#md18) | 14M35 14L24 14D22 | Affine GIT quotient of Hom(Γ,GL_n) by conjugation, Γ a surface group of genus g ≥ 2 | ET10.corepresents → MD13 | resolved |
-| O17-006 | [MD06](../../OBJECTS_17_GAUGE.md#md06) | 14H60 14D20 53C07 | Higgs bundles of rank n and degree d on a smooth projective complex curve, g ≥ 2, up to S-equivalence | ET04.sameness-witness → MD18 | partial |
-| O17-006 | [MD21](../../OBJECTS_17_GAUGE.md#md21) | 53C07 58E15 14D21 | SU(2) anti-self-dual connections of charge k ≥ 1 on the round S⁴, modulo full or based gauge group | ET08.embedding → PH09 | partial |
+| O17-006 | [MD06](../../OBJECTS_17_GAUGE.md#md06) | 14H60 14D20 53C07 | Higgs bundles of rank n and degree d on a smooth projective complex curve, g ≥ 2, up to S-equivalence | ET04.sameness-witness → MD18 | resolved |
+| O17-006 | [MD21](../../OBJECTS_17_GAUGE.md#md21) | 53C07 58E15 14D21 | SU(2) anti-self-dual connections of charge k ≥ 1 on the round S⁴, modulo full or based gauge group | ET08.embedding → PH09 | resolved |
+| O17-006 | [MD24](../../OBJECTS_17_GAUGE.md#md24) | 53C07 57R57 58D27 | Instantons for every compact group on oriented Riemannian four-manifolds, with obstructions and ends | ET02.bind-parameters → MD21 | resolved |
+| O17-006 | [MD25](../../OBJECTS_17_GAUGE.md#md25) | 14D20 14H60 14J60 53C07 | Higgs bundles for reductive groups on smooth projective varieties, fixed determinant, poles, stability | ET02.bind-parameters → MD06 | resolved |
 | O17-007 | [MD07](../../OBJECTS_17_CURVES.md#md07) | 14H10 14D23 | Smooth projective connected complex curves of genus g ≥ 2 in families | ET08.morphism → MD09 | resolved |
 | O17-008 | [MD08](../../OBJECTS_17_CURVES.md#md08) | 14H52 14H10 14D23 | Smooth proper genus-one curves with a section over complex test schemes | ET08.embedding → ST08 | resolved |
 | O17-009 | [MD09](../../OBJECTS_17_CURVES.md#md09) | 14K10 14G35 | Principally polarized abelian schemes of relative dimension g ≥ 1 over complex test schemes | ET02.bind-parameters → MD08 | resolved |
-| O17-010 | [MD10](../../OBJECTS_17_POLARIZED.md#md10) | 14J28 14J10 | Complex K3 surfaces with a primitive ample class of square 2d, d ≥ 1, up to polarized isomorphism | ET03.forget-structure → Y24 | partial |
-| O17-010 | [MD16](../../OBJECTS_17_POLARIZED.md#md16) | 14J42 14J35 14J10 | Polarized hyperkähler fourfolds of K3^[2] type over ℂ with fixed square and divisibility | ET08.equips → N10 | partial |
-| O17-010 | [MD17](../../OBJECTS_17_POLARIZED.md#md17) | 14J32 14J35 14J10 | Smooth sextic hypersurfaces in ℙ⁵ over ℂ modulo PGL₆ | ET08.equips → N11 | partial |
-| O17-011 | [MD11](../../OBJECTS_17_POLARIZED.md#md11) | 14G35 14K10 | The product stack 𝒜₂ × 𝒜₁ of principally polarized abelian varieties in characteristic zero | ET08.morphism → MD09 | partial |
+| O17-010 | [MD10](../../OBJECTS_17_POLARIZED.md#md10) | 14J28 14J10 | Complex K3 surfaces with a primitive ample class of square 2d, d ≥ 1, up to polarized isomorphism | ET03.forget-structure → Y24 | resolved |
+| O17-010 | [MD16](../../OBJECTS_17_POLARIZED.md#md16) | 14J42 14J35 14J10 | Polarized hyperkähler fourfolds of K3^[2] type over ℂ with fixed square and divisibility | ET08.equips → N10 | resolved |
+| O17-010 | [MD17](../../OBJECTS_17_POLARIZED.md#md17) | 14J32 14J35 14J10 | Smooth sextic hypersurfaces in ℙ⁵ over ℂ modulo PGL₆ | ET08.equips → N11 | resolved |
+| O17-011 | [MD11](../../OBJECTS_17_POLARIZED.md#md11) | 14G35 14K10 | The product stack 𝒜₂ × 𝒜₁ of principally polarized abelian varieties in characteristic zero | ET08.morphism → MD09 | resolved |
 | O17-012 | [MD12](../../OBJECTS_17_CURVES.md#md12) | 14D20 14H60 14D23 | Principal bundles for a connected reductive complex group on a fixed smooth projective curve | ET07.mapping-object → B02 | resolved |
 | O17-013 | [MD13](../../OBJECTS_17_SYSTEMS.md#md13) | 14D23 14F35 | Quotient stack of Hom(Γ,GL_n) by GL_n over ℂ, Γ a surface group of genus g ≥ 2 | ET04.sameness-witness → MD19 | ambiguous |
 | O17-013 | [MD19](../../OBJECTS_17_SYSTEMS.md#md19) | 14D24 14F10 14A30 | Derived stack of G-bundles with flat connection on a smooth projective complex curve, g ≥ 2 | ET03.forget-structure → MD12 | ambiguous |
@@ -233,11 +236,13 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
-| O18-001 | [AM01](../../OBJECTS_18_MODULAR.md#am01) | 53C35 22E40 | Torsion-free arithmetic lattices in connected semisimple groups, finite center, no compact factors | ET03.apply-functor → G17 | partial |
+| O18-001 | [AM01](../../OBJECTS_18_MODULAR.md#am01) | 53C35 22E40 | Torsion-free arithmetic lattices in connected semisimple groups, finite center, no compact factors | ET03.apply-functor → G17 | resolved |
 | O18-002 | [AM02](../../OBJECTS_18_MODULAR.md#am02) | 14G35 11F06 11G18 | Coarse curve over ℚ for elliptic curves with a cyclic subgroup of order N ≥ 1 | ET10.corepresents → AM03 | resolved |
-| O18-003 | [AM03](../../OBJECTS_18_MODULAR.md#am03) | 14D23 14G35 14H52 | Stack over ℚ of elliptic curves with a cyclic subgroup of order N ≥ 1 | ET08.morphism → MD08 | partial |
-| O18-004 | [AM04](../../OBJECTS_18_SHIMURA.md#am04) | 14G35 11F41 | Polarized complex abelian surfaces with real multiplication by 𝒪_F, F real quadratic, no level | ET03.forget-structure → AM05 | partial |
-| O18-005 | [AM05](../../OBJECTS_18_SHIMURA.md#am05) | 14G35 11F46 14K10 | Principally polarized complex abelian varieties of dimension g ≥ 1, level one or full level N ≥ 3 | ET03.forget-structure → MD09 | partial |
+| O18-003 | [AM03](../../OBJECTS_18_MODULAR.md#am03) | 14D23 14G35 14H52 | Stack over ℚ of elliptic curves with a cyclic subgroup of order N ≥ 1 | ET08.morphism → MD08 | resolved |
+| O18-003 | [AM18](../../OBJECTS_18_MODULAR.md#am18) | 14G35 11G18 14D23 11F06 | Modular stacks and curves for all open subgroups of GL₂(ℤ̂), with cusps and models over ℤ | ET02.bind-parameters → AM03 | resolved |
+| O18-004 | [AM04](../../OBJECTS_18_SHIMURA.md#am04) | 14G35 11F41 | Polarized complex abelian surfaces with real multiplication by 𝒪_F, F real quadratic, no level | ET03.forget-structure → AM05 | resolved |
+| O18-004 | [AM19](../../OBJECTS_18_SHIMURA.md#am19) | 11F41 14G35 14K10 11R80 | Hilbert modular varieties of any degree with level, totally positive units, cusps and models over ℤ | ET02.bind-parameters → AM04 | resolved |
+| O18-005 | [AM05](../../OBJECTS_18_SHIMURA.md#am05) | 14G35 11F46 14K10 | Principally polarized complex abelian varieties of dimension g ≥ 1, level one or full level N ≥ 3 | ET03.forget-structure → MD09 | resolved |
 | O18-006 | [AM06](../../OBJECTS_18_SHIMURA.md#am06) | 14G35 11G18 | Shimura data (G,X) with a neat compact open level K, canonical model over the reflex field | ET07.quotient → AM01 | resolved |
 | O18-006 | [AM11](../../OBJECTS_18_SHIMURA.md#am11) | 14G35 22E55 | Inverse system of the neat levels of one Shimura datum with right translation by G(𝔸_f) | ET11.hecke-correspondence → AM06 | resolved |
 | O18-006 | [AM17](../../OBJECTS_18_SHIMURA.md#am17) | 14G45 14G35 | Open modular curves over ℂ_p at all full p-power levels with a small fixed tame level | ET07.limit → AM11 | resolved |
@@ -256,6 +261,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | Row | Review | MSC2020 | Scope | Main link | Status |
 |---|---|---|---|---|---|
 | X01-006 | [SX40](../../SUPPLEMENTAL_01_DESCENT.md#sx40) | 18F10 18F20 18A25 18N60 | Topologies on test categories, functors of points and sheaves with values in any category with limits | ET02.bind-parameters → ST15 | resolved |
+
+### X05 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X05-025 | [SX73](../../SUPPLEMENTAL_05_RELATIONS.md#sx73) | 54A05 57N65 55U15 54D35 53C18 | Frontier, boundary of a manifold, of a chain, of a compactification, conformal boundary, boundary at infinity | ET02.specialize-statement → L01 | ambiguous |
 
 ### X08 · supplementary names
 
@@ -289,7 +300,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X05-012 | correspondence | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) [AM14](../../OBJECTS_18_HECKE.md#am14) [AM11](../../OBJECTS_18_SHIMURA.md#am11) [DC14](../../OBJECTS_16_OPERATIONS.md#dc14) | resolved | The linked review defines the name. |
 | X05-013 | composition | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) [SX06](../../SUPPLEMENTAL_05_RELATIONS.md#sx06) | resolved | The linked review defines the name. |
 | X05-018 | degeneration | [DG07](../../OBJECTS_14_CONES.md#dg07) [DG14](../../OBJECTS_14_LOG.md#dg14) | resolved | The linked review defines the name. |
-| X05-025 | boundary | [DG04](../../OBJECTS_14_LOG.md#dg04) [DG16](../../OBJECTS_14_LOG.md#dg16) | ambiguous | Inequivalent meanings: frontier of a subset, boundary of a manifold, boundary divisor, conformal boundary (tex:1115), boundary map in homology. DG04 and DG16 work the divisor and its corners, J08 the conformal boundary. The list in tex:425-428 chooses none. |
+| X05-025 | boundary | [DG04](../../OBJECTS_14_LOG.md#dg04) [DG16](../../OBJECTS_14_LOG.md#dg16) [J08](../../OBJECTS_07_BOUNDARIES.md#j08) [SX73](../../SUPPLEMENTAL_05_RELATIONS.md#sx73) [L01](../../OBJECTS_04_MANIFOLDS.md#l01) [G06](../../OBJECTS_05_METRICS.md#g06) | ambiguous | Six inequivalent readings, each defined in SX73: frontier, boundary of a manifold (L01), boundary of a chain, boundary of a compactification (DG04, DG16), conformal boundary (J08), boundary at infinity (G06). tex:425-428 chooses none. |
 | X05-028 | higher coherence | [ST17](../../OBJECTS_15_TOPOI.md#st17) [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) | resolved | The linked review defines the name. |
 | X08-002 | Qₚ | [G07](../../OBJECTS_05_METRICS.md#g07) [U13](../../OBJECTS_12_FIELDS.md#u13) [ZD04](../../CLASSIFIERS_03_SPACES.md#zd04) | resolved | The linked review defines the name. |
 | X08-003 | Spec Z | [Y11](../../OBJECTS_10_LIMITS.md#y11) [U08](../../OBJECTS_12_POINTS.md#u08) [ZD03](../../CLASSIFIERS_03_MODULI.md#zd03) [FL03](../../CLASSIFIERS_04_LOW.md#fl03) | resolved | The linked review defines the name. |

@@ -1,0 +1,297 @@
+{
+ "batch": "A19",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "why": "The statements over a field were derived again: the maps as orbit functions, rank one exactly if F contains the roots of unity, H¹ of permutation lattices and of the sign lattice, and the two sums 3·1+a+b+ab for the example. Over a base the words Artin motive have two uses, and only the one with finite étale schemes is described by π₁(S). The line now names both.",
+   "new": "In general k is any field with separable closure k_s and Galois group G_k, and coefficients lie in a field F of characteristic zero. An Artin motive over k is a direct summand of h(X) for a finite étale k-scheme X. Maps h(X) → h(Y) are the F-valued functions on X(k_s) × Y(k_s) that are constant on the orbits of G_k, composed as matrices. The category is equivalent to that of finite-dimensional F-representations of G_k that are trivial on an open subgroup. A character of order n gives an object of rank one over F exactly if F contains the primitive nth roots of unity. Over ℚ it forms one simple object of rank φ(n) together with its conjugates. Over a connected scheme S the finite étale S-schemes and π₁(S) give the smooth Artin motives. Some authors admit all finite S-schemes. With coefficients ℤ only the summands of permutation lattices occur. They have H¹ = 0, while the sign lattice of C₂ has H¹ = ℤ/2. The motive does not determine X: Spec ℚ(ζ₈) ⊔ Spec ℚ ⊔ Spec ℚ and Spec ℚ(i) ⊔ Spec ℚ(√2) ⊔ Spec ℚ(√−2) have isomorphic motives. The table takes k = F = ℚ.",
+   "fix": {
+    "source": "Deligne and Milne, Tannakian Categories (1982), on Artin motives. André, Une introduction aux motifs (2004). Ayoub and Zucker, Relative Artin motives and the reductive Borel–Serre compactification of a locally symmetric variety (2012), for finite schemes over a base, and Ruimy, Integral Artin motives I, arXiv 2211.02505, for the smooth ones. The examples are derivations."
+   }
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "why": "The splitting of ℙ¹, the missing maps between different twists over a field and the comparison of sums were derived again. The words any scheme promised too much, since MA03, MA11 and MA27 restrict S or Λ. The line now takes over their conditions.",
+   "new": "In general S is a scheme and Λ a commutative ring, and the ambient category is one of motives over S with coefficients in Λ, under the conditions of [MA03](OBJECTS_22_MOTIVES.md#ma03), [MA11](OBJECTS_22_MOTIVES.md#ma11) or [MA27](OBJECTS_22_MOTIVES.md#ma27). The projective line with a base point defines the Tate object: h(ℙ¹) = Λ ⊕ Λ(−1) for contravariant and M(ℙ¹) = Λ ⊕ Λ(1)[2] for covariant motives. It is invertible for the tensor product, so Λ(n) is defined for every integer n. Finite sums of twists are the pure Tate motives, and iterated extensions of twists are the mixed Tate motives of [MA26](OBJECTS_22_MOTIVES.md#ma26). Between the Chow motives of MA03 over a field there is no nonzero map Λ(a) → Λ(b) for a ≠ b. So for Λ ≠ 0 two finite sums of twists are isomorphic there exactly if each twist occurs equally often. The ℓ-adic row needs ℓ invertible on S, and the Hodge type needs a complex point. A realization can lose the twist: over an algebraically closed field Galois acts trivially on all ℚ_ℓ(n). The table takes S = Spec ℚ and Λ = ℚ.",
+   "fix": {
+    "why": "The manuscript lists Tate motives as a family beside Artin, Chow and mixed motives (tex:351). The table has the twists ℚ(n) over ℚ and their sums. The line defines the twists wherever MA03, MA11 or MA27 defines motives, and it leads to the section on their extensions."
+   }
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "why": "The degree d+n−m of the maps, the endomorphism ring {(a,b) : a ≡ b mod 2} of the conic and its two idempotents were computed again. Without the degree of p the triple is not fixed, because a correspondence can have any degree.",
+   "new": "In general k is any field and Λ any commutative ring. Objects are triples (X,p,m) with X smooth and projective over k, p an idempotent correspondence of degree 0 and m an integer. If X has pure dimension d, the maps (X,p,m) → (Y,q,n) are q ∘ CH^(d+n−m)(X×Y)_Λ ∘ p. Over a smooth quasi-projective k-scheme S take X smooth and projective over S and X ×_S Y (Deninger and Murre). Corti and Hanamura allow singular S and take X smooth over k and projective over S. Coarser adequate relations give other pure motives. If Λ is a field of characteristic zero, the category for such a relation is abelian and semisimple exactly for numerical equivalence (Jannsen). Integral coefficients matter: the conic x²+y²+z² = 0 over ℝ has the rational motive ℚ ⊕ ℚ(−1) of ℙ¹, but over ℤ its endomorphisms are the pairs (a,b) of integers with a ≡ b mod 2, and only 0 and 1 are idempotent. A Weil cohomology needs a ring map from Λ to its coefficient field. The table takes k = Λ = ℚ."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "why": "Derived again: Hom(M(X),M(Y)) = CH^e(X×Y)_R by duality, the arrows reversed against MA03, k^× ⊗ R in the Realization row and the order of −1. Trivial has no fixed meaning for a map or a complex. The maps become invertible and the complexes zero, as in the construction of Voevodsky.",
+   "new": "In general k is a perfect field and R a commutative ring. Finite correspondences with coefficients in R between smooth separated k-schemes of finite type form an additive category. Take bounded complexes in it up to homotopy, make the maps X × 𝔸¹ → X invertible and the complexes U∩V → U ⊕ V → X for open covers X = U ∪ V zero, split idempotents and invert the Tate object R(1). The result is DM_gm(k,R) with covariant motives M(X). For smooth projective X and Y the maps M(X) → M(Y) are CH^e(X×Y)_R if Y has pure dimension e, so the Chow motives of [MA03](OBJECTS_22_MOTIVES.md#ma03) embed with arrows reversed. The group of the Realization row is k^× ⊗ R. With R = ℤ the class of −1 has order two if 2 ≠ 0 in k, so the first sentence of the Check needs rational coefficients. If k is not perfect and its characteristic p is invertible in R, the perfect closure of k gives the same category. Other bases are treated in [MA27](OBJECTS_22_MOTIVES.md#ma27) and abelian categories of mixed motives in [MA28](OBJECTS_22_MOTIVES.md#ma28). The table takes k = R = ℚ."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Derived again. With étale descent K₋₂ of a finite field would be H²(Ẑ,ℤ) = ℚ/ℤ, and no differential can remove it. The units of k[ε][t] contain 1+εt, so K₁ is not invariant under the affine line. The affine-line invariant objects of the larger category are those of SH(S), because for smooth schemes they satisfy the blow-up condition."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "why": "The words this topos had nothing to refer to, since the line stands above the table. The line now names the topos. The Symmetry row and the Check speak of exponents in ℤ_max, so they belong to this semiring as the Realization row does. The two stalks and the map that sends all h > 0 to the absorbing element were computed again.",
+   "new": "In general an arithmetic site is the topos of presheaves on the monoid ℕ^× of positive integers under multiplication, together with an idempotent semiring R on which ℕ^× acts by endomorphisms. [U07](OBJECTS_12_QUOTIENTS.md#u07) gives the definition with the rule for when two of them are the same. It includes the first note of Connes and Consani, where R is ℕ ∪ {∞} with min and addition, and names the analogs over imaginary quadratic fields. The topos, its points and the Classification row are the same for every R. The semiring decides the stalks and the points over an extension, so the Realization row is a statement about ℤ_max and has to be proved again for another R. The Symmetry row and the Check describe the action on ℤ_max. The table takes R = ℤ_max."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again. Two fiber functors over ℚ differ by a torsor, and the second group is the twist by conjugation, which does nothing for C₂. A tensor isomorphism from the functions on Hom(L,ℂ) to L over a ℚ-algebra R is a ring map L → R, so the torsor is Spec ℚ(i) without a rational point."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "why": "The factors, the rule for twists and the representation of the Weil group were computed again for small p and q: j² acts as z = −1, and j acts by +1 on H^(p,p) exactly if F_∞ is (−1)^p. The pole rule holds in all cases tried, and the two conventions for K₂ differ at 0. The letter E stood for a curve and for a number field in neighboring sentences. The field is now L.",
+   "new": "In general a pure motive over a number field has at each infinite place the Hodge decomposition H = ⊕ H^(p,q) of its complexified Betti realization. At a real place H has the involution F_∞, which exchanges H^(p,q) and H^(q,p). Put Γ_ℂ(s) = 2(2π)^(−s)Γ(s) = Γℝ(s)Γℝ(s+1) and h^(p,q) = dim H^(p,q). At a complex place the factor is the product of Γ_ℂ(s−min(p,q))^(h^(p,q)) over all p, q. At a real place it is the product of Γ_ℂ(s−p)^(h^(p,q)) over p < q and of Γℝ(s−p)^a Γℝ(s−p+1)^b over all p, where a and b are the dimensions of the parts of H^(p,p) on which F_∞ is (−1)^p and −(−1)^p. A Tate twist by n replaces s by s+n. The same factor belongs to the representation of the Weil group in [SC11](CLASSIFIERS_10_AUTOMORPHIC.md#sc11) with z acting on H^(p,q) by z^(−p)z̄^(−q) and j by i^(p+q)F_∞. It does not determine the weight: over ℚ both Spec ℚ(i) and h¹(E) have Γ_ℂ(s). With coefficients in a number field L there is one factor for each embedding of L into ℂ. For a mixed motive the product over its weight pieces is only one of the conventions. The table takes p = q = 0."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again. Λ has covolume 1, the sublattice spanned by v₊ and v₋ has index and covolume 2 and so the degree −log 2, and both are stable under c. The definition agrees with SX61, and the degree with U23."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "why": "The rule was derived again on ℙ¹ and on maps: h(X) ↦ M(X) reverses arrows, and its composition with duality does not. It compares h(X) and M(X) only for smooth projective X, since MA11 has M(X) for all smooth X. MA01 writes h(X) too and was missing from the list.",
+   "new": "Use rational coefficients over ℚ in the classical examples. The Range lines and [MA26](OBJECTS_22_MOTIVES.md#ma26), [MA27](OBJECTS_22_MOTIVES.md#ma27) and [MA28](OBJECTS_22_MOTIVES.md#ma28) define motives for other base fields, bases and coefficients. MA01, MA02, MA03 and MA12 write contravariant motives h(X) with h(ℙ¹) = ℚ ⊕ ℚ(−1). MA11, MA26 and MA27 write covariant motives M(X) with M(ℙ¹) = ℚ ⊕ ℚ(1)[2], and MA28 names the variance at each place. For smooth projective X the two are dual: sending h(X) to the dual of M(X) is a covariant tensor functor, and it sends ℚ(−1) to ℚ(−1)[−2]."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "The papers of Kimura and Faltings were found with author, title and year, and the paper of Künnemann is quoted in later work for the decomposition of abelian schemes. Together they cover every statement of MA12: the projectors, Sym² h¹(E) = ℚ(−1), the comparison at good p and the count of four points modulo 3."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "why": "Both sources exist and treat the subject. The witness described the order of chapter VI of Neukirch wrongly, because the chapter does not end with the ideal-theoretic version. The list of its subjects is enough.",
+   "fix": {
+    "witness": "Connes introduces the space of adèle classes as the quotient of the adèles by the multiplicative group of the field and works with the crossed product of functions on the adèles by this group. Chapter VI of Neukirch, Global Class Field Theory, treats idèles and idèle classes, global class fields and the ideal-theoretic version."
+   }
+  }
+ ],
+ "new": [
+  {
+   "id": "MA26",
+   "verdict": "amend",
+   "fix": {
+    "Cn": "Connes and Marcolli attach to the divergences of perturbative renormalization a group U∗. It is the semidirect product of 𝔾_m with a pro-unipotent group whose graded Lie algebra is free with one generator in each degree n ≥ 1. The mixed Tate motives over ℤ[i][1/2] have the same generators, and their group is isomorphic to U∗ without a canonical isomorphism.",
+    "paras": [
+     [
+      "Loss",
+      "Over ℚ the motives K₂ and F(0) ⊕ F(1) have the same weight-graded pieces, the same Hodge numbers and, for p prime to 2ℓ, conjugate matrices for each single Frobenius over ℚ_ℓ. The 2-adic valuation of 2 and the period log 2 both show that K₂ does not split."
+     ]
+    ]
+   },
+   "why": "Derived again: the triangle and the class of K_a, the weight filtration and the total rank, Ext¹ and Ext² over number fields, the series 1+t³+t⁵+t⁶+t⁷+2t⁸, one generator in each degree for ℤ[i][1/2], and 2^((p−1)/3) for p = 7 and 31. In the paper of Connes and Marcolli U∗ is the whole semidirect product with 𝔾_m, so the old line counted 𝔾_m twice. In the Loss the valuation and the period show that the extension does not split."
+  },
+  {
+   "id": "MA27",
+   "verdict": "amend",
+   "fix": {
+    "extra": "The operations obey the following rules. For a cartesian square of f and g with opposite sides f′ and g′ there is an isomorphism g^*f_! ≅ f′_!g′^*. The projection formula is f_!(M ⊗ f^*N) ≅ f_!M ⊗ N. A natural map f_! → f_* is an isomorphism for proper f, and f^! = f^* for étale f. A closed immersion i with open complement j gives a triangle j_!j^*M → M → i_*i^*M. Pullback from S to its affine line is fully faithful, and 1(1) is invertible. Drew and Gallauer show that SH is the universal system with these rules. For SH it is enough that S is quasi-compact and quasi-separated (Hoyois). For Λ = ℚ and schemes of finite type over a field the six operations keep constructible objects constructible.\n\nForming free Λ-modules gives a tensor functor SH(S) → DA^ét(S,Λ) that commutes with f^*, f_♯ and f_!. For a perfect field k the unit has the endomorphism ring GW(k) in SH(k), the Grothendieck–Witt ring of nondegenerate symmetric bilinear forms (Morel), and Λ in DA^ét(k,Λ). With rational coefficients SH(S) is a product of two categories, on which the form ⟨−1⟩ acts as 1 and as −1. The first is DA^ét(S,ℚ). The second is the derived category of sheaves of ℚ-vector spaces on the real étale site of S (Bachmann). It is zero exactly if −1 is a sum of squares in every residue field of S.\n\nIntegral theories of motives over S differ. Over a perfect field k the group of maps 1 → 1(1)[3] is zero in the category DM(k,ℤ), whose definition uses the Nisnevich topology. In étale motives, with coefficients ℤ[1/p] if k has characteristic p > 0, it is the Brauer group of k, for ℝ the group ℤ/2. If n is invertible on S, DA^ét(S,ℤ/n) is the derived category of étale sheaves of ℤ/n-modules on S. Spitzweck's motivic cohomology spectrum over Spec ℤ, pulled back to S, gives a further theory, the modules over it in SH(S). With rational coefficients all of them agree with DA^ét(S,ℚ).\n\nFor quasi-projective S over ℂ the Betti realization goes from SH(S) to complexes of sheaves on S(ℂ) and commutes with the six operations on constructible objects. For ℓ invertible on S there is an ℓ-adic realization of étale motives with the same property over schemes of finite type over a field (Ayoub).",
+    "witness": "Zero objects are detected at points by induction on the dimension. By continuity and Zariski descent S can be taken local. If the pullback to the closed point i vanishes and the pullback to the open complement j vanishes by induction, then M = j_!j^*M = 0. The splitting in the Check holds because the maps 1(−1)[−2] → 1 that occur are Euler classes of trivial line bundles. On the part of SH(S) where ⟨−1⟩ = −1 the relation ηρ = ⟨−1⟩−1 = −2 makes ρ invertible after 2 is inverted, and Bachmann identifies the category in which ρ is invertible with sheaves of spectra on the real étale site. A point of this site is a point of S with an ordering of its residue field, and by Artin and Schreier a field has an ordering exactly if −1 is no sum of squares. The group of maps 1 → 1(1)[3] is the second cohomology of 𝔾_m, which is zero for the Nisnevich topology of a field and the Brauer group for the étale topology. By the localization triangle for a closed immersion with empty complement SH(S) and SH(S_red) agree. If k is perfect of characteristic p, the p-th power map is bijective on the units of its separable closure. So the Brauer group has no p-torsion and does not change when p is inverted. In characteristic 2 a symmetric bilinear form b is not determined by the values b(x,x), and the theorem of Morel gives the ring of the bilinear forms."
+   },
+   "why": "Derived again: detection of zero objects at points, the triangles for 𝔾_m with the traces q−1 and 1−q, the two rational parts and the condition for the second to vanish, and the maps 1 → 1(1)[3]. In characteristic 2 the ring GW(k) of Morel is made of symmetric bilinear forms, which quadratic forms do not replace. For a perfect field of characteristic p the section allows étale motives only if p is invertible in the coefficients. The Brauer group has no p-torsion then, so the statement holds with ℤ[1/p]."
+  },
+  {
+   "id": "MA28",
+   "verdict": "amend",
+   "fix": {
+    "T": "A subspace of Hⁱ(X(ℂ),Y(ℂ);ℚ) belongs to a subobject in NM(k) exactly if it is stable under the group of ω_σ. If it is stable under A(D) for some finite D that contains the triple, the subobject comes from the effective category. Whether the converse holds is open, because the faithful functor from the effective motives to NM(k) is not known to be full.",
+    "extra": "**Systems of realizations.** Such a system consists of a finite-dimensional k-vector space M_dR with a Hodge filtration, ℚ-vector spaces M_σ for all embeddings σ of k into ℂ, representations M_ℓ of the Galois group of k over ℚ_ℓ for all ℓ, weight filtrations on all of them, and comparison isomorphisms M_σ ⊗ ℂ ≅ M_dR ⊗_σ ℂ and M_σ ⊗ ℚ_ℓ ≅ M_ℓ, the second for each extension of σ to the algebraic closure. They respect the weights and make each M_σ a mixed Hodge structure. If the extension of σ is composed with an element of the Galois group, the second isomorphism changes by the action of this element on M_ℓ. A map is a family of linear maps compatible with all these data. The relative cohomology groups Hⁱ(X,Y) are examples, and they generate a Tannakian subcategory. Deligne and Jannsen define mixed motives for absolute Hodge cycles in this way, as the systems that come from geometry. NM(k) has an exact faithful tensor functor to this subcategory. It is open whether this functor is full. On pure objects this asks whether every absolute Hodge class is motivated, and the converse is known.\n\n**The conjectural heart.** Let ω be the Betti realization of DM_gm(k,ℚ) in [MA11](OBJECTS_22_MOTIVES.md#ma11), with values in complexes of vector spaces. A motivic t-structure is a t-structure on DM_gm(k,ℚ) for which ω is t-exact and sends only zero objects to zero. There is at most one, since M then has degree ≤ 0 exactly if ω(M) has. Its heart would be an abelian category of mixed motives, and tensor products would preserve the heart. Its existence is a conjecture, which implies the standard conjectures over fields of characteristic zero (Beilinson). For number fields [MA26](OBJECTS_22_MOTIVES.md#ma26) supplies the part generated by the Tate twists. With coefficients ℤ no such t-structure exists if some conic over k has no rational point (Voevodsky), for example over ℝ.\n\n**Comparison.** There is a tensor functor from DM_gm(k,ℚ) to the bounded derived category of NM(k) that is compatible with Betti realizations (Nori, Choudhury and Gallauer). If all fields of characteristic zero have motivic t-structures, it is an equivalence (Tubach). If k has characteristic p, one can use ℓ-adic cohomology for ℓ ≠ p in place of Betti cohomology and obtains a category over ℚ_ℓ for every ℓ. If k contains the field with p² elements, a category over ℚ with a fiber functor over ℚ cannot contain all h¹(E), as the supersingular curves in [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) show.",
+    "witness": "A Betti functor for σ and de Rham cohomology become isomorphic over ℂ on the whole diagram. So an object of the free abelian category on the diagram has zero realization for σ exactly if its de Rham realization is zero, and this condition does not involve σ. NM(k) is the quotient by these objects. If two motivic t-structures were given, M would have degree ≤ 0 in both exactly if ω(M) has, because the truncation of M in degrees ≥ 1 has realization zero and so vanishes. Over ℝ let C be the conic. An integral motivic t-structure would give a triangle ℤ(1)[2] → M(C) → ℤ with boundary in H³(ℝ,ℤ(1)) = H²(ℝ,𝔾_m) = 0 for the Nisnevich topology. So M(C) would split and C would have a zero-cycle of degree one, but all its closed points have degree two. In the Check H¹(𝔾_m,{1,2}) has rank 1+2−1 = 2 by the exact sequence of the pair. The classes dz/z and dz have the period matrix with rows (2πi, log 2) and (0,1). If every subspace that is stable under the group of ω_σ were stable under some A(D), the graph of a map in NM(k) between two effective motives would be an effective subobject of their sum, and the functor from the effective motives to NM(k) would be full. Over 𝔽_p with p ≥ 5 the Frobenius of a supersingular curve has trace 0 and generates the commutative algebra ℚ(√−p). Over the field with p² elements it is the number −p, and all endomorphisms are defined.",
+    "source": "Huber and Müller-Stach (2017). Huber and Wüstholz, arXiv 1805.10104, appendix. Arapura, Adv. Math. 233 (2013). André, Publ. Math. IHÉS 83 (1996), 5–49. Jannsen, Lecture Notes in Mathematics 1400 (1990). Voevodsky, in Cycles, Transfers, and Motivic Homology Theories (2000), Proposition 4.3.8, as quoted in arXiv 1708.01036. Beilinson, arXiv 1006.1116. Choudhury and Gallauer, arXiv 1410.6104. Tubach, arXiv 2309.11999. Derivation for the independence of σ, the uniqueness, the conic and the Check.",
+    "paras": [
+     [
+      "Evidence",
+      "Huber and Müller-Stach, *Periods and Nori Motives* (2017), for Nori's construction. Huber and Wüstholz, [Transcendence and linear relations of 1-periods](https://arxiv.org/abs/1805.10104) (2022), for the open question on effective motives. Arapura, [An abelian category of motivic sheaves](https://arxiv.org/abs/0801.0261) (2013), and André, *Pour une théorie inconditionnelle des motifs* (1996), for pure objects. Barbieri-Viale, Caramello and Lafforgue, [Syntactic categories for Nori motives](https://arxiv.org/abs/1506.06113) (2018). Deligne, *Le groupe fondamental de la droite projective moins trois points* (1989), and Jannsen, *Mixed Motives and Algebraic K-Theory* (1990), for systems of realizations. Voevodsky, *Triangulated categories of motives over a field* (2000). Beilinson, [Remarks on Grothendieck's standard conjectures](https://arxiv.org/abs/1006.1116) (2012). Choudhury and Gallauer, [An isomorphism of motivic Galois groups](https://arxiv.org/abs/1410.6104) (2017). Ivorra and Morel, [The four operations on perverse motives](https://arxiv.org/abs/1901.02096) (2024). Tubach, [On the Nori and Hodge realisations of Voevodsky motives](https://arxiv.org/abs/2309.11999) (2023)."
+     ]
+    ]
+   },
+   "why": "Derived again: the independence of σ, the uniqueness of the t-structure, the argument with the conic over ℝ and the periods in the Check. The T line called two conditions equivalent that are not known to be. A stable subspace for A(D) gives an effective subobject. If every subobject in NM(k) were effective, the graph of a map would be one, and the functor from the effective motives would be full, which Huber and Wüstholz state as unknown. The systems of realizations lacked the condition that connects different extensions of σ. The supersingular curves give an argument only over fields that contain the field with p² elements, since over 𝔽_p their endomorphism algebras are commutative. The hypothesis in the theorem of Tubach, motivic t-structures for all fields of characteristic zero, agrees with the paper."
+  },
+  {
+   "id": "SX60",
+   "verdict": "amend",
+   "fix": {
+    "G": "G_ω is given by its functor of points. For K = F the full subcategories of 𝒯 closed under sums, tensor products, duals and subquotients correspond to the quotient groups of G_ω. A larger K can give further quotients. For an elliptic curve E with complex multiplication by ℚ(√−d) over k the group of h¹(E) is a torus, and over K = ℚ(√−d) it has projections to 𝔾_m that come from no subcategory.",
+    "extra": "| Motives | Fiber functor | Group |\n|---|---|---|\n| Artin motives over k, coefficients in F ([MA01](OBJECTS_22_MOTIVES.md#ma01)) | functions on the geometric points | the profinite group G_k |\n| generated by ℚ(1) ([MA02](OBJECTS_22_MOTIVES.md#ma02)) | any over ℚ | 𝔾_m |\n| generated by h¹(E), E over ℚ without complex multiplication | Betti | GL₂ |\n| generated by h¹(E), E over ℚ with complex multiplication by ℚ(√−d) | Betti | the normalizer in GL₂ of the torus of ℚ(√−d) |\n| mixed Tate motives over ℤ ([MA26](OBJECTS_22_MOTIVES.md#ma26)) | the graded one of MA26 | 𝔾_m ⋉ U, with one free generator of Lie U in each odd degree n ≥ 3 |\n| Nori motives over k ⊂ ℂ ([MA28](OBJECTS_22_MOTIVES.md#ma28)) | Betti | an extension of G_k by the group for the algebraic closure of k |\n\nThe rows for h¹(E) hold for Nori motives and for motives defined by absolute Hodge or motivated cycles. In these rows and in the next paragraph the symmetry of the tensor product is the exchange of the two factors times the sign (−1)^(ij) on parts of the degrees i and j. With the exchange alone, as in [MA12](OBJECTS_22_MOTIVES.md#ma12), h¹(E) has rank −2 and no fiber functor exists.\n\n**Without a fiber functor over F.** An elliptic curve E over the field with p² elements can have a quaternion algebra B over ℚ, ramified at p and ∞, as its endomorphism algebra. Then B acts on ω(h¹(E)) for every fiber functor ω, a space of dimension two over K, so K splits B. The motives generated by h¹(E) modulo numerical equivalence therefore have no fiber functor over ℚ, ℝ or ℚ_p. They have one over ℚ_ℓ for every ℓ ≠ p. In general the fiber functors of 𝒯 over the extensions of F form a gerbe, and 𝒯 is the category of its representations (Deligne).\n\n**Periods.** For k ⊂ ℂ the comparison between de Rham and Betti cohomology is a complex point of the torsor of isomorphisms between the two functors. If k is algebraic over ℚ, the period conjecture of Grothendieck says that this point is generic. Then the periods of M generate over k a field of transcendence degree dim G(M). For ℚ(1) this is the transcendence of π.\n\n**Relation to other groups.** The Mumford–Tate group of the Betti realization in [Z22](OBJECTS_13_PERIODS.md#z22) is contained in G(M). Let M be pure of weight w. Over an algebraically closed field k ⊂ ℂ the Hodge conjecture predicts that G(M) is this group for w = 0, and that it is generated by this group and the scalars for w ≠ 0. Over a field k finitely generated over ℚ the Tate conjecture and the semisimplicity of the ℓ-adic realization predict that the image of G_k is Zariski dense in G(M).",
+    "witness": "If g is a tensor isomorphism ω₁ → ω₂ over a K-algebra, conjugation by g carries the automorphisms of ω₁ to those of ω₂, and a second choice of g changes this by an inner automorphism. So the second group is the twist, and it is unchanged for a commutative group. For Spec L a tensor isomorphism from the functions on Hom(L,ℂ) to L over R is an R-algebra isomorphism, so the torsor is Spec L. The Galois group of L acts on the twisted constant group S₃ by inner automorphisms, and the center of S₃ is trivial. The quaternion algebra: a module of dimension two over K for B ⊗ K exists only if B ⊗ K is a matrix algebra. ℝ and ℚ_p do not split B, and ℚ_ℓ does for ℓ ≠ p. For the normalizer: the complex multiplications are not defined over ℚ, and an element of G_ℚ that moves √−d acts on them by conjugation. Over ℚ(√−d) the torus becomes 𝔾_m × 𝔾_m, and the Galois group of this field exchanges the two projections, so neither of them is defined over ℚ. A fiber functor makes the rank of an object a dimension. With the exchange alone the rank of h(E) is the Euler characteristic 0 = 1 + r + 1, so h¹(E) has the rank r = −2. A definition of the group without ω would make the two groups for L equal, and they have six and one rational points.",
+    "paras": [
+     [
+      "Evidence",
+      "Definition. Saavedra Rivano, *Catégories Tannakiennes* (1972), Deligne and Milne, *Tannakian Categories* (1982), and Deligne, *Catégories tannakiennes* (1990). Serre, *Propriétés conjecturales des groupes de Galois motiviques et des représentations ℓ-adiques* (1994). André, *Pour une théorie inconditionnelle des motifs* (1996) and *Une introduction aux motifs* (2004), also for the period conjecture. Milne, [Motives over 𝔽_p](https://arxiv.org/abs/math/0607569), for fiber functors on motives over finite fields. Huber, [Galois theory of periods](https://arxiv.org/abs/1811.06268), for the extension by G_k."
+     ]
+    ]
+   },
+   "why": "Derived again: the twist by the torsor, the center of S₃, the splitting of the quaternion algebra, the normalizer for complex multiplication over ℚ and the relation to the group in Z22. Subcategories correspond to all quotient groups only for K = F: the torus of a curve with complex multiplication splits over the quadratic field and has quotients there that are not defined over ℚ. The rank two of h¹(E) needs the sign in the symmetry, since with the symmetry of MA12 the rank is −2. The letter K stood for two fields."
+  },
+  {
+   "id": "SX61",
+   "verdict": "amend",
+   "fix": {
+    "source": "Fontaine, Séminaire Bourbaki 1991/92. Burns and Flach, Documenta Math. 6 (2001). Flach, The equivariant Tamagawa number conjecture: a survey (2004), for the projective lattices. Bhatt, Morrow and Scholze, Publ. Math. IHÉS 128 (2018), 219–397. Derivation for the classification of stable lattices, the isogeny class and the Check. LMFDB, isogeny class 32.a, for the number four.",
+    "table": {
+     "Symmetry": "A map (M,T) → (M′,T′) is a map of motives that sends T into T′. Two integral structures on M are the same if an automorphism of M carries one to the other. Multiplication by an element of E^× is such an automorphism.",
+     "Classification": "T is determined by the lattices T_λ. A family of stable lattices in all M_λ comes from an integral structure exactly if it agrees with the completions of one integral structure at all but finitely many λ. For M ≠ 0 and a single λ the stable lattices in M_λ form finitely many classes up to scaling exactly if M_λ is irreducible."
+    },
+    "paras": [
+     [
+      "Check",
+      "Let E now be an elliptic curve over ℚ, and let the coefficients be ℚ. The integral structures on h¹(E) up to sameness correspond to the elliptic curves over ℚ isogenous to E, up to isomorphism over ℚ. For y² = x³−x there are four of them, and one is y² = x³+4x. The map (x,y) ↦ (y²/x², y(−1−x²)/x²) between the two has the kernel of order two generated by (0,0). So both have the same number of points modulo every odd prime. Over 𝔽₃ both have four points. For the first curve they form the group (ℤ/2)², for the second ℤ/4. This group is the cokernel of 1−Frob₃ on the lattice T₂ of the Tate module. So the lattices differ, while the rational representations are isomorphic."
+     ]
+    ]
+   },
+   "why": "Derived again: the local and global lattices, finiteness of the classes for irreducible M_λ, the lattices (T_λ ∩ W)+λ^m T_λ in the other case, the isogeny with its kernel, and the groups (ℤ/2)² and ℤ/4 over 𝔽₃. The Symmetry row had no maps, although the T line uses them. One of them in the Classification row could be read as a single member of the family. The letter E stood for the coefficient field and for a curve, so the Check now fixes both. The condition on lattices over an order agrees with the survey of Flach, which also says that it can be met for a maximal order."
+  }
+ ],
+ "names": [
+  {
+   "key": "O22-001#artin",
+   "verdict": "accept"
+  },
+  {
+   "key": "O22-002#ma02",
+   "verdict": "amend",
+   "covers": "The Range line of MA02 defines the twists Λ(n) for every base and ring of coefficients for which MA03, MA11 or MA27 defines motives. MA26 defines the mixed Tate motives over fields, S-integers and bases, with their Ext groups, the abelian heart and its group.",
+   "why": "The text said every base with every ring of coefficients. The Range line now has the conditions of the sections that define the ambient categories, and the summary follows it."
+  },
+  {
+   "key": "O22-003#chow",
+   "verdict": "accept"
+  },
+  {
+   "key": "O22-003#mixed",
+   "verdict": "amend",
+   "covers": "MA11 with its Range line defines the triangulated category over every perfect field with every ring of coefficients, and over other fields if their characteristic is invertible in the ring. MA27 defines the motives over a base. MA28 defines the abelian categories: Nori motives, mixed motives for absolute Hodge cycles, and the conditions on the conjectural heart, whose existence is a separate matter.",
+   "why": "The text said every field and every ring, but MA11 leaves out fields that are not perfect if the characteristic is not invertible in the coefficients. The summary now says what MA11 covers."
+  },
+  {
+   "key": "O22-004#ma04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O22-008#arithmetic",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-002#motives",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-010#motivic-geometry",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q05-010#pr16",
+   "verdict": "accept"
+  },
+  {
+   "key": "X02-005#ac05",
+   "verdict": "amend",
+   "covers": "SX60 defines the group for every Tannakian category of motives and every fiber functor. It states how the group changes with the functor through a torsor and what remains without a neutral fiber functor. It lists the groups for Artin, Tate, mixed Tate and Nori motives and for h¹(E).",
+   "why": "The text said that the group is listed for each category of motives in the register. The table of SX60 has the examples named now, and it leaves out motives modulo numerical equivalence."
+  },
+  {
+   "key": "X07-013#ac07",
+   "verdict": "accept"
+  },
+  {
+   "key": "X07-017#integral-lattices",
+   "verdict": "accept"
+  },
+  {
+   "key": "X08-017#h1e",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P067",
+   "verdict": "accept"
+  },
+  {
+   "id": "P141",
+   "verdict": "accept"
+  },
+  {
+   "id": "P143",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Three broken versions are noticed: a second field equal to another one, one trivial summand less, and ℚ(√2) in place of ℚ(√−2)."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "code": "from collections import Counter\nfrom math import gamma, isclose, pi\nN = 30\nR = lambda a: Counter({-a - 2 * m: 1 for m in range(N)})           # poles of Gamma_R(s+a)\nC = lambda a: Counter({-a - m: 1 for m in range(2 * N)})           # poles of Gamma_C(s+a)\ndef factor(H, sign=True):                       # H lists (p, q, eigenvalue of F on H^{p,p}), one entry for each pair p < q\n    out = Counter()\n    for p, q, e in H:\n        plus = (-1) ** p if sign else 1\n        out += C(-p) if p < q else R(-p) if e == plus else R(1 - p)\n    return sorted(out.elements(), reverse=True)[:12]\ntwist = lambda H, n: [(p - n, q - n, e and e * (-1) ** n) for p, q, e in H]\nunit, qi, E = [(0, 0, 1)], [(0, 0, 1), (0, 0, -1)], [(0, 1, None)]\nassert factor(qi) == factor(E) == sorted(C(0), reverse=True)[:12]   # weights 0 and 1, one factor\ndef order(H, m):                                # real vectors in F^m of the Hodge filtration on which F is (-1)^m\n    return sum(m <= p and (p < q or e == (-1) ** m) for p, q, e in H)\nfor H in (unit, qi, E, [(0, 0, -1)], [(0, 2, None), (1, 1, -1), (1, 1, 1)]):\n    assert all(factor(H).count(m) == order(H, m) for m in range(-3, 3))     # the order of the pole at m\nfor H in (unit, qi, E, [(0, 2, None), (1, 1, -1)]):\n    assert factor(twist(H, 1)) == [s - 1 for s in factor(H)]        # a twist by n replaces s by s+n\nassert factor(twist(unit, 1), sign=False) != [s - 1 for s in factor(unit)]   # fails without the sign (-1)^p\ng = lambda s: pi ** (-s / 2) * gamma(s / 2)\nassert isclose(g(2.5) * g(3.5), 2 * (2 * pi) ** -2.5 * gamma(2.5))"
+   },
+   "why": "The code accepted a formula with the two parts of H^(p,p) exchanged, since every check was symmetric in them. The new lines compare the poles with the dimension of the real vectors in the Hodge filtration, and now this version fails. Versions with max(p,q), without the sign (−1)^p and with a twist that leaves F_∞ unchanged fail too."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Broken versions are noticed: 2 as a cube modulo 7, the form x²+3y², another denominator of the series, and generators in all degrees n ≥ 3."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The code notices multiplication from one side in place of conjugation, and a group that stays constant."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The code notices a wrong sign in the isogeny and the curves y² = x³−4x and y² = x³+x in place of y² = x³+4x."
+  }
+ ],
+ "added": [],
+ "disputes": []
+}

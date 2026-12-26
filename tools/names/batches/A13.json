@@ -1,0 +1,1035 @@
+{
+ "batch": "A13",
+ "names": [
+  {
+   "key": "O17-001#spaces",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD23",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of MD01 defines moduli problems over any base with fine and coarse moduli spaces. MD23 defines good, adequate and gauge-theoretic moduli spaces, the kinds that MD06, MD18 and MD21 use, and separates all kinds by examples."
+  },
+  {
+   "key": "O17-002#md02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "MD02 defines the Hilbert scheme of a projective family over every locally Noetherian base, for quasi-projective families, and as an algebraic space for separated algebraic spaces, with the point where a scheme no longer suffices. CL14 states the same functor."
+  },
+  {
+   "key": "O17-003#md03",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "MD03 defines the relative Quot scheme of a coherent sheaf on a projective family over every locally Noetherian base, the setting of the existence theorem of Grothendieck, and says which part of the table speaks of a fiber."
+  },
+  {
+   "key": "O17-004#schemes",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This name is the scheme half. MD04 defines the relative Picard functor of a flat proper family with its representability as an algebraic space or a scheme, without a section, over any field, for families and in every dimension."
+  },
+  {
+   "key": "O17-004#stacks",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This name is the stack half. MD15 defines the Picard stack of every flat proper family of finite presentation, with singular curves and higher dimension, and says when it is a gerbe over the Picard scheme."
+  },
+  {
+   "key": "O17-006#higgs",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD25",
+     "defines"
+    ]
+   ],
+   "covers": "MD25 defines Higgs bundles for connected reductive groups on smooth projective varieties with their stability, fixed determinant, and parabolic and irregular data at marked points. MD06 keeps GLₙ on a curve."
+  },
+  {
+   "key": "O17-006#instanton",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD24",
+     "defines"
+    ]
+   ],
+   "covers": "MD24 defines instantons and their moduli for every compact group on oriented Riemannian four-manifolds, with reducible and obstructed solutions and with conditions at infinity, including holonomy on ℝ³ × S¹. MD21 is the case SU(2) on the round sphere."
+  },
+  {
+   "key": "O17-010#fourfolds",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD17",
+     "defines"
+    ],
+    [
+     "MD16",
+     "defines"
+    ],
+    [
+     "FL07",
+     "defines"
+    ]
+   ],
+   "covers": "This name is the fourfold half. FL07 defines the groupoid of polarized varieties of dimension n. MD17 takes n = 4 and says when the stack is separated and Deligne–Mumford, with a dimension formula, for trivial, ample and antiample canonical bundle. MD16 defines all hyperkähler types."
+  },
+  {
+   "key": "O17-010#k3-surfaces",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX36",
+     "compares"
+    ]
+   ],
+   "covers": "This name is the K3 half. MD10 defines families of K3 surfaces over any base, all polarizations, the stack over ℤ, and the analytic stack of all complex K3 surfaces of dimension 20. SX36 treats polarizations by a lattice."
+  },
+  {
+   "key": "O17-011#md11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD11",
+     "defines"
+    ]
+   ],
+   "covers": "MD11 defines the Shimura stack of every Shimura datum at every level, with torsion and with infinite central stabilizers. These stacks are 1-truncated, so the reading as higher categorical stacks adds nothing and higher means dimension at least two."
+  },
+  {
+   "key": "O17-013#md19",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [],
+   "covers": "Each reading has a general definition for groups G and spaces X: Betti in CL12, de Rham in CL18 with the derived stack in MD19, and étale in CL19 with finite coefficients in MD20. MD19 shows by GL₁ on a curve that they are inequivalent.",
+   "reason": "Three inequivalent stacks share the symbol, each defined for general G and X: Betti in CL12, de Rham in CL18 with its derived form in MD19, étale in CL19. tex:325 names none. The author has to choose one or to split the name as Q01-012 does."
+  },
+  {
+   "key": "Q01-011#cl11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This component is the stack half of the entry. CL11 and MD15 define the Picard stack of every flat proper family of finite presentation. The scheme half is Q01-011#cl17."
+  },
+  {
+   "key": "Q01-011#cl17",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This component is the scheme half of the entry. MD04 and CL17 define the Picard scheme or space of a flat proper family with and without a section. The stack half is Q01-011#cl11."
+  },
+  {
+   "key": "Q01-012#cl12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This component is the Betti variant. CL12 defines the stack for every connected space with a universal cover and every affine group scheme of finite presentation, with punctured curves as an example."
+  },
+  {
+   "key": "Q01-012#cl18",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This component is the de Rham variant. CL18 defines relative flat connections on G-torsors over smooth varieties of any dimension, says where the stack is algebraic and what poles add. MD19 has the derived stack."
+  },
+  {
+   "key": "Q01-012#cl19",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "This component is the étale variant. CL19 defines G-local systems with coefficients in finite rings, 𝒪_E, E and ℚ̄_ℓ on connected schemes, compares them with pro-étale local systems and names the stack with restricted variation."
+  },
+  {
+   "key": "Q01-013#cl13",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD25",
+     "defines"
+    ]
+   ],
+   "covers": "This component is the stack reading. MD25 defines semistable and stable pairs for every reductive group and for fixed determinant. The line of CL13 gives stabilizers and stack dimension for fixed determinant and other degrees."
+  },
+  {
+   "key": "Q01-013#cl22",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD25",
+     "defines"
+    ],
+    [
+     "MD23",
+     "compares"
+    ]
+   ],
+   "covers": "This component is the coarse reading. MD25 defines the moduli spaces for every reductive group and for fixed determinant as in Hitchin’s 1987 paper. CL22 says in which sense the space is coarse, with MD23 for the terms."
+  },
+  {
+   "key": "Q01-014#cl14",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "CL14 defines the relative Hilbert functor over every locally Noetherian base, such as Spec ℤ or a curve over 𝔽_p, with a chosen Hilbert polynomial."
+  },
+  {
+   "key": "Q04-006#polarized-k3",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX36",
+     "compares"
+    ]
+   ],
+   "covers": "MD10 defines all polarizations, primitive or not, over any base, with relative dimension 19, and the analytic family of all complex K3 surfaces with dimension 20."
+  },
+  {
+   "key": "Q04-010#fourfold-stacks",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD17",
+     "defines"
+    ],
+    [
+     "MD16",
+     "defines"
+    ],
+    [
+     "FL07",
+     "defines"
+    ]
+   ],
+   "covers": "FL07 defines the groupoid of polarized varieties, MD17 its case n = 4 with Fano fourfolds, trivial canonical bundle and general type, and MD16 all hyperkähler types. The dimension is computed from the polarized deformations."
+  },
+  {
+   "key": "Q04-010#higher-shimura",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD11",
+     "defines"
+    ]
+   ],
+   "covers": "MD11 defines the Shimura stack of every datum at every level and lists examples of complex dimension four, hence real dimension eight. The stacks are 1-truncated, so categorical height adds nothing."
+  },
+  {
+   "key": "Q04-021#classifiers",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "CL23",
+     "defines"
+    ]
+   ],
+   "covers": "CL23 defines a classifier as an object with a universal family that represents a moduli problem up to a named equivalence, for sets, groupoids, homotopy classes and spaces, with conditions for existence."
+  },
+  {
+   "key": "Q04-021#moduli",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD23",
+     "defines"
+    ]
+   ],
+   "covers": "MD23 defines all kinds of moduli spaces of a moduli problem, including those that identify S-equivalent objects and gauge-theoretic ones. MD01 has the moduli stack."
+  },
+  {
+   "key": "Q04-022#moduli",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "CL24",
+     "defines"
+    ]
+   ],
+   "covers": "CL24 states two conditions for an infinite-dimensional moduli problem, by first-order deformations and by the number of parameters, separates them by examples and says when an ind-object is justified."
+  },
+  {
+   "key": "Q07-006#local-systems",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [],
+   "covers": "Each reading has a general definition: Betti in CL12, de Rham in CL18 with the derived stack in MD19, and étale in CL19. LI06 uses the derived de Rham stack for the dual group.",
+   "reason": "Three inequivalent stacks share the name, each defined for general G and X: Betti in CL12, de Rham in CL18 with its derived form in MD19, étale in CL19. tex:970-971 names none. The author has to choose one or to split the name as Q01-012 does."
+  }
+ ],
+ "edits": [
+  {
+   "at": "page:OBJECTS_17_FUNCTORS",
+   "old": "Work over ℂ. For Hilbert and Quot take a fixed projective scheme X",
+   "new": "The tables work over ℂ. The Range lines and MD23 name their own base. For Hilbert and Quot take a fixed projective scheme X",
+   "kind": "convention",
+   "why": "The restriction to ℂ in the head of the page kept Hilbert, Quot and Picard schemes from their general meaning. The worked tables keep it, the general definitions do not need it.",
+   "witness": "The definitions in MD02 and MD03 use only flatness over T and the Hilbert polynomial of the fibers. With X = S = Spec ℤ, F = ℤ/p and P = 1 the functor of MD03 is Spec 𝔽_p, an object that a page over ℂ cannot name.",
+   "source": "Grothendieck, Techniques de construction et théorèmes d’existence en géométrie algébrique IV (1961). Nitsure, Construction of Hilbert and Quot schemes (2005), arXiv math/0504590."
+  },
+  {
+   "at": "page:OBJECTS_17_FUNCTORS",
+   "old": "and the Stacks Project on [Quot and Hilbert spaces](https://stacks.math.columbia.edu/download/quot.pdf) and [Picard schemes of curves](https://stacks.math.columbia.edu/tag/0B9R).",
+   "new": "Nitsure, [Construction of Hilbert and Quot schemes](https://arxiv.org/abs/math/0504590) (2005), Artin, *Algebraization of formal moduli I* (1969), Lundkvist and Skjelnes, [Non-effective deformations of Grothendieck’s Hilbert functor](https://arxiv.org/abs/math/0603473) (2008), Kleiman, [The Picard scheme](https://arxiv.org/abs/math/0504020) (2005), Bosch, Lütkebohmert and Raynaud, *Néron Models* (1990), chapter 8, and the Stacks Project on [Quot and Hilbert spaces](https://stacks.math.columbia.edu/download/quot.pdf) and [Picard schemes of curves](https://stacks.math.columbia.edu/tag/0B9R).",
+   "kind": "source",
+   "why": "The Range lines of MD02, MD03, MD04 and MD15 use theorems over general bases, for algebraic spaces and for schemes without a section.",
+   "witness": "Nitsure proves the theorem on Quot schemes over a Noetherian base. Artin treats algebraic spaces. Lundkvist and Skjelnes show that nonseparated schemes can fail. Kleiman and chapter 8 of the book of Bosch, Lütkebohmert and Raynaud treat the Picard functor.",
+   "source": "The works themselves. Their authors, titles and years were compared with search results."
+  },
+  {
+   "at": "MD01",
+   "range": "In general the base is any scheme S. A moduli problem is a stack 𝓜 over S that sends T to the families over T with their isomorphisms and pullbacks. A moduli space of 𝓜 is an algebraic space M over S, often a scheme, with a map 𝓜 → M. It is fine if the map is an equivalence, so that families over T correspond to maps T → M. It is coarse if the map is universal for maps to algebraic spaces and bijective from isomorphism classes to points over every algebraically closed field. Two more kinds are in use. A good moduli space identifies objects whose closures in 𝓜 meet, such as S-equivalent bundles or representations with the same semisimplification. A gauge-theoretic moduli space is the topological space of solutions of a differential equation modulo gauge transformations. [MD23](OBJECTS_17_FUNCTORS.md#md23) defines and separates the kinds. The general notion of a classifier with a universal family stands in [CL23](CLASSIFIERS_01_MODULI.md#cl23). The table takes schemes over ℂ and the first two kinds.",
+   "why": "The manuscript speaks of moduli spaces in general. The table treats fine schemes and coarse spaces over ℂ. The line states the general base and names the two further kinds, which MD06, MD18 and MD21 use.",
+   "witness": "For a finite group H ≠ 1 over ℂ the stack BH has the coarse space Spec ℂ, and the map is no equivalence, so fine and coarse differ. For [𝔸¹/𝔾_m] the map to a point is good and identifies the classes 0 and x ≠ 0, so good and coarse differ. A reading of moduli space as the set of isomorphism classes alone fails for semistable bundles on a curve: a nonsplit extension of 𝒪 by 𝒪 degenerates to 𝒪 ⊕ 𝒪 in a family over 𝔸¹ that is constant outside 0, and no separated space tells the two apart.",
+   "source": "Mumford, Fogarty and Kirwan, Geometric Invariant Theory (1994). Alper, Good moduli spaces for Artin stacks (2013), arXiv 0804.2242. Donaldson and Kronheimer, The Geometry of Four-Manifolds (1990). Derivation for the examples."
+  },
+  {
+   "at": "MD02",
+   "range": "In general S is a locally Noetherian scheme, such as Spec ℤ, a curve over 𝔽_p or a field, X is projective over S as in [Y22](OBJECTS_10_SCHEMES.md#y22), and 𝒪(1) is very ample over S. For locally Noetherian S-schemes T the functor of the table then uses X ×_S T. By Grothendieck it is represented by a scheme Hilbᴾ(X/S), projective over every affine open part of S and compatible with base change in S. The union over all P does not depend on 𝒪(1). For quasi-projective X one asks that the subschemes are proper over T and gets an open part of the Hilbert scheme of a projective closure. For a separated algebraic space X of finite presentation over S the functor of closed subspaces that are flat and proper over T is an algebraic space (Artin). It need not be a scheme: Hironaka gives a proper smooth threefold X with a free involution σ such that X/σ is no scheme, and X/σ is closed in the space of subschemes of length two. For nonseparated X even an algebraic space need not exist. Tangent space and dimension in the table belong to a fiber over S. The table takes S = Spec ℂ.",
+   "why": "The definition uses nothing about ℂ. The line states it over every locally Noetherian base, with the point where a scheme no longer suffices.",
+   "witness": "Hilbert schemes over Spec ℤ exist by the theorem: for X = ℙⁿ over ℤ and P = 1 the functor is ℙⁿ over ℤ itself. For the involution: a σ-stable Z ⊂ X_T of degree two over T has a free action of σ, since σ acts freely on X, so Z/σ has degree one over T and equals T. Hence Z is a σ-torsor over T with an equivariant map to X, which is a map T → X/σ. Conversely every such map gives a closed subscheme of this kind. So X/σ is the fixed locus of σ, closed because the Hilbert space of a separated X is separated. If the Hilbert space were a scheme, X/σ would be one. A version of the line that promises a scheme for every proper X fails here.",
+   "source": "Grothendieck, Techniques de construction et théorèmes d’existence en géométrie algébrique IV (1961). Nitsure (2005), arXiv math/0504590. Artin, Algebraization of formal moduli I (1969). Hironaka’s example as in Knutson, Algebraic Spaces (1971). Lundkvist and Skjelnes (2008), arXiv math/0603473. Derivation for the fixed locus."
+  },
+  {
+   "at": "MD03",
+   "range": "In general S, X, 𝒪(1) and T are as in the Range line of [MD02](OBJECTS_17_FUNCTORS.md#md02), and F is any coherent sheaf on X, flat over S or not. The functor takes coherent quotients of the pullback of F to X ×_S T that are flat over T with Hilbert polynomial P on the fibers. By Grothendieck it is represented by a scheme Quotᴾ(F/X/S), projective over every affine open part of S and compatible with base change in S. For X = S and constant P = r it parametrizes the locally free quotients of F of rank r, a Grassmannian bundle if F is locally free. For S = Spec ℤ, F = ℤ/p and r = 1 it is Spec 𝔽_p. For quasi-projective X the support of the quotient has to be proper over T. For separated algebraic spaces X and sheaves F, both of finite presentation, one gets an algebraic space. The tangent space of the table is that of the fiber over a point of S. If F is flat over S and Ext¹(K,Q) = 0 on this fiber, the scheme is smooth over S at Q. The example ℤ/p, where K = 0, shows that flatness is needed. The table takes S = Spec ℂ.",
+   "why": "The relative Quot scheme over a locally Noetherian base is the setting of the existence theorem. The tangent space of the table needs the fiber, and smoothness over S needs a flat F.",
+   "witness": "A quotient of 𝒪_T/p that is invertible on T is generated by one section, so it is 𝒪_T, and p = 0 on T. So the functor for F = ℤ/p is Spec 𝔽_p. On the fiber over p one has K = 0, so Hom(K,Q) = Ext¹(K,Q) = 0, but Spec 𝔽_p is not flat over Spec ℤ. A version that promises smoothness from Ext¹(K,Q) = 0 for every F fails here. For flat F the obstruction to lifting a quotient over a small extension of Artinian S-schemes lies in Ext¹(K,Q).",
+   "source": "Grothendieck, Techniques de construction et théorèmes d’existence en géométrie algébrique IV (1961). Nitsure (2005), arXiv math/0504590. Huybrechts and Lehn, The Geometry of Moduli Spaces of Sheaves (1997), chapter 2. Derivation for ℤ/p."
+  },
+  {
+   "at": "MD04",
+   "range": "In general f: X → S is flat, proper and of finite presentation, and 𝒪_S = f_∗𝒪_X holds after every base change, as it does for reduced and connected geometric fibers. The relative Picard functor is the fppf sheaf attached to T ↦ Pic(X ×_S T). By Artin it is an algebraic space. It is a scheme if X is locally projective over S with integral geometric fibers (Grothendieck), and for every proper scheme over a field (Murre, Oort). For x²+y²=tz² over ℝ[[t]] it is no scheme (Mumford). If f has a section, its T-points are Pic(X_T)/Pic(T). In general the obstruction to a line bundle lies in H²(T,𝔾_m): the conic x²+y²+z²=0 over ℝ has only line bundles of even degree, and its Picard scheme is the constant group ℤ. Over a field the tangent space at 0 is H¹(X,𝒪_X). In characteristic 0 this gives the dimension. In characteristic 2 an Enriques surface with h¹(𝒪)=1 ([Y25](OBJECTS_10_SURFACES.md#y25)) has a Picard scheme of dimension 0. If dim X ≥ 2, classes in the Néron–Severi group replace degrees. The table takes a curve over ℂ with a point c.",
+   "why": "Fields without a rational point, families and varieties of higher dimension were left out. The line gives the functor, the hypotheses under which it is an algebraic space or a scheme, and the three statements of the table that depend on the point c, on characteristic 0 and on dimension one.",
+   "witness": "The conic without real points becomes ℙ¹ over ℂ, so its Picard scheme is ℤ. A line bundle of odd degree would give, after a twist by the canonical bundle of degree −2, one of degree one and by Riemann–Roch a real point. For x²+y²=tz² the lines x = ±iy of the special fiber are conjugate. After base change to ℂ[[t]] the surface is regular, a line bundle has bidegree (a,b) on the two lines, and bundles with equal a+b agree on the general fiber. So the Picard space of the base change is nonseparated in each total degree, with conjugation exchanging (a,b) and (b,a). A pair a ≠ b gives a closed point with residue field ℂ of the quotient without an affine neighborhood, since its preimage consists of two points that no separated open set contains together. A version that asks for a scheme in all cases fails here, and one that defines T-points as Pic(X_T)/Pic(T) without a section fails for the conic.",
+   "source": "Kleiman, The Picard scheme (2005), arXiv math/0504020. Bosch, Lütkebohmert and Raynaud, Néron Models (1990), chapter 8. Artin, Algebraization of formal moduli I (1969). Derivation for the conic and for Mumford’s example."
+  },
+  {
+   "at": "MD15",
+   "range": "In general f: X → S is flat, proper and of finite presentation. The Picard stack assigns to T the groupoid of line bundles on X_T = X ×_S T with all isomorphisms. It is an algebraic stack, locally of finite presentation over S. The automorphisms of an object over T are the units of Γ(X_T,𝒪). If 𝒪_S = f_∗𝒪_X holds after every base change, these are the units of T, and the stack is a 𝔾_m-gerbe over the Picard space of [MD04](OBJECTS_17_FUNCTORS.md#md04). The gerbe is trivial exactly if the product of X and the Picard space over S carries a universal line bundle, for example if f has a section. For the real conic in MD04 it is not trivial over the point of degree one, where its class is that of the quaternions. Over a field deformations lie in H¹(X,𝒪_X) and obstructions in H²(X,𝒪_X), and the dimension is dim Pic − h⁰(𝒪_X). For every proper curve X, singular or not, H²(X,𝒪_X) vanishes and the dimension is −χ(𝒪_X). For a nodal plane cubic over ℂ it is 0, and Pic⁰ is 𝔾_m. The table takes a smooth curve over ℂ with a point.",
+   "why": "The stack exists for every flat proper family. The line says when the gerbe of the table is trivial and how the dimension reads for singular curves and in higher dimension.",
+   "witness": "The automorphism group of a line bundle over a field is the unit group of the algebra H⁰(X,𝒪_X), an open part of an affine space of dimension h⁰(𝒪_X), so the stack has dimension dim Pic − h⁰(𝒪_X). For a curve H²(X,𝒪_X) = 0, so the Picard scheme is smooth of dimension h¹(𝒪_X), and the difference is −χ(𝒪_X). Two disjoint copies of ℙ¹ give −2, in agreement with B𝔾_m × B𝔾_m in each bidegree, where the formula g−1 of the table with g = 0 would give −1. The nodal cubic has h⁰ = h¹ = 1. A line bundle on it is one on the normalization ℙ¹ with an identification of the fibers at two points, a parameter in 𝔾_m. The real conic is the Severi–Brauer curve of the quaternions.",
+   "source": "The Stacks Project, chapter on Quot and Hilbert spaces, for the algebraic stack. Bosch, Lütkebohmert and Raynaud, Néron Models (1990), chapter 8. Kleiman, The Picard scheme (2005), arXiv math/0504020. Derivation for the dimensions."
+  },
+  {
+   "at": "page:CLASSIFIERS_01_MODULI",
+   "old": "Use schemes T over ℂ and pullback along T′ → T.",
+   "new": "Use schemes T over ℂ and pullback along T′ → T. CL14, CL23 and the Range lines name their own base and tests.",
+   "kind": "convention",
+   "why": "The restriction to ℂ kept the relative Hilbert and Picard functors from general families, and CL23 also uses topological tests.",
+   "witness": "CL14 with X = ℙⁿ over S = Spec ℤ and P = 1 is ℙⁿ over ℤ, which has no test scheme over ℂ as its base.",
+   "source": "Grothendieck, Techniques de construction et théorèmes d’existence en géométrie algébrique IV (1961)."
+  },
+  {
+   "at": "page:CLASSIFIERS_01_MODULI",
+   "old": "[Picard scheme of a curve](https://stacks.math.columbia.edu/tag/0B9R) and [Hilbert functor](https://stacks.math.columbia.edu/tag/0CZX), Deligne and Mumford",
+   "new": "[Picard scheme of a curve](https://stacks.math.columbia.edu/tag/0B9R), [Hilbert functor](https://stacks.math.columbia.edu/tag/0CZX), [dimension of a quotient stack](https://stacks.math.columbia.edu/tag/0AFR), for BG, and [moduli of elliptic curves](https://stacks.math.columbia.edu/tag/072K), Deligne and Mumford",
+   "kind": "source",
+   "why": "The list named nothing for BG with its dimension in CL16 and nothing for pointed genus-one curves in CL09.",
+   "witness": "Tag 0AFR gives dim [U/G] = dim U − dim G, so dim BG = −dim G for U a point. Tag 072K belongs to the chapter that treats the moduli stack of elliptic curves.",
+   "source": "The Stacks Project, tags 0AFR and 072K, both in the corpus of the repository."
+  },
+  {
+   "at": "CL14",
+   "old": "Fix projective X → S over ℂ, S locally Noetherian, a relatively very ample line bundle and polynomial P. Use S-schemes T",
+   "new": "Fix projective X → S over any locally Noetherian scheme S, such as Spec ℤ or a curve over 𝔽_p, a relatively very ample line bundle and a polynomial P. Use locally Noetherian S-schemes T",
+   "kind": "hypothesis",
+   "why": "The definition uses nothing about ℂ. Without the restriction the row is the relative Hilbert functor for which Grothendieck proves existence.",
+   "witness": "The conditions are flatness over T and a Hilbert polynomial on geometric fibers. Both make sense over every base and are stable under pullback along T′ → T. For X = ℙⁿ over ℤ and P = 1 a flat closed subscheme of degree one over T is a section of ℙⁿ over T, so the functor is ℙⁿ over ℤ.",
+   "source": "Grothendieck, Techniques de construction et théorèmes d’existence en géométrie algébrique IV (1961). Nitsure, Construction of Hilbert and Quot schemes (2005), arXiv math/0504590."
+  },
+  {
+   "at": "CL14",
+   "old": "The tangent at a complex point over a fixed base point is Hom of the ideal to the structure sheaf of the subscheme in the fixed fiber.",
+   "new": "At a point with residue field κ over s ∈ S the tangent space relative to S is Hom of the ideal to the structure sheaf of the subscheme, taken on the fiber of X over κ.",
+   "kind": "hypothesis",
+   "why": "The sentence spoke of complex points. The statement holds at every point if the tangent space is taken relative to S.",
+   "witness": "Maps from Spec κ[ε] to the Hilbert scheme over S that extend the point and are constant on S are flat deformations of Z ⊂ X_κ over κ[ε], hence homomorphisms from the ideal to 𝒪_Z. For the point of ℙ¹ over ℤ at p the relative tangent space has dimension 1, while the tangent space of the scheme itself has dimension 2, so the words relative to S are needed.",
+   "source": "Nitsure, Construction of Hilbert and Quot schemes (2005), arXiv math/0504590. Derivation."
+  },
+  {
+   "at": "CL11",
+   "range": "The Picard stack of every flat and proper X → S of finite presentation is defined in [MD15](OBJECTS_17_FUNCTORS.md#md15). This includes families of curves, singular curves and varieties of higher dimension over any base. Its objects over T are line bundles on X ×_S T and its arrows are all isomorphisms. For families of curves the total degree is locally constant on T. For a single variety of higher dimension over an algebraically closed field the class in the Néron–Severi group replaces it. The inertia group consists of the units of the functions on X ×_S T. These are the units of T, as in the table, if 𝒪_S is the pushforward of 𝒪_X after every base change. Only then is the stack a gerbe with group 𝔾_m over the Picard space. For two disjoint copies of ℙ¹ over a point the inertia is 𝔾_m × 𝔾_m and each component has dimension −2. The table takes one smooth connected projective curve over ℂ, where the degree is one integer and the dimension g−1.",
+   "why": "The general stack stands in MD15. The line links to it and says which statements of the table use connected fibers and dimension one.",
+   "witness": "For X = ℙ¹ ⊔ ℙ¹ over a field a line bundle is a pair (𝒪(a),𝒪(b)) with automorphism group 𝔾_m × 𝔾_m, so each component is B𝔾_m × B𝔾_m of dimension −2. Reading the Symmetry row as scalar units of T in all cases fails here. If all units on every X_T come from T, then so do all functions: for a function a on X_T the unit 1+εa on X ×_S T[ε] comes from T[ε]. So a 𝔾_m-gerbe forces the condition on 𝒪_S. The total degree is χ(L) − χ(𝒪), which is locally constant in a flat proper family.",
+   "source": "The Stacks Project, chapter on Quot and Hilbert spaces. Bosch, Lütkebohmert and Raynaud, Néron Models (1990), chapters 8 and 9. Derivation for the examples."
+  },
+  {
+   "at": "CL17",
+   "range": "The Picard scheme or algebraic space of a flat proper family X → S over any base is defined in [MD04](OBJECTS_17_FUNCTORS.md#md04), with the conditions under which it exists. Let f: X → S have a section c, and let 𝒪_S = f_∗𝒪_X hold after every base change. Then line bundles on X ×_S T with a trivialization along c have no automorphisms, and their isomorphism classes form the relative Picard functor, for families of curves and for varieties of higher dimension alike. So the Picard scheme or space carries a normalized universal line bundle. Without a section a point of the Picard scheme can come from no line bundle. For a conic without a rational point this happens for the point of degree one. For a disconnected X a trivialization along one section leaves automorphisms, so the condition on 𝒪_S is needed. The dimension is that of H¹(X,𝒪_X) for curves and in characteristic zero. The table takes one smooth connected projective curve over ℂ, where the degree indexes the components.",
+   "why": "The general functor stands in MD04. The line says what the chosen point of the table needs in general and where it fails.",
+   "witness": "An automorphism of a line bundle on X_T is a unit of Γ(X_T,𝒪) = Γ(T,𝒪). If it is the identity along c, it is 1. For X = ℙ¹ ⊔ ℙ¹ with c in the first copy the units (1,u) remain, so the rigidified functor is no set-valued one. Two line bundles that differ by a pullback N from T become isomorphic after the normalization L ⊗ f^∗c^∗L⁻¹, which is the map from relative classes to normalized bundles. For the conic x²+y²+z²=0 over ℝ all line bundles have even degree.",
+   "source": "Bosch, Lütkebohmert and Raynaud, Néron Models (1990), chapter 8. Kleiman, The Picard scheme (2005), arXiv math/0504020. Derivation."
+  },
+  {
+   "at": "page:OBJECTS_17_GAUGE",
+   "old": "MD21 instead uses the round four-sphere and compact gauge group SU(2).",
+   "new": "MD21 instead uses the round four-sphere and compact gauge group SU(2). MD24 and MD25 state the general definitions with their own hypotheses.",
+   "kind": "convention",
+   "why": "The head of the page fixes GL_n on a curve and SU(2) on the round sphere. The two general sections need their own hypotheses.",
+   "witness": "MD24 takes every compact group and every oriented Riemannian four-manifold, MD25 every connected reductive group and every smooth projective variety over ℂ. Read with g ≥ 2 and GL_n, MD25 would lose the abelian surface of its Check.",
+   "source": "Derivation from the sections MD24 and MD25."
+  },
+  {
+   "at": "page:OBJECTS_17_GAUGE",
+   "old": "and Atiyah, Hitchin and Singer, *Self-duality in four-dimensional Riemannian geometry*.",
+   "new": "Nitsure, *Moduli space of semistable pairs on a curve* (1991), for the properness of the Hitchin map in every rank, Uhlenbeck, *Removable singularities in Yang–Mills fields* (1982), for the extension of finite-action instantons from ℝ⁴ to S⁴, and Atiyah, Hitchin and Singer, *Self-duality in four-dimensional Riemannian geometry*.",
+   "kind": "source",
+   "why": "The statements that finite-action instantons on ℝ⁴ extend over S⁴ and that the Hitchin map is proper in every rank had no source in the list.",
+   "witness": "Uhlenbeck proves that a Yang–Mills field with finite energy on a punctured ball extends over the point after a gauge transformation. Applied to infinity in ℝ⁴ ∪ {∞} = S⁴, with the conformal invariance of the energy in dimension four, this is the statement in MD21. Hitchin’s paper of 1987 treats rank two, Nitsure every rank.",
+   "source": "Uhlenbeck, Removable singularities in Yang–Mills fields, Comm. Math. Phys. 83 (1982). Nitsure, Moduli space of semistable pairs on a curve, Proc. London Math. Soc. 62 (1991)."
+  },
+  {
+   "at": "MD06",
+   "range": "[MD25](OBJECTS_17_GAUGE.md#md25) defines Higgs bundles for every connected reductive group G on every smooth projective variety X over ℂ, with stability, fixed determinant and poles at marked points. On a curve the integrability condition φ∧φ = 0 is empty. In higher dimension it is part of the definition. Three further cases on the curve C are common. For SLₙ the determinant is trivial and Φ trace-free. For a fixed line bundle Λ one asks for det E ≅ Λ and tr Φ = 0, as Hitchin did for rank two and odd degree. The stable part then has dimension 2(n²−1)(g−1). For marked points one uses parabolic pairs with simple poles. The coarse space is a good moduli space in the sense of [MD23](OBJECTS_17_FUNCTORS.md#md23). The correspondence of the Realization row needs degree zero, in higher dimension vanishing rational Chern classes. For d ≠ 0 the matrices satisfy the relation with central value exp(2πid/n), as in [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12). The table takes GLₙ on C with varying determinant.",
+   "why": "The manuscript speaks of Higgs-bundle moduli without a group. The table treats GLₙ. The line sends the other cases to their definition and gives the dimension for fixed determinant.",
+   "witness": "The dimension for fixed determinant is 2n²(g−1)+2 minus the dimension 2g of T^∗Pic⁰(C), which acts by tensor product, and 2n²(g−1)+2−2g = 2(n²−1)(g−1). For n = 1 it is 0, as it has to be, since a line with fixed determinant and trace-free field is a point. The formula of the table exceeds it by 2g in every rank, so it cannot be used for SLₙ.",
+   "source": "Hitchin, The self-duality equations on a Riemann surface (1987). Simpson, Higgs bundles and local systems (1992). Derivation for the dimension."
+  },
+  {
+   "at": "MD21",
+   "range": "[MD24](OBJECTS_17_GAUGE.md#md24) defines instantons for every compact Lie group G on an oriented Riemannian four-manifold X, with the reducible and the obstructed solutions, and with the conditions at infinity on noncompact X, such as a holonomy at infinity on ℝ³ × S¹. On a closed X the charge gives only a virtual dimension, 8k − 3(1−b₁+b₊) for SU(2). It is the dimension of the irreducible part if no irreducible solution is obstructed, which holds for generic metrics when X is simply connected. On the round S⁴ no solution is obstructed for any G, so the table needs no generic metric. For SU(2) and k ≥ 1 there all solutions are irreducible, since a reducible one splits into line bundles with harmonic curvature, and H²(S⁴) vanishes. For SU(3) and k = 1 every solution is reducible, and the moduli space of dimension 5 is larger than the virtual dimension 4. The table takes SU(2) on the round four-sphere.",
+   "why": "The manuscript names instanton moduli in general. The table treats SU(2) on the round sphere. The line links to the general definition and says which statements of the table are special to it.",
+   "witness": "On S⁴ the virtual dimension is 8k−3, as in the table. With b₊ = 1 and b₁ = 0 it is 8k−6. A reducible SU(2) connection has bundle L ⊕ L⁻¹ with charge −c₁(L)², which is 0 on S⁴. For SU(3) and k = 1 the virtual dimension is 4·3 − 8 = 4, while the SU(2) solutions inside SU(3) already form a five-ball. So the dimension formula of the table does not carry over to other groups by replacing dim G alone. The Weitzenböck formula on a self-dual metric with positive scalar curvature gives vanishing obstruction spaces.",
+   "source": "Atiyah, Hitchin and Singer, Self-duality in four-dimensional Riemannian geometry (1978). Donaldson and Kronheimer, The Geometry of Four-Manifolds (1990). Derivation for SU(3)."
+  },
+  {
+   "at": "page:OBJECTS_17_CURVES",
+   "old": "Faltings and Chai, *Degeneration of Abelian Varieties*, and Laumon and Moret-Bailly, *Champs algébriques*.",
+   "new": "Faltings and Chai, *Degeneration of Abelian Varieties*, Laumon and Moret-Bailly, *Champs algébriques*, Arbarello, Cornalba, Griffiths and Harris, *Geometry of Algebraic Curves* I (1985), for the theorem of Torelli in MD07, Silverman, *The Arithmetic of Elliptic Curves*, III.1, for the Weierstrass equations and the j-invariant in MD08, and Sorger, *Lectures on moduli of principal G-bundles over algebraic curves* (2000), for G-bundles in MD12.",
+   "kind": "source",
+   "why": "The theorem of Torelli, the j-invariant with Weierstrass pairs and G-bundles beyond GLₙ had no source in the list.",
+   "witness": "The book on algebraic curves proves the theorem of Torelli in chapter VI, on Riemann’s theta function. Section III.1 of Silverman treats Weierstrass equations and shows that curves over an algebraically closed field are isomorphic exactly if their j-invariants agree. Sorger’s notes construct the stack of G-bundles on a curve and compute its dimension.",
+   "source": "The works themselves. Their authors, titles and years were compared with search results."
+  },
+  {
+   "at": "page:OBJECTS_17_POLARIZED",
+   "old": "and Deligne, *Variétés de Shimura*.",
+   "new": "Rizov, [Moduli stacks of polarized K3 surfaces in mixed characteristic](https://arxiv.org/abs/math/0506120) (2006), Matsusaka and Mumford, *Two fundamental theorems on deformations of polarized varieties* (1964), Matsumura and Monsky, *On the automorphisms of hypersurfaces* (1964), for the finite stabilizers in MD17, Viehweg, *Quasi-projective Moduli for Polarized Manifolds* (1995), Guan, *On the Betti numbers of irreducible compact hyperkähler manifolds of complex dimension four* (2001), Liu, Xu and Zhuang, [Finite generation for valuations computing stability thresholds and applications to K-stability](https://arxiv.org/abs/2102.09405) (2022), for the moduli of Fano varieties, and Deligne, *Variétés de Shimura*.",
+   "kind": "source",
+   "why": "The finite stabilizers of smooth sextics had no source in the list, and the Range lines use theorems on polarized varieties.",
+   "witness": "Matsumura and Monsky prove that a smooth hypersurface of dimension at least two and degree at least three has only finitely many projective automorphisms. Rizov treats polarized K3 surfaces over ℤ. Guan bounds the second Betti number in dimension four.",
+   "source": "The works themselves. Their authors, titles and years were compared with search results."
+  },
+  {
+   "at": "MD10",
+   "range": "In general a K3 surface over a scheme S is a smooth proper algebraic space over S whose geometric fibers are K3 surfaces as in [Y24](OBJECTS_10_SURFACES.md#y24). A polarization λ is a section of its relative Picard sheaf that is ample on the geometric fibers, and isomorphisms respect λ. For λ primitive of degree 2d the stack is separated, Deligne–Mumford and of finite type over ℤ, and smooth of relative dimension 19 over ℤ[1/2d] (Rizov). Over ℂ every λ is a multiple mλ₀ of a primitive one, so all polarizations of degree 2d form the disjoint union over m² dividing d of the primitive stacks of degree 2d/m². Fixing a lattice of rank r in the Picard group, with an ample class in it, leaves 20−r parameters, see [SX36](SUPPLEMENTAL_08_COMPLEX.md#sx36). All complex K3 surfaces form an analytic stack of dimension 20, the quotient of the non-Hausdorff manifold of marked K3 surfaces by the isometries of the K3 lattice. Automorphism groups are then discrete and can be infinite, and projective surfaces lie on countably many divisors. The table takes the primitive case over ℂ.",
+   "why": "Nonprimitive polarizations, other base fields and the family of all complex K3 surfaces were left out. The line defines each of them and gives its dimension.",
+   "witness": "The Picard group of a K3 surface is torsion-free, so λ₀ with mλ₀ = λ is unique and ample if λ is, and λ² = m²λ₀² gives 2d = m²·2d₀. For d = 4 the parts are m = 1 with degree 8 and m = 2 with degree 2. The double plane with 2h of degree 8 is missing from the primitive stack of degree 8, so a union over primitive classes only would lose it. The period domain of all marked K3 surfaces is an open part of a quadric in ℙ²¹, of dimension 20, and the condition (ω,λ) = 0 for one class λ with λ² > 0 cuts out a divisor. A K3 surface without vector fields has a discrete automorphism group.",
+   "source": "Rizov, Moduli stacks of polarized K3 surfaces in mixed characteristic (2006), arXiv math/0506120. Huybrechts, Lectures on K3 Surfaces (2016). Derivation for the decomposition."
+  },
+  {
+   "at": "MD16",
+   "range": "In general an irreducible holomorphic symplectic or hyperkähler manifold is a simply connected compact Kähler manifold X of dimension 2m whose holomorphic two-forms are the multiples of one nowhere degenerate form. H²(X,ℤ) carries the Beauville–Bogomolov form, of signature (3,b₂−3). The deformations of X have b₂−2 parameters, and those that keep a polarization b₂−3. For a fixed deformation type and Hilbert polynomial the polarized ones form a smooth separated Deligne–Mumford stack of dimension b₂−3. In dimension four two types are known: K3^[2] with b₂ = 23 and stacks of dimension 20, and the generalized Kummer type with b₂ = 7 and stacks of dimension 4. By a theorem of Guan b₂ is 23 or at most 8. For m = 1 one gets K3 surfaces with b₂ = 22 and dimension 19. Maps are isomorphisms that preserve the polarization. Other fourfolds are covered by [MD17](OBJECTS_17_POLARIZED.md#md17). The table takes type K3^[2] and one component.",
+   "why": "The other hyperkähler types were left out. The line defines the class, its moduli stack and the dimension in terms of b₂.",
+   "witness": "The tangent space of the deformations is H¹(X,T_X) ≅ H¹(X,Ω¹) through the symplectic form, of dimension h^{1,1} = b₂−2. A class λ stays of type (1,1) on one hyperplane, which gives b₂−3. K3^[2] has b₂ = 22+1 and 20 parameters, against 19 for K3 surfaces, so a dimension that is the same for all hyperkähler manifolds would fail. The generalized Kummer fourfold of an abelian surface has b₂ = 6+1. The deformation problem is unobstructed (Bogomolov, Tian and Todorov), which gives smoothness.",
+   "source": "Beauville, Variétés kählériennes dont la première classe de Chern est nulle (1983). Guan (2001). Matsusaka and Mumford (1964). Derivation for the dimensions."
+  },
+  {
+   "at": "MD17",
+   "range": "In general a moduli stack of fourfolds over ℂ is the case n = 4 of the groupoid in [FL07](CLASSIFIERS_04_MIDDLE.md#fl07): smooth proper families with a polarization of Hilbert polynomial P. By Matsusaka's theorem a fixed power of the polarization is very ample, so the stack is a quotient of a quasi-projective scheme by a projective linear group. If no fiber is uniruled, as for K trivial or ample, the polarized automorphism groups are finite and the stack is separated and Deligne–Mumford (Matsusaka and Mumford). If K is semiample, its coarse space is quasi-projective (Viehweg). Fano fourfolds, polarized by −K, can have groups of positive dimension. The K-semistable ones with their singular limits have a projective good moduli space as in [MD23](OBJECTS_17_FUNCTORS.md#md23). At an unobstructed point the dimension is h¹(E)−h⁰(E)+1, where E is the extension of the tangent bundle by 𝒪 given by the polarization. It is 426 for sextics, 20 for cubics and for type K3^[2] in [MD16](OBJECTS_17_POLARIZED.md#md16), 10 for abelian fourfolds and −24 for ℙ⁴. The table takes one embedded family.",
+   "why": "Fano fourfolds, fourfolds of general type and other Calabi–Yau types were left out. The line gives the general stack, the condition under which it is separated and a dimension formula for all cases.",
+   "witness": "H¹(E) is the space of first-order deformations of the pair and H⁰(E) the Lie algebra of the automorphisms of the pair with a line bundle, which contains the scalars that the class forgets. For ℙ⁴ the Euler sequence gives E = 𝒪(1)⁵, so h⁰ = 25, h¹ = 0 and the dimension is −24 = −dim PGL₅. For an abelian fourfold E is the extension of 𝒪⁴ by 𝒪 with a nondegenerate class, so h⁰ = 1 and h¹ = 16 − 6 = 10. For a sextic h⁰ = 1 and h¹ = 462 − 36 = 426. For a cubic it is 56 − 36 = 20. The polarized automorphism group is linear, since it acts on the sections of a very ample power. A linear algebraic group of positive dimension contains 𝔾_a or 𝔾_m, whose orbits give rational curves through a general point, so on a variety that is not uniruled the group is finite. A claim that all moduli stacks of fourfolds are Deligne–Mumford fails for ℙ⁴.",
+   "source": "Matsusaka and Mumford, Two fundamental theorems on deformations of polarized varieties (1964). Viehweg, Quasi-projective Moduli for Polarized Manifolds (1995). Liu, Xu and Zhuang (2022), arXiv 2102.09405. Derivation for the dimensions."
+  },
+  {
+   "at": "MD11",
+   "range": "In general take any Shimura datum (G,X) as in [AM06](OBJECTS_18_SHIMURA.md#am06) and any compact open subgroup K of G(𝔸_f). The Shimura stack is the quotient stack of X × G(𝔸_f)/K by G(ℚ). It is a finite disjoint union of stacks [Γᵢ∖X] with Γᵢ = G(ℚ) ∩ gᵢKgᵢ⁻¹ and has the dimension of X. Higher is read as dim X ≥ 2. The stabilizers are finite exactly if Z(ℚ) ∩ K is finite for the center Z of G. For Hilbert modular stacks this group contains infinitely many units of a field, which act trivially and are usually divided out. If it is finite and K′ ⊂ K is neat, open and normal, the stack is the quotient of the variety of level K′ by K/K′, hence it is defined over the reflex field. Dimension four occurs for 𝒜₂ × 𝒜₁, products of four modular curves, Hilbert modular stacks of totally real fields of degree four and unitary groups of signature (4,1). Points have automorphism groups and no higher homotopy, so as higher stacks in the sense of [PR11](CLASSIFIERS_05_DESCENT.md#pr11) these stacks are 1-truncated, and categorical height adds nothing. The table takes 𝒜₂ × 𝒜₁ at full level.",
+   "why": "Other data at levels with torsion and the reading as higher categorical stacks were left out. The line defines the stack for every datum and every level and says what the second reading would add.",
+   "witness": "The stabilizer of (x,gK) in G(ℚ) is Γ ∩ G(ℝ)ₓ with Γ = G(ℚ) ∩ gKg⁻¹. Its image in the adjoint group is discrete and lies in a compact group, so it is finite, and its kernel is Z(ℚ) ∩ gKg⁻¹ = Z(ℚ) ∩ K. For GL₂ over ℚ at full level this kernel is ±1, and the stack is the modular stack with inversion as generic stabilizer. For GL₂ over a real quadratic field it contains the units of the field, so finite stabilizers fail without the condition. For neat K′ of finite index with finite center part the action of G(ℚ) on X × G(𝔸_f)/K′ is free, and K/K′ acts on the quotient with the stack as quotient. The dimension of X for signature (4,1) is 4·1.",
+   "source": "Deligne, Variétés de Shimura (1979). Milne, Introduction to Shimura varieties (2005). Derivation for the stabilizers."
+  },
+  {
+   "at": "page:CLASSIFIERS_01_COEFFICIENTS",
+   "old": "and Goldman and Xia, [Rank One Higgs Bundles and Representations of Fundamental Groups of Riemann Surfaces](https://arxiv.org/abs/math/0402429).",
+   "new": "Bhatt and Scholze, [The pro-étale topology for schemes](https://arxiv.org/abs/1309.1198) (2015), Pantev and Toën, [Moduli of flat connections on smooth varieties](https://arxiv.org/abs/1905.12124) (2022), Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky, [The stack of local systems with restricted variation and geometric Langlands theory with nilpotent singular support](https://arxiv.org/abs/2010.01906) (2020), and Goldman and Xia, [Rank One Higgs Bundles and Representations of Fundamental Groups of Riemann Surfaces](https://arxiv.org/abs/math/0402429).",
+   "kind": "source",
+   "why": "The Range lines of CL18 and CL19 use flat connections on open varieties, the pro-étale fundamental group and a stack of étale local systems.",
+   "witness": "Pantev and Toën fix the behavior at infinity on open varieties. Bhatt and Scholze define the pro-étale fundamental group and compare it with the étale one on normal schemes and on the nodal curve. The six authors construct the stack with restricted variation.",
+   "source": "The works themselves. Their authors, titles and years were compared with search results."
+  },
+  {
+   "at": "CL12",
+   "range": "In general X is a connected space with a universal cover, π = π₁(X,x), and G is an affine group scheme, flat and of finite presentation over a ring k. An object over a k-scheme T is a G-torsor P on T with a homomorphism π → Aut(P). An arrow is an isomorphism of torsors that commutes with π. The stack is the quotient [Hom(π,G)/G] by conjugation. Hom(π,G) is an affine scheme, of finite type over k if π is finitely generated, and the stack is algebraic. For a nonconnected X take the product over the components. A curve of genus g with m ≥ 1 punctures has a free group π on 2g+m−1 generators, and the stack is [G^(2g+m−1)/G], of dimension (2g+m−2) dim G for smooth G over a field. Prescribing conjugacy classes around the punctures gives smaller stacks. For a Lie group G homomorphisms π → G up to conjugation classify bundles with flat connection, see [L22](OBJECTS_04_BUNDLES.md#l22). The derived version Map(X,BG) has virtual dimension −χ(X) dim G for a finite complex X. The table takes a curve with g ≥ 2 and G = GLᵣ over ℂ.",
+   "why": "Other groups and other spaces were left out. The line defines the Betti stack for every affine group scheme and every connected space with a universal cover.",
+   "witness": "An object of the quotient stack over T is a G-torsor P with an equivariant map from P to Hom(π,G), and such a map is a homomorphism π → Aut(P): on a trivialization a point p sends γ to the element of G that compares p with its translate. Hom(π,G) is the closed subscheme of the affine scheme G^π given by the relations of π, and of Gⁿ if π has n generators. For m ≥ 1 one has χ(X) = 2−2g−m, so −χ(X) dim G = (2g+m−2) dim G agrees with the classical dimension, since X is homotopy equivalent to a graph. For a closed curve with g ≥ 2 and G = GL₁ the derived number 2g−2 and the classical dimension 2g−1 differ. A version with G-torsors on X alone and no families would not see that Hom(π,G) can be nonreduced.",
+   "source": "Simpson, Moduli of representations of the fundamental group of a smooth projective variety I, II (1994). Goldman, The symplectic nature of fundamental groups of surfaces (1984). Derivation."
+  },
+  {
+   "at": "CL18",
+   "range": "In general X is a smooth scheme of finite type over a field k of characteristic 0 and G a linear algebraic group. An object over T is a G-torsor on X × T with a flat connection relative to T. Arrows are isomorphisms that respect the connections. On a curve every connection is flat relative to T. On the plane d + x dy has curvature dx∧dy, so flatness is a condition. For proper X the stack is algebraic and locally of finite type. For other X it need not be: on 𝔸¹ the connections d and d + t dx are isomorphic over k[t]/(tⁿ) for every n by the gauge exp(−tx), but not over k[[t]]. One then prescribes logarithmic or bounded poles along a normal crossings divisor at infinity. Over ℂ flat connections with regular singularities on X correspond to representations of the topological fundamental group (Deligne). Irregular ones such as d + dx on 𝔸¹ have trivial monodromy and are not seen there. [MD19](OBJECTS_17_SYSTEMS.md#md19) treats the derived stack. The table takes a curve with g ≥ 2 and G = GLᵣ.",
+   "why": "Bases of higher dimension, open varieties and other groups were left out. The line defines the de Rham stack for them and says where it stops being algebraic.",
+   "witness": "With g = exp(−tx) one has g⁻¹dg = −t dx, so g takes d + t dx to d, and modulo tⁿ the series is a polynomial in x with inverse exp(tx). Over k[[t]] a gauge is a unit of k[[t]][x], hence a constant in x, and removes nothing. For an algebraic stack locally of finite type the isomorphisms between two objects form an algebraic space, whose points over k[[t]] are the compatible systems of points over the k[t]/(tⁿ). So the stack on 𝔸¹ is not algebraic, and a line that promises this for all smooth X fails. On the trivial line bundle d + dx has the horizontal section e^{−x}, which is single-valued, while no algebraic gauge removes dx.",
+   "source": "Deligne, Équations différentielles à points singuliers réguliers (1970). Simpson, Moduli of representations of the fundamental group of a smooth projective variety I, II (1994). Pantev and Toën, arXiv 1905.12124. Derivation for the example on the line."
+  },
+  {
+   "at": "CL19",
+   "range": "In general X is a connected locally Noetherian scheme with étale fundamental group π at a geometric point, and G an affine group scheme of finite type over ℤ_ℓ. Let Λ be a finite ℤ_ℓ-algebra such as 𝔽_ℓ or 𝒪_E, with E a finite extension of ℚ_ℓ, or E itself. A G-local system is a continuous homomorphism π → G(Λ), and arrows are conjugations by G(Λ). Over ℚ̄_ℓ one asks for values in G(E) for some E. For GLᵣ and 𝒪_E these are lisse sheaves, and a representation over E preserves a lattice, which is not unique. For normal X they give all locally constant E-sheaves of finite rank for the pro-étale topology. A nodal cubic has more: monodromy ℓ around its loop preserves no lattice. The representations form a groupoid. A stack needs a notion of family, since continuity is no algebraic condition: for π = Ẑ and G = GL₁ the values over E are the units of 𝒪_E. The stack of local systems with restricted variation (Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky) is one. The table takes Λ = ℤ_ℓ, G = GLᵣ and a curve over ℂ.",
+   "why": "Other groups, rational coefficients and a stack of étale local systems were left out. The line defines the first two and names the construction that gives the third.",
+   "witness": "A continuous homomorphism from the compact group π to GLᵣ(E) has compact image. The stabilizer of 𝒪_Eʳ in the image is open, so finitely many translates of 𝒪_Eʳ occur, and their sum is a stable lattice. For r = 1 the image lies in the units of 𝒪_E, so a generator of Ẑ cannot act by ℓ. On a nodal cubic over an algebraically closed field gluing the constant sheaf E on the normalization by ℓ over the node gives a locally constant sheaf for the pro-étale topology that no representation of the profinite group ℤ̂ produces. The units of 𝒪_E are no Zariski closed or open subset of E^×, so the values do not form an algebraic family with all of 𝔾_m. Continuity cannot be dropped for general π: the absolute Galois group of ℚ has subgroups of index two that are not open, and the characters with such a kernel belong to no étale covering.",
+   "source": "Bhatt and Scholze, The pro-étale topology for schemes (2015), arXiv 1309.1198. Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky (2020), arXiv 2010.01906. Grothendieck et al., SGA 1. Derivation for the lattices."
+  },
+  {
+   "at": "CL13",
+   "range": "[MD25](OBJECTS_17_GAUGE.md#md25) defines semistable Higgs bundles for every connected reductive group G on every smooth projective variety over ℂ, with fixed determinant and with poles at marked points. It states semistability by parabolic reductions, which for GLᵣ is the slope condition of the table. The semistable pairs form an open substack of the stack of all pairs. For other degrees d one requires slope at most d/r for every nonzero proper invariant subbundle. For a fixed line bundle Λ, as in Hitchin's paper of 1987, objects carry an isomorphism det E ≅ Λ and a trace-free field, and stable objects have the r-th roots of unity as automorphisms in place of all scalars. Over C the stack of stable pairs then has dimension 2(r²−1)(g−1), compared with 2r²(g−1)+1 for varying determinant. The coarse space is [CL22](CLASSIFIERS_01_COEFFICIENTS.md#cl22). The table takes GLᵣ, degree zero and a curve with g ≥ 2.",
+   "why": "Fixed determinant and other groups were left out. The line links to their definition and says how stabilizers and dimension change.",
+   "witness": "An automorphism of a stable pair is a scalar λ, and it respects det E ≅ Λ exactly if λʳ = 1. So the stack for fixed determinant has finite stabilizers and the dimension 2(r²−1)(g−1) of its coarse space. For varying determinant the coarse dimension 2r²(g−1)+2 drops by one for the scalars. For r = 1 this gives 2g−1, the value of the table, and 0 for fixed determinant. For rank two and odd degree semistable pairs are stable.",
+   "source": "Hitchin, The self-duality equations on a Riemann surface (1987). Nitsure, Moduli space of semistable pairs on a curve (1991). Derivation for the dimensions."
+  },
+  {
+   "at": "CL22",
+   "range": "[MD25](OBJECTS_17_GAUGE.md#md25) defines the coarse spaces for every connected reductive group G. A coarse space here is a good moduli space of the semistable stack as in [MD23](OBJECTS_17_FUNCTORS.md#md23): its points are S-equivalence classes, and it is coarse in the strict sense, with points the isomorphism classes, only on the stable part. In degree d prime to r all semistable pairs are stable, and the space is smooth. For a fixed determinant Λ with trace-free field the stable part has dimension 2(r²−1)(g−1), compared with 2r²(g−1)+2 for varying determinant. The space for varying determinant is the quotient of the product with T^∗Pic⁰(C) by the r-torsion points of Pic⁰(C). The nonabelian Hodge comparison of the table needs degree zero, and for higher-dimensional X vanishing rational Chern classes. The table takes GLᵣ, degree zero and a curve with g ≥ 2.",
+   "why": "Fixed determinant and other groups were left out, and the word coarse has two meanings on this page and in MD23. The line separates them.",
+   "witness": "The nonsplit extension of 𝒪 by 𝒪 with zero field and 𝒪 ⊕ 𝒪 are two isomorphism classes with one point, so the space is not coarse in the strict sense for r = 2 and degree zero. The map (E,φ;L,ω) ↦ (E ⊗ L, φ+ω) is onto, since every line bundle of degree zero has an r-th root, and its fibers are orbits of the r-torsion points. The dimensions 2(r²−1)(g−1) and 2g add up to 2r²(g−1)+2.",
+   "source": "Hitchin, The self-duality equations on a Riemann surface (1987). Nitsure, Moduli space of semistable pairs on a curve (1991). Simpson, Moduli of representations of the fundamental group of a smooth projective variety II (1994). Derivation."
+  },
+  {
+   "at": "MD13",
+   "range": "[CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) defines the Betti stack for every connected space X with a universal cover and every affine group scheme G, flat and of finite presentation over a ring. It is the quotient of the scheme of homomorphisms π₁(X) → G by conjugation, and it depends on X only through π₁(X). The derived stack Map(X,BG) depends on the homotopy type of X. For X = S² the classical stack is BG, of dimension −dim G, and the derived one has virtual dimension −2 dim G. The other two readings of the symbol are the de Rham stack in [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](OBJECTS_17_SYSTEMS.md#md19) and the étale one in [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19) and [MD20](OBJECTS_17_SYSTEMS.md#md20). For X smooth and projective over ℂ the first two agree analytically and have different algebraic structures. The dimension formula of the table belongs to surface groups with g ≥ 2 and to GLₙ. For connected reductive G with center Z(G) it reads (2g−2) dim G + dim Z(G) at irreducible points.",
+   "why": "The table works GLₙ on a curve. The line links to the general definition, names the other readings of the symbol and says for which groups the dimension formula holds.",
+   "witness": "At an irreducible representation of a surface group in a reductive G one has h⁰ = h² = dim Z(G) for coefficients in ad P, by Poincaré duality with an invariant form, and h¹ = (2g−2) dim G + 2 dim Z(G) from the Euler characteristic. The stack has dimension h¹ − h⁰ at such a point, because the character of the center splits off a smooth factor and the rest is unobstructed. For GLₙ this is (2g−2)n²+1. For S² one has χ = 2. A formula with −χ(X) dim G for the classical stack would give −2 dim G in place of −dim G. For GL₁ the Betti coarse space is the affine torus (𝔾_m)^{2g}. The de Rham one is the universal vector extension of the Jacobian, on which every regular function is constant, so no algebraic isomorphism exists.",
+   "source": "Goldman, The symplectic nature of fundamental groups of surfaces (1984). Simpson, Moduli of representations of the fundamental group of a smooth projective variety I, II (1994). Brion, Anti-affine algebraic groups (2009), arXiv 0710.5211. Derivation."
+  },
+  {
+   "at": "MD19",
+   "range": "In general X is smooth and proper over a field k of characteristic 0 and G is a linear algebraic group. The derived stack is Map(X_dR,BG), and its classical truncation is the stack of [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18). Its tangent complex at P is RΓ_dR(X,ad P)[1], with cohomology in degrees −1 to 2 dim X − 1, and its virtual dimension is −χ(X) dim G. For curves it is quasi-smooth. For dim X ≥ 2 and dim G ≥ 1 it is not, since the trivial bundle has tangent cohomology in degree 2 dim X − 1 ≥ 3. For nonproper X the stack need not be algebraic, as CL18 shows for 𝔸¹, and one fixes the behavior at infinity (Pantev and Toën). The same symbol is used for the Betti stack in [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) and the étale one in [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19). The three are inequivalent. For GL₁ on a curve the Betti coarse space is a torus (𝔾_m)^{2g}, and the de Rham one is an extension of the Jacobian by a vector space, on which every regular function is constant. The table takes a curve with g ≥ 2.",
+   "why": "The table works a curve. The line defines the derived stack for every smooth proper X, says when it is quasi-smooth, and separates the three readings of the symbol by an example.",
+   "witness": "H^i_dR(X,ad P) lives in degrees 0 to 2 dim X, and the shift by one gives −1 to 2 dim X − 1. Its Euler characteristic is χ(X) dim G for every flat bundle. For a curve this gives (2g−2) dim G, as in the table. For the trivial bundle H^{2 dim X}_dR(X,𝒪) ⊗ Lie G ≠ 0. A quasi-smooth stack has tangent cohomology in degrees at most 1, so quasi-smoothness fails from dimension two on. The de Rham space for GL₁ is the group of line bundles with connection, an extension of Pic⁰(C) by H⁰(C,K). It is the universal vector extension, which is anti-affine in characteristic 0, while a torus has nonconstant characters.",
+   "source": "Toën and Vezzosi, Homotopical algebraic geometry II (2008), arXiv math/0404373. Pantev and Toën, arXiv 1905.12124. Arinkin and Gaitsgory, arXiv 1201.6343. Brion, Anti-affine algebraic groups (2009), arXiv 0710.5211. Derivation."
+  },
+  {
+   "at": "MD20",
+   "range": "[CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19) defines étale local systems for every affine group scheme G of finite type over ℤ_ℓ and for coefficients in finite rings, in 𝒪_E, in finite extensions E of ℚ_ℓ and in ℚ̄_ℓ. It also names a stack of such systems. For any finite ring Λ and any affine group scheme G of finite type over Λ the group G(Λ) is finite, and the G-local systems on X are the G(Λ)-torsors for the étale topology, that is, continuous homomorphisms from the étale fundamental group to the discrete group G(Λ), up to conjugation. The order of Λ may be divisible by residue characteristics of X. The classification still holds, while the cohomology of a nonproper X can then be infinite. The Betti and the de Rham reading of the symbol stand in [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12), [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](OBJECTS_17_SYSTEMS.md#md19). The table takes a finite field of coefficients and GLₙ.",
+   "why": "The table works GLₙ over a finite field. The line covers every finite ring and group and links to the ℓ-adic case.",
+   "witness": "For a finite ring Λ and G closed in 𝔸ᴺ over Λ the set G(Λ) lies in Λᴺ, so it is finite. Continuous means that the kernel is open. For a topologically finitely generated profinite group every subgroup of finite index is open, and for the Galois group of ℚ it is not, so the word is needed. For Λ = ℤ/p on 𝔸¹ over an algebraically closed field of characteristic p there are infinitely many local systems of rank two, from the coverings yᵖ − y = f, and H¹(𝔸¹,ℤ/p) is infinite. The classification by the fundamental group still holds there, and a finiteness claim would fail.",
+   "source": "Grothendieck et al., SGA 1. The Stacks Project, chapter on fundamental groups of schemes. Derivation."
+  },
+  {
+   "at": "FL21",
+   "old": "independent of any rank-n classifying problem. |",
+   "new": "independent of any rank-n classifying problem. The general notions stand in [MD23](OBJECTS_17_FUNCTORS.md#md23) for moduli spaces and in [CL23](CLASSIFIERS_01_MODULI.md#cl23) for classifiers. |",
+   "kind": "definition",
+   "why": "The row names moduli and classifiers and gives one example. The two sections define the notions in general.",
+   "witness": "The example of the row, a product of n elliptic moduli stacks, is a moduli stack in the sense of MD23 and classifies n-tuples of elliptic curves in the sense of CL23, with the n universal curves as universal family.",
+   "source": "Derivation from the sections MD23 and CL23."
+  },
+  {
+   "at": "FL22",
+   "old": "From dimension two on it stays infinite-dimensional. |",
+   "new": "From dimension two on it stays infinite-dimensional. The general criterion stands in [CL24](CLASSIFIERS_04_GENERAL.md#cl24). |",
+   "kind": "definition",
+   "why": "The row works metrics up to diffeomorphism. The new section says in general when a moduli problem is infinite-dimensional.",
+   "witness": "CL24 gives infinite tangent spaces and unboundedly many parameters for metrics from dimension two on, and one parameter for the circle, in agreement with the row.",
+   "source": "Derivation from the section CL24."
+  }
+ ],
+ "new": [
+  {
+   "id": "MD23",
+   "row": "O17-001",
+   "page": "OBJECTS_17_FUNCTORS",
+   "model": "Fine, coarse, good and gauge-theoretic moduli spaces",
+   "families": [
+    "T32",
+    "T26"
+   ],
+   "msc": [
+    "14D22",
+    "14D23",
+    "14L24",
+    "58D27"
+   ],
+   "scope": "Fine, coarse, good, adequate and gauge-theoretic moduli spaces of a stack, with separating examples",
+   "table": {
+    "Structure": "A moduli problem is a stack 𝓜 over a base scheme S, as in [MD01](OBJECTS_17_FUNCTORS.md#md01). A moduli space is an algebraic space M over S with a map π: 𝓜 → M of one of the kinds defined below. In gauge theory it is the topological space of solutions of an equation modulo a group of gauge transformations. The map π belongs to the datum",
+    "Symmetry": "M keeps no automorphisms. A fine M exists only if all automorphism groups are trivial. For an algebraic stack with finite inertia a coarse M exists. If π is good, the objects that are closed in a geometric fiber of π have linearly reductive automorphism groups",
+    "Dimension": "𝓜 and M have the same dimension if the automorphism groups of general objects are finite and π separates general objects. For the scalar action of 𝔾_m on 𝔸ⁿ the stack [𝔸ⁿ/𝔾_m] has dimension n−1, and its good moduli space is a point for every n ≥ 0",
+    "Classification": "Let 𝓜 be of finite type over an algebraically closed field. The points of a fine or a coarse M are the isomorphism classes. The points of a good M are the classes of objects whose closures in 𝓜 meet. Each class contains exactly one closed object, called polystable. For semistable bundles this relation is S-equivalence",
+    "Realization": "For a linearly reductive group G over a field and an affine scheme Spec A with G-action the map [Spec A/G] → Spec A^G is a good moduli space. A projective quotient by such a group in geometric invariant theory is a good moduli space of the stack of semistable points"
+   },
+   "G": "A family over T gives a map T → M. Every map T → M comes from a family that is unique up to a unique isomorphism exactly if M is fine.",
+   "T": "A vector bundle on a locally Noetherian 𝓜 descends to a good moduli space M exactly if the automorphism group of every closed object acts trivially on its fiber.",
+   "Cn": "Continuous functions on a space of gauge classes are the gauge-invariant continuous functions on the space of solutions. They do not see stabilizers.",
+   "Sch": "For a good π the pushforward of quasi-coherent sheaves is exact, and π_∗π^∗F = F for every quasi-coherent sheaf F on M.",
+   "extra": "| Kind | Condition on π: 𝓜 → M | Examples |\n|---|---|---|\n| Fine | π is an equivalence | [MD02](OBJECTS_17_FUNCTORS.md#md02), normalized line bundles in [CL17](CLASSIFIERS_01_MODULI.md#cl17) |\n| Coarse | π is universal for maps to algebraic spaces and bijective from isomorphism classes to points over every algebraically closed field | the j-line in [MD08](OBJECTS_17_CURVES.md#md08) |\n| Good | π is quasi-compact, pushforward along π is exact on quasi-coherent sheaves, and 𝒪_M = π_∗𝒪_𝓜 | semistable pairs in [MD06](OBJECTS_17_GAUGE.md#md06), representations in [MD18](OBJECTS_17_SYSTEMS.md#md18) |\n| Adequate | as good, with exactness replaced by a weaker condition: if 𝒜 → ℬ is a surjection of quasi-coherent algebras on 𝓜, then locally on M every section of π_∗ℬ has a power that lifts to π_∗𝒜 | quotients of affine schemes by GLₙ in characteristic p |\n| Gauge-theoretic | M is the set of solutions modulo gauge transformations with the quotient topology | [MD21](OBJECTS_17_GAUGE.md#md21), [MD24](OBJECTS_17_GAUGE.md#md24) |\n\n**Separating examples.** For a finite group H ≠ 1 the stack BH over ℂ has the coarse space Spec ℂ, which is also good, and it is not fine. Over 𝔽_p the stack B(ℤ/p) has the coarse space Spec 𝔽_p, which is adequate and not good, since taking invariants under ℤ/p is not exact. The map from [𝔸¹/𝔾_m] to a point is good and not coarse, because it identifies the class of 0 with the class of the points x ≠ 0. The stack [ℙ¹/𝔾_m] has no good moduli space: all its points would go to one point of M, and the fiber would contain two closed objects, 0 and ∞.\n\n**Existence.** An algebraic stack with finite inertia has a coarse space (Keel and Mori, Rydh). A good π is universal for maps to algebraic spaces if 𝓜 is locally Noetherian (Alper). Over a field of characteristic zero an algebraic stack of finite type with affine diagonal has a separated good moduli space exactly if it is Θ-reductive and S-complete (Alper, Halpern-Leistner and Heinloth). For every discrete valuation ring R with uniformizer ϖ these conditions ask that families over U/𝔾_m extend to V/𝔾_m, where U is V without its fixed closed point. The first takes V = Spec R[x], the second V = Spec R[s,t]/(st−ϖ), with x and s of weight one and t of weight −1.\n\n**Gauge theory.** Here a family over a manifold T gives a continuous map T → M, and M has no functor of points on schemes. Theorems of Donaldson, Uhlenbeck and Yau, of Hitchin and of Simpson identify some of these spaces with complex points of algebraic moduli spaces. The identifications are homeomorphisms and can change the complex structure, as between [MD06](OBJECTS_17_GAUGE.md#md06) and [MD18](OBJECTS_17_SYSTEMS.md#md18).",
+   "paras": [
+    [
+     "Evidence",
+     "Definition and theorems. Mumford, Fogarty and Kirwan, *Geometric Invariant Theory* (1994), for fine, coarse and quotient spaces, Keel and Mori, [Quotients by groupoids](https://arxiv.org/abs/alg-geom/9508012) (1997), Rydh, [Existence and properties of geometric quotients](https://arxiv.org/abs/0708.3333) (2013), Alper, [Good moduli spaces for Artin stacks](https://arxiv.org/abs/0804.2242) (2013) and *Adequate moduli spaces and geometrically reductive group schemes* (2014), Alper, Halpern-Leistner and Heinloth, [Existence of moduli spaces for algebraic stacks](https://arxiv.org/abs/1812.01128) (2023), and Donaldson and Kronheimer, *The Geometry of Four-Manifolds* (1990), for gauge theory."
+    ],
+    [
+     "Loss",
+     "If the coarse space M of an algebraic stack is not fine, it forgets automorphisms, and different families over T can give the same map. A nontrivial double cover of a curve T and the trivial one both give the constant map from T to the coarse space of B(ℤ/2). A good M also forgets extensions, since it keeps only the polystable object of each class."
+    ],
+    [
+     "Check",
+     "Let 𝔾_m act on 𝔸² over a field by t·(x,y) = (tx,t⁻¹y). The good moduli space of the quotient stack is 𝔸¹ through c = xy. One orbit lies over each c ≠ 0, and three orbits lie over c = 0, of which only the origin is closed. Over 𝔽_q this gives q+2 orbits of rational points and q values of c. On the part x ≠ 0 the quotient is a fine moduli space, the line 𝔸¹. On 𝔸²∖0 it is the line with two origins, a fine moduli space that is not separated."
+    ]
+   ],
+   "link": {
+    "to": "MD01",
+    "type": "ET10.corepresents",
+    "text": "MD23 lists the kinds of spaces to which the moduli stacks of MD01 map, with the condition for each.",
+    "reverse": "MD01 states the moduli problem, its fine scheme and its coarse space, the first two kinds of MD23."
+   },
+   "why": "The manuscript speaks of moduli spaces in general. MD06 and MD18 use spaces that identify S-equivalent objects and MD21 a space of gauge classes, and no review defined these kinds or compared them.",
+   "witness": "The number q+2 of orbits was counted for q = 2, 3, 5, 7, 11. For B(ℤ/p) over 𝔽_p the surjection from the regular representation to the trivial one is zero on invariants, since the invariant element is the sum of the group elements and its image is p = 0, so exactness fails. In a surjection of algebras with ℤ/p-action the product of the translates of a lift is invariant and lifts the p-th power, so the map is adequate. In the Check a definition of the good space through isomorphism classes fails, since over 𝔽_q there are q+2 classes and q points. For x ≠ 0 the invariant c is the only coordinate on the quotient, and the parts x ≠ 0 and y ≠ 0 are glued along c ≠ 0 by the identity, which doubles the origin. A good moduli space has one closed object in each geometric fiber. For [ℙ¹/𝔾_m] the image of the open orbit is a rational point of M, which is closed, so 0 and ∞ go to the same point, and no good moduli space exists.",
+   "source": "Alper, Good moduli spaces for Artin stacks (2013), arXiv 0804.2242. Alper, Adequate moduli spaces and geometrically reductive group schemes (2014). Alper, Halpern-Leistner and Heinloth, arXiv 1812.01128. Keel and Mori (1997). Rydh (2013). Mumford, Fogarty and Kirwan (1994). Derivation for the examples."
+  },
+  {
+   "id": "MD24",
+   "row": "O17-006",
+   "page": "OBJECTS_17_GAUGE",
+   "model": "Instantons for compact groups on oriented four-manifolds",
+   "families": [
+    "T08",
+    "T13",
+    "T23"
+   ],
+   "msc": [
+    "53C07",
+    "57R57",
+    "58D27"
+   ],
+   "scope": "Instantons for every compact group on oriented Riemannian four-manifolds, with obstructions and ends",
+   "table": {
+    "Structure": "X is a connected oriented Riemannian four-manifold, closed unless a condition at infinity is named, G a compact Lie group and P → X a principal G-bundle. An instanton is a connection A on P with F_A⁺ = 0 and finite energy, the integral of ‖F_A‖². The moduli space is the set of solutions modulo the smooth automorphisms of P, with the quotient topology",
+    "Symmetry": "The stabilizer Γ_A of A is the centralizer of its holonomy group in G. It contains the center Z(G), and A is called irreducible if the two are equal. Automorphisms of P that fix the fiber over a base point act freely, and dividing by them alone gives the framed moduli space, on which G acts with stabilizers Γ_A",
+    "Dimension": "For closed X the virtual dimension is s = −2p₁(ad P)[X] − (1−b₁+b₊) dim G. For simple simply connected G and charge k it is 4h^∨k − (1−b₁+b₊) dim G, where h^∨ is the dual Coxeter number, n for SU(n). It is the dimension near A if H²_A = 0 and Γ_A is finite",
+    "Classification": "Near A the moduli space is κ⁻¹(0)/Γ_A, where κ is a smooth equivariant map from a neighborhood of 0 in H¹_A to H²_A and H⁰_A, H¹_A, H²_A are the cohomology groups of Ω⁰(ad P) → Ω¹(ad P) → Ω⁺(ad P)",
+    "Realization": "On ℝ⁴ the construction of Atiyah, Drinfeld, Hitchin and Manin gives all instantons for the classical groups by linear algebra. On a compact Kähler surface the irreducible SU(n) instantons correspond to the stable holomorphic bundles of rank n with trivial determinant (Donaldson, Uhlenbeck and Yau)"
+   },
+   "G": "A family over a manifold T is a bundle on X × T with connections along X that are instantons for every t. The framed moduli space carries a universal family. Over the irreducible part without framing the center of G can obstruct one.",
+   "T": "A homomorphism G → H takes instantons to instantons and can enlarge stabilizers. For U(n) one fixes the connection on the determinant line and asks that the trace-free part of F_A⁺ vanishes.",
+   "Cn": "The operator d_A^∗ ⊕ d_A⁺ from Ω¹(ad P) to Ω⁰(ad P) ⊕ Ω⁺(ad P) is elliptic. On closed X its index is s.",
+   "Sch": "On a compact Kähler surface H¹_A is the coherent cohomology H¹(X,End₀E) of the trace-free endomorphisms, and H²_A is H²(X,End₀E) together with a copy of H⁰_A.",
+   "extra": "**Generic metrics and reducible solutions.** Let X be closed and simply connected and G = SU(2) or SO(3). For a generic metric H²_A = 0 at every irreducible solution, so the irreducible part is a manifold of dimension s (Freed and Uhlenbeck). If b₊ > 0, a generic metric has no reducible SU(2) instantons of charge k ≥ 1. For larger groups no such theorem is known in general, and one perturbs the equation (Kronheimer). If b₊ = 0, the reducible SU(2) instantons of charge one correspond to the pairs ±e in H²(X,ℤ) with e² = −1. After a small perturbation each has a neighborhood ℂ³/U(1), a cone over ℂP² (Donaldson).\n\n**Limits.** On closed X a sequence of instantons on P has a subsequence that converges after automorphisms of P outside finitely many points, where charge is lost (Uhlenbeck). For SU(2) an ideal instanton of charge k is an instanton of charge k−l with l points of X, counted with multiplicity, where 0 ≤ l ≤ k. The closure of the moduli space in the space of ideal instantons is compact.\n\n**Noncompact X.** The behavior at infinity is part of the problem. On ℝ⁴ finite energy implies that A extends to S⁴ (Uhlenbeck), so the framed spaces on ℝ⁴ and S⁴ agree. On an asymptotically locally Euclidean space with end modeled on ℝ⁴/Γ the limit at infinity is a flat connection, that is, a homomorphism Γ → G, and one fixes it (Kronheimer and Nakajima). On ℝ³ × S¹ one fixes the conjugacy class of the holonomy around the circle at infinity. For SU(2) with charge one, holonomy different from ±1 and no magnetic charge the framed moduli space has dimension eight, and its solutions consist of two monopoles (Kraan and van Baal). The dimension formula then has a contribution of the end. A gravitational instanton, as in [FL06](CLASSIFIERS_04_MIDDLE.md#fl06), is a metric and no connection.",
+   "paras": [
+    [
+     "Evidence",
+     "Definition and theorems. Atiyah, Hitchin and Singer, *Self-duality in four-dimensional Riemannian geometry* (1978), Atiyah, Drinfeld, Hitchin and Manin, *Construction of instantons* (1978), Uhlenbeck, *Removable singularities in Yang–Mills fields* (1982), Freed and Uhlenbeck, *Instantons and Four-Manifolds* (1984), Donaldson, *Anti self-dual Yang–Mills connections over complex algebraic surfaces and stable vector bundles* (1985), Donaldson and Kronheimer, *The Geometry of Four-Manifolds* (1990), Kronheimer and Nakajima, *Yang–Mills instantons on ALE gravitational instantons* (1990), Kraan and van Baal, [Periodic instantons with non-trivial holonomy](https://arxiv.org/abs/hep-th/9805168) (1998), and Kronheimer, [Four-manifold invariants from higher-rank bundles](https://arxiv.org/abs/math/0407518) (2005)."
+    ],
+    [
+     "Loss",
+     "The quotient topology forgets the stabilizers Γ_A, and the charge alone does not determine P for general G."
+    ],
+    [
+     "Check",
+     "On the round S⁴ take G = SU(n), n ≥ 2, and k = 1. Every solution comes from SU(2) ⊂ SU(n), and its stabilizer has dimension (n−2)². The virtual dimension is 4n − n² + 1, that is 5, 4, 1 and −4 for n = 2, 3, 4, 5. Since all H²_A vanish on the round sphere, H¹_A has dimension 4n − n² + 1 + (n−2)² = 5 for every n, and the moduli space is the same open five-ball. For n ≥ 3 the virtual dimension is not the dimension, although no solution is obstructed."
+    ]
+   ],
+   "link": {
+    "to": "MD21",
+    "type": "ET02.bind-parameters",
+    "text": "With G = SU(2) and the round four-sphere MD24 becomes MD21, where no solution is reducible or obstructed.",
+    "reverse": "MD21 is the case of MD24 with G = SU(2), X = S⁴ with the round metric and charge k ≥ 1."
+   },
+   "why": "MD21 covers SU(2) on the round four-sphere. The manuscript names instanton moduli without group or manifold, and reducible and obstructed solutions and conditions at infinity change the statements.",
+   "witness": "For SU(2) one has h^∨ = 2 and p₁(ad P) = −4k, so s = 8k − 3(1−b₁+b₊), which is 8k−3 on S⁴, as in MD21. The adjoint representation of SU(n) restricted to SU(2) has one copy of the adjoint of SU(2), 2(n−2) doublets and (n−2)² trivial summands. The operator of the complex has index 5, 0 and −1 on the three types for charge one, which was computed from the weights. The sum 5 − (n−2)² is 4n − n² + 1. Charge one needs a one-dimensional space in the construction of Atiyah, Drinfeld, Hitchin and Manin, so the two maps between it and ℂⁿ involve at most two directions of ℂⁿ, and the connection is trivial on the complement. For b₊ = 0 and charge one at a reducible solution h⁰ = 1 and h² = 0 give h¹ = 5 + 1 = 6, a space ℂ³ with the action of U(1) by scalars. A definition that takes the virtual dimension for the dimension fails for SU(3) on S⁴.",
+   "source": "Atiyah, Hitchin and Singer (1978). Donaldson and Kronheimer (1990). Atiyah, Drinfeld, Hitchin and Manin (1978). Freed and Uhlenbeck (1984). Kronheimer (2005), arXiv math/0407518. Kronheimer and Nakajima (1990). Kraan and van Baal (1998), arXiv hep-th/9805168. Derivation for the Check."
+  },
+  {
+   "id": "MD25",
+   "row": "O17-006",
+   "page": "OBJECTS_17_GAUGE",
+   "model": "Higgs bundles for reductive groups, with poles and on bases of higher dimension",
+   "families": [
+    "T26",
+    "T17",
+    "T23"
+   ],
+   "msc": [
+    "14D20",
+    "14H60",
+    "14J60",
+    "53C07"
+   ],
+   "scope": "Higgs bundles for reductive groups on smooth projective varieties, fixed determinant, poles, stability",
+   "table": {
+    "Structure": "X is a connected smooth projective variety over ℂ with an ample class H, and G a connected reductive group. A Higgs bundle is a principal G-bundle P on X with a field φ ∈ H⁰(X, ad P ⊗ Ω¹) such that φ∧φ = 0 in H⁰(X, ad P ⊗ Ω²). On a curve the condition is empty. For GLᵣ this is a vector bundle E with a map φ: E → E ⊗ Ω¹",
+    "Symmetry": "Isomorphisms of bundles that carry φ to φ′. Every automorphism group contains the center Z(G), and for a stable pair it is finite modulo Z(G). For SOₙ it can be larger than Z(G): a sum of nonisomorphic stable orthogonal pairs of even rank has a sign for each summand. ℂ^× acts on the moduli space by scaling φ",
+    "Dimension": "On a curve of genus g ≥ 2 the stable part of the moduli space has dimension 2(g−1) dim G + 2 dim Z(G). This is 2r²(g−1)+2 for GLᵣ and 2(r²−1)(g−1) for SLᵣ. The derived stack of all pairs has virtual dimension 2(g−1) dim G",
+    "Classification": "(P,φ) is semistable if deg ad P_Q ≤ 0 for every proper parabolic subgroup Q of G and every reduction P_Q of P to Q outside a closed subset of codimension at least two with φ in ad P_Q ⊗ Ω¹. Degrees are taken with respect to H. It is stable if the inequality is always strict. For GLᵣ and an invariant subsheaf F of rank s the condition reads r deg F − s deg E ≤ 0. S-equivalent pairs have the same polystable representative",
+    "Realization": "For vanishing rational characteristic classes the polystable pairs correspond to the homomorphisms π₁(X) → G whose image has reductive Zariski closure, up to conjugation (Hitchin, Simpson). This gives a homeomorphism from their moduli space to the character variety of [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12). It depends on the complex structure of X"
+   },
+   "G": "A family over T is a G-bundle on X × T with a field relative to T. Semistability is an open condition on T.",
+   "T": "A homomorphism G → G′ that maps the connected center of G into Z(G′) takes semistable pairs to semistable pairs. So (P,φ) is semistable exactly if the vector bundle ad P with the field [φ,·] is.",
+   "Cn": "A polystable pair has a reduction of P to a maximal compact subgroup with Λ(F+[φ,φ^∗]) = c, where c is a constant in the center of the Lie algebra (Hitchin, Simpson). The equation uses a Kähler metric in the class of H.",
+   "Sch": "Automorphisms, deformations and obstructions of a pair lie in the hypercohomology in degrees 0, 1 and 2 of ad P → ad P ⊗ Ω¹ → ad P ⊗ Ω² → … with differential [φ,·]. Its square is zero because φ∧φ = 0.",
+   "extra": "**Moduli spaces.** On a curve the semistable pairs of a fixed topological type have a quasi-projective good moduli space as in [MD23](OBJECTS_17_FUNCTORS.md#md23) (Hitchin, Nitsure, Simpson, Faltings). For dim X ≥ 2 and GLᵣ Simpson tests semistability of torsion-free pairs by the Hilbert polynomials of invariant subsheaves and obtains a quasi-projective space for every Hilbert polynomial. Pairs that are semistable in this sense are semistable for the slope, and pairs that are stable for the slope are stable in this sense. For vanishing rational Chern classes the two notions of semistability agree (Simpson). Gómez and Sols treat other reductive groups.\n\n**Fixed determinant.** Fix a line bundle Λ on a curve C and take pairs with an isomorphism det E ≅ Λ and tr φ = 0. Hitchin's paper of 1987 takes rank two and odd degree. Let M_Λ be their moduli space and M that of all pairs of rank r and degree deg Λ. Then M = (M_Λ × T^∗Pic⁰(C))/Pic⁰(C)[r], where the r-torsion points act by tensor product, and the dimensions 2(r²−1)(g−1) and 2g add up to 2r²(g−1)+2. For trivial Λ these are the pairs for SLᵣ. The quotient of M_Λ by the r-torsion points is a component of the moduli space for PGLᵣ.\n\n**Poles.** Let D be a finite set of points of C. A parabolic Higgs bundle has a flag in the fiber of E at each point of D, with weights in [0,1), and a field φ: E → E ⊗ K(D) whose residues preserve the flags. Semistability uses the degree plus the sum of the weights. Polystable ones of parabolic degree zero correspond to polystable filtered local systems of degree zero on C∖D (Simpson). Fields with poles of higher order and fixed polar parts correspond to connections with irregular singularities (Biquard and Boalch). With any line bundle in place of K one gets the twisted pairs of Nitsure.\n\n**Hitchin map.** The coefficients of the characteristic polynomial of φ, and the invariant polynomials for general G, define the map of [MD14](OBJECTS_17_GAUGE.md#md14) and [LC11](CLASSIFIERS_06_GEOMETRY.md#lc11). On a curve it is proper on the space of semistable pairs (Hitchin for rank two, Nitsure for GLᵣ, Faltings for reductive G).",
+   "paras": [
+    [
+     "Evidence",
+     "Definition and theorems. Hitchin, *The self-duality equations on a Riemann surface* (1987), Simpson, *Harmonic bundles on noncompact curves* (1990), *Higgs bundles and local systems* (1992) and *Moduli of representations of the fundamental group of a smooth projective variety* I, II (1994), Nitsure, *Moduli space of semistable pairs on a curve* (1991), Faltings, *Stable G-bundles and projective connections* (1993), Biquard and Boalch, [Wild nonabelian Hodge theory on curves](https://arxiv.org/abs/math/0111098) (2004), and Gómez and Sols, *Stable Higgs G-sheaves* (2008)."
+    ],
+    [
+     "Loss",
+     "The moduli space keeps the polystable representative of a pair and forgets extensions and automorphisms. The homeomorphism with the character variety does not respect the two complex structures."
+    ],
+    [
+     "Check",
+     "On an abelian surface take the trivial bundle of rank two and φ = A dx + B dy with constant matrices. Then φ∧φ = (AB−BA) dx∧dy, so A and B commute, and up to S-equivalence the pair is given by its two joint eigenvalues, four parameters. Without the condition the invariants tr A, det A, tr B, det B and tr AB give five. The semistable pairs of rank two with vanishing rational Chern classes form Sym²(T^∗Pic⁰(X)), of dimension 8, and the character variety of π₁(X) = ℤ⁴ in GL₂ is Sym²((ℂ^×)⁴), also of dimension 8."
+    ]
+   ],
+   "link": {
+    "to": "MD06",
+    "type": "ET02.bind-parameters",
+    "text": "With G = GLₙ and a curve of genus g ≥ 2 MD25 becomes the moduli problem of MD06.",
+    "reverse": "MD06 is the case of MD25 with G = GLₙ, X = C and the slope condition for degree d."
+   },
+   "why": "MD06, CL13 and CL22 treat GLₙ on a curve with varying determinant. The manuscript names no group, and other groups, fixed determinant, poles and bases of higher dimension change stability, automorphisms and dimension.",
+   "witness": "For a stable pair on a curve h⁰ and h² of the complex ad P → ad P ⊗ K both equal dim Z(G), by duality with an invariant form, and the Euler characteristic is −2(g−1) dim G, so h¹ = 2(g−1) dim G + 2 dim Z(G). For GLᵣ and the parabolic subgroup of a subbundle F of rank s one has deg ad P_Q = deg Hom(E/F,F) = r deg F − s deg E, which is the slope condition. If ad P is semistable, its degree is 0 and ad P_Q is an invariant subsheaf, so (P,φ) is semistable. The converse uses that tensor products of semistable pairs are semistable. If a torsion-free pair is semistable for the slope and its rational Chern classes vanish, the inequality of Bogomolov and Gieseker for its stable factors and the Hodge index theorem force every factor to be locally free with vanishing rational Chern classes. So all factors have the same normalized Hilbert polynomial, and the pair is semistable for Hilbert polynomials too. Over 𝔽₃ the pairs of commuting 2×2 matrices take q⁴ = 81 values of (tr A, det A, tr B, det B, tr AB) and all pairs take q⁵ = 243, in agreement with four and five parameters. A definition without φ∧φ = 0 fails the comparison with Sym²((ℂ^×)⁴).",
+   "source": "Hitchin (1987). Simpson (1990, 1992, 1994). Nitsure (1991). Faltings (1993). Biquard and Boalch (2004), arXiv math/0111098. Gómez and Sols (2008). Derivation for the dimensions and the Check."
+  },
+  {
+   "id": "CL23",
+   "row": "Q01-006",
+   "page": "CLASSIFIERS_01_MODULI",
+   "model": "Classifier of a moduli problem with its universal family",
+   "families": [
+    "T45",
+    "T32",
+    "T06"
+   ],
+   "msc": [
+    "14D23",
+    "55R35",
+    "18F20"
+   ],
+   "scope": "Objects with a universal family that represent a moduli problem up to a named equivalence",
+   "table": {
+    "Structure": "Fix a category of test objects, such as schemes over S, or CW complexes with homotopy classes of maps. A moduli problem M gives each test T a set, a groupoid or a space M(T) of families with pullback along T′ → T. A classifier of M is an object B with a family u over it such that f ↦ f^∗u is an equivalence from the maps T → B to M(T) for every T. B is itself a test or lies in a larger category, such as stacks over S or all CW complexes. The kind of equivalence is part of the statement",
+    "Symmetry": "The automorphisms of the family f^∗u are the automorphisms of the map f: arrows from f to f in the groupoid of maps, or loops at f in the mapping space. A classifier of isomorphism classes alone does not record them",
+    "Dimension": "The dimension is that of B in its own category. The stack B𝔾_m has dimension −1. The CW complex ℂP^∞, which classifies complex line bundles up to isomorphism, is infinite-dimensional",
+    "Classification": "The pair (B,u) is unique up to an equivalence that carries one universal family to the other. Natural transformations M → N correspond to the elements of N(B) by the Yoneda lemma. So characteristic classes of G-bundles of degree n with coefficients in A are the elements of Hⁿ(BG,A)",
+    "Realization": "Each family over T is the pullback f^∗u along its classifying map f"
+   },
+   "G": "The identity of B corresponds to u. A family over T is the same as a T-point of B.",
+   "T": "For an affine group scheme G of finite type over a field maps T → BG are the exact tensor functors from finite-dimensional representations of G to vector bundles on T.",
+   "Cn": "The space Fred of Fredholm operators on a separable infinite-dimensional Hilbert space classifies K-theory: [T,Fred] = K⁰(T) for compact T (Atiyah, Jänich).",
+   "Sch": "For a sheaf A of abelian groups the set Hⁿ(T,A) consists of the components of the space of maps from T to the object K(A,n) of [ST13](OBJECTS_15_GERBES.md#st13).",
+   "extra": "| Values of M | Two families over T count as the same if | Examples |\n|---|---|---|\n| Sets | they are equal or uniquely isomorphic | closed subschemes in [MD02](OBJECTS_17_FUNCTORS.md#md02), normalized line bundles in [CL17](CLASSIFIERS_01_MODULI.md#cl17), subobjects with the classifier Ω of [ST20](OBJECTS_15_TOPOI.md#st20) |\n| Groupoids | an isomorphism between them is given | [CL16](CLASSIFIERS_01_MODULI.md#cl16), [CL08](CLASSIFIERS_01_MODULI.md#cl08), [CL10](CLASSIFIERS_01_MODULI.md#cl10) |\n| Sets of isomorphism classes, with homotopy classes of maps | some isomorphism between them exists | [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06), [CL07](CLASSIFIERS_01_TOPOLOGY.md#cl07) |\n| Spaces | a path between them is given, and paths between paths are kept | [PR11](CLASSIFIERS_05_DESCENT.md#pr11), [ST13](OBJECTS_15_GERBES.md#st13) |\n\n**What the statement contains.** On a site every M with values in groupoids that satisfies descent is a stack and classifies itself by the Yoneda lemma, with the identity as universal family, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40). A classification theorem says more: that B belongs to a smaller class, for example that it is a scheme, an algebraic stack, a CW complex or the quotient of a manifold by a group.\n\n**Existence.** For a topology in which representable functors are sheaves, a set-valued M with a classifier among the tests is a sheaf. The functor of isomorphism classes of line bundles is none, since every line bundle is locally trivial. Three repairs are in use. One keeps the isomorphisms, as in [CL16](CLASSIFIERS_01_MODULI.md#cl16). One adds a structure without automorphisms, as in [CL17](CLASSIFIERS_01_MODULI.md#cl17). One passes to homotopy classes: a contravariant functor from pointed connected CW complexes to pointed sets is represented by such a complex if it is homotopy invariant, takes wedges to products and has the Mayer–Vietoris property (Brown). Without base points or without connectedness this fails (Freyd and Heller).\n\n**Families along X.** The problem T ↦ M(X × T) is classified by the mapping object Map(X,B) where it exists, with the pullback of u along evaluation X × Map(X,B) → B as universal family. So Bun_G(X) in [MD12](OBJECTS_17_CURVES.md#md12) is Map(X,BG). For a finite CW complex X and a topological group G the component of the classifying map of P in Map(X,BG) is a classifying space of the gauge group of P (Atiyah and Bott).\n\n**Weaker notions.** A coarse space of [MD23](OBJECTS_17_FUNCTORS.md#md23) receives a map from M and in general has no universal family. An atlas U → B of an algebraic stack carries a family that induces every family locally on T, by maps T → U that need not be unique.",
+   "paras": [
+    [
+     "Evidence",
+     "Definition and theorems. Grothendieck, *Technique de descente et théorèmes d’existence en géométrie algébrique II* (1960), for representable functors, Milnor, *Construction of Universal Bundles II* (1956), Brown, *Cohomology theories* (1962), Atiyah, *K-Theory* (1967), appendix, Atiyah and Bott, *The Yang–Mills equations over Riemann surfaces* (1983), section 2, Freyd and Heller, *Splitting homotopy idempotents II* (1993), and Laumon and Moret-Bailly, *Champs algébriques* (2000), for stacks."
+    ],
+    [
+     "Loss",
+     "B without u does not fix the classification. On ℂP^∞ both 𝒪(1) and 𝒪(−1) are universal, and the two classifications differ by L ↦ L^∨. Homotopy classes of maps forget the automorphisms of families."
+    ],
+    [
+     "Check",
+     "Double covers of a circle form two isomorphism classes, the trivial and the connected one, each with an automorphism group of order two. No space Y represents the set of isomorphism classes by continuous maps: over a point there is one class, so Y would be a point and there would be one class over the circle. The stack BS₂ classifies the groupoid of double covers. Up to homotopy ℝP^∞ classifies them: there are two free homotopy classes of maps from the circle to ℝP^∞, and each component of the mapping space has fundamental group ℤ/2."
+    ]
+   ],
+   "link": {
+    "to": "CL16",
+    "type": "ET10.universal-family",
+    "text": "CL23 defines classifiers in general. CL16 is the one for G-torsors, with the torsor over BG as universal family.",
+    "reverse": "The tautological torsor over the stack BG of CL16 is a universal family in the sense of CL23."
+   },
+   "why": "The manuscript makes the classifier one of its entity types and says that it represents families up to a named equivalence. The reviews treat BG, K(A,n) and moduli stacks one by one, and none states the general notion.",
+   "witness": "The two components of the space of free loops in BG for G = ℤ/2 are classifying spaces of centralizers, hence of ℤ/2, which matches the automorphism groups of the two covers. For covers of degree n the same argument gives the conjugacy classes of Sₙ with their centralizers, and the sum of 1/#Aut over the classes is 1, which was computed for n ≤ 4. A definition with bijections on isomorphism classes for maps of spaces fails on the circle, and a definition without u cannot separate L from L^∨. Brown's theorem needs pointed connected complexes: Freyd and Heller construct a functor on connected complexes without base points that satisfies the other conditions and is not represented. For the Yoneda statement take M = Hom(−,B): a transformation M → N sends the identity of B to an element of N(B), and naturality determines all other values.",
+   "source": "Grothendieck (1960). Brown (1962). Milnor (1956). Atiyah and Bott (1983), section 2. Atiyah, K-Theory (1967). Freyd and Heller (1993). Derivation for the Check."
+  },
+  {
+   "id": "CL24",
+   "row": "Q04-022",
+   "page": "CLASSIFIERS_04_GENERAL",
+   "model": "Criterion for an infinite-dimensional moduli problem",
+   "families": [
+    "T42",
+    "T32",
+    "T34"
+   ],
+   "msc": [
+    "58D27",
+    "14D15",
+    "14D23",
+    "58D17"
+   ],
+   "scope": "Two criteria for infinite-dimensional moduli, by tangent spaces and by parameters, and use of ind-objects",
+   "table": {
+    "Structure": "Let M be a moduli problem over a field k and x an object. T_x is the space of first-order deformations of x: families over k[ε] with ε² = 0 and an identification of the special fiber with x, up to isomorphisms that are the identity on x. For a problem of smooth geometry T_x consists of the solutions of the linearized equation modulo the tangent directions of the group orbit",
+    "Symmetry": "Infinitesimal automorphisms are counted apart from T_x. For the trivial bundle of rank n ≥ 1 on the affine line T_x = 0, while the infinitesimal automorphisms are the n × n matrices over k[x], a space of infinite dimension",
+    "Dimension": "M is infinite-dimensional at x in sense (a) if T_x is infinite-dimensional. It is infinite-dimensional in sense (b) if, with all locally constant invariants fixed, for every n there is a family over an irreducible base of dimension n in which every object occurs only finitely often. It is called genuinely infinite-dimensional if both hold",
+    "Classification": "Neither (a) nor (b) implies the other, as the table below shows. An infinite-dimensional space of fields before division by the group implies neither: SU(2) instantons of charge k on the round S⁴ in [MD21](OBJECTS_17_GAUGE.md#md21) have 8k−3 parameters",
+    "Realization": "An algebraic stack locally of finite type over k has finite-dimensional T_x at every point with values in k, so (a) excludes such a classifier. Condition (b) excludes a classifier whose connected components are of finite type"
+   },
+   "G": "T_x is the fiber over x of M(k[ε]) → M(k). Condition (b) tests M on finite-dimensional bases only.",
+   "T": "The automorphism group of x acts linearly on T_x. Neither condition uses a tensor structure.",
+   "Cn": "For elliptic problems on closed manifolds T_x is isomorphic to a space of harmonic sections, the kernel of an operator with injective symbol, and is finite-dimensional.",
+   "Sch": "In all these cases the problem can satisfy descent. The conditions then say which presentations by schemes or manifolds are excluded.",
+   "extra": "| Problem | dim T_x | Parameters as in (b) |\n|---|---|---|\n| Riemannian metrics on a closed manifold of dimension at least 2 modulo diffeomorphisms | infinite | unbounded |\n| Connections on a G-bundle with dim G ≥ 1 over a closed manifold of dimension at least 2 modulo gauge transformations | infinite | unbounded |\n| Lattices in k((z))ⁿ for n ≥ 2, as in [AM08](OBJECTS_18_HECKE.md#am08) | infinite | unbounded |\n| Lattices in k((z)) | infinite | none |\n| Line bundles with connection on the affine line in characteristic 0 | 0 | unbounded |\n| Bundles of rank 2 and fixed degree on a curve of genus g ≥ 2 | finite, without a common bound | at most 4g−3 |\n| U(1)-connections on a circle modulo gauge transformations, as in [DY20](OBJECTS_21_MAPPINGS.md#dy20) | 1 | 1 |\n\n**Elliptic problems.** On a closed manifold of positive dimension let the infinitesimal group action and the linearized equation form a complex Γ(E⁰) → Γ(E¹) → Γ(E²) of differential operators, so that T_x is the cohomology in the middle. If the symbol sequence is exact at E¹ for every nonzero covector, T_x is finite-dimensional. If there is no equation, the first symbol is injective and E¹ has larger rank than E⁰, T_x is infinite-dimensional. In dimension m the ranks are m and m(m+1)/2 for metrics, and dim G and m dim G for connections. They agree for m = 1, where both problems have finitely many parameters.\n\n**Formal classifiers.** If the deformation functor of x satisfies the gluing conditions of Schlessinger, a versal formal family over a complete local Noetherian k-algebra exists exactly if T_x is finite-dimensional.\n\n**When an ind-object is justified.** An ind-scheme describes M if there are closed subproblems M₀ ⊂ M₁ ⊂ … represented by schemes of finite type such that every family over a quasi-compact base lies in some M_N. For lattices one takes zᴺL₀ ⊂ L ⊂ z⁻ᴺL₀ (Beauville and Laszlo). An increasing union of open substacks of finite type, such as the stack of all bundles on a curve, is an algebraic stack and needs no ind-object. The tower of finite covers of a moduli space by level structures is a pro-object with finite-dimensional T_x. For the connections d + f dx on the affine line the ind-scheme of all polynomials f has the right points and the wrong tangent spaces, since T_x = 0.",
+   "paras": [
+    [
+     "Evidence",
+     "Theorems and convention. Schlessinger, *Functors of Artin rings* (1968), and Artin, *Versal deformations and algebraic stacks* (1974), for T_x and versal families, Ebin, *The manifold of Riemannian metrics* (1970), for the slices of the action of diffeomorphisms, and Beauville and Laszlo, [Conformal blocks and generalized theta functions](https://arxiv.org/abs/alg-geom/9309003) (1994), for lattices. Condition (b) and the use of the word genuinely are conventions of this record."
+    ],
+    [
+     "Placement",
+     "Use the infinite floor for a moduli problem only if (a) or (b) holds, and name the condition. The word genuinely asks for both. Infinitely many components of bounded dimension do not count, and neither does an infinite-dimensional presentation."
+    ],
+    [
+     "Loss",
+     "The word infinite hides which condition holds, the topology of T_x and the stages of an ind-object."
+    ],
+    [
+     "Check",
+     "The lattices (1+εf)k[ε][[z]] for f ∈ z⁻¹k[z⁻¹] are pairwise different, so T_x is infinite-dimensional for lattices in k((z)), while over a field the only lattices are zᵐk[[z]]. In rank two the lattices spanned by e₁ and e₂ + (a₁z⁻¹+…+a_Nz⁻ᴺ)e₁ have N parameters. On the affine line in characteristic 0 the change from d + f dx to d + f dx + εh dx is removed by the gauge 1+εg with g′ = −h, so T_x = 0. Two connections d + f dx and d + h dx are isomorphic only if f = h, because the units of k[x] are constants."
+    ]
+   ],
+   "link": {
+    "to": "FL22",
+    "type": "ET02.specialize-statement",
+    "text": "The criterion of CL24, applied to metrics modulo diffeomorphisms, gives the floor entry of FL22.",
+    "reverse": "FL22 places metrics modulo diffeomorphisms. CL24 states the two conditions behind that placement."
+   },
+   "why": "The manuscript speaks of genuinely infinite-dimensional moduli and of ind-objects where justified. The reviews give examples, and none says in general when a moduli problem is infinite-dimensional or when an ind-object is needed.",
+   "witness": "For metrics T_x is the quotient of the sections of S²T^∗ by the Lie derivatives of the metric. The operator from vector fields has injective symbol and the ranks m and m(m+1)/2 differ for m ≥ 2, so the cokernel is infinite-dimensional, while on a circle it is one-dimensional, the length. For rank 2 on a curve T_x = H¹(End E) has dimension 4(g−1) + h⁰(End E), which grows with the degree of a destabilizing line subbundle. A bundle that is not stable is given by two line bundles and an extension class up to scalars. If it splits, this gives 2g parameters. Otherwise it gives at most 3g−2, by Riemann–Roch and the bound of Martens for special line bundles. Both are at most 4g−3 for g ≥ 2, the dimension of the space of stable bundles. If a finite type stack has an atlas U and automorphism groups of dimension at most a, a family over an irreducible base in which every object occurs finitely often has a base of dimension at most dim U + a, so (b) fails. A definition by T_x alone would call line bundles with connection on the affine line rigid, and one by parameters alone would call the lattices in k((z)) zero-dimensional.",
+   "source": "Schlessinger (1968). Artin (1974). Ebin (1970). Beauville and Laszlo (1994), arXiv alg-geom/9309003. Derivation for the table and the Check."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P083": {
+   "state": "settled",
+   "how": "CL23 defines a classifier as an object with a universal family that represents a moduli problem up to a named equivalence, with existence theorems and examples of each kind."
+  },
+  "P084": {
+   "state": "settled",
+   "how": "CL24 is devoted to infinite-dimensional moduli. It states two conditions, separates them by examples and links to FL22, DY20 and AM08."
+  },
+  "P122": {
+   "state": "settled",
+   "how": "The reference line after MD22 names Uhlenbeck, Removable singularities in Yang–Mills fields (1982), for the extension of finite-action instantons from ℝ⁴ to S⁴."
+  },
+  "P123": {
+   "state": "settled",
+   "how": "The reference line after MD12 names Arbarello, Cornalba, Griffiths and Harris for the theorem of Torelli, Silverman, III.1, for Weierstrass equations and the j-invariant, and Sorger for G-bundles."
+  },
+  "P124": {
+   "state": "settled",
+   "how": "The reference line after MD11 names Matsumura and Monsky, On the automorphisms of hypersurfaces (1964), for the finite stabilizers in MD17."
+  },
+  "P125": {
+   "state": "settled",
+   "how": "The reference line after MD22 names Nitsure, Moduli space of semistable pairs on a curve (1991), for the properness of the Hitchin map in every rank."
+  },
+  "P145": {
+   "state": "settled",
+   "how": "The reference line after CL14 names the Stacks Project, tag 0AFR, for the dimension of BG and tag 072K for the moduli of elliptic curves."
+  },
+  "P156": {
+   "state": "open",
+   "how": "The author has to choose among the Betti stack of CL12, the de Rham stack of CL18 with its derived form in MD19, and the étale one of CL19, or to split the name. All three are defined for general G and X."
+  },
+  "P166": {
+   "state": "open",
+   "how": "The same choice as for O17-013: Betti in CL12, de Rham in CL18 and MD19, or étale in CL19. LI06 uses the derived de Rham stack for the dual group."
+  }
+ },
+ "questions": {
+  "hilbert-base": {
+   "state": "answered",
+   "how": "The Range lines of MD02 and MD03 and the Structure row of CL14 define both functors over every locally Noetherian base, and the page introductions say so. The tables keep one projective scheme over ℂ, and the tangent spaces belong to the fibers."
+  },
+  "locsys": {
+   "state": "needed",
+   "how": "All three versions are defined for general G and X, Betti in CL12, de Rham in CL18 and MD19, étale in CL19, and MD19 shows by an example that they are inequivalent. The manuscript has to say which one O17-013 and Q07-006 mean, or to split the names as Q01-012 does."
+  },
+  "genus": {
+   "state": "answered",
+   "how": "The Classification row of MD07 states the stack of smooth curves for genus 0 and 1 as well, with its dimension and stabilizers, so the name is defined without a bound on g. A bound g ≥ 2 in the manuscript would only narrow the meaning."
+  },
+  "same-spelling": {
+   "state": "needed",
+   "how": "All components of Q01-011, Q01-012 and Q01-013 are resolved, and the text on each says which part of the entry it covers. Whether the parts get names of their own stays a choice about display."
+  }
+ },
+ "implications": [
+  {
+   "review": "MD23",
+   "if": "a moduli space of a stack is fine",
+   "then": "it is coarse",
+   "on": "algebraic spaces over a scheme S with a map from a stack",
+   "converse": "fails",
+   "witness": "An equivalence 𝓜 → M is universal for maps from 𝓜 and bijective on isomorphism classes of points. For a finite group H ≠ 1 over ℂ the stack BH has the coarse space Spec ℂ and is not equivalent to it."
+  },
+  {
+   "review": "MD23",
+   "if": "G is a linearly reductive group over a field and acts on an affine scheme Spec A",
+   "then": "[Spec A/G] → Spec A^G is a good moduli space",
+   "on": "quotient stacks of affine schemes",
+   "converse": "fails",
+   "witness": "Taking invariants of G-equivariant modules is exact and A^G is the ring of invariant functions. The additive group acting on itself by translation has the quotient stack Spec k, which is its own good moduli space, while the additive group is not linearly reductive."
+  },
+  {
+   "review": "MD04",
+   "if": "f: X → S has a section and 𝒪_S = f_∗𝒪_X holds after every base change",
+   "then": "every T-point of the relative Picard functor comes from a line bundle on X ×_S T",
+   "on": "flat proper families of finite presentation",
+   "converse": "fails",
+   "witness": "Normalizing along the section makes local line bundles glue. The genus-two curve y² = −(x⁶−x⁴+1) over 𝔽₃ is smooth and has no rational point, since −1 is no square and x⁶−x⁴+1 = 1 for all x. It has a divisor of degree one, as every smooth projective geometrically connected curve over a finite field does, so H²(T,𝔾_m) → H²(X_T,𝔾_m) is injective and every T-point comes from a line bundle."
+  },
+  {
+   "review": "MD17",
+   "if": "a smooth projective variety over ℂ is not uniruled",
+   "then": "its group of polarized automorphisms is finite",
+   "on": "smooth projective varieties over ℂ with an ample class in the Picard group",
+   "converse": "fails",
+   "witness": "The polarized group is a linear algebraic group. If it had positive dimension, orbits of 𝔾_a or 𝔾_m would give a rational curve through a general point. A smooth cubic fourfold is covered by lines, hence uniruled, and has only finitely many projective automorphisms."
+  },
+  {
+   "review": "CL24",
+   "if": "T_x is infinite-dimensional for some object x over k",
+   "then": "the moduli problem is no algebraic stack locally of finite type over k",
+   "on": "moduli problems over a field k",
+   "converse": "fails",
+   "witness": "A smooth atlas U → 𝓜 gives a surjection from a finite-dimensional tangent space of U onto T_x after a finite separable extension of k. Line bundles with connection on the affine line in characteristic 0 have T_x = 0 for every x, and they form no algebraic stack, since d and d + t dx are isomorphic over all k[t]/(tⁿ) and not over k[[t]]."
+  },
+  {
+   "review": "CL19",
+   "if": "X is a connected normal locally Noetherian scheme",
+   "then": "every locally constant sheaf of finite-dimensional E-vector spaces for the pro-étale topology comes from a continuous representation of the étale fundamental group",
+   "on": "connected locally Noetherian schemes",
+   "converse": "fails",
+   "witness": "For normal X the pro-étale and the étale fundamental group agree (Bhatt and Scholze). The cuspidal cubic is not normal, but its normalization is a universal homeomorphism, so its local systems are those of ℙ¹. For the nodal cubic the conclusion fails, so some condition is needed."
+  },
+  {
+   "review": "MD25",
+   "if": "the underlying bundle P of a Higgs bundle (P,φ) is semistable",
+   "then": "(P,φ) is semistable",
+   "on": "Higgs bundles for a connected reductive group on a smooth projective variety",
+   "converse": "fails",
+   "witness": "Reductions compatible with φ are among all reductions. On a curve of genus g ≥ 2 take E = K^{1/2} ⊕ K^{−1/2} with φ given by 1: K^{1/2} → K^{−1/2} ⊗ K. The only line subbundles of nonnegative degree lie in K^{1/2}, which is not invariant, so (E,φ) is stable, while E is unstable. For φ = 0 both conditions on the pair and on the bundle agree."
+  },
+  {
+   "review": "CL23",
+   "if": "a set-valued functor on the site is represented by a test object",
+   "then": "it is a sheaf",
+   "on": "set-valued functors on a site for which representable functors are sheaves",
+   "converse": "fails",
+   "witness": "On finite sets with finite jointly surjective families as covers S ↦ Maps(S,ℕ) is a sheaf. A finite set B with Maps(S,B) ≅ Maps(S,ℕ) for all S would have infinitely many points, by S a point."
+  }
+ ],
+ "tests": [
+  {
+   "review": "MD23",
+   "title": "Orbits of t·(x,y) = (tx,t⁻¹y) over 𝔽_q: q+2 classes, q points of the good moduli space, q classes on the part x ≠ 0",
+   "code": "for q in (2, 3, 5, 7, 11):\n    orbits = {frozenset((t * x % q, pow(t, -1, q) * y % q) for t in range(1, q)) for x in range(q) for y in range(q)}\n    value = lambda o: {x * y % q for x, y in o}\n    assert all(len(value(o)) == 1 for o in orbits)  # c = xy is invariant\n    assert len(orbits) == q + 2 and len({min(value(o)) for o in orbits}) == q\n    null = [o for o in orbits if value(o) == {0}]\n    assert len(null) == 3 and frozenset({(0, 0)}) in null\n    fine = [o for o in orbits if all(x for x, y in o)]\n    assert len(fine) == q and len({min(value(o)) for o in fine}) == q  # on x != 0 classes and points agree\n    assert len(orbits) != q  # a good moduli space does not have the isomorphism classes as points"
+  },
+  {
+   "review": "CL23",
+   "title": "Covers of degree n of a circle: classes, automorphism groups and the weighted count",
+   "code": "from fractions import Fraction\nfrom itertools import permutations\nmul = lambda a, b: tuple(a[i] for i in b)\ninv = lambda a: tuple(sorted(range(len(a)), key=a.__getitem__))\npartitions = {1: 1, 2: 2, 3: 3, 4: 5}\nfor n, p in partitions.items():\n    G = list(permutations(range(n)))\n    classes = {frozenset(mul(mul(h, g), inv(h)) for h in G) for g in G}\n    aut = [sum(mul(h, min(c)) == mul(min(c), h) for h in G) for c in classes]\n    assert len(classes) == p and sum(Fraction(1, a) for a in aut) == 1\n    if n == 2:\n        assert sorted(aut) == [2, 2]  # two double covers, each with two automorphisms\n        assert len(classes) != 1  # a space with one point per class over a point would give one class"
+  },
+  {
+   "review": "CL18",
+   "title": "A gauge that removes t dx has degree j in x at tʲ, whatever the constants of integration, so none lies in k[[t]][x]",
+   "code": "from fractions import Fraction\nfrom itertools import product\ndef gauge(constants):  # u = sum of u_j(x) t^j with u' + t u = 0 and u_0 = 1, so u_j' = -u_(j-1)\n    u = [[Fraction(1)]]\n    for c in constants:\n        u.append([Fraction(c)] + [-a / (i + 1) for i, a in enumerate(u[-1])])\n    return u\ndef residue(u, order):  # terms t^a x^b of u' + t u with a < order\n    out = {}\n    for a, p in enumerate(u):\n        for b, c in enumerate(p):\n            for key, v in (((a, b - 1), b * c), ((a + 1, b), c)):\n                out[key] = out.get(key, 0) + v\n    return {k for k, v in out.items() if v and k[0] < order}\nfor n in range(1, 7):\n    for constants in product((0, 1, -2), repeat=n - 1):\n        u = gauge(constants)\n        assert not residue(u, n)  # d + t dx is trivial over k[t]/(t^n)\n        assert residue(u, n + 1)  # the same polynomial fails one order further\n        assert [len(p) - 1 for p in u] == list(range(n)) and all(p[-1] for p in u)  # degree j at t^j"
+  },
+  {
+   "review": "MD24",
+   "title": "Charge one for SU(n) on the round S⁴: virtual dimension 4n−n²+1, but five deformations for every n",
+   "code": "from collections import Counter\nfrom fractions import Fraction\ndef spins(n):  # adjoint of SU(n) restricted to SU(2) in the first two coordinates\n    w = [1, -1] + [0] * (n - 2)\n    c = Counter(a - b for a in w for b in w)\n    c[0] -= 1  # trace\n    return {j: c[j] - c[j + 2] for j in (2, 1, 0) if c[j] - c[j + 2]}\nindex = lambda j: 2 * Fraction(j * (j + 1) * (j + 2), 6) - (j + 1)  # h1 - h0 for the representation of dimension j+1\nassert [index(j) for j in (0, 1, 2)] == [-1, 0, 5]\nfor n in range(2, 9):\n    m = spins(n)\n    assert sum(k * (j + 1) for j, k in m.items()) == n * n - 1\n    s = sum(k * index(j) for j, k in m.items())\n    h0 = m.get(0, 0)\n    assert s == 4 * n - (n * n - 1) and h0 == (n - 2) ** 2 and s + h0 == 5\n    assert (s == 5) == (n == 2)  # the virtual dimension is the true one only for SU(2)"
+  },
+  {
+   "review": "MD25",
+   "title": "φ∧φ = 0 on an abelian surface: commuting pairs have four invariants, all pairs five",
+   "code": "from itertools import product\nq = 3\nM = list(product(range(q), repeat=4))\ndef mul(a, b):\n    return ((a[0] * b[0] + a[1] * b[2]) % q, (a[0] * b[1] + a[1] * b[3]) % q, (a[2] * b[0] + a[3] * b[2]) % q, (a[2] * b[1] + a[3] * b[3]) % q)\ntr = lambda a: (a[0] + a[3]) % q\ndet = lambda a: (a[0] * a[3] - a[1] * a[2]) % q\ninv = lambda a, b: (tr(a), det(a), tr(b), det(b), tr(mul(a, b)))\nevery, commuting = set(), set()\ncount = 0\nfor a in M:\n    for b in M:\n        every.add(inv(a, b))\n        if mul(a, b) == mul(b, a):\n            count += 1\n            commuting.add(inv(a, b))\nassert count == q ** 6 + q ** 5 - q ** 3\nassert len(commuting) == q ** 4  # four parameters with the condition\nassert len(every) == q ** 5  # five without it"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "COVERAGE_MATRIX",
+    "MD20",
+    "MD21",
+    "MD23",
+    "MD24",
+    "MD25",
+    "CL23",
+    "CL24"
+   ],
+   "text": "The paragraph of COVERAGE_MATRIX on O17 says that MD20 uses fixed finite coefficients and that MD21 fixes the round four-sphere. It can add that the Range lines of these pages and the sections MD23, MD24, MD25, CL23 and CL24 state the general definitions."
+  },
+  {
+   "refs": [
+    "FL07",
+    "FL10",
+    "MD11",
+    "MD17",
+    "MD23"
+   ],
+   "text": "FL10 can link to MD17 for moduli stacks of fourfolds in general and to MD11 for Shimura stacks at every level. FL07 can link to MD23 where it names moduli spaces."
+  },
+  {
+   "refs": [
+    "AM06",
+    "MD11"
+   ],
+   "text": "AM06 takes a neat level. MD11 defines the quotient stack at every level and says when its stabilizers are finite, so AM06 can link to it for levels with torsion."
+  },
+  {
+   "refs": [
+    "LC12",
+    "L22",
+    "LC10",
+    "CL12",
+    "CL18"
+   ],
+   "text": "LC12 and L22 can link to CL12 for the stack of homomorphisms with families, and LC10 to CL18 and MD19 for bases of higher dimension and open varieties."
+  },
+  {
+   "refs": [
+    "T32",
+    "T45",
+    "T42",
+    "CL23",
+    "CL24",
+    "MD23"
+   ],
+   "text": "T45 can link to CL23 for the general notion of a classifier, T32 to MD23 for the spaces attached to a stack, and T42 to CL24 for infinite-dimensional moduli problems."
+  },
+  {
+   "refs": [
+    "DY13",
+    "DY19",
+    "DY20",
+    "AM08",
+    "CL24"
+   ],
+   "text": "DY13, DY19 and DY20 are examples for the two conditions in CL24, and AM08 for its ind-schemes. A link from each would place them."
+  },
+  {
+   "refs": [
+    "MD04",
+    "MD08",
+    "MD09",
+    "T27"
+   ],
+   "text": "MD04, MD08 and MD09 carry the family T27. The Range line of MD04 now covers families over Spec ℤ, so the link is justified there. MD08 and MD09 still work over ℂ only."
+  }
+ ]
+}

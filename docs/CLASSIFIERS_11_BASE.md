@@ -30,7 +30,7 @@ Common base and descent · [T27](FAMILIES_16_30.md#t27) · [T36](FAMILIES_31_45.
 
 **G** Give pullbacks for test maps and verify gluing. **T** A compatible fiber theory can test automorphisms. **Cn** The action groupoid retains isotropy. **Sch** Compare [DC11](OBJECTS_16_OPERATIONS.md#dc11) before calling the base a Gestalt.
 
-**Evidence.** Open requirement. Construct the common source and comparison functors of Three Shadows §§2–3 and 8. Keep the adèle ring with zero distinct from the idèle group.
+**Evidence.** Open requirement. Construct the common source and comparison functors of Three Shadows §§2–3 and 8. Keep the adèle ring with zero distinct from the idèle group. Sites of tests with covers and descent are defined in [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), and six definitions of schemes over 𝔽₁ are compared in [DG19](OBJECTS_14_ABSOLUTE.md#dg19). Connes and Consani construct a curve (Spec ℤ)_𝔽₁ by pulling the 𝔽₁-structure sheaf of the arithmetic site back to Spec ℤ, see [On the Absolute Geometry of Spec ℤ](https://arxiv.org/abs/2606.06604) (2026). None of these is chosen as the base X.
 
 **Loss.** An orbit set can identify objects while discarding their automorphism groups. A list of local fibers does not specify gluing.
 

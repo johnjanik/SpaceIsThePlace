@@ -179,6 +179,7 @@ test('links: round trip, and bad ones say why and land somewhere safe', () => {
     ['anchor=E01&focus=E02&crossing=teleport', /no crossing teleport/, 'E01'],
     ['anchor=E02&focus=E01&crossing=analytify', /runs from E01 to E02/, 'E02'],
     ['anchor=E01&focus=E02&crossing=analytify&filter=accepted', /not accepted yet/, 'E01'],
+    ['anchor=E01&observe=square', /step square needs the name of its comparison/, 'E01'],
     ['anchor=%E0%A4%A', /unreadable anchor/, null],
   ];
   for (const [text, why, focus] of cases) {

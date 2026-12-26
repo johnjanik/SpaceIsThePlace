@@ -210,7 +210,7 @@ export function circuit(data: AtlasData, id: string, stopId: string, filter: Evi
     factors,
     newforms,
     verdict,
-    preview: !set.reviewer,
+    preview: !set.reviewer?.name,
     claims,
     accepted: claims.filter((c) => view.claims[c]?.editStatus === 'accepted').length,
   };

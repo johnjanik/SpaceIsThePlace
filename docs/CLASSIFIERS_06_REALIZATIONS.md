@@ -88,7 +88,7 @@ Relative prismatic cohomology for a smooth p-adic formal scheme over A/I of a bo
 
 **G** Vary the prism with the formal scheme. **T** Products constrain comparisons. **Cn** No Archimedean dynamics follows. **Sch** Derived base change retains torsion information.
 
-**Comparison.** Theorem. In the crystalline case compare with crystalline cohomology using the Frobenius base change of Bhatt–Scholze. Frobenius on W(k) is an automorphism here. Without a base prism use the absolute prismatic site of a p-adic formal scheme X, which is glued from the formal spectra Spf R of p-adically complete rings R. Its objects are the bounded prisms (B,J) with a map from Spf(B/J) to X. For singular X take the derived functor of the smooth case.
+**Comparison.** Theorem. In the crystalline case compare with crystalline cohomology using the Frobenius base change of Bhatt–Scholze. Frobenius on W(k) is an automorphism here. Without a base prism use the absolute prismatic site of a p-adic formal scheme X, which is glued from the formal spectra Spf R of p-adically complete rings R as in [Y13](OBJECTS_10_LIMITS.md#y13). Its objects are the bounded prisms (B,J) with a map from Spf(B/J) to X. For singular X take the derived functor of the smooth case.
 
 **Loss.** Inverting p can kill torsion and loses the choice of integral lattice.
 

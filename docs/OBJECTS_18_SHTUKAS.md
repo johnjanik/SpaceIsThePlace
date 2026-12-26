@@ -16,13 +16,13 @@ Global GL_n shtukas over a function field · [T27](FAMILIES_16_30.md#t27) · [T3
 |---|---|
 | Structure | Fix a smooth projective geometrically connected curve C over 𝔽_q, ordered distinct legs, bounds and no auxiliary level. Use σ = id_C × Frob_q,S |
 | Symmetry | Bundle automorphisms must intertwine the modification with their σ-pullbacks |
-| Dimension | For GL₁ with two moving distinct legs of orders +1 and −1 on ℙ¹ the stack has dimension two, with zero-dimensional fixed-leg fibers |
+| Dimension | For GL₁ with two moving distinct legs of orders +1 and −1 on ℙ¹ the stack has dimension two, with zero-dimensional fixed-leg fibers. For GL_n and distinct legs of exact types μᵢ whose degrees add up to zero it has dimension Σ(1+⟨2ρ,μᵢ⟩), so 2n for one elementary step up and one down |
 | Classification | Take the 2-fiber product of the multi-leg [Hecke stack](OBJECTS_18_HECKE.md#am09) over Bun × Bun with the graph E ↦ (E,σ*E) |
 | Realization | Completion at a rational leg gives local data as in AM15. The other legs and global gluing are lost |
 
 **G** An S-family includes the isomorphism of the terminal bundle with σ*E. **T** The determinant forces total signed degree change zero on geometric fibers since σ preserves degree. **Cn** Hecke operators away from the legs act by additional compatible modifications. **Sch** Use compactly supported ℓ-adic cohomology for ℓ prime to q with truncations specified.
 
-**Check.** For distinct rational x,y on ℙ¹, take E trivial. The terminal line 𝒪(x−y) is trivializable. Scalar choices are identified via a ↦ a^(q−1) over an algebraic closure, leaving stabilizer 𝔽_q×. A single upward step fails the degree test.
+**Check.** For distinct rational x,y on ℙ¹, take E trivial. The terminal line 𝒪(x−y) is trivializable. Scalar choices are identified via a ↦ a^(q−1) over an algebraic closure, leaving stabilizer 𝔽_q×. A single upward step fails the degree test. The orders here count the change of degree. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the step from E to a bundle E′ with E ⊂ E′ ⊂ E(x) and E′/E of length one has the type (0,…,0,−1).
 
 ## AM15
 
@@ -40,7 +40,7 @@ Local GL_n shtuka at a fixed function-field place · [T27](FAMILIES_16_30.md#t27
 
 **G** Pullback transports the lattice and Frobenius together. **T** Inverting z gives the associated isocrystal in equal characteristic over a perfect field. **Cn** The rational automorphism group depends on the σ-conjugacy class. **Sch** The lattice remembers integral data discarded by passage to the isocrystal.
 
-**Check.** Rank one with Frobenius matrix z has cokernel R before inversion. It is allowed locally with this bound even though one uncompensated order cannot occur globally.
+**Check.** Rank one with Frobenius matrix z has cokernel R before inversion. It is allowed locally with this bound even though one uncompensated order cannot occur globally. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the lattice zM has type 1 with respect to M.
 
 ## AM16
 
@@ -52,7 +52,7 @@ Framed mixed characteristic local shtuka diamond, one leg · [T27](FAMILIES_16_3
 |---|---|
 | Structure | Fix G=GL_n over ℚ_p, framing b, a minuscule modification type, compact open K in G(ℚ_p) and an untilt divisor D |
 | Symmetry | J_b(ℚ_p) changes the framing. G(ℚ_p) changes level across the tower |
-| Dimension | In the degree-one elementary case the ambient lattice parameter has dimension n−1. The admissible locus can be empty for incompatible b |
+| Dimension | In the degree-one elementary case the ambient lattice parameter has dimension n−1. The admissible locus, which [Z23](OBJECTS_13_PERIODS.md#z23) defines for a triple (G,b,μ), can be empty for incompatible b |
 | Classification | Describe a modification of the framed bundle E_b on the Fargues–Fontaine curve to a fiberwise trivial bundle with K-level on the resulting local system |
 | Realization | Use [AM13](OBJECTS_18_HECKE.md#am13) and impose the target condition. For K=GL_n(ℤ_p) this is equivalent to a one-leg integral shtuka of the same type on the relative Witt space, as in [Z20](OBJECTS_13_CURVES.md#z20), framed by b. The untilt has characteristic zero, which is the rational local Shimura setting |
 

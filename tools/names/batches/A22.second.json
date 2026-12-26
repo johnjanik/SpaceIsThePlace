@@ -1,0 +1,450 @@
+{
+ "batch": "A22",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "In general the family holds sets of any size with a relation of adjacency or incidence. Each review fixes its maps and isomorphisms. Graphs may be infinite and have loops and parallel edges ([K05](OBJECTS_01_SETS.md#k05)). Incidence geometries have elements of several types ([K13](OBJECTS_01_INCIDENCE.md#k13)), and [J14](OBJECTS_07_AFFINE.md#j14) adds axioms on points and lines. A simplicial complex names the finite vertex sets that span a face ([K06](OBJECTS_01_CELLS.md#k06)). Matroids, quivers, Coxeter complexes, chamber systems and fans stand in [K11 to K16](OBJECTS_01_INCIDENCE.md), buildings in [W20](OBJECTS_11_BUILDINGS.md#w20), polyhedral complexes in [DG02](OBJECTS_14_TROPICAL.md#dg02). A line with three points and a point on three lines have the same incidence graph and different types. The rows Dimension and Classification are about simple graphs, since a filled triangle and its boundary have the same edges. The Realization row needs finitely many edges at each vertex, and an automorphism of an infinite graph preserves edges both ways. The table keeps finite simple graphs.",
+   "fix": {
+    "witness": "The incidence graph of a line with three points is a star with three leaves, and so is the one of a point on three lines. A bijection between the two geometries that preserves types would match one line with three lines. The complex of all subsets of a set of three vertices and the complex of its proper subsets have the same three edges, so the same adjacency matrix, and one face of dimension two more or less. In the realization of a graph a vertex with infinitely many edges has no compact neighborhood, while the complexes of T07 have finitely many faces at each vertex. The shift n ↦ n+1 is a bijection of ℤ that sends each edge {n,n+1} with n ≥ 0 to an edge, and the edge {0,1} is the image of the pair {−1,0}, which is no edge. A finite graph has no such map, because an injective map of the finite set of edges to itself is onto."
+   },
+   "why": "In graph theory the word triangle means the three edges alone, so the example has to say that the triangle is filled. The Realization row uses T07, whose complexes have finitely many faces at each vertex, so infinite graphs need that condition there."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived: a PL homeomorphism carries a subdivision of the source to a subdivision of the target, also in the locally finite case. The interval [0,1) with vertices at 0, 1/3, 2/3 and 1−3⁻ⁿ winds once around the triangle, and the inverse is not continuous at the starting vertex."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "In general the smooth structure of a space is given by plots into it or by functions on it. Plots define diffeological spaces and Chen spaces. Algebras or sheaves of functions define differential spaces, differentiable spaces, supermanifolds, graded manifolds and Q-manifolds. All stand in [L07 to L12](OBJECTS_04_SMOOTH.md) with maps and isomorphisms. [V05](OBJECTS_09_SINGULARITIES.md#v05) adds strata, and [DY17](OBJECTS_21_MANIFOLDS.md#dy17) tests by smooth curves. The Symmetry row needs maps given on points. The supermanifold with one odd coordinate θ is one point with the automorphisms θ ↦ cθ, c ≠ 0. Conversely the smooth functions on ℝ/(ℤ+√2ℤ) are constant, as on a point. A generalized function, or distribution, on a smooth manifold M is a continuous linear functional on the compactly supported smooth densities of M. A smooth function f gives ρ ↦ ∫fρ. Generalized functions form a sheaf and pull back along submersions. Evaluation at a point does not extend continuously: exp(−n²x²) tends to zero as a generalized function on ℝ and is 1 at x = 0. The table keeps diffeological spaces.",
+   "why": "Differential spaces have maps of point sets and no plots, and the Symmetry row holds for them. It fails for supermanifolds, whose maps are not determined on points, as the example with θ shows."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The change of variables ∫|g∘f|² dμ = ∫|g|² dν holds for every measure with values in [0,∞], and no row of the table uses finite total mass."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "In general a measure is a countably additive function μ with μ(∅)=0 from a σ-algebra of events to [0,∞] ([I01](OBJECTS_06_MEASURES.md#i01)). The mass of ℝⁿ is infinite. The integral of a measurable g ≥ 0 is the supremum of Σcᵢμ(Aᵢ) over finitely many disjoint events Aᵢ and numbers cᵢ > 0 with g ≥ cᵢ on Aᵢ. A measurable map f pushes μ to ν exactly if ∫g∘f dμ = ∫g dν for all such g. Sameness has three strengths: the strict isomorphism of the table, the same after removing null sets, and isomorphism of the measure algebras of [I02](OBJECTS_06_MEASURES.md#i02). Each implies the next. A null point added to finitely many points breaks only the first. Two points of total mass one with only the events ∅ and everything have the measure algebra of one point and no null set to remove. Metric spaces and groupoids with measures stand in [G02](OBJECTS_05_COMPARISON.md#g02) and [OS22](OBJECTS_20_FACTORS.md#os22). The action of L∞ on L² is faithful exactly if every event of positive mass contains one of finite positive mass. A point of infinite mass has L²=0. The table keeps strict isomorphism.",
+   "fix": {
+    "witness": "With the events ∅ and {a,b} the only null set is ∅, so nothing can be removed, and a bijection from two points to one point does not exist, while both measure algebras are {0,1} with masses 0 and 1. A bijection preserves the number of points, so a new null point changes the strict class of finitely many points, and removing it gives the old space back. If every event of positive mass contains one of finite positive mass and f is nonzero in L∞, choose such a B with |f| ≥ ε on B, and f·1 on B is nonzero in L². If A has positive mass and no such subset, each g in L² vanishes almost everywhere on A, because {|g| > 1/n} ∩ A has finite mass and so mass zero. The indicator of A then acts as zero.",
+    "source": "Fremlin, Measure Theory, volume 1 (2000), section 122, for the integral, and volume 2 (2001), section 211, for semifinite measures. The criterion for the action on L² and the examples are derived in the witness."
+   },
+   "why": "The text named infinite total mass without saying what a measure is. The definition of I01 now comes first, and the last sentence says that the table keeps strict isomorphism. The remark on a null point added to an interval stands in the Check of I01."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "In general a probability space is a measure space of total mass one with any set of outcomes and any σ-algebra of events. Maps push law to law, and sameness has the three strengths of [T11](FAMILIES_01_15.md#t11). A probability distribution is a law on a measurable space E, such as the law of an E-valued random variable. [I05](OBJECTS_06_TRANSPORT.md#i05) defines the space of all laws on E, [I06](OBJECTS_06_TRANSPORT.md#i06) transport distances, [I03](OBJECTS_06_MEASURES.md#i03) and [I15](OBJECTS_06_MEASURES.md#i15) Gaussian laws, [I04](OBJECTS_06_MEASURES.md#i04) the law of Brownian paths, [I12](OBJECTS_06_STATES.md#i12) Gibbs laws. The rows Symmetry and Realization also hold for countable spaces with all subsets as events, the Dimension row only for finite ones. The uniform law on [0,1] gives every point weight zero, but x ↦ x² does not preserve it and a constant map has an image of mass one. The Classification row holds for Borel laws on Polish spaces and not for all laws. The table keeps finite spaces with all subsets as events.",
+   "fix": {
+    "why": "The table takes finitely many outcomes. The line defines probability spaces and distributions in general, names the reviews of the laws on infinite spaces, and says for each row how far it holds beyond finite spaces.",
+    "witness": "On a countable set with all subsets as events a law is the function of its weights. A permutation preserves the law exactly if it preserves the weights, and a pushforward sums the weights over the fibers. Under x ↦ x² the image of the uniform law gives [0,1/4] the mass 1/2, so weights alone do not detect the law-preserving maps. Point masses at different points are affinely independent, so the laws on an infinite set with all points as events have infinite dimension. For a Borel law on a Polish space match the points of positive weight. The rest is a standard Borel space. If it has mass zero, its number of points fixes it by the Borel isomorphism theorem. If it has mass m > 0, it is isomorphic to [0,1] with m times Lebesgue measure. The law on ℝ whose events are the countable sets and their complements has continuum many points of weight zero, as the uniform law has, and no event of mass 1/2."
+   },
+   "why": "The rows Symmetry and Realization were said to need finite spaces. On a countable set with all subsets as events a law is given by its weights, so both rows hold there, and only the affine dimension n−1 needs finitely many outcomes."
+  },
+  {
+   "index": 6,
+   "verdict": "amend",
+   "new": "In general the spaces are taken over any field or skew field K and in any dimension, with affine maps in [J01](OBJECTS_07_AFFINE.md#j01) and projective maps in [J12](OBJECTS_07_AFFINE.md#j12), ℍP³ among them. [J14](OBJECTS_07_AFFINE.md#j14) starts from axioms on points, lines and parallels, and its planes include 𝕆P², which comes from no K. [K13](OBJECTS_01_INCIDENCE.md#k13) keeps an incidence relation without axioms. The maps of J14 are the bijections that carry lines onto lines and, for affine spaces, keep parallelism. Over ℝ, from dimension two on, these are the affine and projective maps. Conjugation on ℂP² is one and is not projective, so the Symmetry row depends on the choice of maps. The Dimension row counts over K. The dimension fixes the class for each K, and not among the planes of J14. Over a base scheme one takes 𝔸ⁿ of [Y19](OBJECTS_10_SCHEMES.md#y19) and ℙⁿ of [Y20](OBJECTS_10_SCHEMES.md#y20) with all morphisms. Affine and projective manifolds stand in [J02](OBJECTS_07_AFFINE.md#j02) and [J13](OBJECTS_07_AFFINE.md#j13). The table keeps real spaces of finite dimension.",
+   "fix": {
+    "witness": "Conjugation on ℂP² sends the line with equation ax+by+cz=0 to the one with conjugate coefficients. It fixes (1:0:0), (0:1:0), (0:0:1) and (1:1:1), and a projective map that fixes these four points is the identity, while conjugation moves (1:i:0). ℝ has no automorphism besides the identity, since squares are the nonnegative numbers and so automorphisms preserve order. Hence semilinear maps are linear over ℝ. On a line with at least three points all permutations preserve the one line, and the group of projective maps is sharply 3-transitive over a field, so it is smaller as soon as the line has five points. Over 𝔽₂ and 𝔽₃ every permutation of ℙ¹ is projective: the groups have order 6 and 24. Over 𝔽₂ the lines of the affine space 𝔽₂³ are all pairs of points, so all 40320 permutations carry lines onto lines. Those that keep parallelism preserve the relation a+b=c+d, and these are the 1344 affine maps."
+   },
+   "why": "Over 𝔽₂ every pair of points is a line of an affine space, so every bijection carries lines onto lines, while J14 also asks that parallelism is kept. The sentence on the maps now says this."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Recomputed: for p, q ≥ 1 the vectors eᵢ±fⱼ and (3eᵢ+4eₖ)/5+fⱼ force g′=hg with h ≠ 0, and h has one sign on each connected component. The pullback of du dv along (a(u),b(v)) is a′(u)b′(v)du dv."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "fix": {
+    "why": "The table starts from cooriented fields, and the manuscript asks only for maximally nonintegrable distributions. N06 defines the cooriented case and gives fields without coorientation only as an example. The line defines them with maps, gives the line elements of the plane as example and names the three rows that need a coorientation.",
+    "witness": "Two local forms for ξ differ by a function f without zeros, and (fα)∧(d(fα))ⁿ=fⁿ⁺¹α∧(dα)ⁿ, so the condition depends on ξ only. If TM/ξ is oriented, a partition of unity glues the local forms that are positive for the orientation. For α=cos θ dx+sin θ dy one has α∧dα=−dθ∧dx∧dy. Along the loop θ from 0 to π over a fixed point of the plane α goes over into −α, so TM/ξ is a Möbius bundle there. Locally the covectors that vanish on ξ are tα with t ≠ 0. The canonical one-form of T*M restricts to tα, and (d(tα))ⁿ⁺¹=(n+1)tⁿ dt∧α∧(dα)ⁿ has no zeros. For a cooriented ξ these covectors have two parts. With t=exp(s) the part t>0 is the ℝ × M of the table for α, and with t=−exp(s) the part t<0 is the one for −α."
+   },
+   "why": "With t=−exp(s) the form is −d(exp(s)α), so the second part is the symplectization of −α. It need not be isomorphic to that of α. N06 names fields without coorientation as an example, so the statement that no review treats them was too strong."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "new": "In general the objects are vector bundles with a map to TM, an invariant tensor and a bracket on sections, and structures on such bundles. Each kind has its own maps. [N23](OBJECTS_08_GENERALIZED.md#n23) defines Courant algebroids. The exact ones extend TM by T*M and are classified by H³(M,ℝ). [N18](OBJECTS_08_POISSON.md#n18) defines Dirac structures, [N24](OBJECTS_08_GENERALIZED.md#n24) generalized complex and [N28](OBJECTS_08_GENERALIZED.md#n28) generalized Kähler structures. In all three the bracket may contain a closed three-form H. The bundles of exceptional generalized geometry are glued from TM and bundles of tensors and have rank 6, 10, 16, 27 or 56. [N30](OBJECTS_08_GENERALIZED.md#n30) defines them, [N25](OBJECTS_08_GENERALIZED.md#n25) a case of rank 56. For any H a complex structure, acting diagonally, is generalized complex exactly if H has no part of type (0,3), and a symplectic form, after a shift by a two-form, exactly if H is exact. On ℝ⁴/ℤ⁴ with H=dx∧dy∧dz every complex structure is and no symplectic form is. The table keeps generalized complex structures with H=0.",
+   "fix": {
+    "witness": "A structure of type zero is the graph of B+iω with ω nondegenerate, and it is involutive for the bracket with H exactly if dω=0 and dB=−H, as N24 states. On ℝ⁴/ℤ⁴ the integral of dx∧dy∧dz over the subtorus in the first three directions is 1, so H is not exact and no B exists. In complex dimension two there are no forms of type (0,3), so every complex structure on the torus gives an example. A closed three-form on a manifold of dimension two is zero, so four is the smallest even dimension for such an example. A complex structure J acting by (−J,J*) has the +i eigenbundle T⁰¹ ⊕ T*¹⁰. This is involutive for the bracket with H exactly if H vanishes on three vectors of type (0,1). The ranks are those of N30, for instance 4+6=10 for d=4 and 7+21+21+7=56 for d=7. For d=7 the last part is T*M ⊗ Λ⁷T*M."
+   },
+   "why": "For d=7 the exceptional bundle contains T*M ⊗ Λ⁷T*M, which is no bundle of forms. The two conditions on H hold in both directions, for a complex structure acting diagonally and for a symplectic form after a shift by a two-form, and the text now says so."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived: G/Gₓ maps bijectively onto the orbit, the line of slope √2 in the torus is dense and its orbit map has no continuous inverse, and x²+y²=−1 is a torsor of the rotations without a real point, so it is no G/H."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "new": "In general convex geometry treats convex sets in real vector spaces of any dimension with affine maps ([J09](OBJECTS_07_CONVEX.md#j09)) and sets with an abstract operation of mixing ([J16](OBJECTS_07_CONVEX.md#j16)). A function is convex if the set above its graph is convex, as for the energy in [PH04](CLASSIFIERS_08_CLASSICAL.md#ph04). Valuations ([J10](OBJECTS_07_CONVEX.md#j10)) are the functionals V with V(K∪L)+V(K∩L)=V(K)+V(L) whenever K∪L is convex. An integral transform sends a function f on X to ξ ↦ ∫k(x,ξ)f(x)dx for a kernel k, such as exp(−ix·ξ) for the Fourier transform. In integral geometry ξ is a line, a plane or another subset over which one integrates. [J15](OBJECTS_07_CONVEX.md#j15) states the Crofton and kinematic formulas and the Radon transform, [J11](OBJECTS_07_CONVEX.md#j11) the planar case. The Classification row needs closed sets, since an open disc and its closure have the same support function. A square and some ellipse have equal area and perimeter, while the Radon transform determines an integrable function on ℝⁿ for n ≥ 2. The table keeps compact bodies.",
+   "why": "The equation for valuations needs the condition that K∪L is convex, since V is defined on convex sets only. For two disjoint segments on one line it would otherwise speak of a set outside the domain. The letter K stood for a body and for a kernel."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Checked: the local ring of y²=x³ at the origin has dimension one and a maximal ideal with two generators, t ↦ (t²,t³) is proper and bijective, and the plane with the origin as a stratum satisfies the conditions of Whitney."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "Derived: compatible maps from the schemes Spec(A/J) come from one map of Spf A, and maps from k ⊗ k over k[x] to an ordinary algebra factor through π₀=k, so points in ordinary algebras miss π₁=k."
+  },
+  {
+   "index": 14,
+   "verdict": "amend",
+   "new": "In general the base is a number field, a function field in one variable over a finite field, a completion of these such as [U13](OBJECTS_12_FIELDS.md#u13), a finite field, or a Dedekind scheme ([Y11](OBJECTS_10_LIMITS.md#y11)) with such a field at its generic point. Objects are schemes over it ([Y09](OBJECTS_10_SCHEMES.md#y09), [U03](OBJECTS_12_MODELS.md#u03)), stacks ([AM03](OBJECTS_18_MODULAR.md#am03), [LC01](CLASSIFIERS_06_ARITHMETIC.md#lc01)) and quotients of adelic groups ([U21](OBJECTS_12_QUOTIENTS.md#u21)). [U05](OBJECTS_12_MODELS.md#u05) adds metrics at the Archimedean places, which function fields lack. A realization is a functor to another geometry or to a coefficient category ([Z13](OBJECTS_13_CLASSICAL.md#z13)). Examples are étale cohomology with its Galois action and the complex points for an embedding of a number field in ℂ, which by Serre depend on it even up to homeomorphism. Reduction modulo p needs an integral model ([U04](OBJECTS_12_MODELS.md#u04)). Spec ℤ and Spec ℤ[1/p] are models of Spec ℚ, and only the first has a point over p. The table keeps schemes over ℤ.",
+   "fix": {
+    "why": "The table takes schemes of finite type over Spec ℤ. The line names the other arithmetic bases, stacks and adelic quotients, defines realizations through Z13 and says that reduction modulo p starts from a chosen model. Rings of integers, with or without some primes inverted, their completions at a prime and smooth curves over finite fields are Dedekind schemes."
+   },
+   "why": "The list of bases left out ℤ[1/N], 𝒪_K with some primes inverted and smooth curves over finite fields, which carry many integral models. All of them are Dedekind schemes in the sense of Y11 with one of the listed fields at the generic point."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "Checked: the sets |x|<1 and |x|=1 are both open in the closed unit disc, ℝ{x,y}/(x²+y²) has dimension one with one real point, and x²+y²=−1 has none. The reading of real spaces agrees with Z01."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "new": "A valuation on a field K is a map v from K× to an ordered abelian group with v(xy)=v(x)+v(y) and v(x+y) ≥ min(v(x),v(y)) for x+y ≠ 0. For values in ℝ the absolute value |x|=exp(−v(x)) satisfies |x+y| ≤ max(|x|,|y|), for example on [U13](OBJECTS_12_FIELDS.md#u13). The family contains rigid ([Z04](OBJECTS_13_AFFINOIDS.md#z04)), Berkovich ([Z03](OBJECTS_13_AFFINOIDS.md#z03)), adic ([Z05](OBJECTS_13_AFFINOIDS.md#z05)) and perfectoid spaces ([Z06](OBJECTS_13_PERFECTOID.md#z06)), and the diamonds ([Z07](OBJECTS_13_DESCENT.md#z07)) and stacks ([Z10](OBJECTS_13_DESCENT.md#z10)) tested by perfectoid spaces. [G07](OBJECTS_05_METRICS.md#g07) treats ultrametric spaces without a field. For a radius r of which no positive power is a value of K the algebra in [Z14](OBJECTS_13_AFFINOIDS.md#z14) is a field, with Krull dimension zero and analytic dimension one. An adic affinoid needs a subring A⁺ beside A. For A=K⟨T⟩ the ring of all f with |f| ≤ 1 gives the closed disc, and the smallest choice that contains all c ∈ K with |c| ≤ 1 adds one point. The table keeps strict affinoids.",
+   "fix": {
+    "witness": "With |x|=exp(−v(x)) the minimum of the values becomes the maximum of the absolute values. Let 𝒪_K be the ring of c ∈ K with |c| ≤ 1. The smallest A⁺ that contains it is the integral closure of 𝒪_K+𝔪, where 𝔪 is the set of f with |fⁿ| → 0. The condition matters: if the residue field of K is not algebraic over a finite field, it has a valuation ring other than itself. Without the condition this gives further points, at which some c with |c|=1 is larger than 1. A point of Spa(A,A⁺) that is not in the closed disc has |T|>1 and |T|ⁿ<|c| for every c in K with |c|>1 and every n, because Tⁿ/c is topologically nilpotent. Then the values |aᵢTⁱ| of the terms of a series are different for different i, the largest one decides |f|, and the valuation is determined. It has rank two. So exactly one point is added. The field in Z14 consists of the series Σaᵢ Tⁱ over all integers i with |aᵢ|rⁱ → 0."
+   },
+   "why": "The smallest ring of integral elements of K⟨T⟩ need not contain the c ∈ K with |c| ≤ 1. For K=ℂ((t)) it does not, and then every p-adic valuation of the residue field gives further points. The count of one added point needs the condition."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "Recomputed: the only common zero is (−2,1), both minima occur twice exactly at (t,t) with t ≤ 0, and the ideal contains 1−y and x+2, which leave the origin only."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Checked: a closed subset of Spec k is empty or everything, so the log point comes from no boundary. For xy=t the map ℕ → ℕ², 1 ↦ (1,1), is injective with torsion-free cokernel, so the criterion of Kato applies."
+  },
+  {
+   "index": 19,
+   "verdict": "amend",
+   "new": "In general a groupoid is a small category with invertible arrows ([ST01](OBJECTS_15_GROUPOIDS.md#st01)), possibly with a smooth structure ([ST02](OBJECTS_15_GROUPOIDS.md#st02)), a topology or a measure ([OS22](OBJECTS_20_FACTORS.md#os22)). A stack assigns groupoids to the tests of a site, and objects and arrows glue ([PR10](CLASSIFIERS_05_DESCENT.md#pr10)). Equivalent stacks are the same, and Morita equivalent smooth or topological groupoids present the same stack. Manifolds as tests give differentiable stacks ([ST04](OBJECTS_15_GROUPOIDS.md#st04)) and orbifolds ([L13](OBJECTS_04_FOLIATIONS.md#l13)), schemes give algebraic stacks ([ST05](OBJECTS_15_ALGEBRAIC.md#st05)), perfectoid spaces v-stacks ([Z09](OBJECTS_13_DESCENT.md#z09)). [ST14](OBJECTS_15_GERBES.md#st14) defines gerbes and [MD23](OBJECTS_17_FUNCTORS.md#md23) the moduli spaces of a stack. The powers of an irrational rotation of the circle act freely. Their groupoid is equivalent to the set of orbits and, with its topology, Morita equivalent to no topological space. The table keeps algebraic stacks for the fppf topology.",
+   "fix": {
+    "witness": "A topological space X that is Morita equivalent to the groupoid of the rotation is its orbit space with the quotient topology, because the circle maps to X by an open surjection whose fibers are the orbits. All orbits are dense, so X has only the open sets ∅ and X. The arrows would then form the subspace of all pairs (x,y) on one orbit in the product of two circles. There the pairs (x,x+nα) come arbitrarily near to (x,x), while in ℤ × S¹ with ℤ discrete they do not. The word topological is needed. In the sense of diffeological spaces a plot of pairs (x,x+nα) on a connected open set has constant n, so the set of orbits with the quotient plots does present the groupoid."
+   },
+   "why": "Groupoids with a measure present no stack, so the sentence on Morita equivalence now names smooth and topological groupoids. The example excludes topological spaces only, since the set of orbits with the quotient plots of L07 does present the groupoid."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "Multiplication by x on k[x] is injective with cokernel k for every commutative ring k, so Tor₁(k,k)=k, and the other rows do not use a field."
+  },
+  {
+   "index": 21,
+   "verdict": "amend",
+   "new": "In general the objects form an ∞-category. Two objects have a space of maps. Its paths and their homotopies are the higher morphisms, and sameness is equivalence. Spaces up to weak homotopy equivalence ([D01](OBJECTS_03_INVARIANTS.md#d01)), also as ∞-groupoids ([D09](OBJECTS_03_STABLE.md#d09)), are one example, spectra ([D07](OBJECTS_03_STABLE.md#d07)) a stable one. Derived schemes ([DC01](OBJECTS_16_DERIVED.md#dc01)) and derived stacks ([DC02](OBJECTS_16_DERIVED.md#dc02)) use simplicial commutative rings, spectral schemes ([DC03](OBJECTS_16_SPECTRAL.md#dc03)) and stacks ([DC04](OBJECTS_16_SPECTRAL.md#dc04)) connective E∞-rings. [ST17](OBJECTS_15_TOPOI.md#st17) defines ∞-topoi and [DC06](OBJECTS_16_DERIVED.md#dc06) derived categories. The derived intersection of closed subschemes Y and Z of X has the homotopy sheaves Torᵢ(𝒪_Y,𝒪_Z) over 𝒪_X. The Classification row needs affine objects, since ℙ¹ over a ring k ≠ 0 and Spec k have the same derived functions k. The two kinds of rings give the same theory over ℚ-algebras and different ones over ℤ. The table keeps affine derived schemes.",
+   "why": "The Tor sheaves need the scheme X that contains Y and Z and are taken over 𝒪_X. Spaces are one example among several."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "Derived: an indicator with one exceptional point is continuous into {x,y} if y lies in the closure of x, and for large powers of {0,1} it comes from no smaller test. ℤ((T⁻¹)) is solid over ℤ and not over ℤ[T], as DC08 shows."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "Checked: the zero map C₀(ℝ) → ℂ belongs to the point at infinity, and a normal character of L∞([0,1]) would give value 1 to a decreasing sequence of intervals with limit zero. The five readings agree with PR19."
+  },
+  {
+   "index": 24,
+   "verdict": "amend",
+   "new": "In general quantum symmetry replaces a group by an algebra with a coproduct. [NQ27](OBJECTS_19_QUANTUM.md#nq27) defines five kinds, quantized enveloping and function algebras, Hopf algebras, compact and locally compact quantum groups, and [NQ23](OBJECTS_19_QUANTUM.md#nq23) homogeneous spaces. Quantization replaces the functions on a Poisson manifold ([N17](OBJECTS_08_POISSON.md#n17)) by noncommuting quantities. A formal one is an associative product f⋆g=fg+ΣħⁿBₙ(f,g), n ≥ 1, on power series in ħ with bidifferential Bₙ and f⋆g−g⋆f=iħ{f,g}+O(ħ²), up to maps f ↦ f+ΣħⁿDₙf with differential Dₙ. A strict one has products for small real ħ with C∗-norms continuous in ħ and ‖(f⋆g−g⋆f)/ħ−i{f,g}‖ → 0, as in [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07). One by operators is, up to unitary maps, a linear map Q from some functions to Hilbert space operators with [Q(f),Q(g)]=iħQ({f,g}), in geometric quantization on sections of a line bundle. By Groenewold and Van Hove no Q on all polynomials on ℝ² has Q(1)=1 and Q(x), Q(p) irreducible. U_q(sl₂) has no Haar state. The table keeps compact quantum groups.",
+   "fix": {
+    "why": "The table takes compact quantum groups. The line defines three kinds of quantization, the first word of the manuscript name, for which no review states a general definition, says when two of the first and third kind are the same, links the kinds of quantum groups and shows that a Haar state belongs to the compact case only.",
+    "witness": "With XP−PX=iħ and symmetrized quadratic and cubic terms, x²p² is a bracket in two ways: {x³,p³}/9 and {x²p,xp²}/3. The operators are X²P²−2iħXP−2ħ²/3 for the first and X²P²−2iħXP−ħ²/3 for the second, so Q(x²p²) would have two values. An invariant functional h on U_q(sl₂) with h(1)=1 satisfies (id⊗h)Δ(a)=h(a)1. For ΔE=E⊗1+K⊗E this gives E+h(E)K=h(E)1, and E, K, 1 are linearly independent. The limit in the strict version ties the products to the bracket: the undeformed product with the supremum norm satisfies the other conditions for every bracket. A map f ↦ f+ΣħⁿDₙf is invertible on power series and carries a formal product to another one. This adds the symmetric term D₁(fg)−fD₁g−gD₁f to B₁, so the bracket stays the same. Irreducible means that only the multiples of the identity commute with Q(x) and Q(p)."
+   },
+   "why": "As written the undeformed product with the supremum norm was a strict quantization of every Poisson bracket, since nothing tied the products to the bracket. The condition of Rieffel is added. Formal products were given without sameness and operator quantizations without linearity and sameness."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "Checked: on ℝ the Laplacian is multiplication by ξ², so its spectrum is [0,∞) without eigenvalues, and the heat kernel is constant on the diagonal. The volume is read from the leading heat coefficient."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "Derived: a common complement gives equal rank, the values on an irreducible geometry are fixed by perspectivity, and two closed subspaces of ℓ² with dense and proper sum violate the modular law. The rest agrees with K21, PR15, ZD11 and ZD22."
+  },
+  {
+   "index": 27,
+   "verdict": "amend",
+   "new": "In general a statistical model is a family of probability laws on any sample space with parameters in a manifold. [I08](OBJECTS_06_INFORMATION.md#i08) defines regular models with Fisher metric and sameness, [I09](OBJECTS_06_INFORMATION.md#i09) computes the metric on the simplex, [I16](OBJECTS_06_INFORMATION.md#i16) adds a connection. [I13](OBJECTS_06_INFORMATION.md#i13) defines the entropy of a finite law and [I07](OBJECTS_06_INFORMATION.md#i07) the divergence. For laws p and q on any space D(p∥q)=∫ f log f dq if p=f·q, and ∞ if p has no density for q. [I10](OBJECTS_06_INFORMATION.md#i10) treats partitions, [PH11](CLASSIFIERS_08_QUANTUM.md#ph11) quantum states with channels. A Markov map sends laws linearly to laws, and neither D nor the Fisher metric increases under it. By Chentsov, metrics on all open simplices that are continuous in p and preserved by relabeling and by splitting outcomes in fixed proportions are constant multiples of the Fisher metric. The entropy −∫ p log p dx of a density depends on the coordinate, since x ↦ 2x adds log 2. The table keeps the full simplex.",
+   "fix": {
+    "witness": "If X has the density p, then cX has the density p(x/c)/c, and the integral gives −∫ p log p dx + log c. If the outcome i is split in the proportions r and 1−r, the term dpᵢ²/pᵢ becomes r²dpᵢ²/(r pᵢ)+(1−r)²dpᵢ²/((1−r)pᵢ)=dpᵢ²/pᵢ, so splitting preserves the Fisher metric. Chentsov’s theorem needs all simplices together. On two outcomes alone the metric dp² on the interval also does not increase under any stochastic map. A map of laws that is not linear can increase the metric: on two outcomes p ↦ p²/(p²+(1−p)²) has derivative 2 at p=1/2, where it multiplies dp²/(p(1−p)) by 4."
+   },
+   "why": "Without linearity the sentence is false. On two outcomes p ↦ p²/(p²+(1−p)²) sends laws to laws and has derivative 2 at p=1/2, so it multiplies the Fisher metric there by 4."
+  },
+  {
+   "index": 28,
+   "verdict": "accept",
+   "why": "Checked: Uf(z)=f(z²) is an isometry whose image is spanned by the even powers of z, and two actions of ℤ on [0,1] that agree outside {0,1} have different orbits."
+  },
+  {
+   "index": 29,
+   "verdict": "accept",
+   "why": "Recomputed: f(x)=x+2π/n+ε sin²(nx/2) has the periodic point 0 and fⁿ ≠ 1, so it is no exponential, and closed bounded sets of C∞(S¹,ℝ) are compact by Arzelà and Ascoli. The spaces of maps agree with DY25."
+  },
+  {
+   "index": 30,
+   "verdict": "accept",
+   "why": "Derived in both cases: some d₀ ≠ 0 in D gives 1=b²d₀²=0, and D={0} makes b arbitrary. In the model D is represented by k[ε], so the maps D → R over A are the elements of A[ε]."
+  },
+  {
+   "index": 31,
+   "verdict": "amend",
+   "new": "In general a theory of motives over a base S has an object for each S-scheme of a chosen kind, and cohomology theories are functors on it, the realizations. Maps, relations and coefficients belong to the theory, and sameness is isomorphism or equivalence. [MA01](OBJECTS_22_MOTIVES.md#ma01) uses finite étale schemes, [MA03](OBJECTS_22_MOTIVES.md#ma03) smooth projective varieties with cycles and [MA11](OBJECTS_22_MOTIVES.md#ma11) complexes of finite correspondences. [MA28](OBJECTS_22_MOTIVES.md#ma28) defines Nori motives and [MA04](OBJECTS_22_MOTIVES.md#ma04) motivic spectra. [MA27](OBJECTS_22_MOTIVES.md#ma27) gives coefficient categories over varying bases with six operations, [MA05](OBJECTS_22_MOTIVES.md#ma05) the same for Banach rings. All of these except Artin motives have Tate twists ([MA02](OBJECTS_22_MOTIVES.md#ma02)), and [MA26](OBJECTS_22_MOTIVES.md#ma26) treats iterated extensions. Chow motives have maps that no Weil cohomology sees: a point P of infinite order on an elliptic curve E/ℚ gives the divisor P−0, a nonzero map ℚ(−1) → h(E) sent to 0. The table keeps Artin motives.",
+   "why": "The six operations of MA27 are stated for Noetherian schemes of finite dimension, so “all bases” was too much. P−0 can be read as a point in the group law, so the text calls it a divisor. The last sentence now says what the table keeps."
+  },
+  {
+   "index": 32,
+   "verdict": "amend",
+   "new": "In general a category with a chosen structure takes the place of a space, such as its category of sheaves or modules. Maps are functors that keep the structure, and sameness is equivalence ([SX05](SUPPLEMENTAL_05_RELATIONS.md#sx05)). Presheaves on a category include functors of points ([PR04](CLASSIFIERS_05_TESTS.md#pr04)) and moduli functors ([CL23](CLASSIFIERS_01_MODULI.md#cl23)). A neutral Tannakian category with its fiber functor ([PH27](CLASSIFIERS_08_DUALITIES.md#ph27)), such as [W11](OBJECTS_11_DUALITY.md#w11), gives back an affine group scheme. Other structures are triangles ([DC06](OBJECTS_16_DERIVED.md#dc06)) and stability ([NQ01](OBJECTS_19_CATEGORIES.md#nq01)). [DC14](OBJECTS_16_OPERATIONS.md#dc14) defines coefficient categories with six operations, [DC21](OBJECTS_16_OPERATIONS.md#dc21) their descent and [DC11](OBJECTS_16_OPERATIONS.md#dc11) the Gestalten built from them. The structure decides what can be recovered. Over ℂ the finite-dimensional representations of ℤ/4 and ℤ/2 × ℤ/2 are equivalent as linear and not as tensor categories. The table keeps small categories.",
+   "why": "The line has to end with the model of the table. Presheaves on any category, small or large, include functors of points, so the sentence no longer depends on small categories."
+  },
+  {
+   "index": 33,
+   "verdict": "accept",
+   "why": "Each Range line of the page starts with a general definition and ends with the model of its table, and the next sentences of the introduction still fit."
+  },
+  {
+   "index": 34,
+   "verdict": "accept",
+   "why": "Each Range line of the page starts with a general definition and ends with the model of its table, and the next sentences of the introduction still fit."
+  },
+  {
+   "index": 35,
+   "verdict": "accept",
+   "why": "Each Range line of the page starts with a general definition and ends with the model of its table, and the next sentences of the introduction still fit."
+  }
+ ],
+ "new": [],
+ "names": [
+  {
+   "key": "T03#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T07#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T09#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T11#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T12#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T15#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T16#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T19#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T21#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T23#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T24#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T25#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T26#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T27#scope",
+   "verdict": "amend",
+   "covers": "The Range line lists the arithmetic bases, number and function fields, local and finite fields and Dedekind schemes such as Spec ℤ, with schemes, stacks and adelic quotients over them. Realizations are defined through Z13, with complex points, étale cohomology and reduction as examples.",
+   "why": "The Range line now takes Dedekind schemes in place of rings of integers."
+  },
+  {
+   "key": "T28#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T29#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T30#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T31#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T32#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T34#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T35#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T36#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T37#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T38#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T39#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T40#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T41#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T42#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T43#scope",
+   "verdict": "accept"
+  },
+  {
+   "key": "T44#scope",
+   "verdict": "amend",
+   "covers": "The Range line says what a theory of motives consists of and what realizations are. MA01, MA02, MA03, MA11, MA26, MA28 and MA04 define the kinds in use with their maps and sameness, and MA27 and MA05 the systems of coefficients over varying bases.",
+   "why": "MA27 takes Noetherian schemes of finite dimension, so “all bases” was too much."
+  },
+  {
+   "key": "T45#scope",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P017",
+   "verdict": "accept"
+  },
+  {
+   "id": "P087",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "With x+y in place of x+2y, with another constant term or with the maximum in place of the minimum it fails."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Without symmetrization, with the factor 3 in place of 9 or with the other sign of the commutator it fails."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "With dp²/p² in place of dp²/p or with the inequality reversed it fails. A map that merges two outcomes passes, as it should."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "fix": {
+    "code": "from itertools import product\ndef form(n):       # maps D -> R of the form a + bd for R = Z/n: the size of D, does every map have the form, are a and b unique\n    D = [d for d in range(n) if d*d % n == 0]\n    lines = [tuple((a + b*d) % n for d in D) for a in range(n) for b in range(n)]\n    return len(D), len(set(lines)) == n**len(D), len(set(lines)) == len(lines)\nassert form(1) == (1, True, True)                           # the zero ring\nassert [form(n)[0] for n in (4, 6, 8, 9, 12)] == [2, 1, 2, 3, 2]\nfor n in range(2, 80):\n    size, exists, unique = form(n)\n    assert not unique and exists == (size == 1)\n# The model over k = F_2, tested on k and A = k[e] with e^2 = 0. The pair (a, b) is a + be.\nA = list(product(range(2), repeat=2))\nD = [x for x in A if x[0] == 0]                             # (a + be)^2 = a^2\ndef scale(c, x): return (x[0], c*x[1] % 2)                  # the algebra maps e -> ce, for c = 0 through k\nmaps = [dict(zip(D, v)) for v in product(A, repeat=len(D))]\nnatural = [f for f in maps if all(f[scale(c, d)] == scale(c, f[d]) for c in range(2) for d in D)]\nassert len(maps) == 16 and sorted(f[0, 1] for f in natural) == A       # one natural map for each a + be\nassert all(f[0, 0] == (f[0, 1][0], 0) for f in natural)\n"
+   },
+   "why": "With d³=0 in place of d²=0 the test still passed, because the sizes of D agree for n = 4, 6, 9 and 12. For n=8 they are 2 and 4, so this value is added."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "With ℤ/4 twice, or with ℤ/6 and ℤ/2 × ℤ/3, it fails."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "T37: quantization, the first word of the name, is defined in the Range line only, in one sentence for each of three kinds, and geometric quantization appears without prequantum line bundle and polarization. A third reading should say whether this is enough for resolved."
+ ]
+}

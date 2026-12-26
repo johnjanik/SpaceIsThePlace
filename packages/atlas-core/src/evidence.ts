@@ -403,7 +403,7 @@ export function crossing(data: AtlasData, id: string, filter: EvidenceFilter = '
     label: app.label,
     from: app.display[0],
     to: app.display[1],
-    preview: !app.reviewer,
+    preview: !app.reviewer?.name,
     scope: app.scope.text,
     statement: witnesses.map((w) => view.claims[w]?.value ?? '').filter(Boolean).join(' '),
     steps,

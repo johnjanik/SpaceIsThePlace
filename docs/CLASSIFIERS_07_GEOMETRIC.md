@@ -34,6 +34,8 @@ Fargues–Scholze spectral action for split reductive G over a p-adic field F ·
 
 Unramified de Rham geometric Langlands over ℂ for connected reductive G and smooth connected projective curve X · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45.md#t32) · [T34](FAMILIES_31_45.md#t34) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general the base field is algebraically closed of characteristic zero. Hecke functors make the half-twisted D-modules on Bun_G ([LC09](CLASSIFIERS_06_GEOMETRY.md#lc09)) a module category over QCoh(LocSys). There is one functor to QCoh(LocSys) that is linear for this action and whose global sections are, up to a shift, the vacuum Whittaker coefficient. This is the de Rham cohomology of the pullback to the stack of twisted N-bundles, tensored with the exponential D-module of a nondegenerate character. This functor lifts uniquely to sheaves with nilpotent singular support ([LC10](CLASSIFIERS_06_GEOMETRY.md#lc10)) if compact objects go to complexes bounded below, and the theorem says that this lift is an equivalence. De Rham belongs to the name. In the Betti version of Ben-Zvi and Nadler sheaves with nilpotent singular support on the analytic Bun_G replace D-modules, and representations of the fundamental group replace flat bundles. A version with restricted variation also covers ℓ-adic sheaves. Marked points change both sides. The table keeps the unramified case over ℂ.
+
 | Principle | Langlands incarnation |
 |---|---|
 | Structure | Fix the half-twisting convention on Bun_G and the derived stack of dual-group de Rham local systems |
@@ -55,6 +57,8 @@ Unramified de Rham geometric Langlands over ℂ for connected reductive G and sm
 **Analytic geometric — Curves over local fields — Hecke operators and spectral theory** · Q07-007 · MSC2020 22E57 47B07
 
 Etingof–Frenkel–Kazhdan parabolic PGL₂ model on the complex projective line · [T28](FAMILIES_16_30.md#t28) · [T38](FAMILIES_31_45.md#t38) · [T32](FAMILIES_31_45.md#t32)
+
+**Range.** In general four distinct points of ℙ¹ become 0, t, 1, ∞ with t ≠ 0, 1 by a Möbius transformation. An open dense part of the moduli space consists of the trivial bundle with the lines of slopes 0, y, 1, ∞ over these points. So the Hilbert space is the space L²(ℂ) of half-densities φ(y)abs(dy). The modification at x along the line of slope s, followed by the one at ∞, changes y into the z with z(s−x)(s−y) = (ts−xy)(s−1). For given z this is a quadratic equation in s with the discriminant f_t(x,y,z) = (xy+yz+zx−t)²+4xyz(1+t−x−y−z). Up to a positive constant (Hₓφ)(y) = ∫φ(z)abs(f_t(x,y,z))⁻¹d²z. The operators Hₓ are self-adjoint and commute with L = ∂_y y(y−1)(y−t)∂_y + y. If Lφ = μφ and Hₓφ = β(x)φ, then β is real and single-valued, and Lβ = μβ holds in x together with its complex conjugate. So the oper L−μ has real monodromy. The numbers μ with this property index the joint eigenspaces, which have dimension one (Etingof, Frenkel and Kazhdan). For more points, other curves, groups and local fields see the Bridge. The table keeps four points and F = ℂ.
 
 | Principle | Langlands incarnation |
 |---|---|

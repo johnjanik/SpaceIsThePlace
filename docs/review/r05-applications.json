@@ -327,7 +327,7 @@
     }
    ],
    "limits": [
-    "No map from the classifier to the chosen curve.",
+    "The square uses no map from the classifier to the chosen curve.",
     "Equal j does not identify curves over ℚ.",
     "A square that commutes need not be cartesian (CLM-0354).",
     "No step uses CLM-0353. It checks the comparison for one curve on the Weierstrass chart."

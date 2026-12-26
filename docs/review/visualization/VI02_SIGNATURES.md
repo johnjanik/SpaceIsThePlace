@@ -9,7 +9,7 @@ The live relation `classif` runs from E04 to E01. It is a line for the reader. T
 ## Conventions
 
 - The base is ℚ. T stands for any scheme over ℚ, the test scheme. All families, points and isomorphisms below may be pulled back along a map between test schemes, and the constructions respect this.
-- M is E04, the stack of elliptic curves with section over ℚ, see [Pilot 5](../PILOT_05.md#e04). An object of M over T is a pointed elliptic curve F over T. This is a smooth proper family of genus-one curves with a section. Its maps are the isomorphisms that keep the section.
+- M is E04, the moduli stack of elliptic curves, taken over ℚ, see [Pilot 5](../PILOT_05.md#e04). An object of M over T is a pointed elliptic curve F over T. This is a smooth proper family of genus-one curves with a section. Its maps are the isomorphisms that keep the section.
 - (U, e) is the universal family over M. An object of U over T is a pointed elliptic curve F over T with a point x of F(T). An isomorphism in U also carries the point.
 - S is Spec ℚ, and E over S is the curve of E01 with its origin O. The map f from S to M sends a test scheme T to the family E ×_ℚ T. The viewer writes f_E.
 - P is the pullback of U along f. A square of stacks commutes up to a chosen isomorphism, its 2-cell. It is cartesian when the map from its first corner to the pullback, which the 2-cell defines, is an isomorphism.
@@ -83,11 +83,11 @@ The packet carries five changes. The build applies each one to the fixture and t
 |---|---|---|
 | f runs from M to S | classify | A classifying map starts at the base of the family. From M to S there is one map over ℚ, whatever the curve is, and the two legs of the pullback no longer meet |
 | (0, 0) is the marked point of E, and α stays | identify | α sends (0, 0) to (0, 0), and f*e is the point at infinity |
-| (−4, 0) is taken as the lift | identify | j is 1728 on both sides, but u⁴ = 4 has no rational solution, see CLM-0316 |
+| (−4, 0) is taken as the lift | restrict | A lift of f has the form (−u⁴, 0), and u⁴ = 4 has no rational solution. The equal j = 1728 does not help, see CLM-0316 |
 | the comparison is left out | square | The square has no map from E to P, and the existence of some isomorphism does not choose one |
 | x goes to 2x | identify | The map to the pullback has no inverse |
 
-A failed step takes everything with it that uses its result. In the second case another comparison exists: the translation of [CLM-0347](VI01_SIGNATURES.md#the-worked-curve) carries (0, 0) to O, and α after it carries (0, 0) to f*e. In the third case (−4, 0) lies over the classifying map of another curve, y² = x³ − 4x.
+A failed step takes everything with it that uses its result. In the second case another comparison exists: the translation of [CLM-0347](VI01_SIGNATURES.md#the-worked-curve) carries (0, 0) to O, and α after it carries (0, 0) to f*e. In the third case (−4, 0) lies over the classifying map of another curve, y² = x³ − 4x. The pullback along f is never this curve, so the step `restrict` fails, and the comparison waits for it. check_classif.py meets this failure when it compares the two curves. A point of W lies over f exactly when that comparison works, so both questions are one calculation.
 
 ## What the example does not prove
 

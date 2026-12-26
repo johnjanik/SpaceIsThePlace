@@ -1,0 +1,53 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "MD20 uses fixed finite coefficients. MD21 fixes the round four-sphere.",
+   "new": "The table of MD20 uses fixed finite coefficients, and that of MD21 fixes the round four-sphere. MD23 separates the kinds of moduli spaces, MD24 defines instantons on four-manifolds and MD25 Higgs bundles for reductive groups.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and MD23 to MD25 were missing. The Range lines of MD20 and MD21 now go beyond their tables.",
+   "witness": "Charge-one SU(3) instantons on the round four-sphere satisfy MD24 and are no case of the table of MD21.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "Each CL record fixes the objects, tests and equivalence relation for one classification claim.",
+   "new": "Each CL record fixes the objects, tests and equivalence relation for one classification claim. CL23 says in general what a classifier with its universal family is.",
+   "kind": "reference",
+   "why": "The paragraph described the single claims, and the general section CL23 was missing.",
+   "witness": "CL16 and CL06 are the cases with groupoids and with homotopy classes of maps in the second table of CL23.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "FL20 preserves the source label 196 pending identification of a construction.",
+   "new": "FL20 preserves the source label 196 pending identification of a construction. CL24 on the last page states when a moduli problem is infinite-dimensional.",
+   "kind": "reference",
+   "why": "CL24 stands on the page of the infinite floor and no paragraph named it.",
+   "witness": "Lattices in k((z)) have infinite-dimensional tangent spaces and no parameters, so the two conditions of CL24 differ.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "new",
+  "id": "CL24",
+  "field": "extra",
+  "old": "| Problem | dim T_x | Parameters as in (b) |\n|---|---|---|\n| Riemannian metrics on a closed manifold of dimension at least 2 modulo diffeomorphisms | infinite | unbounded |\n| Connections on a G-bundle with dim G ≥ 1 over a closed manifold of dimension at least 2 modulo gauge transformations | infinite | unbounded |\n| Lattices in k((z))ⁿ for n ≥ 2, as in [AM08](OBJECTS_18_HECKE.md#am08) | infinite | unbounded |\n| Lattices in k((z)) | infinite | none |\n| Line bundles with connection on the affine line in characteristic 0 | 0 | unbounded |\n| Bundles of rank 2 and fixed degree on a curve of genus g ≥ 2 | finite, without a common bound | at most 4g−3 |\n| U(1)-connections on a circle modulo gauge transformations, as in [DY20](OBJECTS_21_MAPPINGS.md#dy20) | 1 | 1 |",
+  "new": "| Example | MSC2020 | Convention | Placement or qualification |\n|---|---|---|---|\n| Connections on a G-bundle with dim G ≥ 1 over a closed manifold of dimension at least 2 modulo gauge transformations | 58D27 | (a) and (b) | Infinite floor. T_x is infinite-dimensional and the number of parameters is unbounded. |\n| Riemannian metrics on a closed manifold of dimension at least 2 modulo diffeomorphisms | 58D17 | (a) and (b) | Infinite floor, with T_x and parameters as in the first row. |\n| Lattices in k((z))ⁿ for n ≥ 2, as in [AM08](OBJECTS_18_HECKE.md#am08) | 14D23 | (a) and (b) | Infinite floor, with T_x and parameters as in the first row. |\n| Lattices in k((z)) | 14D15 | (a) alone | Infinite floor under (a). T_x is infinite-dimensional, and there are no parameters. |\n| Line bundles with connection on the affine line in characteristic 0 | 14D23 14D15 | (b) alone | Infinite floor under (b). The number of parameters is unbounded, and T_x = 0. |\n| Bundles of rank 2 and fixed degree on a curve of genus g ≥ 2 | 14D23 | Neither | No infinite floor. T_x is finite-dimensional without a common bound, and there are at most 4g−3 parameters. |\n| U(1)-connections on a circle modulo gauge transformations, as in [DY20](OBJECTS_21_MAPPINGS.md#dy20) | 58D27 | Neither | No infinite floor. T_x has dimension one, and there is one parameter. |",
+  "set": {
+   "msc": [
+    "58D27",
+    "58D17",
+    "14D23",
+    "14D15"
+   ]
+  }
+ }
+]

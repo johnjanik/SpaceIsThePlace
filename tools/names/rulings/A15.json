@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "Q04-008 records the Landau–Ginzburg association without assigning dimension six to NQ18.",
+   "new": "Q04-008 records the Landau–Ginzburg association without assigning dimension six to NQ18. The spheres of NQ25 and NQ26 and the manifolds of NQ28 carry their own dimensions, and the five uses of the name quantum group in NQ27 have none in common.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and NQ25 to NQ28 were missing.",
+   "witness": "The Dimension rows of the four sections say what the number is: the degree of a Chern chain, the real dimension at q = 1, the spectral dimension, and no common number for quantum groups.",
+   "source": "Derivation"
+  }
+ }
+]

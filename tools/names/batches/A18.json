@@ -1,0 +1,677 @@
+{
+ "batch": "A18",
+ "names": [
+  {
+   "key": "O21-002#dy02",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "DY02 defines suspensions of homeomorphisms of any Hausdorff space with a variable roof, of nonsingular maps of measure spaces, of noninvertible maps and of group actions, and says when two are the same. DY03 has the constant roof, DY22 the topological suspension."
+  },
+  {
+   "key": "O21-004#dy04",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY04",
+     "defines"
+    ],
+    [
+     "DY23",
+     "defines"
+    ]
+   ],
+   "covers": "DY04 defines the solenoids of all degree sequences with their classification, including the one of all primes with dual ℚ. DY23 defines Williams’s solenoids, towers of coverings and solenoidal manifolds."
+  },
+  {
+   "key": "O21-005#dy05",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY05",
+     "defines"
+    ],
+    [
+     "DY24",
+     "defines"
+    ]
+   ],
+   "covers": "DY24 defines subshifts, shifts of finite type, sofic and one-sided shifts, countable alphabets and shifts over ℤᵈ and other groups, with morphisms and conjugacy. DY05 is the full shift."
+  },
+  {
+   "key": "O21-006#dy06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY06",
+     "defines"
+    ]
+   ],
+   "covers": "DY06 defines measure-preserving and nonsingular maps, flows and group actions on σ-finite spaces, ergodicity, maps of systems and isomorphism modulo null sets."
+  },
+  {
+   "key": "O21-007#dy07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY07",
+     "defines"
+    ]
+   ],
+   "covers": "DY07 defines manifolds modeled on arbitrary real or complex Hilbert spaces, their maps, their metrics and when two are the same. The sphere and DY19 are examples."
+  },
+  {
+   "key": "O21-009#convenient",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY17",
+     "defines"
+    ]
+   ],
+   "covers": "DY17 defines convenient vector spaces, the c∞-topology, manifolds glued from c∞-open sets, their smooth maps and diffeomorphisms."
+  },
+  {
+   "key": "O21-009#frechet",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY09",
+     "defines"
+    ]
+   ],
+   "covers": "DY09 defines Fréchet spaces, smooth maps between their open sets and manifolds with any number of charts, and compares the calculus with those of Banach and of convenient spaces."
+  },
+  {
+   "key": "O21-010#dy10",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY25",
+     "defines"
+    ]
+   ],
+   "covers": "DY10 covers continuous paths in every space. The manifolds of Cᵏ, H¹ and smooth paths are defined in DY25 for the source [0,1]."
+  },
+  {
+   "key": "O21-011#dy11",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY25",
+     "defines"
+    ]
+   ],
+   "covers": "DY11 covers continuous, Cᵏ, H¹ and smooth free loops, in any space or in any finite-dimensional manifold without boundary. DY25 defines the manifolds, DY18 treats based loops."
+  },
+  {
+   "key": "O21-012#dy12",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY25",
+     "defines"
+    ],
+    [
+     "SX40",
+     "compares"
+    ]
+   ],
+   "covers": "DY12 states the three meanings: the space of continuous maps, manifolds of maps, defined in DY25 for all regularity classes and for noncompact sources, and mapping spaces of higher geometry, with the functor of points in SX40."
+  },
+  {
+   "key": "Q04-022#frechet",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY09",
+     "defines"
+    ]
+   ],
+   "covers": "DY09 defines manifolds modeled on Fréchet spaces with their smooth maps. FL22 names seminorms of one example."
+  },
+  {
+   "key": "Q04-022#hilbert",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY07",
+     "defines"
+    ]
+   ],
+   "covers": "DY07 defines manifolds modeled on arbitrary real or complex Hilbert spaces and says when two are the same."
+  },
+  {
+   "key": "Q04-022#loop",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY25",
+     "defines"
+    ]
+   ],
+   "covers": "DY25 defines the Banach, Hilbert and Fréchet manifolds of loops as the case K = S¹, and DY11 states them with their tangent spaces and the circle action."
+  },
+  {
+   "key": "Q04-022#mapping",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "DY25",
+     "defines"
+    ]
+   ],
+   "covers": "DY25 defines mapping manifolds for Cᵏ, Sobolev and smooth maps, for compact sources with boundary, and describes noncompact sources."
+  }
+ ],
+ "edits": [
+  {
+   "at": "DY02",
+   "range": "In general f is a homeomorphism of a Hausdorff space X and r: X → (0,∞) is continuous, and at every x the sums r(x)+r(f(x))+… and r(f⁻¹(x))+r(f⁻²(x))+… diverge, as for compact X or r bounded below. The quotient is then Hausdorff, and every point has exactly one representative with 0 ≤ t < r(x). Both fail for f(x,y)=(2x,y/2) and r=x²+y² on ℝ²∖{0}. For an invertible nonsingular map of a measure space, see [DY06](OBJECTS_21_SYSTEMS.md#dy06), r is measurable and the sums diverge almost everywhere, which a finite invariant measure forces. An invariant μ gives the invariant measure μ×dt of mass ∫r dμ, which the Cn row needs to be finite. If f is continuous without an inverse, gluing (x,r(x)) to (f(x),0) gives a semiflow for t ≥ 0. An action on X of a closed subgroup Γ of a topological group G gives the G-space (G×X)/Γ with (gγ,x) ~ (g,γx). Constant roof L is Γ=Lℤ in ℝ. An action of π₁(B) on F likewise gives a foliated bundle over the manifold B. Suspensions are the same if a homeomorphism, or an isomorphism modulo null sets, respects the actions. The table keeps compact metric X.",
+   "why": "The manuscript speaks of suspensions in general. The table covers a compact metric base with a continuous roof. Noncompact bases, measure spaces, noninvertible maps and group actions were missing.",
+   "witness": "Put T(x,s) = (f(x),s−r(x)) on X × ℝ and let Sₙ(x) be the sum of r over the first n points of the orbit, so that Tⁿ(x,s) = (fⁿ(x),s−Sₙ(x)). The Sₙ are continuous and increase with n. Divergence at x gives N and a neighborhood of x on which Sₙ > s−u+2 for all n ≥ N, and the same holds backwards. So small neighborhoods of (x,s) and (y,u) meet only finitely many images of each other. This makes the quotient map a covering and the quotient Hausdorff, without local compactness of X. The numbers Sₙ(x), n ∈ ℤ, run from −∞ to ∞, so exactly one n has Sₙ(x) ≤ s < Sₙ₊₁(x). Without divergence: the points ((2⁻ⁿ,1),0) tend to ((0,1),0), and their images under Tⁿ are ((1,2⁻ⁿ),−(5/3)(1−4⁻ⁿ)) and tend to ((1,0),−5/3), a point of another orbit. The point ((0,1),2) has no representative under the roof, since the roof values along its orbit add up to 4/3. A version that asks only for a positive roof fails this test. For a finite invariant measure almost every point of {r > 1/m} returns to this set infinitely often. For Γ in G: if (gᵢ,xᵢ) → (g,x) and (gᵢγᵢ⁻¹,γᵢxᵢ) → (h,y), then γᵢ → h⁻¹g lies in the closed subgroup Γ, so the relation is closed. The quotient map is open, hence the quotient is Hausdorff.",
+   "source": "Ambrose and Kakutani, Structure and continuity of measurable flows (1942), for flows under a function. Furman, A survey of measured group theory (arXiv 0901.0678), for induced actions. The topological statements are derived in the witness."
+  },
+  {
+   "at": "DY04",
+   "range": "In general let nⱼ ≥ 2 be integers and xⱼ₋₁=xⱼ^(nⱼ). The limit is a compact connected abelian group of dimension one. Its dual consists of the fractions a/(n₁⋯nⱼ) in ℚ, and up to isomorphism these duals are the noncyclic subgroups of ℚ. The rows hold with n₁⋯nⱼ in place of pʲ and lim ℤ/(n₁⋯nⱼ) in place of ℤₚ. For nⱼ=j+1 the dual is ℚ, and the limit is the solenoid 𝔸/ℚ of all primes. Two of these solenoids are homeomorphic exactly if they are isomorphic as topological groups, because the dual is also the first Čech cohomology group. This happens exactly if the total exponents of p in n₁n₂⋯, with values in ℕ ∪ {∞}, agree for all but finitely many primes p and are finite on both sides for the others. So 2,3,2,3,… and 6,6,… give the same solenoid, and 2,2,… and 3,3,… give different ones. Some authors call every compact group with a dense one-parameter subgroup solenoidal, which includes circle and tori. Inverse limits of other manifolds and of branched manifolds are defined in [DY23](OBJECTS_21_SYSTEMS.md#dy23). The table keeps nⱼ=p for one prime p.",
+   "why": "The table fixes one prime. The manuscript lists solenoids without a restriction, so arbitrary degree sequences and the solenoid of all primes belong to the name.",
+   "witness": "The dual of the limit is the union of the groups (1/(n₁⋯nⱼ))ℤ. A noncyclic subgroup of ℚ can be scaled to contain ℤ and is then a union of cyclic groups (1/Nⱼ)ℤ with Nⱼ₊₁/Nⱼ ≥ 2. Čech cohomology turns the inverse limit into the same union, so a homeomorphism gives isomorphic duals. An isomorphism between subgroups of ℚ is multiplication by a rational q ≠ 0. It changes finitely many exponents by finite amounts, and every such change occurs. Test: the degrees 3,2,2,… and 2,2,2,… give isomorphic groups by multiplication by 3, although 3 divides a degree in one sequence only. A version that compares the primes dividing the degrees fails here. For nⱼ=j+1 the products are (j+1)!, and every fraction occurs.",
+   "source": "Hewitt and Ross, Abstract Harmonic Analysis I, on a-adic solenoids. McCord, Inverse limit sequences with covering maps (1965), and Aarts and Fokkink, The classification of solenoids (1991), for the homeomorphism classes."
+  },
+  {
+   "at": "DY05",
+   "range": "In general a symbolic dynamical system is a subshift, a closed set X ⊂ A^ℤ with σ(X)=X over a finite alphabet A. Maps are the continuous maps that commute with the shifts, and two subshifts are the same if they are topologically conjugate. [DY24](OBJECTS_21_SYSTEMS.md#dy24) defines them together with shifts of finite type, sofic shifts, one-sided shifts, countable alphabets and shifts over other groups. The ℤ-action, covering dimension zero, the itinerary and the limit over windows hold for every nonempty subshift. The counts qⁿ, the entropy log q and the Bernoulli measures belong to the full shift. The sequences in 0 and 1 without two adjacent ones have 2, 3 and 5 words of lengths 1, 2 and 3 and entropy log((1+√5)/2), and every Bernoulli measure that charges both symbols gives them measure zero. The table keeps the full shift on q ≥ 2 symbols.",
+   "why": "The table works the full shift. The name covers every subshift, and three of its statements do not carry over.",
+   "witness": "A word of length n without 11 ends in 0 or in 01, so the counts satisfy aₙ = aₙ₋₁+aₙ₋₂ with a₁=2 and a₂=3, which gives the entropy. The word 11 has positive Bernoulli probability and occurs in almost every sequence. A closed subset of a compact totally disconnected space has the same two properties, hence covering dimension zero if it is nonempty.",
+   "source": "Lind and Marcus, An Introduction to Symbolic Dynamics and Coding, chapter 1. The counts are recomputed."
+  },
+  {
+   "at": "DY06",
+   "range": "In general (X,μ) is a σ-finite measure space with μ ≠ 0 and T: X → X is measurable. T preserves μ if μ(T⁻¹A)=μ(A) for every measurable A. It is nonsingular if μ(T⁻¹A)=0 exactly when μ(A)=0. For measurable flows and measurable actions of a locally compact second countable group on a standard Borel space this is asked of every group element. The system is ergodic if every measurable A that differs from T⁻¹A, or from each gA, by a null set has μ(A)=0 or μ(X∖A)=0. Equivalently every invariant bounded measurable function is constant almost everywhere. A map φ to (Y,ν) commutes with the actions almost everywhere and satisfies μ(φ⁻¹B)=ν(B), or for nonsingular systems μ(φ⁻¹B)=0 exactly when ν(B)=0. Systems are the same if φ has an inverse modulo null sets. For ergodic T and infinite μ the only invariant vector in L² is 0. The converse fails for n ↦ n+1 on two copies of ℤ. The odometer on {0,1}^ℕ with the product of the weights 1/3, 2/3 is ergodic and nonsingular without an equivalent σ-finite invariant measure. The table keeps one rotation with an invariant probability.",
+   "why": "The table states ergodicity for one rotation with an invariant probability. The name covers all measure-preserving and nonsingular maps, flows and group actions, also with infinite measure.",
+   "witness": "An invariant f in L² has invariant modulus, which is constant by ergodicity and square integrable for infinite μ only if it is zero. For two copies of ℤ each copy is invariant with infinite complement, so the criterion by L² that holds for probabilities fails. The map x ↦ 2x on ℝ with Lebesgue measure is nonsingular and does not preserve the measure. Odometer: let θₙ turn digit n from 0 to 1. It moves points inside their orbits and doubles μ. A density φ of an equivalent invariant measure would satisfy φ(x) = 2φ(θₙx) for every n and almost every x with xₙ = 0. A measurable φ is almost unchanged by a change of a late digit on most of the space, a contradiction.",
+   "source": "Aaronson, An Introduction to Infinite Ergodic Theory (1997), chapter 1. Danilenko and Silva, Ergodic theory: nonsingular transformations (arXiv 0803.2424). Walters, An Introduction to Ergodic Theory, for probabilities."
+  },
+  {
+   "at": "DY07",
+   "range": "In general a Hilbert manifold is a Hausdorff space, usually paracompact, with charts onto open subsets of real or complex Hilbert spaces of any dimension. The transition maps are smooth in the sense of Fréchet derivatives, or holomorphic in the complex case. Their derivatives are isomorphisms, so on each connected component the model is unique up to isomorphism. Maps are the smooth maps, and diffeomorphic manifolds are the same. The inner products of the models are no part of the structure. A Riemannian metric is strong if its inner products give the topology of the tangent spaces, and weak otherwise. Paracompact Hilbert manifolds have strong metrics. As smooth manifolds, separable metrizable ones of infinite dimension are diffeomorphic to open subsets of ℓ², and two of them are diffeomorphic if they are homotopy equivalent. So the sphere of the table is contractible and diffeomorphic to ℓ². In finite dimension both statements fail, for Sⁿ and for the exotic spheres of [SX35](SUPPLEMENTAL_08_COMPLEX.md#sx35). The table keeps the unit sphere of ℓ² with the induced metric.",
+   "why": "The table works one manifold. The name means manifolds modeled on arbitrary Hilbert spaces with their smooth maps.",
+   "witness": "If charts at a point have models H₁ and H₂, the derivative of the transition map is a linear homeomorphism, so both have the same Hilbert dimension, and the points with a given dimension form an open set. A locally finite convex combination of inner products that give the topology gives it again, so a smooth partition of unity produces a strong metric. Contraction of the sphere in ℓ²: the shift Sx = (0,x₁,x₂,…) has no eigenvector, so the normalized segments from x to Sx avoid 0 and join the identity to S. Sx is perpendicular to e₁, so normalized segments join S to a constant. On S⁰, S¹, … no such S exists.",
+   "source": "Lang, Fundamentals of Differential Geometry. Eells and Elworthy, Open embeddings of certain Banach manifolds (1970), and Burghelea and Kuiper, Hilbert manifolds (1969), for the separable case. The contraction is derived in the witness."
+  },
+  {
+   "at": "DY09",
+   "range": "In general a Fréchet space is a complete Hausdorff locally convex space, real or complex, whose topology comes from countably many seminorms. A map f from an open U ⊂ E to F is C¹ if the directional derivative Df(x)v exists for all x ∈ U and v ∈ E and is continuous on U × E, and smooth if this repeats for all iterated derivatives. A Fréchet manifold is a Hausdorff space with charts onto open subsets of Fréchet spaces and smooth transition maps. Maps are the smooth maps, and diffeomorphic manifolds are the same. Between Banach spaces these are the usual smooth maps, so Banach and Hilbert manifolds are included. The curve calculus of [DY17](OBJECTS_21_MANIFOLDS.md#dy17) gives the same maps. C∞(S¹,ℝ) is no Banach space, because its closed bounded sets are compact. The inverse function theorem fails: the exponential map from the vector fields on S¹ to Diff(S¹) has derivative id at 0, and its image contains no neighborhood of id. [DY11](OBJECTS_21_MAPPINGS.md#dy11) and [DY12](OBJECTS_21_MAPPINGS.md#dy12) are nonlinear examples. The table keeps one Fréchet space with its linear chart.",
+   "why": "The table works one vector space with one chart. The name means manifolds modeled on Fréchet spaces with their smooth maps.",
+   "witness": "If exp(v) has no fixed point, then v has no zero and exp(v) is conjugate to a rotation. The maps φₙ(x) = x+2π/n+e⁻ⁿsin(nx), n ≥ 2, have no fixed point and tend to the identity with all derivatives. The orbit of 0 closes after n steps, so an exponential would have φₙⁿ = id. The derivative of φₙⁿ at 0 is (1+ne⁻ⁿ)ⁿ ≠ 1. Between Banach spaces a map that is Cᵏ⁺¹ in the sense of directional derivatives is Cᵏ in the sense of Fréchet, so the smooth maps agree, while for finite k the two classes differ.",
+   "source": "Hamilton, The inverse function theorem of Nash and Moser (1982), part I. Milnor, Remarks on infinite-dimensional Lie groups (1984). Neeb, Towards a Lie theory of locally convex groups (2006)."
+  },
+  {
+   "at": "DY17",
+   "range": "In general a convenient vector space is a Hausdorff locally convex space E in which every smooth curve ℝ → E has an antiderivative. Equivalently every Mackey–Cauchy sequence converges. The c∞-topology of E is the finest one for which all smooth curves are continuous. For Fréchet spaces it is the given topology. For the test functions 𝒟(ℝ) it is strictly finer and no vector space topology. A map between c∞-open sets is smooth if it sends smooth curves to smooth curves. A convenient manifold is a set with an atlas of bijections from subsets onto c∞-open sets of convenient vector spaces, with c∞-open overlaps and smooth transition maps, and with the topology glued from the c∞-topologies. Often its smooth functions must separate points. Maps are those that preserve smooth curves, and diffeomorphic manifolds are the same. On ℝⁿ and on Fréchet manifolds, see [DY09](OBJECTS_21_MANIFOLDS.md#dy09), these are the usual smooth maps. For a Fréchet space E with strong dual E′ the evaluation E × E′ → ℝ is smooth, and it is continuous only if E is normable. The table keeps one Fréchet space.",
+   "why": "The table fixes the calculus on one vector space. The name asks for manifolds glued from c∞-open sets, with maps and sameness.",
+   "witness": "Let E be a Fréchet space and let f preserve smooth curves. Then Df: U × E → F preserves them too and is continuous, because the c∞-topology of the Fréchet space E × E is the given one. So f is smooth in the sense of DY09, and the chain rule gives the converse. If the evaluation were continuous at (0,0), some neighborhood U of 0 in E and some neighborhood V of 0 in E′ would satisfy abs(ℓ(x)) ≤ 1 on U × V. Multiples of V exhaust E′, so every ℓ is bounded on U, hence U is bounded and E is normable. A definition that asks smooth maps to be continuous for the locally convex topologies excludes this evaluation.",
+   "source": "Kriegl and Michor, The Convenient Setting of Global Analysis (1997), chapter I for convenient vector spaces and the c∞-topology, 27.1 and 27.4 for manifolds and their topology."
+  },
+  {
+   "at": "DY10",
+   "range": "In general X is any space and C([0,1],X) has the compact-open topology. The endpoint map to X × X is a Hurewicz fibration, and its image consists of the pairs of points in one path component. For a finite-dimensional smooth manifold M without boundary, the paths of class Cᵏ for finite k form a Banach manifold, the H¹ paths, which are absolutely continuous with square-integrable derivative, a Hilbert manifold, and the C∞ paths a Fréchet manifold, see [DY25](OBJECTS_21_MAPPINGS.md#dy25). Except for C⁰ their topologies are finer. Each of these spaces contracts onto the constant paths by γ(st), so the inclusions between them are homotopy equivalences. The reparametrizations of the Symmetry row must then preserve the class. Two Cᵏ paths with k ≥ 1 that meet at an end can form a corner, while H¹ paths join to an H¹ path. Moore paths [0,ℓ] → X of variable length ℓ ≥ 0 are joined without rescaling, so that composition is associative. The table keeps continuous paths in a connected manifold.",
+   "why": "The manuscript lists path spaces beside Fréchet manifolds and fixes no regularity. The table takes continuous paths in a connected manifold.",
+   "witness": "A homotopy Y × [0,1] → X × X with a lift at time 0 gives a continuous map on Y × ([0,1]×{0} ∪ {0,1}×[0,1]), and the square retracts onto its three sides. The adjunction between Y × [0,1] → X and Y → C([0,1],X) needs only that [0,1] is compact Hausdorff, so X is arbitrary. For an H¹ path the squared L² norm of the derivative of t ↦ γ(st) is s times the integral of the squared derivative over [0,s], which tends to 0 with s. The path t ↦ t followed by a constant path is H¹ and not C¹, so a version that joins C¹ paths freely fails.",
+   "source": "Hatcher, Algebraic Topology, chapter 4, for path fibrations. Klingenberg, Lectures on Closed Geodesics (1978), chapter 1, for H¹ curves. The statements for general X are derived in the witness."
+  },
+  {
+   "at": "DY11",
+   "range": "In general LX = C(S¹,X) with the compact-open topology for any space X. For a finite-dimensional smooth manifold M without boundary, compact or not, the loops of class Cᵏ for finite k ≥ 0 form a Banach manifold, the H¹ loops, which are absolutely continuous with square-integrable derivative, a Hilbert manifold, and the C∞ loops a Fréchet manifold, see [DY25](OBJECTS_21_MAPPINGS.md#dy25). The tangent space at γ consists of the sections of γ∗TM of the same class. All inclusions between these spaces are homotopy equivalences. Rotations act continuously on each of them. For dim M ≥ 1 the action is smooth only on C∞ loops: the orbit t ↦ γ(·+t) is differentiable in Cᵏ only for γ of class Cᵏ⁺¹, and in H¹ only for γ of class H². The energy is a smooth function on H¹ loops and is infinite for some continuous loops. For dim M = 0 every loop is constant and LM = M. Loops with a fixed base point are in [DY18](OBJECTS_21_MAPPINGS.md#dy18). The table keeps C∞ loops in a closed manifold of positive dimension.",
+   "why": "The name LM is used for continuous, Sobolev and smooth free loops. The table takes smooth loops in a closed manifold of positive dimension.",
+   "witness": "Translations form a strongly continuous group on Cᵏ(S¹) and on H¹(S¹) with generator d/dx, whose domain is Cᵏ⁺¹ and H². Take the tent function v(x) = abs(x) on [−1,1] with period 2. It lies in H¹, and the derivative of (v(x+t)−v(x))/t is ±2/t on two intervals of length t and zero elsewhere. Its squared L² norm is 8/t and has no limit for t → 0. So the smooth circle action of the Symmetry row does not carry over to H¹ loops. In local coordinates the energy is the integral of g(γ)(γ′,γ′), smooth in γ for the H¹ norm, which bounds the uniform norm.",
+   "source": "Klingenberg, Lectures on Closed Geodesics (1978), chapter 1. Stacey, The differential topology of loop spaces (arXiv math/0510097). The statement on rotations is derived in the witness."
+  },
+  {
+   "at": "DY12",
+   "range": "The name has three general meanings. (a) For topological spaces C(X,Y) is the set of continuous maps with the compact-open topology. If X is locally compact Hausdorff, continuous maps T → C(X,Y) are the same as continuous maps T × X → Y for all T and Y. For X = ℚ this fails, since the evaluation C(ℚ,ℝ) × ℚ → ℝ is discontinuous, and one passes to compactly generated spaces. Homotopy equivalences in X and Y induce homotopy equivalences. (b) For a compact manifold K, with or without boundary, and a finite-dimensional N without boundary, the maps of class Cᵏ, of a Sobolev class of continuous maps, or C∞ form a Banach, Hilbert or Fréchet manifold by [DY25](OBJECTS_21_MAPPINGS.md#dy25), which also treats noncompact sources. The inclusion into C(K,N) is a homotopy equivalence. (c) In an ∞-category Map(X,Y) is a homotopy type. For spaces, with X a CW complex, it is that of C(X,Y). Functors of points in higher geometry use T ↦ Map(T,X), see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), and mapping stacks T ↦ Map(T × X,Y). The table keeps (b) for closed K and C∞ maps.",
+   "why": "The manuscript uses mapping spaces for continuous maps, for infinite-dimensional manifolds and in higher geometry (tex:348, tex:449). The table covers smooth maps from a closed manifold.",
+   "witness": "At (0,0) a basic neighborhood of 0 in C(ℚ,ℝ) bounds functions on a compact set Q ⊂ ℚ, which has empty interior in ℚ. So near 0 there are points q outside Q and continuous g with g = 0 on Q and g(q) = 1, and the evaluation is discontinuous. The exponential law for T = C(ℚ,ℝ) and the identity map would make it continuous. For a homotopy h: X × [0,1] → X′ and g(h(Q×{t})) ⊂ U the tube lemma gives an interval J around t with g(h(Q×J)) ⊂ U, and h(Q×J) is compact, so (g,t) ↦ g ∘ hₜ is continuous for all spaces. The same argument works in the target. For a CW complex X and compact T, maps T → C(X,Y) are maps T × X → Y, because T × X is compactly generated.",
+   "source": "Hatcher, Algebraic Topology, appendix, for the compact-open topology. Palais, Foundations of Global Non-Linear Analysis (1968), for (b). Lurie, Higher Topos Theory (2009), for (c). The counterexample is derived in the witness."
+  },
+  {
+   "at": "DY13",
+   "range": "In general the name stands for one of three sets of subspaces W. In the algebraic model of this table W ⊂ k((z)), over any field k, and the projection to P has finite-dimensional kernel and cokernel. The other two take closed W in a complex Hilbert space H₊ ⊕ H₋ with Fredholm projection to H₊. The projection to H₋ is Hilbert–Schmidt in [DY19](OBJECTS_21_LIMITS.md#dy19), which gives a Hilbert manifold, and only compact in the version of Segal and Wilson. So the second set lies in the third. Match orthonormal bases of H₊ and H₋ with z⁻¹,z⁻²,… and 1,z,z²,…. For k = ℂ, sending W to its vectors with finite H₊-part embeds both into the algebraic model and keeps the index. No two of the three agree. The graph of z⁻ⁿ ↦ zⁿ⁻¹ is an algebraic point that comes from no compact one, and the graph of z⁻ⁿ ↦ zⁿ⁻¹/√n comes from a compact point outside the Hilbert–Schmidt model. A sentence about the Sato Grassmannian must say which model it uses. The table keeps the algebraic one.",
+   "why": "The plural name covers models with different points. The text fixes what each one is and how they compare, so that a mention can name its model.",
+   "witness": "Let W be closed with Fredholm projection q: W → H₊, let P be the span of the basis of H₊ and W₀ = q⁻¹(P). The kernel of q lies in W₀. The image F of q is closed of finite codimension and P is dense, so P+F = H₊ and P/(P ∩ F) ≅ H₊/F. Hence kernel and cokernel keep their dimensions. P ∩ F is dense in F, so W₀ is dense in W and determines it. If the graph of z⁻ⁿ ↦ zⁿ⁻¹ were some W₀, then W would be the graph of an isometry H₊ → H₋, whose projection to H₋ is not compact. The entries 1/√n tend to zero, and their squares 1/n are not summable.",
+   "source": "Pressley and Segal, Loop Groups (1986), and Segal and Wilson, Loop groups and equations of KdV type (1985), for the two analytic models. The comparison is derived in the witness."
+  },
+  {
+   "at": "DY17",
+   "old": "especially the smooth uniform boundedness principle and exponential law.",
+   "new": "especially the smooth uniform boundedness principle and exponential law. The calculus of iterated directional derivatives in DY09 is that of Hamilton, *The inverse function theorem of Nash and Moser* (1982), part I, and of Milnor, *Remarks on infinite-dimensional Lie groups* (1984). For Hilbert manifolds up to diffeomorphism see Burghelea and Kuiper, *Hilbert manifolds* (1969), and Eells and Elworthy, *Open embeddings of certain Banach manifolds* (1970).",
+   "kind": "source",
+   "why": "DY09 uses a calculus that none of the listed sources treats, and the Range line of DY07 states a classification.",
+   "witness": "Hamilton opens with calculus on Fréchet spaces by continuous directional derivatives. This is the definition that DY09 states.",
+   "source": "Hamilton, The inverse function theorem of Nash and Moser, Bull. Amer. Math. Soc. 7 (1982), 65–222. Burghelea and Kuiper, Ann. of Math. 90 (1969), 379–417. Eells and Elworthy, Ann. of Math. 91 (1970), 465–485."
+  },
+  {
+   "at": "DY20",
+   "old": "and Kobayashi and Nomizu, *Foundations of Differential Geometry* I, chapter II.",
+   "new": "and Kobayashi and Nomizu, *Foundations of Differential Geometry* I, chapter II. For the coherent homotopies of concatenation in DY18 see Stasheff, *Homotopy associativity of H-spaces* I and II (1963), and May, *The Geometry of Iterated Loop Spaces* (1972). For the Dirichlet energy of DY14 and its critical points see Jost, *Riemannian Geometry and Geometric Analysis*, chapter on the Laplace operator and harmonic forms.",
+   "kind": "source",
+   "why": "The coherent homotopies in DY18 and the Dirichlet energy in DY14 had no source.",
+   "witness": "Stasheff characterizes the spaces with coherently associative multiplication and shows that loop spaces have it. For the energy: the derivative of half the integral of the squared gradient at φ in direction ψ is the integral of ⟨dφ,dψ⟩, which vanishes for all ψ exactly if Δφ = 0 on a closed B.",
+   "source": "Stasheff, Homotopy associativity of H-spaces I and II, Trans. Amer. Math. Soc. 108 (1963), 275–292 and 293–312. May, The Geometry of Iterated Loop Spaces (1972). Jost, Riemannian Geometry and Geometric Analysis, chapter The Laplace Operator and Harmonic Differential Forms."
+  },
+  {
+   "at": "DY21",
+   "old": "and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6.",
+   "new": "and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6. The determinant line of DY19 is constructed in Pressley and Segal, *Loop Groups* (1986). Determinant lines built from kernel and cokernel are in Quillen, *Determinants of Cauchy–Riemann operators over a Riemann surface* (1985). Segal and Wilson, *Loop groups and equations of KdV type* (1985), use compact operators in place of Hilbert–Schmidt ones.",
+   "kind": "source",
+   "why": "The determinant line in the T reading of DY19 had no source, and the Range line of DY13 mentions the version with compact operators.",
+   "witness": "For a Fredholm projection with kernel K and cokernel C the line is the tensor product of the dual of the top exterior power of K with the top exterior power of C, which is what the T reading of DY19 describes.",
+   "source": "Pressley and Segal, Loop Groups, Oxford University Press (1986). Quillen, Determinants of Cauchy–Riemann operators over a Riemann surface (1985). Segal and Wilson, Publ. Math. IHÉS 61 (1985), 5–65."
+  },
+  {
+   "at": "DY22",
+   "old": "and Hatcher, *Algebraic Topology*, chapter 4.",
+   "new": "and Hatcher, *Algebraic Topology*, chapter 4. For the measurable suspensions of DY02 see Ambrose and Kakutani, *Structure and continuity of measurable flows* (1942), and for the suspension of a group action, also called the induced action, Furman, [A survey of measured group theory](https://arxiv.org/abs/0901.0678).",
+   "kind": "source",
+   "why": "The Range line of DY02 uses flows under a measurable function and induced actions.",
+   "witness": "Ambrose and Kakutani represent measurable flows as flows under a function, which is the measurable case of DY02.",
+   "source": "Ambrose and Kakutani, Structure and continuity of measurable flows, Duke Math. J. 9 (1942), 25–42. Furman, A survey of measured group theory (arXiv 0901.0678)."
+  },
+  {
+   "at": "DY06",
+   "old": "For the distinct all-primes solenoid see [Adelic solenoid I](https://arxiv.org/abs/1603.05676).",
+   "new": "For the distinct all-primes solenoid see [Adelic solenoid I](https://arxiv.org/abs/1603.05676), and for the homeomorphism classes of solenoids Aarts and Fokkink, *The classification of solenoids* (1991). Nonsingular maps and infinite measures are treated in Aaronson, *An Introduction to Infinite Ergodic Theory* (1997), and Danilenko and Silva, [Ergodic theory: nonsingular transformations](https://arxiv.org/abs/0803.2424).",
+   "kind": "source",
+   "why": "The Range lines of DY04 and DY06 use the classification of solenoids and nonsingular systems.",
+   "witness": "The titles and years agree with the records found. The classification is also derived in the witness of the Range line of DY04.",
+   "source": "Aarts and Fokkink, Proc. Amer. Math. Soc. 111 (1991), 1161–1163. Aaronson, Mathematical Surveys and Monographs 50 (1997). Danilenko and Silva, arXiv 0803.2424."
+  }
+ ],
+ "new": [
+  {
+   "id": "DY23",
+   "row": "O21-004",
+   "page": "OBJECTS_21_SYSTEMS",
+   "model": "Solenoids of expanding maps and of towers of coverings",
+   "families": [
+    "T41",
+    "T04",
+    "T25"
+   ],
+   "msc": [
+    "37D20",
+    "37B45",
+    "54F15",
+    "37C70"
+   ],
+   "scope": "Williams solenoids of expanding immersions of branched manifolds, and limits of towers of coverings",
+   "table": {
+    "Structure": "K is a compact branched n-manifold of class Cʳ without boundary in the sense of Williams, see [L24](OBJECTS_04_MANIFOLDS.md#l24), n ≥ 1, r ≥ 1, and g: K → K is an immersion of class Cʳ with three properties. It expands: ‖Dgᵏ(v)‖ ≥ cλᵏ‖v‖ on TK for some c > 0, λ > 1 and all k ≥ 0. Every point of K is nonwandering for g. It flattens: every point has a neighborhood N and a j ≥ 1 with gʲ(N) inside a subset of K that is diffeomorphic to an open n-disk. The solenoid is Σ = {(x₀,x₁,…) : g(xⱼ₊₁)=xⱼ} with the shift h(x₀,x₁,…) = (g(x₀),x₀,x₁,…)",
+    "Symmetry": "h is a homeomorphism with inverse (x₀,x₁,…) ↦ (x₁,x₂,…). It expands the path components of Σ, called leaves, and contracts the fibers of x ↦ x₀. A continuous a: K → K′ with a∘g = g′∘a induces a map Σ → Σ′ that commutes with the shifts",
+    "Dimension": "Covering dimension n. Every point of Σ has a neighborhood homeomorphic to an n-disk times a Cantor set, and every leaf is homeomorphic to ℝⁿ",
+    "Classification": "(Σ,h) and (Σ′,h′) are conjugate exactly if g and g′ are shift equivalent, that is, if there are m ≥ 1 and continuous a: K → K′, b: K′ → K with a∘g = g′∘a, b∘g′ = g∘b, b∘a = gᵐ and a∘b = g′ᵐ",
+    "Realization": "Every (Σ,h) is conjugate to a diffeomorphism restricted to an expanding attractor, a hyperbolic attractor whose dimension is that of its unstable leaves. Conversely every expanding attractor with a stable foliation of class C¹ arises in this way. For K = S¹ and g(z)=z² the map (z,w) ↦ (z²,w/4+z/2) of S¹ × D² into itself has an attractor conjugate to (Σ,h)"
+   },
+   "G": "Maps T → Σ are the sequences of maps T → K that are compatible under g. The points with hᵏ(x)=x correspond by x ↦ x₀ to the points with gᵏ(x₀)=x₀.",
+   "T": "The Čech cohomology of Σ is the direct limit of that of K under g∗. For g(z)=zⁿ on the circle, n ≥ 2, H¹ is ℤ[1/n], the dual of the group Σ of [DY04](OBJECTS_21_SYSTEMS.md#dy04).",
+   "Cn": "If n = 1 and K has an orientation that g preserves, the leaves carry a flow, and C(Σ) ⋊ ℝ is Morita equivalent to C(Z) ⋊ ℤ for the first return map of a Cantor set Z that is transverse to the leaves and meets all of them. For general n the leaves give a groupoid with a C∗-algebra.",
+   "Sch": "Every finite covering of Σ is pulled back from a finite covering of K along some x ↦ xⱼ.",
+   "extra": "**Towers of coverings.** The second class needs no self-map. Let M₀ ← M₁ ← M₂ ← … be finite coverings of degree at least two between closed connected n-manifolds, n ≥ 1. The limit is again locally an n-disk times a Cantor set. If all composites Mⱼ → M₀ are regular, it is a principal bundle over M₀ whose group is the profinite group lim π₁(M₀)/π₁(Mⱼ), and homeomorphisms act transitively on it. In general they need not. For n = 1 the limits are the solenoids of [DY04](OBJECTS_21_SYSTEMS.md#dy04).\n\n**Comparison.** Both classes consist of solenoidal manifolds, the compact metrizable spaces that are locally an n-disk times a Cantor set. The hull of [NQ12](OBJECTS_19_DYNAMICS.md#nq12) is one with n = 2, and S¹ times a Cantor set is one in neither class. If K is a closed connected manifold, then g is a covering and Σ lies in both classes. Neither class contains the other. The solenoid of all primes has H¹ = ℚ. By flattening, H¹ of a solenoid of the first class is the direct limit of a finitely generated group under one endomorphism, and ℚ is no such limit. The solenoid in the Check has H¹ = ℤ², and a tower of circles has H¹ of rank one.",
+   "paras": [
+    [
+     "Evidence",
+     "Williams, [Expanding attractors](https://www.numdam.org/item/PMIHES_1974__43__169_0/) (1974), for the axioms, the local product structure, the realization by attractors and shift equivalence, after his *Classification of one dimensional attractors* (1970). For n = 1 see also Yi, [Canonical symbolic dynamics for one-dimensional generalized solenoids](https://arxiv.org/abs/math/9911143) (2001). For towers see McCord, *Inverse limit sequences with covering maps* (1965), Schori, *Inverse limits and homogeneity* (1966), with a limit that is not homogeneous, and Fokkink and Oversteegen, *Homogeneous weak solenoids* (2002). For solenoidal manifolds see Verjovsky, [Low-dimensional solenoidal manifolds](https://arxiv.org/abs/2203.10032) (2022), and for hulls of tilings Anderson and Putnam, *Topological invariants for substitution tilings and their associated C∗-algebras* (1998)."
+    ],
+    [
+     "Loss",
+     "The space Σ without h forgets g. Every second coordinate determines the others, so g and g² have the same Σ. For g(z)=z² the shift h fixes one point and h² fixes three. The pair (Σ,h) determines (K,g) only up to shift equivalence."
+    ],
+    [
+     "Check",
+     "Let K consist of two circles a and b that touch at one point v, so that both enter v on one side and leave it on the other, and let g stretch a over the path aab and b over ab. Near v both incoming arcs are sent to the end of b and both outgoing arcs to the beginning of a, so g flattens with j = 1. H¹(Σ;ℤ) is the direct limit of ℤ² under the matrix ((2,1),(1,1)) of determinant one, hence ℤ². A compact connected group of dimension one has H¹ of rank one, so Σ carries no structure of a topological group. The map a ↦ ab, b ↦ a expands too, but the two incoming arcs at v are exchanged forever, so it does not flatten. In its inverse limit two arcs enter the point (v,v,…) and one leaves it, so near this point the limit is no interval times a Cantor set."
+    ]
+   ],
+   "link": {
+    "to": "DY04",
+    "type": "ET02.bind-parameters",
+    "text": "K = S¹ and g(z)=zᵖ give the p-adic solenoid with the shift x ↦ xᵖ.",
+    "reverse": "An expanding map of a branched manifold, or a tower of coverings, takes the place of z ↦ zᵖ on the circle."
+   },
+   "why": "The name solenoids also covers the inverse limits of Williams and the limits of towers of coverings of manifolds. They are no groups in general and need their own maps, invariants and notion of sameness.",
+   "witness": "Shift equivalence gives a conjugacy: a and b induce maps with b∘a = hᵐ and a∘b = h′ᵐ, so both are homeomorphisms. Conversely let φ be a conjugacy. Points of Σ with the same x₀ have uniformly close images under hᵏ for large k, so their images under x ↦ (φ(hᵏx))₀ stay close under all further iterates of g′. After flattening they lie in one disk, where expansion separates different points. So for large k this map factors through x₀ and gives a with a∘g = g′∘a, and φ⁻¹ gives b. Leaves are increasing unions of disks that h stretches, hence copies of ℝⁿ. H¹: choose j and a finite open cover of K by sets that gʲ sends into disks. Classes in the image of (gʲ)∗ vanish on these sets, so they come from cocycles of the cover. K is compact and locally connected, so on a smaller cover only finitely many components matter, and the image is finitely generated. If the limit has rank one, this group maps onto a copy of ℤ in it, g∗ acts there by an integer n, and the limit is ℤ[1/n], never ℚ. Attractor of z²: two points with the same image have z′ = −z and w′−w = 4z, which is impossible for abs(w), abs(w′) ≤ 1. A version without the flattening condition fails for a ↦ ab, b ↦ a.",
+   "source": "Williams, Expanding attractors, Publ. Math. IHÉS 43 (1974), 169–203. McCord, Trans. Amer. Math. Soc. 114 (1965), 197–209. Schori, Trans. Amer. Math. Soc. 124 (1966), 533–539. Yi, Trans. Amer. Math. Soc. 353 (2001), 3741–3767. The example is computed."
+  },
+  {
+   "id": "DY24",
+   "row": "O21-005",
+   "page": "OBJECTS_21_SYSTEMS",
+   "model": "Subshifts, with shifts of finite type and sofic shifts",
+   "families": [
+    "T41",
+    "T04"
+   ],
+   "msc": [
+    "37B10",
+    "37B51",
+    "37B40"
+   ],
+   "scope": "Subshifts of finite type and sofic, one-sided shifts, countable alphabets, shifts over other groups",
+   "table": {
+    "Structure": "A is a finite set with the discrete topology and σ(x)ₙ = xₙ₊₁ on A^ℤ. A subshift is a closed X ⊂ A^ℤ with σ(X)=X. Equivalently X consists of the sequences in which no word from a set F of finite words occurs. X is of finite type if a finite F suffices, and sofic if it is the image of a subshift of finite type under a morphism",
+    "Symmetry": "Morphisms X → Y are the continuous maps that commute with σ. They are the block codes φ(x)ₙ = Φ(xₙ₋ₘ,…,xₙ₊ₘ). The automorphisms form a countable group that contains the powers of σ",
+    "Dimension": "Covering dimension zero if X is nonempty. The entropy is lim (1/n) log #Bₙ(X) for the set Bₙ(X) of words of length n in X. The edge shift X_M of a square matrix M with entries in ℕ = {0,1,2,…} consists of the two-sided infinite paths in the graph with Mᵢⱼ edges from i to j. Its entropy is the logarithm of the spectral radius of M, and σⁿ fixes tr(Mⁿ) of its points",
+    "Classification": "Topological conjugacy, an invertible morphism. It preserves finite type and soficity. Every shift of finite type is conjugate to some X_M, and X_M and X_N are conjugate exactly if a chain of steps RS → SR with rectangular matrices over ℕ joins M to N. Entropy and numbers of periodic points are weaker, see the Check",
+    "Realization": "A homeomorphism T of a compact metrizable totally disconnected space is conjugate to a subshift exactly if it is expansive: for some ε > 0 any two points x ≠ y have d(Tⁿx,Tⁿy) > ε for some n ∈ ℤ. The itinerary in a partition into clopen sets of diameter at most ε is the conjugacy"
+   },
+   "G": "For a homeomorphism T of a space Y, equivariant maps Y → A^ℤ are the continuous maps Y → A, that is the partitions of Y into clopen sets labeled by A. They land in X exactly if no itinerary contains a word of F.",
+   "T": "The product X_M × X_N is the edge shift of the Kronecker product of M and N, and the traces multiply.",
+   "Cn": "The shift gives the crossed product C(X) ⋊ ℤ. For an irreducible M over {0,1} that is no permutation matrix, Cuntz and Krieger attach to M a simple C∗-algebra with K₀ = coker(1−Mᵗ).",
+   "Sch": "X is the limit of the finite sets of its words on the windows [−m,m], hence a profinite set. The shift acts on the limit and on no single window.",
+   "extra": "**One-sided shifts.** These are the closed X ⊂ A^ℕ with σ(X) ⊂ X, and many authors ask σ(X)=X. The map σ is continuous with at most #A preimages of every point. If σ(X)=X, the two-sided subshift with the same words is the natural extension of X. It has the same entropy and the same number of points fixed by σⁿ. Conjugacy of one-sided shifts is finer than that of their natural extensions. The edge shifts of ((1,1),(1,1)) and of ((1,0,1),(1,0,1),(0,1,1)) are conjugate as two-sided shifts. As one-sided shifts they are not, since every point has two preimages in the first, and in the second there are points with one, two and three.\n\n**Countable alphabets.** For an infinite countable discrete A the closed X ⊂ A^ℤ with σ(X)=X are Polish and in general not locally compact. Morphisms are again the continuous maps that commute with σ. The block codes are the uniformly continuous ones among them, and φ(x)ₙ = x_{n+xₙ} on ℕ^ℤ is no block code. For an irreducible matrix M over {0,1} with countably many rows the Markov shift X_M is locally compact exactly if every row and every column has finitely many ones.\n\n**Other groups.** For a countable group G put (gx)(h) = x(hg) on A^G. A subshift is a closed invariant subset, and it is of finite type if a finite window and a set of patterns allowed in all its translates define it. A nonempty shift of finite type over ℤ has a periodic point. Over ℤᵈ with d ≥ 2 there are nonempty ones without a finite orbit, and no algorithm decides from the patterns whether the shift is empty.\n\n**Substitutions.** A substitution s replaces letters by words. Its subshift consists of the sequences all of whose finite words occur in words sᵏ(a) with a ∈ A. For a ↦ aab, b ↦ ab it is minimal and infinite, so it has no periodic point and is not sofic. Its suspension by a roof that depends on x₀ only is homeomorphic to the solenoid in the Check of [DY23](OBJECTS_21_SYSTEMS.md#dy23).",
+   "paras": [
+    [
+     "Evidence",
+     "Lind and Marcus, *An Introduction to Symbolic Dynamics and Coding*, and Kitchens, *Symbolic Dynamics* (1998), for one-sided and countable state shifts. Hedlund, *Endomorphisms and automorphisms of the shift dynamical system* (1969), for block codes. Williams, *Classification of subshifts of finite type* (1973), for the chains RS → SR. Kim and Roush, [The Williams conjecture is false for irreducible subshifts](https://arxiv.org/abs/math/9907095) (1999), for the last sentence under Loss. Cuntz and Krieger, *A class of C∗-algebras and topological Markov chains* (1980). Berger, *The undecidability of the domino problem* (1966), for ℤ²."
+    ],
+    [
+     "Loss",
+     "Conjugacy forgets the alphabet and the set F. Shift equivalence of M and N, that is RM=NR, MS=SN, SR=Mᵐ and RS=Nᵐ for some m ≥ 1 and matrices R, S over ℕ, follows from conjugacy and is decidable. It does not imply conjugacy, even for irreducible matrices."
+    ],
+    [
+     "Check",
+     "Let X be the set of sequences in 0 and 1 without the word 11, and let Y be the even shift, in which every block of zeros between two ones has even length. The numbers of words of lengths 1 to 5 are 2, 3, 5, 8, 13 for X and 2, 4, 7, 12, 20 for Y. The block code 00 ↦ 1, 01 ↦ 0, 10 ↦ 0 maps X onto Y, so Y is sofic. Y is not of finite type, because 10ᵐ and 0ᵐ1 occur for every m and 10ᵐ1 does not occur for odd m. Both have entropy log((1+√5)/2), but σ fixes one point of X and two of Y. Equal numbers of periodic points do not suffice either: σⁿ fixes 5ⁿ+1 points for M = ((3,4),(1,3)) and for N = ((3,2),(2,3)), while the conjugacy invariant coker(1−M) is ℤ for the first and ℤ ⊕ ℤ/2 for the second."
+    ]
+   ],
+   "link": {
+    "to": "DY05",
+    "type": "ET02.bind-parameters",
+    "text": "F = ∅ and an alphabet of q symbols give the full shift.",
+    "reverse": "The subshifts over q symbols are the closed shift-invariant subsets of the full shift."
+   },
+   "why": "DY05 works the full shift. Subshifts, shifts of finite type, sofic shifts, one-sided shifts, countable alphabets and shifts over ℤᵈ had no definition.",
+   "witness": "Block codes: φ(x)₀ takes finitely many values on a compact space, so it depends on a finite window. For countable A the map φ(x)₀ = x at position x₀ is locally constant and depends on no fixed window. Chains: with R=((1,0,1),(0,1,1)) and S=((1,0),(1,0),(0,1)) one has RS=((1,1),(1,1)) and SR=((1,0,1),(1,0,1),(0,1,1)). The number of preimages of a one-sided path is the column sum of its first vertex, which is 2, 1, 3 for SR. For RS and SR the groups coker(1−RS) and coker(1−SR) are isomorphic by multiplication with R and S. Both matrices of the Check have trace 6 and determinant 5, hence eigenvalues 1 and 5. The entries of 1−M have greatest common divisor 1, those of 1−N have 2, and both determinants vanish. A version that calls every sofic shift one of finite type fails for the even shift, and one that takes entropy and periodic points as complete invariants fails for M and N.",
+   "source": "Lind and Marcus, An Introduction to Symbolic Dynamics and Coding. Hedlund, Math. Systems Theory 3 (1969), 320–375. Williams, Ann. of Math. 98 (1973), 120–153, with errata 99 (1974), 380–381. Kim and Roush, Ann. of Math. 149 (1999), 545–558. Cuntz and Krieger, Invent. Math. 56 (1980), 251–268. All numbers are recomputed."
+  },
+  {
+   "id": "DY25",
+   "row": "O21-012",
+   "page": "OBJECTS_21_MAPPINGS",
+   "model": "Manifolds of maps of class Cᵏ, of Sobolev class and of class C∞",
+   "families": [
+    "T42",
+    "T08"
+   ],
+   "msc": [
+    "58D15",
+    "46T10",
+    "46E35",
+    "58B05"
+   ],
+   "scope": "Banach, Hilbert and Fréchet manifolds of maps from a compact manifold, and noncompact sources",
+   "table": {
+    "Structure": "K is a compact smooth manifold of dimension d, with or without boundary, and N a finite-dimensional smooth manifold without boundary. 𝔉 is one of three classes: Cᵏ with finite k ≥ 0, the Sobolev class W^(k,p) with an integer k ≥ 1, 1 < p < ∞ and kp > d, or C∞. All these maps are continuous. 𝔉(K,N) is the set of maps that have class 𝔉 in charts. For smooth f and a Riemannian metric on N a chart around f sends a uniformly small section v of f∗TN of class 𝔉 to x ↦ exp at f(x) of v(x)",
+    "Symmetry": "A smooth map N → N′ induces a smooth map 𝔉(K,N) → 𝔉(K,N′). Every diffeomorphism of K acts by a diffeomorphism. The action of the whole group Diff(K) is smooth for C∞ and in general only continuous for the other classes. For closed K, Diff(K) is open in C∞(K,K) and is a Fréchet Lie group",
+    "Dimension": "The tangent space at g is the space of sections of g∗TN of class 𝔉. It is a Banach space for Cᵏ and W^(k,p), a Hilbert space for W^(k,2) and a Fréchet space for C∞, and it is infinite-dimensional if d ≥ 1 and dim N ≥ 1. If K consists of r points, 𝔉(K,N) = Nʳ",
+    "Classification": "Another metric on N gives the same manifold. The inclusions C∞(K,N) → 𝔉(K,N) → C(K,N) have dense image and are homotopy equivalences, so the components are the homotopy classes of maps K → N. For W^(k,2) with d ≥ 1 and dim N ≥ 1 the homotopy type determines the manifold up to diffeomorphism, see [DY07](OBJECTS_21_MANIFOLDS.md#dy07)",
+    "Realization": "For a closed embedding N ⊂ ℝᵐ the space 𝔉(K,N) is the closed submanifold of the linear space 𝔉(K,ℝᵐ) that consists of the maps with values in N"
+   },
+   "G": "For finite-dimensional T without boundary, smooth maps T → C∞(K,N) are the smooth maps T × K → N. For the other classes a smooth map T × K → N gives a smooth map T → 𝔉(K,N). The converse fails there, as a constant map to a nonsmooth f shows.",
+   "T": "𝔉(K,ℝ) is an algebra under pointwise multiplication. For a Lie group G the space 𝔉(K,G) is a Lie group with Lie algebra 𝔉(K,𝔤), and evaluation at a point of K turns representations of G into representations of 𝔉(K,G).",
+   "Cn": "In infinite dimension no point has a compact neighborhood, so every continuous function that vanishes at infinity is zero. Functions of finitely many point evaluations take their place.",
+   "Sch": "Class 𝔉 is local on K, so maps glue along covers of K by open sets. Over two intervals with a common end, C⁰ and H¹ paths glue if they agree there, and C¹ paths only if their derivatives agree as well.",
+   "extra": "**Special cases.** K = [0,1] gives the paths of [DY10](OBJECTS_21_MAPPINGS.md#dy10), K = S¹ the loops of [DY11](OBJECTS_21_MAPPINGS.md#dy11), and closed K with 𝔉 = C∞ the manifold of [DY12](OBJECTS_21_MAPPINGS.md#dy12). For d = 1 the class H¹ = W^(1,2) is allowed.\n\n**Below the range.** For kp ≤ d one defines W^(k,p)(K,N) through a closed embedding N ⊂ ℝᵐ. Its members can be discontinuous, and small sections need not be uniformly small, so the charts are lost. For d ≥ 2 the map x/abs(x) from the unit ball of ℝᵈ to S^(d−1) lies in W^(1,p) exactly if p < d. For d−1 ≤ p < d it is no limit of smooth maps into the sphere, since on almost every sphere around 0 the degree would pass to the limit. The condition kp > d is sufficient for continuity and at p = 1 not necessary, since W^(d,1) consists of continuous functions.\n\n**Noncompact sources.** Let M be a noncompact manifold without boundary. With uniform convergence of all derivatives on compact sets C∞(M,ℝᵐ) is a Fréchet space, as in [DY17](OBJECTS_21_MANIFOLDS.md#dy17). For other targets this topology need not give a manifold. For M = ℕ and N = S¹ it gives the product of countably many circles, which is not locally contractible. Kriegl and Michor make C∞(M,N) a convenient manifold modeled on the sections of f∗TN with compact support. Two maps in one component then agree outside a compact set. For M = N = ℝ the constant maps c form a smooth curve in the Fréchet space, and in the manifold they lie in different components.",
+   "paras": [
+    [
+     "Evidence",
+     "Palais, *Foundations of Global Non-Linear Analysis* (1968), for the classes with continuous maps, and Eliasson, *Geometry of manifolds of maps* (1967). For C∞ see Hamilton, *The inverse function theorem of Nash and Moser* (1982), for noncompact sources Kriegl and Michor, *The Convenient Setting of Global Analysis* (1997), Theorem 42.1, and for sources with corners Michor, [Manifolds of mappings for continuum mechanics](https://arxiv.org/abs/1909.00445) (2019). For homotopy types see Palais, *Homotopy theory of infinite dimensional manifolds* (1966), and for density below the range Bethuel, *The approximation problem for Sobolev maps between two manifolds* (1991)."
+    ],
+    [
+     "Loss",
+     "The homotopy type is that of C(K,N) and forgets the class. The underlying topological space forgets it as well: for d ≥ 1 and dim N ≥ 1 these spaces are separable manifolds modeled on Fréchet spaces of infinite dimension, and by Anderson, Kadec and Henderson such manifolds are homeomorphic if they are homotopy equivalent. The smooth structure keeps the model space up to isomorphism, because derivatives of diffeomorphisms are invertible."
+    ],
+    [
+     "Check",
+     "Every map S¹ → S¹ of class 𝔉 has the form z ↦ czⁿexp(iv(z)) with one c ∈ S¹, one n ∈ ℤ and one real v ∈ 𝔉(S¹,ℝ) with v(1)=0. So 𝔉(S¹,S¹) is S¹ × ℤ × E for the linear space E of these v, a Banach space for C⁰, a Hilbert space for H¹ and a Fréchet space for C∞. All three are homotopy equivalent to S¹ × ℤ. Rotating the source is not smooth on H¹: let v(x)=abs(x) on [−1,1] be the tent function with period 2. The derivative of (v(x+t)−v(x))/t is ±2/t on two intervals of length t and zero elsewhere. Its squared L² norm is 8/t, so the curve t ↦ v(·+t) has no derivative at t = 0."
+    ]
+   ],
+   "link": {
+    "to": "DY12",
+    "type": "ET02.bind-parameters",
+    "text": "The class C∞ and a source without boundary give the smooth mapping manifold.",
+    "reverse": "The charts by small sections work for Cᵏ and Sobolev maps and for sources with boundary."
+   },
+   "why": "Path, loop and mapping manifolds of finite regularity, sources with boundary and noncompact sources had no definition. DY10, DY11 and DY12 refer to this section for them.",
+   "witness": "Charts: a map of class 𝔉 is uniformly close to a smooth f, and exp at f(x) identifies nearby points of N with small vectors, so the charts around smooth f cover 𝔉(K,N). Composition with a smooth fiber map is smooth on sections of class 𝔉 because 𝔉 ⊂ C⁰ and 𝔉(K,ℝ) is an algebra, which gives smooth transition maps. Homotopy: a tubular retraction makes 𝔉(K,N) a retract of an open subset of 𝔉(K,ℝᵐ), where dense linear inclusions induce homotopy equivalences of open sets. x/abs(x): the gradient has norm (d−1)^(1/2)/abs(x), and the integral of s^(d−1−p) over (0,1) is finite exactly if p < d. For d = 3 and p = 2 its square integrates to 8π. Smooth maps of the ball have degree 0 on every sphere, x/abs(x) has degree 1. In the product of circles every neighborhood of a point contains a whole circle factor, which is not contractible in the product. The tent function refutes the version in which reparametrizations act smoothly for every class.",
+   "source": "Palais, Foundations of Global Non-Linear Analysis (1968). Eliasson, J. Differential Geom. 1 (1967), 169–194. Kriegl and Michor, The Convenient Setting of Global Analysis (1997), Theorem 42.1. Bethuel, Acta Math. 167 (1991). Henderson, Infinite-dimensional manifolds are open subsets of Hilbert space (1969). The examples are derived."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P064": {
+   "state": "settled",
+   "how": "The Range line of DY04 covers all degree sequences and the solenoid of all primes with dual ℚ. DY23 defines the generalized solenoids of Williams."
+  },
+  "P065": {
+   "state": "settled",
+   "how": "DY24 defines subshifts, shifts of finite type, sofic shifts and one-sided shifts with their morphisms and conjugacy."
+  },
+  "P066": {
+   "state": "settled",
+   "how": "The Range lines of DY07, DY09 and DY17 define Hilbert, Fréchet and convenient manifolds with charts, maps and diffeomorphisms."
+  },
+  "P138": {
+   "state": "settled",
+   "how": "The source paragraph of the page names Hamilton (1982), part I, and Milnor (1984) for the calculus of iterated directional derivatives."
+  },
+  "P139": {
+   "state": "settled",
+   "how": "The source paragraph of the page names Stasheff (1963) and May (1972) for concatenation and Jost for the Dirichlet energy."
+  },
+  "P140": {
+   "state": "settled",
+   "how": "The references of the page name Pressley and Segal (1986) for the determinant line of DY19 and Quillen (1985) for its description by kernel and cokernel."
+  },
+  "P171": {
+   "state": "settled",
+   "how": "The Range line of DY13 defines the algebraic, the Hilbert–Schmidt and the compact model, compares them, and asks a mention to name its model."
+  }
+ },
+ "questions": {
+  "configuration-spaces": {
+   "state": "needed",
+   "how": "DY14 defines the spaces of fields and PH36 the configurations of distinct points. Both readings of tex:1048 have a definition, and the author has to say which one is meant."
+  }
+ },
+ "implications": [
+  {
+   "review": "DY24",
+   "if": "X is a shift of finite type",
+   "then": "X is sofic",
+   "on": "subshifts X over a finite alphabet",
+   "converse": "fails",
+   "witness": "The identity is a morphism. The even shift is the image of the sequences without 11 under 00 ↦ 1, 01 ↦ 0, 10 ↦ 0. It contains 10ᵐ and 0ᵐ1 for every m and never 10ᵐ1 for odd m, so no finite set of words defines it."
+  },
+  {
+   "review": "DY24",
+   "if": "X and Y are conjugate",
+   "then": "their entropies agree, and σⁿ fixes equally many points of X and of Y for every n ≥ 1",
+   "on": "subshifts over finite alphabets",
+   "converse": "fails",
+   "witness": "The edge shifts of ((3,4),(1,3)) and ((3,2),(2,3)) have eigenvalues 1 and 5, hence entropy log 5 and 5ⁿ+1 fixed points. The invariant coker(1−M) is ℤ for the first and ℤ ⊕ ℤ/2 for the second."
+  },
+  {
+   "review": "DY06",
+   "if": "T preserves μ",
+   "then": "T is nonsingular",
+   "on": "measurable maps T of a σ-finite measure space (X,μ)",
+   "converse": "fails",
+   "witness": "μ(T⁻¹A) and μ(A) vanish together if they are equal. The map x ↦ 2x on ℝ with Lebesgue measure keeps null sets and halves the measure of preimages."
+  },
+  {
+   "review": "DY09",
+   "if": "M is a smooth Banach manifold",
+   "then": "M is a Fréchet manifold with the same smooth maps",
+   "on": "Hausdorff manifolds modeled on Banach or Fréchet spaces",
+   "converse": "fails",
+   "witness": "Smooth maps between open sets of Banach spaces are the same in both calculi. C∞(S¹,ℝ) is a Fréchet space of infinite dimension in which closed bounded sets are compact, so no norm gives its topology."
+  },
+  {
+   "review": "DY17",
+   "if": "M is a Fréchet manifold",
+   "then": "its charts make M a convenient manifold with the same topology and the same smooth maps",
+   "on": "manifolds without the extra condition that smooth functions separate points",
+   "converse": "fails",
+   "witness": "On Fréchet spaces the c∞-topology is the given one, and maps that preserve smooth curves are smooth. The space 𝒟(ℝ) of test functions is convenient and not metrizable, hence no Fréchet space."
+  },
+  {
+   "review": "DY02",
+   "if": "X is compact",
+   "then": "the forward and backward sums of r diverge at every point",
+   "on": "homeomorphisms f of X with continuous roof r > 0",
+   "converse": "fails",
+   "witness": "A continuous positive r on a compact X has a positive minimum. A constant roof over ℝ has divergent sums and noncompact base. For f(x,y)=(2x,y/2) and r=x²+y² on ℝ²∖{0} the sum along the orbit of (0,1) is 4/3."
+  },
+  {
+   "review": "DY23",
+   "if": "S is a solenoid of an expanding map or the limit of a tower of coverings",
+   "then": "S is a solenoidal manifold, locally an n-disk times a Cantor set",
+   "on": "the classes of DY23 with n ≥ 1",
+   "converse": "fails",
+   "witness": "S¹ times a Cantor set has this local form. It is disconnected, so it is no limit of a tower, and its leaves are circles, while the leaves for an expanding map are copies of ℝⁿ."
+  },
+  {
+   "review": "DY04",
+   "if": "two solenoids are homeomorphic",
+   "then": "they are isomorphic as topological groups",
+   "on": "inverse limits of circles for degree sequences nⱼ ≥ 2",
+   "converse": "holds",
+   "witness": "The first Čech cohomology group of the space is the dual group, and the dual determines the compact group. An isomorphism of topological groups is a homeomorphism."
+  },
+  {
+   "review": "DY25",
+   "if": "kp > d",
+   "then": "every function of class W^(k,p) on K is continuous",
+   "on": "compact manifolds K of dimension d ≥ 1, integers k ≥ 1 and real p ≥ 1",
+   "converse": "fails",
+   "witness": "The implication is the Sobolev embedding theorem. For p = 1 and k = d the condition fails, and a function on ℝᵈ with compact support is the iterated integral of its derivative ∂₁⋯∂_d u, which is integrable, so W^(d,1) consists of continuous functions."
+  },
+  {
+   "review": "DY13",
+   "if": "W is a point of the Hilbert–Schmidt model",
+   "then": "the vectors of W with finite H₊-part form a point of the algebraic model with the same index, and they determine W",
+   "on": "k = ℂ with matched orthonormal bases",
+   "converse": "fails",
+   "witness": "The span P of the basis is dense and the image F of W in H₊ is closed of finite codimension, so P+F = H₊ and P ∩ F is dense in F. The graph of z⁻ⁿ ↦ zⁿ⁻¹ is an algebraic point and arises from no W, since its closure is the graph of an isometry."
+  }
+ ],
+ "tests": [
+  {
+   "review": "DY02",
+   "title": "A positive roof with convergent sums gives a quotient that is not Hausdorff",
+   "code": "from fractions import Fraction as F\n\ndef image(x, y, n):\n    \"sum S_n of r = x^2+y^2 along n steps of f(x,y) = (2x,y/2), and the end point\"\n    s = F(0)\n    for _ in range(n):\n        s, x, y = s + x*x + y*y, 2*x, y/2\n    return s, (x, y)\n\n# the points ((2^-n,1),0) tend to ((0,1),0), their n-th images to ((1,0),-5/3)\nfor n in range(1, 30):\n    s, end = image(F(1, 2**n), F(1), n)\n    assert end == (1, F(1, 2**n)) and s == F(5, 3)*(1 - F(1, 4**n))\n# the orbit of (0,1) has total roof 4/3, so the time 2 is never reached\nassert all(image(F(0), F(1), n)[0] == F(4, 3)*(1 - F(1, 4**n)) for n in range(40))\n# tempting: for every positive roof only finitely many images meet a bounded time interval\nassert sum(image(F(1, 2**n), F(1), n)[0] <= 2 for n in range(1, 30)) == 29\n# with a roof bounded below by 1/10 this holds\nassert [n for n in range(1, 60) if n*F(1, 10) <= 2] == list(range(1, 21))"
+  },
+  {
+   "review": "DY04",
+   "title": "Solenoids of circles are classified by the total exponents of all primes",
+   "code": "from fractions import Fraction as F\nfrom math import inf, prod\ndef exponents(first, period):\n    \"total exponent of each prime for the degrees first, then period repeated forever\"\n    out = {}\n    for n, forever in ((prod(first), False), (prod(period), True)):\n        p = 2\n        while n > 1:\n            while n % p == 0:\n                out[p] = inf if forever else out.get(p, 0) + 1\n                n //= p\n            p += 1\n    return out\ndef same(s, t):\n    a, b = exponents(*s), exponents(*t)\n    pairs = [(a.get(p, 0), b.get(p, 0)) for p in set(a) | set(b)]\n    return all(x == y or inf not in (x, y) for x, y in pairs)\n\nassert same(([], [2, 3]), ([], [6])) and same(([], [4]), ([], [2])) and same(([3], [2]), ([], [2]))\nassert not same(([], [2]), ([], [3])) and not same(([], [2]), ([], [2, 3]))\n# tempting: compare only which primes divide some degree. It separates 3,2,2,... from 2,2,2,...\nassert set(exponents([3], [2])) != set(exponents([], [2]))\n# multiplication by 3 maps the fractions a/(3*2^j) onto the fractions a/2^j\nassert {3*F(a, 3*2**5) for a in range(97)} == {F(a, 2**5) for a in range(97)}"
+  },
+  {
+   "review": "DY23",
+   "title": "Expansion alone does not make the inverse limit a disk times a Cantor set",
+   "code": "def ends(sub, steps=12):\n    \"numbers of outgoing and incoming arcs at the vertex that survive after each step\"\n    out, into, counts = set(sub), set(sub), []\n    for _ in range(steps):\n        out, into = {sub[x][0] for x in out}, {sub[x][-1] for x in into}\n        counts.append((len(out), len(into)))\n    return counts\n\ndef length(sub, k):\n    words = {x: x for x in sub}\n    for _ in range(k):\n        words = {x: ''.join(sub[c] for c in w) for x, w in words.items()}\n    return min(map(len, words.values()))\n\ns, fib = {'a': 'aab', 'b': 'ab'}, {'a': 'ab', 'b': 'a'}\nassert length(s, 10) > 80 and length(fib, 10) > 80          # both maps expand\nassert ends(s)[0] == (1, 1)                                  # s flattens at once\nassert set(ends(fib)) == {(1, 2)}                            # two arcs enter the vertex forever\nM = [[s[x].count(y) for y in 'ab'] for x in 'ab']\nassert M == [[2, 1], [1, 1]] and M[0][0]*M[1][1] - M[0][1]*M[1][0] == 1   # H^1 is Z^2, of rank two"
+  },
+  {
+   "review": "DY24",
+   "title": "Golden mean shift, even shift, and two shifts with equal periodic counts",
+   "code": "from itertools import product\nfrom math import gcd\nwords = lambda ok, n: {w for w in map(''.join, product('01', repeat=n)) if ok(w)}\ngolden = lambda w: '11' not in w\neven = lambda w: all(len(z) % 2 == 0 for z in w.split('1')[1:-1])\ncode = lambda w: ''.join('1' if w[i:i+2] == '00' else '0' for i in range(len(w) - 1))\nassert [len(words(golden, n)) for n in range(1, 6)] == [2, 3, 5, 8, 13]\nassert [len(words(even, n)) for n in range(1, 6)] == [2, 4, 7, 12, 20]\nassert all({code(w) for w in words(golden, n + 1)} == words(even, n) for n in range(1, 9))\n# tempting: a sofic shift is given by finitely many forbidden words\nfor m in (3, 5, 7, 9):\n    assert even('1' + '0'*m) and even('0'*m + '1') and not even('1' + '0'*m + '1')\nmul = lambda A, B: [[sum(a*b for a, b in zip(r, c)) for c in zip(*B)] for r in A]\nM, N = [[3, 4], [1, 3]], [[3, 2], [2, 3]]\nP, Q = M, N\nfor n in range(1, 9):\n    assert P[0][0] + P[1][1] == Q[0][0] + Q[1][1] == 5**n + 1\n    P, Q = mul(P, M), mul(Q, N)\n# tempting: equal counts for all n give conjugate shifts. The first invariant factors of 1-M and 1-N differ\nfactor = lambda A: gcd(*(abs((i == j) - A[i][j]) for i in (0, 1) for j in (0, 1)))\nassert (factor(M), factor(N)) == (1, 2)\nS, R = [[1, 0], [1, 0], [0, 1]], [[1, 0, 1], [0, 1, 1]]\nassert [[sum(c) for c in zip(*A)] for A in (mul(R, S), mul(S, R))] == [[2, 2], [2, 1, 3]]"
+  },
+  {
+   "review": "DY25",
+   "title": "Rotation of loops is not differentiable in H¹",
+   "code": "from fractions import Fraction as F\nm = 360                                                  # 2m cells of length 1/m, circle of length 2\ntent = [1 if i < m else -1 for i in range(2*m)]          # derivative of the tent function, an H^1 loop\nsmoother = [F(min(i, 2*m - i), m) for i in range(2*m)]   # derivative of an H^2 loop, up to a constant\n\ndef quotient(d, s):\n    \"squared L^2 norm of (d(x+t)-d(x))/t for t = s/m and a function d that is constant on cells\"\n    t = F(s, m)\n    return sum((d[(i + s) % (2*m)] - d[i])**2 for i in range(2*m))*F(1, m)/t**2\n\nfor s in (1, 2, 5, 12, 60):\n    assert quotient(tent, s) == 8/F(s, m)\n    assert quotient(smoother, s) <= 2\n# tempting: rotations act smoothly on H^1 loops as they do on smooth loops, so the quotients stay bounded\nassert quotient(tent, 1) == 2880"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "T42",
+    "DY07",
+    "DY09",
+    "DY17",
+    "DY25"
+   ],
+   "text": "T42 takes smooth Banach manifolds and calls every tangent space a Banach space. Many reviews in this family use Fréchet models. A Structure sentence that covers them: Manifolds and spaces of maps modeled on Hilbert, Banach, Fréchet or convenient vector spaces, with the smooth maps of the chosen calculus. The four reviews named here hold the definitions."
+  },
+  {
+   "refs": [
+    "T41",
+    "DY02",
+    "DY06",
+    "DY24"
+   ],
+   "text": "T41 takes continuous real flows. A Structure sentence that covers its reviews: Actions of a topological group or monoid, such as ℝ, ℤ or ℝ₊^×, on spaces, measure spaces or operator algebras, with equivariant maps."
+  },
+  {
+   "refs": [
+    "L24",
+    "NQ12",
+    "DY23"
+   ],
+   "text": "The Realization row of L24 mentions the inverse limit of an expanding immersion, and its Evidence names DY04 for the circle. A link to DY23 would give the conditions on the immersion and the classification. NQ12 could link to DY23 for the local form of the hull."
+  },
+  {
+   "refs": [
+    "OS09",
+    "FT05",
+    "NQ13",
+    "DY06"
+   ],
+   "text": "OS09 and FT05 use quasi-invariant measures and ergodic flows. The Range line of DY06 defines nonsingular ergodic actions, so both can link to it."
+  },
+  {
+   "refs": [
+    "FL22",
+    "DY07",
+    "DY09",
+    "DY25"
+   ],
+   "text": "In the table of FL22 the entry on Hilbert manifolds refers to ZD15 and the entry on loop and mapping manifolds to smooth maps from a closed source. The general definitions are in DY07, DY09 and DY25."
+  },
+  {
+   "refs": [
+    "SX42",
+    "DY10"
+   ],
+   "text": "SX42 lists the readings of the word fibration. The Range line of DY10 states that the endpoint map is a Hurewicz fibration for paths in any space, which is an example for its first reading."
+  },
+  {
+   "refs": [
+    "I04",
+    "DY10",
+    "DY25"
+   ],
+   "text": "The Cameron–Martin space of I04 is the space of H¹ paths from zero in ℝᵈ, the linear case of the Hilbert manifold of H¹ paths in DY10 and DY25."
+  },
+  {
+   "refs": [
+    "DY13",
+    "DY19"
+   ],
+   "text": "O21-013 stays resolved with both models. The Range line of DY13 adds the version with compact operators and the comparison. Any later sentence of the manuscript or of the register on the Sato Grassmannian should name its model."
+  }
+ ]
+}

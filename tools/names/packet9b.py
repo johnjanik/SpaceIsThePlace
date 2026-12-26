@@ -163,8 +163,12 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
     mine = sum(e.get('by') == 'ruling' and e['at'] == 'page:COVERAGE_MATRIX' for _, e in edits)
     own = sum(e.get('by') == 'ruling' for _, e in edits) - mine
     amended_new = sum(bool(n.get('amended')) for n in new)
-    notes = f' The integrator added {number(mine, "note", "notes")} to the matrix.' if mine else ''
-    notes += f' The integrator added {number(own, "change", "changes")} to other pages.' if own else ''
+    ours = [
+        f'{number(n, *w)} to {where}'
+        for n, w, where in ((mine, ('note', 'notes'), 'the matrix'), (own, ('change', 'changes'), 'other pages'))
+        if n
+    ]
+    notes = f' The integrator added {" and ".join(ours)}.' if ours else ''
     out = [
         '# R09b · Names, second round',
         '',

@@ -33,7 +33,7 @@ Hyperfinite type II₁ factor R · [T39](FAMILIES_31_45.md#t39) · [T36](FAMILIE
 | Structure | Take the weak closure of the increasing tensor powers of M₂ in the product trace representation |
 | Symmetry | The normalized normal trace τ is unique and automorphism invariant |
 | Dimension | Projection dimension τ(p) ranges over [0,1] |
-| Classification | R is diffuse, finite and hyperfinite. Type alone does not classify all II₁ factors |
+| Classification | R is diffuse, finite and hyperfinite, the weak closure of an increasing union of finite-dimensional ∗-subalgebras. Every II₁ factor with this property and separable predual is isomorphic to R (Murray and von Neumann). Type alone does not classify all II₁ factors: the von Neumann algebra of the free group on two generators is a II₁ factor that is not hyperfinite |
 | Realization | Equal trace characterizes equivalence of projections in R |
 
 **G** A projection tests a closed summand. **T** Tensoring finite factors multiplies normalized traces on elementary projections. **Cn** The projection lattice supports continuous dimension. **Sch** Finitely generated projective modules use the unnormalized matrix extension of τ.
@@ -64,6 +64,8 @@ Semifinite type II∞ amplification · [T39](FAMILIES_31_45.md#t39) · [T36](FAM
 
 Type III factors and the Connes invariant · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
 
+**Range.** In general M is any factor, and S(M) is the intersection of the spectra of Δ over all faithful normal semifinite weights as in the Range line of [OS15](OBJECTS_20_FACTORS.md#os15). M is of type III exactly if S(M) contains 0, and S(M)={1} otherwise. For σ-finite M of type III the faithful normal states give the same set. For σ-finite factors of type I∞ and II∞ states alone give {0,1}, the value of III₀, so test the type first. A second invariant T(M) is the set of real t for which σₜ is an inner automorphism. It is a subgroup of ℝ and does not depend on the weight. It is ℝ for semifinite M, (2π/log λ)ℤ for type IIIλ with 0 < λ < 1 and {0} for type III₁. It consists of the t for which exp(−ist) is an eigenvalue of the flow of weights θₛ. If M is of type III₀ and its predual is separable, T(M) is a proper subgroup of ℝ. It can be {0}, so T(M)={0} does not single out III₁. The table takes σ-finite factors of type III.
+
 | Principle | Model under review |
 |---|---|
 | Structure | For a σ-finite type III factor every nonzero projection is infinite. There is no faithful normal semifinite trace |
@@ -81,6 +83,8 @@ Type III factors and the Connes invariant · [T36](FAMILIES_31_45.md#t36) · [T4
 **von Neumann algebras and factors** · O20-004 · MSC2020 46L10 46L40
 
 Tomita–Takesaki modular automorphisms · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
+
+**Range.** In general φ is a faithful normal semifinite weight on M: a map from the positive elements to [0,∞], additive and homogeneous for scalars ≥ 0, that respects suprema of bounded increasing nets, is 0 only at 0 and for which 𝔫={x: φ(x*x) < ∞} is σ-weakly dense. Every M has one. A faithful normal state exists exactly if M is σ-finite. M acts on the completion of 𝔫 in the norm φ(x*x)^(1/2), closing x ↦ x* on 𝔫 ∩ 𝔫* gives JΔ^(1/2), and σₜ(x)=Δ^(it)xΔ^(−it) is a flow on M. It is the only flow with φ∘σₜ=φ and the KMS condition: for x and y in 𝔫 ∩ 𝔫* some bounded continuous function F on 0 ≤ Im z ≤ 1, analytic inside, has F(t)=φ(σₜ(x)y) and F(t+i)=φ(yσₜ(x)). On B(H) the weights are Tr(h·) with h positive, self-adjoint and injective, and σₜ is conjugation by h^(it). The flow is trivial exactly if φ is a trace. Some σ-weakly continuous unitary group in M implements it exactly if M is semifinite. The cocycles of the table compare weights too. The table takes states, where 𝔫=M and Ω is the class of 1.
 
 | Principle | Model under review |
 |---|---|
@@ -100,6 +104,8 @@ Tomita–Takesaki modular automorphisms · [T36](FAMILIES_31_45.md#t36) · [T41]
 
 Continuous core and Takesaki duality · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41) · [T39](FAMILIES_31_45.md#t39)
 
+**Range.** In general M is any von Neumann algebra and φ a faithful normal semifinite weight, see the Range line of [OS15](OBJECTS_20_FACTORS.md#os15). The core is the crossed product of M by the flow of φ in the sense of [OS24](OBJECTS_20_FACTORS.md#os24) for G=ℝ, and it is semifinite for every M. Connes’ cocycle for two weights gives an isomorphism of their cores that respects the dual actions. For semifinite M the core is M ⊗ L∞(ℝ), as the Check shows for a finite factor. The table takes a state.
+
 | Principle | Model under review |
 |---|---|
 | Structure | For σ-finite M and faithful normal state φ form the von Neumann crossed product by its modular ℝ-action |
@@ -118,6 +124,8 @@ Continuous core and Takesaki duality · [T36](FAMILIES_31_45.md#t36) · [T41](FA
 
 Countable measured transformation groupoid · [T11](FAMILIES_01_15.md#t11) · [T32](FAMILIES_31_45.md#t32) · [T36](FAMILIES_31_45.md#t36)
 
+**Range.** In general a measured groupoid is a groupoid whose units and arrows form standard Borel spaces, with a Haar system on the arrows and a quasi-invariant measure on the units, taken up to null sets. [OS22](OBJECTS_20_FACTORS.md#os22) defines it with its maps, its modular homomorphism Δ and its von Neumann algebra W*(G). The model here is the action groupoid of a free action of a countable group that preserves a probability measure, so Δ=1 and the integral of the identity coefficient is a trace. Both properties can fail. If the action preserves only the null sets, Δ need not be 1, and the algebra can be of type III, as in the Check of [OS22](OBJECTS_20_FACTORS.md#os22). If the action is not free, the relation of lying in one orbit forgets the stabilizers. For ℤ/2 acting trivially on one point the groupoid has the algebra ℂ², and the relation has ℂ. The table takes one free ergodic action of ℤ.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Take ℤ acting on the probability circle by irrational rotation. Arrows (n,x) go from x to the nth rotate of x |
@@ -130,4 +138,60 @@ Countable measured transformation groupoid · [T11](FAMILIES_01_15.md#t11) · [T
 
 **Check.** An arc of normalized length 1/3 gives a projection of trace 1/3. The connected circle admits no corresponding continuous characteristic function.
 
-**References.** Murray and von Neumann, *On Rings of Operators*, Connes, *Une classification des facteurs de type III*, Takesaki, *Theory of Operator Algebras* II, and Connes, *Classification of injective factors*. See also Witten, [Gravity and the Crossed Product](https://arxiv.org/abs/2112.12828), for a physical application with additional hypotheses. A factor type alone diagnoses no horizon.
+**References.** Murray and von Neumann, *On Rings of Operators*, part IV (1943) for the uniqueness of the hyperfinite II₁ factor and for II₁ factors that are not isomorphic to it, Connes, *Une classification des facteurs de type III* (1973), for S(M) and T(M), Takesaki, *Theory of Operator Algebras* II, for weights and crossed products, Connes and Takesaki, *The flow of weights on factors of type III* (1977), Krieger, *On ergodic flows and the isomorphism of factors* (1976), and Connes, *Classification of injective factors*. See also Witten, [Gravity and the Crossed Product](https://arxiv.org/abs/2112.12828), for a physical application with additional hypotheses. A factor type alone diagnoses no horizon.
+
+## OS22
+
+**measured groupoids** · O20-009 · MSC2020 37A20 22A22 46L10
+
+Measured groupoids with a Haar system and their modular homomorphism · [T32](FAMILIES_31_45.md#t32) · [T11](FAMILIES_01_15.md#t11) · [T36](FAMILIES_31_45.md#t36)
+
+| Principle | Model under review |
+|---|---|
+| Structure | A groupoid G whose sets of arrows and of units X are standard Borel spaces and whose source s, range r, product and inverse are Borel maps, with a Haar system λ and a σ-finite measure μ on X that is quasi-invariant, both defined below. An arrow γ goes from s(γ) to r(γ), and γη is defined if s(γ)=r(η) |
+| Symmetry | The modular homomorphism Δ=dν/dν⁻¹ has positive real values and Δ(γη)=Δ(γ)Δ(η), after a null set of units is removed. Replacing μ by bμ with a Borel function b>0 multiplies Δ(γ) by b(r(γ))/b(s(γ)) |
+| Dimension | The fibers of r can be countable, with counting measure, or continuous. X is seen up to null sets only, so it has no dimension |
+| Classification | Two measured groupoids are the same if they become isomorphic after null sets of units are removed, by a Borel map that preserves null sets in both directions. Similarity, defined below, is coarser. A groupoid with one orbit is similar to the stabilizer of any unit |
+| Realization | For a second countable locally compact group Γ acting on X the arrows (g,x) go from x to gx. Left Haar measure of Γ on each fiber of r gives λ, and Δ(g,x)=δ(g)·d(μ∘g)/dμ (x) with (μ∘g)(B)=μ(gB) and δ the modular function of Γ, d(g⁻¹)=δ(g)⁻¹dg |
+
+**G** A Borel homomorphism from G to a group is a cocycle on G with values in this group. Δ is one with values in the positive reals. **T** Measurable fields of Hilbert spaces over X with unitary maps from the fiber at s(γ) to the fiber at r(γ), compatible with products, have tensor products fiber by fiber. **Cn** W*(G) contains L∞(X). If the fibers of r are countable, restriction to the units is a faithful normal conditional expectation onto L∞(X). **Sch** The class of Δ modulo the functions b(r(γ))/b(s(γ)) lies in the first cohomology of G with values in the positive reals. It is trivial exactly if a σ-finite invariant measure with the null sets of μ exists.
+
+**Haar system and quasi-invariant measure.** A Haar system is a family of measures λˣ on the fibers r⁻¹(x) such that ∫f dλˣ is a Borel function of x for every Borel f ≥ 0, some Borel f > 0 has all these integrals equal to 1, and η ↦ γη carries λˣ to λʸ for every arrow γ from x to y. Put ν=∫λˣ dμ(x), a measure on the arrows, and let ν⁻¹ be its image under inversion. Then μ is quasi-invariant if ν and ν⁻¹ have the same null sets, and invariant if ν=ν⁻¹. For countable fibers with counting measure μ is quasi-invariant exactly if s(E) and r(E) are null together, for every Borel set E of arrows. Mackey and Ramsay start instead from a class of measures on the arrows that is invariant under inversion and whose parts on the fibers of r are permuted, up to null sets, by multiplication from the left with almost every arrow. After a null set of units is removed, it contains such a ν, and λ is unique up to a factor that depends only on s(γ) (Hahn). Both definitions describe the same objects.
+
+**Maps.** A homomorphism G → H is a Borel map that respects products, defined after a null set of units of G is removed, such that every null union of orbits of H has a null preimage. Two homomorphisms p and q from G to H are similar if q(γ)=c(r(γ))p(γ)c(s(γ))⁻¹ for almost every γ, where the Borel map c assigns to a unit x an arrow from p(x) to q(x). Similarity classes can be composed, and G and H are similar if there are homomorphisms in both directions whose two composites are similar to the identity maps. The condition on null sets concerns only unions of orbits, so in a groupoid with one orbit the inclusion of the stabilizer of a unit x is a homomorphism also if {x} is a null set. Mackey’s virtual groups are the ergodic measured groupoids up to similarity.
+
+**Von Neumann algebra.** Let f be a Borel function on G for which ∫abs(f(γ))dλˣ(γ) and ∫abs(f(γ⁻¹))dλˣ(γ) are bounded in x. It acts on L²(G,ν⁻¹) by (f∗ξ)(γ)=∫f(η)ξ(η⁻¹γ)dλʸ(η) with y=r(γ), and W*(G) is the von Neumann algebra generated by these operators. For a group action it is the crossed product L∞(X,μ) ⋊ Γ of [OS24](OBJECTS_20_FACTORS.md#os24). With f*(γ) the conjugate of f(γ⁻¹), the values φ(f*∗f)=∫abs(f)² dν⁻¹ determine a faithful normal semifinite weight φ, whose modular flow multiplies f by Δ^(it).
+
+**Type.** Let the fibers of r be countable, with counting measure. Then W*(G) is semifinite exactly if some σ-finite measure with the null sets of μ is invariant. If almost all stabilizers are trivial, W*(G) is a factor exactly if G is ergodic, which means that every Borel set of units that is a union of orbits is null or has null complement. For continuous fibers the first statement fails: the group of maps z ↦ az+b of ℝ with a>0 is a groupoid with one unit and Δ ≠ 1, and its von Neumann algebra is semifinite, of type I.
+
+**Evidence.** Mackey, *Ergodic theory and virtual groups* (1966), and Ramsay, *Virtual groups and group actions* (1971), for measure classes. Hahn, *Haar measure for measure groupoids* and *The regular representations of measure groupoids* (1978), for Haar systems, Δ and the von Neumann algebra. Feldman and Moore, *Ergodic equivalence relations, cohomology, and von Neumann algebras* I and II (1977), for countable fibers. Anantharaman-Delaroche and Renault, *Amenable Groupoids* (2000), is a later account.
+
+**Check.** Let X be the set of sequences of 0 and 1 with the product measure μ that gives the digit 0 weight 2/3 and the digit 1 weight 1/3 in every place. Arrows are the pairs of sequences that differ in finitely many places. An arrow that changes one 0 to 1 has Δ=(1/3)/(2/3)=1/2. A σ-finite invariant measure with the null sets of μ would give a Borel function b>0 with Δ(γ)=b(r(γ))/b(s(γ)), so b is halved by such an arrow. Some set E={2ᵏ ≤ b < 2ᵏ⁺¹} has positive measure, and for every ε>0 it fills some cylinder set C up to a share ε. Let C₀ and C₁ be the parts of C where the next digit is 0 and 1, with shares 2/3 and 1/3 of C. Changing this digit from 0 to 1 takes C₀ to C₁, keeps relative sizes and moves the points of E out of E. But E fills at least 1−3ε/2 of C₀ and 1−3ε of C₁, which is impossible for ε below 2/9, since the sum would have to be at most 1. So there is no such measure. W*(G) is the Powers factor of type IIIλ with λ=1/2. With weights 1/2 and 1/2 the measure is invariant, and W*(G) is the hyperfinite II₁ factor of [OS12](OBJECTS_20_FACTORS.md#os12).
+
+## OS24
+
+**von Neumann algebras and factors** · O20-004 · MSC2020 46L55 46L10 22D25
+
+Crossed products by locally compact groups, with their duality · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41)
+
+| Principle | Model under review |
+|---|---|
+| Structure | G is a locally compact Hausdorff group with left Haar measure ds and modular function δ, d(s⁻¹)=δ(s)⁻¹ds. It acts by automorphisms αₛ on a C∗-algebra A, with s ↦ αₛ(a) norm continuous, or on a von Neumann algebra M, with s ↦ αₛ(x) σ-weakly continuous. This gives the full and the reduced crossed product A ⋊ G and A ⋊ᵣ G, which are C∗-algebras, and the von Neumann algebra M ⋊ G, all defined below |
+| Symmetry | If G is abelian, a character χ acts on each of them by multiplying f(s) by the conjugate of χ(s). This is the dual action of the dual group Ĝ. For other G a coaction of G takes its place |
+| Dimension | If A has a unit and G is discrete, the crossed product contains A and has a unit. For G=ℝ acting on ℂ it is C₀(ℝ), without unit |
+| Classification | Let the unitaries wₛ in the multiplier algebra of A, or in M, depend continuously on s for the strict or the σ-weak topology and satisfy wₛₜ=wₛαₛ(wₜ). Then α and s ↦ Ad(wₛ)αₛ have isomorphic crossed products, and the isomorphism respects the dual actions |
+| Realization | The trivial action on ℂ gives C∗(G), its reduced quotient and the group von Neumann algebra L(G). For a locally compact Hausdorff G-space X the action (αₛf)(x)=f(s⁻¹x) on C₀(X) gives the C∗-algebras of the action groupoid of [ST03](OBJECTS_15_GROUPOIDS.md#st03). The flow of a weight gives the core of [OS16](OBJECTS_20_FACTORS.md#os16) |
+
+**G** A ⋊ G represents covariant pairs, so an equivariant ∗-homomorphism A → B induces a ∗-homomorphism A ⋊ G → B ⋊ G. **T** A covariant pair (π,u) and a unitary representation v of G give the covariant pair (π ⊗ 1, u ⊗ v). **Cn** If G is unimodular, a G-invariant faithful normal semifinite trace on M gives one on M ⋊ G. The core of a type III algebra has a trace although M has none, and the dual action scales it. **Sch** If G acts freely and properly on X, C₀(X) ⋊ G is strongly Morita equivalent to C₀(X/G) in the sense of [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18). This is descent along X → X/G.
+
+**Definition.** Continuous functions f, g: G → A with compact support multiply by (f∗g)(s)=∫f(r)αᵣ(g(r⁻¹s))dr, and f*(s)=δ(s)⁻¹αₛ(f(s⁻¹))*. A covariant pair on a Hilbert space consists of a nondegenerate representation π of A and a strongly continuous unitary representation u of G with uₛπ(a)uₛ*=π(αₛ(a)). It represents f by ∫π(f(s))uₛds. The norm of A ⋊ G is the supremum over all covariant pairs, and covariant pairs correspond to the nondegenerate representations of A ⋊ G. The norm of A ⋊ᵣ G uses only the regular pair of a faithful nondegenerate representation π of A on H. It acts on L²(G,H) by (π̃(a)ξ)(s)=π(αₛ⁻¹(a))ξ(s) and (λₜξ)(s)=ξ(t⁻¹s). M ⋊ G is the von Neumann algebra generated by the same operators for a faithful normal representation of M. The results do not depend on the choice of the faithful representation.
+
+**Full and reduced.** The identity on functions extends to a surjection A ⋊ G → A ⋊ᵣ G. It is an isomorphism if G is amenable, for example abelian or compact. The converse fails: for every G the action on C₀(G) by translation gives the compact operators on L²(G) in both cases. For the free group on a and b acting trivially on ℂ the sum a+a⁻¹+b+b⁻¹ has norm 4 in the full and 2√3 in the reduced algebra.
+
+**Duality.** Let G be abelian. Crossing again by the dual action gives (A ⋊ G) ⋊ Ĝ ≅ A ⊗ K(L²(G)), with K the compact operators (Takai), and (M ⋊ G) ⋊ Ĝ ≅ M ⊗ B(L²(G)) with the spatial tensor product (Takesaki). The elements of M ⋊ G that the dual action fixes form the copy π̃(M) of M.
+
+**Evidence.** Williams, *Crossed Products of C∗-Algebras* (2007). Takesaki, *Duality for crossed products and the structure of von Neumann algebras of type III* (1973), and *Theory of Operator Algebras* II, chapter X. Takai, *On a duality for crossed products of C∗-algebras* (1975). Raeburn, *On crossed products and Takai duality* (1988). Kesten, *Symmetric random walks on groups* (1959), for the norm 2√3.
+
+**Loss.** The algebra alone forgets the group. ℤ/4 and ℤ/2 × ℤ/2 acting trivially on ℂ both give ℂ⁴. The dual action keeps more: its fixed elements in M ⋊ G are M, and crossing with it returns A up to the factor K(L²(G)).
+
+**Check.** Let ℤ/2 exchange the two points of A=ℂ², with minimal projections e₁ and e₂ and the unitary u of order two. Then e₁, e₂, e₁u, e₂u are matrix units, so A ⋊ ℤ/2 ≅ M₂(ℂ). The dual action changes the sign of u and is conjugation by e₁−e₂. Since it is inner, crossing again gives M₂(ℂ) ⊗ ℂ[ℤ/2] ≅ M₂(ℂ) ⊕ M₂(ℂ), which is A ⊗ M₂(ℂ) as the duality theorem says. Its dimension is 8 and its center has dimension 2. A itself has dimension 2, so the factor K(L²(G)) in the duality theorem cannot be dropped.

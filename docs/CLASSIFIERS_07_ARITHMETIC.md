@@ -56,6 +56,8 @@ Modularity of elliptic curves over ℚ · [T27](FAMILIES_16_30.md#t27) · [T26](
 
 Split reductive G over the function field of a smooth projective geometrically connected curve over 𝔽q · [T27](FAMILIES_16_30.md#t27) · [T32](FAMILIES_31_45.md#t32) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general let 𝒜 be the space of cuspidal functions of the table over ℚ̄_ℓ, Ĝ the dual group and Γ the absolute Galois group of the function field. Take a finite set I, a regular function f on Ĝ^I that is invariant under left and right translation by the diagonal, and γᵢ ∈ Γ for i ∈ I. Write f(g) = ⟨ξ,gx⟩ with a representation W of Ĝ^I and vectors x in W and ξ in its dual that are fixed by the diagonal. The excursion operator of these data creates legs by x, which leads from 𝒜 to the cohomology of shtukas with legs indexed by I and bound W, lets (γᵢ) act there through partial Frobenius maps, and annihilates the legs by ξ. It depends only on I, f and (γᵢ), and all these operators commute. On a joint generalized eigenspace there is a continuous semisimple σ: Γ → Ĝ(ℚ̄_ℓ), unique up to conjugation, such that the eigenvalues are f((σ(γᵢ))ᵢ). For I = {1,2}, f(g₁,g₂) = tr_V(g₁g₂⁻¹) and (Frob_v,1) at an unramified place v this is the Hecke operator of V at v. So σ is assigned one way, from functions to parameters. The table keeps split G.
+
 | Principle | Langlands incarnation |
 |---|---|
 | Structure | Use cuspidal automorphic functions with fixed level and the central quotient in Vincent Lafforgue’s setting |
@@ -80,7 +82,7 @@ Classical local Langlands for GLₙ over a non-Archimedean local field F · [T27
 
 | Principle | Langlands incarnation |
 |---|---|
-| Structure | F is complete for a discrete valuation with finite residue field, hence a finite extension of ℚₚ or a field 𝔽_q((z)). Its inertia group is the part of the absolute Galois group that acts trivially on the residue field of a separable closure, its Weil group W_F the preimage of the integral powers of Frobenius, with the topology in which inertia is open. Use irreducible smooth complex representations, in which every vector has an open stabilizer, and n-dimensional Frobenius-semisimple Weil–Deligne parameters |
+| Structure | F is complete for a discrete valuation with finite residue field, hence a finite extension of ℚₚ or a field 𝔽_q((z)). Its inertia group is the part of the absolute Galois group that acts trivially on the residue field of a separable closure, its Weil group W_F the preimage of the integral powers of Frobenius, with the topology in which inertia is open. Use irreducible smooth complex representations, in which every vector has an open stabilizer, as in (d) of [W11](OBJECTS_11_DUALITY.md#w11), and n-dimensional Frobenius-semisimple Weil–Deligne parameters |
 | Symmetry | Take parameter isomorphism under simultaneous change of basis |
 | Dimension | n is the dimension of the parameter representation |
 | Classification | A Weil–Deligne representation is a finite-dimensional smooth representation r of W_F with a nilpotent N such that r(w)Nr(w)⁻¹ = ‖w‖N. Retain both. Frobenius-semisimple means that r is semisimple |

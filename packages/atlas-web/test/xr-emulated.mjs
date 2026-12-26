@@ -273,8 +273,25 @@ const quad = await page.evaluate(async () => {
   out.back = [ATLAS_APP.state().sel, ATLAS_APP.state().compare, ATLAS_APP.view()];
   return out;
 });
-ok(/light red line/.test(quad.hint) && quad.opened.join() === 'scaffold,tether,true' && quad.stepped.join() === 'universal,ok' && /E04, curves with an origin give U/.test(quad.panel), 'the light line opens the square, and the right stick builds its first step', JSON.stringify(quad));
-ok(quad.broken.join() === 'doubling,commutes' && /The step Comparison fails/.test(quad.brokenPanel) && quad.route.join() === 'route,square,5' && quad.back.join() === 'E04,,scaffold', 'trigger breaks a step, the route is picked by chip, and B returns to E04', JSON.stringify(quad));
+ok(/light red line/.test(quad.hint) && quad.opened.join() === 'scaffold,tether,true' && quad.stepped.join() === 'universal,ok' && /This step needs E04 and curves with an origin\. It gives U\./.test(quad.panel), 'the light line opens the square, and the right stick builds its first step', JSON.stringify(quad));
+ok(quad.broken.join() === 'doubling,commutes' && /So the step Comparison fails\./.test(quad.brokenPanel) && quad.route.join() === 'route,square,5' && quad.back.join() === 'E04,,scaffold', 'trigger breaks a step, the route is picked by chip, and B returns to E04', JSON.stringify(quad));
+
+// two laps through all fifteen steps by the stick: the pictures it leaves are given back
+const laps = await page.evaluate(async () => {
+  const ctl = window.XRTEST.device.controllers.right;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  ATLAS_APP.compare('classifier');
+  await wait(1900);
+  const out = [];
+  for (let lap = 0; lap < 2; lap++) {
+    for (let i = 0; i < 15; i++) { ctl.updateAxes('thumbstick', 1, 0); await wait(80); ctl.updateAxes('thumbstick', 0, 0); await wait(80); }
+    await wait(1200);
+    const { geometries, textures } = ATLAS_APP.renderInfo();
+    out.push([ATLAS_APP.state().observe, geometries, textures]);
+  }
+  return out;
+});
+ok(laps[0][0] === 'tether' && laps[0].join() === laps[1].join(), 'two laps by the right stick leave no geometry or texture behind', JSON.stringify(laps));
 
 // exit and recover
 await page.evaluate(() => ATLAS_APP.exitXR());

@@ -1,0 +1,42 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "OS08 tests what a list of eigenvalues forgets.",
+   "new": "OS08 tests what a list of eigenvalues forgets. OS22 defines measured groupoids, OS23 cyclic cohomology and OS24 crossed products by locally compact groups.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and OS22 to OS24 were missing.",
+   "witness": "An action that preserves only the null sets satisfies OS22 and not the table of OS09. The core of OS16 is a crossed product by ℝ, which OS24 covers.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "PR16–PR17 distinguish a geometric point from a coefficient object and a categorical test.",
+   "new": "PR16–PR17 distinguish a geometric point from a coefficient object and a categorical test. PR18 defines Hilbert C∗-modules with strong Morita equivalence, and PR19 five readings of the name noncommutative space.",
+   "kind": "reference",
+   "why": "The paragraph named eleven rows with one review each, and PR18 and PR19 were missing.",
+   "witness": "M₂(ℂ) and ℂ are the same in one reading of PR19 and different in another, so the test has to name its reading.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "questions",
+  "id": "noncommutative-space",
+  "set": {
+   "state": "needed",
+   "how": "PR19 defines five readings, each with a letter. The entry stays ambiguous until the author confirms that no framework is fixed."
+  }
+ },
+ {
+  "in": "questions",
+  "id": "src-osarith",
+  "set": {
+   "state": "needed",
+   "how": "Search results agree with the authors, titles and numbers. No page could be opened from here, so one look by a person remains."
+  }
+ }
+]

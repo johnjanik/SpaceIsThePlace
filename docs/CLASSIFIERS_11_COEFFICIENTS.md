@@ -18,6 +18,8 @@ The first MSC2020 code is primary. G tracks families, T tensor reconstruction, C
 
 Rational quadratic Artin category · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general the motivic Galois group of a Tannakian category of motives with a fiber functor ω is the affine group scheme of tensor automorphisms of ω. [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) gives the definition, says how the group depends on ω and what remains if no neutral fiber functor exists. For one motive M it is an algebraic subgroup of GL(ω(M)), and for a whole category it is the limit of these groups. The group C₂ of this section is the same for every fiber functor over ℚ, because it is commutative. The functors need not be isomorphic: Betti and de Rham cohomology of Spec ℚ(i) both give C₂, and their tensor isomorphisms form the torsor Spec ℚ(i), which has no rational point. The table takes the forgetful functor on Rep_ℚ(C₂).
+
 | Principle | Absolute candidate review |
 |---|---|
 | Structure | Use Repℚ(C₂) with its forgetful fiber functor ω |
@@ -62,6 +64,8 @@ Naturality of prime return · [T44](FAMILIES_31_45.md#t44) · [T41](FAMILIES_31_
 
 Ramification and the real place · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIES_31_45.md#t44)
 
+**Range.** In general a pure motive over a number field has at each infinite place the Hodge decomposition H = ⊕ H^(p,q) of its complexified Betti realization. At a real place H has the involution F_∞, which exchanges H^(p,q) and H^(q,p). Put Γ_ℂ(s) = 2(2π)^(−s)Γ(s) = Γℝ(s)Γℝ(s+1) and h^(p,q) = dim H^(p,q). At a complex place the factor is the product of Γ_ℂ(s−min(p,q))^(h^(p,q)) over all p, q. At a real place it is the product of Γ_ℂ(s−p)^(h^(p,q)) over p < q and of Γℝ(s−p)^a Γℝ(s−p+1)^b over all p, where a and b are the dimensions of the parts of H^(p,p) on which F_∞ is (−1)^p and −(−1)^p. A Tate twist by n replaces s by s+n. The same factor belongs to the representation of the Weil group in [SC11](CLASSIFIERS_10_AUTOMORPHIC.md#sc11) with z acting on H^(p,q) by z^(−p)z̄^(−q) and j by i^(p+q)F_∞. It does not determine the weight: over ℚ both Spec ℚ(i) and h¹(E) have Γ_ℂ(s). With coefficients in a number field L there is one factor for each embedding of L into ℂ. For a mixed motive the product over its weight pieces is only one of the conventions. The table takes p = q = 0.
+
 | Principle | Absolute candidate review |
 |---|---|
 | Structure | Keep the full local representation before applying inertia invariants |
@@ -83,6 +87,8 @@ Ramification and the real place · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIE
 **$\mathcal L$ — Integral lattices, norms and degrees** · Q11-005 · MSC2020 11R33 11C20 14G40
 
 Integral splitting defect of the Artin permutation lattice · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIES_31_45.md#t44) · [T39](FAMILIES_31_45.md#t39)
+
+**Range.** In general an integral structure on a motive over a number field with coefficients in a number field E is a lattice T over the integers 𝒪 of E in its Betti realization such that all completions of T are stable under the Galois group in the étale realizations. [SX61](SUPPLEMENTAL_07_LATTICES.md#sx61) gives the definition with de Rham and crystalline lattices, comparison maps and the rule for when two structures are the same. Norms and degrees need a Hermitian metric in addition. [U23](OBJECTS_12_MODELS.md#u23) defines the degree in every rank and for every number field. With orthonormal e₁ and e₂ the lattice Λ has degree 0, and the sublattice spanned by v₊ and v₋ has degree −log 2. In the theory of quadratic forms an integral lattice is one with an integer-valued form, as in [FL17](CLASSIFIERS_04_EXCEPTIONAL.md#fl17), which is another use of the word. The table takes the permutation lattice of ℚ(i).
 
 | Principle | Absolute candidate review |
 |---|---|

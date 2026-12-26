@@ -12,6 +12,8 @@ Fix ℚ. Use K = ∏ₗ ℤₗ× embedded at finite places with real component o
 
 Connes–Consani arithmetic site · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILIES_31_45.md#t33) · [T27](FAMILIES_16_30.md#t27)
 
+**Range.** In general an arithmetic site is the topos of presheaves on the monoid ℕ^× of positive integers under multiplication, together with an idempotent semiring R on which ℕ^× acts by endomorphisms. [U07](OBJECTS_12_QUOTIENTS.md#u07) gives the definition with the rule for when two of them are the same. It includes the first note of Connes and Consani, where R is ℕ ∪ {∞} with min and addition, and names the analogs over imaginary quadratic fields. The topos, its points and the Classification row are the same for every R. The semiring decides the stalks and the points over an extension, so the Realization row is a statement about ℤ_max and has to be proved again for another R. The Symmetry row and the Check describe the action on ℤ_max. The table takes R = ℤ_max.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Presheaf topos of the one-object category of positive integers under multiplication, with structure semiring ℤ_max acted on by integral Frobenius maps |
@@ -96,4 +98,4 @@ Riemann sector and the lift of a prime orbit · [T27](FAMILIES_16_30.md#t27) · 
 
 **Check.** After positive time log p, rational rescaling by 1/p restores the real coordinate. The lift then has units 1/p away from p. Reversing travel inverts these units. Distinguish this representative from a chosen arithmetic Frobenius convention. The quadratic example in MA24 cannot detect inversion.
 
-**Sources.** Connes and Consani, [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580), [The Scaling Site](https://arxiv.org/abs/1507.05818), and [Knots, Primes and the adèle class space](https://arxiv.org/abs/2401.08401), Theorem 1.1. The extra finite-unit quotient and the direction of transport matter for the comparison.
+**Sources.** Connes and Consani, [Geometry of the arithmetic site](https://arxiv.org/abs/1502.05580), [The Scaling Site](https://arxiv.org/abs/1507.05818), and [Knots, Primes and the adèle class space](https://arxiv.org/abs/2401.08401), Theorem 1.1. The extra finite-unit quotient and the direction of transport matter for the comparison. For the adèle class space of MA09 with its crossed product see Connes, [Trace formula in noncommutative geometry and the zeros of the Riemann zeta function](https://arxiv.org/abs/math/9811068) (1999). For the idèle class group of MA15 and class field theory see Neukirch, *Algebraic Number Theory*, chapter VI.

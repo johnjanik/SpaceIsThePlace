@@ -36,6 +36,8 @@ Integral Hecke correspondence and a bounded Baxter family · [T17](FAMILIES_16_3
 
 Quantum Hitchin Hamiltonians and real opers · [T17](FAMILIES_16_30.md#t17) · [T18](FAMILIES_16_30.md#t18) · [T38](FAMILIES_31_45.md#t38)
 
+**Range.** In general let X be a smooth projective connected curve over ℂ, K its canonical bundle and D a finite set of marked points. A tame parabolic Higgs bundle is a vector bundle E on X with a filtration of the fiber at each point of D, with weights in [0,1), and a section Φ of End(E) ⊗ K(D) whose residues preserve the filtrations. The parabolic degree is deg E plus all weights with multiplicity, and stability compares its quotient by the rank on Φ-invariant subbundles. Simpson’s correspondence relates the polystable ones of parabolic degree zero to the local systems on X∖D with weighted filtrations at D that are polystable of degree zero. For trivial filtrations this means semisimple. In the wild case there are poles of higher order with fixed irregular parts, and Stokes data join the monodromy (Biquard and Boalch). For D empty this is [MD06](OBJECTS_17_GAUGE.md#md06). On ℙ¹ with n ≥ 4 marked points, rank two and fixed nonscalar residue classes the moduli space has complex dimension 2(n−3), and the n−3 free coefficients of tr Φ² are the classical Hamiltonians, which the table quantizes.
+
 | Principle | Spectral comparison |
 |---|---|
 | Structure | Use unbounded differential Hamiltonians Hᵣ in the paper’s common eigenproblem |

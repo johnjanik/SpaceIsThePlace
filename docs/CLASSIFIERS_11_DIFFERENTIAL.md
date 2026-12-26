@@ -21,6 +21,8 @@ The first MSC2020 code is primary. G tracks families, T tensor reconstruction, C
 
 Relative derivations and obstruction theory · [T34](FAMILIES_31_45.md#t34) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general a cotangent theory on a category C of local models needs for A in C modules M with split square-zero extensions A ⊕ M → A. For commutative rings these are the A-modules, which are the abelian group objects over A, and one passes to simplicial objects. For a presentable ∞-category C Lurie takes spectrum objects over A, for E∞-rings the A-module spectra. An R-derivation of A into M is a section of A ⊕ M → A under R, and the cotangent complex L_{A/R} is the module with Map(L_{A/R},M) ≃ Der_R(A,M) for all M, unique and natural in R → A. The first choice gives Illusie’s complex, where H₀ is Ω_{A/R} and maps L_{A/R} → M[1] classify square-zero extensions of A by M over R. The second agrees with it if ℚ ⊂ A and differs for ℤ → ℤ[x]. A functor 𝒳 on C has a cotangent complex L_𝒳 if a module on 𝒳 corepresents, at each point of 𝒳 in A, its lifts to A ⊕ M. It depends on C: L_ℤ = 0 in commutative rings, and L_{ℤ/𝕊} ≠ 0 over the sphere spectrum 𝕊. So C, its modules and 𝒳 determine L_𝒳, whose existence is open with the base. The table states requirements. Its Check uses the first choice.
+
 | Principle | Absolute candidate review |
 |---|---|
 | Structure | Specify a base R, an algebra object A, its module category and square-zero extensions |
@@ -83,7 +85,7 @@ Common refinement and the four project criteria · [T44](FAMILIES_31_45.md#t44) 
 
 ### Sources and related records
 
-[Stacks Project, cotangent complex of a local complete intersection](https://stacks.math.columbia.edu/tag/08SH) · [MA25](OBJECTS_22_ABSOLUTE.md#ma25) · [AC05–AC09](CLASSIFIERS_11_COEFFICIENTS.md) · *Three Shadows*, Problem 7.2 and Conjecture 8.1.
+[Stacks Project, cotangent complex of a local complete intersection](https://stacks.math.columbia.edu/tag/08SH) · [MA25](OBJECTS_22_ABSOLUTE.md#ma25) · [AC05–AC09](CLASSIFIERS_11_COEFFICIENTS.md) · *Three Shadows*, Problem 7.2 and Conjecture 8.1 · Beck, *Triples, algebras and cohomology* (1967) · Quillen, *On the (co-)homology of commutative rings* (1970) · Illusie, *Complexe cotangent et déformations* I (1971) · Schwede, *Spectra in model categories and applications to the algebraic cotangent complex* (1997) · Lurie, *Higher Algebra* (2017), sections 7.3 and 7.4.
 
 ### Review against the project criteria
 

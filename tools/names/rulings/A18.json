@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "For DY15 and DY21 specify the diagram, its arrows and the category of realization before assigning dimension.",
+   "new": "For DY15 and DY21 specify the diagram, its arrows and the category of realization before assigning dimension. DY23 defines solenoids of expanding maps and of towers of coverings, DY24 subshifts, and DY25 manifolds of maps of finite and of infinite regularity.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and DY23 to DY25 were missing.",
+   "witness": "The sequences in 0 and 1 without two adjacent ones satisfy DY24 and not the table of DY05.",
+   "source": "Derivation"
+  }
+ }
+]

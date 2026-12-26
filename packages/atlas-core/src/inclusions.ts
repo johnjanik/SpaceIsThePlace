@@ -275,7 +275,7 @@ export function inclusions(data: AtlasData, id: string, stopId: string, filter: 
     order: { nodes, lines },
     table: [...inside.map((l) => l.verdict), ...set.overlaps.map(judge)].find((v) => !v.ok) ?? FINE,
     verdict: overlap?.verdict ?? check(stop.claims),
-    preview: !set.reviewer,
+    preview: !set.reviewer?.name,
     claims,
     accepted: claims.filter((c) => view.claims[c]?.editStatus === 'accepted').length,
   };

@@ -130,3 +130,33 @@ Weil explicit formula in a fixed zeta normalization · [T27](FAMILIES_16_30.md#t
 For SC05 put g(s) = π^(−s/2) Γ(s/2). The Archimedean term is $(2π)^{-1}∫_{ℝ} H(1/2+it)\,[g'/g(1/2+it)+g'/g(1/2-it)]\,dt$, where g'/g denotes the logarithmic derivative evaluated at the displayed arguments.
 
 [Connes, §§III and Appendix II](https://arxiv.org/abs/math/9811068) · Stone, *On one-parameter unitary groups in Hilbert space* · Berry and Keating, *H = xp and the Riemann zeros* · [Bost–Connes states](OBJECTS_20_ARITHMETIC.md#os19) · [Factor types](COVERAGE_MATRIX.md#factor-types).
+
+## SC15
+
+**$\mathrm{GL}_1$ — $X_{\mathbb Q}^{\rm ab}$ and Riemann sector — Scaling/dilation, explicit formulas, zeta and $L$-functions** · Q10-001 · MSC2020 11R42 11M26 11R56
+
+Hecke characters as automorphic representations of GL₁, their L-functions and explicit formulas · [T27](FAMILIES_16_30.md#t27) · [T38](FAMILIES_31_45.md#t38) · [T23](FAMILIES_16_30.md#t23)
+
+| Principle | Classifier review |
+|---|---|
+| Structure | GL₁ is the group scheme over ℤ with GL₁(R) = R^× for every commutative ring R. For a number field F the group GL₁(𝔸_F) = 𝔸_F^× is the idele group, and C_F = 𝔸_F^×/F^× is the idele class group. The automorphic representations of GL₁ over F in the sense of [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) are the continuous characters χ: C_F → ℂ^×, the Hecke characters |
+| Symmetry | χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with abs(ε(χ)) = 1 |
+| Dimension | C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ) |
+| Classification | Every Hecke character is a unitary one times a real power of the norm. Over ℚ the unitary ones are ω‖·‖^(iλ) with ω of finite order. The ω correspond to the primitive Dirichlet characters: the value of ω at the idele with component p at the prime p and 1 elsewhere is the value at p of the Dirichlet character, for p prime to the conductor |
+| Realization | Let χ be unitary with conductor 𝔣, and let χ(𝔭) be its value at a uniformizer of a prime 𝔭 that does not divide 𝔣. Then L(s,χ) is the product of (1−χ(𝔭)N𝔭^(−s))⁻¹ over these 𝔭. With the factors at infinity below it gives Λ(s,χ) |
+
+**G** For a finite extension E of F the composition of χ with the norm C_E → C_F is a Hecke character of E. **T** Characters multiply. By class field theory those of finite order correspond to the continuous complex characters of the absolute Galois group of F, as in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) for F = ℚ. **Cn** Translation on L²(C_F) is a unitary representation of C_F, the direct integral of all unitary χ. **Sch** The adele class space of [MA09](OBJECTS_22_SITES.md#ma09) also contains classes of adeles that are not invertible. No such adele lies in GL₁(𝔸_F).
+
+**Factors at infinity.** Put Γ_ℝ(s) = π^(−s/2)Γ(s/2) and Γ_ℂ(s) = 2(2π)^(−s)Γ(s). At a real place v let χ_v(x) = sgn(x)^a abs(x)^(iλ) with a = 0 or 1. The factor is γ_v(s,χ_v) = Γ_ℝ(s+iλ+a). At a complex place let χ_v(z) = (z/abs(z))^k abs(z)^(2iλ) with an integer k. The factor is γ_v(s,χ_v) = Γ_ℂ(s+iλ+abs(k)/2). With the discriminant d of F the completed function is Λ(s,χ) = (abs(d)N𝔣)^(s/2) L(s,χ) ∏γ_v(s,χ_v), the product over all infinite places. It is entire unless χ = ‖·‖^(iλ), and then it has two simple poles, at −iλ and 1−iλ.
+
+**Dirichlet characters.** For F = ℚ and a primitive Dirichlet character χ modulo N > 1 with χ(−1) = (−1)^a the formula below reads Σ_ρ H(ρ) = h(0)log N − Σₚ Σ_{m≥1}(log p)p^(−m/2)[χ(p)ᵐh(m log p)+χ̄(p)ᵐh(−m log p)] + (1/2π)∫H(1/2+it)[g′/g(1/2+it)+g′/g(1/2−it)]dt with g(s) = Γ_ℝ(s+a). The primes dividing N drop out, because χ(p) = 0.
+
+**Other L-functions.** The same contour integral applies to L(s,π) for a unitary cuspidal automorphic representation π of GLₙ. At unramified primes χ(𝔭)ᵐ becomes the sum of the mth powers of the n Satake parameters, and χ⁻¹ becomes the contragredient of π. For n ≥ 2 there are no poles.
+
+**Spectrum.** Distributional. Let h be a smooth function of compact support on ℝ and H(s) = ∫h(u)exp((s−1/2)u)du as in [SC05](CLASSIFIERS_10_SCALING.md#sc05). The sum Σ_ρ H(ρ) over the zeros of Λ(s,χ), counted with multiplicity, is equal to h(0)log(abs(d)N𝔣) − Σ_𝔭 Σ_{m≥1}(log N𝔭)N𝔭^(−m/2)[χ(𝔭)ᵐh(m log N𝔭)+χ(𝔭)^(−m)h(−m log N𝔭)] + Σ_v(1/2π)∫H(1/2+it)[γ_v′/γ_v(1/2+it,χ_v)+γ_v′/γ_v(1/2−it,χ_v⁻¹)]dt. Here 𝔭 runs over the primes that do not divide 𝔣, v over the infinite places and t over ℝ. For χ = ‖·‖^(iλ) add H(−iλ)+H(1−iλ).
+
+**Evidence.** Theorem. Weil, *Sur les « formules explicites » de la théorie des nombres premiers* (1952), for Hecke characters of number fields. Tate, *Fourier analysis in number fields and Hecke’s zeta-functions* (1950, printed in 1967), for the continuation and the functional equation. Iwaniec and Kowalski, *Analytic Number Theory* (2004), Theorem 5.12, for general L-functions.
+
+**Loss.** The formula is an identity of distributions in h. It holds wherever the zeros lie and gives no operator that has them as eigenvalues.
+
+**Check.** Let χ be the character modulo 5 with χ(2) = i. It is odd, since χ(−1) = χ(2)² = −1. If h vanishes outside the interval (0,log 3), the only prime power that contributes is 2, with the term −i(log 2)2^(−1/2)h(log 2). For the reflected function h(−u) the term is +i(log 2)2^(−1/2)h(log 2). A formula with χ(𝔭)ᵐ in both places would give the same term twice. For the character modulo 4 and h supported in (−log 3,log 3) no prime contributes, because χ(2) = 0, and only h(0)log 4 and the term at infinity remain.

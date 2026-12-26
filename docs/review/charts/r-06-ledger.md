@@ -244,9 +244,9 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-011 | BSO(n) | [CL04](../../CLASSIFIERS_01_TOPOLOGY.md#cl04) [SG01](../../CLASSIFIERS_02_FRAMES.md#sg01) | resolved | The linked review defines the name. |
 | X08-012 | BO(n) | [CL02](../../CLASSIFIERS_01_TOPOLOGY.md#cl02) [SG02](../../CLASSIFIERS_02_FRAMES.md#sg02) | resolved | The linked review defines the name. |
 | X08-016 | K(A,n) | [D04](../../OBJECTS_03_CLASSIFIERS.md#d04) [ZD14](../../CLASSIFIERS_03_DEGREES.md#zd14) | resolved | The linked review defines the name. |
-| X08-017 | H¹(E) | E05 E06 [ZD25](../../CLASSIFIERS_03_MODULI.md#zd25) | partial | Separate the proposed Chow motive from its de Rham and étale realizations. |
+| X08-017 | H¹(E) | E05 E06 [ZD25](../../CLASSIFIERS_03_MODULI.md#zd25) | resolved | The linked reviews define the name. |
 | X08-018 | weighted projective line | [ST08](../../OBJECTS_15_ORBIFOLDS.md#st08) [FL04](../../CLASSIFIERS_04_LOW.md#fl04) [ST24](../../OBJECTS_15_ORBIFOLDS.md#st24) | resolved | The linked reviews define the name. |
-| X08-019 | Podleś sphere | [NQ15](../../OBJECTS_19_QUANTUM.md#nq15) [FL04](../../CLASSIFIERS_04_LOW.md#fl04) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | partial | NQ15 defines the standard sphere SU_q(2)/U(1), the member c = 0. FL04 and FL05 give spectral dimension two for an isospectral triple. The spheres S²_qc with 0 < c ≤ ∞ are left out, and the manuscript names no member. |
+| X08-019 | Podleś sphere | [NQ15](../../OBJECTS_19_QUANTUM.md#nq15) [FL04](../../CLASSIFIERS_04_LOW.md#fl04) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | resolved | The linked reviews define the name. |
 | X08-020 | Thurston geometries | [FL05](../../CLASSIFIERS_04_LOW.md#fl05) [SX23](../../SUPPLEMENTAL_08_THREE.md#sx23) | resolved | The linked reviews define the name. |
 | X08-021 | Euclidean geometry | [G10](../../OBJECTS_05_TENSORS.md#g10) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) [SX23](../../SUPPLEMENTAL_08_THREE.md#sx23) | resolved | The linked reviews define the name. |
 | X08-022 | hyperbolic geometry | [G17](../../OBJECTS_05_HOMOGENEOUS.md#g17) [J08](../../OBJECTS_07_BOUNDARIES.md#j08) [FL05](../../CLASSIFIERS_04_LOW.md#fl05) | resolved | The linked review defines the name. |

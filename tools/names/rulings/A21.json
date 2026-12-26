@@ -1,0 +1,34 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "PH35–PH40 separate Poisson dynamics, factorization observables, conformal nets, BFSS, spectral geometry and three-dimensional state sums from other models on the same source rows.",
+   "new": "PH35–PH40 separate Poisson dynamics, factorization observables, conformal nets, BFSS, spectral geometry and three-dimensional state sums from other models on the same source rows. The Range lines of PH12, PH16, PH18, PH19, PH39 and PH40 say which frameworks are in use for each theory and which of them have no complete definition.",
+   "kind": "reference",
+   "why": "The paragraph described the worked models only, and a reader could take them for definitions of the whole theories.",
+   "witness": "String theory is defined by a perturbative expansion in PH16 and has no known definition beyond it, so its name stays partial although every model on the row is defined.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "FT09–FT11 apply the distinctions to an observer algebra, asymptotic energy and generalized entropy in specific gravity models.",
+   "new": "FT09–FT11 apply the distinctions to an observer algebra, asymptotic energy and generalized entropy in specific gravity models. They rest on SX70 for the static patch of de Sitter space and closed universes, on SX71 for the energy at infinity and on SX72 for the entropy of stationary black holes.",
+   "kind": "reference",
+   "why": "SX70, SX71 and SX72 define notions that FT09 to FT11 use, and the paragraph did not name them.",
+   "witness": "A Kerr black hole has an ADM energy in the sense of SX71 and an entropy in the sense of SX72 although no algebra is chosen.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "id": "PH12",
+  "has": "Two constructions of pure Yang–Mills theory",
+  "field": "new",
+  "old": "Two constructions of pure Yang–Mills theory in dimension four were announced in 2026, in October by OpenAI and in November by Sussman and Alpöge. The first has a proof in the proof assistant Lean, and an assessment of it (Douglas, Jaffe, Nissim and Rajasekaran) finds for every compact simple gauge group a theory of kind (b) that is a scaling limit of lattice gauge theory. It is open whether the limit in infinite volume is unique and whether the theory has a mass gap.",
+  "new": "Two constructions of pure Yang–Mills theory in dimension four were announced in October and November 2026, by OpenAI and by Sussman and Alpöge. Both are reported with proofs in the proof assistant Lean, and neither is refereed as of December 2026. An assessment of the first (Douglas, Jaffe, Nissim and Rajasekaran) finds for every compact simple gauge group a theory of kind (b) that is a scaling limit of lattice gauge theory. It leaves open whether the limit in infinite volume is unique and whether the theory has a mass gap."
+ }
+]

@@ -1,0 +1,900 @@
+{
+ "batch": "A17",
+ "names": [
+  {
+   "key": "O20-005#os05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of OS05 defines spectral triples for ∗-algebras with or without unit, with grading and sameness, and says what a unit adds. Semifinite triples stand in OS06 and the dimension without unit in ZD09."
+  },
+  {
+   "key": "O20-006#os06",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS06",
+     "defines"
+    ],
+    [
+     "OS05",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of OS06 defines semifinite spectral triples for every von Neumann algebra with a faithful normal semifinite trace and every ∗-algebra in it, with or without unit, and says when two are the same. OS05 is the case N=B(H)."
+  },
+  {
+   "key": "O20-007#os07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of OS07 defines operators of Dirac type on manifolds without boundary, says what spin, spinᶜ and Clifford modules add and what completeness gives, and when two geometries are the same."
+  },
+  {
+   "key": "O20-008#os08",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS08",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of OS08 defines isospectral manifolds for the Laplacian on functions, names the versions for other operators, and gives the method of Sunada and the dimensions in which flat tori are determined."
+  },
+  {
+   "key": "O20-009#os09",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS22",
+     "defines"
+    ]
+   ],
+   "covers": "OS22 defines Borel groupoids with a Haar system and a quasi-invariant measure, homomorphisms, sameness up to null sets, similarity, the modular homomorphism and the von Neumann algebra. OS09 keeps the free action with invariant measure."
+  },
+  {
+   "key": "O20-010#cyclic",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS23",
+     "defines"
+    ]
+   ],
+   "covers": "OS23 defines HCⁿ for every algebra over a field of characteristic zero, with or without unit, the map S, the periodic groups, the exact sequence with Hochschild cohomology, the pairing with K₀ and the continuous version."
+  },
+  {
+   "key": "O20-010#hochschild",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS23",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of OS10 defines Hochschild cohomology for algebras over every commutative ring, with or without unit, and the continuous theory of Banach and Fréchet algebras, with an example where the two differ."
+  },
+  {
+   "key": "X03-005#pr12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of PR12 defines states of every C∗-algebra as positive functionals of norm one, with C₀(X) as example. OS04 has normal states of von Neumann algebras and OS15 weights."
+  },
+  {
+   "key": "X03-006#pr13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS24",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of PR13 defines nondegenerate representations of every C∗-algebra with their intertwiners. The covariant pairs of OS24 are the representations of a full crossed product."
+  },
+  {
+   "key": "X03-007#pr14",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "PR18",
+     "defines"
+    ],
+    [
+     "ZD27",
+     "compares"
+    ],
+    [
+     "ZD11",
+     "illustrates"
+    ]
+   ],
+   "covers": "PR18 defines Hilbert C∗-modules and strong Morita equivalence, and the Range line of PR14 defines modules over every ring, with or without unit. ZD27 has dg modules and ZD11 the trace dimension."
+  },
+  {
+   "key": "X03-008#os07",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of OS07 defines the operators of Dirac type on manifolds, with spin and spinᶜ as cases and complete manifolds included. OS05 has the operator D of a spectral triple with or without unit."
+  },
+  {
+   "key": "X03-009#os05",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of OS05 defines spectral triples for ∗-algebras with or without unit, which covers functions on noncompact spaces as the manuscript asks."
+  },
+  {
+   "key": "X03-010#os18",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS23",
+     "defines"
+    ]
+   ],
+   "covers": "OS23 defines cyclic cohomology for every algebra in characteristic zero with the map S, the periodic groups and the pairing with K₀. OS18 keeps its cocycle on the circle."
+  },
+  {
+   "key": "X09-014#os15",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of OS15 builds the modular flow from a faithful normal semifinite weight, characterizes it by the KMS condition, and names states as the case φ(1)=1. T(M) stands in OS14."
+  },
+  {
+   "key": "X09-017#os16",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS24",
+     "defines"
+    ]
+   ],
+   "covers": "OS24 defines the full and the reduced C∗-crossed product and the von Neumann crossed product for every locally compact group, with dual actions and the duality theorems for abelian groups."
+  },
+  {
+   "key": "Q05-008#noncommutative-space",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "PR19",
+     "defines"
+    ],
+    [
+     "PR18",
+     "illustrates"
+    ]
+   ],
+   "covers": "PR19 defines the five readings with objects, maps, sameness and what takes the place of points, and links the review for each. It gives examples that separate them.",
+   "reason": "Framework dependent on purpose (tex:806). PR19 defines the readings: C∗-algebras up to ∗-isomorphism (OS03) or strong Morita equivalence (PR18), von Neumann algebras (OS04), spectral triples (OS05), dg algebras up to derived Morita equivalence (NQ01)."
+  },
+  {
+   "key": "Q05-008#pr12",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of PR12 defines states of every C∗-algebra as positive functionals of norm one. OS04 has the normal states of von Neumann algebras."
+  },
+  {
+   "key": "Q05-008#pr13",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "OS24",
+     "compares"
+    ]
+   ],
+   "covers": "The Range line of PR13 defines nondegenerate representations of every C∗-algebra with bounded intertwiners, and names the normal ones and the covariant pairs."
+  },
+  {
+   "key": "Q05-008#pr14",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "PR18",
+     "defines"
+    ],
+    [
+     "ZD27",
+     "compares"
+    ]
+   ],
+   "covers": "PR18 defines Hilbert C∗-modules and strong Morita equivalence, and the Range line of PR14 defines modules over every ring, with or without unit."
+  },
+  {
+   "key": "Q05-009#pr15",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "K21",
+     "defines"
+    ]
+   ],
+   "covers": "K21 defines continuous geometries and states the unique normalized dimension function of an irreducible one. The Range line of PR15 takes elements of any such lattice, says when two have equal dimension and what replaces numbers in the reducible case."
+  }
+ ],
+ "edits": [
+  {
+   "at": "OS05",
+   "range": "In general 𝒜 is a ∗-algebra, with or without unit, represented by bounded operators on a Hilbert space H, and D is a self-adjoint operator such that every a in 𝒜 preserves the domain of D, [D,a] is bounded and a(1+D²)^(−1/2) is compact. It is the same to ask that a(D−i)⁻¹ is compact for every a. If the identity of H is in 𝒜, this says that D has compact resolvent. Without it the spectrum of D can be ℝ, as for D=−i d/dx on L²(ℝ) with the smooth functions of compact support. [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) has noncommutative examples. The triple is even if it comes with a grading γ=γ*, γ²=1, that commutes with 𝒜 and satisfies γDγ=−D, and odd otherwise. Two triples are the same if an isomorphism of the algebras and a compatible unitary map carry D and γ over. For F=D(1+D²)^(−1/2) the operators a(F²−1) and [F,a] are compact for every a, so the bounded transform always gives a Fredholm module. [OS06](OBJECTS_20_SPECTRAL.md#os06) has the semifinite version, [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) the dimension without unit. The table takes 1 in 𝒜 and a faithful representation.",
+   "why": "The names in O20-005 and X03-009 stand beside C₀(X) for noncompact X, and the table asks for a unit and a compact resolvent. The line gives the condition that replaces it.",
+   "witness": "The operators a(D−i)⁻¹ and a(1+D²)^(−1/2) differ by the unitary (D−i)(1+D²)^(−1/2). For f and g in L²(ℝ) the operator f(x)g(−i d/dx) is Hilbert–Schmidt, so f(D−i)⁻¹ is compact for f with compact support, while (D−i)⁻¹ is not compact, since D has spectrum ℝ. With R=(1+D²)⁻¹ one has a(F²−1)=−aR. For x and y in 𝒜 write (1+D²)^(−1/2) as (1/π)∫λ^(−1/2)(1+λ+D²)⁻¹dλ over λ > 0. Then [F,x]y is an integral of compact operators with norms of order λ^(−1/2)/(1+λ), so it is compact, and by continuity this holds for x and y in the norm closure A. Every a in A is a product xy in A (Cohen), and [F,xy]=[F,x]y+x[F,y] with x[F,y]=−([F,y*]x*)*. The wrong condition that D itself has compact resolvent excludes ℝⁿ.",
+   "source": "Carey, Gayral, Rennie and Sukochev, Index theory for locally compact noncommutative geometries (Memoirs of the AMS, 2014, arXiv 1107.0805). Gayral, Gracia-Bondía, Iochum, Schücker and Várilly, Moyal planes are spectral triples (2004). Baaj and Julg (1983) for the bounded transform. The derivation is in the witness."
+  },
+  {
+   "at": "OS06",
+   "range": "In general N is a von Neumann algebra on a Hilbert space H with a faithful normal semifinite trace τ, and 𝒦(N,τ) is the norm closed two-sided ideal generated by the projections of finite trace. A semifinite spectral triple is a ∗-algebra 𝒜, with or without unit, represented in N, with a self-adjoint operator D whose spectral projections lie in N, such that every a in 𝒜 preserves the domain of D, [D,a] is bounded and a(1+D²)^(−1/2) lies in 𝒦(N,τ). For N=B(H) with the usual trace these are the triples of [OS05](OBJECTS_20_SPECTRAL.md#os05). If the identity is in 𝒜, the last condition says that the spectral projections of D for bounded intervals have finite trace, and if τ(1) is finite it always holds. N and τ are part of the data: two triples are the same if an isomorphism of the algebras 𝒜 and a compatible unitary map carry N, τ and D over. Replacing τ by cτ with c>0 keeps the ideal and the exponent and multiplies index pairings by c. Factors of type III have no such trace. [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) has the exponent without unit. The table has one example with 1 in 𝒜.",
+   "why": "The table has one amplified circle. The name means every algebra in a semifinite von Neumann algebra with an affiliated operator, and the line states the conditions once for both cases, with and without unit.",
+   "witness": "A positive x lies in 𝒦(N,τ) exactly if its spectral projections for (ε,∞) have finite trace for every ε>0: if a finite sum y=Σ aᵢpᵢbᵢ with projections pᵢ of finite trace has ‖x−y‖ < ε/2, the projection for (ε,∞) meets the kernel of y in 0, so it is equivalent to a subprojection of the range projection of y*, whose trace is at most Σ τ(pᵢ). Conversely x times these projections tends to x. For x=(1+D²)^(−1/2) they are the spectral projections of D for the intervals (−L,L). In the example of the table the one for [−L,L], L an integer, has trace 2L+1 and infinite rank, so the condition with 𝒦(N,τ) holds and the one with compact operators fails. If N is a II₁ factor, 𝒦(N,τ)=N and every self-adjoint D affiliated with N is allowed, so N and τ have to be named.",
+   "source": "Carey, Phillips, Rennie and Sukochev, The local index formula in semifinite von Neumann algebras I (arXiv math/0411019). Carey, Gayral, Rennie and Sukochev, Index theory for locally compact noncommutative geometries (2014). Derivation in the witness."
+  },
+  {
+   "at": "OS07",
+   "range": "In general M is a Riemannian manifold without boundary, S a Hermitian vector bundle on M and D a formally self-adjoint first-order differential operator on sections of S with [D,f]²=−abs(df)² for smooth real f, an operator of Dirac type. Four classes, each larger than the last: (a) the spin Dirac operator of the table. (b) The one of a spinᶜ structure with a unitary connection on its line bundle, as on ℂP², which is not spin. (c) Σ c(eⱼ)∇ⱼ in orthonormal frames, for a bundle of Clifford modules with a compatible connection, for example d+d* on the forms of any M. (d) All operators of Dirac type, such as (c) plus a self-adjoint bundle map. If M is complete, every such D is essentially self-adjoint on smooth sections with compact support and gives a spectral triple for the smooth functions of compact support, see [OS05](OBJECTS_20_SPECTRAL.md#os05). On (0,∞) −i d/dx has no self-adjoint extension. Two geometries are the same if an isometry covered by a unitary bundle map carries D over. The distance formula holds for (a) to (d) on closed connected M. The table takes (a) there.",
+   "why": "The manuscript names Dirac geometries and the Dirac operator without a definition. The line gives the wide class of operators and says what spin and spinᶜ structures add, so no convention has to be chosen.",
+   "witness": "For real f the commutator [D,f] is a skew-adjoint bundle map, so [D,f]²=−abs(df)² gives the norm sup abs(df), and D² has the principal symbol of the Laplacian because [[D²,f],f]=2[D,f]². The steps are strict. ℂP² is spinᶜ, and its second Stiefel–Whitney class is not zero. The Wu manifold SU(3)/SO(3) is oriented and not spinᶜ, and it has d+d*. On the flat two-torus the spin Dirac operator plus a constant λ ≠ 0 is not in (c): two compatible connections differ by scalars iaⱼ, and Σ c(eⱼ)iaⱼ is not λ. The operator −i d/dx on (0,∞) has deficiency indices 1 and 0. A tempting definition by D² = Laplacian on functions times the identity fails already for d+d* on a round sphere, where curvature enters.",
+   "source": "Berline, Getzler and Vergne, Heat Kernels and Dirac Operators, chapter 3. Lawson and Michelsohn, Spin Geometry, chapter II. Chernoff, Essential self-adjointness of powers of generators of hyperbolic equations (1973), for complete manifolds."
+  },
+  {
+   "at": "OS08",
+   "range": "In general two closed Riemannian manifolds are isospectral if their Laplacians on functions have the same eigenvalues with the same multiplicities. Equivalently, a unitary map between the L² spaces carries one Laplacian to the other. Dimension, volume and number of components are then equal. Isometric manifolds are isospectral. The converse fails from dimension two on, for example for certain hyperbolic surfaces. For flat tori it holds up to dimension three and fails from four on. Sunada’s method: let a finite group G act by isometries on a closed manifold N, and let two subgroups act freely and meet every conjugacy class of G in equally many elements. Then the two quotients of N are isospectral, also for the Laplacians on p-forms. Isospectral manifolds can have different spectra on 1-forms (Gordon). For forms, for Dirac operators and, with a boundary condition, for manifolds with boundary the definition is the same, and the operator has to be named. [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) keeps D and changes the algebra. The table takes one pair of flat tori.",
+   "why": "The table works one pair of tori. The name means every pair of manifolds with equal spectra, and the line fixes the operator that the bare word refers to.",
+   "witness": "The heat trace determines eigenvalues and multiplicities, it is (4πt)^(−n/2)(vol+O(t)) for small t, and the multiplicity of 0 counts components. For Sunada, the condition on conjugacy classes says that the permutation representations on G/H₁ and G/H₂ are isomorphic. For each eigenspace V on N the functions on the quotient by Hᵢ are the fixed vectors of Hᵢ in V, whose dimension is that of Hom_G(ℂ[G/Hᵢ],V), and the same holds for forms. Example of such subgroups that are not conjugate: in the group of maps x ↦ ax+b of ℤ/8 with a odd, take {x, 3x, 5x, 7x} and {x, 3x+4, 5x+4, 7x}. In dimension four the lattices of Conway and Sloane with a=1, b=7, c=13, d=19 were enumerated: equal numbers of vectors of every norm ‖v‖² up to 60, and different angles between the shortest 40 vectors.",
+   "source": "Sunada, Riemannian coverings and isospectral manifolds (1985). Vignéras, Variétés riemanniennes isospectrales et non isométriques (1980). Gordon, Riemannian manifolds isospectral on functions but not on 1-forms (1986). Conway and Sloane, Four-dimensional lattices with the same theta series (1992). Nilsson, Rowlett and Rydell, The isospectral problem for flat tori from three perspectives (arXiv 2110.09457), for the dimensions of flat tori."
+  },
+  {
+   "at": "OS09",
+   "range": "In general a measured groupoid is a groupoid whose units and arrows form standard Borel spaces, with a Haar system on the arrows and a quasi-invariant measure on the units, taken up to null sets. [OS22](OBJECTS_20_FACTORS.md#os22) defines it with its maps, its modular homomorphism Δ and its von Neumann algebra W*(G). The model here is the action groupoid of a free action of a countable group that preserves a probability measure, so Δ=1 and the integral of the identity coefficient is a trace. Both properties can fail. If the action preserves only the null sets, Δ need not be 1, and the algebra can be of type III, as in the Check of [OS22](OBJECTS_20_FACTORS.md#os22). If the action is not free, the relation of lying in one orbit forgets the stabilizers. For ℤ/2 acting trivially on one point the groupoid has the algebra ℂ², and the relation has ℂ. The table takes one free ergodic action of ℤ.",
+   "why": "The table has one action with an invariant measure. The general notion needs its own section, and this line says which statements of the table use invariance and freeness.",
+   "witness": "For the trivial action of ℤ/2 on a point the groupoid algebra is the group algebra ℂ[ℤ/2] ≅ ℂ², while the orbit relation has one arrow. For sequences of 0 and 1 with weights 2/3 and 1/3 the density Δ takes the values 2ᵏ, see the Check of OS22.",
+   "source": "Feldman and Moore, Ergodic equivalence relations, cohomology, and von Neumann algebras (1977). Mackey, Ergodic theory and virtual groups (1966). The examples are in the witness."
+  },
+  {
+   "at": "OS10",
+   "range": "In general A is an algebra over a commutative ring k and M a bimodule on which k acts in the same way from both sides. The cochains Hom(A⊗ⁿ,M), k-linear and with ⊗ over k, and the same b define HHⁿ(A,M). It is covariant in M, and an algebra map A → B gives HHⁿ(B,M) → HHⁿ(A,M). The Ext description holds if A has a unit and is projective over k, as over a field. If A has no unit, the same cochains compute HHⁿ(A⁺,M) for the algebra A⁺ with a unit added. For a Banach or Fréchet algebra the continuous theory takes jointly continuous multilinear maps into a Banach or Fréchet bimodule, and for values in the dual of A the jointly continuous forms in n+1 arguments. For a closed manifold X the continuous HHⁿ(C∞(X),C∞(X)) consists of the smooth fields of n-vectors on X. The two theories differ. For A=C([0,1]) the continuous groups with values in the dual Banach space of A vanish for n ≥ 1, while the algebraic HH¹(A,Hom(A,ℂ)) is not zero. The table keeps unital complex algebras without topology.",
+   "why": "The operator setting of the manuscript uses Fréchet algebras and C∗-algebras, where continuity changes the groups. The line defines the continuous theory and the algebraic one for every algebra.",
+   "witness": "The normalized cochains of A⁺ are the maps from tensor powers of A⁺/k = A, with the same b. C([0,1]) is amenable, so continuous groups with values in dual bimodules vanish in positive degrees. Algebraically HH¹(A,Hom(A,ℂ)) is the space of derivations, the linear dual of the module of Kähler differentials. This module is not zero: products xⁿg with g(0) ≠ 0 are never 0, so some prime ideal 𝔭 inside the maximal ideal of the point 0 does not contain x. Then A/𝔭 is an integral domain larger than ℂ, its fraction field has a nonzero derivation over ℂ, and this derivation is not zero on A. For k[ε]/(ε²) the dimensions of HHⁿ(A,A*) for n = 0 to 4 are 2, 1, 1, 1, 1 by exact calculation.",
+   "source": "Loday, Cyclic Homology, chapter 1. Johnson, Cohomology in Banach Algebras (1972), for amenable algebras. Haagerup, All nuclear C∗-algebras are amenable (1983). Pflaum, On continuous Hochschild homology and cohomology groups (1998), for C∞(X). Derivation in the witness."
+  },
+  {
+   "at": "OS14",
+   "range": "In general M is any factor, and S(M) is the intersection of the spectra of Δ over all faithful normal semifinite weights as in the Range line of [OS15](OBJECTS_20_FACTORS.md#os15). M is of type III exactly if S(M) contains 0, and S(M)={1} otherwise. For σ-finite M of type III the faithful normal states give the same set. For σ-finite factors of type I∞ and II∞ states alone give {0,1}, the value of III₀, so test the type first. A second invariant T(M) is the set of real t for which σₜ is an inner automorphism. It is a subgroup of ℝ and does not depend on the weight. It is ℝ for semifinite M, (2π/log λ)ℤ for type IIIλ with 0 < λ < 1 and {0} for type III₁. It consists of the t for which exp(−ist) is an eigenvalue of the flow of weights θₛ. If M is of type III₀ and its predual is separable, T(M) is a proper subgroup of ℝ. It can be {0}, so T(M)={0} does not single out III₁. The table takes σ-finite factors of type III.",
+   "why": "The manuscript subdivides type III by modular invariants in the plural, and T(M) had no definition. The line also says when states can replace weights in S(M).",
+   "witness": "Connes’ cocycle uₜ in M satisfies σₜ′=Ad(uₜ)σₜ, so T(M) does not depend on the weight. If σₜ=Ad(u), then z=u*λ(t) is a unitary in the center of the core with θₛ(z)=exp(−ist)z, and conversely such a z gives u=λ(t)z* fixed by θ, hence in M. For IIIλ the flow of weights is the translation of a circle of length −log λ, which gives (2π/log λ)ℤ. Every properly ergodic flow is the flow of weights of a III₀ factor (Krieger), and T(M)={0} if its only eigenfunctions are constant, as for a weakly mixing flow that preserves a probability measure. For I∞ let ρ and ρ′ be density operators with eigenvalues proportional to 2^(−i) and 3^(−i). The modular spectra are 0 with the powers of 2 and 0 with the powers of 3, and they meet in {0,1}. The trace has Δ=1.",
+   "source": "Connes, Une classification des facteurs de type III (1973), for S(M) and T(M). Connes and Takesaki, The flow of weights on factors of type III (1977). Krieger, On ergodic flows and the isomorphism of factors (1976), for factors with a given flow. Derivation in the witness."
+  },
+  {
+   "at": "OS15",
+   "range": "In general φ is a faithful normal semifinite weight on M: a map from the positive elements to [0,∞], additive and homogeneous for scalars ≥ 0, that respects suprema of bounded increasing nets, is 0 only at 0 and for which 𝔫={x: φ(x*x) < ∞} is σ-weakly dense. Every M has one. A faithful normal state exists exactly if M is σ-finite. M acts on the completion of 𝔫 in the norm φ(x*x)^(1/2), closing x ↦ x* on 𝔫 ∩ 𝔫* gives JΔ^(1/2), and σₜ(x)=Δ^(it)xΔ^(−it) is a flow on M. It is the only flow with φ∘σₜ=φ and the KMS condition: for x and y in 𝔫 ∩ 𝔫* some bounded continuous function F on 0 ≤ Im z ≤ 1, analytic inside, has F(t)=φ(σₜ(x)y) and F(t+i)=φ(yσₜ(x)). On B(H) the weights are Tr(h·) with h positive, self-adjoint and injective, and σₜ is conjugation by h^(it). The flow is trivial exactly if φ is a trace. Some σ-weakly continuous unitary group in M implements it exactly if M is semifinite. The cocycles of the table compare weights too. The table takes states, where 𝔫=M and Ω is the class of 1.",
+   "why": "The manuscript lets the flow depend on a faithful normal state or weight (tex:1163-1164), and the table builds it from the vector of a state, which a weight with φ(1)=∞ does not have.",
+   "witness": "For φ=Tr(h·) in finite dimension F(z)=Tr(h·h^(iz)xh^(−iz)y), and at z=t+i the factor h moves through x, which gives Tr(h·yσₜ(x)). The opposite sign of t fails this test. For h=diag(2/3,1/3) the entry e₁₂ picks up 2^(it) as in the Check. If h is not of trace class, φ(1)=∞ and no vector Ω exists. If σₜ=Ad(uₜ) with a continuous unitary group in M, write uₜ=h^(it). Then φ(h⁻¹·) is a trace. If M has an uncountable orthogonal family of nonzero projections, a normal state is 0 on all but countably many of them, so no normal state is faithful, while faithful weights exist.",
+   "source": "Takesaki, Theory of Operator Algebras II, chapters VII and VIII. Haagerup, Normal weights on W∗-algebras (1975). Derivation of the example in the witness."
+  },
+  {
+   "at": "OS16",
+   "range": "In general M is any von Neumann algebra and φ a faithful normal semifinite weight, see the Range line of [OS15](OBJECTS_20_FACTORS.md#os15). The core is the crossed product of M by the flow of φ in the sense of [OS24](OBJECTS_20_FACTORS.md#os24) for G=ℝ, and it is semifinite for every M. Connes’ cocycle for two weights gives an isomorphism of their cores that respects the dual actions. For semifinite M the core is M ⊗ L∞(ℝ), as the Check shows for a finite factor. The table takes a state.",
+   "why": "The flow of a weight and the crossed product by a locally compact group now have definitions, and the core is the case of the modular flow.",
+   "witness": "If M is semifinite, choose the trace as weight. Its flow is trivial, and M ⋊ ℝ = M ⊗ L(ℝ) ≅ M ⊗ L∞(ℝ) by Fourier transform. By the cocycle the core does not depend on the choice of weight, so this holds for every weight on M.",
+   "source": "Takesaki, Duality for crossed products and the structure of von Neumann algebras of type III (1973), and Theory of Operator Algebras II, chapters X and XII."
+  },
+  {
+   "at": "PR12",
+   "range": "In general A is a C∗-algebra with or without unit, and a state is a positive linear functional ω: A → ℂ of norm one. Positive functionals are bounded, and ‖ω‖ is the limit of ω(eᵢ) for every approximate unit of positive elements of norm at most one, so for unital A the condition is ω(1)=1. If A has no unit, ω extends to exactly one state of the algebra A⁺ with a unit added. For locally compact Hausdorff X the states of C₀(X) are the regular Borel probability measures, and the pure ones are the point evaluations. Norms of positive functionals add, so pure states are the extreme points in general. The state space is weak∗ compact exactly if A has a unit: on C₀(ℝ) the evaluations at n tend to 0. A state restricts to a state along ∗-homomorphisms B → A that take an approximate unit to an approximate unit. Along ℂ → M₂(ℂ), 1 ↦ e₁₁, the second coordinate vector state restricts to 0. [OS04](OBJECTS_20_FACTORS.md#os04) has the normal states of von Neumann algebras. The table takes A with unit.",
+   "why": "The manuscript names states beside C₀(X), which has no unit for noncompact X. Norm one replaces ω(1)=1 and keeps the other rows.",
+   "witness": "For a state ω of C₀(ℝ) given by a probability measure m, functions fₖ with compact support increasing to 1 give ω(fₖ) → m(ℝ)=1. A functional of norm one that is not positive, such as the evaluation at 0 times −1, is no state. If tω₁+(1−t)ω₂ is pure, tω₁ is a multiple of it and the norms give t, so ω₁=ω₂. If A has no unit, 0 lies in the weak∗ closure of the states: otherwise some self-adjoint a in A has ω(a) ≥ 1 for all states ω, and then a ≥ 0. If the spectrum of a meets (0,1/2), evaluation there extends to a state of A. If not, the spectral projection p of a for [1/2,∞) lies in A. It is no unit of A, so some state is 0 on p and on a. Both cases contradict ω(a) ≥ 1.",
+   "source": "Murphy, C∗-Algebras and Operator Theory, sections 3.3 and 5.1. Bratteli and Robinson, Operator Algebras and Quantum Statistical Mechanics I, chapter 2. Derivation in the witness."
+  },
+  {
+   "at": "PR13",
+   "range": "In general a representation of a C∗-algebra A, with or without unit, is a ∗-homomorphism π: A → B(H), which has norm at most one. It is nondegenerate if the vectors π(a)ξ span a dense subspace of H. For unital A this says π(1)=1. Every representation is the orthogonal sum of a nondegenerate one and a zero one, so nondegenerate is usually part of the definition. Maps from π to ρ are the bounded operators T with Tπ(a)=ρ(a)T, and representations are the same if T can be chosen unitary. The GNS construction works for every state. Without unit the classes of an approximate unit converge to the cyclic vector. For locally compact Hausdorff X the nondegenerate representations of C₀(X) are given by the regular projection-valued Borel measures E on X with E(X)=1, and points of X give those on ℂ. Restriction along B → A keeps π nondegenerate if an approximate unit goes to an approximate unit. Those of a full crossed product are the covariant pairs of [OS24](OBJECTS_20_FACTORS.md#os24). For von Neumann algebras [OS04](OBJECTS_20_FACTORS.md#os04) adds normality. The table takes A with unit.",
+   "why": "The manuscript names representations beside C₀(X) and crossed-product algebras, which often have no unit. Nondegenerate replaces unital.",
+   "witness": "Let K be the closed span of all π(a)ξ. It is invariant, and for ξ orthogonal to K one has ‖π(a)ξ‖²=⟨ξ,π(a*a)ξ⟩=0. So H=K ⊕ K^⊥ with zero action on K^⊥. If (eᵢ) is an approximate unit and Λ(a) is the class of a in the GNS space, ‖Λ(eᵢ)−Λ(eⱼ)‖²=ω((eᵢ−eⱼ)²) tends to 0 for an increasing one, since (eᵢ−eⱼ)² ≤ eᵢ−eⱼ for i ≥ j. The limit ξ has π(a)ξ=Λ(a). For the action of C₀(ℝ) on L²(ℝ) by multiplication no element acts as 1, and the action is nondegenerate.",
+   "source": "Murphy, C∗-Algebras and Operator Theory, sections 2.5, 3.4 and 5.1. Derivation in the witness."
+  },
+  {
+   "at": "PR14",
+   "range": "In general R is a ring with or without unit, and a left module is an abelian group M with a biadditive action that satisfies r(sm)=(rs)m. Maps are the additive f with f(rm)=rf(m), and two modules are the same if a bijective one exists. If R has a unit, a unital module has 1m=m, and every module is the direct sum of a unital one and one with zero action. Modules over R without unit are the unital modules over the ring R⁺=ℤ⊕R with a unit added. One often asks in addition that RM=M, which excludes nonzero modules with zero action. For algebras over a commutative ring k the action is k-linear and k takes the place of ℤ. Right modules over R are left modules over the opposite ring. Three kinds of modules carry more structure: Hilbert C∗-modules have an inner product with values in the algebra, see [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18), dg modules a grading and a differential, see [ZD27](CLASSIFIERS_03_DEGREES.md#zd27), and projective modules over a finite factor a dimension by its trace, see [ZD11](CLASSIFIERS_03_RANKS.md#zd11). The table takes unital complex algebras.",
+   "why": "The manuscript names modules beside C₀(X) and strong Morita equivalence. The line defines modules over every ring and says where the kinds with more structure are defined.",
+   "witness": "If R has a unit 1, then m=1m+(m−1m), and r(m−1m)=0. The two parts are submodules with intersection 0. For M over R the action (n+r)m=nm+rm of R⁺ is associative and unital, and it is the only one that extends the action of R. For R=2ℤ the group ℤ/2 with zero action is a module, and RM=0 there.",
+   "source": "Anderson and Fuller, Rings and Categories of Modules, chapter 1, for unital rings. The statements on rings without unit are derived in the witness."
+  },
+  {
+   "at": "PR15",
+   "range": "In general an element a of an irreducible continuous geometry L with 0 ≠ 1 takes the place of p, and the normalized dimension function D of [K21](OBJECTS_01_ORDER.md#k21) takes the place of τ. Its range is [0,1] or {0,1/n,…,1} for some n ≥ 1. For the subspaces of an n-dimensional vector space over a field or skew field D is the dimension divided by n, and for the projections of a II₁ factor D=τ. D(a)=D(b) holds exactly if a and b have a common complement c, that is a∨c=b∨c=1 and a∧c=b∧c=0. For projections of a II₁ factor this is Murray–von Neumann equivalence. Lattice isomorphisms carry D over, since D is unique. If L is reducible, such a D is not unique, and continuous functions on the Stone space of the center of L take the place of numbers. For the projections of M₂(ℂ) ⊕ M₂(ℂ) these are the pairs of normalized ranks in the two blocks. The table takes a II₁ factor.",
+   "why": "The name means elements of every continuous geometry with its dimension. K21 states the unique dimension function, and this line replaces the trace by it.",
+   "witness": "If c is a common complement, D(a)+D(c)=D(1)+D(0)=D(b)+D(c), so D(a)=D(b). The converse rests on von Neumann’s theorem that having a common complement is a transitive relation in continuous geometries. Projections of a II₁ factor are equivalent exactly if their traces agree, so equivalence is the same relation there. In the plane over a field two different lines through 0 have a third line as common complement, since there are at least three. The two atoms of the Boolean algebra with four elements have no common complement, and a dimension function can give the first one any value between 0 and 1.",
+   "source": "von Neumann, Continuous Geometry (1960), part I. Iwamura (1944) for reducible geometries, as reported in the literature. The examples are in the witness."
+  },
+  {
+   "at": "OS12",
+   "old": "R is diffuse, finite and hyperfinite. Type alone does not classify all II₁ factors",
+   "new": "R is diffuse, finite and hyperfinite, the weak closure of an increasing union of finite-dimensional ∗-subalgebras. Every II₁ factor with this property and separable predual is isomorphic to R (Murray and von Neumann). Type alone does not classify all II₁ factors: the von Neumann algebra of the free group on two generators is a II₁ factor that is not hyperfinite",
+   "kind": "definition",
+   "why": "OS09, OS13 and FT03 use that the hyperfinite II₁ factor with separable predual is unique, and FT03 that other II₁ factors exist. No section stated either fact.",
+   "witness": "R has nontrivial central sequences: the unitary diag(1,−1) in the nth tensor factor has trace 0 and commutes in the limit with every fixed element in the trace norm. The factor of the free group on a and b has none. For x with trace 0 supported outside the unit, moving the words that begin with a or a⁻¹ by b and b² bounds the norm of x by commutators with a and b. So the two factors are not isomorphic.",
+   "source": "Murray and von Neumann, On Rings of Operators IV (1943)."
+  },
+  {
+   "at": "OS18",
+   "old": "Connes’ mixed complex uses b and B to connect Hochschild and cyclic theories.",
+   "new": "Connes’ mixed complex uses b and B to connect Hochschild and cyclic theories. [OS23](OBJECTS_20_COHOMOLOGY.md#os23) defines cyclic cohomology for every algebra, with periodicity and the pairing with K₀.",
+   "kind": "reference",
+   "why": "OS18 works one continuous cocycle. The link leads from it to the general definition.",
+   "witness": "The cocycle ψ of OS18 is the case n=1 of the forms ∫f₀ df₁∧…∧dfₙ in OS23, divided by 2πi.",
+   "source": "OS23"
+  },
+  {
+   "at": "page:OBJECTS_20_ALGEBRAS",
+   "old": "**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2.",
+   "new": "**References.** Murphy, *C∗-Algebras and Operator Theory*, chapters 2–3, and section 5.4 for primitive ideals, and Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics* I, chapter 2. For strong Morita equivalence Rieffel, *Induced representations of C∗-algebras* and *Morita equivalence for C∗-algebras and W∗-algebras* (both 1974), and the definition in [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18). For the classification of finite-dimensional C∗-algebras by block sizes Davidson, *C∗-Algebras by Example* (1996), chapter III.",
+   "kind": "source",
+   "why": "OS01, OS02 and OS03 use strong Morita equivalence, primitive ideals and block sizes, which the cited chapters do not treat.",
+   "witness": "A finite-dimensional C∗-algebra is a semisimple algebra over ℂ, so by the theorem of Wedderburn and Artin it is a direct sum of full matrix algebras, with block sizes unique up to order. The number of blocks is the dimension of the center, and minimal central projections cut them out.",
+   "source": "Rieffel, Adv. Math. 13 (1974), 176–257, and J. Pure Appl. Algebra 5 (1974), 51–96. Davidson, C∗-Algebras by Example (Fields Institute Monographs 6), chapter III on approximately finite-dimensional algebras. Murphy, section 5.4."
+  },
+  {
+   "at": "page:OBJECTS_20_COHOMOLOGY",
+   "old": "**References.** Loday, *Cyclic Homology*, chapters 1–2, and Connes, *Noncommutative Geometry*, chapter III.",
+   "new": "**References.** Loday, *Cyclic Homology*, chapters 1–2, and Connes, *Noncommutative Geometry*, chapter III. For continuous Hochschild cohomology Johnson, *Cohomology in Banach Algebras* (1972), Haagerup, *All nuclear C∗-algebras are amenable* (1983), and Pflaum, *On continuous Hochschild homology and cohomology groups* (1998).",
+   "kind": "source",
+   "why": "The Range line of OS10 defines the continuous theory, and the cited chapters treat the algebraic one and cyclic theory.",
+   "witness": "Johnson defines amenable Banach algebras by the vanishing of continuous cohomology with values in dual bimodules, which covers C(X). Haagerup shows it for all nuclear C∗-algebras. Pflaum computes the groups of C∞(X) with values in sections of vector bundles and in their duals.",
+   "source": "Johnson, Memoirs of the AMS 127 (1972). Haagerup, Invent. Math. 74 (1983), 305–319. Pflaum, Lett. Math. Phys. 44 (1998), 43–51."
+  },
+  {
+   "at": "page:OBJECTS_20_FACTORS",
+   "old": "**References.** Murray and von Neumann, *On Rings of Operators*, Connes, *Une classification des facteurs de type III*, Takesaki, *Theory of Operator Algebras* II, and Connes, *Classification of injective factors*.",
+   "new": "**References.** Murray and von Neumann, *On Rings of Operators*, part IV (1943) for the uniqueness of the hyperfinite II₁ factor and for II₁ factors that are not isomorphic to it, Connes, *Une classification des facteurs de type III* (1973), for S(M) and T(M), Takesaki, *Theory of Operator Algebras* II, for weights and crossed products, Connes and Takesaki, *The flow of weights on factors of type III* (1977), Krieger, *On ergodic flows and the isomorphism of factors* (1976), and Connes, *Classification of injective factors*.",
+   "kind": "source",
+   "why": "The page uses the uniqueness of the hyperfinite II₁ factor, the invariant T(M), weights and the flow of weights, and the references did not say where each of them is proved.",
+   "witness": "The paper of 1943 proves that two hyperfinite II₁ factors with separable predual are isomorphic and that the factor of the free group on two generators is not hyperfinite. The paper of 1973 defines both invariants.",
+   "source": "Murray and von Neumann, Ann. of Math. 44 (1943), 716–808. Connes, Ann. Sci. ENS 6 (1973), 133–252. Connes and Takesaki, Tohoku Math. J. 29 (1977), 473–575. Krieger, Math. Ann. 223 (1976), 19–70."
+  },
+  {
+   "at": "page:OBJECTS_20_SPECTRAL",
+   "old": "**References.** Connes, [On the spectral characterization of manifolds](https://arxiv.org/abs/0810.2088), Carey et al., [The Local Index Formula in Semifinite von Neumann Algebras I](https://arxiv.org/abs/math/0411019), and Milnor, *Eigenvalues of the Laplace operator on certain manifolds*, PNAS 51 (1964), 542.",
+   "new": "**References.** Baaj and Julg, *Théorie bivariante de Kasparov et opérateurs non bornés dans les C∗-modules hilbertiens* (1983), for the step from D to a Fredholm module, Connes, *Compact metric spaces, Fredholm modules, and hyperfiniteness* (1989), for the distance formula, and [On the spectral characterization of manifolds](https://arxiv.org/abs/0810.2088), Carey et al., [The Local Index Formula in Semifinite von Neumann Algebras I](https://arxiv.org/abs/math/0411019), and Carey, Gayral, Rennie and Sukochev, [Index theory for locally compact noncommutative geometries](https://arxiv.org/abs/1107.0805), for algebras without unit. For operators of Dirac type Berline, Getzler and Vergne, *Heat Kernels and Dirac Operators*, chapter 3, Lawson and Michelsohn, *Spin Geometry*, chapter II, and Chernoff, *Essential self-adjointness of powers of generators of hyperbolic equations* (1973). For isospectral manifolds Milnor, *Eigenvalues of the Laplace operator on certain manifolds*, PNAS 51 (1964), 542, Vignéras, *Variétés riemanniennes isospectrales et non isométriques* (1980), Sunada, *Riemannian coverings and isospectral manifolds* (1985), Gordon, *Riemannian manifolds isospectral on functions but not on 1-forms* (1986), and Nilsson, Rowlett and Rydell, [The isospectral problem for flat tori from three perspectives](https://arxiv.org/abs/2110.09457).",
+   "kind": "source",
+   "why": "The bounded transform and the distance formula had no source, and the Range lines of OS05 to OS08 add algebras without unit, operators of Dirac type and Sunada’s method.",
+   "witness": "Baaj and Julg pass from an unbounded operator to a bounded Kasparov module. Connes (1989) defines the distance between states by the commutator norm. Both were confirmed as cited by later papers. The first numerical example of Vignéras contained an error of calculation that her book corrects, and her theorem stands.",
+   "source": "C. R. Acad. Sci. Paris 296 (1983), 875–878. Ergodic Theory Dynam. Systems 9 (1989), 207–220. J. Funct. Anal. 12 (1973), 401–414. Ann. of Math. 112 (1980), 21–32, and 121 (1985), 169–186. J. Differential Geom. 24 (1986), 79–96. Memoirs of the AMS (2014)."
+  }
+ ],
+ "new": [
+  {
+   "id": "OS22",
+   "row": "O20-009",
+   "page": "OBJECTS_20_FACTORS",
+   "model": "Measured groupoids with a Haar system and their modular homomorphism",
+   "families": [
+    "T32",
+    "T11",
+    "T36"
+   ],
+   "msc": [
+    "37A20",
+    "22A22",
+    "46L10"
+   ],
+   "scope": "Borel groupoids with Haar system and quasi-invariant measure, modular homomorphism and von Neumann algebra",
+   "table": {
+    "Structure": "A groupoid G whose sets of arrows and of units X are standard Borel spaces and whose source s, range r, product and inverse are Borel maps, with a Haar system λ and a σ-finite measure μ on X that is quasi-invariant, both defined below. An arrow γ goes from s(γ) to r(γ), and γη is defined if s(γ)=r(η)",
+    "Symmetry": "The modular homomorphism Δ=dν/dν⁻¹ has positive real values and Δ(γη)=Δ(γ)Δ(η), after a null set of units is removed. Replacing μ by bμ with a Borel function b>0 multiplies Δ(γ) by b(r(γ))/b(s(γ))",
+    "Dimension": "The fibers of r can be countable, with counting measure, or continuous. X is seen up to null sets only, so it has no dimension",
+    "Classification": "Two measured groupoids are the same if they become isomorphic after null sets of units are removed, by a Borel map that preserves null sets in both directions. Similarity, defined below, is coarser. A groupoid with one orbit is similar to the stabilizer of any unit",
+    "Realization": "For a second countable locally compact group Γ acting on X the arrows (g,x) go from x to gx. Left Haar measure of Γ on each fiber of r gives λ, and Δ(g,x)=δ(g)·d(μ∘g)/dμ (x) with (μ∘g)(B)=μ(gB) and δ the modular function of Γ, d(g⁻¹)=δ(g)⁻¹dg"
+   },
+   "G": "A Borel homomorphism from G to a group is a cocycle on G with values in this group. Δ is one with values in the positive reals.",
+   "T": "Measurable fields of Hilbert spaces over X with unitary maps from the fiber at s(γ) to the fiber at r(γ), compatible with products, have tensor products fiber by fiber.",
+   "Cn": "W*(G) contains L∞(X). If the fibers of r are countable, restriction to the units is a faithful normal conditional expectation onto L∞(X).",
+   "Sch": "The class of Δ modulo the functions b(r(γ))/b(s(γ)) lies in the first cohomology of G with values in the positive reals. It is trivial exactly if an invariant measure with the null sets of μ exists.",
+   "extra": "**Haar system and quasi-invariant measure.** A Haar system is a family of measures λˣ on the fibers r⁻¹(x) such that ∫f dλˣ is a Borel function of x for every Borel f ≥ 0, some Borel f > 0 has all these integrals equal to 1, and η ↦ γη carries λˣ to λʸ for every arrow γ from x to y. Put ν=∫λˣ dμ(x), a measure on the arrows, and let ν⁻¹ be its image under inversion. Then μ is quasi-invariant if ν and ν⁻¹ have the same null sets, and invariant if ν=ν⁻¹. For countable fibers with counting measure μ is quasi-invariant exactly if s(E) and r(E) are null together, for every Borel set E of arrows. Mackey and Ramsay start instead from a class of measures on the arrows that is invariant under inversion and whose parts on the fibers of r are permuted, up to null sets, by multiplication from the left with almost every arrow. After a null set of units is removed, it contains such a ν, and λ is unique up to a factor that depends only on s(γ) (Hahn). Both definitions describe the same objects.\n\n**Maps.** A homomorphism G → H is a Borel map that respects products, defined after a null set of units of G is removed, such that every null union of orbits of H has a null preimage. Two homomorphisms p and q from G to H are similar if q(γ)=c(r(γ))p(γ)c(s(γ))⁻¹ for almost every γ, where the Borel map c assigns to a unit x an arrow from p(x) to q(x). Similarity classes can be composed, and G and H are similar if there are homomorphisms in both directions whose two composites are similar to the identity maps. The condition on null sets concerns only unions of orbits, so in a groupoid with one orbit the inclusion of the stabilizer of a unit x is a homomorphism also if {x} is a null set. Mackey’s virtual groups are the ergodic measured groupoids up to similarity.\n\n**Von Neumann algebra.** Let f be a Borel function on G for which ∫abs(f(γ))dλˣ(γ) and ∫abs(f(γ⁻¹))dλˣ(γ) are bounded in x. It acts on L²(G,ν⁻¹) by (f∗ξ)(γ)=∫f(η)ξ(η⁻¹γ)dλʸ(η) with y=r(γ), and W*(G) is the von Neumann algebra generated by these operators. For a group action it is the crossed product L∞(X,μ) ⋊ Γ of [OS24](OBJECTS_20_FACTORS.md#os24). With f*(γ) the conjugate of f(γ⁻¹), the values φ(f*∗f)=∫abs(f)² dν⁻¹ determine a faithful normal semifinite weight φ, whose modular flow multiplies f by Δ^(it).\n\n**Type.** Let the fibers of r be countable, with counting measure. Then W*(G) is semifinite exactly if some σ-finite measure with the null sets of μ is invariant. If almost all stabilizers are trivial, W*(G) is a factor exactly if G is ergodic, which means that every Borel set of units that is a union of orbits is null or has null complement. For continuous fibers the first statement fails: the group of maps z ↦ az+b of ℝ with a>0 is a groupoid with one unit and Δ ≠ 1, and its von Neumann algebra is semifinite, of type I.",
+   "paras": [
+    [
+     "Evidence",
+     "Mackey, *Ergodic theory and virtual groups* (1966), and Ramsay, *Virtual groups and group actions* (1971), for measure classes. Hahn, *Haar measure for measure groupoids* and *The regular representations of measure groupoids* (1978), for Haar systems, Δ and the von Neumann algebra. Feldman and Moore, *Ergodic equivalence relations, cohomology, and von Neumann algebras* I and II (1977), for countable fibers. Anantharaman-Delaroche and Renault, *Amenable Groupoids* (2000), is a later account."
+    ],
+    [
+     "Check",
+     "Let X be the set of sequences of 0 and 1 with the product measure μ that gives the digit 0 weight 2/3 and the digit 1 weight 1/3 in every place. Arrows are the pairs of sequences that differ in finitely many places. An arrow that changes one 0 to 1 has Δ=(1/3)/(2/3)=1/2. An invariant measure with the null sets of μ would give a Borel function b>0 with Δ(γ)=b(r(γ))/b(s(γ)), so b is halved by such an arrow. Some set E={2ᵏ ≤ b < 2ᵏ⁺¹} has positive measure, and for every ε>0 it fills some cylinder set C up to a share ε. Let C₀ and C₁ be the parts of C where the next digit is 0 and 1, with shares 2/3 and 1/3 of C. Changing this digit from 0 to 1 takes C₀ to C₁, keeps relative sizes and moves the points of E out of E. But E fills at least 1−3ε/2 of C₀ and 1−3ε of C₁, which is impossible for ε below 2/9, since the sum would have to be at most 1. So there is no invariant measure. W*(G) is the Powers factor of type IIIλ with λ=1/2. With weights 1/2 and 1/2 the measure is invariant, and W*(G) is the hyperfinite II₁ factor of [OS12](OBJECTS_20_FACTORS.md#os12)."
+    ]
+   ],
+   "link": {
+    "to": "OS09",
+    "type": "ET02.bind-parameters",
+    "text": "The action groupoid of an irrational rotation, with countable fibers and Δ = 1.",
+    "reverse": "OS09 is the case of a free ergodic action of ℤ that preserves a probability measure."
+   },
+   "why": "The manuscript names measured groupoids in general. OS09 works one action with an invariant measure, which has Δ=1 and only trivial stabilizers.",
+   "witness": "For an action, ν integrates f(g,g⁻¹y) over dg dμ(y) and ν⁻¹ integrates f(g⁻¹,y). With dg⁻¹=δ(g)⁻¹dg this gives Δ(g,x)=δ(g)d(μ∘g)/dμ(x). On L²(G,ν⁻¹) the map ξ ↦ ξ*, ξ*(γ) the conjugate of ξ(γ⁻¹), has ‖ξ*‖²=∫abs(ξ)²Δ dν⁻¹, so the modular operator is multiplication by Δ. On the pairs of points of a finite set W*(G) is a matrix algebra, φ=Tr(ρ·) with ρ=diag(μ), and ρ^(it) multiplies the entry of the arrow x → y by (μ(y)/μ(x))^(it), so the sign agrees with OS15. An action of the permutations of three points with weights 1/2, 1/3, 1/6 was calculated exactly: φ(f∗g)=φ(g∗Δf) holds and the version with Δ⁻¹ fails. Type for countable fibers: a trace gives Δ^(it) as conjugation by h^(it) with h supported on the stabilizers. The law of log h in the trace of the stabilizer algebra at x is translated by log Δ(γ) along γ, and an equivariant median of this law gives log b. The ax+b group has an algebra of type I and nontrivial δ.",
+   "source": "Hahn (1978), Ramsay (1971), Mackey (1966), Feldman and Moore (1977). The formula for actions, the modular flow and the Check are derived in the witness and the text."
+  },
+  {
+   "id": "OS23",
+   "row": "O20-010",
+   "page": "OBJECTS_20_COHOMOLOGY",
+   "model": "Cyclic cohomology of an algebra with periodicity and values on K₀",
+   "families": [
+    "T36",
+    "T38",
+    "T45"
+   ],
+   "msc": [
+    "19D55",
+    "16E40",
+    "46L80",
+    "58B34"
+   ],
+   "scope": "Cyclic cochains of any algebra in characteristic zero, the map S, periodic groups and the pairing with K₀",
+   "table": {
+    "Structure": "k is a field of characteristic zero and A an associative k-algebra, with or without unit. An n-cochain is a function φ(a₀,…,aₙ) with values in k that is k-linear in each argument. It is cyclic if φ(aₙ,a₀,…,aₙ₋₁)=(−1)ⁿφ(a₀,…,aₙ). The differential b below preserves cyclic cochains, and HCⁿ(A), n ≥ 0, is the cohomology of their complex",
+    "Symmetry": "Algebra maps A → B pull cochains back. If A has a unit, inner automorphisms act as the identity, and φ ↦ φ#Tr below is an isomorphism from HCⁿ(A) to HCⁿ(M_q(A))",
+    "Dimension": "n is a cohomological degree. The map S raises it by 2, and the periodic groups HP⁰(A) and HP¹(A) keep its parity",
+    "Classification": "Cyclic cocycles that differ by b of a cyclic cochain have the same class. HC⁰(A) is the space of traces, the forms with φ(ab)=φ(ba)",
+    "Realization": "On a closed oriented manifold M of dimension n the form ∫f₀ df₁∧…∧dfₙ is a cyclic cocycle on C∞(M), and [OS18](OBJECTS_20_COHOMOLOGY.md#os18) has the case of the circle. With continuous cochains HP⁰ and HP¹ of C∞(M) are the sums of the homology groups of M with complex coefficients in even and in odd degrees"
+   },
+   "G": "Two maps A → B that are the values at t=0 and t=1 of one map A → B[t] agree on HP⁰ and HP¹.",
+   "T": "Connes’ cup product goes from HCᵐ(A) ⊗ HCⁿ(B) to HCᵐ⁺ⁿ(A ⊗ B). S is the product with the generator of HC²(k) that has the value 1 at (1,1,1).",
+   "Cn": "A Fredholm module over A whose commutators [F,a] lie in a Schatten class has a character in these groups. Its value on K₀(A) or K₁(A) is an index.",
+   "Sch": "For unital A the group HCⁿ(A) is Extⁿ in the abelian category of cyclic k-vector spaces, from the cyclic vector space of A to the one of k (Connes).",
+   "extra": "**Formulas.** For 0 ≤ j < m let dⱼ(a₀,…,aₘ)=(a₀,…,aⱼaⱼ₊₁,…,aₘ), and let dₘ(a₀,…,aₘ)=(aₘa₀,a₁,…,aₘ₋₁). For an n-cochain φ put bφ=Σ (−1)ʲ φ∘dⱼ, the sum over 0 ≤ j ≤ n+1, and Sφ=−Σ (−1)^(i+j) φ∘dᵢ∘dⱼ, the sum over 0 ≤ i < j ≤ n+2, where dⱼ is applied first. If φ is a cyclic cocycle, so is Sφ, and this gives the periodicity map S: HCⁿ(A) → HCⁿ⁺²(A). For a trace τ it is Sτ(a₀,a₁,a₂)=τ(a₀a₁a₂). HP⁰(A) and HP¹(A) are the direct limits of the groups HCⁿ(A) with n even and with n odd under S. Some authors multiply S by a nonzero factor, such as 2πi or one that depends on n, and change the pairing below to match.\n\n**Relation to Hochschild cohomology.** If A has a unit and A*=Hom(A,k), there is a long exact sequence … → HCⁿ⁻¹(A) → HCⁿ⁺¹(A) → HHⁿ⁺¹(A,A*) → HCⁿ(A) → HCⁿ⁺²(A) → …, with the maps S, the map that forgets that a cocycle is cyclic, Connes’ map B, and S again. If A has no unit, let A⁺=A ⊕ k be the algebra with a unit added. Then HCⁿ(A⁺)=HCⁿ(A) ⊕ HCⁿ(k), where HCⁿ(k) is k for even n and 0 for odd n.\n\n**Values on K₀.** Let A have a unit, let e be an idempotent in M_q(A) and φ a cyclic cocycle of degree 2m. Put ⟨e,φ⟩=(1/m!)(φ#Tr)(e,…,e), where (φ#Tr)(a₀⊗x₀,…)=φ(a₀,…,a₂ₘ)Tr(x₀⋯x₂ₘ) for aᵢ in A and matrices xᵢ over k. The value depends only on the class of e in K₀(A) and the class of φ, and ⟨e,Sφ⟩=⟨e,φ⟩, so HP⁰(A) and K₀(A) have a pairing. Without unit take K₀(A) as the kernel of K₀(A⁺) → K₀(k) and extend φ by 0 to arguments in k. The pairing of HP¹(A) with K₁(A) in degree one is the one of [OS18](OBJECTS_20_COHOMOLOGY.md#os18).\n\n**Topology and characteristic.** For a Fréchet algebra or a C∗-algebra one takes jointly continuous cochains, and the choice of the algebra matters. For a unital nuclear C∗-algebra the continuous HCⁿ is the space of bounded traces if n is even and 0 if n is odd. So the class of OS18 needs the smooth algebra, and no continuous cyclic cocycle on C(S¹) restricts to it. In characteristic p the cyclic cochains can give other groups than the theory with the exact sequence: over 𝔽₂ they give HC²(k)=0. There one uses the double complex of b and B.",
+   "paras": [
+    [
+     "Evidence",
+     "Connes, *Non-commutative differential geometry* (1985), *Cohomologie cyclique et foncteurs Extⁿ* (1983) and *Noncommutative Geometry*, chapter III. Loday, *Cyclic Homology*, chapter 2. Goodwillie, *Cyclic homology, derivations, and the free loopspace* (1985), for maps A → B[t] and for nilpotent ideals. Khalkhali, [A short survey of cyclic cohomology](https://arxiv.org/abs/1008.1212), for the pairing with the factor 1/m!."
+    ],
+    [
+     "Loss",
+     "The periodic groups forget nilpotent elements. For A=k[ε]/(ε²) the traces x+yε ↦ x and x+yε ↦ y span HC⁰(A). S sends the second one to bψ for the cyclic form ψ(x+yε,x′+y′ε)=yx′−xy′, so its class in HP⁰(A) is 0, and HP⁰(A)=k."
+    ],
+    [
+     "Check",
+     "Let e be an idempotent and φ a cyclic cocycle of degree 2m. All faces of (e,…,e) are (e,…,e), so Sφ(e,…,e) is −φ(e,…,e) times the sum of (−1)^(i+j) over 0 ≤ i < j ≤ 2m+2. The square of the sum of (−1)ⁱ over 0 ≤ i ≤ 2m+2 is 1, and it equals 2m+3 plus twice the first sum, which is therefore −(m+1). Hence Sφ(e,…,e)=(m+1)φ(e,…,e), and the factor 1/m! makes the pairing invariant under S. For the trace τ of M₂(k) and the idempotent with rows (3,−2) and (3,−2) the values of τ, Sτ, S²τ and S³τ are 1, 1, 2 and 6, and all four pairings are 1, the rank."
+    ]
+   ],
+   "link": {
+    "to": "OS10",
+    "type": "ET12.natural-transformation",
+    "text": "Forgetting that a cocycle is cyclic gives natural maps HCⁿ(A) → HHⁿ(A,A*).",
+    "reverse": "For unital A the maps S and B measure in a long exact sequence how far these maps are from isomorphisms."
+   },
+   "why": "The manuscript lists cyclic cohomology beside general operator algebras. OS18 has one continuous cocycle on the circle, and no section defined the groups HCⁿ, the map S, the periodic groups or the pairing with K₀.",
+   "witness": "The complex was calculated exactly for ten small algebras. The dimensions of HCⁿ from n=0 are 1, 0, 1, 0, 1 for k, 2, 0, 2, 0, 2 for k[ε]/(ε²), 1, 0, 1 for M₂(k) and 3, 1, 5, 4 for k[x,y]/(x,y)², where HHⁿ(A,A*) has dimensions 3, 3, 5, 8, as the exact sequence asks. S maps cocycles to cocycles and coboundaries to coboundaries in all of them, and HCⁿ(A⁺)=HCⁿ(A) ⊕ HCⁿ(k) holds for the ideals generated by ε and x in k[ε]/(ε²) and k[x]/(x³). Over 𝔽₂ the groups of k are k, 0, 0, 0. For the Loss, ψ(uv,w)−ψ(u,vw)+ψ(wu,v) is the coefficient of ε in uvw for all u, v, w in A. On C(S¹) a continuous cyclic 1-cocycle is a bounded derivation into the dual, and these vanish.",
+   "source": "Connes (1983, 1985), Loday, Goodwillie (1985), Khalkhali (arXiv 1008.1212). The factor m+1, the Loss and the dimensions are derived or calculated in the witness and the text."
+  },
+  {
+   "id": "OS24",
+   "row": "O20-004",
+   "page": "OBJECTS_20_FACTORS",
+   "model": "Crossed products by locally compact groups, with their duality",
+   "families": [
+    "T36",
+    "T41"
+   ],
+   "msc": [
+    "46L55",
+    "46L10",
+    "22D25"
+   ],
+   "scope": "Full, reduced and von Neumann crossed products for any locally compact group, dual actions, double products",
+   "table": {
+    "Structure": "G is a locally compact Hausdorff group with left Haar measure ds and modular function δ, d(s⁻¹)=δ(s)⁻¹ds. It acts by automorphisms αₛ on a C∗-algebra A, with s ↦ αₛ(a) norm continuous, or on a von Neumann algebra M, with s ↦ αₛ(x) σ-weakly continuous. This gives the full and the reduced crossed product A ⋊ G and A ⋊ᵣ G, which are C∗-algebras, and the von Neumann algebra M ⋊ G, all defined below",
+    "Symmetry": "If G is abelian, a character χ acts on each of them by multiplying f(s) by the conjugate of χ(s). This is the dual action of the dual group Ĝ. For other G a coaction of G takes its place",
+    "Dimension": "If A has a unit and G is discrete, the crossed product contains A and has a unit. For G=ℝ acting on ℂ it is C₀(ℝ), without unit",
+    "Classification": "Let the unitaries wₛ in the multiplier algebra of A, or in M, depend continuously on s for the strict or the σ-weak topology and satisfy wₛₜ=wₛαₛ(wₜ). Then α and s ↦ Ad(wₛ)αₛ have isomorphic crossed products, and the isomorphism respects the dual actions",
+    "Realization": "The trivial action on ℂ gives C∗(G), its reduced quotient and the group von Neumann algebra L(G). For a locally compact Hausdorff G-space X the action (αₛf)(x)=f(s⁻¹x) on C₀(X) gives the C∗-algebras of the action groupoid of [ST03](OBJECTS_15_GROUPOIDS.md#st03). The flow of a weight gives the core of [OS16](OBJECTS_20_FACTORS.md#os16)"
+   },
+   "G": "A ⋊ G represents covariant pairs, so an equivariant ∗-homomorphism A → B induces a ∗-homomorphism A ⋊ G → B ⋊ G.",
+   "T": "A covariant pair (π,u) and a unitary representation v of G give the covariant pair (π ⊗ 1, u ⊗ v).",
+   "Cn": "If G is unimodular, a G-invariant faithful normal semifinite trace on M gives one on M ⋊ G. The core of a type III algebra has a trace although M has none, and the dual action scales it.",
+   "Sch": "If G acts freely and properly on X, C₀(X) ⋊ G is strongly Morita equivalent to C₀(X/G) in the sense of [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18). This is descent along X → X/G.",
+   "extra": "**Definition.** Continuous functions f, g: G → A with compact support multiply by (f∗g)(s)=∫f(r)αᵣ(g(r⁻¹s))dr, and f*(s)=δ(s)⁻¹αₛ(f(s⁻¹))*. A covariant pair on a Hilbert space consists of a nondegenerate representation π of A and a strongly continuous unitary representation u of G with uₛπ(a)uₛ*=π(αₛ(a)). It represents f by ∫π(f(s))uₛds. The norm of A ⋊ G is the supremum over all covariant pairs, and covariant pairs correspond to the nondegenerate representations of A ⋊ G. The norm of A ⋊ᵣ G uses only the regular pair of a faithful nondegenerate representation π of A on H. It acts on L²(G,H) by (π̃(a)ξ)(s)=π(αₛ⁻¹(a))ξ(s) and (λₜξ)(s)=ξ(t⁻¹s). M ⋊ G is the von Neumann algebra generated by the same operators for a faithful normal representation of M. The results do not depend on the choice of the faithful representation.\n\n**Full and reduced.** The identity on functions extends to a surjection A ⋊ G → A ⋊ᵣ G. It is an isomorphism if G is amenable, for example abelian or compact. The converse fails: for every G the action on C₀(G) by translation gives the compact operators on L²(G) in both cases. For the free group on a and b acting trivially on ℂ the sum a+a⁻¹+b+b⁻¹ has norm 4 in the full and 2√3 in the reduced algebra.\n\n**Duality.** Let G be abelian. Crossing again by the dual action gives (A ⋊ G) ⋊ Ĝ ≅ A ⊗ K(L²(G)), with K the compact operators (Takai), and (M ⋊ G) ⋊ Ĝ ≅ M ⊗ B(L²(G)) with the spatial tensor product (Takesaki). The elements of M ⋊ G that the dual action fixes form the copy π̃(M) of M.",
+   "paras": [
+    [
+     "Evidence",
+     "Williams, *Crossed Products of C∗-Algebras* (2007). Takesaki, *Duality for crossed products and the structure of von Neumann algebras of type III* (1973), and *Theory of Operator Algebras* II, chapter X. Takai, *On a duality for crossed products of C∗-algebras* (1975). Raeburn, *On crossed products and Takai duality* (1988). Kesten, *Symmetric random walks on groups* (1959), for the norm 2√3."
+    ],
+    [
+     "Loss",
+     "The algebra alone forgets the group. ℤ/4 and ℤ/2 × ℤ/2 acting trivially on ℂ both give ℂ⁴. The dual action keeps more: its fixed elements in M ⋊ G are M, and crossing with it returns A up to the factor K(L²(G))."
+    ],
+    [
+     "Check",
+     "Let ℤ/2 exchange the two points of A=ℂ², with minimal projections e₁ and e₂ and the unitary u of order two. Then e₁, e₂, e₁u, e₂u are matrix units, so A ⋊ ℤ/2 ≅ M₂(ℂ). The dual action changes the sign of u and is conjugation by e₁−e₂. Since it is inner, crossing again gives M₂(ℂ) ⊗ ℂ[ℤ/2] ≅ M₂(ℂ) ⊕ M₂(ℂ), which is A ⊗ M₂(ℂ) as the duality theorem says. Its dimension is 8 and its center has dimension 2. A itself has dimension 2, so the factor K(L²(G)) in the duality theorem cannot be dropped."
+    ]
+   ],
+   "link": {
+    "to": "OS16",
+    "type": "ET02.bind-parameters",
+    "text": "G = ℝ with the flow of a faithful normal weight gives the continuous core.",
+    "reverse": "The core is the case of one flow. OS24 has all locally compact groups and both C∗-norms."
+   },
+   "why": "NQ13 has discrete groups, algebras with unit and the reduced norm, and OS16 has one flow of ℝ. The manuscript names crossed products in general, and the duality for abelian groups had no section.",
+   "witness": "Covariance of the regular pair: (λₜπ̃(a)λₜ*ξ)(s)=π(α_{t⁻¹s}⁻¹(a))ξ(s)=π(αₛ⁻¹(αₜ(a)))ξ(s). Associativity and the involution follow by substitution with d(s⁻¹)=δ(s)⁻¹ds, and without the factor δ(s)⁻¹ the map f ↦ f* is not isometric for the norm ∫‖f(s)‖ds. The sign of the dual action is the one of OS16, where χ(t)=exp(ist). The two crossed products of the Check were calculated from structure constants: dimensions 2, 4, 8 and centers of dimension 2, 1, 2. For translation on C₀(G) the pair of multiplication and translation on L²(G) sends f to the kernel f(sr⁻¹)(s)δ(r)⁻¹, and up to unitary equivalence it is the only irreducible covariant pair. For the free group the number of closed walks of length 2n on the tree of degree 4 grows like (2√3)²ⁿ up to a power of n, which gives the norm in the reduced algebra, while the trivial representation sends the sum to 4.",
+   "source": "Williams (2007), Takesaki (1973), Takai (1975), Raeburn (1988), Kesten (1959). The Check and the covariance are derived."
+  },
+  {
+   "id": "PR18",
+   "row": "Q05-008",
+   "page": "CLASSIFIERS_05_REPRESENTATIONS",
+   "model": "Hilbert C∗-modules and strong Morita equivalence",
+   "families": [
+    "T36",
+    "T45"
+   ],
+   "msc": [
+    "46L08",
+    "46L05",
+    "16D90"
+   ],
+   "scope": "Modules with an inner product in a C∗-algebra, adjointable maps, and strong Morita equivalence",
+   "table": {
+    "Structure": "A is a complex C∗-algebra, with or without unit. A Hilbert A-module is a complex vector space E with a right action of A and a form ⟨x,y⟩ with values in A, linear in y, with ⟨x,ya⟩=⟨x,y⟩a, ⟨y,x⟩=⟨x,y⟩* and ⟨x,x⟩ ≥ 0, zero only for x=0. It is complete for the norm ‖⟨x,x⟩‖^(1/2). It is full if the values ⟨x,y⟩ span a dense subspace of A",
+    "Symmetry": "Maps E → F are the adjointable operators T, those with an operator T*: F → E such that ⟨Tx,y⟩=⟨x,T*y⟩. They are bounded and A-linear. Two modules are the same if some T has T*T=1 and TT*=1, or equivalently if a surjective A-linear isometry exists",
+    "Dimension": "For A=ℂ these are the Hilbert spaces with their dimension. For general A no number is defined. Projective modules over a finite factor have the trace dimension of [ZD11](CLASSIFIERS_03_RANKS.md#zd11)",
+    "Classification": "Let K(E) be the closed span of the operators z ↦ x⟨y,z⟩ on E. B is strongly Morita equivalent to A if B ≅ K(E) for a full Hilbert A-module E. This is an equivalence relation on C∗-algebras, coarser than ∗-isomorphism",
+    "Realization": "A with ⟨a,b⟩=a*b, the modules pAⁿ for projections p in Mₙ(A), and the sequences (aₙ) in A for which Σ aₙ*aₙ converges in norm. For compact Hausdorff X the modules pC(X)ⁿ are the sections of the complex vector bundles on X with a Hermitian metric"
+   },
+   "G": "A ∗-homomorphism from A to the adjointable operators on a Hilbert B-module F turns E into the Hilbert B-module E ⊗_A F, the completion of the tensor product for ⟨x⊗y,x′⊗y′⟩=⟨y,⟨x,x′⟩y′⟩.",
+   "T": "For A=ℂ the product E ⊗_A F is the tensor product of Hilbert spaces. Right modules over a noncommutative A have in general no product with values in right A-modules.",
+   "Cn": "E ⊗_A H turns a representation of A on H into one of K(E). For full E this is an equivalence between the categories of nondegenerate representations.",
+   "Sch": "For locally compact Hausdorff X the Hilbert modules over C₀(X) are the continuous fields of Hilbert spaces on X, with E the sections that vanish at infinity. They restrict to open and to closed subsets.",
+   "extra": "**Comparison with rings and with stable isomorphism.** If A and B have countable approximate units, they are strongly Morita equivalent exactly if A ⊗ K ≅ B ⊗ K for the compact operators K on ℓ² (Brown, Green and Rieffel). If A and B have units, strong Morita equivalence is the same as an equivalence of their categories of modules in the sense of [PR14](CLASSIFIERS_05_REPRESENTATIONS.md#pr14) by ℂ-linear functors (Beer).\n\n**Difference from Hilbert spaces.** A closed submodule need not have a complement, and a bounded A-linear map need not have an adjoint. For A=C([0,1]) let E be the submodule of the functions f with f(0)=0. The only element of A orthogonal to E is 0, and the inclusion E → A has no adjoint T*, since T*(1) would be a function in E with the value 1 on (0,1].",
+   "paras": [
+    [
+     "Probe",
+     "Test x by the elements ⟨y,x⟩ of A for all y in E. They determine x, since y=x is allowed. For A=C₀(X) evaluation at a point gives the fiber of E there, a Hilbert space."
+    ],
+    [
+     "Evidence",
+     "Rieffel, *Induced representations of C∗-algebras* and *Morita equivalence for C∗-algebras and W∗-algebras* (both 1974). Brown, Green and Rieffel, *Stable isomorphism and strong Morita equivalence of C∗-algebras* (1977). Beer, *On Morita equivalence of nuclear C∗-algebras* (1982). Lance, *Hilbert C∗-Modules* (1995)."
+    ],
+    [
+     "Loss",
+     "The Morita class forgets the size of matrix blocks. The category of Hilbert space representations forgets more. The nondegenerate representations of C([0,1]) and of C([0,1]²) are projection-valued Borel measures, and a Borel isomorphism between the interval and the square identifies the two categories. The algebras are not strongly Morita equivalent, because commutative algebras are so only if they are isomorphic."
+    ],
+    [
+     "Check",
+     "Let E be the space of row vectors of length two with the right action of M₂(ℂ) and ⟨x,y⟩=x*y, a matrix of rank at most one. These matrices span M₂(ℂ), so E is full. The operator z ↦ xy*z is multiplication by the number xy*, so K(E)=ℂ, and M₂(ℂ) and ℂ are strongly Morita equivalent. The module ℂ over ℂ ⊕ ℂ, on which the second summand acts by 0, is not full, and K(E)=ℂ there says nothing about the second summand."
+    ]
+   ],
+   "link": {
+    "to": "PR13",
+    "type": "ET03.functor",
+    "text": "A Hilbert A-module E sends representations of A on H to representations of K(E) on E ⊗_A H.",
+    "reverse": "Equivalent categories of representations alone do not give strong Morita equivalence."
+   },
+   "why": "The manuscript names modules beside states and representations of C∗-algebras, and OS01, OS03 and T36 use strong Morita equivalence. No section defined Hilbert C∗-modules or this equivalence.",
+   "witness": "If ⟨f,T*(1)⟩=⟨f,1⟩=f* for all f with f(0)=0, then T*(1)=1 on (0,1], and no function in E has this property. Commutative algebras: strong Morita equivalence gives a homeomorphism of the primitive ideal spaces, which are the spaces X here, and [0,1] and [0,1]² are not homeomorphic. Both are uncountable compact metric spaces, so a Borel isomorphism exists. For unital A and B with equivalent categories of modules, B ≅ eMₙ(A)e for an idempotent e, which is similar to a projection p, and algebra isomorphisms between C∗-algebras give ∗-isomorphisms (Gardner), so B ≅ K(pAⁿ). The functors have to be ℂ-linear, since A and its complex conjugate algebra are the same ring and can differ as complex algebras.",
+   "source": "Rieffel (1974), Brown, Green and Rieffel (1977), Beer (1982), Lance (1995). Gardner, On isomorphisms of C∗-algebras (1965). The examples are derived in the witness and the text."
+  },
+  {
+   "id": "PR19",
+   "row": "Q05-008",
+   "page": "CLASSIFIERS_05_REPRESENTATIONS",
+   "model": "Five readings of noncommutative space",
+   "families": [
+    "T36",
+    "T45"
+   ],
+   "msc": [
+    "46L85",
+    "58B34",
+    "46L10",
+    "14A22"
+   ],
+   "scope": "C∗-algebras, their Morita classes, von Neumann algebras, spectral triples, dg algebras, and their points",
+   "table": {
+    "Structure": "A noncommutative space is an algebra of one of the kinds (a) to (e) below, read in the opposite direction: a map A → B stands for a map from the space of B to the space of A",
+    "Symmetry": "Each reading has its own sameness: ∗-isomorphism in (a) and (c), strong Morita equivalence in (b), unitary equivalence in (d) and derived Morita equivalence in (e)",
+    "Dimension": "The word fixes no dimension. A spectral triple in (d) has the exponent of [ZD09](CLASSIFIERS_03_GROWTH.md#zd09)",
+    "Classification": "For C∗-algebras with unit sameness in (a) implies sameness in (b), and this implies sameness in (e). M₂(ℂ) and ℂ are the same in (b) and not in (a)",
+    "Realization": "The commutative cases are locally compact Hausdorff spaces in (a) and (b), localizable measure spaces up to null sets in (c), Riemannian manifolds with a Dirac operator in (d), and affine schemes in (e)"
+   },
+   "G": "Commutative tests see little. For locally compact Hausdorff Y the maps A → M(C₀(Y)) of reading (a) are the continuous maps from Y to the space of characters of A, which is empty for M₂(ℂ).",
+   "T": "Bimodules have a tensor product over the algebra in the middle, which composes the maps in (b) and (e). Right modules over one noncommutative algebra have in general none.",
+   "Cn": "Reading (d) adds a Hilbert space and an operator D to the algebra. It is no property of the algebra alone.",
+   "Sch": "Readings (b) and (e) keep a category of modules, and (a), (c) and (d) keep the algebra.",
+   "extra": "| Reading | Objects and maps from A to B | The same if | In place of points |\n|---|---|---|---|\n| (a) | C∗-algebras with or without unit, nondegenerate ∗-homomorphisms from A to the multiplier algebra M(B) | ∗-isomorphic, see [OS03](OBJECTS_20_ALGEBRAS.md#os03) | Pure states of [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12), and characters if A is commutative |\n| (b) | C∗-algebras, Hilbert B-modules with a nondegenerate left action of A by adjointable operators, up to unitary equivalence | Strongly Morita equivalent, see [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18) | Irreducible representations of [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) up to unitary equivalence |\n| (c) | Von Neumann algebras, normal unital ∗-homomorphisms | Isomorphic, see [OS04](OBJECTS_20_FACTORS.md#os04) | Projections and normal states |\n| (d) | Spectral triples, with unitary maps that carry algebra and D over | Unitarily equivalent, see [OS05](OBJECTS_20_SPECTRAL.md#os05) | States with the distance that D defines |\n| (e) | Dg algebras over a field, dg bimodules in the derived category that are perfect over B | Derived Morita equivalent, see [NQ01](OBJECTS_19_CATEGORIES.md#nq01) | Perfect modules |\n\n**Other uses.** Noncommutative projective schemes are categories of graded modules modulo finite-dimensional ones, see [FL08](CLASSIFIERS_04_MIDDLE.md#fl08). Quasi-isomorphism of dg algebras is a finer sameness than the one in (e), see [ZD27](CLASSIFIERS_03_DEGREES.md#zd27).\n\n**What separates the readings.** M₂(ℂ) and ℂ are the same in (b) and (e) and different in (a) and (c). C([0,1]) and C([0,1]²) are different in (a), (b) and (e), and L∞ of the interval and L∞ of the square, both with Lebesgue measure, are the same in (c). The circle with D=−i d/dθ and the circle with 2D have the same algebra, and they are different in (d).",
+   "paras": [
+    [
+     "Probe",
+     "A point in reading (a) is a map to ℂ. In (b) a map from A to ℂ is a nondegenerate representation of A on a Hilbert space up to unitary equivalence, so M₂(ℂ) has one for each multiplicity and exactly one that is irreducible."
+    ],
+    [
+     "Evidence",
+     "Connes, *Noncommutative Geometry* (1994), for (a), (c) and (d). Rieffel (1974) as in PR18 for (b), and Echterhoff, Kaliszewski, Quigg and Raeburn, [A categorical approach to imprimitivity theorems for C∗-dynamical systems](https://arxiv.org/abs/math/0205322), for its maps. Woronowicz, *Unbounded elements affiliated with C∗-algebras and non-compact quantum groups* (1991), for the maps in (a). Keller, *On differential graded categories* (2006), for (e)."
+    ],
+    [
+     "Loss",
+     "From (d) to (a) D is lost, and from (a) to (b) the size of matrix blocks. The weak closure of a C∗-algebra in a representation forgets the topology: C([0,1]) and C([0,1]²) act on L² of the interval and of the square with isomorphic weak closures."
+    ],
+    [
+     "Check",
+     "Compare M₂(ℂ) with ℂ. The dimensions 4 and 1 separate them in (a) and (c). Row vectors of length two give a strong Morita equivalence, see the Check of [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18), so they agree in (b), and the idempotent e₁₁ gives an equivalence of module categories, so they agree in (e). M₂(ℂ) has many pure states and one irreducible representation up to unitary equivalence. ℂ has one of each. So pure states can replace points in (a) and not in (b)."
+    ]
+   ],
+   "link": {
+    "to": "OS03",
+    "type": "ET02.specialize-statement",
+    "text": "OS03 has the objects of reading (a), C∗-algebras up to ∗-isomorphism.",
+    "reverse": "C∗-algebras up to ∗-isomorphism are reading (a) among the readings (a) to (e)."
+   },
+   "why": "The manuscript says that the framework decides what a noncommutative space and its points are (tex:806). This section names the five frameworks, so a text can say which one it uses.",
+   "witness": "In (a) a nondegenerate ∗-homomorphism A → M(C₀(Y)) is a family of characters of A that depends continuously on Y, and M₂(ℂ) is simple of dimension 4, so it has no character. In (b) the invertible maps are the strong Morita equivalences. For algebras with unit an equivalence of module categories induces one of derived categories, which gives (b) ⇒ (e). Derived Morita equivalence keeps the center, so C([0,1]) and C([0,1]²) are different in (e): their characters give the interval and the square. The operators D and 2D on the circle have the spectra ℤ and 2ℤ.",
+   "source": "Connes (1994), Rieffel (1974), Echterhoff et al. (arXiv math/0205322), Keller (2006). The separating examples are derived."
+  }
+ ],
+ "newPages": {},
+ "points": {
+  "P057": {
+   "state": "settled",
+   "how": "The Range line of OS14 defines T(M), gives its value for each type and derives it from the flow of weights."
+  },
+  "P058": {
+   "state": "settled",
+   "how": "The Range line of OS15 has the flow of a weight. OS24 has the crossed product by a locally compact group and the duality for abelian groups."
+  },
+  "P059": {
+   "state": "settled",
+   "how": "The Range lines of OS05 and OS06 state the definition with and without unit, and NQ07 is an example."
+  },
+  "P060": {
+   "state": "settled",
+   "how": "OS22 defines measured groupoids."
+  },
+  "P061": {
+   "state": "settled",
+   "how": "OS23 defines cyclic cohomology of an algebra, the map S, the periodic groups and the pairing with K₀."
+  },
+  "P132": {
+   "state": "settled",
+   "how": "The references after OS17 name Rieffel (1974) for strong Morita equivalence, Murphy, section 5.4, for primitive ideals and Davidson, chapter III, for block sizes. PR18 defines strong Morita equivalence."
+  },
+  "P133": {
+   "state": "settled",
+   "how": "The Range lines of OS14 and OS15 use weights and say that states give the same S(M) for σ-finite factors of type III and a larger set for types I∞ and II∞."
+  },
+  "P134": {
+   "state": "settled",
+   "how": "The references after OS08 name Baaj and Julg (1983) and Connes (1989)."
+  },
+  "P135": {
+   "state": "settled",
+   "how": "OS12 states that the hyperfinite II₁ factor with separable predual is unique and names a II₁ factor that is not isomorphic to it. The references after OS09 cite Murray and von Neumann IV (1943)."
+  },
+  "P165": {
+   "state": "settled",
+   "how": "The manuscript leaves the framework open on purpose (tex:806), so nothing has to be chosen. PR19 defines the five readings, and a text can name one by its letter."
+  }
+ },
+ "questions": {
+  "nonunital": {
+   "state": "answered",
+   "how": "The Range lines of PR12 and PR13 define states as positive functionals of norm one and representations as nondegenerate, and say that a unit gives ω(1)=1 and π(1)=1."
+  },
+  "dirac": {
+   "state": "answered",
+   "how": "The Range line of OS07 defines all operators of Dirac type and names spin, spinᶜ and Clifford modules as cases, so no convention has to be chosen. The Dirac structures of O08-018 stay with N18."
+  },
+  "noncommutative-space": {
+   "state": "answered",
+   "how": "No fixed framework is needed. PR19 defines the five readings, and the entry stays framework dependent as tex:806 says."
+  },
+  "src-osarith": {
+   "state": "answered",
+   "how": "Search results agree with authors, titles and numbers of all six links: arXiv 0810.2088 and math/0411019 after OS08, and math/9911134, 0710.3452, 0907.1456 and 2401.08401 after OS20."
+  }
+ },
+ "implications": [
+  {
+   "review": "OS06",
+   "if": "(𝒜,H,D) is a spectral triple",
+   "then": "(𝒜,H,D) is a semifinite spectral triple for some N and τ",
+   "on": "∗-algebras with or without unit",
+   "converse": "fails",
+   "witness": "Take N=B(H) with the usual trace. Then 𝒦(N,τ) is the ideal of compact operators. Conversely the circle triple tensored with a II₁ factor is semifinite, and D has an infinite-dimensional kernel, so (1+D²)^(−1/2) is not compact."
+  },
+  {
+   "review": "OS05",
+   "if": "D has compact resolvent",
+   "then": "a(1+D²)^(−1/2) is compact for every a in 𝒜",
+   "on": "∗-algebras of bounded operators and self-adjoint D",
+   "converse": "fails",
+   "witness": "A bounded operator times a compact one is compact. For D=−i d/dx on L²(ℝ) and smooth functions a of compact support the products are compact, and D has spectrum ℝ, so its resolvent is not compact. If 𝒜 contains the identity, the converse holds."
+  },
+  {
+   "review": "OS07",
+   "if": "M is spin",
+   "then": "M is spinᶜ",
+   "on": "closed oriented manifolds",
+   "converse": "fails",
+   "witness": "If w₂=0, then 0 is an integral class that lifts it. ℂP² is a complex manifold, so it is spinᶜ, and w₂(ℂP²) is the reduction of 3h for the generator h of H²(ℂP²,ℤ), which is not 0."
+  },
+  {
+   "review": "OS08",
+   "if": "two manifolds are isometric",
+   "then": "they are isospectral",
+   "on": "closed Riemannian manifolds",
+   "converse": "fails",
+   "witness": "An isometry carries one Laplacian to the other. The flat tori of the lattices E₈ ⊕ E₈ and D₁₆⁺ are isospectral, and their root systems differ."
+  },
+  {
+   "review": "OS22",
+   "if": "some σ-finite measure with the null sets of μ is invariant",
+   "then": "W*(G) is semifinite",
+   "on": "measured groupoids",
+   "converse": "fails",
+   "witness": "For an invariant measure Δ=1, the modular flow of its weight is trivial, and the weight is a faithful normal semifinite trace. The group of maps z ↦ az+b of ℝ with a>0 is a groupoid over one point with Δ ≠ 1, and its von Neumann algebra is of type I. For countable fibers the converse holds."
+  },
+  {
+   "review": "OS14",
+   "if": "M is of type III₁",
+   "then": "T(M)={0}",
+   "on": "σ-finite factors",
+   "converse": "fails",
+   "witness": "For type III₁ the core has scalar center, so every eigenvalue of the flow of weights is 1 and t=0. A factor of type III₀ whose flow of weights is weakly mixing for an invariant probability measure also has T(M)={0}."
+  },
+  {
+   "review": "OS24",
+   "if": "G is amenable",
+   "then": "the map A ⋊ G → A ⋊ᵣ G is an isomorphism",
+   "on": "actions of locally compact groups on C∗-algebras",
+   "converse": "fails",
+   "witness": "For amenable G every covariant pair is weakly contained in a regular one. A free group with two generators is not amenable, and for its translation action on c₀(G) both algebras are the compact operators on ℓ²(G). For the trivial action on ℂ the converse holds."
+  },
+  {
+   "review": "PR18",
+   "if": "A and B are strongly Morita equivalent",
+   "then": "their categories of nondegenerate representations are equivalent",
+   "on": "C∗-algebras",
+   "converse": "fails",
+   "witness": "Tensoring with the equivalence module gives the functor. For C([0,1]) and C([0,1]²) a Borel isomorphism of the interval with the square identifies projection-valued measures, and the spaces are not homeomorphic."
+  },
+  {
+   "review": "PR12",
+   "if": "A has a unit",
+   "then": "the set of states of A is weak∗ compact",
+   "on": "C∗-algebras",
+   "converse": "holds",
+   "witness": "With a unit the states are cut out of the compact unit ball by the closed conditions ω(1)=1 and ω(a*a) ≥ 0. Without unit 0 is a limit of states, and 0 is no state. For C₀(ℝ) the evaluations at n tend to 0."
+  },
+  {
+   "review": "PR15",
+   "if": "a and b have a common complement",
+   "then": "D(a)=D(b)",
+   "on": "irreducible continuous geometries with 0 ≠ 1",
+   "converse": "holds",
+   "witness": "If c is a common complement, D(a)=1−D(c)=D(b). The converse is a theorem of von Neumann. For subspaces of a vector space of finite dimension it says that two subspaces of equal dimension have a common complement."
+  }
+ ],
+ "tests": [
+  {
+   "review": "OS22",
+   "title": "Modular homomorphism and KMS condition for permutations of three weighted points",
+   "code": "from fractions import Fraction as F\nfrom itertools import permutations, product\nS3 = list(permutations(range(3)))\nmul = lambda g, h: tuple(g[h[i]] for i in range(3))\ninv = lambda g: tuple(sorted(range(3), key=lambda i: g[i]))\nmu = [F(1, 2), F(1, 3), F(1, 6)]\narrows = [(g, x) for g in S3 for x in range(3)]           # (g,x) goes from x to g(x)\ns, r = (lambda a: a[1]), (lambda a: a[0][a[1]])\ndelta = {a: mu[r(a)] / mu[s(a)] for a in arrows}          # density of nu against its image under inversion\nfor a, b in product(arrows, repeat=2):\n    if s(a) == r(b):\n        assert delta[(mul(a[0], b[0]), b[1])] == delta[a] * delta[b]\nassert all(delta[a] == 1 for a in arrows if r(a) == s(a)) and set(delta.values()) != {1}\ndef conv(f, g):                                           # sum of f(b) g(b^-1 a) over the arrows b with r(b) = r(a)\n    return {a: sum(f[b] * g[(mul(inv(b[0]), a[0]), a[1])] for b in arrows if r(b) == r(a)) for a in arrows}\nphi = lambda f: sum(f[((0, 1, 2), x)] * mu[x] for x in range(3))\nf = {a: F(i * i % 7 - 3) for i, a in enumerate(arrows)}\ng = {a: F(i * 5 % 11 - 4) for i, a in enumerate(arrows)}\nright = {a: delta[a] * f[a] for a in arrows}              # the flow delta^(it) f at t = -i\nwrong = {a: f[a] / delta[a] for a in arrows}\nassert phi(conv(f, g)) == phi(conv(g, right)) != phi(conv(g, wrong))\nassert phi(conv(f, g)) != phi(conv(g, f))                 # no trace, since mu is not invariant"
+  },
+  {
+   "review": "OS23",
+   "title": "Periodicity map on the trace of 2 by 2 matrices and the factor m!",
+   "code": "from fractions import Fraction as F\nfrom itertools import product\nfrom math import factorial\nmul = lambda a, b: tuple(tuple(sum(a[i][k] * b[k][j] for k in range(2)) for j in range(2)) for i in range(2))\ndef d(j, x):                                              # faces of (a0,...,am), the last one is (am a0, a1, ...)\n    m = len(x) - 1\n    return x[:j] + (mul(x[j], x[j + 1]),) + x[j + 2:] if j < m else (mul(x[m], x[0]),) + x[1:m]\ndef S(phi):\n    return lambda *x: -sum((-1) ** (i + j) * phi(*d(i, d(j, x))) for j in range(len(x)) for i in range(j))\ndef b(phi):\n    return lambda *x: sum((-1) ** j * phi(*d(j, x)) for j in range(len(x)))\ntr = lambda a: a[0][0] + a[1][1]\nphi = S(tr)\nE = [tuple(tuple(int((i, j) == (p, q)) for j in range(2)) for i in range(2)) for p in range(2) for q in range(2)]\nassert all(phi(z, x, y) == phi(x, y, z) for x, y, z in product(E, repeat=3))        # cyclic in degree two\nassert all(b(phi)(*x) == 0 for x in product(E, repeat=4))                            # and a cocycle\nassert phi(E[0], E[0], E[0]) == 1 and phi(E[1], E[2], E[0]) == 1\ne, tau = ((3, -2), (3, -2)), tr                                                      # an idempotent of rank one\nassert mul(e, e) == e\nfor m in range(4):\n    v = tau(*[e] * (2 * m + 1))\n    assert F(v, factorial(m)) == 1 and (m < 2 or v != 1)                             # without 1/m! the value changes\n    tau = S(tau)"
+  },
+  {
+   "review": "OS24",
+   "title": "Crossing ℂ² with the exchange of ℤ/2 and then with the dual action",
+   "code": "from itertools import product\ndef crossed(mult, n, act):            # algebra on basis 0..n-1, act[g][i] = (sign, index) for g in Z/2\n    def m(p, q):                      # (a, r)(b, t) = (a act_r(b), r + t)\n        (a, r), (b, t) = p, q\n        c, j = act[r][b]\n        return {(k, (r + t) % 2): c * v for k, v in mult(a, j).items()}\n    B = [(a, r) for a in range(n) for r in (0, 1)]\n    return lambda i, j: {B.index(k): v for k, v in m(B[i], B[j]).items()}, B\ndef center(mult, n):                  # n minus the rank of x -> (x e_j - e_j x) for all j, over the field with 10007 elements\n    p, rows = 10007, [[0] * n for _ in range(n * n)]\n    for i, j in product(range(n), repeat=2):\n        for k, v in mult(i, j).items(): rows[j * n + k][i] += v\n        for k, v in mult(j, i).items(): rows[j * n + k][i] -= v\n    rank = 0\n    for c in range(n):\n        piv = next((q for q in rows[rank:] if q[c] % p), None)\n        if piv is None: continue\n        rows.remove(piv); rows.insert(rank, [x * pow(piv[c], -1, p) % p for x in piv]); rank += 1\n        for q in rows[rank:]: q[:] = [(x - q[c] * y) % p for x, y in zip(q, rows[rank - 1])]\n    return n - rank\nA = lambda i, j: {i: 1} if i == j else {}\nB1, b1 = crossed(A, 2, [[(1, 0), (1, 1)], [(1, 1), (1, 0)]])                      # exchange of the two points\nB2, b2 = crossed(B1, 4, [[(1, i) for i in range(4)], [((-1) ** r, i) for i, (a, r) in enumerate(b1)]])  # dual action\nassert (center(A, 2), center(B1, 4), center(B2, 8)) == (2, 1, 2)                  # C^2, then M_2, then M_2 + M_2\nassert len(b2) == 2 * 2 ** 2 != 2                                                 # A tensor M_2, and A itself would have dimension 2"
+  },
+  {
+   "review": "OS08",
+   "title": "Conway–Sloane lattices with equal theta series and different angles",
+   "code": "from collections import Counter\nfrom itertools import product\nfrom math import isqrt\nw, bound = (1, 7, 13, 19), 12 * 60\ndef vectors(e):                       # all v of the lattice with 12 q(v) <= bound, complete since 12 q(v) = sum w_i v_i^2\n    M = [(3 * e, -1, -1, -1), (1, 3 * e, -1, 1), (1, 1, 3 * e, -1), (1, -1, 1, 3 * e)]\n    assert all(sum(a * b for a, b in zip(M[i], M[j])) == 12 * (i == j) for i in range(4) for j in range(4))\n    out = []                          # M is orthogonal up to the factor 12, so v lies in the row lattice if all products are 0 mod 12\n    for v in product(*(range(-isqrt(bound // c), isqrt(bound // c) + 1) for c in w)):\n        n = sum(c * x * x for c, x in zip(w, v))\n        if 0 < n <= bound and all(sum(a * b for a, b in zip(m, v)) % 12 == 0 for m in M): out.append((n, v))\n    return sorted(out)\nP, Q = vectors(1), vectors(-1)\ntheta = [Counter(n for n, v in L) for L in (P, Q)]\nassert theta[0] == theta[1] and len(P) > 300            # equal numbers of vectors of every length up to the bound\ndef angles(L, k):\n    return Counter((n, m, abs(sum(c * x * y for c, x, y in zip(w, u, v)))) for n, u in L[:k] for m, v in L[:k])\nassert P[39][0] < P[40][0] and Q[39][0] < Q[40][0]      # the first 40 vectors are full shells\nassert angles(P, 40) != angles(Q, 40)                   # an isometry would keep these numbers, so the tori are not isometric"
+  },
+  {
+   "review": "OS08",
+   "title": "Sunada subgroups that are not conjugate",
+   "code": "from collections import Counter\nfrom itertools import product\nG = list(product((1, 3, 5, 7), range(8)))                # x -> ax + b on Z/8\nmul = lambda g, h: (g[0] * h[0] % 8, (g[0] * h[1] + g[1]) % 8)\ninv = {g: h for g in G for h in G if mul(g, h) == (1, 0)}\nconj = lambda g, h: mul(mul(g, h), inv[g])\nH1 = {(1, 0), (3, 0), (5, 0), (7, 0)}\nH2 = {(1, 0), (3, 4), (5, 4), (7, 0)}\nassert all(mul(x, y) in H for H in (H1, H2) for x in H for y in H)\ncls = {h: min(conj(g, h) for g in G) for h in G}\nassert Counter(cls[h] for h in H1) == Counter(cls[h] for h in H2)   # equally many elements in every conjugacy class\nassert all({conj(g, h) for h in H1} != H2 for g in G)               # and yet the subgroups are not conjugate"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "T36",
+    "T38",
+    "T39",
+    "T32"
+   ],
+   "text": "The Structure rows of T36 (C∗-algebras with unit), T38 (closed manifolds with the scalar Laplacian), T39 (projection lattices of II₁ factors) and T32 (algebraic stacks) are narrower than OS05, OS06, OS07, OS22, PR18 and PR19, which link to them. PR19 lists the five frameworks that T36 could name."
+  },
+  {
+   "refs": [
+    "O19-013",
+    "X03-004",
+    "X09-017",
+    "NQ13",
+    "OS24",
+    "OS22"
+   ],
+   "text": "OS24 defines the full, reduced and von Neumann crossed products for every locally compact group. NQ13 and the names on crossed products in O19-013 can map to it. OS22 has the von Neumann algebra of a measured groupoid. The full and the reduced C∗-algebra of a topological groupoid with Haar system (P051) are not defined in either."
+  },
+  {
+   "refs": [
+    "FT03",
+    "FT05",
+    "FT08",
+    "OS12",
+    "OS14",
+    "OS16",
+    "OS24"
+   ],
+   "text": "FT03 can cite OS12 for the uniqueness of the hyperfinite II₁ factor and for II₁ factors that differ from it. FT05 can link to the Range line of OS14 for T(M) and for states in place of weights. FT08 can link to OS24 for crossed products and to OS16 for the core of a weight."
+  },
+  {
+   "refs": [
+    "ZD09",
+    "OS05",
+    "OS06",
+    "NQ07"
+   ],
+   "text": "The definition of a spectral triple in the Range line of ZD09 agrees with OS05 and OS06. ZD09 takes 𝒜 as an algebra of operators, and OS05 allows a representation that is not faithful. NQ07 can link to OS05 for the definition without unit."
+  },
+  {
+   "refs": [
+    "DY06",
+    "OS22"
+   ],
+   "text": "DY06 says that OS09 passes to the measured action groupoid. It can also link to OS22 for actions that preserve only the null sets."
+  },
+  {
+   "refs": [
+    "PH23",
+    "SX05",
+    "PR19",
+    "OS03"
+   ],
+   "text": "PR19 uses nondegenerate ∗-homomorphisms A → M(B) as maps, which gives all continuous maps between locally compact Hausdorff spaces. OS03 and tex:432-433 use A → B, which gives the proper ones. Both are correct for their purpose, and the manuscript could name the choice."
+  },
+  {
+   "refs": [
+    "O20-005",
+    "O20-006",
+    "O20-007",
+    "O20-009",
+    "O20-010",
+    "Q05-008"
+   ],
+   "text": "The paragraphs on O20 and Q05 in COVERAGE_MATRIX.md should name the new sections OS22, OS23, OS24, PR18 and PR19 and the Range lines of OS05 to OS08, OS10, OS14 to OS16 and PR12 to PR15."
+  },
+  {
+   "refs": [
+    "O08-018",
+    "N18",
+    "OS07"
+   ],
+   "text": "OS07 now covers every operator of Dirac type. The Dirac structures of N18 stay a separate notion, as both sections say."
+  },
+  {
+   "refs": [
+    "PR18",
+    "PR14",
+    "OS01",
+    "OS03"
+   ],
+   "text": "PR18 defines strong Morita equivalence with the condition that the module is full. OS01 and OS03 use the term, and OS13 the version for von Neumann algebras. For algebras with unit it agrees with the ℂ-linear Morita equivalence of PR14."
+  }
+ ]
+}

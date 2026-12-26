@@ -51,13 +51,14 @@ test('square: one change breaks one step, and what rests on it waits', () => {
   assert.deepEqual(BREAKS.map((s) => [s, states(s), at(s).step!.id, at(s).step!.verdict.reason]), [
     ['reversed', 'ok broken waiting waiting waiting', 'classify', 'f_E has to start at Spec ℚ and end at E04'],
     ['other-origin', 'ok ok ok broken waiting', 'identify', 'α sends (0, 0) to (0, 0), and the marked point of P is the point at infinity'],
-    ['same-j', 'ok ok ok broken waiting', 'identify', 'u⁴ = 4 has no rational solution'],
+    ['same-j', 'ok ok broken waiting waiting', 'restrict', 'u⁴ = 4 has no rational solution, so (−4, 0) does not lie over f_E'],
     ['no-comparison', 'ok ok ok omitted broken', 'square', 'α is missing'],
     ['doubling', 'ok ok ok broken waiting', 'identify', 'x ↦ 2x sends 4 rational points to O, so it has no inverse'],
   ]);
   assert.deepEqual(at('reversed').steps.map((s) => s.verdict.reason).slice(2), ['needs f_E', 'needs P', 'needs f_E']);
   assert.deepEqual([at('reversed').nodes.P, at('reversed').nodes.U, arrowState('reversed', 'second'), arrowState('doubling', 'square')], ['waiting', 'ok', 'waiting', 'waiting']);
   assert.deepEqual([at('same-j').lift.equation, at('same-j').lift.j, at('other-origin').lift.equation], ['y² = x³ − 4x', '1728', 'y² = x³ − 16x']);
+  assert.deepEqual([at('same-j').nodes.P, at('same-j').steps[3].verdict.reason, at('same-j').steps[4].verdict.reason], ['broken', 'needs P', 'needs P'], 'the pullback along f_E is never the other curve');
   /* The build and this module must name the same step and the same reason. */
   assert.match(broken((s) => { stopOf(s, 'reversed').breaks = 'restrict'; }), /reversed: this change breaks classify, not restrict/);
   assert.match(broken((s) => { stopOf(s, 'other-origin').fails = 'scale'; }), /other-origin: this change breaks identify/);
@@ -72,13 +73,13 @@ test('square: equal j never closes it', () => {
   for (let c = 1; c <= 400; c++) {
     assert.equal(curveNumbers([-c, 0]).j, '1728');
     const hit = trial(set, { kind: 'lift', at: [-c, 0] });
-    if (hit) assert.deepEqual(hit, { step: 'identify', fails: 'scale' });
+    if (hit) assert.deepEqual(hit, { step: 'restrict', fails: 'scale' });
     else works.push(c);
   }
   assert.deepEqual(works, [1, 16, 81, 256], 'only u⁴ · (−1, 0) lies over the map of E');
-  assert.deepEqual(trial(set, { kind: 'lift', at: [16, 0] }), { step: 'identify', fails: 'scale' });
-  assert.deepEqual(trial(set, { kind: 'lift', at: [-16, 1] }), { step: 'identify', fails: 'scale' });
-  assert.match(broken((s) => { stopOf(s, 'same-j').change = { kind: 'lift', at: [-81, 0] }; }), /same-j: this change breaks nothing, not identify/);
+  assert.deepEqual(trial(set, { kind: 'lift', at: [16, 0] }), { step: 'restrict', fails: 'scale' });
+  assert.deepEqual(trial(set, { kind: 'lift', at: [-16, 1] }), { step: 'restrict', fails: 'scale' });
+  assert.match(broken((s) => { stopOf(s, 'same-j').change = { kind: 'lift', at: [-81, 0] }; }), /same-j: this change breaks nothing, not restrict/);
   /* With both curves and equal j in hand, the last step still lacks its input. */
   assert.equal(at('no-comparison').steps[4].inputs.find((t) => at('no-comparison').steps.find((s) => s.out === t.id)?.state === 'omitted')!.label, 'α');
 });
@@ -105,7 +106,20 @@ test('square: the numbers of the example, calculated a second time', () => {
 
 test('square: what the picture draws comes from the calculation', () => {
   /* The curve of the family that the point of the chart belongs to. */
-  assert.deepEqual(['example', 'extend', 'same-j', 'doubling'].map((s) => at(s).over), ['E', 'E', 'Et', 'E']);
+  assert.deepEqual(['example', 'extend', 'same-j', 'doubling', 'reversed'].map((s) => at(s).over), ['E', 'E', 'Et', 'E', null]);
+  /* The equations stand where a step speaks about them, and never on the steps that hold for every curve. */
+  assert.deepEqual(STOPS.filter((s) => at(s).counted), ['example', 'extend', 'other-origin', 'same-j', 'no-comparison']);
+  /* W and the j-line have their own pictures. What a step calls by another name is told with that name. */
+  const drawn = (s: string) => at(s).arrows.filter((a) => a.drawn).map((a) => a.id).join();
+  assert.deepEqual(['tether', 'classify', 'square', 'coarse', 'example', 'same-j'].map(drawn), [
+    'over,classify', 'over,universal,classify', 'over,universal,classify,restrict,second,identify,square', 'over,universal,classify,restrict,second,identify,coarse',
+    'over,universal,classify,restrict,second,identify,lift,chart', 'over,universal,classify,restrict,second,identify,square,lift,chart',
+  ]);
+  const told = (s: string, i: string) => (({ from, to, label }) => [from, to, label])(at(s).arrows.find((a) => a.id === i)!);
+  assert.deepEqual([told('square', 'classify'), told('reversed', 'classify')], [['SpecQ', 'E04', 'f_E'], ['E04', 'SpecQ', 'f_E']]);
+  assert.deepEqual([told('example', 'lift')[2], told('same-j', 'lift')[2], told('square', 'square')[2], told('doubling', 'square')[2], told('no-comparison', 'square')[2]], ['(−16, 0)', '(−4, 0)', 'x ↦ (E, x)', 'x ↦ (E, 2x)', '']);
+  assert.deepEqual(['example', 'extend'].map((s) => [at(s).corners.SpecQ.label, at(s).steps[1].inputs[0].label]), [['Spec ℚ', 'Spec ℚ'], ['Spec ℚ(√2)', 'Spec ℚ(√2)']]);
+  assert.equal(at('extend', data, 'accepted').corners.SpecQ.label, 'Spec ℚ', 'and only with evidence');
   /* Doubling collects all four rational points at the mark. The chosen comparison keeps them apart. */
   const [first, last] = [at('example').sends, at('doubling').sends];
   assert.deepEqual(first, [['O', 'O'], ['(0, 0)', '(0, 0)'], ['(1, 0)', '(4, 0)'], ['(−1, 0)', '(−4, 0)']]);
@@ -113,6 +127,12 @@ test('square: what the picture draws comes from the calculation', () => {
   /* Agreement of the two ways is weaker than a pullback. */
   assert.deepEqual(STOPS.map((s) => at(s).cell), [...Array(5).fill('none'), ...Array(5).fill('cartesian'), 'none', 'none', 'none', 'none', 'commutes']);
   assert.ok(STOPS.every((s) => at(s, data, 'accepted').cell === 'none'), 'nothing agrees before the claims count');
+  /* A right angle marks a pullback, a double arrow the agreement of two ways. After a change only what still holds has its sign. */
+  const signs = (s: string, d = data, f: 'reviewed' | 'accepted' = 'reviewed') => [s, at(s, d, f).angles.join(), at(s, d, f).joins];
+  assert.deepEqual(STOPS.map((s) => signs(s)).filter(([, a, j]) => a || j), [
+    ['restrict', 'P', 'P'], ['identify', 'P', 'P'], ['square', 'P,E01', 'E01'], ['no-comparison', 'P', null], ['doubling', 'P', 'E01'],
+  ]);
+  assert.ok(STOPS.every((s) => signs(s, data, 'accepted').slice(1).join() === ','), 'and no sign without evidence');
 });
 
 test('square: every arrow belongs to a step or to a claim', () => {
@@ -128,6 +148,23 @@ test('square: every arrow belongs to a step or to a claim', () => {
   assert.match(broken((s) => { s.entries.reverse(); }), /must be entered at the two ends of classif/);
   assert.match(broken((s) => { s.stops.splice(2, 1); }), /the stops must follow the steps in order/);
   assert.match(broken((s) => { stopOf(s, 'coarse').path!.chips.pop(); }), /coarse: a stop has one chip per principle, in order/);
+});
+
+test('square: what the picture cannot draw, or what contradicts its own text, is refused', () => {
+  for (const [f, message] of [
+    [(s) => { s.stops = s.stops.filter((x) => x.id !== 'coarse'); }, /a corner opens a closer look that no stop shows/],
+    [(s) => { s.members.pop(); }, /the picture shows four curves/],
+    [(s) => { s.layout.P = [] as never; }, /the picture leaves out a corner/],
+    [(s) => { s.layout.P = s.layout.U; }, /two corners stand at one place/],
+    [(s) => { Object.assign(arrowOf(s, 'second'), { from: 'U', to: 'P' }); }, /the picture draws ten arrows, each in one direction/],
+    [(s) => { s.arrows = s.arrows.filter((a) => a.id !== 'over'); }, /the picture draws ten arrows, each in one direction/],
+    [(s) => { stopOf(s, 'same-j').change = { kind: 'lift', at: [-9, 0] }; }, /same-j: the text and the table are about y² = x³ − 4x/],
+    [(s) => { stopOf(s, 'other-origin').change = { kind: 'origin', point: [1, 0] }; }, /other-origin: the text names another point/],
+    [(s) => { stopOf(s, 'doubling').claims = ['CLM-0333']; }, /doubling: must rest on CLM-0354/],
+    [(s) => { stopOf(s, 'extend').group = stopOf(s, 'doubling').group; }, /the changes, and nothing else, stand in one row/],
+  ] as [(s: SquareSet) => void, RegExp][]) assert.match(broken(f), message);
+  /* An empty entry in the place of the reviewer signs nothing. */
+  assert.equal(at('square', changed((d) => { squareSet(d, 'classifier')!.reviewer = {} as never; })).preview, true);
 });
 
 test('square: a blocked claim takes its step along, and nothing counts as accepted before a signature', () => {

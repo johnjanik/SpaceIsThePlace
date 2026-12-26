@@ -12,7 +12,7 @@ This is mathematical writing for experts. A wrong general definition is worse th
 - `cd D && python3 validate.py <batch>` checks an author's file, `python3 validate.py <batch> --second` checks a second reader's file. Run it until it prints OK.
 - Read anything in the repository. **Change nothing in it** besides your output file and `D/work/`, and run no git command that writes.
 - Python 3 (standard library, no numpy) for calculations, scratch files in `D/work/tmp/<batch>/`.
-- WebSearch (load it with ToolSearch, mode standard) to confirm a definition, a hypothesis, or that a cited work exists with this author, title and year. Most mathematics sites refuse downloads from here, so work from search results and derivations. Never send names, e-mail addresses or anything about this project or its owner to an outside service.
+- WebSearch (load it with ToolSearch, mode standard) to confirm a definition, a hypothesis, or that a cited work exists with this author, title and year. Most mathematics sites refuse downloads from here, so work from search results and derivations. On GitHub read this repository and no other. Never send names, e-mail addresses or anything about this project or its owner to an outside service.
 - Work in few, large steps. Print only what you need. Save your output file early and extend it, so that an interruption loses nothing. If your output file already exists, an earlier run was interrupted: check what is there and go on from it.
 
 ## What the statuses mean

@@ -475,7 +475,9 @@ def requote(FS):
         for e in F['edits']:
             if 'old' in e:
                 edits[e['at']].append(e)
-    pack = lambda t: re.sub(r'\]\((?!\w+:)([A-Z_0-9]+\.md)', r'](../../\1', t)
+    pack = (
+        lambda t: re.sub(r'\]\((?!\w+:)([A-Z_0-9]+\.md)', r'](../../\1', t).replace('](review/charts/', '](').replace('](review/', '](../')
+    )
     for num in ('02b', '03b', '06', '07', '08', '09'):
         f = f'{C}r-{num}.md'
         t = get(f)
@@ -597,17 +599,16 @@ def open_points(FS):
             quoted += title == 'Ambiguous names' and '“' in c[1]
         out.append(l)
     t = '\n'.join(out)
-    rest = packet9b.number(
-        n['Ambiguous names'] - quoted, 'remark on the way a row is split follows', 'remarks on the way a row is split follow'
-    )
+    rest = n['Ambiguous names'] - quoted
+    rest = rest and packet9b.number(rest, 'remark on the way a row is split follows', 'remarks on the way a row is split follow')
     t, k = re.subn(
         r'\n\d+ names of the intake need a choice, and \d+ remarks on the way a row is split follow\.',
-        f'\n{quoted} names of the intake need a choice, and {rest}.',
+        f'\n{quoted} names of the intake need a choice{f", and {rest}" if rest else ""}.',
         t,
     )
     assert k == 1
     for title, word in (('Names in the manuscript without a review', 'points'), ('Statements without a source', 'points')):
-        t, k = re.subn(rf'(\n## {title}\n\n)\d+ points\.', rf'\g<1>{n[title]} points.', t)
+        t, k = re.subn(rf'(\n## {title}\n\n)\d+ points?\.', rf'\g<1>{n[title]} point{"s" * (n[title] != 1)}.', t)
         assert k == 1, title
     put(f, t)
     return gone, n
@@ -627,6 +628,11 @@ def queue(FS, byk, rows):
         for q in re.findall(r'(?m)^- \*\*([\w-]+)\*\* ', d):
             asked[q].add(b)
     over = json.load(open(D / 'questions.json', encoding='utf8'))
+    for v in over.values():  # what rests on a later batch waits for it
+        for b, x in v.pop('with', {}).items():
+            if b in FS:
+                v.update({**x, 'cells': {**v.get('cells', {}), **x.get('cells', {})}})
+    over = {q: v for q, v in over.items() if 'state' in v}
     done = {}
     lines = t.split('\n')
     for q, v in over.items():  # a question that no packet had asked yet

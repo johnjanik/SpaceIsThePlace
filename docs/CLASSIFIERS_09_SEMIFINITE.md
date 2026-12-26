@@ -77,7 +77,7 @@ Type II₁ with normalized trace · [T36](FAMILIES_31_45.md#t36) · [T39](FAMILI
 
 **G** Vary subprojections of a fixed projection. **T** Use the unnormalized outer matrix trace for module dimensions. **Cn** The tracial state gives trivial modular flow. **Sch** Compare [ZD11](CLASSIFIERS_03_RANKS.md#zd11).
 
-**Criterion.** II₁. The factor has finite unit and no minimal projections. Its normalized faithful normal trace is unique.
+**Criterion.** II₁. The factor has finite unit and no minimal projections. Its normalized faithful normal trace is unique. The hyperfinite II₁ factor with separable predual is unique up to isomorphism, and other II₁ factors exist, see [OS12](OBJECTS_20_FACTORS.md#os12).
 
 **Loss.** The trace range does not classify II₁ factors up to isomorphism or record incidence of individual projections.
 

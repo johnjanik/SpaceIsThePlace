@@ -1,0 +1,1215 @@
+{
+ "batch": "S16",
+ "pairs": {
+  "T03": {
+   "DG02": "same: polyhedral complexes of any size with common faces, finite in the table of DG02",
+   "J14": "same: axioms on points and lines added to incidence",
+   "K05": "same: graphs of any size with loops and parallel edges, finite simple ones in both tables, automorphisms preserve edges both ways",
+   "K06": "same: finite vertex sets that span faces, finitely many edges at each vertex for the PL realization",
+   "K13": "same: several types, star graph of a line with three points and of its dual",
+   "W20": "same: buildings of Coxeter type and of reductive groups"
+  },
+  "T07": {
+   "K06": "same: every vertex in finitely many faces, dimension as supremum",
+   "K07": "same: simplicial sets are only named as glued more freely and are defined in K07",
+   "K09": "same: CW complexes are only named as glued more freely and are defined in K09",
+   "L02": "same: locally PL homeomorphic to ℝⁿ, sameness by PL homeomorphism",
+   "L26": "same: L26 compares topological, PL and smooth manifolds, T07 names only the PL spaces"
+  },
+  "T09": {
+   "DY17": "same: smooth curves as tests, final topology for the probes",
+   "V05": "same: sheaf of smooth functions together with strata"
+  },
+  "T11": {
+   "G02": "same: infinite mass allowed in general, total mass one in the table of G02",
+   "I01": "same: strict isomorphism, an extra null point breaks it only for finitely many points",
+   "I02": "same: isomorphism of measure algebras is the weakest of the three notions",
+   "OS22": "same: groupoids with a measure on the units"
+  },
+  "T12": {
+   "I03": "same: Gaussian laws on ℝⁿ",
+   "I04": "same: law of Brownian paths",
+   "I05": "same: laws on any measurable space, simplex of affine dimension n−1",
+   "I06": "same: transport distances between laws",
+   "I12": "same: Gibbs laws on n labelled outcomes, n−1 coordinates",
+   "I15": "same: Gaussian laws on vector spaces of any dimension"
+  },
+  "T15": {
+   "J01": "same: affine spaces over any field or skew field, dimension as invariant",
+   "J02": "same: affine manifolds, defined there",
+   "J12": "same: points are lines of V, ℍP³, PGL(n+1,ℝ)",
+   "J13": "same: projective manifolds, defined there",
+   "J14": "same: collineations, parallelism, 𝕆P² comes from no skew field",
+   "K13": "same: incidence without axioms",
+   "Y19": "same: 𝔸ⁿ over a base with all morphisms",
+   "Y20": "translated: points are lines in T15 and J12 and one-dimensional quotients in Y20, said in J12 and in the Check of Y20"
+  },
+  "T16": {
+   "J04": "same: factor exp(2f) in every signature, null vectors determine the class up to sign",
+   "J05": "same: torsion-free connection compatible with the class",
+   "J07": "same: twistor space depends on the conformal class and the orientation",
+   "J08": "same: Lorentzian class on the boundary of AdS, degenerate form on null infinity, boundaries of hyperbolic spaces",
+   "N03": "same: oriented conformal surfaces and Riemann surfaces"
+  },
+  "T19": {
+   "G14": "same: fields whose iterated brackets span TM",
+   "N06": "same: kernel of α, coorientation, line elements of the plane as the example without one, d(eᵗα) on ℝ × M",
+   "N14": "same: contact form with the metric that comes from the Kähler cone",
+   "N19": "same: a contact form gives a Jacobi bracket with E the Reeb field"
+  },
+  "T21": {
+   "N18": "same: Dirac structures with a closed three-form in general, H=0 in the table",
+   "N23": "same: exact Courant algebroids and their class in H³(M,ℝ)",
+   "N24": "same: no (0,3) part for complex structures, exact H for symplectic ones",
+   "N25": "same: rank 56",
+   "N28": "same: closed three-form in general",
+   "N30": "same: ranks 6, 10, 16, 27, 56"
+  },
+  "T23": {
+   "G17": "same: symmetric spaces G/K",
+   "G18": "same: equivariant maps, N(H)/H, conjugate stabilizers, dim G − dim H",
+   "ST03": "same: smooth, continuous or algebraic actions with any number of orbits",
+   "W01": "same: Lie groups with smooth homomorphisms",
+   "W02": "same: reductive groups with root data",
+   "W06": "same: G/P with the left action, conjugate stabilizers",
+   "W11": "same: representations with intertwiners",
+   "W16": "same: root data",
+   "Y06": "same: algebraic groups over a field"
+  },
+  "T24": {
+   "J09": "same: support functions determine closed sets only, affine maps there and congruences in the table of T24, said in J09",
+   "J10": "same: valuation identity for sets whose union is convex",
+   "J11": "same: Crofton formula in the plane",
+   "J15": "same: Crofton and kinematic formulas, Radon transform of integrable functions for n ≥ 2, square and ellipse",
+   "J16": "same: abstract mixing",
+   "PH04": "same: convexity of the energy"
+  },
+  "T25": {
+   "L13": "same: local quotients by finite groups",
+   "V01": "same: Whitney conditions, ambient diffeomorphisms, order by closure",
+   "V02": "same: topological pseudomanifolds, a point may be declared a stratum",
+   "V03": "same: charts ℝᵏ × C(L)",
+   "V04": "same: nonregular local ring, cusp homeomorphic to ℂ",
+   "V05": "same: sheaves of smooth functions",
+   "V06": "same: local quotients by finite groups",
+   "V07": "same: metrics with conical points"
+  },
+  "T26": {
+   "DC01": "same: simplicial rings, the derived self-intersection of the origin has the points of the origin",
+   "DG09": "same: monoids in place of rings",
+   "ST05": "same: stacks keep automorphisms",
+   "Y01": "same: varieties over a field",
+   "Y12": "same: quotient by an étale equivalence relation",
+   "Y13": "same: topological rings, one point of Spf against Krull dimension one",
+   "Y14": "same: filtered colimits along closed immersions",
+   "Y15": "same: cofiltered systems"
+  }
+ },
+ "edits": [
+  {
+   "at": "T05",
+   "range": "In general a locale is given by its frame, a complete lattice in which finite meets distribute over all joins ([P22](OBJECTS_02_LOCALES.md#p22)), or by basic opens with a relation of covering ([P23](OBJECTS_02_LOCALES.md#p23), [P25](OBJECTS_02_LOCALES.md#p25)). Where power sets are available the two are equivalent. The frames are the complete Heyting algebras ([K18](OBJECTS_01_ORDER.md#k18)), with a ⇒ b the join of all c with c ∧ a ≤ b. The isomorphisms agree and the maps differ, since a frame map need not preserve ⇒. In the chain 0 < a < 1 one has ¬a = 0, the point with a ↦ 0 sends it to 0, and ¬0 = 1. The ideals of a Boolean algebra B ([K17](OBJECTS_01_ORDER.md#k17)) form a frame whose complemented elements form B. The points of this frame are the ultrafilters of B, and by the Boolean prime ideal theorem it is the frame of opens of the Stone space ([P16](OBJECTS_02_COMPACT.md#p16)). The regular open sets of ℝ form a frame without points ([PR07](CLASSIFIERS_05_DESCENT.md#pr07)). The table holds for all locales.",
+   "kind": "definition",
+   "with": [
+    "K17",
+    "K18",
+    "P16",
+    "P22",
+    "P23",
+    "P25",
+    "PR07"
+   ],
+   "why": "K17 and K18 name T05 as their family, and the text of T05 names neither Boolean nor Heyting algebras. A frame is also a Heyting algebra, but K18 asks its maps to preserve the implication and T05 does not.",
+   "witness": "Frames and complete Heyting algebras: if c ↦ c∧a has the right adjoint b ↦ (a ⇒ b), it preserves joins, which is the frame law. Conversely the frame law gives (⋁{c : c∧a ≤ b})∧a ≤ b. In the chain 0 < a < 1 of the Check of K18 one has ¬a = 0. The map a ↦ 0 preserves joins and finite meets, and ¬0 = 1 in {0,1}. Ideals of B: finite joins and all intersections exist and I∧⋁Jₖ = ⋁(I∧Jₖ), since x ≤ j₁∨…∨jₘ gives x = (x∧j₁)∨…∨(x∧jₘ). If I∨J is everything and I∧J = 0, write 1 = i∨j. Then x ∈ I gives x = (x∧i)∨(x∧j) = x∧i, so I is generated by i. A frame map to {0,1} restricts to B as a bounded lattice map, which is an ultrafilter, and every ultrafilter extends uniquely because every ideal is a join of principal ideals.",
+   "source": "derivation, with Johnstone, Stone Spaces (1982), chapter II"
+  },
+  {
+   "at": "T06",
+   "range": "In general a homotopy type is a topological space up to weak homotopy equivalence ([D01](OBJECTS_03_INVARIANTS.md#d01)). By CW approximation and Whitehead’s theorem the table describes all of them. Simplicial and cubical sets ([K07 and K08](OBJECTS_01_CELLS.md)) present homotopy types by their realizations, and Kan simplicial sets are the ∞-groupoids of [D09](OBJECTS_03_STABLE.md#d09). The types without homotopy groups above degree one are those of groupoids ([ST01](OBJECTS_15_GROUPOIDS.md#st01)). Groups and small categories have classifying spaces ([D05](OBJECTS_03_CLASSIFIERS.md#d05), [D10](OBJECTS_03_CLASSIFIERS.md#d10)), and [X,BG] classifies principal G-bundles on a CW complex X. A spectrum ([D07](OBJECTS_03_STABLE.md#d07)) consists of pointed spaces Eₙ with equivalences Eₙ ≃ ΩEₙ₊₁ and can have homotopy groups in negative degrees. Sheaves of homotopy types on a site form an ∞-topos ([ST17](OBJECTS_15_TOPOI.md#st17)). In the (∞,n)-categories of [PH14](CLASSIFIERS_08_QUANTUM.md#ph14) arrows of degree at most n need not be invertible. The table keeps single homotopy types.",
+   "kind": "definition",
+   "with": [
+    "D01",
+    "K07",
+    "K08",
+    "D07",
+    "D09",
+    "D10",
+    "D05",
+    "ST01",
+    "ST17",
+    "PR11",
+    "PH14",
+    "CL06"
+   ],
+   "why": "K07, K08, D05, D07, D09, D10, ST01, ST17, PR11 and PH14 name T06 as their family, and the text of T06 holds CW complexes only. Simplicial sets, spectra, ∞-topoi and (∞,n)-categories were outside of it.",
+   "witness": "Every space receives a weak equivalence from a CW complex, and a weak equivalence between CW complexes is a homotopy equivalence, as D01 says. A groupoid has a nerve without homotopy groups above degree one, and a space with this property is weakly equivalent to the classifying space of its fundamental groupoid. The spectrum Σ⁻¹Hℤ in the Check of D07 has π₋₁ = ℤ and a contractible zeroth space, so it is no single homotopy type. On the point site the sheaves of ST17 are the homotopy types. An (∞,n)-category in the sense of PH14 is a homotopy type exactly if all its arrows are invertible.",
+   "source": "derivation, with Hatcher, Algebraic Topology (2002), chapter 4"
+  },
+  {
+   "at": "T08",
+   "range": "In general the objects are smooth manifolds, with or without boundary, and data on them such as bundles, foliations, metrics or almost complex structures, which maps then respect. Some reviews change the class. [L04](OBJECTS_04_MANIFOLDS.md#l04) drops the Hausdorff condition: on the line with two origins ([P13](OBJECTS_02_LOCAL.md#p13)) every continuous real function has equal values at both. [N26](OBJECTS_08_INTEGRABILITY.md#n26) asks for transition maps given by convergent power series, and [Z01](OBJECTS_13_CLASSICAL.md#z01) admits singular zero sets of such series. [L24](OBJECTS_04_MANIFOLDS.md#l24) lets sheets branch. Lie groupoids ([ST02](OBJECTS_15_GROUPOIDS.md#st02)) present orbifolds and differentiable stacks ([ST04](OBJECTS_15_GROUPOIDS.md#st04)), whose points can have automorphisms. Spaces of maps such as C∞(S¹,N) are manifolds of infinite dimension if dim N > 0 ([DY25](OBJECTS_21_MAPPINGS.md#dy25)), and [L12](OBJECTS_04_SMOOTH.md#l12) adds coordinates of nonzero degree. The table keeps Hausdorff second-countable manifolds of finite dimension without boundary.",
+   "kind": "definition",
+   "with": [
+    "P13",
+    "L04",
+    "N26",
+    "Z01",
+    "L24",
+    "ST02",
+    "ST04",
+    "ST09",
+    "ST11",
+    "ST12",
+    "ST25",
+    "DY09",
+    "DY12",
+    "DY14",
+    "DY25",
+    "L12",
+    "L23",
+    "PH14"
+   ],
+   "why": "P13 names T08 as its family and says in its Check that its space falls outside of it. The same holds for the non-Hausdorff, branched, singular, stacky, graded and infinite-dimensional models of the other reviews.",
+   "witness": "Line with two origins: every neighborhood of 0 and every neighborhood of 0′ share points x ≠ 0, so a continuous f has f(0) = lim f(x) = f(0′). For the circle K and N = ℝ the tangent space at a map is C∞(S¹,ℝ), of infinite dimension. The point 0 of the quotient stack of ℝ by x ↦ −x has the automorphism group of order two, and a point of a manifold has none. The zero set xy = 0 of Z01 has two branches at 0 and is no manifold there.",
+   "source": "derivation"
+  },
+  {
+   "at": "T10",
+   "range": "In general a distance is symmetric, finite and zero exactly between equal points ([G01](OBJECTS_05_COMPARISON.md#g01)). Length spaces, trees, hyperbolic spaces, spaces with curvature bounds and fractals are metric spaces with extra conditions, and [G02](OBJECTS_05_COMPARISON.md#g02) adds a measure. A uniform structure ([P20](OBJECTS_02_COMPACT.md#p20)) is weaker and only says which pairs of points are close. A separated one comes from a distance exactly if it has a countable base of entourages, and then from many, such as d and min(d,1). A Finsler function F ([G13](OBJECTS_05_TENSORS.md#g13)) gives the infimum of the lengths of curves from x to y. This satisfies the triangle inequality and is symmetric exactly if F(−v)=F(v) for all v. The table keeps metric spaces.",
+   "kind": "definition",
+   "with": [
+    "P20",
+    "G13",
+    "G01",
+    "G02"
+   ],
+   "why": "P20 and G13 name T10 as their family. A uniform structure has no distance, and the forward distance of G13 need not be symmetric, so the table excludes both.",
+   "witness": "The sets {d < 1/n} are a countable base for the uniformity of d, and the converse is the metrization theorem for uniform spaces. For ε ≤ 1 the entourages d < ε and min(d,1) < ε are equal. Finsler: concatenation of curves gives the triangle inequality. If F(−v)=F(v), reversing a curve keeps its length. Conversely F(v) is the limit of d(x,γ(t))/t for a curve γ from x with velocity v, by the theorem of Busemann and Mayer, so a symmetric d gives F(−v)=F(v). The Check of G13 has distances 3/2 and 1/2 in the two directions.",
+   "source": "Kelley, General Topology (1955), chapter 6, on uniform spaces with a countable base; the rest by derivation"
+  },
+  {
+   "at": "T13",
+   "range": "In general a Riemannian metric is a smoothly varying inner product on the tangent spaces of a smooth manifold ([SG02](CLASSIFIERS_02_FRAMES.md#sg02)). If the manifold is not connected, the Realization row holds on each component. Some reviews add data, such as an almost complex structure ([N07](OBJECTS_08_HERMITIAN.md#n07)) or a cubic form ([I16](OBJECTS_06_INFORMATION.md#i16)), and [J04](OBJECTS_07_CONFORMAL.md#j04) keeps the metric only up to positive functions. Others change the class. A Finsler function F ([G13](OBJECTS_05_TENSORS.md#g13)) comes from a Riemannian metric exactly if F² is a quadratic form on every tangent space. The unit sphere of ℓ² ([DY07](OBJECTS_21_MANIFOLDS.md#dy07)) has infinite dimension. [V07](OBJECTS_09_STRATA.md#v07) admits conical points, where the metric need not extend. The quotient of the hyperbolic plane by the modular group ([SC08](CLASSIFIERS_10_AUTOMORPHIC.md#sc08)) has two points with cone angles π and 2π/3. The table keeps connected Riemannian manifolds of finite dimension.",
+   "kind": "definition",
+   "with": [
+    "G13",
+    "DY07",
+    "V07",
+    "SC08",
+    "SC06",
+    "J04",
+    "I16",
+    "N07"
+   ],
+   "why": "G13, DY07, V07 and SC08 name T13 as their family and treat Finsler functions, infinite dimension and conical points, which the table excludes.",
+   "witness": "If F² is quadratic on each fiber, polarization gives g with F(v)²=g(v,v). F(v)=abs(v)+v/2 of the Check of G13 has F(1)²=9/4 and F(−1)²=1/4, so it is no quadratic form. PSL₂(ℤ) acts on the hyperbolic plane with point stabilizers of order 2 at the orbit of i, of order 3 at the orbit of exp(2πi/3) and trivial ones elsewhere, so the cone angles are 2π/2 and 2π/3. Without a joining curve the infimum of lengths is taken over the empty set.",
+   "source": "derivation"
+  },
+  {
+   "at": "T14",
+   "range": "In general a pseudo-Riemannian metric is a smoothly varying nondegenerate symmetric form of constant signature (p,q) on the tangent spaces of a manifold ([G11](OBJECTS_05_TENSORS.md#g11)). It is Lorentzian if p ≥ 1 and q = 1, and a time orientation is then a continuous choice of one of the two cones of vectors v with g(v,v) < 0 ([G12](OBJECTS_05_TENSORS.md#g12)). Nets of observables ([PH12](CLASSIFIERS_08_QUANTUM.md#ph12)) are indexed by regions of such a spacetime, and [J08](OBJECTS_07_BOUNDARIES.md#j08) keeps only the conformal class of a metric on the boundary at infinity. Some reviews leave the class. [L06](OBJECTS_04_MANIFOLDS.md#l06) glues Lorentzian manifolds along open sets without the Hausdorff condition. [L25](OBJECTS_04_MANIFOLDS.md#l25) starts from a partial order of events without a metric. The curves whose tangents are future-directed with g(v,v) ≤ 0 give such an order if none of them is closed. For Minkowski spaces of dimension at least three this order determines the metric up to a constant factor. The table keeps metrics with both signs present.",
+   "kind": "definition",
+   "with": [
+    "L25",
+    "L06",
+    "G11",
+    "G12",
+    "J08",
+    "PH12"
+   ],
+   "why": "L25 and L06 name T14 as their family. L25 has a partial order and no metric, L06 a manifold without the Hausdorff property, and the text of T14 names neither.",
+   "witness": "Put x < y if a curve with future-directed tangents, g(v,v) ≤ 0, leads from x to y. Joining two curves makes the relation transitive, and x < x holds exactly if such a curve is closed, so without closed ones it is a strict partial order as in L25. An order isomorphism between Minkowski spaces of dimension at least three is a Poincaré transformation followed by a dilation, as the Classification row of L25 says. In dimension two the maps (u,v) ↦ (a(u),b(v)) with increasing a and b in null coordinates preserve the order too, so the bound is needed.",
+   "source": "Zeeman, Causality implies the Lorentz group (1964), as in L25; the rest by derivation"
+  },
+  {
+   "at": "T17",
+   "range": "In general the points can be singular, and complex charts can be missing. A complex space ([Z13](OBJECTS_13_CLASSICAL.md#z13)) is locally the zero set of finitely many holomorphic functions, with a sheaf of functions that may contain nilpotents. Complex manifolds ([N02](OBJECTS_08_INTEGRABILITY.md#n02)) are the complex spaces without singular points. A separated scheme of finite type over ℂ has an associated complex space, and this is a manifold exactly if the scheme is smooth. The quotient stacks of the upper half-plane in [AM18](OBJECTS_18_MODULAR.md#am18) also keep the automorphisms of points. An almost complex structure ([N01](OBJECTS_08_INTEGRABILITY.md#n01)) is a smooth field J of endomorphisms of the tangent spaces with J² = −1. It comes from complex charts exactly if its Nijenhuis tensor vanishes, and it determines them. A CR structure ([J06](OBJECTS_07_BOUNDARIES.md#j06)) has J on a subspace of each tangent space, as on a real hypersurface in a complex manifold. The table keeps complex manifolds.",
+   "kind": "definition",
+   "with": [
+    "N01",
+    "SG04",
+    "J06",
+    "Z13",
+    "Z02",
+    "DG08",
+    "N02",
+    "AM18"
+   ],
+   "why": "N01, SG04, J06, Z13, Z02 and DG08 name T17 as their family. Almost complex and CR structures without complex charts and complex spaces with singular points or nilpotents are no complex manifolds.",
+   "witness": "N01 gives in its Check an almost complex structure on ℂ² near 0 without complex charts. The germ z² = 0 of Z13 has one point and a nonzero nilpotent function. Locally X is given by polynomials, and the completed local rings of X and of its complex space at a closed point agree, so one is regular exactly if the other is. A map is holomorphic exactly if its derivative commutes with J, so two complex atlases with the same J are compatible. On the unit sphere of ℂⁿ the vectors v with Σ conjugate(zⱼ)vⱼ = 0 form the subspace that J preserves.",
+   "source": "Newlander and Nirenberg, Complex analytic coordinates in almost complex manifolds (1957), as in SG04; the rest by derivation"
+  },
+  {
+   "at": "T18",
+   "range": "In general the family holds symplectic manifolds and structures in which one of the conditions changes. [N04](OBJECTS_08_INTEGRABILITY.md#n04) drops dω=0. Darboux coordinates then exist near a point exactly if dω=0 near it. A contact form α on a manifold M of odd dimension gives the symplectic form d(eᵗα) on ℝ × M ([N06](OBJECTS_08_INTEGRABILITY.md#n06)). A Poisson structure of lower rank has symplectic leaves ([PH35](CLASSIFIERS_08_CLASSICAL.md#ph35)). The Hitchin system ([MD14](OBJECTS_17_GAUGE.md#md14)) lives on a manifold with a holomorphic symplectic form, whose real part is a form as in the table. Spaces of solutions of field equations can have infinite dimension, and their closed two-form can be degenerate ([PH03](CLASSIFIERS_08_CLASSICAL.md#ph03)). On a derived stack ([DC05](OBJECTS_16_DERIVED.md#dc05)) the form has a degree n, closedness is further data, and nondegenerate means that it gives an equivalence from the tangent complex to the cotangent complex shifted by n. The table keeps real forms on manifolds of finite dimension.",
+   "kind": "definition",
+   "with": [
+    "N04",
+    "SG05",
+    "N06",
+    "PH35",
+    "PH03",
+    "MD06",
+    "MD14",
+    "LC11",
+    "DC05",
+    "DC16",
+    "PH15"
+   ],
+   "why": "N04, SG05, N06, PH35, PH03, DC05, DC16 and PH15 name T18 as their family and treat forms that are not closed, odd dimension, degenerate brackets, infinite dimension and shifted forms, all outside of the table.",
+   "witness": "In Darboux coordinates ω has constant coefficients, so dω=0 there, and the converse is the theorem of Darboux. d(eᵗα)=eᵗ(dt∧α+dα), and its power n+1 is a nonzero multiple of e^((n+1)t) dt∧α∧(dα)ⁿ. For a complex bilinear Ω one has Im Ω(v,w) = −Re Ω(v,iw), so Re Ω(v,·)=0 gives Ω(v,·)=0 and v=0, and Re Ω is closed with Ω. On the dual of so(3) the leaves are spheres and the origin.",
+   "source": "derivation"
+  },
+  {
+   "at": "T20",
+   "range": "In general a Poisson bracket is given by a bivector π on a smooth manifold, whose rank can vary from point to point ([N17](OBJECTS_08_POISSON.md#n17)). The family also holds the structures around it. The graph of π is a Dirac structure ([N18](OBJECTS_08_POISSON.md#n18)), a subbundle of the Courant algebroid TM ⊕ T*M ([N23](OBJECTS_08_GENERALIZED.md#n23)). The bracket makes T*M a Lie algebroid ([N22](OBJECTS_08_POISSON.md#n22)) with [df,dg]=d{f,g}. The units of a symplectic groupoid ([N20](OBJECTS_08_POISSON.md#n20)) carry a Poisson structure, and some Poisson manifolds do not arise in this way. A Jacobi bracket ([N19](OBJECTS_08_POISSON.md#n19)) is a Lie bracket of the form Λ(df,dg)+fE(g)−gE(f) with a bivector Λ and a vector field E. Then {1,f}=E(f) and {f,gh}=g{f,h}+h{f,g}+ghE(f), so the Leibniz rule holds exactly if E=0. The table keeps Poisson manifolds.",
+   "kind": "definition",
+   "with": [
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N22",
+    "N23"
+   ],
+   "why": "N18, N19, N20, N22 and N23 name T20 as their family, and none of their objects is a Poisson manifold.",
+   "witness": "Put {f,g}=Λ(df,dg)+fE(g)−gE(f) as in N19. Then {f,gh}−g{f,h}−h{f,g} = −ghE(f)+ghE(f)+ghE(f) = ghE(f), and f=1 gives {1,g}=E(g). The graph of π consists of the π♯α+α, and N18 says that it is involutive exactly for a Poisson bivector. N20 states the integration only for integrable Poisson manifolds.",
+   "source": "Crainic and Fernandes, Integrability of Poisson brackets (2004), cited in N22, for manifolds that are no units of a symplectic groupoid; the rest by derivation"
+  },
+  {
+   "at": "T22",
+   "range": "In general the metric comes with tensors whose common stabilizer in O(n) is a group G. If they are parallel, the holonomy lies in G, and a metric with holonomy in G has such parallel tensors ([SG12](CLASSIFIERS_02_FRAMES.md#sg12)). Several reviews take the tensors without this condition: the triples of [N09](OBJECTS_08_HERMITIAN.md#n09), the positive three-forms φ of [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09), parallel exactly if dφ=0 and d(★φ)=0, and the Cayley forms Ω of [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10), parallel exactly if dΩ=0. The round sphere S⁷ has a positive three-form that induces its metric, and its holonomy is SO(7). In [N15](OBJECTS_08_HOLONOMY.md#n15) the tensors on the metric cone are parallel. [N29](OBJECTS_08_HERMITIAN.md#n29) and [Y24](OBJECTS_10_SURFACES.md#y24) fix no metric. By Yau’s theorem a compact Kähler manifold with c₁=0 in real cohomology has exactly one Ricci-flat Kähler metric in each Kähler class. The table keeps parallel tensors.",
+   "kind": "definition",
+   "with": [
+    "N09",
+    "SG07",
+    "SG08",
+    "SG09",
+    "SG10",
+    "SG12",
+    "N16",
+    "N27",
+    "N15",
+    "N29",
+    "Y24"
+   ],
+   "why": "N09, N16, N27, SG07, SG09 and SG10 name T22 as their family and define tensors that need not be parallel, N15 has them on the cone, and N29 and Y24 choose no metric. The table asks for parallel tensors.",
+   "witness": "Parallel transport along a loop preserves a parallel tensor, so the holonomy lies in its stabilizer. Conversely SG12 extends a tensor that the holonomy fixes by parallel transport. A Cayley form Ω on ℝ⁸ gives φ = Ω(x,·,·,·) on the tangent space of S⁷ at x, a positive three-form for the round metric. Parallel transport around small triangles in the round sphere gives all of SO(7), which fixes no nonzero three-form, so φ is not parallel. N29 states Yau’s theorem in condition (a).",
+   "source": "derivation, with Yau’s theorem as in N29"
+  },
+  {
+   "at": "T03",
+   "old": "Matroids, quivers, Coxeter complexes, chamber systems and fans stand in [K11 to K16](OBJECTS_01_INCIDENCE.md), buildings in [W20](OBJECTS_11_BUILDINGS.md#w20), polyhedral complexes in [DG02](OBJECTS_14_TROPICAL.md#dg02). A line with three points and a point on three lines have the same incidence graph and different types.",
+   "new": "Simplicial and cubical sets stand in [K07 and K08](OBJECTS_01_CELLS.md), matroids, quivers, Coxeter complexes, chamber systems and fans in [K11 to K16](OBJECTS_01_INCIDENCE.md), root systems in [W09](OBJECTS_11_ROOTS.md#w09), buildings in [W20](OBJECTS_11_BUILDINGS.md#w20), polyhedral and cone complexes in [DG02](OBJECTS_14_TROPICAL.md#dg02) and [DG07](OBJECTS_14_CONES.md#dg07).",
+   "kind": "reference",
+   "with": [
+    "K07",
+    "K08",
+    "W09",
+    "W19",
+    "DG07",
+    "K13"
+   ],
+   "why": "K07, K08, W09, W19 and DG07 name T03 as their family, and T03 names none of their objects. The example of the line with three points gives way, because the Check of K13 has it.",
+   "witness": "The new sentence only lists definitions. K07 and K08 define simplicial and cubical sets, W09 root systems, DG07 cone complexes, whose cones need no common ambient space as in K16. K13 states that the star graph of the line with three points is also that of its dual.",
+   "source": "derivation"
+  },
+  {
+   "at": "T03",
+   "old": "are about simple graphs, since a filled triangle and its boundary have the same edges.",
+   "new": "are about simple graphs.",
+   "kind": "wording",
+   "with": [
+    "K06",
+    "K07",
+    "K08"
+   ],
+   "why": "The Range line has to stay within its length after the names of K07, K08, W09 and DG07 were added. The scope of the two rows stays.",
+   "witness": "The Structure row speaks of graphs, so the sentence keeps its content without the example. K06 defines complexes whose faces are not determined by the edges.",
+   "source": "derivation"
+  },
+  {
+   "at": "T12",
+   "old": " with any set of outcomes and any σ-algebra of events. Maps push law to law",
+   "new": ". Maps push law to law",
+   "kind": "wording",
+   "with": [
+    "T11",
+    "PH11"
+   ],
+   "why": "The definition of T11 already allows every set and every σ-algebra. The Range line needs the room for the states of PH11.",
+   "witness": "T11: a measure is a countably additive function on a σ-algebra of events, with no condition on the set or the σ-algebra.",
+   "source": "derivation"
+  },
+  {
+   "at": "T12",
+   "old": "[I12](OBJECTS_06_STATES.md#i12) Gibbs laws.",
+   "new": "[I12](OBJECTS_06_STATES.md#i12) Gibbs laws, [PH11](CLASSIFIERS_08_QUANTUM.md#ph11) density matrices in place of laws.",
+   "kind": "reference",
+   "with": [
+    "PH11",
+    "T40",
+    "I05"
+   ],
+   "why": "PH11 names T12 as its family. Its density matrices are no probability laws, and T12 does not name them.",
+   "witness": "A diagonal density matrix with entries pᵢ is the law (pᵢ) on n outcomes. Density matrices that do not commute have no common diagonal form, so they are more than laws on one set.",
+   "source": "derivation"
+  },
+  {
+   "at": "V02",
+   "old": "[T06](FAMILIES_01_15.md#t06)",
+   "new": "[T04](FAMILIES_01_15.md#t04)",
+   "kind": "reference",
+   "with": [
+    "T06",
+    "T04",
+    "V03"
+   ],
+   "why": "V02 compares filtered spaces by homeomorphisms. T06 identifies homotopy equivalent spaces and so loses what V02 studies. V03, its conical model, names T04.",
+   "witness": "The suspension of a two-torus in the Check of V02 has two points with link T², which its homeomorphism type retains. The open cone on such a link is contractible, so in T06 it is a point.",
+   "source": "derivation"
+  },
+  {
+   "at": "SX19",
+   "old": "[T21](FAMILIES_16_30.md#t21) · [T23](FAMILIES_16_30.md#t23)",
+   "new": "[T23](FAMILIES_16_30.md#t23)",
+   "kind": "reference",
+   "with": [
+    "T21",
+    "T23"
+   ],
+   "why": "T21 holds vector bundles with a map to the tangent bundle and structures on them. The division algebras of SX19 are none of these. T23 covers their unit groups and the group Spin(8) of the triality.",
+   "witness": "SX19 fixes a real algebra with a norm and names no manifold, anchor or bracket on sections. S¹ and S³ are Lie groups and S⁷ is the homogeneous space Spin(7)/G₂.",
+   "source": "derivation"
+  },
+  {
+   "at": "PH26",
+   "old": "[T06](FAMILIES_01_15.md#t06)",
+   "new": "[T25](FAMILIES_16_30.md#t25)",
+   "kind": "reference",
+   "with": [
+    "T06",
+    "T25"
+   ],
+   "why": "PH26 treats constructible complexes on a triangulated space. T25 names constructible sheaves and their gluing across strata, T06 only local systems on a homotopy type.",
+   "witness": "The interval with the skyscraper sheaf at an endpoint is contractible, and this sheaf comes from no local system on a point. The open simplices of the triangulation are the strata.",
+   "source": "derivation"
+  },
+  {
+   "at": "OS17",
+   "old": "[T11](FAMILIES_01_15.md#t11)",
+   "new": "[T12](FAMILIES_01_15.md#t12)",
+   "kind": "reference",
+   "with": [
+    "T11",
+    "T12"
+   ],
+   "why": "OS17 constructs a representation from a state. T12 names states in its reading Cn, and T11 names none.",
+   "witness": "For C(X) with X compact Hausdorff a state is the expectation of a Borel probability law, of total mass one, and the construction gives multiplication on L².",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [
+  [
+   "T01",
+   "def",
+   "set",
+   "small sets of a fixed universe with all functions, the empty set included, sameness is a bijection"
+  ],
+  [
+   "T01",
+   "thm",
+   "cardinality",
+   "bijections identify exactly the equinumerous sets, zero counts as a cardinality"
+  ],
+  [
+   "T01",
+   "thm",
+   "discrete space",
+   "the discrete topology embeds sets fully faithfully into topological spaces"
+  ],
+  [
+   "T02",
+   "def",
+   "poset",
+   "a set with a partial order, monotone maps, an isomorphism preserves and reflects the comparison"
+  ],
+  [
+   "T02",
+   "def",
+   "lattice homomorphism",
+   "a monotone map that also preserves binary joins and binary meets, no condition on top and bottom"
+  ],
+  [
+   "T02",
+   "conv",
+   "height of a poset",
+   "number of strict steps in a longest finite chain"
+  ],
+  [
+   "T02",
+   "conv",
+   "Alexandrov topology",
+   "the opens are the upper sets, x ≤ y iff x lies in the closure of {y}"
+  ],
+  [
+   "T03",
+   "def",
+   "graph",
+   "any size, loops and parallel edges allowed in general, the table keeps finite simple graphs"
+  ],
+  [
+   "T03",
+   "conv",
+   "automorphism of an infinite graph",
+   "a permutation of the vertices that preserves edges in both directions"
+  ],
+  [
+   "T03",
+   "def",
+   "geometric realization of a graph",
+   "a PL space if every vertex has finitely many edges, it forgets bivalent subdivisions up to homeomorphism"
+  ],
+  [
+   "T03",
+   "num",
+   "dimension of a graph",
+   "1 if the graph has an edge"
+  ],
+  [
+   "T04",
+   "def",
+   "topological space",
+   "continuous maps, sameness by homeomorphism"
+  ],
+  [
+   "T04",
+   "num",
+   "Cantor space",
+   "covering dimension 0"
+  ],
+  [
+   "T04",
+   "thm",
+   "compact Hausdorff space",
+   "reconstructed from its continuous functions"
+  ],
+  [
+   "T04",
+   "thm",
+   "Sierpiński space",
+   "continuous maps X → S are the open sets of X"
+  ],
+  [
+   "T05",
+   "def",
+   "locale",
+   "complete lattice in which finite meets distribute over arbitrary joins, arrows opposite to frame maps, which preserve arbitrary joins and finite meets"
+  ],
+  [
+   "T05",
+   "def",
+   "point of a locale",
+   "a frame map to the frame with two elements"
+  ],
+  [
+   "T05",
+   "thm",
+   "sober space",
+   "recovered from its frame of opens by the points"
+  ],
+  [
+   "T05",
+   "thm",
+   "complete Heyting algebra",
+   "the frames are the complete Heyting algebras with the same isomorphisms, a frame map need not preserve the implication"
+  ],
+  [
+   "T05",
+   "thm",
+   "Boolean algebra",
+   "its ideals form a frame whose points are the ultrafilters, by the Boolean prime ideal theorem the opens of the Stone space"
+  ],
+  [
+   "T05",
+   "num",
+   "regular open sets of ℝ",
+   "a frame without points"
+  ],
+  [
+   "T06",
+   "def",
+   "homotopy type",
+   "a topological space up to weak homotopy equivalence, equivalently a CW complex up to homotopy equivalence"
+  ],
+  [
+   "T06",
+   "num",
+   "interval",
+   "has the homotopy type of a point"
+  ],
+  [
+   "T06",
+   "conv",
+   "homotopy dimension",
+   "the truncation degree is separate from the dimension of a CW complex"
+  ],
+  [
+   "T06",
+   "def",
+   "local system",
+   "a functor from the fundamental ∞-groupoid"
+  ],
+  [
+   "T06",
+   "def",
+   "spectrum",
+   "pointed spaces Eₙ with equivalences Eₙ ≃ ΩEₙ₊₁, homotopy groups in negative degrees are possible"
+  ],
+  [
+   "T06",
+   "thm",
+   "groupoid",
+   "the homotopy types without homotopy groups above degree one are those of groupoids"
+  ],
+  [
+   "T06",
+   "def",
+   "(∞,n)-category",
+   "arrows of degree at most n need not be invertible"
+  ],
+  [
+   "T07",
+   "def",
+   "piecewise-linear space",
+   "realization of a simplicial complex in which every vertex lies in finitely many faces, compact or not"
+  ],
+  [
+   "T07",
+   "def",
+   "piecewise-linear map",
+   "sends every simplex of some subdivision of the source linearly into a simplex of the target"
+  ],
+  [
+   "T07",
+   "thm",
+   "piecewise-linear homeomorphism",
+   "exists exactly if the complexes have isomorphic subdivisions, without compactness a PL bijection need not be a homeomorphism"
+  ],
+  [
+   "T07",
+   "conv",
+   "dimension of a simplicial complex",
+   "the supremum of the dimensions of the faces, it may be infinite"
+  ],
+  [
+   "T08",
+   "def",
+   "smooth manifold",
+   "Hausdorff and second countable with a maximal smooth atlas, smooth maps, sameness by diffeomorphism"
+  ],
+  [
+   "T08",
+   "conv",
+   "dimension of a manifold",
+   "real dimension of the charts, constant on each connected component"
+  ],
+  [
+   "T08",
+   "conv",
+   "manifold with boundary",
+   "allowed in general, the table keeps manifolds without boundary"
+  ],
+  [
+   "T08",
+   "num",
+   "line with two origins",
+   "not Hausdorff, every continuous real function has equal values at both origins"
+  ],
+  [
+   "T08",
+   "num",
+   "space of maps C∞(S¹,N)",
+   "a manifold of infinite dimension if dim N > 0"
+  ],
+  [
+   "T09",
+   "def",
+   "diffeological space",
+   "a set with plots from open subsets of Euclidean spaces: constant maps, smooth reparametrizations and gluing, smooth maps carry plots to plots"
+  ],
+  [
+   "T09",
+   "conv",
+   "D-topology",
+   "the final topology for all plots"
+  ],
+  [
+   "T09",
+   "def",
+   "generalized function",
+   "a continuous linear functional on the smooth densities with compact support, a function f gives ρ ↦ ∫fρ"
+  ],
+  [
+   "T09",
+   "thm",
+   "generalized function",
+   "they form a sheaf and pull back along submersions, evaluation at a point does not extend to them"
+  ],
+  [
+   "T09",
+   "num",
+   "odd line",
+   "one point, automorphisms θ ↦ cθ with c ≠ 0"
+  ],
+  [
+   "T10",
+   "def",
+   "metric space",
+   "distance-nonincreasing maps, sameness by surjective isometries"
+  ],
+  [
+   "T10",
+   "thm",
+   "Lipschitz seminorm",
+   "recovers the distance of a compact metric space"
+  ],
+  [
+   "T10",
+   "conv",
+   "metric topology",
+   "generated by open balls, different distances can induce it"
+  ],
+  [
+   "T10",
+   "thm",
+   "uniform space",
+   "a separated one comes from a distance exactly if it has a countable base of entourages, d and min(d,1) give the same one"
+  ],
+  [
+   "T10",
+   "thm",
+   "Finsler metric",
+   "the infimum of lengths obeys the triangle inequality and is symmetric exactly if F(−v)=F(v)"
+  ],
+  [
+   "T11",
+   "def",
+   "measure",
+   "countably additive on a σ-algebra with values in [0,∞], infinite total mass allowed"
+  ],
+  [
+   "T11",
+   "def",
+   "integral of a nonnegative function",
+   "supremum of Σcᵢμ(Aᵢ) over finitely many disjoint events Aᵢ with cᵢ > 0 and g ≥ cᵢ on Aᵢ"
+  ],
+  [
+   "T11",
+   "def",
+   "isomorphism of measure spaces",
+   "strict, or after removing null sets, or of measure algebras, each implies the next, the table takes the first"
+  ],
+  [
+   "T11",
+   "thm",
+   "action of L∞ on L²",
+   "faithful exactly if every event of positive mass contains one of finite positive mass"
+  ],
+  [
+   "T11",
+   "num",
+   "point of infinite mass",
+   "L² is zero"
+  ],
+  [
+   "T12",
+   "def",
+   "probability space",
+   "a measure space of total mass one, measurable maps push the source law to the target law"
+  ],
+  [
+   "T12",
+   "def",
+   "probability distribution",
+   "a law on a measurable space E, often the image of a law under a measurable map"
+  ],
+  [
+   "T12",
+   "thm",
+   "classification of probability spaces",
+   "multisets of weights including zeros classify finite probability spaces, they do not classify all laws"
+  ],
+  [
+   "T12",
+   "num",
+   "simplex of laws",
+   "the laws on n labelled outcomes form a simplex of affine dimension n−1"
+  ],
+  [
+   "T13",
+   "def",
+   "Riemannian manifold",
+   "connected smooth manifold with a positive definite metric, sameness by isometry"
+  ],
+  [
+   "T13",
+   "conv",
+   "signature of a metric",
+   "a Riemannian metric has signature (n,0)"
+  ],
+  [
+   "T13",
+   "def",
+   "Riemannian distance",
+   "infimum of the lengths of joining curves on a connected manifold"
+  ],
+  [
+   "T13",
+   "thm",
+   "Finsler metric",
+   "comes from a Riemannian metric exactly if F² is a quadratic form on every tangent space"
+  ],
+  [
+   "T13",
+   "num",
+   "quotient of the hyperbolic plane by the modular group",
+   "two conical points with angles π and 2π/3"
+  ],
+  [
+   "T13",
+   "num",
+   "unit sphere of ℓ²",
+   "a Riemannian manifold of infinite dimension"
+  ],
+  [
+   "T14",
+   "def",
+   "pseudo-Riemannian manifold",
+   "smoothly varying nondegenerate symmetric form of constant signature, the table asks for both signs, frame group O(p,q)"
+  ],
+  [
+   "T14",
+   "conv",
+   "signature of a metric",
+   "p positive and q negative directions"
+  ],
+  [
+   "T14",
+   "thm",
+   "null cone",
+   "survives positive conformal rescaling"
+  ],
+  [
+   "T14",
+   "conv",
+   "Lorentzian metric",
+   "signature (p,1) with p positive and one negative direction, a time orientation is a continuous choice of one of the two cones g(v,v) < 0"
+  ],
+  [
+   "T14",
+   "thm",
+   "causal order",
+   "a partial order if no future-directed causal curve is closed, for Minkowski spaces of dimension at least three it fixes the metric up to a constant factor"
+  ],
+  [
+   "T15",
+   "def",
+   "projective space",
+   "the points are the lines through 0 of a vector space over any field or skew field, of any dimension"
+  ],
+  [
+   "T15",
+   "conv",
+   "dimension of a projective space",
+   "counted over the field K"
+  ],
+  [
+   "T15",
+   "thm",
+   "collineation",
+   "over ℝ and from dimension two on the collineations are the affine and the projective maps"
+  ],
+  [
+   "T15",
+   "num",
+   "complex conjugation on ℂP²",
+   "a collineation that is no projective map over ℂ"
+  ],
+  [
+   "T15",
+   "num",
+   "octonionic projective plane",
+   "comes from no skew field"
+  ],
+  [
+   "T15",
+   "num",
+   "symmetry of ℝPⁿ",
+   "PGL(n+1,ℝ)"
+  ],
+  [
+   "T16",
+   "def",
+   "conformal class",
+   "metrics exp(2f)g for smooth f, any signature in general, the table takes definite metrics and n ≥ 2"
+  ],
+  [
+   "T16",
+   "thm",
+   "null vector",
+   "for p, q ≥ 1 the null vectors determine the conformal class up to sign"
+  ],
+  [
+   "T16",
+   "num",
+   "conformal group of ℝ² with du dv",
+   "infinite dimension, it contains (u,v) ↦ (a(u),b(v)) for increasing diffeomorphisms a and b of ℝ"
+  ],
+  [
+   "T16",
+   "conv",
+   "angle",
+   "needs a definite metric"
+  ],
+  [
+   "T17",
+   "def",
+   "complex manifold",
+   "charts in ℂⁿ with holomorphic transition maps, sameness by biholomorphic maps"
+  ],
+  [
+   "T17",
+   "conv",
+   "dimension of a complex manifold",
+   "complex n, real 2n"
+  ],
+  [
+   "T17",
+   "thm",
+   "holomorphic function",
+   "constant on a compact connected complex manifold"
+  ],
+  [
+   "T17",
+   "def",
+   "complex space",
+   "locally the zero set of finitely many holomorphic functions, its sheaf may contain nilpotents, without singular points a complex manifold"
+  ],
+  [
+   "T17",
+   "thm",
+   "analytification",
+   "for separated schemes of finite type over ℂ, a complex manifold exactly if the scheme is smooth"
+  ],
+  [
+   "T17",
+   "thm",
+   "almost complex structure",
+   "comes from complex charts exactly if its Nijenhuis tensor vanishes"
+  ],
+  [
+   "T17",
+   "def",
+   "CR structure",
+   "J on a subspace of each tangent space, as on a real hypersurface in a complex manifold"
+  ],
+  [
+   "T18",
+   "def",
+   "symplectic manifold",
+   "closed nondegenerate two-form on a manifold of real dimension 2n, sameness by symplectomorphism"
+  ],
+  [
+   "T18",
+   "thm",
+   "Darboux coordinates",
+   "a local normal form exists, so there are no local invariants"
+  ],
+  [
+   "T18",
+   "conv",
+   "Poisson structure of a symplectic form",
+   "the inverse bivector with a consistent sign convention"
+  ],
+  [
+   "T18",
+   "def",
+   "almost symplectic structure",
+   "a nondegenerate two-form without dω=0, Darboux coordinates exist near a point exactly if dω=0 near it"
+  ],
+  [
+   "T18",
+   "thm",
+   "holomorphic symplectic form",
+   "its real part is a real symplectic form"
+  ],
+  [
+   "T18",
+   "def",
+   "shifted symplectic form",
+   "degree n on a derived stack, closedness is further data, an equivalence from the tangent complex to the cotangent complex shifted by n"
+  ],
+  [
+   "T19",
+   "def",
+   "contact structure",
+   "a hyperplane field on a manifold of dimension 2n+1, locally ker α with α∧(dα)ⁿ nowhere zero"
+  ],
+  [
+   "T19",
+   "def",
+   "coorientation",
+   "an orientation of the line bundle TM/ξ, it exists exactly if ξ = ker α for a global form"
+  ],
+  [
+   "T19",
+   "num",
+   "line elements of the plane",
+   "ℝ² × ℝP¹ carries a contact structure without coorientation"
+  ],
+  [
+   "T19",
+   "conv",
+   "symplectization",
+   "d(eᵗα) on ℝ × M, in general the nonzero covectors that vanish on ξ"
+  ],
+  [
+   "T19",
+   "thm",
+   "contact form",
+   "for a cooriented structure unique up to a positive function"
+  ],
+  [
+   "T20",
+   "def",
+   "Poisson manifold",
+   "a Lie bracket on smooth functions that is a derivation in each entry"
+  ],
+  [
+   "T20",
+   "num",
+   "symplectic leaf",
+   "its dimension equals the even rank of the bivector, which can vary"
+  ],
+  [
+   "T20",
+   "conv",
+   "cotangent Lie algebroid",
+   "[df,dg]=d{f,g}"
+  ],
+  [
+   "T20",
+   "thm",
+   "symplectic groupoid",
+   "its units carry a Poisson structure, not every Poisson manifold arises in this way"
+  ],
+  [
+   "T20",
+   "thm",
+   "Jacobi bracket",
+   "{f,gh}=g{f,h}+h{f,g}+ghE(f) with E(f)={1,f}, a Poisson bracket exactly if E=0"
+  ],
+  [
+   "T20",
+   "thm",
+   "star product",
+   "a formal one exists for every Poisson bracket, operators on a Hilbert space need extra structure"
+  ],
+  [
+   "T21",
+   "thm",
+   "exact Courant algebroid",
+   "an extension of TM by T*M, classified by H³(M,ℝ) up to isomorphism over the identity"
+  ],
+  [
+   "T21",
+   "num",
+   "exceptional tangent bundle",
+   "rank 6, 10, 16, 27 or 56"
+  ],
+  [
+   "T21",
+   "thm",
+   "twisted generalized complex structure",
+   "a complex structure gives one exactly if H has no (0,3) part, a symplectic form after a shift exactly if H is exact"
+  ],
+  [
+   "T21",
+   "def",
+   "generalized complex structure",
+   "on TM ⊕ T*M over a base of dimension 2n, rank 4n, H=0 in the table"
+  ],
+  [
+   "T22",
+   "def",
+   "special holonomy",
+   "a metric with parallel tensors that define the reduced frame group"
+  ],
+  [
+   "T22",
+   "conv",
+   "holonomy of a parallel reduction",
+   "lies in the stabilizer of the tensors, equality needs a proof"
+  ],
+  [
+   "T22",
+   "num",
+   "G₂ and Spin(7)",
+   "act on the frames in dimension 7 and dimension 8"
+  ],
+  [
+   "T22",
+   "num",
+   "flat torus",
+   "trivial holonomy"
+  ],
+  [
+   "T22",
+   "num",
+   "round sphere S⁷",
+   "holonomy SO(7), a positive three-form that is not parallel induces its metric"
+  ],
+  [
+   "T22",
+   "thm",
+   "Ricci-flat Kähler metric",
+   "a compact Kähler manifold with c₁=0 in real cohomology has exactly one in each Kähler class"
+  ],
+  [
+   "T22",
+   "thm",
+   "spin structure",
+   "a reduction to G₂ or Spin(7) determines one"
+  ],
+  [
+   "T23",
+   "def",
+   "homogeneous space",
+   "G/H for a Lie group G and a closed subgroup H with the left action"
+  ],
+  [
+   "T23",
+   "thm",
+   "equivariant map between homogeneous spaces",
+   "the automorphisms of G/H are N(H)/H, two of these spaces are isomorphic exactly if the stabilizers are conjugate"
+  ],
+  [
+   "T23",
+   "num",
+   "dimension of a homogeneous space",
+   "dim G − dim H"
+  ],
+  [
+   "T23",
+   "thm",
+   "orbit map",
+   "injective on the quotient by the stabilizer, an orbit can have fewer open sets than this quotient"
+  ],
+  [
+   "T23",
+   "num",
+   "conic x²+y²=−1 over ℝ",
+   "has a transitive action over ℂ and no real point, so it is no G/H over ℝ"
+  ],
+  [
+   "T24",
+   "def",
+   "convex function",
+   "the set above the graph is convex"
+  ],
+  [
+   "T24",
+   "def",
+   "valuation on convex sets",
+   "φ(K∪L)+φ(K∩L)=φ(K)+φ(L) whenever the union is convex"
+  ],
+  [
+   "T24",
+   "thm",
+   "support function",
+   "determines closed convex sets, an open disc and its closure have the same one"
+  ],
+  [
+   "T24",
+   "thm",
+   "Radon transform",
+   "determines an integrable function on ℝⁿ for n ≥ 2"
+  ],
+  [
+   "T24",
+   "num",
+   "square and ellipse",
+   "a square and some ellipse have equal area and equal perimeter"
+  ],
+  [
+   "T25",
+   "def",
+   "stratified space",
+   "a locally finite partition into manifolds, the partition belongs to the data"
+  ],
+  [
+   "T25",
+   "def",
+   "singular point of a variety",
+   "a point whose local ring is not regular"
+  ],
+  [
+   "T25",
+   "num",
+   "cusp y²=x³",
+   "homeomorphic to ℂ and singular at the origin"
+  ],
+  [
+   "T25",
+   "num",
+   "two crossing axes",
+   "strata of dimension 1 and 0"
+  ],
+  [
+   "T26",
+   "def",
+   "scheme over S",
+   "locally ringed space over S covered by spectra of rings, with S-morphisms"
+  ],
+  [
+   "T26",
+   "def",
+   "algebraic space",
+   "quotient of a scheme by an étale equivalence relation"
+  ],
+  [
+   "T26",
+   "def",
+   "ind-scheme",
+   "a filtered colimit of schemes along closed immersions"
+  ],
+  [
+   "T26",
+   "def",
+   "pro-scheme",
+   "a cofiltered system of schemes"
+  ],
+  [
+   "T26",
+   "num",
+   "Spf ℤₚ",
+   "one point, while ℤₚ has Krull dimension one"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "T20",
+   "title": "A Jacobi bracket misses the Leibniz rule by ghE(f)",
+   "code": "def mul(a,b):\n    r=[0]*(len(a)+len(b)-1)\n    for i,x in enumerate(a):\n        for j,y in enumerate(b): r[i+j]+=x*y\n    return r\ndef add(a,b,s=1):\n    n=max(len(a),len(b))\n    r=[(a[i] if i<len(a) else 0)+s*(b[i] if i<len(b) else 0) for i in range(n)]\n    while len(r)>1 and r[-1]==0: r.pop()\n    return r\ndef d(a): return [i*x for i,x in enumerate(a)][1:] or [0]\ndef br(f,g): return add(mul(f,d(g)),mul(g,d(f)),-1)  # {f,g}=fE(g)-gE(f) on the line, E=d/dx\nf,g,h=[1,2,0,3],[0,1,5],[2,0,0,1]  # polynomials by their coefficients\nE=br([1],f)\nleft=br(f,mul(g,h))\nleibniz=add(mul(g,br(f,h)),mul(h,br(f,g)))\ndefect=mul(mul(g,h),E)\nassert E==d(f)\nassert add(add(br(f,br(g,h)),br(g,br(h,f))),br(h,br(f,g)))==[0]  # Jacobi identity\nassert left==add(leibniz,defect)\nassert left!=leibniz  # the Leibniz rule without the last term is wrong\nassert left!=add(leibniz,defect,-1)  # and so is the other sign"
+  },
+  {
+   "review": "T05",
+   "title": "A frame map need not preserve the implication",
+   "code": "def imp(F,a,b): return max(c for c in F if min(c,a)<=b)  # join of all c with c and a below b\nF,two=[0,1,2],[0,1]  # the chain 0 < a < 1 written as 0,1,2 and the frame of truth values\npoint={0:0,1:0,2:1}  # the point with a -> 0\nother={0:0,1:1,2:1}\nfor p in (point,other):\n    assert p[0]==0 and p[2]==1\n    assert all(p[min(x,y)]==min(p[x],p[y]) and p[max(x,y)]==max(p[x],p[y]) for x in F for y in F)\nkeeps=lambda p: all(p[imp(F,x,y)]==imp(two,p[x],p[y]) for x in F for y in F)\nassert not keeps(point)  # so frame maps and maps of Heyting algebras differ\nassert keeps(other)"
+  }
+ ]
+}

@@ -631,11 +631,24 @@ def spelled(FS, byk, newids):
     return n, bare
 
 
-def open_points(FS):
-    """Settled points leave the lists of R09. Returns them for the packet."""
+def open_points(FS, rows, newids):
+    """Settled points leave the lists of R09, and the list of ambiguous names follows the crosswalk. Returns the settled ones."""
     f = f'{C}r-09-lists.md'
     t = get(f)
     state = {k: x for F in FS.values() for k, x in F.get('points', {}).items()}
+    named = {x['key']: x for F in FS.values() for x in F['names']}
+    linked = lambda s: re.sub(r'\b[A-Z]{1,2}\d\d\b', lambda m: url(m[0], newids) if m[0] in newids or m[0] in SEC else m[0], cell(s))
+    owner, listed = {}, set()
+
+    def covers(who, row):  # the owner whose rows include this one, or who has another name of the same group
+        g = re.search(r'\bO(\d\d) to O(\d\d)$', who)
+        same = {r[:3] for r in owner[who]}
+        return (
+            int(g[1]) <= int(row[1:3]) <= int(g[2])
+            if g and row[0] == 'O'
+            else row[:3] in same or row[:2] == 'Q0' and who == 'Editor of R03' and row[2] < '6'
+        )
+
     gone = []
     i = -1
     out = []
@@ -650,13 +663,43 @@ def open_points(FS):
             k = f'P{i:03}'
             x = state.get(k)
             c = split(l)
+            g = title == 'Ambiguous names' and re.fullmatch(r'([OQXT]\S+) “(.+)”', c[1])
+            if g:
+                part = next(p for p in rows[g[1]] if p['spelling'] == g[2])
+                owner.setdefault(c[0], set()).add(g[1])
+                listed.add(part['key'])
+                if part['resolution'] != 'resolved':
+                    x = None  # as long as the name needs a choice, its line stays, with the present reason
+                    if part['key'] in named:
+                        c[2] = linked(part['reason'])
+                        l = '| ' + ' | '.join(c) + ' |'
+                elif not x or x['state'] != 'settled':
+                    x = {'state': 'settled', 'how': named[part['key']]['covers']}
             if x and x['state'] == 'settled':
                 gone.append((k, title, c, x['how']))
                 continue
             n[title] += 1
             quoted += title == 'Ambiguous names' and '“' in c[1]
         out.append(l)
-    t = '\n'.join(out)
+    asks = {
+        r: q
+        for q, r in re.findall(
+            r'(?m)^\| <a id="([\w-]+)"></a>.* \| ([^|]*) \| [^|]*\|$', get('docs/review/REVIEW_QUEUE.md').split('\n## 10. ')[0]
+        )
+    }
+    asks = {r: q for rs, q in asks.items() for r in re.findall(r'\b[OQX]\d\d-\d{3}\b', rs)}
+    for p in [p for ps in rows.values() for p in ps if p['resolution'] == 'ambiguous' and p['key'] not in listed and p['key'] not in AUTO]:
+        r = p['parent']  # it became ambiguous in the second round
+        who, q = next((w for w in owner if covers(w, r)), None), asks.get(r)
+        if not who or not q:
+            trouble.append(f'{p["key"]} is ambiguous and has no owner in r-09-lists.md or no question in the queue')
+            continue
+        line = f"| {who} | {r} “{cell(p['spelling'])}” | {linked(p['reason'])} | [{q}](../REVIEW_QUEUE.md#{q}) |"
+        while not out[-1].strip():
+            out.pop()
+        out.append(line)
+        quoted, n['Ambiguous names'] = quoted + 1, n['Ambiguous names'] + 1
+    t = '\n'.join(out).rstrip() + '\n'
     rest = n['Ambiguous names'] - quoted
     rest = rest and packet9b.number(rest, 'remark on the way a row is split follows', 'remarks on the way a row is split follow')
     t, k = re.subn(
@@ -689,7 +732,7 @@ def queue(FS, byk, rows):
     for v in over.values():  # what rests on a later batch waits for it
         for b, x in v.pop('with', {}).items():
             if b in FS:
-                v.update({**x, 'cells': {**v.get('cells', {}), **x.get('cells', {})}})
+                v.update({**x, 'cells': x['cells'] if x.get('state') == 'new' else {**v.get('cells', {}), **x.get('cells', {})}})
     over = {q: v for q, v in over.items() if 'state' in v}
     done = {}
     lines = t.split('\n')
@@ -826,8 +869,8 @@ if __name__ == '__main__':
     home = ledgers(FS, byk, rows, newids)
     requote(FS)
     names, bare = spelled(FS, byk, newids)
-    gone, left = open_points(FS)
     done = queue(FS, byk, rows)
+    gone, left = open_points(FS, rows, newids)
     stale(FS)
     count = tests(FS)
     packet9b.build(globals(), FS, byk, before, rows, newids, gone, left, done, count)

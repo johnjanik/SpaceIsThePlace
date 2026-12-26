@@ -1,0 +1,1633 @@
+{
+ "batch": "S13",
+ "pairs": {
+  "AM08": {
+   "CL24": "same: lattices with zᴺL₀ ⊂ L ⊂ z⁻ᴺL₀ in both, and CL24 links AM08 for them"
+  },
+  "CL24": {
+   "DY13": "apart: moduli problems against subspaces of one polarized space",
+   "DY19": "apart: moduli problems against one Hilbert manifold",
+   "DY20": "same: for U(1) connections on a circle one parameter, the holonomy, and T_x of dimension one. The gauge action adds g⁻¹dg with the same sign in both",
+   "FL22": "same: metrics modulo diffeomorphisms are infinite-dimensional from dimension two on and a half-line for a circle. FL22 links CL24 for the criterion",
+   "MD21": "same: 8k−3 parameters for unframed SU(2) instantons on the round S⁴",
+   "Y14": "same: ind-finite type means closed stages of finite type, and tests over a quasi-compact base factor through a stage"
+  },
+  "D07": {
+   "D08": "same: connective means no homotopy in negative degrees, and the zeroth space sees the connective cover only. Edit 15 adds the link"
+  },
+  "D08": {
+   "DY18": "same: a based loop space has by itself no coherent deloopings. Edit 16 adds the link"
+  },
+  "DY01": {
+   "DY02": "same: translation of t on the suspension is a flow with the group law of DY01",
+   "DY04": "same: the one-parameter subgroup of the solenoid is a flow with trivial stabilizer and dense orbit",
+   "DY06": "same: the flow t(1,α) returns to the vertical circle by the rotation through α turns",
+   "DY24": "apart: a flow of ℝ on a manifold against shifts",
+   "OS15": "apart: a flow on a space against the modular flow of a weight, both with the group law",
+   "OS24": "apart: no crossed product in DY01",
+   "ST03": "same: a flow is an action of ℝ, and its closed stabilizers are the isotropy groups"
+  },
+  "DY02": {
+   "DY03": "same: (x,t+r(x)) ~ (f(x),t) and (t+L,v) ~ (t,f(v)) are one gluing, with forward return f in both",
+   "DY06": "same: nonsingular as in the Range line of DY06, and a finite invariant measure makes the roof sums diverge by recurrence",
+   "DY22": "same: two meanings of the name, which DY22 separates by one point: its reduced suspension is a point, its unit-roof suspension a circle"
+  },
+  "DY03": {
+   "DY22": "same: the unit-roof suspension of the identity of a point is the mapping torus with a point as fiber, a circle",
+   "L17": "same: a bundle over the circle with fiber F, and cylinder and Möbius band as its two examples"
+  },
+  "DY04": {
+   "DY23": "same: H¹ is ℤ[1/m] and the dual group, and towers of circles give the solenoids of DY04",
+   "L24": "same: the inverse limit for K a circle, without branching",
+   "P17": "same: the fiber ℤₚ is a limit of finite sets of covering dimension zero",
+   "SX08": "same: a map into the limit is a compatible sequence of maps to the stages"
+  },
+  "DY05": {
+   "DY06": "same: a shift with a Bernoulli measure is a system of DY06, and DY06 describes the windows of DY05 as DY05 does",
+   "DY24": "same: σ(x)ₙ = xₙ₊₁ and σ(X) = X. The golden mean shift has 2, 3, 5 words and entropy log((1+√5)/2) in both",
+   "P15": "same: covering dimension zero with clopen cylinders, two-sided sequences there and one-sided here",
+   "SX08": "same: compatible finite windows determine a point of the limit"
+  },
+  "DY06": {
+   "DY24": "same: both say that the shift acts on no single window. DY06 needs a measure, DY24 has none",
+   "FT05": "same: the Range line of DY06 defines ergodicity for actions that preserve only a class of null sets, as FT05 says",
+   "I01": "translated: strict isomorphism in I01 and isomorphism modulo null sets in DY06, each says so. Maps carry the measure to the target measure in both",
+   "OS09": "same: the irrational rotation with its invariant probability is ergodic. Edit 3 adds the link",
+   "OS15": "apart: measure spaces against von Neumann algebras",
+   "OS22": "same: nonsingular means quasi-invariant, and the weights 1/3 and 2/3 admit no equivalent σ-finite invariant measure in both. Edit 4 adds the link",
+   "OS24": "apart: actions on measure spaces against actions on operator algebras",
+   "ST03": "apart: measurable actions against continuous, smooth and algebraic ones"
+  },
+  "DY07": {
+   "DY09": "same: Hilbert manifolds are included, since between Banach spaces the directional calculus gives the usual smooth maps",
+   "DY11": "same: H¹ loops form a Hilbert manifold",
+   "DY12": "same: classes built on L² give Hilbert manifolds",
+   "DY17": "same: a Hilbert space is a Fréchet space, so its c∞-topology is the given one and the smooth maps agree",
+   "DY19": "same: graphs of Hilbert–Schmidt maps give charts in a Hilbert space",
+   "DY25": "same: W^(k,2) gives Hilbert manifolds that are separable, and then the homotopy type determines them up to diffeomorphism",
+   "FL22": "same: the separable infinite Hilbert model has countable orthonormal dimension, and a manifold modeled on it need not be a vector space"
+  },
+  "DY08": {
+   "DY09": "same: Banach manifolds are included in the definition of DY09"
+  },
+  "DY09": {
+   "DY11": "same: C∞ loops form a Fréchet manifold",
+   "DY12": "same: C∞ maps from a compact source form a Fréchet manifold",
+   "DY17": "same: on Fréchet spaces directional derivatives and smooth curves give the same smooth maps, said in both",
+   "DY25": "same: C∞(S¹,ℝ) with uniform convergence of all derivatives is the case K = S¹ and N = ℝ",
+   "FL22": "same: smooth functions on the circle with all derivative seminorms, continuous functions with one norm",
+   "SX08": "same: C∞ is the limit of the tower of the spaces Cᵏ"
+  },
+  "DY10": {
+   "DY11": "same: H¹ means absolutely continuous with square-integrable derivative, Cᵏ is Banach for finite k, H¹ Hilbert and C∞ Fréchet",
+   "DY12": "same: compact-open topology, and the exponential law holds because [0,1] is locally compact Hausdorff",
+   "DY18": "same: based loops are the fiber of the endpoint map over (x,x)",
+   "DY25": "same: H¹ paths join to an H¹ path and C¹ paths can form a corner, and DY25 asks for equal derivatives",
+   "SX08": "same: fixing the endpoints is a pullback of the evaluation map",
+   "SX42": "same: the endpoint map is a Hurewicz fibration, reading (a). Edit 7 adds the link"
+  },
+  "DY11": {
+   "DY12": "same: the case K = S¹ with the same three kinds of manifolds",
+   "DY14": "same: the tangent space consists of sections along the map, for E = S¹ × M the sections of γ∗TM",
+   "DY17": "same: C∞ loops are a Fréchet manifold, on which the convenient smooth maps are the usual ones",
+   "DY18": "same: free smooth loops against based continuous loops, each names its class, and DY11 links DY18",
+   "DY22": "apart: loops against suspensions",
+   "DY25": "same: rotations act continuously on every class and smoothly on C∞ only. The squared norm 8/t in DY25 is right",
+   "FL22": "same: smooth sections of the pulled-back tangent bundle for a target of positive dimension",
+   "ST03": "same: stabilizers are isotropy groups, of order abs(n) for z ↦ zⁿ and the whole circle for constant loops"
+  },
+  "DY12": {
+   "DY17": "same: smooth families correspond to smooth maps on the product",
+   "DY18": "apart: maps without a condition against loops with a base point",
+   "DY22": "apart: manifolds of maps against suspensions",
+   "DY25": "same: DY12 states the classes and DY25 defines them, both with tangent sections of the pulled-back bundle, equivalence to C(K,N) and Nʳ for r points",
+   "FL22": "same: smooth maps from a closed source of positive dimension with the section model"
+  },
+  "DY13": {
+   "DY21": "same: compact operators in the version of Segal and Wilson in place of Hilbert–Schmidt ones"
+  },
+  "DY14": {
+   "FL22": "same: smooth scalar fields on a closed manifold of positive dimension, before equations and gauge equivalence"
+  },
+  "DY15": {
+   "FL22": "same: limᵢ colimⱼ, the outer limit over the source stages. The direct sum has finite support",
+   "SX09": "same: the direct sum is a colimit, and a colimit is defined by reversed arrows"
+  },
+  "DY17": {
+   "DY25": "same: C∞(M,ℝᵐ) with convergence on compact sets is a Fréchet space, and other targets need the manifold of Kriegl and Michor",
+   "FL22": "same: the smooth models of FL22 are Fréchet spaces, on which both calculi agree"
+  },
+  "DY18": {
+   "DY22": "same: based maps out of the reduced suspension are based maps into based loops",
+   "DY25": "apart: continuous based loops against manifolds of free maps",
+   "SX42": "same: reading (a) names DY18, whose loop space is a fiber of the evaluation map"
+  },
+  "DY19": {
+   "DY21": "same: the determinant line is built from the finite-dimensional kernel and cokernel"
+  },
+  "DY20": {
+   "ST03": "same: gauge groupoid as action groupoid, with the constant phases as stabilizer",
+   "SX09": "same: the coarse quotient identifies gauge equivalent connections, and the groupoid keeps the stabilizer"
+  },
+  "DY21": {
+   "FL22": "same: limⱼ colimᵢ, the outer limit over the target stages. The product contains the all-ones sequence and has covering dimension zero over a finite field",
+   "P15": "same: the product of finite sets of at least two elements is a Cantor space, given by compatible prefixes",
+   "P17": "same: a limit of finite stages is profinite with covering dimension zero. DY21 keeps the system, P17 the space",
+   "SX08": "same: the realization is the limit of the tower"
+  },
+  "DY22": {
+   "DY25": "apart: suspensions against manifolds of maps"
+  },
+  "DY23": {
+   "DY24": "same: a ↦ aab, b ↦ ab in both, and shift equivalence has the same four identities for maps and for matrices",
+   "L24": "same: branched manifolds without boundary as in L24, solenoid over the circle in both. Edit 5 adds the link back",
+   "NQ12": "same: the hull is locally a 2-disk times a Cantor set"
+  },
+  "DY24": {
+   "OS15": "apart: shifts against modular flows",
+   "OS24": "same: C(X) ⋊ ℤ for a homeomorphism, with a unit because ℤ is discrete and C(X) has one",
+   "ST03": "same: (gx)(h) = x(hg) is a left action, as ST03 asks"
+  },
+  "DY25": {
+   "FL22": "same: tangent sections of the pulled-back bundle, infinite-dimensional for positive dimensions. Edit 6 adds the link"
+  },
+  "FL04": {
+   "N05": "same: symplectic surfaces of real dimension two",
+   "NQ06": "same: spectral dimension two for the flat triple. Edit 17 adds the link",
+   "ST04": "same: atlas T² and arrows Γ × T² give 2·2−2 = 2",
+   "U09": "same: Krull dimension two. Edit 18 adds the link"
+  },
+  "FL05": {
+   "NQ30": "same: a foliation algebra alone has no dimension. Edit 9 adds the link"
+  },
+  "FT08": {
+   "NQ13": "same: the core is a von Neumann crossed product by ℝ, the version that NQ13 sends to OS24 and OS16",
+   "OS24": "same: the dual action of OS24 multiplies the implementing unitaries by exp(−ist), and with it the trace is scaled by exp(−s)"
+  },
+  "L04": {
+   "L05": "same: L05 is Hausdorff and L04 is not, and L05 names the difference",
+   "L06": "same: glued histories are non-Hausdorff manifolds in the sense of the Range line of L04",
+   "L24": "apart: spaces without the Hausdorff axiom against metrizable ones",
+   "V03": "apart: locally Euclidean spaces against conical strata"
+  },
+  "L05": {
+   "L06": "same: identifying the two slices gives the tripod times ℝᵈ, so m = d",
+   "L24": "same: the six permutations of the arms are reduced to two by a nonsingular structure, and cyclic monodromy admits none"
+  },
+  "L06": {
+   "L24": "apart: Lorentzian histories against branched manifolds"
+  },
+  "L14": {
+   "L15": "same: leaves are the integral manifolds of dimension p",
+   "L16": "same: a foliation of codimension one, and the leaf set omits the holonomy in both",
+   "NQ11": "same: linear foliation with leaves of dimension one and codimension one",
+   "NQ30": "same: NQ30 takes the smooth foliations of L14 with leaf dimension p. Edit 0 adds the link"
+  },
+  "L15": {
+   "L16": "same: injectively immersed leaves. A plane leaf accumulates on the torus and is not embedded as a closed subset",
+   "NQ11": "same: for irrational slope every leaf is an injective line that is dense"
+  },
+  "L16": {
+   "NQ11": "apart: a foliation with nontrivial holonomy against one without",
+   "NQ30": "same: the Reeb foliation has a holonomy germ that is the identity on one side, so its holonomy groupoid is not Hausdorff. Edit 1 says so in L16",
+   "P06": "same: a leaf that is not closed is a point that is not closed, so T₁ fails"
+  },
+  "L17": {
+   "SX42": "same: reading (e) is local triviality, and Ehresmann needs a proper submersion in both"
+  },
+  "L24": {
+   "V03": "apart: one tangent space at every branch point against conical charts"
+  },
+  "LC11": {
+   "LI11": "same: the entry on the Hitchin system in the source list of LI11 leads to the Hitchin fibration of LC11",
+   "SX42": "same: reading (c), whose general fibers are torsors under abelian varieties"
+  },
+  "LI01": {
+   "LI11": "same: the sign character is −1 at 3, and its square +1"
+  },
+  "N20": {
+   "ST03": "same: composition from right to left, arrows (x,y) from y to x and (g,x) from x to gx"
+  },
+  "NQ02": {
+   "NQ11": "same: for rational slope the return is a finite rotation, and both algebras are strongly Morita equivalent to C(S¹)",
+   "NQ33": "apart: finite rotations against tilings",
+   "ST10": "same: rotation through k/n turns, common stabilizer of order gcd(n,k) and quotient map z ↦ z^(n/d)"
+  },
+  "NQ06": {
+   "NQ11": "same: return rotation through α turns gives the rotation algebra. Edit 14 makes the pointer a link",
+   "NQ13": "same: u a u∗ = α(a) for the pullback z ↦ exp(2πiα)z is VU = exp(2πiα)UV. Edit 13 names the exchange of letters in R04",
+   "NQ33": "same: α = φ with K₀ = ℤ+ℤφ ordered by positivity and K₁ = ℤ², not equivalent to the algebra of Connes",
+   "OS09": "same: the weak closure for the trace that selects the constant mode is the hyperfinite II₁ factor"
+  },
+  "NQ11": {
+   "NQ12": "same: reduction to a transversal gives a Morita equivalent algebra",
+   "NQ30": "same: holonomy groupoid ℝ ⋉ T² for irrational slope, C(S¹) for rational slope as for a submersion with connected fibers",
+   "NQ33": "apart: linear foliation against tilings"
+  },
+  "NQ12": {
+   "NQ13": "same: C(Ω) ⋊ ℝ² needs the crossed product of a group that is not discrete, which both take from the general reviews",
+   "NQ30": "same: action groupoid of ℝ², which is amenable, so full and reduced agree",
+   "NQ33": "translated: tilings up to translation and up to isometry, said in both. K₀ = ℤ⁹ and K₁ = ℤ⁵ against ℤ² and 0 in both"
+  },
+  "NQ13": {
+   "NQ30": "same: for C₀(X) the crossed product is the algebra of the action groupoid",
+   "NQ33": "same: B ⋊ D is a crossed product by a finite group, so full and reduced agree",
+   "OS09": "same: L∞(S¹) ⋊ ℤ is the von Neumann version, the weak closure of the rotation algebra for its trace",
+   "OS11": "same: μₙ f μₙ∗ is the function f(x/n) on nẐ, the rule v_p a v_p∗ = α_p(a) for injective endomorphisms",
+   "OS16": "same: the core is a von Neumann crossed product by ℝ in the sense of OS24",
+   "OS24": "same: u a u∗ = α(a), ℂ ⋊ ℝ = C₀(ℝ) without unit, full and reduced differ for the trivial action of F₂"
+  },
+  "NQ30": {
+   "NQ33": "same: R is étale with the topology of the increasing union and amenable, so it has one C∗-algebra",
+   "OS09": "same: weak closure on L² of the arrows for a quasi-invariant measure, arrows from x to its image in both",
+   "OS22": "same: measures on r⁻¹(x) invariant from the left, the same product and involution, continuous dependence in NQ30 and Borel in OS22. Edit 2 adds the link",
+   "OS24": "translated: OS24 has the factor δ(s)⁻¹ in the involution, and NQ30 gives the map f ↦ δ^(−1/2)f, which is right",
+   "PR18": "same: strong Morita equivalence by full Hilbert modules",
+   "ST02": "same: convolution on a Hausdorff Lie groupoid with a smooth Haar system is a special case. Edit 10 adds the link",
+   "ST03": "same: arrows (g,x) from x to gx give C₀(M) ⋊ G, full with full. Edit 11 adds the link",
+   "ST04": "same: equivalent groupoids have strongly Morita equivalent full algebras, by the same paper. Edit 12 adds the link"
+  },
+  "OS09": {
+   "OS22": "same: for an invariant probability Δ = 1 and the identity coefficient integrates to a trace",
+   "ST03": "same: arrows (n,x) go from x to its image"
+  },
+  "OS12": {
+   "OS22": "same: weights 1/2 and 1/2 give the hyperfinite II₁ factor"
+  },
+  "OS14": {
+   "OS22": "same: weights 2/3 and 1/3 give type III with λ = 1/2, so S(M) is 0 with the integer powers of two"
+  },
+  "OS15": {
+   "OS22": "same: the modular operator multiplies by Δ. For the pair groupoid on two points with weights 2/3 and 1/3 e₁₂ gets the factor 2^(it) in both",
+   "OS24": "same: the modular flow is a σ-weakly continuous action of ℝ, as OS24 asks",
+   "ST03": "apart: a flow on an algebra against actions on spaces"
+  },
+  "OS16": {
+   "OS24": "same: the character of s sends λ(t) to exp(−ist)λ(t), the conjugate as in OS24, and the double crossed product is M ⊗ B(L²)"
+  },
+  "OS22": {
+   "OS24": "conflict: edit 2, the involutions differ by the factor δ(s)⁻¹ and neither text said how to translate. The modular function d(g⁻¹) = δ(g)⁻¹dg and the algebra agree"
+  },
+  "OS24": {
+   "ST03": "same: (αₛf)(x) = f(s⁻¹x) belongs to arrows from x to sx, and the full algebras correspond"
+  },
+  "P13": {
+   "SX09": "same: the pushout of two copies of ℝ along ℝ without 0 with the quotient topology"
+  },
+  "PR09": {
+   "ST03": "same: loops at x form the stabilizer, and components are the orbits"
+  },
+  "PR10": {
+   "SX42": "same: a stack is a category fibered in groupoids with descent, reading (d)"
+  },
+  "SX08": {
+   "SX09": "same: colimits are limits with all arrows reversed"
+  },
+  "SX42": {
+   "Y27": "same: general fiber of genus one and connected fibers, reading (c). Edit 8 adds the link"
+  }
+ },
+ "edits": [
+  {
+   "at": "L14",
+   "old": "Foliation algebras use convolution on the groupoid",
+   "new": "Foliation algebras use convolution on the groupoid, see [NQ30](OBJECTS_19_DYNAMICS.md#nq30) for their definition",
+   "kind": "reference",
+   "with": [
+    "NQ30"
+   ],
+   "why": "L14 speaks of foliation algebras without a definition. NQ30 defines the full and the reduced one for the foliations of L14 and was linked in the other direction only.",
+   "witness": "NQ30 takes a smooth foliation of M as in L14, its holonomy groupoid and a positive smooth density along the leaves, and completes the convolution algebra in two norms. For leaves of dimension p in an n-manifold the groupoid has dimension n+p and a transversal has dimension n−p, the codimension in L14.",
+   "source": "derivation"
+  },
+  {
+   "at": "L16",
+   "old": "The holonomy groupoid supplies convolution operators",
+   "new": "The holonomy groupoid is not Hausdorff and supplies convolution operators as in [NQ30](OBJECTS_19_DYNAMICS.md#nq30)",
+   "kind": "reference",
+   "with": [
+    "NQ30"
+   ],
+   "why": "NQ30 names this foliation as its example of a holonomy groupoid that is not Hausdorff. L16 spoke of convolution without this fact and without a link.",
+   "witness": "Take a point x of the torus leaf and the loop in this leaf that bounds a disk in the first solid torus. On this side the leaves near the torus are graphs z = h(r)+const that do not depend on the angle, so the holonomy along the loop is the identity there. In the second solid torus the same loop is the longitude, and the holonomy moves every leaf near the torus. So the germ is not trivial and is the identity on an open set with x in its closure. The units at points of the first side that tend to x converge to the unit at x and also to this arrow.",
+   "source": "derivation"
+  },
+  {
+   "at": "OS22",
+   "old": "For a group action it is the crossed product L∞(X,μ) ⋊ Γ of [OS24](OBJECTS_20_FACTORS.md#os24).",
+   "new": "For a group action it is the crossed product L∞(X,μ) ⋊ Γ of [OS24](OBJECTS_20_FACTORS.md#os24), where f ↦ δ^(−1/2)f translates the involution used below into the one of OS24. If G is a locally compact groupoid with a continuous Haar system λ as in [NQ30](OBJECTS_19_DYNAMICS.md#nq30), it is the weak closure of the reduced C∗-algebra C∗_r(G) in this representation.",
+   "kind": "convention",
+   "with": [
+    "OS24",
+    "NQ30"
+   ],
+   "why": "The involutions of OS22 and OS24 differ by the factor δ(s)⁻¹, and neither text said how to translate. NQ30 has the involution of OS22 with the translation, and OS22 did not link it.",
+   "witness": "For F(g)(y) = f(g,g⁻¹y) the involution of OS22 reads F*(g) = α_g(F(g⁻¹))*, and OS24 has the extra factor δ(g)⁻¹. For Tf = δᵃf one side of T(f*) = (Tf)* carries the power δᵃ and the other δ^(−1−a), so a = −1/2. The unitary ξ ↦ δ^(−1/2)ξ from L²(Γ×X,ν⁻¹) to L²(Γ×X,dg dμ) takes f∗ξ to ∫δ(k)^(−1/2)f(k,k⁻¹gx)(δ^(−1/2)ξ)(k⁻¹g,x)dk, which is the regular representation of OS24 on δ^(−1/2)f. For the second sentence, L²(G,ν⁻¹) is the direct integral over μ of the spaces L²(G_x) of NQ30, and f acts on them by the same formula. The table of versions in NQ30 says the same from the other side.",
+   "source": "derivation"
+  },
+  {
+   "at": "OS09",
+   "old": "The action is free and ergodic",
+   "new": "The action is free, and ergodic in the sense of [DY06](OBJECTS_21_SYSTEMS.md#dy06)",
+   "kind": "reference",
+   "with": [
+    "DY06"
+   ],
+   "why": "OS09 uses the word ergodic without a definition. DY06 defines it for invariant and for nonsingular measures and has the same rotation in its table.",
+   "witness": "An invariant function in L² of the circle has Fourier coefficients cₖ with cₖ = exp(2πikα)cₖ, so cₖ = 0 for k ≠ 0, and an invariant set is null or conull, as DY06 asks. The stabilizers are trivial because kα is an integer for k = 0 only.",
+   "source": "derivation"
+  },
+  {
+   "at": "DY06",
+   "old": "passes to the measured action groupoid and its von Neumann algebra",
+   "new": "passes to the measured action groupoid and its von Neumann algebra, and [OS22](OBJECTS_20_FACTORS.md#os22) does so for every nonsingular action of a locally compact second countable group",
+   "kind": "reference",
+   "with": [
+    "OS22",
+    "OS09"
+   ],
+   "why": "The Range line of DY06 has nonsingular actions, and OS09 treats an invariant probability. OS22 has the groupoid, its modular homomorphism and its von Neumann algebra when only the null sets are preserved.",
+   "witness": "If every g preserves the null sets of μ, then μ and μ∘g have the same null sets, so Δ(g,x) = δ(g)·d(μ∘g)/dμ(x) is positive and finite almost everywhere, and μ is quasi-invariant for the action groupoid of OS22. The product measure with weights 1/3 and 2/3 is the example without an equivalent invariant measure in both reviews: outside of the sequences that end in zeros only or in ones only the orbits of the odometer are the classes of sequences that differ in finitely many places.",
+   "source": "derivation"
+  },
+  {
+   "at": "L24",
+   "old": "can be an expanding attractor, locally a product of a Cantor set and ℝⁿ",
+   "new": "can be an expanding attractor, locally a product of a Cantor set and ℝⁿ. [DY23](OBJECTS_21_SYSTEMS.md#dy23) states the conditions on the immersion and the classification",
+   "kind": "reference",
+   "with": [
+    "DY23"
+   ],
+   "why": "L24 says that the inverse limit can be an expanding attractor and names no condition. DY23 has the three conditions and classifies the limits, and only DY23 had a link.",
+   "witness": "DY23 asks that g expands, that every point is nonwandering and that g flattens. The map a ↦ ab, b ↦ a on two circles that touch in one point expands and does not flatten, since the two incoming arcs are exchanged forever. In its limit two arcs enter the point (v,v,…) and one leaves it, so the limit is not locally a Cantor set times an interval.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL22",
+   "old": "[DY11, DY12 and DY14](OBJECTS_21_MAPPINGS.md#dy11)",
+   "new": "[DY11, DY12, DY14 and DY25](OBJECTS_21_MAPPINGS.md#dy11)",
+   "kind": "reference",
+   "with": [
+    "DY25"
+   ],
+   "why": "The row on loop and mapping manifolds has smooth maps from a closed source. DY25 has the general definition for every class of maps and was missing in the list.",
+   "witness": "DY25 defines the manifolds of Cᵏ, Sobolev and C∞ maps from a compact source with or without boundary. The tangent space at g consists of the sections of g∗TN of the same class. For C∞ and a closed source this is the section model in the table of FL22.",
+   "source": "derivation"
+  },
+  {
+   "at": "DY10",
+   "old": "The pair of endpoint evaluations is a fibration over M × M",
+   "new": "The pair of endpoint evaluations is a fibration over M × M in the sense (a) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42)",
+   "kind": "reference",
+   "with": [
+    "SX42"
+   ],
+   "why": "DY10 uses the words fibration and Hurewicz fibration without a definition. SX42 defines both and names DY10 as an example of its reading (a).",
+   "witness": "A lifting problem for T × [0,1] is a map from T × ([0,1] × {0} ∪ {0,1} × [0,1]) to M. This subset of T × [0,1]² is a retract of it, so the map extends, and because [0,1] is locally compact Hausdorff the extension is a homotopy in C([0,1],M). This works for every space T, as reading (a) asks for Hurewicz fibrations.",
+   "source": "derivation"
+  },
+  {
+   "at": "Y27",
+   "old": "A relatively minimal fibration onto a smooth projective curve",
+   "new": "A relatively minimal fibration, in the sense (c) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42), onto a smooth projective curve",
+   "kind": "reference",
+   "with": [
+    "SX42"
+   ],
+   "why": "Y27 uses the word fibration in its algebraic sense, which is reading (c) of SX42. SX42 names Y27 for it, and Y27 did not lead back.",
+   "witness": "The generic fiber is geometrically connected and smooth and the curve C is normal, so f_∗𝒪_X = 𝒪_C, and dim C = 1 < 2 = dim X. These are the conditions of reading (c). Reading (a) would exclude singular fibers, since a smooth fiber has Euler number 0 and a nodal one 1.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL05",
+   "old": "An ambient three-manifold alone supplies no summability threshold.",
+   "new": "An ambient three-manifold alone supplies no summability threshold. [NQ30](OBJECTS_19_DYNAMICS.md#nq30) defines the algebras of a foliation.",
+   "kind": "reference",
+   "with": [
+    "NQ30"
+   ],
+   "why": "The row names foliation algebras without a definition. NQ30 has it.",
+   "witness": "NQ30 says that the algebra alone has no dimension. For a foliation of a three-manifold with leaves of dimension p the holonomy groupoid has dimension 3+p and a transversal 3−p. A summability threshold needs an operator, as FL05 says.",
+   "source": "derivation"
+  },
+  {
+   "at": "ST02",
+   "old": "supports convolution on compactly supported functions",
+   "new": "supports convolution on compactly supported functions. [NQ30](OBJECTS_19_DYNAMICS.md#nq30) defines the C∗-completions, also for groupoids that are not Hausdorff",
+   "kind": "reference",
+   "with": [
+    "NQ30"
+   ],
+   "why": "ST02 stops at the convolution algebra. NQ30 defines the full and the reduced C∗-algebra of a groupoid and links ST02 for the smooth functions.",
+   "witness": "For a Hausdorff Lie groupoid the space 𝒞(G) of NQ30 is C_c(G), and a smooth positive density along the fibers of r that is invariant from the left is a Haar system. The smooth functions with compact support are dense in C_c(G) for the norm ‖f‖_I, so both completions agree with those of the smooth algebra.",
+   "source": "derivation"
+  },
+  {
+   "at": "ST03",
+   "old": "full transformation groupoid C∗-algebra",
+   "new": "full transformation groupoid C∗-algebra of [NQ30](OBJECTS_19_DYNAMICS.md#nq30)",
+   "kind": "reference",
+   "with": [
+    "NQ30",
+    "OS24"
+   ],
+   "why": "ST03 uses the full C∗-algebra of a groupoid without a definition. NQ30 defines it and has the identification with the crossed product.",
+   "witness": "For arrows (g,x) from x to gx put F(g)(y) = f(g,g⁻¹y). The product of NQ30 becomes ∫F(k)αₖ(H(k⁻¹g))dk with (αₖh)(y) = h(k⁻¹y), which is the product of OS24 for the action on C₀(M).",
+   "source": "derivation"
+  },
+  {
+   "at": "ST04",
+   "old": "Morita-equivalent full groupoid C∗-algebras",
+   "new": "Morita-equivalent full groupoid C∗-algebras, see [NQ30](OBJECTS_19_DYNAMICS.md#nq30)",
+   "kind": "reference",
+   "with": [
+    "NQ30"
+   ],
+   "why": "ST04 uses the full C∗-algebra of a groupoid without a definition. NQ30 defines it and states the theorem with its hypotheses.",
+   "witness": "NQ30 has the theorem of Muhly, Renault and Williams for second countable groupoids with Haar systems. Its equivalence is a space with commuting free and proper actions of both groupoids whose quotients are the two spaces of units, which for Lie groupoids is the Morita equivalence of ST04. ST04 cites the same paper.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ06",
+   "old": "The crossed product identifies U with the coordinate and V with the implementer",
+   "new": "The crossed product identifies U with the coordinate and V with the implementer. [R04](FOUNDATIONS.md) writes the relation with U and V exchanged",
+   "kind": "convention",
+   "with": [
+    "R04",
+    "NQ13"
+   ],
+   "why": "The row R04 of FOUNDATIONS has UV = exp(2πiα)VU for the same algebra, and NQ06 has VU = exp(2πiα)UV. Both are right with the letters exchanged.",
+   "witness": "For the pullback z ↦ exp(2πiα)z the rule u a u∗ = α(a) of NQ13 gives VUV∗ = exp(2πiα)U, so VU = exp(2πiα)UV as in NQ06. For U′ = V and V′ = U this reads U′V′ = exp(2πiα)V′U′, the relation of R04. With U the coordinate and V the same implementer the relation of R04 would fail.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ11",
+   "old": "The transverse crossed product is the irrational rotation algebra NQ06",
+   "new": "The transverse crossed product is the irrational rotation algebra [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06)",
+   "kind": "reference",
+   "with": [
+    "NQ06"
+   ],
+   "why": "NQ06 stands on another page, and NQ11 named it without a link.",
+   "witness": "The return map on the circle x = 0 rotates through α turns. So the crossed product has VUV∗ = exp(2πiα)U, or the inverse phase for the other direction of the flow, and by the Classification row of NQ06 α and −α give isomorphic algebras.",
+   "source": "derivation"
+  },
+  {
+   "at": "D08",
+   "old": "equivalent as an ∞-category to connective spectra",
+   "new": "equivalent as an ∞-category to the connective spectra of [D07](OBJECTS_03_STABLE.md#d07)",
+   "kind": "reference",
+   "with": [
+    "D07"
+   ],
+   "why": "D08 rests on spectra and on the word connective. D07 defines both, and no link joined the two reviews.",
+   "witness": "D07 calls a spectrum connective if its homotopy groups vanish in negative degrees. Its example Σ⁻¹Hℤ has π₋₁ = ℤ and a contractible zeroth space, so the zeroth space determines the connective cover only, as the Realization row of D08 says.",
+   "source": "derivation"
+  },
+  {
+   "at": "DY18",
+   "old": "coherent deloopings of an infinite loop space",
+   "new": "coherent deloopings of an infinite loop space, see [D08](OBJECTS_03_STABLE.md#d08)",
+   "kind": "reference",
+   "with": [
+    "D08"
+   ],
+   "why": "DY18 sets based loops apart from infinite loop spaces and does not say what these are. D08 defines them.",
+   "witness": "By D08 an infinite loop space is a grouplike E∞ space, so its π₀ is an abelian group. For a closed surface M of genus two π₀ of ΩM is the fundamental group of M, which is not abelian. So ΩM with concatenation has no such structure.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL04",
+   "old": "Two for the flat torus triple and the isospectral sphere triple respectively.",
+   "new": "Two for the flat torus triple and the isospectral sphere triple respectively. [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) and [NQ15](OBJECTS_19_QUANTUM.md#nq15) define the algebras.",
+   "kind": "reference",
+   "with": [
+    "NQ06",
+    "NQ15"
+   ],
+   "why": "The row names the rotation algebra and the Podleś sphere without a definition. NQ06 and NQ15 have them.",
+   "witness": "In NQ06 the flat Dirac square has the eigenvalues m²+n², so Σ(1+m²+n²)^(−s/2) is finite exactly for s > 2. NQ15 has an equivariant triple of spectral dimension two for every κ. Both numbers are the two of FL04.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL04",
+   "old": "Krull two. No real surface asserted.",
+   "new": "Krull two, see [U09](OBJECTS_12_POINTS.md#u09). No real surface asserted.",
+   "kind": "reference",
+   "with": [
+    "U09"
+   ],
+   "why": "U09 reviews the same scheme, and neither text linked the other.",
+   "witness": "U09 has the chains (0) ⊊ (p) ⊊ (p,x) and (0) ⊊ (x) ⊊ (p,x) of length two. A polynomial ring in one variable over a Noetherian ring has dimension one more than the ring, which gives 1+1 = 2 for ℤ[x].",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {
+  "N010": "done: L16 asks for boundary holonomy that is infinitely tangent to the identity, and its Evidence cites the gluing under this hypothesis",
+  "N015": "done: r-09b has the question for the axioms in L24 and the one for the converse in DY23 on the list of texts to look up in print. L24 and DY23 use the same axioms",
+  "N087": "done: NQ30 defines the full and the reduced C∗-algebra of a groupoid with Haar system, also without the Hausdorff condition, and names the foliation of L16",
+  "N094": "edit: 7 for DY10 and 8 for Y27. LC11 has the link, and L17 and DY18 do not use the word",
+  "N130": "edit: 0, 1, 2, 9, 10, 11 and 12. OS09 has a von Neumann algebra only and reaches NQ30 through OS22",
+  "N133": "declined: the derivation in NQ33 holds. D acts freely on the 40 positions, so B ⋊ D is the algebra of 20 by 20 matrices over the algebra of the two shapes in one position, which is C∗(R). The comparison with the paper is on the list of texts to look up in print",
+  "N139": "done: the names on crossed products in O19-013, X03-004 and X09-017 have OS24 as a defining review, and NQ30 has the groupoid algebras",
+  "N142": "edit: 4",
+  "N147": "done: the Range line of T42 has Banach, Hilbert, Fréchet and convenient manifolds and the manifolds of maps of DY25",
+  "N148": "done: the Range line of T41 has groups and monoids of times that act on spaces, measure spaces and operator algebras",
+  "N149": "edit: 5 for L24. NQ12 uses no word that DY23 defines, and DY23 names the hull of NQ12 as an example",
+  "N150": "edit: 3 for OS09. FT05 has the link",
+  "N151": "edit: 6. The list in FL22 has DY07 to DY09 already",
+  "N152": "done: reading (a) of SX42 links DY10, and its Realization row has paths with their two endpoints",
+  "N153": "declined: I04 defines its space in words, the same as in DY10 and DY25, and leads to I15 for the general case. Both use absolutely continuous paths with square-integrable derivative, so nothing has to be translated",
+  "N184": "done: the names O21-001 and O21-008 have T41 and T42 as defining reviews and the component Banach has T42. The entry family-defines of the review queue names the Range line of DY09 and says why the rows of the matrix list object reviews only"
+ },
+ "facts": [
+  [
+   "CL24",
+   "def",
+   "infinite-dimensional moduli problem",
+   "(a) the space T_x of first-order deformations of an object is infinite-dimensional, or (b) with locally constant invariants fixed there are families of every dimension in which each object occurs only finitely often. Genuinely means both"
+  ],
+  [
+   "CL24",
+   "def",
+   "tangent space of a moduli problem",
+   "families over k[ε] with an identification of the special fiber, up to isomorphisms that are the identity on it. Infinitesimal automorphisms are counted apart"
+  ],
+  [
+   "CL24",
+   "num",
+   "instanton moduli space",
+   "SU(2) instantons of charge k on the round S⁴ have 8k−3 parameters, although the space of connections is infinite-dimensional"
+  ],
+  [
+   "CL24",
+   "num",
+   "moduli of vector bundles on a curve",
+   "rank 2, fixed degree, genus g ≥ 2: at most 4g−3 parameters and T_x of finite dimension without a common bound, so neither (a) nor (b)"
+  ],
+  [
+   "CL24",
+   "num",
+   "line bundle with connection on the affine line",
+   "in characteristic 0 T_x = 0 and the number of parameters is unbounded"
+  ],
+  [
+   "CL24",
+   "num",
+   "affine Grassmannian",
+   "lattices in k((z))ⁿ satisfy (a) and (b) for n ≥ 2. For n = 1 T_x is infinite-dimensional and the only lattices over a field are zᵐk[[z]]"
+  ],
+  [
+   "CL24",
+   "thm",
+   "versal deformation",
+   "if the deformation functor satisfies the gluing conditions of Schlessinger, a versal formal family over a complete local Noetherian k-algebra exists exactly if T_x is finite-dimensional"
+  ],
+  [
+   "CL24",
+   "num",
+   "metrics modulo diffeomorphisms",
+   "infinite-dimensional in both senses on a closed manifold of dimension at least 2, finitely many parameters in dimension 1. The same holds for connections modulo gauge transformations"
+  ],
+  [
+   "D08",
+   "def",
+   "infinite loop space",
+   "a grouplike E∞ space, with maps that preserve the coherent commutative multiplication. Grouplike means that π₀ is a group"
+  ],
+  [
+   "D08",
+   "thm",
+   "recognition principle for infinite loop spaces",
+   "grouplike E∞ spaces are equivalent as an ∞-category to connective spectra"
+  ],
+  [
+   "D08",
+   "conv",
+   "zeroth space of a spectrum",
+   "Ω∞ sends a spectrum to its structured zeroth space and factors through the connective cover"
+  ],
+  [
+   "D08",
+   "num",
+   "delooping of ℤ",
+   "the discrete group ℤ deloops to the circle and then to K(ℤ,2)"
+  ],
+  [
+   "DY01",
+   "def",
+   "flow",
+   "Φ₀ = id and Φₛ₊ₜ = ΦₛΦₜ, from a complete vector field on a compact manifold. Sameness is conjugacy that preserves time"
+  ],
+  [
+   "DY01",
+   "num",
+   "linear flow on the torus",
+   "translation by t(1,α) on ℝ²/ℤ²: for irrational α trivial stabilizers and dense orbits, for α = 2/3 least period 3"
+  ],
+  [
+   "DY01",
+   "conv",
+   "orbit of a flow",
+   "a homogeneous space of ℝ by its closed stabilizer. Fixed orbits have dimension zero, regular orbits immersed dimension one"
+  ],
+  [
+   "DY02",
+   "conv",
+   "suspension flow",
+   "(x,t+r(x)) is glued to (f(x),t), the flow translates t, f is the forward return map and r the return time"
+  ],
+  [
+   "DY02",
+   "def",
+   "suspension flow",
+   "f a homeomorphism of a Hausdorff space, r > 0 continuous, and the forward and backward sums of r along every orbit diverge. Then the quotient is Hausdorff and every point has one representative with 0 ≤ t < r(x)"
+  ],
+  [
+   "DY02",
+   "conv",
+   "suspension of a group action",
+   "(G×X)/Γ with (gγ,x) ~ (g,γx) for a closed subgroup Γ of G. A constant roof L is Γ = Lℤ in ℝ"
+  ],
+  [
+   "DY02",
+   "num",
+   "invariant measure of a suspension flow",
+   "an invariant μ gives μ×dt of mass ∫r dμ"
+  ],
+  [
+   "DY02",
+   "num",
+   "suspended two-cycle",
+   "with roof values 2 and 3 the orbit closes in time 5, with unit roof in time 2"
+  ],
+  [
+   "DY03",
+   "conv",
+   "mapping torus",
+   "(t+L,v) is glued to (t,f(v)), so the bundle over ℝ/Lℤ has forward return f, and sections on a cut interval satisfy s(0) = f(s(L))"
+  ],
+  [
+   "DY03",
+   "num",
+   "mapping torus",
+   "dimension d+1 for a fiber of dimension d. For the fiber ℝ the maps +1 and −1 give the cylinder and the open Möbius bundle"
+  ],
+  [
+   "DY04",
+   "def",
+   "solenoid",
+   "inverse limit of circles with xⱼ₋₁ = xⱼ^(nⱼ) for integers nⱼ ≥ 2, a compact connected abelian group of dimension one"
+  ],
+  [
+   "DY04",
+   "num",
+   "p-adic solenoid",
+   "dual group and first Čech cohomology ℤ[1/p], fiber ℤₚ over the first circle, and the orbit of the identity returns by adding one"
+  ],
+  [
+   "DY04",
+   "thm",
+   "classification of solenoids",
+   "homeomorphic exactly if isomorphic as topological groups, and exactly if the total exponents of p agree for all but finitely many p and are finite on both sides for the others"
+  ],
+  [
+   "DY04",
+   "num",
+   "solenoid of all primes",
+   "for nⱼ = j+1 the dual is ℚ and the limit is 𝔸/ℚ"
+  ],
+  [
+   "DY04",
+   "thm",
+   "dual of a solenoid",
+   "up to isomorphism the duals are the noncyclic subgroups of ℚ"
+  ],
+  [
+   "DY05",
+   "def",
+   "subshift",
+   "closed X ⊂ A^ℤ with σ(X) = X over a finite alphabet. Maps are continuous and commute with the shifts, sameness is topological conjugacy"
+  ],
+  [
+   "DY05",
+   "conv",
+   "shift map",
+   "σ(x)ₙ = xₙ₊₁"
+  ],
+  [
+   "DY05",
+   "num",
+   "full shift",
+   "on q symbols entropy log q with natural logarithms, qⁿ words of length n and qⁿ points fixed by σⁿ, covering dimension zero"
+  ],
+  [
+   "DY05",
+   "num",
+   "golden mean shift",
+   "2, 3 and 5 words of lengths 1, 2 and 3 and entropy log((1+√5)/2)"
+  ],
+  [
+   "DY06",
+   "def",
+   "ergodic system",
+   "σ-finite (X,μ) with μ ≠ 0, where every measurable A that differs from T⁻¹A, or from each gA, by a null set is null or has null complement"
+  ],
+  [
+   "DY06",
+   "def",
+   "nonsingular transformation",
+   "μ(T⁻¹A) = 0 exactly when μ(A) = 0. For flows and actions of locally compact second countable groups this is asked of every group element"
+  ],
+  [
+   "DY06",
+   "conv",
+   "factor map",
+   "commutes with the actions almost everywhere and satisfies μ(φ⁻¹B) = ν(B). Systems are the same if it has an inverse modulo null sets"
+  ],
+  [
+   "DY06",
+   "num",
+   "irrational rotation",
+   "ergodic and not mixing, with the Koopman eigenvalues exp(2πikα) and constants as the only invariant functions"
+  ],
+  [
+   "DY06",
+   "num",
+   "odometer with weights 1/3 and 2/3",
+   "ergodic and nonsingular without an equivalent σ-finite invariant measure"
+  ],
+  [
+   "DY06",
+   "thm",
+   "ergodic infinite measure",
+   "if an ergodic T preserves an infinite μ, the only invariant vector in L² is 0. The converse fails"
+  ],
+  [
+   "DY07",
+   "def",
+   "Hilbert manifold",
+   "Hausdorff, usually paracompact, with charts onto open subsets of real or complex Hilbert spaces of any dimension and smooth or holomorphic transition maps. Inner products are no part of the structure"
+  ],
+  [
+   "DY07",
+   "thm",
+   "classification of Hilbert manifolds",
+   "separable metrizable ones of infinite dimension are diffeomorphic to open subsets of ℓ², and homotopy equivalent ones are diffeomorphic"
+  ],
+  [
+   "DY07",
+   "def",
+   "strong Riemannian metric",
+   "its inner products give the topology of the tangent spaces, otherwise it is weak. Paracompact Hilbert manifolds have strong metrics"
+  ],
+  [
+   "DY07",
+   "num",
+   "unit sphere of ℓ²",
+   "contractible and diffeomorphic to ℓ²"
+  ],
+  [
+   "DY08",
+   "num",
+   "cone of positive continuous functions",
+   "open in C([0,1],ℝ) with the uniform norm, and log is a global smooth chart onto the whole space"
+  ],
+  [
+   "DY08",
+   "num",
+   "uniform norm",
+   "no Hilbert norm: for 1+t and 1−t the parallelogram identity would need 8 = 10"
+  ],
+  [
+   "DY09",
+   "def",
+   "Fréchet space",
+   "complete Hausdorff locally convex space, real or complex, whose topology comes from countably many seminorms"
+  ],
+  [
+   "DY09",
+   "def",
+   "smooth map between Fréchet spaces",
+   "all iterated directional derivatives exist and are continuous on U × E. Smooth curves give the same maps, and between Banach spaces these are the usual smooth maps"
+  ],
+  [
+   "DY09",
+   "def",
+   "Fréchet manifold",
+   "Hausdorff space with charts onto open subsets of Fréchet spaces and smooth transition maps. Banach and Hilbert manifolds are included"
+  ],
+  [
+   "DY09",
+   "num",
+   "space of smooth functions on the circle",
+   "a Fréchet space and no Banach space, since closed bounded sets are compact. It is the limit of the spaces Cᵏ"
+  ],
+  [
+   "DY09",
+   "thm",
+   "inverse function theorem",
+   "fails for Fréchet spaces: the exponential map to Diff(S¹) has derivative id at 0, and its image contains no neighborhood of id"
+  ],
+  [
+   "DY10",
+   "def",
+   "path space",
+   "C([0,1],X) with the compact-open topology for any space X"
+  ],
+  [
+   "DY10",
+   "thm",
+   "endpoint map of the path space",
+   "a Hurewicz fibration to X × X whose image consists of the pairs in one path component. The fiber over (x,x) is the based loop space"
+  ],
+  [
+   "DY10",
+   "def",
+   "H¹ path",
+   "absolutely continuous with square-integrable derivative. In a finite-dimensional manifold without boundary these paths form a Hilbert manifold"
+  ],
+  [
+   "DY10",
+   "def",
+   "Moore path",
+   "a path [0,ℓ] → X of variable length ℓ ≥ 0. Joining them without rescaling is associative"
+  ],
+  [
+   "DY10",
+   "num",
+   "path space",
+   "contracts onto the constant paths by γ(st), so the classes Cᵏ, H¹ and C∞ are homotopy equivalent"
+  ],
+  [
+   "DY11",
+   "def",
+   "free loop space",
+   "C(S¹,X) with the compact-open topology. In a manifold the Cᵏ loops for finite k form a Banach, the H¹ loops a Hilbert and the C∞ loops a Fréchet manifold, all homotopy equivalent"
+  ],
+  [
+   "DY11",
+   "def",
+   "tangent space of the loop space",
+   "the sections of γ∗TM of the same class as γ"
+  ],
+  [
+   "DY11",
+   "thm",
+   "rotation of loops",
+   "continuous on every class. For dim M ≥ 1 smooth only on C∞ loops"
+  ],
+  [
+   "DY11",
+   "num",
+   "loop z ↦ zⁿ in the circle",
+   "stabilizer under rotation of order abs(n) for n ≠ 0, and the whole circle for constant loops"
+  ],
+  [
+   "DY12",
+   "def",
+   "mapping space",
+   "three meanings: C(X,Y) with the compact-open topology, the manifold of maps of class Cᵏ, Sobolev or C∞ from a compact manifold, and a homotopy type Map(X,Y) in an ∞-category"
+  ],
+  [
+   "DY12",
+   "thm",
+   "exponential law",
+   "for X locally compact Hausdorff maps T → C(X,Y) are the maps T × X → Y, for all T and Y. For X = ℚ it fails"
+  ],
+  [
+   "DY12",
+   "conv",
+   "chart of a mapping manifold",
+   "a small section v of f∗TN goes to x ↦ exp at f(x) of v(x)"
+  ],
+  [
+   "DY12",
+   "num",
+   "maps from r points",
+   "the mapping manifold is Nʳ of dimension r dim N"
+  ],
+  [
+   "DY17",
+   "def",
+   "convenient vector space",
+   "Hausdorff locally convex space in which every smooth curve has an antiderivative. Equivalently every Mackey–Cauchy sequence converges"
+  ],
+  [
+   "DY17",
+   "def",
+   "c∞-topology",
+   "the finest topology for which all smooth curves are continuous. For Fréchet spaces the given one, for the test functions 𝒟(ℝ) strictly finer and no vector space topology"
+  ],
+  [
+   "DY17",
+   "def",
+   "convenient manifold",
+   "a set with an atlas of bijections onto c∞-open sets of convenient vector spaces and transition maps that preserve smooth curves"
+  ],
+  [
+   "DY17",
+   "def",
+   "smooth map of convenient calculus",
+   "sends smooth curves to smooth curves. On ℝⁿ and on Fréchet manifolds these are the usual smooth maps"
+  ],
+  [
+   "DY17",
+   "num",
+   "evaluation on E × E′",
+   "smooth for a Fréchet space E with strong dual E′, and continuous only if E is normable"
+  ],
+  [
+   "DY18",
+   "def",
+   "based loop space",
+   "continuous paths with both ends at x, the fiber of evaluation on the contractible based path space"
+  ],
+  [
+   "DY18",
+   "thm",
+   "homotopy group of a loop space",
+   "πₖΩM ≅ πₖ₊₁M at the constant loop, and the components are the elements of the fundamental group"
+  ],
+  [
+   "DY18",
+   "num",
+   "based loop space of the circle",
+   "one contractible component for every integer"
+  ],
+  [
+   "DY22",
+   "def",
+   "reduced suspension",
+   "S¹ ∧ X for a based CW complex X, left adjoint to based loops"
+  ],
+  [
+   "DY22",
+   "num",
+   "suspension of a sphere",
+   "the reduced suspension of Sⁿ is Sⁿ⁺¹"
+  ],
+  [
+   "DY22",
+   "num",
+   "suspension of one point",
+   "the reduced suspension is a point, the unit-roof dynamical suspension of the identity a circle"
+  ],
+  [
+   "DY23",
+   "def",
+   "solenoid of an expanding map",
+   "inverse limit of an immersion g of a compact branched n-manifold without boundary that expands, has only nonwandering points and flattens (Williams)"
+  ],
+  [
+   "DY23",
+   "conv",
+   "shift on an inverse limit",
+   "g(xⱼ₊₁) = xⱼ and h(x₀,x₁,…) = (g(x₀),x₀,x₁,…), with inverse (x₁,x₂,…)"
+  ],
+  [
+   "DY23",
+   "def",
+   "solenoidal manifold",
+   "compact metrizable space that is locally an n-disk times a Cantor set"
+  ],
+  [
+   "DY23",
+   "thm",
+   "classification of generalized solenoids",
+   "(Σ,h) and (Σ′,h′) are conjugate exactly if g and g′ are shift equivalent"
+  ],
+  [
+   "DY23",
+   "thm",
+   "expanding attractor",
+   "every solenoid of this kind is one, and every expanding attractor with a stable foliation of class C¹ is such a solenoid"
+  ],
+  [
+   "DY23",
+   "num",
+   "solenoid of a ↦ aab, b ↦ ab",
+   "H¹ = ℤ², so it carries no structure of a topological group"
+  ],
+  [
+   "DY23",
+   "num",
+   "solenoid of z ↦ zᵐ",
+   "H¹ = ℤ[1/m]. For m = 2 the shift fixes one point and its square three"
+  ],
+  [
+   "DY23",
+   "thm",
+   "limit of regular coverings",
+   "a principal bundle over M₀ with the profinite group lim π₁(M₀)/π₁(Mⱼ), homogeneous under homeomorphisms"
+  ],
+  [
+   "DY24",
+   "def",
+   "shift of finite type",
+   "a subshift given by finitely many forbidden words. Each one is conjugate to an edge shift X_M"
+  ],
+  [
+   "DY24",
+   "def",
+   "sofic shift",
+   "the image of a subshift of finite type under a continuous map that commutes with the shifts"
+  ],
+  [
+   "DY24",
+   "conv",
+   "edge shift",
+   "Mᵢⱼ edges from i to j, entropy the logarithm of the spectral radius of M, and σⁿ fixes tr(Mⁿ) points"
+  ],
+  [
+   "DY24",
+   "thm",
+   "conjugacy of shifts of finite type",
+   "X_M and X_N are conjugate exactly if a chain of steps RS → SR over ℕ joins M to N. Shift equivalence is weaker, also for irreducible matrices (Kim and Roush)"
+  ],
+  [
+   "DY24",
+   "conv",
+   "shift over a group",
+   "(gx)(h) = x(hg) on A^G, a left action"
+  ],
+  [
+   "DY24",
+   "num",
+   "Cuntz–Krieger algebra",
+   "K₀ = coker(1−Mᵗ) for an irreducible 0-1 matrix M that is no permutation matrix, and the algebra is simple"
+  ],
+  [
+   "DY24",
+   "num",
+   "even shift",
+   "2, 4, 7, 12, 20 words of lengths 1 to 5, sofic, not of finite type, entropy log((1+√5)/2)"
+  ],
+  [
+   "DY24",
+   "thm",
+   "shift of finite type over ℤᵈ",
+   "for d ≥ 2 a nonempty one can lack finite orbits, and emptiness is undecidable. Over ℤ a nonempty one has a periodic point"
+  ],
+  [
+   "DY25",
+   "def",
+   "manifold of maps",
+   "maps K → N from a compact K of dimension d to a finite-dimensional N without boundary: Cᵏ for finite k, W^(k,p) with 1 < p < ∞ and kp > d, or C∞, with Banach, for p = 2 Hilbert, and Fréchet tangent spaces"
+  ],
+  [
+   "DY25",
+   "thm",
+   "homotopy type of a manifold of maps",
+   "C∞(K,N) → 𝔉(K,N) → C(K,N) are homotopy equivalences with dense image"
+  ],
+  [
+   "DY25",
+   "num",
+   "the map x/abs(x)",
+   "from the unit ball of ℝᵈ, d ≥ 2, it lies in W^(1,p) exactly if p < d. For d−1 ≤ p < d it is no limit of smooth maps into the sphere"
+  ],
+  [
+   "DY25",
+   "thm",
+   "continuity of Sobolev maps",
+   "kp > d is sufficient for 1 < p < ∞. At p = 1 it is not necessary, since W^(d,1) consists of continuous functions"
+  ],
+  [
+   "DY25",
+   "thm",
+   "diffeomorphism group",
+   "for closed K open in C∞(K,K) and a Fréchet Lie group. It acts smoothly on C∞ maps and in general only continuously on the other classes"
+  ],
+  [
+   "DY25",
+   "def",
+   "manifold of maps from a noncompact source",
+   "C∞(M,N) as a convenient manifold modeled on the sections of f∗TN with compact support (Kriegl and Michor)"
+  ],
+  [
+   "DY25",
+   "num",
+   "compact-open C∞ topology on a noncompact source",
+   "C∞(M,ℝᵐ) is a Fréchet space. For M = ℕ and N = S¹ the product of countably many circles is no manifold"
+  ],
+  [
+   "FL22",
+   "conv",
+   "morphism of ind-objects and pro-objects",
+   "the outer limit runs over the source stages for ind-objects and over the target stages for pro-objects"
+  ],
+  [
+   "FL22",
+   "num",
+   "product of copies of a finite field",
+   "covering dimension zero for the product topology"
+  ],
+  [
+   "FL22",
+   "num",
+   "metrics modulo diffeomorphisms",
+   "the open half-line of lengths for a circle, infinite-dimensional from dimension two on"
+  ],
+  [
+   "FL22",
+   "num",
+   "separable Hilbert space",
+   "countable orthonormal dimension"
+  ],
+  [
+   "L14",
+   "def",
+   "foliation",
+   "regular and smooth: an involutive subbundle of TM of constant rank p on an n-manifold, with leaf dimension p and codimension n−p"
+  ],
+  [
+   "L14",
+   "thm",
+   "Frobenius theorem",
+   "identifies involutive subbundles of constant rank with regular foliations"
+  ],
+  [
+   "L14",
+   "num",
+   "kernel of dz−x dy on ℝ³",
+   "a plane field with α∧dα nowhere zero, hence not integrable"
+  ],
+  [
+   "L15",
+   "def",
+   "leaf",
+   "maximal connected integral manifold with intrinsic topology and injective immersion"
+  ],
+  [
+   "L15",
+   "num",
+   "irrational line on the torus",
+   "t ↦ (t,αt) is injective and dense modulo ℤ², an immersion and no embedding"
+  ],
+  [
+   "L16",
+   "def",
+   "Reeb foliation of S³",
+   "two Reeb components glued along the torus leaf by the genus-one Heegaard gluing, with boundary holonomy infinitely tangent to the identity"
+  ],
+  [
+   "L16",
+   "num",
+   "Reeb foliation of S³",
+   "one compact leaf, all others planes that accumulate on it, codimension one"
+  ],
+  [
+   "L16",
+   "num",
+   "leaf space of the Reeb foliation",
+   "not T₁"
+  ],
+  [
+   "L16",
+   "num",
+   "holonomy groupoid of the Reeb foliation",
+   "not Hausdorff"
+  ],
+  [
+   "L17",
+   "def",
+   "fiber bundle",
+   "continuous p: E → B with homeomorphisms p⁻¹(U) ≅ U × F over an open cover, F any space. Some authors let F vary with the component of B"
+  ],
+  [
+   "L17",
+   "thm",
+   "Ehresmann theorem",
+   "a proper surjective submersion of manifolds with connected base is a fiber bundle"
+  ],
+  [
+   "L17",
+   "thm",
+   "classification of fiber bundles",
+   "for compact Hausdorff F numerable bundles are classified by [B,BHomeo(F)] with the compact-open topology on Homeo(F)"
+  ],
+  [
+   "L17",
+   "num",
+   "(x,y) ↦ x on ℝ² without the origin",
+   "a surjective submersion that is not locally trivial"
+  ],
+  [
+   "L24",
+   "def",
+   "branched manifold",
+   "Williams, nonsingular: metrizable K covered by closed sets that are finite unions of closed sheets, with maps to n-disks that are homeomorphisms on every sheet and a Cᵏ cocycle, k ≥ 1"
+  ],
+  [
+   "L24",
+   "num",
+   "branch set",
+   "closed and nowhere dense, of any codimension from 1 to n"
+  ],
+  [
+   "L24",
+   "num",
+   "tripod",
+   "three nonsingular branched structures up to diffeomorphisms that keep each arm, one for each choice of the single arm"
+  ],
+  [
+   "L24",
+   "def",
+   "immersion of branched manifolds",
+   "a Cᵏ map whose map of tangent bundles is injective on fibers"
+  ],
+  [
+   "L24",
+   "conv",
+   "diffeomorphism of the tripod",
+   "with a nonsingular structure it keeps the single arm, so the permutation group of order six is reduced to order two"
+  ],
+  [
+   "NQ06",
+   "conv",
+   "noncommutative torus",
+   "VU = exp(2πiα)UV with U the coordinate and V the implementer of the pullback z ↦ exp(2πiα)z"
+  ],
+  [
+   "NQ06",
+   "num",
+   "spectral dimension of the noncommutative torus",
+   "two for the flat smooth triple, summable exactly for s > 2"
+  ],
+  [
+   "NQ06",
+   "thm",
+   "classification of irrational rotation algebras",
+   "isomorphic exactly if the α agree up to sign and integers, strongly Morita equivalent exactly if they lie in one GL₂(ℤ) orbit"
+  ],
+  [
+   "NQ11",
+   "num",
+   "C∗-algebra of an irrational linear foliation",
+   "reduced algebra of the holonomy groupoid ℝ ⋉ T², which is Hausdorff and amenable, Morita equivalent to the rotation algebra"
+  ],
+  [
+   "NQ11",
+   "num",
+   "C∗-algebra of a rational linear foliation",
+   "strongly Morita equivalent to C(S¹) for the holonomy groupoid and to C(T²) for the transformation groupoid of the flow"
+  ],
+  [
+   "NQ11",
+   "conv",
+   "return map of a linear foliation",
+   "slope α gives rotation through α turns on the circle x = 0"
+  ],
+  [
+   "NQ12",
+   "def",
+   "Penrose tiling",
+   "tiling of ℝ² by copies of two rhombs with equal sides and angles 36° and 72° that meet edge to edge and match marks on the edges"
+  ],
+  [
+   "NQ12",
+   "num",
+   "C∗-algebra of the Penrose hull",
+   "C(Ω) ⋊ ℝ² has K₀ = ℤ⁹ and K₁ = ℤ⁵, and its full and reduced versions agree (Anderson and Putnam)"
+  ],
+  [
+   "NQ12",
+   "conv",
+   "sameness of Penrose tilings",
+   "up to translation in the hull Ω, up to all isometries in the space of Connes"
+  ],
+  [
+   "NQ12",
+   "thm",
+   "Penrose hull",
+   "every orbit of ℝ² is dense, translation stabilizers are trivial, and a transversal is a Cantor set"
+  ],
+  [
+   "NQ13",
+   "conv",
+   "covariance of a crossed product",
+   "u_g a u_g∗ = α_g(a)"
+  ],
+  [
+   "NQ13",
+   "def",
+   "reduced crossed product",
+   "completion of the finite sums Σ a_g u_g in the regular covariant representation, for a countable discrete group and an algebra with unit"
+  ],
+  [
+   "NQ13",
+   "def",
+   "twisted crossed product",
+   "u_g u_h = σ(g,h)u_gh for a 2-cocycle with values in the central unitaries. The rotation algebra is ℂ ⋊_σ ℤ²"
+  ],
+  [
+   "NQ13",
+   "def",
+   "crossed product by endomorphisms",
+   "isometries with v_p v_q = v_pq and v_p a v_p∗ = α_p(a) for a semigroup of injective endomorphisms"
+  ],
+  [
+   "NQ13",
+   "num",
+   "crossed product of ℂ by ℤ",
+   "ℂ[u,u⁻¹] as algebraic version, C(S¹) as full and reduced version, L^∞(S¹) as von Neumann version"
+  ],
+  [
+   "NQ13",
+   "num",
+   "crossed product of ℂ by ℝ",
+   "C₀(ℝ), without unit"
+  ],
+  [
+   "NQ13",
+   "thm",
+   "full and reduced crossed product",
+   "agree for amenable groups. For the trivial action of F₂ on ℂ the full one is larger"
+  ],
+  [
+   "NQ30",
+   "def",
+   "groupoid C∗-algebra",
+   "full: supremum over ∗-representations bounded by the I-norm. Reduced: norms on L²(G_x) for all units x. For locally compact groupoids with Haar system, Hausdorff or not"
+  ],
+  [
+   "NQ30",
+   "def",
+   "Haar system",
+   "Radon measures λˣ with support r⁻¹(x), invariant under multiplication from the left, with x ↦ ∫f dλˣ continuous"
+  ],
+  [
+   "NQ30",
+   "conv",
+   "involution on a groupoid algebra",
+   "f*(γ) is the conjugate of f(γ⁻¹). For groups f ↦ δ^(−1/2)f translates it into the convention with the factor δ(s)⁻¹"
+  ],
+  [
+   "NQ30",
+   "def",
+   "holonomy groupoid",
+   "an arrow from x to y is a path in a leaf up to equal germs on transversals. It is a manifold of dimension n+p, Hausdorff or not"
+  ],
+  [
+   "NQ30",
+   "thm",
+   "Hausdorff holonomy groupoid",
+   "exactly if no nontrivial holonomy germ at x is the identity on an open set with x in its closure. True for real analytic foliations, false for the Reeb foliation"
+  ],
+  [
+   "NQ30",
+   "thm",
+   "equivalence of groupoids",
+   "for second countable groupoids with Haar systems the full algebras are strongly Morita equivalent, and so are the reduced ones"
+  ],
+  [
+   "NQ30",
+   "thm",
+   "amenable groupoid",
+   "second countable, Hausdorff and amenable implies that full and reduced algebra agree. The converse holds for groups and fails for groupoids (Willett)"
+  ],
+  [
+   "NQ30",
+   "thm",
+   "stability of foliation algebras",
+   "for leaves of positive dimension the algebra is isomorphic to its tensor product with the compact operators (Hilsum and Skandalis)"
+  ],
+  [
+   "NQ33",
+   "num",
+   "algebra of the Penrose tilings of Connes",
+   "simple AF algebra with K₀ = ℤ², (a,b) positive exactly if φa+b > 0, unit (1,1), K₁ = 0 and one tracial state"
+  ],
+  [
+   "NQ33",
+   "def",
+   "space of Penrose tilings",
+   "sequences of zeros and ones without two consecutive ones, equivalent if they agree from some index on. The classes are the tilings up to isometry, reflections included"
+  ],
+  [
+   "NQ33",
+   "num",
+   "trace of a projection in the algebra of Connes",
+   "exactly the numbers of ℤ+ℤφ in [0,1]"
+  ],
+  [
+   "NQ33",
+   "num",
+   "rotation algebra of the golden ratio",
+   "K₀ is the same ordered group ℤ² and K₁ = ℤ², so it is not strongly Morita equivalent to the algebra of Connes"
+  ],
+  [
+   "NQ33",
+   "num",
+   "share of large Robinson triangles",
+   "1/φ in every Penrose tiling"
+  ],
+  [
+   "OS09",
+   "num",
+   "von Neumann algebra of the irrational rotation",
+   "L∞(S¹) ⋊ ℤ is the hyperfinite II₁ factor, the weak closure of the rotation algebra for its trace"
+  ],
+  [
+   "OS09",
+   "conv",
+   "arrow of an action groupoid",
+   "(n,x) goes from x to the nth rotate of x"
+  ],
+  [
+   "OS09",
+   "num",
+   "trivial action of ℤ/2 on one point",
+   "the groupoid has the algebra ℂ², the orbit relation has ℂ"
+  ],
+  [
+   "OS09",
+   "thm",
+   "trace on a measured action groupoid",
+   "for a free action of a countable group with invariant probability Δ = 1, and the integral of the identity coefficient is a trace"
+  ],
+  [
+   "OS22",
+   "def",
+   "measured groupoid",
+   "standard Borel groupoid with a Borel Haar system and a σ-finite quasi-invariant measure on the units, taken up to null sets of units"
+  ],
+  [
+   "OS22",
+   "conv",
+   "modular homomorphism of a measured groupoid",
+   "Δ = dν/dν⁻¹ with ν = ∫λˣ dμ(x). For an action Δ(g,x) = δ(g)·d(μ∘g)/dμ (x) with (μ∘g)(B) = μ(gB)"
+  ],
+  [
+   "OS22",
+   "conv",
+   "modular function of a locally compact group",
+   "d(g⁻¹) = δ(g)⁻¹dg for left Haar measure dg"
+  ],
+  [
+   "OS22",
+   "conv",
+   "modular flow of a groupoid von Neumann algebra",
+   "multiplies f by Δ^(it), for the weight with φ(f*∗f) = ∫abs(f)² dν⁻¹"
+  ],
+  [
+   "OS22",
+   "thm",
+   "semifinite groupoid von Neumann algebra",
+   "for countable fibers exactly if a σ-finite invariant measure with the same null sets exists. For continuous fibers this fails"
+  ],
+  [
+   "OS22",
+   "num",
+   "Powers factor",
+   "type IIIλ with λ = 1/2 for the weights 2/3 and 1/3, the hyperfinite II₁ factor for 1/2 and 1/2"
+  ],
+  [
+   "OS22",
+   "def",
+   "similarity of measured groupoids",
+   "homomorphisms in both directions with composites similar to the identities. A groupoid with one orbit is similar to its stabilizer"
+  ],
+  [
+   "OS22",
+   "thm",
+   "factor of a measured groupoid",
+   "for countable fibers and almost all stabilizers trivial W*(G) is a factor exactly if G is ergodic"
+  ],
+  [
+   "OS24",
+   "def",
+   "crossed product by a locally compact group",
+   "full: supremum over all covariant pairs. Reduced: the regular pair. Von Neumann: the algebra generated by the regular pair on L²(G,H)"
+  ],
+  [
+   "OS24",
+   "conv",
+   "covariance of a crossed product",
+   "uₛπ(a)uₛ* = π(αₛ(a)), (f∗g)(s) = ∫f(r)αᵣ(g(r⁻¹s))dr and f*(s) = δ(s)⁻¹αₛ(f(s⁻¹))*"
+  ],
+  [
+   "OS24",
+   "conv",
+   "dual action",
+   "the character χ multiplies f(s) by the conjugate of χ(s)"
+  ],
+  [
+   "OS24",
+   "thm",
+   "Takai duality",
+   "for abelian G (A ⋊ G) ⋊ Ĝ ≅ A ⊗ K(L²(G)). For von Neumann algebras M ⊗ B(L²(G)) by Takesaki"
+  ],
+  [
+   "OS24",
+   "conv",
+   "action of a group on functions",
+   "(αₛf)(x) = f(s⁻¹x)"
+  ],
+  [
+   "OS24",
+   "num",
+   "norm in the free group algebra",
+   "a+a⁻¹+b+b⁻¹ has norm 4 in the full and 2√3 in the reduced algebra"
+  ],
+  [
+   "OS24",
+   "thm",
+   "full and reduced crossed product",
+   "equal for amenable G. The converse fails, since translation on C₀(G) gives the compact operators on L²(G) in both for every G"
+  ],
+  [
+   "SX08",
+   "def",
+   "product",
+   "maps into it are the pairs of maps from one source to the two factors, naturally in the source"
+  ],
+  [
+   "SX08",
+   "def",
+   "limit",
+   "object with compatible arrows to all members of a small diagram through which every other such family factors uniquely"
+  ],
+  [
+   "SX08",
+   "def",
+   "base change",
+   "X ↦ X ×_S S′ from objects over S to objects over S′, for S′ → S along which pullbacks exist"
+  ],
+  [
+   "SX08",
+   "num",
+   "maximal norm on C∗-algebras",
+   "forced for the product of two C∗-algebras, while Banach algebras need a norm convention"
+  ],
+  [
+   "SX09",
+   "def",
+   "pushout",
+   "colimit of B ← A → C. For sets the two images of each element of A are identified in the disjoint union"
+  ],
+  [
+   "SX09",
+   "num",
+   "size of a pushout",
+   "abs(B)+abs(C)−abs(A) for finite sets and two injective maps"
+  ],
+  [
+   "SX09",
+   "def",
+   "quotient by an equivalence relation",
+   "colimit of the two projections R ⇉ X. In spaces it has the quotient topology"
+  ],
+  [
+   "SX42",
+   "def",
+   "fibration",
+   "five readings: homotopy lifting, model categories, algebraic or holomorphic fibrations, fibered categories, fiber bundles"
+  ],
+  [
+   "SX42",
+   "def",
+   "Hurewicz fibration",
+   "homotopy lifting for every space. A Serre fibration has it for all cubes, equivalently for all CW complexes"
+  ],
+  [
+   "SX42",
+   "def",
+   "algebraic fibration",
+   "proper surjective f: X → B of normal varieties with f_∗𝒪_X = 𝒪_B and dim B < dim X. Singular and multiple fibers are allowed"
+  ],
+  [
+   "SX42",
+   "def",
+   "Grothendieck fibration",
+   "every arrow u: b′ → p(e) has a cartesian arrow over it that ends at e. The same as a contravariant pseudofunctor from B to categories"
+  ],
+  [
+   "SX42",
+   "thm",
+   "fiber bundle and fibration",
+   "every fiber bundle is a Serre fibration and over a paracompact Hausdorff base a Hurewicz fibration. No converse holds"
+  ],
+  [
+   "SX42",
+   "num",
+   "pencil of plane cubics",
+   "blowing up the nine base points of a general one gives an elliptic fibration with Euler number 12 and twelve nodal fibers"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "OS22",
+   "title": "δ^(−1/2) translates the involution of OS22 into the one of OS24",
+   "code": "from fractions import Fraction as F\n# one element s with δ(s) = 4, so the root is 2. c is the conjugate of f(s⁻¹)\nroot, c = F(2), F(3)\ndef sides(e):  # the map f ↦ δ^(e/2) f\n    star_first = root**e * c                        # f* has no factor in OS22\n    star_last = root**(-2) * root**(-e) * c         # f* has the factor δ(s)⁻¹ in OS24\n    return star_first, star_last\nassert sides(-1)[0] == sides(-1)[1]\nassert sides(1)[0] != sides(1)[1]\nassert sides(0)[0] != sides(0)[1]"
+  },
+  {
+   "review": "NQ06",
+   "title": "VU = exp(2πiα)UV for the coordinate U and the implementer V",
+   "code": "q, p = 7, 3  # rotation through 3/7 turns, phases as exponents modulo 7\ndef U(k, a): return k, (a + k) % q          # multiplies the indicator of the point k by its coordinate\ndef V(k, a): return (k - p) % q, a          # (Vf)(z) = f(exp(2πi p/q) z)\ndef phase(S, T):  # the c with TS = c·ST\n    x, y = T(*S(1, 0)), S(*T(1, 0))\n    assert x[0] == y[0]\n    return (x[1] - y[1]) % q\nassert phase(U, V) == p                     # VU = exp(2πiα)UV\nassert phase(V, U) != p                     # UV = exp(2πiα)VU fails for the same letters"
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "batch": "S17",
+ "pairs": {
+  "T27": {
+   "AM03": "same: a stack on ℚ-schemes, so an object over the number field ℚ. T27 calls it a stack and so does AM03",
+   "LC01": "same: moduli of shtukas over a curve over 𝔽_q, the function field case of the bases in T27",
+   "U03": "same: finite type over ℤ in both. U03 adds separated and names the fibers over ℚ and 𝔽_p that T27 uses",
+   "U04": "same: a flat model over a Dedekind base with marked generic fiber. T27 takes models flat too, and total dimension 2 for E03 is the dimension of the generic fiber plus one",
+   "U05": "same: metrics on the complex points as added data, Krull dimension unchanged. Regular and projective are extra conditions of U05",
+   "U13": "same: ℚ_p as completion of a number field",
+   "U21": "same: a double quotient of an adelic group",
+   "Y09": "same: schemes over a base with maps over it",
+   "Y11": "same: dimension at most one, a field is allowed at the generic point. The example ℤ and ℤ[1/p] stands in the Check of Y11 with p = 2",
+   "Z13": "same: T27 repeats the definition of a realization in the Realization row of Z13"
+  },
+  "T28": {
+   "DC10": "same: a condensed ring with a class of complete modules. DC10 takes light condensed rings, animated or E∞",
+   "DC20": "same: analytic stacks glued from the affine ones of DC10",
+   "Z01": "conflict: edit 1. T28 spoke of the ring of the equation x²+y² = 0. With the functions on the zero set, the convention of the table of Z01, this ring is ℝ and has dimension zero",
+   "Z02": "same: Stein spaces as complex spaces in the sense of Z13",
+   "Z03": "same: Berkovich spaces over a non-Archimedean K, which may be trivially valued. Both allow this",
+   "Z04": "same: rigid spaces restrict the coverings",
+   "Z05": "same: adic spaces add points",
+   "Z13": "same: Hausdorff, nilpotents kept, dimension of the analytic local ring, analytification of separated schemes of finite type",
+   "Z21": "same: a spectrum for every commutative Banach ring"
+  },
+  "T29": {
+   "G07": "conflict: edit 2. G07 takes p to the power −v(x−y), and T29 had exp(−v(x)). The strong inequality is the same",
+   "U13": "conflict: edit 2. U13 takes ‖p‖ = 1/p, and exp(−v(p)) is 1/e for v(p) = 1",
+   "Z03": "same: Berkovich spaces. T29 keeps strict affinoids and names the other radii with Z14",
+   "Z04": "same: affinoids and their algebras correspond contravariantly, dimension of the closed disc one",
+   "Z05": "same: pairs (A,A⁺). T29 computes the points for K⟨T⟩ with A⁺ = A°, the choice of the table of Z05, and with the smallest A⁺",
+   "Z06": "same: perfectoid spaces are adic spaces that are covered by perfectoid pairs",
+   "Z07": "same: diamonds are sheaves on perfectoid spaces of characteristic p",
+   "Z10": "same: Artin v-stacks are stacks on perfectoid test spaces",
+   "Z14": "same: for a radius without a power in the values of K the algebra is a field with analytic dimension one. Edit 3 shortens this sentence and does not change it"
+  },
+  "T30": {
+   "DG01": "same: minimum attained twice for every polynomial of the ideal, any codimension, closure of the coordinate valuations",
+   "DG02": "same: polyhedral complexes. The locus of T30 is one with weights",
+   "DG03": "same: a+a = a. DG03 also has the case without commutative multiplication",
+   "DG12": "same: tropicalization of subschemes of toric varieties, with −log|x^u| as coordinate, which is a minimum convention",
+   "DG13": "translated: T30 uses min and +, DG13 max and + with negation as the translation",
+   "DG18": "same: balanced weighted complexes and abstract curves without an algebraic variety",
+   "U07": "translated: the topos with the semiring ℤ_max. T30 says that its min-plus rows do not speak about this topos",
+   "U19": "same: scalar extension to ℝ_max, a topos with a sheaf of idempotent semirings"
+  },
+  "T31": {
+   "DG04": "same: homomorphism to (𝒪_X,·) that is an isomorphism over the units. The dependence of fiber products on fine and saturated is worked out in DG04",
+   "DG05": "same: a log structure on an algebraic stack is reading (a) of DG05",
+   "DG06": "same: Kato fans from monoids, sharp fine saturated ones in the table",
+   "DG08": "same: the same definition on analytic spaces",
+   "DG14": "same: the family xy = t with t = 0 and xy = 0 marked. T31 calls the map log smooth, and ℤ → ℤ², 1 ↦ (1,1), is injective with cokernel ℤ, so this holds in every characteristic",
+   "DG15": "same: Artin fans keep the combinatorial part. S07 adds the general definition to DG15 with T31 in its list"
+  },
+  "T32": {
+   "L13": "same: orbifolds as differentiable stacks with a proper étale presentation, equivalence as sameness",
+   "MD23": "same: moduli spaces of a stack, no automorphisms left",
+   "OS22": "same: groupoid with a measure and a Haar system. Similarity in OS22 is a further notion",
+   "PR10": "same: objects and arrows glue",
+   "ST01": "same: small category with invertible arrows",
+   "ST02": "same: smooth structure on arrows and objects",
+   "ST04": "same: manifolds as tests, Morita equivalent groupoids present the same stack",
+   "ST05": "same: dimension of the atlas minus relative dimension gives dim X−dim G for [X/G]",
+   "ST14": "same: gerbes are stacks in groupoids with objects locally isomorphic",
+   "Z09": "same: stacks on perfectoid spaces for the v-topology"
+  },
+  "T34": {
+   "D01": "same: spaces up to weak homotopy equivalence",
+   "D07": "same: spectra as a stable example",
+   "D09": "same: ∞-groupoids as model of the homotopy types of D01",
+   "DC01": "same: simplicial commutative rings over any commutative k, the same theory as E∞ if k contains ℚ and a different one over ℤ. Tor₁ = Tor₀ = k for the origin",
+   "DC02": "same: space-valued functors on derived affines over any commutative k",
+   "DC03": "same: connective E∞-rings",
+   "DC04": "same: stacks on connective E∞-rings. DC04 mentions nonconnective rings as a further case",
+   "DC06": "same: the derived category with its stable enhancement",
+   "ST17": "same: ∞-topoi"
+  },
+  "T35": {
+   "DC07": "same: three bounds, finite jointly surjective covers, and T₁ if all bounds are allowed together",
+   "DC08": "same: unique extension to ℤ[S]□, and two structures on ℤ[T]",
+   "DC09": "same: unique extension to the measures with exponents below p, 0 < p ≤ 1",
+   "DC10": "same: the class of complete modules belongs to the ring, and maps respect it in the direction of DC10",
+   "DC12": "same: Banach rings as tests",
+   "DC15": "same: groups, rings and modules in condensed sets",
+   "DC20": "same: analytic stacks glued from affine ones",
+   "MA05": "same: motives on the arc-site of Banach rings"
+  },
+  "T36": {
+   "NQ01": "same: derived Morita equivalence, arrows reverse",
+   "NQ05": "same: rapidly decreasing coefficients, an algebra of the fourth reading",
+   "OS03": "same: with or without unit, locally compact spaces. A general ∗-homomorphism is a proper map from an open subset, which is empty for the zero map in T36",
+   "OS04": "same: von Neumann algebras with normal isomorphisms",
+   "OS05": "same: algebras in a spectral triple",
+   "PR18": "same: strong Morita equivalence, M₂(ℂ) and ℂ as example",
+   "PR19": "same: five readings with the same direction A → B, space of B to space of A, and the same notion of sameness in each",
+   "ZD27": "same: dg algebras, with derived Morita equivalence coarser than quasi-isomorphism"
+  },
+  "T37": {
+   "N17": "same: Poisson manifolds with their bracket. Q(f) = f−iħ∇ along X_f needs X_f g = {g,f}. N17 has no sign for X_f at present, and S03 adds this one to N17, so nothing changes here",
+   "NQ07": "conflict: edit 4. T37 names NQ07 for strict quantization, and NQ07 had one product without ħ and without a bracket",
+   "NQ23": "same: homogeneous spaces of compact quantum groups",
+   "NQ27": "same: five kinds. U_q(sl₂) is of the first kind, and a Haar state belongs to the compact ones"
+  },
+  "T38": {
+   "OS05": "same: self-adjoint D, sameness by an isomorphism of algebras with a compatible unitary map",
+   "OS06": "same: the version with a semifinite trace",
+   "OS07": "same: operators of Dirac type. They need a complete manifold to be essentially self-adjoint, and closed manifolds are complete",
+   "OS08": "same: Laplacians on functions and forms, isospectral with multiplicities, volume determined, not isometric in general",
+   "SC06": "same: nonnegative Laplacian on the modular surface, eigenvalues and continuous spectrum",
+   "SC07": "same: commuting self-adjoint Hecke operators at level one",
+   "ZD09": "same: dimension as an infimum of exponents, which is n on closed n-manifolds as the heat trace order t^(−n/2)"
+  }
+ },
+ "edits": [
+  {
+   "at": "T33",
+   "range": "In general a site is a category with a Grothendieck topology ([SX40](SUPPLEMENTAL_01_DESCENT.md#sx40)). A sheaf on it is a contravariant functor to sets with unique gluing of matching sections over a cover ([ST15](OBJECTS_15_TOPOI.md#st15)). It can stand for a space, as in [Y12](OBJECTS_10_LIMITS.md#y12). A Grothendieck topos is a category equivalent to all sheaves of sets on a small site ([ST16](OBJECTS_15_TOPOI.md#st16)). Maps are geometric morphisms, and equivalent topoi are the same. An elementary topos ([ST20](OBJECTS_15_TOPOI.md#st20)) has finite limits, exponentials and a subobject classifier. Every Grothendieck topos is one, and the finite sets form one that is not Grothendieck. Sheaves of spaces form ∞-topoi ([ST17](OBJECTS_15_TOPOI.md#st17)), and descent for groupoids gives stacks ([T32](FAMILIES_31_45.md#t32)). The subterminal objects of a Grothendieck topos are the opens of a locale ([P21](OBJECTS_02_LOCALES.md#p21)), which does not determine the topos: for a group G ≠ 1 the sets with an action of G have two, like sheaves on a point. The table keeps Grothendieck topoi.",
+   "kind": "definition",
+   "with": [
+    "ST20",
+    "ST15",
+    "ST16",
+    "ST17",
+    "SX40",
+    "P21",
+    "Y12"
+   ],
+   "why": "T33 had no Range line and no link and named Grothendieck topoi only. ST20 names T33 as its family and defines elementary topoi, which are more general, and SX40, ST15, ST17 and Y12 treat sites, single sheaves and sheaves of spaces under the same family.",
+   "witness": "The category of finite sets has finite limits, exponentials and the subobject classifier with two elements. It has no coproduct of infinitely many points, and a Grothendieck topos has all small coproducts, as the Check of ST20 says. A subterminal object of the sets with an action of G is an action on a set with at most one element, so there are two, and the sheaves on a point are the sets, with two subterminal objects as well. The two categories are not equivalent for G ≠ 1: in the sets two different maps X → Y differ on a map from the terminal object to X, while the set G with left multiplication has no map from the terminal object and has right multiplications as different endomorphisms.",
+   "source": "Mac Lane and Moerdijk, Sheaves in Geometry and Logic (1992), for the definitions, and the linked reviews. Derivation for the last example."
+  },
+  {
+   "at": "T28",
+   "old": "Over ℝ the equation x²+y²=0 gives one point whose ring has dimension one",
+   "new": "Over ℝ the ideal (x²+y²) gives one point whose ring has dimension one",
+   "kind": "convention",
+   "with": [
+    "Z01"
+   ],
+   "why": "Z01 names two conventions and takes for its table the functions on the zero set, for which the ring at this point is ℝ, of dimension zero. The dimension one in T28 belongs to the convention with the ideal as part of the data.",
+   "witness": "The ring ℝ{x,y}/(x²+y²) is the quotient of a two-dimensional regular local ring by one nonzero element, so it has dimension one. The functions that vanish on the zero set, the origin, form the ideal (x,y), and ℝ{x,y}/(x,y)=ℝ has dimension zero.",
+   "source": "derivation"
+  },
+  {
+   "at": "T29",
+   "old": "For values in ℝ the absolute value |x|=exp(−v(x)) satisfies",
+   "new": "For values in ℝ and c>1 the absolute value |x|=c^(−v(x)) satisfies",
+   "kind": "convention",
+   "with": [
+    "U13",
+    "G07"
+   ],
+   "why": "T29 fixed the base e and named ℚ_p in U13 as example. U13 normalizes ‖p‖ = 1/p and G07 uses the base p.",
+   "witness": "For the p-adic valuation with v(p)=1 the old formula gives |p|=1/e. With c=p the new one gives |p|=1/p as in U13 and the distance p^(−v(x−y)) of G07. For every c>1 the inequality v(x+y) ≥ min(v(x),v(y)) becomes |x+y| ≤ max(|x|,|y|).",
+   "source": "derivation"
+  },
+  {
+   "at": "T29",
+   "old": "treats ultrametric spaces without a field. For a radius r of which no positive power is a value of K the algebra in [Z14](OBJECTS_13_AFFINOIDS.md#z14) is a field, with Krull dimension zero and analytic dimension one.",
+   "new": "treats ultrametric spaces without a field, [W20](OBJECTS_11_BUILDINGS.md#w20) buildings. If no positive power of a radius r is a value of K, the algebra in [Z14](OBJECTS_13_AFFINOIDS.md#z14) is a field of analytic dimension one.",
+   "kind": "reference",
+   "with": [
+    "W20",
+    "W07",
+    "W14",
+    "Z14"
+   ],
+   "why": "W07, W14 and W20 treat buildings and name T29 as their family, and T29 did not name this kind of object. The sentence on the radius is shortened to make room.",
+   "witness": "W20 and W07 describe the enlarged building of GLₙ as the set of norms on Fⁿ, functions α with α(x+y) ≥ min(α(x),α(y)) and α(cx)=v(c)+α(x), the condition of T29 on a vector space. A field has Krull dimension zero, so the shorter sentence says the same as before, and Z14 has the full statement.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "NQ07",
+   "old": "by a constant invertible skew form using the Moyal product",
+   "new": "by a constant invertible skew form using the Moyal product. With ħθ in place of θ the products for small real ħ form a strict quantization as in [T37](FAMILIES_31_45.md#t37), with the bracket {xⱼ,xₖ} = θⱼₖ",
+   "kind": "convention",
+   "with": [
+    "T37"
+   ],
+   "why": "T37 defines strict quantization by a family of products in ħ and a Poisson bracket and names NQ07 as example. NQ07 has one product for a fixed θ and said nothing about ħ or a bracket.",
+   "witness": "For plane waves the integral of NQ07 gives exp(ip·x)⋆exp(iq·x)=exp(−(i/2)p·θq) exp(i(p+q)·x), so f⋆g=fg+(i/2)Σθⱼₖ ∂ⱼf ∂ₖg+… and f⋆g−g⋆f=iΣθⱼₖ ∂ⱼf ∂ₖg up to third order in θ. With ħθ this is iħ{f,g}+O(ħ³) for {f,g}=Σθⱼₖ ∂ⱼf ∂ₖg, in agreement with [xⱼ,xₖ]=iθⱼₖ in the Range line. The test evaluates the integral for two Gauss functions. The norms are continuous in ħ by Rieffel.",
+   "source": "Rieffel, Deformation quantization for actions of ℝᵈ (1993), for the norms. Derivation for the bracket."
+  },
+  {
+   "at": "T27",
+   "old": "Spec ℤ and Spec ℤ[1/p] are models of Spec ℚ, and only the first has a point over p.",
+   "new": "Definitions of a base 𝔽₁ below Spec ℤ stand in [DG19](OBJECTS_14_ABSOLUTE.md#dg19).",
+   "kind": "reference",
+   "with": [
+    "DG19",
+    "DG11",
+    "DG17",
+    "Y11"
+   ],
+   "why": "T27 lists the bases of the family without 𝔽₁, while DG11, DG17 and DG19 treat schemes over 𝔽₁ and name T27 as their family. The example that gives way stands in the Check of Y11, which T27 links.",
+   "witness": "In every reading of DG19 Spec 𝔽₁ is a terminal object whose extension to ℤ is Spec ℤ. It is neither a field nor a Dedekind scheme with a number field or function field at its generic point. The Check of Y11 has Spec ℤ and Spec ℤ[1/2] with the same function field and a point of characteristic two on the first only.",
+   "source": "comparison of the texts"
+  }
+ ],
+ "names": [
+  {
+   "key": "T33#scope",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST15",
+     "defines"
+    ],
+    [
+     "ST16",
+     "defines"
+    ],
+    [
+     "SX40",
+     "defines"
+    ],
+    [
+     "ST20",
+     "defines"
+    ],
+    [
+     "ST17",
+     "defines"
+    ],
+    [
+     "Y12",
+     "illustrates"
+    ],
+    [
+     "P21",
+     "compares"
+    ]
+   ],
+   "covers": "SX40 defines sites, ST15 sheaves of sets on them, ST16 Grothendieck topoi with geometric morphisms and equivalence, ST20 elementary topoi and ST17 the version with values in spaces. The Range line of T33 says how they are related.",
+   "why": "The name was linked to T33 alone, whose text names sheaves on sites without a definition. The linked reviews define every word of it."
+  },
+  {
+   "key": "T27#scope",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "DG19",
+     "defines"
+    ]
+   ],
+   "covers": "DG19 compares six definitions of schemes over 𝔽₁, with a base below Spec ℤ. The bases above it and the realizations stand in the Range line of T27 and in the reviews linked before.",
+   "why": "The manuscript speaks of arithmetic bases, and the Range line now also names the bases below Spec ℤ."
+  },
+  {
+   "key": "T29#scope",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "W20",
+     "illustrates"
+    ]
+   ],
+   "covers": "W20 has the buildings over local fields, for GLₙ a set of norms. Valuations, ultrametric absolute values and the spaces over K are defined in the Range line and in the reviews linked before.",
+   "why": "The manuscript names valuations and ultrametric norms, and the Range line now also names buildings."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N188": "done: the Range line of T37 defines formal, strict and operator quantization with sameness for each, and geometric quantization by a line bundle with curvature iω/ħ, sections constant along an involutive Lagrangian P ⊂ TM⊗ℂ and the formula for Q(f). These are the prequantum line bundle and the polarization without their names. The formula was derived again: with X_f g = {g,f} it gives [Q(f),Q(g)] = iħQ({f,g}), and with the opposite field it fails. Resolved is right"
+ },
+ "facts": [
+  [
+   "T27",
+   "def",
+   "arithmetic base",
+   "a number field, a function field in one variable over a finite field, a completion of these, a finite field, or a Dedekind scheme with such a field at its generic point"
+  ],
+  [
+   "T27",
+   "def",
+   "realization",
+   "a functor to another geometry or to a coefficient category, such as étale cohomology with its Galois action or the complex points for an embedding of a number field in ℂ"
+  ],
+  [
+   "T27",
+   "thm",
+   "conjugate variety",
+   "the complex points of a variety over a number field depend on the embedding of the field in ℂ, even up to homeomorphism (Serre)"
+  ],
+  [
+   "T27",
+   "conv",
+   "integral model",
+   "integral models of ℚ-schemes over ℤ are taken flat. Reduction modulo p needs an integral model"
+  ],
+  [
+   "T27",
+   "num",
+   "arithmetic surface",
+   "the example E03 over ℤ has Krull dimension 2 and a generic fiber of dimension 1"
+  ],
+  [
+   "T27",
+   "thm",
+   "Archimedean place",
+   "metrics at the Archimedean places exist for number fields, and function fields have no such places"
+  ],
+  [
+   "T28",
+   "def",
+   "analytic space",
+   "K is a field complete for an absolute value. The space is glued from zero sets of power series that converge over K, with their functions"
+  ],
+  [
+   "T28",
+   "conv",
+   "complex analytic space",
+   "Hausdorff, locally cut out by holomorphic ideals, nilpotents allowed. Isomorphism uses the structure sheaf with nilpotents"
+  ],
+  [
+   "T28",
+   "num",
+   "real analytic space",
+   "the ideal (x²+y²) over ℝ gives one point whose ring has dimension one, and x²+y²=−1 gives no point"
+  ],
+  [
+   "T28",
+   "conv",
+   "analytification",
+   "complex analytification is taken on separated schemes of finite type over ℂ"
+  ],
+  [
+   "T28",
+   "def",
+   "analytic ring",
+   "a condensed ring with a chosen class of complete modules"
+  ],
+  [
+   "T28",
+   "thm",
+   "non-Archimedean disc",
+   "in the topology of K the function that is 0 for |x|<1 and 1 for |x|=1 is locally a power series, so one restricts coverings or adds points"
+  ],
+  [
+   "T29",
+   "def",
+   "valuation",
+   "a map v from K× to an ordered abelian group with v(xy)=v(x)+v(y) and v(x+y) ≥ min(v(x),v(y)) for x+y ≠ 0, written additively"
+  ],
+  [
+   "T29",
+   "conv",
+   "non-Archimedean absolute value",
+   "|x|=c^(−v(x)) with c>1 for a real valuation v, so |x+y| ≤ max(|x|,|y|). For ℚ_p with ‖p‖=1/p and v(p)=1 the base is c=p"
+  ],
+  [
+   "T29",
+   "num",
+   "affinoid algebra",
+   "if no positive power of the radius r is a value of K, the algebra in Z14 is a field, so Krull dimension 0, and has analytic dimension one"
+  ],
+  [
+   "T29",
+   "num",
+   "adic closed disc",
+   "for A=K⟨T⟩ the choice A⁺ = all f with |f| ≤ 1 gives the closed disc, and the smallest A⁺ with all c ∈ K, |c| ≤ 1, adds exactly one point"
+  ],
+  [
+   "T29",
+   "conv",
+   "strict affinoid space",
+   "K is complete and nontrivially valued. Affinoids correspond contravariantly to their algebras, dimension is the Krull dimension of the algebra"
+  ],
+  [
+   "T30",
+   "def",
+   "idempotent semiring",
+   "a semiring with a+a=a, such as the tropical semifields"
+  ],
+  [
+   "T30",
+   "conv",
+   "tropical hypersurface",
+   "min and + are used. A point belongs to it if the minimum is attained at least twice. For min(0,x,y) the locus has dimension 1"
+  ],
+  [
+   "T30",
+   "thm",
+   "tropical variety",
+   "for an ideal the tie is needed for every polynomial in it, and generators do not suffice"
+  ],
+  [
+   "T30",
+   "num",
+   "tropicalization",
+   "over ℂ with trivial valuation 1+x+y and x+2y vanish together only at (−2,1), which gives (0,0), while both minima tie at all (t,t) with t ≤ 0"
+  ],
+  [
+   "T30",
+   "def",
+   "characteristic-one geometry",
+   "a topos with a sheaf of idempotent semirings, as the arithmetic site and the scaling site"
+  ],
+  [
+   "T30",
+   "thm",
+   "tropical polynomial",
+   "different polynomials can have the same corner locus"
+  ],
+  [
+   "T31",
+   "def",
+   "log structure",
+   "a sheaf of commutative monoids M with a homomorphism to (𝒪_X,·) that is bijective over the units"
+  ],
+  [
+   "T31",
+   "def",
+   "degeneration",
+   "a flat family over a base with a marked point. The fiber over the marked point can be singular"
+  ],
+  [
+   "T31",
+   "num",
+   "characteristic monoid",
+   "on a smooth curve a marked point has characteristic rank one. The rank is separate from Krull dimension"
+  ],
+  [
+   "T31",
+   "thm",
+   "semistable family",
+   "xy=t is log smooth for the markings t=0 and xy=0, and its fiber xy=0 is singular"
+  ],
+  [
+   "T31",
+   "thm",
+   "standard log point",
+   "on Spec k the monoid k××ℕ with (a,n) ↦ a·0ⁿ comes from no boundary. It is the restriction of the marked affine line to its marked point"
+  ],
+  [
+   "T31",
+   "thm",
+   "fiber product of log schemes",
+   "it depends on the conditions fine and saturated"
+  ],
+  [
+   "T31",
+   "def",
+   "divisorial log structure",
+   "for a boundary D in a smooth X the monoid of all functions that are invertible off D"
+  ],
+  [
+   "T32",
+   "def",
+   "groupoid",
+   "a small category with invertible arrows, possibly with a smooth structure, a topology or a measure"
+  ],
+  [
+   "T32",
+   "def",
+   "stack",
+   "it assigns groupoids to the tests of a site, and objects and arrows glue. Equivalent stacks are the same"
+  ],
+  [
+   "T32",
+   "conv",
+   "algebraic stack",
+   "on the fppf site with 1-morphisms and 2-isomorphisms, schemes as tests"
+  ],
+  [
+   "T32",
+   "num",
+   "quotient stack",
+   "[X/G] has dimension dim X−dim G for a smooth group G acting on a pure dimensional variety X over a field"
+  ],
+  [
+   "T32",
+   "thm",
+   "irrational rotation groupoid",
+   "the powers of the rotation act freely. The groupoid is equivalent to the set of orbits and with its topology Morita equivalent to no topological space"
+  ],
+  [
+   "T32",
+   "thm",
+   "Morita equivalence of groupoids",
+   "Morita equivalent smooth or topological groupoids present the same stack"
+  ],
+  [
+   "T33",
+   "def",
+   "Grothendieck topos",
+   "a category equivalent to all sheaves of sets on a small site. Maps are geometric morphisms, and different sites can give equivalent topoi"
+  ],
+  [
+   "T33",
+   "def",
+   "elementary topos",
+   "a category with finite limits, exponentials and a subobject classifier. Every Grothendieck topos is one. The finite sets are one and no Grothendieck topos"
+  ],
+  [
+   "T33",
+   "def",
+   "geometric morphism",
+   "its inverse image is left adjoint to the direct image and left exact. Generalized points of a topos are geometric morphisms into it"
+  ],
+  [
+   "T33",
+   "thm",
+   "subterminal object",
+   "those of the sheaves on a space are its opens, those of a Grothendieck topos the opens of a locale. Sets with an action of a group G have two, like the sheaves on a point"
+  ],
+  [
+   "T33",
+   "def",
+   "sheaf of sets",
+   "a contravariant functor on a site for which matching sections over a cover glue uniquely"
+  ],
+  [
+   "T33",
+   "conv",
+   "cohomological dimension of a topos",
+   "it depends on the coefficients"
+  ],
+  [
+   "T34",
+   "def",
+   "mapping space",
+   "two objects of an ∞-category have a space of maps, whose paths and homotopies are the higher morphisms. Sameness is equivalence"
+  ],
+  [
+   "T34",
+   "conv",
+   "derived scheme",
+   "simplicial commutative rings for derived schemes and stacks, connective E∞-rings for spectral ones, over any commutative ring k"
+  ],
+  [
+   "T34",
+   "thm",
+   "connective E∞-ring",
+   "simplicial commutative rings and connective E∞-rings give the same geometry over ℚ-algebras and different ones over ℤ"
+  ],
+  [
+   "T34",
+   "num",
+   "derived self-intersection",
+   "the origin of the affine line over k meets itself with Tor₁=k"
+  ],
+  [
+   "T34",
+   "num",
+   "projective line",
+   "over a ring k ≠ 0 the derived global functions of ℙ¹ are k, as for Spec k, so they determine only affine objects"
+  ],
+  [
+   "T34",
+   "def",
+   "derived intersection",
+   "for closed Y and Z in X the homotopy sheaves of the intersection are Torᵢ(𝒪_Y,𝒪_Z) over 𝒪_X"
+  ],
+  [
+   "T35",
+   "def",
+   "condensed set",
+   "a sheaf of sets on profinite sets below a size bound, with finite jointly surjective covers"
+  ],
+  [
+   "T35",
+   "def",
+   "complete condensed module",
+   "every map from a profinite set extends uniquely to a chosen space of measures, as for solid modules and p-liquid vector spaces"
+  ],
+  [
+   "T35",
+   "thm",
+   "condensed set of a topological space",
+   "S ↦ C(S,X). If all size bounds are allowed together, X has to be T₁"
+  ],
+  [
+   "T35",
+   "conv",
+   "map of analytic rings",
+   "it has to respect the complete modules"
+  ],
+  [
+   "T35",
+   "thm",
+   "solid module over ℤ[T]",
+   "ℤ[T] has two structures, with the modules solid over ℤ and with those solid over ℤ[T]"
+  ],
+  [
+   "T35",
+   "conv",
+   "arc-stack",
+   "the tests are Banach rings, also for Berkovich motives"
+  ],
+  [
+   "T36",
+   "def",
+   "noncommutative space",
+   "an algebra read in the opposite direction: A → B stands for a map from the space of B to that of A. Five readings with different sameness"
+  ],
+  [
+   "T36",
+   "num",
+   "matrix algebra",
+   "M₂(ℂ) and ℂ are strongly Morita equivalent and not ∗-isomorphic"
+  ],
+  [
+   "T36",
+   "thm",
+   "commutative von Neumann algebra",
+   "it stands for a measure space up to null sets. L∞([0,1]) has no normal unital ∗-homomorphism to ℂ"
+  ],
+  [
+   "T36",
+   "thm",
+   "Gelfand duality",
+   "unital commutative C∗-algebras give compact Hausdorff spaces, without unit locally compact ones. The zero map C₀(ℝ) → ℂ gives no point"
+  ],
+  [
+   "T36",
+   "conv",
+   "spectral dimension",
+   "none is inferred from a C∗-algebra alone. For a commutative one the covering dimension of the character space is available"
+  ],
+  [
+   "T37",
+   "def",
+   "formal deformation quantization",
+   "associative f⋆g=fg+ΣħⁿBₙ(f,g) on power series in ħ, Bₙ bidifferential, f⋆g−g⋆f=iħ{f,g}+O(ħ²), up to maps f ↦ f+ΣħⁿDₙf with differential Dₙ"
+  ],
+  [
+   "T37",
+   "def",
+   "strict quantization",
+   "products for small real ħ with C∗-norms continuous in ħ and ‖(f⋆g−g⋆f)/ħ−i{f,g}‖ → 0"
+  ],
+  [
+   "T37",
+   "def",
+   "quantization by operators",
+   "a linear map Q from some functions to operators with [Q(f),Q(g)]=iħQ({f,g}), up to unitary maps"
+  ],
+  [
+   "T37",
+   "thm",
+   "Groenewold–Van Hove theorem",
+   "no such Q on all polynomials on ℝ² has Q(1)=1 and Q(x), Q(p) irreducible"
+  ],
+  [
+   "T37",
+   "conv",
+   "geometric quantization",
+   "line bundle with curvature iω/ħ, sections constant along an involutive Lagrangian P ⊂ TM⊗ℂ, Q(f)=f−iħ∇ along X_f if X_f preserves P. This needs X_f g={g,f}"
+  ],
+  [
+   "T37",
+   "num",
+   "quantized enveloping algebra",
+   "U_q(sl₂) has no Haar state"
+  ],
+  [
+   "T37",
+   "def",
+   "compact quantum group",
+   "a nonzero unital C*-algebra with coassociative coproduct and cancellation density, maps are ∗-isomorphisms that preserve the coproduct"
+  ],
+  [
+   "T38",
+   "def",
+   "spectral geometry",
+   "a geometry with a self-adjoint operator. Sameness is an isomorphism with a compatible unitary map that carries one operator to the other"
+  ],
+  [
+   "T38",
+   "def",
+   "spectrum of an operator",
+   "the set of λ for which D−λ has no bounded inverse"
+  ],
+  [
+   "T38",
+   "conv",
+   "Laplacian",
+   "the scalar Laplacian on closed Riemannian manifolds is taken nonnegative"
+  ],
+  [
+   "T38",
+   "num",
+   "heat trace",
+   "leading order t^(−n/2) on a closed n-manifold, the sum of exp(−tλ) with multiplicities"
+  ],
+  [
+   "T38",
+   "num",
+   "Laplacian on ℝ",
+   "spectrum [0,∞), no eigenvalue, and the heat operators have infinite trace"
+  ],
+  [
+   "T38",
+   "thm",
+   "isospectral manifold",
+   "closed manifolds with the same spectrum with multiplicities need not be isometric. The volume is a spectral invariant"
+  ],
+  [
+   "T38",
+   "thm",
+   "modular surface",
+   "its Laplacian has eigenvalues and continuous spectrum"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "NQ07",
+   "title": "The Moyal product with ħθ has the bracket {x₁,x₂} = θ₁₂ to first order in ħ",
+   "code": "from cmath import exp, pi\na, N, s = (1.0, 0.5), 40, 0.2\ngauss = lambda c: lambda y: exp(-((y[0] - c[0]) ** 2 + (y[1] - c[1]) ** 2) / 2)\nf, g = gauss((0, 0)), gauss(a)\n\ndef star(p, c, x, t):  # the integral for p and the Gauss function with center c, theta = ((0, t), (-t, 0))\n    total = 0\n    for i in range(-N, N + 1):\n        for j in range(-N, N + 1):\n            u, w = i * s, j * s\n            ft = 2 * pi * exp(-(u * u + w * w) / 2 - 1j * (u * c[0] + w * c[1]))  # integral over v\n            total += p((x[0] - t * w / 2, x[1] + t * u / 2)) * ft * exp(1j * (u * x[0] + w * x[1]))\n    return total * s * s / (2 * pi) ** 2\n\nx, theta, h = (0.3, -0.4), 2.0, 1e-3\nassert abs(star(f, a, x, 0) - f(x) * g(x)) < 1e-9\nc = (star(f, a, x, h * theta) - star(g, (0, 0), x, h * theta)) / h\ndf, dg = [-x[k] * f(x) for k in (0, 1)], [(a[k] - x[k]) * g(x) for k in (0, 1)]\nbracket = theta * (df[0] * dg[1] - df[1] * dg[0])\nassert abs(c - 1j * bracket) < 1e-4  # {x1, x2} = theta\nassert abs(c + 1j * bracket) > 0.1  # the opposite sign fails"
+  }
+ ]
+}

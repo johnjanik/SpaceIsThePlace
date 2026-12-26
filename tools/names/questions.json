@@ -6,6 +6,20 @@
    "3": "O04-005"
   }
  },
+ "differentiable-spaces": {
+  "with": {
+   "S04": {
+    "state": "new",
+    "after": "branching",
+    "cells": [
+     "Which of the three kinds of “differentiable spaces” does tex:254 mean?",
+     "The ringed spaces after Spallek, which are the table of [L09](../OBJECTS_04_SMOOTH.md#l09). The spaces of Chen are close to the diffeological spaces of [L07](../OBJECTS_04_SMOOTH.md#l07) and those of Mostow to the differential spaces of [L08](../OBJECTS_04_SMOOTH.md#l08), and both of these have their own names in the same list. One word settles O04-009.",
+     "O04-009",
+     "[R09b](charts/r-09b.md#names-that-stay-open)"
+    ]
+   }
+  }
+ },
  "fractals": {
   "state": "new",
   "after": "entropy",

@@ -1,0 +1,1595 @@
+{
+ "batch": "S10",
+ "pairs": {
+  "AC01": {
+   "AC12": "same: both leave the base open and ask for descent and localization, no candidate is chosen",
+   "MA09": "same: both use ℚ×∖𝔸 with the stabilizer ℚ× at zero and trivial stabilizers elsewhere",
+   "MA15": "same: both keep the idèle group apart from the adèle ring and take the finite units as a further quotient"
+  },
+  "AC04": {
+   "DY16": "conflict: DY16 returns by arithmetic Frobenius in positive time, AC04 by the unit 1/p, which acts as its inverse. Edit 5 names the translation in DY16 for abelian V",
+   "LI01": "translated: AC04 reads a unit u as ζ ↦ ζᵘ and says that this is the inverse of the reciprocity map of LI01, derived again",
+   "LI04": "conflict: AC04 follows LI01 with arithmetic Frobenius, LI04 has geometric Frobenius for a uniformizer without a word on LI01. Edit 3 names it",
+   "MA16": "same: positive time log p returns by the units 1/p in both",
+   "MA24": "same: the value i for arithmetic Frobenius at 2 modulo 5 and −i for the deck action in both",
+   "SC02": "conflict: the phase of a section in SC02 is the inverse of the forward return in AC04 and DY03. Edit 8 names it",
+   "U11": "same: arithmetic Frobenius raises roots of unity to the power p in both"
+  },
+  "AC05": {
+   "AC07": "same: the trivial and the sign line of C₂ have rank one and weight zero in both",
+   "W11": "same: case (a) of W11, and the tensor automorphisms recover C₂ in AC05"
+  },
+  "AC06": {
+   "AC07": "same: the sign line has −1 at 3 and +1 at 5, and 2 is kept apart in both",
+   "SX05": "same: the relation between the returns is the naturality square of SX05. Edit 19 links it"
+  },
+  "AC07": {
+   "DY16": "same: inverse determinant of arithmetic Frobenius on inertia invariants, factor 1 at 2",
+   "LI02": "same: h¹ of an elliptic curve has Γ_ℂ(s) in AC07, and s ↦ 2−s fits i = 1 in LI02",
+   "LI04": "apart: Archimedean factors in AC07, non-Archimedean fields in LI04",
+   "MA24": "same: the factors at 2, 3 and 5 are 1, 1/(1+3^(−s)) and 1/(1−5^(−s)) in both",
+   "SC11": "same: W_ℝ with j² = −1 and the action of AC07 gives the factors that both list, derived again",
+   "SX20": "same: the factor at 2 is 1 in both, and SX20 points to AC07 for it",
+   "U20": "same: inertia at 2 acts by the sign, so there are no invariants"
+  },
+  "AC11": {
+   "LI02": "apart: trace identities as an analogy in AC11, modularity in LI02",
+   "LI04": "apart: AC11 states no local correspondence",
+   "U20": "same: the fiber at 2 is 𝔽₂[t]/((t+1)²) in both"
+  },
+  "AC12": {
+   "SX20": "same: AC12 claims no implication for Artin holomorphy, and SX20 calls it an unverified target",
+   "SX22": "same: AC12 claims no implication for Dedekind zeta functions, and SX22 calls it an unverified target"
+  },
+  "AM01": {
+   "G17": "same: G/K with isotropy group K in both",
+   "U06": "same: the upper half-plane has dimension two and −1 acts trivially at level one in both",
+   "U21": "same: a torsion-free Γ gives a manifold for K maximal compact in both. U21 adds the rational structure"
+  },
+  "AM06": {
+   "SC09": "same: rational points act on the left and the level on the right in both",
+   "U21": "same: adelic representatives give arithmetic quotients in both"
+  },
+  "AM11": {
+   "SC09": "same: right translation in both",
+   "SC10": "same: the volume of K is one and KaK acts by the sum over the cosets bK in both",
+   "U21": "same: pullback and trace between two quotients in both"
+  },
+  "AM12": {
+   "LC14": "same: local Artin W(k)-algebras with residue field k in both"
+  },
+  "CL12": {
+   "CL18": "same: both state Riemann–Hilbert on complex points and no isomorphism of algebraic stacks",
+   "CL19": "same: the étale group is the profinite completion of the topological one over ℂ, and the readings are named as different",
+   "L22": "same: homomorphisms from π₁ to G up to conjugation in both. Edit 9 adds the link back",
+   "LC10": "translated: Betti stack in CL12, de Rham stack in LC10. MD19 names both, and edit 11 links it from LC10",
+   "LC12": "same: closed orbits are the semisimple representations in both. Edit 10 links the definition of the stack",
+   "MD05": "same: Hom in rank one has dimension 2g and the stabilizer is the centralizer in both",
+   "MD13": "same: [Hom(π₁,G)/G] and dimension 2g−1 in rank one in both",
+   "MD18": "same: closed orbits and the unipotent example agree",
+   "MD19": "translated: the virtual dimension −χ(X) dim G agrees, and MD19 calls the Betti and the de Rham reading inequivalent as algebraic stacks",
+   "MD20": "translated: complex coefficients in CL12, finite coefficients in MD20, and MD20 says so",
+   "PH27": "same: the fiber at the base point is the fiber functor over ℂ in both"
+  },
+  "CL18": {
+   "CL19": "translated: flat connections in CL18, étale sheaves in CL19. The introduction of the page and MD19 name the difference",
+   "L22": "same: d+A with the curvature dA in rank one, and the monodromy of horizontal sections in both",
+   "LC10": "same: LC10 uses the derived stack whose truncation is CL18. Edit 12 says so",
+   "MD13": "same: analytic comparison for smooth projective X in both",
+   "MD19": "same: CL18 is the truncation, algebraic for proper X, and the affine line is the counterexample in both",
+   "MD20": "translated: characteristic zero in CL18, finite coefficients in MD20, and MD20 says so"
+  },
+  "CL19": {
+   "LC10": "translated: étale sheaves in CL19, de Rham in LC10. MD19 names both, and edit 11 links it",
+   "LC12": "apart: ℓ-adic sheaves in CL19, characters of an abstract group in LC12",
+   "LI05": "same: LI05 says that its lisse category is larger than that of CL19",
+   "MD13": "translated: profinite against topological fundamental group, named in both",
+   "MD19": "translated: étale against de Rham, named in MD19",
+   "MD20": "same: continuous homomorphisms to G(Λ) up to conjugation in both",
+   "PH27": "same: the stalk is a tensor functor and the category becomes Tannakian after ℤ_ℓ → ℚ_ℓ",
+   "U16": "same: both use the étale fundamental group and its open subgroups for finite covers"
+  },
+  "CL22": {
+   "MD20": "apart: CL22 treats no finite coefficients"
+  },
+  "DY03": {
+   "DY16": "same: DY03 glues (t+L,v) to (t,Av), and DY16 uses it with A = Aₚ",
+   "MA24": "same: gluing by the image of Frobenius with length log p in both"
+  },
+  "DY16": {
+   "LI02": "conflict: arithmetic Frobenius in DY16 and geometric in LI02 for a factor of the same form. Edit 6 names it in DY16",
+   "LI04": "conflict: arithmetic Frobenius in DY16 and geometric in LI04. Edit 6 names it in DY16",
+   "MA16": "conflict: DY16 returns by arithmetic Frobenius in positive time, MA16 by the unit 1/p. Edit 5 names the translation in DY16",
+   "MA24": "same: both glue by the image of arithmetic Frobenius, and the factors at 2 and 3 agree",
+   "OS11": "apart: OS11 has the partition function of a system and no local system on an orbit",
+   "OS20": "same: the orbit has length log p in both",
+   "SC01": "apart: SC01 has the half-line and no return",
+   "SX12": "same: the Euler factor is the inverse of det(1−AT) in both, and SX12 names no Frobenius",
+   "U20": "same: arithmetic Frobenius on inertia invariants, independent of the lift, in both"
+  },
+  "L22": {
+   "MD13": "same: flat bundles and homomorphisms of π₁ up to conjugation in both"
+  },
+  "LC10": {
+   "LI05": "same: nilpotent singular support in both, compact objects in one and the ind-completion in the other, and LI05 says so",
+   "MD13": "translated: de Rham in LC10, Betti in MD13. MD19 names both, and edit 11 links it",
+   "MD19": "same: the same derived stack with the tangent dimensions 1, 2g, 1. Edit 11 adds the link",
+   "MD20": "translated: sheaves on a derived stack in LC10, finite coefficients in MD20, and MD20 says so"
+  },
+  "LC12": {
+   "MD13": "same: affine quotient in LC12, stack in MD13, and both name the difference",
+   "MD20": "apart: characters over a field of characteristic zero in LC12, a finite set in MD20"
+  },
+  "LC13": {
+   "LC17": "apart: families of eigensystems in LC13, a trace identity in LC17",
+   "SC07": "same: the two roots in LC13 are those of the Hecke polynomial of SC07. Edit 17 links it",
+   "SC10": "same: characters of commuting Hecke operators in both"
+  },
+  "LC14": {
+   "LI02": "apart: deformations of one residual representation in LC14, modularity in LI02",
+   "MD05": "same: framed objects are cocycles, and conjugation gives H¹ in both",
+   "SX14": "apart: the residual representation of SX14 is reducible, and LC14 uses framed lifts there"
+  },
+  "LC16": {
+   "LC17": "same: the stable trace formula rearranges the trace formula of LC17 in both",
+   "SC10": "apart: transfer of orbital integrals in LC16, Hecke operators in SC10",
+   "SC11": "same: LC16 calls functoriality conjectural, and SC11 claims no lift",
+   "W12": "same: the dual group of the dual root datum in both. Edit 16 links it"
+  },
+  "LC17": {
+   "SC05": "apart: LC17 has closed geodesics and SC05 has primes, and SC05 names SC08 for the comparison",
+   "SC06": "same: the eigenvalue is 1/4+r² in both",
+   "SC08": "same: A/4π = 1/12 for the area π/3, and the hyperbolic term is the same, derived again",
+   "SX11": "same: the denominator is 2 sinh(kℓ/2) in both"
+  },
+  "LC18": {
+   "LI02": "apart: interpolation of critical values in LC18, modularity in LI02",
+   "SX12": "apart: p-adic in LC18, complex in SX12",
+   "SX20": "apart: p-adic in LC18, complex in SX20"
+  },
+  "LI01": {
+   "LI02": "translated: LI01 takes arithmetic Frobenius, LI02 takes it on the Tate module and geometric Frobenius in the bridge, each by name",
+   "MA09": "same: an adèle without inverse is no idèle in both",
+   "MA15": "same: the idèle class group and its finite-order characters in both",
+   "MA16": "same: MA16 asks for the convention that LI01 fixes",
+   "SC02": "same: the sign line has −1 at 3, which gives antiperiodic sections",
+   "SC09": "same: automorphic representations of GL₁ are the characters of the idèle class group in both",
+   "SC15": "conflict: SC15 says that LI01 has F = ℚ, LI01 has every number field. Edit 0 corrects it",
+   "U01": "same: the infinite places are no points of the curve in both",
+   "U12": "same: the places of ℚ are one real place and the primes in both",
+   "U20": "same: −1 at 3 and +1 at 5 with arithmetic Frobenius in both"
+  },
+  "LI02": {
+   "LI04": "same: geometric Frobenius in both, and LI02 uses the monodromy theorem of LI04",
+   "MA24": "same: the sign line is self-dual, so its factors do not depend on the choice of Frobenius",
+   "SC05": "apart: LI02 has no sum over zeros",
+   "SC07": "conflict: LI02 has arithmetic Frobenius on the Tate module and geometric Frobenius in the bridge, and SC07 does not say which one has its polynomial. Edit 2 names it",
+   "SC09": "same: cuspidal representations over F by restriction of scalars in both",
+   "SC11": "same: Satake parameters and the parameter on ℂ× agree",
+   "SC15": "same: the case n = 1 of LI02 are the algebraic Hecke characters of SC15",
+   "SX12": "conflict: s ↦ 1−s in SX12 and s ↦ i+1−s in LI02, and no text names the shift for Hⁱ. Edit 7 names it",
+   "SX14": "same: arithmetic Frobenius in both, with the cyclotomic determinant for weight two and its eleventh power for weight 12",
+   "SX20": "conflict: LI02 has geometric Frobenius, and SX20 does not say which one it takes. Edit 1 names both",
+   "U20": "same: inertia invariants in both"
+  },
+  "LI03": {
+   "SC07": "same: the Hecke eigenvalue is the trace of the Satake class in both",
+   "SC09": "same: cuspidal functions, over a function field in LI03 and a number field in SC09"
+  },
+  "LI04": {
+   "MA16": "same: MA16 leaves the convention open, and LI04 takes the geometric one",
+   "MA24": "conflict: MA24 evaluates on arithmetic Frobenius, LI04 has geometric Frobenius without a word on the other choice. Edit 3 names it",
+   "SC10": "same: smooth representations in both, and a spherical one has N = 0",
+   "SC11": "same: r and N formed from a parameter in SC11 satisfy the relation of LI04, derived again",
+   "SX22": "apart: LI04 has no global zeta function",
+   "U13": "same: the uniformizer has norm 1/p in both",
+   "U20": "conflict: U20 follows arithmetic Frobenius, LI04 has geometric Frobenius without a word on the other choice. Edit 3 names it",
+   "W11": "same: smooth representations are class (d) of W11, and LI04 says so"
+  },
+  "LI05": {
+   "LI06": "same: LI05 has the conjecture and LI06 the theorem, for different geometries that both name"
+  },
+  "LI06": {
+   "LI10": "same: a prediction in LI10, a theorem in LI06, and both say so",
+   "MD19": "same: the derived de Rham stack for the dual group in both"
+  },
+  "MA09": {
+   "MA15": "same: idèle classes inject into the adèle classes in both",
+   "MA16": "same: MA16 divides further by the finite units",
+   "OS20": "same: OS20 uses adèles without inverse, which MA09 allows",
+   "SC15": "same: characters of the idèle class group act on functions on the adèle classes in both"
+  },
+  "MA15": {
+   "MA16": "same: the finite units are the further quotient in both"
+  },
+  "MA16": {
+   "OS11": "same: OS11 is a corner for the finite adèles, MA16 has the full action, and both say so",
+   "OS20": "same: stabilizer p^ℤ after division by the finite units and length log p in both",
+   "SC01": "same: multiplication by exp(t) in both. Edit 14 links them",
+   "SC02": "same: the orbit has length log p in both",
+   "SC03": "apart: MA16 has no Hilbert space",
+   "U20": "same: the deck action is compared with Frobenius in both, with the direction left to the convention"
+  },
+  "MA24": {
+   "SX20": "same: the factor at 2 is 1 in both. Edit 1 fixes the Frobenius of MA24 in SX20",
+   "U11": "same: arithmetic Frobenius and its inverse are named in both",
+   "U20": "same: −1 at 3, +1 at 5 and inertia at 2 in both"
+  },
+  "MD05": {
+   "MD13": "same: (2g−1)n²+1−n² = (2g−2)n²+1 joins the two dimensions"
+  },
+  "MD13": {
+   "MD18": "same: (2g−2)n²+2 for the coarse space is one more than the stack in both",
+   "MD19": "translated: Betti against de Rham, named in both",
+   "MD20": "translated: complex coefficients in MD13, finite coefficients in MD20, named in MD20",
+   "PH27": "same: the fiber functor at the base point recovers the pro-algebraic completion in both"
+  },
+  "MD19": {
+   "MD20": "translated: de Rham stack in MD19, finite coefficients in MD20, named in MD20"
+  },
+  "MD20": {
+   "U11": "same: four homomorphisms to 𝔽₅× by the image of arithmetic Frobenius"
+  },
+  "OS11": {
+   "OS20": "same: the time evolution is given by the cocycle log r in both"
+  },
+  "OS19": {
+   "OS20": "same: the mass 1/4 at β = 2 fits the scaling by r^β in both",
+   "SC05": "apart: OS19 has equilibrium states and no sum over zeros"
+  },
+  "OS20": {
+   "SC02": "same: the prime orbit has period log p in both"
+  },
+  "PH11": {
+   "PH27": "same: PH27 asks for a rigid abelian symmetric category with End(1) = k, and PH11 names the weaker and stronger notions"
+  },
+  "PH23": {
+   "SX11": "apart: PH23 has no comparison of primes and geodesics"
+  },
+  "SC01": {
+   "SC02": "same: −i∂ₜ on the line and on the circle in both",
+   "SC03": "translated: real spectrum in SC01, values iγ in SC03, and SC03 names Connes's convention",
+   "SC04": "apart: SC01 has no zeros",
+   "SC05": "apart: SC01 has no trace identity",
+   "SC15": "apart: SC01 has no character",
+   "SX11": "apart: SC01 has no orbits",
+   "SX50": "same: the spectrum is ℝ and absolutely continuous in both",
+   "SX51": "same: exp(itA) in both. Edit 13 adds the link back",
+   "SX52": "same: ℏD on the half-line and two copies on the line in both"
+  },
+  "SC02": {
+   "SC03": "apart: a circle with eigenvalues in SC02, a quotient space in SC03",
+   "SC04": "apart: SC04 has no orbit",
+   "SC05": "same: log p is the length of the primitive orbit in both",
+   "SC15": "apart: SC15 has no sections on a circle"
+  },
+  "SC03": {
+   "SC04": "same: iγ stands for the zero 1/2+iγ, and ρ−1/2 = iγ on the line",
+   "SC05": "same: SC05 says that its identity does not prove the hypothesis, and SC03 sees the critical zeros only",
+   "SC15": "same: the characters of the norm-one group split the quotient in both",
+   "SX12": "apart: SX12 has no spectral realization",
+   "SX22": "same: a realization of critical zeros excludes no others in both",
+   "SX52": "same: zeros as an absorption spectrum in both"
+  },
+  "SC04": {
+   "SC05": "same: SC05 sums over all nontrivial zeros without a hypothesis on their position",
+   "SC15": "same: SC15 sums over all zeros too",
+   "SX22": "same: reflected pairs off the line are allowed in both"
+  },
+  "SC05": {
+   "SC08": "same: the sums over primitive orbits and repeats are compared, and both name the different denominators",
+   "SC15": "same: SC15 gives SC05 for the trivial character over ℚ, derived again and checked numerically",
+   "SX11": "same: the second repeat has the weight 1/p in both",
+   "SX12": "apart: SX12 has no sum over zeros",
+   "SX22": "same: SC05 claims no proof of the hypothesis that SX22 calls a target",
+   "SX52": "same: periods log p and weights p^(−m/2) in both"
+  },
+  "SC06": {
+   "SC07": "same: weight zero in both, and the Hecke operators commute with the Laplacian",
+   "SC08": "same: the eigenvalue is 1/4+r² and the continuous part is the same",
+   "SC09": "conflict: the Casimir element of SC09 acts as div grad, SC06 has the nonnegative Laplacian. Edit 4 names the sign",
+   "SX50": "same: the continuous spectrum is [1/4,∞) in both",
+   "U06": "same: the quotient has finite area and one cusp in both"
+  },
+  "SC07": {
+   "SC08": "apart: SC08 has no Hecke operators",
+   "SC09": "same: the case GL₂ of full level in SC09",
+   "SC10": "same: p^(−1/2) times the double coset with K of volume one gives the operator of SC07",
+   "SC11": "same: newforms with character and αβ = ψ(p) in both",
+   "SX12": "same: τ(p) = p^(11/2)(α+β) in both",
+   "SX13": "same: weight, level and character are used in the same way",
+   "SX14": "conflict: SX14 takes arithmetic Frobenius, and SC07 left the choice open. Edit 2 names it"
+  },
+  "SC08": {
+   "SC09": "same: the discrete and the continuous part are kept apart in both",
+   "SX11": "same: the denominator is 2 sinh(kℓ/2) in both"
+  },
+  "SC09": {
+   "SC10": "same: Hecke operators act on the right in both",
+   "SC11": "same: automorphic representations of GL₂ and GL₃ in both",
+   "SC15": "same: GL₁ over F by restriction of scalars in both",
+   "SX12": "same: cuspidal representations of GLₙ in both",
+   "SX50": "same: the continuous spectrum is the part without discrete summands in both, reading (d) of SX50",
+   "U21": "same: the same double cosets, and each text says which K∞ it takes. Edit 15 links them",
+   "U24": "same: the stack keeps the stabilizers that the double cosets lose in both",
+   "W02": "same: reductive means that the unipotent radical over the closure is trivial in both"
+  },
+  "SC10": {
+   "SC11": "same: spherical representations with Satake parameters in both",
+   "U21": "same: functions that are invariant under K_f on both sides in both",
+   "W11": "same: SC10 names the classes (c) and (d) of W11"
+  },
+  "SC11": {
+   "SC15": "same: the parameters of characters give Γ_ℝ and Γ_ℂ as in SC15",
+   "SX12": "same: the unramified factor is the inverse of det(1−Aq^(−s)) in both",
+   "SX13": "same: SX13 fixes the root numbers, and the theorem of Booker in SC11 leaves them free",
+   "SX14": "apart: SC11 has no congruence",
+   "W11": "same: SC11 uses Schur functors in characteristic zero, where W11 has semisimplicity"
+  },
+  "SC15": {
+   "SX12": "same: poles only in the case n = 1 in both",
+   "SX13": "apart: SC15 has no converse theorem",
+   "SX20": "same: nontrivial characters of finite order have entire L-functions in both. Edits 0 and 1 name the same Frobenius",
+   "U21": "same: the quotient for GL₁ keeps ℝ>0 in both"
+  },
+  "SX12": {
+   "SX13": "same: Λ(s) = Λ(12−s) with (2π)^(−s)Γ(s) in both",
+   "SX14": "same: the polynomial 1+24T+2048T² at 2 in both",
+   "SX20": "same: holomorphy is a theorem for cuspidal representations and a target for Artin L-functions"
+  },
+  "SX13": {
+   "SX14": "apart: a converse theorem in SX13, a congruence in SX14"
+  },
+  "SX20": {
+   "SX22": "same: the trivial representation gives the zeta function with its pole at 1 in both",
+   "U20": "same: inertia invariants in both, and edit 1 names the Frobenius of U20"
+  },
+  "SX50": {
+   "SX51": "same: both use the spectral theorem, and SX50 points to its conventions"
+  },
+  "U06": {
+   "U21": "same: Γ₀(N) and the compact group SO(2) in both",
+   "U24": "same: the stabilizer of i has order four in both"
+  },
+  "U11": {
+   "U20": "same: arithmetic Frobenius is x ↦ x^q in both"
+  },
+  "U16": {
+   "U20": "same: removing the ramified primes gives a finite étale cover in both. Edit 18 links it"
+  },
+  "U21": {
+   "U24": "same: the stabilizers are G(ℚ) ∩ gKg⁻¹ in both, and GL₁ is the example in both"
+  }
+ },
+ "edits": [
+  {
+   "at": "SC15",
+   "old": "[LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) for F = ℚ.",
+   "new": "[LI01](CLASSIFIERS_07_ARITHMETIC.md#li01), and χ(𝔭) is the value at arithmetic Frobenius.",
+   "kind": "reference",
+   "with": [
+    "LI01",
+    "SX20"
+   ],
+   "why": "SC15 says that LI01 has this class field theory for F = ℚ. LI01 states it for every number field.",
+   "witness": "LI01 identifies C_F modulo its identity component with the profinite abelian Galois group for every number field F and sends a uniformizer to arithmetic Frobenius. SC15 defines χ(𝔭) as the value at a uniformizer, so it is the value at arithmetic Frobenius. For ℚ(i)/ℚ this gives −1 at 3 and +1 at 5, as in U20.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "SX20",
+   "old": "Use inverse Frobenius determinants on inertia invariants for the Euler product in Re s > 1",
+   "new": "Use inverse determinants of arithmetic Frobenius on inertia invariants, as in [DY16](OBJECTS_21_FLOWS.md#dy16), for the Euler product in Re s > 1. Geometric Frobenius, as in [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02), gives the L-function of the dual of ρ",
+   "kind": "convention",
+   "with": [
+    "DY16",
+    "LI02",
+    "AC07"
+   ],
+   "why": "SX20 does not say which Frobenius it takes. DY16 forms its factor with arithmetic Frobenius and LI02 with geometric Frobenius, and the two products differ for a representation that is not self-dual.",
+   "witness": "Let χ be the character modulo 5 with χ(2) = i. Arithmetic Frobenius at 2 gives the factor 1/(1−i·2^(−s)) of L(s,χ), geometric Frobenius gives 1/(1+i·2^(−s)), the factor of L(s,χ̄). In general inertia has finite image, so (V*)^I is the dual of V^I, and Frobenius has the inverse eigenvalues there. The target is the same for both choices, because ρ and its dual are irreducible and nontrivial together.",
+   "source": "Neukirch, *Algebraic Number Theory*, chapter VII, as cited on the page, and derivation"
+  },
+  {
+   "at": "SC07",
+   "old": "a Frobenius element at p on the λ-adic representation of f.",
+   "new": "arithmetic Frobenius at p on the λ-adic representation of f and of geometric Frobenius on its dual.",
+   "kind": "convention",
+   "with": [
+    "SX14",
+    "LI02"
+   ],
+   "why": "SC07 leaves open which Frobenius has the Hecke polynomial as characteristic polynomial. SX14 takes arithmetic Frobenius. LI02 takes it on the Tate module and geometric Frobenius in its bridge, so a reader needs to know which one belongs to which representation.",
+   "witness": "Modulo 691 the representation of Δ is 1 ⊕ χ¹¹ with the cyclotomic character χ, see SX14. Arithmetic Frobenius at 2 has trace 1+2¹¹ = 2049, and 2049−τ(2) = 2073 = 3·691. Geometric Frobenius has trace 1+2^(−11), which is 305 modulo 691, while τ(2) = −24 is 667. The determinants are 2¹¹ and 2^(−11), and the constant term of the polynomial is 2¹¹.",
+   "source": "derivation"
+  },
+  {
+   "at": "LI04",
+   "old": "**T** GL₁ fixes reciprocity normalization.",
+   "new": "**T** GL₁ fixes reciprocity normalization. The map here is the local form of the one in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) followed by inversion, because LI01 sends a uniformizer to arithmetic Frobenius.",
+   "kind": "convention",
+   "with": [
+    "LI01",
+    "U20",
+    "AC04",
+    "MA24",
+    "DY16"
+   ],
+   "why": "LI04 sends a uniformizer to geometric Frobenius and LI01 on the same page to arithmetic Frobenius. Neither names the other choice, and a character that is not quadratic takes different values.",
+   "witness": "The uniformizers generate F×. If one homomorphism sends every uniformizer to a lift of Φ and the other every uniformizer to a lift of Φ⁻¹, and both come from class field theory, they differ by x ↦ x⁻¹. For the character modulo 5 with χ(2) = i the prime 2 has the value i with arithmetic and −i with geometric Frobenius, as in MA24.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "SC06",
+   "old": "**T** The Casimir supplies archimedean data.",
+   "new": "**T** The Casimir element of [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) acts here as −Δ for the invariant form that gives the metric (dx²+dy²)/y². Its eigenvalue supplies archimedean data.",
+   "kind": "convention",
+   "with": [
+    "SC09"
+   ],
+   "why": "SC06 uses the nonnegative Laplacian Δ, and the Casimir element of SC09 acts as div grad. The two operators differ by a sign that neither text names.",
+   "witness": "On yˢ the operator y²(∂ₓ²+∂ᵧ²) has the eigenvalue s(s−1), and Δ of SC06 has s(1−s) = 1/4+r². For the form 2tr(XY) on sl₂(ℝ) the elements H/2 and (E+F)/2 have square 1 and (E−F)/2 has square −1, and exp(tH/2) moves i to ieᵗ with speed one. So the Casimir element is (H/2)²+((E+F)/2)²−((E−F)/2)². The last term vanishes on functions on ℍ, and the first two give div grad.",
+   "source": "derivation"
+  },
+  {
+   "at": "DY16",
+   "old": "with forward gluing Aₚ. Retain",
+   "new": "with forward gluing Aₚ. For abelian V the lift of the orbit in [AC04](CLASSIFIERS_11_BASE.md#ac04) returns in positive time by the unit 1/p, which acts as the inverse of Aₚ, so invert its deck action first. Retain",
+   "kind": "direction",
+   "with": [
+    "AC04",
+    "MA16",
+    "MA24"
+   ],
+   "why": "DY16 has the return Aₚ of arithmetic Frobenius in positive time. In AC04, MA16 and MA24 positive time returns by the unit 1/p, which gives the inverse, and DY16 does not name the translation.",
+   "witness": "Start at the point with real coordinate 1, coordinate 0 at p and units u away from p. Time log p gives the real coordinate p, and the rational number 1/p brings the point back with units u/p. Read as ζ ↦ ζᵘ on roots of unity of order prime to p, the unit 1/p inverts arithmetic Frobenius ζ ↦ ζᵖ. For χ modulo 5 and p = 2 the deck action has the value χ(3) = −i, and A₂ = i. The units act on V only through the abelian Galois group, so the sentence needs abelian V.",
+   "source": "comparison of the texts and derivation"
+  },
+  {
+   "at": "DY16",
+   "old": "The local Artin factor is det(1−exp(−sL)Aₚ on inertia invariants)⁻¹",
+   "new": "The local Artin factor is det(1−exp(−sL)Aₚ on inertia invariants)⁻¹. With geometric Frobenius, the convention of [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) and [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04), the same formula is the factor of the dual of V",
+   "kind": "convention",
+   "with": [
+    "LI02",
+    "LI04"
+   ],
+   "why": "DY16 takes arithmetic Frobenius, LI02 and LI04 take geometric Frobenius for the factor of the same form. A reader who puts the representation of one text into the formula of the other gets the dual.",
+   "witness": "On V^I the eigenvalues of geometric Frobenius are the inverses of those of arithmetic Frobenius, and these are the eigenvalues of arithmetic Frobenius on (V*)^I. For the character modulo 5 with χ(2) = i the factor at 2 is 1/(1−i·2^(−s)) or 1/(1+i·2^(−s)). The sign line of ℚ(i) is self-dual and gives 1/(1+3^(−s)) at 3 both times.",
+   "source": "derivation"
+  },
+  {
+   "at": "SX12",
+   "old": "in which the classical argument for Δ is s+11/2.",
+   "new": "in which the classical argument for Δ is s+11/2 and the argument for Hⁱ in [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) is s+i/2.",
+   "kind": "convention",
+   "with": [
+    "LI02"
+   ],
+   "why": "SX12 has the symmetry s ↦ 1−s and LI02 has s ↦ i+1−s for the L-function of Hⁱ. SX12 names the shift for Δ only, and LI02 names none.",
+   "witness": "Put t = s+i/2. Then i+1−t = (1−s)+i/2, so s ↦ 1−s becomes t ↦ i+1−t. The motive of Δ has weight 11, which gives s+11/2 and s ↦ 12−s. An elliptic curve has i = 1, which gives s+1/2 and s ↦ 2−s.",
+   "source": "derivation"
+  },
+  {
+   "at": "SC02",
+   "old": "in the convention f(t+L) = exp(iθ)f(t).",
+   "new": "in the convention f(t+L) = exp(iθ)f(t). For a line glued with forward return A as in [DY03](OBJECTS_21_FLOWS.md#dy03) this phase is A⁻¹.",
+   "kind": "convention",
+   "with": [
+    "DY03",
+    "AC04",
+    "DY16"
+   ],
+   "why": "SC02 describes the boundary phase by the values of a section, DY03 by the gluing of the fiber. The two numbers are inverse to each other, and SC02 does not say so.",
+   "witness": "DY03 identifies (t+L,v) with (t,Av). A section has values s(t+L) and s(t) for the same point, so A·s(t+L) = s(t) and s(t+L) = A⁻¹s(t). For A = exp(iα) the frequencies are (2πk−α)/L. For the sign line A = −1 the difference is invisible.",
+   "source": "derivation"
+  },
+  {
+   "at": "L22",
+   "old": "uses representations π₁(B) → G up to conjugation",
+   "new": "uses representations π₁(B) → G up to conjugation. For an algebraic group G [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) has their stack with families",
+   "kind": "reference",
+   "with": [
+    "CL12",
+    "MD13"
+   ],
+   "why": "L22 and CL12 describe the same homomorphisms, and CL12 points to L22. The way back is missing.",
+   "witness": "Both take homomorphisms from the fundamental group to G modulo conjugation. L22 forms the set of classes, CL12 the quotient stack [Hom(π₁(X,x),G)/G] over a base ring.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "LC12",
+   "old": "**G** Keep the quotient stack to retain stabilizers.",
+   "new": "**G** Keep the quotient stack, defined in [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) with families, to retain stabilizers.",
+   "kind": "reference",
+   "with": [
+    "CL12",
+    "MD13"
+   ],
+   "why": "LC12 speaks of the quotient stack of the representation scheme and has no pointer to its definition.",
+   "witness": "CL12 defines [Hom(π₁(X,x),G)/G] over a ring. In rank one on a curve of genus g the stack has dimension 2g−1 and the affine quotient of LC12 has 2g, because every point has the stabilizer 𝔾_m.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "LC10",
+   "old": "Use the mapping stack from the de Rham shape of X to the dual classifying stack",
+   "new": "Use the mapping stack from the de Rham shape of X to the dual classifying stack. [MD19](OBJECTS_17_SYSTEMS.md#md19) defines it for smooth proper X of every dimension",
+   "kind": "reference",
+   "with": [
+    "MD19"
+   ],
+   "why": "LC10 and MD19 use the same derived stack Map(X_dR,BG), and LC10 has no pointer to its definition.",
+   "witness": "Both have the tangent complex RΓ_dR(X,ad P)[1]. At the trivial line bundle on a curve of genus g its cohomology has the dimensions 1, 2g, 1 in both texts.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "LC10",
+   "old": "**Loss.** Classical truncation can discard obstruction directions.",
+   "new": "**Loss.** Classical truncation gives the stack of [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18), which is also treated there for open varieties, and can discard obstruction directions.",
+   "kind": "reference",
+   "with": [
+    "CL18",
+    "MD19"
+   ],
+   "why": "LC10 speaks of the classical truncation and has no pointer to the review that defines it.",
+   "witness": "MD19 says that its classical truncation is the stack of CL18. In rank one on a curve of genus g the classical stack has dimension 2g−1 and the derived one has virtual dimension 2g−2, so the truncation loses one obstruction direction.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "SC01",
+   "old": "Stone convention Uₜ = exp(itD)",
+   "new": "Stone convention Uₜ = exp(itD) as in [SX51](SUPPLEMENTAL_10_SPECTRA.md#sx51)",
+   "kind": "reference",
+   "with": [
+    "SX51",
+    "SX50"
+   ],
+   "why": "SC01 names the convention of Stone, and SX51 has the theorem and the other sign conventions. SX51 points to SC01, the way back is missing.",
+   "witness": "With Uₜf(x) = exp(t/2)f(exp(t)x) the limit of (Uₜf−f)/(it) is −i(x d/dx+1/2)f = Df, which is the generator of SX51.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "SC01",
+   "old": "**T** Tensor with the identity on the finite-adèle coordinates.",
+   "new": "**T** Tensor with the identity on the finite-adèle coordinates. Then Uₜ is pullback along the scaling by exp(t) of [MA16](OBJECTS_22_SITES.md#ma16) times exp(t/2).",
+   "kind": "reference",
+   "with": [
+    "MA16"
+   ],
+   "why": "SC01 and MA16 treat one flow, once as operators on functions and once as a flow on adèles. No link connects them.",
+   "witness": "MA16 multiplies the real coordinate by exp(t). Pullback of f gives f(exp(t)x), and the factor exp(t/2) keeps the norm in L²(ℝ₊,dx), because the measure of the scaled variable is exp(t)dx.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "SC09",
+   "old": "The space of double cosets forgets stabilizers",
+   "new": "The space of double cosets of [U21](OBJECTS_12_QUOTIENTS.md#u21) forgets stabilizers",
+   "kind": "reference",
+   "with": [
+    "U21",
+    "U24"
+   ],
+   "why": "SC09 and U21 describe the same adelic quotient, and no link connects them. SC09 only points to the stack in U24.",
+   "witness": "Both form G(ℚ)∖G(𝔸)/K∞K_f. U21 takes K∞ maximal compact and SC09 compact or compact modulo the center, and each text says so.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "LC16",
+   "old": "**T** The endoscopic datum involves dual groups.",
+   "new": "**T** The endoscopic datum involves the dual groups of [W12](OBJECTS_11_DUALITY.md#w12) and the L-groups of [PH34](CLASSIFIERS_08_CORRESPONDENCES.md#ph34).",
+   "kind": "reference",
+   "with": [
+    "W12",
+    "PH34"
+   ],
+   "why": "LC16 uses dual groups and L-groups without a pointer to their definitions.",
+   "witness": "W12 defines the dual group by the dual root datum, and PH34 the L-group as its semidirect product with a Galois or Weil group. LC16 needs both, because an endoscopic datum has an embedding of L-groups.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "LC13",
+   "old": "with two distinct nonzero roots of its p-Hecke polynomial",
+   "new": "with two distinct nonzero roots of its Hecke polynomial at p, as in [SC07](CLASSIFIERS_10_AUTOMORPHIC.md#sc07),",
+   "kind": "reference",
+   "with": [
+    "SC07"
+   ],
+   "why": "LC13 uses the Hecke polynomial at p, which SC07 defines. The two reviews have no link.",
+   "witness": "SC07 has X²−aₚX+ψ(p)p^(k−1) for p prime to the level. For level one its roots are the two eigenvalues of U_p on the two refinements in LC13.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "U20",
+   "old": "Remove the ramified primes to obtain U16.",
+   "new": "Remove the ramified primes to obtain a cover as in [U16](OBJECTS_12_COVERS.md#u16).",
+   "kind": "reference",
+   "with": [
+    "U16"
+   ],
+   "why": "U20 names U16 without a link and calls the review itself the result.",
+   "witness": "For ℚ(i)/ℚ the discriminant is −4. After 2 is removed ℤ[1/2][i] is finite étale over ℤ[1/2], which is the example of U16.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "AC06",
+   "old": "**Sch** Keep the naturality squares before taking traces.",
+   "new": "**Sch** Keep the naturality squares of [SX05](SUPPLEMENTAL_05_RELATIONS.md#sx05) before taking traces.",
+   "kind": "reference",
+   "with": [
+    "SX05"
+   ],
+   "why": "AC06 uses natural transformations, which SX05 defines. The two reviews have no link.",
+   "witness": "The square G(f)η = ηF(f) of SX05 is the relation f·A_V = A_W·f of AC06 for a map f: V → W and the returns A.",
+   "source": "comparison of the two texts"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {
+  "N063": "done: SC10 and LI04 link W11 and name its classes (c) and (d)",
+  "N070": "done: SC09 links U24, and U21 and U24 link each other. A11 stands on a page that claims rest on and keeps its double cosets",
+  "N103": "edit: 9, 10, 11 and 12. L22 and LC12 link CL12, LC10 links MD19 and CL18",
+  "N110": "declined: LI02 stays word for word as it is. SC07, SC11 and SX13 have the definitions, and SC11 and SX13 link each other",
+  "N181": "done: SX20 and SX22 keep the words Unverified target by the rule of the entry formal-proofs in the review queue. Lean proofs of November and December 2026 claim the Riemann hypothesis, its form for Dedekind zeta functions and Artin holomorphy. A search on 26 December found them checked by machine and not refereed. The two ledger lines name them. The other conjectures in the reviews of this slice are functoriality, the global correspondence for GLₙ, L-packets and the Langlands group of ℚ, and the search found no announcement about them"
+ },
+ "facts": [
+  [
+   "L22",
+   "def",
+   "connection on a fiber bundle",
+   "smooth H with TE = H ⊕ ker dπ on any surjective submersion. Completeness is separate, Ehresmann includes it. G-invariant for principal connections"
+  ],
+  [
+   "L22",
+   "thm",
+   "flat connection",
+   "flat complete connections with fiber F over connected B correspond to homomorphisms π₁(B) → Diff(F) up to conjugation, principal ones to π₁(B) → G"
+  ],
+  [
+   "L22",
+   "conv",
+   "parallel transport",
+   "d+ia dθ on a circle of period 2π has the transport exp(−2πia) around the positive generator"
+  ],
+  [
+   "CL18",
+   "def",
+   "de Rham local system stack",
+   "X smooth of finite type over a field of characteristic 0, G linear algebraic, G-torsors on X×T with a flat connection relative to T. Algebraic, locally of finite type for proper X"
+  ],
+  [
+   "CL18",
+   "num",
+   "flat connections on the affine line",
+   "the stack for 𝔸¹ is not algebraic: d and d+t dx agree modulo every power of t up to a gauge, but not over k[[t]]"
+  ],
+  [
+   "CL18",
+   "thm",
+   "Riemann–Hilbert correspondence",
+   "over ℂ regular singular flat connections correspond to representations of the topological fundamental group. The irregular d+dx is not seen"
+  ],
+  [
+   "CL18",
+   "num",
+   "rank-one de Rham moduli of a curve",
+   "the coarse space has dimension 2g"
+  ],
+  [
+   "CL12",
+   "def",
+   "Betti local system stack",
+   "[Hom(π₁(X,x),G)/G], X connected with universal cover, G affine flat of finite presentation over a ring. Algebraic"
+  ],
+  [
+   "CL12",
+   "num",
+   "Betti stack of a punctured curve",
+   "genus g with m ≥ 1 punctures: dimension (2g+m−2) dim G"
+  ],
+  [
+   "CL12",
+   "num",
+   "virtual dimension of Map(X,BG)",
+   "−χ(X) dim G"
+  ],
+  [
+   "CL12",
+   "num",
+   "rank-one Betti moduli of a curve",
+   "the representation variety has dimension 2g, the stack 2g−1"
+  ],
+  [
+   "MD13",
+   "num",
+   "Betti stack at an irreducible point",
+   "(2g−2)n²+1 for GLₙ and g ≥ 2, (2g−2) dim G + dim Z(G) for reductive G. The coarse dimension for GLₙ is one larger"
+  ],
+  [
+   "MD13",
+   "num",
+   "local systems on S²",
+   "the classical stack is BG of dimension −dim G, the derived one has virtual dimension −2 dim G"
+  ],
+  [
+   "MD13",
+   "thm",
+   "Betti and de Rham comparison",
+   "analytic agreement for X smooth projective over ℂ. The algebraic structures can differ, as for GLₙ and g ≥ 1"
+  ],
+  [
+   "MD19",
+   "def",
+   "derived de Rham local system stack",
+   "Map(X_dR,BG), X smooth proper, characteristic 0, G linear algebraic"
+  ],
+  [
+   "MD19",
+   "num",
+   "tangent complex of LocSys",
+   "RΓ_dR(X,ad P)[1] in degrees −1 to 2 dim X−1, virtual dimension −χ(X) dim G, for a curve (2g−2) dim G"
+  ],
+  [
+   "MD19",
+   "thm",
+   "quasi-smoothness of LocSys",
+   "yes for curves, no for dim X ≥ 2 and dim G ≥ 1"
+  ],
+  [
+   "MD19",
+   "num",
+   "rank-one local systems on a curve",
+   "Betti (𝔾_m)^(2g), de Rham an extension of the Jacobian by a vector space with only constant regular functions"
+  ],
+  [
+   "LC10",
+   "def",
+   "singular support of a coherent complex",
+   "support of Ext*(F,F) in the space of pairs (σ,A), A a horizontal section of the coadjoint bundle, linear functions of A in degree 2"
+  ],
+  [
+   "LC10",
+   "def",
+   "quasi-smooth derived stack",
+   "the tangent complexes have no cohomology above degree one"
+  ],
+  [
+   "LC10",
+   "def",
+   "spectral category of geometric Langlands",
+   "ind-coherent complexes on LocSys of the dual group, generated by the coherent ones with nilpotent A"
+  ],
+  [
+   "MD20",
+   "def",
+   "étale local system with finite coefficients",
+   "finite ring Λ, G affine of finite type over Λ: étale G(Λ)-torsors, continuous homomorphisms to G(Λ) up to conjugation. The order of Λ may be divisible by residue characteristics"
+  ],
+  [
+   "MD20",
+   "num",
+   "rank-one 𝔽₅-local systems on Spec 𝔽₃",
+   "four, by the image of arithmetic Frobenius"
+  ],
+  [
+   "CL19",
+   "def",
+   "étale G-local system",
+   "X connected locally Noetherian, G affine of finite type over ℤ_ℓ, continuous homomorphisms of the étale fundamental group to G(Λ), Λ a finite ℤ_ℓ-algebra or a finite extension E, for ℚ̄_ℓ with values in some G(E)"
+  ],
+  [
+   "CL19",
+   "thm",
+   "lisse sheaf",
+   "continuous homomorphisms to GLᵣ(𝒪_E). A representation over E preserves a lattice, and not only one. For normal X these give all locally constant E-sheaves of the pro-étale topology, a nodal cubic has more"
+  ],
+  [
+   "CL19",
+   "def",
+   "stack of étale local systems",
+   "representations form a groupoid. A stack needs a notion of family, and restricted variation is one"
+  ],
+  [
+   "U11",
+   "conv",
+   "Frobenius of a finite field",
+   "arithmetic x ↦ x^p, geometric its inverse on the algebraic closure"
+  ],
+  [
+   "U11",
+   "num",
+   "cohomological dimension of 𝔽_p",
+   "the ℓ-cohomological dimension is one for every prime ℓ"
+  ],
+  [
+   "U11",
+   "num",
+   "Frobenius of 𝔽₈ over 𝔽₂",
+   "order three, the arithmetic one squares, the geometric one takes fourth powers"
+  ],
+  [
+   "U20",
+   "def",
+   "decomposition and inertia group",
+   "D maps onto the Galois group of the residue extension with the kernel I, the degree is efg"
+  ],
+  [
+   "U20",
+   "conv",
+   "Frobenius at an unramified prime",
+   "arithmetic, x ↦ x^q on the residue field. Another prime above gives a conjugate"
+  ],
+  [
+   "U20",
+   "num",
+   "splitting of primes in ℚ(i)",
+   "fiber at 2 is 𝔽₂[t]/((t+1)²) with e = 2 and f = g = 1. The sign is −1 at 3 and +1 at 5"
+  ],
+  [
+   "MA24",
+   "num",
+   "local factors of the quadratic character of ℚ(i)",
+   "1 at 2, 1/(1+T) at 3, 1/(1−T) at 5"
+  ],
+  [
+   "MA24",
+   "conv",
+   "orientation of the prime orbit",
+   "positive time brings the unit 1/p. For arithmetic Frobenius evaluate on the inverse unit. The character modulo 5 with χ(2) = i gives i and −i"
+  ],
+  [
+   "MA24",
+   "thm",
+   "inertia invariants",
+   "not compatible with tensor products: zero for the sign line at 2, one-dimensional for its square"
+  ],
+  [
+   "DY16",
+   "def",
+   "local Artin factor",
+   "det(1−p^(−s)Aₚ)⁻¹ on inertia invariants with arithmetic Frobenius Aₚ and a finite-image complex V. Geometric Frobenius gives the factor of the dual"
+  ],
+  [
+   "DY16",
+   "conv",
+   "local system on the prime circle",
+   "forward gluing by arithmetic Frobenius on a circle of length log p. The lift of AC04 returns by the unit 1/p, which acts as its inverse on abelian V"
+  ],
+  [
+   "AC07",
+   "def",
+   "Archimedean gamma factor of a motive",
+   "complex place: Γ_ℂ(s−min(p,q))^h over all p, q. Real place: Γ_ℂ(s−p)^h for p < q, and Γ_ℝ(s−p) or Γ_ℝ(s−p+1) where F_∞ is (−1)^p or −(−1)^p on H^(p,p)"
+  ],
+  [
+   "AC07",
+   "conv",
+   "Γ_ℝ and Γ_ℂ",
+   "Γ_ℝ(s) = π^(−s/2)Γ(s/2), Γ_ℂ(s) = 2(2π)^(−s)Γ(s) = Γ_ℝ(s)Γ_ℝ(s+1)"
+  ],
+  [
+   "AC07",
+   "conv",
+   "Weil group representation of a Hodge structure",
+   "z acts on H^(p,q) by z^(−p)z̄^(−q) and j by i^(p+q)F_∞. A twist by n replaces s by s+n"
+  ],
+  [
+   "AC07",
+   "num",
+   "gamma factor of Spec ℚ(i) and of h¹(E)",
+   "both are Γ_ℂ(s) over ℚ"
+  ],
+  [
+   "SX20",
+   "def",
+   "Artin L-function",
+   "Euler product of inverse determinants of arithmetic Frobenius on inertia invariants in Re s > 1. Geometric Frobenius gives the L-function of the dual"
+  ],
+  [
+   "SX20",
+   "open",
+   "Artin holomorphy",
+   "entire continuation for nontrivial irreducible ρ, called an unverified target"
+  ],
+  [
+   "SX20",
+   "thm",
+   "Artin holomorphy in dimension two",
+   "proved for solvable image (Langlands, Tunnell) and over ℚ for odd ρ (Khare, Wintenberger). Dimension one by class field theory"
+  ],
+  [
+   "LI02",
+   "thm",
+   "modularity of elliptic curves over ℚ",
+   "aₚ = p+1−#E(𝔽ₚ) are the coefficients of a newform of weight two whose level N is the conductor"
+  ],
+  [
+   "LI02",
+   "conv",
+   "Satake parameters and Frobenius",
+   "arithmetic Frobenius on the Tate module. In the bridge the eigenvalues of geometric Frobenius are the Satake parameters times q^((n−1)/2), after Clozel"
+  ],
+  [
+   "LI02",
+   "def",
+   "Hasse–Weil L-function",
+   "product of det(1−Φᵥqᵥ^(−s))⁻¹ on inertia invariants of Hⁱ with geometric Frobenius Φᵥ, expected symmetry s ↦ i+1−s"
+  ],
+  [
+   "LI02",
+   "open",
+   "global Langlands correspondence for GLₙ",
+   "conjectural match of algebraic cuspidal representations with irreducible ℓ-adic ones that are unramified almost everywhere and de Rham above ℓ"
+  ],
+  [
+   "LI02",
+   "num",
+   "y² = x³−x at 5",
+   "8 points, a₅ = −2, polynomial 1+2T+5T²"
+  ],
+  [
+   "SX12",
+   "def",
+   "automorphic L-function",
+   "Godement–Jacquet, local factors from zeta integrals, det(1−Aq^(−s))⁻¹ at an unramified place"
+  ],
+  [
+   "SX12",
+   "thm",
+   "automorphic L-function",
+   "cuspidal on GLₙ: meromorphic, entire for n ≥ 2, symmetry s ↦ 1−s with the contragredient"
+  ],
+  [
+   "SX12",
+   "conv",
+   "L-function of Δ",
+   "Λ(s) = (2π)^(−s)Γ(s)L(s,Δ) = Λ(12−s). The centered s has the classical argument s+11/2, and s+i/2 for Hⁱ"
+  ],
+  [
+   "SC11",
+   "def",
+   "L-parameter",
+   "admissible homomorphism of W_F×SL₂(ℂ), or W_F at an Archimedean place, to the L-group up to conjugation by the dual group. W_ℝ is generated by ℂ× and j with j² = −1 and jzj⁻¹ = z̄"
+  ],
+  [
+   "SC11",
+   "conv",
+   "L-parameter and Weil–Deligne pair",
+   "r(w) = φ(w,diag(‖w‖^(1/2),‖w‖^(−1/2))) and N = dφ(E₁₂)"
+  ],
+  [
+   "SC11",
+   "thm",
+   "Rankin–Selberg L-function",
+   "unitary cuspidal: meromorphic, pole at 1 exactly if π′ is the contragredient of π"
+  ],
+  [
+   "SC11",
+   "thm",
+   "converse theorem of Booker",
+   "newform of weight k ≥ 2 and level N from twists of conductor prime to N without root numbers. The Euler factors at p dividing N are needed"
+  ],
+  [
+   "SC11",
+   "def",
+   "Schur functor",
+   "S_d-maps from the Specht module to V^⊗d in characteristic zero, (d) gives symmetric and (1,…,1) exterior powers"
+  ],
+  [
+   "SC11",
+   "open",
+   "global L-parameter",
+   "needs the conjectural Langlands group of ℚ"
+  ],
+  [
+   "SX13",
+   "thm",
+   "Hecke converse theorem",
+   "level one and weight 12: polynomial bound, entire completion bounded in vertical strips, Λ(s) = Λ(12−s)"
+  ],
+  [
+   "SX13",
+   "thm",
+   "Weil converse theorem",
+   "Γ₀(N): twists of conductor prime to N with matching equations. A cusp form if the series converges absolutely at a real s below the weight"
+  ],
+  [
+   "SX13",
+   "thm",
+   "converse theorem for GLₙ",
+   "n ≥ 3: twists by cuspidal representations of GLₘ with 1 ≤ m ≤ n−2 (Cogdell, Piatetski-Shapiro)"
+  ],
+  [
+   "SC15",
+   "def",
+   "Hecke character",
+   "continuous character of the idèle class group of F, not necessarily unitary. These are the automorphic representations of GL₁"
+  ],
+  [
+   "SC15",
+   "conv",
+   "Hecke and Dirichlet character",
+   "the value at the idèle with p at p and 1 elsewhere is the Dirichlet value at p, the value at arithmetic Frobenius"
+  ],
+  [
+   "SC15",
+   "thm",
+   "explicit formula for Hecke characters",
+   "Σ_ρ H(ρ) = h(0)log(abs(d)N𝔣)−Σ log N𝔭 N𝔭^(−m/2)[χ(𝔭)^m h(m log N𝔭)+χ(𝔭)^(−m) h(−m log N𝔭)]+infinite terms, plus H(−iλ)+H(1−iλ) for χ = ‖·‖^(iλ)"
+  ],
+  [
+   "SC15",
+   "conv",
+   "gamma factor of a Hecke character",
+   "sgn^a·abs(x)^(iλ) gives Γ_ℝ(s+iλ+a), and (z/abs(z))^k·abs(z)^(2iλ) gives Γ_ℂ(s+iλ+abs(k)/2)"
+  ],
+  [
+   "SC15",
+   "num",
+   "poles of Λ(s,χ)",
+   "only for χ = ‖·‖^(iλ), at −iλ and 1−iλ"
+  ],
+  [
+   "SC05",
+   "thm",
+   "Weil explicit formula for ζ",
+   "Σ_ρ H(ρ) = H(0)+H(1)−Σ(log p)p^(−m/2)[h(m log p)+h(−m log p)]+Archimedean term, H(s) = ∫h(u)exp((s−1/2)u)du, without a hypothesis on the zeros"
+  ],
+  [
+   "SC05",
+   "conv",
+   "weight of a prime power",
+   "log p times p^(−m/2), so 4 contributes −(log 2)h(log 4)/2"
+  ],
+  [
+   "SC05",
+   "open",
+   "Riemann hypothesis",
+   "the identity does not prove the positivity that is needed. The global cutoff formula of Connes would"
+  ],
+  [
+   "SC04",
+   "def",
+   "off-critical resonance",
+   "a zero off the line enters the trace formula of Connes through harmonic measure on the critical line. None is asserted"
+  ],
+  [
+   "SC04",
+   "num",
+   "reflected partner of a zero",
+   "1/2+ε+iγ and 1/2−ε+iγ"
+  ],
+  [
+   "SC03",
+   "def",
+   "absorption spectrum",
+   "quotient of L²(C,(1+log²a)^(δ/2)) by the closed image of E for δ > 1, with the values iγ where ζ(1/2+iγ) = 0"
+  ],
+  [
+   "SC03",
+   "num",
+   "multiplicity in the quotient of Connes",
+   "the largest n ≤ m with n < (1+δ)/2 for a zero of order m"
+  ],
+  [
+   "SC01",
+   "conv",
+   "dilation group",
+   "Uₜf(x) = exp(t/2)f(exp(t)x) = exp(itD)f with D = −i(x∂ₓ+1/2) on L²(ℝ₊,dx)"
+  ],
+  [
+   "SC01",
+   "num",
+   "spectrum of the dilation generator",
+   "ℝ, purely absolutely continuous, two copies on the full line"
+  ],
+  [
+   "SC02",
+   "num",
+   "prime orbit",
+   "period log p, frequencies 2πk/log p"
+  ],
+  [
+   "SC02",
+   "conv",
+   "boundary phase",
+   "f(t+L) = exp(iθ)f(t) gives the frequencies (2πk+θ)/L. The phase is the inverse of the forward return"
+  ],
+  [
+   "OS20",
+   "num",
+   "prime orbit",
+   "stabilizer p^ℤ after division by the finite units, trivial before"
+  ],
+  [
+   "OS20",
+   "def",
+   "Riemann sector",
+   "on the chart of nonzero real coordinate r acts by (t,a) ↦ (t+log r,ra). The quotient by Ẑ× is a further step"
+  ],
+  [
+   "MA16",
+   "def",
+   "Riemann sector",
+   "ℚ×∖𝔸/Ẑ× with multiplication of the real coordinate by exp(t)"
+  ],
+  [
+   "MA16",
+   "num",
+   "prime orbit",
+   "ℝ/(log p)ℤ as a homogeneous space, indiscrete in the quotient topology"
+  ],
+  [
+   "MA16",
+   "conv",
+   "lift of the prime orbit",
+   "after positive time log p the lift returns by the units 1/p away from p"
+  ],
+  [
+   "MA09",
+   "def",
+   "adèle class space",
+   "ℚ×∖𝔸 with its action groupoid, observables the reduced crossed product C₀(𝔸)⋊ℚ× with ℚ× discrete"
+  ],
+  [
+   "MA09",
+   "num",
+   "rational stabilizers of adèles",
+   "ℚ× at zero and trivial elsewhere"
+  ],
+  [
+   "MA15",
+   "def",
+   "idèle class group",
+   "restricted product modulo ℚ×, the product of ℝ>0 and a compact norm-one group, which is profinite for ℚ"
+  ],
+  [
+   "MA15",
+   "num",
+   "adèle with component l at every finite prime l",
+   "it has no zero coordinate and is no idèle"
+  ],
+  [
+   "LI01",
+   "thm",
+   "Artin reciprocity",
+   "the idèle class group modulo its identity component is the abelian Galois group, for every number field F"
+  ],
+  [
+   "LI01",
+   "conv",
+   "reciprocity normalization",
+   "a uniformizer goes to arithmetic Frobenius, local units go to inertia"
+  ],
+  [
+   "LI01",
+   "def",
+   "number field",
+   "finite extension of ℚ. Its places are the maximal ideals, the real embeddings and the pairs of complex ones"
+  ],
+  [
+   "AC04",
+   "conv",
+   "deck action on the prime orbit",
+   "a unit u is read as ζ ↦ ζᵘ, the inverse of the reciprocity map of LI01. Positive scaling gives u/p, and arithmetic Frobenius with pu is the reverse loop"
+  ],
+  [
+   "AC04",
+   "open",
+   "lift beyond abelian transport",
+   "remains open"
+  ],
+  [
+   "AC01",
+   "open",
+   "absolute base X",
+   "no definition is chosen"
+  ],
+  [
+   "AC01",
+   "num",
+   "definitions of schemes over 𝔽₁",
+   "six are compared in DG19"
+  ],
+  [
+   "SX22",
+   "def",
+   "Dedekind zeta function",
+   "sum over the nonzero integral ideals in Re s > 1, with a pole at 1"
+  ],
+  [
+   "SX22",
+   "open",
+   "Riemann hypothesis for Dedekind zeta functions",
+   "every zero in 0 < Re s < 1 has real part 1/2, called an unverified target"
+  ],
+  [
+   "SX22",
+   "num",
+   "zeta function of ℚ(i)",
+   "ζ(s)L(s,χ₋₄), with 1/(1−p^(−2s)) at an inert p"
+  ],
+  [
+   "LI04",
+   "thm",
+   "local Langlands for GLₙ",
+   "bijection between irreducible smooth representations and n-dimensional Frobenius-semisimple Weil–Deligne representations"
+  ],
+  [
+   "LI04",
+   "conv",
+   "local reciprocity",
+   "a uniformizer goes to geometric Frobenius of norm q⁻¹, the map of LI01 followed by inversion"
+  ],
+  [
+   "LI04",
+   "def",
+   "Weil–Deligne representation",
+   "smooth r of W_F and nilpotent N with r(w)Nr(w)⁻¹ = ‖w‖N"
+  ],
+  [
+   "LI04",
+   "open",
+   "local Langlands for reductive groups",
+   "conjectural map with finite fibers, the L-packets"
+  ],
+  [
+   "SC10",
+   "def",
+   "Hecke algebra",
+   "compactly supported functions that are bi-invariant under K, (f∗g)(x) = ∫f(y)g(y⁻¹x)dy with vol K = 1. Restricted tensor product, at infinity K-finite distributions"
+  ],
+  [
+   "SC10",
+   "conv",
+   "adjoint of a Hecke operator",
+   "f*(x) is the complex conjugate of f(x⁻¹)"
+  ],
+  [
+   "SC10",
+   "thm",
+   "spherical Hecke algebra",
+   "commutative at hyperspecial level. Its characters are the semisimple classes of the dual group"
+  ],
+  [
+   "SC09",
+   "def",
+   "automorphic representation",
+   "irreducible subquotient of the module of automorphic forms, which are smooth, of moderate growth and finite under a maximal compact group and the center of the enveloping algebra"
+  ],
+  [
+   "SC09",
+   "def",
+   "cuspidal form",
+   "the integral over N(ℚ)∖N(𝔸) vanishes for every proper rational parabolic subgroup"
+  ],
+  [
+   "SC09",
+   "conv",
+   "Casimir element",
+   "ΣXᵢXⁱ acts on G(ℝ)/K∞ as div grad, the negative of the nonnegative Laplacian"
+  ],
+  [
+   "SC09",
+   "def",
+   "level of an adelic quotient",
+   "K = K∞K_f with K∞ compact or compact modulo the center. SO(2)ℝ>0·GL₂(ℤ̂) gives SL₂(ℤ)∖ℍ"
+  ],
+  [
+   "U21",
+   "def",
+   "arithmetic quotient",
+   "Γ∖G(ℝ)/M, G linear algebraic over ℚ, Γ commensurable with G(ℚ) ∩ GLₙ(ℤ), M compact. K∞ is maximal compact in the table"
+  ],
+  [
+   "U21",
+   "thm",
+   "finite volume of Γ∖G(ℝ)",
+   "exactly if the identity component of G has no nontrivial character over ℚ"
+  ],
+  [
+   "U21",
+   "def",
+   "congruence group",
+   "G(ℚ) ∩ K_f with K_f compact open"
+  ],
+  [
+   "U21",
+   "num",
+   "noncongruence subgroups of PSL₂(ℤ)",
+   "they exist in index 7, and each one there has elements of order two"
+  ],
+  [
+   "AM01",
+   "def",
+   "locally symmetric space",
+   "Γ∖X with X simply connected Riemannian symmetric and Γ discrete in a transitive group G with compact stabilizer K. An orbifold in general"
+  ],
+  [
+   "AM01",
+   "thm",
+   "freeness of Γ on G/K",
+   "for K maximal compact Γ acts freely exactly if it is torsion-free, and X is contractible. For ±1 on S² this fails"
+  ],
+  [
+   "AM01",
+   "num",
+   "dimension of Γ∖G/K",
+   "dim G−dim K, which is 2 for SL₂(ℝ)/SO(2)"
+  ],
+  [
+   "U24",
+   "def",
+   "adelic quotient stack",
+   "principal G(ℚ)-bundles with an equivariant map to G(𝔸)/K, on topological spaces with open covers, K∞ and K_f closed"
+  ],
+  [
+   "U24",
+   "thm",
+   "decomposition of the adelic quotient",
+   "K_f compact open: finite union of [Γᵢ∖G(ℝ)/K∞] with Γᵢ = G(ℚ) ∩ gᵢK_fgᵢ⁻¹"
+  ],
+  [
+   "U24",
+   "num",
+   "GL₁ at standard level",
+   "ℝ>0×B{±1} for K∞ = {±1} and ℝ>0 for K∞ = 1"
+  ],
+  [
+   "SC06",
+   "conv",
+   "hyperbolic Laplacian",
+   "nonnegative Δ = −y²(∂ₓ²+∂ᵧ²) with the eigenvalue s(1−s) = 1/4+r², the negative of the Casimir element"
+  ],
+  [
+   "SC06",
+   "def",
+   "Maass form",
+   "smooth invariant eigenfunction of moderate growth, not necessarily cuspidal. Weight k with ((cz+d)/abs(cz+d))ᵏ and the term +iky∂ₓ"
+  ],
+  [
+   "SC06",
+   "num",
+   "spectrum of the modular surface",
+   "continuous from 1/4. The constant has the eigenvalue 0 and r = ±i/2"
+  ],
+  [
+   "SC07",
+   "def",
+   "newform",
+   "weight k ≥ 1, Γ₀(N), character ψ, eigenform with a₁ = 1 orthogonal to all g(dz) with g of level M < N and dM dividing N"
+  ],
+  [
+   "SC07",
+   "def",
+   "Hecke polynomial",
+   "X²−aₚX+ψ(p)p^(k−1) for p prime to N, the characteristic polynomial of arithmetic Frobenius on the λ-adic representation"
+  ],
+  [
+   "SC07",
+   "conv",
+   "Hecke operator normalization",
+   "weight zero p^(−1/2)[f(pz)+Σf((z+b)/p)], classical Tₙ divided by n^((k−1)/2), αβ = ψ(p)"
+  ],
+  [
+   "SC07",
+   "def",
+   "Hecke operator",
+   "Tₚ replaces the coefficient aₙ by a_{pn}+ψ(p)p^(k−1)a_{n/p}, and by a_{pn} if p divides N"
+  ],
+  [
+   "SC07",
+   "num",
+   "Hecke eigenvalue of the constant",
+   "(p+1)/√p with the roots √p and 1/√p"
+  ],
+  [
+   "SC08",
+   "thm",
+   "Selberg trace formula for PSL₂(ℤ)",
+   "(1/12)∫h r tanh πr, (1/8)∫h/cosh πr, (1/(3√3))∫h cosh(πr/3)/cosh πr, hyperbolic sum, h(0)/2, −g(0)log 2, −(1/2π)∫hψ(1+ir)"
+  ],
+  [
+   "SC08",
+   "conv",
+   "Selberg transform",
+   "g(u) = (2π)⁻¹∫h(r)exp(−iru)dr, term ℓ(P)g(kℓ(P))/(2 sinh(kℓ(P)/2)), ℓ = 2 arcosh(abs(tr)/2)"
+  ],
+  [
+   "SC08",
+   "thm",
+   "elliptic term",
+   "Σ over 0 < l < m of (4m sin(πl/m))⁻¹∫h cosh(π(1−2l/m)r)/cosh πr dr"
+  ],
+  [
+   "LC17",
+   "thm",
+   "Selberg trace formula for a compact surface",
+   "Σh(rⱼ) = (A/4π)∫h r tanh πr dr+Σℓ(P)g(kℓ(P))/(2 sinh(kℓ(P)/2)), with two classes for each closed geodesic"
+  ],
+  [
+   "LC17",
+   "thm",
+   "trace formula for anisotropic groups",
+   "Σm(π)tr π(f) = Σvol(G_γ(ℚ)∖G_γ(𝔸)¹)∫f(x⁻¹γx)dx for G anisotropic modulo its center"
+  ],
+  [
+   "SX11",
+   "num",
+   "second repeat of a prime and of a geodesic",
+   "the factor 1/p against the denominator 2 sinh ℓ = p−1/p"
+  ],
+  [
+   "SX11",
+   "def",
+   "analogy",
+   "relation without direction, without a map, a theorem or an equality"
+  ],
+  [
+   "LC16",
+   "def",
+   "endoscopic datum",
+   "quasisplit H, semisimple s in the dual group, usually an embedding of L-groups that identifies the dual of H with the identity component of the centralizer of s"
+  ],
+  [
+   "LC16",
+   "def",
+   "functoriality",
+   "a homomorphism of L-groups should carry automorphic representations of H to those of a quasisplit G. Conjectural in general, cyclic base change for GLₙ is proved"
+  ],
+  [
+   "LC13",
+   "def",
+   "Hecke eigensystem",
+   "character of a commutative Hecke algebra on a common eigenvector"
+  ],
+  [
+   "LC13",
+   "num",
+   "eigencurve",
+   "dimension one, relative dimension zero over weight space. The weight map need not be finite globally"
+  ],
+  [
+   "U16",
+   "def",
+   "Galois cover",
+   "connected finite étale, the deck group acts simply transitively on a geometric fiber. These are the open normal subgroups"
+  ],
+  [
+   "U16",
+   "num",
+   "ℤ[1/2][i]",
+   "connected étale double cover of Spec ℤ[1/2]"
+  ],
+  [
+   "LC14",
+   "thm",
+   "Galois deformation ring",
+   "absolutely irreducible residual representation and the finiteness condition of Mazur, on local Artin W(k)-algebras. The framed functor is always prorepresentable"
+  ],
+  [
+   "LC14",
+   "num",
+   "tangent dimension of deformations",
+   "dim H¹(Γ,ad ρ̄), with obstructions in H²"
+  ],
+  [
+   "LC18",
+   "thm",
+   "Kubota–Leopoldt zeta function",
+   "(1−pⁿ⁻¹)ζ(1−n) at s = 1−n for n a multiple of p−1 and odd p, pole at 1. The value is 1/6 for p = 3 and n = 2"
+  ],
+  [
+   "LC18",
+   "def",
+   "p-adic L-function",
+   "measure or meromorphic function on p-adic characters that interpolates critical values over periods with a modified Euler factor"
+  ],
+  [
+   "SX50",
+   "def",
+   "continuous spectrum",
+   "the spectrum on the sum of the absolutely and the singularly continuous part. Other authors take the points that are no eigenvalues, or the essential spectrum"
+  ],
+  [
+   "SX50",
+   "num",
+   "continuous spectrum of the modular Laplacian",
+   "[1/4,∞)"
+  ],
+  [
+   "SX50",
+   "thm",
+   "perturbation of self-adjoint operators",
+   "a small Hilbert–Schmidt operator can give pure point spectrum, trace class ones preserve the absolutely continuous part"
+  ],
+  [
+   "SX51",
+   "thm",
+   "Stone's theorem",
+   "A ↦ exp(itA) is a bijection from self-adjoint operators to strongly continuous unitary groups"
+  ],
+  [
+   "SX51",
+   "conv",
+   "generator of a unitary group",
+   "Av = lim(Uₜv−v)/(it). Quantum mechanics has exp(−itĤ/ℏ), so A = −Ĥ/ℏ"
+  ],
+  [
+   "SX51",
+   "num",
+   "−i d/dx",
+   "self-adjoint on ℝ with the group f(x+t), no self-adjoint extension on the half-line, on (0,1) f(1) = exp(iθ)f(0) with the eigenvalues θ+2πk"
+  ],
+  [
+   "SX52",
+   "num",
+   "Berry–Keating count",
+   "(T/2π)(log(T/2π)−1)+1, with a Maslov phase 7/8, for ℓₓℓₚ = 2πℏ. The value at T = 100 is 29.00"
+  ],
+  [
+   "SX52",
+   "thm",
+   "Riemann–von Mangoldt formula",
+   "N(T) = (T/2π)(log(T/2π)−1)+7/8+S(T)+O(1/T)"
+  ],
+  [
+   "SX52",
+   "open",
+   "system behind the zeros",
+   "the analogy lacks a system with periods log p and a self-adjoint operator that belongs to it"
+  ],
+  [
+   "OS11",
+   "def",
+   "Bost–Connes system",
+   "full corner of C₀(𝔸_f)⋊ℚ₊× by the indicator of Ẑ. Time multiplies u_r by r^(it)"
+  ],
+  [
+   "OS11",
+   "num",
+   "partition function of Bost–Connes",
+   "ζ(β) for β > 1, with Hδₖ = (log k)δₖ"
+  ],
+  [
+   "U12",
+   "num",
+   "places of ℚ",
+   "one real place and one for each prime. ℚ has no nontrivial field automorphism"
+  ],
+  [
+   "U12",
+   "num",
+   "product formula for 6/5",
+   "1/2, 1/3, 5 and 6/5 at 2, 3, 5 and infinity"
+  ],
+  [
+   "SX14",
+   "num",
+   "Ramanujan congruence",
+   "τ(n) ≡ σ₁₁(n) modulo 691, and 2073 = 3·691 at 2"
+  ],
+  [
+   "SX14",
+   "thm",
+   "residual representation of Δ at 691",
+   "1 ⊕ χ¹¹ up to semisimplification, with arithmetic Frobenius at p acting by p on the cyclotomic character χ"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "SC07",
+   "title": "Arithmetic Frobenius has the Hecke polynomial of the cusp form of weight 12",
+   "code": "def tau(n):\n    a = [1] + [0] * n\n    for m in range(1, n + 1):\n        for _ in range(24):\n            for k in range(n, m - 1, -1):\n                a[k] -= a[k - m]\n    return a[n - 1]\n\n# arithmetic Frobenius acts on 1 + chi^11 with trace 1 + p^11, geometric Frobenius with trace 1 + p^(-11)\nfor p in (2, 3, 5, 7, 11):\n    assert (tau(p) - 1 - p**11) % 691 == 0\nassert (tau(2) - 1 - pow(2, -11, 691)) % 691 != 0\n# the constant term of X^2 - tau(p) X + p^11 is the product 1 * p^11, not 1 * p^(-11)\nassert pow(2, 11, 691) != pow(2, -11, 691)"
+  },
+  {
+   "review": "SX20",
+   "title": "Arithmetic Frobenius gives the L-function of a character and geometric Frobenius that of its dual",
+   "code": "chi = {1: 1, 2: 1j, 3: -1j, 4: -1}  # the character modulo 5 with chi(2) = i\nN, s = 4000, 3\nseries = sum(chi[n % 5] / n**s for n in range(1, N) if n % 5)\narithmetic = geometric = 1\nfor p in range(2, N):\n    if p != 5 and all(p % d for d in range(2, int(p**0.5) + 1)):\n        arithmetic /= 1 - chi[p % 5] / p**s  # p acts on fifth roots of unity by z -> z^p\n        geometric /= 1 - chi[pow(p, -1, 5)] / p**s  # the inverse\nassert abs(arithmetic - series) < 1e-5\nassert abs(geometric - series.conjugate()) < 1e-5\nassert abs(geometric - series) > 0.1  # the two products differ"
+  },
+  {
+   "review": "SC02",
+   "title": "The boundary phase of a section is the inverse of the forward return",
+   "code": "import cmath, math\n\nL, alpha = math.log(3), 1.0\nA = cmath.exp(1j * alpha)  # DY03 glues (t + L, v) to (t, A v)\nfor k in range(-3, 4):\n    right = (2 * math.pi * k - alpha) / L  # phase 1/A\n    wrong = (2 * math.pi * k + alpha) / L  # phase A\n    for t in (0.0, 0.4):\n        assert abs(A * cmath.exp(1j * right * (t + L)) - cmath.exp(1j * right * t)) < 1e-12\n        assert abs(A * cmath.exp(1j * wrong * (t + L)) - cmath.exp(1j * wrong * t)) > 0.1"
+  }
+ ]
+}

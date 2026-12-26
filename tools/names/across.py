@@ -56,10 +56,11 @@ def title(k):
     return re.search(r'(?m)^\*\*(.+?)\*\*', NOW[k][1])[1]
 
 
-def save(s, name, text, items):
-    """items: the names, claims, pages or lines of the dossier, from which consistency.py sample draws a lot for the second reader."""
+def save(s, name, text, items, **more):
+    """items: the names, claims, pages or lines of the dossier, from which consistency.py sample draws a lot for the second reader.
+    judge: those that need a verdict of the first reader. uses: the names whose word has several uses."""
     plan = json.load(open(PLAN, encoding='utf8'))
-    plan[s] = {'about': name, 'own': [], 'guests': [], 'pairs': [], 'notes': [], 'items': list(items)}
+    plan[s] = {'about': name, 'own': [], 'guests': [], 'pairs': [], 'notes': [], 'items': list(items), **more}
     plan['rest'] = plan.pop('rest')
     new = PLAN.with_suffix('.tmp')  # a reader may be checking a file at this moment
     new.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
@@ -81,6 +82,20 @@ def said(words_):
 
 
 # ---------------------------------------------------------------- names and statuses
+USES = re.compile(
+    r'(?i)\b(?:(?:two|three|four|five|six|several|other|different|further|narrower|wider|both|another|second|third|neighboring) '
+    r'(?:\w+ ){0,2}(?:uses?|meanings?|senses?|notions?|definitions?|readings?)\b|(?:words?|names?|terms?|phrase) (?:\S+ ){0,4}'
+    r'(?:has|have|also|means?|covers?|is used|are used|belongs?)\b|(?:some|other|many) (?:authors|texts)|authors who|also called'
+    r'|no standard definition|usual meaning|strict use|does not say which)'
+)
+
+
+def uses(t):
+    """The sentences of a review that name several uses of its word."""
+    s = [re.sub(r'\]\([^)]*\)', ']', x.strip()) for x in re.split(r'(?<=[.!?])\s+(?=[A-Z“])|\n', t) if USES.search(x)]
+    return ' … '.join(x[:300] for x in s[:5])
+
+
 def names(s):
     r06 = (CHARTS / 'r-06.md').read_text(encoding='utf8').split('## What a status means')[1].split('\n## ')[0].strip()
     t = [
@@ -100,8 +115,22 @@ def names(s):
         return f"- **{c['key']}** “{c['spelling']}” · {c['resolution']} · {where}" + (f" · {c['reason']}" if c.get('reason') else '')
 
     t += ['## Notes of earlier readers on a status', ''] + said(r'\b(status|resolved|ambiguous|partial)\b')
-    t += ['', '## All names of the intake, similar ones together', '']
+    t += [
+        '',
+        '## Names whose defining review speaks of several uses',
+        '',
+        'One verdict for each of them goes into `uses`: `one`, `variants`, `usual`, `asked` or `ambiguous`, with the reason. The review names its uses in the sentences quoted here and often in a table below them.',
+        '',
+    ]
     byk = {c['key']: c for c in ROWS}
+    several = {
+        k: {short(m): uses(NOW[short(m)][1]) for m in c['maps'] if m['rel'] == 'defines' and short(m) in NOW} for k, c in byk.items()
+    }
+    several = {k: {r: x for r, x in v.items() if x} for k, v in several.items() if not k.endswith('#scope')}
+    several = {k: v for k, v in several.items() if v}
+    for k, v in several.items():
+        t.append(f"- **{k}** “{byk[k]['spelling']}” · {byk[k]['resolution']} · " + ' '.join(f'**{r}:** {x}' for r, x in v.items()))
+    t += ['', '## All names of the intake, similar ones together', '']
     bags = {
         k: bag(
             c['spelling'] + ' ' + ' '.join(title(short(m)) for m in c['maps'] if short(m) in NOW and m['rel'] == 'defines'),
@@ -111,7 +140,7 @@ def names(s):
     }
     for k, x in order(bags):
         t += ([''] if x < 0.12 else []) + [line(byk[k])]
-    save(s, 'Names and statuses', '\n'.join(t), sorted(byk))
+    save(s, 'Names and statuses', '\n'.join(t), sorted(byk), uses=sorted(several))
 
 
 # ---------------------------------------------------------------- claims and records
@@ -155,7 +184,8 @@ def subjects(s, part, by, R, near, reviews):
     t += ['## The reviews', '']
     for k in reviews([k.split()[1] for k in part]):
         t.append(f'<!-- {NOW[k][0]}.md -->\n{NOW[k][1].rstrip()}\n')
-    save(s, f'Claims and records, {part[0]} to {part[-1]}', '\n'.join(t), sorted(c['id'] for k in part for c in by[k]))
+    ids = sorted(c['id'] for k in part for c in by[k])
+    save(s, f'Claims and records, {part[0]} to {part[-1]}', '\n'.join(t), ids, judge=ids)
 
 
 # ---------------------------------------------------------------- introductions of the pages, matrix paragraphs, register tables
@@ -183,7 +213,7 @@ def heads(s, pages, more):
                 t.append(f'- **{k}** {title(k)} · {" ".join(model)[:400]} · Structure: {row[1] if row else "none"}')
                 t += [f'  {y[0]}' for y in (g, scope) if y]
         t.append('')
-    save(s, 'Introductions, ' + pages[0] + ' to ' + pages[-1], '\n'.join(t), pages)
+    save(s, 'Introductions, ' + pages[0] + ' to ' + pages[-1], '\n'.join(t), pages, judge=pages)
 
 
 # ---------------------------------------------------------------- implications
@@ -218,7 +248,7 @@ def cited(text):
 
 def with_reviews(s, name, t, ids, items):
     t += ['', '## The reviews', ''] + [f'<!-- {NOW[k][0]}.md -->\n{NOW[k][1].rstrip()}\n' for k in ids]
-    save(s, name, '\n'.join(t), items)
+    save(s, name, '\n'.join(t), items, judge=items)
 
 
 def charts(slots):
@@ -232,18 +262,27 @@ def charts(slots):
     for k, g in floor.items():
         if g and g[1][:3] == 'Q07':  # the intake row of a chart has its number
             ids[files[min(int(g[1][4:]), len(files)) - 1]].append(k)
+    rows, lines, table = [[], []], [], False
+    for l in both.splitlines():  # every row of the comparison gets a number and belongs to the half of the first chart that it names
+        if table and l.startswith('| '):
+            n = re.search(r'\bC(\d\d)\b', l)
+            i = f'row-{sum(map(len, rows)) + 1:03}'
+            rows[bool(n) and int(n[1]) > 7].append(i)
+            l = f'{i} {l}'
+        table = l.startswith('|---') or (table and l.startswith(('| ', 'row-')))
+        lines.append(l)
     half = [files[:7], files[7:]]
     rest = [k for k, g in floor.items() if g and not any(k in v for v in ids.values())]
-    for s, fs in zip(slots, half):
+    for s, fs, mine in zip(slots, half, rows):
         t = [
             y
             for f in fs
             for y in (f'## {f.stem}.md', '', f.read_text(encoding='utf8').split('\n', 1)[1].strip().replace('\n## ', '\n### '), '')
         ]
-        t += ['## r-09-charts.md', '', both]
+        t += ['## r-09-charts.md', '', f'A verdict is wanted for the charts above and for these rows: {" ".join(mine)}', '', *lines]
         own = [k for f in fs for k in ids[f]] + [k for k in rest if (k[:2] == 'SC') == (fs is half[1])]
         name = f'Charts C{fs[0].stem[-2:]} to C{fs[-1].stem[-2:]} and the reviews of the same settings'
-        with_reviews(s, name, t, list(dict.fromkeys(own)), [f.stem for f in fs])
+        with_reviews(s, name, t, list(dict.fromkeys(own)), [f.stem for f in fs] + mine)
 
 
 def questions(slots):

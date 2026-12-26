@@ -6,6 +6,9 @@
    "old": "# D04–D06 · Representing spaces and Postnikov towers",
    "new": "# D04–D06 and D10 · Representing spaces and Postnikov towers",
    "kind": "reference",
+   "with": [
+    "own check"
+   ],
    "why": "The title left out D10, which stands on this page too.",
    "witness": "A comparison of every title that names a range of reviews with the reviews on its page. This one and the title above L24 to L26 were the only ones with a gap.",
    "source": "Comparison of the pages."

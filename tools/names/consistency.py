@@ -28,6 +28,8 @@ OPEN_PAGES = re.compile(
 FAMILY = re.compile(r'T\d\d')
 VERDICTS = ('same', 'apart', 'translated', 'conflict')
 FACTS = ('def', 'conv', 'num', 'thm', 'open')
+USES = ('one', 'variants', 'usual', 'asked', 'ambiguous')
+JUDGE = ('agree', 'edit', 'ask', 'question', 'open')
 AMENDS = {'new', 'fix', 'status', 'reason', 'maps', 'covers', 'text', 'old', 'at', 'state', 'how'}  # what an amendment can carry
 NOW, HEAD = {}, {}  # the present sections, and what stands above the first one of a page
 for p in sorted((ROOT / 'docs').glob('*_[0-9][0-9]_*.md')):
@@ -417,6 +419,26 @@ def reader(s, d):
     if none:
         bad('no fact for', len(none), 'own reviews', none[:12])
     byk = {r['key']: r for r in ROWS}
+    if set(d.get('uses', {})) != set(v.get('uses', [])):
+        bad('uses: one verdict for each name of the list, wanted', sorted(set(v.get('uses', [])) ^ set(d.get('uses', {})))[:12])
+    if set(d.get('verdicts', {})) != set(v.get('judge', [])):
+        miss = sorted(set(v.get('judge', [])) - set(d.get('verdicts', {})))
+        bad(
+            'verdicts: one for each claim, page, chart, row or entry. Missing',
+            len(miss),
+            miss[:12],
+            'extra',
+            sorted(set(d.get('verdicts', {})) - set(v.get('judge', [])))[:12],
+        )
+    for k, t in d.get('verdicts', {}).items():
+        if not isinstance(t, str) or t.split(':')[0] not in JUDGE or len(t) < 12:
+            bad('verdicts', k, 'must start with one of', JUDGE, 'and name what it was compared with')
+    after = {k: r['resolution'] for k, r in byk.items()} | {x.get('key'): x.get('status') for x in d.get('names', [])}
+    for k, t in d.get('uses', {}).items():
+        if not isinstance(t, str) or t.split(':')[0] not in USES or len(t) < 20:
+            bad('uses', k, 'must start with one of', USES, 'and give the reason')
+        elif (t.split(':')[0] == 'ambiguous') != (after.get(k) == 'ambiguous'):
+            bad('uses', k, 'is', t.split(':')[0], 'and the status of the name is', after.get(k), '. Change one of the two')
     for x in d.get('names', []):
         k = x.get('key')
         if k not in byk:

@@ -187,5 +187,16 @@
     }
    }
   }
+ },
+ "src-langlands": {
+  "with": {
+   "S09": {
+    "state": "needed",
+    "cells": {
+     "1": "Theorems I.9.6 and X.0.1 of Fargues and Scholze ([LI05](../CLASSIFIERS_07_GEOMETRIC.md#li05)), Proposition 3.11 and Theorem 3.17 of the parabolic study ([LI07](../CLASSIFIERS_07_GEOMETRIC.md#li07)), Proposition 3.4.5 of the local quantum paper ([LI08](../CLASSIFIERS_07_DUALITIES.md#li08)), Conjecture 4.2 of the quantum program ([LI09](../CLASSIFIERS_07_DUALITIES.md#li09)) and the operator K in section 2 of Ambrosino and Teschner ([SC12](../CLASSIFIERS_10_GEOMETRIC.md#sc12))",
+     "2": "The numbers agree with excerpts and with C07, C10 and C11. For coefficients ℤ_ℓ two versions of the first paper state different conditions on ℓ. [LI05](../CLASSIFIERS_07_GEOMETRIC.md#li05) uses ℚ̄_ℓ and needs none. CLM-0311 points to section 5.5 of the parabolic study and C10 to its equation (5.5), and one look settles which is meant. The definition of K settles whether it is the modification at one marked point. [SC12](../CLASSIFIERS_10_GEOMETRIC.md#sc12) and [LI07](../CLASSIFIERS_07_GEOMETRIC.md#li07) hold for either answer."
+    }
+   }
+  }
  }
 }

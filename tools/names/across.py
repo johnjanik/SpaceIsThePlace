@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""across.py names | claims | heads | implications | facts   write the dossiers that compare the whole register at once.
+"""across.py names | claims | heads | implications | facts | charts | questions   write the dossiers that compare the whole register at once.
 
 consistency.py puts related reviews side by side. This script sorts one kind of statement from all of them by its subject, so
 that a contradiction shows even where nobody saw a relation. Each dossier gets a name after the slices, S19 and up, and an entry
@@ -203,6 +203,74 @@ def implications(s):
     save(s, 'Implications', '\n'.join(t))
 
 
+# ---------------------------------------------------------------- the thirteen charts, and the questions for a person
+def cited(text):
+    """Reviews that a text names, also in a range like LC01 to LC05."""
+    out = []
+    for a, b in re.findall(r'\b([A-Z]{1,2}\d\d)\b(?:\](?:\([^)]*\))? to \[?([A-Z]{1,2}\d\d))?', text):
+        run = [f'{a[:-2]}{i:02}' for i in range(int(a[-2:]), int(b[-2:]) + 1)] if b and a[:-2] == b[:-2] else [a]
+        out += [k for k in run if k in NOW]
+    return list(dict.fromkeys(out))
+
+
+def with_reviews(s, name, t, ids):
+    t += ['', '## The reviews', ''] + [f'<!-- {NOW[k][0]}.md -->\n{NOW[k][1].rstrip()}\n' for k in ids]
+    save(s, name, '\n'.join(t))
+
+
+def charts(slots):
+    files = sorted(CHARTS.glob('chart-*.md'))
+    both = (CHARTS / 'r-09-charts.md').read_text(encoding='utf8').split('\n', 1)[1].strip().replace('\n## ', '\n### ')
+    floor = {k: re.search(r'\*\* · (Q(?:06|07|10)-\d{3}) · ', NOW[k][1]) for k in NOW}
+    ids = {f: cited(f.read_text(encoding='utf8')) for f in files}
+    for l in both.splitlines():  # a row of the comparison puts its reviews beside its charts
+        for n in re.findall(r'\bC(\d\d)\b', l):
+            ids[files[int(n) - 1]] += cited(l)
+    for k, g in floor.items():
+        if g and g[1][:3] == 'Q07':  # the intake row of a chart has its number
+            ids[files[min(int(g[1][4:]), len(files)) - 1]].append(k)
+    half = [files[:7], files[7:]]
+    rest = [k for k, g in floor.items() if g and not any(k in v for v in ids.values())]
+    for s, fs in zip(slots, half):
+        t = [
+            y
+            for f in fs
+            for y in (f'## {f.stem}.md', '', f.read_text(encoding='utf8').split('\n', 1)[1].strip().replace('\n## ', '\n### '), '')
+        ]
+        t += ['## r-09-charts.md', '', both]
+        own = [k for f in fs for k in ids[f]] + [k for k in rest if (k[:2] == 'SC') == (fs is half[1])]
+        with_reviews(
+            s, f'Charts C{fs[0].stem[-2:]} to C{fs[-1].stem[-2:]} and the reviews of the same settings', t, list(dict.fromkeys(own))
+        )
+
+
+def questions(slots):
+    q = (ROOT / 'docs/review/REVIEW_QUEUE.md').read_text(encoding='utf8')
+    a, b = q.split('\n## 10. ')
+    b = b.split('\n## 11. ')[0]
+    asks = (CHARTS / 'r-09b.md').read_text(encoding='utf8').split('\n## Open questions for a person\n')[1].split('\n## ')[0]
+    with_reviews(
+        slots[0], 'Questions that wait for a person', ['## REVIEW_QUEUE.md, sections 1 to 9', '', a.split('\n', 1)[1].strip()], cited(a)
+    )
+    t = [
+        '## REVIEW_QUEUE.md, section 10',
+        '',
+        b,
+        '',
+        '## Open questions of r-09b.md, each with the sentences of its reviews that share its words',
+        '',
+    ]
+    spread = collections.Counter(w for k in NOW for w in set(words(NOW[k][1])))
+    for l in asks.strip().splitlines():
+        rare = {w for w in words(l) if spread[w] < 12}
+        t.append(l)
+        for k in cited(l.split(': ')[0]):
+            for x in re.split(r'(?<=[.!?]) (?=[A-Z])|\n', NOW[k][1]):
+                if len(rare & set(words(x))) > 1:
+                    t.append(f'  - {k}: {x.strip()}')
+    with_reviews(slots[1], 'Settled questions, and the texts to look up', t, cited(b))
+
+
 # ---------------------------------------------------------------- facts of all slices
 def facts(first, n):
     F, seen = {}, set()
@@ -246,6 +314,8 @@ if __name__ == '__main__':
         'heads': lambda: [heads(slot(3 + i), pages[cut[i] : cut[i + 1]], more[i]) for i in range(3)],
         'implications': lambda: implications(slot(6)),
         'facts': lambda: facts(FIRST + 7, 4),
+        'charts': lambda: charts([slot(11), slot(12)]),
+        'questions': lambda: questions([slot(13), slot(14)]),
     }
     for w in what:
         todo.get(w, lambda: print(__doc__))()

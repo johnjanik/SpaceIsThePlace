@@ -3,6 +3,7 @@
 consistency.py write [S01 ...]  write the dossiers of the slices to work/consistency/
 consistency.py check S01 [--second]   check the file of a reader, or of the second reader. Prints OK when nothing is wrong
 consistency.py sample S01             print twelve pairs, chosen by lot, that the second reader has to compare again
+consistency.py asks S01 S02 ...       print the questions of these slices that asks.json does not have yet, after both readings
 consistency.py together S01 S02 ...   apply the changes of several slices one after the other, name those that touch the same words, and
                                       write every changed review as it would stand then to work/consistency/together-<last>.md
 
@@ -22,7 +23,7 @@ OUT = WORK / 'consistency'
 FIXED = ('LI02', 'MA12')
 # Pages besides the register that a change may touch. Claims rest on the others, so a reader asks.
 OPEN_PAGES = re.compile(
-    r'COVERAGE_MATRIX|ONTOLOGY|(OBJECTS|CLASSIFIERS|SUPPLEMENTAL|FAMILIES)_\d\d_\w+|review/charts/r-0\w+-(ledger|names)'
+    r'COVERAGE_MATRIX|ONTOLOGY|(OBJECTS|CLASSIFIERS|SUPPLEMENTAL|FAMILIES)_\d\d_\w+|review/REVIEW_QUEUE|review/charts/r-0\w+-(ledger|names)'
 )
 FAMILY = re.compile(r'T\d\d')
 VERDICTS = ('same', 'apart', 'translated', 'conflict')
@@ -367,6 +368,9 @@ def reader(s, d):
     for i, e in enumerate(d.get('edits', [])):
         check_edit(e, f"edit {i} ({e.get('at')})")
         links_ok(e.get('range') or e.get('new') or '', f'edit {i}', ids, {})
+        for f in ('old', 'new'):  # the packet quotes these words, and half a link cannot be quoted
+            if re.search(r'\]\(|\.md#|\.md\)', re.sub(r'\[[^\[\]]*\]\([^()\s]*\)', '', e.get(f) or '')):
+                bad(f'edit {i}: {f} begins or ends inside a link, take the whole link')
         if not e.get('with'):
             bad(f'edit {i} needs "with", the reviews or places it was compared with')
     S = apply_now(d)
@@ -438,6 +442,18 @@ def reader(s, d):
         if not x.get('refs'):
             bad(f'ask {i} needs refs')
         text_ok(x.get('text'), f'ask {i}')
+    queue = (ROOT / 'docs/review/REVIEW_QUEUE.md').read_text(encoding='utf8')
+    for q, x in d.get('questions', {}).items():
+        if f'<a id="{q}"></a>' not in queue or x.get('state') not in ('answered', 'needed'):
+            bad('question', q, 'is not in the queue, or its state is neither answered nor needed')
+        text_ok(x.get('how'), f'question {q}')
+    lines = json.load(open(D / 'asks.json', encoding='utf8'))
+    for i, x in enumerate(d.get('oldAsks', [])):
+        if sum(y['text'].startswith(x.get('text') or '\0') for y in lines) != 1:
+            bad(f'oldAsks {i}: "text" has to be the beginning of one line of r-09b.md, after the colon')
+        text_ok(x.get('why'), f'oldAsks {i} why')
+        if x.get('new'):
+            text_ok(x['new'], f'oldAsks {i} new')
     for i, x in enumerate(d.get('implications', [])):
         implication(x, i, ids)
     for i, t in enumerate(d.get('tests', [])):
@@ -453,7 +469,10 @@ def together(ids):
     for s in ids:
         d = json.load(open(file(s), encoding='utf8'))
         if file(s, True).exists():
-            d = both(d, json.load(open(file(s, True), encoding='utf8')))
+            try:
+                d = both(d, json.load(open(file(s, True), encoding='utf8')))
+            except (ValueError, KeyError):
+                print(s, 'has an unfinished second reading, taken as the first reader left it')
         for i, e in enumerate(d['edits']):
             at, box = e['at'], S
             if at.startswith('page:'):
@@ -473,7 +492,9 @@ def together(ids):
     t = ['# Every changed review as it would stand', '']
     for at in sorted(touched, key=lambda k: (k.startswith('page:'), NOW.get(k, ('',))[0], k)):
         t += [f"<!-- {at}: " + ', '.join(f'{s} edit {i}' for s, i, _ in touched[at]) + ' -->', S[at].rstrip() if at in S else '', '']
-    (OUT / f'together-{ids[-1]}.md').write_text('\n'.join(t), encoding='utf8')
+    f = OUT / f'together-{ids[-1]}.md'
+    f.with_suffix('.tmp').write_text('\n'.join(t), encoding='utf8')
+    f.with_suffix('.tmp').replace(f)
     several = [at for at, l in touched.items() if len({s for s, _, _ in l}) > 1]
     print(
         sum(map(len, touched.values())),
@@ -511,6 +532,8 @@ def second(s, x):
         ('edits', range(len(d['edits']))),
         ('names', [n['key'] for n in d.get('names', [])]),
         ('asks', range(len(d.get('asks', [])))),
+        ('questions', list(d.get('questions', {}))),
+        ('oldAsks', range(len(d.get('oldAsks', [])))),
     ):
         have = [y.get('index', y.get('key')) for y in x.get(f, [])]
         if sorted(map(str, have)) != sorted(map(str, want)):
@@ -518,15 +541,29 @@ def second(s, x):
         for y in x.get(f, []):
             if y.get('verdict') not in ('accept', 'amend', 'reject') or not y.get('why'):
                 bad(f, y.get('index', y.get('key')), 'needs a verdict and why')
-            if y.get('verdict') == 'amend' and not {'new', 'fix', 'status', 'reason', 'maps', 'covers', 'text', 'old', 'at'} & set(y):
+            if y.get('verdict') == 'amend' and not {'new', 'fix', 'status', 'reason', 'maps', 'covers', 'text', 'old', 'at', 'state', 'how'} & set(y):
                 bad(f, y.get('index', y.get('key')), 'amend needs the corrected text')
+    known = {frozenset((a, b)) for a, l in d.get('pairs', {}).items() for b in l}
+    for e, t in x.get('pairs', {}).items():
+        if frozenset(e.split()) not in known or t.split(':')[0] not in VERDICTS:
+            bad('pairs', e, 'is no pair of this slice, or its verdict is not one of', VERDICTS)
     if validate.P:
         return
-    m = both(d, x)
-    m['pairs'], m['facts'], m['notes'] = d.get('pairs', {}), d.get('facts', []), d.get('notes', {})
-    for a, l in list(m['pairs'].items()):  # a conflict whose edit was refused is no conflict
-        m['pairs'][a] = {b: t if not t.startswith('conflict') else 'same' for b, t in l.items()}
-    reader(s, m)
+    reader(s, both(d, x))
+    if any('is a conflict without' in y for y in validate.P):
+        bad('If the edit of a pair is rejected, give the right verdict of the pair in "pairs": {"A B": "same: ..."}')
+
+
+def asks(slices):
+    """A question gets into the packet through asks.json. The integrator reads the text before it is added there."""
+    have = {(x['batch'], x['text']) for x in json.load(open(D / 'asks.json', encoding='utf8'))}
+    out = []
+    for s in slices:
+        d = json.load(open(file(s), encoding='utf8'))
+        two = file(s, True)
+        d = both(d, json.load(open(two, encoding='utf8'))) if two.exists() else d
+        out += [dict(batch=s, refs=x['refs'], text=x['text'], queue=x['queue']) for x in d.get('asks', []) if (s, x['text']) not in have]
+    print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 if __name__ == '__main__':
@@ -537,6 +574,8 @@ if __name__ == '__main__':
         write(sys.argv[2:])
     elif what == 'sample':
         print('\n'.join(sample(sys.argv[2])))
+    elif what == 'asks':
+        asks(sys.argv[2:])
     elif what == 'together':
         together(sys.argv[2:])
     elif what == 'check':

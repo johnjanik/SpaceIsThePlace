@@ -57,6 +57,8 @@ const second = s => `Read ${D}/CONSISTENCY.md completely first. It is your contr
 
 The first reader compared the pairs in ${D}/work/consistency/${s}.md and wrote ${D}/batches/${s}.json. Follow the order given under "Second reader". For each edit print the present text of the review it changes and of the reviews it was compared with (\`cd ${D} && python3 show.py ID ID …\`), decide for yourself what is true, and only then read the reason. Look for the case that breaks the new sentence, and for a third review that says something else. Then compare the pairs of the sample and further pairs as described there, for a slice that has pairs.
 
+If ${D}/work/consistency/doubts.md exists, it lists what the first readers of all slices could not settle. Settle the points that concern the reviews of your slice where a derivation or a search can do it, also those that another slice raises. A point that stays open and matters goes into \`disputes\`.
+
 Write ${D}/batches/${s}.second.json with a Python script, and do not change the first reader's file. Save early and extend. If your file already exists, an earlier reader was interrupted: check what is there and go on. Finish when \`cd ${D} && python3 consistency.py check ${s} --second\` prints OK.
 ${common(s + '-second')}`
 

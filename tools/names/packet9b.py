@@ -128,6 +128,23 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         k: names[k]['how'] if k in names else 'parts' if k in AUTO and any(p['key'] in names for p in rows[OPEN[k]['parent']]) else 'later'
         for k in OPEN
     }
+    more = sorted(
+        {x['key'] for b, F in FS.items() if b[0] == 'S' for x in F['names']} - set(OPEN), key=lambda k: (rank(k.split('#')[0]), k)
+    )
+    way.update((k, names[k]['how']) for k in more)  # settled before this round, and touched when the reviews were read side by side
+
+    def lines(keys):
+        out = ['', '| Component | Name | Status | Way | Defined in | What the text covers |', '|---|---|---|---|---|---|']
+        for k in keys:
+            a, b = before[k]['resolution'], byk[k]['resolution']
+            st = a if a == b else f'{a} → {b}'
+            defs = ' '.join(dict.fromkeys(link(short(m)) for m in byk[k]['maps'] if m['rel'] == 'defines')) or 'none'
+            says = names[k]['covers'] if k in names else byk[k].get('reason') or 'All names of the heading are settled.'
+            if k in names and b != 'resolved':
+                says = says.rstrip('.') + '. Open: ' + byk[k]['reason']
+            out.append(f"| {k} | {cell(byk[k]['spelling'])} | {st} | {way[k]} | {defs} | {cell(pack(says))} |")
+        return out + ['']
+
     led = [
         '# R09b · Ledger',
         '',
@@ -135,16 +152,13 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         '',
     ]
     for g in dict.fromkeys(group(k.split('#')[0]) for k in sorted(OPEN, key=lambda k: rank(k.split('#')[0]))):
-        led += [f'### {g}', '', '| Component | Name | Status | Way | Defined in | What the text covers |', '|---|---|---|---|---|---|']
-        for k in sorted((k for k in OPEN if group(k.split('#')[0]) == g), key=lambda k: rank(k.split('#')[0])):
-            a, b = before[k]['resolution'], byk[k]['resolution']
-            st = a if a == b else f'{a} → {b}'
-            defs = ' '.join(dict.fromkeys(link(short(m)) for m in byk[k]['maps'] if m['rel'] == 'defines')) or 'none'
-            says = names[k]['covers'] if k in names else byk[k].get('reason') or 'All names of the heading are settled.'
-            if k in names and b != 'resolved':
-                says = says.rstrip('.') + '. Open: ' + byk[k]['reason']
-            led.append(f"| {k} | {cell(byk[k]['spelling'])} | {st} | {way[k]} | {defs} | {cell(pack(says))} |")
-        led.append('')
+        led += [f'### {g}'] + lines(sorted((k for k in OPEN if group(k.split('#')[0]) == g), key=lambda k: rank(k.split('#')[0])))
+    if more:
+        led += [
+            '### Names that were settled before',
+            '',
+            'R09 had counted these names as resolved. Their entries changed when the [reviews were read side by side](r-09b.md#reviews-side-by-side).',
+        ] + lines(more)
     new = sorted((n for F in FS.values() for n in F.get('new', [])), key=lambda n: (rank(n['row']), n['id']))
     led += [
         '## Proposed links',
@@ -219,11 +233,11 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         '| Way | Names | Meaning |',
         '|---|---|---|',
     ]
-    c = collections.Counter(way.values())
+    c = collections.Counter(way[k] for k in OPEN)
     out += [f'| {w} | {c[w]} | {t} |' for w, t in WAYS if c[w]]
     still = [
         k
-        for k in sorted(OPEN, key=lambda k: rank(k.split('#')[0]))
+        for k in sorted([*OPEN, *more], key=lambda k: rank(k.split('#')[0]))
         if way[k] not in ('later', 'parts') and byk[k]['resolution'] != 'resolved'
     ]
     out += ['', '## Names that stay open', '']
@@ -234,7 +248,7 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
     else:
         out.append('None of the names read so far.')
     if late:
-        out += beside_section(late, byk, before, cell, pack)
+        out += beside_section(late, byk, cell, pack)
     out += ['', '## New reviews', '', '| Review | Model | Row | Why the name needs it |', '|---|---|---|---|'] + [
         f"| {url(n['id'], newids)} | {cell(n['model'])} | {n['row']} | {cell(pack(n['why']))} |" for n in new
     ]
@@ -321,7 +335,7 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
     others(G, read, wait, n_after, len(new), len(edits), len(compared))
 
 
-def beside_section(late, byk, before, cell, pack):
+def beside_section(late, byk, cell, pack):
     """How related reviews were read next to each other, and what came out of it."""
     v = collections.Counter(t.split(':')[0] for F in late.values() for l in F.get('pairs', {}).values() for t in l.values())
     edits = [e for F in late.values() for e in F['edits']]
@@ -341,16 +355,19 @@ def beside_section(late, byk, before, cell, pack):
         '',
         f'{number(len(edits), "change", "changes")} came out of it, {number(kinds["link"], "of them only adds or corrects a link", "of them only add or correct a link")}. They have pages of their own in the [list of corrections](#corrections).',
     ]
-    moved = [
-        (k, x)
-        for F in late.values()
-        for x in F['names']
-        for k in [x['key']]
-        if before[k]['resolution'] != byk[k]['resolution'] or x.get('was')
-    ]
+    first, last = {}, {}
+    for x in (x for F in late.values() for x in F['names']):
+        first.setdefault(x['key'], x['was'])
+        last[x['key']] = x
+    moved = [k for k in sorted(last, key=lambda k: (rank(k.split('#')[0]), k)) if first[k] != byk[k]['resolution']]
+    if last:
+        out += [
+            '',
+            f'{number(len(last), "name", "names")} got new links or a new reason, and {number(len(moved), "of them has", "of them have") if moved else "none of them has"} another status now.',
+        ]
     if moved:
-        out += ['', '| Component | Name | Status now | Why it changed |', '|---|---|---|---|']
-        out += [f"| {k} | {cell(byk[k]['spelling'])} | {byk[k]['resolution']} | {cell(pack(x['why']))} |" for k, x in moved]
+        out += ['', '| Component | Name | Status | Why it changed |', '|---|---|---|---|']
+        out += [f"| {k} | {cell(byk[k]['spelling'])} | {first[k]} → {byk[k]['resolution']} | {cell(pack(last[k]['why']))} |" for k in moved]
     return out
 
 

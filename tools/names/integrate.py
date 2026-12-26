@@ -131,15 +131,32 @@ KEYS = 'The first MSC2020 code is primary. G examines test objects, T tensor rec
 HOME = {k: p for k, (p, _) in SEC.items()}  # the page of every review, new ones included
 
 
-def follow(FS, e):
-    """The packet prints the words that now stand in a review. So an earlier entry gets the words of a later change."""
+QUEUE = 'page:review/REVIEW_QUEUE'
+
+
+def follow(FS, e, t):
+    """The packet prints the words that now stand on a page. So an earlier entry gets the words of a later change e.
+    t is the page before that change. If the two share only a part of their words, the earlier entry prints both."""
+    sheet = lambda at: at[5:] if at.startswith('page:') else HOME[at]
+
+    def place(at, words):  # where the words of an entry stand on the page, if they stand there once
+        s = t if at.startswith('page:') else section(t, at)
+        return t.index(s) + s.index(words) if words.strip() and s.count(words) == 1 else None
+
+    a = place(e['at'], e['old'])
+    z = a + len(e['old'])
     for F in FS.values():
         for x in F['edits']:
             if x is e:
                 return
+            if sheet(x['at']) != sheet(e['at']) or x['at'] != e['at'] and 'page:' not in x['at'][:5] + e['at'][:5]:
+                continue
             f = 'range' if 'range' in x else 'new'
-            if x['at'] == e['at'] and e['old'] in x[f]:
+            b = place(x['at'], x[f])
+            if b is None:
                 x[f] = x[f].replace(e['old'], e['new'])
+            elif b < z and a < b + len(x[f]):
+                x[f] = t[min(a, b) : a] + e['new'] + t[z : max(z, b + len(x[f]))]
 
 
 def pages(FS):
@@ -147,10 +164,13 @@ def pages(FS):
     for b, F in FS.items():
         for e in F['edits']:
             at = e['at']
+            if at == QUEUE:
+                continue  # queue() writes that page first
             if at.startswith('page:'):
                 p = f'docs/{at[5:]}.md'
+                t = get(p)
                 swap(p, e['old'], e['new'])
-                follow(FS, e)
+                follow(FS, e, t)
                 continue
             p = f'docs/{HOME[at]}.md'
             t = get(p)
@@ -161,7 +181,7 @@ def pages(FS):
             else:
                 assert s.count(e['old']) == 1, (b, at, s.count(e['old']), e['old'][:100])
                 n = s.replace(e['old'], e['new'])
-                follow(FS, e)
+                follow(FS, e, t)
             put(p, t.replace(s, n))
         for p, x in F.get('newPages', {}).items():
             f = f'docs/{p}.md'
@@ -327,6 +347,8 @@ def crosswalk(FS, newids):
     for b, F in FS.items():
         for x in F['names']:
             c = byk[x['key']]
+            if b[0] == 'S':
+                x['was'] = c['resolution']
             for m in c['maps']:  # early entries write a review as "docs/X.md · AC04"
                 g = re.fullmatch(r'docs/(\w+)\.md · ([A-Z]+\d\d)', m['to'])
                 if g and g[2] in SEC and SEC[g[2]][0] == g[1]:
@@ -746,6 +768,11 @@ def queue(FS, byk, rows):
     t = t.replace(said, now if n2 else '')
     if not n1:
         t = re.sub(r'(?s)(## 1\. Conventions\n\n)\|.*?\n\n', r'\g<1>Nothing is left to decide here.\n\n', t, count=1)
+    for e in [e for F in FS.values() for e in F['edits'] if e['at'] == QUEUE]:
+        if t.count(e['old']) == 1:
+            t = t.replace(e['old'], e['new'])
+        else:
+            trouble.append(f'the queue holds these words {t.count(e["old"])} times, change them by hand: “{e["old"][:120]}”')
     put(f, t)
     return done
 
@@ -798,10 +825,10 @@ if __name__ == '__main__':
     )
     home = ledgers(FS, byk, rows, newids)
     requote(FS)
-    stale(FS)
     names, bare = spelled(FS, byk, newids)
     gone, left = open_points(FS)
     done = queue(FS, byk, rows)
+    stale(FS)
     count = tests(FS)
     packet9b.build(globals(), FS, byk, before, rows, newids, gone, left, done, count)
     for path, text in FILES.items():

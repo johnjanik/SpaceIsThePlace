@@ -423,8 +423,8 @@
     "PR18",
     "PR19"
    ],
-   "old": "(CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17.",
-   "new": "(CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR19.",
+   "old": "[PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17.",
+   "new": "[PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR19.",
    "why": "The sentence says where the substitutes for points in noncommutative geometry stand. PR18 and PR19 treat the same name, and PR19 compares the substitutes in a table, so the range of the pointer was too short.",
    "witness": "The last column of the table in PR19 has the title In place of points. It lists pure states, irreducible representations, projections and normal states, states with the distance of D, and perfect modules. PR18 defines the strong Morita equivalence of its second reading.",
    "source": "comparison of the texts"

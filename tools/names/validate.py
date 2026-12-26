@@ -489,6 +489,21 @@ def both(d, x):
         for i, a in enumerate(d.get('asks', []))
         if asks.get(i, {}).get('verdict') != 'reject'
     ] + x.get('addedAsks', [])
+    said = {y['key']: y for y in x.get('questions', [])}
+    m['questions'] = {
+        q: {**v, **{f: said[q][f] for f in ('state', 'how') if q in said and said[q].get(f)}}
+        for q, v in d.get('questions', {}).items()
+        if said.get(q, {}).get('verdict') != 'reject'
+    }
+    said = {y['index']: y for y in x.get('oldAsks', [])}
+    m['oldAsks'] = [
+        {**a, **({'new': said[i]['new']} if 'new' in said.get(i, {}) else {})}
+        for i, a in enumerate(d.get('oldAsks', []))
+        if said.get(i, {}).get('verdict') != 'reject'
+    ]
+    again = {e: 'conflict' + v[6:] for e, v in x.get('reread', {}).items() if v.startswith('missed')} | x.get('pairs', {})
+    again = {frozenset(e.split()): v for e, v in again.items()}
+    m['pairs'] = {a: {b: again.get(frozenset((a, b)), v) for b, v in l.items()} for a, l in m.get('pairs', {}).items()}
     return m
 
 

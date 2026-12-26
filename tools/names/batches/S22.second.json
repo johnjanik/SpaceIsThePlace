@@ -1,0 +1,110 @@
+{
+ "batch": "S22",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Read K04, K05 and K20 in full. K04 defines a point as a map from the terminal object and sends the other uses to K13 and PR01 to PR19. K05 defines graphs with loops and parallel edges and names quivers and the graphs of Serre. K20 defines dcpos and gives seven usages of the word domain with their conditions. So the old sentence is out of date, and each part of the new one holds."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "Next to [B01](DIMENSIONS.md) for Lie groups, the table of D05 takes discrete groups, its Range line every topological group, and D10 small categories and monoids.",
+   "fix": {
+    "with": [
+     "D05",
+     "D10",
+     "CL06",
+     "W01"
+    ],
+    "witness": "ℝ with the discrete topology belongs to the table of D05 and is no Lie group in the sense of W01, which asks for a countable basis. So D05 specializes B01 only for countable groups. D05, Range line: BU(1) is a K(ℤ,2). D10: B of the monoid {1,e} with e²=e is contractible.",
+    "source": "docs/OBJECTS_03_CLASSIFIERS.md, D05 and D10, docs/OBJECTS_11_GROUPS.md, W01, docs/DIMENSIONS.md, B01"
+   },
+   "why": "B01 takes BG for a Lie group, and W01 asks a Lie group to have a countable basis. The table of D05 takes every discrete group, and an uncountable one is no Lie group in this sense, so its BG is no special case of B01. The rest of the new sentence holds: the Range line of D05 takes every topological group as CL06 does, and D10 treats small categories with monoids as the case of one object."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The row Q01-012 has L22, MD13, MD19, MD20, CL12, CL18, CL19 and LC10. CL12 defines the Betti, CL18 the de Rham and CL19 the étale version. The Classification row of L22 gives the flat Betti case by representations of π₁(B), and its Evidence line says that these data do not address the étale comparison."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "V04 to V07 read in full. The Range line of V04 takes schemes over any field, that of V05 functions with nilpotents such as C∞(ℝ²)/(y²), that of V06 quotients M/Γ by discrete groups that act properly by isometries, and V07 defines metric cones and spaces with conical points. The neighboring sentence on V02 stays true, since neither its table nor its Range line admits strata of codimension one."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The introduction of OBJECTS_10_SURFACES says the same: the tables of Y03 and Y23 to Y28 take smooth connected projective surfaces over ℂ, and Y29 an integral separated scheme of finite type and dimension two over any field."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "OBJECTS_03_STABLE": "agree: D07, D08 and D09 read. The title names them, and D08 asks for connective spectra and the coherent operations, as the reading path from D07 to D08 says.",
+  "OBJECTS_14_LOG": "agree: DG04, DG05, DG08, DG14 and DG16 read. The chart 1 ↦ (1,1) of DG14, the map (a,b) ↦ a+b of DG07 and the phases (u,v) ↦ uv of DG16 fit together as the O14 paragraph says.",
+  "OBJECTS_08_POISSON": "agree: N17 to N22 read. {f,g}=π(df,dg) and X_f=−π♯df stand in N17 and N18, and {1,z}=1 of N19 and the form pr₁*ω−pr₂*ω of N20 fit them.",
+  "OBJECTS_13_CURVES": "agree: Z12, Z17, Z18 and Z20 keep E=ℚ_p and the field F of the introduction. Z12 names LC05 for every p-adic field, Z20 names LC02 for other groups and tests.",
+  "OBJECTS_11_GROUPS": "agree: W01, W18, W02 and W13 read. The dimensions 14, 52, 78, 133, 248 and 1, 8, 9, 10, 21 computed again from rank and roots, and they agree with H01 and H03.",
+  "OBJECTS_08_HOLONOMY": "agree: N13 to N16 and N27 read. The orbit in the Check of N27 has dimension 64−21=43, and the derivative 3 exp(3f) df∧φ in N16 is right. H02 and H04 ask for the same parallel forms.",
+  "OBJECTS_11_ROOTS": "agree: the seven sections read. The O11 paragraph describes W19 and W21 as they stand. The volume 1/24=2/48 and the vertex stabilizers in the Check of W19 fit the order 48 of the Weyl group.",
+  "OBJECTS_07_CONFORMAL": "agree: J03 to J05 read. The formula in the Check of J05 gives Dg=−2θ⊗g, and θ becomes θ−df for exp(2f)g. The O07 sentence on J05 is true for the table only, see added 1.",
+  "OBJECTS_05_HOMOGENEOUS": "agree: the frame X, Y, Z is left-invariant for the product, [X,Y]=Z, and s=z−xy/2 gives the product in the Range line of G19. SX31 uses the same form dz−x dy.",
+  "OBJECTS_10_SCHEMES": "agree: Y09, Y10, Y18 to Y20, Y22 and Y31 give Krull or relative dimensions, and the real dimension 2n in Y20 is named as such.",
+  "OBJECTS_07_AFFINE": "agree: J01, J02 and J12 to J14 read. The O07 sentence on J01 and J12 names only their real tables, see added 0. GL(4,ℍ)/ℝˣ in J12 and the number 1344=8·168 in J01 computed again.",
+  "OBJECTS_06_INFORMATION": "agree: I07 to I10, I13 and I16 read. I10 works one use of its name and defines three others, as the O06 paragraph says.",
+  "OBJECTS_02_LOCALES": "agree: P21 and P22 with P01 and P08. Opens give a frame, a locale map is the reversed inverse image, and the points give the sobrification, as the reading path of the O02 paragraph says.",
+  "OBJECTS_05_TENSORS": "agree: G12 has one negative direction and −dt² in its Check, as J08, PH06, SX70 and the introduction of SUPPLEMENTAL_09_GRAVITY have. FL07 names two time and four space directions.",
+  "OBJECTS_07_BOUNDARIES": "agree: J07 stands on Q04-008 and J08 with FL12 and PH33 on Q08-033. PH33 calls the duality a conjecture, as the O07 paragraph says.",
+  "OBJECTS_07_CONVEX": "agree: J09 to J11, J15 and J16 read. The perimeter is the integral of the widths, J11 names the factor π between its measure on lines and that of J15, and both sides of the mixing axiom of J16 give stx+t(1−s)y+(1−t)z.",
+  "OBJECTS_08_HERMITIAN": "agree: ω(X,Y)=g(JX,Y) stands in N07, in N28 and in the introduction of CLASSIFIERS_02_COMPATIBILITY. N08 asks for integrable J and closed ω, N10 for a parallel triple, N13 for a parallel span.",
+  "OBJECTS_08_INTEGRABILITY": "agree: N01, N02, N04, N05 and N26 read. The bracket ∂/∂z₂ in N01 and dω=exp(x) dx∧dz∧dt in N04 computed again. They show the two failures that the reading path tests.",
+  "OBJECTS_08_GENERALIZED": "agree: from the operation of N23 the graph of B is involutive exactly if dB=−H, and the shift by B replaces H by H−dB. N18 and N24 use the same signs.",
+  "OBJECTS_09_STRATA": "agree: V01 to V03 and V07 read. The cone on three points satisfies V01 and V03 and is excluded in V02 by codimension one. The suspension of T² has local homology ℤ² at its two vertices.",
+  "OBJECTS_10_VARIETIES": "agree: Y01, Y21 and Y02 take integral schemes as the introduction says, and V04 keeps the word variety for them and names the reducible case.",
+  "OBJECTS_10_INCIDENCE": "agree: the indices (2,4) of Y17 give dimension 1+2=3 in Gr(2,4), the divisor of its Check. Dimensions are Krull as the introduction says.",
+  "OBJECTS_10_SURFACES": "agree: the introduction fits the tables and the Range lines of Y03 and Y23 to Y28 and the definition in Y29. The paragraph of the matrix is settled by edit 4.",
+  "OBJECTS_11_BUILDINGS": "agree: W07, W14 and W20 read. The building of PGLₙ has the split rank n−1 as dimension. A search over the pages finds the word facet only in W20.",
+  "OBJECTS_13_AFFINOIDS": "agree: the tables of Z14, Z03, Z04 and Z05 take strict algebras over a nontrivially valued K, and the Range lines and Z21 name their wider base. The spectral radius 6 and the valuations (1,0) and (0,1) in the Checks computed again.",
+  "OBJECTS_13_DESCENT": "agree: Z07 to Z10 work on Perf, and Z08 brings in spaces over ℚ_p by their tilt. Z19 takes test spaces over an algebraic closure of 𝔽_p and says so.",
+  "OBJECTS_13_PERIODS": "agree: Z11, Z16, Z22 and Z23 read. For Hodge numbers 1,1,1,1 the parts 2, 1, 1 give dimension 4=(10−2)/2, and the action z^(p−q) of the unit circle in Z22 is the inverse of the one in AC07, as Z22 says.",
+  "OBJECTS_14_ABSOLUTE": "agree: DG09 and DG11 take monoids with zero, DG10 additive relations and DG17 rings with lifts of Frobenius. DG19 has six readings as the O14 paragraph says, and DG17 leaves the self-product open.",
+  "OBJECTS_14_CONES": "agree: the tables of DG06, DG07 and DG15 take a sharp fine saturated monoid written additively, and the Range lines of DG06 and DG07 name the wider case.",
+  "OBJECTS_14_TROPICAL": "agree: DG01, DG12 and DG18 use min-plus with −log of the absolute value, and DG13 translates by negation to the ℤ_max of U07. The balancing of the 21 cones in DG18 computed again.",
+  "OBJECTS_15_ALGEBRAIC": "agree: the tables of the six reviews keep the fppf convention of the introduction, which ST05 and ST21 name. The Range line of ST21 takes the fpqc topology, names it and says when fppf covers give the same torsors.",
+  "OBJECTS_15_GERBES": "agree: the tables of ST13 and ST14 take an abelian sheaf, their Range lines crossed modules and nonabelian bands, and ST26 defines connections, as the introduction and the O15 paragraph say.",
+  "OBJECTS_15_GROUPOIDS": "agree: arrows of ST03 run from x to gx as in S02 and R02. ST04 takes right principal bundles with f(pg)=g⁻¹f(p), which fits the left action of ST03.",
+  "OBJECTS_15_ORBIFOLDS": "agree: ST08 and ST19 take complex algebraic stacks and ST09 to ST12 smooth quotient stacks. In ST24 and ST25 the numbers −1/42, 1/30, −7/3 and the determinants 1 and 31 computed again."
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "O07-001 separates real affine and projective model spaces.",
+   "new": "On O07-001 the tables of J01 and J12 take real affine and projective spaces, and their Range lines every field or skew field.",
+   "kind": "wording",
+   "with": [
+    "J01",
+    "J12",
+    "J14"
+   ],
+   "why": "The sentence describes the state before the Range lines of J01 and J12. The first reader noted it and left it. The paragraphs on O03, O05, O08, O09 and O11 name the table and the Range line apart, so this one does the same.",
+   "witness": "J12, Range line: ℍP³=ℙ(ℍ⁴) with the group GL(4,ℍ)/ℝˣ. J01, Range line: the eight points of 𝔽₂³ with 1344 affine maps among 40320 permutations.",
+   "source": "docs/OBJECTS_07_AFFINE.md, J01 and J12"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "J05 uses the conformal connection convention for Weyl structures.",
+   "new": "The table of J05 uses the conformal connection convention for Weyl structures, and its Range line adds the wider use of Čap and Slovák.",
+   "kind": "wording",
+   "with": [
+    "J05",
+    "J03"
+   ],
+   "why": "The sentence gives the scope of the table as the scope of the review. The Range line of J05 also defines Weyl structures for Cartan geometries of parabolic type. The first reader noted this and left it.",
+   "witness": "For a projective structure with n ≥ 2 the wider definition gives the connections in its class, and no conformal class is present.",
+   "source": "docs/OBJECTS_07_CONFORMAL.md, J05"
+  }
+ ],
+ "disputes": []
+}

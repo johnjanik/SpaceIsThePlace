@@ -1,0 +1,92 @@
+{
+ "batch": "S23",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The Classification row of MD07 defines stable curves as proper connected nodal curves with marked points and finitely many automorphisms, and MD08 and MD09 say that the same objects over any scheme form the stacks over ℤ. So the three records leave the smooth curves over ℂ of the old sentence. MD12 keeps one fixed smooth curve over ℂ and sends other bases to LC09. A family of genus one that is an algebraic space still has smooth proper curves as fibers, so it needs no further word."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Recomputed for g = 2 and n = 1. The Picard scheme has dimension g = 2 (MD04), H⁰(C,K) has dimension g = 2 (MD06), and the derived stack has virtual dimension (2g−2)n² = 2 (MD19). The other numbers of the paragraph are 2g = 4 and 2g−1 = 3, so dimension two stands there exactly three times."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "DY10, DY11 and DY12 (a) take the compact-open topology for every space, and DY12 passes to compactly generated spaces only where the exponential law fails. The two conventions differ: for the line with the cocountable topology all compact sets are finite and all paths constant, so C([0,1],X) with the compact-open topology is X and not discrete, while the compactly generated topology on X is discrete. DY18 uses only the circle as source, and the Banach, Hilbert and Fréchet manifolds of DY25 are convenient manifolds, so the second half of the sentence holds too."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "OBJECTS_20_FACTORS": "agree: the introduction has the standard lines only, and the matrix sentences on OS12, on the path from OS15 to OS16 and on OS22 and OS24 fit these reviews",
+  "OBJECTS_17_SYSTEMS": "agree: MD05, MD13 and MD18 use C with g ≥ 2, Γ and GLₙ, and the Range lines of MD13, MD19 and MD20 name their own space, group and coefficients, as \"unless specified\" allows. The numbers 4, 3 and 2 of the matrix paragraph recomputed for g = 2 and n = 1",
+  "OBJECTS_22_SHTUKAS": "agree: MA06 and MA13 have rank one in equal characteristic, MA17 is the local target in mixed characteristic, MA07 a proposal, MA18 the axioms of one source, and the row O22-007 links the last three",
+  "OBJECTS_19_QUANTUM": "agree: values of q outside of (0,1) stand only in the Range lines of NQ14, NQ15 and NQ20 and in the algebraic uses of NQ20 and NQ27. No review of the page takes a maximal tensor product. The rows Q04-004 and Q04-005 have NQ15 as the introduction says",
+  "OBJECTS_16_SPECTRAL": "agree: DC03 and DC04 use connective E∞-rings. The table of DC04 takes Deligne–Mumford stacks and its Range line smooth atlases, as the matrix says",
+  "OBJECTS_22_MOTIVES": "agree: the variance of MA01, MA02, MA03, MA11, MA12, MA26, MA27 and MA28 is as the introduction says. The dual of ℚ ⊕ ℚ(1)[2] is ℚ ⊕ ℚ(−1)[−2], which fits the comparison of h(ℙ¹) with M(ℙ¹). MA12 and MA27 name geometric Frobenius where they use it",
+  "OBJECTS_22_GAUSSIAN": "missed: added 0",
+  "OBJECTS_21_MANIFOLDS": "agree: DY07, DY08, DY09 and DY17 name model space and calculus, and the row Q04-022 links them and no Hilbert scheme",
+  "OBJECTS_16_CONDENSED": "agree: DC07 has the three size bounds, DC15 asks for metrizable sets under the light bound, DC10 takes the light one, and T35 has the same finite jointly surjective covers",
+  "OBJECTS_20_SPECTRAL": "agree: the infimum of positive s is the definition of ZD09. It gives 1 for OS05 and OS06, 0 for the finite triple of OS21 and dim M for OS07, and NQ07 is localized as in ZD09",
+  "OBJECTS_19_CATEGORIES": "agree: the introduction has the standard lines only, and the matrix sentences on NQ17, NQ18, NQ31 and NQ32 and the row Q04-008 fit their Dimension rows",
+  "OBJECTS_16_DERIVED": "agree: DC01 and DC02 work over any ring k, DC05 and DC16 name characteristic zero, and gl_n[1] stands in degree −1 in the Checks of DC02 and DC05, as the introduction says. The virtual dimensions −1, −n² and 0 of the Checks recomputed",
+  "OBJECTS_16_ANALYTIC": "agree: DC10 and DC20 take the light bound, DC12 and DC17 the sites that the introduction names, and the matrix paragraph says the same",
+  "OBJECTS_16_OPERATIONS": "agree: the directions of f_! and f^! are the same in DC11, DC13, DC14, DC18, DC19 and DC21, and in DC17 and MA05",
+  "OBJECTS_17_CURVES": "agree: with edit 0 the introduction covers MD07, MD08, MD09 and MD12",
+  "OBJECTS_17_FUNCTORS": "agree: the introduction gives the base for the tables and names the Range lines and MD23 for other bases",
+  "OBJECTS_17_GAUGE": "agree: the introduction gives the case that the tables take. The Range lines of MD06 and MD21 end with the same case, GLₙ on C with varying determinant and SU(2) on the round four-sphere, and send to MD25 and MD24 for the general definitions, as the last sentence of the introduction does. The rule on Range lines in ONTOLOGY covers the closed four-manifolds and SU(3) that MD21 mentions there",
+  "OBJECTS_17_POLARIZED": "agree: polarizations are classes in MD10 and MD16, and real dimension eight belongs to the fibers of MD16 and MD17 and to the classifier of MD11, as in the matrix",
+  "OBJECTS_18_HECKE": "agree: AM09, AM10 and AM15 translate their steps into the type convention of AM08, with (0,…,0,−1) for the upward step and type 1 for the lattice zM, and AM13 and AM14 give no type",
+  "OBJECTS_18_LOCAL": "agree: AM12 with h−1 parameters is the case d = 1 of the formal dimension d(h−d) of AM07",
+  "OBJECTS_18_MODULAR": "agree: AM02 and AM03 have cyclic subgroups over ℚ, AM18 all levels with cusps and integral models, as the matrix says",
+  "OBJECTS_18_SHIMURA": "agree: AM04, AM05, AM06 and AM19 name their level, base and polarization, and the matrix sentence on AM19 fits",
+  "OBJECTS_18_SHTUKAS": "agree: AM10 and MA06 have the Frobenius pullback as the last bundle, AM15 and MA13 use σ*M → M, and each says so",
+  "OBJECTS_19_DEFORMATIONS": "agree: the abscissa of convergence and the infimum of ZD09 agree for a compact resolvent on an infinite-dimensional space, and NQ07 and NQ10 localize",
+  "OBJECTS_19_DYNAMICS": "agree: NQ12 classifies tilings up to translation and NQ33 up to isometry, and both say so. NQ30 and NQ34 fit the matrix paragraph",
+  "OBJECTS_20_ALGEBRAS": "agree: OS17 changes the Hilbert dimension with the state, as the matrix says",
+  "OBJECTS_20_ARITHMETIC": "agree: OS11, OS19 and OS20 answer the three questions of the introduction. The value φ(μₙμₙ*) = n^(−β) and the sign of the KMS condition recomputed",
+  "OBJECTS_20_COHOMOLOGY": "agree: OS10, OS18 and OS23 name their complexes. The operators S and b and HC² over 𝔽₂ in OS23 recomputed",
+  "OBJECTS_21_FLOWS": "agree: DY01, DY03 and DY16 fit the matrix paragraph, and DY16 and MA24 glue in the same direction",
+  "OBJECTS_21_LIMITS": "agree: DY13 matches the bases of DY19 with powers of z, and sending W to its vectors with finite H₊-part keeps kernel and cokernel of the projection to H₊, so the index of DY19 is that of DY13",
+  "OBJECTS_21_MAPPINGS": "agree: with edit 2 the introduction has the topology that DY10, DY11 and DY12 use",
+  "OBJECTS_21_SYSTEMS": "agree: the examples of DY04, DY23 and DY24 recomputed, and the matrix sentences on them fit",
+  "OBJECTS_22_ABSOLUTE": "agree: MA10 and MA25 list what is missing, and the table of MA24 with χ(3) = −i recomputed",
+  "OBJECTS_22_SITES": "agree: MA08, MA09, MA14, MA15 and MA16 keep quotient set, groupoid and topos apart, and the quotient by the maximal compact subgroup is the Riemann sector of CLASSIFIERS_10_SCALING",
+  "COVERAGE_MATRIX": "missed: added 1. The paragraphs on O16 to O22 agree with the present reviews after edit 1, and the numbers 798, 1957, 590, 846, 2039 and 591 of the paragraph on codes recounted"
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "page:OBJECTS_22_GAUSSIAN",
+   "old": "Both are distinct from minimum tensor decomposition length.",
+   "new": "No record here uses the length of a shortest decomposition of a tensor into pure tensors. For a tensor with two factors this length is the rank of its matrix, and for more factors it is a separate notion.",
+   "kind": "false",
+   "with": [
+    "MA19",
+    "MA20",
+    "MA21",
+    "MA22"
+   ],
+   "why": "The sentence says that the rank of a matrix differs from the least number of pure tensors with the given sum. For tensors with two factors the two numbers are equal. The row X10-033 speaks of normalized tensor rank and links two records of this page, so the word matters here.",
+   "witness": "A sum of r pure tensors v⊗w has a matrix of rank at most r, and a matrix of rank r is a sum of r matrices of rank one. For e₁⊗e₁+e₂⊗e₂ both numbers are 2. With three factors the tensor e₁⊗e₁⊗e₂+e₁⊗e₂⊗e₁+e₂⊗e₁⊗e₁ needs three pure tensors: its slices in the last factor span the matrices s(E₁₂+E₂₁)+tE₁₁ of determinant −s², so this plane has one line of matrices of rank one, and with two pure tensors it would have two. Each of the three matrices that one gets by grouping two factors has rank 2.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "MA19 to MA23 treat finite numerical parts of the arithmetic Gaussian framework",
+   "new": "MA19 to MA23 treat partial numerical constructions of the arithmetic Gaussian framework",
+   "kind": "false",
+   "with": [
+    "MA19",
+    "MA20",
+    "MA21"
+   ],
+   "why": "MA19 takes a limit over all tensor powers, the Range line of MA20 allows every index set, and MA21 is a metric ultraproduct. The introduction of OBJECTS_22_GAUSSIAN calls the five records partial numerical constructions.",
+   "witness": "Take D of dimension two. In the ultraproduct of MA21 the subspaces of dimension floor(2ⁿ/√2) in the tensor powers of D give an element of rank 1/√2. No finite stage has such an element, because the normalized ranks k/2ⁿ are rational.",
+   "source": "derivation"
+  }
+ ],
+ "disputes": []
+}

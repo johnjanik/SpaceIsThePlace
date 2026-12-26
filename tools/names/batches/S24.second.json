@@ -1,0 +1,104 @@
+{
+ "batch": "S24",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The heading of ST20 names T43 since R09b (r-09b-o13-o15.md) and the Range line of T43 has a model over a field k: R(A)=A, D(A) the a with a²=0, and by Yoneda the maps D → R are the a+bε of k[ε]. The old sentence describes R02 and reads in the present tense as if nothing had been added."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "A script count of the rows of the example tables gives 3+7+7+6+8+12+4+6+6+5+3+4+2+2+2+2+2+1+4+1+4+6 = 97 for FL01–FL22 and 7 for CL24. The entry of FL20 is the one that asks a question."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "SC07 and SC10 have eigenvalues of Hecke operators and characters of the Hecke algebra H(G,K). Hecke characters are defined in SC15 as the continuous characters of C_F, and the same paragraph uses the word in that sense for SC15."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The Range lines of CL12, CL13, CL18, CL19 and CL22 use other spaces, bases and groups than the curve of the introduction, and the tables below them return to it."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "* **Range** is a line above some of the tables. It gives the general definition and says which case the table takes or in which generality the table holds. What the introduction of a page fixes, such as a base, a space or a group, applies except where a Range line, a row or a paragraph names its own.\n* **Structure** fixes the variant, base and relevant maps.",
+   "fix": {
+    "witness": "A script over all pages finds 283 Range lines, and every one speaks of its table or of a row. Most name the case that the table takes. About thirty say that all or some rows hold in the wider generality, for example those of CL05, CL06, ZD12, J01, W04, Y03 and MA04. The introduction of OBJECTS_10_SURFACES fixes the base ℂ, and the Range line of Y03 says that the table holds over every field. The introduction of OBJECTS_22_MOTIVES fixes ℚ, and the Range line of MA04 says that the table holds over every S with one exception. Other Range lines use what the introduction fixes, as those of Y24, Y25 and Y28 use K, q and κ."
+   },
+   "why": "The rule that the introduction holds for the tables unless a row names its own is broken by Y03 and MA04, where the Range line widens the table and no row does. The half-sentence that a Range line has its own base and hypotheses is broken by Range lines that use the notation of the page, such as those of Y24, Y25 and Y28. The amended text lets a Range line, a row or a paragraph name its own data, which fits all 283 lines."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "SC15 uses ‖·‖ from the Dimension row on without a definition. With the normalized norm, abs(z)² at complex places, the local components abs(x)^(iλ) and abs(z)^(2iλ) of the row are those of ‖·‖^(iλ), and for F = ℚ it is the function a(g) of the introduction."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "CLASSIFIERS_03_MODULI": "agree: ZD03, ZD07, ZD08, ZD17, ZD20, ZD21, ZD25, ZD26 read with MD12 and ST22, virtual dimensions recomputed (−dim G for BG, d−r, 2 and −1 for stable maps, n²(g−1) for bundles)",
+  "CLASSIFIERS_11_COEFFICIENTS": "agree: AC05–AC09 read. The finite comparison is full exactly for p ≡ 3 mod 4, the orientation is that of AC04, the factors of AC07 come from the action of the Weil group, and the degree −log 2 of AC08 is that of U23",
+  "SUPPLEMENTAL_07_LATTICES": "agree: SX61 uses the definition of AC08, U23 and W07. The curves y²=x³−x and y²=x³+4x over 𝔽₃ have the groups (ℤ/2)² and ℤ/4",
+  "FAMILIES_16_30": "agree: each of T16–T30 has a Range line with the wider class and the model of its table, the Jacobi identity of T20 recomputed, the records H01–H04 exist",
+  "SUPPLEMENTAL_08_COMPLEX": "agree: SX30–SX36 read, the forms of SX31, the Chern classes of SX34, 28μ=−s of SX35 and the ranks of SX36 recomputed",
+  "CLASSIFIERS_07_GEOMETRIC": "agree: LI05–LI07 read, the discriminant of f_t in LI07 recomputed",
+  "SUPPLEMENTAL_02_GALOIS": "agree: SX60 has the same group and fiber functor as PH27, AC05 and Z22",
+  "CLASSIFIERS_01_MODULI": "agree: CL08–CL11, CL14, CL16, CL17 and CL23 read. The introduction exempts CL14, CL23 and the Range lines, MD07 and MD12 fit",
+  "CLASSIFIERS_06_SPECTRAL": "agree: LC13–LC17 read, the Selberg identity of LC17 has the area term of SC08, A/4π = 1/12",
+  "CLASSIFIERS_02_HOLONOMY": "agree: 14m²−m, 14m²−m−3, 35, 43 and the chains 10, 15, 21, 28 and 54, 49, 43, 36 recomputed, N13 has the convention for dimension four to which SG11 points",
+  "CLASSIFIERS_11_BASE": "agree: AC01–AC04 read, (L,u) and (0,p⁻¹u) give the same map and the scalars i and −i are right",
+  "CLASSIFIERS_02_COMPATIBILITY": "agree: ω(X,Y)=g(JX,Y) as in N07, the dimensions 2m², m(2m−1), 3m² and 3m²+1, N_J(e₁,e₃)=e₃ and the metric diag(1,1,a,a⁻¹) recomputed",
+  "CLASSIFIERS_01_COEFFICIENTS": "agree: CL12, CL13, CL18, CL19 and CL22 read with edit 3. Their tables take the curve of the introduction, the Range lines do not. The dimensions 2g and 2g−1 in rank one recomputed",
+  "CLASSIFIERS_01_SHTUKAS": "agree: CL15, CL20 and CL21 read. The arrow σ*L → L(x−y) of CL15 has order −1 at x and +1 at y, so CL20 takes y for the image zM",
+  "CLASSIFIERS_01_TOPOLOGY": "agree: CL01 to CL07 read. The introduction fixes a CW complex, the Range lines of CL05 and CL06 take every space, and the amended rule of edit 4 allows this",
+  "CLASSIFIERS_02_FRAMES": "agree: SG01, SG02, SG03 and SG12 read. p counts positive directions as in G11, G12 and T14, and n² minus the dimension of the stabilizer gives n(n+1)/2 for every signature",
+  "CLASSIFIERS_03_DEGREES": "agree: ZD06, ZD14, ZD18, ZD19, ZD23 and ZD27 read. The two shift conventions agree, and the row of the matrix on a cyclic group of order p fits ZD19",
+  "CLASSIFIERS_03_GROWTH": "agree: ZD09, ZD10, ZD12, ZD13 and ZD24 read. The Bernoulli law has information dimension 0 and Fisher rank 1 as the matrix says",
+  "CLASSIFIERS_03_RANKS": "agree: ZD11, ZD15 and ZD22 read. Each names its normalization, and the matrix has none of its own",
+  "CLASSIFIERS_03_SPACES": "agree: ZD01, ZD02, ZD04, ZD05 and ZD16 read. The numbers log 2/log 3 for the Cantor set and 1/2 for the box dimension of {0} ∪ {1/n} recomputed",
+  "CLASSIFIERS_04_EXCEPTIONAL": "agree: FL15, FL16, FL17 and FL19 read, ten entries counted, the dimensions and lattice numbers in FL16 and FL19 recomputed",
+  "CLASSIFIERS_04_GENERAL": "agree: FL20, FL21, FL22 and CL24 read with edit 1. The page has 11 entries in FL20 to FL22 and seven in CL24, the entry of FL20 is the one that asks a question, and 4g−3 in CL24 recomputed",
+  "CLASSIFIERS_04_LOW": "agree: FL01 to FL05 read, 31 entries counted",
+  "CLASSIFIERS_04_MIDDLE": "agree: FL06 to FL10 read, 33 entries counted. The constant 64π² of FL06, the number 101 of FL08 and the numbers 27 and 14 of FL09 recomputed. FL07 names two time and four space directions with its signature",
+  "CLASSIFIERS_04_PHYSICS": "agree: FL11 to FL14 and FL18 read, 12 entries counted, the dimensions in FL12 and FL14 recomputed",
+  "CLASSIFIERS_05_DESCENT": "agree: PR07 to PR11 read. The outputs that the introduction names are those of the tables",
+  "CLASSIFIERS_05_REPRESENTATIONS": "agree: PR12 to PR19 read with the Q05 paragraph of the matrix. State, representation with cyclic vector, representation and algebraic module are kept apart as it says, and PR19 has five readings",
+  "CLASSIFIERS_05_TESTS": "agree: PR01 to PR06 read. The two answers of the introduction are those of PR03 and PR04",
+  "CLASSIFIERS_06_ARITHMETIC": "agree: LC01 to LC05 read. Degree balance in LC01, the exponent n in LC02 and the passage from level 6 to level 3 in LC03 recomputed",
+  "CLASSIFIERS_06_GEOMETRY": "agree: LC06 to LC12 read. The type a of the lattice tᵃL₀ in LC06 and LC08 and the dimensions g, g−1 and 2g in LC09 to LC11 recomputed",
+  "CLASSIFIERS_06_REALIZATIONS": "agree: LC18 to LC22 read. The factor −2 and the value 1/6 of LC18 and the scalars of LC22 at 2, 3 and 5 recomputed",
+  "CLASSIFIERS_07_ARITHMETIC": "agree: LI01 to LI04 read. LI01 has arithmetic Frobenius, LI03 and LI04 geometric Frobenius, and each says so. a₅ = −2 from eight points and ΦNΦ⁻¹ = q⁻¹N recomputed",
+  "CLASSIFIERS_07_DUALITIES": "agree: LI08 to LI11 read. The eight theorem labels of the matrix are those of LI01 to LI08, and LI09 to LI11 carry Conjecture, Physical prediction and Proposal. The dual level −1/(rc) of LI09 recomputed",
+  "CLASSIFIERS_08_CLASSICAL": "agree: PH01 to PH09 and PH35 read. The signs of PH02, PH05 and PH07 recomputed, and the signature is that of SUPPLEMENTAL_09_GRAVITY",
+  "CLASSIFIERS_08_CORRESPONDENCES": "agree: PH30 to PH34 read. Each Scope line carries the label of its own comparison, and PH33 is the proposed dictionary of the matrix",
+  "CLASSIFIERS_08_DUALITIES": "agree: PH21 to PH29 read. PH22, PH23 and PH24 cite the senses (c) and (d) of SX41 as SX41 numbers them",
+  "CLASSIFIERS_08_GRAVITY": "agree: PH16 to PH20 and PH38 to PH40 read. The action of PH19 on simplices and the spectral action of PH39 recomputed. The Range lines that the matrix lists say what has no complete definition",
+  "CLASSIFIERS_08_QUANTUM": "agree: PH10 to PH15, PH36 and PH37 read. The subjects of PH35 to PH40 are the six that the matrix names",
+  "CLASSIFIERS_09_GRAVITY": "agree: FT08 to FT11 read. τ∘θₛ = e^(−s)τ and S′ = S + log c recomputed, and SX70, SX71 and SX72 stand behind the reviews to which the matrix assigns them",
+  "CLASSIFIERS_09_MODULAR": "agree: FT05 to FT07 read. The subtypes III₀, III₁⁄₄ and III₁⁄₂ follow from q^(−βn) with the constant degree n",
+  "CLASSIFIERS_09_SEMIFINITE": "agree: FT01 to FT04 read. The traces 2 and 2/3 in FT01 and the dimensions 1/4 and 1/2 in FT03 recomputed",
+  "CLASSIFIERS_10_AUTOMORPHIC": "agree: SC06 to SC11 read with edit 2. Both sides of the trace formula of SC08 were computed for h(r) = exp(−Tr²) with T = 0.06, 0.1 and 0.2 from the first fifteen eigenvalues of level one, and they agree to 10⁻⁹",
+  "CLASSIFIERS_10_GEOMETRIC": "agree: SC12, SC13 and SC14 read. The coefficient 5/4 and the exponents 1/2 ± i of SC13 recomputed",
+  "CLASSIFIERS_10_SCALING": "agree: SC01 to SC05 and SC15 read with edit 5. The explicit formula of SC15 was computed for a character of order four modulo 5, the even quadratic one modulo 5 and the one modulo 4 with a Gaussian h, and both sides agree to 10⁻¹⁷. For the trivial character it is SC05",
+  "CLASSIFIERS_11_DIFFERENTIAL": "agree: AC10, AC11 and AC12 read. The relation (t+1)² at 2 and its two solutions over 𝔽₂[ε]/(ε²) recomputed",
+  "SUPPLEMENTAL_01_DESCENT": "agree: SX40 read, with the definitions of the introduction",
+  "SUPPLEMENTAL_05_MEANINGS": "agree: SX41 has six readings and SX42 five, as the index of the matrix says. The examples of both were recomputed, among them ℤ/2[−1] in D(ℤ), the triangle over an interval and the identity on T × [0,1]",
+  "SUPPLEMENTAL_05_RELATIONS": "agree: SX01 to SX11, SX73 and SX74 read, thirteen reviews as the index of the matrix says. The number 128 of SX74 recomputed",
+  "SUPPLEMENTAL_06_AUTOMORPHIC": "agree: SX12, SX13 and SX14 read. The shift s+11/2 and 2073 = 3·691 recomputed",
+  "SUPPLEMENTAL_08_THREE": "agree: SX23 to SX26 read. The Ricci numbers −3, −6 and −5 in SX23, the linking numbers and the surgery table recomputed",
+  "SUPPLEMENTAL_08_TOPOLOGY": "agree: SX15 to SX19 read with CL01, CL03 and CL05",
+  "SUPPLEMENTAL_09_GRAVITY": "agree: SX70, SX71 and SX72 read. κ = ±1/ℓ, the time log 3 and the acceleration 4/3 of SX70, the sign of P in SX71 and the energy of Schwarzschild recomputed. They give the quadratic form or the group with its order (1,n)",
+  "SUPPLEMENTAL_10_CONJECTURES": "agree: SX20, SX21 and SX22 read. Each is an unverified target and names what is proved",
+  "SUPPLEMENTAL_10_SPECTRA": "agree: SX50, SX51 and SX52 read. exp(itA) as in SC01 and SC02. The count 29.00 at height 100 against 29 zeros and the number 57.5 in SX52 recomputed",
+  "FAMILIES_01_15": "agree: T01 to T15 read. Their introduction states the rule on Range lines for its own page, and the amended text of edit 4 agrees with it",
+  "FAMILIES_31_45": "agree: T31 to T45 read with edit 0. The Range line of T43 has the model that the matrix sentence names, and ST20 names T43 in its heading"
+ },
+ "added": [],
+ "disputes": [
+  "The row R02 in section 8 of REVIEW_QUEUE.md still answers None yet to the question which review is the first consumer of T43, although ST20 names T43 since R09b and the Range line of T43 has the model. The row stands in the dossier of S32, whose reader can answer it with ST20.",
+  "Lines 11, 75 and 81 of review/charts/r-02.md call T43 Proposed only for their own revision. This dated packet is not open to edits here, so the integrator decides whether it gets a note."
+ ]
+}

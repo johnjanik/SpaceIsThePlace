@@ -79,6 +79,16 @@ VERDICTS = [
     ('conflict', 'They disagreed. A change settles it, or a question asks.'),
     ('apart', 'They share a name or a word and make no statement in common.'),
 ]
+ACROSS = [  # the first word of a slice without pairs in consistency.json, and what its lines are
+    ('Names', 'the status of all {} names'),
+    ('Claims', 'the {} claims'),
+    ('Introductions,', 'the introductions of {} pages'),
+    ('Implications', '{} implications'),
+    ('Definitions,', '{} definitions, conventions, numbers, theorems and open statements'),
+    ('Charts', 'the charts C01 to C13 with their [comparison](r-09-charts.md) ({} lines)'),
+    ('Questions', 'the {} questions that wait for a person'),
+    ('Settled', '{} settled questions and texts to look up'),
+]
 
 
 def part(row):
@@ -341,13 +351,23 @@ def beside_section(late, byk, cell, pack):
     edits = [e for F in late.values() for e in F['edits']]
     kinds = collections.Counter('link' if e['kind'] == 'reference' else 'other' for e in edits)
     slices = sum(bool(F.get('pairs')) for F in late.values())
-    across = ' Then the definitions, conventions, numbers and open statements of all reviews were sorted by their subject and compared across the groups, and so were the statuses of similar names, the implications, the claims and the introductions of the pages.'
-    across = across if slices < len(late) else ''
+    plan = json.load(open(D / 'consistency.json', encoding='utf8'))
+    n = collections.Counter()
+    for s in (plan.get(b, {}) for b in late):
+        if s.get('items'):  # a slice without pairs
+            n[s['about'].split()[0]] += len(s['items'])
+    kind = [t.format(n[w]) for w, t in ACROSS if n[w]]
+    across = (
+        f" Then each kind of statement was sorted by its subject and compared across the groups: {', '.join(kind[:-1])} and {kind[-1]}."
+        if kind
+        else ''
+    )
+    again = collections.Counter(t.split(':')[0] for F in late.values() for t in F.get('reread', {}).values())
     out = [
         '',
         '## Reviews side by side',
         '',
-        f'After the names every review was read once more, this time next to the reviews of the same object. Two reviews form a pair if one links the other, if both define the same name, if one defines a name that the other illustrates or compares, or if they share rare words. {sum(v.values())} pairs were read in {slices} groups.{across} A second reader tried to refute each change.',
+        f'After the names every review was read once more, this time next to the reviews of the same object. Two reviews form a pair if one links the other, if both define the same name, if one defines a name that the other illustrates or compares, or if they share rare words. {sum(v.values())} pairs were read in {slices} groups.{across} A second reader tried to refute each change, compared {sum(again.values())} pairs{" or lines" if kind else ""} again, twelve of each group drawn by lot, and found {number(again["missed"], "contradiction", "contradictions")} that the first reader had not seen.',
         '',
         '| Verdict | Pairs | Meaning |',
         '|---|---|---|',

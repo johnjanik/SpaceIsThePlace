@@ -506,6 +506,7 @@ def both(d, x):
     again = {e: 'conflict' + v[6:] for e, v in x.get('reread', {}).items() if v.startswith('missed')} | x.get('pairs', {})
     again = {frozenset(e.split()): v for e, v in again.items()}
     m['pairs'] = {a: {b: again.get(frozenset((a, b)), v) for b, v in l.items()} for a, l in m.get('pairs', {}).items()}
+    m['reread'] = x.get('reread', {})
     return m
 
 

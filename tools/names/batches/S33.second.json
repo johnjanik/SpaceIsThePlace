@@ -1,0 +1,802 @@
+{
+ "batch": "S33",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The Comparison of LC05 has the clause: an isocrystal of slope λ gives a bundle of slope −λ, as in Z19. With E = ℚ_p and an isocrystal of rank one and slope λ = d the class b has v(b) = d, and Z19 gives the bundle degree −d. Both texts agree in the sign, so the entry was out of date."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "The Range lines of MA01, MA02 and MA03 define the motives over every field, MA01 with coefficients in any field of characteristic zero and the other two in any commutative ring. That of MA11 takes any commutative ring over every perfect field, and over the other fields one in which the characteristic is invertible. The tables keep ℚ as their example.",
+   "fix": {
+    "why": "The entry claims every field with general coefficients for all four reviews. The Range line of MA11 takes a perfect field k and a commutative ring R, and allows a field that is not perfect only if its characteristic is invertible in R. That of MA01 takes coefficients in a field of characteristic zero.",
+    "witness": "For k = 𝔽ₚ(t) and R = ℤ the Range line of MA11 defines nothing, because k is not perfect and p is not invertible in ℤ. With coefficients ℤ the Range line of MA01 finds only the summands of permutation lattices, so the sign lattice of C₂ belongs to no Artin motive there. MA02 and MA03 take any commutative ring Λ over a field."
+   },
+   "why": "The correction for MA11 is right: its Range line asks for a perfect field, or for a characteristic that is invertible in R. The words general coefficients are still too wide for MA01, which takes a field F of characteristic zero and says that with coefficients ℤ only summands of permutation lattices occur. MA02 and MA03 take any commutative ring Λ. The new words give each condition, and the next sentence of the entry still fits the introduction of the page."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "cover PH10, PH11, PH38 and PH39. The links of I11, I14, PH20, PH31 to PH33 and PH37 stay, because a family link is navigation and asserts no inclusion.",
+   "fix": {
+    "why": "The questions of R09 name the links of I11, I14, PH10, PH11, PH14, PH20, PH31 to PH33 and PH37 to PH40. The Range lines of T12 and T40 name PH11, that of T38 takes any self-adjoint operator and so PH10 and PH39, and that of T37 has quantization by operators and so PH38. None of the four covers the links of I11 and I14 to T37, the link of PH37 to T17, the Lorentzian metrics of PH20 or the dualities of PH31 to PH33. R02b settles these links as navigation.",
+    "witness": "I11 is the state space of a matrix algebra and I14 treats its Gibbs states. Neither has a coproduct or starts from a Poisson manifold, and both link T37. PH37 is a net of algebras on the circle and links T17, whose Range line has complex spaces, almost complex structures and CR structures. PH38 quantizes N by N matrices and their momenta, which satisfy the rule [Q(f),Q(g)] = iħQ({f,g}) of T37 on the linear functions."
+   },
+   "why": "T12 and T40 name PH11. T38 takes any self-adjoint operator, which covers the Hamiltonian of PH10 and the finite triple of PH39. T37 has quantization by operators, and PH38 quantizes positions and momenta of matrices, so PH38 may stay in the list although T37 does not name it. The list left out I11 and I14, whose link to T37 the same question of R09 names and R02b settles as navigation."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Both forms of the completeness axiom forbid only extensions that satisfy the axiom of Archimedes as well. The plane over an ordered field with an infinitely large element, in which sums of two squares are squares, has no Archimedean extension, so it satisfies completeness in an empty way and is no copy of ℝ². With the axiom of Archimedes the field embeds in ℝ, the plane over ℝ is an extension of the required kind, and completeness gives equality. The rest of the Range line and the Check of T43 fit the new words, and no other review states the axioms without Archimedes."
+  }
+ ],
+ "names": [
+  {
+   "key": "X10-015#dg11",
+   "verdict": "accept",
+   "why": "Lorscheid defines a completed Spec ℤ over 𝔽₁² whose self-product has dimension two as a space, so the old reason, which denied every category of this kind, said too much. The new reason speaks of the properties that tex:1253-1258 and the paragraph after DG17 ask for, among them an intersection theory. DG17 states that no framework with all of them is known, so partial stays right."
+  }
+ ],
+ "asks": [],
+ "questions": [],
+ "oldAsks": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The line on L25 and L06 reports that the axioms of 1992 agree with later papers and asks for two axioms of 2021. What is left for this line is the definition of the choice sets, and L25 makes a statement on it: their elements are minimal in the difference of two histories."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "I16 has a finite sample space for compact M and a countable one in general. The paper of 2022 by the same author states both cases, and the last arXiv version of the first paper adds the compactness condition."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "FL06 has the exponents 4, 3, 2, 2, 4/3 and 1 for ALE, ALF, ALG, ALG∗, ALH∗ and ALH. They agree with the model metrics: a flat cone of dimension four, a circle, a torus or a three-dimensional flat manifold that stays bounded, and for ALH∗ the Calabi model with volume growth 4/3."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The class c is n times a primitive vector λ of the lattice Λ. Pairs of Λ and λ up to scaling correspond to q = exp(2πiμ/λ) in the punctured disk, with μ the second basis vector. The curve B gives j, and translations of B identify the bundles with equal c ≠ 0. So SX32 is right."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "For U ⊕ W the lattice W is negative definite of rank 18−r, with a discriminant form that is minus the one of T₀, so W and T₀ glue to an even unimodular negative definite lattice of rank (18−r)+(r+6) = 24. T₀ exists by Nikulin. SX36 states this with the same ranks."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The abstract of Liu and Tong states the theorem for positive genus, and U22 has genus at least one. For genus zero the statement fails, since ℙ¹ has no Néron model."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "The theorem on the free and transitive action of H²(X,Z(L)) is quoted from chapter IV as 3.3.3. The example of ST14 with a quaternion group agrees with it."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": null,
+   "why": "The statement of PR18 has a short proof, so no text has to be compared. A ℂ-linear equivalence of the module categories gives an isomorphism of algebras B ≅ eMₙ(A)e with a full idempotent e. In the C∗-algebra Mₙ(A) the idempotent e is similar to a projection p, so B ≅ pMₙ(A)p as algebras. By the theorem of Gardner isomorphic C∗-algebras are ∗-isomorphic, and p is full, so B and A are strongly Morita equivalent. The other direction tensors with the bimodule. Papers that cite Beer state the theorem in the same words."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "new": "Connes and Consani, *On the Absolute Geometry of Spec ℤ* (arXiv 2606.06604), and *The Absolute Twistor Line and the Geometry of the completed Spec ℤ* (arXiv 2609.00299), which adds a component at infinity in the form of a twistor line. Only abstracts and search excerpts were read. Does the curve over 𝔽₁ come with a product of Spec ℤ with itself, and does the component at infinity give the comparison that the Realization row asks for?",
+   "why": "The second question fits the Realization row of AC01. The second paper now has its title, which a search confirmed, so a person can find it without the number."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "SX61 has the bound i ≤ p−2 for an unramified field. This is ie < p−1 for e = 1, the bound that Bhatt, Morrow and Scholze give for the older integral methods."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "MD10 has a stack that is smooth over ℤ[1/2d] of relative dimension 19 and Deligne–Mumford over ℤ. The dimension agrees with the period domain of the lattice of rank 21 and signature (2,19), and both papers of Rizov are quoted with these statements."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Theorem 0.4 gives 3·2ⁿ⁻¹ for the flip on a torus of dimension n and every Θ, so 24 for n = 4. At Θ = 0 the rank is 8 from the invariant even cohomology and 16 from the fixed points, which is 24 again."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Harmonic two-forms give b₂ vectors, harmonic three-forms b₃ real scalars, and the metrics with holonomy G₂ another b₃. With b₁ = 0 this is the count of SX74."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "A PL homeomorphism f is linear on a locally finite subdivision K′ of K whose simplices go into simplices of L. The images of these simplices are a subdivision of L, locally finite because f is a homeomorphism. So T07 holds for locally finite complexes, whatever the wording of the book."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "The points of positive weight are matched one by one. A rest of positive mass is a multiple of a law without such points, and all of these on Polish spaces are isomorphic to the uniform law on [0,1]. A rest of mass zero is fixed by its cardinality. So the row of T12 holds."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "The settled entry quantum-g2 gives the answer. NQ16 is the only one of the three uses with dimension seven, and NQ24 and NQ23 agree, because G₂ has no closed subgroup of dimension seven."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "new": "The paragraph after DG17 calculates that in the frameworks of DG19 the product of Spec ℤ with itself over 𝔽₁ has extension Spec ℤ, of dimension one, and says that no framework with all the properties asked for is known. Before the extension the dimension can be two. Search excerpts give two examples. Lorscheid, [Blueprints - towards absolute arithmetic?](https://arxiv.org/abs/1204.3129) (2012) and section 5 of [A blueprinted view on 𝔽₁-geometry](https://arxiv.org/abs/1301.0083), defines a completed Spec ℤ whose self-product over 𝔽₁² has dimension two as a space. Haran, *Non-additive geometry* (2007), has an arithmetical surface over his base 𝔽. Does one of the two carry an intersection theory? If none does, the last statement stays, and the paragraph can name both. The line on AC01 asks the same of the curve of Connes and Consani.",
+   "why": "The line fits the present paragraph after DG17, which no longer cites Thas, and the two examples were found again. An excerpt places the two-dimensional self-product in section 5 of the second text of Lorscheid. The number 5.3 did not show up, so only the section stands in the new words."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "The theorem on the functionals on C₀(X) is 6.19 in chapter 6 of Rudin, on complex measures, and section 8.2 of Nielsen and Chuang treats quantum operations with the operator-sum form. I05 and I11 cite both for these statements."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "J10 has homogeneous parts of degree 0 to n for continuous translation-invariant valuations. They are the coefficients of the polynomial λ ↦ φ(λK), which McMullen proves in 1977, and later papers cite that text for them."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "Beutelspacher and Rosenbaum have the theorems of Desargues and Pappus in section 2.2 and the representation theorems in section 3.4, Artin has affine and projective geometry in chapter II, and Theorem 5.1.1 of Schneider and Weil is the formula of Crofton. J14 and J15 cite them for these subjects."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "Numerically trivial K and χ(𝒪) = 1 give Σ(1−1/mᵢ) = 1 over the multiple fibers if there are no wild ones. Every term is at least 1/2, so there are two double fibers, as in Y27. The three types of Y25 in characteristic two are ℤ/2, μ₂ and α₂."
+  },
+  {
+   "index": 21,
+   "verdict": "accept",
+   "why": "κ is constant in smooth families of surfaces over every base, and the canonical ring is an invariant of the derived category by Orlov. Both statements of Y29 are quoted with the numbers 9.1 and 2.1.9."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "U17 cites Lipman for the resolution of surfaces without a number. U18 cites chapter III, section 2 of Neukirch for the theorem that every number field other than ℚ has a ramified prime, and this section has the bounds of Minkowski for the discriminant."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "SX73 has the boundary as the set of pairs of a point and a local boundary component. A point of depth k then has k preimages, so the corner of a quadrant has two, as Joyce defines it."
+  },
+  {
+   "index": 24,
+   "verdict": "accept",
+   "why": "Two elements have equal rank exactly if they have a common complement. In a finite projective geometry this is the statement on subspaces of equal dimension, and part I has it for irreducible continuous geometries. T39 makes the same restriction."
+  },
+  {
+   "index": 25,
+   "verdict": "accept",
+   "why": "Checked again: at the uniform law relabeling leaves only a multiple λₙ of the Euclidean metric on vectors of sum zero, splitting into k equal parts gives λₙₖ = kλₙ, so λₙ = cn. A law with rational weights becomes uniform after splitting, which gives cΣvᵢ²/pᵢ, and continuity gives the rest. The hypotheses in T40 suffice."
+  },
+  {
+   "index": 26,
+   "verdict": "accept",
+   "why": "Edit 3 answers the line. Both forms need the axiom of Archimedes beside them, and T43 names it now."
+  },
+  {
+   "index": 27,
+   "verdict": "accept",
+   "why": "Section 122 of Fremlin defines the integral and section 211 the classes of measure spaces. Appendix 4 of Arnold is on contact structures, and section 1.7 of Schneider on support functions. T11, T19 and T24 cite them for these subjects."
+  },
+  {
+   "index": 28,
+   "verdict": "accept",
+   "why": "By the criterion a good point has an affine reduction. The reduction here consists of the valuation rings with center on the plane without the origin. An affine one would come from a ring inside k[s,1/s,t] ∩ k[s,t,1/t] = k[s,t] and would contain the valuation rings centered at the origin. So Z03 is right."
+  },
+  {
+   "index": 29,
+   "verdict": "amend",
+   "new": null,
+   "why": "The question has the answer yes. Maps of Λ-rings A → W(B) are the ring maps A → B. So a space S over ℤ, regarded as a space over 𝔽₁ through the map Spec ℤ → Spec 𝔽₁, is the Witt space of S with its Λ-structure, and forgetting the Λ-structure is the product with Spec ℤ. Borger says the same in [The basic geometry of Witt vectors, II: Spaces](https://arxiv.org/abs/1006.0092), which reads the Witt space of X as the product of X with Spec ℤ over 𝔽₁ (search excerpt). MA07 and the paragraph after DG17 agree with it, and added entry 2 names this paper there."
+  },
+  {
+   "index": 30,
+   "verdict": "accept",
+   "why": "For ℤ the ranks of K₂ₙ₋₁ give one generator in each odd degree n ≥ 3. For ℤ[i][1/2] the rank is r₂ = r₁+r₂ = 1 in every degree n ≥ 2, and in degree one the units have rank one, generated by 1+i. MA26 has these numbers and the same count for U∗."
+  },
+  {
+   "index": 31,
+   "verdict": "accept",
+   "why": "MD17 has a quasi-projective coarse space for polarized manifolds with semiample canonical sheaf over ℂ, the hypothesis and conclusion for which Theorem 1.13 is quoted."
+  },
+  {
+   "index": 32,
+   "verdict": "accept",
+   "why": "Checked again: V grows like r and the volume element is r^(n−2)dr up to a bounded factor, so terms quadratic in e are integrable exactly for 2q > n. The surface integrals then have a limit if V(R+n(n−1)/ℓ²) is integrable. SX71 has both conditions."
+  },
+  {
+   "verdict": "add",
+   "text": "Friedman and McClure on pseudomanifolds with boundary.",
+   "new": null,
+   "why": "Section 7.1 of Friedman and McClure (arXiv 1106.4799) and Definition 3.2 of arXiv 0911.3915, both seen in search excerpts, take a pair (X,B) in which X∖B and B are stratified pseudomanifolds of dimension n and n−1 and B has a neighborhood with a filtered homeomorphism onto B × [0,1) that takes B to B × {0}. V02 has the same definition."
+  },
+  {
+   "verdict": "add",
+   "text": "Macdonald, *Affine root systems and Dedekind’s η-function* (1972), and Kac",
+   "new": null,
+   "why": "Settled by calculation. The integers of S∨ are the transposed matrix of S. The transposed matrices of the untwisted types B_n, C_n, F₄ and G₂ are the twisted types A₂ₙ₋₁⁽²⁾, Dₙ₊₁⁽²⁾, E₆⁽²⁾ and D₄⁽³⁾. The simple affine roots of S(BC_n) are 1−2e₁, eᵢ−eᵢ₊₁ and e_n, with two double bonds whose arrows point the same way, which is A₂ₙ⁽²⁾, and for n = 1 the integers are −4 and −1. These are all twisted diagrams, so the last sentence of W19 on affine roots is right."
+  },
+  {
+   "verdict": "add",
+   "text": "Pazourek, Tuček and Franek (arXiv 1006.3407) and Qiu (arXiv 2401.07735)",
+   "new": null,
+   "why": "The first abstract names the hyperplane section as F₄/P₄, of dimension 24−9 = 15. A point of E₆/P₁ outside it is the line of an element x of the complex Albert algebra with x² = tr(x)x and tr(x) ≠ 0, so the line of a primitive idempotent. F₄ acts transitively on these with stabilizer Spin₉, and 52−36 = 16. FL16 has the same two orbits."
+  },
+  {
+   "verdict": "add",
+   "text": "Berkovich, *Spectral Theory and Analytic Geometry over Non-Archimedean Fields* (1990), that the spaces glued",
+   "new": null,
+   "why": "It follows from the definition of the interior. A point of an affinoid space is interior if a closed immersion into a closed polydisc takes it into the open polydisc. So a space without boundary is locally a closed subspace of an open part of affine space. Conversely a point of an open part has neighborhoods given by |fᵢ| ≤ pᵢ and |gⱼ| ≥ qⱼ, with strict inequalities at the point, and these give such immersions. Closed subspaces inherit them. Z21 says this."
+  },
+  {
+   "verdict": "add",
+   "text": "Henderson and Schori, *Topological classification of infinite dimensional manifolds by homotopy type* (1970)",
+   "new": null,
+   "why": "A later paper (arXiv 2312.11931) cites Theorem 42.1 of Kriegl and Michor for the manifold structure on the smooth maps between finite-dimensional manifolds, modeled on sections with compact support, as DY25 does. Schori (1971) quotes the first theorem for manifolds modeled on F ≅ F^ω. Every separable Fréchet space of infinite dimension is homeomorphic to ℓ² by Anderson and Kadec, and ℓ² is homeomorphic to its countable power, so the theorem covers the manifolds of DY25."
+  },
+  {
+   "verdict": "add",
+   "text": "Cuntz, *A class of C∗-algebras and topological Markov chains II* (1981)",
+   "new": null,
+   "why": "Later papers quote the formula, and the relations of the generators fix the transpose. From Sᵢ∗Sᵢ = Σⱼ M(i,j)SⱼSⱼ∗ the classes eᵢ of the projections SᵢSᵢ∗ satisfy eᵢ = Σⱼ M(i,j)eⱼ. These relations are the rows of 1−M, that is the image of 1−Mᵗ. DY24 has coker(1−Mᵗ)."
+  },
+  {
+   "verdict": "add",
+   "text": "Donaldson (1985), Proc. London Math. Soc. 50, 1–26, on instantons and stable bundles.",
+   "new": null,
+   "why": "The page of the journal gives the title with the words complex algebraic surfaces, as MD24 does (DOI 10.1112/plms/s3-50.1.1). The moduli space of Kraan and van Baal is ℝ³ × S¹ × Taub–NUT up to a finite quotient, of dimension 3+1+4 = 8. Two monopoles with four parameters each give the same number."
+  },
+  {
+   "verdict": "add",
+   "text": "L25 states the axioms of Belnap (1992), and search excerpts of later papers by Müller agree",
+   "new": "For the theory of 2021 L25 names only the choice sets. A search excerpt says that Definition 2 of Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://kops.uni-konstanz.de/entities/publication/97f603f8-f2d7-45ef-a475-7af7ada873ae/full), has two more axioms as items 7 and 8: two chains with upper bounds inside h₁ ∩ h₂ have their suprema in the same order in h₁ and in h₂ (Weiner’s postulate), and any two histories meet. The paper of 1992 does not have the first one. If the definition reads so, L25 should name both next to the choice sets. The axioms of 1992 in L25 agree with search excerpts of later papers by Müller, also the absence of maximal elements.",
+   "why": "One search excerpt compares the numbers of the paper, Definition 2 with items 7 and 8, with those of the book, Definition 2.10 with items 6 and 7. A second search did not show the words of the definition. The line now names the place, so one look is enough."
+  },
+  {
+   "verdict": "add",
+   "text": "Neumann and Raymond, *Seifert manifolds, plumbing",
+   "new": null,
+   "why": "Two search excerpts settle it. A later paper (arXiv 2409.07915) quotes e = s − Σβᵢ/αᵢ with an integer s from this text, which is −Σβᵢ/αᵢ with the pair (1,−s) added, as in ST25. Another one (arXiv 1904.06057) quotes that the plumbing is negative definite exactly for e < 0. ST25 has e = −1/42 for the link of x²+y³+z⁷ = 0, which bounds a negative definite plumbing. So e has the same sign in both, and with equal formulas β has it too."
+  },
+  {
+   "verdict": "add",
+   "text": "Starling, *Finite symmetry group actions",
+   "new": null,
+   "why": "A search excerpt shows Remark 6.6 of the paper: K₀ of the crossed product of the AF algebra by the dihedral group is ℤ+φ⁻¹ℤ, the ordered group that Connes finds for his algebra. Matrices of size 20 have the same ordered group, so NQ33 agrees. The paper concludes that the two algebras are isomorphic. With the units this holds up to matrices only, because the normalized trace has the values (ℤ+ℤφ)/20 on K₀ of the crossed product and ℤ+ℤφ on that of C∗(R). NQ33 has the exact size."
+  },
+  {
+   "verdict": "add",
+   "text": "Podleś, *Quantum spheres* (1987) and *Symmetries of quantum spaces* (1995).",
+   "new": null,
+   "why": "Settled by calculation and search excerpts. In a representation of dimension n the largest eigenvalue a of A and q²ⁿa are the two roots of x²−x−κ. So a = 1/(1+q²ⁿ) and κ = −q²ⁿ/(1+q²ⁿ)², as NQ15 has it. Later papers write −(qⁿ+q⁻ⁿ)⁻², the same number, and some count from n = 2, which leaves out the single point. The form B∗B = −A²+(1−s²)A+s² becomes the one of NQ15 after division of A and B by 1−s², with κ = (s⁻¹−s)⁻²."
+  },
+  {
+   "verdict": "add",
+   "text": "Schneider and Stuhler, *Representation theory and sheaves on the",
+   "new": null,
+   "why": "Search excerpts settle both parts. Meyer and Solleveld (arXiv 0902.4856) write that the chain complex of Schneider and Stuhler resolves an admissible representation. One of finite length is admissible and generated by finitely many vectors, which the groups of a high enough level fix, so the level can be chosen. Surveys of the conjecture of Baum and Connes take the extended building as universal space and cite section 6 of the text of 1994, and W20 derives the property itself."
+  },
+  {
+   "verdict": "add",
+   "text": "Tabuada, *Chow motives versus noncommutative motives* (arXiv 1103.0200)",
+   "new": null,
+   "why": "The first part follows from the theorem of Riemann and Roch. With ℚ(1) identified with the unit the maps h(X) → h(Y) are the whole rational Chow group of X×Y, and the Chern character with the Todd class identifies it with K₀(X×Y)⊗ℚ, compatibly with composition. A search excerpt has the functor as fully faithful. For the second part the abstract of Marcolli and Tabuada states semisimplicity over a base ring k with coefficients in a field F. NQ19 claims it for characteristic zero and F = ℚ, where Hochschild homology is finite-dimensional over k and the argument of Jannsen applies."
+  },
+  {
+   "verdict": "add",
+   "text": "Kanazawa, *Non-commutative projective Calabi–Yau schemes* (arXiv 1409.4101).",
+   "new": null,
+   "why": "Settled by calculation. The sum of the powers is central, and the Nakayama automorphism of the quantum polynomial ring multiplies xⱼ by the product of the qᵢⱼ over i and fixes this sum. So the Serre functor is the twist by this automorphism, shifted by n−2. A natural isomorphism from the identity to the twist gives scalars on all 𝒪(m), so the twist is trivial exactly if it is one scalar on the generators, which is the condition. The algebra is a cocycle twist of the Fermat quartic. Its Hochschild homology is the sum over the characters m of μ₄⁴/μ₄ of the m-part of the cohomology of the fixed points of t, where t multiplies xⱼ by the product of the qᵢⱼ to the power mᵢ. A count over all 4096 matrices gives 1, 22, 1 for the 256 with the condition and no class in the degrees 2 and −2 for the others."
+  },
+  {
+   "verdict": "add",
+   "text": "Rovelli and Smolin, *Discreteness of area and volume in quantum gravity*",
+   "new": null,
+   "why": "Settled by derivation. The action (1/16πG)∫R gives the bracket 8πγG between the connection Γ+γK and the densitized triad, so an edge of spin j that crosses the surface adds 8πγG√(j(j+1)) to the area for ħ = 1. A search excerpt of Krasnov (arXiv gr-qc/9803074) has the same factor. In arXiv gr-qc/9709058 he traces other factors in early papers to a different meaning of Newton’s constant."
+  },
+  {
+   "verdict": "add",
+   "text": "Does “candidate absolute shtuka” in the manuscript mean",
+   "new": null,
+   "why": "The manuscript answers it, and the line names no printed text. tex:1259 speaks of the sought definition, tex:1364-1366 calls the proposal of Scholze a criterion, tex:1402-1404 lists what a successful definition must do, and tex:1407 claims none. So both proposals are candidates, and neither is singled out. The names stay partial with their present reason."
+  },
+  {
+   "verdict": "add",
+   "text": "Alper, Halpern-Leistner and Heinloth, *Existence of moduli spaces for algebraic stacks* (arXiv 1812.01128).",
+   "new": "Alper, Halpern-Leistner and Heinloth, *Existence of moduli spaces for algebraic stacks* (arXiv 1812.01128), for the wording of the two valuative conditions in the paragraph on existence. A survey (arXiv 2302.14499, Theorem 4.9) quotes the theorem with the hypotheses of MD23.",
+   "why": "A search excerpt of the survey has the hypotheses of MD23: finite type over a field of characteristic zero and affine diagonal. What is left is the wording of the two conditions."
+  },
+  {
+   "verdict": "add",
+   "text": "Ziegler, *Lectures on Polytopes*, §7.1.",
+   "new": null,
+   "why": "Later papers quote the definition: a fan is a family of nonempty polyhedral cones that contains their faces, and any two cones meet in a common face. So cones may contain lines, as in the normal fan of a polytope of lower dimension. The second statement follows. If {0} belongs to the fan, it is a face of every cone C, because it is the common face of C and {0}, and then C contains no line. Conversely a cone without lines has the face {0}. K16 agrees."
+  },
+  {
+   "verdict": "add",
+   "text": "Buekenhout and Cohen, *Diagram Geometry*, chapter 1.",
+   "new": null,
+   "why": "Search excerpts of later papers on incidence geometry state the same difference: an incidence system is a geometry if all its maximal flags are chambers, which contain an element of each type. K13 says this, and its example of a point on no line is a maximal flag without a line."
+  },
+  {
+   "verdict": "add",
+   "text": "Carey, Gayral, Rennie and Sukochev, *Index theory for locally compact noncommutative geometries* (arXiv 1107.0805). Compare their spectral",
+   "new": null,
+   "why": "A later paper (arXiv 1611.06016) states the definition. The triple is finitely summable if some s>0 makes a(1+D²)^(−s/2) trace class for every a in 𝒜, and the spectral dimension is the infimum of the s>0 with τ(abs(a)(1+D²)^(−s/2)) finite for every a. ZD09 has the same number, because a and abs(a) differ by a partial isometry of the von Neumann algebra."
+  },
+  {
+   "verdict": "add",
+   "text": "Carey, Gayral, Rennie and Sukochev, *Index theory for locally compact noncommutative geometries* (arXiv 1107.0805). Compare the conditions",
+   "new": null,
+   "why": "Later papers state the conditions in the same words: every a preserves the domain of D, [D,a] is bounded, and a(1+D²)^(−1/2) is compact (arXiv 1803.01551) or compact for the trace of the von Neumann algebra (arXiv 2108.06368). OS05 and OS06 have these conditions."
+  },
+  {
+   "verdict": "add",
+   "text": "O’Brian and Rawnsley, *Twistor spaces* (1985), and Salamon",
+   "new": null,
+   "why": "Search excerpts settle both parts. A later paper (arXiv 1602.04159) quotes the criterion for dimension at least six. For a quaternionic Kähler manifold of dimension 4m other texts state, with reference to Salamon and to Bérard-Bergery, that the almost complex structure on the sphere bundle is integrable and gives a complex manifold of dimension 2m+1. J07 has the same statements and the same numbers."
+  },
+  {
+   "verdict": "add",
+   "text": "Fefferman and Graham, *The Ambient Metric* (arXiv 0710.0919), for the terms",
+   "new": null,
+   "why": "Search excerpts settle both parts. Graham and Hirachi (arXiv math/0405068) write that for even boundary dimension n ≥ 4 solutions to all orders need terms with a logarithm, and that the obstruction tensor is the coefficient of the first one. An article on visual metrics (arXiv 2506.10108) says that the metrics on the boundary depend on the base point and a parameter, while their class up to quasisymmetric maps does not. Quasi-isometries act by such maps (Bonk and Schramm). J08 agrees with both."
+  },
+  {
+   "verdict": "add",
+   "text": "Stone (1949), Neumann (1970) and Świrszcz (1974) on convex spaces.",
+   "new": null,
+   "why": "Later texts call the embedding of cancellative convex spaces the theorem of Stone, or of Stone and Kneser, and Fritz has the axioms of J16. The proof in J16 was checked again. The equality x +ₜ y = x +ₜ z passes to every other t between 0 and 1, and the pairs (a,x) form a commutative monoid with cancellation on which the positive numbers act."
+  },
+  {
+   "verdict": "add",
+   "text": "Huruguen, *Toric varieties and spherical embeddings over an arbitrary field* (arXiv 0912.0676), section 1.",
+   "new": null,
+   "why": "A search excerpt has Theorem 1.22 of the paper. A form over the ground field exists exactly if the fan is stable under the Galois group and for every cone the fan made of its translates and their faces is quasi-projective. This is the condition of Y08."
+  },
+  {
+   "verdict": "add",
+   "text": "Ramanathan, *Equations defining Schubert varieties and Frobenius splittings of diagonals* (1987)",
+   "new": null,
+   "why": "Search excerpts settle both parts. A later paper (arXiv alg-geom/9501011) cites Ramanathan for the statement that Schubert varieties are linearly defined in these embeddings. Haines, Lourenço and Richarz show that only finitely many are normal if p divides the order of the fundamental group of the derived group. By their criterion a normal one has an injective map of tangent spaces at the base point from the simply connected cover. For PGL₂ and p = 2 the closure of dimension two has the tangent space t⁻¹𝔰𝔩₂ there, and the scalar matrices go to zero. Every larger closure in this component contains it, and an element of PGL₂(k((t))) that normalizes the Iwahori subgroup exchanges the two components. So only dimensions zero and one remain, as Y30 says."
+  },
+  {
+   "verdict": "add",
+   "text": "Frenkel and Gaitsgory (arXiv math/0508382) for opers",
+   "new": null,
+   "why": "A search excerpt of the paper has it. An oper on the punctured disc for an adjoint group has a unique canonical form ∂ₜ + p₋₁ + v(t), where v(t) is a Laurent series with values in a vector space whose dimension is the rank. So the functor of opers is an ind-scheme of the kind that Y14 names."
+  },
+  {
+   "verdict": "add",
+   "text": "Aranha and Pstrągowski, *The intrinsic normal cone for Artin stacks* (arXiv 1909.07478).",
+   "new": null,
+   "why": "Settled by derivation. Let U → X be a smooth atlas of relative dimension d. A theory E on X gives one on U of rank rk E + d, because the cotangent complex of U differs from the pullback of the one of X by the bundle of relative differentials. So X has the virtual dimension rk E, and with the sign (−1)ⁱ for the term of degree i this is rk E⁰ − rk E⁻¹ − rk E¹. Poma (arXiv 1211.4339) subtracts the rank of the vector bundle stack of E from the dimension of the base, which gives the same number."
+  },
+  {
+   "verdict": "add",
+   "text": "Tits, *Reductive groups over local fields* (1979), section 2, and Rémy, Thuillier and Werner",
+   "new": null,
+   "why": "A search excerpt of the second text has the relation with P_x in place of U_x, and a paper of Werner (arXiv math/0609843) has P_x = N_xU_x, where N_x is the stabilizer of x in N(F) and the parts of the root groups that fix x generate U_x. Both relations are equal. If g⁻¹hn = um with u ∈ U_x and m ∈ N_x, then n′ = nm⁻¹ has n′x = y and g⁻¹hn′ = u. So the Structure row of W20 is right."
+  },
+  {
+   "verdict": "add",
+   "text": "Gillam, *Logarithmic stacks and minimality* (arXiv 1103.2140).",
+   "new": null,
+   "why": "Later papers quote the theorem with two conditions. Every object has a map to a minimal one over the identity of the underlying scheme, and a map to a minimal object is strict exactly if its source is minimal. DG05 has both. Its third condition asks that the minimal objects form an algebraic stack. For the stack of X they are the strict maps T → X, so they form X itself."
+  },
+  {
+   "verdict": "add",
+   "text": "Kobin, *Artin–Schreier root stacks* (arXiv 1910.03146).",
+   "new": null,
+   "why": "Both parts are settled. By Theorem 6.18 of Kobin (search excerpt) a stacky point of order p over a perfect field has a neighborhood that is an Artin–Schreier root stack with a number m prime to p. Over an algebraically closed field this gives the equation of ST24, because a function with a pole of order m is t⁻ᵐ for a suitable uniformizer t. In the tame case the stabilizer acts faithfully on the cotangent line, so it is cyclic of some order e, and the pullback of the closed point is e times the reduced stacky divisor. This gives a map to the root stack, which is an isomorphism étale locally, over every field."
+  },
+  {
+   "verdict": "add",
+   "text": "von Neumann, *Continuous Geometry* (1960), part I, and Iwamura",
+   "new": null,
+   "why": "A search excerpt settles it. A later paper on dimension functions says that von Neumann treats the irreducible geometries, and that Iwamura takes continuous functions on the Boolean space of the center as values in the reducible case. PR15 says the same."
+  },
+  {
+   "verdict": "add",
+   "text": "Connes, *Gravity coupled with matter and the foundation of non-commutative geometry*",
+   "new": null,
+   "why": "The abstract of the second paper says that the first five of the axioms characterize the spectral triples of smooth compact manifolds in a slightly stronger form. By Theorem 1.1 (search excerpt) this form asks for regularity of all endomorphisms of the module of smooth vectors and for an antisymmetric cycle. The conditions (1) to (5) of NQ28 are dimension, order one, regularity, orientation and finiteness with absolute continuity, in the order of the axioms and written for algebras that need not be commutative. Its Classification row states the theorem with the same reservation."
+  },
+  {
+   "verdict": "add",
+   "text": "Ayoub, *La réalisation étale et les opérations de Grothendieck* (2014), Cisinski and Déglise",
+   "new": null,
+   "why": "Search excerpts of Cisinski and Déglise settle the hypotheses. Ayoub always asks that every prime number is invertible in the coefficients or on the base, which is the condition of MA27. For finiteness he bounds the étale cohomological dimension of the residue fields, and MA27 states finiteness for rational coefficients only. The rigidity theorem holds for n invertible on the base. By their abstract Drew and Gallauer show that stable motivic homotopy theory is the universal system with these rules."
+  },
+  {
+   "verdict": "add",
+   "text": "Huber and Müller-Stach, *Periods and Nori Motives* (2017), chapters 7 to 9",
+   "new": null,
+   "why": "Search excerpts settle the three parts. The category arises from the effective one by inverting the Lefschetz motive. André (arXiv 1807.09121) writes that it is not known whether the faithful functor from the effective motives is full. A later paper (arXiv 2509.21476) says that motivic t-structures would make the functors of Tubach equivalences. MA28 has all three statements."
+  },
+  {
+   "verdict": "add",
+   "text": "Deligne and Milne, *Tannakian Categories* (1982), section 6, for the group",
+   "new": null,
+   "why": "Settled by derivation. For E without complex multiplication the group of h¹(E) contains SL₂ and maps onto 𝔾_m, so it is GL₂. With complex multiplication it is the torus over an extension that contains the field of multiplications, and over ℚ the Galois group of this field adds the other component of the normalizer. The exchange without a sign gives h¹(E) the rank −2, and the sign (−1)^(ij) turns it into 2. For finite fields the page of Milne on the second paper excludes a fiber functor over ℝ by an endomorphism algebra that is a division algebra at the real places. SX60 uses the same argument."
+  },
+  {
+   "verdict": "add",
+   "text": "Serre, *Facteurs locaux des fonctions zêta des variétés algébriques* (1970)",
+   "new": null,
+   "why": "Search excerpts settle both parts. A paper on the factors of Serre (arXiv 1211.4239) takes the eigenspaces of (−1)^p and −(−1)^p for the two parts of H^(p,p), as AC07 does. The zeta function, the sign character, an elliptic curve and the Tate twist give the known factors with it. The paper of Scholbach says that the factors at infinity are not multiplicative in short exact sequences. So the product over the weight pieces is one of several conventions, as AC07 says."
+  },
+  {
+   "verdict": "add",
+   "text": "Simpson, *Moduli of representations of the fundamental group of a smooth projective variety* I, II (1994)",
+   "new": null,
+   "why": "Settled by derivation. Stability by slopes implies stability by Hilbert polynomials, and semistability by Hilbert polynomials implies semistability by slopes. Let the rational Chern classes vanish, and let F be an invariant subsheaf of slope zero with torsion-free quotient in a pair that is semistable by slopes. The Bogomolov inequality for F and for the quotient makes c₁ and the degree of ch₂ vanish for both. By the theorem of Simpson the reflexive hull of F is then a bundle with vanishing Chern classes. So the Hilbert polynomial of F divided by the rank is at most the one of the structure sheaf, and both notions of semistability agree, as MD25 says. The abstract of Gómez and Sols has the moduli space for reductive groups in higher dimension."
+  },
+  {
+   "verdict": "add",
+   "text": "García-Prada, Gothen and Mundet i Riera, *The Hitchin–Kobayashi correspondence",
+   "new": null,
+   "why": "The abstract states the correspondence: the moduli space of polystable G-Higgs bundles on a compact Riemann surface is homeomorphic to the character variety of the fundamental group in G. MD25 takes the word polystable in the sense of this paper and gives no definition of its own that could differ."
+  },
+  {
+   "verdict": "add",
+   "text": "Česnavičius, *A modular description of 𝒳₀(n)* (arXiv 1511.07475), and Conrad",
+   "new": null,
+   "why": "Search excerpts and a calculation settle it. For n that is not squarefree the stack of ample cyclic subgroups differs from 𝒳₀(n) even over ℂ, and 𝒳₀(n) and 𝒳₁(n) are regular at the cusps over ℤ, the second by Conrad too. The difference shows on a polygon of p lines with a cyclic subgroup of order p² that meets every line. The group μ_p acts on this pair, while the normalization in AM18 has only ±1 there, because it is finite over the stack of curves with irreducible fibers. AM18 says that the description fails at some cusps if N is divisible by a square."
+  },
+  {
+   "verdict": "add",
+   "text": "Gaitsgory and Raskin, *Proof of the geometric Langlands conjecture* I (arXiv 2405.03599), sections 1.1 to 1.6.",
+   "new": null,
+   "why": "Search excerpts of the paper have both steps of LI06. The first functor goes to QCoh(LocSys), and the vacuum Poincaré sheaf is the image of the structure sheaf under its left adjoint. Maps from this sheaf are the vacuum Whittaker coefficient up to a shift, so this is the condition of LI06 on global sections. Corollary 1.6.5 lifts the functor to sheaves with nilpotent singular support by the condition that compact objects go to eventually coconnective ones, which are the complexes bounded below."
+  },
+  {
+   "verdict": "add",
+   "text": "Kwaśniewski and Meyer, *Essential crossed products for inverse semigroup actions* (arXiv 1906.06202), and Tu",
+   "new": null,
+   "why": "Both parts are settled. Kwaśniewski and Meyer divide the reduced algebra by the kernel of an expectation, which consists of the a for which the function of a∗a on the units vanishes outside of a meager set. Its value at x is the sum of abs(a(g))² over the g with source x, and a vanishes outside of countably many bisections. So a belongs to the kernel exactly if a vanishes outside of a meager set in G, as in NQ30. The abstract of Tu has the equivalence theorem for the reduced algebras without the Hausdorff condition, and Muhly and Williams prove it for the full ones."
+  },
+  {
+   "verdict": "add",
+   "text": "Efimov, *Cyclic homology of categories of matrix factorizations* (arXiv 1212.2859), for the grading",
+   "new": null,
+   "why": "Settled together with added entry 3, which states the normalization of the degrees. The Hochschild homology of an isolated critical point is the Milnor ring in degree n modulo two (Dyckerhoff, quoted in arXiv 1002.2116). Periodic cyclic homology is a module over ℂ((u)) by definition, which explains the scalars. For the symplectic side Seidel (arXiv math/0007115) takes the derived category as invariant, and another system of paths changes the vanishing cycles by Hurwitz moves that keep it. NQ32 says the same."
+  },
+  {
+   "verdict": "add",
+   "text": "Osterwalder and Schrader, *Axioms for Euclidean Green’s functions II* (1975)",
+   "new": null,
+   "why": "Settled by derivation. The condition bounds the function of n points on a test function f by a constant times a norm of f of order ns, where s does not depend on n. For a product of n bumps of width ε near one point such a norm is at most a power of 1/ε that is linear in n, while the functions of :exp(αφ): grow with the power α²n(n−1)/4π. So the condition fails for large n. In real time the functions are products of factors exp(α²W) with the two-point function W, which has a logarithmic singularity in dimension two. They are tempered, and the field of Jaffe exists."
+  },
+  {
+   "verdict": "add",
+   "text": "Moser, *Elementary surgery along a torus knot* (1971).",
+   "new": null,
+   "why": "Later papers quote the theorem in the usual convention. The surgery with slope p/q on the torus knot of type (r,s) has cone points of orders r, s and the absolute value of rsq−p. One of them (arXiv 2609.31757) says that Moser uses another convention for slopes. SX26 has 2, 3 and the absolute value of 6−p, and the groups confirm the sign: (xyx)² = x⁶⁻ᵖ gives order 120 for p = 1 and an infinite group for p = −1. Added entry 7 names the other convention."
+  },
+  {
+   "verdict": "add",
+   "text": "The empty scheme and the empty stack now count as −∞",
+   "new": null,
+   "why": "The open entry empty-dimension in section 4 of the queue asks the same about the same reviews and waits for a yes, so this line is its double. A synopsis of chapter IV of EGA and the lecture notes of Vakil also give the empty scheme the dimension −∞ (search excerpts)."
+  },
+  {
+   "verdict": "add",
+   "text": "Clausen and Scholze, *Analytic Stacks* (lecture course, 2023–24), and Kedlaya",
+   "new": "Clausen and Scholze, *Analytic Stacks* (lecture course, 2023–24), lecture 19, and Kedlaya, *Notes on condensed mathematics*, section 21. Do they fix the same descent condition, and is it the one in the Structure row? Later papers confirm the other three conditions of DC20.",
+   "why": "Search excerpts settle the conditions beside the Structure row. Kesting (arXiv 2507.08566) works with sheaves for the covers and calls this a simplification of lecture 19. A paper of 2025 with Scholze among its authors (arXiv 2510.15196) uses !-equivalences and says that its analytic stacks are sheaves for the covers and that every hypersheaf is one of them. Added entry 4 puts this into DC20. The words of the lecture and of section 21 were not seen."
+  },
+  {
+   "verdict": "add",
+   "text": "The same lecture course for the closure conditions of an analytic ring",
+   "new": null,
+   "why": "Search excerpts settle it. In the notes of Rodríguez Camargo (arXiv 2603.03012) an analytic ring is a pair of a light condensed animated ring A^▷ and a full subcategory D(A) of complete modules with four properties. It is stable under limits and colimits, and RHom(C,M) is complete for every C in D(A^▷) and every complete M. A second paper (arXiv 2610.22494) asks that A^▷ is complete. In the proof for pushouts the notes check that the completion preserves connective objects. DC10 has the same four properties."
+  },
+  {
+   "verdict": "add",
+   "text": "Heyer and Mann, *6-Functor Formalisms and Smooth Representations* (arXiv 2410.13038), sections 4.4 and 4.5.",
+   "new": null,
+   "why": "Search excerpts of the paper have both criteria of DC21. If f is suave and f^∗ is conservative, both kinds of universal descent hold. The same is true if f is prim and f_∗1 is descendable (Lemma 4.7.4), and a map with f_! = f_∗ after every base change is prim. Added entry 6 puts section 4.7 into the source."
+  },
+  {
+   "verdict": "add",
+   "text": "Hong and Szymański, *Quantum spheres and projective spaces as graph algebras* (2002), and Hawkins",
+   "new": null,
+   "why": "By their abstract Hawkins and Landi find the K-groups of the classical spheres. The second extension in NQ26 gives ℤ² and 0 in even dimension, because its index map ℤ → ℤ² sends a generator to a primitive vector. A later paper quotes Hong and Szymański for a graph algebra of the even spheres for every q in [0,1), and the graph does not depend on q. This also follows from the representations in NQ26. The algebra contains the shift S of the first index and the projection p = 1−SS∗, and zⱼ = Σ qᵐSᵐ(pzⱼ)S∗ᵐ for j ≥ 2, where the pzⱼ generate the sphere with one generator less. In the second text the odd spheres are the case x₀ = 0, as in the last sentences of NQ26."
+  },
+  {
+   "verdict": "add",
+   "text": "Deligne and Pappas, *Singularités des espaces de modules de Hilbert",
+   "new": null,
+   "why": "A later paper quotes Theorem 2.2 (search excerpt). The stack is flat over the integers localized at p and locally a complete intersection of relative dimension n, and its fiber over 𝔽_p is geometrically normal with singularities of codimension at least two. Another paper (arXiv math/0209114) has smoothness under the condition of Rapoport, that Lie A is locally free over 𝒪 ⊗ 𝒪_S. AM19 says the same."
+  },
+  {
+   "verdict": "add",
+   "text": "Gaitsgory, *Quantum Langlands Correspondence* (arXiv 1601.05279), sections 4 and 6",
+   "new": null,
+   "why": "Search excerpts of later papers settle the three parts. The global conjecture pairs κ with −1/κ (arXiv 2008.10988), or with the negative of the dual level (arXiv 1807.01536), and both levels are counted from the critical ones (arXiv 1907.03204). Frenkel and Gaiotto (arXiv 1805.00203) expect the equivalence for irrational κ and other categories for rational κ. A further paper (arXiv 1708.05108) says that the category of twisted D-modules has to be renormalized so that it degenerates to the sheaves with nilpotent singular support. LI08 and LI09 say the same."
+  },
+  {
+   "verdict": "add",
+   "text": "Kay and Wald, *Theorems on the uniqueness and thermal properties",
+   "new": null,
+   "why": "The abstracts settle it. Kay and Wald prove that Kerr spacetime has no stationary Hadamard state. Kay and Lupo (arXiv 1502.06582) point out a gap in the proofs of that text and fill it in part, and added entry 8 says so in SX72. Balasubramanian, Lawrence, Magán and Sasieta count the states of eternal black holes with negative cosmological constant in every dimension, and in a second paper (arXiv 2212.08623) those of black holes in Minkowski spacetime. SX72 calls these broad classes."
+  },
+  {
+   "verdict": "add",
+   "text": "Chen and Penington, *A clock is just a way to tell the time* (arXiv 2406.02116), and Kudler-Flam",
+   "new": null,
+   "why": "Later texts confirm both sentences of FT09. Speranza (arXiv 2504.07630) describes the algebra of Chen and Penington as a factor of type II∞ and writes it as a crossed product. The abstract of Kudler-Flam, Leutheusser and Satishchandran says that the zero mode of the scalar field prevents a state of largest entropy."
+  },
+  {
+   "verdict": "add",
+   "text": "Jensen, Sorce and Speranza (arXiv 2306.01837), Kudler-Flam",
+   "new": null,
+   "why": "The abstracts name the hypotheses. Jensen, Sorce and Speranza rely on conjectural states whose modular flow is geometric at one instant. Kudler-Flam, Leutheusser and Satishchandran assume a stationary state and solutions that decay, and the entropy of semiclassical states is then the generalized entropy. The third text is the microcanonical model of the table. FT11 says that the equality is shown for several horizons and for compact regions under a conjecture on states."
+  },
+  {
+   "verdict": "add",
+   "text": "Gotay, Grundling and Tuynman, *Obstruction Results in Quantization Theory* (1996)",
+   "new": null,
+   "why": "A later paper with Gotay as an author (arXiv quant-ph/9609025) asks for essentially self-adjoint operators on a common invariant dense domain, irreducible and integrable. The statement in T37 holds as soon as only scalars commute with Q(x) and Q(p). Then Q(x²), Q(p²) and Q(xp) are the symmetric products, and x²p² gets two different values, as Groenewold found. The curvature was calculated again. In N17 one has X_f g = {g,f} and {f,g} = ω(X_f,X_g). Then the commutator of Q(f) and Q(g) is 2iħ{f,g}−ħ²F(X_f,X_g) plus ħ²∇ along the field of {f,g}, and F = iω/ħ makes this iħQ({f,g})."
+  },
+  {
+   "verdict": "add",
+   "text": "Sagnier, *An arithmetic site of Connes–Consani type for imaginary quadratic fields with class number 1*",
+   "new": null,
+   "why": "A search excerpt of the paper has both. The site starts from the category with one object whose arrows are the integers of the field under multiplication. The semiring consists of convex polygons in the complex plane that a polygon D_K and the integers of the field generate, and the sum of two of them is the convex hull of the union, so it is idempotent. U07 says that the integers of the field take the place of ℕ^×, with another idempotent semiring."
+  }
+ ],
+ "reread": {
+  "locsys": "agree: tex:404-405 names the Betti, the de Rham and the étale variant and tex:996-997 asks to distinguish them. CL12, CL18 with MD19 and CL19 define the three for general G and X, and the names O17-013 and Q07-006 are resolved.",
+  "algebraic-groups": "agree: the Range lines of Y06, Y07 and Y08 define the wide class and name smoothness, normality and a split torus as conditions that are added.",
+  "line-0451": "agree: ZD04 asks for nonempty paracompact Hausdorff spaces and FL02 keeps the Sierpiński space outside, while LN-D06 still takes all topological spaces. CLM-0166 and the card A05 leave the value open. CLM-0003, 0019 and 0026 concern Hausdorff spaces.",
+  "line-0343": "agree: with a compact transversal K the crossed product of B by the dihedral group D of order 20 is the algebra of matrices of size 20 over the algebra of the smaller groupoid, because the larger groupoid is a skew product by a cocycle with values in D. NQ33 derives this, and Remark 6.6 of the paper has the same ordered K₀, see the added entry.",
+  "convex-spaces": "agree: J16 has the convex subsets of vector spaces as the cancellative convex spaces, J09 the narrow notion, and PH04 a convex space of states with concave entropy.",
+  "line-0286": "agree: MD25 has both implications between the two stabilities for torsion-free pairs and says that the notions of semistability agree if the rational Chern classes vanish. This follows from the theorem of Simpson, see the added entry.",
+  "line-0038": "agree: SX36 has three moduli problems, of dimensions 0, 26 and 20 minus the rank, and tex:684-685 names none of them. The queue entry niemeier-moduli has the same numbers.",
+  "line-0050": "agree: ZD03 and ZD08 give −∞ to the empty scheme and stack. ZD02, ZD04, ZD05, ZD13 and ZD16 ask for nonempty objects, as the open entry empty-dimension says. The line asks the same as this entry, see the added entry.",
+  "st12-erratum": "agree: the source paragraph of the page and ST25 name arXiv 2009.08767. With one exceptional fiber (α,1) over ℝℙ² the relations give a cyclic group of order 4α, the case that the correction concerns.",
+  "line-0394": "agree: SX74 has b₂ vectors and b₃ complex scalars. Harmonic forms and the b₃ parameters of the metric give the same count.",
+  "line-0274": "agree: SX60 has the group of h¹(E), the sign (−1)^(ij) in the symmetry and fiber functors over finite fields. The rank −2 in MA12 belongs to the symmetry without the sign, and MA12 says so. The line is settled, see the added entry.",
+  "line-0441": "agree: CLM-0011 has the old reason, the card F02 names ℂⁿ acting on ℂⁿ with D = 0 and the infimum, and CLM-0315 has the value 0. The entry on CLM-0011 in section 8 of the queue says the same.",
+  "nonunital": "missed: added 0. The entry says that the Range line of PR13 defines representations as nondegenerate. PR13 calls every ∗-homomorphism A → B(H) a representation and names nondegenerate as a further condition. The first comparison of the entry with both Range lines found no difference.",
+  "src-gestalten": "agree: DC11 and DC19 cite lecture IX without the number 9.5. The source cell is empty, and added 1 names the two packets that asked.",
+  "motive-base": "agree: the correction for MA11 is right. MA01 has a condition on the coefficients too, see the amendment of edit 1.",
+  "family-links": "agree: PH14 links T06, T08 and T45, PH40 links T07 and T45, and SX19 links T23 only. The second sentence is amended in edit 2.",
+  "slopes": "agree: Z19 and LC05 give the bundle slope −λ for an isocrystal of slope λ, see edit 0.",
+  "family-defines": "agree: the introductions of the three family pages say what a Range line does. The crosswalk has PR04 and T45 for X01-001 to X01-003, T41 and DY01 for O21-001 and T42 for O21-008.",
+  "family-range": "agree: 42 families have a Range line. T01, T02 and T04 have none, and no packet asks about them.",
+  "motive-variance": "agree: the introduction of OBJECTS_22_MOTIVES names the variance of MA01, MA02, MA03, MA11, MA12, MA26, MA27 and MA28. The functor h(X) ↦ dual of M(X) sends ℚ(−1) to ℚ(−1)[−2], because M(ℙ¹) = ℚ ⊕ ℚ(1)[2].",
+  "derived-base": "agree: the introduction of the derived page and the Range lines of DC01 and DC02 take every commutative ring and ℤ if none is named, and T34 takes a commutative ring k.",
+  "hilbert-base": "agree: MD02 and CL14 take a locally Noetherian base, and MD03 refers to MD02 for S, X and T. The tangent space of MD03 belongs to the fiber over a point of S.",
+  "cubes": "agree: K08 takes the category of cubes as a parameter. The manuscript names cubical sets once, at tex:236, and no product of them.",
+  "e6-e7": "agree: W18 has the simply connected and the adjoint group for E₆ and E₇. The manuscript names the two types only with the dimensions 78 and 133, at tex:688 and tex:703.",
+  "quantum-g2": "agree: tex:337 says framework-dependent. NQ16 has dimension seven, NQ24 dimension 14, and NQ23 homogeneous spaces of dimension 14 minus that of a subgroup, which is never seven.",
+  "noncommutative-space": "agree: tex:806-807 says framework dependent, and PR19 has five readings with letters.",
+  "l-zd04": "agree: the Structure row of ZD04 takes nonempty paracompact Hausdorff spaces. K03, FL02, G07, P16 and P17 fit it.",
+  "l-measure": "agree: tex:264 lists measure algebras after measure spaces, and tex:1184-1189 speaks of subspace lattices and rank. I02 has the Boolean meaning.",
+  "l-trees": "agree: tex:642 has the words Bruhat–Tits trees.",
+  "l-topos": "agree: tex:194 explains topos geometry by sheaves on sites.",
+  "l-basechange": "agree: X04-008 is the exchange map at tex:475 with DC14, and X05-011 the functor at tex:422 with other reviews.",
+  "l-kernels": "agree: DC13 has the category whose objects are the bases, and the component O16-013 means it.",
+  "l-crossed": "agree: tex:463 has the phrase groupoid/crossed-product algebras, and the component follows it.",
+  "l-suspension": "agree: tex:346 lists flow spaces, suspensions and mapping tori in this order.",
+  "l-sato": "agree: DY13 and DY19 define two inequivalent models, and the component O21-013 names both.",
+  "l-families": "agree: R02b treats the families one by one and calls a family link navigation.",
+  "l-st11": "agree: the references of OBJECTS_15_ORBIFOLDS name Watts for the smooth functions of ST11.",
+  "l-14m35": "agree: LC12 and FL07 have the code 14M35, and FL07 has a line for character varieties alone.",
+  "variety": "agree: V04 and Y01 define the wide class and name the conditions that are added.",
+  "calabi-yau": "agree: N29 has five conditions with letters, and N11 takes one of them with a metric and names it.",
+  "complex-surfaces": "agree: Y29 and the Range lines of Y03, Y23, Y24, Y25, Y27 and Y28 take every field and mark what needs ℂ.",
+  "spaces": "agree: the Range lines of P18, P19 and P20 have the wide meaning, and P23 and P25 define formal spaces and compare them with frames.",
+  "metric-spaces": "agree: G06 has the condition with four points for every metric space, and G02 the conditions on the measure.",
+  "laws": "agree: the Range line of I05 has laws on measurable spaces, and the table the Polish case.",
+  "projective": "agree: J13 has classes of connections with the condition for flatness, and J02 the affine case.",
+  "diagrams": "agree: W15 and W10 point to W19 for affine Weyl groups and to W21 for the index.",
+  "log": "agree: T31, DG04, DG05, DG06 and DG08 define the structures without conditions and say what fine and saturated add.",
+  "q-range": "agree: NQ14, NQ15, NQ22 and NQ24 state the range of q. For SU_q(2) the antipode has the eigenvalues 1, −1, −q and −1/q on the four generators up to a real change of basis.",
+  "bundle-groups": "agree: CL05 and SX17 hold for n ≥ 1, and CL06 for every topological group with numerable bundles.",
+  "unbounded-cases": "agree: ZD09 has algebras without unit, ZD12 laws whose integer part has finite entropy, and FL06 cites ZD09 for the Moyal plane.",
+  "continuous": "agree: K21 has one normalized dimension function exactly for irreducible geometries. T39 and PR15 agree.",
+  "geodesic": "agree: G16 separates the local notion from the metric segment and names the condition for each geometry.",
+  "threefold": "agree: FL05 and U02 have the wide meaning and name proper, regular and projective as further conditions.",
+  "hilbert-modular": "agree: AM19 defines the surface for both groups and says when they agree. For a real quadratic field with a unit of norm −1 they have the same surface.",
+  "spheres": "agree: NQ10 and NQ26 define the two families, and NQ25 excludes proper quotients.",
+  "dirac": "agree: OS07 has all operators of Dirac type, and N18 the subbundles.",
+  "moyal": "agree: NQ07 has constant commutators for every skew form and NQ10 the plane of Connes and Landi. Both have dimension four in the use of the manuscript.",
+  "genus": "agree: MD07 has 3g−3 as dimension of the stack in every genus, so −3 and 0 for genus 0 and 1, with the stabilizers beside it.",
+  "boundary": "agree: L01 has manifolds with boundary and the convention for reviews that name none.",
+  "size-bound": "agree: DC07 has the three bounds, and DC10 and DC20 take the light one.",
+  "dc10-check": "agree: the solidification S of ℝ satisfies S = 1+S up to the unit argument in the Check of DC10, so it is 0.",
+  "src-cubes": "agree: K09 names Doherty with arXiv 2207.03636.",
+  "src-sambin": "agree: P25 cites printed papers of Sambin and coauthors, P10 has Johnstone, and P23 refers to P25.",
+  "src-belgun": "agree: J05 fixes the sign by its equation and translates the other conventions. The sign was calculated again.",
+  "src-seminar": "agree: the source paragraph of PR06 names Huber (1993) and Berkovich (1990).",
+  "src-fluxes": "agree: PH18 and PH40 calculate their values and cite no theorem number.",
+  "src-scholze": "agree: the references of OBJECTS_13_PERFECTOID have arXiv 1111.4914 with the title Perfectoid spaces.",
+  "src-gravity": "agree: the five numbers stand in the references of CLASSIFIERS_09_MODULAR and CLASSIFIERS_09_GRAVITY.",
+  "line-0025": "agree: V02 still has the collar. An excerpt settles the comparison, see the added entry.",
+  "line-0130": "agree: W19 still has the dual systems and the twisted diagrams. A calculation settles the line, see the added entry.",
+  "line-0135": "agree: FL16 still has the two orbits. The first abstract and a calculation settle the line, see the added entry.",
+  "line-0136": "agree: Z21 still speaks of spaces without boundary. The definition of the interior settles the line, see the added entry.",
+  "line-0229": "agree: DY25 cites Theorem 42.1 and the theorem on homotopy types. Two later papers settle the line, see the added entry.",
+  "line-0234": "agree: DY24 has coker(1−Mᵗ), and the relations of the generators fix the transpose, see the added entry.",
+  "line-0297": "agree: MD24 has the title with surfaces and dimension eight. The page of the journal settles the title, see the added entry.",
+  "line-0417": "agree: L25 names only the choice sets for the theory of 2021. The added entry names the place in the paper.",
+  "line-0023": "agree: N30 has the operation of type IIB, and its sign of τ is a convention that the review names.",
+  "line-0062": "agree: J08 has the terms with a logarithm for even d ≥ 4 and the class of metrics on the boundary of a hyperbolic space. Both agree with excerpts, see the added entry.",
+  "line-0207": "agree: OS05 asks that a(1+D²)^(−1/2) is compact and OS06 that it lies in the ideal of the trace, both with domains preserved and bounded commutators. Excerpts have the same conditions, see the added entry.",
+  "line-0219": "agree: MA07 has the bundles that Scholze proposes and calls the axioms of MA18 another proposal. The manuscript speaks of a sought definition, which settles the line, see the added entry.",
+  "line-0282": "agree: AC07 has the parts of H^(p,p) under F_∞ with the factors Γℝ(s−p) and Γℝ(s−p+1). Excerpts have the same eigenspaces, see the added entry.",
+  "line-0309": "agree: LI06 fixes the functor by linearity over QCoh(LocSys) and the vacuum Whittaker coefficient and lifts it to nilpotent singular support. Corollary 1.6.5 of the paper has the lift, see the added entry.",
+  "line-0310": "agree: LI08 has inverse forms without a sign in the local theorem, and LI09 has κ̌ = −κ⁻¹ in the global conjecture. LI08 says how the two are counted. Later papers have the same, see the added entry.",
+  "line-0434": "agree: SC12 composes H_y with a unitary identification K and does not say which operator it is. The queue entry src-langlands asks for it.",
+  "line-0185": "agree: ST25 has e = −Σβᵢ/αᵢ and e = −1/42 for the link of x²+y³+z⁷ = 0. Two excerpts settle the line, see the added entry.",
+  "line-0006": "agree: K16 has cones that may contain lines, all with the same largest linear subspace, and cites Ziegler for them. The line is settled, see the added entry.",
+  "line-0008": "agree: K13 has the difference between an incidence system and a geometry. Later papers state it in the same words, see the added entry.",
+  "line-0052": "agree: ZD09 has the infimum over the s for which a(1+D²)^(−s/2) is trace class for every a. An excerpt has the same definition, see the added entry.",
+  "line-0057": "agree: J07 has both statements with the dimensions of the excerpts, see the added entry.",
+  "line-0072": "agree: J16 has the axioms of Fritz and proves the embedding. The proof was checked again, see the added entry.",
+  "line-0092": "agree: Y08 has the condition of Theorem 1.22 of the paper, see the added entry.",
+  "line-0097": "agree: Y30 has the linear equations and the hypothesis on the characteristic, and its example PGL₂ follows from the criterion on tangent spaces, see the added entry.",
+  "line-0105": "agree: Y14 has opers as tuples of Laurent series, which is the canonical form in the paper, see the added entry.",
+  "line-0107": "agree: ZD26 has rk E⁰ − rk E⁻¹ − rk E¹, and the derivation by an atlas confirms it, see the added entry.",
+  "line-0110": "agree: W20 has the relation with U_x and the texts have it with N_xU_x. Both give the same equivalence relation, see the added entry.",
+  "line-0120": "agree: W20 has the coefficient system for representations of finite length and the enlarged building as universal space. Both are settled, see the added entry.",
+  "line-0166": "agree: DG05 has the two conditions of the theorem of Gillam and the condition on the algebraic stack, see the added entry.",
+  "line-0168": "agree: ST24 has root stacks for tame curves over every field and the equations yᵖ − y = xᵐ for wild points of order p. Both are settled, see the added entry.",
+  "line-0208": "agree: PR15 and K21 have the dimension function of an irreducible geometry, and PR15 has functions on the Stone space of the center for a reducible one, see the added entry.",
+  "line-0245": "agree: NQ28 has the first five conditions and states the theorem with the words slightly stronger form, see the added entry.",
+  "line-0248": "agree: NQ15 has κ = −q²ⁿ/(1+q²ⁿ)², which was calculated again, see the added entry.",
+  "line-0257": "agree: MA27 has the condition on the primes that Ayoub uses and finiteness for rational coefficients, see the added entry.",
+  "line-0264": "agree: MA28 has the construction, the open question on fullness and the conditional equivalence, see the added entry.",
+  "line-0294": "agree: MD23 has the hypotheses of the theorem as a survey quotes them. The wording of the two valuative conditions is left, see the added entry.",
+  "line-0300": "agree: MD25 uses the word polystable in the sense of the paper, and the abstract has the correspondence, see the added entry.",
+  "line-0307": "agree: AM18 has the failure of the description for Γ₀(N) if N is divisible by a square, which the paper and a polygon of p lines confirm, see the added entry.",
+  "line-0314": "agree: NQ17 and NQ31 have the condition on the products of the qᵢⱼ and the values 1, 22, 1, which were calculated again for all matrices, see the added entry.",
+  "line-0323": "agree: NQ19 has both statements with hypotheses that suffice, see the added entry.",
+  "line-0328": "agree: NQ30 defines the essential algebra by meager sets and has the equivalence theorem for groupoids that need not be Hausdorff, see the added entry.",
+  "line-0355": "agree: PH12 has the order α²n(n−1)/4π of the singularity, which was calculated again, see the added entry.",
+  "line-0363": "agree: PH19 has the factor 8πγG, which follows from the action, see the added entry.",
+  "line-0333": "missed: added 3. NQ32 keeps the degree of the vanishing cohomology modulo two and leaves the normalization of the sheaf open, on which the parity depends.",
+  "line-0026": "agree: SX26 has the orders 2, 3 and the absolute value of 6−p, as later papers quote the theorem of Moser. Added entry 7 names her other convention.",
+  "line-0193": "missed: added 4. DC20 counts three conditions, and a paper of 2025 with Scholze among its authors uses a fourth.",
+  "line-0196": "agree: DC10 has the four properties of the pair as the notes of Rodríguez Camargo have them, see the added entry.",
+  "line-0198": "missed: added 6. The source names sections 4.4 and 4.5, while the criterion with a descendable algebra is Lemma 4.7.4.",
+  "line-0240": "agree: NQ26 has the K-groups of the classical spheres, and its representations show that the algebra does not depend on q, see the added entry.",
+  "line-0305": "agree: AM19 has flatness, complete intersections and normal fibers with singularities of codimension two, as later papers quote the theorem, see the added entry.",
+  "line-0369": "agree: SX72 speaks of an argument of Kay and Wald for Kerr spacetime, which their abstract has. Added entry 8 names the gap that Kay and Lupo report.",
+  "line-0397": "agree: FT09 has factors of type II for inflation and no state of largest entropy, see the added entry.",
+  "line-0399": "agree: FT11 has the equality for several horizons and for compact regions under a conjecture on states, as the abstracts say, see the added entry.",
+  "line-0405": "agree: T37 has the curvature iω/ħ that fits the conventions of N17, and its statement on polynomials holds as soon as only scalars commute with Q(x) and Q(p), see the added entry.",
+  "line-0140": "agree: U07 says that the integers of the field take the place of ℕ^×, with another idempotent semiring, and a search excerpt of the paper has both, see the added entry."
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The Range lines of PR12 and PR13 define states as positive functionals of norm one and representations as nondegenerate, and say that a unit gives ω(1)=1 and π(1)=1.",
+   "new": "The Range line of PR12 defines states as positive functionals of norm one, and that of PR13 says when a representation is nondegenerate. With a unit the two conditions are ω(1)=1 and π(1)=1.",
+   "kind": "definition",
+   "with": [
+    "PR12",
+    "PR13"
+   ],
+   "why": "The entry says that the Range line of PR13 defines representations as nondegenerate. PR13 calls every ∗-homomorphism A → B(H) a representation. It names nondegenerate as a further condition that is usually part of the definition.",
+   "witness": "ℂ acts on ℂ² by 1 ↦ e₁₁. By the Range line of PR13 this is a representation, the orthogonal sum of a nondegenerate one and a zero one. The old words of the entry exclude it.",
+   "source": "Comparison of the entry with the Range lines of PR12 and PR13."
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "DC11 and DC19 cite lecture IX for the statement on finite limits and no longer the number 9.5. |  |",
+   "new": "DC11 and DC19 cite lecture IX for the statement on finite limits and no longer the number 9.5. | [R07](charts/r-07.md#open-questions-for-a-person), [R03b](charts/r-03b.md#open-questions-for-a-person) |",
+   "kind": "reference",
+   "with": [
+    "DC11",
+    "DC19",
+    "PR17"
+   ],
+   "why": "The entry names no packet that asked, while every other settled entry does.",
+   "witness": "The open questions of R07 have a line on the numbers 1.18 to 9.10 of the notes on Gestalten in DC11, DC19 and PR17. The open questions of R03b have a line on the same three reviews that narrows it to the number 9.5.",
+   "source": "Comparison of the entry with the open questions of R07 and R03b."
+  },
+  {
+   "at": "DG17",
+   "old": "and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146). That commuting lifts",
+   "new": "and Borger, [Lambda-rings and the field with one element](https://arxiv.org/abs/0906.3146) and, for the Witt space as product with Spec ℤ over 𝔽₁, [The basic geometry of Witt vectors, II: Spaces](https://arxiv.org/abs/1006.0092). That commuting lifts",
+   "kind": "source",
+   "with": [
+    "MA07",
+    "DG19"
+   ],
+   "why": "The paragraph on Spec ℤ and the review MA07 use the product with Spec ℤ over 𝔽₁ as the Witt space, and no reference named a text for it.",
+   "witness": "For a Λ-ring A and a ring B the maps of Λ-rings A → W(B) are the ring maps A → B. So the functor that forgets the Λ-structure has a left adjoint on spaces, which takes Spec B to the Witt space of B. In the language of 𝔽₁ the first functor is the product with Spec ℤ, and the second one regards a space over ℤ as one over 𝔽₁. Applied one after the other they give the Witt space as product of Spec B with Spec ℤ.",
+   "source": "Borger, The basic geometry of Witt vectors, II: Spaces (2011), arXiv 1006.0092, seen in a search excerpt, and derivation."
+  },
+  {
+   "at": "NQ32",
+   "old": "kept modulo two in degree and with scalars extended to ℂ((u)) (Efimov).",
+   "new": "kept modulo two in degree and with scalars extended to ℂ((u)) (Efimov). The degrees are normalized so that W = 0 gives the cohomology of X. An isolated critical point then contributes in degree n, while the reduced cohomology of its Milnor fiber has degree n−1.",
+   "kind": "convention",
+   "with": [
+    "NQ18"
+   ],
+   "why": "The sheaf of vanishing cycles is used with two normalizations that differ by one degree, and the review keeps the degree modulo two. Without a word on the choice the parity is open, and with the usual sheaf it is wrong for NQ18.",
+   "witness": "Let W = x² on the line, as in NQ18. The category is generated by one object whose endomorphisms are ℂ[ε] with ε odd and ε² = 1. The supercommutator [ε,ε] = 2 kills the class of 1, so the Hochschild homology and the periodic cyclic homology are spanned by the class of ε, which is odd. The Milnor fiber consists of two points and has its reduced cohomology in degree zero.",
+   "source": "Derivation. For an isolated critical point in n variables arXiv 1002.2116 quotes Dyckerhoff: the Hochschild homology is the Milnor ring shifted by n."
+  },
+  {
+   "at": "DC20",
+   "old": "**Conventions.** Three conditions are in use. The weakest asks for the limit along Čech nerves of covers only. The strongest asks for it along all hypercovers by covers, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), whether or not complete modules glue along them. The condition of the Structure row lies between them. All three agree for functors",
+   "new": "**Conventions.** Four conditions are in use. The weakest asks for the limit along Čech nerves of covers only. The strongest asks for it along all hypercovers by covers, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), whether or not complete modules glue along them. The condition of the Structure row lies between them. So does the one of Anschütz, Bosco, Le Bras, Rodríguez Camargo and Scholze, who ask that X sends every countably presented !-equivalence to an equivalence. A map of functors on the category of affines with !-able maps is a !-equivalence if every base change of every iterated diagonal of it induces an equivalence of complete modules under exceptional pullback. All four agree for functors",
+   "kind": "convention",
+   "with": [
+    "DC10",
+    "DC21"
+   ],
+   "why": "DC20 counts three conditions. A paper of 2025 with Scholze among its authors defines analytic stacks by a fourth one.",
+   "witness": "The class of maps along which X has to be local differs. By a remark of that paper the covers of DC20 give !-equivalences, so its analytic stacks satisfy the weakest condition, and every hypersheaf is an analytic stack, so the strongest condition implies this one. A functor with n-truncated values that satisfies the weakest condition is a hypersheaf, so all four agree for such functors.",
+   "source": "Search excerpts of arXiv 2510.15196, and arXiv 2604.09116, which quotes the same definition."
+  },
+  {
+   "at": "DC20",
+   "old": "for functors with values in sets. For solid coefficients",
+   "new": "for functors with values in sets. For the definition by !-equivalences see Anschütz, Bosco, Le Bras, Rodríguez Camargo and Scholze, [Analytic de Rham stacks of Fargues–Fontaine curves](https://arxiv.org/abs/2510.15196) (2025). For solid coefficients",
+   "kind": "source",
+   "with": [
+    "DC10"
+   ],
+   "why": "The fourth condition of the paragraph Conventions needs its source.",
+   "witness": "The paper is not named in DC20, and the lecture course and the notes of Kedlaya do not have this definition as far as the excerpts show.",
+   "source": "Search excerpts of arXiv 2510.15196."
+  },
+  {
+   "at": "DC21",
+   "old": "(2024), sections 4.4 and 4.5. Liu",
+   "new": "(2024), sections 4.4, 4.5 and 4.7. Liu",
+   "kind": "reference",
+   "with": [
+    "DC20"
+   ],
+   "why": "Sections 4.4 and 4.5 define suave and prim maps. The criterion with a descendable algebra is in section 4.7.",
+   "witness": "Lemma 4.7.4 says that a prim map f with descendable f_∗1 is a universal cover for both kinds of descent, and Corollary 4.7.5 uses the same hypothesis.",
+   "source": "Search excerpts of arXiv 2410.13038."
+  },
+  {
+   "at": "SX26",
+   "old": "for torus knots Moser, *Elementary surgery along a torus knot* (1971), and",
+   "new": "for torus knots Moser, *Elementary surgery along a torus knot* (1971), who uses another convention for slopes, and",
+   "kind": "convention",
+   "with": [
+    "SX24"
+   ],
+   "why": "The review says that the sign of a slope matters, and its source counts slopes in another way.",
+   "witness": "In the convention of SX26 slope 1 on the right-handed trefoil gives cone points of orders 2, 3 and 5 and a group of order 120, and slope −1 gives 2, 3 and 7 and an infinite group. The two exchange their roles in a convention with the opposite sign, so a slope from the paper has to be translated first.",
+   "source": "A search excerpt of arXiv 2609.31757 says that Moser uses a different convention for slopes and translates her theorem."
+  },
+  {
+   "at": "SX72",
+   "old": "on spacetimes with a bifurcate Killing horizon* (1991). Bañados",
+   "new": "on spacetimes with a bifurcate Killing horizon* (1991). Kay and Lupo, [Non-existence of isometry-invariant Hadamard states for a Kruskal black hole in a box and for massless fields on 1+1 Minkowski spacetime with a uniformly accelerating mirror](https://arxiv.org/abs/1502.06582) (2016), whose appendix points out a gap in the proofs of that text and fills it in part. Bañados",
+   "kind": "source",
+   "with": [
+    "SX70"
+   ],
+   "why": "SX72 rests a statement on Kay and Wald, and a later paper reports a gap in their proofs. The review did not say so.",
+   "witness": "The comment on arXiv 1502.06582 says that the appendix points out a gap in the proofs of the theorems of Kay and Wald (1991) and partially fills it.",
+   "source": "Search excerpt of the abstract page of arXiv 1502.06582."
+  }
+ ],
+ "disputes": [
+  "The line on MA07 and MA18 is settled here from tex:1259, tex:1364-1366 and tex:1402-1407, and if it is to stay a question for the author, its place is section 2 of the queue, because it names no printed text.",
+  "The 54 look-up lines that are settled here with null rest on derivations, abstracts and search excerpts, because the texts themselves could not be opened, so it has to be decided whether an excerpt is enough where the statement was not derived as well."
+ ]
+}

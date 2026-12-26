@@ -826,6 +826,7 @@ def queue(FS, byk, rows):
     for e in [e for F in FS.values() for e in F['edits'] if e['at'] == QUEUE]:
         if t.count(e['old']) == 1:
             t = t.replace(e['old'], e['new'])
+            done = {q: how.replace(e['old'], e['new']) for q, how in done.items()}  # the packet lists the same answers
         else:
             trouble.append(f'the queue holds these words {t.count(e["old"])} times, change them by hand: “{e["old"][:120]}”')
     put(f, t)

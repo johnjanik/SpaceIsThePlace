@@ -159,6 +159,16 @@ def follow(FS, e, t):
                 x[f] = t[min(a, b) : a] + e['new'] + t[z : max(z, b + len(x[f]))]
 
 
+def link_words(FS, newids):
+    """Readers write the reviews in the last column of the table of words as plain IDs, and the page shows links."""
+    for F in FS.values():
+        for e in F['edits']:
+            if e['at'] == 'page:review/charts/r-09-names':
+                e['new'] = re.sub(
+                    r'(?m)(?<=\| )(?:[A-Z]{1,2}\d\d )+(?=[|\[]|$)', lambda g: ''.join(url(k, newids) + ' ' for k in g[0].split()), e['new']
+                )
+
+
 def pages(FS):
     titles = {}
     for b, F in FS.items():
@@ -366,6 +376,8 @@ def crosswalk(FS, newids):
                     else:
                         c['maps'].append(m)
                         at[m['to']] = m
+                if rel != 'defines' and at.get(k, {}).get('rel') == 'defines':
+                    at[k]['rel'] = rel  # the record of the same object follows its review
                 r = c['parent']
                 if rel == 'defines' and (k in SEC or k in newids) and not re.fullmatch(r'T\d\d', k):
                     gained[k].append(r)
@@ -847,6 +859,7 @@ def tests(FS):
 if __name__ == '__main__':
     FS = {b: load(b) for b in DATES}
     newids = {n['id']: n['page'] for F in FS.values() for n in F.get('new', [])}
+    link_words(FS, newids)
     TITLES = pages(FS)
     FOCUS = {
         p[5:-3]: re.sub(r'\s+', ' ', next(x['intro'] for F in FS.values() for q, x in F.get('newPages', {}).items() if f'docs/{q}.md' == p))

@@ -11,7 +11,7 @@ Two reviews are read side by side if one links the other, if both define the sam
 that the other illustrates or compares, or if they share rare words. CONSISTENCY.md is the contract for the readers.
 """
 
-import collections, json, math, random, re, sys
+import collections, json, math, os, random, re, sys
 import validate
 from validate import KNOWN, REL, D, bad, both, check_edit, elsewhere, file, implication, links_ok, run, shape, text_ok
 from plan import B, ROOT, WORK
@@ -327,6 +327,12 @@ def write(ids):
 
 
 # ---------------------------------------------------------------- the files of the readers
+def from_docs(at, t):
+    """A change of a page under docs/review writes its links as that page does. The check wants them from docs/."""
+    folder = os.path.dirname(at[5:]) if at.startswith('page:review/') else ''
+    return re.sub(r'\]\((?!\w+:|#)([^()\s]+)\)', lambda g: f']({os.path.normpath(os.path.join(folder, g[1]))})', t) if folder else t
+
+
 def apply_now(d):
     """The present sections and page texts with the edits of a file. Reports an edit that does not fit."""
     S = {k: t for k, (_, t) in NOW.items()}
@@ -370,7 +376,7 @@ def reader(s, d):
     ids = {k: p for k, (p, _) in NOW.items()}
     for i, e in enumerate(d.get('edits', [])):
         check_edit(e, f"edit {i} ({e.get('at')})")
-        links_ok(e.get('range') or e.get('new') or '', f'edit {i}', ids, {})
+        links_ok(from_docs(e.get('at') or '', e.get('range') or e.get('new') or ''), f'edit {i}', ids, {})
         for f in ('old', 'new'):  # the packet quotes these words, and half a link cannot be quoted
             if re.search(r'\]\(|\.md#|\.md\)', re.sub(r'\[[^\[\]]*\]\([^()\s]*\)', '', e.get(f) or '')):
                 bad(f'edit {i}: {f} begins or ends inside a link, take the whole link')

@@ -1,6 +1,6 @@
 """packet9b.py   the pages r-09b.md and r-09b-ledger.md, and the lines on other pages that name the packet. Called by integrate.py."""
 
-import re, json, collections
+import re, json, collections, os
 from dossier import SEC, OPEN, D
 from plan import AUTO, BASE
 
@@ -114,6 +114,15 @@ def group(row):
 
 def pack(t):
     return re.sub(r'\]\((?!\w+:)([A-Z_0-9]+\.md)', r'](../../\1', t)
+
+
+def seen(at, t):
+    """The words of a change as the packet shows them. A page under docs/review has links of its own form, which start at its folder."""
+    if not at.startswith('page:review/'):
+        return pack(t)
+    page = at[5:] + '.md'
+    lead = lambda g: page + g[1] if g[1][0] == '#' else os.path.normpath(os.path.join(os.path.dirname(page), g[1]))
+    return re.sub(r'\]\((?!\w+:)([^()\s]+)\)', lambda g: f"]({os.path.relpath(lead(g), 'review/charts')})", t)
 
 
 def rank(row):
@@ -310,9 +319,9 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             now = lines[0]
             tail = ' The lines below it are new too.'
         head = f"- [{title(get, e['at'][5:])}](../../{e['at'][5:]}.md)" if page else f"- **{e['at']}**"
-        was = 'range ·' if 'range' in e else f"{e['kind']} · “{pack(' '.join(e['old'].split()))}” ·"
+        was = 'range ·' if 'range' in e else f"{e['kind']} · “{seen(e['at'], ' '.join(e['old'].split()))}” ·"
         o.append(
-            f"{head} {was} {pack(' '.join(e['why'].split())).rstrip('.')}.{tail} *Check:* {pack(' '.join(e['witness'].split())).rstrip('.')}.{src}\n  Now: “{pack(now)}”"
+            f"{head} {was} {pack(' '.join(e['why'].split())).rstrip('.')}.{tail} *Check:* {pack(' '.join(e['witness'].split())).rstrip('.')}.{src}\n  Now: “{seen(e['at'], now)}”"
         )
     out += [
         '',

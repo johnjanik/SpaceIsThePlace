@@ -608,7 +608,7 @@ def open_points(FS):
     )
     assert k == 1
     for title, word in (('Names in the manuscript without a review', 'points'), ('Statements without a source', 'points')):
-        t, k = re.subn(rf'(\n## {title}\n\n)\d+ points\.', rf'\g<1>{n[title]} points.', t)
+        t, k = re.subn(rf'(\n## {title}\n\n)\d+ points?\.', rf'\g<1>{n[title]} point{"s" * (n[title] != 1)}.', t)
         assert k == 1, title
     put(f, t)
     return gone, n

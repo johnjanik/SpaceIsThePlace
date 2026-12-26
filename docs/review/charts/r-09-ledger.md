@@ -61,7 +61,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | Q08-009 | [PH09](../../CLASSIFIERS_08_CLASSICAL.md#ph09) | 70S15 53C07 | SU(2)-connections on a fixed principal bundle over a closed Riemannian four-manifold, modulo gauge | ET01.subclass-of → L22 | resolved |
 | Q08-010 | [PH10](../../CLASSIFIERS_08_QUANTUM.md#ph10) | 81P16 81R15 | Rays of ℂⁿ, n ≥ 1, with the observable algebra Mₙ(ℂ) | ET08.embedding → I11 | resolved |
 | Q08-011 | [PH11](../../CLASSIFIERS_08_QUANTUM.md#ph11) | 81P45 81P47 81P16 18M40 | Density matrices on ℂⁿ and completely positive trace-preserving maps | ET02.specialize-statement → PR12 | resolved |
-| Q08-012 | [PH12](../../CLASSIFIERS_08_QUANTUM.md#ph12) | 81T05 46L05 | Bosonic Haag–Kastler nets of C∗-algebras on Minkowski space | ET03.apply-functor → OS17 | partial |
+| Q08-012 | [PH12](../../CLASSIFIERS_08_QUANTUM.md#ph12) | 81T05 46L05 | Bosonic Haag–Kastler nets of C∗-algebras on Minkowski space | ET03.apply-functor → OS17 | resolved |
 | Q08-012 | [PH36](../../CLASSIFIERS_08_QUANTUM.md#ph36) | 81T05 18M05 | Prefactorization algebras of complexes on a manifold, with Weiss descent | ET03.functor → PH12 | ambiguous |
 | Q08-013 | [PH13](../../CLASSIFIERS_08_QUANTUM.md#ph13) | 81T40 17B69 18M20 | Chiral conformal theory given by a vertex operator algebra on complex curves | ET09.lies-over → MD07 | resolved |
 | Q08-013 | [PH37](../../CLASSIFIERS_08_QUANTUM.md#ph37) | 81T40 81T05 | Local conformal nets of von Neumann algebras on proper intervals of the circle | ET12.reconstructs → PH13 | resolved |
@@ -105,6 +105,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | X05-019 | [SX08](../../SUPPLEMENTAL_05_RELATIONS.md#sx08) | 18A30 18B05 | Binary products in a category, with sets as the example | ET07.limit → K01 | resolved |
 | X05-021 | [SX09](../../SUPPLEMENTAL_05_RELATIONS.md#sx09) | 18A30 18B05 | Pushouts of a span B ← A → C, with sets as the example | ET07.glue → P13 | resolved |
 | X05-026 | [SX10](../../SUPPLEMENTAL_05_RELATIONS.md#sx10) | 54D35 54C25 | Dense embeddings of a space in compact Hausdorff spaces | ET08.embedding → P07 | ambiguous |
+| X05-026 | [SX74](../../SUPPLEMENTAL_05_RELATIONS.md#sx74) | 83E15 83E50 81T33 58J50 | Solutions on M × X with X compact, fields on M from zero modes on X, couplings and supersymmetry | ET02.bind-parameters → PH18 | ambiguous |
 | X05-029 | [SX11](../../SUPPLEMENTAL_05_RELATIONS.md#sx11) | 11M36 11F72 | Comparison of prime powers with repeated closed geodesics in trace formulas | none | resolved |
 
 ### X06 · supplementary names
@@ -177,7 +178,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | X09-029 | N=4 SYM | [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) [PH33](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph33) | resolved | The linked review defines the name. |
 | X09-030 | Kapustin–Witten twist | [LI10](../../CLASSIFIERS_07_DUALITIES.md#li10) [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved | The linked review defines the name. |
 | X09-031 | 6D (2,0) theory | [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved | The linked review defines the name. |
-| X09-032 | M-theory | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | partial | PH18 and FL13 fix the eleven-dimensional supergravity limit, PH38 the matrix proposal as a conjecture. Membranes and five-branes, boundaries with E₈ gauge fields and any definition beyond these limits have no review. |
+| X09-032 | M-theory | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | partial | No definition is known. PH18 defines its low-energy limit, eleven-dimensional supergravity with the C-field, its branes and its boundaries with E₈ gauge fields, and PH38 and PH33 state the matrix and AdS proposals. Which theory they approximate is open. |
 | X09-034 | type IIA string theory | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |
 | X09-035 | BFSS matrix model | [PH38](../../CLASSIFIERS_08_GRAVITY.md#ph38) | resolved | The linked review defines the name. |
 | X09-036 | C₃ gauge field | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |

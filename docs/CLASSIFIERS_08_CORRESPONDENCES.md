@@ -44,7 +44,7 @@ Free closed-string compact boson on a circle of radius R with α′ positive · 
 
 **G** Vary R above zero. **T** Track left and right sectors. **Cn** Compare paired spectra. **Sch** Keep the charge lattice.
 
-**Scope.** Theorem. The free compact-boson transformation preserves the spectrum and squares to the identity on radius, labels and oscillators. At R = √α′ a lift to vertex operators that fixes the left-moving ones squares to (−1)ⁿ⁺ʷ. On a circle bundle with flux H T-duality exchanges the first Chern class with the integral of H over the fiber (Bouwknegt, Evslin and Mathai). The string coupling changes to g_s√α′/R, and an odd number of T-dualities exchanges types IIA and IIB.
+**Scope.** Theorem. The free compact-boson transformation preserves the spectrum and squares to the identity on radius, labels and oscillators. At R = √α′ a lift to vertex operators that fixes the left-moving ones squares to (−1)ⁿ⁺ʷ. On a circle bundle with flux H T-duality exchanges the first Chern class with the integral of H over the fiber (Bouwknegt, Evslin and Mathai). The string coupling changes to g_s√α′/R, and an odd number of T-dualities exchanges types IIA and IIB. This is duality in the sense (f) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41).
 
 **Loss.** Dropping winding destroys the symmetry. General backgrounds need additional conditions.
 
@@ -110,7 +110,7 @@ Connected split reductive group with chosen split maximal torus · [T23](FAMILIE
 
 **G** Track torus homomorphisms. **T** See [LC07](CLASSIFIERS_06_GEOMETRY.md#lc07). **Cn** Root data alone give no Hilbert representation. **Sch** A tensor category requires coefficients.
 
-**Scope.** Theorem. Dualizing the based root datum twice recovers it. For a reductive group over a field that need not split, the absolute Galois group acts on the based root datum of the split form through a finite quotient. A pinning lifts this action to the dual group, and the L-group is their semidirect product. This statement does not assert every Langlands correspondence.
+**Scope.** Theorem. Dualizing the based root datum twice recovers it. This is duality in the sense (e) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41). For a reductive group over a field that need not split, the absolute Galois group acts on the based root datum of the split form through a finite quotient. A pinning lifts this action to the dual group, and the L-group is their semidirect product. This statement does not assert every Langlands correspondence.
 
 **Loss.** The Lie algebra alone omits the isogeny type. Nonsplit L-groups also require Galois action.
 

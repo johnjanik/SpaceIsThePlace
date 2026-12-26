@@ -100,7 +100,7 @@ Stable Bott periodicity · [T06](FAMILIES_01_15.md#t06) · [T23](FAMILIES_16_30.
 
 **real complex quaternion octonion division algebras** · X08-052 · MSC2020 17A75 17A35
 
-Finite-dimensional unital real normed division algebras · [T01](FAMILIES_01_15.md#t01) · [T21](FAMILIES_16_30.md#t21) · [T23](FAMILIES_16_30.md#t23)
+Finite-dimensional unital real normed division algebras · [T21](FAMILIES_16_30.md#t21) · [T23](FAMILIES_16_30.md#t23)
 
 | Principle | Supplemental review |
 |---|---|

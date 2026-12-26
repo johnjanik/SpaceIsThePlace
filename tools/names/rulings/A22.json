@@ -53,5 +53,70 @@
   "set": {
    "how": "The introductions of the family pages now say that a Range line defines a class, and the tables of T41, T42 and T45 fix objects, maps and sameness. X01-001 to X01-003 have PR04 as a second definition, O21-001 has DY01 for smooth flows, and the Range line of DY09 includes the Banach manifolds of O21-008. The rows of the coverage matrix for O21-001 and O21-008 list object reviews only, as all rows of this kind do, and the crosswalk names T41 and T42 as the reviews that define them."
   }
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "range",
+  "old": " defines five kinds, quantized enveloping and function algebras, Hopf algebras, compact and locally compact quantum groups, and [NQ23]",
+  "new": " defines five kinds and [NQ23]"
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "range",
+  "old": ", in geometric quantization on sections of a line bundle. By Groenewold and Van Hove no Q on all polynomials on ℝ² has Q(1)=1 and Q(x), Q(p) irreducible.",
+  "new": ". No Q on all polynomials on ℝ² has Q(1)=1 and Q(x), Q(p) irreducible. Geometric quantization takes sections of a line bundle with curvature iω/ħ on symplectic (M,ω), constant along an involutive Lagrangian P ⊂ TM⊗ℂ, with Q(f)=f−iħ∇ along X_f if X_f preserves P."
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "range",
+  "old": "Quantization replaces the functions on a Poisson manifold",
+  "new": "Quantization replaces functions on a Poisson manifold"
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "witness",
+  "old": "Irreducible means that only the multiples of the identity commute with Q(x) and Q(p).",
+  "new": "Irreducible means that only the multiples of the identity commute with Q(x) and Q(p). With {f,g}=ω(X_f,X_g) and ḟ={f,H} the operators f−iħ∇ along X_f satisfy the commutator rule exactly if the curvature is iω/ħ. On ℝ² with the vertical lines as P the sections are functions ψ(x), Q(x) multiplies by x and Q(p) is −iħ d/dx. For p² the result depends on p, because its Hamiltonian field does not preserve P."
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "why",
+  "old": "says when two of the first and third kind are the same,",
+  "new": "says when two of the first and third kind are the same, gives the data of geometric quantization,"
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "source",
+  "old": "for the theorem of Groenewold and Van Hove.",
+  "new": "for the theorem of Groenewold and Van Hove. Woodhouse, Geometric Quantization, second edition (1992), for line bundles and polarizations."
+ },
+ {
+  "in": "names",
+  "id": "T37#scope",
+  "field": "covers",
+  "old": "The Range line defines formal, strict and operator quantization of a Poisson manifold.",
+  "new": "The Range line defines formal, strict and operator quantization of a Poisson manifold and geometric quantization of a symplectic one."
+ },
+ {
+  "in": "edits",
+  "id": "T11",
+  "has": "The mass of ℝⁿ is infinite.",
+  "field": "range",
+  "old": "The mass of ℝⁿ is infinite.",
+  "new": "On ℝⁿ Lebesgue measure has mass ∞."
+ },
+ {
+  "in": "edits",
+  "id": "T11",
+  "has": "On ℝⁿ Lebesgue measure has mass ∞.",
+  "field": "range",
+  "old": "A measurable map f pushes μ to ν exactly if",
+  "new": "A measurable f pushes μ to ν exactly if"
  }
 ]

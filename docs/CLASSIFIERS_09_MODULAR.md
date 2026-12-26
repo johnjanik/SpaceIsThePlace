@@ -34,7 +34,7 @@ Type III₀ · [T36](FAMILIES_31_45.md#t36) · [T41](FAMILIES_31_45.md#t41) · [
 
 **G** Compare systems with varying constant fields. **T** Keep coefficient actions separate from the center. **Cn** Use the flow of weights. **Sch** Record the algebra and action together.
 
-**Criterion.** III₀. Require S(M) = {0,1} after the type III test. The flow of weights is properly ergodic.
+**Criterion.** III₀. Require S(M) = {0,1} after the type III test. The flow of weights is properly ergodic. It preserves a class of null sets and need not preserve a measure, and the Range line of [DY06](OBJECTS_21_SYSTEMS.md#dy06) defines ergodicity for such actions. The Range line of [OS14](OBJECTS_20_FACTORS.md#os14) compares S(M) for states and weights and defines the second invariant T(M).
 
 **Loss.** This set does not recover the full flow. Treating λ = 0 as a generator of a multiplicative group would be undefined.
 

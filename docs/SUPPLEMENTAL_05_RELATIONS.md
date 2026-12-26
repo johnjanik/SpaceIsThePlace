@@ -110,7 +110,7 @@ Contravariant equivalence via Gelfand duality · [T04](FAMILIES_01_15.md#t04) ·
 
 **G** Evaluate characters. **T** Tensor products represent products of compact spaces. **Cn** The norm and involution enter reconstruction. **Sch** A natural transformation from F to G is a family of arrows η_x: F(x) → G(x) with G(f)η_x = η_yF(f) for every arrow f: x → y. It is a natural isomorphism when every η_x is invertible. A functor is an equivalence when some functor back makes both composites naturally isomorphic to the identity, for ∞-categories naturally equivalent.
 
-**Evidence.** Theorem. Gelfand duality is an anti-equivalence in these categories.
+**Evidence.** Theorem. Gelfand duality is an anti-equivalence in these categories. This is duality in the sense (c) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41).
 
 **Loss.** Removing commutativity can leave no characters.
 
@@ -154,7 +154,7 @@ Duality by finite-dimensional vector-space duals · [T45](FAMILIES_31_45.md#t45)
 
 **G** Pair vectors with all linear functionals. **T** Rigid duals use evaluation and coevaluation. **Cn** Hilbert adjoints involve an inner product. **Sch** Identify the variance of the dual functor.
 
-**Evidence.** Theorem. Algebraic dualization gives a contravariant equivalence in finite dimension.
+**Evidence.** Theorem. Algebraic dualization gives a contravariant equivalence in finite dimension. This is duality in the sense (a) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41).
 
 **Loss.** There is no preferred choice of a basis identifying every vector space with its first dual.
 
@@ -210,6 +210,8 @@ Pushout of B ← A → C · [T01](FAMILIES_01_15.md#t01) · [T45](FAMILIES_31_45
 
 Hausdorff compactification · [T04](FAMILIES_01_15.md#t04)
 
+**Range.** In general a compactification embeds X as a dense part of a compact object K. For spaces [P19](OBJECTS_02_COMPACT.md#p19) gives the definition. For a scheme X separated and of finite type over a quasi-compact quasi-separated base S it is an open immersion with dense image into a scheme proper over S. It exists (Nagata, Deligne, Conrad), is not unique, as 𝔸² in ℙ² and in ℙ¹ × ℙ¹ shows, and any two are dominated by a third. For a linear algebraic group H one asks in addition that left and right translations extend, as for PGLₙ in the projective space of n × n matrices. GLₙ inside all n × n matrices adds singular strata and is a partial compactification only. The map from ideles to adeles is injective with dense image, no embedding, since the ideles have a finer topology, and the adeles are not compact. The word also names a physical theory on a space with compact factor, see [LI10](CLASSIFIERS_07_DUALITIES.md#li10) for field theories and [SX74](SUPPLEMENTAL_05_RELATIONS.md#sx74) with gravity. The table takes spaces and Hausdorff K.
+
 | Principle | Supplemental review |
 |---|---|
 | Structure | A dense embedding X → K with K compact Hausdorff |
@@ -250,4 +252,68 @@ Analogy between arithmetic and geodesic trace formulas · [T27](FAMILIES_16_30.m
 
 ### Sources and related records
 
-Mac Lane, *Categories for the Working Mathematician*, chapters I, III and IV · Munkres, *Topology*, §§29 and 38 · [Gelfand duality](CLASSIFIERS_08_DUALITIES.md#ph23) · [Weil formula](CLASSIFIERS_10_SCALING.md#sc05) · [Selberg comparison](CLASSIFIERS_10_AUTOMORPHIC.md#sc08).
+Mac Lane, *Categories for the Working Mathematician*, chapters I, III and IV · Munkres, *Topology*, §§29 and 38 · Nagata, *Imbedding of an abstract variety in a complete variety* (1962) · Conrad, *Deligne’s notes on Nagata compactifications* (2007) · De Concini and Procesi, *Complete symmetric varieties* (1983) · [Gelfand duality](CLASSIFIERS_08_DUALITIES.md#ph23) · [Weil formula](CLASSIFIERS_10_SCALING.md#sc05) · [Selberg comparison](CLASSIFIERS_10_AUTOMORPHIC.md#sc08).
+
+## SX73
+
+**boundary** · X05-025 · MSC2020 54A05 57N65 55U15 54D35 53C18
+
+Six readings of the word boundary · [T04](FAMILIES_01_15.md#t04) · [T06](FAMILIES_01_15.md#t06) · [T31](FAMILIES_31_45.md#t31)
+
+| Principle | Supplemental review |
+|---|---|
+| Structure | The word names six constructions, defined below: (a) the frontier of a subset, (b) the boundary of a manifold, (c) the boundary of a chain, (d) the boundary of a compactification, (e) the conformal boundary, (f) the boundary at infinity |
+| Symmetry | Homeomorphisms of X that preserve A preserve (a), and all homeomorphisms of M preserve (b). In (d) only the maps that extend to the compactification act on the boundary. Isometries of the interior act on (e) by conformal maps, if they extend, and on (f) by homeomorphisms |
+| Dimension | (b) and (e) have one dimension less than the manifold, and (c) lowers the degree by one. A boundary divisor over ℂ in (d) has complex codimension one and real codimension two. (a) and (f) follow no such rule: the frontier of ℚ in ℝ is ℝ, and the boundary of a regular tree of finite degree at least three is a Cantor set |
+| Classification | (b) depends on M alone. The others need further data: the ambient space in (a), the chain in (c), the compactification in (d), the conformal completion in (e) and the metric in (f). ∂∂M is empty in (b) if M has no corners, ∂∂ is zero in (c), and the frontier of a closed set without interior points is the set itself |
+| Realization | For the open unit ball in ℝⁿ, n ≥ 2, all readings give the sphere Sⁿ⁻¹: the frontier of the ball, the boundary of the closed ball as a manifold, the boundary of its fundamental chain, the remainder of the closed ball, and the conformal boundary and the boundary at infinity of hyperbolic space in the ball model |
+
+**G** Points of (f) are classes of geodesic rays. For a proper variety X̄ with open part X every point of X over the Laurent series k((t)) extends to a point of X̄ over k[[t]], and it reaches the boundary (d) at t = 0 if it does not extend inside X. **T** In (d) a local system on X has a monodromy around each component of a normal crossings divisor. No tensor structure belongs to the other readings. **Cn** If X is open and dense in a compact Hausdorff space K, the sequence 0 → C₀(X) → C(K) → C(K∖X) → 0 is exact. It covers (b) for compact M, (d) and (f) for hyperbolic groups. **Sch** For an open subset j: X → X̄ with closed complement i: Z → X̄ a sheaf F on X̄ is the same as a sheaf F₁ on X, a sheaf F₂ on Z and a map F₂ → i∗j_∗F₁.
+
+(a) **Frontier.** The frontier of a subset A of a topological space X is cl(A) ∩ cl(X∖A), the set of points all of whose neighborhoods meet A and X∖A. It is empty exactly if A is open and closed in X.
+
+(b) **Boundary of a manifold.** ∂M is the set of points that a chart sends to the edge ℝⁿ⁻¹ × {0} of the half-space ℝⁿ⁻¹ × [0,∞), see [L01](OBJECTS_04_MANIFOLDS.md#l01). It is a manifold of dimension n−1 without boundary. For manifolds with corners, locally [0,∞)ᵏ × ℝⁿ⁻ᵏ, one takes the pairs of a point and a local boundary component there (Joyce). This ∂M is a manifold with corners, ∂M → M need not be injective, and ∂∂M need not be empty: for a square ∂M consists of four closed intervals.
+
+(c) **Boundary of a chain.** For a singular simplex σ of dimension n ≥ 1 the chain ∂σ is Σ(−1)ʲσ∘dⱼ over the faces d₀, …, dₙ, so ∂∂ = 0. The chains ∂c are the boundaries in [D02](OBJECTS_03_INVARIANTS.md#d02). If M is a compact oriented n-manifold and the chain c represents its fundamental class in Hₙ(M,∂M), then ∂c represents the fundamental class of ∂M with the induced orientation. On classes of relative cycles ∂ gives the connecting map Hₙ(X,A) → Hₙ₋₁(A).
+
+(d) **Boundary of a compactification.** The remainder X̄∖X of an embedding as in [P19](OBJECTS_02_COMPACT.md#p19) or [SX10](SUPPLEMENTAL_05_RELATIONS.md#sx10). If X̄ is a smooth proper variety over a field and X̄∖X a divisor with normal crossings, the boundary is the union of its components, and their intersections give its strata, see [DG04](OBJECTS_14_LOG.md#dg04). Over ℂ the space of [DG16](OBJECTS_14_LOG.md#dg16) replaces the divisor by the boundary of a manifold with corners whose interior is X.
+
+(e) **Conformal boundary.** The set Ω = 0 in a conformal completion with metric Ω²g, together with the conformal class that it inherits, see [J08](OBJECTS_07_BOUNDARIES.md#j08). For the universal cover of anti-de Sitter space of dimension d+1 it is ℝ × Sᵈ⁻¹ with a Lorentzian class, the boundary on which the field theory of [PH20](CLASSIFIERS_08_GRAVITY.md#ph20) lives.
+
+(f) **Boundary at infinity.** Classes of geodesic rays, or of sequences that tend to infinity in the same direction, see [G06](OBJECTS_05_METRICS.md#g06).
+
+**Relations.** Let X be a subspace of X̄. The remainder X̄∖X is the frontier of X exactly if X is open and dense in X̄. A compact manifold with boundary is a compactification of its interior with remainder ∂M. Not every open manifold arises in this way: the interior of a compact manifold has finitely generated homology, and a surface of infinite genus does not. If a closed subset M of an n-manifold N without boundary is an n-manifold with boundary, its frontier in N is ∂M. For smaller dimension this fails, since a closed disc in ℝ³ is its own frontier and its manifold boundary is a circle. The complement of a complex divisor has no manifold boundary along it, because the divisor has real codimension two. (e) needs a conformal completion, which a metric need not have, and (f) needs distances, which Lorentzian metrics do not give.
+
+**Evidence.** Definition. Munkres, *Topology* (2000), chapter 2, for (a). Hatcher, *Algebraic Topology* (2002), chapters 2 and 3, for (b) and (c). Joyce, [On manifolds with corners](https://arxiv.org/abs/0910.3518) (2009). Siebenmann, *The obstruction to finding a boundary for an open manifold of dimension greater than five* (1965), for open manifolds as interiors. For (d) to (f) see the sources of the linked reviews.
+
+**Loss.** The bare word hides what has to be fixed: the ambient space, the compactification or the metric. A boundary as a set also forgets its collar in (b), its orientation in (c), its multiplicities and strata in (d) and its conformal class in (e).
+
+**Check.** Take A = [0,1). Its frontier is {0,1} in ℝ, {1} in [0,∞) and empty in A. Its boundary as a manifold is {0}. Its remainder in the compactification [0,1] is {1}. A path σ from [0,1] to a space has the chain boundary σ(1)−σ(0), which is 0 for a closed path, although the interval has two boundary points.
+
+## SX74
+
+**compactification** · X05-026 · MSC2020 83E15 83E50 81T33 58J50
+
+Compactification of a theory with gravity on a compact internal space · [T14](FAMILIES_01_15.md#t14) · [T13](FAMILIES_01_15.md#t13)
+
+| Principle | Supplemental review |
+|---|---|
+| Structure | A theory with a metric among its fields in dimension D = d+q and a solution of its equations on M × X, where X is closed and connected of dimension q and g = e^(2A)g_M+g_X. M is Minkowski, anti-de Sitter or de Sitter space, A is a function on X, and the other fields are invariant under the connected isometry group of M up to gauge transformations. The compactification on X is the theory of the fluctuations around this solution, seen as a theory on M |
+| Symmetry | Isometries of X that preserve the solution become gauge symmetries on M, and the mixed components of the metric supply the gauge fields. If A = 0 and all other fields vanish, parallel spinors of X give the supersymmetries on M |
+| Dimension | M keeps d dimensions, and at distances large against X only these are seen. For A = 0 the constants satisfy 1/G_d = vol(X)/G_D and 1/g_d² = vol(X)/g_D² |
+| Classification | Two compactifications are the same if a diffeomorphism of X and an isometry of M carry the solutions into each other, up to gauge transformations. For a fixed smooth manifold X the solutions form families, whose parameters are called moduli and appear on M as massless scalar fields. If all other fields vanish and there is no cosmological constant, M is flat, A is constant and X is Ricci-flat |
+| Realization | Expand every field in eigenfunctions on X. For A = 0 a massless scalar field in dimension D becomes one field on M of mass squared ν for each eigenvalue ν of the Laplace operator of X, counted with multiplicity, and the zero modes give the massless fields |
+
+**G** Metrics on X that solve the equations vary in a moduli space. At low energies the massless scalar fields that come from the metric are a map from M to this space. **T** For X = G/H the fields on M are sorted by representations of G. On S⁵ the group is SO(6), as in [PH33](CLASSIFIERS_08_CORRESPONDENCES.md#ph33). **Cn** The spectra of the Laplace and Dirac operators of X determine the masses on M. Isospectral manifolds X give equal masses for a scalar field. **Sch** Betti numbers of X count the massless forms on M. Torsion in the cohomology of X with integer coefficients adds flat fields, which this count omits.
+
+**Fixed and dynamical metric.** For a field theory without gravity the compactification on Y is the theory M ↦ Z(M × Y) of [LI10](CLASSIFIERS_07_DUALITIES.md#li10). There Y and its metric are part of the definition. In a theory with gravity the metric of X is a field, it has to solve the field equations, and its deformations are fields on M.
+
+**Zero modes.** Let A = 0, let M be Minkowski space and let all other background fields vanish, so X is Ricci-flat. A p-form field gives bⱼ(X) massless forms of degree p−j on M for each j, one for each harmonic j-form. The metric gives the metric of M, b₁(X) vector fields, one for each Killing field of X, and one scalar field for each infinitesimal Ricci-flat deformation of g_X up to diffeomorphisms, a change of scale included. A spinor field gives massless spinors from the zero modes of the Dirac operator. Dimensional reduction keeps only these fields. For a flat torus X every solution of the reduced equations gives a solution in dimension D. For other X this can fail, because products of zero modes need not be zero modes. On AdS₅ × S⁵ both factors have the same radius, so no energy separates finitely many light fields from the rest.
+
+**Supersymmetry.** Under the same assumptions a holonomy group G₂ for q = 7 leaves 4 of the 32 supercharges of eleven-dimensional supergravity, N = 1 in dimension four, and Spin(7) for q = 8 leaves 2, N = 1 in dimension three. SU(3) for q = 6 leaves 8 of 32 for type II strings, N = 2 in dimension four. For heterotic strings it leaves 4 of 16, N = 1, if a gauge field equal to the Levi-Civita connection of X is included. For eleven-dimensional supergravity on a closed X with holonomy G₂ the massless fields on M are gravity, b₂(X) vector fields and b₃(X) complex scalars with their superpartners. F-theory on an elliptic fibration is a compactification of type IIB theory on the base of the fibration with a scalar field that varies and has monodromy, see [FL14](CLASSIFIERS_04_PHYSICS.md#fl14).
+
+**Evidence.** Definition. Duff, Nilsson and Pope, *Kaluza–Klein supergravity* (1986), for the general method. Candelas, Horowitz, Strominger and Witten, *Vacuum configurations for superstrings* (1985), for holonomy SU(3). Papadopoulos and Townsend, [Compactification of D=11 supergravity on spaces of exceptional holonomy](https://arxiv.org/abs/hep-th/9506150) (1995). Wang, *Parallel spinors and parallel forms* (1989), and Joyce, *Compact Manifolds with Special Holonomy* (2000), for the spinors and the closed examples.
+
+**Loss.** The massless fields on M retain finitely many numbers of X. They do not determine X, and different X can give the same theory: for closed strings the circles of radius R and α′/R do, see [PH31](CLASSIFIERS_08_CORRESPONDENCES.md#ph31).
+
+**Check.** The metric in dimension d has d(d−3)/2 polarizations and a p-form C(d−2,p). In dimension eleven gravity and C₃ have 44+84 = 128. On a circle g, C₁, Φ, C₃ and B give 35+8+1+56+28 = 128. On a seven-torus the metric gives 2, the 7+21 vectors 56 and the 28+35 scalars 63. The seven two-forms from C₃ have one polarization each, and with them the sum is 128. Without them it is 121.

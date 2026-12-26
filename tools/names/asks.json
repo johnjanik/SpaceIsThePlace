@@ -737,5 +737,143 @@
   ],
   "text": "Klimek and Lesniewski, *Quantum Riemann surfaces II* (1992) and *Quantum Riemann surfaces for arbitrary Planck’s constant* (J. Math. Phys. 37 (1996), 2157), for use (f). Which covering of the surface do they take, and which group does it have? Rieffel describes a covering with group ℤ, while Hawkins writes that his algebras on the universal cover are theirs.",
   "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "PH12"
+  ],
+  "text": "Osterwalder and Schrader, *Axioms for Euclidean Green’s functions II* (1975), for the linear growth condition, and Jaffe, *Entire functions of the free field* (1965), for exponentials of a free field in dimension two. That these exponentials violate the condition was derived here.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "PH12"
+  ],
+  "text": "Buchholz and Fredenhagen, *A C∗-algebraic approach to interacting quantum field theories* (arXiv 1902.06062). Only the abstract was read. Is it still open whether the algebras have vacuum states in dimension four?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "PH12"
+  ],
+  "text": "Douglas, Jaffe, Nissim and Rajasekaran, *Validation of the OpenAI Yang–Mills construction* (2026), was read in excerpts only, and the proofs were not opened. May the two constructions stay on the page as announced and not refereed?",
+  "queue": "formal-proofs"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "PH19"
+  ],
+  "text": "Rovelli and Smolin, *Discreteness of area and volume in quantum gravity* (arXiv gr-qc/9411005). Compare the factor 8πγG in the eigenvalues of the area, because conventions differ by a factor 2.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "SX71"
+  ],
+  "text": "Chruściel and Herzlich, *The mass of asymptotically hyperbolic Riemannian manifolds* (arXiv math/0110035). Compare the falloff q > n/2 and the integrability condition under which the mass exists.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "SX72"
+  ],
+  "text": "Kay and Wald, *Theorems on the uniqueness and thermal properties of stationary, nonsingular, quasifree states on spacetimes with a bifurcate Killing horizon* (1991), for the statement that Kerr spacetime has no such state, and Kay and Lupo (2015), who report a gap in the proofs. Balasubramanian, Lawrence, Magán and Sasieta (arXiv 2212.02447), for the black holes whose states they count.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "SX73"
+  ],
+  "text": "Joyce, *On manifolds with corners* (arXiv 0910.3518), for the boundary as the set of pairs of a point and a local boundary component.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "SX74"
+  ],
+  "text": "Papadopoulos and Townsend, *Compactification of D=11 supergravity on spaces of exceptional holonomy* (arXiv hep-th/9506150). Compare the count of b₂ vector fields and b₃ complex scalars for holonomy G₂.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "FT09"
+  ],
+  "text": "Chen and Penington, *A clock is just a way to tell the time* (arXiv 2406.02116), and Kudler-Flam, Leutheusser and Satishchandran, *Algebraic observational cosmology* (arXiv 2406.01669), for the type of the algebra when inflation is driven by a scalar field. Only the abstracts were read.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A21",
+  "refs": [
+   "FT11"
+  ],
+  "text": "Jensen, Sorce and Speranza (arXiv 2306.01837), Kudler-Flam, Leutheusser and Satishchandran (arXiv 2309.15897) and Chandrasekaran, Penington and Witten (arXiv 2209.10454), for the hypotheses under which the entropy of the algebra equals the generalized entropy. Only the abstracts were read.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T07"
+  ],
+  "text": "Rourke and Sanderson, *Introduction to Piecewise-Linear Topology* (1972), chapters 1 and 2. Is the theorem on isomorphic subdivisions stated for locally finite complexes?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T12"
+  ],
+  "text": "Kechris, *Classical Descriptive Set Theory* (1995), Theorem 17.41. Compare the isomorphism theorem for laws on standard Borel spaces, with and without points of positive weight.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T37"
+  ],
+  "text": "Gotay, Grundling and Tuynman, *Obstruction Results in Quantization Theory* (1996), for the conditions on domains and irreducibility in the theorem of Groenewold and Van Hove, and Woodhouse, *Geometric Quantization* (1992), for the data of geometric quantization. The sign of the curvature was derived here.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T39"
+  ],
+  "text": "Von Neumann, *Continuous Geometry* (1960), part I. Compare the statement that two elements have equal rank exactly if they have a common complement.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T40"
+  ],
+  "text": "Chentsov, *Statistical Decision Rules and Optimal Inference* (1982), and Campbell, *An extended Čencov characterization of the information metric* (1986), for the hypotheses of the uniqueness of the Fisher metric.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T43"
+  ],
+  "text": "Hilbert, *Grundlagen der Geometrie*. Which form of the completeness axiom gives the uniqueness of the plane? The axiom changed between the editions.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A22",
+  "refs": [
+   "T11",
+   "T19",
+   "T24"
+  ],
+  "text": "Fremlin, *Measure Theory*, sections 122 and 211, Arnold, *Mathematical Methods of Classical Mechanics*, Appendix 4, and Schneider, *Convex Bodies* (2014), section 1.7. Only the numbers have to be compared.",
+  "queue": "src-names"
  }
 ]

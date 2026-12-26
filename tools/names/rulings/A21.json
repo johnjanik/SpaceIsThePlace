@@ -22,5 +22,13 @@
    "witness": "A Kerr black hole has an ADM energy in the sense of SX71 and an entropy in the sense of SX72 although no algebra is chosen.",
    "source": "Derivation"
   }
+ },
+ {
+  "in": "edits",
+  "id": "PH12",
+  "has": "Two constructions of pure Yang–Mills theory",
+  "field": "new",
+  "old": "Two constructions of pure Yang–Mills theory in dimension four were announced in 2026, in October by OpenAI and in November by Sussman and Alpöge. The first has a proof in the proof assistant Lean, and an assessment of it (Douglas, Jaffe, Nissim and Rajasekaran) finds for every compact simple gauge group a theory of kind (b) that is a scaling limit of lattice gauge theory. It is open whether the limit in infinite volume is unique and whether the theory has a mass gap.",
+  "new": "Two constructions of pure Yang–Mills theory in dimension four were announced in October and November 2026, by OpenAI and by Sussman and Alpöge. Both are reported with proofs in the proof assistant Lean, and neither is refereed as of December 2026. An assessment of the first (Douglas, Jaffe, Nissim and Rajasekaran) finds for every compact simple gauge group a theory of kind (b) that is a scaling limit of lattice gauge theory. It leaves open whether the limit in infinite volume is unique and whether the theory has a mass gap."
  }
 ]

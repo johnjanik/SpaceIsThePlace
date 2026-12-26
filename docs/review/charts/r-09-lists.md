@@ -4,26 +4,20 @@ Three lists for [R09](r-09.md), collected from all packets of the sweep. The own
 
 ## Names in the manuscript without a review
 
-5 points. A row can be settled and still contain a name that no review defines.
+1 point. A row can be settled and still contain a name that no review defines.
 
 | Owner (proposed) | Where | Point | Full note |
 |---|---|---|---|
-| Curator of O07 to O09 | O07-011 [T24](../../FAMILIES_16_30.md#t24) [J11](../../OBJECTS_07_CONVEX.md#j11) | No review treats kinematic formulas, Radon transforms or Crofton formulas beyond the plane. The manuscript names integral transforms (tex:184-185). | [R06](r-06.md#open-questions-for-a-person) |
-| Curator of O19 to O20 | X09-018 X09-019 X09-020 X09-021 [FT09](../../CLASSIFIERS_09_GRAVITY.md#ft09) [FT10](../../CLASSIFIERS_09_GRAVITY.md#ft10) [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) | No section defines de Sitter space with its static patch, the temperature of a horizon or the ADM energy. | [R08](r-08.md#open-questions-for-a-person) |
-| Curator of O19 to O20 | X09-020 [FT09](../../CLASSIFIERS_09_GRAVITY.md#ft09) | The closed universe, an example of type II₁ at tex:1177-1179, has no review. | [R08](r-08.md#open-questions-for-a-person) |
 | Curator of O21 to O22 | X10-032 [MA20](../../OBJECTS_22_GAUSSIAN.md#ma20) [MA21](../../OBJECTS_22_GAUSSIAN.md#ma21) [MA22](../../OBJECTS_22_GAUSSIAN.md#ma22) [MA23](../../OBJECTS_22_GAUSSIAN.md#ma23) | No review gives arithmetic Gaussian geometry as a whole with objects, maps and sameness. [MA19](../../OBJECTS_22_GAUSSIAN.md#ma19) to [MA23](../../OBJECTS_22_GAUSSIAN.md#ma23) carry its constructions one by one. | [R08](r-08.md#open-questions-for-a-person) |
-| Taxonomy curator, R02 | [T43](../../FAMILIES_31_45.md#t43) [ST20](../../OBJECTS_15_TOPOI.md#st20) O15-016 | [T43](../../FAMILIES_31_45.md#t43) is the only family without a linked review. The full note describes a model that could be the first. | [R02b](r-02b.md#open-questions-for-a-person) |
 
 ## Statements without a source
 
-6 points. These statements were derived or agree with search results. What is missing is a place to cite, or somebody who opens the book.
+4 points. These statements were derived or agree with search results. What is missing is a place to cite, or somebody who opens the book.
 
 | Owner (proposed) | Where | Point | Full note |
 |---|---|---|---|
 | Analytic number theory, C02 and C10 | [SC03](../../CLASSIFIERS_10_SCALING.md#sc03) [SC04](../../CLASSIFIERS_10_SCALING.md#sc04) [SC05](../../CLASSIFIERS_10_SCALING.md#sc05) | [SC03](../../CLASSIFIERS_10_SCALING.md#sc03) to [SC05](../../CLASSIFIERS_10_SCALING.md#sc05) rest on Connes, arXiv math/9811068, which was compared with search summaries only. | [R08](r-08.md#open-questions-for-a-person) |
 | Analytic number theory, C02 and C10 | [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12) [SC13](../../CLASSIFIERS_10_GEOMETRIC.md#sc13) [SC14](../../CLASSIFIERS_10_GEOMETRIC.md#sc14) | [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12) to [SC14](../../CLASSIFIERS_10_GEOMETRIC.md#sc14) rest on arXiv 2510.06991 and 1005.3261, which were compared with search summaries only, the equation numbers not at all. | [R08](r-08.md#open-questions-for-a-person) |
-| Curator of O19 to O20 | [FT10](../../CLASSIFIERS_09_GRAVITY.md#ft10) | [FT10](../../CLASSIFIERS_09_GRAVITY.md#ft10) speaks of an emergent III₁ description at large N, the work of Leutheusser and Liu (tex:1168-1170). The source list after [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) does not cite it. | [R08](r-08.md#open-questions-for-a-person) |
-| Curator of O19 to O20 | [FT08](../../CLASSIFIERS_09_GRAVITY.md#ft08) [OS16](../../OBJECTS_20_FACTORS.md#os16) | The core theorem and Takesaki duality in [FT08](../../CLASSIFIERS_09_GRAVITY.md#ft08) have no mathematical source on their own page. Candidate: Takesaki, Duality for crossed products, Acta Mathematica 131 (1973). | [R08](r-08.md#open-questions-for-a-person) |
 | Curator of O21 to O22 | [MA18](../../OBJECTS_22_SHTUKAS.md#ma18) [MA10](../../OBJECTS_22_ABSOLUTE.md#ma10) [MA24](../../OBJECTS_22_ABSOLUTE.md#ma24) [MA25](../../OBJECTS_22_ABSOLUTE.md#ma25) | [MA10](../../OBJECTS_22_ABSOLUTE.md#ma10), [MA18](../../OBJECTS_22_SHTUKAS.md#ma18), [MA24](../../OBJECTS_22_ABSOLUTE.md#ma24) and [MA25](../../OBJECTS_22_ABSOLUTE.md#ma25) cite the project notes Shtukas over Spec Z: Definition, Calculus and Use and Three Shadows, which are not in the repository. | [R08](r-08.md#open-questions-for-a-person) |
 | Curator of O21 to O22 | [MA20](../../OBJECTS_22_GAUSSIAN.md#ma20) X10-035 | [MA20](../../OBJECTS_22_GAUSSIAN.md#ma20) starts from the quantile functions of a weighted partition chain. No text in the repository says what the weights are or how the widths and values arise. | [R08](r-08.md#open-questions-for-a-person) |
 

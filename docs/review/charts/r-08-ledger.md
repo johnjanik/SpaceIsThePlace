@@ -203,6 +203,14 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | X07-017 | [SX61](../../SUPPLEMENTAL_07_LATTICES.md#sx61) | 11F80 14F30 14F20 11R33 | Galois-stable lattices in realizations, de Rham and crystalline lattices, norms, change of the lattice | ET02.bind-parameters → AC08 | resolved |
 
+### X09 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X09-019 | [SX72](../../SUPPLEMENTAL_09_GRAVITY.md#sx72) | 83C57 83C40 80A10 | Bekenstein–Hawking entropy A/4G of a stationary black hole, with temperature, first law and validity | ET06.invariant-of → PH07 | resolved |
+| X09-020 | [SX70](../../SUPPLEMENTAL_09_GRAVITY.md#sx70) | 53C50 83F05 81T20 | Causal diamond of a timelike geodesic of de Sitter space, its horizon and temperature, closed universes | ET08.equips → FT09 | resolved |
+| X09-021 | [SX71](../../SUPPLEMENTAL_09_GRAVITY.md#sx71) | 83C40 53C21 83C30 | Energy and momentum as surface integrals at infinity, with falloff conditions, positivity and the AdS case | ET06.invariant-of → PH07 | resolved |
+
 ### X10 · supplementary names
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
@@ -272,10 +280,10 @@ One line per review of [R08](r-08.md): its row, its codes, the scope it covers, 
 | X09-015 | Takesaki duality | [OS16](../../OBJECTS_20_FACTORS.md#os16) [FT08](../../CLASSIFIERS_09_GRAVITY.md#ft08) | resolved | The linked review defines the name. |
 | X09-016 | continuous core | [OS16](../../OBJECTS_20_FACTORS.md#os16) [FT08](../../CLASSIFIERS_09_GRAVITY.md#ft08) | resolved | The linked review defines the name. |
 | X09-017 | crossed product | [NQ13](../../OBJECTS_19_DYNAMICS.md#nq13) [OS16](../../OBJECTS_20_FACTORS.md#os16) [FT08](../../CLASSIFIERS_09_GRAVITY.md#ft08) [OS24](../../OBJECTS_20_FACTORS.md#os24) | resolved | The linked reviews define the name. |
-| X09-018 | generalized entropy | [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) | partial | FT11 compares the entropy of one II∞ algebra with area plus bulk entropy at the bifurcation surface of a black hole. Other surfaces, the region that carries the bulk entropy and its regularization (tex:1175) are left out. |
-| X09-019 | Bekenstein–Hawking entropy | [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) | partial | FT11 gives the value A/(4G_N) in natural units as the leading term. No linked review says which black holes have this entropy, that A is the area of the horizon, or which temperature belongs to it. |
-| X09-020 | de Sitter static patch | [FT09](../../CLASSIFIERS_09_GRAVITY.md#ft09) | partial | FT09 treats the algebra of observables dressed to an observer in the patch. The patch itself, the causal diamond of a timelike geodesic of de Sitter space with its horizon, time translation and temperature, has no review. |
-| X09-021 | ADM energy | [FT10](../../CLASSIFIERS_09_GRAVITY.md#ft10) | partial | FT10 matches H_R − E₀ with the renormalized right ADM energy in one large-N AdS/CFT setting. The energy itself, a surface integral at infinity for asymptotically flat or AdS data with its falloff conditions, has no review. |
+| X09-018 | generalized entropy | [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) | resolved | The linked reviews define the name. |
+| X09-019 | Bekenstein–Hawking entropy | [FT11](../../CLASSIFIERS_09_GRAVITY.md#ft11) [SX72](../../SUPPLEMENTAL_09_GRAVITY.md#sx72) | resolved | The linked reviews define the name. |
+| X09-020 | de Sitter static patch | [FT09](../../CLASSIFIERS_09_GRAVITY.md#ft09) [SX70](../../SUPPLEMENTAL_09_GRAVITY.md#sx70) | resolved | The linked reviews define the name. |
+| X09-021 | ADM energy | [FT10](../../CLASSIFIERS_09_GRAVITY.md#ft10) [SX71](../../SUPPLEMENTAL_09_GRAVITY.md#sx71) | resolved | The linked reviews define the name. |
 | X10-001 | adèle ring | A02 [U12](../../OBJECTS_12_FIELDS.md#u12) [OS20](../../OBJECTS_20_ARITHMETIC.md#os20) [MA09](../../OBJECTS_22_SITES.md#ma09) | resolved | The linked review defines the name. |
 | X10-002 | finite adèles | A01 [OS11](../../OBJECTS_20_ARITHMETIC.md#os11) [OS20](../../OBJECTS_20_ARITHMETIC.md#os20) | resolved | The linked review defines the name. |
 | X10-003 | idèle group | A03 [MA15](../../OBJECTS_22_SITES.md#ma15) | resolved | The linked review defines the name. |

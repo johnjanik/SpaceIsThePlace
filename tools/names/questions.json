@@ -153,5 +153,25 @@
     "how": "The links have moved. PH14 has T08 beside T06, PH40 has T07 in place of T06, and SX19 no longer links T01. The Range lines of T12, T37, T38 and T40 cover the other links of the physics reviews."
    }
   }
+ },
+ "log": {
+  "with": {
+   "A22": {
+    "state": "answered",
+    "from": "[R07](charts/r-07.md#open-questions-for-a-person)",
+    "how": "The Range lines of T31, DG04, DG05, DG06 and DG08 define log structures, log stacks and Kato fans without conditions and say what fine and saturated add. The tables keep fine saturated ones, so no standing convention is needed."
+   }
+  }
+ },
+ "formal-proofs": {
+  "with": {
+   "A21": {
+    "state": "needed",
+    "cells": {
+     "2": "The status of any proved theorem, after a person has compared the formal statement with the review and recorded the release, the checker and the axioms. Until then [SX20](../SUPPLEMENTAL_10_CONJECTURES.md#sx20), [SX21](../SUPPLEMENTAL_10_CONJECTURES.md#sx21) and [SX22](../SUPPLEMENTAL_10_CONJECTURES.md#sx22) keep the words “Unverified target”. Lean releases of December 2026 claim the Riemann hypothesis for all number fields and Artin holomorphy. After such a reading the open converses of [SX20](../SUPPLEMENTAL_10_CONJECTURES.md#sx20) and [SX22](../SUPPLEMENTAL_10_CONJECTURES.md#sx22) in the ledger of R09 hold. [PH12](../CLASSIFIERS_08_QUANTUM.md#ph12) treats the two constructions of four-dimensional Yang–Mills theory of autumn 2026 in the same way. It calls them announced and not refereed, and names an assessment of the first.",
+     "3": "[X10](../SUPPLEMENTAL_10_CONJECTURES.md), [R09b](charts/r-09b.md#open-questions-for-a-person)"
+    }
+   }
+  }
  }
 }

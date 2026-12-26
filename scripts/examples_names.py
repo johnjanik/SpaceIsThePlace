@@ -2276,3 +2276,222 @@ def ac10_2():
     assert {f[1] for f in sections(2, 2)} == {(0, 0), (0, 1), (0, 2)}        # t^2 = 0 forces 2t d(t) = 0
     # tempting wrong versions: every additive section is a ring section, and d(t) is always free
     assert len(sections(3, 1)) < 3 ** 3 and len(sections(2, 2)) < 3 ** 2
+
+
+def sx70_1():
+    """Signals from and to an observer in de Sitter space determine the region X₁ > abs(X₀)."""
+    from fractions import Fraction as F
+    from itertools import product
+    def pair(X, s):  # <X, gamma(tau)> with l = 1 and s = exp(tau)
+        s = F(s)
+        return -X[0]*(s - 1/s)/2 + X[1]*(s + 1/s)/2
+    pts = set()
+    for p, q, w in product(range(-4, 5), repeat=3):  # lines through (0,1,0)
+        k = q*q + w*w - p*p
+        if k and q:
+            t = F(-2*q, k)
+            pts.add((t*p, 1 + t*q, t*w))
+    assert all(-x*x + y*y + z*z == 1 for x, y, z in pts) and len(pts) > 100
+    wrong = 0
+    for X in pts:
+        to_g, from_g = pair(X, 10**6) > 1, pair(X, F(1, 10**6)) > 1
+        assert (to_g and from_g) == (X[1] > abs(X[0]))
+        wrong += (to_g and from_g) != (X[1] > X[0])
+    assert wrong > 0  # X1 > X0 alone is a larger region
+    X = (F(0), F(3, 5), F(4, 5))
+    assert pair(X, 3) == pair(X, F(1, 3)) == 1  # light needs the time log 3
+
+
+def sx71_1():
+    """Energy at infinity of Schwarzschild and flat space in four radial charts."""
+    from fractions import Fraction as F
+    N = 9
+    def mul(p, q):
+        r = [F(0)]*N
+        for i, x in enumerate(p):
+            for j, y in enumerate(q):
+                if i + j < N: r[i+j] += x*y
+        return r
+    def S(**c):  # series in u = rho^(-1/2)
+        return [F(c.get(f'u{i}', i == 0)) for i in range(N)]
+    def E(A, B):  # A drho^2 + B rho^2 domega^2, G = 1, E = lim (rho/2)(A - B - rho B')
+        D = [A[i] - B[i] + F(i, 2)*B[i] for i in range(N)]
+        assert D[0] == D[1] == 0
+        return D[2]/2
+    m, a = F(3), F(5)
+    psi2 = mul(S(u2=m/2), S(u2=m/2))
+    assert E(mul(psi2, psi2), mul(psi2, psi2)) == m  # isotropic Schwarzschild
+    geo = [(2*m)**(i//2) if i % 2 == 0 else F(0) for i in range(N)]
+    assert E(geo, S()) == m  # the same slice in the area radius
+    assert E(S(), mul(S(u2=a), S(u2=a))) == 0  # flat, r = rho + a
+    flat = E(mul(S(u1=a/2), S(u1=a/2)), mul(S(u1=a), S(u1=a)))  # flat, r = rho + a sqrt(rho)
+    assert flat == a*a/8 != 0  # p = 1/2 is too slow
+
+
+def sx72_1():
+    """First law and Smarr formula of Kerr–Newman horizons with entropy A/4."""
+    from fractions import Fraction as F
+    from math import isqrt
+    def law(M, a, Q, c):  # G = 1, entropy c·A. The factors of pi cancel
+        w = isqrt(M*M - a*a - Q*Q)
+        assert w*w == M*M - a*a - Q*Q > 0
+        r, q = M + w, M - w
+        n = F(r*r + a*a)  # A = 4·pi·n
+        kappa, om, phi = (r - q)/(2*n), a/n, Q*r/n
+        first = True
+        for dM, da, dQ in ((1, 0, 0), (0, 1, 0), (0, 0, 1)):
+            dw = F(M*dM - a*da - Q*dQ, w)
+            dn = 2*r*(dM + dw) + 2*a*da
+            first &= dM == 2*c*kappa*dn + om*(a*dM + M*da) + phi*dQ
+        smarr = M == 4*c*kappa*n + 2*om*a*M + phi*Q
+        return first, smarr
+    data = [(3, 1, 2), (7, 2, 3), (9, 4, 4), (15, 5, 10), (5, 4, 0), (5, 0, 3)]
+    assert all(law(*d, F(1, 4)) == (True, True) for d in data)
+    assert not any(any(law(*d, F(1, 2))) for d in data)  # S = A/2 fails
+
+
+def sx73_1():
+    """Frontier and complement for the 29 topologies on three points."""
+    from itertools import combinations
+    X = frozenset(range(3))
+    P = [frozenset(c) for k in range(4) for c in combinations(X, k)]
+    mid = [p for p in P if p and p != X]
+    tops = []
+    for k in range(len(mid) + 1):
+        for c in combinations(mid, k):
+            T = {frozenset(), X, *c}
+            if all(a | b in T and a & b in T for a in T for b in T):
+                tops.append(T)
+    assert len(tops) == 29
+    def cl(T, A):
+        return min((X - U for U in T if A <= X - U), key=len)
+    wrong = 0
+    for T in tops:
+        for A in P:
+            frontier = cl(T, A) & cl(T, X - A)
+            dense = cl(T, A) == X
+            assert (frontier == X - A) == (dense and A in T)
+            wrong += (frontier == X - A) != dense
+    assert wrong > 0  # density alone is not enough
+
+
+def sx74_1():
+    """Degrees of freedom of eleven-dimensional supergravity on tori."""
+    from math import comb
+    def metric(d): return (d - 1)*(d - 2)//2 - 1
+    def form(d, p): return comb(d - 2, p)
+    def torus(d, q, skip=None):  # metric and three-form of dimension d + q on a q-torus
+        n = metric(d) + q*form(d, 1) + q*(q + 1)//2
+        return n + sum(comb(q, j)*form(d, 3 - j) for j in range(4) if 3 - j != skip)
+    assert (metric(11), form(11, 3)) == (44, 84)
+    for q in range(1, 9):
+        assert torus(11 - q, q) == 128
+    assert torus(10, 1) == 35 + 8 + 1 + 56 + 28
+    assert comb(7, 1)*form(4, 2) == 7  # seven two-forms in dimension four
+    assert torus(4, 7, skip=2) == 121  # a count that forgets them fails
+
+
+def t30_1():
+    """Ties in two generators do not give the tropical variety of their ideal."""
+    def ties(f, w):      # f is {(i, j): c} for the sum of c x^i y^j, and every c has the value 0
+        v = [i*w[0] + j*w[1] for (i, j), c in f.items() if c]
+        return v.count(min(v)) >= 2
+    def comb(a, f, b, g):
+        h = {m: a*f.get(m, 0) + b*g.get(m, 0) for m in set(f) | set(g)}
+        return {m: c for m, c in h.items() if c}
+    f = {(0, 0): 1, (1, 0): 1, (0, 1): 1}      # 1 + x + y
+    g = {(1, 0): 1, (0, 1): 2}                 # x + 2y
+    p, q = comb(1, f, -1, g), comb(2, f, -1, g)
+    assert p == {(0, 0): 1, (0, 1): -1} and q == {(0, 0): 2, (1, 0): 1}       # 1 - y and 2 + x lie in the ideal
+    box = [(s, t) for s in range(-5, 6) for t in range(-5, 6)]
+    both = [w for w in box if ties(f, w) and ties(g, w)]
+    assert both == [(t, t) for t in range(-5, 1)]                             # a ray for the two generators
+    assert [w for w in both if ties(p, w) and ties(q, w)] == [(0, 0)]         # one point for the ideal
+
+
+def t37_1():
+    """Two brackets give different operators for x²p²."""
+    from fractions import Fraction as F
+    from math import comb, factorial
+    # {(a, b, k): c} stands for the sum of c X^a P^b h^k with h = i*hbar and XP - PX = h
+    def add(u, v, s=1):
+        r = {m: u.get(m, 0) + s*v.get(m, 0) for m in set(u) | set(v)}
+        return {m: c for m, c in r.items() if c}
+    def mul(u, v):
+        r = {}
+        for (a, b, k), c in u.items():
+            for (d, e, l), g in v.items():
+                for j in range(min(b, d) + 1):
+                    m = (a + d - j, b - j + e, k + l + j)
+                    r[m] = r.get(m, 0) + c*g*(-1)**j*factorial(j)*comb(b, j)*comb(d, j)
+        return {m: c for m, c in r.items() if c}
+    def bracket(u, v, n): return {(a, b, k - 1): F(c)/n for (a, b, k), c in add(mul(u, v), mul(v, u), -1).items()}
+    def sym(u, v): return {m: F(c)/2 for m, c in add(mul(u, v), mul(v, u)).items()}
+    X, P = {(1, 0, 0): 1}, {(0, 1, 0): 1}
+    X2, P2 = mul(X, X), mul(P, P)
+    assert bracket(X, P, 1) == {(0, 0, 0): 1}
+    a = bracket(mul(X2, X), mul(P2, P), 9)          # {x^3, p^3} = 9 x^2 p^2
+    b = bracket(sym(X2, P), sym(X, P2), 3)          # {x^2 p, x p^2} = 3 x^2 p^2
+    assert a[2, 2, 0] == b[2, 2, 0] == 1 and a[1, 1, 1] == b[1, 1, 1] == -2
+    assert add(a, b, -1) == {(0, 0, 2): F(1, 3)}    # the two values of Q(x^2 p^2) differ by h^2/3
+
+
+def t40_1():
+    """Splitting an outcome keeps the Fisher metric and changes the sum of squares."""
+    from fractions import Fraction as F
+    def fisher(p, u): return sum(a*a/q for a, q in zip(u, p))
+    def plain(p, u): return sum(a*a for a in u)
+    def split(v, r): return [r*v[0], (1 - r)*v[0]] + v[1:]      # the first outcome splits in the proportions r and 1-r
+    def push(T, v): return [sum(T[i][j]*v[j] for j in range(len(v))) for i in range(len(T))]
+    p, u = [F(1, 2), F(1, 3), F(1, 6)], [F(1), F(-3), F(2)]
+    assert sum(p) == 1 and sum(u) == 0
+    for r in (F(1, 2), F(1, 3), F(3, 4)):
+        assert fisher(split(p, r), split(u, r)) == fisher(p, u)
+        assert plain(split(p, r), split(u, r)) != plain(p, u)   # the metric given by the sum of dp_i^2 changes
+    T = [[F(1, 2), F(1, 3), 0], [F(1, 2), F(2, 3), 1]]          # a Markov map to two outcomes
+    assert all(T[0][j] + T[1][j] == 1 for j in range(3))
+    assert fisher(push(T, p), push(T, u)) < fisher(p, u)
+    grid = [F(k, 7) for k in range(8)]                          # on two outcomes alone dp^2 does not increase either
+    assert all(plain(None, push([[a, b], [1 - a, 1 - b]], [1, -1])) <= plain(None, [1, -1]) for a in grid for b in grid)
+
+
+def t43_1():
+    """Unique a and b with f(d)=a+bd exist in no ring ℤ/n with n ≥ 2 and exist in the model over 𝔽₂."""
+    from itertools import product
+    def form(n):       # maps D -> R of the form a + bd for R = Z/n: the size of D, does every map have the form, are a and b unique
+        D = [d for d in range(n) if d*d % n == 0]
+        lines = [tuple((a + b*d) % n for d in D) for a in range(n) for b in range(n)]
+        return len(D), len(set(lines)) == n**len(D), len(set(lines)) == len(lines)
+    assert form(1) == (1, True, True)                           # the zero ring
+    assert [form(n)[0] for n in (4, 6, 8, 9, 12)] == [2, 1, 2, 3, 2]
+    for n in range(2, 80):
+        size, exists, unique = form(n)
+        assert not unique and exists == (size == 1)
+    # The model over k = F_2, tested on k and A = k[e] with e^2 = 0. The pair (a, b) is a + be.
+    A = list(product(range(2), repeat=2))
+    D = [x for x in A if x[0] == 0]                             # (a + be)^2 = a^2
+    def scale(c, x): return (x[0], c*x[1] % 2)                  # the algebra maps e -> ce, for c = 0 through k
+    maps = [dict(zip(D, v)) for v in product(A, repeat=len(D))]
+    natural = [f for f in maps if all(f[scale(c, d)] == scale(c, f[d]) for c in range(2) for d in D)]
+    assert len(maps) == 16 and sorted(f[0, 1] for f in natural) == A       # one natural map for each a + be
+    assert all(f[0, 0] == (f[0, 1][0], 0) for f in natural)
+
+
+def t45_1():
+    """Representations of ℤ/4 and of ℤ/2 × ℤ/2 agree as linear and differ as tensor categories."""
+    from itertools import product, permutations
+    def characters(G):       # homomorphisms from the abelian group with the orders G to Z/4, as tables of values
+        E = list(product(*[range(n) for n in G]))
+        add = lambda x, y: tuple((a + b) % n for a, b, n in zip(x, y, G))
+        tables = (dict(zip(E, v)) for v in product(range(4), repeat=len(E)))
+        return [tuple(h[x] for x in E) for h in tables if all((h[x] + h[y] - h[add(x, y)]) % 4 == 0 for x in E for y in E)]
+    def tensor(a, b): return tuple((x + y) % 4 for x, y in zip(a, b))
+    def matches(A, B):       # bijections of the simple objects that respect the tensor product
+        def respects(p):
+            f = dict(zip(A, p))
+            return all(f[tensor(a, b)] == tensor(f[a], f[b]) for a in A for b in A)
+        return [p for p in permutations(B) if respects(p)]
+    A, B = characters((4,)), characters((2, 2))
+    assert len(A) == len(B) == 4                                # four simple objects, so equivalent as linear categories
+    assert not matches(A, B)                                    # and not as tensor categories
+    assert len(matches(A, A)) == 2 and len(matches(B, B)) == 6  # the automorphisms of the two groups

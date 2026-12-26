@@ -262,6 +262,12 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 |---|---|---|---|---|---|
 | X01-006 | [SX40](../../SUPPLEMENTAL_01_DESCENT.md#sx40) | 18F10 18F20 18A25 18N60 | Topologies on test categories, functors of points and sheaves with values in any category with limits | ET02.bind-parameters → ST15 | resolved |
 
+### X05 · supplementary names
+
+| Row | Review | MSC2020 | Scope | Main link | Status |
+|---|---|---|---|---|---|
+| X05-025 | [SX73](../../SUPPLEMENTAL_05_RELATIONS.md#sx73) | 54A05 57N65 55U15 54D35 53C18 | Frontier, boundary of a manifold, of a chain, of a compactification, conformal boundary, boundary at infinity | ET02.specialize-statement → L01 | ambiguous |
+
 ### X08 · supplementary names
 
 | Row | Review | MSC2020 | Scope | Main link | Status |
@@ -294,7 +300,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X05-012 | correspondence | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) [AM14](../../OBJECTS_18_HECKE.md#am14) [AM11](../../OBJECTS_18_SHIMURA.md#am11) [DC14](../../OBJECTS_16_OPERATIONS.md#dc14) | resolved | The linked review defines the name. |
 | X05-013 | composition | [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) [SX06](../../SUPPLEMENTAL_05_RELATIONS.md#sx06) | resolved | The linked review defines the name. |
 | X05-018 | degeneration | [DG07](../../OBJECTS_14_CONES.md#dg07) [DG14](../../OBJECTS_14_LOG.md#dg14) | resolved | The linked review defines the name. |
-| X05-025 | boundary | [DG04](../../OBJECTS_14_LOG.md#dg04) [DG16](../../OBJECTS_14_LOG.md#dg16) | ambiguous | Inequivalent meanings: frontier of a subset, boundary of a manifold, boundary divisor, conformal boundary (tex:1115), boundary map in homology. DG04 and DG16 work the divisor and its corners, J08 the conformal boundary. The list in tex:425-428 chooses none. |
+| X05-025 | boundary | [DG04](../../OBJECTS_14_LOG.md#dg04) [DG16](../../OBJECTS_14_LOG.md#dg16) [J08](../../OBJECTS_07_BOUNDARIES.md#j08) [SX73](../../SUPPLEMENTAL_05_RELATIONS.md#sx73) [L01](../../OBJECTS_04_MANIFOLDS.md#l01) [G06](../../OBJECTS_05_METRICS.md#g06) | ambiguous | Six inequivalent readings, each defined in SX73: frontier, boundary of a manifold (L01), boundary of a chain, boundary of a compactification (DG04, DG16), conformal boundary (J08), boundary at infinity (G06). tex:425-428 chooses none. |
 | X05-028 | higher coherence | [ST17](../../OBJECTS_15_TOPOI.md#st17) [DC13](../../OBJECTS_16_OPERATIONS.md#dc13) | resolved | The linked review defines the name. |
 | X08-002 | Qₚ | [G07](../../OBJECTS_05_METRICS.md#g07) [U13](../../OBJECTS_12_FIELDS.md#u13) [ZD04](../../CLASSIFIERS_03_SPACES.md#zd04) | resolved | The linked review defines the name. |
 | X08-003 | Spec Z | [Y11](../../OBJECTS_10_LIMITS.md#y11) [U08](../../OBJECTS_12_POINTS.md#u08) [ZD03](../../CLASSIFIERS_03_MODULI.md#zd03) [FL03](../../CLASSIFIERS_04_LOW.md#fl03) | resolved | The linked review defines the name. |

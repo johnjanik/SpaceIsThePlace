@@ -31,7 +31,7 @@ Continuous core of a III₁ factor with separable predual · [T36](FAMILIES_31_4
 
 **G** Compare choices of state by cocycles. **T** Stabilization uses the spatial tensor product. **Cn** Use θₛ with τ after θₛ equal to exp(−s) times τ. **Sch** Keep C together with θ.
 
-**Criterion.** Core theorem. The continuous core is a II∞ factor. This uses the modular action and [FT07](CLASSIFIERS_09_MODULAR.md#ft07), beyond merely having an action of ℝ.
+**Criterion.** Core theorem. The continuous core is a II∞ factor. This uses the modular action and [FT07](CLASSIFIERS_09_MODULAR.md#ft07), beyond merely having an action of ℝ. Crossed products by locally compact groups are defined in [OS24](OBJECTS_20_FACTORS.md#os24), and the core for weights and other algebras in [OS16](OBJECTS_20_FACTORS.md#os16).
 
 **Loss.** The bare semifinite algebra omits the specified dual action needed for the return construction.
 
@@ -42,6 +42,8 @@ Continuous core of a III₁ factor with separable predual · [T36](FAMILIES_31_4
 **$\mathrm{II}_1$ — No minimal projections; normalized finite faithful trace** · Q09-002 · MSC2020 46L60 81T20 83F05
 
 Observer-dressed algebra in the de Sitter static-patch model of Chandrasekaran, Longo, Penington and Witten · [T36](FAMILIES_31_45.md#t36) · [T14](FAMILIES_01_15.md#t14)
+
+**Range.** In general M is a factor of type III₁ of observables in a region, with a KMS state at inverse temperature β for a one-parameter group with generator H. For the static patch, defined in [SX70](SUPPLEMENTAL_09_GRAVITY.md#sx70), this is the translation of time with β = 2πℓ. An observer adds an energy q and a clock variable conjugate to it, and gravity imposes the constraint H+q = 0. The operators that commute with H+q form the crossed product of M by the group, a factor of type II∞ as in [FT08](CLASSIFIERS_09_GRAVITY.md#ft08). The condition q ≥ 0 cuts it down by a projection Π. The trace weights q with β exp(−βq) dq, and the integral over q ≥ 0 is 1, so Π has finite trace and the algebra has type II₁. Models of closed universes use other clocks. For inflation driven by a scalar field Chen and Penington obtain factors of type II, and Kudler-Flam, Leutheusser and Satishchandran find no state of largest entropy, which excludes type II₁, since there the trace is such a state. Witten proposes the Hartle–Hawking state as a universal state of largest entropy. The table keeps the patch.
 
 | Principle | Factor review |
 |---|---|
@@ -70,8 +72,8 @@ Asymptotic energy and large-N algebras in two AdS/CFT constructions · [T36](FAM
 | Structure | Distinguish the canonical thermal setting from a microcanonical band |
 | Symmetry | Boundary time translations have a generator whose energy origin requires a convention |
 | Dimension | N is the gauge-theory parameter and the energy window has its own scale |
-| Classification | Witten studies corrections to an emergent III₁ description, while Chandrasekaran, Penington and Witten construct a microcanonical II∞ algebra at large N |
-| Realization | In the latter setup h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary |
+| Classification | Witten studies corrections to the emergent III₁ description of Leutheusser and Liu, while Chandrasekaran, Penington and Witten construct a microcanonical II∞ algebra at large N |
+| Realization | In the latter setup h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary. The energy of each end is defined in [SX71](SUPPLEMENTAL_09_GRAVITY.md#sx71) |
 
 **G** Specify the energy window. **T** Keep left and right actions distinct. **Cn** An unbounded generator may be affiliated with the algebra. **Sch** Specify which limit defines the observables.
 
@@ -86,6 +88,8 @@ Asymptotic energy and large-N algebras in two AdS/CFT constructions · [T36](FAM
 **$\mathrm{II}_\infty$ — No minimal projections; faithful normal semifinite trace with infinite unit trace** · Q09-003 · MSC2020 83C57 83C47 46L60
 
 Entropy comparison for a semiclassical black hole in the microcanonical large-N model · [T36](FAMILIES_31_45.md#t36) · [T14](FAMILIES_01_15.md#t14)
+
+**Range.** In general σ is a compact spacelike surface of codimension two that divides a Cauchy surface of a spacetime of dimension D ≥ 3, and R is one of the two sides. The generalized entropy is S_gen(σ) = A(σ)/(4G_N)+S_bulk(R), where S_bulk(R) is the von Neumann entropy of the quantum fields in R. S_bulk diverges with a cutoff ε like A(σ)/ε^(D−2). This is absorbed in 1/G_N, terms of lower order in similar constants, and the sum is defined in an expansion for small G_N up to a constant that is the same for all states. For a stationary black hole [SX72](SUPPLEMENTAL_09_GRAVITY.md#sx72) defines the first term. If σ moves to the future on an event horizon and R is the outside, S_gen does not decrease, conjectured by Bekenstein and proved by Wall for semiclassical fields. Surfaces at which S_gen is stationary are the quantum extremal surfaces of Engelhardt and Wall. If gravity makes the algebra of R one of type II, its entropy is expected to equal S_gen up to a constant. This is shown for several horizons and for compact R under a conjecture on states. The table keeps the bifurcation surface.
 
 | Principle | Factor review |
 |---|---|
@@ -105,4 +109,4 @@ Entropy comparison for a semiclassical black hole in the microcanonical large-N 
 
 ### Sources and related records
 
-[Earlier modular checks](OBJECTS_20_FACTORS.md#os16) · [Witten, Gravity and the Crossed Product](https://arxiv.org/abs/2112.12828) · [An Algebra of Observables for de Sitter Space](https://arxiv.org/abs/2206.10780) · [Large N algebras and generalized entropy](https://arxiv.org/abs/2209.10454) · [Q08 holography](CLASSIFIERS_08_CORRESPONDENCES.md#ph33).
+[Earlier modular checks](OBJECTS_20_FACTORS.md#os16) · [Witten, Gravity and the Crossed Product](https://arxiv.org/abs/2112.12828) · [An Algebra of Observables for de Sitter Space](https://arxiv.org/abs/2206.10780) · [Large N algebras and generalized entropy](https://arxiv.org/abs/2209.10454) · [Q08 holography](CLASSIFIERS_08_CORRESPONDENCES.md#ph33) · Takesaki, *Duality for crossed products and the structure of von Neumann algebras of type III*, Acta Mathematica 131 (1973), 249–310 · Leutheusser and Liu, [Causal connectability between quantum systems and the black hole interior in holographic duality](https://arxiv.org/abs/2110.05497) (2021) and [Emergent times in holographic duality](https://arxiv.org/abs/2112.12156) (2021) · Bekenstein, *Generalized second law of thermodynamics in black-hole physics* (1974) · Wall, [A proof of the generalized second law for rapidly changing fields and arbitrary horizon slices](https://arxiv.org/abs/1105.3445) (2012) · Engelhardt and Wall, [Quantum extremal surfaces: holographic entanglement entropy beyond the classical regime](https://arxiv.org/abs/1408.3203) (2015) · Jensen, Sorce and Speranza, [Generalized entropy for general subregions in quantum gravity](https://arxiv.org/abs/2306.01837) (2023) · Kudler-Flam, Leutheusser and Satishchandran, [Generalized black hole entropy is von Neumann entropy](https://arxiv.org/abs/2309.15897) (2023) and [Algebraic observational cosmology](https://arxiv.org/abs/2406.01669) (2024) · Witten, [A background-independent algebra in quantum gravity](https://arxiv.org/abs/2308.03663) (2023) · Chen and Penington, [A clock is just a way to tell the time: gravitational algebras in cosmological spacetimes](https://arxiv.org/abs/2406.02116) (2024).

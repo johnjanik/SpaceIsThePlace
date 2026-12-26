@@ -1,0 +1,471 @@
+{
+ "batch": "S18",
+ "pairs": {
+  "T39": {
+   "K21": "same: complete complemented modular lattice with both continuity conditions, irreducibility only for the uniqueness of D, D(0)=0, D(1)=1 and the modular identity. Sameness is complete lattice isomorphism in both",
+   "OS04": "same: B(ℓ²) is an infinite type I factor in the Check of OS04, and its projection lattice is not modular. Edit 3 keeps this sentence",
+   "PR15": "same: common complement as the criterion for D(a)=D(b), D=τ for a II₁ factor, D=dim/n for subspaces. PR15 adds the reducible case",
+   "ZD11": "translated: ZD11 uses the unnormalized trace on the matrix index, so Mⁿ has dimension n, and D on the projections of Mₙ(M) is 1/n of it. ZD11 names this normalization, and for a projection p of M both give τ(p)",
+   "ZD22": "same: subspace dimension divided by the dimension of the space. Coordinate subspaces of dimension floor(aNₙ) give every a in [0,1] as a limit"
+  },
+  "T40": {
+   "I07": "same: with f=p/q the integral ∫ f log f dq is Σ pᵢ log(pᵢ/qᵢ). Natural logarithm, D does not increase under stochastic maps in both",
+   "I08": "conflict: edit 0. T40 calls every family of laws with parameters in a manifold a model. I08 asked for densities and for different laws at different parameters, against its own Check",
+   "I09": "same: Σ dpᵢ²/pᵢ from p ↦ 2√p and the sphere of radius two. Splitting outcomes in fixed proportions is the case of a sufficient statistic, and one factor serves all simplices",
+   "I10": "same: I10 has the partitions with their entropy distance, T40 only names them",
+   "I13": "same: H of a finite law in nats. The bins of width 1/m in I13 add log m, as the change x ↦ 2x adds log 2 to the entropy of a density in T40",
+   "I16": "same: a metric with a connection or cubic form, with regular models of I08 as examples",
+   "PH11": "same: density matrices with completely positive trace-preserving maps. The laws and Markov maps of T40 are the diagonal case"
+  },
+  "T41": {
+   "DY01": "same: action of ℝ with Φₛ₊ₜ=ΦₛΦₜ, conjugacy that keeps the time, unitary Koopman operators for an invariant probability",
+   "DY02": "same: the suspension turns a homeomorphism into a flow, a map without inverse into a semiflow. Both let the clock belong to the flow",
+   "DY06": "same: preserving and nonsingular maps, isomorphism modulo null sets. The isometry statement of T41 fits the definition of a measure-preserving map there",
+   "DY24": "same: the shift as action of ℤ, one-sided shifts as action of ℕ with several preimages of a point",
+   "OS15": "same: a flow on a von Neumann algebra that belongs to a state, for OS15 also to a weight",
+   "OS24": "same: actions of a locally compact group on operator algebras and their crossed products",
+   "ST03": "same: left action with ex=x and (hg)x=h(gx), smooth, continuous or algebraic"
+  },
+  "T42": {
+   "DY07": "same: Hilbert manifolds with Fréchet derivatives, a special case of the Banach manifolds of the table",
+   "DY08": "same: C([0,1],ℝ) with the uniform norm is a Banach space and no Hilbert space. The manifold of DY08 is an open cone in it",
+   "DY09": "same: iterated directional derivatives, closed bounded sets of C∞(S¹,ℝ) compact, the exponential map of Diff(S¹) against the inverse function theorem",
+   "DY11": "same: Cᵏ loops Banach, H¹ loops Hilbert, C∞ loops Fréchet. H¹ is the case k=1, dim K=1 of the condition in edit 1",
+   "DY12": "conflict: edit 1. DY12 speaks of Sobolev classes of continuous maps, T42 spoke of all Sobolev classes built on L²",
+   "DY17": "same: convenient manifolds, with the usual smooth maps on Fréchet manifolds",
+   "DY25": "conflict: edit 1. DY25 needs kp > d and says that the charts are lost below. T42 had no condition"
+  },
+  "T43": {
+   "J14": "same: points and lines with incidence axioms. The axioms of Hilbert in T43 are more and have one plane, the axioms of J14 have many",
+   "ST17": "same: ∞-topoi in the sense of ST17 as models of types. T43 needs no other property",
+   "ST20": "same: elementary topos with an internal logic that need not be Boolean. The argument with excluded middle in T43 is the reason why it cannot be Boolean there"
+  },
+  "T44": {
+   "MA01": "same: finite étale sources, representations with finite image, rank against Krull dimension zero, C₂ for the example ℚ(i)",
+   "MA02": "same: contravariant h(ℙ¹)=ℚ ⊕ ℚ(−1), so the point class of T44 is a map from ℚ(−1). Artin motives have no twist in both",
+   "MA03": "same: by the formula of MA03 the maps ℚ(−1) → h(E) are CH¹(E) ⊗ ℚ, and P−0 has degree 0 and infinite order",
+   "MA04": "same: SH(k) and its version over a base",
+   "MA05": "conflict: edit 2. T44 promises six operations in MA05, and MA05 named pullback only",
+   "MA11": "same: bounded complexes of finite correspondences, covariant M(X), Tate object inverted",
+   "MA26": "same: iterated extensions of shifted twists inside DM_gm",
+   "MA27": "same: f^*, f_*, f_!, f^!, tensor product and internal Hom over varying base schemes",
+   "MA28": "same: Nori motives over a field in ℂ, with an inverted Tate object and realizations as functors"
+  },
+  "T45": {
+   "CL23": "same: a contravariant functor of tests with families as values, represented by a pair (B,u). T45 keeps values in sets, CL23 lists the other kinds",
+   "DC06": "same: triangulated homotopy category of a stable ∞-category. That the derived category does not determine the abelian one fits the sentence of T45 on recovery",
+   "DC11": "same: Gestalten as opposites of Stefanich rings, with [X]_D built from a six-functor formalism D",
+   "DC14": "same: closed symmetric monoidal D(X) with f^*, f_*, f_!, f^!",
+   "DC21": "same: descent of the categories D(X) of DC14",
+   "NQ01": "same: small stable k-linear ∞-categories up to equivalence in place of a space, arrows reversed against maps of schemes",
+   "PH27": "same: rigid abelian symmetric tensor category with End(1)=k and exact faithful fiber functor gives an affine group scheme",
+   "PR04": "same: X(T)=Hom(T,X), contravariant in T, and X is recovered from the functor on all tests",
+   "SX05": "same: equivalence by a functor back with natural isomorphisms. Gelfand duality needs norm and involution in both",
+   "W11": "same: the table of W11 is neutral Tannakian. T45 compares linear and tensor equivalence for two finite groups, W11 keeps tensor structure and fiber functor"
+  }
+ },
+ "edits": [
+  {
+   "at": "I08",
+   "old": "is a family of probability densities p_θ for a σ-finite measure ν on a measurable space, indexed by the points θ of a smooth k-manifold, with different laws for different θ. It is regular if θ ↦ √p_θ is a smooth immersion",
+   "new": "is a family of probability laws on a measurable space, indexed by the points θ of a smooth k-manifold. It is regular if the laws have densities p_θ for one σ-finite measure ν, different θ give different laws and θ ↦ √p_θ is a smooth immersion",
+   "kind": "definition",
+   "with": [
+    "T40",
+    "ZD24"
+   ],
+   "why": "T40 calls every family of laws with parameters in a manifold a statistical model. I08 asked in addition for densities and for different laws at different parameters, although its own Check and ZD24 treat models with a superfluous parameter.",
+   "witness": "In the Check of I08 the parameters (a,b) and (a+1,b−1) give the same Bernoulli law. By the old sentence this family was no statistical model, and the Check computes its Fisher matrix of rank one. The point masses at θ ∈ ℝ form a family of laws with parameters in ℝ and have no densities for one σ-finite measure, since such a measure charges only countably many points. The new text asks both conditions of regular models. Their class is the same as before, and T40 and I16 refer to I08 for regular models only.",
+   "source": "McCullagh, What is a statistical model? (2002), a parameter set with a map to the laws on the sample space, seen as other papers report it. Derivation for the examples."
+  },
+  {
+   "at": "T42",
+   "old": "Hilbert manifolds for Sobolev classes built on L² and Fréchet manifolds for smooth maps",
+   "new": "Hilbert manifolds for Sobolev classes W^(k,2), 2k>dim K, and Fréchet manifolds for smooth maps",
+   "kind": "hypothesis",
+   "with": [
+    "DY25",
+    "DY12"
+   ],
+   "why": "T42 gave Hilbert manifolds for all Sobolev classes built on L². DY25 needs kp > d, which is 2k > dim K for p = 2 and below which the charts are lost, and DY12 speaks of Sobolev classes of continuous maps.",
+   "witness": "Let K be the closed unit disc and k = 1, so 2k = dim K. For u(x) = log(1+log(1/|x|)) and s = log(1/|x|) the integral of |∇u|² is 2π∫ ds/(1+s)² = 2π over 0 ≤ s < ∞. So u lies in W^(1,2) and is unbounded near 0. Maps of this class need not be continuous, and sections that are small in the norm need not be uniformly small, so the charts x ↦ exp at f(x) of v(x) are not defined. For 2k > dim K the class embeds into C⁰, and the model spaces W^(k,2)(K,f∗TN) are Hilbert spaces.",
+   "source": "Palais, Foundations of Global Non-Linear Analysis (1968), as cited in DY25. For Hilbert manifolds of maps with s > dim K/2 also Inci, Kappeler and Topalov, On the regularity of the composition of diffeomorphisms (arXiv 1107.0488), seen in search results. Derivation for the example."
+  },
+  {
+   "at": "MA05",
+   "old": "Pullback along a map of bases changes coefficients",
+   "new": "Pullback along a map of bases changes coefficients. The exceptional functors f_! and f^! exist for a class of maps f, see [DC17](OBJECTS_16_ANALYTIC.md#dc17)",
+   "kind": "reference",
+   "with": [
+    "T44",
+    "DC17"
+   ],
+   "why": "T44 says that MA05 has coefficient categories with six operations for bases from Banach rings, as MA27 has them for schemes. MA05 named pullback only.",
+   "witness": "The cited paper makes X ↦ D_mot(X) a six-functor formalism on small arc-stacks in which smooth maps are cohomologically smooth. The maps with exceptional functors form a class that is fixed there, and DC17 says so in its reading Sch. The other four operations need no new hypothesis: f^* is a tensor functor that preserves colimits between presentable categories, so f_* and internal Hom are the right adjoints.",
+   "source": "Scholze, Berkovich Motives (arXiv 2412.03382), the section on the six functors as shown in search results, and DC17."
+  },
+  {
+   "at": "T39",
+   "old": "Among factors exactly the finite ones have a modular projection lattice, so B(ℓ²) in [OS04](OBJECTS_20_FACTORS.md#os04) gives no continuous geometry.",
+   "new": "A factor has a modular projection lattice exactly if it is finite, so B(ℓ²) in [OS04](OBJECTS_20_FACTORS.md#os04) gives no such geometry. In type II∞ ([OS13](OBJECTS_20_FACTORS.md#os13)) the projections below a finite p≠0 form one with D=τ/τ(p).",
+   "kind": "reference",
+   "with": [
+    "OS13",
+    "FT04",
+    "OS06"
+   ],
+   "why": "OS13 and FT04 treat factors of type II∞ and name T39 as a family, and OS06 uses such a factor. T39 spoke of finite factors and said that an infinite one gives no continuous geometry.",
+   "witness": "Let N be a factor of type II∞ with trace τ and p ≠ 0 a projection with τ(p) finite. The corner pNp is a II₁ factor, its projections are the q ≤ p in N, and its normalized trace is τ(q)/τ(p). By the sentence before they form a continuous geometry with D(q) = τ(q)/τ(p). For p = 1 ⊗ e₁₁ in OS13 this is the trace of R.",
+   "source": "OS13 and FT04. Derivation."
+  },
+  {
+   "at": "T41",
+   "old": "acts on a space, a measure space or an operator algebra",
+   "new": "acts on a space, a measure space, a Hilbert space or an operator algebra",
+   "kind": "definition",
+   "with": [
+    "SX51",
+    "SC01"
+   ],
+   "why": "SX51 and SC01 name T41 as a family for one-parameter unitary groups. T41 named spaces, measure spaces and operator algebras as the things acted on.",
+   "witness": "A strongly continuous one-parameter unitary group is an action of ℝ on a Hilbert space by unitary maps. The maps W with WUₜ = U′ₜW of SX51 are the maps that commute with the actions, and a unitary W is the sameness of T41. The Koopman operators in the reading Cn of T41 are an example.",
+   "source": "SX51. Comparison of the definitions."
+  },
+  {
+   "at": "T41",
+   "old": "the Koopman operator of the reading Cn need only be an isometry",
+   "new": "the Koopman operator need only be an isometry",
+   "kind": "wording",
+   "with": [
+    "SX51"
+   ],
+   "why": "The Range line has to stay below 1,100 characters after the change before.",
+   "witness": "The reading Cn below the table names the Koopman unitaries itself, so the pointer to it adds nothing.",
+   "source": "comparison"
+  },
+  {
+   "at": "T44",
+   "old": "Broader motives require separate equivalence conventions",
+   "new": "Broader motives require separate equivalence conventions, and the noncommutative motives of [NQ19](OBJECTS_19_CATEGORIES.md#nq19) start from small stable categories in place of schemes",
+   "kind": "reference",
+   "with": [
+    "NQ19"
+   ],
+   "why": "NQ19 names T44 as a family. T44 asks for an object for each scheme of a chosen kind, and the noncommutative motives of NQ19 have one for each small stable category.",
+   "witness": "By NQ19 the line ℙ¹ and two points over a field k have the same noncommutative motive U(k) ⊕ U(k). Their Chow motives ℚ ⊕ ℚ(−1) and ℚ ⊕ ℚ differ by MA02. So NQ19 is no example of the first sentence of T44 with another kind of schemes.",
+   "source": "NQ19 and MA02. Comparison."
+  },
+  {
+   "at": "FL13",
+   "old": "[T45](FAMILIES_31_45.md#t45)",
+   "new": "[T34](FAMILIES_31_45.md#t34)",
+   "kind": "reference",
+   "with": [
+    "T45",
+    "T34",
+    "PH18"
+   ],
+   "why": "T45 puts a category with structure in the place of a space and names nothing like the higher gauge field C₃ of FL13. PH18 treats the same theory and names T34.",
+   "witness": "A gauge transformation of a three-form potential is given by a two-form, two such transformations can differ by a one-form, and so on. So the fields on a spacetime form a higher groupoid, whose paths and homotopies are the higher morphisms in the Range line of T34.",
+   "source": "PH18 and ST26. Comparison."
+  },
+  {
+   "at": "SC14",
+   "old": "[T38](FAMILIES_31_45.md#t38) · [T45](FAMILIES_31_45.md#t45)",
+   "new": "[T38](FAMILIES_31_45.md#t38)",
+   "kind": "reference",
+   "with": [
+    "T45",
+    "SC12",
+    "SC13"
+   ],
+   "why": "SC14 treats commuting matrices of a finite spin chain and no category with structure, which T45 asks for. SC12 and SC13 in the same row do not name T45.",
+   "witness": "The objects of SC14 are the space (ℂ²)^⊗L, the transfer matrices on it and the operators Q(u). T38 names commuting families of operators, T37 quantum symmetry.",
+   "source": "Comparison of the reviews."
+  },
+  {
+   "at": "MA20",
+   "old": "[T39](FAMILIES_31_45.md#t39)",
+   "new": "[T12](FAMILIES_01_15.md#t12)",
+   "kind": "reference",
+   "with": [
+    "T39",
+    "T12",
+    "I15"
+   ],
+   "why": "MA20 treats covariances and the Gaussian laws that they fix, which T12 names with I03 and I15. T39 treats modular lattices with a rank function and names nothing of this kind.",
+   "witness": "The rank of a covariance K is the dimension of a Hilbert space and has no normalization to [0,1]. The partitions in MA20 do not lead to T39 either: for four points, a = 12|3|4, b = 13|24 and c = 12|34 have a ≤ c, a∨(b∧c) = a and (a∨b)∧c = c, so their lattice is not modular.",
+   "source": "Comparison of the reviews. Derivation for the partitions."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [
+  [
+   "T39",
+   "def",
+   "continuous geometry",
+   "complete complemented modular lattice in which meets are continuous over increasing joins and joins over decreasing meets. Irreducibility is not required. Sameness is complete lattice isomorphism"
+  ],
+  [
+   "T39",
+   "thm",
+   "dimension function",
+   "an irreducible continuous geometry with 0 ≠ 1 has exactly one D to [0,1] with D(0)=0, D(1)=1 and D(a∨b)+D(a∧b)=D(a)+D(b)"
+  ],
+  [
+   "T39",
+   "thm",
+   "common complement",
+   "D(a)=D(b) exactly if a and b have a common complement. For projections of a II₁ factor exactly if the traces agree"
+  ],
+  [
+   "T39",
+   "thm",
+   "projection lattice",
+   "the projection lattice of a factor is modular exactly if the factor is finite, so B(ℓ²) gives no continuous geometry"
+  ],
+  [
+   "T39",
+   "num",
+   "subspace lattice",
+   "the subspaces of Kⁿ for a field or skew field K form a continuous geometry with D=dim/n"
+  ],
+  [
+   "T39",
+   "num",
+   "type II₁ factor",
+   "the normalized trace τ(p) of the projections ranges over all of [0,1]"
+  ],
+  [
+   "T39",
+   "thm",
+   "type II∞ factor",
+   "the projections below a finite p ≠ 0 form a continuous geometry with D=τ/τ(p)"
+  ],
+  [
+   "T39",
+   "thm",
+   "Murray–von Neumann equivalence",
+   "two projections of a II₁ factor are equivalent exactly if they have the same trace"
+  ],
+  [
+   "T40",
+   "def",
+   "statistical model",
+   "family of probability laws on any sample space with parameters in a manifold. Densities, different laws for different parameters and regularity are extra conditions"
+  ],
+  [
+   "T40",
+   "conv",
+   "relative entropy",
+   "D(p∥q)=∫ f log f dq if p=f·q, and ∞ if p has no density for q. Natural logarithm"
+  ],
+  [
+   "T40",
+   "thm",
+   "Chentsov theorem",
+   "metrics on all open simplices, continuous in p and preserved by relabeling and by splitting outcomes in fixed proportions, are constant multiples of the Fisher metric, with one constant"
+  ],
+  [
+   "T40",
+   "thm",
+   "Markov map",
+   "sends laws linearly to laws. Neither relative entropy nor the Fisher metric increases"
+  ],
+  [
+   "T40",
+   "conv",
+   "Fisher metric",
+   "Σ dpᵢ²/pᵢ on the open simplex, induced by p ↦ 2√p from the sphere of radius two"
+  ],
+  [
+   "T40",
+   "num",
+   "probability simplex",
+   "the strictly positive laws on n ≥ 2 labelled outcomes have real dimension n−1"
+  ],
+  [
+   "T40",
+   "thm",
+   "differential entropy",
+   "−∫ p log p dx depends on the coordinate, x ↦ 2x adds log 2"
+  ],
+  [
+   "T41",
+   "def",
+   "dynamical system",
+   "a group or monoid such as ℝ, ℤ, ℕ, [0,∞) or ℝ₊^× acts on a space, a measure space, a Hilbert space or an operator algebra. Maps commute with the actions"
+  ],
+  [
+   "T41",
+   "conv",
+   "isomorphism of dynamical systems",
+   "equivariant isomorphism of the chosen kind, for measure spaces up to null sets"
+  ],
+  [
+   "T41",
+   "thm",
+   "conjugacy of flows",
+   "time-preserving conjugacy preserves periods. Orbit equivalence can change them"
+  ],
+  [
+   "T41",
+   "thm",
+   "Koopman operator",
+   "unitary on L² for a flow with invariant probability, only an isometry for a map without inverse. For z ↦ z² on the circle the image consists of the functions of z²"
+  ],
+  [
+   "T41",
+   "def",
+   "flow",
+   "continuous action of ℝ on a space. Maps are the continuous equivariant maps"
+  ],
+  [
+   "T41",
+   "num",
+   "flow",
+   "the time parameter has real dimension one, independent of the dimension of the phase space"
+  ],
+  [
+   "T42",
+   "def",
+   "infinite-dimensional manifold",
+   "modeled on a class of topological vector spaces with a notion of smooth map: Hilbert, Banach, Fréchet or convenient"
+  ],
+  [
+   "T42",
+   "def",
+   "Banach manifold",
+   "charts in Banach spaces with smooth transition maps in the sense of Fréchet derivatives. Tangent spaces are Banach spaces without a chosen inner product"
+  ],
+  [
+   "T42",
+   "thm",
+   "manifold of maps",
+   "for compact K the maps K → N of class Cᵏ form a Banach manifold, those of class W^(k,2) with 2k > dim K a Hilbert manifold, the smooth ones a Fréchet manifold"
+  ],
+  [
+   "T42",
+   "thm",
+   "inverse function theorem",
+   "holds for Banach manifolds and fails for Fréchet manifolds, as the exponential map of Diff(S¹) shows"
+  ],
+  [
+   "T42",
+   "thm",
+   "space of smooth functions",
+   "the topology of C∞(S¹,ℝ) comes from no norm, because closed bounded sets are compact"
+  ],
+  [
+   "T43",
+   "def",
+   "synthetic geometry",
+   "objects are undefined and axioms are stated for them, in set theory, in a category or in the internal logic of a topos"
+  ],
+  [
+   "T43",
+   "def",
+   "Kock–Lawvere axiom",
+   "for a commutative ring R in a topos and D={d: d²=0}: every map D → R has the form a+bd with unique a and b. For all Weil algebras W: maps from Spec W to R are the elements of R ⊗ W"
+  ],
+  [
+   "T43",
+   "thm",
+   "law of excluded middle",
+   "with it the Kock–Lawvere axiom for D forces R=0"
+  ],
+  [
+   "T43",
+   "thm",
+   "Hilbert axioms",
+   "incidence, order, congruence, parallels and completeness: every plane that satisfies them is isomorphic to ℝ²"
+  ],
+  [
+   "T43",
+   "def",
+   "homotopy type theory",
+   "types are spaces and identifications are paths. ∞-topoi are models"
+  ],
+  [
+   "T43",
+   "num",
+   "infinitesimal line",
+   "D(A)={a: a²=0} on commutative k-algebras A. Maps D → R are the elements a+bε of k[ε]. One infinitesimal direction, one point over a field"
+  ],
+  [
+   "T44",
+   "def",
+   "theory of motives",
+   "over a base S an object for each S-scheme of a chosen kind, with cohomology theories as functors on it, the realizations. Maps, relations and coefficients belong to the theory"
+  ],
+  [
+   "T44",
+   "thm",
+   "Chow motive",
+   "for a point P of infinite order on an elliptic curve E over ℚ the divisor P−0 is a nonzero map ℚ(−1) → h(E) that every Weil cohomology sends to 0"
+  ],
+  [
+   "T44",
+   "def",
+   "Artin motive",
+   "over ℚ with rational coefficients: finite-dimensional representation of the Galois group with finite image, with equivariant linear maps"
+  ],
+  [
+   "T44",
+   "num",
+   "Artin motive",
+   "the rank is the dimension of the representation, while a nonempty finite étale source has Krull dimension zero"
+  ],
+  [
+   "T44",
+   "thm",
+   "Tate twist",
+   "present for Chow motives, DM, Nori motives, motivic spectra, étale and Berkovich motives, absent for Artin motives"
+  ],
+  [
+   "T44",
+   "def",
+   "Berkovich motive",
+   "coefficient categories with six operations over bases built from Banach rings"
+  ],
+  [
+   "T45",
+   "def",
+   "categorical geometry",
+   "a category with a chosen structure takes the place of a space. Maps are functors that keep the structure, sameness is equivalence"
+  ],
+  [
+   "T45",
+   "thm",
+   "Yoneda embedding",
+   "X ↦ Hom(−,X) is fully faithful, contravariant in the probe and covariant in X, and identifies objects up to isomorphism"
+  ],
+  [
+   "T45",
+   "thm",
+   "neutral Tannakian category",
+   "together with its fiber functor it gives back an affine group scheme"
+  ],
+  [
+   "T45",
+   "num",
+   "representation category",
+   "over ℂ the finite-dimensional representations of ℤ/4 and of ℤ/2 × ℤ/2 are equivalent as linear categories and not as tensor categories"
+  ],
+  [
+   "T45",
+   "thm",
+   "reconstruction of a category",
+   "the representable presheaves determine objects. To recover a space from a whole category needs further conditions"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "T42",
+   "title": "On a surface maps with square-integrable derivative need not be bounded, on an interval they are",
+   "code": "import math\n\ndef energy(cut, dim, steps=20000):  # u = log(1+log(1/r)), cut off where s = log(1/r) reaches cut\n    h, total = cut / steps, 0.0\n    for i in range(steps):\n        s = (i + 0.5) * h\n        r, du = math.exp(-s), math.exp(s) / (1 + s)  # du = |du/dr|\n        total += du**2 * r ** (dim - 1) * r * h  # dr = r ds, up to the area of the unit sphere\n    return total\n\nfor cut in (5, 50, 300):\n    sup = math.log(1 + cut)\n    assert abs(energy(cut, 2) - cut / (1 + cut)) < 1e-3  # 2k = dim: the energy stays below 1\n    assert energy(cut, 1) > sup**2  # 2k > dim: the energy bounds the function\nassert math.log(1 + 300) ** 2 > 30 * energy(300, 2)  # so no such bound holds for 2k = dim"
+  }
+ ]
+}

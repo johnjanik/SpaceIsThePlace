@@ -1,0 +1,205 @@
+{
+ "batch": "S09",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "More kinds are in use. A good moduli space, or more generally an adequate one, identifies objects",
+   "fix": {
+    "witness": "Every good space is adequate, because a section that lifts also has a power that lifts. The converse fails. Over 𝔽_p the stack B(ℤ/p) has the coarse space Spec 𝔽_p. The surjection 𝔽_p[ℤ/p] → 𝔽_p of representations sends every invariant to 0, since the invariants are the multiples of the norm, so the space is not good. It is adequate: if b is an invariant element of a quotient algebra and a lifts it, then the product of the p translates of a is invariant and lifts bᵖ. In characteristic zero both notions agree. An adequate space identifies two objects over an algebraically closed field exactly if their closures meet, over every base."
+   },
+   "why": "MD23 lists five kinds, so the count of two was out of date. The words “in positive characteristic” are too narrow: adequate spaces are also used in mixed characteristic, every good space is adequate, and the rule on closures holds for all of them."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "Hecke modifications compare two bundles identified away from one point, the leg of [LC08](CLASSIFIERS_06_GEOMETRY.md#lc08).",
+   "fix": {
+    "why": "In LC09, SC12 and LI07 a marked point carries a level or parabolic structure, and Hecke modifications happen at the other points. MD12 used the word for the place of the modification, which AM09 and LC08 call the leg.",
+    "witness": "In SC12 the points zᵣ carry the parameters jᵣ, and H_y modifies the bundle at a point y different from all of them. LC08 takes G-bundles for connected reductive G as in MD12 and an isomorphism away from x, and this leg x moves over the curve, which has no marked points. AM09 does the same for GLₙ and the elementary modification."
+   },
+   "why": "The first half is right: SC12, LI07 and LC09 keep marked point for a point with parabolic structure and modify elsewhere. MD12 takes every connected reductive group, and AM09 has GLₙ with the elementary step only. LC08 has the correspondence for the group G of MD12, with the point x called the leg."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived for the constant polynomial 1 on ℙ²: a closed Z that is flat over T with this polynomial is the image of a section, so the Hilbert scheme is ℙ² over every S, also over ℤ. For X = ℙⁿ over S the scheme comes from the one over ℤ by base change. MD02 and CL14 have the same hypothesis on S."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Λ is the contraction with the Kähler form, since on a compact Kähler manifold the metric of a polystable pair solves exactly this equation, and for a line bundle its integral fixes c by the degree. The next sentence of MD25 names the metric. Two paragraphs later Λ is the fixed determinant, so the letter needs the clause."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": ", with its two parity components identified by the modification at one marked point. In [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12), where the parameters sᵣ at the marked points are nonzero, a unitary K has this role, and Q_y = K H_y there corresponds to Hₓ here",
+   "fix": {
+    "why": "LI07 said that SC12 identifies the two components by the modification at one marked point. SC12 has a unitary identification K and does not describe it. The letter H also stands for the operator after the identification in LI07 and before it in SC12, and the parameters at the marked points differ.",
+    "witness": "The Range line of LI07 takes the modification at x and then the one at ∞, so Hₓ maps half-densities on the component of degree zero to half-densities on the same component. In SC12 H_y maps Hᵢ to Hᵢ₊₁, and only Q_y = K H_y maps Hᵢ to itself. So Q_y at y = x takes the place of Hₓ. With φ = u/√(y(y−1)(y−t)) the equation Lφ = μφ of LI07 becomes u″+Tu = 0, where T has the double-pole coefficient 1/4 at 0, 1 and t. In SC13 this coefficient is −jᵣ(jᵣ+1) = 1/4+sᵣ² with real sᵣ ≠ 0.",
+    "source": "comparison of the texts and derivation. The formula for z in LI07 was derived again from the two modifications"
+   },
+   "why": "The correction of the pointer is right. The sentence joined two models without a word on their parameters, and the page of SC12 asks the reader to keep them apart. LI07 has sᵣ = 0, and SC12 has real nonzero sᵣ."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "MD02 has quasi-projective X with subschemes that are proper over T, and separated algebraic spaces of finite presentation. CL14 has neither. For projective X the two functors agree, since a field extension does not change the polynomial of a fiber."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Recomputed: 3g−3 for g ≥ 2, dim BPGL₂ = −3, and in genus one the pointed stack of dimension 1 is the universal curve over the unpointed one, which has dimension 0. MD07 has these cases and the stable curves with n points and dimension 3g−3+n."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": "For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g, reviewed over ℂ in [MD07](OBJECTS_17_CURVES.md#md07), is Deligne–Mumford.",
+   "fix": {
+    "witness": "The tangent bundle of a curve C of genus g has degree 2−2g, which is negative for g ≥ 2, over every field. So H⁰(C,T_C) = 0, the automorphism group schemes are unramified, and the diagonal satisfies the condition of ST06. MD07 and CL08 state the same for schemes over ℂ."
+   },
+   "why": "The page of MD07 works over ℂ, and ST06 names no base and treats characteristic p. The statement holds over every base, so the pointer names the base of its target."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "new": "The bundle stack, reviewed over ℂ in [MD12](OBJECTS_17_CURVES.md#md12) and for GLₙ over every field in [ST22](OBJECTS_15_ALGEBRAIC.md#st22), has dimension (g−1) dim G, independent of the degree of P",
+   "fix": {
+    "witness": "The roots of a connected reductive group add up to zero, so its adjoint action has determinant one over every field and deg ad P = 0. Riemann–Roch then gives h¹−h⁰ = (g−1) dim G in every characteristic. For GL₂ this is 4(g−1), which is −4, 0, 4, 8, 36 for genus 0, 1, 2, 3, 10. The value 4 at genus two is the Check of MD12 and of ST22."
+   },
+   "why": "ZD20 works over every algebraically closed field and MD12 over ℂ only, so the bundle stack of ZD20 is more general than that of MD12. ST22 has every field. The amended sentence names the base of each target."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "new": "The stack is smooth and locally of finite type. [LC09](CLASSIFIERS_06_GEOMETRY.md#lc09) has the D-modules on it, and the stack for every smooth affine group and every projective scheme over a field, where it need not be smooth. Stable coarse moduli",
+   "fix": {
+    "witness": "LC09 takes every smooth affine algebraic group G over a field and every projective scheme X over it. On a curve H²(X,ad P) vanishes, so the stack is smooth. In higher dimension it need not be: for 𝔾_m and the Enriques surface of MD04 with h¹(𝒪) = 1 in characteristic two the Picard scheme has dimension 0 and a tangent space of dimension one. For connected reductive G on a curve both reviews have dimension (g−1) dim G and the tangent complex RΓ(C,ad P)[1], since deg ad P = 0.",
+    "source": "comparison of the texts of MD12, LC09 and MD04, and derivation"
+   },
+   "why": "LC09 replaces the curve by a projective scheme X over a field. A base scheme is the S of a family X → S, and LC09 takes no such S. After the sentence on smoothness the words “has it” also promise a smooth stack, which fails in general from dimension two on."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "For 𝔾_m the bundle ad P is trivial of rank one, so h¹(𝒪)−h⁰(𝒪) = g−1 in every degree, the number of MD15."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Recomputed for g from 2 to 7 and n from 1 to 6: g + Σ(2i−1)(g−1) over i from 2 to n is n²(g−1)+1. LC11 has the base for connected reductive G by the generators of the invariant polynomials, and K(D) for poles, as the sentence promises."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "2n²(g−1)+2 in MD06 and n²(g−1)+1 in MD14 give 2g and g at n = 1, the numbers of CL22."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "A stable pair has only the scalars as automorphisms, so the stack has dimension 2n²(g−1)+1. CL13 states this number for varying determinant."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "(2g−1)n²+1 less the n²−1 orbit directions is (2g−2)n²+2. LC12 defines the affine quotient by conjugation for finitely generated Γ and complex reductive G, and MD05 has the scheme of representations."
+  },
+  {
+   "index": 15,
+   "verdict": "amend",
+   "old": "equals the identity on 2g matrices.",
+   "new": "equals the identity on 2g matrices. [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12) defines such a scheme for every finitely generated group and every complex reductive group.",
+   "fix": {
+    "witness": "For 2g generators Hom(Γ,G) is closed in G²ᵍ, given by the one relation of the surface group. A free group on r generators has no relation, so the scheme is Gʳ, as in FL07 with (ℂ×)⁵ for five generators."
+   },
+   "why": "The page of MD05 fixes Γ as the surface group and G as GLₙ. The first wording used both letters for all groups in the same sentence, so that Hom(Γ,G) would impose the surface relation for every finitely generated Γ. For a free group this is false. The link moves into a sentence of its own."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "SC13 defines the parabolic degree as deg E plus all weights with multiplicity, the sum that MD25 uses for semistability. On ℙ¹ in rank two the n classes of dimension 2, less 3 for the sum of the residues and 3 for PGL₂, leave 2(n−3)."
+  }
+ ],
+ "names": [],
+ "asks": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Search excerpts give Q_y = K·H_y, the compactness and self-adjointness of Q_y and the equation in y, and none defines K. The paper cannot be opened from here. The texts of SC12 and of LI07 with edit 4 stay right for either answer."
+  }
+ ],
+ "reread": {
+  "LI06 Y02": "agree: smooth projective connected curves of dimension one over ℂ, every genus in LI06, and g ≥ 2 in Y02 only for the comparison of moduli",
+  "SC13 SC14": "agree: second-order differential equation in y with T(y) for the Gaudin system and difference equation in u for the spin chain, and SC14 names Q_y as the differential case",
+  "ST05 ZD21": "agree: dim U−r with U = R and r = dim G gives dim R−dim G, the stack value that ZD21 compares with the quotient",
+  "CL17 CL23": "agree: a trivialization along c leaves only the identity, so the problem has values in sets",
+  "ST18 ST19": "agree: residual gerbes B𝔾_m of dimension −1 and Bμᵣ of dimension 0, and the root stack is a pullback of [𝔸¹/𝔾_m]",
+  "CL08 ST06": "agree: H⁰(C,T_C) = 0 for g ≥ 2, so the diagonal is unramified, with the same families of curves",
+  "LC06 LI08": "agree: G((z))/G[[z]] is LG/L⁺G, and the dominant coweights of G are the dominant cocharacters that index its cells, the weights of Ǧ",
+  "CL08 ZD20": "agree: 3g−3 = 6 at genus three, and curves have dimension one",
+  "LC11 MD06": "agree: E → E ⊗ K up to conjugation, rank-one space Picᵈ × H⁰(K) of dimension 2g over a base of dimension g",
+  "LI07 SC14": "agree: SC14 has a differential equation for the quantum Hitchin system, as Lβ = μβ in LI07, and a difference equation for its chain",
+  "MD12 Y02": "agree: the curve is fixed in MD12, so 3g−3 and (g−1) dim G measure different stacks",
+  "CL08 ST22": "agree: varying curves with 3g−3 and bundles on a fixed curve with n²(g−1), no common statement",
+  "CL13 MD25": "agree: deg ad P_Q = r deg F − s deg E for a subbundle F of rank s, and for a longer flag the sum of these terms with positive weights, the ranks of two neighboring quotients added and divided by r",
+  "CL13 MD06": "agree: slope at most d/r, stack 2r²(g−1)+1 and coarse space one more",
+  "CL13 CL22": "agree: 2r²(g−1)+1 and 2r²(g−1)+2 differ by the scalars, and with fixed determinant the stabilizers are finite, so both have 2(r²−1)(g−1)",
+  "CL22 MD25": "agree: 2(r²−1)(g−1)+2g = 2r²(g−1)+2, with the same quotient by the r-torsion points",
+  "CL22 MD06": "agree: 2n²(g−1)+2 is 2g at n = 1, polystable representatives in both",
+  "CL22 MD14": "agree: n²(g−1)+1 is g at n = 1",
+  "CL22 LC12": "agree: semisimple representations and polystable pairs of degree zero, 2g in rank one",
+  "MD06 MD14": "agree: 2N for N = n²(g−1)+1, and scaling by λ multiplies the coefficient i by λⁱ",
+  "MD06 MD25": "agree: 2(g−1) dim G + 2 dim Z(G) is 2n²(g−1)+2 for GLₙ and 2(n²−1)(g−1) for SLₙ",
+  "MD14 MD22": "agree: the spectral genus 1+n²(g−1) equals the base dimension, 5 of 10 at n = g = 2",
+  "LC11 MD14": "agree: both bases have dimension n²(g−1)+1, recomputed for g up to 7 and n up to 6",
+  "LC11 MD22": "agree: Picard torsor over a smooth integral spectral curve, line degree d+n(n−1)(g−1) from χ(Σ,L) = χ(C,π_∗L)",
+  "LC11 SC13": "agree: K(D) for poles, fixed residue orbits give symplectic spaces, n−3 Hamiltonians on dimension 2(n−3)",
+  "MD25 SC13": "agree: weights in [0,1), residues that preserve the filtrations, parabolic degree with all weights, 2n−3−3 = 2(n−3) on ℙ¹",
+  "MD24 MD25": "agree: on a Kähler surface F⁺ = 0 means type (1,1) and ΛF = 0, the equation of MD25 with φ = 0 and c = 0",
+  "MD05 MD18": "agree: (2g−1)n²+1 less n²−1 is (2g−2)n²+2",
+  "LC12 MD18": "agree: reductive Zariski closure of the image is complete reducibility for GLₙ, 2g in rank one",
+  "LC12 MD06": "agree: central value exp(2πid/n) in degree d",
+  "LC12 MD25": "agree: homomorphisms with image of reductive Zariski closure up to conjugation are the closed orbits",
+  "FL07 LC12": "agree: Hom of the free group on five generators into GL₁ is (ℂ×)⁵, and its conjugation stack has dimension 4",
+  "FL07 MD18": "agree: conjugation is trivial in rank one, so nothing is subtracted from 5 and from 2g",
+  "MD18 MD22": "agree: both total spaces have dimension 2n²(g−1)+2, and MD22 names MD18 for degree zero",
+  "LC09 LI06": "agree: half-twisted by K of Bun_G for connected reductive G, defined in LC09 without a square root",
+  "LC09 LI09": "agree: ∇_(gs) = ∇_s − c dg/g gives ℒ ⊗ N at c = 1, and K = ℒ^(−2h∨) for ℒ of level one, so c = 1/2 for K is the critical level, κ = 0",
+  "LC09 MD12": "agree: (g−1) dim G and RΓ(ad P)[1] for connected reductive G, smooth on a curve",
+  "LC09 SC13": "agree: Bun_G has a torsion-free Picard group for simply connected G, so the square root of K in SC13 is the only one",
+  "LC10 LI06": "agree: ind-coherent sheaves with nilpotent singular support on the derived de Rham stack, tangent numbers 1, 2g, 1 in rank one",
+  "LI06 LI09": "agree: κ = 0 is the half-twist of LI06, reached as the limit c → 0, while −1/c is undefined at 0",
+  "LI08 LI09": "agree: with b̌ = r b⁻¹ the inverse form of c b is b̌/(rc), so 1/(ru) in the local statement and −1/(rc) in the global one, a difference of sign that both name",
+  "LI08 PH13": "agree: short coroots of square length two and long roots of square length two are one form, and u = k+h∨ counts from the critical level −h∨",
+  "LI09 PH32": "agree: −1/(rc) and −1/(rτ) with the same lacing number r for two different parameters",
+  "LI04 LI07": "agree: LI07 takes ℝ, ℂ or a field of LI04, which has both characteristics",
+  "LC06 LI07": "agree: a coweight λ of the group G in LI07 is a cocharacter, the second word of LC06 for the same thing",
+  "LI07 SC13": "agree: the double-pole coefficient is 1/4 in LI07 and 1/4+sᵣ² in SC13, joint eigenspaces of dimension one in both",
+  "SC12 SC13": "agree: Q_y is compact and self-adjoint, the Hᵣ are unbounded, and both share the eigenvectors",
+  "CL11 MD15": "agree: the stack is a 𝔾_m-gerbe exactly if the units agree after every base change, tested on dual numbers, and two copies of ℙ¹ have 0−2 = −2",
+  "CL11 MD04": "agree: the same condition on the pushforward of 𝒪_X, which two copies of ℙ¹ violate",
+  "CL11 CL17": "agree: g−1 for the stack and g for the scheme, the scalars make the difference",
+  "CL11 ST14": "agree: a gerbe with band 𝔾_m over the Picard scheme, for ℙ¹ in a fixed degree the neutral one B𝔾_m",
+  "CL17 MD04": "agree: h¹(𝒪_X) is the dimension for curves and in characteristic zero, and the Enriques surface in characteristic two is the exception",
+  "MD04 MD15": "agree: the real conic has line bundles of even degree only, so the gerbe over the point of degree one is not trivial",
+  "MD04 Y25": "agree: h¹(𝒪) = 1 for the types μ₂ and α₂, whose numerically trivial line bundles form a group scheme of order two and dimension 0",
+  "MD15 ST22": "agree: rank one gives g−1",
+  "MD12 ST22": "agree: (g−1) dim GLₙ = n²(g−1), 4 at n = g = 2",
+  "MD12 ZD20": "agree: deg ad P = 0 for connected reductive G in every characteristic, so h¹−h⁰ = (g−1) dim G",
+  "ST22 ZD20": "agree: −4, 0, 4, 8, 36 for GL₂ at genus 0, 1, 2, 3, 10",
+  "MD23 ZD08": "agree: [𝔸ⁿ/𝔾_m] has dimension n−1, also −1 for n = 0",
+  "MD23 ZD21": "agree: the invariants of the scaled plane are constants, so its good space is a point, and the part without 0 has the quotient ℙ¹",
+  "ZD20 ZD21": "agree: at a stable bundle h⁰(ad P) = dim Z(G) is the generic stabilizer dimension s, so the coarse space has s more than the stack",
+  "ZD08 ZD21": "agree: dim R−dim G and dim R−dim G+s, tested on 1, 0, 1 for the trivial action on the line",
+  "ST18 ZD08": "agree: n−d for smooth G on a pure n-dimensional scheme of finite type over a field",
+  "CL14 MD16": "agree: the Hilbert square has the constant polynomial 2",
+  "MD02 MD03": "agree: Quot of 𝒪_X is Hilb, and Hom(K,Q) becomes Hom(I_Z,𝒪_Z)",
+  "MD03 W04": "agree: rank-two quotients of ℂ⁴ and their kernels form Grassmannians of dimension 4",
+  "CL08 MD07": "agree: 3g−3 and finite groups for g ≥ 2",
+  "MD07 MD08": "agree: 3g−3+n is 1 for one marked point in genus one, and the unpointed stack has 0",
+  "DC04 ST06": "agree: étale atlas with unramified diagonal, and BH for a finite constant group in every characteristic"
+ },
+ "pairs": {},
+ "added": [],
+ "disputes": []
+}

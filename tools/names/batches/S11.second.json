@@ -1,0 +1,247 @@
+{
+ "batch": "S11",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Rederived from the integral of NQ07: f⋆exp(iξ·x) = f(x−θξ/2)exp(iξ·x), so the Hilbert–Schmidt norm of L_f g(D) is the same as for θ = 0, and L_f(1+D²)^(−s/4) is Hilbert–Schmidt exactly for s > n. This holds for every rank of θ, also for θ = 0 and for odd n, where the old value 2m was wrong or had no meaning."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "NQ23 asks for a unital C∗-algebra with an ergodic coaction of a compact quantum group, and the third use of FL09 is such a space. G₂ has no closed subgroup of dimension 7, since the closed subgroups have the dimensions 0, 1, 2, 3, 4, 6, 8 and 14, so the sentence of FL09 that follows stays true."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "S⁸ lies in ℂ⁴×ℝ, and NQ10 deforms every closed spin manifold with a torus action of rank at least two and keeps D. The conditions of NQ28 with p = 8 are met by its Realization row."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "NQ28 lists regularity, orientation and finiteness among its conditions, the three that OS07 names, with the same meaning."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The plane of Connes and Landi in the Range line of NQ10 is the algebra with z₁z₂ = λz₂z₁ in the coordinates of ℂ², which is what FL06 describes."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "NQ05 has the flat triple on the quantum torus with exponent d, here 4, computed again from the lattice sum. ZD09 has the exponent without unit, and with edit 0 its value for ℝ⁴ is 4."
+  },
+  {
+   "index": 6,
+   "verdict": "amend",
+   "new": "the isospectral triple on the quantum group SU_q(2) of [NQ14](OBJECTS_19_QUANTUM.md#nq14) has dimension three. The isospectral triple on the Podleś sphere of [NQ15](OBJECTS_19_QUANTUM.md#nq15) has dimension two.",
+   "why": "The links and the numbers are right. The words “the equivariant triple” are too wide: the equivariant real triple of Dąbrowski and Sitarz on the standard sphere has dimension zero. The value two belongs to the triple whose operator has the spectrum of the round sphere. FL04 calls it the isospectral sphere triple, and NQ28 uses the same word.",
+   "fix": {
+    "witness": "The isospectral operator has the eigenvalues ±(l+½) with multiplicity 2l+1 each for l = ½, 3/2, …, as on the round sphere, and the series Σ n^(1−s) in the Check of NQ15 converges for s > 2. The equivariant real triple of Dąbrowski and Sitarz (2003) on the standard sphere has eigenvalues proportional to q^(−l−½)−q^(l+½). They grow exponentially, so the exponent is zero. FL04 has the same value two for the isospectral sphere triple.",
+    "source": "Derivation for the two exponents. FL05 cites The Dirac operator on SU_q(2) and Dirac operators on all Podleś quantum spheres for the two isospectral triples. Dimension zero for the other triple is stated in search excerpts of Eckstein, Iochum and Sitarz (arXiv 1307.4188) and of Aguilar and Kaad (arXiv 1803.03027). The formula for its eigenvalues is recalled from Dąbrowski and Sitarz (arXiv math/0209048) and was not seen in an excerpt"
+   }
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The quotient of the Toeplitz algebra by the compact operators is C(S¹), which NQ04 states as the symbol map."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Computed: the form written out in NQ16 has an orbit of dimension 35 under GL₇(ℝ), a stabilizer of dimension 14, and its symmetric form is definite. So it is a positive three-form with compact stabilizer G₂."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Computed: the form written out in SG13 has an orbit of dimension 43 under GL₈(ℝ), a stabilizer of dimension 21, is self-dual and has square 14 vol. It is the standard Cayley form."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "N27 defines the admissible form of this row, with the same hypothesis that it is parallel for the metric statement."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "new": "Integral skew shifts preserve the phases. The relation of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) with U₁ = U and U₂ = V is the case d = 2 with Θ₁₂ = −α",
+   "why": "The sign is right: VU = exp(2πiα)UV of NQ06 gives UV = exp(−2πiα)VU, and NQ05 has UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ. The algebras differ. NQ05 takes the series with rapidly decreasing coefficients and NQ06 the C∗-algebra, its norm closure. So the sentence compares the relations.",
+   "fix": {
+    "witness": "NQ06 has VU = exp(2πiα)UV, hence UV = exp(−2πiα)VU. The relation UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ of NQ05 with j = 1 and k = 2 then gives Θ₁₂ = −α up to integers. With U₁ = V and U₂ = U it is α. The Structure row of NQ05 takes rapidly decreasing Fourier coefficients, and Σ m^(−2)U^(m²) lies in the C∗-algebra of NQ06 and has no such coefficients, so only the relations are compared."
+   }
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "For smooth X of dimension n over ℂ the coherent f^!ℂ is ω_X[n] and the topological f^!ℂ is the constant sheaf shifted by the real dimension 2n, as in the Check of PH26 and in NQ31. The two objects live in different categories and have different shifts, so the text has to name both."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "NQ34 lists six uses, and use (d) is the C∗-algebra of NQ08. The uses (a), (b) and (f) quantize the functions by Toeplitz operators and take the complex structure as given, so the old words were wrong and the new ones are right."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "In use (c) with g = 1 the relation u₁v₁u₁∗v₁∗ = exp(2πiθ) is VUV∗U∗ = exp(2πiα) of NQ06 for u₁ = V, v₁ = U and α = θ. NQ06 takes irrational α only, therefore the hypothesis is needed. K₀ = ℤ² and K₁ = ℤ² hold for g = 1 as well."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "W13 says that the points of a compact form are a maximal compact subgroup of the connected group G(ℂ), hence connected, and the Range line of W18 describes all compact connected Lie groups, tori included. SU(2) is an example of both."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "NQ24 defines K_q for every compact, connected and simply connected Lie group K, so SU_q(n) for n ≥ 2, and the coaction of NQ26 comes from the first column of its fundamental matrix. For n = 2 the parameter q is the same in NQ14, NQ20 and NQ26."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "NQ27 compares five uses of the name, and its use (d) is NQ22, so four others is the right number."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Rederived with α_s multiplying the component of weight a by exp(2πi a·s): the integral over v sets u = −b, so the factor is exp(−2πi aᵀJb), and it equals the twist exp(πi aᵀΘb) of NQ09 for J = −Θ/2. The substitution u → −2πw in NQ07 gives J = πθ for translations. Both values are the same for α_s f(x) = f(x+s) and f(x−s). The Range line has 1,095 characters afterwards."
+  }
+ ],
+ "names": [
+  {
+   "key": "X08-032#fl09",
+   "verdict": "accept",
+   "why": "SX35 gives the gluing maps of the S³ bundles over S⁴, the condition on the Euler number and the invariant that tells which total spaces are exotic. That is the definition of the name, and the row Q04-009#exotic-spheres already counts it so."
+  }
+ ],
+ "asks": [],
+ "reread": {
+  "W13 W21": "agree: the compact form has split rank zero, the word anisotropic of W21, and SL₂(ℝ) has rank one. Antiholomorphic involutions up to conjugation in W13 and classes in H¹(ℝ,Aut) in W21 describe the same forms by descent",
+  "FL15 W21": "agree: a group Aut(C) without proper parabolic subgroup over k has a trivial maximal split torus, so it is anisotropic as in W21, since a semisimple group has no split central torus. Split has the same meaning",
+  "DY07 SX35": "agree: exotic spheres are homotopy equivalent and not diffeomorphic to S⁷, so the statement on Hilbert manifolds fails in finite dimension as DY07 says",
+  "FL10 W18": "agree: 3²−1 = 8 for SU(3) and 7·6/2 = 21 for Spin(7) in both",
+  "FL10 NQ09": "agree: S⁸ is the even sphere with r = 4 and a central real coordinate, and D is kept, so the exponent is eight",
+  "FL06 SX35": "agree: exotic means homeomorphic and not diffeomorphic to the standard manifold, for ℝ⁴ in one and S⁷ in the other",
+  "FL15 FL19": "agree: the same definition over an algebraic closure, G₂ in one and the other four types in the other. Over finite fields only E₆ has a second form, which fits the one group of type G₂",
+  "NQ20 NQ24": "agree: Kᵢ∗ = Kᵢ and Eᵢ∗ = FᵢKᵢ respect the relations and the coproduct ΔE = E⊗1+K⊗E, since ΔF·ΔK = FK⊗1+K⊗FK. The modules in dimensions two and three become unitary for 0 < q < 1",
+  "NQ14 NQ22": "agree: the positive matrix of the fundamental corepresentation has the eigenvalues q and q⁻¹, so the intrinsic dimension is q+q⁻¹ for 0 < q < 1 and two at q = 1",
+  "FL11 FL15": "agree: dimensions nine and fourteen of different objects, no statement in common",
+  "SG09 SX19": "agree: SX19 does not mention G₂. Its norm and product give the form ⟨xy,z⟩ on the imaginary octonions, which is positive as in SG09",
+  "PH22 PH31": "agree: duality in the reading (c) in one and (f) in the other, each named. The momenta n ∈ ℤ of PH31 are the characters of the circle in PH22",
+  "ZD09 NQ06": "agree: the sum over ℤ² of (1+m²+n²)^(−s/2) converges exactly for s > 2, computed again by shells",
+  "NQ28 ZD09": "agree: condition (1) bounds the exponent by p, and a nonzero Dixmier trace of a·abs(D)^(−p) excludes every smaller one",
+  "NQ28 OS05": "agree: NQ28 adds conditions to a unital triple of OS05. The gradings χ and γ obey the same rules",
+  "NQ28 OS07": "agree: regularity, orientation and finiteness are the conditions (3), (4) and (5), and OS07 asks for them in the commutative case",
+  "NQ28 PH39": "agree: PH39 points to NQ28 for the definition of a noncommutative manifold, and NQ28 has it",
+  "PH39 OS05": "agree: self-adjoint D, compact resolvent and bounded commutators in both, sameness by unitary maps",
+  "PH39 OS07": "agree: distance by the commutator norm. For two points with off-diagonal entry one it is one",
+  "OS05 NQ06": "agree: the flat triple of the smooth algebra has a unit and compact resolvent, a case of the table of OS05",
+  "NQ07 OS05": "agree: f(D−i)⁻¹ is compact for Schwartz f and D has the spectrum ℝ, the case without unit in OS05",
+  "NQ07 NQ28": "agree: NQ28 reads its condition (1) after multiplication by elements of the algebra, which is the localized dimension of NQ07",
+  "NQ07 FL06": "agree: constant commutators of the real coordinates and localized dimension four in both",
+  "NQ07 PH39": "agree: [xⱼ,xₖ] = iθⱼₖ in both, and the integral of NQ07 gives this sign by the product of two plane waves",
+  "NQ05 NQ28": "agree: for d = p the chain in the Check represents p!γ¹…γᵖ, and for p = 8 the product of the eight matrices has the square 1",
+  "NQ05 NQ16": "agree: NQ16 uses the flat triple with d = 7 and a matrix Θ of rank two, so the exponent is seven",
+  "NQ16 NQ28": "agree: the case p = 7 of the quantum tori. The product of seven matrices has the square −1, and the cycle is scaled by a complex number",
+  "NQ05 FL06": "agree: exponent four for d = 4, computed again by shells of ℤ⁴",
+  "NQ05 NQ09": "agree: λⱼₖ = exp(2πiΘⱼₖ) is the phase of UⱼUₖ, with the same order and the same sign",
+  "NQ09 NQ25": "agree: for φ₁ = φ₂ and φ₃ = 0 one gets αβ = exp(−2iφ₁)βα and αβ∗ = exp(2iφ₁)β∗α, the relations of NQ09 with λ = exp(−2iφ₁)",
+  "NQ09 NQ14": "agree: at q = −1 the relations become ac = −ca with a and c normal, the toric sphere with phase −1. For 0 < q < 1 only the toric family has a faithful trace",
+  "NQ09 NQ16": "agree: twist by exp(πi aᵀΘb) on torus weights in both, and invariant forms have weight zero",
+  "NQ09 NQ26": "agree: the integral is a faithful trace on toric spheres. For N ≥ 2 the q-deformed ones contain the compact operators and have none",
+  "NQ10 NQ16": "agree: effective torus of rank at least two, D kept, dimension of M kept. The lift to spinors, which NQ10 asks for, exists on a cover of the torus",
+  "NQ10 NQ25": "agree: NQ25 takes the spectral dimension of the toric spheres from NQ10, which keeps D",
+  "NQ10 NQ26": "agree: torus deformations and q-deformations are named apart in both, and the faithful trace separates them",
+  "NQ10 NQ28": "agree: NQ28 lists the torus deformations of closed spin manifolds as examples, and NQ10 fixes closed M in its table",
+  "NQ14 NQ25": "agree: ch₁/₂ of the matrix with rows (a,−qc∗) and (c,a∗) is (q²−1)(c∗⊗c−c⊗c∗), so the condition holds only for q = ±1",
+  "NQ25 NQ26": "agree: one circle of points from dimension one on in both, and S_q³ with the fundamental unitary is no solution of the conditions for 0 < q < 1",
+  "NQ25 NQ28": "agree: the top Chern chain is a Hochschild cycle of degree n, the candidate for the cycle in condition (4)",
+  "NQ26 NQ28": "agree: dimension four for S_q⁴, and the rules for a real structure hold only modulo an ideal",
+  "NQ14 NQ15": "agree: A = c∗c and B = ac∗ satisfy BA = q²AB, B∗B = A−A² and BB∗ = q²A−q⁴A², checked with matrices, and the finite members κ = −q²ⁿ/(1+q²ⁿ)² follow from the relations",
+  "NQ14 NQ20": "agree: the pairing with the two-dimensional module and ΔE = E⊗1+K⊗E gives ab = qba and the other relations for the same q, checked on all words up to length four",
+  "NQ14 NQ21": "agree: S(c∗) = −q⁻¹c∗, so S² multiplies c∗ by q⁻², as S²(E) = q⁻²E requires",
+  "NQ14 NQ23": "agree: for the circle a ↦ z, c ↦ 0 both a and c have weight one, so ac∗ is fixed and the quotient is the standard sphere",
+  "NQ14 NQ24": "agree: K_q for sl₂ is NQ14 with 0 < q < 1. NQ14 also allows q = 1 and negative q and says so",
+  "NQ14 NQ26": "agree: z₁ = a∗ and z₂ = c∗ satisfy z₂z₁ = qz₁z₂, z₂∗z₁ = qz₁z₂∗ and z₁∗z₁ = z₁z₁∗+(1−q²)z₂z₂∗, checked with matrices",
+  "NQ14 NQ27": "agree: with b = −qc∗ and d = a∗ the relations of O_q(SL₂) are those of NQ14, and for q² ≠ 1 the points form the diagonal circle or torus",
+  "NQ15 NQ23": "agree: every member is a left coideal, and only κ = 0 is a quotient by a quantum subgroup",
+  "NQ15 NQ24": "agree: the quotient of K_q by the maximal torus for sl₂ is the standard sphere",
+  "NQ15 NQ26": "agree: BA = qAB, B∗B = 1−A² and BB∗ = 1−q²A² are the relations for κ = ∞ with √q in place of q",
+  "NQ15 NQ28": "agree: NQ28 names the isospectral triples on these spheres, of dimension two, and weakens the rules for the real structure",
+  "NQ20 NQ21": "agree: ΔE = E⊗1+K⊗E gives S(E) = −K⁻¹E and S²(E) = K⁻¹EK = q⁻²E",
+  "NQ20 NQ27": "agree: use (a) is NQ20, and the relations of use (b) follow from its coproduct with the same q",
+  "NQ21 NQ27": "agree: use (c) is NQ21. The algebra of Sweedler satisfies its axioms and has S² ≠ 1",
+  "NQ22 NQ23": "agree: NQ23 averages with the Haar state of the quantum subgroup, and for H = G only scalars are left",
+  "NQ22 NQ27": "agree: use (d) is NQ22, and its core is spanned by the coefficients of unitary corepresentations",
+  "NQ23 NQ24": "agree: ergodic coactions of K_q, and the quotient by the maximal torus of G₂ has the classical dimension 14−2 = 12",
+  "NQ23 NQ26": "agree: (id⊗π)Δ fixes the first column of the fundamental matrix for π onto SU_q(n−1), so the odd spheres are quotients on the side that NQ23 takes",
+  "NQ23 NQ27": "agree: Δ(B) ⊂ A⊗B and Δ(N) ⊂ M⊗̄N are the same side, and for classical groups both give functions on G/K",
+  "NQ24 NQ26": "agree: SU_q(n) is K_q for SU(n), with the same q for n = 2 by the pairing with NQ20",
+  "NQ24 NQ27": "agree: O_q(G) with the involution of NQ24 is the core of a compact quantum group for 0 < q < 1",
+  "NQ04 NQ15": "agree: symbols in C(S¹) with the compact operators as kernel, pairs with equal symbols for κ > 0",
+  "NQ04 NQ34": "agree: the shift with weights √((n+1)/(n+r)) differs from S by a compact operator, and the relation with μ = 1/(r−1) holds on every eₙ, computed for four values of r",
+  "NQ04 NQ08": "agree: without gluing the graph is the circle and the algebra is all of NQ04",
+  "NQ08 NQ15": "agree: both have the K-groups of S². The word aa⁻¹ has an interval of points, and the Podleś spheres have one point or a circle",
+  "FL09 NQ16": "agree: deformation along a torus that preserves φ, dimension seven",
+  "FL09 NQ24": "agree: dimension fourteen, and closed subgroups of G₂ have the dimensions 0, 1, 2, 3, 4, 6, 8 and 14, so seven does not occur for a quotient",
+  "FL09 SG09": "agree: φ(u,v,w) = ⟨u×v,w⟩ in both, with the stabilizer G₂ in GL₇(ℝ)",
+  "FL09 N16": "agree: positive three-forms, with parallel as an extra condition in both",
+  "FL09 N27": "agree: dimension eight with the group Spin(7)",
+  "FL09 FL15": "agree: the group has dimension fourteen and acts on the seven-dimensional imaginary octonions",
+  "FL09 FL16": "agree: Spin(9) acts on 𝕆² of dimension sixteen and is the isotropy group of 𝕆P²",
+  "FL09 ST04": "agree: 2d₀−d₁ with d₀ = 7 and d₁ = 7+dim G gives 7−dim G",
+  "FL09 SX35": "agree: h(h−1)/2 takes 15 nonzero values modulo 28, 10 up to sign, and 2, 5, 9, 12 are missing, computed again",
+  "NQ16 SG09": "agree: the seven terms of NQ16 have an orbit of dimension 35 and a stabilizer of dimension 14, and the induced form is definite, computed",
+  "N16 NQ16": "agree: NQ16 writes out a constant form of the compact model, with both derivatives zero on the flat torus",
+  "N16 SG09": "agree: factor exp(3f) with the term 3df∧φ in both, and dφ = 0 with d(★φ) = 0 equivalent to ∇φ = 0",
+  "N27 SG10": "agree: 64−21 = 43 in a space of dimension 70, self-dual, and dΩ = 0 equivalent to ∇Ω = 0",
+  "N27 SG13": "agree: (ω_I²+ω_J²−ω_K²)/2 has a stabilizer of dimension 21, computed, so it is a Cayley form",
+  "SG10 SG13": "agree: the form of SG13 has the square 14 times the volume, computed, as SG10 asks",
+  "N27 N15": "agree: N27 cites the definition by a hyperkähler metric cone, and N15 takes this definition",
+  "SG13 W18": "agree: dimensions 10, 15, 21 and 28 for Sp(2), SU(4), Spin(7) and SO(8)",
+  "FL10 N27": "agree: base of dimension eight and group of dimension 21",
+  "FL10 NQ28": "agree: a noncommutative eight-manifold is the case p = 8",
+  "FL10 SG13": "agree: parallel hyperkähler or Calabi–Yau tensors give a parallel Cayley form",
+  "FL16 FL19": "agree: 78−62 = 16 for E₆/P₁ and 52−36 = 16 for F₄/Spin(9). The other maximal parabolic quotients of all types have other dimensions, computed from the roots",
+  "FL16 W06": "agree: projective quotients are those by parabolic subgroups, and a form without a k-point is a twisted flag variety",
+  "FL19 W18": "agree: dimensions 52, 78, 133, 248 as rank plus roots, centers μ₃ and μ₂ with the points ℤ/3 and ℤ/2",
+  "FL19 W13": "agree: exactly one compact form for each root datum, and the counts 3, 5, 4, 3 include it",
+  "FL19 W21": "agree: all groups of a type are forms of the split one, and only E₆ has diagram automorphisms among the four types",
+  "FL15 SX19": "agree: the octonions with positive definite norm have compact G₂ as automorphism group",
+  "FL15 W13": "agree: two real forms of type G₂, one of them compact",
+  "W13 W06": "agree: maximal compact subgroups of G(ℂ) in W13 and of G(ℝ) in W06, and a complex group is the case of its real points after Weil restriction",
+  "W18 W16": "agree: the lattices X and Y separate the simply connected group from the adjoint one",
+  "FL19 W16": "agree: one root datum for F₄ and E₈, where root and weight lattice agree, and two for E₆ and E₇ with the quotients ℤ/3 and ℤ/2",
+  "SX41 PH31": "agree: at the self-dual radius the lift is a rotation by π in the right-moving SU(2) with weight (n−w)/2, so its square is (−1)ⁿ⁺ʷ",
+  "SX41 PH23": "agree: reading (c), two contravariant functors that are inverse up to natural isomorphism, as the definition in SX41 asks",
+  "SX41 PH34": "agree: reading (e), roots and coroots with their lattices, and the double dual is the datum again",
+  "SX41 LI10": "agree: reading (f), and both call the electric–magnetic duality a prediction",
+  "SX41 SX05": "agree: reading (c), an equivalence from the opposite category",
+  "SX07 SX41": "agree: reading (a) with the triangle identities, and finite dimension is needed",
+  "PH22 SX41": "agree: reading (c), and ℤ and the circle are dual with dimensions 0 and 1",
+  "PH24 SX41": "agree: reading (d), a perfect pairing in the degrees k and n−k with field coefficients",
+  "PH26 SX41": "agree: reading (c) for constructible complexes, with the exceptional pullback from a point as dualizing complex",
+  "PH14 PH40": "agree: functors on oriented bordisms, dimension two in the table of one and three in the other",
+  "PH40 PH11": "agree: a spherical fusion category is a tensor category in the narrower sense of PH11",
+  "PH19 PH39": "agree: −(1/16πG)∫R in Riemannian signature. The coefficient of Λ² in the spectral action is −R/12 times a positive number, the same sign. Regge’s sum has the factor 1/8πG because ∫R becomes 2Σδ_h vol(h)",
+  "PH19 PH40": "agree: spin networks are the boundary states of spin foams, and neither text claims a limit"
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "SG13",
+   "old": "Start with a hyperkähler eight-manifold",
+   "new": "Start with a hyperkähler eight-manifold as in [N10](OBJECTS_08_HERMITIAN.md#n10)",
+   "kind": "reference",
+   "with": [
+    "N10",
+    "MD16"
+   ],
+   "why": "The word hyperkähler has two meanings in the atlas. MD16 takes it for simply connected compact manifolds with one holomorphic two-form up to factors, N10 for every metric with an ordered parallel triple. SG13 needs the second meaning and named none.",
+   "witness": "The Check of SG13 takes the flat torus ℍ²/ℤ⁸. It has parallel I, J and K, so it is hyperkähler as in N10. Its fundamental group is ℤ⁸ and its holomorphic two-forms have dimension six, so MD16 excludes it. The formula Ω = ω²/2+Re Ψ uses the ordered triple and neither compactness nor simple connectivity.",
+   "source": "comparison of the three texts"
+  }
+ ],
+ "disputes": [
+  "The entry podles of the review queue says that the equivariant spectral triples of the Podleś sphere have dimension two. The equivariant real triple of Dąbrowski and Sitarz on the standard sphere has dimension zero, so the slice on the queue should write isospectral there, as FL04 does and FL05 does after edit 6."
+ ]
+}

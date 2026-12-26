@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "NQ16 and NQ24 distinguish an invariant three-form on a deformed seven-torus from quantum symmetry of type G₂.",
+   "new": "NQ16 and NQ24 distinguish an invariant three-form on a deformed seven-torus from quantum symmetry of type G₂. NQ30 defines groupoid and foliation algebras, NQ31 Calabi–Yau categories, NQ32 Landau–Ginzburg categories, NQ33 Penrose tilings and NQ34 quantized hyperbolic surfaces, and the Dimension row of each says which number is meant.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and NQ30 to NQ34 were missing.",
+   "witness": "The number n of NQ31 is a shift of a Serre functor and no spectral dimension, so the rows cannot be compared by their numbers alone.",
+   "source": "Derivation"
+  }
+ }
+]

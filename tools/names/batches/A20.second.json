@@ -1,0 +1,295 @@
+{
+ "batch": "A20",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "new": "In general a cotangent theory on a category C of local models needs for A in C modules M with split square-zero extensions A ⊕ M → A. For commutative rings these are the A-modules, which are the abelian group objects over A, and one passes to simplicial objects. For a presentable ∞-category C Lurie takes spectrum objects over A, for E∞-rings the A-module spectra. An R-derivation of A into M is a section of A ⊕ M → A under R, and the cotangent complex L_{A/R} is the module with Map(L_{A/R},M) ≃ Der_R(A,M) for all M, unique and natural in R → A. The first choice gives Illusie’s complex, where H₀ is Ω_{A/R} and maps L_{A/R} → M[1] classify square-zero extensions of A by M over R. The second agrees with it if ℚ ⊂ A and differs for ℤ → ℤ[x]. A functor 𝒳 on C has a cotangent complex L_𝒳 if a module on 𝒳 corepresents, at each point of 𝒳 in A, its lifts to A ⊕ M. It depends on C: L_ℤ = 0 in commutative rings, and L_{ℤ/𝕊} ≠ 0 over the sphere spectrum 𝕊. So C, its modules and 𝒳 determine L_𝒳, whose existence is open with the base. The table states requirements. Its Check uses the first choice.",
+   "fix": {
+    "why": "AC10 states the representing property only as a requirement. The line gives the general definition for a category of local models with its modules, in the two choices in use, and for functors on it. So the cotangent theory of a proposed base is defined as soon as its local models and their modules are.",
+    "witness": "In commutative rings a section of A ⊕ M → A under R is a ↦ (a,d(a)) with d an R-derivation, and an abelian group object E → A over A is A ⊕ I with I² = 0: for x, y in the kernel I the pairs (x,0) and (0,y) of E ×_A E multiply to (0,0), and the group law μ is a ring map with μ(x,0) = x and μ(0,y) = y, so xy = 0. The two choices differ for ℤ → ℤ[x]. The complex of Illusie is free on dx. The free E∞-algebra F over ℤ on one element t of degree 0 has the homotopy groups ⊕ₙ H_*(BΣₙ;ℤ), and its complex is free on dt. The map F → ℤ[x] with t ↦ x is bijective on π₀. If the complex of the E∞-ring ℤ[x] over ℤ were free on dx, the relative complex of F → ℤ[x] would be zero. A map of connective E∞-rings that is bijective on π₀ and has zero cotangent complex is an equivalence, but H₁(BΣ₂;ℤ) = ℤ/2 and ℤ[x] has no π₁. If ℚ ⊂ A, both complexes stay the same when R is replaced by R ⊗ ℚ, and over ℚ simplicial commutative rings and connective E∞-rings agree. Spectrum objects among simplicial commutative rings over A give a third theory in general. For A = 𝔽₂ the exact sequences 0 → Λ²V → V⊗V → Sym²V → 0 and 0 → V′ → Sym²V → Λ²V → 0, with V′ spanned by the squares, show that the stable derived functors of Sym² are 𝔽₂ in every degree from 2 on, so such objects carry operations that complexes of vector spaces lack. Since ℤ is initial in commutative rings, its absolute cotangent complex is 0. The unit 𝕊 → ℤ is bijective on π₀ and is no equivalence, because π₁𝕊 = ℤ/2, so L_{ℤ/𝕊} ≠ 0 by the same criterion. A wrong version that took Kähler differentials for L fails at ℤ → 𝔽_p: Ω is 0, while ℤ/p² → 𝔽_p is a square-zero extension without a ring section, matching L = 𝔽_p[1] and Ext¹(L,𝔽_p) = 𝔽_p.",
+    "source": "Beck, *Triples, algebras and cohomology* (thesis, 1967). Quillen, *On the (co-)homology of commutative rings* (1970). Illusie, *Complexe cotangent et déformations* I (1971). Schwede, *Spectra in model categories and applications to the algebraic cotangent complex* (1997), for spectra of augmented algebras over ℚ-algebras. Lurie, *Higher Algebra* (2017), sections 7.3 and 7.4, where the criterion for equivalences is Corollary 7.4.3.4 as cited by later papers. It also stands in his *Derived Algebraic Geometry IV* (2009). Toën and Vezzosi, *Homotopical algebraic geometry II* (2008), section 1.4, for stacks. Derivation in the witness."
+   },
+   "why": "The text was false as stated. It took spectrum objects as modules for every presentable ∞-category and then claimed the complex of Illusie for simplicial commutative rings, which form one. Spectrum objects over A in simplicial commutative rings are modules over a ring spectrum with more homotopy than A, already for A = 𝔽₂. For E∞-rings the A-module spectra give a complex that differs from that of Illusie for ℤ → ℤ[x]. The new text keeps the two choices apart. The rest was derived again and stands."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "In general a Gaussian covariance on a set I is a real function K on I × I whose matrix over each finite subset of I is symmetric and positive semidefinite. By Kolmogorov’s extension theorem it is the covariance of a centered Gaussian family X(i), i ∈ I, whose law it fixes. The closed span of the X(i) in L² is a Gaussian Hilbert space as in [I15](OBJECTS_06_MEASURES.md#i15), and its dimension is the rank of K. Equivalently K(i,k) = ⟨vᵢ,vₖ⟩ for vectors vᵢ of a real Hilbert space. A map f: J → I pulls K back to K∘(f×f), and two covariances are the same if a bijection of index sets carries one to the other. If a group acts on I with K(gi,gk) = K(i,k), then i ↦ X(gi) has the law of i ↦ X(i). The table keeps finitely many chains on one support, and vᵢ is the step function with value cᵢⱼ on a block of width hⱼ. The indicators of [0,H(π)] give min(H(π),H(π′)), for nested partitions π, π′ their mutual information. On all partitions mutual information is no covariance: for uniform {0,1}² the partitions into points and by x, y and x+y with coefficients 1,−1,−1,−1 would have variance −log 2.",
+   "fix": {
+    "why": "The name Gaussian covariance is used for the reconstruction over all supports with path symmetries, while the table treats finitely many chains on one support. The line defines covariances on every index set with their families, maps, sameness and symmetries, and shows that entropy alone gives none on all partitions.",
+    "witness": "For reals aᵢ the variance of Σ aᵢX(i) is Σ aᵢaₖK(i,k) ≥ 0. Conversely the centered normal laws on ℝ^F with the matrices of the finite subsets F are consistent, since a coordinate projection of a centered normal law is centered normal with the submatrix as covariance, and Kolmogorov’s theorem gives a law on ℝ^I. The characteristic function exp(−½ Σ aᵢaₖK(i,k)) shows that K fixes all finite-dimensional laws. The family i ↦ X(gi) has covariance K(gi,gk) = K(i,k), hence the same law. In the table Σⱼ cᵢⱼcₖⱼhⱼ is the integral of the product of two step functions, and the indicators of [0,H(π)] and [0,H(π′)] have the inner product min(H(π),H(π′)). If π′ is coarser than π, the common refinement is π, so the mutual information H(π)+H(π′)−H(π∨π′) is H(π′). On {0,1}² with equal masses the partition into points has entropy 2 log 2. Those by x, y and x+y have entropy log 2 and are independent in pairs. In units of log 2 the mutual informations are 2,1,1,1 on the diagonal, 1 between the points and each of the three, and 0 between two of the three. The coefficients (1,−1,−1,−1) give 2+3−6 = −1, and the least eigenvalue is (3−√13)/2. The step functions give log 2 between two of the three, although these are independent. A wrong version that asked only for symmetry and a positive diagonal admits the matrix with rows (1,2) and (2,1), for which X(1) − X(2) would have variance −2.",
+    "source": "Janson, *Gaussian Hilbert Spaces* (1997), chapter 1. Nualart, *The Malliavin Calculus and Related Topics* (2006), chapter 1, for families given by vectors of a Hilbert space. Kolmogorov’s extension theorem. Jakobsen, *Mutual information matrices are not always positive semidefinite* (2014), whose first example is the one of the witness and who proves that it needs at least four variables. Derivation in the witness."
+   },
+   "why": "The general part was derived again and stands. The end spoke of a kernel on the set of all chains that only the weights leave open. Such a kernel cannot be taken for granted: with entropy as variance, the entropy of the coarser of two nested partitions and the value 0 for independent ones, a combination of the four partitions of {0,1}² in the new text would have negative variance. The register itself says in the Sch row that compatibility over all supports needs additional maps."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "**Shape.** Over a smooth projective curve C over 𝔽_q a shtuka over an 𝔽_q-scheme S is a vector bundle on C × S with legs xᵢ: S → C and an isomorphism with its pullback under the q-Frobenius of S away from the graphs of the legs, see [LC01](CLASSIFIERS_06_ARITHMETIC.md#lc01). At one prime p the product of a perfectoid space S of characteristic p with Spa ℤ_p takes the place of C × S, see [LC02](CLASSIFIERS_06_ARITHMETIC.md#lc02). For Spec ℤ Scholze asks at the end of *p-adic geometry* (ICM 2018) how far a universal cohomology theory is given by a shtuka. His lecture notes *Geometry and Higher Category Theory* propose the shape: a vector bundle on a space S × Spec ℤ that is equivariant for an action of the monoid ℝ≥1, possibly with zeros and poles, where p acts by a lift of the p-Frobenius. According to the notes their own construction does not yet realize this. A product of S with Spec ℤ exists in Borger’s geometry over 𝔽₁, reading 2 of [DG19](OBJECTS_14_ABSOLUTE.md#dg19). It is the Witt space of S, and the positive integers act on it, p by a lift of the p-Frobenius. An action of ℝ≥1 is not part of these data. No choice is made here of the tests S, the space with its action, the allowed zeros and poles and the condition at infinity. So objects, maps and sameness of shtukas over Spec ℤ stay open, and the table states necessary conditions only. The numerical axioms reported in [MA18](OBJECTS_22_SHTUKAS.md#ma18) are another proposal, and no comparison with this one is constructed.\n\n**Check.** Specialization must carry a tensor unit to a tensor unit.",
+   "fix": {
+    "why": "The names for shtukas over Spec ℤ stay open, and MA07 did not say what a definition would have to look like. The paragraph states the shape that Scholze proposes after the two defined cases and names what is not fixed.",
+    "witness": "On a curve the product C × S exists for every 𝔽_q-scheme S, and the q-Frobenius of S acts on it through the second factor. At p the product of LC02 exists for perfectoid S of characteristic p. In Borger’s geometry an object over 𝔽₁ is a space over ℤ with a Λ-structure, and base change to ℤ forgets this structure. Its left adjoint sends a space S over ℤ to the Witt space of S. So S ×_{𝔽₁} Spec ℤ is the Witt space, with commuting maps ψₙ for n ≥ 1 such that ψ_p lifts the p-Frobenius. An action of ℝ≥1 as in the proposal restricts to such an action of the integers n ≥ 1, and an extension from the integers to ℝ≥1 is a further datum. So a candidate for the space exists, and a copy of the definition over a curve still needs the choices that the paragraph lists.",
+    "source": "Scholze, *p-adic geometry*, Proceedings of the ICM 2018 (arXiv 1712.03708), section 9. Scholze, *Geometry and Higher Category Theory* (lecture notes), lecture IX. Scholze and Weinstein, *Berkeley Lectures on p-adic Geometry* (2020), for the product with Spa ℤ_p. Borger, *Λ-rings and the field with one element* (arXiv 0906.3146), for the Witt space as product. The sources of LC01 for shtukas over a curve. The survey, the lecture notes and the paper of Borger were compared in search excerpts and could not be opened."
+   },
+   "why": "The curve and the p-adic case were derived again and stand. That none of the three data over Spec ℤ is defined was too strong. Borger defines a product of Spec ℤ with itself over 𝔽₁, the Witt space, with an action of the positive integers. Scholze proposes an action of the monoid ℝ≥1 in place of a single Frobenius. The new text states this proposal, what is left to choose, and the separate numerical proposal of MA18."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "Keep the adèle ring with zero distinct from the idèle group. Sites of tests with covers and descent are defined in [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), and six definitions of schemes over 𝔽₁ are compared in [DG19](OBJECTS_14_ABSOLUTE.md#dg19). Connes and Consani construct a curve (Spec ℤ)_𝔽₁ by pulling the 𝔽₁-structure sheaf of the arithmetic site back to Spec ℤ, see [On the Absolute Geometry of Spec ℤ](https://arxiv.org/abs/2606.06604) (2026). None of these is chosen as the base X.",
+   "fix": {
+    "why": "The open requirement names test objects, covers and descent. Two sections define these notions in general and compare the definitions over 𝔽₁, and a paper of 2026 constructs a further candidate, so the requirement can point to them.",
+    "witness": "SX40 defines sites, sheaves and descent for any category of tests. DG19 lists six definitions of schemes over 𝔽₁ with their extension to ℤ. The arithmetic site of U07 and the sphere spectrum are bases below ℤ outside of these six. The curve of Connes and Consani is Spec ℤ with a structure sheaf over 𝔽₁ that comes from the arithmetic site. The requirement stays open, since none of them is chosen.",
+    "source": "The sources of SX40 and DG19. Connes and Consani, *On the Absolute Geometry of Spec ℤ* (arXiv 2606.06604, 2026), as described in its abstract."
+   },
+   "why": "DG19 compares six definitions of schemes over 𝔽₁. It does not contain the sphere spectrum or the arithmetic site, so it does not compare all bases below ℤ in use. The curve of Connes and Consani of 2026 is a published candidate for this very requirement."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "· *Three Shadows*, Problem 7.2 and Conjecture 8.1 · Beck, *Triples, algebras and cohomology* (1967) · Quillen, *On the (co-)homology of commutative rings* (1970) · Illusie, *Complexe cotangent et déformations* I (1971) · Schwede, *Spectra in model categories and applications to the algebraic cotangent complex* (1997) · Lurie, *Higher Algebra* (2017), sections 7.3 and 7.4.\n",
+   "fix": {
+    "witness": "Beck describes modules as abelian group objects, Quillen and Illusie construct the cotangent complex of commutative rings and classify square-zero extensions by it, Schwede identifies spectra of augmented algebras over a ℚ-algebra with its simplicial modules, and Lurie treats presentable ∞-categories and E∞-rings.",
+    "source": "The five works as listed. Their authors, titles and years agree with search results."
+   },
+   "why": "The four works were confirmed. The corrected Range line of AC10 separates two choices of modules, and Schwede treats spectra of augmented algebras."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "These are source-specific statements and worked checks, without independent certification of the full manuscripts. The general covariance in the Range line of MA20 follows Janson, *Gaussian Hilbert Spaces* (1997), chapter 1, and Nualart, *The Malliavin Calculus and Related Topics* (2006), chapter 1. The example on {0,1}² in that line is the first one of Jakobsen, *Mutual information matrices are not always positive semidefinite* (2014), who also proves that no example has fewer than four variables.\n",
+   "fix": {
+    "witness": "Janson defines Gaussian Hilbert spaces as closed spaces of centered normal variables, and Nualart the isonormal process of a real Hilbert space, whose covariance is the inner product. The first example of Jakobsen consists of two independent fair bits, their sum mod 2 and their pair, which give the four partitions of the Range line. The least eigenvalue in units of log 2 is (3−√13)/2 ≈ −0.303, as the paper states. It also proves that up to three variables give a positive semidefinite matrix. The witness and the test of MA20 compute the example again.",
+    "source": "Janson, *Gaussian Hilbert Spaces* (1997). Nualart, *The Malliavin Calculus and Related Topics* (2006). Jakobsen, *Mutual information matrices are not always positive semidefinite*, IEEE Transactions on Information Theory 60 (2014)."
+   },
+   "why": "Both works were confirmed. The corrected Range line of MA20 uses an example that is due to Jakobsen, so the page has to name the paper."
+  }
+ ],
+ "new": [],
+ "names": [
+  {
+   "key": "O22-007#a12",
+   "verdict": "amend",
+   "reason": "No tests S, no space S × Spec ℤ with its action, no rule for zeros and poles and no condition at infinity are fixed, so objects, maps and sameness stay open. After LC01 and LC02 MA07 states the shape proposed by Scholze, and MA07, LC22 and LI11 list necessary conditions.",
+   "covers": "LC01 defines shtukas over a curve and LC02 at one prime. The Shape paragraph of MA07 states the analog that Scholze proposes over Spec ℤ and lists what is not fixed. MA07, LC22 and LI11 give necessary tests, MA17 the local target and MA18 the axioms of one source.",
+   "why": "The former reason said that no space and no Frobenius action exist. Proposals for both are published, so the reason now names what is left to choose, in agreement with the amended Shape paragraph. The status stays partial."
+  },
+  {
+   "key": "Q06-021#a12",
+   "verdict": "amend",
+   "reason": "No tests S, no space S × Spec ℤ with its action, no rule for zeros and poles and no condition at infinity are fixed, so objects, maps and sameness stay open. After LC01 and LC02 MA07 states the shape proposed by Scholze, and MA07, LC22 and LI11 list necessary conditions.",
+   "covers": "LC01 defines shtukas over a curve and LC02 at one prime. The Shape paragraph of MA07 states the analog that Scholze proposes over Spec ℤ and lists what is not fixed. MA07, LC22 and LI11 give necessary tests, MA17 the local target and MA18 the axioms of one source. MA10 places the proposal in the synthesis.",
+   "why": "The former reason said that no space and no Frobenius action exist. Proposals for both are published, so the reason now names what is left to choose, in agreement with the amended Shape paragraph. The status stays partial."
+  },
+  {
+   "key": "Q07-010#absolute-geometry",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q07-010#shtukas-over-spec-z",
+   "verdict": "amend",
+   "reason": "No tests S, no space S × Spec ℤ with its action, no rule for zeros and poles and no condition at infinity are fixed, so objects, maps and sameness stay open. After LC01 and LC02 MA07 states the shape proposed by Scholze, and MA07, LC22 and LI11 list necessary conditions.",
+   "covers": "LC01 defines shtukas over a curve and LC02 at one prime. The Shape paragraph of MA07 states the analog that Scholze proposes over Spec ℤ and lists what is not fixed. MA07, LC22 and LI11 give necessary tests, MA17 the local target and MA18 the axioms of one source.",
+   "why": "The former reason said that no space and no Frobenius action exist. Proposals for both are published, so the reason now names what is left to choose, in agreement with the amended Shape paragraph. The status stays partial."
+  },
+  {
+   "key": "Q11-001#ma10",
+   "verdict": "amend",
+   "reason": "The kind of base is not chosen: a site of tests below ℤ with covers and descent as in SX40, a reading of DG19, the curve over 𝔽₁ named in AC01, or a model whose dynamical image is ℚ×∖𝔸. So no objects, maps or comparison with Spec ℤ are fixed.",
+   "covers": "SX40 defines sites of tests, functors of points and descent, DG19 six readings of schemes over 𝔽₁ with their extension to ℤ, and U07 and U19 the arithmetic and scaling sites. AC01 names the curve of Connes and Consani over 𝔽₁. MA10, AC01 and AC12 state what the base must satisfy.",
+   "why": "AC01 now names the published curve of Connes and Consani, a further candidate for the same choice, and DG19 compares readings of schemes over 𝔽₁, not all bases below ℤ."
+  },
+  {
+   "key": "Q11-002#ma10",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q11-003#ma10",
+   "verdict": "amend",
+   "reason": "Not chosen: which monoid acts (ℝ>0 as in MA16, ℝ≥1 as in the proposal in MA07, ℕ^× as in U07), on which space 𝒳, and how it lifts to 𝒞_mot. MA16, U19 and AC04 define the scaling of the adèle class space, its prime orbits and its lift to abelian coefficients.",
+   "maps": [
+    [
+     "MA16",
+     "illustrates"
+    ],
+    [
+     "U19",
+     "illustrates"
+    ],
+    [
+     "U07",
+     "compares"
+    ]
+   ],
+   "why": "The covers text rests on U19, which was not mapped. The reason now names the choice of the acting monoid, which changes the object: ℝ>0 has inverses, ℝ≥1 and ℕ^× have none."
+  },
+  {
+   "key": "Q11-004#ma10",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q11-005#ma10",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q11-006#ma10",
+   "verdict": "amend",
+   "covers": "The Range line of AC10 defines the cotangent complex for a category of local models with its modules, in the two choices in use with a ring that separates them, and for functors on it, with its maps, its uniqueness and the classification of square-zero extensions. It says that the local models, their modules and 𝒳 determine L_𝒳. The existence of L_𝒳 is open with the base.",
+   "why": "The covers text has to agree with the corrected Range line, in which the modules over the local models are part of the input."
+  },
+  {
+   "key": "X10-030#a12",
+   "verdict": "amend",
+   "reason": "No tests S, no space S × Spec ℤ with its action, no rule for zeros and poles and no condition at infinity are fixed, so objects, maps and sameness stay open. After LC01 and LC02 MA07 states the shape proposed by Scholze, and MA07, LC22 and LI11 list necessary conditions.",
+   "covers": "LC01 defines shtukas over a curve and LC02 at one prime. The Shape paragraph of MA07 states the analog that Scholze proposes over Spec ℤ and lists what is not fixed. MA07, LC22 and LI11 give necessary tests, MA17 the local target and MA18 the axioms of one source.",
+   "why": "The former reason said that no space and no Frobenius action exist. Proposals for both are published, so the reason now names what is left to choose, in agreement with the amended Shape paragraph. The status stays partial."
+  },
+  {
+   "key": "X10-032#arithmetic-gaussian-geometry",
+   "verdict": "amend",
+   "reason": "The name of the program of a project note outside the repository. MA19 to MA23 define its five finite constructions. Which objects and maps the whole has, and whether the axioms A1 to A6 that MA18 reports from another note belong to it, is not said.",
+   "why": "The former reason gave Definitions 4.1 and 5.1 to 5.3 and the axioms A1 to A6 to this note. By MA18 and by the source map under MA23 they stand in Shtukas over Spec Z: Definition, Calculus and Use, and the Gaussian note has Theorems 4.1, 4.2, 6.1 and 8.1, Propositions 5.1 and 7.1 and Conjecture 11.1."
+  },
+  {
+   "key": "X10-034#i03",
+   "verdict": "amend",
+   "covers": "The Range line of MA20 defines Gaussian covariances on every index set, with their Gaussian families, pullback, sameness and symmetries, and shows that entropy alone gives none on all partitions. I03 and I15 define the Gaussian laws on ℝⁿ and on vector spaces. Which widths and values the reconstruction puts in depends on the weights of X10-035.",
+   "why": "The covers text has to agree with the corrected Range line, which no longer assumes one kernel on the set of all chains."
+  },
+  {
+   "key": "X10-035#weighted-chains",
+   "verdict": "accept"
+  },
+  {
+   "key": "X10-040#ma23",
+   "verdict": "accept"
+  },
+  {
+   "key": "X10-041#ac02",
+   "verdict": "accept"
+  },
+  {
+   "key": "X10-042#ac04",
+   "verdict": "amend",
+   "reason": "Not chosen: which monoid acts (ℝ>0 as in MA16, ℝ≥1 as in the proposal in MA07, ℕ^× as in U07), on which space 𝒳, and how it lifts to 𝒞_mot. MA16, U19 and AC04 define the scaling of the adèle class space, its prime orbits and its lift to abelian coefficients.",
+   "maps": [
+    [
+     "MA16",
+     "illustrates"
+    ],
+    [
+     "U19",
+     "illustrates"
+    ],
+    [
+     "U07",
+     "compares"
+    ]
+   ],
+   "why": "The covers text rests on U19, which was not mapped. The reason now names the choice of the acting monoid, which changes the object: ℝ>0 has inverses, ℝ≥1 and ℕ^× have none."
+  },
+  {
+   "key": "X10-043#ac05",
+   "verdict": "accept"
+  },
+  {
+   "key": "X10-045#ma25",
+   "verdict": "amend",
+   "covers": "The Range line of AC10 defines the cotangent complex for a category of local models with its modules, in the two choices in use with a ring that separates them, and for functors on it, with its maps, its uniqueness and the classification of square-zero extensions. It says that the local models, their modules and 𝒳 determine L_𝒳. The existence of L_𝒳 is open with the base.",
+   "why": "The covers text has to agree with the corrected Range line, in which the modules over the local models are part of the input."
+  }
+ ],
+ "points": [
+  {
+   "id": "P068",
+   "verdict": "accept"
+  },
+  {
+   "id": "P142",
+   "verdict": "amend",
+   "how": "The two notes of the project are outside the repository, so Problem 7.2, Conjecture 8.1 and Conjecture 11.1 cannot be compared here. The note behind MA18, *Shtukas over Spec Z: Definition, Calculus and Use*, is online at ulam.ai and could not be opened from here. Its Definitions 4.1 and 5.1 to 5.3 and axioms A1 to A6 can be compared there. The cotangent theory of MA25 and AC10 now rests on Beck, Quillen, Illusie, Schwede and Lurie, and MA07 on two texts of Scholze.",
+   "why": "It said that none of the notes is public. A search shows the note behind MA18 on the site of its author, and Definitions 4.1 and 5.1 to 5.3 and the axioms belong to that note."
+  },
+  {
+   "id": "P144",
+   "verdict": "amend",
+   "how": "No text in the repository fixes the weights of a chain or how the widths hⱼ and values cᵢⱼ arise. The note that uses them, *Shtukas over Spec Z: Definition, Calculus and Use*, is online at ulam.ai and could not be opened from here. The Range line of MA20 defines the covariance for any such data, so only this input stays open.",
+   "why": "It said that no public source fixes the weights. The note behind MA18 is online and speaks of weighted chains of partitions, so the claim cannot be upheld without reading it."
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again in both directions. The matrix with rows (1,2) and (2,1) has the value −2 at (1,−1)."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again. K fixes the characteristic functions of all finite subfamilies. A random sign and a standard normal variable have the same variance and different laws."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived again. ℚ ⊗_ℤ ℚ = ℚ also for E∞-rings, so L vanishes for ℤ → ℚ. The criterion for maps that are bijective on π₀ was found for two texts of Lurie."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Derived again. H₀ of the cotangent complex is Ω, and ℤ/p² → 𝔽_p has no ring section."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The proof in the witness was checked step by step. It is the reason why the first choice in AC10 gives the A-modules."
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "fix": {
+    "code": "def sections(E, add, mul, proj):             # ring maps F2 -> E over F2: lifts s of 1 with s + s = 0 and s * s = s\n    zero = next(z for z in E if all(add(z, e) == e for e in E))\n    return [s for s in E if proj(s) == 1 and add(s, s) == zero and mul(s, s) == s]\nZ4 = (list(range(4)), lambda a, b: (a + b) % 4, lambda a, b: a * b % 4, lambda a: a % 2)\ndual = ([(a, b) for a in (0, 1) for b in (0, 1)], lambda u, v: ((u[0] + v[0]) % 2, (u[1] + v[1]) % 2),\n        lambda u, v: (u[0] * v[0] % 2, (u[0] * v[1] + u[1] * v[0]) % 2), lambda u: u[0])   # (a, b) = a + b e\nfor E, add, mul, proj in (Z4, dual):         # both are square-zero extensions of F2 by F2\n    ker = [e for e in E if proj(e) == 0]\n    zero = next(z for z in E if all(add(z, e) == e for e in E))\n    assert len(ker) == 2 and all(mul(x, y) == zero for x in ker for y in ker)\nassert sections(*dual) == [(1, 0)] and sections(*Z4) == []       # F2[e] splits, Z/4 does not\nders = [d1 for d1 in (0, 1) if d1 == (1 * d1 + d1 * 1) % 2]      # Z-derivations F2 -> F2: d(1) = d(1 * 1)\nassert ders == [0]                           # so the Kaehler module of F2 over Z is 0\n# tempting wrong version: a zero Kaehler module makes every square-zero extension split\nassert not (ders == [0] and all(sections(*R) for R in (Z4, dual)))\n"
+   },
+   "why": "The premise of the refuted statement was typed in as True, so the last line did not depend on the computed derivations. Both extensions now pass through one function, and the last line uses the computed list. With XOR in place of the addition of ℤ/4 or a wrong Leibniz rule it fails."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "title": "Covariances of step functions survive refinement, and mutual information is no covariance",
+    "code": "from fractions import Fraction as F\nfrom itertools import combinations\ndef det(M):\n    if not M: return F(1)\n    return sum((-1) ** j * M[0][j] * det([r[:j] + r[j + 1:] for r in M[1:]]) for j in range(len(M)))\ndef psd(K):                                  # all principal minors are >= 0\n    n = len(K)\n    return all(det([[K[a][b] for b in S] for a in S]) >= 0 for r in range(1, n + 1) for S in combinations(range(n), r))\ngram = lambda c, h: [[sum(ci[j] * ck[j] * h[j] for j in range(len(h))) for ck in c] for ci in c]\nh = [F(1, 2), F(1, 3), F(1, 6)]                        # block widths\nc = [[1, 2, -1], [0, 1, 3], [2, -1, 1], [1, 1, 1]]     # values of four step functions\nK = gram(c, h)\nassert psd(K) and det(K) == 0                # a covariance, of rank at most three on three blocks\nh2 = [h[0] / 2, h[0] / 2] + h[1:]            # split the first block in two\nc2 = [[ci[0], ci[0]] + ci[1:] for ci in c]\nassert gram(c2, h2) == K                     # refinement keeps the covariance\nassert not psd([[F(1), F(2)], [F(2), F(1)]])            # symmetry and a positive diagonal do not suffice\npts = [(a, b) for a in (0, 1) for b in (0, 1)]         # {0,1}^2 with equal masses, entropies in units of log 2\nparts = [lambda w: w, lambda w: w[0], lambda w: w[1], lambda w: sum(w) % 2]\nsize = lambda fs, w: sum(all(f(u) == f(w) for f in fs) for u in pts)\nH = lambda *fs: 2 - F(sum({1: 0, 2: 1, 4: 2}[size(fs, w)] for w in pts), 4)\ninfo = [[H(f) + H(g) - H(f, g) for g in parts] for f in parts]\nx = (1, -1, -1, -1)                          # tempting wrong version: mutual information is a covariance\nassert sum(x[a] * info[a][b] * x[b] for a in range(4) for b in range(4)) == -1 and not psd(info)\nassert psd([[min(H(f), H(g)) for g in parts] for f in parts])\n"
+   },
+   "why": "The first part is kept. The new part computes the example of the corrected Range line from the four partitions."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "fix": {
+    "title": "Ring sections of A ⊕ M → A are the derivations, for A = 𝔽₃[t]/(tⁿ)",
+    "code": "from itertools import product\ndef sections(n, r, p=3):\n    \"\"\"Additive maps phi: A -> M for which a -> (a, phi(a)) is a ring map into A + M.\n    A = F_p[t]/(t^n), M = F_p[t]/(t^r) with r <= n. Both sides are bilinear, so powers of t suffice.\"\"\"\n    times = lambda i, m: (0,) * min(i, r) + m[:max(r - i, 0)]            # t^i m\n    add = lambda u, v: tuple((x + y) % p for x, y in zip(u, v))\n    good = []\n    for phi in product(product(range(p), repeat=r), repeat=n):           # phi[i] is the value at t^i\n        value = lambda k: phi[k] if k < n else (0,) * r                  # t^k = 0 for k >= n\n        if all(value(i + j) == add(times(i, phi[j]), times(j, phi[i])) for i in range(n) for j in range(i, n)):\n            good.append(phi)\n    return good\nassert sections(3, 1) == [((0,), (m,), (0,)) for m in range(3)]          # d(1) = 0, d(t) free, d(t^2) = 2t d(t) = 0 in M\nassert {f[1] for f in sections(3, 3)} == set(product(range(3), repeat=3)) and len(sections(3, 3)) == 27\nassert {f[1] for f in sections(2, 2)} == {(0, 0), (0, 1), (0, 2)}        # t^2 = 0 forces 2t d(t) = 0\n# tempting wrong versions: every additive section is a ring section, and d(t) is always free\nassert len(sections(3, 1)) < 3 ** 3 and len(sections(2, 2)) < 3 ** 2\n"
+   },
+   "why": "The former test gave the same answer with a wrong product in A, because t acted on M by 0. The new one keeps that case and adds modules on which t acts, where the relation tⁿ = 0 decides: 3t² dt = 0 leaves dt free for n = 3, and 2t dt = 0 does not for n = 2."
+  }
+ ],
+ "added": [
+  {
+   "at": "MA18",
+   "kind": "source",
+   "old": "Scholze and Weinstein, [Berkeley Lectures](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf), and the supplied *Shtukas over Spec Z: Definition, Calculus and Use*, §§4–5, 15–17.",
+   "new": "and Scholze and Weinstein, [Berkeley Lectures](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf). For the proposal in MA07 see Scholze, [p-adic geometry](https://arxiv.org/abs/1712.03708) (2018), section 9, and [Geometry and Higher Category Theory](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf) (lecture notes), lecture IX. For MA18 see the supplied *Shtukas over Spec Z: Definition, Calculus and Use*, §§4–5, 15–17, which is also [online](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf).",
+   "why": "The Shape paragraph of MA07 uses two texts of Scholze that the page did not list. The note behind MA18 is online, so its definitions can be compared.",
+   "witness": "Section 9 of the survey has the title Shtukas for Spec Z. Lecture IX of the notes describes bundles on a space S × Spec ℤ with an action of ℝ≥1. The online note has the title of the supplied one, and its Definition 5.3 is the condition at every prime that MA18 describes.",
+   "source": "Search results for the three texts. None of them could be opened from here, so a person should compare the section numbers."
+  }
+ ],
+ "disputes": [
+  "Only the two unpublished project notes can settle X10-032, the non-split version and Conjecture 11.1 in X10-040, and Problem 7.2 with Conjecture 8.1 in P142.",
+  "The question notes-online calls the notes the only source of Definitions 4.1 and 5.1 to 5.3 and of the axioms A1 to A6, but these stand in the note behind MA18, which is online at https://www.ulam.ai/archive/shtukas-over-spec-z.pdf and could not be opened from here, so a look at that file may settle X10-035 and the global product bound of X10-040 without an answer of the owner.",
+  "The manuscript does not say whether candidate absolute shtuka means the bundles that Scholze proposes, as in MA07, or the numerical axioms of MA18. The status partial fits both. By a search excerpt the note behind MA18 calls the name of its Definition 5.3 its own choice.",
+  "Q11-006 and X10-045 count as resolved because the base, its local models and their modules are the input of the definition in AC10, while Q11-002 to Q11-005 stay partial because they need data that the base does not determine. A third reader should agree with this line.",
+  "The third note of the file speaks of a kernel that the reconstruction assigns to the chains of all supports, but by the example in MA20 no kernel on all partitions has the entropy as variance, the entropy of the coarser of two nested partitions and 0 for independent ones, so what the source prescribes for chains that are not nested has to be read there.",
+  "The sentences on the lecture notes of Scholze, on the product of Borger and on the paper of Connes and Consani of 2026 rest on search excerpts, and a person should compare them with the texts."
+ ]
+}

@@ -6,7 +6,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 
 ## One object under several names
 
-189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 157 objects are resolved, 28 partial and 4 ambiguous. 16 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
+189 objects have more than one name in the intake. Their entries agree in status and share a defining review: 181 objects are resolved, 4 partial and 4 ambiguous. 7 have no defining review yet. No entry was merged. A merge is an identity decision and needs a signature.
 
 | Object | Entries with their spelling | Defined in | Status |
 |---|---|---|---|
@@ -24,21 +24,21 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | 𝓜₁,₁ | Q01-009#e04 “$\mathcal M_{1,1}$” · O17-008#md08 “$\mathcal M_{1,1}$” · Q04-004#moduli “$\mathcal M_{1,1}$” | [CL09](../../CLASSIFIERS_01_MODULI.md#cl09) [MD08](../../OBJECTS_17_CURVES.md#md08) | resolved |
 | 𝓐_g, the stack | Q01-010#cl10 “Principally polarized abelian varieties — $\mathcal A_g$” · O17-009#md09 “$\mathcal A_g$” · O18-005#stacks “stacks” | [CL10](../../CLASSIFIERS_01_MODULI.md#cl10) [MD09](../../OBJECTS_17_CURVES.md#md09) | resolved |
 | 𝓐₂ | X08-066#md09 “A₂” · Q04-008#a2 “$\mathcal A_2$” | [MD09](../../OBJECTS_17_CURVES.md#md09) | resolved |
-| Picard stack | Q01-011#cl11 “Line bundles — Picard schemes/stacks” · O17-004#stacks “stacks” | [CL11](../../CLASSIFIERS_01_MODULI.md#cl11) [MD15](../../OBJECTS_17_FUNCTORS.md#md15) | partial |
-| Picard scheme | Q01-011#cl17 “Line bundles — Picard schemes/stacks” · O17-004#schemes “Picard schemes” | [CL17](../../CLASSIFIERS_01_MODULI.md#cl17) [MD04](../../OBJECTS_17_FUNCTORS.md#md04) | partial |
-| Hilbert scheme | Q01-014#cl14 “Closed subschemes of fixed projective family — Hilbert schemes, chosen Hilbert polynomial” · O17-002#md02 “Hilbert schemes” | [CL14](../../CLASSIFIERS_01_MODULI.md#cl14) [MD02](../../OBJECTS_17_FUNCTORS.md#md02) | partial |
-| moduli spaces | O17-001#spaces “Moduli spaces” · Q04-021#moduli “moduli” | [MD01](../../OBJECTS_17_FUNCTORS.md#md01) | partial |
-| moduli of polarized K3 surfaces | O17-010#k3-surfaces “moduli stacks of K3 surfaces” · Q04-006#polarized-k3 “moduli of K3 (19 complex dimensions when polarized)” | [MD10](../../OBJECTS_17_POLARIZED.md#md10) | partial |
-| moduli stacks of fourfolds | O17-010#fourfolds “fourfolds” · Q04-010#fourfold-stacks “Moduli stacks of fourfolds” | none yet | partial |
+| Picard stack | Q01-011#cl11 “Line bundles — Picard schemes/stacks” · O17-004#stacks “stacks” | [CL11](../../CLASSIFIERS_01_MODULI.md#cl11) [MD15](../../OBJECTS_17_FUNCTORS.md#md15) | resolved |
+| Picard scheme | Q01-011#cl17 “Line bundles — Picard schemes/stacks” · O17-004#schemes “Picard schemes” | [CL17](../../CLASSIFIERS_01_MODULI.md#cl17) [MD04](../../OBJECTS_17_FUNCTORS.md#md04) | resolved |
+| Hilbert scheme | Q01-014#cl14 “Closed subschemes of fixed projective family — Hilbert schemes, chosen Hilbert polynomial” · O17-002#md02 “Hilbert schemes” | [CL14](../../CLASSIFIERS_01_MODULI.md#cl14) [MD02](../../OBJECTS_17_FUNCTORS.md#md02) | resolved |
+| moduli spaces | O17-001#spaces “Moduli spaces” · Q04-021#moduli “moduli” | [MD01](../../OBJECTS_17_FUNCTORS.md#md01) [MD23](../../OBJECTS_17_FUNCTORS.md#md23) | resolved |
+| moduli of polarized K3 surfaces | O17-010#k3-surfaces “moduli stacks of K3 surfaces” · Q04-006#polarized-k3 “moduli of K3 (19 complex dimensions when polarized)” | [MD10](../../OBJECTS_17_POLARIZED.md#md10) | resolved |
+| moduli stacks of fourfolds | O17-010#fourfolds “fourfolds” · Q04-010#fourfold-stacks “Moduli stacks of fourfolds” | [MD16](../../OBJECTS_17_POLARIZED.md#md16) [MD17](../../OBJECTS_17_POLARIZED.md#md17) [FL07](../../CLASSIFIERS_04_MIDDLE.md#fl07) | resolved |
 | Bun_G(X) | O17-012#bundles-on-x “$\operatorname{Bun}_G(X)$” · Q06-009#automorphic-bundles “$\operatorname{Bun}_G$” · Q07-006#bundle-stacks “Bundle stacks” · Q10-004#bun-g “$\operatorname{Bun}_G(X)$” | [MD12](../../OBJECTS_17_CURVES.md#md12) [LC09](../../CLASSIFIERS_06_GEOMETRY.md#lc09) | resolved |
 | LocSys_G(X) | O17-013#md19 “$\operatorname{LocSys}_G(X)$” · Q07-006#local-systems “local systems” | [MD19](../../OBJECTS_17_SYSTEMS.md#md19) [LC10](../../CLASSIFIERS_06_GEOMETRY.md#lc10) [CL18](../../CLASSIFIERS_01_COEFFICIENTS.md#cl18) [MD13](../../OBJECTS_17_SYSTEMS.md#md13) [CL12](../../CLASSIFIERS_01_COEFFICIENTS.md#cl12) [MD20](../../OBJECTS_17_SYSTEMS.md#md20) [CL19](../../CLASSIFIERS_01_COEFFICIENTS.md#cl19) | ambiguous |
 | the Hitchin fibration | O17-014#md14 “Hitchin systems” · Q06-011#regular-hitchin “Hitchin fibration — Integrable system and duality” | [MD14](../../OBJECTS_17_GAUGE.md#md14) [LC11](../../CLASSIFIERS_06_GEOMETRY.md#lc11) | resolved |
 | character varieties | O17-005#character “character” · Q04-007#character-varieties “character varieties” · Q06-012#lc12 “Character varieties” | [MD18](../../OBJECTS_17_SYSTEMS.md#md18) [LC12](../../CLASSIFIERS_06_GEOMETRY.md#lc12) | resolved |
 | the modular curve Y₀(N) | O18-002#am02 “modular curves $Y_0(N)$” · Q04-004#y0 “$Y_0(N)$” | [AM02](../../OBJECTS_18_MODULAR.md#am02) | resolved |
-| Hilbert modular surfaces | O18-004#surfaces “Hilbert modular surfaces” · Q04-006#hilbert-surface “Hilbert modular surfaces” | [AM04](../../OBJECTS_18_SHIMURA.md#am04) | partial |
-| Hilbert modular stacks | O18-004#stacks “stacks” · Q04-006#hilbert-stack “stacks” | [AM04](../../OBJECTS_18_SHIMURA.md#am04) | partial |
+| Hilbert modular surfaces | O18-004#surfaces “Hilbert modular surfaces” · Q04-006#hilbert-surface “Hilbert modular surfaces” | [AM04](../../OBJECTS_18_SHIMURA.md#am04) [AM19](../../OBJECTS_18_SHIMURA.md#am19) | resolved |
+| Hilbert modular stacks | O18-004#stacks “stacks” · Q04-006#hilbert-stack “stacks” | [AM04](../../OBJECTS_18_SHIMURA.md#am04) [AM19](../../OBJECTS_18_SHIMURA.md#am19) | resolved |
 | Shimura varieties | O18-006#varieties “Shimura varieties” · X06-011#am06 “Shimura varieties” · Q06-003#modular-curve “Shimura varieties/towers — Arithmetic cohomology and automorphic realization” | [AM06](../../OBJECTS_18_SHIMURA.md#am06) [LC03](../../CLASSIFIERS_06_ARITHMETIC.md#lc03) | resolved |
-| higher Shimura stacks | O17-011#md11 “higher Shimura stacks” · Q04-010#higher-shimura “higher Shimura stacks” | none yet | partial |
+| higher Shimura stacks | O17-011#md11 “higher Shimura stacks” · Q04-010#higher-shimura “higher Shimura stacks” | [MD11](../../OBJECTS_17_POLARIZED.md#md11) | resolved |
 | Rapoport–Zink spaces | O18-007#am07 “Rapoport--Zink spaces” · Q06-004#am07 “Rapoport--Zink spaces” | [AM07](../../OBJECTS_18_LOCAL.md#am07) [LC04](../../CLASSIFIERS_06_ARITHMETIC.md#lc04) | resolved |
 | affine Grassmannians | O18-008#am08 “affine Grassmannians” · Q06-006#lc06 “Affine Grassmannian” | [AM08](../../OBJECTS_18_HECKE.md#am08) [AM13](../../OBJECTS_18_HECKE.md#am13) [LC06](../../CLASSIFIERS_06_GEOMETRY.md#lc06) | resolved |
 | Hecke stacks | O18-009#am09 “Hecke stacks” · Q06-008#hecke-span “Hecke stacks — Geometric correspondences between bundles” | [AM09](../../OBJECTS_18_HECKE.md#am09) [LC08](../../CLASSIFIERS_06_GEOMETRY.md#lc08) | resolved |
@@ -117,11 +117,11 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | anti-de Sitter space AdS₅ | X09-025#ads5 “AdS₅” · Q04-007#ads5 “$\mathrm{AdS}_5$” | [J08](../../OBJECTS_07_BOUNDARIES.md#j08) | resolved |
 | AdS₅ × S⁵ | X09-026#ph33 “AdS₅ × S⁵” · Q04-012#ads5-s5 “$\mathrm{AdS}_5\times S^5$” | [PH33](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph33) | resolved |
 | mapping tori | O21-003#dy03 “mapping tori” · X10-018#dy03 “mapping torus” | [DY03](../../OBJECTS_21_FLOWS.md#dy03) | resolved |
-| Hilbert manifolds | O21-007#dy07 “Hilbert” · Q04-022#hilbert “Hilbert” | none yet | partial |
+| Hilbert manifolds | O21-007#dy07 “Hilbert” · Q04-022#hilbert “Hilbert” | [DY07](../../OBJECTS_21_MANIFOLDS.md#dy07) | resolved |
 | Banach manifolds | O21-008#dy08 “Banach” · Q04-022#banach “Banach” | [T42](../../FAMILIES_31_45.md#t42) | resolved |
-| Fréchet manifolds | O21-009#frechet “Fréchet” · Q04-022#frechet “Fréchet” | none yet | partial |
-| loop spaces LM | O21-011#dy11 “loop $LM$” · Q04-022#loop “loop” | [DY11](../../OBJECTS_21_MAPPINGS.md#dy11) [DY12](../../OBJECTS_21_MAPPINGS.md#dy12) | partial |
-| mapping manifolds | O21-012#dy12 “mapping spaces” · Q04-022#mapping “mapping manifolds” | [DY12](../../OBJECTS_21_MAPPINGS.md#dy12) | partial |
+| Fréchet manifolds | O21-009#frechet “Fréchet” · Q04-022#frechet “Fréchet” | [DY09](../../OBJECTS_21_MANIFOLDS.md#dy09) | resolved |
+| loop spaces LM | O21-011#dy11 “loop $LM$” · Q04-022#loop “loop” | [DY11](../../OBJECTS_21_MAPPINGS.md#dy11) [DY12](../../OBJECTS_21_MAPPINGS.md#dy12) [DY25](../../OBJECTS_21_MAPPINGS.md#dy25) | resolved |
+| mapping manifolds | O21-012#dy12 “mapping spaces” · Q04-022#mapping “mapping manifolds” | [DY12](../../OBJECTS_21_MAPPINGS.md#dy12) [DY25](../../OBJECTS_21_MAPPINGS.md#dy25) | resolved |
 | field configuration spaces | O21-014#dy14 “field configuration spaces” · Q04-022#fields “field configurations” | [DY14](../../OBJECTS_21_MAPPINGS.md#dy14) | resolved |
 | ind-objects | O21-015#ind-objects “ind-objects” · Q04-022#ind-objects “ind-objects” | [DY15](../../OBJECTS_21_LIMITS.md#dy15) | resolved |
 | information geometry | O06-007#i07 “information geometry” · Q08-005#information-geometry “information geometry” | [I07](../../OBJECTS_06_INFORMATION.md#i07) [I09](../../OBJECTS_06_INFORMATION.md#i09) | resolved |
@@ -138,23 +138,23 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | mirror symmetry | Q08-017#mirror-symmetry “Mirror symmetry” · Q08-030#ph30 “Mirror symmetry” · X09-041#ph30 “mirror symmetry” | [PH30](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph30) | resolved |
 | T-duality | Q08-031#ph31 “T-duality” · X09-040#ph31 “T-duality” | [PH31](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph31) | resolved |
 | S-duality | Q08-032#ph32 “S-duality” · Q07-009#electric-magnetic “Physical — Gauge theories — Electric-magnetic duality” · X09-039#ph32 “S-duality” | [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved |
-| Landau–Ginzburg categories | O19-018#nq18 “Landau--Ginzburg categories” · Q04-008#landau-ginzburg “Landau--Ginzburg categories” | none yet | partial |
-| noncommutative K3 surfaces | O19-017#k3 “noncommutative K3” · Q04-006#nc-k3 “NC K3” | none yet | partial |
-| C*-algebras of foliations | O19-011#foliation “foliation” · Q04-005#foliation “foliation algebras” | none yet | partial |
+| Landau–Ginzburg categories | O19-018#nq18 “Landau--Ginzburg categories” · Q04-008#landau-ginzburg “Landau--Ginzburg categories” | [NQ32](../../OBJECTS_19_CATEGORIES.md#nq32) | resolved |
+| noncommutative K3 surfaces | O19-017#k3 “noncommutative K3” · Q04-006#nc-k3 “NC K3” | [NQ17](../../OBJECTS_19_CATEGORIES.md#nq17) | resolved |
+| C*-algebras of foliations | O19-011#foliation “foliation” · Q04-005#foliation “foliation algebras” | [NQ30](../../OBJECTS_19_DYNAMICS.md#nq30) | resolved |
 | quantum G₂ spaces | O19-016#quantum-g2 “quantum $G_2$ spaces (framework-dependent)” · Q04-009#quantum-g2 “quantum $G_2$ spaces” | none yet | ambiguous |
 | operator algebras | Q08-010#operator-algebras “operator algebras” · Q08-020#operator-algebras “operator algebras” | [OS04](../../OBJECTS_20_FACTORS.md#os04) [OS03](../../OBJECTS_20_ALGEBRAS.md#os03) | resolved |
 | Gelfand duality | X03-001#ph23 “Gelfand–Naimark duality” · Q08-023#f02 “Gelfand — Commutative algebras and suitable spaces” | [PH23](../../CLASSIFIERS_08_DUALITIES.md#ph23) | resolved |
 | matrix algebras Mₙ(ℂ) | O20-001#os01 “Matrix algebras $M_n(\mathbb C)$” · Q04-002#matrix “matrix algebras (finite spectral models if specified)” | [OS01](../../OBJECTS_20_ALGEBRAS.md#os01) | resolved |
-| states of an algebra | X03-005#pr12 “states” · Q05-008#pr12 “States” | [PR12](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr12) | partial |
-| representations of an algebra | X03-006#pr13 “representations” · Q05-008#pr13 “representations” | [PR13](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr13) | partial |
-| modules over an algebra | X03-007#pr14 “modules” · Q05-008#pr14 “modules” | [PR14](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr14) | partial |
+| states of an algebra | X03-005#pr12 “states” · Q05-008#pr12 “States” | [PR12](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr12) | resolved |
+| representations of an algebra | X03-006#pr13 “representations” · Q05-008#pr13 “representations” | [PR13](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr13) | resolved |
+| modules over an algebra | X03-007#pr14 “modules” · Q05-008#pr14 “modules” | [PR14](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr14) [PR18](../../CLASSIFIERS_05_REPRESENTATIONS.md#pr18) | resolved |
 | Toeplitz algebra | O19-004#nq04 “Toeplitz algebra” · Q04-003#toeplitz “Toeplitz algebra” | [NQ04](../../OBJECTS_19_DYNAMICS.md#nq04) | resolved |
 | rotation algebra A_α | O19-006#nq06 “noncommutative torus $A_\alpha$” · Q04-004#rotation-algebra “$A_\alpha$ with 2D spectral triple” | [NQ06](../../OBJECTS_19_DEFORMATIONS.md#nq06) | resolved |
 | SU_q(2) | O19-014#nq14 “quantum $\operatorname{SU}_q(2)$” · Q04-005#quantum-su2 “quantum $\mathrm{SU}_q(2)$” | [NQ14](../../OBJECTS_19_QUANTUM.md#nq14) | resolved |
-| Podleś spheres | X08-019#nq15 “Podleś sphere” · O19-015#nq15 “Podleś spheres” · Q04-005#podles “Podleś sphere” | [NQ15](../../OBJECTS_19_QUANTUM.md#nq15) | partial |
-| spectral triples | O20-005#os05 “spectral triples $(\mathcal A,\mathcal H,D)$” · X03-009#os05 “spectral triples” | [OS05](../../OBJECTS_20_SPECTRAL.md#os05) | partial |
-| cyclic cohomology | O20-010#cyclic “cyclic cohomology” · X03-010#os18 “cyclic cohomology” | none yet | partial |
-| crossed products | O19-013#r04 “crossed products” · X09-017#os16 “crossed product” | [NQ13](../../OBJECTS_19_DYNAMICS.md#nq13) | partial |
+| Podleś spheres | X08-019#nq15 “Podleś sphere” · O19-015#nq15 “Podleś spheres” · Q04-005#podles “Podleś sphere” | [NQ15](../../OBJECTS_19_QUANTUM.md#nq15) | resolved |
+| spectral triples | O20-005#os05 “spectral triples $(\mathcal A,\mathcal H,D)$” · X03-009#os05 “spectral triples” | [OS05](../../OBJECTS_20_SPECTRAL.md#os05) | resolved |
+| cyclic cohomology | O20-010#cyclic “cyclic cohomology” · X03-010#os18 “cyclic cohomology” | [OS23](../../OBJECTS_20_COHOMOLOGY.md#os23) | resolved |
+| crossed products | O19-013#r04 “crossed products” · X09-017#os16 “crossed product” | [NQ13](../../OBJECTS_19_DYNAMICS.md#nq13) [OS24](../../OBJECTS_20_FACTORS.md#os24) | resolved |
 | Bost–Connes system | O20-011#os11 “Bost--Connes system” · X10-009#os11 “Bost–Connes system” | [OS11](../../OBJECTS_20_ARITHMETIC.md#os11) | resolved |
 | type Iₙ | Q09-001#i-n “\mathrm I_n” · X09-007#ft01 “type I_n” | [FT01](../../CLASSIFIERS_09_SEMIFINITE.md#ft01) | resolved |
 | type I∞ | Q09-001#i-infinity “\mathrm I_\infty” · X09-008#ft02 “type I_∞” | [FT02](../../CLASSIFIERS_09_SEMIFINITE.md#ft02) [OS04](../../OBJECTS_20_FACTORS.md#os04) | resolved |
@@ -197,7 +197,7 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | motivic dynamical Gestalt | O22-010#ma10 “conjectural motivic dynamical Gestalt” · X10-031#ma10 “motivic dynamical Gestalt” | record MA10 [MA10](../../OBJECTS_22_ABSOLUTE.md#ma10) | resolved |
 | arithmetic rescaling Θ | Q11-003#ma10 “$\Theta$ — Arithmetic rescaling” · X10-042#ac04 “arithmetic rescaling” | none yet | partial |
 | motivic tensor category | Q11-004#ma10 “$\mathcal C_{\rm mot}$ — Tensor category of motivic coefficients” · X10-043#ac05 “tensor category of motivic coefficients” | none yet | partial |
-| cotangent theory of the proposed base | Q11-006#ma10 “$L_{\mathcal X}$ — Cotangent and differential theory” · X10-045#ma25 “cotangent theory” | none yet | partial |
+| cotangent theory of the proposed base | Q11-006#ma10 “$L_{\mathcal X}$ — Cotangent and differential theory” · X10-045#ma25 “cotangent theory” | [AC10](../../CLASSIFIERS_11_DIFFERENTIAL.md#ac10) | resolved |
 | local lattice index | X10-039#ma22 “local saturation index” · X10-044#ma22 “local lattice index” | [MA22](../../OBJECTS_22_GAUSSIAN.md#ma22) | resolved |
 
 ## One word for different objects

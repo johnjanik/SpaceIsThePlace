@@ -1,0 +1,312 @@
+{
+ "batch": "A18",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "amend",
+   "why": "Without divergent forward sums the glued space has no semiflow for all t ≥ 0. Take n ↦ n+1 on ℕ with r(n) = 2⁻ⁿ: the orbit of 0 ends at time 2. The condition is added. Everything else is derived again and holds.",
+   "new": "In general f is a homeomorphism of a Hausdorff space X and r: X → (0,∞) is continuous, and at every x the sums r(x)+r(f(x))+… and r(f⁻¹(x))+r(f⁻²(x))+… diverge, as for compact X or r bounded below. The quotient is then Hausdorff, and every point has exactly one representative with 0 ≤ t < r(x). Both fail for f(x,y)=(2x,y/2) and r=x²+y² on ℝ²∖{0}. For an invertible nonsingular map of a measure space, see [DY06](OBJECTS_21_SYSTEMS.md#dy06), r is measurable and the sums diverge almost everywhere, which a finite invariant measure forces. An invariant μ gives the invariant measure μ×dt of mass ∫r dμ, which the Cn row needs to be finite. If f is continuous without an inverse and the forward sums diverge, gluing (x,r(x)) to (f(x),0) gives a semiflow. An action on X of a closed subgroup Γ of a topological group G gives the G-space (G×X)/Γ with (gγ,x) ~ (g,γx). Constant roof L is Γ=Lℤ in ℝ. An action of π₁(B) on F gives a foliated bundle over the manifold B. Suspensions are the same if a homeomorphism, or an isomorphism modulo null sets, respects the actions. The table keeps compact metric X.",
+   "fix": {
+    "witness": "Put T(x,s) = (f(x),s−r(x)) on X × ℝ and let Sₙ(x) be the sum of r over the first n points of the orbit, so that Tⁿ(x,s) = (fⁿ(x),s−Sₙ(x)). The Sₙ are continuous and increase with n. Divergence at x gives N and a neighborhood of x on which Sₙ > s−u+2 for all n ≥ N, and the same holds backwards. So small neighborhoods of (x,s) and (y,u) meet only finitely many images of each other. This makes the quotient map a covering and the quotient Hausdorff, without local compactness of X. The numbers Sₙ(x), n ∈ ℤ, run from −∞ to ∞, so exactly one n has Sₙ(x) ≤ s < Sₙ₊₁(x). Without divergence: the points ((2⁻ⁿ,1),0) tend to ((0,1),0), and their images under Tⁿ are ((1,2⁻ⁿ),−(5/3)(1−4⁻ⁿ)) and tend to ((1,0),−5/3), a point of another orbit. The point ((0,1),2) has no representative under the roof, since the roof values along its orbit add up to 4/3. A version that asks only for a positive roof fails this test. For a finite invariant measure almost every point of {r > 1/m} returns to this set infinitely often. For Γ in G: if (gᵢ,xᵢ) → (g,x) and (gᵢγᵢ⁻¹,γᵢxᵢ) → (h,y), then γᵢ → h⁻¹g lies in the closed subgroup Γ, so the relation is closed. The quotient map is open, hence the quotient is Hausdorff. Without an inverse: n ↦ n+1 on ℕ with r(n) = 2⁻ⁿ has forward sum 2 at 0, so the orbit of (0,0) is not defined from time 2 on."
+   }
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The dual, the noncyclic subgroups of ℚ, their classification by exponents and the case of all primes are derived again. The degrees 3,2,2,… and 2,2,2,… and the pair 2,3,2,3,… and 6,6,… are recomputed."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The numbers of words 2, 3, 5, the entropy and the measure zero for Bernoulli measures that charge both symbols are derived again."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "why": "The sentence on infinite μ stood after nonsingular systems. For an irrational rotation and an infinite measure equivalent to Lebesgue measure the unitary Koopman operator with its density factor has a nonzero invariant vector in L². So the sentence has to say that T preserves μ. The rest is derived again and holds.",
+   "new": "In general (X,μ) is a σ-finite measure space with μ ≠ 0 and T: X → X is measurable. T preserves μ if μ(T⁻¹A)=μ(A) for every measurable A. It is nonsingular if μ(T⁻¹A)=0 exactly when μ(A)=0. For measurable flows and measurable actions of a locally compact second countable group on a standard Borel space this is asked of every group element. The system is ergodic if every measurable A that differs from T⁻¹A, or from each gA, by a null set has μ(A)=0 or μ(X∖A)=0. Equivalently every invariant bounded measurable function is constant almost everywhere. A map φ to (Y,ν) commutes with the actions almost everywhere and satisfies μ(φ⁻¹B)=ν(B), or for nonsingular systems μ(φ⁻¹B)=0 exactly when ν(B)=0. Systems are the same if φ has an inverse modulo null sets. If an ergodic T preserves an infinite μ, the only invariant vector in L² is 0. The converse fails for n ↦ n+1 on two copies of ℤ. The odometer on {0,1}^ℕ with the product of the weights 1/3, 2/3 is ergodic and nonsingular without an equivalent σ-finite invariant measure. The table keeps one rotation with an invariant probability.",
+   "fix": {
+    "witness": "If T preserves μ, an invariant f in L² has invariant modulus, which is constant by ergodicity and square integrable for infinite μ only if it is zero. For a nonsingular T this fails: let T be an irrational rotation and let μ have density w > 0 with infinite integral. The unitary operator f ↦ f∘T times the square root of w∘T/w fixes w to the power −1/2, which lies in L²(μ). For two copies of ℤ each copy is invariant with infinite complement, so the criterion by L² that holds for probabilities fails. The map x ↦ 2x on ℝ with Lebesgue measure is nonsingular and does not preserve the measure. Odometer: let θₙ turn digit n from 0 to 1. It moves points inside their orbits and doubles μ. A density φ of an equivalent invariant measure would satisfy φ(x) = 2φ(θₙx) for every n and almost every x with xₙ = 0. A measurable φ is almost unchanged by a change of a late digit on most of the space, a contradiction."
+   }
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "why": "In the complex case the transition maps are holomorphic, so the maps and the isomorphisms have to be holomorphic too. The contraction of the sphere does not follow from the classification. The classification follows after it, so the order of the two sentences is changed. A source for metrics on nonseparable Hilbert manifolds is added.",
+   "new": "In general a Hilbert manifold is a Hausdorff space, usually paracompact, with charts onto open subsets of real or complex Hilbert spaces of any dimension. The transition maps are smooth in the sense of Fréchet derivatives, or holomorphic in the complex case. Their derivatives are isomorphisms, so on each connected component the model is unique up to isomorphism. Maps are the smooth or holomorphic maps, and isomorphic manifolds are the same. The inner products of the models are no part of the structure. A Riemannian metric is strong if its inner products give the topology of the tangent spaces, and weak otherwise. Paracompact Hilbert manifolds have strong metrics. As smooth manifolds, separable metrizable ones of infinite dimension are diffeomorphic to open subsets of ℓ², and two of them are diffeomorphic if they are homotopy equivalent. In finite dimension both statements fail, for Sⁿ and for the exotic spheres of [SX35](SUPPLEMENTAL_08_COMPLEX.md#sx35). The sphere of the table is contractible, hence diffeomorphic to ℓ². The table keeps the unit sphere of ℓ² with the induced metric.",
+   "fix": {
+    "source": "Lang, Fundamentals of Differential Geometry. Eells and Elworthy, Open embeddings of certain Banach manifolds (1970), and Burghelea and Kuiper, Hilbert manifolds (1969), for the separable case. Toruńczyk, Smooth partitions of unity on some non-separable Banach spaces (1973), for metrics in the nonseparable case. The contraction is derived in the witness."
+   }
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The calculus and the counterexample to the inverse function theorem are derived again. The maps φₙ permute the points 2πk/n without a fixed point, and the derivative of φₙⁿ at 0 is (1+ne⁻ⁿ)ⁿ, checked for n = 2, 3, 5, 8."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "The equivalence with the calculus of DY09 on Fréchet spaces and the evaluation E × E′ → ℝ are derived again. A search confirms the statement on 𝒟(ℝ)."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The fibration for every space X, the contraction γ(st) in each class and the joins of H¹ paths are derived again."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The generator argument for Cᵏ and H¹ and the value 8/t for the tent function are derived again. Each inclusion of the loop spaces is a homotopy equivalence by the smoothing argument of DY25."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The counterexample for ℚ, the homotopy invariance for all spaces and the comparison with the mapping space for CW complexes are derived again."
+  },
+  {
+   "index": 10,
+   "verdict": "amend",
+   "why": "The first sentence said that the name stands for one of three sets. There are further versions, with smooth functions in Pressley and Segal and with other Schatten classes in Mickelsson and Rajeev. The comparison of the three sets is derived again and holds.",
+   "new": "In general the name covers several sets of subspaces W. Three are compared here. In the algebraic model of this table W ⊂ k((z)), over any field k, and the projection to P has finite-dimensional kernel and cokernel. The other two take closed W in a complex Hilbert space H₊ ⊕ H₋ with Fredholm projection to H₊. The projection to H₋ is Hilbert–Schmidt in [DY19](OBJECTS_21_LIMITS.md#dy19), which gives a Hilbert manifold, and only compact in the version of Segal and Wilson. So the second set lies in the third. Match orthonormal bases of H₊ and H₋ with z⁻¹,z⁻²,… and 1,z,z²,…. For k = ℂ, sending W to its vectors with finite H₊-part embeds both into the algebraic model and keeps the index. No two of the three agree. The graph of z⁻ⁿ ↦ zⁿ⁻¹ is an algebraic point that comes from no compact one, and the graph of z⁻ⁿ ↦ zⁿ⁻¹/√n comes from a compact point outside the Hilbert–Schmidt model. A sentence about the Sato Grassmannian must say which model it uses. The table keeps the algebraic one."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "why": "The sources are confirmed by a search. The Range line of DY07 states that paracompact Hilbert manifolds of any dimension have strong metrics. This needs smooth partitions of unity on nonseparable Hilbert spaces, and the page named no source for them.",
+   "new": "especially the smooth uniform boundedness principle and exponential law. The calculus of iterated directional derivatives in DY09 is that of Hamilton, *The inverse function theorem of Nash and Moser* (1982), part I, and of Milnor, *Remarks on infinite-dimensional Lie groups* (1984). For Hilbert manifolds up to diffeomorphism see Burghelea and Kuiper, *Hilbert manifolds* (1969), and Eells and Elworthy, *Open embeddings of certain Banach manifolds* (1970). For smooth partitions of unity on Hilbert spaces of any dimension see Toruńczyk, *Smooth partitions of unity on some non-separable Banach spaces* (1973).",
+   "fix": {
+    "source": "Hamilton, The inverse function theorem of Nash and Moser, Bull. Amer. Math. Soc. 7 (1982), 65–222. Burghelea and Kuiper, Ann. of Math. 90 (1969), 379–417. Eells and Elworthy, Ann. of Math. 91 (1970), 465–485. Toruńczyk, Studia Math. 46 (1973), 43–51."
+   }
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "A search confirms the titles, the years and the pages of Stasheff and May and the chapter of Jost. The derivative of the energy is computed again."
+  },
+  {
+   "index": 13,
+   "verdict": "amend",
+   "why": "The text of the page is right. The witness gave one line for both sources. The line of Quillen and that of Pressley and Segal are dual to each other.",
+   "fix": {
+    "witness": "Let a Fredholm projection have kernel K and cokernel C. The line of Quillen is the tensor product of the dual of the top exterior power of K with the top exterior power of C. The line of Pressley and Segal is a regularized top exterior power of W and is dual to it. Both are built from the finite kernel and cokernel, as the T reading of DY19 says."
+   }
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "A search confirms both sources. Furman treats induced actions in an appendix."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "A search confirms the sources. The classification is derived again under the Range line of DY04."
+  }
+ ],
+ "new": [
+  {
+   "id": "DY23",
+   "verdict": "amend",
+   "why": "A leaf is homeomorphic to ℝⁿ in the topology of its disks and in general not in that of Σ: for z ↦ z² the leaf of the unit element is a dense subgroup that is not locally connected in Σ. The letter n stood for the dimension and for a degree. The flow for n = 1 needs an orientation of K and no condition on g. Bothe is added for stable foliations that are only continuous. All other statements, among them the classification by shift equivalence for every n, are derived again and hold.",
+   "fix": {
+    "table": {
+     "Dimension": "Covering dimension n. Every point of Σ has a neighborhood homeomorphic to an n-disk times a Cantor set. In the topology of these disks, which is finer than that of Σ, every leaf is homeomorphic to ℝⁿ"
+    },
+    "T": "The Čech cohomology of Σ is the direct limit of that of K under g∗. For g(z)=zᵐ on the circle, m ≥ 2, H¹ is ℤ[1/m], the dual of the group Σ of [DY04](OBJECTS_21_SYSTEMS.md#dy04).",
+    "Cn": "If n = 1 and K is orientable, the leaves are the orbits of a flow, because x ↦ x₀ is an immersion on every leaf. Then C(Σ) ⋊ ℝ is Morita equivalent to C(Z) ⋊ ℤ for the first return map of a Cantor set Z that is transverse to the leaves and meets all of them. For general n the leaves give a groupoid with a C∗-algebra.",
+    "paras": [
+     [
+      "Evidence",
+      "Williams, [Expanding attractors](https://www.numdam.org/item/PMIHES_1974__43__169_0/) (1974), for the axioms, the local product structure, the realization by attractors and shift equivalence, after his *Classification of one dimensional attractors* (1970). For stable foliations of class C⁰ see Bothe, *Expanding attractors with stable foliations of class C⁰* (1992). For n = 1 see also Yi, [Canonical symbolic dynamics for one-dimensional generalized solenoids](https://arxiv.org/abs/math/9911143) (2001). For towers see McCord, *Inverse limit sequences with covering maps* (1965), Schori, *Inverse limits and homogeneity* (1966), with a limit that is not homogeneous, and Fokkink and Oversteegen, *Homogeneous weak solenoids* (2002). For solenoidal manifolds see Verjovsky, [Low-dimensional solenoidal manifolds](https://arxiv.org/abs/2203.10032) (2022), and for hulls of tilings Anderson and Putnam, *Topological invariants for substitution tilings and their associated C∗-algebras* (1998)."
+     ]
+    ],
+    "witness": "Shift equivalence gives a conjugacy: a and b induce maps with b∘a = hᵐ and a∘b = h′ᵐ, so both are homeomorphisms. Conversely let φ be a conjugacy. Points of Σ with the same x₀ have uniformly close images under hᵏ for large k, so their images under x ↦ (φ(hᵏx))₀ stay close under all further iterates of g′. After flattening they lie in one disk, where expansion separates different points. So for large k this map factors through x₀ and gives a with a∘g = g′∘a, and φ⁻¹ gives b. A leaf is an increasing union of open disks that h stretches, hence homeomorphic to ℝⁿ in the topology of these disks. For z ↦ z² the leaf of the unit element is a dense one-parameter subgroup, which is not locally connected in the topology of Σ. The flow for n = 1 needs no condition on g: z ↦ z⁻² reverses the orientation of the circle, and its solenoid is homeomorphic to that of z ↦ z². H¹: choose j and a finite open cover of K by sets that gʲ sends into disks. Classes in the image of (gʲ)∗ vanish on these sets, so they come from cocycles of the cover. K is compact and locally connected, so on a smaller cover only finitely many components matter, and the image is finitely generated. If the limit has rank one, this group maps onto a copy of ℤ in it, g∗ acts there by an integer n, and the limit is ℤ[1/n], never ℚ. Attractor of z²: two points with the same image have z′ = −z and w′−w = 4z, which is impossible for abs(w), abs(w′) ≤ 1. A version without the flattening condition fails for a ↦ ab, b ↦ a."
+   }
+  },
+  {
+   "id": "DY24",
+   "verdict": "amend",
+   "why": "The formula for K₀ is in the second paper, by Cuntz alone. The matrices, the counts, the numbers of preimages and the statements on the substitution are recomputed and hold.",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Lind and Marcus, *An Introduction to Symbolic Dynamics and Coding*, and Kitchens, *Symbolic Dynamics* (1998), for one-sided and countable state shifts. Hedlund, *Endomorphisms and automorphisms of the shift dynamical system* (1969), for block codes. Williams, *Classification of subshifts of finite type* (1973), for the chains RS → SR. Kim and Roush, [The Williams conjecture is false for irreducible subshifts](https://arxiv.org/abs/math/9907095) (1999), for the last sentence under Loss. Cuntz and Krieger, *A class of C∗-algebras and topological Markov chains* (1980), and for K₀ Cuntz, *A class of C∗-algebras and topological Markov chains II* (1981). Berger, *The undecidability of the domino problem* (1966), for ℤ²."
+     ]
+    ],
+    "source": "Lind and Marcus, An Introduction to Symbolic Dynamics and Coding. Hedlund, Math. Systems Theory 3 (1969), 320–375. Williams, Ann. of Math. 98 (1973), 120–153, with errata 99 (1974), 380–381. Kim and Roush, Ann. of Math. 149 (1999), 545–558. Cuntz and Krieger, Invent. Math. 56 (1980), 251–268. Cuntz, Invent. Math. 63 (1981), 25–40. All numbers are recomputed."
+   }
+  },
+  {
+   "id": "DY25",
+   "verdict": "amend",
+   "why": "The classification of separable Fréchet manifolds by homotopy type had no source on the page. It is due to Henderson and Schori. All other statements are derived again and hold.",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Palais, *Foundations of Global Non-Linear Analysis* (1968), for the classes with continuous maps, and Eliasson, *Geometry of manifolds of maps* (1967). For C∞ see Hamilton, *The inverse function theorem of Nash and Moser* (1982), for noncompact sources Kriegl and Michor, *The Convenient Setting of Global Analysis* (1997), Theorem 42.1, and for sources with corners Michor, [Manifolds of mappings for continuum mechanics](https://arxiv.org/abs/1909.00445) (2019). For homotopy types see Palais, *Homotopy theory of infinite dimensional manifolds* (1966), for homeomorphism types Henderson, *Infinite-dimensional manifolds are open subsets of Hilbert space* (1969), and Henderson and Schori, *Topological classification of infinite dimensional manifolds by homotopy type* (1970), and for density below the range Bethuel, *The approximation problem for Sobolev maps between two manifolds* (1991)."
+     ],
+     [
+      "Loss",
+      "The homotopy type is that of C(K,N) and forgets the class. The underlying topological space forgets it as well: for d ≥ 1 and dim N ≥ 1 these spaces are separable manifolds modeled on Fréchet spaces of infinite dimension, and by Anderson, Kadec, Henderson and Schori such manifolds are homeomorphic if they are homotopy equivalent. The smooth structure keeps the model space up to isomorphism, because derivatives of diffeomorphisms are invertible."
+     ]
+    ],
+    "source": "Palais, Foundations of Global Non-Linear Analysis (1968). Eliasson, J. Differential Geom. 1 (1967), 169–194. Kriegl and Michor, The Convenient Setting of Global Analysis (1997), Theorem 42.1. Bethuel, Acta Math. 167 (1991). Henderson, Bull. Amer. Math. Soc. 75 (1969), 759–762. Henderson and Schori, Bull. Amer. Math. Soc. 76 (1970), 121–124. The examples are derived."
+   }
+  }
+ ],
+ "names": [
+  {
+   "key": "O21-002#dy02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-004#dy04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-005#dy05",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-006#dy06",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-007#dy07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-009#convenient",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-009#frechet",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-010#dy10",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-011#dy11",
+   "verdict": "accept"
+  },
+  {
+   "key": "O21-012#dy12",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-022#frechet",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-022#hilbert",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-022#loop",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-022#mapping",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P064",
+   "verdict": "accept"
+  },
+  {
+   "id": "P065",
+   "verdict": "accept"
+  },
+  {
+   "id": "P066",
+   "verdict": "accept"
+  },
+  {
+   "id": "P138",
+   "verdict": "accept"
+  },
+  {
+   "id": "P139",
+   "verdict": "accept"
+  },
+  {
+   "id": "P140",
+   "verdict": "accept"
+  },
+  {
+   "id": "P171",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  }
+ ],
+ "added": [],
+ "disputes": []
+}

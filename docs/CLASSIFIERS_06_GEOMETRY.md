@@ -18,7 +18,7 @@ Affine Grassmannian at a fixed point with coordinate t · [T26](FAMILIES_16_30.m
 | Symmetry | Positive loops change integral frames |
 | Dimension | A Schubert cell of dominant coweight μ has complex dimension ⟨2ρ,μ⟩ for ρ the half sum of positive roots |
 | Classification | Use the sheaf quotient of loops by positive loops |
-| Realization | Bounded positions give finite-dimensional Schubert varieties |
+| Realization | Bounded positions give finite-dimensional Schubert varieties, see [Y30](OBJECTS_10_INCIDENCE.md#y30) |
 
 **G** Test families of lattices for GLₙ. **T** Coweights become dual weights. **Cn** Convolution requires coefficients. **Sch** Keep the ind-scheme filtration.
 
@@ -78,6 +78,8 @@ One-leg Hecke correspondence · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_1
 
 Automorphic bundle stack · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** In general let 𝒴 be a smooth stack over an algebraically closed field of characteristic zero, ℒ a line bundle on 𝒴 and c a constant. A D-module on 𝒴 twisted by c·ℒ is on every smooth chart a quasi-coherent sheaf with a flat connection ∇_s for each local generator s of ℒ, where ∇_(gs) = ∇_s − c·dg/g. For c = 1 these are the ℒ ⊗ N with a D-module N. A half-twisted D-module on Bun_G has c = 1/2 and ℒ = K, the canonical bundle of Bun_G, for G connected reductive and X a smooth projective connected curve. This needs no square root of K. If K^(1/2) is chosen, N ↦ K^(1/2) ⊗ N is an equivalence from all D-modules to the half-twisted ones. A square root of the canonical bundle of X gives such a K^(1/2) (Beilinson and Drinfeld). For simply connected G it is unique. Two choices differ by a line bundle with trivial square, which has a flat connection. For a torus K is constant and the half-twist changes nothing. Level or parabolic structures at marked points give other stacks with other canonical bundles. The table keeps Bun_G without them.
+
 | Principle | Langlands component |
 |---|---|
 | Structure | Classify principal G-bundles on X in families |
@@ -128,7 +130,7 @@ GLₙ Hitchin map for g ≥ 2 · [T26](FAMILIES_16_30.md#t26) · [T18](FAMILIES_
 | Symmetry | Conjugation preserves characteristic coefficients |
 | Dimension | The base is the sum of sections of Kⁱ for i from 1 to n with K the canonical bundle |
 | Classification | Over a smooth integral spectral curve the fixed-degree fiber on coarse moduli is a Picard torsor |
-| Realization | Generic abelian fibers support duality comparisons |
+| Realization | Generic abelian fibers support duality comparisons. The word fibration has the sense (c) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42) |
 
 **G** Vary the spectral curve. **T** Invariant polynomials select the base. **Cn** Quantization requires further choices. **Sch** Pushforward probes singular fibers.
 

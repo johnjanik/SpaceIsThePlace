@@ -14,7 +14,7 @@ Equal characteristic GL_n affine Grassmannian · [T26](FAMILIES_16_30.md#t26) ·
 |---|---|
 | Structure | Fix a coordinate z over a field k. Take the fpqc quotient GL_n(R((z)))/GL_n(R[[z]]) after sheafification |
 | Symmetry | Positive loops change ambient integral coordinates |
-| Dimension | For dominant μ the Schubert cell has dimension Σ over i<j of (μᵢ−μⱼ). Bounds matter |
+| Dimension | For dominant μ the Schubert cell has dimension Σ over i<j of (μᵢ−μⱼ). Bounds matter. The closure of the cell, a Schubert variety as in [Y30](OBJECTS_10_INCIDENCE.md#y30), adds the cells of all dominant λ ≠ μ with the same sum and λ₁+…+λᵢ ≤ μ₁+…+μᵢ for all i |
 | Classification | Points describe lattices in the punctured trivial bundle, locally between zᴺ and z⁻ᴺ times the standard lattice |
 | Realization | A trivialization of the source on the disc identifies the local modification parameter with a lattice |
 
@@ -76,4 +76,4 @@ Cyclic prime-degree isogeny span over ℚ · [T27](FAMILIES_16_30.md#t27) · [T3
 
 **Check.** The constant function 1 goes to ℓ+1 even if two targets are isomorphic. This counts isogenies by kernel. AM09 instead changes a bundle on a fixed curve.
 
-**References.** Yun, [Introduction to Shtukas and their moduli](https://arxiv.org/abs/2411.10248), Scholze and Weinstein, [Berkeley Lectures](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf), lectures 19–21, and Diamond and Shurman, *A First Course in Modular Forms*, chapter 5.
+**References.** Yun, [Introduction to Shtukas and their moduli](https://arxiv.org/abs/2411.10248), Scholze and Weinstein, [Berkeley Lectures](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf), lectures 19–21, Mirković and Vilonen, [Geometric Langlands duality and representations of algebraic groups over commutative rings](https://arxiv.org/abs/math/0401222), for geometric Satake in AM08, and Diamond and Shurman, *A First Course in Modular Forms*, chapter 5.

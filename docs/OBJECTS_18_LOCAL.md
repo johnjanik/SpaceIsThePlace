@@ -16,7 +16,7 @@ Rapoport–Zink space for GL_h · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILIES
 | Symmetry | Self-quasi-isogenies J_b(ℚ_p) of X₀ act by changing the framing |
 | Dimension | Formal deformation dimension d(h−d) over W(k). The reduced special fiber has its own dimension |
 | Classification | On W(k)-schemes S with p locally nilpotent take X of the same type and a quasi-isogeny from X₀ to X over S mod p, up to compatible isomorphism |
-| Realization | The formal scheme has an adic generic fiber. Level structures on its Tate module give a tower. Uniformization requires a specified global problem and locus |
+| Realization | The formal scheme has an adic generic fiber. Level structures on its Tate module give a tower, the local Shimura varieties of [Z23](OBJECTS_13_PERIODS.md#z23) for G = GL_h with the b and μ of X₀. Uniformization requires a specified global problem and locus |
 
 **G** Pullback includes the quasi-isogeny on the characteristic p base. **T** The rational Dieudonné isocrystal records the framing up to isogeny and forgets the lattice. **Cn** Changing level yields convolution operators on tower cohomology. **Sch** Use compactly supported ℓ-adic cohomology of generic stages for ℓ distinct from p.
 
@@ -40,4 +40,4 @@ Lubin–Tate deformation component · [T27](FAMILIES_16_30.md#t27) · [T29](FAMI
 
 **Check.** At height two there is one parameter. The formal neighborhood has a single closed residue point while the generic fiber is an open disc. At height one there are no parameters.
 
-**References.** Rapoport and Zink, *Period Spaces for p-divisible Groups*, chapter 3, Lubin and Tate, *Formal moduli for one-parameter formal Lie groups*, and Scholze and Weinstein, [Moduli of p-divisible groups](https://arxiv.org/abs/1211.6357).
+**References.** Rapoport and Zink, *Period Spaces for p-divisible Groups*, Theorem 2.16 for the functor of AM07, chapter 3 for additional structure, chapter 5 for period maps and level coverings and chapter 6 for uniformization, Lubin and Tate, *Formal moduli for one-parameter formal Lie groups*, and Scholze and Weinstein, [Moduli of p-divisible groups](https://arxiv.org/abs/1211.6357).

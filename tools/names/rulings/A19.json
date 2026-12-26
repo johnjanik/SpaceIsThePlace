@@ -1,0 +1,14 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "MA10 and MA25 describe the proposed base and its differential theory, while MA07 asks for the coefficient objects that would live over it.",
+   "new": "MA10 and MA25 describe the proposed base and its differential theory, while MA07 asks for the coefficient objects that would live over it. MA26 defines mixed Tate motives, MA27 motives over a base and MA28 the abelian categories of mixed motives. SX60 defines motivic Galois groups and SX61 the integral structures on a motive.",
+   "kind": "reference",
+   "why": "The paragraph named MA07 to MA25 only, and the three new sections with the two supplemental pages were missing.",
+   "witness": "The Kummer motive of 2 is mixed Tate and has weights 0 and −2, so it is no object of MA01 to MA03 and a case of MA26.",
+   "source": "Derivation"
+  }
+ }
+]

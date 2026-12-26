@@ -1,0 +1,321 @@
+{
+ "batch": "A16",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again. A stable k-linear category with one generator G is Perf(End(G)), and an infinite direct sum of copies of Perf(k) has no single generator. The criteria for proper and smooth hold for separated schemes of finite type over every field. The papers of Orlov and of Bondal and Van den Bergh were found with these titles and numbers."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again for each use, with maps and sameness. The three separating pairs work: Hom(𝒪,s𝒪) has dimension two and three, the column module relates M₂(k) and k, and no skyscraper sheaf on ℙ¹ is projective. For M₂(ℂ) every step of the commutator filtration is the whole algebra. Brandenburg proves the reconstruction for all quasi-separated schemes. All seven sources were found."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "In general ℤ/n with n ≥ 1 acts on S¹ by homeomorphisms, and the algebra is the crossed product C(S¹) ⋊ ℤ/n of [NQ13](OBJECTS_19_DYNAMICS.md#nq13). After a homeomorphism of S¹ the generator acts as a rotation through k/n turns, or as the reflection z ↦ z̄ if n is even. For the rotation put d = gcd(n,k), with d = n for k = 0. The algebra is a direct sum of d copies of M_{n/d}(C(S¹)), one for each character of the common stabilizer ℤ/d. For d > 1 the action is not free, the algebra is equivalent to the functions on d circles, and the orbits are the fibers of z ↦ z^(n/d), so the Symmetry, Classification and Realization rows fail, first for n = 2, k = 0. For the reflection the algebra is a direct sum of n/2 copies of {f ∈ C([0,1],M₂) : f(0), f(1) diagonal}, an interval with isotropy ℤ/2 at both ends. Each copy has K₀ = ℤ³ and K₁ = 0. Two algebras are compared up to ∗-isomorphism or up to strong Morita equivalence, see [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18), which keeps d and forgets n/d. The table takes n ≥ 2 and d = 1. Two other uses of the name are below.",
+   "fix": {
+    "witness": "A finite group of homeomorphisms of S¹ is conjugate into O(2): average a metric over the group. A homeomorphism of finite order that reverses the orientation has two fixed points, so its square is the identity. For the rotation the element u of ℤ/d in the crossed product is central, its spectral projections split the algebra into d parts, and in each part the generator can be rescaled to satisfy v^(n/d) = 1. A free quotient gives the sections of End(E) for a complex vector bundle E of rank n/d on a circle, and E is trivial. For the reflection the sequence 0 → C₀((0,1),M₂) → B → ℂ²⊕ℂ² → 0 has boundary map (a,b,c,d) ↦ a+b−c−d from ℤ⁴ onto ℤ, which gives K₀ = ℤ³ and K₁ = 0. The claim that every such algebra is M_n(C(S¹)) fails for n = 2 and k = 0, where the algebra is C(S¹)⊕C(S¹). For d > 1 the map z ↦ zⁿ takes one value on n points, which are d orbits. For n = 2 and k = 0 it identifies z and −z, two orbits. For the reflection with n = 4 there are two copies of the interval algebra, so K₀ = ℤ⁶."
+   },
+   "why": "The Realization row fails for d > 1 too, since z ↦ zⁿ takes the same value on d different orbits. The K-groups belong to one copy of the interval algebra, for n = 4 the sum has K₀ = ℤ⁶. The conjugation into O(2), the splitting by the characters of ℤ/d and the boundary map from ℤ⁴ to ℤ were derived again."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Derived again. For −1 < q < 1 the weighted shift generates the Toeplitz algebra, and for q = −1 the irreducible representations have dimension one and two. The abstract of Nagy and Nica gives the relation for q in [−1,1], the Toeplitz algebra for −1 < q < 1 and an embedding of the case q = −1 into the matrices of size two over the closed disc."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "In general a quantum chain has a set L of sites, a finite interval of ℤ, ℕ, ℤ, or ℤ/N if it is periodic, and at each site x a Hilbert space Hₓ ≠ 0 of any dimension. For finite X ⊂ L put 𝒜_X = B(⊗Hₓ) over x ∈ X, embedded in 𝒜_Y for X ⊂ Y by a ↦ a⊗1. The observables form the norm completion 𝒜 of the union, which is 𝒜_L for finite L. An interaction assigns to each finite X a self-adjoint Φ(X) ∈ 𝒜_X, with the Hamiltonians H_X = Σ Φ(Y) over Y ⊂ X. If Φ is bounded and of finite range, a ↦ exp(itH_X)a exp(−itH_X) converges in norm to a time evolution of 𝒜 as X grows. Unbounded one-site terms need a weaker topology. In a fermion chain 𝒜_X has generators aₓ, x ∈ X, with aₓa_y+a_yaₓ = 0 and aₓa_y∗+a_y∗aₓ = δₓᵧ, so odd elements at different sites anticommute and the T and Cn readings fail, and only even Φ(X) are allowed. Two chains are the same if a bijection of the sites that keeps neighbors and a ∗-isomorphism match the 𝒜_X and the time evolution. The type of 𝒜 is coarser: fermions with one mode per site also give 2^∞. The table takes L = ℤ, dim Hₓ = d and no dynamics.",
+   "fix": {
+    "witness": "In one dimension only boundedly many terms of a bounded interaction of finite range meet the boundary of an interval, and the estimate of Lieb and Robinson gives convergence in norm. For one site with H₀ unbounded, t ↦ exp(itH₀)a exp(−itH₀) is not norm continuous for every bounded a. Fermions: with the Jordan–Wigner map the algebra of N modes is M_{2^N}(ℂ), and the inclusions are unital, so the limit has type 2^∞ like the spin chain with d = 2. For two modes a₁a₂ = −a₂a₁ ≠ 0, so the statement that observables on disjoint supports commute fails there for odd elements. Comparing the algebras alone would identify spins with fermions. Odd terms have to be excluded: for Φ({x}) = aₓ+aₓ∗ on N sites H_X² = N, and exp(itH_X)a₀exp(−itH_X) oscillates with the frequency 2√N, so it has no limit as X grows."
+   },
+   "why": "The statement on the time evolution is false for a fermion chain with odd terms. With Φ({x}) = aₓ+aₓ∗ the evolution of a₀ has no limit, which was also computed for up to seven sites. Even interactions are the usual convention. The rest was derived again, and the abstract of Nachtergaele, Sims and Young confirms infinite-dimensional sites, unbounded one-site terms and the weaker topology."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Derived again for every word: the boundary map is the winding number, so the K-groups are those of the glued surface, and the characters form the graph. The words aa⁻¹, aa, aba⁻¹b⁻¹ and abca⁻¹b⁻¹c⁻¹ behave as stated."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again. For slope p/q the holonomy groupoid on the transversal is a free action of ℤ/q on the circle and the flow gives a rational rotation algebra, and K₀ = ℤ against ℤ² separates the two."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived again. Excerpts give ℤ, ℤ⁵, ℤ⁸ as the cohomology of the Penrose hull, hence K₀ = ℤ⁹ and K₁ = ℤ⁵. An independent run of the substitution reaches all 40 positions of the Robinson triangles from one of them, and the matrix is primitive, which agrees with a single hull for one decagon."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again. C∗(ℝ) = C₀(ℝ) has no unit and no conditional expectation onto ℂ, and the trivial representation of F₂ separates the two completions. The Range line agrees with the text of OS24."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again. Associativity gives the cocycle identity and forces values in the center. The formula for the Hopf algebra version is associative and gives the algebraic version for a group algebra. The action of ℤ on ℂ separates the versions."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Derived again: the Hochschild numbers from the Hodge numbers, the form 2a²−2ab+2b² of the lattice A₂, and the class of a point, also on a twisted K3 surface. The abstract of Kuznetsov and Perry confirms K3 categories for Gushel–Mukai varieties of even dimension."
+  },
+  {
+   "index": 11,
+   "verdict": "amend",
+   "new": "**Frameworks.** The name is used in four settings.\n\n| Framework | Object | What takes the part of the K3 condition |\n|---|---|---|\n| Categories | A dg category as in the Range line, up to Morita equivalence | Serre functor [2] and Hochschild homology 1, 22, 1 |\n| Quantization | A K3 surface S, projective or not, with a holomorphic symplectic form, and a deformation quantization of it: an algebroid stack, that is a family of sheaves of algebras on the sets of an open cover of S with isomorphisms on the overlaps, which agree on triple overlaps up to conjugation by given invertible sections with a cocycle condition. Each sheaf is locally 𝒪_S[[ħ]] with a product f⋆g = fg+O(ħ) for which f⋆g−g⋆f = ħ{f,g}+O(ħ²). The objects are its good modules in the sense of Kashiwara and Schapira after ħ is inverted, up to equivalence | S is compact and symplectic of complex dimension two. Then the bounded derived category of good modules is linear over ℂ((ħ)) and has Serre functor [2] (Kashiwara and Schapira) |\n| Projective schemes | qgr(A) with 𝒪 and s as in [FL08](CLASSIFIERS_04_MIDDLE.md#fl08), up to equivalences that respect both | Global dimension two, Serre functor [2] on the bounded derived category of qgr(A), and Hochschild homology 1, 22, 1. Without the last condition abelian surfaces count |\n| Operator algebras | The crossed product A_Θ ⋊ ℤ/2 of the C∗-algebra of the quantum four-torus [NQ05](OBJECTS_19_DEFORMATIONS.md#nq05) by the flip Uⱼ ↦ Uⱼ∗, up to strong Morita equivalence | For Θ = 0 it is the algebra of the orbifold T⁴/±1, whose resolution is a Kummer K3 surface. K₀ = ℤ²⁴ and K₁ = 0 hold for every Θ and agree with K3. No Serre functor is asked for |\n\nA projective example (Kanazawa): take generators x₁, …, x₄ with xᵢxⱼ = qᵢⱼxⱼxᵢ and x₁⁴+x₂⁴+x₃⁴+x₄⁴ = 0, where qᵢⱼ are fourth roots of unity, qᵢᵢ = 1 and qᵢⱼqⱼᵢ = 1. The Serre functor is [2] exactly if the product of the qᵢⱼ over i does not depend on j, and then the Hochschild homology is 1, 22, 1. All qᵢⱼ = 1 give the Fermat quartic. The categories in the first and the third framework are linear over ℂ, those in the second over ℂ((ħ)), and the algebras in the fourth carry no category of the first kind by themselves. Kim and Lee use the name for deformations of the orbifold T⁴/±1 and of a quartic orbifold in ℙ³ in which the coordinates do not commute. The deformations of [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) give no example, because the Â-genus of a K3 surface is two and a closed spin manifold with a nontrivial smooth circle action has Â-genus zero (Atiyah and Hirzebruch).\n\n**Check.** For a simple object E, Ext²(E,E) is dual to End(E), hence one-dimensional.",
+   "fix": {
+    "source": "Kashiwara and Schapira, Deformation quantization modules (Astérisque 345, 2012, arXiv 1003.3304). Kanazawa, Non-commutative projective Calabi–Yau schemes (2015, arXiv 1409.4101). Echterhoff, Lück, Phillips and Walters, The structure of crossed products of irrational rotation algebras by finite subgroups of SL₂(ℤ) (2010, arXiv math/0609784), and Chakraborty, Symmetrized non-commutative tori revisited (2025, arXiv 2204.11546), for the flip. Atiyah and Hirzebruch, Spin-manifolds and group actions (1970). Kim and Lee, Noncommutative K3 surfaces (2001, arXiv hep-th/0105265), for the use of the name."
+   },
+   "why": "The objects of Kashiwara and Schapira are algebroid stacks, and the words stack of algebras left open what is glued. The paper of Kim and Lee shows that the name is in use for deformations of T⁴/±1. The numbers were computed again with separate code: all 256 choices with Serre functor [2] give 1, 22, 1, and of the 27 cubics 9 give 1, 2, 1 and 18 give 8 in degree zero."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Derived again, with the critical locus x = 0 of x²y, the double shift as twist by the degree, and the pair (k,0) over a point, where the singularity category is zero."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "Derived again. The union of the two axes without the origin shows that connective K-theory is not localizing, and the centers k and k×k separate ℙ¹ from two points. The conditions are those of Blumberg, Gepner and Tabuada, and the abstract of Cisinski and Tabuada confirms the unit k and nonconnective K-theory."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "Derived again. The abstracts confirm that Chow motives embed after the action of the Tate twist is divided out (Tabuada) and that the numerical version is abelian and semisimple (Marcolli and Tabuada). The trace of the identity of Perf(ℙ¹) is two, as stated."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "Every added work was found by a search with this author, title and year, or is a standard monograph."
+  },
+  {
+   "index": 16,
+   "verdict": "amend",
+   "new": "and Blumberg, Gepner and Tabuada, [A universal characterization of higher algebraic K-theory](https://arxiv.org/abs/1001.2282). For NQ01 also Orlov, [Smooth and proper noncommutative schemes and gluing of DG categories](https://arxiv.org/abs/1402.7364), Bondal and Van den Bergh, [Generators and representability of functors in commutative and noncommutative geometry](https://arxiv.org/abs/math/0204218), Artin and Zhang, *Noncommutative projective schemes* (1994), Rosenberg, *Noncommutative schemes* (1998), Van den Bergh, [Blowing up of non-commutative smooth surfaces](https://arxiv.org/abs/math/9809116), Kapranov, [Noncommutative geometry based on commutator expansions](https://arxiv.org/abs/math/9802041), Brandenburg, [Rosenberg's Reconstruction Theorem (after Gabber)](https://arxiv.org/abs/1310.5978), and Burban and Drozd, [Morita theory for non-commutative noetherian schemes](https://arxiv.org/abs/1911.01242). For NQ17 Macrì and Stellari, [Lectures on non-commutative K3 surfaces, Bridgeland stability, and moduli spaces](https://arxiv.org/abs/1807.06169), Kuznetsov and Perry, [Derived categories of Gushel–Mukai varieties](https://arxiv.org/abs/1605.06568), Addington and Thomas, [Hodge theory and derived categories of cubic fourfolds](https://arxiv.org/abs/1211.3758), Kashiwara and Schapira, [Deformation quantization modules](https://arxiv.org/abs/1003.3304), Kanazawa, [Non-commutative projective Calabi–Yau schemes](https://arxiv.org/abs/1409.4101), Kim and Lee, [Noncommutative K3 surfaces](https://arxiv.org/abs/hep-th/0105265), Echterhoff, Lück, Phillips and Walters, [The structure of crossed products of irrational rotation algebras by finite subgroups of SL₂(ℤ)](https://arxiv.org/abs/math/0609784), Chakraborty, [Symmetrized non-commutative tori revisited](https://arxiv.org/abs/2204.11546), and Atiyah and Hirzebruch, *Spin-manifolds and group actions* (1970). For NQ19 Cisinski and Tabuada, [Non-connective K-theory via universal invariants](https://arxiv.org/abs/0903.3717), Tabuada, [Chow motives versus noncommutative motives](https://arxiv.org/abs/1103.0200), and Marcolli and Tabuada, [Noncommutative motives, numerical equivalence, and semi-simplicity](https://arxiv.org/abs/1105.2950).",
+   "why": "All works of the line were found with these authors, titles and numbers. The paper of Kim and Lee is added, because the text of NQ17 now names it."
+  }
+ ],
+ "new": [
+  {
+   "id": "NQ30",
+   "verdict": "accept",
+   "why": "Derived again: associativity of the convolution, the factor δ^(−1/2), equivalence and its invariants, the holonomy germs of the Reeb foliation, the bundle of groups with two origins and the case of an isolated second origin. Excerpts confirm Tu and Muhly and Williams for groupoids that are not Hausdorff, Sims and Williams for reduced algebras, Ionescu and Williams with the hypotheses given, Willett, Hilsum and Skandalis for both completions of every foliation of nonzero dimension, and Renault for the reconstruction."
+  },
+  {
+   "id": "NQ31",
+   "verdict": "amend",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Ginzburg, [Calabi–Yau algebras](https://arxiv.org/abs/math/0612139) (2006), and Kontsevich and Soibelman, [Notes on A∞-algebras, A∞-categories and non-commutative geometry](https://arxiv.org/abs/math/0606241) (2009), for the smooth and the proper notion. Keller, [Calabi–Yau triangulated categories](https://ems.press/books/ecr/59/1184) (2008), for the passage to modules of finite total cohomology and for fractional dimensions. Brav and Dyckerhoff, [Relative Calabi–Yau structures](https://arxiv.org/abs/1606.00619) (2019) and [Relative Calabi–Yau structures II: Shifted Lagrangians in the moduli of objects](https://arxiv.org/abs/1812.11913) (2021), for structures and the symplectic form. Van den Bergh, [Calabi–Yau algebras and superpotentials](https://arxiv.org/abs/1008.0599) (2015), and Keller with an appendix by Van den Bergh, [Deformed Calabi–Yau completions](https://arxiv.org/abs/0908.3499) (2011), for dimension three and quivers with potential. An [erratum](https://arxiv.org/abs/1809.01126) adds a condition to the general theorem of this paper, and quivers with potential satisfy it. Reyes, Rogalski and Zhang, [Skew Calabi–Yau algebras and homological identities](https://arxiv.org/abs/1302.0437) (2014), for the twisted case and for finite groups. Kuznetsov, [Calabi–Yau and fractional Calabi–Yau categories](https://arxiv.org/abs/1509.07657) (2019), for parts of Perf(X). Kanazawa, [Non-commutative projective Calabi–Yau schemes](https://arxiv.org/abs/1409.4101) (2015), and Liu, [Donaldson–Thomas theory of quantum Fermat quintic threefolds I](https://arxiv.org/abs/1911.07949), for the projective case. Schapira, [Deformation quantization modules on complex symplectic manifolds](https://arxiv.org/abs/0704.3007) (2007), for good modules."
+     ]
+    ]
+   },
+   "why": "The general theorem of the cited paper on deformed completions is false as first printed. The erratum asks that the deformation comes from negative cyclic homology and keeps the case of quivers with potential, which is the one used here. All rows of the table, the Weyl algebra, the seven values of P(0) and the comparison of the frameworks were derived again. The excerpts of Brav and Dyckerhoff confirm the degree 2−n."
+  },
+  {
+   "id": "NQ32",
+   "verdict": "amend",
+   "fix": {
+    "Sch": "Let k = ℂ and X smooth and quasi-projective. The periodic cyclic homology of MF(X,W) is the cohomology of X₀ with coefficients in the sheaf of vanishing cycles of W, kept modulo two in degree and with scalars extended to ℂ((u)) (Efimov)."
+   },
+   "why": "Efimov states his theorem for smooth quasi-projective varieties, and the hypothesis was left out. The Serre functor of the graded version, the three cases of Orlov, the two examples of the comparison and the count for x^d were derived again. The abstracts of Orlov confirm the equivalence for a smooth total space and the dependence on the formal neighborhood up to direct summands."
+  },
+  {
+   "id": "NQ33",
+   "verdict": "accept",
+   "why": "Derived again: the ordered group, the trace, the Fibonacci category, the skew product with the group of order 20 and the comparison of the three algebras. Separate code finds 40 positions, and along every line that no composition removes the neighboring triangles have equal size from some level on, so all triangles of one tiling give one class. The abstract of Smith confirms the algebra and the category of graded modules."
+  },
+  {
+   "id": "NQ34",
+   "verdict": "amend",
+   "fix": {
+    "extra": "**Usages.** Six kinds of objects are called quantum Riemann surfaces.\n\n| Use | Object | Properties |\n|---|---|---|\n| (a) Toeplitz operators on the universal cover (Klimek and Lesniewski for the disc, Rădulescu and Hawkins for surfaces) | The quantum disc and 𝒯_r(X) as in the table, for every real r > 1 | As r → ∞ the family 𝒯_r(X) gives back C(X) with the Poisson bracket of the hyperbolic area |\n| (b) Toeplitz operators on sections (Bordemann, Meinrenken and Schlichenmaier) | A compact Riemann surface X of any genus g with a line bundle L of positive curvature, and the operators T_f on H⁰(X,L^m) for m = 1, 2, … | They fill the matrix algebra of size m·deg L+1−g if m·deg L > 2g−2. For g = 0 and deg L = 1 these are the matrices of size m+1, the fuzzy sphere |\n| (c) Twisted group algebra | The universal C∗-algebra of unitaries u₁, v₁, …, u_g, v_g whose product of commutators uᵢvᵢuᵢ∗vᵢ∗ is the scalar exp(2πiθ), g ≥ 1 | It depends on g and θ only. For g = 1 it is the rotation algebra of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06). K₀ = ℤ² and K₁ = ℤ²ᵍ |\n| (d) Extension by compact operators | The algebra of a word in [NQ08](OBJECTS_19_DYNAMICS.md#nq08) | It depends on the surface and on the graph that the boundary of the polygon forms on it |\n| (e) Quantum curve | An equation P(x,y) = 0 in the plane, replaced by an operator P(x̂,ŷ) with ŷx̂−x̂ŷ = ħ or ŷx̂ = qx̂ŷ that becomes P for ħ = 0 or q = 1 | An operator in place of an algebra. The order of the factors in P is an extra choice |\n| (f) Toeplitz operators on a smaller cover (Klimek and Lesniewski for surfaces) | A covering X̃ = N∖𝔻 of X with group Γ/N ≅ ℤᵏ, k ≥ 1, and a unitary multiplier system of weight r for N. There is one for every real r > 1, because N is a free group. The T_f for f ∈ C(X) act on the automorphic forms of weight r for N that are square integrable over X̃, and they generate the algebra | If the multiplier system extends to Γ, so that r(g−1) is an integer, the space is a direct integral of the finite-dimensional spaces of automorphic forms for Γ, and the algebra is a direct integral of C∗-algebras of finite dimension |\n\nFor g ≥ 2 the algebra 𝒯_r(X) and the algebras in (b) and (d) are pairwise different. Those of (b) have finite dimension. The algebra in (d) contains the compact operators on an infinite-dimensional space as an ideal. 𝒯_r(X) has infinite dimension and a faithful finite trace, so it contains no such ideal. The algebra in (c) has infinite dimension. Its characters form a torus of dimension 2g for θ ∈ ℤ, and otherwise there are none, while the characters in (d) form a graph. For irrational θ it has no finite-dimensional representation at all, because a product of commutators has determinant one. The uses (a) and (c) are related: for θ = r(g−1), up to sign, π_r extends to a representation of the algebra in (c) on H_r, and the weak closure of 𝒯_r(X) is the commutant of its image. The algebra 𝒯_r(X) consists of the compact operators on a Hilbert module over the reduced twisted group algebra of Γ for this θ (Hawkins). That algebra is simple, so 𝒯_r(X) is strongly Morita equivalent to it and has no representation of finite dimension. For r > 2 the algebra in (f) is a different one. It is nuclear, which means that its algebraic tensor product with every C∗-algebra has only one C∗-norm, while 𝒯_r(X) does not have this property because Γ is not amenable. If r > 2 and the multiplier system in (f) extends to Γ, all irreducible representations of that algebra have dimension at most (r−1)(g−1).",
+    "paras": [
+     [
+      "Evidence",
+      "Klimek and Lesniewski, *Quantum Riemann surfaces I. The unit disc* (1992), *II. The discrete series* (1992), *III. The exceptional cases* (1994), and [Quantum Riemann surfaces for arbitrary Planck's constant](https://web.ma.utexas.edu/mp_arc-bin/mpa?yn=96-51) (1996), for the disc and for use (f). Part II treats the values of r for which r(g−1) is an integer, part III surfaces with abelian fundamental group, and the last paper every r. Rieffel, [Questions on quantization](https://arxiv.org/abs/quant-ph/9712009) (1998), describes the covering used there. Rădulescu, [The Γ-equivariant form of the Berezin quantization of the upper half plane](https://arxiv.org/abs/funct-an/9502001) (1998), for operators on H_r that commute with π_r(Γ) and for the factor. Hawkins, [Quantization of multiply connected manifolds](https://arxiv.org/abs/math/0304246) (2005), for Toeplitz operators on universal covers, their limit and the twisted group algebra. Borthwick, Lesniewski and Upmeier, *Nonperturbative deformation quantization of Cartan domains* (1993), and Bordemann, Meinrenken and Schlichenmaier, [Toeplitz quantization of Kähler manifolds and gl(N), N → ∞ limits](https://arxiv.org/abs/hep-th/9309134) (1994), for the limit. Carey, Hannabuss, Mathai and McCann, [Quantum Hall effect on the hyperbolic plane](https://arxiv.org/abs/dg-ga/9704006) (1998), for the K-groups in (c). Natsume and Nest, *Topological approach to quantum surfaces* (1999), for algebras from the action of Γ on the quantum disc. Dimofte, [Quantum Riemann surfaces in Chern–Simons theory](https://arxiv.org/abs/1102.4847), for (e)."
+     ]
+    ],
+    "witness": "‖ζⁿ‖² = (r−1)∫₀¹tⁿ(1−t)^{r−2}dt = n!Γ(r)/Γ(n+r). The weights ((n+1)/(n+r))^(1/2) are positive and tend to 1, so C∗(z) contains the compact operators and equals the Toeplitz algebra. The adjoint of f ↦ T_f from L² functions on X to the L² space of the commutant is a multiple of the symbol map under G, which is injective because T is determined by the holomorphic kernel ⟨Te_ζ,e_η⟩ on the diagonal, so the T_f are dense and generate the commutant. Γ has infinite conjugacy classes, so the twisted group von Neumann algebra and its commutant are II₁ factors. Dimension: formal degree (r−1)/4π times the area 4π(g−1). Weight r belongs to the power r/2 of the canonical bundle, of degree r(g−1), which gives the class of the cocycle and, by Riemann–Roch for degree above 2g−2, the number r(g−1)+1−g = (r−1)(g−1). The determinant of a product of commutators is 1, so exp(2πiθN) = 1 in a representation of dimension N. The algebra 𝒯_r(X) as a corner: let σ be the cocycle and F a fundamental domain, and see H_r as the range of P in ℓ²(Γ)⊗L²(F). The lowest eigenvalue of the magnetic Laplacian on 𝔻 is isolated, with distance ((r−1)/2)² to the rest of the spectrum for r ≤ 3 and r−2 for r ≥ 3, and the heat kernel decays, so P lies in the tensor product of C∗_r(Γ,σ) with the compact operators, and T_f lies in the corner cut out by P. A bump h that depends only on the distance from ζ has Ph = c·e_ζ, so the corner contains the sums over γ of the operators of rank one from π(γ)e_η to π(γ)e_ζ, and they span a dense subspace. A continuous functional that vanishes on all T_f vanishes on these sums for ζ = η, and by holomorphy in η and in the conjugate of ζ for all ζ and η. So the T_f span a dense subspace of the corner. The averaging argument of Powers works with a cocycle, so C∗_r(Γ,σ) is simple. Use (f) for r > 2: the kernel of P is absolutely summable over Γ, its sum over N gives the projection onto the square-integrable forms on X̃, and by the argument above the algebra is a corner of B⊗𝒦, where 𝒦 are the compact operators and B is generated by the σ-representation of Γ that is induced from the multiplier system of N. The image of N is diagonal and Γ/N ≅ ℤᵏ is amenable, so B is a quotient of a twisted crossed product of a commutative algebra by ℤᵏ, and it is nuclear, as are its corners. If C∗_r(Γ,σ) were nuclear, its weak closure would be injective and would give an invariant mean on Γ, but Γ contains free groups. If the multiplier system extends to Γ, the algebra satisfies the standard identity of degree 2(r−1)(g−1), and so does its weak closure, but a II₁ factor contains matrix algebras of every size.",
+    "source": "Klimek and Lesniewski (1992, 1994, 1996), by their abstracts, and Rieffel (1998, arXiv quant-ph/9712009) for the covering. Rădulescu (1998, arXiv funct-an/9502001). Hawkins (2005, arXiv math/0304246). Bordemann, Meinrenken and Schlichenmaier (1994). The relation, the dimensions and the comparison of the uses are derived in the witness."
+   },
+   "why": "The section gave 𝒯_r(X) as the construction of Klimek and Lesniewski. The abstract of their second paper says that their algebras of compact surfaces are direct integrals of finite-dimensional C∗-algebras, and 𝒯_r(X) has a II₁ factor as weak closure, so the two differ. Their construction is now a use of its own, and 𝒯_r(X) is attributed to Rădulescu and Hawkins, with its relation to the twisted group algebra. The description of the paper of Natsume and Nest did not agree with the review of that paper. Weights, relation, dimensions, the class of the cocycle and the other uses were derived again."
+  }
+ ],
+ "names": [
+  {
+   "key": "O19-001#nq01",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-002#nq02",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-003#nq03",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-008#nq08",
+   "verdict": "amend",
+   "covers": "NQ34 defines the quantum disc and the Toeplitz algebras of hyperbolic surfaces, on the universal cover and on the smaller covers of Klimek and Lesniewski, and lists six uses of the name. The Range line of NQ08 covers every gluing word, so the sphere, nonorientable surfaces and the disc are included.",
+   "why": "NQ34 now has the construction of Klimek and Lesniewski for compact surfaces as a use of its own."
+  },
+  {
+   "key": "O19-011#foliation",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-011#groupoid",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-012#nq12",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-013#r04",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-017#calabi-yau",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-017#k3",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-018#nq18",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-019#nq19",
+   "verdict": "accept"
+  },
+  {
+   "key": "X03-004#st03",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-003#crossed-product",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-005#foliation",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-006#nc-k3",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-008#landau-ginzburg",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-008#nc-threefolds",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-008#quantum-calabi-yau",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P049",
+   "verdict": "amend",
+   "how": "NQ34 defines the quantum disc of Klimek and Lesniewski, their algebras of compact hyperbolic surfaces on covers with group ℤᵏ, and the Toeplitz algebras on the universal cover, and compares them with the topological surfaces of NQ08.",
+   "why": "The first text attributed the algebras on the universal cover to Klimek and Lesniewski."
+  },
+  {
+   "id": "P052",
+   "verdict": "accept"
+  },
+  {
+   "id": "P055",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept"
+  },
+  {
+   "index": 1,
+   "verdict": "accept"
+  },
+  {
+   "index": 2,
+   "verdict": "accept"
+  },
+  {
+   "index": 3,
+   "verdict": "accept"
+  },
+  {
+   "index": 4,
+   "verdict": "accept"
+  },
+  {
+   "index": 5,
+   "verdict": "accept"
+  },
+  {
+   "index": 6,
+   "verdict": "accept"
+  },
+  {
+   "index": 7,
+   "verdict": "accept"
+  },
+  {
+   "index": 8,
+   "verdict": "accept"
+  },
+  {
+   "index": 9,
+   "verdict": "accept"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The code runs. Another degree in place of m+1 and a wrong parity sign are both noticed."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The code runs. Words with two consecutive ones, wrong powers of φ in the trace and wrong matrix sizes are noticed."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The code runs. A convolution without the second arrow over the origin and a product of functions that are continuous on the whole groupoid are noticed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The code runs. Another value of μ, unweighted shifts and a wrong count by Riemann–Roch are noticed."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "The code runs. A wrong sign of S^d, a wrong exponent and another Cartan matrix are noticed."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "NQ34, use (f): the papers of Klimek and Lesniewski on compact surfaces were seen only through their abstracts and through Rieffel, who describes a covering with group ℤ, while Hawkins writes that his algebras on the universal cover are theirs, so a person with J. Math. Phys. 37 (1996), 2157 should confirm the covering and its group."
+ ]
+}

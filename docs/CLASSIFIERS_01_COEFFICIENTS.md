@@ -12,6 +12,8 @@ Fix a smooth connected projective complex curve C of genus g ≥ 2 and a base po
 
 Betti local systems with complex general linear group · [T06](FAMILIES_01_15.md#t06) · [T17](FAMILIES_16_30.md#t17) · [T32](FAMILIES_31_45.md#t32)
 
+**Range.** In general X is a connected space with a universal cover, π = π₁(X,x), and G is an affine group scheme, flat and of finite presentation over a ring k. An object over a k-scheme T is a G-torsor P on T with a homomorphism π → Aut(P). An arrow is an isomorphism of torsors that commutes with π. The stack is the quotient [Hom(π,G)/G] by conjugation. Hom(π,G) is an affine scheme, of finite type over k if π is finitely generated, and the stack is algebraic. For a nonconnected X take the product over the components. A curve of genus g with m ≥ 1 punctures has a free group π on 2g+m−1 generators, and the stack is [G^(2g+m−1)/G], of dimension (2g+m−2) dim G for smooth G over a field. Prescribing conjugacy classes around the punctures gives smaller stacks. For a Lie group G homomorphisms π → G up to conjugation classify bundles with flat connection, see [L22](OBJECTS_04_BUNDLES.md#l22). The derived version Map(X,BG) has virtual dimension −χ(X) dim G for a finite complex X. The table takes a curve with g ≥ 2 and G = GLᵣ over ℂ.
+
 | Principle | Classification claim |
 |---|---|
 | Structure | Representations of the topological fundamental group in GLᵣ(ℂ), with families given by locally free parameter bundles carrying the action |
@@ -31,6 +33,8 @@ Betti local systems with complex general linear group · [T06](FAMILIES_01_15.md
 **Flat connections / local systems — $\operatorname{LocSys}_G(X)$, with Betti, de Rham or étale variant** · Q01-012 · MSC2020 14D20 14F10 53C05
 
 de Rham classifier on C · [T26](FAMILIES_16_30.md#t26) · [T17](FAMILIES_16_30.md#t17) · [T32](FAMILIES_31_45.md#t32)
+
+**Range.** In general X is a smooth scheme of finite type over a field k of characteristic 0 and G a linear algebraic group. An object over T is a G-torsor on X × T with a flat connection relative to T. Arrows are isomorphisms that respect the connections. On a curve every connection is flat relative to T. On the plane d + x dy has curvature dx∧dy, so flatness is a condition. For proper X the stack is algebraic and locally of finite type. For other X it need not be: on 𝔸¹ the connections d and d + t dx are isomorphic over k[t]/(tⁿ) for every n by the gauge exp(−tx), but not over k[[t]]. One then prescribes logarithmic or bounded poles along a normal crossings divisor at infinity. Over ℂ flat connections with regular singularities on X correspond to representations of the topological fundamental group (Deligne). Irregular ones such as d + dx on 𝔸¹ have trivial monodromy and are not seen there. [MD19](OBJECTS_17_SYSTEMS.md#md19) treats the derived stack. The table takes a curve with g ≥ 2 and G = GLᵣ.
 
 | Principle | Classification claim |
 |---|---|
@@ -52,6 +56,8 @@ de Rham classifier on C · [T26](FAMILIES_16_30.md#t26) · [T17](FAMILIES_16_30.
 
 Étale classifier with fixed ℓ-adic coefficients · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general X is a connected locally Noetherian scheme with étale fundamental group π at a geometric point, and G an affine group scheme of finite type over ℤ_ℓ. Let Λ be a finite ℤ_ℓ-algebra such as 𝔽_ℓ or 𝒪_E, with E a finite extension of ℚ_ℓ, or E itself. A G-local system is a continuous homomorphism π → G(Λ), and arrows are conjugations by G(Λ). Nontrivial G-torsors over Λ give twisted versions, such as orthogonal sheaves with a nonsplit form. Over ℚ̄_ℓ the values lie in G(E) for some E. For GLᵣ and 𝒪_E these are lisse sheaves, and a representation over E preserves a lattice, which is not unique. For normal X they give all locally constant E-sheaves of finite rank for the pro-étale topology. A nodal cubic has more: monodromy ℓ around its loop preserves no lattice. The representations form a groupoid. A stack needs a notion of family, since continuity is no algebraic condition: the homomorphisms Ẑ → GL₁(E) are given by the units of 𝒪_E. The stack of local systems with restricted variation (Arinkin, Gaitsgory and others) is one. The table takes Λ = ℤ_ℓ, G = GLᵣ and a curve over ℂ.
+
 | Principle | Classification claim |
 |---|---|
 | Structure | Use lisse ℤℓ sheaves of rank r, described by compatible locally constant finite free systems modulo ℓᵐ |
@@ -71,6 +77,8 @@ de Rham classifier on C · [T26](FAMILIES_16_30.md#t26) · [T17](FAMILIES_16_30.
 **Higgs bundles — Hitchin moduli, stability and degree specified** · Q01-013 · MSC2020 14H60 14D20 14D23
 
 Semistable Higgs stack at degree zero · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45.md#t32)
+
+**Range.** [MD25](OBJECTS_17_GAUGE.md#md25) defines semistable Higgs bundles for every connected reductive group G on every smooth projective variety over ℂ, with fixed determinant and with poles at marked points. It states semistability by parabolic reductions, which for GLᵣ is the slope condition of the table. The semistable pairs form an open substack of the stack of all pairs. For other degrees d one requires slope at most d/r for every nonzero proper invariant subbundle. For a fixed line bundle Λ, as in Hitchin's paper of 1987, objects carry an isomorphism det E ≅ Λ and a trace-free field, and stable objects have the r-th roots of unity as automorphisms in place of all scalars. Over C the stack of stable pairs then has dimension 2(r²−1)(g−1), compared with 2r²(g−1)+1 for varying determinant. The coarse space is [CL22](CLASSIFIERS_01_COEFFICIENTS.md#cl22). The table takes GLᵣ, degree zero and a curve with g ≥ 2.
 
 | Principle | Classification claim |
 |---|---|
@@ -92,6 +100,8 @@ Semistable Higgs stack at degree zero · [T26](FAMILIES_16_30.md#t26) · [T32](F
 
 Coarse Higgs moduli and the rank-one comparison · [T17](FAMILIES_16_30.md#t17) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** [MD25](OBJECTS_17_GAUGE.md#md25) defines the coarse spaces for every connected reductive group G. A coarse space here is a good moduli space of the semistable stack as in [MD23](OBJECTS_17_FUNCTORS.md#md23): its points are S-equivalence classes, and it is coarse in the strict sense, with points the isomorphism classes, only on the stable part. In degree d prime to r all semistable pairs are stable, and the space is smooth. For a fixed determinant Λ with trace-free field the stable part has dimension 2(r²−1)(g−1), compared with 2r²(g−1)+2 for varying determinant. The space for varying determinant is the quotient of the product with T^∗Pic⁰(C) by the r-torsion points of Pic⁰(C). The nonabelian Hodge comparison of the table needs degree zero, and for higher-dimensional X vanishing rational Chern classes. The table takes GLᵣ, degree zero and a curve with g ≥ 2.
+
 | Principle | Classification claim |
 |---|---|
 | Structure | Use the same degree, curve and rank as CL13, with no fixed determinant |
@@ -106,4 +116,4 @@ Coarse Higgs moduli and the rank-one comparison · [T17](FAMILIES_16_30.md#t17) 
 
 **Check.** For lines the coarse product Pic⁰(C) × H⁰(C,K_C) maps to the second factor. Distinct line bundles over a fixed differential are distinct coarse points in a single Hitchin fiber.
 
-**References.** Grothendieck et al., *SGA 1*, exposé XII, Deligne, *Équations différentielles à points singuliers réguliers*, Simpson, *Moduli of representations of the fundamental group of a smooth projective variety* I–II, and Goldman and Xia, [Rank One Higgs Bundles and Representations of Fundamental Groups of Riemann Surfaces](https://arxiv.org/abs/math/0402429).
+**References.** Grothendieck et al., *SGA 1*, exposé XII, Deligne, *Équations différentielles à points singuliers réguliers*, Simpson, *Moduli of representations of the fundamental group of a smooth projective variety* I–II, Bhatt and Scholze, [The pro-étale topology for schemes](https://arxiv.org/abs/1309.1198) (2015), Pantev and Toën, [Moduli of flat connections on smooth varieties](https://arxiv.org/abs/1905.12124) (2022), Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky, [The stack of local systems with restricted variation and geometric Langlands theory with nilpotent singular support](https://arxiv.org/abs/2010.01906) (2020), and Goldman and Xia, [Rank One Higgs Bundles and Representations of Fundamental Groups of Riemann Surfaces](https://arxiv.org/abs/math/0402429).

@@ -420,5 +420,322 @@
   ],
   "text": "Scholze, *Geometry and Higher Category Theory*, lecture IX. Under which number does the statement on finite limits stand?",
   "queue": "src-names"
+ },
+ {
+  "batch": "A17",
+  "refs": [
+   "PR18"
+  ],
+  "text": "Beer, *On Morita equivalence of nuclear C∗-algebras* (1982), and Gardner, *On isomorphisms of C∗-algebras* (1965). Both statements were read in papers that cite these texts.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A17",
+  "refs": [
+   "OS05",
+   "OS06"
+  ],
+  "text": "Carey, Gayral, Rennie and Sukochev, *Index theory for locally compact noncommutative geometries* (arXiv 1107.0805). Compare the conditions on a triple without unit and on a semifinite one with the two Range lines.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A17",
+  "refs": [
+   "PR15"
+  ],
+  "text": "von Neumann, *Continuous Geometry* (1960), part I, and Iwamura, *On continuous geometries I* (1944), for the dimension function of a reducible geometry.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A20",
+  "refs": [
+   "MA07"
+  ],
+  "text": "Scholze, *p-adic geometry* (arXiv 1712.03708), section 9, and *Geometry and Higher Category Theory*, lecture IX. Compare the shape of a shtuka over Spec ℤ, above all the action of ℝ≥1 and what the notes say on their own construction.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A20",
+  "refs": [
+   "MA07"
+  ],
+  "text": "Borger, *Λ-rings and the field with one element* (arXiv 0906.3146). Is the product with Spec ℤ over 𝔽₁ the Witt space, as reading 2 of DG19 has it?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A20",
+  "refs": [
+   "AC01"
+  ],
+  "text": "Connes and Consani, *On the Absolute Geometry of Spec ℤ* (arXiv 2606.06604). Only the abstract was read. Does the curve over 𝔽₁ come with a product of Spec ℤ with itself?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A20",
+  "refs": [
+   "MA07",
+   "MA18"
+  ],
+  "text": "Does “candidate absolute shtuka” in the manuscript mean the bundles that Scholze proposes, as in MA07, or the numerical axioms of MA18? The names stay open in both cases.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A18",
+  "refs": [
+   "DY23"
+  ],
+  "text": "Williams, *Expanding attractors* (1974). Search excerpts say that shift equivalent maps give conjugate solenoids. Does the text prove the converse for every dimension n? The proof used for DY23 was made for these pages.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A18",
+  "refs": [
+   "DY25"
+  ],
+  "text": "Henderson and Schori, *Topological classification of infinite dimensional manifolds by homotopy type* (1970), and Kriegl and Michor, *The Convenient Setting of Global Analysis* (1997), Theorem 42.1. The first text was read in later papers only.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A18",
+  "refs": [
+   "DY24"
+  ],
+  "text": "Cuntz, *A class of C∗-algebras and topological Markov chains II* (1981), for K₀ of the algebra of a 0-1 matrix. The formula was read in a later paper.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A15",
+  "refs": [
+   "NQ25"
+  ],
+  "text": "Connes and Dubois-Violette, *Noncommutative finite-dimensional manifolds I* (arXiv math/0107070), section 2. NQ25 calls a solution of the conditions on Chern chains a sphere only if it is no proper quotient of another solution. How does the paper exclude quotients?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A15",
+  "refs": [
+   "NQ26"
+  ],
+  "text": "Hong and Szymański, *Quantum spheres and projective spaces as graph algebras* (2002), and Hawkins and Landi, *Fredholm modules for quantum Euclidean spheres* (arXiv math/0210139). Compare the K-groups, the independence of q and the relations of the even spheres.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A15",
+  "refs": [
+   "NQ28"
+  ],
+  "text": "Connes, *Gravity coupled with matter and the foundation of non-commutative geometry* (arXiv hep-th/9603053) and *On the spectral characterization of manifolds* (arXiv 0810.2088). Compare the conditions of NQ28 and the hypotheses of the reconstruction theorem.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A15",
+  "refs": [
+   "NQ15",
+   "NQ23"
+  ],
+  "text": "Podleś, *Quantum spheres* (1987) and *Symmetries of quantum spaces* (1995). Compare the parameter κ and the finite members, which later papers write in several ways.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "MA26"
+  ],
+  "text": "Brown, *Mixed Tate motives over ℤ* (arXiv 1102.1312), and Connes and Marcolli, *Renormalization and motivic Galois theory* (arXiv math/0409306). Compare the generators of the two groups and the statement on the base ℤ[i][1/2].",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "MA27"
+  ],
+  "text": "Ayoub, *La réalisation étale et les opérations de Grothendieck* (2014), Cisinski and Déglise, *Étale motives* (arXiv 1305.5361), and Drew and Gallauer, *The universal six-functor formalism* (arXiv 2009.13610). Compare the hypotheses on the base and on the coefficients.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "MA28"
+  ],
+  "text": "Huber and Müller-Stach, *Periods and Nori Motives* (2017), chapters 7 to 9, and Tubach, *On the Nori and Hodge realisations of Voevodsky motives* (arXiv 2309.11999). Compare the construction of the category, the open question on effective motives and the comparison functor.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "SX60"
+  ],
+  "text": "Deligne and Milne, *Tannakian Categories* (1982), section 6, for the group of h¹(E) and the sign in the symmetry, and Milne, *Motives over 𝔽_p* (arXiv math/0607569), for fiber functors over finite fields.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "SX61"
+  ],
+  "text": "Fontaine and Messing, *p-adic periods and p-adic étale cohomology* (1987), and Bhatt, Morrow and Scholze, *Integral p-adic Hodge theory* (arXiv 1602.03148). Which bound on the degree does the integral comparison need?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A19",
+  "refs": [
+   "AC07"
+  ],
+  "text": "Serre, *Facteurs locaux des fonctions zêta des variétés algébriques* (1970), for the two parts of H^(p,p), and Scholbach, *Special L-values of geometric motives* (arXiv 1003.1215), for mixed motives. Compare the factors at infinity.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD10"
+  ],
+  "text": "Rizov, *Moduli stacks of polarized K3 surfaces in mixed characteristic* (arXiv math/0506120). Is the stack of primitively polarized surfaces of degree 2d smooth over ℤ[1/2d], and over which base is it only a Deligne–Mumford stack?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD17"
+  ],
+  "text": "Viehweg, *Quasi-projective Moduli for Polarized Manifolds* (1995), for the hypotheses on the coarse spaces of polarized fourfolds.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD25"
+  ],
+  "text": "Simpson, *Moduli of representations of the fundamental group of a smooth projective variety* I, II (1994), and Gómez and Sols, *Stable Higgs G-sheaves* (2008). Compare stability by slopes with stability by Hilbert polynomials on a base of higher dimension.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "CL24"
+  ],
+  "text": "Does genuinely infinite-dimensional in tex:695-696 ask for both conditions of CL24? The meaning is the atlas’s own, because no standard one was found.",
+  "queue": "infinite-moduli"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD23"
+  ],
+  "text": "Alper, Halpern-Leistner and Heinloth, *Existence of moduli spaces for algebraic stacks* (arXiv 1812.01128). Compare the hypotheses and the two valuative conditions with the last paragraph on good moduli spaces.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD24"
+  ],
+  "text": "Donaldson (1985), Proc. London Math. Soc. 50, 1–26, on instantons and stable bundles. One later reference list prints varieties in place of surfaces in the title. Kraan and van Baal, *Periodic instantons with non-trivial holonomy* (arXiv hep-th/9805168), for the dimension eight.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A13",
+  "refs": [
+   "MD25"
+  ],
+  "text": "García-Prada, Gothen and Mundet i Riera, *The Hitchin–Kobayashi correspondence, Higgs pairs and surface group representations* (arXiv 0909.4487). Compare the definition of polystable pairs for a real group and the correspondence with reductive homomorphisms.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A14",
+  "refs": [
+   "AM19"
+  ],
+  "text": "Deligne and Pappas, *Singularités des espaces de modules de Hilbert, en les caractéristiques divisant le discriminant* (1994), Theorem 2.2 and Corollary 2.3, for the model over ℤ at the primes that divide the discriminant.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A14",
+  "refs": [
+   "AM18"
+  ],
+  "text": "Česnavičius, *A modular description of 𝒳₀(n)* (arXiv 1511.07475), and Conrad, *Arithmetic moduli of generalized elliptic curves* (2007), for the cusps of Γ₀(N) and Γ₁(N) over ℤ.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A14",
+  "refs": [
+   "LI06"
+  ],
+  "text": "Gaitsgory and Raskin, *Proof of the geometric Langlands conjecture* I (arXiv 2405.03599), sections 1.1 to 1.6. Compare the properties that fix the functor and the category on the side of the dual group.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A14",
+  "refs": [
+   "LI08",
+   "LI09"
+  ],
+  "text": "Gaitsgory, *Quantum Langlands Correspondence* (arXiv 1601.05279), sections 4 and 6, for the pairing of the levels, rational parameters and the limit at the critical level.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A14",
+  "refs": [
+   "SC11"
+  ],
+  "text": "Booker, *A converse theorem without root numbers* (arXiv 1703.01834), Theorem 1.1. Compare the hypotheses on the twists.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ17",
+   "NQ31"
+  ],
+  "text": "Kanazawa, *Non-commutative projective Calabi–Yau schemes* (arXiv 1409.4101). Compare the condition on the numbers qᵢⱼ and the values 1, 22, 1 of the Hochschild homology for the quartic in four variables.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ17"
+  ],
+  "text": "Echterhoff, Lück, Phillips and Walters (arXiv math/0609784) and Chakraborty, *Symmetrized non-commutative tori revisited* (arXiv 2204.11546), for the flip on the quantum four-torus. Is K₀ = ℤ²⁴ stated for every Θ?",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ19"
+  ],
+  "text": "Tabuada, *Chow motives versus noncommutative motives* (arXiv 1103.0200), for the Chow version modulo the Tate twist, and Marcolli and Tabuada, *Noncommutative motives, numerical equivalence, and semi-simplicity* (arXiv 1105.2950), for the hypotheses of semisimplicity.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ30"
+  ],
+  "text": "Kwaśniewski and Meyer, *Essential crossed products for inverse semigroup actions* (arXiv 1906.06202), and Tu, *Non-Hausdorff groupoids, proper actions and K-theory* (arXiv math/0403071). Compare the definition of the essential algebra and the equivalence theorem without the Hausdorff condition.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ32"
+  ],
+  "text": "Efimov, *Cyclic homology of categories of matrix factorizations* (arXiv 1212.2859), for the grading and the scalars of the comparison with vanishing cycles, and Seidel, *Fukaya Categories and Picard–Lefschetz Theory* (2008), for the change of the category with the system of paths.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ33"
+  ],
+  "text": "Starling, *Finite symmetry group actions on substitution tiling C∗-algebras* (arXiv 1207.6301). NQ33 derives that the crossed product of B by the dihedral group of order 20 is the algebra of 20 by 20 matrices over the algebra of Connes. Compare it with the K-groups of the paper.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "A16",
+  "refs": [
+   "NQ34"
+  ],
+  "text": "Klimek and Lesniewski, *Quantum Riemann surfaces II* (1992) and *Quantum Riemann surfaces for arbitrary Planck’s constant* (J. Math. Phys. 37 (1996), 2157), for use (f). Which covering of the surface do they take, and which group does it have? Rieffel describes a covering with group ℤ, while Hawkins writes that his algebras on the universal cover are theirs.",
+  "queue": "src-names"
  }
 ]

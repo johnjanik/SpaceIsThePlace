@@ -110,7 +110,7 @@ Schematic Fargues–Fontaine curve for algebraically closed perfectoid tilt and 
 
 **G** For S = Spa(R,R⁺) perfectoid over 𝔽_q with pseudouniformizer ϖ let W_{𝒪_E}(R⁺) be W(R⁺) ⊗ 𝒪_E over W(𝔽_q) for p-adic E and R⁺[[π]] for E = 𝔽_q((π)). The relative curve X_S is the quotient by φ_q of the locus Y_S where π[ϖ] ≠ 0 in Spa W_{𝒪_E}(R⁺), with φ_q induced by x ↦ x^q on R⁺ and trivial on 𝒪_E. **T** Tensoring line bundles adds degrees. **Cn** On the isocrystal slopes are valuations of Frobenius eigenvalues, and no Hilbert space spectrum enters. **Sch** The relative bundle stack supports the local spectral action.
 
-**Comparison.** Theorem. Isocrystal classes classify bundle isomorphism classes here. The family theory requires more than the set of classes.
+**Comparison.** Theorem. Isocrystal classes classify bundle isomorphism classes here. An isocrystal of slope λ gives a bundle of slope −λ, as in [Z19](OBJECTS_13_DESCENT.md#z19). The family theory requires more than the set of classes.
 
 **Loss.** Total degree and rank forget the slope decomposition.
 

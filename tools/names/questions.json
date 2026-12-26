@@ -44,7 +44,8 @@
  "quantum-g2": {
   "state": "needed",
   "cells": {
-   "2": "The deformation of [NQ16](../OBJECTS_19_DEFORMATIONS.md#nq16) for floor 7, and the quantum group of [NQ24](../OBJECTS_19_QUANTUM.md#nq24) under its own name. [FL09](../CLASSIFIERS_04_MIDDLE.md#fl09) defines both uses and a third one, the quantum homogeneous spaces of this group. Only the first has dimension seven."
+   "2": "The deformation of [NQ16](../OBJECTS_19_DEFORMATIONS.md#nq16) for floor 7, and the quantum group of [NQ24](../OBJECTS_19_QUANTUM.md#nq24) under its own name. [FL09](../CLASSIFIERS_04_MIDDLE.md#fl09) lists both uses and a third one, the quantum homogeneous spaces of this group, which [NQ23](../OBJECTS_19_QUANTUM.md#nq23) defines in general. Only the first has dimension seven.",
+   "3": "O19-016 Q04-009"
   }
  },
  "niemeier-moduli": {
@@ -69,6 +70,13 @@
   "state": "needed",
   "cells": {
    "2": "All the meanings that the reviews work, as separate names. [SX41](../SUPPLEMENTAL_05_MEANINGS.md#sx41) defines six readings of duality and [SX42](../SUPPLEMENTAL_05_MEANINGS.md#sx42) five of fibration, each with a letter, so letters answer for X05-009 and X05-024. Boundary: the frontier of a subset, the boundary of a manifold, the boundary stratum of a compactification, the conformal boundary. Compactification: the topological one and that of a physical theory. The four rows are then split into components, and most of them have a review."
+  },
+  "with": {
+   "A21": {
+    "cells": {
+     "2": "All the meanings that the reviews work, as separate names. [SX41](../SUPPLEMENTAL_05_MEANINGS.md#sx41) defines six readings of duality, [SX42](../SUPPLEMENTAL_05_MEANINGS.md#sx42) five of fibration and [SX73](../SUPPLEMENTAL_05_RELATIONS.md#sx73) six of boundary, each with a letter, so letters answer for X05-009, X05-024 and X05-025. Compactification has two readings: a dense embedding in a compact space, defined in [P19](../OBJECTS_02_COMPACT.md#p19) and [SX10](../SUPPLEMENTAL_05_RELATIONS.md#sx10), and a theory on a space with a compact factor, defined in [LI10](../CLASSIFIERS_07_DUALITIES.md#li10) and, with gravity, in [SX74](../SUPPLEMENTAL_05_RELATIONS.md#sx74). The four rows are then split into components, and all of them have a review."
+    }
+   }
   }
  },
  "f1": {
@@ -81,6 +89,69 @@
   "state": "needed",
   "cells": {
    "2": "Two of the six readings that [DG19](../OBJECTS_14_ABSOLUTE.md#dg19) states side by side, as two components: reading 1, the monoid schemes of [DG11](../OBJECTS_14_ABSOLUTE.md#dg11), and reading 2, the schemes with Λ-structure of [DG17](../OBJECTS_14_ABSOLUTE.md#dg17). The other four can follow under their own names. A number for each component settles O14-011."
+  }
+ },
+ "quantum-groups": {
+  "state": "needed",
+  "cells": {
+   "2": "Both quantized enveloping algebras and compact quantum groups, as two components: uses (a) and (d) of the five that [NQ27](../OBJECTS_19_QUANTUM.md#nq27) defines. The letters settle O19-020.",
+   "3": "O19-020"
+  }
+ },
+ "noncommutative-space": {
+  "state": "needed",
+  "cells": {
+   "2": "No. tex:806 says framework dependent. [PR19](../CLASSIFIERS_05_REPRESENTATIONS.md#pr19) defines five readings, each with a letter, so every use can name its framework. A yes settles the name.",
+   "3": "Q05-008"
+  }
+ },
+ "notes-online": {
+  "state": "needed",
+  "cells": {
+   "1": "Can the notes “Three Shadows” and “Deriving Arithmetic Gaussian Geometry” go into the repository, or get a public link? The note “Shtukas over Spec Z: Definition, Calculus and Use” is [online](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf). Do its Definitions 4.1 and 5.1 to 5.3 and its axioms A1 to A6 say what [MA18](../OBJECTS_22_SHTUKAS.md#ma18) reports?",
+   "2": "Yes to the first part, if the two notes may be public. [MA10](../OBJECTS_22_ABSOLUTE.md#ma10), [MA12](../OBJECTS_22_MOTIVES.md#ma12), [MA23](../OBJECTS_22_GAUSSIAN.md#ma23) to [MA25](../OBJECTS_22_ABSOLUTE.md#ma25), [AC01](../CLASSIFIERS_11_BASE.md#ac01), [AC08](../CLASSIFIERS_11_COEFFICIENTS.md#ac08), [AC09](../CLASSIFIERS_11_COEFFICIENTS.md#ac09), [AC12](../CLASSIFIERS_11_DIFFERENTIAL.md#ac12) and [SX20](../SUPPLEMENTAL_10_CONJECTURES.md#sx20) to [SX22](../SUPPLEMENTAL_10_CONJECTURES.md#sx22) cite theorems, Problem 7.2 and Conjectures 8.1 and 11.1 from them, and no reader can check these numbers now. The third note could not be opened from the machine that wrote these pages. A person who opens it can settle the weights of X10-035 and the global product bound of X10-040."
+  }
+ },
+ "configuration-spaces": {
+  "state": "needed",
+  "cells": {
+   "2": "Yes, as in tex:349 and tex:1119. [DY14](../OBJECTS_21_MAPPINGS.md#dy14) defines fields as sections of a fiber bundle and [DY20](../OBJECTS_21_MAPPINGS.md#dy20) treats connections. Configurations of k distinct points in a space of dimension d have dimension kd. The Range line of [PH36](../CLASSIFIERS_08_QUANTUM.md#ph36) defines them, and they can become a name of their own."
+  }
+ },
+ "locsys": {
+  "state": "needed",
+  "cells": {
+   "2": "Yes, as Q01-012 does. For general G and X the Betti version is defined in [CL12](../CLASSIFIERS_01_COEFFICIENTS.md#cl12), the de Rham version in [CL18](../CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](../OBJECTS_17_SYSTEMS.md#md19), and the étale version in [CL19](../CLASSIFIERS_01_COEFFICIENTS.md#cl19). MD19 shows by an example that their algebraic structures differ. Naming one of the three settles the two entries as well.",
+   "3": "O17-013 Q07-006"
+  }
+ },
+ "dirac": {
+  "state": "answered",
+  "from": "[R08](charts/r-08.md#open-questions-for-a-person)",
+  "how": "The Range line of OS07 defines all operators of Dirac type, with spin, spinᶜ and Clifford modules as cases, so no convention has to be chosen. The Dirac structures of O08-018 are the subbundles of N18, and the graded rings that some papers call Dirac rings are a third subject."
+ },
+ "moyal": {
+  "state": "answered",
+  "from": "[R03b](charts/r-03b.md#open-questions-for-a-person)",
+  "how": "The Range line of NQ07 defines the Moyal space with constant commutators for every skew form, and that of NQ10 the plane of Connes and Landi. Both are flat ℝ⁴ deformed along commuting isometries and have dimension four, so the entry on floor four holds for each."
+ },
+ "infinite-moduli": {
+  "state": "new",
+  "after": "floor-196",
+  "cells": [
+   "What makes a moduli problem genuinely infinite-dimensional (tex:695-696)?",
+   "Both conditions of [CL24](../CLASSIFIERS_04_GENERAL.md#cl24): the tangent space is infinite-dimensional, and there are families with any number of parameters. No standard meaning of the word was found, so CL24 fixes one. A yes accepts it.",
+   "none yet",
+   "[R09b](charts/r-09b.md#open-questions-for-a-person)"
+  ]
+ },
+ "family-links": {
+  "with": {
+   "A22": {
+    "state": "answered",
+    "from": "[R09](charts/r-09.md#open-questions-for-a-person)",
+    "how": "The links have moved. PH14 has T08 beside T06, PH40 has T07 in place of T06, and SX19 no longer links T01. The Range lines of T12, T37, T38 and T40 cover the other links of the physics reviews."
+   }
   }
  }
 }

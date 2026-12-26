@@ -48,6 +48,8 @@ Affine character variety · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30
 
 Classical Betti local-system stack · [T32](FAMILIES_31_45.md#t32) · [T04](FAMILIES_01_15.md#t04) · [T26](FAMILIES_16_30.md#t26)
 
+**Range.** [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) defines the Betti stack for every connected space X with a universal cover and every affine group scheme G, flat and of finite presentation over a ring. It is the quotient of the scheme of homomorphisms π₁(X) → G by conjugation, and it depends on X only through π₁(X). The derived stack Map(X,BG) depends on the homotopy type of X. For X = S² the classical stack is BG, of dimension −dim G, and the derived one has virtual dimension −2 dim G. The other two readings of the symbol are the de Rham stack in [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](OBJECTS_17_SYSTEMS.md#md19) and the étale one in [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19) and [MD20](OBJECTS_17_SYSTEMS.md#md20). For X smooth and projective over ℂ the Betti and the de Rham stack agree analytically. Their algebraic structures can differ, as for GLₙ on a curve with g ≥ 1. The dimension formula of the table belongs to surface groups with g ≥ 2 and to GLₙ. For connected reductive G with center Z(G) it reads (2g−2) dim G + dim Z(G) at irreducible points.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Use the quotient stack of the representation scheme MD05 by change of basis. Its complex points form the groupoid of rank-n local systems on the analytic curve. |
@@ -65,6 +67,8 @@ Classical Betti local-system stack · [T32](FAMILIES_31_45.md#t32) · [T04](FAMI
 **$\operatorname{LocSys}_G(X)$** · O17-013 · MSC2020 14D24 14F10 14A30
 
 Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26)
+
+**Range.** In general X is smooth and proper over a field k of characteristic 0 and G is a linear algebraic group. The derived stack is Map(X_dR,BG), and its classical truncation is the stack of [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18). Its tangent complex at P is RΓ_dR(X,ad P)[1], with cohomology in degrees −1 to 2 dim X − 1, and its virtual dimension is −χ(X) dim G. For curves it is quasi-smooth. For dim X ≥ 2 and dim G ≥ 1 it is not, since the trivial bundle has tangent cohomology in degree 2 dim X − 1 ≥ 3. For nonproper X the stack need not be algebraic, as CL18 shows for 𝔸¹, and one fixes the behavior at infinity (Pantev and Toën). The same symbol is used for the Betti stack in [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) and the étale one in [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19). The three are inequivalent. For GL₁ on a curve the Betti coarse space is a torus (𝔾_m)^{2g}, and the de Rham one is an extension of the Jacobian by a vector space, on which every regular function is constant. The table takes a curve with g ≥ 2.
 
 | Principle | Model under review |
 |---|---|
@@ -84,6 +88,8 @@ Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMI
 
 Étale local systems with fixed finite coefficients · [T27](FAMILIES_16_30.md#t27) · [T33](FAMILIES_31_45.md#t33) · [T32](FAMILIES_31_45.md#t32)
 
+**Range.** [CL19](CLASSIFIERS_01_COEFFICIENTS.md#cl19) defines étale local systems for every affine group scheme G of finite type over ℤ_ℓ and for coefficients in finite rings, in 𝒪_E, in finite extensions E of ℚ_ℓ and in ℚ̄_ℓ. It also names a stack of such systems. For any finite ring Λ and any affine group scheme G of finite type over Λ the group G(Λ) is finite, and the G-local systems on X are the G(Λ)-torsors for the étale topology, that is, continuous homomorphisms from the étale fundamental group to the discrete group G(Λ), up to conjugation. The order of Λ may be divisible by residue characteristics of X. The classification still holds, while the cohomology of a nonproper X can then be infinite. The Betti and the de Rham reading of the symbol stand in [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12), [CL18](CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](OBJECTS_17_SYSTEMS.md#md19). The table takes a finite field of coefficients and GLₙ.
+
 | Principle | Model under review |
 |---|---|
 | Structure | On a connected locally Noetherian scheme with geometric basepoint take locally constant free sheaves of rank n over a fixed finite field of coefficients. |
@@ -96,4 +102,4 @@ Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMI
 
 **Check.** Over Spec 𝔽₃, rank-one coefficients in 𝔽₅ admit four possibilities for the image of arithmetic Frobenius. They become trivial over an algebraic closure. See [U11](OBJECTS_12_FIELDS.md#u11). General ℓ-adic families require their own topology.
 
-**References.** Simpson, *Moduli of representations of the fundamental group of a smooth projective variety I, II*, Goldman, *The symplectic nature of fundamental groups of surfaces*, [Stacks Project, Fundamental Groups of Schemes](https://stacks.math.columbia.edu/download/pione.pdf), and Arinkin and Gaitsgory, [Singular support of coherent sheaves and the geometric Langlands conjecture](https://arxiv.org/abs/1201.6343).
+**References.** Simpson, *Moduli of representations of the fundamental group of a smooth projective variety I, II*, Goldman, *The symplectic nature of fundamental groups of surfaces*, [Stacks Project, Fundamental Groups of Schemes](https://stacks.math.columbia.edu/download/pione.pdf), Toën and Vezzosi, [Homotopical algebraic geometry II](https://arxiv.org/abs/math/0404373) (2008), for derived mapping stacks, Pantev and Toën, [Moduli of flat connections on smooth varieties](https://arxiv.org/abs/1905.12124) (2022), Brion, [Anti-affine algebraic groups](https://arxiv.org/abs/0710.5211) (2009), and Arinkin and Gaitsgory, [Singular support of coherent sheaves and the geometric Langlands conjecture](https://arxiv.org/abs/1201.6343).

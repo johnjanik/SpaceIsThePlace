@@ -1,0 +1,348 @@
+{
+ "batch": "A15",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again: for plane waves the integral gives e_p⋆e_q = exp(−(i/2)p·θq)e_(p+q), hence [xⱼ,xₖ] = iθⱼₖ, and y = Ax carries θ to AθAᵗ. In normal form the algebra splits into functions on ℝⁿ⁻²ᵐ with values in the compact operators. The Hilbert–Schmidt norm of L_f h(P) does not depend on θ, so the localized dimension is n for every rank. The cases n = 1 and θ = 0 fit the text."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "In general Θ is a real skew r by r matrix, r ≥ 1, and λⱼₖ = exp(2πiΘⱼₖ). The sphere of dimension 2r−1 is the universal C∗-algebra with normal generators z₁, …, zᵣ, relations zⱼzₖ = λⱼₖzₖzⱼ and zⱼzₖ∗ = λ̄ⱼₖzₖ∗zⱼ, and Σ zⱼ∗zⱼ = 1. For dimension 2r add a central x = x∗ and take Σ zⱼ∗zⱼ + x² = 1. The smooth algebra consists of the smooth functions on the classical sphere with the twisted product. Two such spheres are the same if their smooth ∗-algebras are isomorphic, and as spectral triples if a unitary map carries algebra and D over. For r = 1 the twist is trivial. All these spheres satisfy the conditions on Chern chains in [NQ25](OBJECTS_19_DEFORMATIONS.md#nq25), which have further solutions in dimension three. The q-deformed spheres of [NQ26](OBJECTS_19_QUANTUM.md#nq26) are no torus deformations: from dimension two on they have no faithful bounded trace, while here the integral over the classical sphere is one. Free spheres and Heegaard spheres are compared in NQ25. The table takes the odd spheres with r ≥ 2.",
+   "why": "Derived again, and the Chern conditions were recomputed with other matrices for the dimensions 3 to 6 and a generic Θ. One word is added. Only a bounded trace has to vanish on the compact operators, the usual trace of operators with values up to ∞ does not."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived again: the integral of Rieffel gives the phase exp(−2πip·Θq), so −Θ/2 in place of Θ reproduces the twist of NQ09. For compactly supported f on a complete M the operator f(1+D²)^(−s/2) is of trace class for s > dim M, by finitely many cutoffs, so no bound on the geometry is needed. A character of the Moyal space would send iθⱼₖ to 0, and evaluation at the fixed point 0 respects the product for the rotations."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "new": "In general M is a seven-manifold with a positive three-form φ as in [N16](OBJECTS_08_HOLONOMY.md#n16) and complete metric g, and T is a torus of rank at least two that acts effectively and preserves φ. Then T acts by isometries, and [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) deforms the functions and, weight by weight, the forms. The forms φ and ⋆φ have weight zero, so they stay central in the graded sense, and dφ = 0 and d⋆φ = 0 are preserved. The spectral dimension is seven, the localized one if M is not compact. Two such spaces are the same if an isomorphism of the triples and the algebras of forms carries one three-form to the other. If g has holonomy exactly G₂, no such T exists for closed M, but one does for the metric of Bryant and Salamon on S³×ℝ⁴. Closed examples have smaller holonomy, as the flat torus of the table, or a form φ that is not parallel, as the round S⁷ with the group Spin(7) of rank three. Other uses of the name are the compact quantum group of type G₂ in [NQ24](OBJECTS_19_QUANTUM.md#nq24) and its quantum homogeneous spaces in [NQ23](OBJECTS_19_QUANTUM.md#nq23).",
+   "fix": {
+    "why": "The table works one flat example. The line defines the first use of the name for every seven-manifold with a positive three-form, a complete metric and a torus of symmetries, and names the reviews of the other two uses.",
+    "witness": "The metric is determined by φ, so a group that preserves φ acts by isometries. A metric with holonomy in G₂ is Ricci-flat, and on a closed Ricci-flat manifold every Killing field is parallel. G₂ fixes no nonzero vector of ℝ⁷, so with holonomy exactly G₂ there is no Killing field, and an effective torus action is impossible. On S³×ℝ⁴ the complete metric with holonomy G₂ is invariant under SO(4), which has rank two. With holonomy exactly G₂ every parallel three-form is a multiple of φ, so a connected group of isometries preserves φ. The stabilizer of the three-form of the table in gl(7) has dimension 14, computed from 49 minus the rank of the action. For a deformation along a torus that moves φ the form would have several weights and would not commute with functions.",
+    "source": "derivation. Bryant, Metrics with exceptional holonomy (1987), and Joyce, Compact Manifolds with Special Holonomy (2000), for the facts on G₂. Bryant and Salamon, On the construction of some complete metrics with exceptional holonomy, Duke Math. J. 58 (1989), 829–850, for S³×ℝ⁴. Friedrich, Kath, Moroianu and Semmelmann, On nearly parallel G₂-structures, J. Geom. Phys. 23 (1997), 259–286, for S⁷."
+   },
+   "why": "Two cases broke the text. The trivial action of a torus preserves every φ, so the statement that no such torus exists needs an effective action. A complete metric with holonomy exactly G₂ and a symmetry group of rank two exists on S³×ℝ⁴, so the restriction to closed M left out every example with full holonomy. The other statements were derived again."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Checked again with rational numbers for q = 1/3, −2/5, 3/2, −1, 1 and 7: the relations, the coproduct and the passage from q to 1/q. The antipode has the eigenvalues 1, −1, −q and −1/q on the four entries, so {q, 1/q} is an invariant, also at q = 1 and q = −1. At q = −1 a character satisfies ac = −ac, which leaves the two circles."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "In general let 0 < q < 1 and 0 ≤ κ ≤ ∞. S²_(q,κ) is the universal unital C∗-algebra with generators A = A∗ and B and BA = q²AB, B∗B = A−A²+κ, BB∗ = q²A−q⁴A²+κ, where Podleś writes c for κ. For κ = ∞ take B∗B = 1−A², BB∗ = 1−q⁴A². Only q² enters, so −q gives the same algebra, and q = 1 gives the classical S². In [NQ14](OBJECTS_19_QUANTUM.md#nq14) put A = c∗c+√κ q⁻¹(ac+c∗a∗) and B = ac∗+√κ(a²−qc∗²), for κ = ∞ only the factors of √κ. So every S²_(q,κ) is a left coideal, on which SU_q(2) coacts with each integral spin once. Equivariant isomorphisms exist only for equal κ. The table is the case κ = 0. For κ > 0 no quantum subgroup gives the sphere, so the rows Structure and Realization and the readings G, T and Cn, which use the circle, fail. For κ = 0 the algebra is ℂ1 plus the compact operators, for κ > 0 it consists of the pairs of elements of the Toeplitz algebra [NQ04](OBJECTS_19_DYNAMICS.md#nq04) with equal symbols. Every κ has an equivariant triple of spectral dimension two. For κ = −q²ⁿ/(1+q²ⁿ)², n ≥ 1, the same relations give the finite members Mₙ(ℂ).",
+   "fix": {
+    "witness": "All relations and the coideal property were checked with rational numbers inside C(SU_q(2)) for several κ and for κ = ∞. Put E = 1−(1+q²)A. Then (1+q²)²B∗B = q²+(1−q²)E−E²+(1+q²)²κ. An equivariant isomorphism multiplies the spin one part, spanned by E, B and B∗, by one real number, and the term linear in E forces this number to be 1, so κ is an invariant. A quotient in which each integral spin occurs once is the one by the diagonal circle, so κ = 0. Let p(t) = t−t²+κ with roots λ₊ > λ₋. B∗B = p(A) and BB∗ = p(q²A) are positive. For κ > 0 the irreducible representations are A = λ₊q²ᵏ, A = λ₋q²ᵏ with weighted shifts B, and A = 0 with abs(B)² = κ. On the space with basis f_k, c f_k = qᵏf_k and a the weighted shift, A has the trace Σ q²ᵏ = 1/(1−q²). The first family of representations contributes multiples of λ₊/(1−q²) with λ₊ > 1 and the second multiples of λ₋/(1−q²) with λ₋ < 0, so both occur, and C(SU_q(2)) contains the whole universal algebra. For λ₋ = q²ⁿλ₊ > 0 the chain has length n. The relations inside C(SU_q(2)) were also checked for negative q. For q = 1 the generators commute and abs(B)²+(A−½)² = ¼+κ."
+   },
+   "why": "The relations, the embedding and the coideal property were checked again for √κ = 0, 5/7, 3 and for κ = ∞, the spectrum of A numerically, and the finite members for n up to 5. The list of what fails for κ > 0 was too short: the readings G and Cn of the review speak of fixed points and of averaging over the circle, which exist for κ = 0 only."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again: the coproduct respects EᵢFⱼ = FⱼEᵢ because dᵢaᵢⱼ = dⱼaⱼᵢ, for sl₂ the relations are those of the table, and q = exp(ħ/2) with K = exp(ħH/2) gives KEK⁻¹ = q²E. The condition qᵢ² ≠ 1 is needed for the denominator only. For roots of unity the text claims no more than that semisimplicity fails."
+  },
+  {
+   "index": 7,
+   "verdict": "amend",
+   "new": "In general let k be a commutative ring. A Hopf algebra over k is an associative unital k-algebra H with algebra homomorphisms Δ: H → H⊗H and ε: H → k that are coassociative and counital, and a k-linear map S: H → H with Σ S(h₁)h₂ = ε(h)1 = Σ h₁S(h₂), where Δh = Σ h₁⊗h₂. The antipode S is unique and reverses products and coproducts. Maps are algebra homomorphisms that respect Δ and ε, and then they respect S. The bijective ones are the isomorphisms. Some authors also ask that S be bijective. S² is the identity for commutative and for cocommutative H, and in [NQ20](OBJECTS_19_QUANTUM.md#nq20) S²(E) = q⁻²E. If H is finitely generated and projective over k, its dual is a Hopf algebra, and over a field the finite dual is one for every H. Over a field the group-like elements span the Hopf algebra only if it is a group algebra, so the Classification row holds for group algebras alone. Commutative Hopf algebras are the function algebras of affine group schemes. In the graded version the product of H⊗H carries signs. The table takes k = ℂ and the group algebra of a finite group.",
+   "why": "The definition, the uniqueness of the antipode and S²(E) = q⁻²E were derived again. The sentence on group-like elements used H for the Hopf algebra, while H is the group in the table, and it did not name the base. Over a product of two fields a group algebra has more group-like elements than the group."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again: the Haar state shows that embeddable spaces are ergodic. The spheres with κ > 0 and M₂(ℂ) with conjugation by SU(2) separate the three uses, and for a classical group and commutative B each use gives G/H with H closed. An irrational rotation of the circle by ℤ has only countable orbits, so ergodicity does not lead to a closed subgroup there."
+  },
+  {
+   "index": 9,
+   "verdict": "amend",
+   "fix": {
+    "source": "Neshveyev and Tuset, Compact Quantum Groups and Their Representation Categories (Société Mathématique de France). Chari and Pressley, A Guide to Quantum Groups (1994). derivation"
+   },
+   "why": "Derived again: Eᵢ∗ = FᵢKᵢ and Fᵢ∗ = Kᵢ⁻¹Eᵢ respect the coproduct and all relations for real q. The compact connected Lie groups of rank at most two have the dimensions 0, 1, 2, 3, 4, 6, 8, 10 and 14, so dimension seven does not occur. The text stays. The book of Neshveyev and Tuset was confirmed by search, but not its year, so the year is dropped."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Computed: q+q⁻¹−2 = (1−q)²/q, so the old sentence fails exactly at q = 1 among the positive values, and the new one treats this case."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "The Range line of NQ14 names q = 1, negative q and, for the core, complex q. So the sentence for the whole page needs the exception."
+  },
+  {
+   "index": 12,
+   "verdict": "amend",
+   "new": "NQ16 applies the torus construction to a chosen flat example. Toric spheres with a full matrix of parameters: Connes and Dubois-Violette, [Noncommutative finite-dimensional manifolds. I](https://arxiv.org/abs/math/0107070). Moyal planes for every skew matrix: Gayral and Iochum, [The spectral action for Moyal planes](https://arxiv.org/abs/hep-th/0402147). Actions of ℝᵈ and noncompact manifolds: Rieffel, *Deformation quantization for actions of ℝᵈ* (1993), and Gayral, Iochum and Várilly, [Dixmier traces on noncompact isospectral deformations](https://arxiv.org/abs/hep-th/0507206). The two planes written ℝ⁴_θ: Brain and van Suijlekom, [The ADHM construction of instantons on noncommutative spaces](https://arxiv.org/abs/1008.4517). Metrics with holonomy G₂ and a group of symmetries, named in NQ16: Bryant and Salamon, [On the construction of some complete metrics with exceptional holonomy](https://doi.org/10.1215/S0012-7094-89-05839-0), Duke Math. J. 58 (1989), 829–850.",
+   "fix": {
+    "why": "Toric spheres with a full matrix, Moyal planes of any rank, noncompact deformations and the complete metrics with holonomy G₂ had no source on the page.",
+    "witness": "The abstracts name the subjects: spheres that satisfy the conditions on Chern classes and their three-parameter family in dimension three, Moyal planes for any skew-symmetric matrix, isospectral deformations for actions of ℝˡ on noncompact manifolds, instantons on both planes, and a complete metric with holonomy G₂ on S³×ℝ⁴ that is invariant under SO(4).",
+    "source": "The six works named in the new text."
+   },
+   "why": "All five works were confirmed by search. The Range line of NQ16 now also names the metric of Bryant and Salamon, so the page needs this source as well."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "All four works were confirmed by search with volume and pages. The journal page of the first one gives the parameter range [−1,1] and SU(2) at the value 1."
+  }
+ ],
+ "new": [
+  {
+   "id": "NQ25",
+   "verdict": "amend",
+   "fix": {
+    "table": {
+     "Structure": "For n ≥ 1 a unital ∗-algebra A over ℂ that is generated by the entries of one matrix of size 2ᵐ. In dimension n = 2m+1 the matrix is a unitary U, in dimension n = 2m a projection e = e∗ = e². Its Chern chains below the top one vanish and the top one does not, as written out below. Such a pair (A,U) or (A,e) is a solution, and it is a sphere if it is no proper quotient of another solution",
+     "Dimension": "n is the degree of the top Chern chain, a Hochschild cycle that plays the part of a volume form. The toric spheres have spectral dimension n, see [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10). For the others this section fixes no operator",
+     "Realization": "In dimension one the only sphere is the algebra of Laurent polynomials in one unitary, in dimension two the algebra of polynomial functions on the classical S². In dimension three the spheres are the algebras A(φ) below. The polynomial algebras of the toric spheres in [NQ09](OBJECTS_19_DEFORMATIONS.md#nq09) are spheres in this sense in every dimension from three on"
+    },
+    "extra": "**Chern chains.** Let Ā = A/ℂ1. For a unitary U the chain ch_(k+1/2)(U) in A ⊗ Ā^(⊗(2k+1)) is the sum over all indices of U(i₀,i₁) ⊗ U∗(i₁,i₂) ⊗ U(i₂,i₃) ⊗ … ⊗ U∗(i₂ₖ₊₁,i₀) minus the same sum with U and U∗ exchanged. For a projection e the chain ch_k(e) in A ⊗ Ā^(⊗2k) is the sum of (e−½)(i₀,i₁) ⊗ e(i₁,i₂) ⊗ … ⊗ e(i₂ₖ,i₀). For n = 2m+1 the conditions are ch_(k+1/2)(U) = 0 for 0 ≤ k < m and ch_(m+1/2)(U) ≠ 0. For n = 2m they are ch_k(e) = 0 for 0 ≤ k < m and ch_m(e) ≠ 0.\n\n**Quotients.** These conditions see only the linear relations between 1, the entries and their adjoints. So a quotient of a solution is again a solution if the top chain does not vanish in it. For example, the toric 3-sphere below with exp(−4iφ₁) ≠ 1 has the quotient by x₃ = 0. This is the commutative algebra of polynomial functions on a circle and two points, and it still has ch₁/₂(U) = 0 and ch₃/₂(U) ≠ 0. For this reason the definition of a sphere excludes proper quotients. Every solution is a quotient of a sphere, and a sphere is given by linear relations between 1, the entries and their adjoints together with UU∗ = U∗U = 1 or e = e∗ = e².\n\n**Dimension three.** For a unitary U of size two ch₁/₂(U) = 0 holds exactly if constant unitary u and v bring U to the form x₀ + i Σₖ exp(iφₖ)σₖxₖ, with the Pauli matrices σ₁, σ₂, σ₃, real phases φ₁, φ₂, φ₃ and xⱼ = xⱼ∗ for j = 0, …, 3. Put φ₀ = 0. Such a U is unitary if and only if Σ xⱼ² = 1 and, for the cyclic permutations (k,l,m) of (1,2,3), cos φₘ (x₀xₘ−xₘx₀) = i sin(φₖ−φₗ) (xₖxₗ+xₗxₖ) and cos(φₖ−φₗ) (xₖxₗ−xₗxₖ) = −i sin φₘ (x₀xₘ+xₘx₀). These relations define the universal algebra A(φ). Σ xⱼ² is central already in the quadratic algebra without the sphere relation. Every solution of dimension three is a quotient of an A(φ). In each A(φ) the elements 1, x₀, …, x₃ are linearly independent, and the spheres of dimension three are the A(φ) with ch₃/₂(U) ≠ 0.\n\n**Spheres of dimension three.** If all phases are 0, A(φ) is the algebra of polynomial functions on S³. If φ₁ = φ₂ and φ₃ = 0, then α = x₀+ix₃ and β = x₁+ix₂ are normal with αβ = exp(−2iφ₁)βα and αβ∗ = exp(2iφ₁)β∗α, which is the toric 3-sphere. If no sine and no cosine in the relations is zero, suitable complex multiples Sⱼ of the xⱼ satisfy the relations S₀Sₘ−SₘS₀ = iJₖₗ(SₖSₗ+SₗSₖ), SₖSₗ−SₗSₖ = i(S₀Sₘ+SₘS₀) of the algebra of Sklyanin with Jₖₗ = −tan φₘ tan(φₖ−φₗ). The six relations are linearly independent unless two phases agree modulo π and the other two differ by π/2 modulo π. If three phases agree modulo π and the fourth differs from them by π/2, three relations are left and ch₃/₂(U) = 0. Among the A(φ) this is the only case in which ch₃/₂(U) vanishes, and it is excluded. If one adds a central x = x∗ and changes the sphere relation to Σ xⱼ²+x² = 1, every other A(φ) gives a solution of dimension four.\n\n**Families of noncommutative spheres.** Points means unital ∗-homomorphisms to ℂ.\n\n| Family | Definition | Points |\n|---|---|---|\n| Toric spheres | [NQ09](OBJECTS_19_DEFORMATIONS.md#nq09), [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) | Points z of the classical sphere with zⱼzₖ = 0 whenever λⱼₖ ≠ 1 |\n| Three phases, dimension 3 | A(φ) above | S³, S² and two points, two circles, a circle and four points, or eight points, by the phases that agree modulo π |\n| q-deformed spheres, 0 < q < 1 | [NQ26](OBJECTS_19_QUANTUM.md#nq26), with [NQ14](OBJECTS_19_QUANTUM.md#nq14) in dimension 3 | One circle from dimension 1 on |\n| Free spheres of dimension n−1 | Universal C∗-algebra with xᵢ = xᵢ∗ for i = 1, …, n and Σ xᵢ² = 1. The relations xᵢxⱼxₖ = xₖxⱼxᵢ in addition give the half-liberated spheres | The whole classical sphere |\n| Heegaard spheres, dimension 3 | Universal C∗-algebra with a∗a = p aa∗+1−p, b∗b = r bb∗+1−r, (1−aa∗)(1−bb∗) = 0, ab = λba, ab∗ = λ̄b∗a, for 0 ≤ p, r < 1 and abs(λ) = 1 | None for λ ≠ 1, a torus for λ = 1 |\n| Fuzzy spheres, dimension 2 | Mₙ(ℂ) for n ≥ 2 with xₖ = 2Lₖ/√(n²−1), where L₁, L₂, L₃ are the self-adjoint generators of the irreducible representation of SU(2) of dimension n, so Σ xₖ² = 1 | None |",
+    "link": {
+     "to": "NQ09",
+     "type": "ET02.bind-parameters",
+     "text": "In dimension three φ₁ = φ₂ and φ₃ = 0 give the toric 3-sphere, and toric spheres of higher dimension satisfy the conditions too.",
+     "reverse": "Toric spheres satisfy the conditions on Chern chains, and their generators commute up to phases."
+    },
+    "witness": "Write U = Σ τⱼzⱼ with τ₀ = 1 and τₖ = iσₖ. Since tr(τⱼτₖ∗) = 2δⱼₖ, ch₁/₂(U) = 2Σ(zⱼ⊗zⱼ∗−zⱼ∗⊗zⱼ). This element changes sign under the flip, so it vanishes in A⊗Ā only if it is 0. Then the span of the zⱼ is closed under ∗ and Σzⱼ⊗zⱼ∗ is a real form on it, so z = Cy with C in U(4) and yⱼ = yⱼ∗. The decomposition C = O₁DO₂ with real orthogonal O₁, O₂ and diagonal D gives the normal form, because U ↦ uUv acts on z by SO(4). The components of UU∗ and of U∗U along 1 are both c = Σxⱼ², and the difference and the sum of those along iσₘ are 2cos φₘ[x₀,xₘ]−2i sin(φₖ−φₗ){xₖ,xₗ} and 2cos(φₖ−φₗ)[xₖ,xₗ]+2i sin φₘ{x₀,xₘ}, with {x,y} = xy+yx. This gives the six relations, and cU = UU∗U = Uc shows that c is central. Different relations contain different brackets, so they are independent unless one of them is 0. All this was also computed for 216 phase vectors. The coefficients of ch₃/₂(U) are ±4cos(φ_a−φ_b+φ_c−φ_d) for four different indices and −4i sin 2(φ_a−φ_b) for (a,b,a,b). They vanish together only for an odd number of phases that differ by π/2 from the rest. In dimension two tr(e−½) = 0 gives e = ½(1+Σσₖxₖ), and e² = e says that the xₖ commute with Σxₖ² = 1. For toric spheres of dimension 3 to 6 the chains were computed with explicit matrices. In A(φ) the elements 1, x₀, …, x₃ are linearly independent, because the eight points ±eⱼ satisfy the relations for all phases. So a surjection A(φ′) → A(φ) that respects the unitary identifies the linear relations and is an isomorphism, and no A(φ) is a proper quotient of another solution. For a toric sphere a larger solution would add terms My to the matrix with y in the kernel of the quotient map. The lower chains then force tr(MP) = 0 for all products P that occur in them, and this leaves only combinations M of the coefficient matrices. In the classical case this is the basis of products of gamma matrices, the twist changes it by phases, and it was computed for the dimensions 3 to 6. So the larger matrix has the same form, and its relations are the toric ones. In the quotient by x₃ = 0 put λ = exp(−2iφ₁). The adjoint of x₀β = λβx₀ is x₀β∗ = λβ∗x₀, and the other toric relation is x₀β∗ = λ̄β∗x₀. For λ² ≠ 1 this gives x₀β = 0, so x₀x₁ = x₀x₂ = 0. The coefficient of x₀⊗x₁⊗x₀⊗x₁ in ch₃/₂(U) is 4i sin 2φ₁ ≠ 0. For fuzzy spheres the Casimir element is Σ Lₖ² = (n²−1)/4. With the sign of the second relation reversed, αβ−exp(−2iφ₁)βα does not lie in the span of the relations, and U is not unitary."
+   },
+   "why": "A quotient of a solution is again a solution as long as the top chain survives. The toric 3-sphere with x₃ = 0 is commutative, a circle and two points, and has ch₁/₂ = 0 and ch₃/₂ ≠ 0, so the old text counted it as a sphere of dimension three. The sentence on the vanishing of ch₃/₂ was false for quotients as well. Spheres are now the solutions that are no proper quotient of another solution. The relations, their ranks 6, 5 and 3, the constants of Sklyanin, the toric case and the points were recomputed for 165 choices of phases. The maximality of the toric spheres was computed for the dimensions 3 to 6. For two equal phases and two others that differ by π/2 the same computation leaves room for a larger solution above the suspension, so in dimension four the text claims a solution and no more."
+  },
+  {
+   "id": "NQ26",
+   "verdict": "amend",
+   "fix": {
+    "paras": [
+     [
+      "Evidence",
+      "Vaksman and Soibelman, *Algebra of functions on the quantum group SU(n+1) and odd-dimensional quantum spheres*, Leningrad Math. J. 2 (1991), 1023–1042. Hong and Szymański, *Quantum spheres and projective spaces as graph algebras*, Commun. Math. Phys. 232 (2002), for both parities and the independence of q. D'Andrea, [Quantum spheres as graph C∗-algebras: a review](https://arxiv.org/abs/2312.16481), and [Isomorphisms of quantum spheres](https://arxiv.org/abs/2406.17288) for the polynomial algebras in odd dimension. Hawkins and Landi, [Fredholm modules for quantum Euclidean spheres](https://arxiv.org/abs/math/0210139), for the quantum orthogonal groups. D'Andrea, Dąbrowski and Landi, [The isospectral Dirac operator on the 4-dimensional orthogonal quantum sphere](https://arxiv.org/abs/math/0611100). Dąbrowski, Landi and Masuda, [Instantons on the quantum 4-spheres S⁴_q](https://arxiv.org/abs/math/0012103). Landi, Pagani and Reina, [A Hopf bundle over a quantum four-sphere from the symplectic group](https://arxiv.org/abs/math/0407342). For the two names Landi, [Noncommutative spheres and instantons](https://arxiv.org/abs/math/0307032)."
+     ],
+     [
+      "Check",
+      "For N = 2 put B = z₁∗ and A = z₂ = z₂∗. The relations become BA = qAB, B∗B = 1−A² and BB∗ = 1−q²A². These are the relations of the Podleś sphere with κ = ∞ in [NQ15](OBJECTS_19_QUANTUM.md#nq15) for √q in place of q. So S_q² is the equatorial Podleś sphere, a left coideal of the quantum SU(2) with parameter √q that no quantum subgroup gives."
+     ]
+    ],
+    "witness": "In the representation zⱼzⱼ∗ multiplies e_k by q^(2(k₁+…+kⱼ₋₁))(1−q^(2kⱼ)), so the sum telescopes to 1, and zᵢ∗zᵢ−zᵢzᵢ∗ is (1−q²)q^(2(k₁+…+kᵢ)), which is (1−q²) times the tail Σ zⱼzⱼ∗ over j > i. All relations were checked with rational numbers for n up to 4 and for both parities. With the sum over j < i the third relation fails for n = 2 and i = 1. The relations of zᵢ = uᵢ₁∗ were computed in SU_q(n) for n = 2, 3, 4. For n = 1, 2, 3 the relations of S_q^(2n) span a module of the quantized enveloping algebra of so_(2n+1) with the parameter √q at the short root, and Σ zᵢzᵢ∗ is invariant. A character χ gives (1−q)χ(zᵢ)χ(zⱼ) = 0 and Σ abs(χ(zⱼ))² = 0 over j > i for i < n. For the independence of q compare the case n = 2 in NQ14. For polynomials let J be the ideal generated by commutators, which is generated by z₂, z₃, … and their adjoints. On J/J² one has zⱼz₁ = q z₁zⱼ and zⱼ∗z₁ = q z₁zⱼ∗ for j > 1, and J ≠ J² because z₁ ↦ diag(1,q), z₁∗ ↦ diag(1,1/q), z₂ ↦ E₁₂, all other generators ↦ 0 defines an algebra map into matrices. An isomorphism of the quotients by J, which are ℂ[z,z⁻¹], sends z to a multiple of z or of z⁻¹, so q in (0,1) is an invariant. For the K-groups let C(B_n) be the image of C(S_q^(2n)) in the representation λ = 1. It has the ideal 𝒦⊗C(B_(n−1)) with quotient C(S¹), and the isometry in the polar decomposition of z₁ has the defect p⊗1 with p of rank one, so by induction K₀ = ℤ and K₁ = 0 for C(B_n). K₀ of the ideal maps to 0 there, and the ideal contains the compact operators 𝒦 on the whole space, so the quotient C(S_q^(2n−1)) of C(B_n) by 𝒦 has K₀ = K₁ = ℤ, and C(S_q^(2n)), the fiber product of two copies of C(B_n) over C(S_q^(2n−1)), has K₀ = ℤ² and K₁ = 0. An element of the center of C(S_q^(2n)) acts by a scalar in each of the two representations λ = ±1. Every element of the algebra acts in them by operators with compact difference, so the two scalars agree.",
+    "source": "Vaksman and Soibelman (1991). Hong and Szymański (2002). Hawkins and Landi (arXiv math/0210139, 2004). D'Andrea (arXiv 2312.16481, 2023, and arXiv 2406.17288, 2024). derivation"
+   },
+   "why": "All relations were computed again, with zᵢ = uᵢ₁∗ in SU_q(n) for n = 2, 3, 4 and with the quantum orthogonal symmetry of the even spheres for n = 1, 2, 3. The representations, the two extensions, the K-groups, the points, the center and the invariant q of the polynomial algebra were derived again. The mathematics stays. A paper that proves the statement on polynomial algebras in odd dimension is added, because the other sources treat the C∗-algebras."
+  },
+  {
+   "id": "NQ27",
+   "verdict": "accept",
+   "why": "Derived again: the relations of O_q(SL₂) and their match with NQ14, its characters and group-like elements, the algebra of Sweedler, and the relations between the five uses with their failing converses. The two legs of an R-matrix span finite-dimensional Hopf subalgebras, and in U_q(sl₂) these are trivial, because all group-like elements except 1 have infinite order. So U_q(sl₂) is not quasitriangular. All sources were confirmed by search, the theorem of Radford through later papers that quote it."
+  },
+  {
+   "id": "NQ28",
+   "verdict": "amend",
+   "fix": {
+    "extra": "**Conditions.** ⨍ denotes a Dixmier trace.\n\n(1) *Dimension.* The k-th eigenvalue of (1+D²)^(−1/2), in decreasing order, is O(k^(−1/p)).\n\n(2) *Order one.* [a,b°] = 0 and [[D,a],b°] = 0 for all a, b in 𝒜.\n\n(3) *Regularity.* For every a in 𝒜 the operators a and [D,a] lie in the domain of all powers of δ(T) = [abs(D),T].\n\n(4) *Orientation.* There is a Hochschild cycle c = Σ (a₀⊗b₀°)⊗a₁⊗…⊗a_p of degree p on 𝒜 with coefficients in 𝒜⊗𝒜° such that Σ a₀b₀°[D,a₁]…[D,a_p] = χ. Here χ = 1 for odd p, and for even p χ = χ∗, χ² = 1, χ commutes with 𝒜 and 𝒜°, and χD = −Dχ.\n\n(5) *Finiteness and absolute continuity.* The intersection of the domains of all powers of D is a finitely generated projective 𝒜-module, and it carries a Hermitian form with values in 𝒜 such that ⟨ξ,aη⟩ = ⨍ a(ξ,η)abs(D)^(−p), where abs(D)^(−p) is 0 on the kernel of D.\n\n**Spin version.** Many texts add (6) a real structure, an antiunitary J with b° = Jb∗J⁻¹, J² = ±1, JD = ±DJ and Jχ = ±χJ with signs that depend on p modulo 8, and (7) Poincaré duality, which says that the index pairing of D on K₀(𝒜) ⊕ K₁(𝒜) is nondegenerate modulo torsion. For p = 8 all three signs are +1. Torus deformations of closed spin manifolds, quantum tori and the matrix-valued functions satisfy (6).\n\n**Other uses.** The isospectral triples on SU_q(2), on the spheres of [NQ15](OBJECTS_19_QUANTUM.md#nq15) and on S_q⁴ in [NQ26](OBJECTS_19_QUANTUM.md#nq26) satisfy the commutation rules of (2) for a real structure only modulo an ideal of operators. For SU_q(2) and the Podleś spheres it consists of the operators whose singular values decay faster than every power of k. These triples are noncommutative manifolds in a weaker sense. For algebras without unit, such as [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07), (1) is asked after multiplication by elements of 𝒜, and the cycle of (4) and the module of (5) are formed with a larger algebra that has a unit. A category with a Serre functor that is a shift is a different notion, for which p is no spectral dimension.",
+    "source": "Connes (arXiv hep-th/9603053, 1996, and arXiv 0810.2088, 2013). Connes and Landi (arXiv math/0011194, 2001). Gayral, The action functional for Moyal planes (arXiv hep-th/0307220, 2003), for the case without unit. derivation"
+   },
+   "why": "The conditions, the examples, the circle that acts on the spinors of a 2-torus, the value p of the dimension and the cycle on the quantum torus were derived again, and the product of the eight matrices was computed: it is self-adjoint with square 1. One sentence was wrong. Without a unit the multiplication by elements of 𝒜 repairs condition (1) only. For Moyal planes the axioms on finiteness and orientation use a larger algebra with unit, as the letter of Gayral on the action functional for Moyal planes (arXiv hep-th/0307220) says."
+  }
+ ],
+ "names": [
+  {
+   "key": "O19-007#nq07",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-009#higher-spheres",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-009#three-spheres",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-010#quantum-spheres",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-015#nq15",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-016#quantum-g2",
+   "verdict": "amend",
+   "covers": "Each use has its definition: NQ16 for torus deformations of seven-manifolds with a positive three-form and a complete metric, NQ24 for the compact quantum group, NQ23 with NQ24 for its quantum homogeneous spaces.",
+   "why": "The Range line of NQ16 now also covers complete metrics on manifolds that are not closed."
+  },
+  {
+   "key": "O19-020#nq20",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-021#nq21",
+   "verdict": "accept"
+  },
+  {
+   "key": "O19-023#nq23",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-005#podles",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-006#moyal",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-009#quantum-g2",
+   "verdict": "accept"
+  },
+  {
+   "key": "Q04-010#nc-eight",
+   "verdict": "accept"
+  },
+  {
+   "key": "X08-019#nq15",
+   "verdict": "accept"
+  }
+ ],
+ "points": [
+  {
+   "id": "P048",
+   "verdict": "accept"
+  },
+  {
+   "id": "P050",
+   "verdict": "accept"
+  },
+  {
+   "id": "P053",
+   "verdict": "accept"
+  },
+  {
+   "id": "P054",
+   "verdict": "accept"
+  },
+  {
+   "id": "P056",
+   "verdict": "accept"
+  },
+  {
+   "id": "P129",
+   "verdict": "accept"
+  },
+  {
+   "id": "P130",
+   "verdict": "accept"
+  },
+  {
+   "id": "P131",
+   "verdict": "accept"
+  },
+  {
+   "id": "P157",
+   "verdict": "accept"
+  },
+  {
+   "id": "P158",
+   "verdict": "accept"
+  },
+  {
+   "id": "P170",
+   "verdict": "accept"
+  },
+  {
+   "id": "P172",
+   "verdict": "accept"
+  }
+ ],
+ "implications": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived again. The form of rank two on ℝ⁴ refutes the converse."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Derived again. The eigenvalues of the antipode on the irreducible corepresentation of dimension two separate q = 1/2 and q = 1/3."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Derived again from the vanishing of the Ricci curvature. On manifolds that are not closed the forward direction fails, so the word closed is needed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "Derived again. Both factors of the example have S² = id, and one is not commutative, the other not cocommutative."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Derived again with the invariant κ and the multiplicities of the spins."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "Derived again with the Haar state in the first factor."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "Derived again. The eight characters for four different phases were computed."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Derived again. Lebesgue measure on ℝ has infinite total mass."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "Derived again. In the algebra of Sweedler S² has the eigenvalues 1 and −1, and the span of x and gx is an ideal with square 0."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "Derived again. A skew form on one character of the torus is zero, so the twist is trivial on every closed one-manifold."
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "It runs. A wrong power of q in BA = q²AB, a wrong sign or factor in B, a wrong relation for BB∗ and a wrong weight are all noticed."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "fix": {
+    "code": "from itertools import product\nE = (0, 1)\nT = [((1, 0), (0, 1)), ((0, 1j), (1j, 0)), ((0, 1), (-1, 0)), ((1j, 0), (0, -1j))]      # 1 and i times the Pauli matrices\ndef mul(a, b): return tuple(tuple(sum(a[i][k]*b[k][j] for k in E) for j in E) for i in E)\ndef star(a): return tuple(tuple(complex(a[j][i]).conjugate() for j in E) for i in E)\ndef chain(phase, n, use=4):\n    \"\"\"Largest coefficient of U(x)U*(x)U... minus U*(x)U(x)U*... with n factors, for U = sum phase[j] T[j] x_j over j < use.\"\"\"\n    M = [tuple(tuple(phase[j]*x for x in row) for row in T[j]) for j in range(use)]\n    best = 0\n    for w in product(range(use), repeat=n):\n        v = []\n        for start in E:\n            m = T[0]\n            for place, j in enumerate(w): m = mul(m, M[j] if place % 2 == start else star(M[j]))\n            v.append(m[0][0] + m[1][1])\n        best = max(best, abs(v[0] - v[1]))\n    return best\ngeneral, toric = (65, 63 + 16j, 33 + 56j, 25 + 60j), (65, 63 + 16j, 63 + 16j, 65)         # 65 times phases, exact in floats\nassert chain(general, 2) == 0 and chain(general, 4) > 0\nassert chain(toric, 2) == 0 and chain(toric, 4) > 0 and chain(toric, 4, 3) > 0            # x_3 = 0 keeps the top chain\nassert chain((1, 1j, 1, 1), 4) == 0 == chain((1, 1, 1, 1), 4, 3)      # the excluded phases, and x_3 = 0 in the classical S^3\nq, out = 0.5, {}                                          # SU_q(2) with rows (a, -q c*), (c, a*), capitals are adjoints\nfor letter, x in (('a', 1), ('C', -q), ('c', 1), ('A', 1)):\n    for pair, y in (((letter, letter.swapcase()), x*x), ((letter.swapcase(), letter), -x*x)): out[pair] = out.get(pair, 0) + y\nassert out['a', 'A'] == 0 and out['C', 'c'] == q*q - 1 == -out['c', 'C'] != 0          # its chain does not vanish\n",
+    "title": "The first Chern chain vanishes for three phases, also in a quotient, and does not vanish for quantum SU(2)"
+   },
+   "why": "The old version ran and noticed four changes of its input. It did not cover quotients. The new one also computes the top chain for the toric 3-sphere with x₃ = 0, where it survives, and for the classical S³ with x₃ = 0, where it vanishes. It fails for φ₁ = π/2, where the coefficient with sin 2φ₁ is zero."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "It runs. Wrong exponents, a wrong weight of the shift, the sum over j < i in the third relation and a wrong power of q are all noticed."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "It runs. A missing sign of the permutation, a missing sign of the faces and the inverse of U₁…U_p in place of the inverse in the order of s are noticed, and so are commuting generators, for which that wrong chain would be a cycle."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "It runs. A primitive x, the antipode without its sign and commuting x and g are all noticed."
+  }
+ ],
+ "added": [],
+ "disputes": [
+  "NQ25: a solution of the conditions on Chern chains is called a sphere only if it is no proper quotient of another solution, and the excerpts of arXiv math/0107070 do not show how Connes and Dubois-Violette word this point, so a person should compare section 2 of the paper."
+ ]
+}

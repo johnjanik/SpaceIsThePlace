@@ -1,0 +1,26 @@
+[
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "No comparison to an absolute shtuka is assumed.",
+   "new": "No comparison to an absolute shtuka is assumed. AM18 defines modular stacks and curves of every level, and AM19 Hilbert modular varieties.",
+   "kind": "reference",
+   "why": "The paragraph named the worked models only, and AM18 and AM19 were missing.",
+   "witness": "The curve of a noncongruence level is no case of AM18, which takes the open subgroups of GL₂ of the profinite integers.",
+   "source": "Derivation"
+  }
+ },
+ {
+  "in": "edits",
+  "add": {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "SC12–SC14 compare integral, differential and difference operators in specified models.",
+   "new": "SC12–SC14 compare integral, differential and difference operators in specified models. SC15 treats GL₁ with its Hecke characters and explicit formulas. SX50 to SX52 state the spectral theorem with the parts of a spectrum, Stone's theorem and the Hamiltonian xp.",
+   "kind": "reference",
+   "why": "The paragraph named fourteen sections, and SC15 with the new page on spectra was missing.",
+   "witness": "The operator of multiplication by x on L²(ℝ) has no eigenvector and spectrum ℝ, a case that SX50 covers and no table of SC01 to SC14 states.",
+   "source": "Derivation"
+  }
+ }
+]

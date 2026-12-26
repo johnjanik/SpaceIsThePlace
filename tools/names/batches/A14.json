@@ -1,0 +1,1162 @@
+{
+ "batch": "A14",
+ "names": [
+  {
+   "key": "O18-001#am01",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "U21",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of AM01 defines Γ∖G/K for every discrete Γ and compact K, with torsion, with nonarithmetic lattices and with the reductive groups of arithmetic, and says when two quotients are isometric. U21 gives the adelic form at congruence level."
+  },
+  {
+   "key": "O18-003#am03",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM18",
+     "defines"
+    ]
+   ],
+   "covers": "AM18 defines the stack of every open level over ℤ[1/N], the compactified stack with generalized elliptic curves and the models over ℤ with Drinfeld structures. AM03 remains the case Γ₀(N) over ℚ."
+  },
+  {
+   "key": "O18-004#stacks",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM19",
+     "defines"
+    ]
+   ],
+   "covers": "AM19 defines the stacks for every totally real field, with levels, over ℂ, over ℤ[1/D] and over ℤ, and says how the quotients by totally positive units differ from them. The surfaces are the case n = 2."
+  },
+  {
+   "key": "O18-004#surfaces",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM19",
+     "defines"
+    ]
+   ],
+   "covers": "AM19 defines Γ∖ℍ² for every group commensurable with the image of SL₂(𝒪), the version by totally positive units included, with models over ℚ, cusps and the resolved projective surface. AM04 is the case of one polarized lattice."
+  },
+  {
+   "key": "O18-005#varieties",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "MD01",
+     "qualifies"
+    ]
+   ],
+   "covers": "The Range line of AM05 defines the variety Γ∖ℌ_g for every arithmetic Γ, with Sp₂g(ℤ)∖ℌ_g as coarse space of 𝒜_g, which is the manuscript’s formula, and names levels and the minimal compactification."
+  },
+  {
+   "key": "Q04-004#modular-curves",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM18",
+     "defines"
+    ]
+   ],
+   "covers": "AM18 defines the curves Y_K and X_K for every open level, so for Γ₀(N), Γ₁(N), Γ(N) and all congruence subgroups, and names the noncongruence curves. All have complex dimension one and real dimension two, the floor of this row."
+  },
+  {
+   "key": "Q04-006#hilbert-stack",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM19",
+     "defines"
+    ]
+   ],
+   "covers": "AM19 defines the stack with its levels and its models over ℤ. For n = 2 the complex stack has complex dimension two and real dimension four, the floor of this row."
+  },
+  {
+   "key": "Q04-006#hilbert-surface",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "AM19",
+     "defines"
+    ]
+   ],
+   "covers": "AM19 at n = 2 defines Hilbert modular surfaces for every arithmetic group, open, with cusps added and resolved. The real dimension is four."
+  },
+  {
+   "key": "Q04-008#siegel",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [],
+   "covers": "The Range line of AM05 at g = 2 defines Γ∖ℌ₂ for every arithmetic Γ ⊂ Sp₄(ℚ), level one and other levels included, of complex dimension three. At level one it is the coarse space of 𝒜₂."
+  },
+  {
+   "key": "X10-008#a11",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "U24",
+     "defines"
+    ],
+    [
+     "U21",
+     "defines"
+    ]
+   ],
+   "covers": "U24 defines the quotient stack for every linear algebraic group over ℚ and closed K on a named site, with the recipe for other sites. A11 and U21 give the double cosets, their stabilizers and their real points."
+  },
+  {
+   "key": "X10-021#sc01",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX50",
+     "defines"
+    ]
+   ],
+   "covers": "SX50 defines the continuous spectrum of every self-adjoint operator as the spectrum on H_ac ⊕ H_sc, singular continuous parts included, and separates it from three neighboring notions by examples."
+  },
+  {
+   "key": "X10-024#sc01",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX52",
+     "defines"
+    ]
+   ],
+   "covers": "SX52 defines the classical Hamiltonian with its orbits, the operator with its domain by way of SC01, the cutoff and the count that compares it with the zeros of ζ."
+  },
+  {
+   "key": "X10-026#sc01",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX51",
+     "defines"
+    ]
+   ],
+   "covers": "SX51 states Stone’s theorem as a bijection, with the domain of the generator, weaker continuity, several parameters and an operator that generates no group."
+  },
+  {
+   "key": "Q10-001#explicit-formulas",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SC15",
+     "defines"
+    ]
+   ],
+   "covers": "SC15 states the explicit formula for every unitary Hecke character of a number field, with conductor, twisted prime terms, factors at infinity and poles. Dirichlet characters and L-functions of GLₙ are named as cases."
+  },
+  {
+   "key": "Q10-001#gl1",
+   "how": "new",
+   "status": "resolved",
+   "maps": [
+    [
+     "SC15",
+     "defines"
+    ],
+    [
+     "MA09",
+     "qualifies"
+    ]
+   ],
+   "covers": "SC15 defines GL₁ as a group scheme over ℤ, its adelic points and its automorphic representations. MA09 covers the larger space of adele classes that the row also names."
+  },
+  {
+   "key": "Q06-009#half-twist",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LC09",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LC09 defines twisted D-modules on a smooth stack and the half-twist on Bun_G without a choice of a square root, for connected reductive G and an unramified curve. This is the setting of chart C09, which belongs to the name."
+  },
+  {
+   "key": "Q07-002#hecke-polynomial",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SC07",
+     "defines"
+    ],
+    [
+     "SX14",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of SC07 defines newforms and their Hecke polynomials at good primes for every weight, level and character, and their reductions modulo a prime. SX14 compares the reductions of two forms. Good primes and a common reduction belong to the name."
+  },
+  {
+   "key": "Q07-002#twisted-converse",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "SC11",
+     "defines"
+    ],
+    [
+     "SX13",
+     "defines"
+    ]
+   ],
+   "covers": "SC11 states Booker’s theorem for weight at least two with all hypotheses. SX13 states Weil’s theorem with prescribed root numbers. The restriction on the weight belongs to the name."
+  },
+  {
+   "key": "Q07-003#excursion",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LI03",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LI03 defines excursion operators and the parameter of a joint eigenspace for split connected reductive groups. The direction from functions to parameters belongs to the name."
+  },
+  {
+   "key": "Q07-006#de-rham",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LI06",
+     "defines"
+    ],
+    [
+     "LC09",
+     "defines"
+    ],
+    [
+     "LC10",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LI06 fixes the functor by its two properties, LC09 the half-twisted automorphic side and LC10 the spectral side. The unramified de Rham setting in characteristic zero belongs to the name."
+  },
+  {
+   "key": "Q07-007#four-marked-points",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LI07",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LI07 gives the coordinate on the moduli space, the Hilbert space, the kernel of the Hecke operators and the commuting differential operator for four points over ℂ. This case is the name."
+  },
+  {
+   "key": "Q07-008#global-twist",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LI09",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LI09 defines the twist and its dual for every connected reductive group and states the conjectured equivalence. The simply laced normalization is its case r = 1. The equivalence stays marked as a conjecture."
+  },
+  {
+   "key": "Q07-008#local-whittaker",
+   "how": "widened",
+   "status": "resolved",
+   "maps": [
+    [
+     "LI08",
+     "defines"
+    ]
+   ],
+   "covers": "The Range line of LI08 defines the twisted Whittaker category and the integrable modules on the dual side at every level and says where the equivalence is proved. The irrational level belongs to the name."
+  }
+ ],
+ "edits": [
+  {
+   "at": "AM01",
+   "range": "In general let X be a simply connected Riemannian symmetric space ([G17](OBJECTS_05_HOMOGENEOUS.md#g17)), G a Lie group acting transitively on X by isometries with compact stabilizer K, so that X = G/K, and Γ a discrete subgroup of G. Then Γ acts properly and Γ∖X is an orbifold ([L13](OBJECTS_04_FOLIATIONS.md#l13)). For a free action it is a complete Riemannian manifold with parallel curvature, and every connected complete manifold with parallel curvature arises in this way. Up to elements that act trivially, two quotients of X are isometric if and only if their groups are conjugate in Isom(X). In arithmetic G is the group of real points of a connected reductive group over ℚ, K is maximal compact and Γ is commensurable with G(ℤ). For maximal compact K the space X is contractible, and Γ acts freely if and only if it is torsion-free. Both fail for {±1} on S² = O(3)/O(2). The volume is finite if and only if Γ is a lattice, and lattices need not be arithmetic. The table keeps torsion-free arithmetic lattices in semisimple G without compact factors.",
+   "why": "The manuscript names Γ∖G/K without conditions on Γ. The table takes torsion-free arithmetic Γ only, and U21 adds congruence levels. Groups with torsion, noncongruence groups and nonarithmetic lattices had no definition.",
+   "witness": "The stabilizer of gK in Γ is Γ ∩ gKg⁻¹, discrete in a compact group and so finite. A finite subgroup of G lies in a maximal compact subgroup, and these are conjugate, so for maximal compact K an element of finite order has a fixed point. On S² the group {±1} acts freely and has torsion, and S² is not contractible. A complete manifold with parallel curvature has a simply connected symmetric universal cover (Cartan), and an isometry of quotients lifts to X and conjugates the groups. Lattices: closed hyperbolic surfaces of genus two have a Teichmüller space of real dimension six, while there are only countably many arithmetic subgroups of PSL₂(ℝ) up to conjugation. A definition that asks for arithmetic Γ would lose most of these surfaces.",
+   "source": "Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces (1978). Borel, Introduction aux groupes arithmétiques (1969). Margulis, Discrete Subgroups of Semisimple Lie Groups (1991). Derivation."
+  },
+  {
+   "at": "page:OBJECTS_18_MODULAR",
+   "old": "The last two entries concern smooth elliptic curves in characteristic zero. Cusps and integral models at primes dividing the level require additional data.",
+   "new": "[AM02](OBJECTS_18_MODULAR.md#am02) and [AM03](OBJECTS_18_MODULAR.md#am03) concern smooth elliptic curves in characteristic zero at level Γ₀(N). [AM18](OBJECTS_18_MODULAR.md#am18) defines the curves and stacks of every other level, their cusps and their integral models at primes dividing the level.",
+   "kind": "reference",
+   "why": "The sentence on the last two entries is no longer true when AM18 stands on the page, and AM18 supplies the additional data that the next sentence asks for.",
+   "witness": "AM18 defines the stack over ℤ[1/N] for every open K, its compactification and the Drinfeld structures over ℤ.",
+   "source": "derivation"
+  },
+  {
+   "at": "AM05",
+   "range": "In general let g ≥ 1 and let Γ ⊂ Sp₂g(ℚ) be commensurable with Sp₂g(ℤ). The Siegel modular stack of Γ is [Γ∖ℌ_g] and the Siegel modular variety is the quotient Γ∖ℌ_g, a normal quasi-projective variety over ℂ. For g = 2 it is a threefold. For Γ = Sp₂g(ℤ) they are 𝒜_g over ℂ ([MD09](OBJECTS_17_CURVES.md#md09)) and its coarse space ([MD01](OBJECTS_17_FUNCTORS.md#md01)), whose points are the isomorphism classes of principally polarized abelian varieties of dimension g. A family and its twist by inversion along a double cover of the base give the same map to the coarse space. If Γ ⊂ Sp₂g(ℤ) contains the principal congruence subgroup Γ(N), a point also carries a symplectic basis of the N-torsion up to Γ. For g ≥ 2 every subgroup of finite index is of this kind, for g = 1 not. The minimal compactification at level one adds the varieties of genus g−1, …, 0. Models over number fields come from GSp₂g as in [AM06](OBJECTS_18_SHIMURA.md#am06). The table takes the stack at level one and the fine scheme at full level N ≥ 3.",
+   "why": "The manuscript writes Siegel modular varieties as Sp₂g(ℤ)∖ℌ_g and names Siegel modular threefolds. The table has only the stack at level one and the fine scheme at full level.",
+   "witness": "Over ℂ a principally polarized abelian variety is ℂ^g/(ℤ^g+Zℤ^g) with Z ∈ ℌ_g, unique up to Sp₂g(ℤ), so the points of the quotient are the isomorphism classes. The coarse space forgets automorphisms: over the punctured line take a constant family and its twist by −1 along s² = t. The monodromy on H₁ is 1 for one and −1 for the other, and both maps to the coarse space are constant. A definition of the variety as a fine moduli space fails there. Dimension g(g+1)/2 = 3 for g = 2.",
+   "source": "Baily and Borel, Compactification of arithmetic quotients of bounded symmetric domains (1966). Bass, Milnor and Serre, Solution of the congruence subgroup problem for SLₙ (n ≥ 3) and Sp₂ₙ (n ≥ 2) (1967). Mumford, Fogarty and Kirwan, Geometric Invariant Theory (1994), chapter 7. Derivation."
+  },
+  {
+   "at": "LC09",
+   "range": "In general let 𝒴 be a smooth stack over an algebraically closed field of characteristic zero, ℒ a line bundle on 𝒴 and c a constant. A D-module on 𝒴 twisted by c·ℒ is on every smooth chart a quasi-coherent sheaf with a flat connection ∇_s for each local generator s of ℒ, where ∇_(gs) = ∇_s − c·dg/g. For c = 1 these are the ℒ ⊗ N with a D-module N. A half-twisted D-module on Bun_G has c = 1/2 and ℒ = K, the canonical bundle of Bun_G, for G connected reductive and X a smooth projective connected curve. This needs no square root of K. If K^(1/2) is chosen, N ↦ K^(1/2) ⊗ N is an equivalence from all D-modules to the half-twisted ones. A square root of the canonical bundle of X gives such a K^(1/2) (Beilinson and Drinfeld). For simply connected G it is unique. Two choices differ by a line bundle with trivial square, which has a flat connection. For a torus K is constant and the half-twist changes nothing. Level or parabolic structures at marked points give other stacks with other canonical bundles. The table keeps Bun_G without them.",
+   "why": "The comparison describes the half-twist by a square root of the canonical bundle, which is a choice in general. The twist itself had no definition, and the setting of the chart C09 was not named as the scope.",
+   "witness": "For c = 1 put ∇_s(s⊗n) = s⊗∇n. Then ∇_(gs)(s⊗gn) = s⊗g∇n = ∇_s(s⊗gn)−(dg/g)(s⊗gn), which is the rule with c = 1. The rule is consistent for every c, because dlog is additive on products of invertible functions. Pic(Bun_G) has no torsion for simply connected G, so a square root is unique there. For G = PGL₂ it has torsion, and a definition by the root K^(1/2) would need a choice. Local systems of rank one with trivial square relate the equivalences for two roots.",
+   "source": "Beilinson and Drinfeld, Quantization of Hitchin’s integrable system and Hecke eigensheaves, for square roots of the canonical bundle. Gaitsgory and Raskin, arXiv 2405.03599, section 1.1. Search excerpts and derivation."
+  },
+  {
+   "at": "LI03",
+   "range": "In general let 𝒜 be the space of cuspidal functions of the table over ℚ̄_ℓ, Ĝ the dual group and Γ the absolute Galois group of the function field. Take a finite set I, a regular function f on Ĝ^I that is invariant under left and right translation by the diagonal, and γᵢ ∈ Γ for i ∈ I. Write f(g) = ⟨ξ,gx⟩ with a representation W of Ĝ^I and vectors x in W and ξ in its dual that are fixed by the diagonal. The excursion operator of these data creates legs by x, which leads from 𝒜 to the cohomology of shtukas with legs indexed by I and bound W, lets (γᵢ) act there through partial Frobenius maps, and annihilates the legs by ξ. It depends only on I, f and (γᵢ), and all these operators commute. On a joint generalized eigenspace there is a continuous semisimple σ: Γ → Ĝ(ℚ̄_ℓ), unique up to conjugation, such that the eigenvalues are f((σ(γᵢ))ᵢ). For I = {1,2}, f(g₁,g₂) = tr_V(g₁g₂⁻¹) and (Frob_v,1) at an unramified place v this is the Hecke operator of V at v. So σ is assigned one way, from functions to parameters. The table keeps split G.",
+   "why": "The table names excursion operators and characters without a definition. The name in this row is the one-way assignment for split groups that they give.",
+   "witness": "The function tr_V(g₁g₂⁻¹) does not change under (g₁,g₂) ↦ (hg₁h′,hg₂h′). If all γᵢ are equal, invariance gives f(σ(γ),…,σ(γ)) = f(1), and the operator is this scalar. Functions of one variable alone, I with one element, are constant by the invariance, so one leg gives no information. The recovery of σ uses all I at once. With characters of Hecke operators only, two parameters that are conjugate at every element and not globally would not be separated.",
+   "source": "Lafforgue, Chtoucas pour les groupes réductifs et paramétrisation de Langlands globale, J. Amer. Math. Soc. 31 (2018), 719–891. Search excerpts and derivation."
+  },
+  {
+   "at": "LI06",
+   "range": "In general the base field is algebraically closed of characteristic zero. Hecke functors make the half-twisted D-modules on Bun_G ([LC09](CLASSIFIERS_06_GEOMETRY.md#lc09)) a module category over QCoh(LocSys). There is one functor to QCoh(LocSys) that is linear for this action and whose global sections are, up to a shift, the vacuum Whittaker coefficient. This is the de Rham cohomology of the pullback to the stack of twisted N-bundles, tensored with the exponential D-module of a nondegenerate character. This functor lifts uniquely to sheaves with nilpotent singular support ([LC10](CLASSIFIERS_06_GEOMETRY.md#lc10)) if compact objects go to complexes bounded below, and the theorem says that this lift is an equivalence. De Rham belongs to the name. In the Betti version of Ben-Zvi and Nadler sheaves with nilpotent singular support on the analytic Bun_G replace D-modules, and representations of the fundamental group replace flat bundles. A version with restricted variation also covers ℓ-adic sheaves. Marked points change both sides. The table keeps the unramified case over ℂ.",
+   "why": "The table names an equivalence and not the functor that is one. An abstract equivalence of the two categories would be a weaker statement. The other versions of the conjecture were not separated from the de Rham one.",
+   "witness": "For G = Gₘ the lift is the Fourier–Mukai transform of Laumon and Rothstein from D-modules on the Picard stack to quasi-coherent sheaves on the stack of line bundles with connection. There N is trivial, the coefficient is the exceptional fiber at the trivial bundle, and the extension by zero from this point goes to the structure sheaf up to a shift. The normalization by the Whittaker coefficient excludes the composite of the functor with the tensor product by a line bundle on LocSys, which is also linear for the Hecke action and an equivalence.",
+   "source": "Gaitsgory and Raskin, arXiv 2405.03599, sections 1.1 to 1.6, and 2409.09856. Ben-Zvi and Nadler, Betti geometric Langlands (arXiv 1606.08523). Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky, arXiv 2010.01906. Search excerpts and derivation."
+  },
+  {
+   "at": "LI07",
+   "range": "In general four distinct points of ℙ¹ become 0, t, 1, ∞ with t ≠ 0, 1 by a Möbius transformation. An open dense part of the moduli space consists of the trivial bundle with the lines of slopes 0, y, 1, ∞ over these points. So the Hilbert space is the space L²(ℂ) of half-densities φ(y)abs(dy). The modification at x along the line of slope s, followed by the one at ∞, changes y into the z with z(s−x)(s−y) = (ts−xy)(s−1). For given z this is a quadratic equation in s with the discriminant f_t(x,y,z) = (xy+yz+zx−t)²+4xyz(1+t−x−y−z). Up to a positive constant (Hₓφ)(y) = ∫φ(z)abs(f_t(x,y,z))⁻¹d²z. The operators Hₓ commute with L = ∂_y y(y−1)(y−t)∂_y + y. If Lφ = μφ and Hₓφ = β(x)φ, then β satisfies the same differential equation Lβ = μβ in x and is single-valued, so the oper L−μ has real monodromy. For more points, other curves, groups and local fields see the general formulation in the Bridge. The table keeps four points and F = ℂ.",
+   "why": "The name in this row is the four-point case. The table describes it by the paper’s Hilbert space and modifications without a coordinate or a formula, so a reader could not decide which operator is meant.",
+   "witness": "The discriminant of z(s−x)(s−y)−(ts−xy)(s−1) in s was computed and is f_t. The kernel satisfies L_x f^(−1/2) = L_y f^(−1/2) = L_z f^(−1/2) exactly, and with 0, 1/2 or 2 in place of the coefficient 1 of y in L this fails. The products f(x,y,w)f(u,z,w) and f(u,y,w)f(x,z,w) have as quartics in w the same invariants I and J, so their integrals agree and Hₓ commutes with H_u. With the sign −4xyz the invariants differ in most random cases.",
+   "source": "Etingof, Frenkel and Kazhdan, arXiv 2106.05243, sections 3 and 5. Kontsevich, Notes on motives in finite characteristic (arXiv math/0702206), for the polynomial. Search excerpts and derivation, with exact computation."
+  },
+  {
+   "at": "LI08",
+   "range": "In general let G be connected reductive over ℂ, N the unipotent radical of a Borel subgroup, Gr = G((z))/G[[z]] as in [LC06](CLASSIFIERS_06_GEOMETRY.md#lc06), κ a level and ψ the character of N((z)) that adds the residues of the simple root coordinates. The spherical twisted Whittaker category consists of the κ-twisted D-modules M on Gr that are equivariant for N((z)) against ψ, so that the pullback of M under the action map is the exterior product of exp(ψ) and M. On the other side stand the smooth modules of level κ̌ over the affine Kac–Moody algebra of the dual Lie algebra on which its subalgebra over ℂ[[z]] integrates to an action of the group Ǧ[[z]]. Here κ̌ is the dual level of the table, and both are DG categories. The equivalence is conjectured by Gaitsgory and Lurie at noncritical levels and proved by Campbell, Dhillon and Raskin at good levels, which include the irrational ones. At an irrational level both sides are semisimple, and their simple objects correspond to the dominant coweights of G, which are the dominant weights of Ǧ. The table keeps simple G and irrational κ.",
+   "why": "The table names the two categories without saying what a twisted Whittaker sheaf or an integrable module is. The name in this row is the local statement at irrational level.",
+   "witness": "An N((z))-orbit in Gr carries an equivariant sheaf against ψ only if ψ is trivial on the stabilizers. For the orbit of the coweight λ this says that λ is dominant. On the other side the Weyl module of a dominant weight of Ǧ is simple at irrational level. If one asked for N((z))-equivariance without ψ, all coweights would occur, and the sets of simple objects would not match. For G = SL₂ the dominant coweights are the dominant weights of PGL₂, the even ones of SL₂.",
+   "source": "Campbell, Dhillon and Raskin, Compositio Math. 157 (2021), 2699–2732 (arXiv 1907.03204), section 1.3 and Proposition 3.4.5. Gaitsgory, Quantum Langlands Correspondence (arXiv 1601.05279), which pairs the level −c on the affine side with −1/c on the Whittaker side, and Twisted Whittaker model and factorizable sheaves (2008) for irrational levels. Search excerpts and derivation."
+  },
+  {
+   "at": "LI09",
+   "range": "In general let G be connected reductive over ℂ with Cartan algebra 𝔱 and κ a nondegenerate symmetric bilinear form on 𝔱 that is invariant under the Weyl group. It is counted from the critical level, so κ = 0 is the half-twist of [LC09](CLASSIFIERS_06_GEOMETRY.md#lc09), and twisted D-modules on Bun_G are defined as there. The dual parameter is κ̌ = −κ⁻¹, a form on the dual of 𝔱, which is the Cartan algebra of Ǧ. For simple G write κ = c·b, where b(α,α) = 2 for the short coroots α, and in the same way κ̌ = č·b̌ for Ǧ. Then č = −1/(rc) with the lacing number r ∈ {1,2,3} of G. The conjecture asserts an equivalence of the categories of κ-twisted D-modules on Bun_G and κ̌-twisted D-modules on Bun_Ǧ that is compatible with the local equivalence [LI08](CLASSIFIERS_07_DUALITIES.md#li08), where the dual level is written without the sign. The formulation is for irrational c. For rational c the categories may need a modification, and for c → 0 the expected limit is [LI06](CLASSIFIERS_07_GEOMETRIC.md#li06). The table keeps simply laced G, that is r = 1, and irrational c.",
+   "why": "The name in this row is the global comparison in the simply laced normalization. The table does not say how the parameter changes for other groups or what the twist is for a reductive group.",
+   "witness": "Under b the coroot α of length b(α,α) corresponds to a root of length 4/b(α,α) for b⁻¹. Long roots have short coroots and length 2, short roots have length 2/r. The short coroots of Ǧ are the short roots of G, so b̌ = r·b⁻¹ and κ⁻¹ = b⁻¹/c = b̌/(rc). For G of type G₂ and c = √2 the dual value is −1/(3√2), and the rule applied twice returns √2. With −1/c in place of −1/(rc) the two forms would not be inverse to each other.",
+   "source": "Gaitsgory, Quantum Langlands Correspondence (arXiv 1601.05279), sections 4 and 6. Arakawa and Frenkel, arXiv 1807.01536, for the lacing number. Search excerpts and derivation."
+  },
+  {
+   "at": "LI10",
+   "range": "In general the compactification of a field theory Z in dimension d+k on a closed manifold Y of dimension k is the theory Z_Y in dimension d with Z_Y(M) = Z(M × Y). Y carries the structure that Z needs, such as an orientation, a spin structure or a metric. For a theory that is a functor on bordisms this is a definition, because M ↦ M × Y respects gluing. For a theory given by fields one expands in eigenfunctions on Y. A scalar field of mass m on M × Y becomes one field on M for each eigenvalue ν of the Laplace operator of Y, counted with multiplicity, with mass squared m²+ν. On a circle of radius R the values are ν = n²/R² for integers n. At energies far below the first positive ν only the fields with ν = 0 remain, and they form an effective theory on M, which can keep parameters of Y as further scalar fields. Supersymmetry survives as far as Y has parallel spinors or a topological twist provides constant ones. A compactification of a space, as in [SX10](SUPPLEMENTAL_05_RELATIONS.md#sx10), is another notion. The table has d = 2, k = 2 and Y = C.",
+   "why": "The table compactifies on a surface without saying what this means. The manuscript uses the word for field theories on compact internal spaces, and no review defined it.",
+   "witness": "On a product metric the Laplace operator is the sum of those of M and Y, so an eigenfunction of eigenvalue ν adds ν to the mass squared. For the circle exp(inθ) has the eigenvalue n²/R². If M is cut along a hypersurface, M × Y is cut along the hypersurface times Y, so Z_Y is again a functor. For a circle Y the state space of Z_Y on a point is the space of Z on the circle. A definition by the fields with ν = 0 only would give the limit R → 0 and not the theory itself, since the partition function on M × S¹ depends on all n.",
+   "source": "Freed, Lectures on Field Theory and Topology (2019), for theories as functors. Kapustin and Witten, arXiv hep-th/0604151, for the example. Derivation."
+  },
+  {
+   "at": "SC07",
+   "range": "In general let f = Σaₙexp(2πinz) be a cusp form of weight k ≥ 1 for Γ₀(N) with a character ψ modulo N, ψ(−1) = (−1)ᵏ. For a prime p not dividing N the Hecke operator Tₚ replaces the coefficient aₙ by a_{pn}+ψ(p)p^(k−1)a_{n/p}, where a_{n/p} = 0 if p does not divide n. For p dividing N it replaces aₙ by a_{pn}. A newform of level N is a joint eigenform with a₁ = 1 that is orthogonal to all g(dz) with g a cusp form of a level M < N and dM dividing N. Its Hecke polynomial at p is X²−aₚX+ψ(p)p^(k−1). The coefficients are algebraic integers in a number field, so it can be reduced modulo every prime λ of this field. If p divides neither N nor the residue characteristic of λ, it is the characteristic polynomial of a Frobenius element at p on the λ-adic representation of f. [SX14](SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14) compares reductions for two forms. Division of the roots by p^((k−1)/2) gives αₚ and βₚ in unitary normalization with αₚβₚ = ψ(p). The table takes weight zero and level one, where Tₚ is normalized in this way from the start.",
+   "why": "The table has level one and weight zero only. The Hecke polynomial of a newform at good primes, which the name in row Q07-002 uses, needs weight, level and character.",
+   "witness": "For the newform of weight 2 and level 11 one has a₂ = −2, so the polynomial at 2 is X²+2X+2 with roots −1±i of absolute value √2. Dividing by √2 gives roots of absolute value one and product 1. Without the factor p^(k−1) the product of the roots would be 1 and the polynomial X²+2X+1, which is not the one of Frobenius, since the elliptic curve of conductor 11 has 5 = 1+2+2 points over 𝔽₂.",
+   "source": "Diamond and Shurman, A First Course in Modular Forms (2005), chapters 5 and 9. Deligne and Serre, Formes modulaires de poids 1 (1974), for k = 1. Derivation."
+  },
+  {
+   "at": "SC13",
+   "range": "In general let X be a smooth projective connected curve over ℂ, K its canonical bundle and D a finite set of marked points. A tame parabolic Higgs bundle is a vector bundle E on X with a filtration of the fiber at each point of D, with weights in [0,1), and a section Φ of End(E) ⊗ K(D) whose residues preserve the filtrations. The parabolic degree is deg E plus the sum of all weights with multiplicity, and stability compares its quotient by the rank on Φ-invariant subbundles. For parabolic degree zero Simpson’s correspondence relates the polystable ones to semisimple local systems on X∖D with weights at the points of D. In the wild case Φ and the connection have poles of higher order with fixed irregular parts, and Stokes data join the monodromy (Biquard and Boalch). For D empty this is [MD06](OBJECTS_17_GAUGE.md#md06). On ℙ¹ with n ≥ 4 marked points, rank two and fixed residue classes the moduli space has complex dimension 2(n−3), and the n−3 independent coefficients of tr Φ² are the classical Hamiltonians. The table quantizes these.",
+   "why": "The Hamiltonians of the table come from Higgs bundles on a punctured sphere, and no review defined parabolic Higgs bundles or named the case of irregular singularities.",
+   "witness": "tr Φ² has poles of order at most two at the n points with fixed leading coefficients. Two such quadratic differentials on ℙ¹ differ by a section of 𝒪(−4+n), a space of dimension n−3. The coadjoint orbits of SL₂ have dimension two, and the reduction by SL₂ removes 2·3, so the dimension is 2n−6. For n = 3 it is 0 and there is no Hamiltonian. Without marked points every Higgs field on a bundle over ℙ¹ is nilpotent, and all Hamiltonians would vanish.",
+   "source": "Simpson, Harmonic bundles on noncompact curves, J. Amer. Math. Soc. 3 (1990), 713–770. Mehta and Seshadri, Math. Ann. 248 (1980), 205–239. Biquard and Boalch, Wild non-abelian Hodge theory on curves, Compositio Math. 140 (2004), 179–204. Derivation."
+  },
+  {
+   "at": "SC11",
+   "old": "At s = 1 it has a pole exactly if π′ is the contragredient of π.",
+   "new": "At s = 1 it has a pole exactly if π′ is the contragredient of π.\n\n**Twisted converse theorem.** For n = 1 these are the twists by characters. Booker recovers a newform from them without fixing root numbers. Let k ≥ 2, let ξ be a Dirichlet character modulo N with ξ(−1) = (−1)ᵏ, and let λₙ be complex numbers with λₙ = O(√n). Suppose that Σλₙn^(−s) is the product of (1−λₚp^(−s)+ξ(p)p^(−2s))⁻¹ over all primes p, where ξ(p) = 0 if p divides N, and that λₚ = ξ(p)·conjugate(λₚ) for the other p. For a primitive Dirichlet character χ of conductor q prime to N put Λ_χ(s) = Γ_ℂ(s+(k−1)/2) Σλₙχ(n)n^(−s), with Γ_ℂ as in [SC15](CLASSIFIERS_10_SCALING.md#sc15). Suppose that for all these χ the function Λ_χ continues meromorphically to ℂ and Λ_χ(s) = ε_χ(Nq²)^(1/2−s)·conjugate(Λ_χ(1−conjugate(s))) for some number ε_χ, and that for trivial χ the product of Λ_χ with some polynomial other than 0 is entire of finite order. Then Σλₙn^((k−1)/2)exp(2πinz) is a newform of weight k and level N with character ξ, as defined in [SC07](CLASSIFIERS_10_AUTOMORPHIC.md#sc07). The Euler factors at the primes dividing N are needed for this. If g is a newform of weight 2 and level 11, then g(z)+2g(2z) satisfies all the other conditions with N = 22 and is no newform. Weil’s theorem in [SX13](SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) prescribes the numbers ε_χ.",
+   "kind": "definition",
+   "why": "The row Q07-002 names this converse theorem for weight at least two. SX13 has Weil’s version with fixed root numbers and no review stated the hypotheses of the version with free ones.",
+   "witness": "Necessity: a newform f of weight k, level N and character ξ with aₙ = λₙn^((k−1)/2) has this Euler product, and λₚ = ξ(p)·conjugate(λₚ) for p not dividing N, because the adjoint of Tₚ is Tₚ divided by ξ(p). Its twist by χ has level Nq² for q prime to N, which gives the factor (Nq²)^(1/2−s). The example: the L-function of g(z)+cg(2z) is that of g times 1+c·2^(−1/2)·2^(−s) in unitary normalization. For c of absolute value 2 this factor is a constant times 2^(1/2−s) times its reflection, also after a twist, so N = 22 replaces 11. This was checked numerically for twists modulo 1, 3, 5 and 7, and it fails for c = 1. With the full Euler product an oldform is excluded: the quotient by the L-function of the underlying newform would be a finite product of polynomials in p^(−s) whose zeros have real part 0 or −1/2, while the functional equation reflects them in the line of real part 1/2. For weight one the published theorem has another alternative, so the restriction k ≥ 2 is part of the statement.",
+   "source": "Booker, A converse theorem without root numbers, Mathematika 65 (2019) (arXiv 1703.01834), Theorem 1.1, compared through chart C03 and search excerpts."
+  },
+  {
+   "at": "page:CLASSIFIERS_10_AUTOMORPHIC",
+   "old": " · [Geometric Satake](CLASSIFIERS_06_GEOMETRY.md#lc07).",
+   "new": " · Langlands, *On the Functional Equations Satisfied by Eisenstein Series* (1976), and Mœglin and Waldspurger, *Spectral Decomposition and Eisenstein Series* (1995), for the cuspidal, residual and continuous parts in SC09 · Booker, [A converse theorem without root numbers](https://arxiv.org/abs/1703.01834) (2019), for SC11 · Diamond and Shurman, *A First Course in Modular Forms* (2005), for newforms in SC07 · [Geometric Satake](CLASSIFIERS_06_GEOMETRY.md#lc07).",
+   "kind": "source",
+   "why": "SC09 states the decomposition of L² for general G, and the listed sources cover it only for PSL₂(ℝ). SC07 and SC11 have new general statements.",
+   "witness": "Langlands, Lecture Notes in Mathematics 544, and Mœglin and Waldspurger, Cambridge Tracts in Mathematics 113, prove the decomposition by cuspidal data for connected reductive groups over number fields.",
+   "source": "Titles, series and years confirmed by search."
+  },
+  {
+   "at": "AM10",
+   "old": "on ℙ¹ the stack has dimension two, with zero-dimensional fixed-leg fibers",
+   "new": "on ℙ¹ the stack has dimension two, with zero-dimensional fixed-leg fibers. For GL_n and distinct legs of exact types μᵢ it has dimension Σ(1+⟨2ρ,μᵢ⟩), so 2n for one elementary step up and one down",
+   "kind": "definition",
+   "why": "The cell had a number only for GL₁, although the section treats GL_n.",
+   "witness": "Each leg contributes 1 for its position on the curve and ⟨2ρ,μᵢ⟩ for the Hecke cell. The condition that the terminal bundle is σ*E removes the dimension of Bun, because σ has differential zero and the graph is transversal to the Hecke correspondence. For n = 1 this is 2, the value of the cell. For an elementary step ⟨2ρ,μ⟩ = n−1, and two legs give 2+2(n−1) = 2n, Drinfeld’s dimension.",
+   "source": "Yun, Introduction to Shtukas and their moduli (arXiv 2411.10248). Derivation."
+  },
+  {
+   "at": "AM10",
+   "old": "A single upward step fails the degree test.",
+   "new": "A single upward step fails the degree test. The orders here count the change of degree. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the step E ⊂ E(x) along a line has the type (0,…,0,−1).",
+   "kind": "convention",
+   "why": "AM10 counts the step up as +1 and AM08 gives a sublattice of colength one the type (1,0,…,0). The clause says how the two are related.",
+   "witness": "In AM08 the sublattice zL₀ ⊂ L ⊂ L₀ of colength one has type (1,0) for n = 2. An overlattice of colength one is the opposite step, with type (0,…,0,−1). For n = 1 the two numbers are 1 and −1 for the same bundle 𝒪(x).",
+   "source": "derivation"
+  },
+  {
+   "at": "AM15",
+   "old": "It is allowed locally with this bound even though one uncompensated order cannot occur globally.",
+   "new": "It is allowed locally with this bound even though one uncompensated order cannot occur globally. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the lattice zM has type 1 with respect to M.",
+   "kind": "convention",
+   "why": "The section inverts the arrow of AM10. The clause fixes the sign by the position of a lattice.",
+   "witness": "The image of the Frobenius matrix z is zM ⊂ M with cokernel M/zM of length one, and AM08 gives a sublattice of colength one the type 1.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_18_SHIMURA",
+   "old": "and Scholze, [On torsion in the cohomology of locally symmetric varieties](https://arxiv.org/abs/1306.2070), §III.",
+   "new": "Scholze, [On torsion in the cohomology of locally symmetric varieties](https://arxiv.org/abs/1306.2070), §III, and Scholze and Weinstein, [Moduli of p-divisible groups](https://arxiv.org/abs/1211.6357), §2.4, for inverse limits of adic spaces in AM17.",
+   "kind": "source",
+   "why": "§III of the first paper covers the tower and the period map. The limit in the category of adic spaces, which the sentence on diamonds in AM17 uses, is treated in the second paper.",
+   "witness": "Section 2.4 has the title Inverse limits in the category of adic spaces and says in which sense a tower with an affinoid cover has a perfectoid limit.",
+   "source": "Title of the section confirmed by search excerpts."
+  },
+  {
+   "at": "page:OBJECTS_18_LOCAL",
+   "old": "Rapoport and Zink, *Period Spaces for p-divisible Groups*, chapter 3,",
+   "new": "Rapoport and Zink, *Period Spaces for p-divisible Groups*, Theorem 2.16 for the functor of AM07, chapter 3 for additional structure, chapter 5 for period maps and level coverings and chapter 6 for uniformization,",
+   "kind": "source",
+   "why": "Chapter 3 treats moduli problems with endomorphisms and polarizations. The functor of AM07, the tower and uniformization stand elsewhere in the book.",
+   "witness": "Theorem 2.16 represents the functor of p-divisible groups with a quasi-isogeny to a fixed one by a formal scheme that is locally formally of finite type. The titles of the chapters fit the other three.",
+   "source": "Theorem number and chapter titles confirmed by search excerpts."
+  },
+  {
+   "at": "page:OBJECTS_18_HECKE",
+   "old": "lectures 19–21, and Diamond and Shurman, *A First Course in Modular Forms*, chapter 5.",
+   "new": "lectures 19–21, Mirković and Vilonen, [Geometric Langlands duality and representations of algebraic groups over commutative rings](https://arxiv.org/abs/math/0401222), for geometric Satake in AM08, and Diamond and Shurman, *A First Course in Modular Forms*, chapter 5.",
+   "kind": "source",
+   "why": "The T reading of AM08 uses geometric Satake, and the list did not say which work proves it.",
+   "witness": "The paper proves that equivariant perverse sheaves on the affine Grassmannian with convolution are the representations of the dual group, for coefficients in commutative rings.",
+   "source": "Title and statement confirmed by search excerpts."
+  },
+  {
+   "at": "SC09",
+   "old": "A fixed-vector space need not carry the full right G(𝔸) action.",
+   "new": "A fixed-vector space need not carry the full right G(𝔸) action. The space of double cosets forgets stabilizers, which the stack of [U24](OBJECTS_12_QUOTIENTS.md#u24) keeps.",
+   "kind": "reference",
+   "why": "The section works on the double coset space, and U24 now defines the stack over it.",
+   "witness": "For G = GL₂ at standard finite level and K∞ = ℝ>0·SO(2) the point i of SL₂(ℤ)∖ℍ has a stabilizer of order four. A function on the double coset space does not record it.",
+   "source": "U24."
+  },
+  {
+   "at": "SC10",
+   "old": "Bi-invariant compactly supported functions act on Kₚ-fixed vectors",
+   "new": "Bi-invariant compactly supported functions act on the Kₚ-fixed vectors of a smooth representation of H, class (d) in [W11](OBJECTS_11_DUALITY.md#w11), and of a unitary one, class (c)",
+   "kind": "reference",
+   "why": "The cell did not say in which representations the fixed vectors are taken.",
+   "witness": "Let f be bi-invariant with compact support and v fixed by Kₚ. The integral ∫ f(g)gv dg is a finite sum over cosets gKₚ, in a smooth and in a unitary representation. The result is fixed by Kₚ, because f is left invariant.",
+   "source": "derivation"
+  },
+  {
+   "at": "AM03",
+   "old": "The generic stabilizer has order two.",
+   "new": "The generic stabilizer has order two. Dividing all stabilizers by {±1} gives a stacky curve as in [ST24](OBJECTS_15_ORBIFOLDS.md#st24).",
+   "kind": "reference",
+   "why": "ST24 defines stacky curves with trivial generic stabilizer. The clause says how this stack is related to them.",
+   "witness": "The automorphism −1 commutes with all isomorphisms and with pullback, so rigidification along {±1} exists and the stack is a gerbe over the result. For N = 13 the result has coarse genus zero, two punctures and points of orders 2, 2, 3 and 3 over ℂ. Its Euler characteristic is 2−2−2·(1/2)−2·(2/3) = −7/3, the index 14 times −1/6.",
+   "source": "ST24."
+  },
+  {
+   "at": "AM06",
+   "old": "Representations of G composed with h in X give real Hodge structures, and rational ones when the weight is defined over ℚ.",
+   "new": "Representations of G composed with h in X give real Hodge structures, and rational ones when the weight is defined over ℚ. By the axioms only the types (−1,1), (0,0) and (1,−1) occur on the Lie algebra of G. The period domains of [Z22](OBJECTS_13_PERIODS.md#z22) allow others.",
+   "kind": "reference",
+   "why": "Z22 defines general period domains. The clause names the axiom that separates Shimura data from them.",
+   "witness": "In Z22 the Lie algebra of the group has parts of type (−r,r) for several r. For weight three with Hodge numbers 1,1,1,1 these are r = 1, 2 and 3 in absolute value, so this domain gives no Shimura datum. For Hodge structures of weight one only r = 1 and 0 occur, and the domain is the Siegel space.",
+   "source": "Milne, Introduction to Shimura Varieties, axiom SV1. The three types confirmed by search excerpts of Milne, arXiv 1105.0887."
+  },
+  {
+   "at": "AM07",
+   "old": "Level structures on its Tate module give a tower.",
+   "new": "Level structures on its Tate module give a tower, the local Shimura varieties of [Z23](OBJECTS_13_PERIODS.md#z23) for G = GL_h with the b and μ of X₀.",
+   "kind": "reference",
+   "why": "Z23 defines local Shimura varieties by modifications of bundles. The clause says that the tower is a case of them.",
+   "witness": "Let C be a complete algebraically closed extension of ℚ_p with ring of integers 𝒪. By a theorem of Scholze and Weinstein a p-divisible group over 𝒪 is a free ℤ_p-module T of finite rank with a subspace of T ⊗ C. The subspace describes a modification of the trivial bundle T ⊗ 𝒪 of the curve, and a quasi-isogeny to X₀ over 𝒪/p identifies the modified bundle with E_b. The choice of T in the rational Tate module is a level structure for K = GL_h(ℤ_p).",
+   "source": "Scholze and Weinstein, Berkeley Lectures, section 24.2, Relation to Rapoport–Zink spaces. Title of the section and the statement confirmed by search excerpts."
+  },
+  {
+   "at": "AM08",
+   "old": "Bounds matter",
+   "new": "Bounds matter. The closure of the cell, a Schubert variety as in [Y30](OBJECTS_10_INCIDENCE.md#y30), adds the cells of all dominant λ ≠ μ with the same sum and λ₁+…+λᵢ ≤ μ₁+…+μᵢ for all i",
+   "kind": "definition",
+   "why": "The Sch reading uses Schubert closures, and the cell did not say which cells belong to the closure.",
+   "witness": "For n = 2 and μ = (2,0) the closure consists of all sublattices of L₀ of colength two. Those of type (2,0) form the cell of dimension two, with q²+q points over 𝔽_q, and zL₀ of type (1,1) is one more point. This is a quadric cone with q²+q+1 points and vertex zL₀.",
+   "source": "Y30. Derivation."
+  },
+  {
+   "at": "AM16",
+   "old": "The admissible locus can be empty for incompatible b",
+   "new": "The admissible locus, which [Z23](OBJECTS_13_PERIODS.md#z23) defines for a triple (G,b,μ), can be empty for incompatible b",
+   "kind": "reference",
+   "why": "The cell named the locus without a definition.",
+   "witness": "Z23 calls a point of the flag variety admissible if the modified bundle is trivial. For G = GL₁ the flag variety is a point and the modification changes the degree by a number that μ fixes. So the modified bundle is trivial for one slope of b only.",
+   "source": "Z23."
+  },
+  {
+   "at": "LC05",
+   "old": "Isocrystal classes classify bundle isomorphism classes here.",
+   "new": "Isocrystal classes classify bundle isomorphism classes here. An isocrystal of slope λ gives a bundle of slope −λ, as in [Z19](OBJECTS_13_DESCENT.md#z19).",
+   "kind": "convention",
+   "why": "The Cn cell speaks of slopes of isocrystals and the Check of degrees of bundles. The section did not say that the sign changes.",
+   "witness": "Let D have rank one with Frobenius π^λ on a generator. The degree d part of its graded module consists of the f with π^λφ_q(f) = π^d f. In the grading of the table these are the sections of 𝒪(d−λ), so the bundle of D is 𝒪(−λ).",
+   "source": "Z19. Derivation."
+  },
+  {
+   "at": "LC06",
+   "old": "Bounded positions give finite-dimensional Schubert varieties",
+   "new": "Bounded positions give finite-dimensional Schubert varieties, see [Y30](OBJECTS_10_INCIDENCE.md#y30)",
+   "kind": "reference",
+   "why": "Y30 defines these closures with their dimension and normality.",
+   "witness": "Y30 indexes the closures of the orbits of positive loops by dominant cocharacters μ with dimension ⟨2ρ,μ⟩, the number in the Dimension cell.",
+   "source": "Y30."
+  },
+  {
+   "at": "LC11",
+   "old": "Generic abelian fibers support duality comparisons",
+   "new": "Generic abelian fibers support duality comparisons. The word fibration has the sense (c) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42)",
+   "kind": "reference",
+   "why": "The word has five readings, and SX42 separates them.",
+   "witness": "For n = 2 the fiber over 0 has several irreducible components, one of them the closure of the stable bundles with endomorphism 0. The fiber over a smooth connected spectral curve is irreducible. So the map is no fiber bundle.",
+   "source": "SX42."
+  },
+  {
+   "at": "LC21",
+   "old": "which is glued from the formal spectra Spf R of p-adically complete rings R.",
+   "new": "which is glued from the formal spectra Spf R of p-adically complete rings R as in [Y13](OBJECTS_10_LIMITS.md#y13).",
+   "kind": "reference",
+   "why": "Y13 defines formal schemes in general and names this case.",
+   "witness": "Y13 says that a p-adic formal scheme is locally Spf A with A p-adically complete and separated.",
+   "source": "Y13."
+  },
+  {
+   "at": "LI04",
+   "old": "Use irreducible smooth complex representations, in which every vector has an open stabilizer, and n-dimensional",
+   "new": "Use irreducible smooth complex representations, in which every vector has an open stabilizer, as in (d) of [W11](OBJECTS_11_DUALITY.md#w11), and n-dimensional",
+   "kind": "reference",
+   "why": "W11 names this category with its maps.",
+   "witness": "Class (d) of W11 has the same objects, with linear intertwiners as maps.",
+   "source": "W11."
+  },
+  {
+   "at": "LI10",
+   "old": "Electric–magnetic duality motivates the comparison of categories in the compactified theory.",
+   "new": "Electric–magnetic duality, a duality of theories in the sense (f) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41), motivates the comparison of categories in the compactified theory.",
+   "kind": "reference",
+   "why": "The word has six readings, and SX41 separates them.",
+   "witness": "Reading (f) identifies two descriptions of a physical theory and names this case as a prediction.",
+   "source": "SX41."
+  }
+ ],
+ "new": [
+  {
+   "id": "AM18",
+   "row": "O18-003",
+   "page": "OBJECTS_18_MODULAR",
+   "model": "Modular stacks and curves of every level, with cusps and integral models",
+   "families": [
+    "T27",
+    "T32",
+    "T17"
+   ],
+   "msc": [
+    "14G35",
+    "11G18",
+    "14D23",
+    "11F06"
+   ],
+   "scope": "Modular stacks and curves for all open subgroups of GL₂(ℤ̂), with cusps and models over ℤ",
+   "table": {
+    "Structure": "Let K ⊂ GL₂(ℤ̂) be an open subgroup and N ≥ 1 with K ⊃ K(N), the matrices that are 1 modulo N. An object of the stack 𝒴_K over a ℤ[1/N]-scheme S is an elliptic curve E → S with a section of the étale sheaf of isomorphisms φ: (ℤ/N)² ≅ E[N] modulo φ ~ φ∘k for k ∈ K. The elements of (ℤ/N)² are row vectors, on which K acts from the right",
+    "Symmetry": "Isomorphisms of elliptic curves that carry one section to the other. Over an algebraically closed field the automorphisms of the pair given by E and φ are the u ∈ Aut(E) with φ⁻¹uφ in the image of K modulo N",
+    "Dimension": "Relative dimension one over ℤ[1/N]. The map to the elliptic stack of [MD08](OBJECTS_17_CURVES.md#md08) is finite étale, and its degree is the index of K in GL₂(ℤ̂)",
+    "Classification": "Over ℂ the stack is the disjoint union of the stacks [Γ_c∖ℍ] over the classes c in ℤ̂^×/det K, with Γ_c = SL₂(ℤ) ∩ g_c⁻¹Kg_c for an element g_c of GL₂(ℤ̂) of determinant c. The modular curve Y_K is the coarse space over ℚ. It is a smooth affine curve, and it is geometrically connected if and only if det K = ℤ̂^×",
+    "Realization": "For the group K₁(N) of matrices with lower row (0,1) modulo N the section is the point P = φ(0,1) of exact order N, and Γ_c = Γ₁(N). Here τ ∈ ℍ gives the curve ℂ/(ℤτ+ℤ) with the class of 1/N"
+   },
+   "G": "The level structures on one elliptic curve over S form a finite étale scheme over S, the quotient of Isom((ℤ/N)²,E[N]) by K. A multiple of N gives the same stack over the smaller base.",
+   "T": "H₁ of the universal elliptic curve and its symmetric powers are local systems on 𝒴_K. If −1 ∈ K, the odd powers do not come from Y_K.",
+   "Cn": "Each Γ_c∖ℍ has finite hyperbolic area, π/3 times the index of the image of Γ_c in PSL₂(ℤ).",
+   "Sch": "For K′ ⊂ K the map 𝒴_K′ → 𝒴_K is finite étale. [AM17](OBJECTS_18_SHIMURA.md#am17) takes the limit over the p-power levels.",
+   "extra": "The standard levels, with products over the primes p dividing N:\n\n| Group | Structure on E | Degree over the elliptic stack | All stabilizers trivial |\n|---|---|---|---|\n| Γ(N) | basis of E[N] | order of GL₂(ℤ/N) | N ≥ 3 |\n| Γ₁(N) | point of exact order N | N² ∏(1−p⁻²) | N ≥ 4 |\n| Γ₀(N) | cyclic subgroup of order N | N ∏(1+p⁻¹) | for no N |\n\nIf all stabilizers are trivial, the stack is a scheme and over ℚ equal to Y_K. At N = 3 the group K₁(3) does not contain −1. Still the curve with j = 0 has an automorphism ω of order three that fixes a point of order three, because 1−ω has degree three.\n\nEvery congruence subgroup of SL₂(ℤ), that is every Γ ⊃ Γ(N) for some N, occurs. Take K = Γ·K(N) and c = 1. The group Γ does not determine K. The matrices with lower row (0,1) and those with first column (1,0) modulo N both meet SL₂(ℤ) in Γ₁(N). The first classify embeddings of ℤ/N into E, the second embeddings of μ_N. E ↦ E/(ℤ/N) identifies the two stacks, and this isomorphism does not respect the maps to the j-line. K and the group generated by K and −1 have the same curve. For N ≥ 4 the stack of K₁(N) is this curve, while the stack of {±1}K₁(N) has the stabilizer {±1} at every point. If −1 ∉ K, the components of 𝒴_K over ℂ are stacky curves in the sense of [ST24](OBJECTS_15_ORBIFOLDS.md#st24). If −1 ∈ K, they are gerbes with band {±1} over stacky curves.\n\nEvery compact open subgroup of GL₂(𝔸_f) is conjugate to a subgroup of GL₂(ℤ̂), so it gives no further curves. The other subgroups of finite index in SL₂(ℤ), the noncongruence groups, also give algebraic curves with a finite map to the j-line. Their points are no elliptic curves with torsion structure.\n\n**Cusps.** X_K is the smooth projective curve over ℚ that contains Y_K with finite complement, and the added points are the cusps. Over ℂ its components are the Γ_c∖(ℍ ∪ ℙ¹(ℚ)). The compactified stack over ℤ[1/N] is the normalization in 𝒴_K of the stack of generalized elliptic curves with irreducible geometric fibers. It is proper and smooth over ℤ[1/N]. The geometric fibers of a generalized elliptic curve are elliptic curves or polygons of projective lines, and the smooth locus is a group that acts on the whole curve. For Γ(N) and Γ₁(N) the compactified stack classifies generalized elliptic curves with a level structure in the smooth locus that meets every component of every geometric fiber. For Γ₀(N) this description fails at some cusps if N is divisible by a square.\n\n**Primes dividing N.** Drinfeld structures replace the étale conditions. A point P ∈ E(S) has exact order N if the relative divisor Σ[aP] over 1 ≤ a ≤ N is a subgroup scheme of E. A homomorphism φ: (ℤ/N)² → E(S) is a Drinfeld basis if the divisor Σ[φ(v)] is E[N]. A finite locally free subgroup scheme of rank N is cyclic if fppf locally it is Σ[aP] for a point P. The three stacks over ℤ are regular of dimension two, and finite and flat over the elliptic stack. For other K one takes the normalization of the elliptic stack over ℤ in 𝒴_K. In characteristic p the zero section has exact order p, because the divisor p[0] is the kernel of Frobenius.",
+   "paras": [
+    [
+     "Evidence",
+     "Deligne and Rapoport, *Les schémas de modules de courbes elliptiques* (1973), for the stacks with cusps. Katz and Mazur, *Arithmetic Moduli of Elliptic Curves* (1985), chapter 3 for the Drinfeld structures and Theorem 5.1.1 for flatness and regularity. Conrad, *Arithmetic moduli of generalized elliptic curves* (2007). Česnavičius, [A modular description of 𝒳₀(n)](https://arxiv.org/abs/1511.07475) (2017), for the cusps of Γ₀(N). The components over ℂ follow from strong approximation for SL₂. The stabilizers follow from deg(1−u) = 2−tr(u) ≤ 4 for u ≠ 1 in Aut(E)."
+    ],
+    [
+     "Check",
+     "There are 168 points of order 13 in (ℤ/13)², so the stack of Γ₁(13) has degree 168 over the elliptic stack. Its curve has degree 84 over the j-line, because P and −P give isomorphic pairs. No pair has a nontrivial automorphism, and there are 12 cusps. The genus is 1+84/12−12/2 = 2. The curve of Γ₀(13) has degree 14, two elliptic points of order two, two of order three and two cusps, so its genus is 1+14/12−2/4−2/3−2/2 = 0. The map of degree 6 between the compactified curves is ramified over the four elliptic points only, with contributions 3+3+4+4, and 2 = 6·(−2)+14. A curve of level Γ₁(N) therefore cannot be replaced by one of level Γ₀(N)."
+    ]
+   ],
+   "link": {
+    "to": "AM03",
+    "type": "ET02.bind-parameters",
+    "text": "For K the matrices with lower left entry divisible by N this is over ℚ the stack of cyclic subgroups of AM03.",
+    "reverse": "The same moduli problem for every open K, with cusps and with models over ℤ."
+   },
+   "why": "AM02, AM03 and U06 treat Γ₀(N) over ℚ or ℂ. The manuscript speaks of modular curves and of modular curve stacks with appropriate level structure. No review defined Γ₁(N), other open subgroups, cusps or models at primes dividing N.",
+   "witness": "φ_τ(x,y) = (xτ+y)/N satisfies φ_(γτ)(v) = (cτ+d)⁻¹φ_τ(vγ), with c and d the lower row of γ. So (γτ,h) and (τ,hγ) give the same pair up to K from the left, and the stabilizer of the class of g is SL₂(ℤ) ∩ g⁻¹Kg. Orbits on K∖GL₂(ℤ/N) are the classes of the determinant, because SL₂(ℤ) → SL₂(ℤ/N) is onto. Stabilizers: deg(1−u) is 4, 3, 2 or 1 for u of trace −2, −1, 0 or 1, and for u = −1 the kernel is E[2]. A point of order N ≥ 4 is therefore moved by every u ≠ 1, and at N = 3 the element ω fixes one. The numbers for N = 13 were recomputed from the permutations of S and T on (ℤ/13)². A version that divides 168 by 12 without the identification of P and −P gives the wrong genus 1+168/12−24/2 = 3.",
+   "source": "Deligne and Rapoport, Lecture Notes in Mathematics 349 (1973). Katz and Mazur, Annals of Mathematics Studies 108 (1985), Theorem 5.1.1. Conrad, J. Inst. Math. Jussieu 6 (2007). Česnavičius, Algebra & Number Theory 11 (2017), 2001–2089. Derivation."
+  },
+  {
+   "id": "AM19",
+   "row": "O18-004",
+   "page": "OBJECTS_18_SHIMURA",
+   "model": "Hilbert modular varieties and stacks of a totally real field, with levels, units, cusps and integral models",
+   "families": [
+    "T27",
+    "T17",
+    "T32"
+   ],
+   "msc": [
+    "11F41",
+    "14G35",
+    "14K10",
+    "11R80"
+   ],
+   "scope": "Hilbert modular varieties of any degree with level, totally positive units, cusps and models over ℤ",
+   "table": {
+    "Structure": "F is a totally real field of degree n with integers 𝒪, different 𝔡 and discriminant D. The group GL₂⁺(F) of matrices with totally positive determinant acts on ℍⁿ through the n embeddings of F. Let Γ ⊂ GL₂⁺(F)/F^× be commensurable with the image of SL₂(𝒪). The Hilbert modular variety of Γ is Γ∖ℍⁿ, for n = 2 a Hilbert modular surface",
+    "Symmetry": "The stack of Γ is [Γ∖ℍⁿ]. For a subgroup of SL₂(F) that contains −1 the quotient stack has {±1} in every stabilizer. An element of finite order other than 1 in Γ has exactly one fixed point. For n ≥ 2 the variety is singular exactly at the finitely many images of these points",
+    "Dimension": "Complex dimension n and real dimension 2n. The abelian varieties that it parametrizes have complex dimension n too",
+    "Classification": "For a fractional ideal 𝔠 the stack ℳ_𝔠 classifies abelian schemes A of relative dimension n with a ring homomorphism 𝒪 → End(A) and an 𝒪-linear map ψ from 𝔠 to the symmetric 𝒪-linear homomorphisms A → A^∨. Every totally positive c ∈ 𝔠 gives a polarization ψ(c), and the induced map A ⊗ 𝔠 → A^∨ is an isomorphism",
+    "Realization": "Over ℂ the stack ℳ_𝔠 is [SL(L)∖ℍⁿ], where L = 𝒪 ⊕ (𝔠𝔡)⁻¹ and SL(L) is the group of 𝒪-linear automorphisms of determinant one. The group SL₂(𝒪) of [AM04](OBJECTS_18_SHIMURA.md#am04) belongs to 𝔠 = 𝔡⁻¹"
+   },
+   "G": "A family over S consists of A, the action of 𝒪 and ψ over S. Pullback transports all three.",
+   "T": "H₁(A,ℚ) is a plane over F with an alternating F-bilinear form. Over ℂ the n embeddings split its local system into n parts of rank two.",
+   "Cn": "Functions on Γ∖ℍⁿ carry n commuting hyperbolic Laplacians, one for each factor.",
+   "Sch": "The open variety, its Baily–Borel compactification and a resolution have different cohomology.",
+   "extra": "**Units.** Two groups are in use. The image of GL₂⁺(𝒪) in GL₂⁺(F)/F^× contains the image of SL₂(𝒪) as a normal subgroup, and the quotient is the group of totally positive units modulo squares of units. For n = 2 its order is one if the fundamental unit has norm −1, as for ℚ(√5), and two otherwise, as for ℚ(√3). A totally positive unit ε maps the pair of A and ψ to the pair of A and ε⁻¹ψ. For n ≥ 2 the group GL₂⁺(𝒪) itself has the infinite group 𝒪^× in every stabilizer, so the scalars are divided out first. The Shimura variety of Res_{F/ℚ}GL₂ at level GL₂(𝒪̂) is the disjoint union of the varieties of the groups GL⁺(𝒪 ⊕ 𝔟), with one 𝔟 from every narrow ideal class. The Shimura variety of its subgroup of elements with determinant in 𝔾ₘ has quotients by groups of determinant one as components, and these parametrize the abelian varieties above. Both Shimura varieties have models over ℚ.\n\n**Level.** Where the norm of a nonzero ideal 𝔫 is invertible, Γ₀(𝔫) adds a subgroup scheme that is stable under 𝒪 and étale locally isomorphic to 𝒪/𝔫, Γ₁(𝔫) an 𝒪-linear embedding of 𝒪/𝔫 into A, and Γ(𝔫) an 𝒪-linear isomorphism of L/𝔫L with A[𝔫] that respects the pairings for a chosen root of unity. For 𝔫 = N𝒪 with an integer N ≥ 3 the stack at level Γ(𝔫) is a scheme.\n\n**Integral models.** ℳ_𝔠 is defined over ℤ. It is smooth of relative dimension n over ℤ[1/D]. At a prime dividing D it is flat and a relative complete intersection with normal fibers, and the singular points of the fiber form a closed subset of codimension at least two. It is smooth at the points where Lie A is locally free over 𝒪 ⊗ 𝒪_S.\n\n**Cusps.** The Baily–Borel compactification Γ∖(ℍⁿ ∪ ℙ¹(F)) is a normal projective variety with finitely many cusps. For SL₂(𝒪) they correspond to the ideal classes of F. For n ≥ 2 every cusp is a singular point. For n = 2 Hirzebruch resolves it by a cycle of rational curves, and the images of fixed points by chains of rational curves. The smooth projective surface that results is also called a Hilbert modular surface. For n = 1 the field is ℚ and [AM18](OBJECTS_18_MODULAR.md#am18) applies.",
+   "paras": [
+    [
+     "Evidence",
+     "Deligne and Pappas, *Singularités des espaces de modules de Hilbert, en les caractéristiques divisant le discriminant* (1994), Theorem 2.2 and Corollary 2.3, for ℳ_𝔠 over ℤ. Rapoport, *Compactifications de l’espace de modules de Hilbert–Blumenthal* (1978). Hirzebruch, *Hilbert modular surfaces* (1973), and van der Geer, *Hilbert Modular Surfaces* (1988), for cusps, fixed points and resolutions. Goren, *Lectures on Hilbert Modular Varieties and Modular Forms* (2002). The group SL(L) comes from one computation. Let L = H₁(A,ℤ). An alternating form on L with values in ℤ and E(ax,y) = E(x,ay) for a ∈ 𝒪 is the trace of an 𝒪-bilinear alternating form with values in 𝔡⁻¹. So the symmetric 𝒪-linear homomorphisms A → A^∨ form the module Hom(∧²L,𝔡⁻¹) over 𝒪, and this module is 𝔠 if ∧²L ≅ (𝔠𝔡)⁻¹."
+    ],
+    [
+     "Check",
+     "For F = ℚ(√3) the unit ε = 2+√3 is totally positive, and 2ε = (1+√3)². Since 2 is no square in F, ε is no square. So (τ₁,τ₂) ↦ (ετ₁,ε′τ₂) belongs to the image of GL₂⁺(𝒪) and not to that of SL₂(𝒪). The lattices 𝒪τ+𝒪 and 𝒪ετ+𝒪 are equal, so both points carry the same abelian surface with the same action of 𝒪, and only ψ differs. All units of F have norm 1, and the generator 1/(2√3) of 𝔡⁻¹ has norm −1/12. So no generator is totally positive, and no abelian surface in the family of SL₂(𝒪) has a principal polarization that commutes with 𝒪. For ℚ(√5) the generator (1+√5)/(2√5) of 𝔡⁻¹ is totally positive, and such polarizations exist."
+    ]
+   ],
+   "link": {
+    "to": "AM04",
+    "type": "ET02.bind-parameters",
+    "text": "n = 2 and 𝔠 = 𝔡⁻¹ give over ℂ the quotient by SL₂(𝒪), the standard case of AM04.",
+    "reverse": "The same moduli problem in every degree, with levels, totally positive units, cusps and a model over ℤ."
+   },
+   "why": "AM04 fixes one polarized lattice over ℂ for a real quadratic field. The manuscript names Hilbert modular surfaces and stacks without a level, a base or a choice of group.",
+   "witness": "In ℚ(√3) the products are (1+√3)² = 4+2√3 = 2(2+√3) and N(2√3) = −12. In ℚ(√5) one has (1+√5)/(2√5) = (5+√5)/10, with conjugate (5−√5)/10, both positive. An elliptic element has finite order at every embedding, with rotation angles different from zero in all n coordinates, so it has one fixed point and is no reflection for n ≥ 2. A stabilizer of a cusp contains no elliptic element, because a totally positive unit of finite order is 1, so the link of a cusp is a compact manifold of dimension 2n−1 with infinite fundamental group and no sphere. A check of the count: ζ_F(−1) = 1/30 for ℚ(√5) and two fixed points each of the orders 2, 3 and 5 give the Euler number 1/15+1+4/3+8/5 = 4, an integer. The version with principal polarizations for every F fails for ℚ(√3).",
+   "source": "Deligne and Pappas, Compositio Math. 90 (1994), 59–79. Rapoport, Compositio Math. 36 (1978). Hirzebruch, L’Enseignement Math. 19 (1973). van der Geer (1988). Search excerpts of later papers for the statements at primes dividing D. Derivation."
+  },
+  {
+   "id": "SX50",
+   "row": "X10-021",
+   "page": "SUPPLEMENTAL_10_SPECTRA",
+   "model": "Spectral theorem and the parts of the spectrum of a self-adjoint operator",
+   "families": [
+    "T42",
+    "T38"
+   ],
+   "msc": [
+    "47A10",
+    "47B25",
+    "47B15"
+   ],
+   "scope": "Spectral measure, its three parts, the continuous spectrum and three neighboring notions",
+   "table": {
+    "Structure": "Let A be a self-adjoint operator on a Hilbert space H. There is exactly one projection-valued measure E on the Borel sets of ℝ with A = ∫λ dE(λ). The domain of A consists of the v with ∫λ² dμ_v < ∞, where μ_v(B) = ⟨v,E(B)v⟩. The spectrum σ(A) is the support of E",
+    "Symmetry": "H is the orthogonal sum of closed subspaces H_pp, H_ac and H_sc. A vector v lies in one of them if μ_v is a sum of point masses, is absolutely continuous, or is singular without point masses. Bounded operators that commute with all E(B) preserve the three subspaces",
+    "Dimension": "For separable H the measure class of E and the multiplicity function on ℝ with values 0, 1, 2, … and ∞ determine A up to unitary equivalence",
+    "Classification": "The *continuous spectrum* of A is the spectrum of A on H_c = H_ac ⊕ H_sc. The spectrum of A on H_pp is the closure of the set of eigenvalues. The union of the two is σ(A), and they can overlap",
+    "Realization": "A is unitarily equivalent to multiplication by a real measurable function f on a space L²(M,μ). There E(B) is multiplication by the indicator function of f⁻¹(B)"
+   },
+   "G": "The continuous spectrum of a direct sum of operators is the closure of the union of their continuous spectra.",
+   "T": "Finitely many self-adjoint operators whose spectral projections commute have a joint measure E on ℝⁿ, and the same definitions apply to it.",
+   "Cn": "Projection-valued measures on ℝ are the same as nondegenerate representations of C₀(ℝ), by φ ↦ φ(A) = ∫φ dE. Here φ(A) = 0 holds exactly if φ vanishes on σ(A).",
+   "Sch": "The parts are unstable in families. For every self-adjoint A on a separable H there are self-adjoint Hilbert–Schmidt operators T of arbitrarily small norm such that A+T has an orthonormal basis of eigenvectors. A self-adjoint trace class perturbation leaves A on H_ac unchanged up to unitary equivalence.",
+   "extra": "**Neighboring notions.** Four notions are in use under this name or close to it.\n\n(a) The spectrum of A on H_c, the definition above.\n\n(b) The points of σ(A) that are no eigenvalues. Many textbooks give the name continuous spectrum to this set. For such a λ the operator A−λ is injective, and its range is dense and not closed.\n\n(c) The essential spectrum, the set of all λ such that E(U) has infinite rank for every neighborhood U of λ. It is σ(A) without the isolated eigenvalues of finite multiplicity.\n\n(d) For a unitary representation of a group on H, the orthogonal complement of the closed sum of all irreducible subrepresentations. This is a subspace and no set of numbers. For the group exp(itA) of [SX51](SUPPLEMENTAL_10_SPECTRA.md#sx51) it is H_c. [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) speaks of the continuous part in this sense. For the operator Δ of [SC06](CLASSIFIERS_10_AUTOMORPHIC.md#sc06) the set (a) is the half-line from 1/4 to ∞.\n\nThe sets (a) and (b) are contained in (c). No two of the three agree in general:\n\n| Operator | (a) | (b) | (c) |\n|---|---|---|---|\n| diagonal, with the rational numbers of [0,1] as eigenvalues | empty | the irrational numbers of [0,1] | [0,1] |\n| multiplication by x on L²([0,1],dx), plus the eigenvalue 1/2 on ℂ | [0,1] | [0,1] without 1/2 | [0,1] |\n| 0 on a space of infinite dimension | empty | empty | {0} |",
+   "paras": [
+    [
+     "Evidence",
+     "Theorem. von Neumann, *Allgemeine Eigenwerttheorie Hermitescher Funktionaloperatoren* (1930), for the spectral measure of an unbounded operator. Reed and Simon, *Functional Analysis* (1980), chapters VII and VIII, for the three parts and the definition (a). Kato, *Perturbation Theory for Linear Operators* (1966), chapter X, for the two statements on perturbations."
+    ],
+    [
+     "Loss",
+     "The set σ(A) does not determine the parts. Multiplication by x on L²([0,1],μ) has the spectrum [0,1] if μ is Lebesgue measure, and also if μ is the distribution of a random number whose binary digits are independent and equal to 1 with probability 1/3. The first operator has H = H_ac and the second H = H_sc. The diagonal operator of the table has the same spectrum and H = H_pp."
+    ],
+    [
+     "Check",
+     "Let μ be the Cantor measure on [0,1]. After n steps its mass lies on 2ⁿ intervals of mass 2⁻ⁿ and length 3⁻ⁿ. So no point has positive mass, and the support of μ, the Cantor set, has length lim (2/3)ⁿ = 0. Multiplication by x on L²(μ) therefore has H = H_sc, and its continuous spectrum is the Cantor set. A definition that admits only absolutely continuous measures would give the empty set here. The coefficients cₙ = ∫exp(2πinx)dμ satisfy c₃ₙ = cₙ and c₁ ≈ 0.371, so they do not tend to 0, as the coefficients of every absolutely continuous measure do."
+    ]
+   ],
+   "link": {
+    "to": "SC01",
+    "type": "ET02.bind-parameters",
+    "text": "For the dilation generator D on L²(ℝ₊,dx) one has H = H_ac, and the continuous spectrum is ℝ.",
+    "reverse": "Defines the spectral measure and the continuous spectrum of every self-adjoint operator."
+   },
+   "why": "SC01 and SC06 find the continuous spectrum of two operators. No review defined it for a self-adjoint operator or separated it from the essential spectrum and from the absolutely continuous part.",
+   "witness": "If a bounded T commutes with all E(B), then μ_Tv(B) = ‖T E(B)v‖² ≤ ‖T‖²μ_v(B), so T preserves the three subspaces. The set (a) lies in (c): a space E(U)H_c of finite dimension other than 0 would contain an eigenvector, and H_c has none. The set (b) lies in (c): if E(U) has finite rank, every point of σ(A) in U is an eigenvalue. If the range of A−λ is closed and λ is no eigenvalue, A−λ is bijective and λ is not in σ(A). The three operators of the table separate the sets. For the random number with digit probability 1/3 the frequency of the digit 1 is 1/3 almost surely, while it is 1/2 for Lebesgue almost every number, so the measure is singular. It has no point masses because (2/3)ⁿ tends to 0, and it charges every dyadic interval. For the Cantor measure c₁ is the absolute value of the product of cos(2π/3ᵏ) over k ≥ 1, that is 0.5·0.766·0.973·0.997·… ≈ 0.371.",
+   "source": "von Neumann, Math. Ann. 102 (1930), 49–131. Reed and Simon, Functional Analysis (1980), sections VII.2, VII.3 and VIII.3. Kato, Perturbation Theory for Linear Operators (1966), chapter X. Derivation."
+  },
+  {
+   "id": "SX51",
+   "row": "X10-026",
+   "page": "SUPPLEMENTAL_10_SPECTRA",
+   "model": "Stone’s theorem on one-parameter unitary groups and self-adjoint operators",
+   "families": [
+    "T41",
+    "T38"
+   ],
+   "msc": [
+    "47D03",
+    "47B25",
+    "22D10"
+   ],
+   "scope": "One-parameter unitary groups, their generators with domains, and weaker forms of continuity",
+   "table": {
+    "Structure": "A strongly continuous one-parameter unitary group on a Hilbert space H is a family of unitary operators Uₜ for t ∈ ℝ with U_(s+t) = U_sUₜ such that t ↦ Uₜv is continuous for every v ∈ H",
+    "Symmetry": "Let A and A′ be the generators of two such groups on H and H′. A unitary map W: H → H′ satisfies WUₜ = U′ₜW for all t if and only if WA = A′W, where W maps one domain onto the other",
+    "Dimension": "One real parameter. A strongly continuous unitary representation of ℝⁿ has n generators, and their spectral projections commute",
+    "Classification": "Stone’s theorem. The map that sends A to the group exp(itA) is a bijection from the self-adjoint operators on H to the strongly continuous one-parameter unitary groups on H",
+    "Realization": "The generator of the group is Av = lim (Uₜv−v)/(it) for t → 0. Its domain consists of all v for which this limit exists. Conversely Uₜ = ∫exp(itλ) dE(λ) with the spectral measure E of A in [SX50](SUPPLEMENTAL_10_SPECTRA.md#sx50)"
+   },
+   "G": "If a closed subspace is invariant under all Uₜ, so is its orthogonal complement, and A is the orthogonal sum of the generators on the two.",
+   "T": "The group Uₜ ⊗ U′ₜ on H ⊗ H′ is generated by the closure of A⊗1+1⊗A′ on the algebraic tensor product of the two domains.",
+   "Cn": "These groups are the same as the nondegenerate representations of the group C∗-algebra of ℝ, which the Fourier transform identifies with C₀(ℝ).",
+   "Sch": "For a locally compact abelian group in place of ℝ the strongly continuous unitary representations correspond to projection-valued measures on the dual group.",
+   "extra": "**Continuity.** Weak continuity is enough, because ‖Uₜv−v‖² = 2‖v‖²−2Re⟨v,Uₜv⟩. For separable H it is enough that all functions ⟨v,Uₜw⟩ are measurable. For other H this fails. On ℓ²(ℝ) the operators with Uₜδₓ = δ_(x+t) form a group. Every ⟨v,Uₜw⟩ vanishes for all but countably many t, and ‖Uₜδ₀−δ₀‖² = 2 for t ≠ 0. The map t ↦ Uₜ is continuous in the operator norm if and only if A is bounded.\n\n**Conventions.** In quantum mechanics Uₜ = exp(−itĤ/ℏ) with the Hamiltonian Ĥ, so A = −Ĥ/ℏ. In the theory of semigroups iA is called the generator.\n\n**Domains.** Let 𝒟 be a dense subspace of the domain of A with Uₜ𝒟 ⊂ 𝒟 for all t. Then A is the closure of its restriction to 𝒟, so the values on 𝒟 determine A. A symmetric operator gives a group only after the choice of a self-adjoint extension. It can have none, one or many.\n\n**Several generators.** exp(isA) and exp(itB) commute for all s and t if and only if the spectral projections of A and B commute. It is not enough that A and B preserve a common dense domain, satisfy AB = BA on it and are essentially self-adjoint there. Nelson gave an example in which the groups do not commute.",
+   "paras": [
+    [
+     "Evidence",
+     "Theorem. Stone, *Linear transformations in Hilbert space, III* (1930) and *On one-parameter unitary groups in Hilbert space* (1932), for the bijection. von Neumann, *Über einen Satz von Herrn M. H. Stone* (1932), for measurable groups. Reed and Simon, *Functional Analysis* (1980), sections VIII.4, VIII.5 and VIII.10, for invariant domains, Nelson’s example and tensor products."
+    ],
+    [
+     "Loss",
+     "A formula for A without a domain does not determine the group, see the Check. The spectrum of A does not determine the group up to unitary equivalence, because it forgets the measure class and the multiplicities."
+    ],
+    [
+     "Check",
+     "Take −i d/dx on the smooth functions with compact support. On L²(ℝ) its closure is self-adjoint and (Uₜf)(x) = f(x+t). On L²(0,∞) it has no self-adjoint extension. The equation −iu′ = iu has the square-integrable solution exp(−x), and the solutions of −iu′ = −iu are the multiples of exp(x). On L²(0,1) the self-adjoint extensions are given by f(1) = exp(iθ)f(0) for real θ, with the eigenvalues θ+2πk for integers k. So one formula gives one group on the line, none on the half-line and a circle of groups on the interval."
+    ]
+   ],
+   "link": {
+    "to": "SC01",
+    "type": "ET02.bind-parameters",
+    "text": "The group Uₜf(x) = exp(t/2)f(exp(t)x) on L²(ℝ₊,dx) has the generator D.",
+    "reverse": "The general theorem behind the group and the generator of SC01, with the same sign convention."
+   },
+   "why": "SC01 applies Stone’s theorem to one dilation group and fixes the sign. The theorem itself, the definition of the generator with its domain and the hypotheses on continuity stood in no review.",
+   "witness": "For U on ℓ²(ℝ) the sum ⟨v,Uₜw⟩ has a nonzero term only if t is a difference of two points of the countable supports of w and v. This separates measurable from strongly continuous groups. If A is bounded, the power series gives norm continuity. If A is unbounded, there are λ in σ(A) with t = π/λ arbitrarily small and ‖Uₜ−1‖ = 2. The deficiency spaces of −i d/dx on the half-line have dimensions 1 and 0, so there is no self-adjoint extension, and translation to the right is there an isometry that is not onto. On the interval −iu′ = λu gives u = exp(iλx) and exp(iλ) = exp(iθ). A statement that attaches a group to every symmetric operator fails on the half-line.",
+   "source": "Stone, Proc. Nat. Acad. Sci. USA 16 (1930) and Ann. of Math. 33 (1932), 643–648. von Neumann, Ann. of Math. 33 (1932), 567–573. Reed and Simon, Functional Analysis (1980), chapter VIII. Derivation."
+  },
+  {
+   "id": "SX52",
+   "row": "X10-024",
+   "page": "SUPPLEMENTAL_10_SPECTRA",
+   "model": "The Berry–Keating Hamiltonian xp, its quantization and the mean count of zeros",
+   "families": [
+    "T18",
+    "T38",
+    "T41"
+   ],
+   "msc": [
+    "81Q50",
+    "11M26",
+    "81Q20"
+   ],
+   "scope": "Classical flow of xp, symmetric quantization, phase-space cutoff and mean count of zeros",
+   "table": {
+    "Structure": "The classical Hamiltonian is the function xp on the phase space ℝ² with position x and momentum p. Its flow is x(t) = eᵗx(0), p(t) = e⁻ᵗp(0)",
+    "Symmetry": "The flow commutes with (x,p) ↦ (−x,−p). Time reversal (x,p) ↦ (x,−p) changes the sign of xp, so it is no symmetry of the system",
+    "Dimension": "One degree of freedom. In semiclassical counting one state takes the area 2πℏ of phase space",
+    "Classification": "For E ≠ 0 the hyperbola xp = E consists of two orbits. For E = 0 the orbits are the origin and the four open half-axes. The origin is the only periodic orbit",
+    "Realization": "The symmetric ordering of xp is the operator −iℏ(x d/dx+1/2). On L²(ℝ₊,dx) it is ℏD with the operator D of [SC01](CLASSIFIERS_10_SCALING.md#sc01), so its spectrum is ℝ, absolutely continuous and without eigenvalues. On L²(ℝ) the even and the odd functions give two copies of it"
+   },
+   "G": "The canonical map (x,p) ↦ (ax,p/a) changes the cutoffs ℓₓ and ℓₚ below into aℓₓ and ℓₚ/a. Only the product ℓₓℓₚ enters the count.",
+   "T": "For the zeros of the L-function of a primitive Dirichlet character modulo N the leading terms of the mean count come from ℓₓℓₚ = 2πℏ/N.",
+   "Cn": "The flow does not preserve the region cut out by ℓₓ and ℓₚ. The region defines neither a subspace of L²(ℝ₊) nor an operator on it.",
+   "Sch": "No prime number enters the model. In [SC03](CLASSIFIERS_10_SCALING.md#sc03) the primes enter through the adeles.",
+   "extra": "**The count.** Berry and Keating restrict phase space to x ≥ ℓₓ and p ≥ ℓₚ with ℓₓℓₚ = 2πℏ. The part with xp ≤ E has the area E log(E/2πℏ)−E+2πℏ. With E = ℏT and one state for each area 2πℏ this gives (T/2π)(log(T/2π)−1)+1 states. A Maslov phase adds −1/8, so the constant becomes 7/8. The number N(T) of zeros of ζ with imaginary part between 0 and T satisfies the Riemann–von Mangoldt formula N(T) = (T/2π)(log(T/2π)−1)+7/8+S(T)+O(1/T), where πS(T) is the argument of ζ(1/2+iT). The model has the mean number of zeros below T as its number of states below E = ℏT.\n\n**Primes and orbits.** The Euler product gives formally S(T) = −(1/π)Σₚ Σ_{m≥1} sin(mT log p)/(m p^(m/2)). This has the form of a sum over periodic orbits with the primitive periods log p. The flow of xp has no such orbits. What the analogy lacks is a system with these orbits and a self-adjoint operator that belongs to it.\n\n**Variants.** Sierra and Rodríguez-Laguna take x(p+ℓₚ²/p) on the half-line x ≥ ℓₓ. An orbit that returns to x = ℓₓ with momentum p goes on with ℓₚ²/p. So all orbits are periodic, and the semiclassical spectrum has the same mean count. Connes bounds x and p from above, by abs(x) ≤ Λ and abs(p) ≤ 2πΛ with ℏ = 1. In the quadrant with x ≥ 0 and p ≥ 0 the number of states with xp ≤ E is then (E/2π)·2 log Λ−(E/2π)(log(E/2π)−1). The mean number of zeros appears with a minus sign, as states missing from a continuous spectrum. This leads to the absorption spectrum of [SC03](CLASSIFIERS_10_SCALING.md#sc03).",
+   "paras": [
+    [
+     "Evidence",
+     "Construction. Berry and Keating, *H = xp and the Riemann zeros* and *The Riemann zeros and eigenvalue asymptotics* (both 1999), for the flow, the operator, the cutoff and the count. Connes, [Trace formula in noncommutative geometry and the zeros of the Riemann zeta function](https://arxiv.org/abs/math/9811068) (1999), for the bounds from above. Sierra and Rodríguez-Laguna, [The H = xp model revisited and the Riemann zeros](https://arxiv.org/abs/1102.5356) (2011). Titchmarsh, *The Theory of the Riemann Zeta-Function* (1986), chapter IX, for N(T)."
+    ],
+    [
+     "Loss",
+     "The comparison concerns mean values. The exact position of the zeros lies in S(T), about which the model says nothing, and no state, orbit or operator is attached to a single zero."
+    ],
+    [
+     "Check",
+     "At T = 100 the count with the constant 7/8 is 29.00. ζ has exactly 29 zeros with imaginary part between 0 and 100, the last at 98.83, and the next one is at 101.32. The average of N(T) minus the count over T from 10 to 100 is 0.001 with the constant 7/8 and −0.124 with the constant 1. The cutoff ℓₓℓₚ = ℏ would give 57.5 states below T = 100."
+    ]
+   ],
+   "link": {
+    "to": "SC01",
+    "type": "ET07.choose-model",
+    "text": "Symmetric ordering quantizes xp on the half-line x > 0 as ℏD.",
+    "reverse": "The classical system behind D, with the cutoff and the count that compare it with the zeros of ζ."
+   },
+   "why": "SC01 fixes the operator D with its domain. The classical Hamiltonian, its orbits, the cutoff and the count of zeros, which make up the Berry–Keating model, stood in no review.",
+   "witness": "Hamilton’s equations are dx/dt = x and dp/dt = −p. The area under the cutoff is ∫(E/x−ℓₚ)dx for x from ℓₓ to E/ℓₚ, that is E log(E/ℓₓℓₚ)−E+ℓₓℓₚ. For the bounds from above it is E+E log(XP/E) with X = Λ and P = 2πΛ. For a character modulo N the leading terms of the count of zeros are (T/2π)(log(NT/2π)−1), which is the area for ℓₓℓₚ = 2πℏ/N divided by 2πℏ. The zeros were recomputed from sign changes of Hardy’s function, with N(T) = 1+θ(T)/π+S(T) and θ(T) = (T/2)log(T/2π)−T/2−π/8+O(1/T), so the constant is 1−1/8. A model with cells of area ℏ gives 57.5 instead of 29.",
+   "source": "Berry and Keating, in Supersymmetry and Trace Formulae (1999), and SIAM Review 41 (1999), 236–266. Connes, Selecta Math. 5 (1999). Sierra and Rodríguez-Laguna, Phys. Rev. Lett. 106 (2011). Titchmarsh (1986), chapter IX. Search excerpts and derivation."
+  },
+  {
+   "id": "SC15",
+   "row": "Q10-001",
+   "page": "CLASSIFIERS_10_SCALING",
+   "model": "Hecke characters as automorphic representations of GL₁, their L-functions and explicit formulas",
+   "families": [
+    "T27",
+    "T38",
+    "T23"
+   ],
+   "msc": [
+    "11R42",
+    "11M26",
+    "11R56"
+   ],
+   "scope": "GL₁, Hecke characters of number fields, completed L-functions and the Weil explicit formula",
+   "table": {
+    "Structure": "GL₁ is the group scheme over ℤ with GL₁(R) = R^× for every commutative ring R. For a number field F the group GL₁(𝔸_F) = 𝔸_F^× is the idele group, and C_F = 𝔸_F^×/F^× is the idele class group. The automorphic representations of GL₁ over F in the sense of [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) are the continuous characters χ: C_F → ℂ^×, the Hecke characters",
+    "Symmetry": "χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with abs(ε(χ)) = 1",
+    "Dimension": "C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ)",
+    "Classification": "Every Hecke character is a unitary one times a real power of the norm. Over ℚ the unitary ones are ω‖·‖^(iλ) with ω of finite order. The ω correspond to the primitive Dirichlet characters: the value of ω at the idele with component p at the prime p and 1 elsewhere is the value at p of the Dirichlet character, for p prime to the conductor",
+    "Realization": "Let χ be unitary with conductor 𝔣, and let χ(𝔭) be its value at a uniformizer of a prime 𝔭 that does not divide 𝔣. Then L(s,χ) is the product of (1−χ(𝔭)N𝔭^(−s))⁻¹ over these 𝔭. With the factors at infinity below it gives Λ(s,χ)"
+   },
+   "G": "For a finite extension E of F the composition of χ with the norm C_E → C_F is a Hecke character of E.",
+   "T": "Characters multiply. By class field theory those of finite order correspond to the continuous complex characters of the absolute Galois group of F, as in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) for F = ℚ.",
+   "Cn": "Translation on L²(C_F) is a unitary representation of C_F, the direct integral of all unitary χ.",
+   "Sch": "The adele class space of [MA09](OBJECTS_22_SITES.md#ma09) also contains classes of adeles that are not invertible. No such adele lies in GL₁(𝔸_F).",
+   "extra": "**Factors at infinity.** Put Γ_ℝ(s) = π^(−s/2)Γ(s/2) and Γ_ℂ(s) = 2(2π)^(−s)Γ(s). At a real place v let χ_v(x) = sgn(x)^a abs(x)^(iλ) with a = 0 or 1. The factor is γ_v(s,χ_v) = Γ_ℝ(s+iλ+a). At a complex place let χ_v(z) = (z/abs(z))^k abs(z)^(2iλ) with an integer k. The factor is γ_v(s,χ_v) = Γ_ℂ(s+iλ+abs(k)/2). With the discriminant d of F the completed function is Λ(s,χ) = (abs(d)N𝔣)^(s/2) L(s,χ) ∏γ_v(s,χ_v), the product over all infinite places. It is entire unless χ = ‖·‖^(iλ), and then it has two simple poles, at −iλ and 1−iλ.\n\n**Dirichlet characters.** For F = ℚ and a primitive Dirichlet character χ modulo N > 1 with χ(−1) = (−1)^a the formula below reads Σ_ρ H(ρ) = h(0)log N − Σₚ Σ_{m≥1}(log p)p^(−m/2)[χ(p)ᵐh(m log p)+χ̄(p)ᵐh(−m log p)] + (1/2π)∫H(1/2+it)[g′/g(1/2+it)+g′/g(1/2−it)]dt with g(s) = Γ_ℝ(s+a). The primes dividing N drop out, because χ(p) = 0.\n\n**Other L-functions.** The same contour integral applies to L(s,π) for a unitary cuspidal automorphic representation π of GLₙ. At unramified primes χ(𝔭)ᵐ becomes the sum of the mth powers of the n Satake parameters, and χ⁻¹ becomes the contragredient of π. For n ≥ 2 there are no poles.",
+   "paras": [
+    [
+     "Spectrum",
+     "Distributional. Let h be a smooth function of compact support on ℝ and H(s) = ∫h(u)exp((s−1/2)u)du as in [SC05](CLASSIFIERS_10_SCALING.md#sc05). The sum Σ_ρ H(ρ) over the zeros of Λ(s,χ), counted with multiplicity, is equal to h(0)log(abs(d)N𝔣) − Σ_𝔭 Σ_{m≥1}(log N𝔭)N𝔭^(−m/2)[χ(𝔭)ᵐh(m log N𝔭)+χ(𝔭)^(−m)h(−m log N𝔭)] + Σ_v(1/2π)∫H(1/2+it)[γ_v′/γ_v(1/2+it,χ_v)+γ_v′/γ_v(1/2−it,χ_v⁻¹)]dt. Here 𝔭 runs over the primes that do not divide 𝔣, v over the infinite places and t over ℝ. For χ = ‖·‖^(iλ) add H(−iλ)+H(1−iλ)."
+    ],
+    [
+     "Evidence",
+     "Theorem. Weil, *Sur les « formules explicites » de la théorie des nombres premiers* (1952), for Hecke characters of number fields. Tate, *Fourier analysis in number fields and Hecke’s zeta-functions* (1950, printed in 1967), for the continuation and the functional equation. Iwaniec and Kowalski, *Analytic Number Theory* (2004), Theorem 5.12, for general L-functions."
+    ],
+    [
+     "Loss",
+     "The formula is an identity of distributions in h. It holds wherever the zeros lie and gives no operator that has them as eigenvalues."
+    ],
+    [
+     "Check",
+     "Let χ be the character modulo 5 with χ(2) = i. It is odd, since χ(−1) = χ(2)² = −1. If h vanishes outside the interval (0,log 3), the only prime power that contributes is 2, with the term −i(log 2)2^(−1/2)h(log 2). For the reflected function h(−u) the term is +i(log 2)2^(−1/2)h(log 2). A formula with χ(𝔭)ᵐ in both places would give the same term twice. For the character modulo 4 and h supported in (−log 3,log 3) no prime contributes, because χ(2) = 0, and only h(0)log 4 and the term at infinity remain."
+    ]
+   ],
+   "link": {
+    "to": "SC05",
+    "type": "ET02.bind-parameters",
+    "text": "F = ℚ and the trivial character give the formula of SC05 with its two pole terms.",
+    "reverse": "The formula for every unitary Hecke character of a number field, with conductor and twisted prime terms."
+   },
+   "why": "SC05 states the explicit formula for ζ only. The row names GL₁, L-functions and explicit formulas, and no review defined the group scheme GL₁, its automorphic representations or the formula with a character.",
+   "witness": "Let c > 1. The zeros contribute (1/2πi)∫H(s)Λ′/Λ(s,χ)ds over Re s = c minus the same integral over Re s = 1−c. On the second line Λ′/Λ(s,χ) = −Λ′/Λ(1−s,χ⁻¹), and s ↦ 1−s moves it to Re s = c with χ⁻¹. The logarithm of abs(d)N𝔣 enters twice with weight 1/2 and gives h(0). The Dirichlet series of −L′/L gives h(m log N𝔭) from the first and h(−m log N𝔭) from the second part. For the character modulo 5 and a Gaussian h with center 0.7 and width 0.35 both sides are −0.3166−0.1594i, with the zeros up to height 17. If χ and its conjugate are exchanged, the right side is −0.3166+0.1594i. If log 5 is left out, the equality fails by h(0)log 5.",
+   "source": "Weil, Comm. Sém. Math. Univ. Lund (1952), 252–265. Tate, in Cassels and Fröhlich, Algebraic Number Theory (1967). Iwaniec and Kowalski, Analytic Number Theory (2004), Theorem 5.12. Search excerpts, derivation and numerical comparison."
+  }
+ ],
+ "newPages": {
+  "SUPPLEMENTAL_10_SPECTRA": {
+   "title": "X10 · Spectra, unitary groups and the xp model",
+   "intro": "Hilbert spaces are complex, and inner products are linear in the second variable. An operator has a dense domain. Two operators are equal if they have the same domain and the same values. An operator is self-adjoint if it equals its adjoint, domain included."
+  }
+ },
+ "points": {
+  "P001": {
+   "state": "settled",
+   "how": "SC15 states the explicit formula for every unitary Hecke character and writes out the case of a primitive Dirichlet character with conductor and twisted prime terms."
+  },
+  "P045": {
+   "state": "settled",
+   "how": "The Range line of SC13 defines tame parabolic Higgs bundles on a curve with marked points, names the wild case with its irregular parts and Stokes data, and gives the dimension on ℙ¹."
+  },
+  "P046": {
+   "state": "settled",
+   "how": "AM18 defines the stack and the curve of Γ₁(N) over ℤ[1/N] and over ℤ."
+  },
+  "P047": {
+   "state": "settled",
+   "how": "The Range line of AM05 names Sp₂g(ℤ)∖ℌ_g as the coarse space of 𝒜_g over ℂ."
+  },
+  "P086": {
+   "state": "settled",
+   "how": "The Range line of LI10 defines the compactification of a field theory on a closed manifold, for theories as functors and for theories given by fields."
+  },
+  "P089": {
+   "state": "open",
+   "how": "Search excerpts of the abstract confirm the absorption spectrum on the critical line, the resonances and the reduction of RH to the trace formula. Theorem 1 of section III and the harmonic measure were not seen in the paper."
+  },
+  "P090": {
+   "state": "settled",
+   "how": "The source list of the automorphic page now names Langlands and Mœglin and Waldspurger for the decomposition in SC09."
+  },
+  "P091": {
+   "state": "open",
+   "how": "The setting of arXiv 2510.06991, PSL₂(ℂ) in genus zero with any number of punctures, is confirmed by search excerpts. The wording of its Theorem 1 and the equation numbers of both papers were not seen."
+  },
+  "P126": {
+   "state": "settled",
+   "how": "The references of the Shimura page now cite section 2.4 of Scholze and Weinstein for the limit in AM17."
+  },
+  "P127": {
+   "state": "settled",
+   "how": "The references of the local page now give Theorem 2.16 for the functor of AM07 and chapters 3, 5 and 6 for the other statements."
+  },
+  "P128": {
+   "state": "settled",
+   "how": "The references of the Hecke page now cite Mirković and Vilonen for geometric Satake in AM08."
+  }
+ },
+ "questions": {
+  "hilbert-modular": {
+   "state": "answered",
+   "how": "AM19 defines the surface for SL₂(𝒪) and for the larger group with totally positive determinants, and says when they agree and which one carries a universal abelian surface. The words of the manuscript fit both."
+  },
+  "nc-threefolds": {
+   "state": "needed",
+   "how": "FL08 defines the uses of the word. None of the names of these pages depends on the choice."
+  },
+  "hecke-sign": {
+   "state": "needed",
+   "how": "AM10 and AM15 now say how their orders translate into the type of AM08. MA06, MA13, CL15 and CL20 stand on other pages and still need one clause each."
+  },
+  "src-spectral": {
+   "state": "needed",
+   "how": "The abstracts agree with SC03 to SC05 and SC12 to SC14. The theorem and equation numbers can only be compared with the papers."
+  },
+  "src-langlands": {
+   "state": "needed",
+   "how": "The Range lines of LI03 and LI06 to LI09 rest on excerpts and derivations. The numbers of the theorems can only be compared with the papers."
+  }
+ },
+ "implications": [
+  {
+   "review": "AM01",
+   "if": "Γ is torsion-free",
+   "then": "Γ acts freely on G/K",
+   "on": "discrete subgroups Γ of a Lie group G and compact subgroups K with G/K connected",
+   "converse": "fails",
+   "witness": "A stabilizer Γ ∩ gKg⁻¹ is discrete and compact, so it is a finite group and trivial if Γ has no torsion. The group {±1} acts freely on S² = O(3)/O(2) and has torsion. For maximal compact K the converse holds, because every finite subgroup has a fixed point."
+  },
+  {
+   "review": "AM18",
+   "if": "all stabilizers of 𝒴_K are trivial",
+   "then": "−1 is not in K",
+   "on": "open subgroups K of GL₂(ℤ̂)",
+   "converse": "fails",
+   "witness": "If −1 ∈ K, inversion is an automorphism of every pair. The group K₁(3) does not contain −1, and at j = 0 the automorphism ω of order three fixes a point in the kernel of 1−ω, which has order 3."
+  },
+  {
+   "review": "AM19",
+   "if": "some unit of 𝒪 has norm −1",
+   "then": "SL₂(𝒪) and GL₂⁺(𝒪) have the same image in GL₂⁺(F)/F^×",
+   "on": "real quadratic fields F with integers 𝒪",
+   "converse": "holds",
+   "witness": "The quotient of the images is the group of totally positive units modulo squares. For a fundamental unit η of norm −1 the totally positive units are the powers of η². If all units have norm 1, take η > 0. Then η is totally positive and no square of a unit, as 2+√3 in ℚ(√3)."
+  },
+  {
+   "review": "AM18",
+   "if": "det K = ℤ̂^×",
+   "then": "Y_K is geometrically connected",
+   "on": "open subgroups K of GL₂(ℤ̂)",
+   "converse": "holds",
+   "witness": "The components of 𝒴_K over ℂ correspond to the classes in ℤ̂^×/det K. For K₁(N) the determinants fill ℤ̂^×. For K(N) there are φ(N) components, one for each primitive Nth root of unity."
+  },
+  {
+   "review": "SX50",
+   "if": "λ is in the continuous spectrum of A",
+   "then": "λ is in the essential spectrum of A",
+   "on": "self-adjoint operators A and real numbers λ",
+   "converse": "fails",
+   "witness": "A nonzero space E(U)H_c of finite dimension would contain an eigenvector, so E(U) has infinite rank for every neighborhood U of λ. The operator 0 on ℓ² has essential spectrum {0} and H_c = 0."
+  },
+  {
+   "review": "SX51",
+   "if": "A is bounded",
+   "then": "t ↦ exp(itA) is continuous in the operator norm",
+   "on": "self-adjoint operators A",
+   "converse": "holds",
+   "witness": "For bounded A the exponential series converges in norm. For unbounded A there are λ ∈ σ(A) of arbitrarily large absolute value, and for t = π/λ the norm of exp(itA)−1 is 2 while t tends to 0."
+  },
+  {
+   "review": "SX51",
+   "if": "exp(itA) is defined by Stone’s theorem",
+   "then": "A is closed and symmetric",
+   "on": "densely defined operators A on a Hilbert space",
+   "converse": "fails",
+   "witness": "Self-adjoint operators are closed and symmetric. The closure of −i d/dx on smooth functions with compact support in (0,∞) is closed and symmetric. Its deficiency indices are 1 and 0, so it has no self-adjoint extension and generates no unitary group."
+  },
+  {
+   "review": "SC15",
+   "if": "χ is not of the form ‖·‖^(iλ)",
+   "then": "Λ(s,χ) is entire",
+   "on": "unitary Hecke characters χ of a number field F",
+   "converse": "holds",
+   "witness": "In Tate’s integral the poles carry the integral of χ over the compact group of idele classes of norm one, which vanishes if χ is nontrivial there. For χ = ‖·‖^(iλ) the function is the completed ζ_F at s+iλ, with poles at −iλ and 1−iλ."
+  },
+  {
+   "review": "SC07",
+   "if": "the Hecke polynomials of f and g agree at almost all primes",
+   "then": "f = g",
+   "on": "newforms f and g of weights at least 1, any levels and characters",
+   "converse": "holds",
+   "witness": "This is strong multiplicity one: the aₚ at almost all p determine a newform with its level. For eigenforms that are not new it fails. If f has level N, then f(z) and f(z)−cf(2z) with c ≠ 0 have the same eigenvalues of Tₚ for all p not dividing 2N."
+  },
+  {
+   "review": "LI03",
+   "if": "all γᵢ are equal",
+   "then": "the excursion operator of I, f and (γᵢ) is the scalar f(1,…,1)",
+   "on": "finite sets I, functions f on Ĝ^I invariant under the diagonal on both sides, and tuples (γᵢ) in Γ",
+   "converse": "fails",
+   "witness": "Its eigenvalue is f(σ(γ),…,σ(γ)) = f(1,…,1) by invariance, and the diagonal of Γ^I acts trivially on classes that come from the diagonal by creation. For constant f the operator is this scalar for all tuples."
+  }
+ ],
+ "tests": [
+  {
+   "review": "AM18",
+   "title": "The curves of Γ₁(13) and Γ₀(13) have genus 2 and 0",
+   "code": "from fractions import Fraction as F\nfrom math import gcd\nN = 13\ndef curve(units):                      # units u with (x,y) ~ u(x,y)\n    cls = lambda p: min(tuple(u*c % N for c in p) for u in units)\n    X = {cls((x, y)) for x in range(N) for y in range(N) if gcd(gcd(x, y), N) == 1}\n    S = lambda p: cls((p[1], -p[0]))\n    T = lambda p: cls((p[0], p[0]+p[1]))\n    e2, e3 = sum(S(p) == p for p in X), sum(S(T(p)) == p for p in X)\n    seen, cusps = set(), 0\n    for p in X:\n        cusps += p not in seen\n        while p not in seen:\n            seen.add(p); p = T(p)\n    return len(X), e2, e3, cusps, 1+F(len(X), 12)-F(e2, 4)-F(e3, 3)-F(cusps, 2)\nassert curve([1, N-1]) == (84, 0, 0, 12, 2)               # points up to sign\nassert curve(range(1, N)) == (14, 2, 2, 2, 0)             # cyclic subgroups\nassert curve([1])[0] == 168 and curve([1])[4] == 3 != 2   # P and -P not identified"
+  },
+  {
+   "review": "AM19",
+   "title": "Totally positive units modulo squares, principal polarizations and the Euler number for ℚ(√5)",
+   "code": "from fractions import Fraction as F\nfrom math import isqrt\ndef unit(D):                            # smallest unit (t+u√D)/2 > 1 and its norm\n    u = 1\n    while True:\n        for s in (-1, 1):\n            t = isqrt(max(D*u*u+4*s, 0))\n            if t > 0 and t*t == D*u*u+4*s: return t, u, s\n        u += 1\nindex = lambda D: 1 if unit(D)[2] == -1 else 2      # GL2+(O) modulo SL2(O) and scalars\nassert index(5) == 1 and index(12) == 2\n# the generator 1/√D of the inverse different has negative norm: a totally positive one needs a unit of norm -1\nprincipal = lambda D: unit(D)[2] == -1\nassert principal(5) and not principal(12)           # wrong: principal polarizations for every F\nsigma = lambda n: sum(d for d in range(1, n+1) if n % d == 0)\nzeta = lambda D: F(1, 60)*sum(sigma((D-b*b)//4) for b in range(-D, D+1) if b*b < D and (b-D) % 2 == 0)\nassert zeta(5) == F(1, 30) and zeta(12) == F(1, 6)\ne = 2*zeta(5) + 2*F(1, 2) + 2*F(2, 3)\nassert e + 2*F(4, 5) == 4 and e.denominator != 1    # wrong: no fixed points of order 5"
+  },
+  {
+   "review": "SC15",
+   "title": "The explicit formula for the character of order four modulo 5",
+   "code": "from cmath import exp, log, pi\nchi = [0, 1, 1j, -1j, -1]                                    # modulo 5, chi(2) = i, odd\ndef hurwitz(s, a, N=40):                                     # Euler-Maclaurin\n    x = N+a\n    return (sum((n+a)**-s for n in range(N)) + x**(1-s)/(s-1) + x**-s/2\n            + s*x**(-s-1)/12 - s*(s+1)*(s+2)*x**(-s-3)/720)\nzeros = [-16.99590394, -14.11546427, -11.28289644, -9.44293113, -4.13290371,\n         6.1835782, 8.45722917, 12.67494642, 14.82502557]\nassert max(abs(sum(chi[a]*hurwitz(.5+1j*t, a/5) for a in range(1, 5))) for t in zeros) < 1e-6\ndef psi(z):                                                  # digamma function\n    r = 0\n    while z.real < 10: r -= 1/z; z += 1\n    return r+log(z)-1/(2*z)-1/(12*z*z)+1/(120*z**4)\nh = lambda u: exp(-(u-.7)**2/(2*.35**2)).real                # Gaussian, center 0.7, width 0.35\nH = lambda t: .35*(2*pi)**.5*exp(.7j*t-(.35*t)**2/2)         # H(1/2+it)\ndef primes(c):                                               # sum over prime powers n = p^m\n    pairs = [(p**m, p) for p in (2, 3, 7, 11, 13, 17, 19, 23, 29) for m in range(1, 6)]\n    return sum(log(p)*n**-.5*(c[n % 5]*h(log(n).real)+c[n % 5].conjugate()*h(-log(n).real)) for n, p in pairs)\ng = lambda t: (psi(.75+.5j*t)+psi(.75-.5j*t))/2-log(pi)\nright = h(0)*log(5)+sum(H(k/50)*g(k/50) for k in range(-1000, 1001))/100/pi\ngap = lambda value: abs(sum(map(H, zeros))-value)\nassert gap(right-primes(chi)) < 1e-5\nassert gap(right-primes([complex(c).conjugate() for c in chi])) > .3        # wrong: character inverted\nassert gap(right-h(0)*log(5)-primes(chi)) > .2                              # wrong: conductor left out"
+  },
+  {
+   "review": "SX52",
+   "title": "The constant 7/8 in the mean count of the zeros of ζ below height 100",
+   "code": "from cmath import exp, log, pi\ndef zeta(s, N=60):                                      # Euler-Maclaurin\n    return (sum(n**-s for n in range(1, N)) + N**(1-s)/(s-1) + N**-s/2\n            + s*N**(-s-1)/12 - s*(s+1)*(s+2)*N**(-s-3)/720)\ntheta = lambda t: t/2*log(t/(2*pi)).real - t/2 - pi/8 + 1/(48*t)\nhardy = lambda t: (exp(1j*theta(t))*zeta(.5+1j*t)).real\ngrid = [10+k/20 for k in range(1801)]                   # no zero lies below 10\nval = [hardy(t) for t in grid]\nzeros = [t for t, a, b in zip(grid, val, val[1:]) if a*b < 0]\nassert len(zeros) == 29\ndef states(T, constant, cell=2*pi):                     # area of xp <= T over the cutoff, divided by 2 pi\n    return T/(2*pi)*(log(T/cell).real-1)+constant\nmean = lambda c: sum(sum(z < T for z in zeros)-states(T, c) for T in grid)/len(grid)\nassert abs(mean(7/8)) < .01\nassert abs(mean(1)) > .1                                # wrong: the bare area without the phase\nassert abs(states(100, 7/8)-29) < .01\nassert states(100, 1/(2*pi), 1) > 57                    # wrong: cutoff with product hbar"
+  },
+  {
+   "review": "LI07",
+   "title": "The kernel for four marked points gives commuting operators",
+   "code": "from fractions import Fraction as F\nimport random\nrandom.seed(5)\ndef f(t, x, y, z, s=1): return (x*y+y*z+z*x-t)**2 + s*4*x*y*z*(1+t-x-y-z)\ndef quad(t, x, y, s):                             # coefficients of f in its last variable\n    a, b, c = (f(t, x, y, F(k), s) for k in range(3))\n    return a, b-a-(c-2*b+a)/2, (c-2*b+a)/2\ndef invariants(p, q):                             # I and J of the quartic p*q\n    e, d, c, b, a = [sum(p[i]*q[k-i] for i in range(3) if 0 <= k-i < 3) for k in range(5)]\n    b, c, d = b/4, c/6, d/4\n    return a*e-4*b*d+3*c*c, a*c*e+2*b*c*d-c**3-a*d*d-b*b*e\ndef same(t, x, u, y, z, s):                       # the kernels of H_x H_u and H_u H_x\n    return invariants(quad(t, x, y, s), quad(t, u, z, s)) == invariants(quad(t, u, y, s), quad(t, x, z, s))\nright = wrong = 0\nfor _ in range(100):\n    t, x, u, y, z = (F(random.randint(-9, 9), random.randint(1, 7)) for _ in range(5))\n    a, b, c = z-t, x*y+t-z*(x+y), x*y*(z-1)       # z(s-x)(s-y)-(ts-xy)(s-1) as polynomial in s\n    assert b*b-4*a*c == f(t, x, y, z)\n    c0, c1, c2 = quad(t, x, y, 1)\n    assert c1*c1-4*c0*c2 == 16*x*(x-1)*(x-t)*y*(y-1)*(y-t)\n    right += same(t, x, u, y, z, 1)\n    wrong += same(t, x, u, y, z, -1)              # the sign of the cubic term exchanged\nassert right == 100 and wrong < 20"
+  }
+ ],
+ "notes": [
+  {
+   "refs": [
+    "LI02",
+    "SC07",
+    "SC11",
+    "SX13"
+   ],
+   "text": "LI02 is unchanged. What the names of its row need stands in SC07 for newforms and Hecke polynomials and in SC11 and SX13 for the converse theorems. If LI02 is revised, it can link to them."
+  },
+  {
+   "refs": [
+    "MA06",
+    "MA13",
+    "CL15",
+    "CL20",
+    "AM08",
+    "AM10",
+    "AM15"
+   ],
+   "text": "AM10 and AM15 have one clause that translates their orders into the type of AM08. MA06 and CL15 count the change of degree as AM10 does, and MA13 and CL20 invert the arrow as AM15 does. The same clause fits there."
+  },
+  {
+   "refs": [
+    "MD09",
+    "CL10",
+    "AM05"
+   ],
+   "text": "MD09 and CL10 can link to the Range line of AM05, which defines the coarse variety Sp₂g(ℤ)∖ℌ_g and the varieties with level."
+  },
+  {
+   "refs": [
+    "U06",
+    "MD08",
+    "AM18",
+    "ST24"
+   ],
+   "text": "U06 and MD08 can link to AM18 for the levels Γ₁(N) and Γ(N), the cusps and the models over ℤ. For levels that contain −1 the stack of AM18 is a gerbe with band ±1 over a stacky curve in the sense of ST24."
+  },
+  {
+   "refs": [
+    "FL06",
+    "AM19"
+   ],
+   "text": "FL06 names Hilbert modular surfaces on the floor of dimension four and can link to AM19."
+  },
+  {
+   "refs": [
+    "MD06",
+    "MD14",
+    "SC13"
+   ],
+   "text": "The Range line of SC13 defines parabolic Higgs bundles for curves with marked points. If a section on them is added next to MD06 or MD14, the line in SC13 can become a link."
+  },
+  {
+   "refs": [
+    "LI10",
+    "PH18",
+    "SX10"
+   ],
+   "text": "The Range line of LI10 defines the compactification of a field theory. PH18 uses it for seven internal dimensions, and SX10 defines the other meaning of the word, for topological spaces. Both can link to LI10."
+  },
+  {
+   "refs": [
+    "SX50",
+    "SX51",
+    "SX52"
+   ],
+   "text": "The page SUPPLEMENTAL_10_SPECTRA is new and needs an entry wherever pages are listed."
+  },
+  {
+   "refs": [
+    "T23",
+    "T27",
+    "AM18",
+    "AM19",
+    "SC15"
+   ],
+   "text": "The model sentences of T23 and T27 are narrower than the sections that link them. AM18, AM19 and SC15 use T27 for stacks and curves over ℤ and for number fields."
+  },
+  {
+   "refs": [
+    "LC09",
+    "LI06",
+    "LI08",
+    "LI09",
+    "SC03",
+    "SC13"
+   ],
+   "text": "The host arxiv.org was not reachable. New statements on these pages were compared with search excerpts and derived where possible. The characterization of the functor in LI06 and the treatment of rational parameters in LI09 should be compared with the papers once."
+  }
+ ]
+}

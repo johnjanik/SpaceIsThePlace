@@ -785,7 +785,7 @@ def queue(FS, byk, rows):
     mark = '\n\n## 11. After an answer'
     assert t.count(mark) == 1
     t = t.replace(mark, ('\n' + '\n'.join(moved) if moved else '') + mark)
-    asks = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS and x['queue'] == 'src-names']
+    asks = [x for x in packet9b.open_lines(FS) if x['queue'] == 'src-names']
     if asks:  # one line for all printed texts that a person should open
         mark = '\n\n## 10. Settled since a packet asked'
         assert t.count(mark) == 1

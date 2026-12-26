@@ -335,7 +335,7 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             C + f'r-09b-{f}.md',
             f'# R09b · Changes · {name}\n\n[Packet](r-09b.md) · [Ledger](r-09b-ledger.md) · [Coverage matrix](../../COVERAGE_MATRIX.md)\n\nEach entry gives the earlier words, the reason and a check, then the words that now stand in the review. {how}\n\n{body}\n',
         )
-    ask = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS]
+    ask = open_lines(FS)
     out += ['', '## Open questions for a person', ''] + (
         [f"- {' · '.join(link(r) for r in x['refs'])}: {pack(x['text'])} → [{x['queue']}](../REVIEW_QUEUE.md#{x['queue']})" for x in ask]
         or ['None.']
@@ -343,6 +343,21 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
     out.append(delta(G, before, byk, len(FS) - len(late), late))
     put(C + 'r-09b.md', '\n'.join(out).rstrip() + '\n')
     others(G, read, wait, n_after, len(new), len(edits), len(compared))
+
+
+def open_lines(FS):
+    """The questions for a person in asks.json, after what the consistency readers changed in the older ones."""
+    lines = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS]
+    for b, F in FS.items():
+        for o in F.get('oldAsks', []):
+            hit = [x for x in lines if x['text'].startswith(o['text'])]
+            if len(hit) != 1:
+                raise SystemExit(f'{b}: oldAsks "{o["text"][:80]}" is the beginning of {len(hit)} lines')
+            if o.get('new'):
+                hit[0]['text'] = o['new']
+            else:
+                lines.remove(hit[0])
+    return lines
 
 
 def beside_section(late, byk, cell, pack):

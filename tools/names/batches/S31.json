@@ -1,0 +1,197 @@
+{
+ "batch": "S31",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "Hₓ of [C10](chart-10.md) is Q_y of [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12) at y = x.",
+   "new": "Hₓ of [C10](chart-10.md) corresponds to Q_y of [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12) at y = x. The parameters sᵣ at the marked points are 0 in C10 and nonzero in SC12.",
+   "kind": "convention",
+   "with": [
+    "C10",
+    "LI07",
+    "SC12",
+    "SC13"
+   ],
+   "why": "The cell calls the two operators equal, although they belong to different parameters sᵣ at the marked points. LI07 says that one corresponds to the other, and the introduction above SC12 warns against putting the zero case in the place of the nonzero one.",
+   "witness": "SC13 has the double-pole coefficient −jᵣ(jᵣ+1) = 1/4 + sᵣ² for jᵣ = −1/2 + i sᵣ. With f = P^(−1/2)y and P = x(x−1)(x−t) the Lamé equation of C10 becomes y″+Ty = 0 with the coefficient 1/4 at 0, 1 and t, so sᵣ = 0 there. For sᵣ = 1 the coefficient is 5/4, as in the Check of SC13. The two operators therefore act on half-densities with different data at the marked points.",
+   "source": "derivation, and the introduction of the page of SC12"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "whose joint eigenvalues for four marked points are the numbers Λₙ of [C10](chart-10.md)",
+   "new": "whose joint eigenvalues for four marked points with sᵣ = 0 are affine functions of the numbers Λₙ of [C10](chart-10.md)",
+   "kind": "false",
+   "with": [
+    "C10",
+    "SC13",
+    "LI07"
+   ],
+   "why": "The Hamiltonians Hᵣ of SC13 are the simple-pole coefficients of T, and for the operators L−Λₙ of C10 these are three affine functions of Λₙ that for general t all differ from Λₙ. SC13 also takes nonzero sᵣ, and C10 is the case of zero.",
+   "witness": "Put P = x(x−1)(x−t) and f = P^(−1/2)y in (L−Λ)f = 0 for the operator L of LI07. Then y″+Ty = 0 with T = ¼(1/x²+1/(x−1)²+1/(x−t)²)+H₀/x+H₁/(x−1)+H_t/(x−t), where H₀ = ((1+t)/2−Λ)/t, H₁ = (t/2−Λ)/(1−t) and H_t = (1/2−Λ)/(t(t−1)). The three add up to 0, and H₁+tH_t = −1/2. So one independent Hamiltonian remains, as the Check of SC13 says for n = 4. For t = 3 and Λ = 2 they are 0, 1/4 and −1/4. The test checks the formulas.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "the Lamé operator",
+   "new": "the name Lamé operator for the operator L of [LI07](../../CLASSIFIERS_07_GEOMETRIC.md#li07)",
+   "kind": "reference",
+   "with": [
+    "C10",
+    "LI07"
+   ],
+   "why": "The list says that no review has this operator. The Range line of LI07 now defines it, and only the name is missing there.",
+   "witness": "LI07 has L = ∂_y y(y−1)(y−t)∂_y + y, and the numbers μ for which the oper L−μ has real monodromy index the joint eigenspaces of the operators Hₓ. C10 says this of the Lamé operators L−Λₙ. For K = f_t^(−1/2) with the discriminant f_t of LI07 the operator L gives the same function in x, in y and in z, which was checked with exact arithmetic. So L of LI07 commutes with the Hₓ of C10.",
+   "source": "Etingof, Frenkel and Kazhdan, Analytic Langlands correspondence for PGL₂ on ℙ¹ with parabolic structures over local fields (2022), as cited in LI07 and C10, and derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "the quantum Drinfeld–Sokolov reduction · the Whittaker category, also used in [LI08](../../CLASSIFIERS_07_DUALITIES.md#li08)",
+   "new": "the quantum Drinfeld–Sokolov reduction",
+   "kind": "reference",
+   "with": [
+    "C11",
+    "LI08"
+   ],
+   "why": "The list says that no review defines the Whittaker category. The Range line of LI08 now defines the spherical twisted Whittaker category, the only one that C11 uses.",
+   "witness": "LI08 takes the κ-twisted D-modules on the affine Grassmannian that are equivariant for N((z)) against the character ψ, which adds the residues of the simple root coordinates. The table of C11 has the “Spherical twisted Whittaker category on Gr_G” for a nondegenerate Whittaker character, which is the same category. The W-algebra and the reduction are in no review and stay in the list.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "boundary condition and compactification of a four-dimensional theory",
+   "new": "boundary condition of a four-dimensional theory",
+   "kind": "reference",
+   "with": [
+    "C12",
+    "LI10"
+   ],
+   "why": "The list says that no review defines the compactification of a four-dimensional theory. The Range line of LI10 now defines it for every dimension.",
+   "witness": "LI10 sets Z_Y(M) = Z(M × Y) for a theory Z in dimension d+k and a closed manifold Y of dimension k, and describes the effective theory at low energy for a theory given by fields. Its table has d = 2, k = 2 and Y = C, which is the case of C12. No review says what a boundary condition of a field theory is, so this name stays in the list.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "c in [LI09](../../CLASSIFIERS_07_DUALITIES.md#li09) and [C11](chart-11.md), irrational there",
+   "new": "c in [LI09](../../CLASSIFIERS_07_DUALITIES.md#li09) and [C11](chart-11.md), irrational in C11 and in the table of LI09",
+   "kind": "hypothesis",
+   "with": [
+    "C11",
+    "LI09"
+   ],
+   "why": "The cell says that c is irrational in LI09. The Range line of LI09 now treats every nondegenerate form, also with rational c.",
+   "witness": "LI09 writes κ = c·b for a nondegenerate form κ on the Cartan algebra and says that for rational c the categories may need a modification. Its last sentence is “The table keeps simply laced G with r = 1 and irrational c”. The scope of C11 takes an irrational shifted twist.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "Spec ℤ as a curve over 𝔽₁ with a self-product",
+   "new": "Spec ℤ as a curve over 𝔽₁ with a self-product, for which [DG17](../../OBJECTS_14_ABSOLUTE.md#dg17) says what is asked and that no framework with all of it is known",
+   "kind": "reference",
+   "with": [
+    "C13",
+    "DG17"
+   ],
+   "why": "The list says only that no review defines the name. DG17 now says which properties such a base has to have and what the known frameworks give, and a reader of the list needs this pointer.",
+   "witness": "DG17 asks for a base 𝔽₁ below ℤ over which Spec ℤ behaves like a smooth proper curve, with a surface as self-product and an inequality like the one of Castelnuovo and Severi. It finds dimension one for the self-product in each framework of DG19 and in Borger’s reading with Spec ℤ over Spec 𝔽₁, and it says that no framework with all the properties is known. So the name keeps its place in the list.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "PH32",
+   "old": "The inverse reverses the charge rotation.",
+   "new": "The inverse reverses the charge rotation. The line lattice is the group of the charges (e,m) of all line operators. It is a maximal group of pairs of a weight and a coweight such that ⟨e,m′⟩ − ⟨e′,m⟩ is an integer for any two of them.",
+   "kind": "definition",
+   "with": [
+    "C12",
+    "LI10"
+   ],
+   "why": "C12 names PH32 as the place that defines the line lattice, and LI10 speaks of the lattice of allowed charges. PH32 has the word in its table and does not say what it means.",
+   "witness": "A maximal group of this kind contains every (e,m) with e in the root lattice and m in the coroot lattice. For su(2) the classes modulo these pairs lie in (ℤ/2)², and the condition says that em′ − e′m is even. The maximal groups are generated by (1,0), by (0,1) and by (1,1), and they belong to SU(2), SO(3)₊ and SO(3)₋. S sends (e,m) to (−m,e), keeps the condition, exchanges the first two groups and fixes the third. This agrees with the Symmetry row, since only SO(3)₋ has a nonzero discrete theta angle. The calculation for su(N) with 2 ≤ N ≤ 7 gives only maximal groups with N classes, and S permutes them.",
+   "source": "Aharony, Seiberg and Tachikawa, Reading between the lines of four-dimensional gauge theories (2013), as cited on the page and in C12, and derivation"
+  }
+ ],
+ "names": [],
+ "asks": [
+  {
+   "refs": [
+    "C12",
+    "CLM-0309",
+    "MD19",
+    "PH14"
+   ],
+   "text": "C12 says under kwa and kwb that the circle states of the B-model contain the regular functions on the space of flat connections, an infinite-dimensional space. The word regular needs an algebraic structure. For the one of flat connections MD19 says that every regular function on the de Rham space for GL₁ is constant. Biswas and Raghavendra, Line bundles over a moduli space of logarithmic connections on a Riemann surface (2005), have the same for logarithmic connections of coprime rank and degree with one fixed singular point, although their space is biholomorphic to a space of representations with nonconstant algebraic functions. The B-model uses the complex manifold with structure J and no algebraic structure on it, and this manifold has many holomorphic functions. Corrected words for the chart: “The targets are noncompact, and the circle states of the B-model contain the holomorphic functions on the space of flat connections, among them the traces of holonomies in the adjoint representation, an infinite-dimensional space.” The powers of one nonconstant trace are linearly independent, so the dimension is infinite. The sentence about PH14 and the words of CLM-0309 stay as they are.",
+   "queue": "claim-words"
+  }
+ ],
+ "notes": {},
+ "facts": [],
+ "tests": [
+  {
+   "review": "SC13",
+   "title": "For four marked points with sᵣ = 0 the Hamiltonians are affine functions of the eigenvalue of the operator L of LI07",
+   "code": "from fractions import Fraction as F\n# LI07 has L = d/dx P d/dx + x with P = x(x-1)(x-t). With f = P^(-1/2) y the equation (L - lam) f = 0 becomes y'' + T y = 0.\ndef T(x, t, lam):\n    q = sum(1/(x - a) for a in (0, 1, t))                 # q = P'/P\n    dq = -sum(1/(x - a)**2 for a in (0, 1, t))\n    return (x - lam)/(x*(x - 1)*(x - t)) - q*q/4 - dq/2   # y'' + (r - q^2/4 - q'/2) y = 0 for f'' + q f' + r f = 0\ndef hamiltonians(t, lam):                                 # simple-pole coefficients of T at 0, 1 and t\n    return ((1 + t)/2 - lam)/t, (t/2 - lam)/(1 - t), (F(1, 2) - lam)/(t*(t - 1))\nfor t in (F(3), F(-2, 5), F(1, 3)):\n    for lam in (F(0), F(2), F(-7, 3)):\n        H = hamiltonians(t, lam)\n        for x in (F(5), F(1, 2), F(-4, 7)):               # double poles 1/4 = -j(j+1) for j = -1/2, the case s = 0\n            assert T(x, t, lam) == sum(F(1, 4)/(x - a)**2 + h/(x - a) for a, h in zip((0, 1, t), H))\n        assert sum(H) == 0 and H[1] + t*H[2] == F(-1, 2)  # one of the three is independent, n - 3 = 1\n        assert lam not in H                               # the eigenvalue of L itself is none of them here\n"
+  }
+ ],
+ "questions": {},
+ "oldAsks": [],
+ "verdicts": {
+  "chart-08": "agree: PH13 has the central extension, the form with long roots of squared length two and the critical level, SC13 the opers over ℂ((t)), LI08 and LI09 the shifted levels. CLM-0276 to CLM-0282 say what the chart says. No review states the theorem on the center",
+  "chart-09": "agree: LI06, LC09 and LC10 have the curve, the group, the half twist, the nilpotent singular support, the direction and the status theorem. LC06, LC07, LC08 and AM09 have the Hecke functors with the standard representation on sublattices",
+  "chart-10": "agree: LI07 has the four marked points, the Hilbert space, the operators Hₓ and the spectrum as the chart does. SC12 and SC13 take nonzero parameters sᵣ and say so. CLM-0310 to CLM-0312 follow the chart, and the section numbers wait in src-langlands",
+  "chart-11": "agree: LI09 has the rule −1/c and LI08 the rule 1/(mu), PH13 the level k with the same form. The central charge was computed on both sides for A₁, A₂, A₅, B₂, B₃, B₅, C₃, C₄, D₄, F₄ and G₂ and agrees without a sign only",
+  "chart-12": "ask: 0, since MD19 has only constant regular functions on the de Rham space for GL₁. The rest agrees with LI10, PH14, PH17, LC11, LC10 and CLM-0307 to CLM-0309. PH32 gets the definition of the line lattice that the chart expects there",
+  "chart-13": "agree: DG09, DG11, DG17, MA07, MA10, MA17, Z20, AC01 to AC12, OS20, SC02 and MA16, the records A04, A05, A07 to A10 and A12, the route file and CLM-0173 to CLM-0187, CLM-0313 and CLM-0314 say what the chart says",
+  "row-006": "agree: C08 and CLM-0277 speak of the level, and PH13 keeps the central charge for the Virasoro algebra",
+  "row-007": "agree: LC06, LC07, LC08, AM09 and C09 take the position of the new lattice as type, so the step up has type −1 for rank one and belongs to the dual of the standard representation",
+  "row-008": "agree: the Structure row of LI07 names the identification of the two parity components, C10 the modification at infinity and SC12 the unitary map K",
+  "row-009": "agree: LI08 calls the two levels inverse forms without a sign and writes u ↦ 1/(mu) in the notation of C11. C11 says the same of LI08",
+  "row-010": "agree: LI10 allows Wilson lines at Ψ = ∞ and pure ’t Hooft lines at Ψ = 0, and C12 fixes the global forms before the twist. The two cards still wait in gl-twist-cards",
+  "row-011": "agree: the Scope line of PH17 and the table of C12 name coisotropic branes beside the Lagrangian ones",
+  "row-012": "agree: PH14 keeps finite-dimensional state spaces, and C12 takes the notion of a topological theory only",
+  "row-013": "agree: Z20 lives over an algebraically closed field, C13 asks for descent data with MA07, and CLM-0174 and the first test in R08 say the same",
+  "row-014": "agree: CLM-0183 and CLM-0187, C13 and the two rows of R08 have MA10 as source and its projections as arrows",
+  "row-015": "agree: R08 now has two bases in its row on CLM-0185. DG11 has the monoid {0,1} with one prime ideal, DG17 the ring ℤ with its Frobenius lifts",
+  "row-024": "agree: LI09 counts κ = c·b from the critical level, and with K = ℒ^(−2h∨) the twist K^(1/2) ⊗ ℒᶜ has level c − h∨ = k. So c = u, as C08 and C11 use it. PH13 has c for the central charge",
+  "row-025": "agree: LI09 has −1/(rc) and PH32 −1/(rτ), LI08 and C11 have 1/(mu). Both rules send u or c back after two steps, for all lacing numbers",
+  "row-026": "agree: C08 writes 𝔤̌, C11 ᴸ𝔤 and the chart quantum ĝ for the dual algebra, read in the three texts",
+  "row-027": "agree: C08 has ∂² − q and SC13 the equation (∂² + T)Q = 0, so T = −q",
+  "row-028": "edit: 0, with LI07, SC12 and SC13",
+  "row-029": "edit: 5, with the Range line of LI09. The rule for Ψ in LI10 and the rule for c agree",
+  "row-036": "edit: 1, with SC13 and the operator L of LI07. C08 has functions on opers as the center at the critical level",
+  "row-037": "agree: ℓ − 12((ρ,ρ)/u − 2(ρ,ρ∨) + u(ρ∨,ρ∨)) for 𝔰𝔩₂ is 13 − 6u − 6/u, computed, and PH13 has the Virasoro algebra with its central charge",
+  "row-038": "agree: LC08 has the correspondence, C09 the functor with the Satake kernel, LI10 the ’t Hooft lines that act by the correspondences of LC08",
+  "row-039": "agree: LI07, C10 and SC12 have two parity components, and C12 has the flux sectors. The components of the stack for PGL₂ are ℤ/2, the characters of the center of SL₂",
+  "row-050": "agree: C08, LI08, LI09 and PH13 have −h∨, L23 the critical values of a function, FL12 and FL18 the total central charge zero",
+  "row-051": "agree: C08 uses the center of the completed algebra, SC09 calls this infinitesimal character, and LI03, SC09 and SX13 use the center of the group",
+  "row-054": "agree: MA10 and C13 have the proposed common source, DC11 and DC19 the dual of a Stefanich ring",
+  "row-055": "agree: C12 names both uses, the frames before the twist and the eigenbranes of Kapustin and Witten",
+  "row-056": "agree: LI05 has the program of Fargues and Scholze and sends the reader to C08 for modules at the critical level and opers over ℂ((t))",
+  "row-063": "agree: PH13, SC13 and LI05 were read for both names. None defines the completed enveloping algebra or the local program over ℂ((t)), and LI05 points to C08",
+  "row-064": "edit: 2, with the operator L in the Range line of LI07",
+  "row-065": "edit: 3, with the Whittaker category in the Range line of LI08. No review has the principal W-algebra or the reduction",
+  "row-066": "edit: 4, with the compactification in the Range line of LI10. PH17 has no A-brane in general, and no review has eigenbranes, flux sectors or boundary conditions of a field theory",
+  "row-067": "edit: 6, with the boundary line of DG17. No review has period sheaves",
+  "row-071": "open: CLM-0311 names section 5.5 and C10 the equation (5.5) of the parabolic study. The paper could not be opened, and the question stands in src-langlands",
+  "row-072": "agree: search results confirm Geometric and Functional Analysis 32 (2022), Duke Mathematical Journal 172 (2023) and Compositio Mathematica 157 (2021). LI07, LI08, C10 and C11 cite arXiv",
+  "row-106": "agree: PH13 has the extension and the form, SC13 the opers over ℂ((t)), and CLM-0276 to CLM-0279 follow C08",
+  "row-107": "agree: C08 and SC13 define an oper by the same data. The solutions 1 and t have the Wronskian 1, and t⁻¹ and t² have the Wronskian 3 for the potential 2/t²",
+  "row-108": "agree: LI06, LC09, LC10 and CLM-0305 have the curve, the group, the half twist, the support, the direction and the status of C09",
+  "row-109": "agree: the link from LC10 to LC09 in the table Proposed links of the ledger of R09 has the skyscraper sheaf at an irreducible σ, C09 fixes the shift, and CLM-0306 says the same",
+  "row-110": "agree: C09, LC08 and AM09 pull back along the source bundle, tensor with the kernel of V and push forward along the modified bundle. LC06 and LC07 give the standard representation to sublattices",
+  "row-111": "agree: LI07, SC12, SC13 and CLM-0310 to CLM-0312 were compared. The substitution was computed exactly and gives double poles 1/4 at 0, 1, t and at infinity",
+  "row-112": "agree: LI09 has r = 1 and irrational c in its table, κ = 0 is the half twist of LC09, PH32 has the rule for τ, and CLM-0299 and CLM-0300 have the status of C11",
+  "row-113": "agree: PH13 has k and h∨ in the normalization of C11, LI08 the inverse forms. The central charge was computed on both sides, and the example for the listed types exists among the scripts",
+  "row-114": "agree: Ψ(−1/τ, tτ/abs(τ)) = −1/Ψ(τ,t) holds for the formula of LI10, checked numerically. PH32 gives S² = −1 on charges, PH09 only the classical fields",
+  "row-115": "agree: the formula of LI10 gives Ψ = 0 for θ = 0 and t = 1. PH14, PH17, LC11 and LC09 fit the sentence, and CLM-0308 is a physical prediction",
+  "row-116": "agree: the formula of LI10 has a pole at t = i, and LC10 and MD19 have the flat connections of the spectral side, also in CLM-0309. The sentence on regular functions stands in C12 and not in the claim",
+  "row-117": "agree: OS20, SC02 and MA16 find the stabilizer p^ℤ and the least period log p after division by the finite units, as A07 and CLM-0182 do. OS20 and A05 have the trivial stabilizer before it, AC04 the length log p, A04 and CLM-0181 the action",
+  "row-118": "agree: AC01 has ℚ×∖𝔸 as the prospective dynamical image, MA10 asks for a functor to the dynamics of MA16, and CLM-0183 and C13 ask for the projection from MA10",
+  "row-119": "agree: MA10, A12, MA07, LC22, LI11 and CLM-0184 all leave the coefficient object unconstructed",
+  "row-120": "agree: DG09 and DG11 have monoid schemes, DG17 Λ-rings and no map between them and A12. CLM-0185 and the Shape paragraph of MA07 leave this open as well",
+  "row-121": "agree: Z20 and MA17 name the untilt, the bundle, the rank and the modification, AC04 and A09 the period, and CLM-0186 claims missing data only",
+  "row-122": "agree: DG11 has the base {0,1} with contracted algebra ℤ, DG17 the lifts. (t+1)² ≠ t²+1 was computed, and CLM-0313 and CLM-0314 say the same",
+  "row-123": "agree: the six components in MA10 and the rows of AC01 to AC12 were compared with the slot table of C13 one by one, with CLM-0173",
+  "row-124": "agree: A12, MA07, LC22, LI11 and Z20 were read, and CLM-0174 calls the object a proposal without a moduli problem",
+  "row-125": "agree: links 0 to 9 and steps 0 to 8 of the route file, the nine records of the row, DG11 and Z20 say what the row says"
+ }
+}

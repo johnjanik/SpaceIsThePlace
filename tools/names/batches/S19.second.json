@@ -1,0 +1,480 @@
+{
+ "batch": "S19",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "LC02 defines local shtukas for every non-Archimedean local field. CL20 and AM15 treat equal characteristic, CL21 and AM16 mixed characteristic. The row had only the component Q01-015#cl20, so the second half was missing."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Both entries have N06 as defining review and are resolved, so they are one object with two names."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Each of the nine pairs has a defining review in common and one status: Z05, FL14, MA01, U21, CL06, J08, NQ31, SC09 and SC15. For the last pair this needs the new link of X06-029 to SC15."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "MA10 states requirements on six components and says that existence and uniqueness are unresolved. AC10 defines only the last component. The record MA10 therefore defines no object of this name."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Counted on the table with all changes in place: 29 rows and five new ones give 34."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The component links CL06 and D05 for the space and CL16, PR10 and ST21 for the stack, so the cell has to name both."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "CL06 treats topological groups, CL16 and ST21 treat group schemes, and the component links all of them."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "P19 and SX10 define the dense embedding of a space, a scheme or a group in a compact object, LI10 the compactification of a field theory and SX74 that of a theory with gravity. The component is ambiguous for this reason, so the cell has to name both readings."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "tex:404-405 names the three variants, tex:996-997 asks to distinguish them, and tex:984-988 states the equivalence of the row for the de Rham stack. So the manuscript does say what it means."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "N18 defines Dirac manifolds and OS07 manifolds with an operator of Dirac type. K03 defines discrete spaces and PH19 discrete models of spacetime. In both cases one word names different objects."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "P06 gives Fréchet as another name of the axiom T₁, and DY09 defines Fréchet manifolds."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "The stack of semistable pairs has dimension 2r²(g−1)+1 and the coarse space has dimension 2r²(g−1)+2. The two components of Q01-013 are different objects, and O17-006 has both."
+  },
+  {
+   "index": 12,
+   "verdict": "amend",
+   "old": "Q04-008#twistor: twistor spaces of four-manifolds | [J07](../../OBJECTS_07_BOUNDARIES.md#j07) |",
+   "new": "Q04-008#twistor: twistor spaces of four-manifolds | [J07](../../OBJECTS_07_BOUNDARIES.md#j07) |\n| valuations | O07-010#j10: additive functions on families of sets, such as convex bodies · Q05-003#pr06: classes of continuous valuations of a topological ring | J10 PR06 |",
+   "why": "J10 defines valuations on families of sets and PR06 valuations of a topological ring, so the content of the row is right. The table is in alphabetical order, and the row belongs after twistor spaces."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "J01 and J14 define affine spaces, and the row lists O07-001 with this meaning."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "DY14 defines spaces of fields and PH36 configurations of distinct points. PH01 has only the positions of a mechanical system."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "SX23 defines ℝ³ as a model geometry with its isometry group, the meaning of X08-021 in this row."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "SX35 defines all exotic 7-spheres. FL09 gives their number and points to SX35, so SX35 belongs into the column."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "NQ30 defines the C*-algebra of a foliation."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "ZD15 defines the dimension of a Hilbert space and DY07 defines Hilbert manifolds. The row on the word Hausdorff has the same kind of entry for a dimension."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "AM18 defines modular curves of any level."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "K05 defines graphs and trees as graphs without cycles."
+  },
+  {
+   "index": 21,
+   "verdict": "accept",
+   "why": "Every other component of Q04-008 is resolved, so an answer to this entry settles the whole row."
+  },
+  {
+   "index": 22,
+   "verdict": "accept",
+   "why": "Every other component of Q08-012 is resolved, so an answer to this entry settles the whole row."
+  },
+  {
+   "index": 23,
+   "verdict": "accept",
+   "why": "Z22 defines the domains of Griffiths over ℂ and points to Z23. The two domains of the sentence, that of Drinfeld and that of Lubin and Tate, are p-adic and have dimension n−1, so the new wording is true."
+  }
+ ],
+ "names": [
+  {
+   "key": "O04-005#branching-spaces",
+   "verdict": "accept",
+   "why": "tex:252 asks to distinguish definitions. L05 fixes the stratified one, L24 defines the branched manifolds of Williams and L04 non-Hausdorff manifolds, so each one is defined."
+  },
+  {
+   "key": "O04-005#branching-manifolds",
+   "verdict": "accept",
+   "why": "tex:252 asks to distinguish definitions, and L24, L05 and L04 give the three with the conditions that separate them."
+  },
+  {
+   "key": "O17-013#md19",
+   "verdict": "amend",
+   "covers": "CL12 and MD13 define the Betti stack, CL18 and MD19 the de Rham stack and its derived form, CL19 and MD20 the étale one, each for general G and X. MD19 says that the three are inequivalent and separates the first two by GL₁ on a curve of positive genus.",
+   "why": "The definitions are as stated, and tex:404-405 with tex:996-997 asks for all three. The example of MD19 compares only the Betti and the de Rham space of GL₁, and for genus zero both are points. So the sentence that GL₁ on a curve separates all three claimed too much."
+  },
+  {
+   "key": "Q07-006#local-systems",
+   "verdict": "amend",
+   "covers": "CL12 and MD13 define the Betti stack, CL18 and MD19 the de Rham stack and its derived form, CL19 and MD20 the étale one, each for general G and X. MD19 says that the three are inequivalent and separates the first two by GL₁ on a curve of positive genus.",
+   "why": "The definitions are as stated, and tex:404-405 with tex:996-997 asks for all three. The example of MD19 compares only the Betti and the de Rham space of GL₁, and for genus zero both are points. So the sentence that GL₁ on a curve separates all three claimed too much."
+  },
+  {
+   "key": "O19-016#quantum-g2",
+   "verdict": "accept",
+   "why": "tex:337 calls the name framework-dependent. NQ16 defines the deformation, NQ24 the compact quantum group of type G₂ and NQ23 its homogeneous spaces, so every framework has a definition."
+  },
+  {
+   "key": "Q04-009#quantum-g2",
+   "verdict": "accept",
+   "why": "tex:337 calls the name framework-dependent. NQ16 defines the deformation, NQ24 the compact quantum group of type G₂ and NQ23 its homogeneous spaces, so every framework has a definition."
+  },
+  {
+   "key": "Q05-008#noncommutative-space",
+   "verdict": "accept",
+   "why": "tex:806-807 calls the name framework-dependent. PR19 defines five readings with the maps and the notion of sameness of each, and says which sameness implies which."
+  },
+  {
+   "key": "X08-060#w18",
+   "verdict": "accept",
+   "why": "W18 defines both compact connected groups of this type, the simply connected one and its quotient by the center. They are two variants of one definition, and tex:688-690 uses only the dimension, which both share."
+  },
+  {
+   "key": "X08-061#w18",
+   "verdict": "accept",
+   "why": "W18 defines both compact connected groups of this type, the simply connected one and its quotient by the center. They are two variants of one definition, and tex:688-690 uses only the dimension, which both share."
+  },
+  {
+   "key": "Q04-019#e6",
+   "verdict": "accept",
+   "why": "W18 defines both compact connected groups of this type, the simply connected one and its quotient by the center. They are two variants of one definition, and tex:688-690 uses only the dimension, which both share."
+  },
+  {
+   "key": "Q04-019#e7",
+   "verdict": "accept",
+   "why": "W18 defines both compact connected groups of this type, the simply connected one and its quotient by the center. They are two variants of one definition, and tex:688-690 uses only the dimension, which both share."
+  },
+  {
+   "key": "O19-001#nq01",
+   "verdict": "accept",
+   "why": "NQ01 defines five uses. An object of (b) or (d) gives one of (c) only after data are forgotten, and NQ01 says that no step can be reversed. So none is a case of another, and the words of tex:331 fit more than one."
+  },
+  {
+   "key": "O22-010#ma10",
+   "verdict": "accept",
+   "why": "MA10 lists requirements for six components and says that existence and uniqueness are unresolved. Q11-001 to Q11-005 are partial, and only the sixth component is defined, in AC10. A name for the whole cannot be more settled than its parts."
+  },
+  {
+   "key": "X10-031#ma10",
+   "verdict": "accept",
+   "why": "MA10 lists requirements for six components and says that existence and uniqueness are unresolved. Q11-001 to Q11-005 are partial, and only the sixth component is defined, in AC10. A name for the whole cannot be more settled than its parts."
+  },
+  {
+   "key": "X09-034#type-iia",
+   "verdict": "accept",
+   "why": "PH16 gives type IIA by its worldsheet theory: N = 1 supersymmetry with c = 15 on both sides and Ramond ground states of opposite chirality. PH18 gives it by the chirality of the supersymmetries. The two descriptions fit together."
+  },
+  {
+   "key": "O17-001#stacks",
+   "verdict": "accept",
+   "why": "PR10 defines stacks in groupoids on a site by descent for objects and arrows, which is the general notion of the name."
+  },
+  {
+   "key": "X08-065#md07",
+   "verdict": "accept",
+   "why": "CL08 defines the stack of smooth curves for every genus g ≥ 2. For g = 2 the dimension 3g−3 is three."
+  },
+  {
+   "key": "X08-066#md09",
+   "verdict": "accept",
+   "why": "CL10 defines the stack for every g ≥ 1. For g = 2 the dimension g(g+1)/2 is three."
+  },
+  {
+   "key": "Q09-001#i-n",
+   "verdict": "accept",
+   "why": "OS04 defines type I by a minimal projection, and the finite factors among them are the matrix algebras of type Iₙ."
+  },
+  {
+   "key": "Q09-004#iii-0",
+   "verdict": "accept",
+   "why": "OS14 defines the invariant S(M), equal to {0,1} for III₀, {0} ∪ λ^ℤ for III_λ and [0,∞) for III₁. The review of the type itself defines it too."
+  },
+  {
+   "key": "Q09-004#iii-lambda",
+   "verdict": "accept",
+   "why": "OS14 defines the invariant S(M), equal to {0,1} for III₀, {0} ∪ λ^ℤ for III_λ and [0,∞) for III₁. The review of the type itself defines it too."
+  },
+  {
+   "key": "Q09-004#iii-1",
+   "verdict": "accept",
+   "why": "OS14 defines the invariant S(M), equal to {0,1} for III₀, {0} ∪ λ^ℤ for III_λ and [0,∞) for III₁. The review of the type itself defines it too."
+  },
+  {
+   "key": "Q01-001#cl01",
+   "verdict": "accept",
+   "why": "D05 defines BG for every topological group, and SX16 applies it to the symmetric group."
+  },
+  {
+   "key": "X03-001#ph23",
+   "verdict": "accept",
+   "why": "OS03 states the duality for locally compact spaces with proper maps, PH23 for compact spaces. Both belong to the name."
+  },
+  {
+   "key": "O13-003#spaces",
+   "verdict": "accept",
+   "why": "Z21 defines analytic spaces over a Banach ring, which contains the case over ℤ that Z03 leaves out."
+  },
+  {
+   "key": "X06-029#sc05",
+   "verdict": "accept",
+   "why": "SC15 writes the explicit formula for the Hecke characters of every number field with its factors at infinity. SC05 has the case of the zeta function."
+  },
+  {
+   "key": "X02-004#st21",
+   "verdict": "amend",
+   "covers": "ST21 defines torsors under a sheaf of groups on any site, and for an affine group scheme over a field it says when fppf, étale or Zariski covers are enough. PH27 and SX60 have the torsors of tensor isomorphisms that tex:458 means.",
+   "why": "The three changed links are right. The sentence was wrong: ST21 defined torsors only for a smooth affine group of finite type and said nothing about étale or Zariski covers. The group of tex:458 is affine and need not be of finite type. The Range line added below gives the general definition."
+  },
+  {
+   "key": "Q01-006#bundles",
+   "verdict": "accept",
+   "why": "ST21 defines torsors under a group scheme and their stack, and CL16 points to it for this definition."
+  }
+ ],
+ "asks": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The letters agree with NQ01. The row goes on with noncommutative Calabi–Yau geometries, Landau–Ginzburg categories and motives, and NQ31, NQ32 and NQ19 define these by dg categories, so (a) is the natural recommendation."
+  }
+ ],
+ "addedAsks": [],
+ "questions": [
+  {
+   "key": "locsys",
+   "verdict": "accept",
+   "why": "The manuscript names all three variants and asks to distinguish them, and each has its definition. Nothing is left to choose."
+  },
+  {
+   "key": "quantum-g2",
+   "verdict": "accept",
+   "why": "NQ16, NQ24 and NQ23 define the three frameworks. Only the deformation of a seven-manifold has dimension seven."
+  },
+  {
+   "key": "e6-e7",
+   "verdict": "accept",
+   "why": "W18 defines both groups of each type, and every statement of the manuscript uses only the dimension 78 or 133."
+  },
+  {
+   "key": "noncommutative-space",
+   "verdict": "accept",
+   "why": "tex:806-807 leaves the framework open on purpose, and PR19 defines five."
+  },
+  {
+   "key": "branching",
+   "verdict": "accept",
+   "why": "L05 says that no standard definition of a branching space exists and fixes one. That choice still needs the consent of a person, while the name itself is settled."
+  }
+ ],
+ "reread": {
+  "Q04-003#trefoil": "agree: SX24 defines the trefoil and its complement, FL03 places it, and X08-028 has the same review and status",
+  "Q05-005#pr08": "agree: PR08 defines points of a topos as geometric morphisms from sets, as ST16 does",
+  "O08-002#real-analytic": "agree: N26 defines real analytic manifolds, and Z01 compares them with real analytic spaces",
+  "X08-052#real": "agree: SX19 defines finite-dimensional normed division algebras over ℝ, with ℝ itself as the first case",
+  "X05-019#sx08": "agree: SX08 defines products by their universal property, and MD11 applies it to stacks",
+  "Q06-019#periods": "agree: LC19 defines periods as X07-016 has it, and MA12 gives an example",
+  "X09-014#os15": "agree: OS15 defines the modular flow, and OS16 and FT08 form the crossed product with it",
+  "X06-031#arithmetic": "agree: U11 and U20 define the arithmetic Frobenius as x ↦ x^q, and its inverse stands in a component of its own",
+  "T23#scope": "agree: the reviews that serve T23 fit its Range line",
+  "O08-016#spin7": "agree: N27 defines Spin(7) manifolds, with the same links as Q04-010#spin7 and X08-044#spin7",
+  "Q08-014#higher-categories": "agree: PH14 defines (∞,n)-categories in the setting of the row, ST17 and DC06 give cases",
+  "X10-045#ma25": "agree: AC10 defines the cotangent theory, with the same status as Q11-006",
+  "O14-011#dg11": "agree: DG10, DG11, DG17 and DG19 define inequivalent notions of 𝔽₁-schemes, and the manuscript names none",
+  "O05-008#g08": "agree: G21 defines the common uses of the word, none of them standard, so the name stays ambiguous",
+  "O06-010#i10": "agree: I10 defines four inequivalent uses, and tex:359-360 fits several, so the name stays ambiguous",
+  "O04-009#l09": "agree: the notions of Spallek, Chen and Mostow are inequivalent, and tex:254 fits all three",
+  "O19-020#nq20": "agree: NQ27 defines five uses, and tex:339-340 excludes only those with a name of their own",
+  "X05-009#sx07": "agree: SX41 defines six inequivalent readings, and tex:422 chooses none",
+  "X05-024#dy10": "agree: SX42 defines five inequivalent readings, and tex:425-427 chooses none",
+  "X05-025#dg04": "agree: SX73 defines six readings, among them those of G06, J08 and L01, and tex:425-428 chooses none",
+  "X05-026#sx10": "agree: the dense embedding and the physical reduction are different operations, so the name stays ambiguous",
+  "Q04-007#higher-moduli": "agree: FL07 defines three independent meanings, and tex:660-661 fits each of them",
+  "Q04-008#nc-threefolds": "agree: FL08 defines three uses, and the entry of the queue asks for the choice",
+  "Q04-017#moduli": "agree: SX36 defines each meaning, and they have different dimensions, so the name stays ambiguous",
+  "Q08-012#configuration-spaces": "agree: PH36 and DY14 define two inequivalent spaces, and tex:1048 fits both",
+  "T37#scope": "agree: the Range line of T37 defines quantization with its data, the two missing technical names change no meaning",
+  "O09-003#v03": "agree: tex:281-283 lists the name among stratified spaces, the use that V03 defines, and V03 points to V07 for metric cones",
+  "O15-008#st08": "agree: the Range line of ST08 names both uses, ST24 defines the other, and the row of quotient stacks fits the stack ℙ(a,b)",
+  "O19-008#nq08": "agree: the uses (a), (b) and (f) of NQ34 are one construction, Toeplitz operators over a normal covering of the surface, and the row on operator algebras fits it",
+  "Q10-003#automorphic-representations": "agree: SC09 defines them, and the new row joins the entry with Q07-002",
+  "Q08-016#string-theory": "agree: PH16 defines the perturbative theory in general, and the reason names what is missing beyond it",
+  "X09-034#type-iia": "agree: PH16 and PH18 fix which theory the name means, and the gap beyond the series over genera is recorded in Q08-016",
+  "X02-004#st21": "missed: added 0",
+  "Q11-002#ma10": "missed: added 3",
+  "X10-041#ac02": "missed: added 3",
+  "Q04-011#contact": "missed: added 4",
+  "X08-022#g17": "missed: added 5",
+  "Q04-003#crossed-product": "missed: added 6",
+  "Q08-018#lorentzian-11": "missed: added 7",
+  "Q04-011#varieties": "missed: added 8",
+  "O12-006#u21": "agree: U21 divides by any compact subgroup and asks for an arithmetic group, AM01 divides a symmetric space by any discrete group, so O18-001 is a different object and stays apart",
+  "O02-017#p17": "agree: P17 says that profinite spaces are the Stone spaces of P16 in another description, and each name has its own defining review",
+  "X10-037#zd22": "agree: the rank ultraproduct is the limit of the normalized ranks of X10-033, and ZD22 and MA21 define both",
+  "Q08-004#convex-spaces": "agree: J16 defines abstract convex spaces, and the convex sets of O07-009 are special ones, so the two stay apart"
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "ST21",
+   "range": "In general G is a sheaf of groups on a site. A right G-torsor over T is a sheaf P over T with a right action of G such that over some cover of T it is equivariantly isomorphic to G with right multiplication. It is trivial, which means isomorphic to G over T, exactly if it has a section over T. Now let G be an affine group scheme over k and take the fpqc topology on schemes over k. Then P is an affine scheme over T, and P → T is itself a cover that trivializes P, because P ×_T P ≅ P × G. G need not be of finite type, and the torsors of tensor isomorphisms between two fiber functors in [PH27](CLASSIFIERS_08_DUALITIES.md#ph27) and [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) are of this kind. If G is of finite type, fppf covers give the same torsors. If G is also smooth, étale covers do, and for GLₙ, SLₙ and Sp₂ₙ Zariski covers. For μ_p in characteristic p étale covers are not enough, see [ST07](OBJECTS_15_ALGEBRAIC.md#st07). The table takes a smooth affine G of finite type over k.",
+   "kind": "definition",
+   "with": [
+    "PH27",
+    "SX60",
+    "ST07",
+    "CL16",
+    "PR10"
+   ],
+   "why": "tex:458 uses the word torsor for the tensor isomorphisms between two fiber functors. Their group is affine and need not be of finite type, and no review defines a torsor in that case. ST21 is the defining review of the name and covers smooth groups of finite type only.",
+   "witness": "On Artin motives over ℚ the isomorphisms between the Betti and the de Rham functor form the torsor Spec ℚ̄ → Spec ℚ under the profinite group G_ℚ. A nonempty scheme that is locally of finite type over ℚ has a point whose residue field K is a finite extension of ℚ. A section over it would give a homomorphism ℚ̄ → K, and there is none. So no fppf cover trivializes this torsor.",
+   "source": "Own derivation: affine schemes descend along fpqc covers, flatness, finite presentation and smoothness descend with them, a smooth surjective map has sections étale locally, and frames, frames of determinant one and symplectic frames exist Zariski locally. Deligne and Milne, *Tannakian Categories* (1982), as cited in SX60."
+  },
+  {
+   "at": "PH27",
+   "old": "form an fpqc torsor, and",
+   "new": "form an fpqc torsor as in [ST21](OBJECTS_15_ALGEBRAIC.md#st21), and",
+   "kind": "reference",
+   "with": [
+    "ST21",
+    "SX60"
+   ],
+   "why": "The word fpqc torsor had no definition in the register. ST21 now has it in the generality that is needed here.",
+   "witness": "The automorphism group of a fiber functor is an affine group scheme, in general not of finite type, for example the profinite group G_ℚ for Artin motives over ℚ.",
+   "source": "own derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "[PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) [PH27](../../CLASSIFIERS_08_DUALITIES.md#ph27) |",
+   "new": "[PR10](../../CLASSIFIERS_05_DESCENT.md#pr10) |",
+   "kind": "reference",
+   "with": [
+    "PH27",
+    "ST21"
+   ],
+   "why": "The last column lists the reviews that define the names of the row. With the changed links PH27 defines none of the names in the row on principal bundles, and it points to ST21 for torsors.",
+   "witness": "The other rows of this table list only reviews that one of their names has as defining review.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| arithmetic rescaling Θ | Q11-003#ma10",
+   "new": "| integral and period structures of the proposed base | Q11-002#ma10 “Integral, analytic and period structures” · X10-041#ac02 “integral and period structures” | none yet | partial |\n| arithmetic rescaling Θ | Q11-003#ma10",
+   "kind": "reference",
+   "with": [
+    "MA10",
+    "AC02"
+   ],
+   "why": "Both entries come from tex:1381-1382 and name the same component of the proposed base. They are partial with the same reason. The rows for the components of Q11-003, Q11-004 and Q11-006 stand in the table, and this one was missing.",
+   "witness": "Of the six components in tex:1376-1386 four have a second entry under X10, and three of these four pairs had a row.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| contact manifolds | O08-006#n06 “contact” ·",
+   "new": "| contact manifolds | O08-006#n06 “contact” · Q04-011#contact “odd-dimensional contact” ·",
+   "kind": "reference",
+   "with": [
+    "N06",
+    "FL11"
+   ],
+   "why": "Every contact manifold has an odd dimension 2m+1, so the words of tex:673 name the same objects as those of tex:274, tex:660 and tex:1038. N06 defines all four entries, and all four are resolved.",
+   "witness": "The row on homogeneous spaces lists the other name of the same cell, Q04-011#homogeneous.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| Nil geometry | O05-015#nil",
+   "new": "| hyperbolic three-space ℍ³ | Q04-005#hyperbolic-space “ℍ³” · X08-022#g17 “hyperbolic geometry” | [G17](../../OBJECTS_05_HOMOGENEOUS.md#g17) | resolved |\n| Nil geometry | O05-015#nil",
+   "kind": "reference",
+   "with": [
+    "G17",
+    "FL05"
+   ],
+   "why": "tex:649 lists ℍ³ among the spaces of dimension three and tex:757 lists it among the eight geometries. G17 is the only defining review of both entries, and both are resolved.",
+   "witness": "The metric of ℍ³ determines its group of isometries, so the space and the geometry are one object, as in the row on Nil.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| Toeplitz algebra | O19-004#nq04",
+   "new": "| noncommutative circles | O19-002#nq02 “noncommutative circles” · Q04-003#crossed-product “C(S¹) ⋊ ℤₙ” | [NQ02](../../OBJECTS_19_DYNAMICS.md#nq02) | resolved |\n| Toeplitz algebra | O19-004#nq04",
+   "kind": "reference",
+   "with": [
+    "NQ02"
+   ],
+   "why": "NQ02 defines the noncommutative circles of the table as the crossed products C(S¹) ⋊ ℤ/n, and tex:643 writes this algebra out. It is the only defining review of both entries, and both are resolved.",
+   "witness": "tex:332-333 lists the noncommutative circles shortly before the Toeplitz algebra, and tex:643 lists C(S¹) ⋊ ℤₙ directly before it.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| higher gauge fields | Q04-013#higher-gauge",
+   "new": "| spacetimes of dimension eleven | Q04-013#spacetime “M-theory spacetime” · Q08-018#lorentzian-11 “11-dimensional Lorentzian geometry” | [G12](../../OBJECTS_05_TENSORS.md#g12) | resolved |\n| higher gauge fields | Q04-013#higher-gauge",
+   "kind": "reference",
+   "with": [
+    "G12",
+    "PH18",
+    "FL13"
+   ],
+   "why": "tex:678 and tex:1057 list the same two things for M-theory, its spacetime and the higher gauge fields on it. The second pair of names has a row, the first had none. G12 defines both entries, and both are resolved.",
+   "witness": "FL13 describes the spacetime of tex:678 as a Lorentzian manifold with eleven real dimensions.",
+   "source": "own check"
+  },
+  {
+   "at": "page:review/charts/r-09-names",
+   "old": "| algebraic curves | O10-002#y02",
+   "new": "| algebraic varieties | Q04-011#varieties “Higher varieties with explicit dimensions” · Q04-021#varieties “varieties” | [Y01](../../OBJECTS_10_VARIETIES.md#y01) [Y21](../../OBJECTS_10_VARIETIES.md#y21) [V04](../../OBJECTS_09_SINGULARITIES.md#v04) | resolved |\n| algebraic curves | O10-002#y02",
+   "kind": "reference",
+   "with": [
+    "Y01",
+    "Y21",
+    "V04"
+   ],
+   "why": "tex:674 asks for varieties with their dimension stated and tex:694 for varieties of any dimension n. The notion is the same, the entries have the same three defining reviews, and both are resolved.",
+   "witness": "The row on homogeneous spaces joins the entries of the same two floors, Q04-011 and Q04-021.",
+   "source": "own check"
+  }
+ ],
+ "disputes": [
+  "String theory (Q08-016) is partial because only the series over genera is defined, while type IIA (X09-034), F-theory (X09-033) and the six-dimensional (2,0) theory (X09-031) are resolved with the same kind of gap. The present choice records it once, in Q08-016. The words of tex:1054, worldsheet, target spaces and moduli of curves, fit the perturbative theory that PH16 defines, so by the status rule Q08-016 could be resolved too, and the strict reading would make all four partial.",
+  "The entry quantum-groups of the queue recommends the uses (a) and (d) of NQ27. tex:339-340 lists compact quantum groups, which are use (d), and Hopf algebras, use (c), as names of their own next to it, so (a), or (a) with (b), fits the row better."
+ ]
+}

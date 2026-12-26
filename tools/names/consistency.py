@@ -495,7 +495,10 @@ def reader(s, d):
 def together(ids):
     S = {k: t for k, (_, t) in NOW.items()}
     P, touched, clash = {}, collections.defaultdict(list), 0
-    for s in ids:
+    done = {l.split()[0] for l in (D / 'published.txt').read_text(encoding='utf8').splitlines() if l.strip()} & set(ids)
+    if done:
+        print(' '.join(sorted(done)), 'published, so the present text has these changes')
+    for s in [s for s in ids if s not in done]:
         d = json.load(open(file(s), encoding='utf8'))
         if file(s, True).exists():
             try:

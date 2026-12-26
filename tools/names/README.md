@@ -1,6 +1,6 @@
 # How the pages of R09b are made
 
-The packet [R09b](../../docs/review/charts/r-09b.md) reads again the 406 names of the manuscript that R09 left open. They are split into 22 batches of related names. This folder has the instructions for the readers, the finished texts and the scripts that write the pages. `python3 plan.py` shows which batches are published and which are open.
+The packet [R09b](../../docs/review/charts/r-09b.md) reads again the 406 names of the manuscript that R09 left open. They are split into 22 batches of related names. Then all 798 reviews are read against each other. This folder has the instructions for the readers, the finished texts and the scripts that write the pages. `python3 plan.py` shows which batches are published and which are open.
 
 The scripts need Python 3.11 or newer, git 2.30 or newer and bash. `pdftotext` (package poppler or poppler-utils) reads the MSC2020 codes from the PDF in `docs/`. The first run extracts the base commit into `work/`. Git ignores this folder, and everything in it can be made again.
 
@@ -15,7 +15,14 @@ The scripts need Python 3.11 or newer, git 2.30 or newer and bash. `pdftotext` (
 
 `./rehearse.sh` without a batch is a test of this folder. It writes the published batches again and has to end without a difference. Pages that differ from the written text stand in the line `Edited by hand since then`. A correction of a published batch takes the same way: change its ruling, rehearse without a batch and publish.
 
-After the last batch `python3 consistency.py 8` writes eight dossiers to `work/consistency/`. Each puts reviews that define the same name side by side for one more reading.
+## Reading the reviews side by side
+
+The batches check each review for itself. After the last one the reviews are read against each other, because the manuscript names many objects in two places.
+
+1. `python3 consistency.py plan` finds the pairs of related reviews and cuts them into slices. Every pair stands in exactly one slice. The result is `consistency.json`. `python3 consistency.py write` puts the reading material of each slice into `work/consistency/`.
+2. A reader gives every pair of a slice a verdict and writes `batches/S01.json`, a second reader tries to refute each change and writes `batches/S01.second.json`. [CONSISTENCY.md](CONSISTENCY.md) is the contract for both, `python3 consistency.py check S01` with or without `--second` checks the file, and [consistency.workflow.js](consistency.workflow.js) runs the readers with agents. Its arguments are `{ dir: '<absolute path of this folder>', slices: ['S01', 'S02'], phase: 'read' }`, or `phase: 'second'`.
+3. `python3 across.py names claims heads implications facts` writes the material that compares one kind of statement across all slices, S19 and up. It uses the facts that the readers of the slices collected. The same two readings follow.
+4. From here a slice is published like a batch: `./rehearse.sh S01 S02`, then `./publish.sh`. When a slice changes words that an entry of an earlier batch quotes, the quotation follows. Where that is not possible, the rehearsal names the entry and the key for `quotes.json`.
 
 ## What the integrator decides
 
@@ -25,7 +32,7 @@ After the last batch `python3 consistency.py 8` writes eight dossiers to `work/c
 | `rulings/<batch>.json` | Changes to the merged text of the two readers: replace words, set a field, drop an entry or add an edit. `apply_ruling` in `integrate.py` gives the form |
 | `questions.json` | Questions of the [review queue](../../docs/review/REVIEW_QUEUE.md) that need more than the answers in the batches. `answered` moves a question to the settled ones, `needed` gives it new cells, and `new` adds one after another. An entry outranks the answers in the batches, so take it out when a batch settles its question. `with` says what changes in an entry once a later batch is merged, for example a link to one of its new sections. When the author answers, write `answered` with the answer in `how`, without links because two pages print it, give `from` if the question was `new`, and set the status of its names by a ruling |
 | `asks.json` | Questions for a person, each with its batch and the question of the queue it belongs to. `src-names` collects the printed texts that a person should open |
-| `quotes.json` | Quotations in older packets that changed in more than one place. `rehearse.sh` names a quotation that needs an entry and its key |
+| `quotes.json` | Quotations in older packets and in earlier entries of this one that changed in more than one place. `rehearse.sh` names a quotation that needs an entry and its key |
 | `focus.json` | What the index in the coverage matrix says about new supplementary pages |
 | `later.json` | One row of the queue that VI01 corrected after the base commit |
 

@@ -1,0 +1,1634 @@
+{
+ "batch": "S05",
+ "pairs": {
+  "AM01": {
+   "SX30": "apart: arithmetic quotients of symmetric spaces and quotients of ℂ²∖{0} share only the words freely and properly discontinuously"
+  },
+  "AM04": {
+   "AM19": "same: SL₂(𝒪) belongs to 𝔠 = 𝔡⁻¹, the action is self-adjoint, 2 and 4 are the case n = 2, principal polarizations with 𝒪 exist for ℚ(√5) in both. Link in edit 3",
+   "CL10": "same: the isomorphisms keep the polarization and inversion survives without level",
+   "FL06": "same: complex 2 and real 4"
+  },
+  "AM05": {
+   "AM06": "same: the models over number fields come from GSp₂g, which is a datum as in AM06",
+   "AM18": "same: genus one, noncongruence groups exist only there and give curves whose points have no torsion structure",
+   "AM19": "same: quotient and stack of a commensurable group in both, AM19 divides out the scalars and names the stabilizer {±1} of a subgroup of SL₂(F)",
+   "CL08": "apart: curves and abelian varieties, the dimensions 3g−3 and g(g+1)/2 belong to different stacks and both are three for g = 2",
+   "CL10": "same: g(g+1)/2, full symplectic level N ≥ 3 with a chosen pairing is fine. Link in edit 0",
+   "FL08": "same: a threefold for g = 2, real six",
+   "LC03": "same: normal and quasi-projective at every level",
+   "MD09": "same: Sp₂g(ℤ) with the stack at level one, inversion as stabilizer. Link in edit 1",
+   "MD11": "same: 𝒜₂ and 𝒜₁ have dimensions three and one",
+   "Y04": "same: points of the coarse space are classes of pairs of an abelian variety and a principal polarization",
+   "Z11": "same: symmetric matrices with positive definite imaginary part, Sp₂g(ℤ) is Sp(2g,ℤ)"
+  },
+  "AM06": {
+   "AM11": "same: G(ℚ) from the left, level from the right, neat levels in both",
+   "AM17": "same: finite level here, the limit over the p-power levels there",
+   "LC03": "same: points G(ℚ)∖(X × G(𝔸_f)/K) and the model over the reflex field. Links in edits 4 and 5",
+   "MD11": "same: MD11 takes the datum of AM06 and every compact open level, AM06 a neat one. Link in edit 4",
+   "Z22": "same: the types (−r,r) on the Lie algebra stop at r = 1 for a Shimura datum and go on in a period domain, said in AM06"
+  },
+  "AM11": {
+   "AM17": "same: maps from smaller to larger level, the p-part of the group acts on the whole tower only",
+   "LC03": "same: K′ ⊂ K gives the map from level K′ to level K, pullback on cohomology goes back. Link in edit 6",
+   "MD11": "same: levels give finite transition maps, MD11 divides by K/K′ for a normal neat K′"
+  },
+  "AM17": {
+   "AM18": "same: AM18 has the finite étale maps for K′ ⊂ K and points to AM17 for the limit over the p-power levels",
+   "AM19": "apart: a perfectoid tower of curves and complex Hilbert modular varieties, only the reference list is shared",
+   "LC03": "same: reducing a basis of the Tate module modulo pᵐ and doubling a basis of the 6-torsion are the same kind of level map"
+  },
+  "AM18": {
+   "AM19": "same: n = 1 gives the curves of AM18, ℤ/N embeds for Γ₁(N), N ≥ 3 for a scheme at Γ(N), τ gives the lattice ℤτ+ℤ"
+  },
+  "AM19": {
+   "FL06": "same: n = 2 gives complex two and real four. Link in edit 7",
+   "MD11": "same: the units of F act trivially and are divided out in both, degree four gives dimension four"
+  },
+  "CL08": {
+   "CL09": "same: genus at least two without a point against genus one with a section, inertia stays on both stacks",
+   "CL10": "same: Jacobians are principally polarized abelian schemes",
+   "FL08": "same: 3g−3 is three for g = 2"
+  },
+  "CL09": {
+   "Z11": "same: a point of the upper half-plane gives ℂ/(ℤ+τℤ), the lattice description of CL09"
+  },
+  "CL10": {
+   "FL08": "same: g(g+1)/2 is three for g = 2",
+   "MD07": "same: a curve goes to its principally polarized Jacobian, 𝒜_g is not covered by Jacobians in genus two",
+   "MD09": "same: abelian schemes with a principal polarization, g(g+1)/2, level N ≥ 3. Links in edits 0 and 1",
+   "MD11": "same: 𝒜₃ has dimension six in both",
+   "Y04": "same: pairs (A,λ) with isomorphisms that preserve λ. Links in edits 0 and 2",
+   "Z11": "same: symmetric period matrices of size g"
+  },
+  "FL04": {
+   "FL06": "same: one modular curve has complex dimension one, 𝒜₁ × 𝒜₁ has 1+1",
+   "FL10": "same: a product of four modular curves has complex dimension four",
+   "G17": "same: the hyperbolic plane is a symmetric space of real dimension two"
+  },
+  "FL06": {
+   "FL08": "same: 𝒜₁ × 𝒜₁ has dimension two and 𝒜₂ three, the Serre shifts are two for K3 and three for threefolds",
+   "FL10": "same: complex surfaces are real four and fourfolds real eight, moduli are counted apart from the object",
+   "G11": "apart: Riemannian instantons and indefinite metrics, the Lorentzian row only fixes real dimension four",
+   "G12": "same: signature (d,1) with d = 3 gives a spacetime of real dimension four",
+   "MD08": "same: 𝒜₁ is the elliptic stack of complex dimension one",
+   "MD09": "same: 𝒜₁ × 𝒜₁ has 1+1 and 𝒜₂ has 3",
+   "MD10": "same: 19 complex and 38 real for a polarization of fixed degree",
+   "MD11": "same: ordered pairs in 𝒜₁ × 𝒜₁ and ordered factors in 𝒜₂ × 𝒜₁",
+   "MD21": "same: gauge instantons are connections and gravitational ones are metrics, said in both",
+   "MD24": "same: the end ℝ⁴/Γ of an ALE space, a gravitational instanton is no connection, said in both",
+   "N10": "same: use (c) is hyperkähler as in N10 with the ordered triple, noncompact and of finite energy",
+   "PH09": "same: the space of connections is infinite-dimensional",
+   "SX30": "same: universal cover ℂ²∖{0}, a scalar contraction as example, no Kähler metric",
+   "SX31": "same: dimension 3+1, b₁ = 3, symplectic, a primary Kodaira structure, no Kähler metric",
+   "SX32": "same: principal bundle of elliptic curves over an elliptic curve with nonzero Chern class",
+   "Y04": "same: abelian surfaces have complex dimension two",
+   "Y24": "same: K trivial, 19 parameters with a polarization",
+   "Y25": "same: an Enriques surface has real dimension four",
+   "Y26": "same: complex dimension two whatever the parameter space is"
+  },
+  "FL07": {
+   "FL10": "same: moduli have a dimension of their own, 𝒜₃ has six and 𝒜₄ ten",
+   "FL11": "same: S⁵ = U(3)/U(2) has dimension five, the contact ranks are four and eight",
+   "MD09": "same: the zero section and the homomorphism to the dual replace the Picard section for abelian schemes",
+   "MD10": "same: a polarization is a section of the relative Picard sheaf that is ample on the fibers, dimension 19",
+   "MD16": "same: hyperkähler fourfolds are a case of the second meaning",
+   "MD17": "same: MD17 takes the case n = 4 of the groupoid in FL07",
+   "MD21": "same: charge one on the round S⁴ gives 8−3 = 5",
+   "N06": "same: α∧(dα)² is a volume form in dimension five, contact rank four"
+  },
+  "FL08": {
+   "FL10": "same: real six for threefolds and real eight for fourfolds",
+   "MD07": "same: 3g−3 is three for g = 2",
+   "MD09": "same: 𝒜₂ has dimension three",
+   "N11": "same: a smooth quintic has complex dimension three and trivial canonical bundle",
+   "N12": "same: the almost complex structure of S⁶ is not integrable and not parallel",
+   "N29": "same: quintic and rigid threefolds are Calabi–Yau for all five conditions",
+   "SX33": "same: H¹ of the tangent sheaf is zero, only trivial small deformations",
+   "SX34": "same: 126−1−24 = 101",
+   "Y04": "same: 𝒜₂ is the stack of pairs with dim A = 2"
+  },
+  "FL10": {
+   "FL14": "same: a complex fourfold is real eight, also with an elliptic fibration",
+   "MD11": "same: products of four modular curves have dimension four, no general dimension. Link in edit 9",
+   "MD16": "same: a hyperkähler fourfold is complex four, its family has a dimension of its own",
+   "MD17": "same: no general dimension for moduli of fourfolds. Link in edit 9",
+   "N10": "same: real 4m and complex 2m with m = 2",
+   "N11": "same: a complex fourfold lies on the real eight-dimensional floor",
+   "N29": "same: fourfolds have m = 4 and real dimension eight"
+  },
+  "FL11": {
+   "FL14": "apart: U(3) with S⁹ and quaternionic projective space with F-theory have no common statement",
+   "N06": "same: real 2m+1 = 9 and contact rank 2m = 8"
+  },
+  "FL14": {
+   "N29": "same: base of dimension m−1 and total dimension m, the section is an extra condition. Link in edit 10",
+   "Y27": "same: total dimension two over a curve is the case b = 1"
+  },
+  "FL17": {
+   "SX36": "same: 24 classes with the Leech lattice, rank 24, no moduli space of dimension 24"
+  },
+  "G17": {
+   "Z11": "same: Siegel space is Sp(2g,ℝ)/U(g) with an invariant metric, the upper half-plane for g = 1"
+  },
+  "J02": {
+   "Y01": "same: J02 points to Y01 for the algebraic meaning of affine manifold, a smooth affine variety"
+  },
+  "LC03": {
+   "MD11": "same: the quotient stack keeps its stabilizers and the variety is normal at every compact open level"
+  },
+  "MD07": {
+   "MD09": "same: a product of two elliptic curves is no Jacobian of a smooth curve of genus two, so equal dimensions three do not identify the stacks"
+  },
+  "MD09": {
+   "MD11": "same: 𝒜₂ and 𝒜₁ have dimensions three and one, inversion on each factor",
+   "Y04": "same: principal polarizations and isomorphisms that preserve them. Link in edit 2",
+   "Z11": "same: quotient of Siegel space by Sp(2g,ℤ), the stack keeps the isotropy"
+  },
+  "MD10": {
+   "MD16": "same: 19 parameters and b₂ = 22 for m = 1",
+   "MD17": "same: a polarization of fixed Hilbert polynomial, separated and Deligne–Mumford",
+   "MD23": "same: marked K3 surfaces have a fine moduli space of dimension 20 that is not Hausdorff",
+   "SX36": "translated: the letter r is the rank of the lattice in MD10 and the dimension 20−rank M in SX36, each text says which",
+   "Y24": "same: 20 parameters for all complex K3 surfaces and 19 with a polarization of fixed degree"
+  },
+  "MD11": {
+   "MD16": "apart: Shimura stacks and symplectic fourfolds, the reference paragraph below MD11 serves both",
+   "MD17": "apart: Shimura stacks and moduli of fourfolds, the reference paragraph below MD11 serves both, its year for Matsumura and Monsky is edit 14",
+   "PR11": "same: groupoid-valued, so 1-truncated as a higher stack",
+   "SX08": "same: the projections of 𝒜₂ × 𝒜₁ belong to the product, ordered factors",
+   "Y24": "apart: MD11 only names Y24 for comparison",
+   "Z11": "same: the arithmetic group acts factorwise on a product of Siegel spaces"
+  },
+  "MD16": {
+   "MD17": "same: 20 for the type K3^[2]",
+   "N10": "conflict: edit 11, the word hyperkähler",
+   "Y24": "same: simply connected, Kähler, one two-form, b₂ = 22 and dimension 19"
+  },
+  "MD17": {
+   "MD23": "same: K-semistable Fano varieties have a good moduli space",
+   "N11": "same: a smooth sextic in ℙ⁵ has trivial canonical bundle, so it carries the metric of N11",
+   "N29": "same: a smooth sextic fourfold has K trivial and no intermediate cohomology of 𝒪, condition (d)",
+   "SX34": "conflict: edit 14, the year of Matsumura and Monsky. The mathematics agrees: finite stabilizers and the count of coefficients"
+  },
+  "MD21": {
+   "MD23": "same: solutions modulo gauge transformations with the quotient topology",
+   "MD24": "same: F_A⁺ = 0, virtual dimension 8k−3(1−b₁+b₊), stabilizer {±1} is the center, SU(3) with k = 1 has 5 against 4",
+   "PH09": "same: SU(2) connections modulo gauge transformations, stabilizers are kept"
+  },
+  "MD23": {
+   "MD24": "same: the moduli space is the topological quotient, the identifications with algebraic moduli are homeomorphisms"
+  },
+  "MD24": {
+   "PH09": "same: solutions of F_A⁺ = 0 satisfy the Yang–Mills equation, reducible solutions have larger stabilizers"
+  },
+  "N10": {
+   "Y24": "same: a Ricci-flat Kähler metric on a K3 surface has holonomy inside Sp(1) = SU(2)"
+  },
+  "N11": {
+   "N29": "same: the five conditions agree word for word in content, N11 takes the third with a metric and a form",
+   "SX33": "same: threefolds with the metric of N11 and holonomy SU(3)",
+   "SX34": "same: quintic threefolds, trivial canonical bundle, one Ricci-flat metric in each Kähler class",
+   "Y24": "same: K trivial and q = 0 is the fourth condition for m = 2"
+  },
+  "N12": {
+   "N29": "apart: nearly Kähler S⁶ and compact Kähler manifolds with c₁ = 0, only a paper of Yau is shared",
+   "Y28": "apart: nearly Kähler manifolds and surfaces of general type, only a paper of Yau is shared"
+  },
+  "N29": {
+   "NQ31": "same: the pointer to condition (c), trivial canonical bundle, is right",
+   "SX30": "conflict: edit 12, the first Chern class of a Hopf surface",
+   "SX32": "same: a primary Kodaira surface has trivial K and no Kähler metric",
+   "SX33": "same: conditions (a) to (e) are quoted rightly and agree for rigid threefolds",
+   "SX34": "same: a smooth quintic threefold satisfies all five conditions",
+   "Y28": "same: a smooth quintic in ℙ⁴ has dimension three and trivial K",
+   "Y29": "same: bielliptic surfaces have K pulled back from the curve of translations, of order 2, 3, 4 or 6"
+  },
+  "NQ31": {
+   "SX34": "same: P(t) = (5t³+25t)/6 fits h³ = 5 and c₂·h = 50"
+  },
+  "PH28": {
+   "Z11": "same: H¹ splits into two conjugate parts of dimension g"
+  },
+  "PH32": {
+   "PH34": "same: S exchanges a group and its dual with weights and coweights in PH32, and PH34 dualizes the root datum, with SL₂ and PGL₂ as example"
+  },
+  "PH34": {
+   "SX34": "apart: Langlands duality and quintic threefolds, only the paper on the mirror quintic is shared"
+  },
+  "SX30": {
+   "SX31": "apart: S¹×S³ with b₁ = 1 and a nilmanifold with b₁ = 3, both without a Kähler metric",
+   "SX32": "same: secondary Kodaira surfaces have b₁ = 1 and b₂ = 0, as SX30 says, and are quotients of ℂ²",
+   "SX33": "apart: Hopf surfaces and rigid threefolds have no common statement",
+   "Y29": "same: Hopf surfaces are not algebraic, their Kodaira dimension −∞ stands outside the table of Y29"
+  },
+  "SX31": {
+   "SX32": "same: B = E = ℂ/ℤ[i] and n = 1, Betti numbers 1, 3, 4, 3, 1, H₁ = ℤ³⊕ℤ/n, holomorphic form dz₁∧dz₂"
+  },
+  "SX32": {
+   "SX33": "apart: Kodaira surfaces and rigid threefolds have no common statement",
+   "Y29": "same: transcendence degree one, so not algebraic"
+  },
+  "SX33": {
+   "SX34": "same: a rigid threefold has h²·¹ = 0 and the quintic 101, so the quintic is not rigid"
+  },
+  "SX34": {
+   "Y28": "same: a quintic surface has K = 𝒪(1) and a quintic threefold trivial K"
+  },
+  "U17": {
+   "Y29": "conflict: edit 13, the base of an arithmetic surface"
+  },
+  "U21": {
+   "Z22": "same: compact stabilizer V in place of a maximal compact subgroup, arithmetic groups act properly"
+  },
+  "Y01": {
+   "Y29": "same: integral separated of finite type, the wider and the geometrically integral use are named in both"
+  },
+  "Y03": {
+   "Y23": "same: rational surfaces are ruled, ℙ² carries no ruling",
+   "Y24": "same: κ is −∞ and 0",
+   "Y25": "same: q = 0 for both, κ is −∞ and 0",
+   "Y26": "same: q is 0 and 2",
+   "Y27": "same: rational surfaces can be elliptic",
+   "Y28": "same: a surface dominated by ℙ² need not be rational in characteristic p",
+   "Y29": "same: ℙ² and the bundles over ℙ¹, κ = −∞, function field"
+  },
+  "Y04": {
+   "Y05": "same: an elliptic curve is an abelian variety of dimension one with its point as zero",
+   "Y26": "same: abelian surfaces are the case of dimension two",
+   "Z11": "same: complex tori with a Riemann form, period matrices of size g"
+  },
+  "Y05": {
+   "Y27": "same: the generic fiber with a section is an elliptic curve over the function field",
+   "Z11": "same: lattices up to homothety and ℂ/(ℤ+τℤ)"
+  },
+  "Y23": {
+   "Y25": "same: κ is −∞ and 0",
+   "Y26": "apart: ruled and abelian surfaces, κ separates them",
+   "Y27": "same: E × ℙ¹ has a ruling and an elliptic fibration",
+   "Y28": "same: κ is −∞ and 2",
+   "Y29": "same: ruled over the closure exactly if κ = −∞ for smooth projective surfaces"
+  },
+  "Y24": {
+   "Y25": "same: the canonical double cover of an Enriques surface is a K3 surface, b₂ is 22 and 10",
+   "Y26": "same: q is 0 and 2, both have trivial K",
+   "Y28": "same: κ is 0 and 2, the metrics on K3 surfaces have their sources below Y28",
+   "Y29": "same: b₂ = 22, κ = 0"
+  },
+  "Y25": {
+   "Y26": "same: κ is 0 for both, b₂ is 10 and 6",
+   "Y27": "same: elliptic over ℙ¹ with two double fibers outside characteristic two",
+   "Y28": "same: κ is 0 and 2, the sources for characteristic two stand below Y28",
+   "Y29": "same: b₂ = 10, K is numerically trivial, and trivial for two types in characteristic two"
+  },
+  "Y26": {
+   "Y27": "same: E × F → F with the zero section",
+   "Y29": "same: b₂ = 6, q = 2, κ = 0"
+  },
+  "Y27": {
+   "Y28": "same: surfaces with κ = 2 carry no elliptic fibration, κ of an elliptic surface is at most one",
+   "Y29": "same: κ = 1 gives an elliptic or a quasi-elliptic fibration"
+  },
+  "Y28": {
+   "Y29": "same: κ = 2, degree at least five in ℙ³"
+  },
+  "Z11": {
+   "Z22": "same: k = 1 is the Siegel case, all directions are horizontal, the Hodge numbers 1,1,1,1 give the counterexample"
+  }
+ },
+ "edits": [
+  {
+   "at": "CL10",
+   "old": "The stack of principally polarized abelian varieties classifies families up to compatible isomorphism",
+   "new": "The stack of principally polarized abelian varieties classifies families up to compatible isomorphism. [MD09](OBJECTS_17_CURVES.md#md09) reviews the same stack, [AM05](OBJECTS_18_SHIMURA.md#am05) its coarse variety and the varieties with level, [Y04](OBJECTS_10_GROUPS.md#y04) abelian varieties over a field",
+   "kind": "reference",
+   "with": [
+    "MD09",
+    "AM05",
+    "Y04"
+   ],
+   "why": "CL10 and MD09 review the same stack and neither links the other. The varieties with level that the Realization row touches are defined in AM05.",
+   "witness": "CL10 and MD09 both take abelian schemes of relative dimension g with a principal polarization and isomorphisms that respect it, and both give dimension g(g+1)/2 and full symplectic level N ≥ 3. AM05 defines Γ∖ℌ_g for every Γ commensurable with Sp₂g(ℤ) and gets the coarse space of 𝒜_g for Γ = Sp₂g(ℤ).",
+   "source": "derivation"
+  },
+  {
+   "at": "MD09",
+   "old": "Compare [Z11](OBJECTS_13_PERIODS.md#z11).",
+   "new": "Compare [Z11](OBJECTS_13_PERIODS.md#z11) and [CL10](CLASSIFIERS_01_MODULI.md#cl10). [AM05](OBJECTS_18_SHIMURA.md#am05) defines the coarse variety and the varieties with level.",
+   "kind": "reference",
+   "with": [
+    "AM05",
+    "CL10"
+   ],
+   "why": "MD09 names the full symplectic level and has no link to the review that defines the varieties with level. Its second review CL10 was not linked.",
+   "witness": "The Range line of AM05 defines the stack [Γ∖ℌ_g] and the variety Γ∖ℌ_g for every Γ ⊂ Sp₂g(ℚ) commensurable with Sp₂g(ℤ) and names MD09 for Γ = Sp₂g(ℤ).",
+   "source": "derivation"
+  },
+  {
+   "at": "Y04",
+   "old": "The stack A_g classifies pairs (A,λ) with dim A = g and λ a principal polarization.",
+   "new": "The stack 𝒜_g of [MD09](OBJECTS_17_CURVES.md#md09) classifies pairs (A,λ) with dim A = g and λ a principal polarization.",
+   "kind": "reference",
+   "with": [
+    "MD09",
+    "CL10"
+   ],
+   "why": "Y04 uses the stack 𝒜_g without a definition. MD09 defines it.",
+   "witness": "MD09 takes abelian schemes with a principal polarization and the isomorphisms that respect it, which are the pairs and the isomorphisms of Y04 in families.",
+   "source": "derivation"
+  },
+  {
+   "at": "AM04",
+   "old": "Other lattice data may change the group",
+   "new": "Other lattice data may change the group, see [AM19](OBJECTS_18_SHIMURA.md#am19) for the general case",
+   "kind": "reference",
+   "with": [
+    "AM19"
+   ],
+   "why": "AM19 has the general definition for the same manuscript row and links AM04. AM04 had no link back.",
+   "witness": "AM19 gives the group SL(𝒪 ⊕ (𝔠𝔡)⁻¹) for every fractional ideal 𝔠 of a totally real field and the group SL₂(𝒪) of AM04 for 𝔠 = 𝔡⁻¹.",
+   "source": "derivation"
+  },
+  {
+   "at": "AM06",
+   "old": "Fix neat compact open K in G(𝔸_f)",
+   "new": "Fix neat compact open K in G(𝔸_f). For every compact open K [MD11](OBJECTS_17_POLARIZED.md#md11) has the quotient stack and [LC03](CLASSIFIERS_06_ARITHMETIC.md#lc03) the normal quasi-projective variety",
+   "kind": "reference",
+   "with": [
+    "MD11",
+    "LC03"
+   ],
+   "why": "AM06 takes a neat level only. The general level stands in MD11 and in the Comparison of LC03, and AM06 linked neither.",
+   "witness": "MD11 takes the quotient stack of X × G(𝔸_f)/K by G(ℚ) for any compact open K, a finite union of [Γᵢ∖X], and says that the stabilizers are finite exactly if Z(ℚ) ∩ K is finite. LC03 says that for every compact open K the double coset space is a normal quasi-projective variety. For neat K the groups Γᵢ have no torsion.",
+   "source": "derivation"
+  },
+  {
+   "at": "LC03",
+   "old": "Use the canonical model over the reflex field",
+   "new": "Use the canonical model over the reflex field as in [AM06](OBJECTS_18_SHIMURA.md#am06)",
+   "kind": "reference",
+   "with": [
+    "AM06"
+   ],
+   "why": "LC03 and AM06 review the same varieties and neither linked the other. LC03 uses the datum (G,X) without its axioms.",
+   "witness": "Both have the points G(ℚ)∖(X × G(𝔸_f)/K) and the canonical model over the reflex field. AM06 names G as connected reductive over ℚ and X with the Shimura axioms.",
+   "source": "derivation"
+  },
+  {
+   "at": "LC03",
+   "old": "Étale cohomology carries Galois actions and the tower carries Hecke actions",
+   "new": "Étale cohomology carries Galois actions and the tower of [AM11](OBJECTS_18_SHIMURA.md#am11) carries Hecke actions",
+   "kind": "reference",
+   "with": [
+    "AM11"
+   ],
+   "why": "The heading of LC03 names towers and the review does not define one. AM11 does, with the maps of the Hecke correspondence.",
+   "witness": "AM11 orders the levels by inclusion with maps from smaller to larger subgroups, as in the Comparison of LC03, and gives the two maps from level K ∩ aKa⁻¹ to level K.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL06",
+   "old": "Two upper half-planes give real four in analytic charts.",
+   "new": "Two upper half-planes give real four in analytic charts. [AM19](OBJECTS_18_SHIMURA.md#am19) defines the surfaces and the stacks.",
+   "kind": "reference",
+   "with": [
+    "AM19",
+    "AM04"
+   ],
+   "why": "The row names Hilbert modular surfaces and stacks without a definition. AM19 has it.",
+   "witness": "AM19 defines Γ∖ℍⁿ and [Γ∖ℍⁿ] with complex dimension n and real dimension 2n, which gives real four for n = 2.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL07",
+   "old": "where a moduli problem is as in [MD01](OBJECTS_17_FUNCTORS.md#md01) and the dimension as in [ZD08](CLASSIFIERS_03_MODULI.md#zd08).",
+   "new": "where a moduli problem is as in [MD01](OBJECTS_17_FUNCTORS.md#md01), a moduli space as in [MD23](OBJECTS_17_FUNCTORS.md#md23) and the dimension as in [ZD08](CLASSIFIERS_03_MODULI.md#zd08).",
+   "kind": "reference",
+   "with": [
+    "MD23"
+   ],
+   "why": "FL07 speaks of moduli spaces, among them the space of instantons on S⁴. MD23 defines the kinds of moduli spaces, the gauge-theoretic one included.",
+   "witness": "MD23 separates fine, coarse, good, adequate and gauge-theoretic moduli spaces and names MD21 as an example of the last kind, which is the example with real dimension five in FL07.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL10",
+   "old": "A product of four modular curves has complex dimension four.",
+   "new": "A product of four modular curves has complex dimension four. [MD17](OBJECTS_17_POLARIZED.md#md17) defines the moduli stacks of fourfolds and [MD11](OBJECTS_17_POLARIZED.md#md11) the Shimura stacks at every level.",
+   "kind": "reference",
+   "with": [
+    "MD17",
+    "MD11"
+   ],
+   "why": "The row names moduli stacks of fourfolds and Shimura stacks without a definition.",
+   "witness": "The Range line of MD17 defines the stack of polarized fourfolds with a fixed Hilbert polynomial, that of MD11 the Shimura stack for every compact open level, with products of four modular curves among the examples of dimension four.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL14",
+   "old": "Over a complex b-fold the smooth relative curve gives total complex dimension b+1.",
+   "new": "[N29](OBJECTS_08_HERMITIAN.md#n29) defines elliptic fibrations. Over a complex b-fold the smooth relative curve gives total complex dimension b+1.",
+   "kind": "reference",
+   "with": [
+    "N29",
+    "Y27"
+   ],
+   "why": "FL14 uses the words elliptic fibration without a definition. N29 defines them for the total spaces of F-theory.",
+   "witness": "In N29 the map goes from X of dimension m onto a normal compact complex space of dimension m−1, has connected fibers and general fiber of genus one, and a section is an extra condition. With b = m−1 this is the count b+1 of FL14. For surfaces it is the case b = 1 of Y27.",
+   "source": "derivation"
+  },
+  {
+   "at": "MD16",
+   "old": "In general an irreducible holomorphic symplectic or hyperkähler manifold is a simply connected compact Kähler manifold X of dimension 2m whose holomorphic two-forms are the multiples of one nowhere degenerate form.",
+   "new": "In general an irreducible holomorphic symplectic manifold is a simply connected compact Kähler manifold X of dimension 2m whose holomorphic two-forms are the multiples of one nowhere degenerate form. It is also called hyperkähler, a word that in [N10](OBJECTS_08_HERMITIAN.md#n10) includes flat tori and noncompact manifolds.",
+   "kind": "convention",
+   "with": [
+    "N10",
+    "FL06"
+   ],
+   "why": "MD16 gave simply connected, compact and one two-form as the definition of hyperkähler. In N10 the word means a metric with an ordered parallel quaternionic triple, and the Check of N10 names a flat torus that has the metric and is no irreducible holomorphic symplectic manifold.",
+   "witness": "The torus ℍ²/ℤ⁸ with the flat metric has parallel complex structures I, J and K, so it is hyperkähler in the sense of N10. Its fundamental group is ℤ⁸ and its holomorphic two-forms have dimension 6, so it fails both conditions of MD16. The Eguchi–Hanson metric of FL06 is hyperkähler and its manifold is not compact. In the other direction Yau’s theorem gives each Kähler class of X in MD16 a metric with holonomy Sp(m).",
+   "source": "Beauville, Variétés kähleriennes dont la première classe de Chern est nulle (1983), for irreducible symplectic manifolds, and derivation"
+  },
+  {
+   "at": "N29",
+   "old": "and a Hopf surface has c₁=0 while no positive power of K_X is trivial.",
+   "new": "and a Hopf surface has c₁=0 in H²(X,ℝ) while no positive power of K_X is trivial.",
+   "kind": "hypothesis",
+   "with": [
+    "SX30"
+   ],
+   "why": "N29 separates c₁=0 in H²(X,ℝ) from c₁=0 in H²(X,ℤ) and wrote c₁=0 for Hopf surfaces without coefficients. SX30 counts the secondary surfaces as Hopf surfaces, and for some of them the integral class is not zero.",
+   "witness": "Let G be generated by the scalars 2 and ζ₃ on W = ℂ²∖{0}. It acts freely, and X = W/G is a secondary Hopf surface diffeomorphic to S¹ × L(3,1), with H²(X,ℤ) = ℤ/3 and H²(X,ℝ) = 0. By SX30 every line bundle comes from a character of G, and K_X belongs to the determinant or its inverse. A flat line bundle has c₁ = 0 in H²(X,ℤ) exactly if its character lifts to a homomorphism G → ℂ, hence is trivial on elements of finite order. Here det ζ₃ = ζ₃² ≠ 1, so c₁(X) has order three. A contraction in G has a determinant of absolute value below 1, so no positive power of K_X is trivial. For primary surfaces H²(X,ℤ) = 0.",
+   "source": "derivation. A search excerpt of Davidov, Grantcharov, Mushkarov and Yotov, Compact complex surfaces with geometric structures related to split quaternions (arXiv 1205.2580, 2012), has another Hopf surface whose canonical bundle is topologically nontrivial"
+  },
+  {
+   "at": "Y29",
+   "old": "So do the arithmetic surfaces of [U17](OBJECTS_12_MODELS.md#u17), which have dimension two and no base field.",
+   "new": "So do the arithmetic surfaces of [U17](OBJECTS_12_MODELS.md#u17) over ℤ, over the integers of a number field or over ℤ_p, which have dimension two and no base field.",
+   "kind": "hypothesis",
+   "with": [
+    "U17",
+    "Y11"
+   ],
+   "why": "U17 defines arithmetic surfaces over every integral Dedekind scheme of dimension one, and a smooth curve over a field is one. Over such a base they are surfaces over a field, against the sentence in Y29.",
+   "witness": "The projection 𝔸²_k → 𝔸¹_k is flat, separated and of finite type, its generic fiber is the affine line over k(t), and 𝔸¹_k is an integral Dedekind scheme of dimension one. So 𝔸²_k satisfies the general definition in U17, and it is an algebraic surface over k. Over ℤ, the integers of a number field or ℤ_p a flat X of dimension two has points of residue characteristic 0 and of residue characteristic p, so X is a scheme over no field.",
+   "source": "derivation"
+  },
+  {
+   "at": "MD11",
+   "old": "Matsumura and Monsky, *On the automorphisms of hypersurfaces* (1964)",
+   "new": "Matsumura and Monsky, *On the automorphisms of hypersurfaces* (1963)",
+   "kind": "source",
+   "with": [
+    "SX34",
+    "MD17"
+   ],
+   "why": "SX34 cites the same paper with the year 1963.",
+   "witness": "The paper is J. Math. Kyoto Univ. 3, no. 3, pages 347–361, DOI 10.1215/kjm/1250524785. A library record with this DOI gives 1963. Reference lists give 1963, 1964 or the years 1963/64 of the volume.",
+   "source": "Matsumura and Monsky, On the automorphisms of hypersurfaces (1963), after the library record found by search"
+  },
+  {
+   "at": "MD11",
+   "old": "Beauville, *Variétés kählériennes dont la première classe de Chern est nulle*, Rizov,",
+   "new": "Beauville, *Variétés kähleriennes dont la première classe de Chern est nulle* (1983), Rizov,",
+   "kind": "source",
+   "with": [
+    "N29",
+    "SX33"
+   ],
+   "why": "N29 and SX33 cite the same paper with the title Variétés kähleriennes and the year 1983.",
+   "witness": "The journal page has the title Variétés Kähleriennes dont la première classe de Chern est nulle, J. Differential Geom. 18 (1983), no. 4, pages 755–782, DOI 10.4310/jdg/1214438181.",
+   "source": "Beauville, Variétés kähleriennes dont la première classe de Chern est nulle (1983), after the journal page found by search"
+  }
+ ],
+ "names": [
+  {
+   "key": "Q04-014#f-theory",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "N29",
+     "defines"
+    ]
+   ],
+   "covers": "FL14 describes F-theory by type IIB theory on the base and counts the dimensions. N29 defines the elliptic fibrations of a compact manifold with vanishing first Chern class over a base of dimension m−1, with the section as an extra choice.",
+   "why": "The manuscript names elliptic fibrations. FL14 uses the words, and N29 defines them."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N034": "done: SX33 and SX34 link N29 and name its conditions, and SX33 proves that all five agree for rigid threefolds",
+  "N045": "done: the row on Niemeier lattices in FL17 links SX36, and both say that no moduli space has dimension 24",
+  "N048": "done: SX33 has the derivation from (a) to (e), and SX34 points to the five conditions of N29, which names the smooth quintic threefold",
+  "N049": "done: SX30 gives S¹×S³ for the primary surfaces and shows for all Hopf surfaces that they have no symplectic form",
+  "N051": "done: Y24 and MD10 have 20 parameters for all complex K3 surfaces and 19 with a polarization of fixed degree, FL06 the 19",
+  "N056": "done: Y27 defines quasi-elliptic surfaces and Y29 places them at κ = 1",
+  "N059": "done: the texts name the book of Cossec and Dolgachev without a chapter, next to the paper of Martin, Mezzedimi and Veniani for the double fibers, and cite González Pérez and Teissier only for toric varieties with a cover by invariant affine open sets",
+  "N066": "done: FL17 links SX36 for the moduli, and the name Q04-017#moduli has SX36 as its definition",
+  "N101": "edit: 8 links MD23 in FL07 and 9 links MD17 and MD11 in FL10",
+  "N102": "edit: 4",
+  "N106": "declined: the Range line of T27 names quotients of adelic groups, and over ℂ the stacks of MD08 and MD09 are the quotients by SL₂(ℤ) and Sp(2g,ℤ), which both texts state",
+  "N107": "done: a reference list with review numbers has Ebin, The manifold of Riemannian metrics, Proc. Sympos. Pure Math. 15 (1970), 11–40. The title of Donaldson already waits in src-names",
+  "N112": "edit: 0 and 1",
+  "N114": "edit: 7",
+  "N118": "done: the Range line of T27 names number fields, Dedekind schemes and stacks, which covers AM18, AM19 and SC15, and that of T23 names groups, representations and actions with any number of orbits"
+ },
+ "facts": [
+  [
+   "AM04",
+   "def",
+   "Hilbert modular surface",
+   "over ℂ, polarized abelian surfaces with a self-adjoint action of the integers of a real quadratic field F, each embedding once on Lie, polarization type and lattice fixed"
+  ],
+  [
+   "AM04",
+   "conv",
+   "Hilbert modular group",
+   "SL₂(𝒪_F) through both embeddings for the standard free lattice with determinant pairing, other lattice data may change the group"
+  ],
+  [
+   "AM04",
+   "num",
+   "Hilbert modular surface",
+   "complex dimension 2, real 4, inversion survives without level"
+  ],
+  [
+   "AM05",
+   "def",
+   "Siegel modular variety",
+   "Γ∖ℌ_g for Γ ⊂ Sp₂g(ℚ) commensurable with Sp₂g(ℤ), g ≥ 1, normal and quasi-projective over ℂ. The Siegel modular stack is [Γ∖ℌ_g]"
+  ],
+  [
+   "AM05",
+   "num",
+   "Siegel modular variety",
+   "complex dimension g(g+1)/2, a threefold for g = 2"
+  ],
+  [
+   "AM05",
+   "thm",
+   "congruence subgroup",
+   "for g ≥ 2 every subgroup of finite index in Sp₂g(ℤ) contains some Γ(N), for g = 1 not"
+  ],
+  [
+   "AM05",
+   "thm",
+   "minimal compactification",
+   "at level one the minimal compactification adds the varieties of genus g−1, …, 0"
+  ],
+  [
+   "AM05",
+   "conv",
+   "symplectic level structure",
+   "full level N ≥ 3 for a chosen primitive root of unity, which gives a fine scheme"
+  ],
+  [
+   "AM05",
+   "thm",
+   "coarse moduli space",
+   "the points of Sp₂g(ℤ)∖ℌ_g are the isomorphism classes of principally polarized abelian varieties of dimension g"
+  ],
+  [
+   "AM06",
+   "def",
+   "Shimura variety",
+   "points G(ℚ)∖(X × G(𝔸_f)/K) with G connected reductive over ℚ, X a G(ℝ)-class with the Shimura axioms, K neat compact open, canonical model over the reflex field"
+  ],
+  [
+   "AM06",
+   "conv",
+   "Shimura variety",
+   "G(ℚ) acts from the left and the level from the right"
+  ],
+  [
+   "AM06",
+   "thm",
+   "Shimura datum",
+   "only the Hodge types (−1,1), (0,0) and (1,−1) occur on Lie G. Representations give rational Hodge structures if the weight is defined over ℚ"
+  ],
+  [
+   "AM06",
+   "num",
+   "Shimura variety of a torus",
+   "dimension zero, possibly with several points"
+  ],
+  [
+   "AM11",
+   "def",
+   "tower of Shimura varieties",
+   "inverse system over neat levels ordered by inclusion, maps from smaller to larger subgroups, all finite étale"
+  ],
+  [
+   "AM11",
+   "conv",
+   "Hecke correspondence",
+   "right translation by a sends level K to a⁻¹Ka. At K use level K ∩ aKa⁻¹ with the two maps forgetting and translating by a"
+  ],
+  [
+   "AM11",
+   "conv",
+   "Hecke operator",
+   "K has volume one, the characteristic function of KaK acts on right K-invariant functions by the sum over the cosets bK in KaK"
+  ],
+  [
+   "AM17",
+   "def",
+   "perfectoid modular curve",
+   "tilde-limit of the adic open modular curves over ℂ_p with sufficiently small tame level and full level pᵐ for all m"
+  ],
+  [
+   "AM17",
+   "thm",
+   "Hodge–Tate period map",
+   "for the modular tower its target is the projective line"
+  ],
+  [
+   "AM17",
+   "conv",
+   "modular tower",
+   "GL₂(ℚ_p) acts at infinite level, GL₂(ℤ_p) on every finite stage, the maps reduce a basis modulo pᵐ"
+  ],
+  [
+   "AM19",
+   "def",
+   "Hilbert modular variety",
+   "Γ∖ℍⁿ for Γ ⊂ GL₂⁺(F)/F^× commensurable with the image of SL₂(𝒪), F totally real of degree n. For n = 2 a Hilbert modular surface"
+  ],
+  [
+   "AM19",
+   "def",
+   "Hilbert modular stack",
+   "ℳ_𝔠: abelian schemes of dimension n with 𝒪 → End A and an 𝒪-linear ψ from 𝔠 to the symmetric 𝒪-linear maps A → A^∨, A ⊗ 𝔠 ≅ A^∨, totally positive c give polarizations"
+  ],
+  [
+   "AM19",
+   "thm",
+   "Hilbert modular group",
+   "ℳ_𝔠 over ℂ is [SL(L)∖ℍⁿ] with L = 𝒪 ⊕ (𝔠𝔡)⁻¹, so SL₂(𝒪) belongs to 𝔠 = 𝔡⁻¹ with the different 𝔡"
+  ],
+  [
+   "AM19",
+   "num",
+   "Hilbert modular group",
+   "the image of GL₂⁺(𝒪) contains that of SL₂(𝒪) with index 1 for ℚ(√5) and 2 for ℚ(√3), the totally positive units modulo squares of units"
+  ],
+  [
+   "AM19",
+   "thm",
+   "integral model of a Hilbert modular stack",
+   "ℳ_𝔠 is flat over ℤ, smooth over ℤ[1/D], at primes dividing D a relative complete intersection with normal fibers (Deligne and Pappas)"
+  ],
+  [
+   "AM19",
+   "thm",
+   "cusp",
+   "of the Baily–Borel compactification: finitely many, for SL₂(𝒪) the ideal classes of F, singular points for n ≥ 2"
+  ],
+  [
+   "AM19",
+   "num",
+   "principal polarization",
+   "commuting with 𝒪 in the family of SL₂(𝒪): none for ℚ(√3), some for ℚ(√5)"
+  ],
+  [
+   "AM19",
+   "thm",
+   "quotient singularity",
+   "for n ≥ 2 the variety Γ∖ℍⁿ is singular exactly at the images of fixed points of elements of finite order other than 1"
+  ],
+  [
+   "CL10",
+   "def",
+   "moduli stack of principally polarized abelian varieties",
+   "abelian schemes of relative dimension g ≥ 1 with a principal polarization to the dual, isomorphisms respect it, inversion acts on every fiber"
+  ],
+  [
+   "CL10",
+   "num",
+   "moduli stack of principally polarized abelian varieties",
+   "dimension g(g+1)/2, one for g = 1 and six for g = 3"
+  ],
+  [
+   "CL10",
+   "thm",
+   "symplectic level structure",
+   "full level N ≥ 3 with a chosen pairing gives a fine cover of 𝒜_g"
+  ],
+  [
+   "FL06",
+   "def",
+   "gravitational instanton",
+   "connected oriented complete Riemannian 4-manifold: (a) Ric = Λg, (b) noncompact, Ric = 0, finite integral of ‖Rm‖², (c) also hyperkähler. The usual mathematical meaning is (c)"
+  ],
+  [
+   "FL06",
+   "num",
+   "Riemannian Schwarzschild metric",
+   "on ℝ²×S² with period 8πm, ‖Rm‖² = 48m²/r⁶, integral 64π² = 32π² times the Euler number 2, not hyperkähler"
+  ],
+  [
+   "FL06",
+   "thm",
+   "end of a gravitational instanton",
+   "volume growth exponents of the nonflat hyperkähler ones of finite energy: 4 ALE, 3 ALF, 2 ALG and ALG∗, 4/3 ALH∗, 1 ALH"
+  ],
+  [
+   "FL06",
+   "conv",
+   "Gibbons–Hawking ansatz",
+   "V = ε + Σ 1/(2‖x−pᵢ‖), θ of period 2π. ε = 0: flat ℝ⁴ for k = 1, Eguchi–Hanson for k = 2. ε > 0 and k = 1: Taub–NUT"
+  ],
+  [
+   "FL06",
+   "def",
+   "exotic ℝ⁴",
+   "smooth manifold homeomorphic and not diffeomorphic to ℝ⁴"
+  ],
+  [
+   "FL06",
+   "num",
+   "E₈ manifold",
+   "closed simply connected topological 4-manifold with an intersection form of rank 8, no smoothing"
+  ],
+  [
+   "FL06",
+   "num",
+   "moduli stack of polarized K3 surfaces",
+   "complex dimension 19, real 38"
+  ],
+  [
+   "FL06",
+   "num",
+   "product of two elliptic stacks",
+   "𝒜₁ × 𝒜₁ has complex dimension 2 and classifies ordered pairs of elliptic curves"
+  ],
+  [
+   "FL07",
+   "def",
+   "higher moduli",
+   "three meanings: moduli of dimension five and above, moduli of varieties of dimension at least two, moduli with values in ∞-groupoids"
+  ],
+  [
+   "FL07",
+   "def",
+   "polarization",
+   "on a smooth proper family X → S: a section of the relative Picard sheaf, étale locally on S the class of a relatively ample line bundle with Hilbert polynomial P"
+  ],
+  [
+   "FL07",
+   "num",
+   "moduli stack of curves",
+   "𝓜₂,₂ has complex dimension 5, compare 𝒜₂ with 3 and 𝒜₃ with 6"
+  ],
+  [
+   "FL07",
+   "conv",
+   "anti-de Sitter space",
+   "AdS₅ is a hyperboloid in signature (2,4) with two time and four space directions, or its universal cover"
+  ],
+  [
+   "FL07",
+   "num",
+   "character variety",
+   "GL₁ and a free group on five generators: (ℂ×)⁵ of dimension 5, the conjugation stack has dimension 4"
+  ],
+  [
+   "FL07",
+   "num",
+   "instanton moduli space",
+   "SU(2), charge one, round S⁴: real dimension 5"
+  ],
+  [
+   "FL17",
+   "def",
+   "Niemeier lattice",
+   "positive definite even unimodular lattice of rank 24, 24 isometry classes with the Leech lattice"
+  ],
+  [
+   "FL17",
+   "num",
+   "Leech lattice",
+   "rank 24, no roots, minimal nonzero squared norm 4"
+  ],
+  [
+   "FL17",
+   "num",
+   "E₈ lattice",
+   "the orthogonal sum of three has rank 24 and 720 roots, so 240 each"
+  ],
+  [
+   "FL17",
+   "thm",
+   "moduli of Niemeier lattices",
+   "the 24 classes are points and give no moduli space of dimension 24"
+  ],
+  [
+   "LC03",
+   "def",
+   "Shimura variety",
+   "canonical model over the reflex field, complex points are G(ℚ)-orbits on X × G(𝔸_f)/K, K sufficiently small"
+  ],
+  [
+   "LC03",
+   "thm",
+   "Baily–Borel compactification",
+   "for every compact open K the double coset space is a normal quasi-projective variety, open in the projective compactification"
+  ],
+  [
+   "LC03",
+   "thm",
+   "Matsushima’s formula",
+   "compact case: H∗ over ℂ is the sum of m(π) H∗(𝔤,K∞;π∞) ⊗ π_f^K with K∞ the stabilizer of a point of X. Noncompact: the discrete spectrum gives intersection cohomology"
+  ],
+  [
+   "LC03",
+   "conv",
+   "level map",
+   "for K′ ⊂ K from level K′ to level K, pullback on cohomology goes the other way"
+  ],
+  [
+   "LC03",
+   "num",
+   "full level structure",
+   "level 6 on an elliptic curve gives level 3 by doubling the ordered basis"
+  ],
+  [
+   "MD09",
+   "def",
+   "moduli stack of principally polarized abelian varieties",
+   "abelian schemes with an isomorphism to the dual that ample line bundles induce fiberwise, over ℂ, isomorphisms respect the polarization"
+  ],
+  [
+   "MD09",
+   "num",
+   "moduli stack of principally polarized abelian varieties",
+   "dimension g(g+1)/2, three for g = 2 as for 𝓜₂, but products of elliptic curves are no Jacobians there"
+  ],
+  [
+   "MD09",
+   "conv",
+   "Siegel upper half-space",
+   "the analytic stack is its quotient by Sp(2g,ℤ), inversion stays as stabilizer without level"
+  ],
+  [
+   "MD10",
+   "def",
+   "polarized K3 surface",
+   "a polarization λ is a section of the relative Picard sheaf that is ample on geometric fibers, a family is a smooth proper algebraic space over S"
+  ],
+  [
+   "MD10",
+   "thm",
+   "moduli stack of polarized K3 surfaces",
+   "primitive of degree 2d: separated Deligne–Mumford of finite type over ℤ, smooth of relative dimension 19 over ℤ[1/2d] (Rizov)"
+  ],
+  [
+   "MD10",
+   "thm",
+   "polarization",
+   "over ℂ all polarizations of degree 2d form the disjoint union over m² dividing d of the primitive stacks of degree 2d/m²"
+  ],
+  [
+   "MD10",
+   "num",
+   "K3 lattice",
+   "the orthogonal complement of a class h with h² = 2d > 0 has signature (2,19) and the K3 lattice (3,19)"
+  ],
+  [
+   "MD10",
+   "num",
+   "complex K3 surface",
+   "20 parameters without a polarization, 19 with one, 20−r with a fixed lattice of rank r in the Picard group"
+  ],
+  [
+   "MD10",
+   "thm",
+   "marked K3 surface",
+   "the moduli space is a complex manifold of dimension 20 that is not Hausdorff"
+  ],
+  [
+   "MD11",
+   "def",
+   "Shimura stack",
+   "quotient stack of X × G(𝔸_f)/K by G(ℚ) for every compact open K, a finite disjoint union of [Γᵢ∖X] with Γᵢ = G(ℚ) ∩ gᵢKgᵢ⁻¹"
+  ],
+  [
+   "MD11",
+   "def",
+   "higher Shimura stack",
+   "higher means dim X ≥ 2 and no higher categorical truncation, as higher stacks they are 1-truncated"
+  ],
+  [
+   "MD11",
+   "thm",
+   "Shimura stack",
+   "the stabilizers are finite exactly if Z(ℚ) ∩ K is finite for the center Z of G"
+  ],
+  [
+   "MD11",
+   "num",
+   "Shimura stack",
+   "𝒜₂ × 𝒜₁ has complex dimension 4, real 8. Hilbert modular stacks of degree four and unitary groups of signature (4,1) also have 4"
+  ],
+  [
+   "MD11",
+   "num",
+   "moduli stack of principally polarized abelian varieties",
+   "𝒜₃ has dimension 6"
+  ],
+  [
+   "MD16",
+   "def",
+   "irreducible holomorphic symplectic manifold",
+   "simply connected compact Kähler manifold of dimension 2m whose holomorphic two-forms are the multiples of one nowhere degenerate form"
+  ],
+  [
+   "MD16",
+   "num",
+   "Beauville–Bogomolov form",
+   "signature (3,b₂−3) on H²(X,ℤ), (2,20) on the complement of a polarization for type K3^[2]"
+  ],
+  [
+   "MD16",
+   "num",
+   "hyperkähler fourfold",
+   "type K3^[2]: b₂ = 23 and polarized stacks of dimension 20. Generalized Kummer type: b₂ = 7 and dimension 4"
+  ],
+  [
+   "MD16",
+   "num",
+   "deformation space of a hyperkähler manifold",
+   "b₂−2 parameters, b₂−3 with a polarization"
+  ],
+  [
+   "MD16",
+   "thm",
+   "hyperkähler fourfold",
+   "b₂ is 23 or at most 8 (Guan)"
+  ],
+  [
+   "MD16",
+   "open",
+   "hyperkähler fourfold",
+   "only two deformation types are known"
+  ],
+  [
+   "MD17",
+   "def",
+   "moduli stack of fourfolds",
+   "smooth proper families of fourfolds with a polarization of Hilbert polynomial P over ℂ, a quotient of a quasi-projective scheme by a projective linear group"
+  ],
+  [
+   "MD17",
+   "num",
+   "moduli stack of fourfolds",
+   "dimension h¹(E)−h⁰(E)+1 at an unobstructed point: 426 sextics, 20 cubics and type K3^[2], 10 abelian fourfolds, −24 for ℙ⁴"
+  ],
+  [
+   "MD17",
+   "thm",
+   "separated moduli stack",
+   "if no fiber is uniruled, the stack of polarized fourfolds is separated and Deligne–Mumford (Matsusaka and Mumford)"
+  ],
+  [
+   "MD17",
+   "thm",
+   "coarse moduli space",
+   "quasi-projective for polarized fourfolds with K semiample (Viehweg)"
+  ],
+  [
+   "MD17",
+   "num",
+   "sextic fourfold",
+   "462−1−35 = 426 parameters, trivial canonical bundle"
+  ],
+  [
+   "MD21",
+   "num",
+   "instanton moduli space",
+   "SU(2), charge k ≥ 1, round S⁴: real 8k framed and 8k−3 unframed"
+  ],
+  [
+   "MD21",
+   "conv",
+   "instanton",
+   "anti-self-dual connection with F_A⁺ = 0, orientation chosen so that the charge k is at least 1"
+  ],
+  [
+   "MD21",
+   "num",
+   "virtual dimension",
+   "SU(2) on closed X: 8k−3(1−b₁+b₊)"
+  ],
+  [
+   "MD21",
+   "num",
+   "instanton moduli space",
+   "SU(3), k = 1, round S⁴: dimension 5 and virtual dimension 4, all solutions reducible"
+  ],
+  [
+   "MD21",
+   "thm",
+   "obstruction",
+   "on the round S⁴ no instanton is obstructed for any compact G"
+  ],
+  [
+   "MD21",
+   "thm",
+   "irreducible connection",
+   "on the round S⁴ all SU(2) instantons with k ≥ 1 are irreducible, the stabilizer is {±1}"
+  ],
+  [
+   "MD24",
+   "def",
+   "instanton",
+   "connection with F_A⁺ = 0 and finite integral of ‖F_A‖² on a principal G-bundle, G compact, over a connected oriented Riemannian 4-manifold, modulo smooth bundle automorphisms"
+  ],
+  [
+   "MD24",
+   "num",
+   "virtual dimension",
+   "−2p₁(ad P)−(1−b₁+b₊)dim G on closed X, and 4h^∨k−(1−b₁+b₊)dim G for simple simply connected G"
+  ],
+  [
+   "MD24",
+   "def",
+   "irreducible connection",
+   "the stabilizer, the centralizer of the holonomy group, equals the center of G"
+  ],
+  [
+   "MD24",
+   "thm",
+   "reducible instanton",
+   "b₊ = 0, SU(2), k = 1, X closed and simply connected: pairs ±e with e² = −1, after perturbation cones over ℂP²"
+  ],
+  [
+   "MD24",
+   "open",
+   "transversality",
+   "for groups larger than SU(2) and SO(3) no theorem on generic metrics is known in general"
+  ],
+  [
+   "MD24",
+   "thm",
+   "Donaldson–Uhlenbeck–Yau theorem",
+   "on a compact Kähler surface irreducible SU(n) instantons correspond to stable holomorphic bundles of rank n with trivial determinant"
+  ],
+  [
+   "MD24",
+   "num",
+   "periodic instanton",
+   "ℝ³ × S¹, SU(2), charge one, holonomy at infinity not ±1, no magnetic charge: framed moduli of dimension 8"
+  ],
+  [
+   "N11",
+   "def",
+   "Calabi–Yau metric",
+   "compact connected Kähler manifold with a normalized parallel holomorphic top form, holonomy inside SU(m), equality not required"
+  ],
+  [
+   "N11",
+   "conv",
+   "Calabi–Yau manifold",
+   "noncompact: Kähler, usually complete, with a parallel holomorphic volume form, in the strict use with holonomy equal to SU(m)"
+  ],
+  [
+   "N11",
+   "num",
+   "Eguchi–Hanson metric",
+   "on T∗ℂP¹ it is Calabi–Yau in the wide and the strict sense, flat ℂᵐ with m ≥ 2 only in the wide sense"
+  ],
+  [
+   "N11",
+   "num",
+   "bielliptic surface",
+   "c₁ = 0 also integrally, flat Kähler metrics, no nonzero holomorphic two-form"
+  ],
+  [
+   "N29",
+   "def",
+   "Calabi–Yau manifold",
+   "compact connected, admits a Kähler metric, m ≥ 1: (a) c₁ = 0 in H²(ℝ), (b) in H²(ℤ), (c) K trivial, (d) also Hⁱ(𝒪) = 0 for 0<i<m, (e) holonomy SU(m). (e) ⇒ (d) ⇒ (c) ⇒ (b) ⇒ (a)"
+  ],
+  [
+   "N29",
+   "thm",
+   "Beauville decomposition",
+   "(a) gives a finite étale cover that is a torus times manifolds with holonomy SU(mᵢ), mᵢ ≥ 3, times manifolds with holonomy Sp(rⱼ), all of these simply connected"
+  ],
+  [
+   "N29",
+   "num",
+   "Enriques surface",
+   "K has order two and c₁ is a nonzero torsion class"
+  ],
+  [
+   "N29",
+   "num",
+   "bielliptic surface",
+   "K has order 2, 3, 4 or 6 and c₁ = 0 in H²(X,ℤ)"
+  ],
+  [
+   "N29",
+   "thm",
+   "fundamental group of a Calabi–Yau manifold",
+   "holonomy SU(m) with m ≥ 2: π₁ is finite, and trivial for even m"
+  ],
+  [
+   "N29",
+   "thm",
+   "projective manifold",
+   "K trivial and Hⁱ(𝒪) = 0 for 0<i<m makes X projective for m ≥ 3, for m = 2 it gives all K3 surfaces"
+  ],
+  [
+   "N29",
+   "def",
+   "elliptic fibration",
+   "surjective holomorphic map with connected fibers onto a normal compact complex space of dimension m−1, general fiber of genus one, no section asked"
+  ],
+  [
+   "N29",
+   "num",
+   "Hopf surface",
+   "c₁ = 0 in real cohomology, no positive power of K trivial, no Kähler metric"
+  ],
+  [
+   "PH28",
+   "thm",
+   "Hodge theorem",
+   "closed oriented Riemannian manifold: exactly one harmonic form in each real de Rham class, so the kernel in degree k has dimension bₖ"
+  ],
+  [
+   "PH28",
+   "thm",
+   "Hodge decomposition",
+   "compact Kähler: Hᵏ(ℂ) is the sum of H^(p,q) with p+q = k, and conjugation exchanges H^(p,q) and H^(q,p)"
+  ],
+  [
+   "SX30",
+   "def",
+   "Hopf surface",
+   "compact complex surface with universal cover ℂ²∖{0}, primary if π₁ is infinite cyclic and secondary otherwise"
+  ],
+  [
+   "SX30",
+   "num",
+   "Hopf surface",
+   "Betti numbers 1, 1, 0, 1, 1, Euler number 0, κ = −∞, h¹·⁰ = 0 and h⁰·¹ = 1"
+  ],
+  [
+   "SX30",
+   "thm",
+   "Hopf surface",
+   "all primary ones are diffeomorphic to S¹×S³. No Hopf surface has a Kähler metric or a symplectic form"
+  ],
+  [
+   "SX30",
+   "conv",
+   "contraction",
+   "normal form (αz+λwᵐ, βw) with 0 < |α| ≤ |β| < 1 and (α−βᵐ)λ = 0"
+  ],
+  [
+   "SX30",
+   "thm",
+   "Picard group",
+   "every holomorphic line bundle on W/G comes from a character, Pic = Hom(G,ℂ×)"
+  ],
+  [
+   "SX30",
+   "thm",
+   "Inoue surface",
+   "compact complex surfaces with κ = −∞, b₁ = 1 and b₂ = 0 are Hopf or Inoue surfaces (Bogomolov, Li, Yau and Zheng, Teleman)"
+  ],
+  [
+   "SX31",
+   "def",
+   "Kodaira–Thurston manifold",
+   "(Γ×ℤ)∖(H×ℝ) with H = ℝ³, product z+z′+xy′ and integer points Γ. The wider use takes Γₙ×ℤ with H₁ = ℤ³⊕ℤ/n"
+  ],
+  [
+   "SX31",
+   "conv",
+   "symplectic form",
+   "on the Kodaira–Thurston manifold ω = dt∧dx + dz∧dy, right translations by z and t preserve it"
+  ],
+  [
+   "SX31",
+   "num",
+   "Kodaira–Thurston manifold",
+   "Betti numbers 1, 3, 4, 3, 1, Euler number 0, H₁ = ℤ³, no Kähler metric, not formal"
+  ],
+  [
+   "SX31",
+   "thm",
+   "primary Kodaira surface",
+   "with φ₁ = dx+i dy and φ₂ = dz−x dy+i dt the manifold is the one with B = E = ℂ/ℤ[i] and n = 1"
+  ],
+  [
+   "SX32",
+   "def",
+   "primary Kodaira surface",
+   "holomorphic principal bundle of an elliptic curve over an elliptic curve with nonzero Chern class. Equivalently K trivial and b₁ = 3"
+  ],
+  [
+   "SX32",
+   "def",
+   "secondary Kodaira surface",
+   "not primary, with a primary one as finite unramified cover, b₁ = 1, b₂ = 0, K of order 2, 3, 4 or 6"
+  ],
+  [
+   "SX32",
+   "num",
+   "primary Kodaira surface",
+   "Betti numbers 1, 3, 4, 3, 1, κ = 0, h¹·⁰ = 1, h⁰·¹ = 2, h²·⁰ = 1, algebraic dimension 1, H₁ = ℤ³⊕ℤ/n"
+  ],
+  [
+   "SX32",
+   "thm",
+   "moduli of primary Kodaira surfaces",
+   "for each n ≥ 1 the classes are pairs of a j-invariant in ℂ and a number q in the punctured unit disk"
+  ],
+  [
+   "SX33",
+   "def",
+   "rigid Calabi–Yau threefold",
+   "compact connected Kähler threefold with c₁ = 0 in H²(ℝ) and H¹(X,T_X) = 0, then K is trivial and the holonomy is SU(3)"
+  ],
+  [
+   "SX33",
+   "num",
+   "rigid Calabi–Yau threefold",
+   "resolution of E³ modulo ζ₃: h¹·¹ = 36, h²·¹ = 0, Euler number 72. A free quotient of order three has 12 and 24"
+  ],
+  [
+   "SX33",
+   "thm",
+   "rigid Calabi–Yau threefold",
+   "projective, with a model over a number field, Euler number 2h¹·¹ > 0, not always simply connected"
+  ],
+  [
+   "SX33",
+   "thm",
+   "Bogomolov–Tian–Todorov theorem",
+   "small deformations of a compact Kähler threefold with trivial K are smooth of dimension h¹(T_X)"
+  ],
+  [
+   "SX34",
+   "def",
+   "quintic threefold",
+   "hypersurface of degree five in ℙ⁴ over a field k, smooth if F and its partial derivatives have no common zero over the closure"
+  ],
+  [
+   "SX34",
+   "num",
+   "quintic threefold",
+   "Euler number −200, h¹·¹ = 1, h²·¹ = 101, h³ = 5, c₂ = 10h², c₃ = −40h³, 2875 lines on a general one"
+  ],
+  [
+   "SX34",
+   "num",
+   "Fermat quintic",
+   "automorphism group of order 75000 over ℂ, infinitely many lines, not reduced in characteristic five"
+  ],
+  [
+   "SX34",
+   "num",
+   "mirror quintic",
+   "h¹·¹ = 101 and h²·¹ = 1"
+  ],
+  [
+   "SX34",
+   "thm",
+   "automorphism group of a hypersurface",
+   "automorphisms of a smooth quintic threefold are linear and form a finite group (Matsumura and Monsky)"
+  ],
+  [
+   "SX34",
+   "num",
+   "Dwork pencil",
+   "x₀⁵+…+x₄⁵ = 5ψx₀x₁x₂x₃x₄ is smooth for finite ψ with ψ⁵ ≠ 1, 125 nodes for ψ⁵ = 1"
+  ],
+  [
+   "SX36",
+   "def",
+   "Niemeier lattice",
+   "positive definite even unimodular lattice of rank 24, 24 classes in one genus with different root systems"
+  ],
+  [
+   "SX36",
+   "num",
+   "mass formula",
+   "the sum of 1/#O(N) for rank 24 is 1027637932586061520960267/129477933340026851560636148613120000000"
+  ],
+  [
+   "SX36",
+   "num",
+   "Conway group",
+   "Co₀, the isometry group of the Leech lattice, has order 8315553613086720000"
+  ],
+  [
+   "SX36",
+   "num",
+   "arithmetic quotient for II₂,₂₆",
+   "complex dimension 26, one zero-dimensional and 24 one-dimensional cusps"
+  ],
+  [
+   "SX36",
+   "num",
+   "lattice polarized K3 surface",
+   "a lattice M in the Picard group leaves 20−rank M parameters, M is the complement of a lattice of signature (2,r) with r = 20−rank M"
+  ],
+  [
+   "SX36",
+   "conv",
+   "type IV domain",
+   "lines ω in L⊗ℂ with (ω,ω) = 0 and (ω,ω̄) > 0 for signature (2,26)"
+  ],
+  [
+   "Y03",
+   "def",
+   "rational surface",
+   "integral separated of finite type over k and birational to ℙ² over k, geometrically rational if birational over the closure"
+  ],
+  [
+   "Y03",
+   "thm",
+   "rational point",
+   "a proper surface that is rational over k has a k-point, x²+y²+z²+w² = 0 over ℝ has none and is only geometrically rational"
+  ],
+  [
+   "Y03",
+   "num",
+   "rational surface",
+   "κ = −∞ for smooth projective ones, every rational surface is ruled"
+  ],
+  [
+   "Y04",
+   "def",
+   "abelian variety",
+   "smooth proper geometrically connected group variety over k, commutative and projective"
+  ],
+  [
+   "Y04",
+   "num",
+   "abelian variety",
+   "dimension g over k, real 2g for complex points"
+  ],
+  [
+   "Y04",
+   "thm",
+   "dual abelian variety",
+   "the Poincaré bundle gives an equivalence of derived categories with the dual"
+  ],
+  [
+   "Y04",
+   "thm",
+   "principal polarization",
+   "an abelian variety may have none or several inequivalent ones"
+  ],
+  [
+   "Y23",
+   "def",
+   "ruled surface",
+   "birational over k to C × ℙ¹ for a curve C over k. Narrow use: ℙ(E) over C. Wide use: ruled over the closure"
+  ],
+  [
+   "Y23",
+   "thm",
+   "ruled surface",
+   "smooth projective: ruled over the closure exactly if κ = −∞, in every characteristic"
+  ],
+  [
+   "Y23",
+   "conv",
+   "projective bundle",
+   "sections of ℙ(E) → C correspond to quotient line bundles of E"
+  ],
+  [
+   "Y23",
+   "num",
+   "irregularity",
+   "a ruled surface over a curve of genus g has q = g"
+  ],
+  [
+   "Y24",
+   "def",
+   "K3 surface",
+   "smooth proper geometrically connected surface with K trivial and H¹(𝒪) = 0, projective over a field. Complex ones: compact connected manifolds, maybe not projective"
+  ],
+  [
+   "Y24",
+   "num",
+   "K3 surface",
+   "b₂ = 22, κ = 0, 20 parameters, 19 with a polarization of fixed degree"
+  ],
+  [
+   "Y24",
+   "num",
+   "Picard number",
+   "of a K3 surface at most 20 in characteristic zero, up to 22 in characteristic p"
+  ],
+  [
+   "Y24",
+   "thm",
+   "Ricci-flat metric",
+   "every complex K3 surface is Kähler and has one Ricci-flat Kähler metric in each Kähler class"
+  ],
+  [
+   "Y25",
+   "def",
+   "Enriques surface",
+   "smooth projective surface over an algebraically closed field with K numerically trivial and b₂ = 10"
+  ],
+  [
+   "Y25",
+   "num",
+   "Enriques surface",
+   "outside characteristic two q = 0 and K has order two, κ = 0"
+  ],
+  [
+   "Y25",
+   "thm",
+   "canonical double cover",
+   "étale with a K3 surface above outside characteristic two, in characteristic two only for the type μ₂"
+  ],
+  [
+   "Y25",
+   "def",
+   "Enriques surface in characteristic two",
+   "classical ℤ/2 with K of order two and q = 0, singular μ₂ and supersingular α₂ with K trivial and q = 1"
+  ],
+  [
+   "Y26",
+   "def",
+   "abelian surface",
+   "abelian variety of dimension two, isomorphisms as groups preserve the origin"
+  ],
+  [
+   "Y26",
+   "num",
+   "abelian surface",
+   "q = 2, κ = 0, H¹ of rank four"
+  ],
+  [
+   "Y27",
+   "def",
+   "elliptic surface",
+   "smooth projective surface over a smooth projective curve, generic fiber smooth and geometrically connected of genus one, no section and no minimality asked"
+  ],
+  [
+   "Y27",
+   "thm",
+   "elliptic fibration on an Enriques surface",
+   "outside characteristic two every Enriques surface is elliptic over ℙ¹ with exactly two double fibers and no section"
+  ],
+  [
+   "Y27",
+   "def",
+   "quasi-elliptic surface",
+   "generic fiber of arithmetic genus one and not smooth, only in characteristics two and three"
+  ],
+  [
+   "Y27",
+   "thm",
+   "multiple fiber",
+   "a section excludes multiple fibers, smooth fibers do not give a section"
+  ],
+  [
+   "Y28",
+   "def",
+   "surface of general type",
+   "smooth proper geometrically connected surface over k with K big, κ = 2"
+  ],
+  [
+   "Y28",
+   "thm",
+   "canonical ring",
+   "finitely generated over every field, its Proj is the canonical model with at most rational double points"
+  ],
+  [
+   "Y28",
+   "num",
+   "Fermat surface",
+   "of degree p+1 in ℙ³ in characteristic p ≥ 5: K = 𝒪(p−3), dominated by ℙ², not rational"
+  ],
+  [
+   "Y28",
+   "num",
+   "quintic surface",
+   "K = 𝒪(1), degrees d ≥ 5 in ℙ³ are of general type"
+  ],
+  [
+   "Y29",
+   "def",
+   "algebraic surface",
+   "integral separated scheme of finite type and dimension two over a field, maybe singular or affine"
+  ],
+  [
+   "Y29",
+   "num",
+   "second Betti number",
+   "minimal surfaces with κ = 0: K3 22, Enriques 10, abelian 6, bielliptic 2"
+  ],
+  [
+   "Y29",
+   "def",
+   "bielliptic surface",
+   "(A × B)/G over ℂ with G finite, acting freely on the product and by translations on A, and B/G = ℙ¹"
+  ],
+  [
+   "Y29",
+   "thm",
+   "Kodaira dimension",
+   "constant in smooth projective families of surfaces over a connected base, while h⁰(K) can jump"
+  ],
+  [
+   "Y29",
+   "num",
+   "Dolgachev surface",
+   "multiplicities 2 and 3: κ = 1, homeomorphic to ℙ² blown up in nine points"
+  ],
+  [
+   "Y29",
+   "thm",
+   "minimal model of a surface",
+   "unique for κ ≥ 0 over an algebraically closed field, not for κ = −∞"
+  ],
+  [
+   "Y29",
+   "num",
+   "arithmetic surface",
+   "over ℤ, the integers of a number field or ℤ_p it has dimension two and no base field, so it is no algebraic surface"
+  ],
+  [
+   "Z11",
+   "def",
+   "Siegel upper half-space",
+   "symmetric complex g×g matrices with positive definite imaginary part, Sp(2g,ℝ)/U(g), the polarized period domain of weight one"
+  ],
+  [
+   "Z11",
+   "num",
+   "Siegel upper half-space",
+   "complex dimension g(g+1)/2"
+  ],
+  [
+   "Z11",
+   "conv",
+   "period of an elliptic curve",
+   "τ in the upper half-plane gives ℂ/(ℤ+τℤ)"
+  ],
+  [
+   "Z11",
+   "thm",
+   "period domain",
+   "for weight one Hermitian symmetric with algebraic arithmetic quotients, which fails for weight three with Hodge numbers 1,1,1,1"
+  ],
+  [
+   "Z22",
+   "def",
+   "period domain",
+   "decreasing filtrations of H_ℂ with given h^(p,q), Q(Fᵖ,F^(k−p+1)) = 0 and i^(p−q)Q(v,v̄) > 0 on H^(p,q), Q over ℚ symmetric for even k and alternating for odd k"
+  ],
+  [
+   "Z22",
+   "conv",
+   "polarization of a Hodge structure",
+   "i^(p−q)Q(v,v̄) > 0, so for k = 2 the form is negative on H^(2,0) and positive on H^(1,1)"
+  ],
+  [
+   "Z22",
+   "num",
+   "period domain",
+   "stabilizer the product of U(h^(p,q)) for p > q and O(h^(m,m)). Hodge numbers 1,1,1,1 give dimension 4 with 2 horizontal directions"
+  ],
+  [
+   "Z22",
+   "def",
+   "Mumford–Tate group",
+   "smallest ℚ-group whose real points contain z^(p−q) for z in U(1). Some authors call it the Hodge group and add the scalars"
+  ],
+  [
+   "Z22",
+   "thm",
+   "quotient of a period domain",
+   "G(ℝ) simple and D not classical: Γ∖D is not algebraic for infinite finitely generated discrete Γ (Griffiths, Robles and Toledo)"
+  ],
+  [
+   "Z22",
+   "num",
+   "marked K3 surface",
+   "domain of dimension 20 with noncompact stabilizer SO(2) × O(1,19), arithmetic groups do not act properly"
+  ],
+  [
+   "Z22",
+   "def",
+   "Mumford–Tate domain",
+   "orbit M(ℝ)φ of a point φ with Mumford–Tate group M, a point exactly if M is a torus"
+  ]
+ ],
+ "tests": []
+}

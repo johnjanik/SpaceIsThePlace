@@ -12,7 +12,7 @@ Running it twice gives the same result.
 
 import sys, os, re, json, subprocess, pathlib, collections, copy, textwrap
 import packet9b
-from validate import SEC, ROW, B, D, merged, render, put_range, build
+from validate import SEC, ROW, B, D, both, merged, render, put_range, build
 from plan import AUTO, BASE, file, git, published
 
 REPO = pathlib.Path(sys.argv[1]).resolve()
@@ -75,7 +75,7 @@ def load(b):
     d = json.load(open(file(b), encoding='utf8'))
     s = file(b, True)
     assert s.exists(), f'{b} has no second reading'
-    m = merged(d, json.load(open(s, encoding='utf8')))
+    m = (both if b[0] == 'S' else merged)(d, json.load(open(s, encoding='utf8')))  # S01 and up: the consistency reading
     r = D / f'rulings/{b}.json'
     for x in (json.load(open(r, encoding='utf8')) if r.exists() else []):
         apply_ruling(b, m, x)
@@ -128,6 +128,20 @@ NAV = '[Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript]
 KEYS = 'The first MSC2020 code is primary. G examines test objects, T tensor reconstruction, Cn operator models and Sch categorical coefficients.'
 
 
+HOME = {k: p for k, (p, _) in SEC.items()}  # the page of every review, new ones included
+
+
+def follow(FS, e):
+    """The packet prints the words that now stand in a review. So an earlier entry gets the words of a later change."""
+    for F in FS.values():
+        for x in F['edits']:
+            if x is e:
+                return
+            f = 'range' if 'range' in x else 'new'
+            if x['at'] == e['at'] and e['old'] in x[f]:
+                x[f] = x[f].replace(e['old'], e['new'])
+
+
 def pages(FS):
     titles = {}
     for b, F in FS.items():
@@ -136,8 +150,9 @@ def pages(FS):
             if at.startswith('page:'):
                 p = f'docs/{at[5:]}.md'
                 swap(p, e['old'], e['new'])
+                follow(FS, e)
                 continue
-            p = f'docs/{SEC[at][0]}.md'
+            p = f'docs/{HOME[at]}.md'
             t = get(p)
             s = section(t, at)
             if 'range' in e:
@@ -146,6 +161,7 @@ def pages(FS):
             else:
                 assert s.count(e['old']) == 1, (b, at, s.count(e['old']), e['old'][:100])
                 n = s.replace(e['old'], e['new'])
+                follow(FS, e)
             put(p, t.replace(s, n))
         for p, x in F.get('newPages', {}).items():
             f = f'docs/{p}.md'
@@ -157,6 +173,7 @@ def pages(FS):
             titles[f] = x['title']
             FILES[f] = f"# {x['title']}\n\n{NAV.format(date=DATES[b])}\n\n{x['intro'].strip()}\n\n{KEYS}\n"
         for n in F.get('new', []):
+            HOME[n['id']] = n['page']
             f = f"docs/{n['page']}.md"
             t = get(f) if f not in titles else FILES[f]
             put(f, t.rstrip('\n') + '\n\n' + render(n).rstrip('\n') + '\n')
@@ -380,7 +397,7 @@ def crosswalk(FS, newids):
 
 # ---------------------------------------------------------------- 4. ledgers
 def codes_of(k):
-    return re.search(r'(?m)^\*\*.+?\*\* · .*?MSC2020 (.+)$', section(get(f'docs/{SEC[k][0]}.md'), k))[1]
+    return re.search(r'(?m)^\*\*.+?\*\* · .*?MSC2020 (.+)$', section(get(f'docs/{HOME[k]}.md'), k))[1]
 
 
 def url(k, newids):
@@ -447,7 +464,7 @@ def ledgers(FS, byk, rows, newids):
         if not cs:
             trouble.append(f"{n['id']} is mapped from no component of its own row {r}")
             continue
-        line = f"| {r} | {url(n['id'], newids)} | {' '.join(n['msc'])} | {cell(n['scope'])} | {n['link']['type']} → {n['link']['to']} | {worst(cs)} |"
+        line = f"| {r} | {url(n['id'], newids)} | {codes_of(n['id'])} | {cell(n['scope'])} | {n['link']['type']} → {n['link']['to']} | {worst(cs)} |"
         at = [i for i, l in enumerate(lines) if re.match(r'\| ' + r[:3] + r'-\d{3} \| \[', l)]
         if at:
             i = max([i for i in at if lines[i][2:9] <= r] or [at[0] - 1])
@@ -524,6 +541,25 @@ def requote(FS):
                     else:
                         trouble.append(f'quotation r-{num} {p}: “{m[2][:90]}…”')
         put(f, out)
+
+
+def stale(FS):
+    """An entry of this packet whose words a later change cut in two. quotes.json gives the present ones."""
+    fix = json.load(open(D / 'quotes.json', encoding='utf8'))
+    for b, F in FS.items():
+        for e in F['edits']:
+            f = 'range' if 'range' in e else 'new'
+            page = FILES[f"docs/{e['at'][5:] if e['at'].startswith('page:') else HOME[e['at']]}.md"]
+            words = e[f] if e['at'].startswith('page:') or not e[f].strip() else e[f].split('\n')[0]
+            if words in page:
+                continue
+            key = f"{b} {e['at']} {e[f][:40]}"
+            if fix.get(key, '\0') in page:
+                e[f] = fix[key]
+            else:
+                trouble.append(
+                    f'entry {b} {e["at"]}: “{e[f][:90]}…” Give the words that now stand there in quotes.json under the key {json.dumps(key, ensure_ascii=False)}'
+                )
 
 
 # ---------------------------------------------------------------- 6. tables of R09: names and lists
@@ -762,6 +798,7 @@ if __name__ == '__main__':
     )
     home = ledgers(FS, byk, rows, newids)
     requote(FS)
+    stale(FS)
     names, bare = spelled(FS, byk, newids)
     gone, left = open_points(FS)
     done = queue(FS, byk, rows)

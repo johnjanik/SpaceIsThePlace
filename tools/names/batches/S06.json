@@ -1,0 +1,1976 @@
+{
+ "batch": "S06",
+ "pairs": {
+  "G10": {
+   "FL21": "same: real dimension n by charts, ℝⁿ with its standard metric in both",
+   "G14": "same: for U = TM the structures of G14 are the Riemannian metrics of G10, whose isometries are the isomorphisms of G14. Then Σ i(dᵢ−dᵢ₋₁) = n is the Hausdorff dimension of G10",
+   "G15": "same: a left-invariant Riemannian metric, Hausdorff dimension equal to the real dimension three",
+   "SX23": "same: a G-invariant metric is a Riemannian metric, stabilizers act orthogonally on a tangent space, a constant factor stays free in both"
+  },
+  "G14": {
+   "G18": "apart: a distribution with an inner product against a quotient G/H, only sources are shared",
+   "G19": "conflict: edit 11, G14 takes smooth arrows and G19 allowed all nonexpanding maps. Growth (2,3), horizontal curves, infimum of lengths and Hausdorff dimension 4 agree"
+  },
+  "G18": {
+   "FL21": "same: G a Lie group, H closed, dimension dim G − dim H",
+   "G15": "same: left translations of Nil act transitively and with trivial stabilizers",
+   "G17": "same: G17 adds the point symmetries and the metric to a quotient G18 with K the stabilizer in a chosen transitive group",
+   "G19": "apart: G19 uses left translations only and G18 says nothing on a distribution",
+   "J03": "same: H closed, G → G/H a principal H-bundle, base of dimension dim G − dim H",
+   "ST03": "same: left action, G/H is the case of one orbit, stabilizers along an orbit are conjugate",
+   "SX23": "same: an invariant metric is an H-invariant inner product on the tangent quotient, which exists for the compact stabilizers of SX23",
+   "W01": "same: Lie groups of finite dimension, connected or not, with left translations",
+   "W02": "apart: reductive algebraic groups against smooth quotients of a Lie group",
+   "W06": "same: left cosets, left action, stabilizers conjugate to the subgroup, sameness by conjugacy. G18 is smooth and W06 algebraic, each says so",
+   "W11": "apart: G18 only names associated bundles of representations",
+   "W16": "apart: smooth quotients against root data",
+   "Y06": "apart: smooth quotients against group schemes over a field"
+  },
+  "G17": {
+   "FL05": "same: hyperbolic 3-space of real dimension three",
+   "ST03": "apart: both have stabilizers of points, no statement in common",
+   "SX23": "translated: ℍ³ is SO₀(3,1)/SO(3) with a chosen transitive group in G17 and O⁺(3,1) with stabilizer O(3) as full isometry group in SX23, each names its choice. Curvature −1 in both",
+   "W01": "apart: G17 uses a Lie group of isometries and states nothing on Lie groups",
+   "W02": "apart: Riemannian spaces against reductive algebraic groups",
+   "W06": "apart: G17 has isotropy groups that act orthogonally, W06 parabolic ones",
+   "W11": "apart: spaces against categories of representations",
+   "W16": "apart: spaces against root data",
+   "Y06": "apart: spaces against group schemes"
+  },
+  "Y06": {
+   "W11": "same: algebraic representations of a group scheme, Y06 says that they miss proper factors and W11 takes affine groups",
+   "Y07": "same: Y07 is the affine case, finite type over k, smoothness an extra condition of both tables, μ_p fails it in both"
+  },
+  "W02": {
+   "W05": "same: smooth connected affine groups over k with trivial unipotent radical for the reductive ones, tables over ℂ",
+   "W06": "same: G connected reductive over k, table over ℂ",
+   "W11": "same: semisimple representations in characteristic zero and failure in characteristic p, which the link promises",
+   "W16": "same: split groups over every k correspond to reduced root data, the table of W16 keeps ℂ",
+   "W20": "same: W20 takes the definition of W02 over a local field",
+   "W21": "same: G is split if a maximal split torus is a maximal torus, connected reductive in both",
+   "Y06": "same: W02 takes smooth connected affine groups inside the finite type group schemes of Y06, as the link says",
+   "Y07": "same: affine of finite type and smooth, W02 adds connected and the trivial unipotent radical"
+  },
+  "W16": {
+   "W11": "same: dominant characters label the simple representations once a base is chosen",
+   "W19": "same: Y is the cocharacter lattice and contains the coroot lattice Q∨",
+   "W21": "same: roots of a maximal torus over a separable closure in both, the relative ones are their restrictions and may be nonreduced, which W21 says",
+   "Y06": "apart: root data against group schemes"
+  },
+  "ST03": {
+   "W01": "apart: ST03 uses a Lie group and states nothing on Lie groups",
+   "W02": "apart: action groupoids against reductive groups",
+   "W06": "same: left action with one orbit, W06 has the quotient stack BP and the isotropy that ST03 keeps",
+   "W11": "apart: action groupoids against categories of representations",
+   "W16": "apart: action groupoids against root data",
+   "Y06": "apart: action groupoids against group schemes"
+  },
+  "W06": {
+   "FL08": "same: SL₃(ℂ)/B has complex dimension three, the stabilizer is a Borel subgroup",
+   "W11": "apart: W06 only names the homogeneous bundle of a P-module",
+   "W16": "apart: G/P against root data",
+   "W17": "same: the closed orbit ℙ¹ of PGL₂ is a flag variety G/P, as the pointer says",
+   "W21": "same: parabolic subgroups over k, G(ℝ)/P(ℝ) = S^{n−1} for SO(n,1) with minimal P, points over k are G(k)/P(k)",
+   "Y06": "apart: W06 takes smooth parabolic subgroups and Y06 all group schemes",
+   "Y17": "same: Gr(d,n) is G/P for the stabilizer of a d-plane, dimension dim G − dim P = d(n−d)",
+   "Y30": "same: P parabolic over k in a reductive group, G/P projective, quotients of loop groups stand in Y30 as the link says"
+  },
+  "W01": {
+   "FL05": "same: SU(2), SL₂(ℝ) and its universal cover have real dimension three",
+   "W02": "same: the complex points of a reductive group form a Lie group of twice the dimension",
+   "W06": "apart: W06 uses K/(K ∩ P(ℝ)) only as a compact manifold",
+   "W11": "apart: W01 only says that finite-dimensional representations can miss coverings, and W11 treats categories",
+   "W16": "apart: Lie groups against root data",
+   "Y06": "same: complex points of a smooth algebraic group form a complex Lie group, the class that W01 names beside the real ones"
+  },
+  "SX23": {
+   "FL05": "same: the same eight geometries in dimension three, model geometry, stabilizers, metrics and closed quotients stand where FL05 says",
+   "W01": "same: U is the universal cover of SL₂(ℝ) with kernel ℤ, and its metric, isometry group and closed quotient stand where W01 says"
+  },
+  "G15": {
+   "FL05": "same: Nil is one of the eight geometries and has real dimension three",
+   "G19": "same: product, frame X, Y, Z and dilations agree, G15 admits all directions and G19 the horizontal ones, Hausdorff dimensions 3 and 4",
+   "SX23": "same: the product z+c+xb and the metric dx²+dy²+(dz−x dy)² agree. Edit 0 adds the link"
+  },
+  "W03": {
+   "FL08": "same: SL₃(ℂ)/B has complex dimension three and real dimension six",
+   "W04": "same: subspaces in both, r = 1 gives Gr(d,V) of dimension d(n−d)",
+   "W05": "same: B is the upper triangular group, and Σ_{i<j} nᵢnⱼ is n² minus the dimension of the block parabolic in W05",
+   "W06": "same: flag varieties of other groups are the G/P of W06, over every field as the link says",
+   "W10": "same: orbits of B indexed by permutations, dimensions up to three for A₂",
+   "Y17": "same: SL₃/B has complex dimension three and real dimension six, flags of subspaces",
+   "Y30": "same: complete flags are the case P = B, affine flag varieties stand in Y30 as the link says"
+  },
+  "Y17": {
+   "Y30": "same: closure of a B-orbit in G/P with reduced structure and B ⊂ P, Σ(i_j−j) is the length of the shortest representative, inclusion by the componentwise order"
+  },
+  "W04": {
+   "Y17": "same: Gr(d,n) of d-dimensional subspaces, dimension d(n−d), the divisor in Gr(2,4) has dimension three"
+  },
+  "AM08": {
+   "LC06": "same: Σ_{i<j}(μᵢ−μⱼ) is ⟨2ρ,μ⟩ for GL_n, (1,0) gives ℙ¹ from sublattices of colength one, the fpqc and the étale quotient agree. Edit 5 adds the link",
+   "LC07": "same: positive-loop equivariant perverse sheaves with convolution, the orbit ℙ¹ of type (1,0)",
+   "W04": "apart: finite against affine Grassmannians, W04 calls them other objects",
+   "W17": "same: fpqc quotient on test algebras, orbits indexed by dominant cocharacters, modification on the punctured disc, dimension ⟨2ρ,λ⟩",
+   "Y17": "apart: Y17 says that affine Grassmannians need another model",
+   "Y30": "same: Schubert varieties are closures of positive loop orbits, dimension ⟨2ρ,μ⟩, inclusion by partial sums of dominant cocharacters"
+  },
+  "LC06": {
+   "LC07": "same: ℙ¹ for GL₂ and type (1,0), with two generators of total cohomology",
+   "W17": "conflict: edit 12, W17 indexes the orbits by dominant cocharacters and LC06 by coweights, which can be more. The dimension ⟨2ρ,μ⟩ agrees",
+   "Y17": "apart: flags of finite dimension against loop groups",
+   "Y30": "conflict: edit 12, Y30 indexes the same closures by dominant cocharacters and links LC06 for it. The dimension ⟨2ρ,μ⟩ and the projective closures agree"
+  },
+  "W17": {
+   "AM13": "apart: power series over ℂ against the de Rham period ring",
+   "AM14": "apart: AM14 has geometric Satake only among its sources"
+  },
+  "LC07": {
+   "PH34": "same: representations of the complex dual group, LC07 has the equivalence that the link promises",
+   "SC11": "same: SC11 fixes the unitary normalization of Satake classes, LC07 fixes none for functions on the spherical Hecke algebra. The link stands among the sources",
+   "W12": "same: complex dual group, its irreducible representations belong to dominant cocharacters of G",
+   "W17": "same: total cohomology as fiber functor, sign in the symmetry constraint, ℙ¹ with two classes and the standard representation. Edit 6 adds the link"
+  },
+  "PH34": {
+   "SC11": "same: PH34 defines the L-group with the Galois group, and SC11 asks that parameters commute with the projection to that group",
+   "W12": "same: roots and coroots with their lattices exchanged, twice gives the start, SL₂ and PGL₂, action through a pinning. Edit 7 adds the link",
+   "W16": "same: character and cocharacter lattices in a perfect pairing, roots with coroots",
+   "W17": "same: complex dual group, W17 states the theorem that PH34 names"
+  },
+  "W12": {
+   "W16": "same: SL₂ has root 2 and coroot 1, PGL₂ root 1 and coroot 2, and duality exchanges them",
+   "W17": "same: dominant cocharacters of G label the irreducible representations of the dual group, PGL₂ goes with SL₂",
+   "W19": "same: ℤ[Y]^W with Y the cocharacters of G is the representation ring of the dual group",
+   "W21": "same: automorphisms of the based root datum, trivial for split groups in W12, the Galois action through wσ in W21"
+  },
+  "W19": {
+   "W07": "same: walls x_i−x_j = m with integral m are the hyperplanes α = m",
+   "W20": "same: chambers are the alcoves of W_a, parahoric and Iwahori subgroups, both links lead to what they promise",
+   "W21": "same: maximal split torus with normalizer and centralizer, N(F)/Z(F)₁ maps onto the relative Weyl group N(F)/Z(F). Edit 14 adds the link",
+   "Y30": "same: orbits of an Iwahori subgroup are indexed through the Iwahori–Weyl group, by its elements on the affine flag variety. Edit 1 adds the link"
+  },
+  "W10": {
+   "K14": "same: W acts simply transitively on chambers, simple reflections as generators",
+   "W15": "same: the simple reflections of a Cartan matrix generate the Weyl group, bonds 1, 2, 3 have orders 3, 4, 6",
+   "W19": "same: W_a is generated by the reflections in all α = m and is infinite for nonempty R",
+   "W20": "same: the linear parts of N(F) on an apartment form the relative Weyl group",
+   "W21": "same: N(S)(k)/Z(S)(k) is the Weyl group of the relative roots, of order two for SU(2,1)",
+   "Y17": "same: dimension of an orbit is the length, which is the number of inversions for permutations",
+   "Y30": "same: orbits of B on G/B indexed by W with dimension the length, intersection complexes on the closures. Edit 2 adds the link"
+  },
+  "W21": {
+   "W14": "same: ends are G(F)/P(F) for a minimal parabolic P, SL₂(D) has rank one and D dimension d², SU₃ has relative roots ±a, ±2a",
+   "W20": "same: maximal split torus S, root groups U_a, relative Weyl group, minimal parabolic subgroups permuted simply transitively",
+   "Y30": "same: a Borel subgroup over k exists exactly for quasi-split G, closures of orbits are taken over a separable closure"
+  },
+  "W15": {
+   "W19": "same: a_ij = ⟨α_j,α_i∨⟩, affine diagrams from simple affine roots, twisted ones from the duals and BC_n, label ∞ for products of entries at least 4",
+   "W21": "same: the index is the Dynkin diagram with a marked set and an action, as the link says"
+  },
+  "W08": {
+   "K14": "same: rank card(S), dimension card(S)−1, types kept, W finite for the sphere",
+   "W10": "same: finite Coxeter groups with orders 2, 3, 4, 6 are the Weyl groups, H₃ is excluded",
+   "W15": "same: multiplicities 1, 2, 3 become labels 3, 4, 6 and arrows are dropped, B₃ and C₃ share a diagram",
+   "W19": "same: label ∞ for A₁ and a triangle for A₂, connected with singular semidefinite matrix, the pair of W_a and its walls is a Coxeter system",
+   "W21": "apart: Coxeter labels against the index of a reductive group"
+  },
+  "W09": {
+   "W10": "same: group generated by the reflections of R, finite and faithful on R, affine and relative versions elsewhere",
+   "W15": "same: pairings ⟨β,α∨⟩ in the same order, finite and reduced in the tables",
+   "W16": "same: reflection x−⟨x,α∨⟩α, coroot with pairing two, reduced",
+   "W19": "translated: roots lie in V in W09 and in V* in W19, which names the change. BC_n has roots ±2e_i in both",
+   "W21": "same: relative roots form a root system that may be nonreduced, BC₁ for SU(2,1)"
+  },
+  "PH13": {
+   "PH37": "same: VOA with a vacuum and a net with a vacuum, modular categories under separate hypotheses, unitarity named in both",
+   "W15": "same: untwisted affine diagram of 𝔤, long roots of square length two, both links lead to what they promise",
+   "W21": "apart: affine algebras against groups over a field"
+  },
+  "W05": {
+   "W06": "same: P closed with projective G/P, P = G allowed, conjugacy under G(k)",
+   "W08": "same: Coxeter system (W,S), W05 adds the subgroups W_J and their conjugates",
+   "W21": "same: minimal parabolic subgroups replace Borel subgroups, MAN over ℝ, only P = G for the norm-one quaternions",
+   "Y17": "same: the stabilizer of a d-plane of F is a parabolic subgroup that contains B",
+   "Y30": "same: P contains a Borel subgroup B over k, G split in Y30"
+  },
+  "W14": {
+   "AM14": "same: ℓ+1 neighbors from the lines modulo ℓ, lattices up to homothety. Edit 13 adds the link"
+  },
+  "U13": {
+   "AM03": "apart: a local field against a stack over ℚ",
+   "LC01": "apart: a local field of characteristic zero against shtukas over function fields"
+  },
+  "Y09": {
+   "AM03": "apart: schemes over S against a stack with stabilizers",
+   "LC01": "apart: schemes over S against stacks of shtukas",
+   "U13": "apart: Spec ℚ_p is one scheme, no statement on it in Y09",
+   "U21": "apart: schemes against double quotients of adelic groups"
+  },
+  "LC01": {
+   "AM03": "apart: function fields against ℚ, both are stacks with legs or level data that do not meet"
+  },
+  "Z13": {
+   "AM03": "apart: AM03 passes to the complex realization of a stack and Z13 treats spaces",
+   "LC01": "apart: complex spaces against function fields",
+   "U21": "apart: complex spaces against adelic quotients, which U21 describes as real manifolds and orbifolds",
+   "Y09": "same: nilpotents belong to the structure, a map from the dual numbers sends the coordinate to any multiple of ε, separated finite type schemes over ℂ have an analytification",
+   "Y31": "same: z² = 0 has one point, dimension zero and a nilpotent, as an Artinian ring of length two"
+  },
+  "U21": {
+   "AM03": "apart: U21 has the general quotient with finite stabilizers, AM03 only names Γ₀(N) over ℂ",
+   "LC01": "apart: reductive groups over ℚ against function fields",
+   "U13": "apart: ℚ_p is one factor of the adeles, U21 uses no norm on it"
+  },
+  "U05": {
+   "AM03": "apart: metrized line bundles against a modular stack over ℚ",
+   "LC01": "apart: function fields have no Archimedean places",
+   "U13": "same: the finite term log p of a section divided by p belongs to ‖p‖ = 1/p",
+   "U17": "same: regular projective flat model over Spec 𝒪_K with smooth generic fiber, U05 adds the metric",
+   "U21": "apart: metrized line bundles against adelic quotients",
+   "U22": "apart: they share sources and no statement",
+   "U23": "translated: one Hermitian line bundle in U05 and a Kähler form in U23, which names both uses of the name. Degree −log ‖e‖ for a generator over ℤ in both",
+   "Y09": "apart: metrics are no part of a scheme",
+   "Z13": "apart: U05 uses complex points only as the place of the metric"
+  },
+  "U04": {
+   "AM03": "apart: integral models of schemes against a stack over ℚ",
+   "DG14": "same: total dimension two, special fiber of two lines crossing transversely, projective in U04 and affine in DG14",
+   "LC01": "apart: a marked model against shtukas",
+   "U05": "same: flat and separated of finite type over a Dedekind base, U05 adds regular, projective and a metric",
+   "U13": "same: Spec ℤ_p is such a base with generic field ℚ_p and residue field 𝔽_p",
+   "U17": "same: flat, separated and of finite type over a Dedekind base, models compared with the identity on the generic fiber, dimension one more than the generic fiber",
+   "U21": "apart: integral models against adelic quotients",
+   "U22": "same: the models of U22 are marked models with one extra condition each, dimension two for a curve",
+   "Y09": "same: a scheme over the base with arrows over it, U04 adds flatness and the marking",
+   "Z13": "apart: U04 only names the analytic generic fiber",
+   "ZD25": "same: regular proper flat model over Spec ℤ, dimension two for a curve of dimension one"
+  },
+  "U03": {
+   "AM03": "apart: schemes over ℤ against a stack over ℚ",
+   "LC01": "apart: schemes over ℤ against function fields",
+   "U04": "same: U04 builds in flatness and the marking, regularity and properness stay separate conditions in both",
+   "U05": "same: U05 takes the regular, projective and flat ones",
+   "U09": "same: Spec ℤ[x] is separated of finite type and flat, dimension two is one plus one",
+   "U10": "same: a field finitely generated as a ring is finite, so Spec 𝔽_p of the Check of U03 qualifies and Spec ℚ does not",
+   "U13": "apart: ℚ_p and ℤ_p are not of finite type over ℤ",
+   "U17": "same: separated, flat and of finite type, dimension one plus that of the generic fiber, U17 allows other bases",
+   "U21": "apart: schemes against adelic quotients",
+   "Y09": "same: schemes over S = Spec ℤ with maps over S",
+   "Z13": "apart: U03 only says that complex points lose vertical schemes"
+  },
+  "U17": {
+   "U22": "same: y² = x³+p² for p ≥ 5 is normal and not regular at p = x = y = 0, integral Dedekind base of dimension one, regular proper models",
+   "Y11": "same: S is a Dedekind scheme as in the table of Y11, integral and of dimension one"
+  },
+  "U22": {
+   "DG14": "same: xy = a is regular exactly for valuation one, which is the case a = t with smooth total space. Edit 3 adds the link back",
+   "U23": "same: an infinite place gets a metric in place of a model",
+   "Y11": "same: base integral of dimension one, closed points with discrete valuation rings",
+   "Y27": "same: contracting exceptional curves in fibers gives a unique minimal model in genus one, over a Dedekind base there and over a curve over k here"
+  },
+  "Y11": {
+   "Y31": "same: in dimension zero the parts of a Dedekind scheme are spectra of fields, which are Artinian, and an infinite union is not Noetherian",
+   "ZD03": "same: Spec ℤ has dimension one, dimension zero for Spec ℚ"
+  },
+  "U01": {
+   "U02": "same: integral, separated and of finite type over ℤ. A curve may lie over a finite field and a threefold is flat, each text says so",
+   "U08": "same: Spec ℤ is the case K = ℚ, of dimension one with closed points (p)",
+   "U17": "same: Spec 𝒪_K of dimension one is the base, the surface has dimension two",
+   "U18": "same: closed points of a scheme of finite type over ℤ, codimension one on a curve",
+   "U20": "same: in ℤ[i] the prime 5 splits, 3 is inert and 2 ramifies",
+   "U22": "same: Spec 𝒪_K is an integral Dedekind base of dimension one",
+   "Y11": "same: a regular arithmetic curve is a Dedekind scheme fixed by its field and places, Spec ℤ[√−3] fails at (2,1+√−3) in both"
+  },
+  "U02": {
+   "FL05": "same: integral, separated, flat and of finite type over ℤ, generic fiber of dimension two, projective models in the table of U02 as the link says",
+   "U03": "same: flat and integral of finite type over ℤ, three is one plus two",
+   "U04": "same: the generic fiber and its cohomology do not fix the model, projective and flat over ℤ",
+   "U17": "same: integral, separated, flat and of finite type, one dimension more than the generic fiber, U17 allows bases such as ℤ_p",
+   "Y27": "apart: surfaces over a field against models over ℤ"
+  },
+  "U08": {
+   "U15": "same: (0) is generic and specializes to each closed point (p)",
+   "U18": "same: finite étale covers are the extensions unramified at all finite primes, and by Minkowski the connected ones have degree one",
+   "Y11": "same: Spec ℤ has function field ℚ, residue fields 𝔽_p and discrete valuation rings at (p)",
+   "ZD03": "same: dimension one by the chains (0) ⊊ (p). Edit 9 adds the link"
+  },
+  "ZD03": {
+   "Y09": "same: absolute dimension by chains, fiber dimension recorded apart",
+   "Y31": "same: a nonempty Artinian scheme has dimension zero, and the empty scheme gets −∞",
+   "ZD17": "same: dimension of the scheme in ZD03 and of the map in ZD17, each says to which it belongs",
+   "ZD25": "same: a curve over ℚ has dimension one and its model over ℤ dimension two"
+  },
+  "ZD17": {
+   "ZD25": "same: relative dimension one over a base of dimension one gives total dimension two"
+  },
+  "U09": {
+   "U15": "same: (x) specializes to (p,x) and is closed in the generic fiber Spec ℚ[x]",
+   "U17": "same: Spec ℤ[x] is regular of dimension two and not proper over ℤ, vertical divisors lie over a prime",
+   "ZD03": "same: the chain (0) ⊊ (p) ⊊ (p,x) and dimension two",
+   "ZD17": "same: relative dimension one over ℤ, total dimension two"
+  },
+  "U15": {
+   "P08": "same: each nonempty irreducible closed subset of a scheme has exactly one generic point, which is the definition of sober",
+   "U18": "same: a point is closed if V(P) is one point, a maximal ideal in an affine scheme",
+   "Y11": "same: generic point of codimension zero, closed points of codimension one",
+   "Y18": "same: contraction of primes, P ⊆ Q means that P specializes to Q, as (0) to (p)",
+   "Y27": "apart: Y27 only restricts to the generic point of its base"
+  },
+  "U18": {
+   "PR04": "same: points with values in k̄ are maps from Spec k̄, and their Galois orbits are the closed points",
+   "U20": "same: Frobenius orbits of size the residue degree f, U20 fixes the arithmetic Frobenius and U18 leaves the choice open",
+   "Y11": "same: the spectrum of a discrete valuation ring has an open generic point and one closed point",
+   "Y18": "same: maximal ideals are the closed points of Spec R"
+  },
+  "Y18": {
+   "Y09": "same: schemes are glued from these spectra, global sections of an affine scheme recover the ring",
+   "Y10": "same: rings and affine schemes are antiequivalent, D(f) has the ring localized at f",
+   "ZD03": "same: strict chains of primes counted by inclusions"
+  },
+  "PR03": {
+   "PR04": "same: a prime with an embedding of κ(p) is a point with values in a field, PR04 has all test schemes",
+   "U14": "same: a point with values in a field is an embedding of the residue field κ(p)",
+   "U15": "same: a point of Spec A is a prime ideal, its height is the dimension of the local ring",
+   "U18": "same: closed points are the maximal ones among these primes",
+   "Y09": "same: points of the underlying space, which Y09 keeps apart from the functor of points",
+   "Y18": "same: primes of a commutative ring, contraction under ring maps, local ring at p. Edit 8 adds the link"
+  },
+  "U14": {
+   "PR04": "same: a point with values in a field is a map from its spectrum, which factors through Spec κ(x)",
+   "Y18": "same: κ(𝔭) with the map from its spectrum, local ring by localization at 𝔭"
+  },
+  "U10": {
+   "PR04": "same: maps to Spec k are ring maps out of k in the opposite direction",
+   "U14": "same: spectrum of dimension zero, a separable closure gives the absolute Galois group",
+   "Y09": "same: Spec k has one point, and maps are maps of locally ringed spaces",
+   "Y11": "same: one closed point with a field as local ring, finite étale covers through Galois theory",
+   "Y18": "same: automorphisms of the ring in reverse, local ring k at the only prime",
+   "ZD03": "same: a field has dimension zero"
+  },
+  "Y07": {
+   "NQ21": "same: commutative Hopf algebras are the coordinate rings of affine group schemes, finitely generated in Y07. Edit 4 adds the link",
+   "PH27": "same: tensor automorphisms over all k-algebras recover the group, PH27 allows affine group schemes that are not of finite type",
+   "W11": "same: finite-dimensional representations with the forgetful functor recover an affine group scheme after extension of scalars"
+  },
+  "Y16": {
+   "Y17": "same: the divisor for the indices (2,4) is the locus of 2 by 2 matrices with determinant zero, of dimension three and singular at zero"
+  },
+  "Y31": {
+   "Y09": "same: dual numbers have one point and a nilpotent, field-valued points do not see it"
+  },
+  "AM14": {
+   "AM02": "same: the two maps send (E,C) to E and to E/C, cyclic of prime order in AM14",
+   "AM03": "same: pairs of an elliptic curve and a subgroup of order ℓ over ℚ, ℓ+1 choices over a fixed curve"
+  },
+  "DY13": {
+   "DY19": "translated: two models of one name, closed W with Fredholm and Hilbert–Schmidt projections in DY19, and DY13 compares them. Edit 10 adds the link back",
+   "W04": "apart: finite Grassmannians against subspaces of k((z)), W04 calls them other objects"
+  }
+ },
+ "edits": [
+  {
+   "at": "G15",
+   "old": "Left translations act transitively by isometries",
+   "new": "Left translations act transitively by isometries. The full isometry group Nil⋊O(2) and a closed quotient stand in [SX23](SUPPLEMENTAL_08_THREE.md#sx23)",
+   "kind": "reference",
+   "with": [
+    "SX23"
+   ],
+   "why": "G15 has the product and the metric of the Nil row of SX23 and no link to it. SX23 has the stabilizers and the quotient that G15 leaves out.",
+   "witness": "Both use (x,y,z)·(a,b,c) = (x+a, y+b, z+c+xb) and dx²+dy²+(dz−x dy)². For s = z−xy/2 and t = c−ab/2 the last coordinate of the product is s+t+(xb−ya)/2. A ∈ O(2) multiplies xb−ya by det A, so (x,y,s) ↦ (A(x,y), det(A)s) is an automorphism. It keeps dx²+dy² and multiplies dz−x dy = ds+(y dx−x dy)/2 by det A, so it is an isometry that fixes 1.",
+   "source": "Scott, The Geometries of 3-Manifolds (1983), and derivation"
+  },
+  {
+   "at": "Y30",
+   "old": "are indexed by cosets of the Iwahori–Weyl group and lie in",
+   "new": "are indexed by cosets of the Iwahori–Weyl group ([W19](OBJECTS_11_ROOTS.md#w19)) and lie in",
+   "kind": "reference",
+   "with": [
+    "W19"
+   ],
+   "why": "Y30 uses the Iwahori–Weyl group without a definition, and W19 defines it and links Y30.",
+   "witness": "For split G over F = k((t)) with k algebraically closed the group N(F)/Z(F)₁ of W19 is Y ⋊ W. Its elements index the orbits of an Iwahori subgroup on the affine flag variety. On the affine Grassmannian the cosets modulo W index them, and each coset contains one translation of Y.",
+   "source": "Haines and Rapoport, On parahoric subgroups, arXiv 0804.3788, and derivation"
+  },
+  {
+   "at": "W10",
+   "old": "Schubert closures support intersection complexes",
+   "new": "Schubert closures, see [Y30](OBJECTS_10_INCIDENCE.md#y30), support intersection complexes",
+   "kind": "reference",
+   "with": [
+    "Y30"
+   ],
+   "why": "W10 uses Schubert closures without a definition. Y30 defines them for every split connected reductive group and links W10 for the orbits.",
+   "witness": "For P = B the closures of BwB/B in Y30 are indexed by W and have the dimension ℓ(w), which is the Realization row of W10. For A₂ this gives the dimensions 0, 1, 1, 2, 2, 3 of the Check.",
+   "source": "Brion, Lectures on the geometry of flag varieties, arXiv math/0410240, and derivation"
+  },
+  {
+   "at": "DG14",
+   "old": "The special fiber is two affine lines crossing transversely.",
+   "new": "The special fiber is two affine lines crossing transversely. [U22](OBJECTS_12_MODELS.md#u22) defines semistable models of curves over a Dedekind base, with the local form xy = a.",
+   "kind": "reference",
+   "with": [
+    "U22"
+   ],
+   "why": "DG14 is called a semistable family and has the base Spec k[t] only. U22 defines semistable models over every Dedekind base and links DG14 for this case.",
+   "witness": "At t = 0 the element a = t has valuation one, so the node of U22 is regular. In DG14 the total space is smooth because t = xy can be eliminated. The fiber xy = 0 is reduced with one ordinary double point, as the condition in the table of U22 asks.",
+   "source": "derivation"
+  },
+  {
+   "at": "Y07",
+   "old": "finitely generated commutative Hopf algebra over k",
+   "new": "finitely generated commutative Hopf algebra ([NQ21](OBJECTS_19_QUANTUM.md#nq21)) over k",
+   "kind": "reference",
+   "with": [
+    "NQ21"
+   ],
+   "why": "Y07 uses Hopf algebras without a definition. The Range line of NQ21 defines them over every commutative ring and names the affine group schemes.",
+   "witness": "The coordinate ring of G has (Δf)(g,h) = f(gh), ε(f) = f(1) and (Sf)(g) = f(g⁻¹). The identities g⁻¹g = 1 = gg⁻¹ are Σ S(h₁)h₂ = ε(h)1 = Σ h₁S(h₂) in NQ21, and the algebra is commutative. Conversely these maps make Spec H a group scheme.",
+   "source": "derivation"
+  },
+  {
+   "at": "AM08",
+   "old": "Take the fpqc quotient GL_n(R((z)))/GL_n(R[[z]]) after sheafification",
+   "new": "Take the fpqc quotient GL_n(R((z)))/GL_n(R[[z]]) after sheafification. [LC06](CLASSIFIERS_06_GEOMETRY.md#lc06) takes every connected reductive group in place of GL_n",
+   "kind": "reference",
+   "with": [
+    "LC06"
+   ],
+   "why": "AM08 and LC06 define the same name and have no link to each other. LC06 has the general group and AM08 the lattices.",
+   "witness": "The étale quotient in LC06 is an ind-scheme and hence a sheaf for the fpqc topology, so it equals the fpqc quotient of AM08. For GL_n the pairing ⟨2ρ,μ⟩ is Σ_{i<j}(μᵢ−μⱼ). Sublattices of colength one that contain z times the standard lattice give ℙ¹ for n = 2 in both.",
+   "source": "Zhu, An introduction to affine Grassmannians and the geometric Satake equivalence, arXiv 1603.05593, and derivation"
+  },
+  {
+   "at": "W17",
+   "old": "Orbit closure intersection complexes correspond to irreducibles.",
+   "new": "Orbit closure intersection complexes correspond to irreducibles. [LC07](CLASSIFIERS_06_GEOMETRY.md#lc07) names the versions for other coefficients and base fields.",
+   "kind": "reference",
+   "with": [
+    "LC07"
+   ],
+   "why": "W17 and LC07 define the same name and have no link to each other. W17 fixes complex coefficients, and LC07 states the range of coefficient rings and base fields.",
+   "witness": "ℂ is a Noetherian ring of global dimension zero, so W17 is a case of the statement in LC07. The orbit ℙ¹ has total cohomology of dimension two in both. For PGL₂ it belongs to the standard representation of SL₂ and for GL₂ to that of GL₂.",
+   "source": "Mirković and Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, arXiv math/0401222"
+  },
+  {
+   "at": "W12",
+   "old": "The full L-group additionally involves",
+   "new": "The full L-group, defined in [PH34](CLASSIFIERS_08_CORRESPONDENCES.md#ph34), additionally involves",
+   "kind": "reference",
+   "with": [
+    "PH34"
+   ],
+   "why": "W12 and PH34 define the same name and have no link to each other. PH34 defines the L-group that W12 only names.",
+   "witness": "In PH34 the absolute Galois group acts on the based root datum of the split form, a pinning lifts the action to the dual group, and the L-group is the semidirect product. For split G the action is trivial and the product is direct, which is the split convention of W12.",
+   "source": "Borel, Automorphic L-functions (1979), and derivation"
+  },
+  {
+   "at": "PR03",
+   "old": "Choose a prime p in a commutative ring A",
+   "new": "Choose a prime p in a commutative ring A, a point of Spec A as in [Y18](OBJECTS_10_SCHEMES.md#y18)",
+   "kind": "reference",
+   "with": [
+    "Y18"
+   ],
+   "why": "PR03 and Y18 define the same name and have no link to each other. Y18 has the topology, the structure sheaf and the maps of the space whose points PR03 takes.",
+   "witness": "In Y18 a ring homomorphism A → B sends a prime of B to its preimage in A, which is the contraction in the Symmetry row of PR03. The local ring at p is A localized at p in both, and its dimension is the height of p.",
+   "source": "derivation"
+  },
+  {
+   "at": "ZD03",
+   "old": "In ℤ the chain (0) ⊊ (p) is maximal.",
+   "new": "In ℤ the chain (0) ⊊ (p) is maximal for every prime p, so Spec ℤ ([U08](OBJECTS_12_POINTS.md#u08)) has dimension one.",
+   "kind": "reference",
+   "with": [
+    "U08"
+   ],
+   "why": "ZD03 and U08 define the same name and have no link to each other. The heading of ZD03 states dimension one for Spec ℤ, and the Check stopped before that number.",
+   "witness": "Every nonzero prime ideal of ℤ is generated by a prime number and is maximal, so a strict chain of primes has at most one inclusion. U08 has the generic point (0), the closed points (p) and dimension one.",
+   "source": "derivation"
+  },
+  {
+   "at": "DY19",
+   "old": "whose projection into H₋ is Hilbert–Schmidt",
+   "new": "whose projection into H₋ is Hilbert–Schmidt. [DY13](OBJECTS_21_LIMITS.md#dy13) compares this model with the algebraic one and with the version that asks only for a compact projection into H₋",
+   "kind": "reference",
+   "with": [
+    "DY13"
+   ],
+   "why": "DY13 says that a sentence on the Sato Grassmannian must name its model. DY19 fixes one of three models and did not lead to the comparison.",
+   "witness": "The graph with entries 1/√n in the Check of DY19 is closed, projects isomorphically to H₊ and has a compact projection to H₋ that is not Hilbert–Schmidt. DY13 names the same graph z⁻ⁿ ↦ zⁿ⁻¹/√n as a point of the compact version outside DY19.",
+   "source": "Segal and Wilson, Loop groups and equations of KdV type (1985), and derivation"
+  },
+  {
+   "at": "G19",
+   "old": "Arrows are nonexpanding maps.",
+   "new": "Arrows are smooth nonexpanding maps.",
+   "kind": "definition",
+   "with": [
+    "G14"
+   ],
+   "why": "G14 takes smooth maps that send horizontal curves to horizontal curves without increasing length. G19 treats the same structures and allowed maps that are not smooth.",
+   "witness": "A smooth map with the condition of G14 does not increase the infimum of lengths. Conversely a smooth nonexpanding map sends a horizontal curve to a rectifiable one that is no longer, and rectifiable curves are horizontal up to parametrization with the same length. Without smoothness the classes differ: p ↦ (d(0,p),0,0) is nonexpanding, because the x-axis is a line with distance |x−x′|, and it is not smooth at 0. Isometries of these metrics are smooth, so the classification in G19 stays.",
+   "source": "Agrachev, Barilari and Boscain, A Comprehensive Introduction to Sub-Riemannian Geometry (2019), chapter 3, Capogna and Le Donne, Smoothness of subRiemannian isometries, arXiv 1305.5286, and derivation"
+  },
+  {
+   "at": "LC06",
+   "old": "A Schubert cell of dominant coweight μ has complex dimension",
+   "new": "A Schubert cell of a dominant cocharacter μ, also called a coweight, has complex dimension",
+   "kind": "convention",
+   "with": [
+    "W17",
+    "Y30",
+    "AM08"
+   ],
+   "why": "W17 and Y30 index the cells by the dominant cocharacters of G. LC06 said coweight, and a coweight of the root system need not be a cocharacter of G.",
+   "witness": "For a split torus T the quotient T(k((t)))/T(k[[t]]) is the cocharacter lattice Y, and the cells of G are indexed by its dominant elements. For SL₂ half the coroot pairs to 1 with the root. It is a coweight of the root system and no cocharacter. The cells of SL₂ belong to mα∨ with m ≥ 0 and have the dimensions 2m, so none has dimension one. For PGL₂ half the coroot is a cocharacter and gives the ℙ¹ in the Check of W17.",
+   "source": "Zhu, An introduction to affine Grassmannians and the geometric Satake equivalence, arXiv 1603.05593, and derivation"
+  },
+  {
+   "at": "AM14",
+   "old": "give the adjacent vertices in the PGL₂ tree",
+   "new": "give the adjacent vertices in the PGL₂ tree [W14](OBJECTS_11_BUILDINGS.md#w14)",
+   "kind": "reference",
+   "with": [
+    "W14"
+   ],
+   "why": "AM14 uses the tree of PGL₂ without a definition, and W14 defines its vertices and edges.",
+   "witness": "A subgroup H of order ℓ of ℂ/Λ is Λ′/Λ, and ℓΛ′ is a sublattice of index ℓ in Λ. Over ℚ_ℓ this is a neighbor πL ⊂ L′ ⊂ L in the sense of W14, a line in L/ℓL, and both reviews count ℓ+1 of them.",
+   "source": "Serre, Trees, II.1, and derivation"
+  },
+  {
+   "at": "W19",
+   "old": "with N and Z the normalizer and centralizer of a maximal split torus and Z(F)₁",
+   "new": "with N and Z the normalizer and centralizer of a maximal split torus, see [W21](OBJECTS_11_ROOTS.md#w21), and Z(F)₁",
+   "kind": "reference",
+   "with": [
+    "W21"
+   ],
+   "why": "W19 and W21 both define groups with the name Weyl group and have no link to each other. W21 introduces the maximal split torus with its centralizer and normalizer.",
+   "witness": "N(F)/Z(F)₁ modulo the subgroup Z(F)/Z(F)₁ is N(F)/Z(F), the relative Weyl group in the Symmetry row of W21. For split G the centralizer is the torus T and Z(F)₁ = T(𝒪), so the group is Y ⋊ W.",
+   "source": "Haines and Rapoport, On parahoric subgroups, arXiv 0804.3788, and derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {
+  "N038": "done: the Range line of U02 has the conditions of FL05, integral, separated, flat and of finite type over ℤ with generic fiber of dimension two, and the two link each other",
+  "N041": "edit: 0, G15 links SX23 for the isometry group and a closed quotient",
+  "N053": "edit: 2, W10 links Y30. W03, AM08 and LC06 have the link already",
+  "N061": "edit: 1, Y30 links W19. AM08 and LC06 use dominant cocharacters, and edit 12 says so in LC06",
+  "N062": "done: PH13 and W15 link each other, and W15 leads to W19 for the twisted diagrams",
+  "N065": "done: the Range line of T23 names Lie groups, algebraic groups, reductive groups with root data, representations and actions with any number of orbits. A building is a space with an action of G(F)",
+  "N069": "done: the question stands in the queue src-names. W21 states the theorem with the identification of the diagrams and has a counterexample to the wording without it",
+  "N075": "edit: 3, DG14 links U22",
+  "N105": "declined: CL24 links AM08 and DY20 as its examples. AM08, DY13, DY19 and DY20 use neither of its two conditions",
+  "N125": "edit: 4, Y07 links NQ21",
+  "N154": "done: the Range line of DY13 compares three models and asks for the name of the model. W04 and DY21 name theirs, and edit 10 leads from DY19 to the comparison"
+ },
+ "facts": [
+  [
+   "AM08",
+   "def",
+   "affine Grassmannian",
+   "GL_n over a field k: fpqc sheafification of R ↦ GL_n(R((z)))/GL_n(R[[z]]). Points are lattices, locally between zᴺ and z⁻ᴺ times the standard lattice"
+  ],
+  [
+   "AM08",
+   "num",
+   "Schubert cell in the affine Grassmannian",
+   "dominant type μ for GL_n has dimension Σ_{i<j}(μᵢ−μⱼ)"
+  ],
+  [
+   "AM08",
+   "def",
+   "Schubert variety in the affine Grassmannian",
+   "closure of the cell of μ, the union of the cells of the dominant λ with the same sum and λ₁+…+λᵢ ≤ μ₁+…+μᵢ for all i"
+  ],
+  [
+   "AM08",
+   "conv",
+   "relative position of lattices",
+   "zL₀ ⊂ L ⊂ L₀ of colength one has type (1,0) for n = 2, and this locus is ℙ¹"
+  ],
+  [
+   "DY13",
+   "def",
+   "Sato Grassmannian",
+   "algebraic model over any field k: subspaces W ⊂ k((z)) whose projection to P = z⁻¹k[z⁻¹] along L = k[[z]] has finite-dimensional kernel and cokernel"
+  ],
+  [
+   "DY13",
+   "conv",
+   "index of a point of the Sato Grassmannian",
+   "dim(W ∩ L) − dim(k((z))/(W+L)). P has index 0, and multiplication by z raises the index by one"
+  ],
+  [
+   "DY13",
+   "thm",
+   "Sato Grassmannian",
+   "for k = ℂ the Hilbert–Schmidt model lies in the one with compact projection to H₋ (Segal and Wilson), and both embed in the algebraic model with the same index. No two of the three agree"
+  ],
+  [
+   "DY13",
+   "def",
+   "big cell of the Sato Grassmannian",
+   "the W whose projection to P is invertible, the graphs of the linear maps P → L"
+  ],
+  [
+   "DY13",
+   "thm",
+   "Krichever construction",
+   "a complete integral curve, a regular rational point p with a coordinate and a line bundle trivialized near p give a point W by Laurent expansion of sections off p"
+  ],
+  [
+   "DY19",
+   "def",
+   "Sato Grassmannian",
+   "Hilbert–Schmidt model: closed W ⊂ H₊ ⊕ H₋, a separable complex Hilbert space with both parts infinite-dimensional, projection to H₊ Fredholm and to H₋ Hilbert–Schmidt"
+  ],
+  [
+   "DY19",
+   "def",
+   "restricted unitary group",
+   "the unitaries whose commutator with the projection to H₊ is Hilbert–Schmidt"
+  ],
+  [
+   "DY19",
+   "num",
+   "Hilbert–Schmidt operator",
+   "diagonal entries 1/n for n ≥ 1 give one, entries 1/√n give a compact operator that is none"
+  ],
+  [
+   "DY19",
+   "conv",
+   "component of the restricted Grassmannian",
+   "labeled by the Fredholm index of the projection to H₊, graphs have index zero"
+  ],
+  [
+   "G14",
+   "def",
+   "sub-Riemannian manifold",
+   "connected smooth M with a bundle map f: U → TM and inner products on U, the fields f∘σ and their brackets span TM. The length of v is the least norm of its preimages. The table asks for injective f and constant ranks"
+  ],
+  [
+   "G14",
+   "conv",
+   "morphism of sub-Riemannian manifolds",
+   "a smooth map that sends horizontal curves to horizontal curves without increasing length"
+  ],
+  [
+   "G14",
+   "thm",
+   "Chow–Rashevskii theorem",
+   "on a connected manifold with bracket-generating fields every two points have finite distance, and the distance gives the manifold topology"
+  ],
+  [
+   "G14",
+   "num",
+   "Hausdorff dimension of a sub-Riemannian manifold",
+   "Σ i(dᵢ−dᵢ₋₁) for constant ranks dᵢ, which is 4 for growth (2,3)"
+  ],
+  [
+   "G14",
+   "num",
+   "Martinet structure",
+   "fields ∂x and ∂y+x²∂z: ranks (2,2,3) on x = 0 and (2,3) off it, Hausdorff dimension 4"
+  ],
+  [
+   "G14",
+   "num",
+   "Grushin plane",
+   "fields ∂x and x∂y, Hausdorff dimension 2"
+  ],
+  [
+   "G15",
+   "def",
+   "Nil geometry",
+   "ℝ³ with (x,y,z)·(a,b,c) = (x+a, y+b, z+c+xb) and the left-invariant Riemannian metric dx²+dy²+(dz−x dy)²"
+  ],
+  [
+   "G15",
+   "num",
+   "Nil geometry",
+   "real dimension 3 and Hausdorff dimension 3, the central curve t ↦ (0,0,t) has unit speed"
+  ],
+  [
+   "G15",
+   "conv",
+   "left-invariant frame on the Heisenberg group",
+   "X = ∂x, Y = ∂y+x∂z, Z = ∂z with [X,Y] = Z, orthonormal for the Nil metric"
+  ],
+  [
+   "G15",
+   "num",
+   "dilation of the Heisenberg group",
+   "(rx,ry,r²z) is no similarity of the Riemannian Nil metric for r ≠ 1"
+  ],
+  [
+   "G17",
+   "def",
+   "Riemannian symmetric space",
+   "connected Riemannian manifold in which each point p is fixed by a global isometry with derivative −1 at p"
+  ],
+  [
+   "G17",
+   "num",
+   "hyperbolic space",
+   "ℍⁿ = SO₀(n,1)/SO(n) for n ≥ 2 has curvature −1, and the metric times c² has curvature −1/c²"
+  ],
+  [
+   "G17",
+   "conv",
+   "stabilizer in a symmetric space",
+   "K is a point stabilizer in a chosen transitive Lie group G of isometries, real dimension dim G − dim K"
+  ],
+  [
+   "G18",
+   "def",
+   "homogeneous space",
+   "G/H for a Lie group G and a closed subgroup H, with G acting on the left and smooth G-equivariant maps"
+  ],
+  [
+   "G18",
+   "num",
+   "dimension of a homogeneous space",
+   "dim G − dim H over ℝ"
+  ],
+  [
+   "G18",
+   "thm",
+   "homogeneous space",
+   "G/H and G/H′ are G-isomorphic iff H and H′ are conjugate, and the automorphisms of G/H are N_G(H)/H"
+  ],
+  [
+   "G18",
+   "thm",
+   "invariant Riemannian metric",
+   "on G/H it is an H-invariant inner product on Lie(G)/Lie(H). The affine group of the line acting on ℝ has none"
+  ],
+  [
+   "G19",
+   "def",
+   "Heisenberg group",
+   "V × ℝ with V symplectic of dimension 2n ≥ 2 and product (v+w, s+t+ω(v,w)/2). For n = 1 and s = z−xy/2 this is z+c+xb"
+  ],
+  [
+   "G19",
+   "num",
+   "sub-Riemannian Heisenberg group",
+   "dimension 2n+1, horizontal rank 2n, Hausdorff dimension 2n+2, so 3, 2 and 4 for n = 1. Left-invariant Riemannian metrics have Hausdorff dimension 2n+1"
+  ],
+  [
+   "G19",
+   "thm",
+   "left-invariant metric on the Heisenberg group",
+   "with J from ω(v,w) = ⟨Jv,w⟩ and eigenvalues ±iλⱼ: sub-Riemannian ones are isometric iff the λ agree up to a common factor, so one for n = 1. Riemannian ones are classified by the λⱼ"
+  ],
+  [
+   "G19",
+   "conv",
+   "horizontal curve in the Heisenberg group",
+   "dz = x dy, and the lift of a closed loop rises by its oriented area"
+  ],
+  [
+   "G19",
+   "conv",
+   "sub-Laplacian",
+   "−X²−Y² is nonnegative with Haar measure"
+  ],
+  [
+   "LC06",
+   "def",
+   "affine Grassmannian",
+   "for connected reductive G over a field the étale quotient LG/L⁺G, an ind-projective ind-scheme, a G-bundle on the disc with a trivialization off the center"
+  ],
+  [
+   "LC06",
+   "num",
+   "Schubert cell in the affine Grassmannian",
+   "dominant cocharacter μ, complex dimension ⟨2ρ,μ⟩ with ρ the half sum of the positive roots"
+  ],
+  [
+   "LC06",
+   "conv",
+   "relative position of lattices",
+   "sublattices of colength one that contain t times the standard lattice have type (1,0) for GL₂ and form ℙ¹"
+  ],
+  [
+   "LC06",
+   "def",
+   "Witt vector Grassmannian",
+   "reductive group over 𝒪_E for a p-adic field E with residue field 𝔽_q, Witt vectors over 𝒪_E of perfect 𝔽_q-algebras in place of power series (Zhu, Bhatt and Scholze)"
+  ],
+  [
+   "LC06",
+   "def",
+   "B_dR⁺ Grassmannian",
+   "reductive group over E and the ring B_dR⁺ of an untilt (Scholze and Weinstein)"
+  ],
+  [
+   "LC06",
+   "def",
+   "Beilinson–Drinfeld Grassmannian",
+   "the affine Grassmannian with a center that moves on a curve"
+  ],
+  [
+   "LC07",
+   "thm",
+   "geometric Satake equivalence",
+   "perverse sheaves on the affine Grassmannian equivariant for positive loops are the representations of the dual group. Over ℂ it holds for coefficients in every commutative Noetherian ring of finite global dimension"
+  ],
+  [
+   "LC07",
+   "conv",
+   "geometric Satake equivalence",
+   "total cohomology is the fiber functor, the symmetry carries the Satake sign, the ℙ¹ of type (1,0) for GL₂ gives the standard representation"
+  ],
+  [
+   "LC07",
+   "thm",
+   "geometric Satake equivalence",
+   "other algebraically closed fields use ℓ-adic sheaves with ℓ invertible, Fargues and Scholze have a version for the B_dR⁺ Grassmannian, and over 𝔽_q the trace of Frobenius gives the spherical Hecke algebra"
+  ],
+  [
+   "PH13",
+   "def",
+   "vertex operator algebra",
+   "graded V, finite-dimensional pieces, grading bounded below, vacuum 1, conformal vector, Y(a,z)1 = a+O(z), [L₋₁,Y(a,z)] = ∂Y(a,z), (z−w)ᴺ[Y(a,z),Y(b,w)] = 0 for large N, L₀ gives the grading"
+  ],
+  [
+   "PH13",
+   "conv",
+   "Virasoro algebra",
+   "[Lₘ,Lₙ] = (m−n)Lₘ₊ₙ + c(m³−m)/12 δₘ₊ₙ,₀"
+  ],
+  [
+   "PH13",
+   "def",
+   "affine Kac–Moody algebra",
+   "untwisted, 𝔤 simple: [aₘ,bₙ] = [a,b]ₘ₊ₙ + m(a,b)δₘ₊ₙ,₀K with K central and long roots of square length two, level k means K = k"
+  ],
+  [
+   "PH13",
+   "conv",
+   "dual Coxeter number",
+   "the Killing form is 2h∨(a,b) for the invariant form with long roots of square length two"
+  ],
+  [
+   "PH13",
+   "num",
+   "central charge",
+   "the vacuum module of level k ≠ −h∨ has c = k dim 𝔤/(k+h∨). At the critical level −h∨ there is no conformal vector, and −d/dt and −t d/dt replace L₋₁ and L₀"
+  ],
+  [
+   "PH13",
+   "def",
+   "modular tensor category",
+   "finite semisimple ribbon category with simple unit and invertible S-matrix"
+  ],
+  [
+   "PH13",
+   "def",
+   "conformal field theory",
+   "Segal: a projective functor from parametrized circles with Riemann surfaces between them to Hilbert spaces, multiplicative for disjoint unions"
+  ],
+  [
+   "PH34",
+   "def",
+   "Langlands dual group",
+   "the complex connected reductive group of the based root datum of a split G with roots and coroots and their two lattices exchanged"
+  ],
+  [
+   "PH34",
+   "def",
+   "L-group",
+   "semidirect product of the complex dual group with the absolute Galois group of the field, which acts through a finite quotient on the based root datum of the split form, lifted by a pinning"
+  ],
+  [
+   "PH34",
+   "num",
+   "Langlands dual group",
+   "SL₂ has dual PGL₂, dualizing twice returns the root datum, the rank is preserved"
+  ],
+  [
+   "PH37",
+   "def",
+   "conformal net",
+   "von Neumann algebras on the proper intervals of the circle that commute for disjoint intervals, with conformal covariance, positive energy and a vacuum vector"
+  ],
+  [
+   "PH37",
+   "thm",
+   "Haag duality",
+   "a conformal net with positive energy and a cyclic invariant vacuum vector has it on the circle: the commutant of an interval algebra is the algebra of the complementary interval"
+  ],
+  [
+   "PH37",
+   "thm",
+   "conformal net of a vertex operator algebra",
+   "a simple unitary strongly local VOA gives a conformal net (Carpi, Kawahigashi, Longo and Weiner)"
+  ],
+  [
+   "PH37",
+   "open",
+   "strong locality",
+   "conjectured for every simple unitary VOA by Carpi, Kawahigashi, Longo and Weiner"
+  ],
+  [
+   "PH37",
+   "thm",
+   "modular tensor category",
+   "the finite-index sectors of a completely rational conformal net form one"
+  ],
+  [
+   "PR03",
+   "def",
+   "point of an affine scheme",
+   "a prime ideal p of a commutative ring A, ring maps act by contraction"
+  ],
+  [
+   "PR03",
+   "thm",
+   "field-valued point",
+   "a prime p with an embedding of κ(p) into the field. The identity and conjugation on ℂ have one kernel and are two maps over ℝ"
+  ],
+  [
+   "PR03",
+   "num",
+   "height of a prime",
+   "the dimension of the local ring at p"
+  ],
+  [
+   "ST03",
+   "def",
+   "action groupoid",
+   "G ⋉ M for a left action, the arrow (g,x) goes from x to gx, composition (h,gx)(g,x) = (hg,x)"
+  ],
+  [
+   "ST03",
+   "num",
+   "dimension of an action groupoid",
+   "arrows have dimension dim G + dim M, an orbit has dimension dim G − dim G_x"
+  ],
+  [
+   "ST03",
+   "def",
+   "proper action",
+   "the map (g,x) ↦ (gx,x) is proper. The action is free if every stabilizer is trivial"
+  ],
+  [
+   "ST03",
+   "thm",
+   "C*-algebra of an action groupoid",
+   "the full one is the full crossed product of C₀(M) by G, for a Lie group G acting smoothly"
+  ],
+  [
+   "SX23",
+   "def",
+   "model geometry",
+   "(X,G) with X a connected simply connected three-manifold and G a Lie group of diffeomorphisms, transitive with compact stabilizers and maximal, that has a discrete subgroup acting freely with compact quotient"
+  ],
+  [
+   "SX23",
+   "num",
+   "Thurston geometry",
+   "there are eight. Stabilizers have dimension 3 for S³, 𝔼³, ℍ³, dimension 1 for S²×ℝ, ℍ²×ℝ, the universal cover of SL₂(ℝ) and Nil, and dimension 0 for Sol"
+  ],
+  [
+   "SX23",
+   "num",
+   "closed quotient of a model geometry",
+   "up to diffeomorphism 𝔼³ has ten and S²×ℝ has four, every other geometry has infinitely many"
+  ],
+  [
+   "SX23",
+   "conv",
+   "Sol geometry",
+   "ℝ²⋊ℝ with t acting by diag(eᵗ,e⁻ᵗ), metric e⁻²ᵗdx²+e²ᵗdy²+dt², stabilizer dihedral of order 8"
+  ],
+  [
+   "SX23",
+   "num",
+   "isometry group of Nil",
+   "Nil⋊O(2) of dimension 4, A acts by det A on z−xy/2, metric dx²+dy²+(dz−x dy)²"
+  ],
+  [
+   "SX23",
+   "num",
+   "universal cover of SL₂(ℝ)",
+   "isometry group U⋊O(2) of dimension 4, metric (dx²+dy²)/y²+(dθ+dx/y)² over ℍ² of curvature −1"
+  ],
+  [
+   "SX23",
+   "thm",
+   "mapping torus of a torus",
+   "A ∈ SL₂(ℤ) gives Sol if the trace has absolute value above 2, Nil if it is 2 and A ≠ ±1, and 𝔼³ otherwise"
+  ],
+  [
+   "SX23",
+   "thm",
+   "geometrization",
+   "proved by Perelman: a closed orientable prime three-manifold has finitely many disjoint incompressible tori and Klein bottles whose complement has complete geometric structures of finite volume"
+  ],
+  [
+   "U01",
+   "def",
+   "arithmetic curve",
+   "integral scheme of dimension one, separated and of finite type over ℤ, curves over finite fields included. The table takes Spec 𝒪_K"
+  ],
+  [
+   "U01",
+   "thm",
+   "arithmetic curve",
+   "a regular one is a Dedekind scheme fixed by its global field K and the places at its closed points, all but finitely many non-Archimedean ones"
+  ],
+  [
+   "U01",
+   "num",
+   "Spec ℤ[√−3]",
+   "integral, finite over ℤ, not normal at (2,1+√−3)"
+  ],
+  [
+   "U01",
+   "num",
+   "primes in ℤ[i]",
+   "5 = (2+i)(2−i) splits, 3 stays prime, 2 ramifies"
+  ],
+  [
+   "U02",
+   "def",
+   "arithmetic threefold",
+   "integral scheme, separated, flat and of finite type over ℤ, generic fiber of dimension two. The table asks for projective over ℤ with smooth geometrically integral generic fiber"
+  ],
+  [
+   "U02",
+   "num",
+   "arithmetic threefold",
+   "Krull dimension three, a smooth complex fiber has real dimension four"
+  ],
+  [
+   "U02",
+   "num",
+   "projective plane over ℤ[i]",
+   "an arithmetic threefold whose complex points form two projective planes"
+  ],
+  [
+   "U03",
+   "def",
+   "arithmetic scheme",
+   "separated scheme of finite type over ℤ. Flatness, regularity and properness are stated apart"
+  ],
+  [
+   "U03",
+   "num",
+   "dimension of an arithmetic scheme",
+   "one plus the dimension of the generic fiber if it is nonempty, integral and flat over ℤ"
+  ],
+  [
+   "U03",
+   "num",
+   "derived self-intersection of Spec 𝔽_p over ℤ",
+   "Tor₁ is 𝔽_p"
+  ],
+  [
+   "U04",
+   "def",
+   "integral model",
+   "flat separated scheme of finite type over a Dedekind base with an isomorphism of its generic fiber to X. Regularity and properness are extra"
+  ],
+  [
+   "U04",
+   "thm",
+   "integral model",
+   "an automorphism that respects the marking of the generic fiber is the identity"
+  ],
+  [
+   "U04",
+   "num",
+   "integral model",
+   "dimension dim X + 1 if irreducible with a nonempty closed fiber"
+  ],
+  [
+   "U04",
+   "num",
+   "blowup of ℙ¹ over ℤ",
+   "in an 𝔽_p-point of its p-fiber: regular proper flat, the fiber over p has two projective lines that meet transversely"
+  ],
+  [
+   "U05",
+   "def",
+   "Arakelov variety",
+   "regular projective flat arithmetic variety with smooth generic fiber and one line bundle with a smooth conjugation-invariant Hermitian metric, no Kähler metric"
+  ],
+  [
+   "U05",
+   "conv",
+   "arithmetic degree",
+   "a generator e of a line over ℤ gives −log ‖e‖. For pe the finite place adds log p and infinity subtracts it"
+  ],
+  [
+   "U08",
+   "num",
+   "Spec ℤ",
+   "terminal scheme of dimension one, its only automorphism is the identity"
+  ],
+  [
+   "U08",
+   "def",
+   "point of Spec ℤ",
+   "the generic point (0) and the closed points (p), completion of the local ring at (p) is ℤ_p"
+  ],
+  [
+   "U08",
+   "thm",
+   "finite étale cover of Spec ℤ",
+   "they belong to extensions unramified at every finite prime"
+  ],
+  [
+   "U09",
+   "num",
+   "Spec ℤ[x]",
+   "dimension two and relative dimension one over ℤ, automorphisms over ℤ are x ↦ ±x+b with b integral"
+  ],
+  [
+   "U09",
+   "num",
+   "chain of primes in ℤ[x]",
+   "(0) ⊊ (p) ⊊ (p,x) through a vertical divisor and (0) ⊊ (x) ⊊ (p,x) through a horizontal one have length two"
+  ],
+  [
+   "U09",
+   "def",
+   "affine line over ℤ",
+   "an R-point is an element of R"
+  ],
+  [
+   "U10",
+   "num",
+   "spectrum of a field",
+   "one point, dimension zero for every transcendence degree"
+  ],
+  [
+   "U10",
+   "conv",
+   "automorphism of the spectrum of a field",
+   "corresponds contravariantly to a field automorphism"
+  ],
+  [
+   "U10",
+   "num",
+   "field as an arithmetic scheme",
+   "Spec k is of finite type over ℤ only if k is finitely generated as a ring"
+  ],
+  [
+   "U14",
+   "def",
+   "residue field",
+   "κ(x) is the local ring at x modulo its maximal ideal, Frac(A/P) at a prime P of A"
+  ],
+  [
+   "U14",
+   "num",
+   "residue field",
+   "in ℤ[x] it is 𝔽_p(x) at (p) and 𝔽₉ at (3,x²+1)"
+  ],
+  [
+   "U14",
+   "def",
+   "field-valued point",
+   "an embedding of κ(x) into the test field"
+  ],
+  [
+   "U15",
+   "def",
+   "generic point",
+   "the unique point of a scheme whose closure is a given irreducible closed subset"
+  ],
+  [
+   "U15",
+   "conv",
+   "specialization",
+   "P ⊆ Q means that Q specializes from P"
+  ],
+  [
+   "U15",
+   "num",
+   "prime (x) of ℤ[x]",
+   "specializes to (p,x) for every p and is closed in the generic fiber"
+  ],
+  [
+   "U17",
+   "def",
+   "arithmetic surface",
+   "over an integral Dedekind scheme S of dimension one: integral of dimension two, separated, flat and of finite type over S, generic fiber a curve. The table asks for regular and proper over 𝒪_K"
+  ],
+  [
+   "U17",
+   "conv",
+   "arithmetic surface",
+   "Liu asks for regular and projective over S, Silverman for normal and excellent with smooth connected projective generic fiber"
+  ],
+  [
+   "U17",
+   "num",
+   "curve y² = x³+p² over ℤ_p",
+   "for p ≥ 5 its projective closure is normal and not regular at p = x = y = 0"
+  ],
+  [
+   "U17",
+   "thm",
+   "resolution of arithmetic surfaces",
+   "if S is excellent, some regular arithmetic surface has a proper birational map to X"
+  ],
+  [
+   "U17",
+   "thm",
+   "extension of rational points",
+   "on a proper model a rational point of the generic curve extends to a unique section, on Spec ℤ[x] the point 1/p does not"
+  ],
+  [
+   "U18",
+   "def",
+   "closed point",
+   "{x} is closed, equivalently x is a maximal ideal in every affine open part that contains it. One part is enough for Jacobson schemes"
+  ],
+  [
+   "U18",
+   "thm",
+   "closed point",
+   "X locally of finite type over k: x is closed iff κ(x) is finite over k, closed points are the orbits of Aut(k̄/k) on X(k̄), an orbit has the separable degree of κ(x) as size"
+  ],
+  [
+   "U18",
+   "num",
+   "closed point of a scheme of finite type over ℤ",
+   "its residue field is finite, and degree f over 𝔽_p gives a Frobenius orbit of size f"
+  ],
+  [
+   "U18",
+   "num",
+   "scheme without a closed point",
+   "some schemes have none, every nonempty quasi-compact scheme has one"
+  ],
+  [
+   "U18",
+   "thm",
+   "theorem of Minkowski",
+   "every number field other than ℚ has a ramified prime, so Spec ℤ has no connected finite étale cover of degree above one"
+  ],
+  [
+   "U22",
+   "def",
+   "minimal regular model",
+   "regular and proper over a Dedekind base, no curve in a fiber contracts to a regular point. Unique for genus g ≥ 1, while ℙ¹ has infinitely many marked ones"
+  ],
+  [
+   "U22",
+   "def",
+   "semistable model",
+   "proper and flat, the geometric fibers are reduced with at most ordinary double points"
+  ],
+  [
+   "U22",
+   "def",
+   "stable model",
+   "g ≥ 2, semistable, each smooth rational component of a geometric fiber meets the others in at least three points. Unique if it exists"
+  ],
+  [
+   "U22",
+   "def",
+   "Néron model",
+   "smooth, separated, of finite type, and each map Y_K → C from a smooth Y over S extends uniquely. For genus g ≥ 1 it is the smooth locus of the minimal regular model, ℙ¹ has none"
+  ],
+  [
+   "U22",
+   "def",
+   "Weierstrass model",
+   "proper and flat, geometric fibers integral of arithmetic genus one, O extends to a section through smooth points. The minimal one is unique"
+  ],
+  [
+   "U22",
+   "num",
+   "node xy = a",
+   "regular exactly if a has valuation one, resolved by a chain of v(a)−1 projective lines"
+  ],
+  [
+   "U22",
+   "num",
+   "curve y² = x³+p² over ℤ_p",
+   "for p ≥ 5 minimal with discriminant −432p⁴, closed fiber of three lines through one point with self-intersection −2, Néron fiber of three copies of 𝔾_a"
+  ],
+  [
+   "U22",
+   "thm",
+   "reduction of an elliptic curve",
+   "for ℓ other than the residue characteristic inertia acts on H¹ trivially exactly at good and unipotently exactly at semistable reduction"
+  ],
+  [
+   "U23",
+   "def",
+   "Arakelov variety",
+   "(X,ω₀) with X regular, projective and flat over 𝒪_F and ω₀ the Kähler form of a metric on X(ℂ) for which complex conjugation is an isometry"
+  ],
+  [
+   "U23",
+   "def",
+   "Hermitian vector bundle over a ring of integers",
+   "projective 𝒪_F-module of finite rank with Hermitian scalar products at all embeddings, compatible with conjugation. For F = ℚ a Euclidean lattice"
+  ],
+  [
+   "U23",
+   "conv",
+   "arithmetic degree",
+   "log #(E/Σ𝒪_F sᵢ) − ½Σ_σ log det(⟨sᵢ,sⱼ⟩_σ), for F = ℚ minus the logarithm of the covolume"
+  ],
+  [
+   "U23",
+   "conv",
+   "Green current",
+   "dd^c g + δ_Z is a smooth form, the curvature. Pairs (div f, −log |f|²) are zero in the arithmetic Chow group"
+  ],
+  [
+   "U23",
+   "num",
+   "arithmetic self-intersection of 𝒪(1) on ℙ¹ over ℤ",
+   "½ for the Fubini–Study metric, with degree 0 on the integral point (0:1)"
+  ],
+  [
+   "U23",
+   "conv",
+   "height of an algebraic point",
+   "the degree of the pulled back Hermitian line bundle divided by [F′:ℚ]"
+  ],
+  [
+   "U23",
+   "def",
+   "adelic metric",
+   "Zhang: a continuous norm at every place of F on a line bundle over the generic fiber, given by one model at almost all finite places"
+  ],
+  [
+   "W01",
+   "def",
+   "Lie group",
+   "group and smooth real manifold of finite dimension, Hausdorff and second countable, with smooth operations, perhaps not connected. The table takes connected ones"
+  ],
+  [
+   "W01",
+   "num",
+   "components of orthogonal groups",
+   "O(n) has two for n ≥ 1 and O(p,q) has four for p, q ≥ 1"
+  ],
+  [
+   "W01",
+   "thm",
+   "homomorphism of Lie groups",
+   "a continuous one is smooth, a bijective one is an isomorphism, which needs second countability"
+  ],
+  [
+   "W01",
+   "num",
+   "universal cover of SL₂(ℝ)",
+   "the kernel of the covering is ℤ, both groups have dimension three"
+  ],
+  [
+   "W01",
+   "thm",
+   "connected Lie group",
+   "a quotient of the simply connected group of its Lie algebra by a discrete central subgroup"
+  ],
+  [
+   "W02",
+   "def",
+   "reductive group",
+   "connected reductive over k: smooth connected affine group scheme whose unipotent radical over an algebraic closure is trivial"
+  ],
+  [
+   "W02",
+   "def",
+   "split reductive group",
+   "has a maximal torus isomorphic over k to a power of 𝔾_m. Every connected reductive group is split over a finite separable extension"
+  ],
+  [
+   "W02",
+   "thm",
+   "classification of split reductive groups",
+   "over every field k they correspond to root data up to isomorphism"
+  ],
+  [
+   "W02",
+   "num",
+   "dimension of a reductive group",
+   "rank plus number of roots, so GL₂ has dimension 4 and SL₂ dimension 3"
+  ],
+  [
+   "W02",
+   "thm",
+   "complete reducibility",
+   "algebraic representations of a reductive group are semisimple over ℂ, in characteristic p this can fail"
+  ],
+  [
+   "W03",
+   "def",
+   "flag variety",
+   "chains F₁ ⊂ ⋯ ⊂ F_r of subspaces of dimensions 0 < d₁ < ⋯ < d_r < n in V over k, smooth and projective of dimension Σ_{i<j} nᵢnⱼ with nᵢ the successive differences"
+  ],
+  [
+   "W03",
+   "num",
+   "complete flag variety",
+   "complex dimension n(n−1)/2, SL_n/B is SU(n) modulo its diagonal torus, orbits of B are indexed by permutations"
+  ],
+  [
+   "W03",
+   "num",
+   "real flag manifold",
+   "complete real flags form O(n)/O(1)ⁿ, compact of dimension n(n−1)/2"
+  ],
+  [
+   "W03",
+   "conv",
+   "flag manifold",
+   "in differential geometry K/C(S) for K compact connected and a torus S, always simply connected, so ℝP² is excluded"
+  ],
+  [
+   "W04",
+   "def",
+   "Grassmannian",
+   "Gr(d,V) parametrizes subspaces of dimension d, over schemes locally direct summands of rank d, for 0 ≤ d ≤ n"
+  ],
+  [
+   "W04",
+   "num",
+   "dimension of a Grassmannian",
+   "d(n−d) over k, d(n−d) for O(n)/(O(d) × O(n−d)) and 4d(n−d) for Sp(n)/(Sp(d) × Sp(n−d))"
+  ],
+  [
+   "W04",
+   "conv",
+   "Grassmannian",
+   "authors who take quotients of rank d get Gr(n−d,V) by kernels"
+  ],
+  [
+   "W04",
+   "num",
+   "oriented Grassmannian",
+   "SO(n)/(SO(d) × SO(n−d)) for 0 < d < n is a connected double cover, simply connected for n ≥ 3 and a circle for n = 2"
+  ],
+  [
+   "W05",
+   "def",
+   "parabolic subgroup",
+   "G smooth connected affine over k: a smooth closed subgroup P over k with G/P proper. P = G is allowed"
+  ],
+  [
+   "W05",
+   "thm",
+   "parabolic subgroup of a reductive group",
+   "the P(λ), all g for which λ(t)gλ(t)⁻¹ has a limit at t → 0, with λ a one-parameter subgroup over k"
+  ],
+  [
+   "W05",
+   "def",
+   "parabolic subgroup of a Coxeter group",
+   "a conjugate of a subgroup W_J generated by J ⊂ S"
+  ],
+  [
+   "W05",
+   "num",
+   "parabolic subgroup of GL_n",
+   "block sizes bᵢ give dimension Σ bᵢ² + Σ_{i<j} bᵢbⱼ, which is 12 for (2,2) in GL₄"
+  ],
+  [
+   "W06",
+   "def",
+   "generalized flag variety",
+   "G/P, the fppf quotient by left cosets gP, G connected reductive and P parabolic over k. Smooth projective geometrically integral of dimension dim G − dim P"
+  ],
+  [
+   "W06",
+   "thm",
+   "rational points of G/P",
+   "(G/P)(k) = G(k)/P(k) for every field k (Borel and Tits)"
+  ],
+  [
+   "W06",
+   "def",
+   "twisted flag variety",
+   "projective variety with an action of G that becomes a G/P over a separable closure. It is a G/P over k exactly if it has a k-point"
+  ],
+  [
+   "W06",
+   "conv",
+   "quotient by a parabolic subgroup",
+   "G → G/P is a right P-torsor, G acts on the left with stabilizers conjugate to P, and [G∖(G/P)] = BP"
+  ],
+  [
+   "W08",
+   "def",
+   "Coxeter group",
+   "generators S with s² = 1 and (st)^{m(s,t)} = 1 for finite m(s,t) in {2,3,…,∞}, S may be infinite"
+  ],
+  [
+   "W08",
+   "conv",
+   "Coxeter diagram",
+   "an edge for m(s,t) ≥ 3, labeled unless m = 3, and no edge for m = 2"
+  ],
+  [
+   "W08",
+   "thm",
+   "finite Coxeter group",
+   "S is finite and the matrix −cos(π/m(s,t)) positive definite. The connected ones are A_n, B_n, D_n, E₆, E₇, E₈, F₄, H₃, H₄ and I₂(m)"
+  ],
+  [
+   "W08",
+   "thm",
+   "affine Weyl group",
+   "a finite connected diagram with singular positive semidefinite matrix gives one"
+  ],
+  [
+   "W08",
+   "num",
+   "Coxeter complex",
+   "a sphere of dimension card(S)−1 for finite W and contractible for infinite W"
+  ],
+  [
+   "W08",
+   "num",
+   "dihedral group of order 12",
+   "has two Coxeter diagrams, an edge with label 6 and an edge with a separate vertex"
+  ],
+  [
+   "W09",
+   "def",
+   "root system",
+   "finite set of nonzero vectors that spans V, stable under x−⟨x,α∨⟩α, with integral pairings. It may be empty and nonreduced. The table takes reduced ones"
+  ],
+  [
+   "W09",
+   "num",
+   "root system BC_n",
+   "2n(n+1) roots ±eᵢ, ±2eᵢ, ±eᵢ±eⱼ for n ≥ 1, the only irreducible nonreduced ones, same Weyl group as B_n"
+  ],
+  [
+   "W09",
+   "num",
+   "root system H₃",
+   "30 roots, without integrality"
+  ],
+  [
+   "W09",
+   "conv",
+   "coroot",
+   "α∨ in V* with ⟨α,α∨⟩ = 2, roots in V"
+  ],
+  [
+   "W10",
+   "def",
+   "Weyl group",
+   "generated by the reflections of a root system. N(T)(k)/T(k) for a split maximal torus and N(T)/T for a compact connected Lie group"
+  ],
+  [
+   "W10",
+   "def",
+   "relative Weyl group",
+   "N(S)(k)/Z(S)(k) for a maximal split torus S, the Weyl group of the relative roots, of order two for SU(2,1)"
+  ],
+  [
+   "W10",
+   "thm",
+   "crystallographic Coxeter group",
+   "a finite Coxeter group is a Weyl group exactly if all orders m(s,t) lie in {2,3,4,6}"
+  ],
+  [
+   "W10",
+   "num",
+   "Weyl group of A₂",
+   "S₃ with the lengths 0, 1, 1, 2, 2, 3, which are the dimensions of the Borel orbits on G/B"
+  ],
+  [
+   "W12",
+   "def",
+   "Langlands dual group",
+   "connected complex group of the based root datum of a split G with X and Y and with roots and coroots exchanged"
+  ],
+  [
+   "W12",
+   "num",
+   "Langlands dual group",
+   "SL₂ and PGL₂ are exchanged, GL_n is self-dual, types B_n and C_n interchange for n ≥ 3"
+  ],
+  [
+   "W12",
+   "thm",
+   "representation of the dual group",
+   "the irreducible ones are labeled by the dominant cocharacters of G"
+  ],
+  [
+   "W15",
+   "def",
+   "Dynkin diagram",
+   "of a generalized Cartan matrix: i and j are joined by max(−a_ij,−a_ji) lines if a_ij a_ji ≤ 4, with an arrow toward i if a_ij < −1, so toward the shorter root"
+  ],
+  [
+   "W15",
+   "conv",
+   "Cartan matrix",
+   "a_ij = ⟨α_j,α_i∨⟩"
+  ],
+  [
+   "W15",
+   "def",
+   "affine Cartan matrix",
+   "connected, determinant 0, all proper principal minors positive"
+  ],
+  [
+   "W15",
+   "num",
+   "affine Dynkin diagram with two vertices",
+   "A₁⁽¹⁾ has entries −2, −2 and two lines, A₂⁽²⁾ has −4, −1 and four lines, both have Coxeter order ∞"
+  ],
+  [
+   "W15",
+   "num",
+   "Dynkin diagrams B₃ and C₃",
+   "the same Coxeter diagram, exchanged by reversing the double bond. D₄ has symmetry group S₃"
+  ],
+  [
+   "W16",
+   "def",
+   "root datum",
+   "free lattices X and Y in perfect pairing, finitely many roots in X and coroots in Y with pairing two, stable under x−⟨x,α∨⟩α, reduced"
+  ],
+  [
+   "W16",
+   "num",
+   "root datum of SL₂",
+   "root 2 and coroot 1, while PGL₂ has root 1 and coroot 2"
+  ],
+  [
+   "W16",
+   "thm",
+   "root datum",
+   "over ℂ they classify connected reductive groups up to isomorphism, the span of the roots gives the semisimple rank"
+  ],
+  [
+   "W17",
+   "thm",
+   "geometric Satake equivalence",
+   "perverse sheaves with complex coefficients on G(ℂ((t)))/G(ℂ[[t]]), equivariant for positive loops and with support in finitely many orbits, are the representations of the complex dual group"
+  ],
+  [
+   "W17",
+   "num",
+   "Schubert cell in the affine Grassmannian",
+   "the orbit of the dominant cocharacter λ has dimension ⟨2ρ,λ⟩ over ℂ with 2ρ the sum of the positive roots"
+  ],
+  [
+   "W17",
+   "num",
+   "minuscule orbit of PGL₂",
+   "the fundamental coweight pairs to one with the root, its orbit is ℙ¹ and gives the standard representation of SL₂"
+  ],
+  [
+   "W17",
+   "def",
+   "affine Grassmannian",
+   "fpqc sheaf quotient of loops by positive loops, a G-bundle on the formal disc with a trivialization on the punctured disc"
+  ],
+  [
+   "W19",
+   "def",
+   "affine Weyl group",
+   "generated by the reflections in all hyperplanes α = m, m ∈ ℤ, equal to Q∨ ⋊ W with the coroot lattice Q∨, simply transitive on alcoves"
+  ],
+  [
+   "W19",
+   "def",
+   "extended affine Weyl group",
+   "Y ⋊ W for the cocharacter lattice Y, equal to W_a ⋊ Ω with Ω ≅ Y/Q∨, and N(F)/T(𝒪) for split G over F"
+  ],
+  [
+   "W19",
+   "def",
+   "Iwahori–Weyl group",
+   "N(F)/Z(F)₁ for a maximal split torus with normalizer N and centralizer Z, Z(F)₁ the parahoric subgroup of Z(F)"
+  ],
+  [
+   "W19",
+   "def",
+   "affine root system",
+   "Macdonald: nonconstant affine functions on E that span, stable under their reflections, with integral pairings and a group that acts properly"
+  ],
+  [
+   "W19",
+   "num",
+   "quotient P∨/Q∨ of a root system",
+   "ℤ/(n+1) for A_n, ℤ/2 for B_n and C_n, (ℤ/2)² or ℤ/4 for D_n with n even or odd, ℤ/3, ℤ/2, 0 for E₆, E₇, E₈, and 0 for F₄ and G₂"
+  ],
+  [
+   "W19",
+   "conv",
+   "affine Weyl group",
+   "many texts give the name to Y ⋊ W, others to Q ⋊ W with the root lattice Q"
+  ],
+  [
+   "W19",
+   "num",
+   "alcove of B₃",
+   "volume 1/24, four vertices with stabilizers of orders 48, 48, 8, 24, two of them special"
+  ],
+  [
+   "W19",
+   "thm",
+   "irreducible affine root system",
+   "a reduced one is similar to S(R) or S(R)∨. S(R) for reduced R gives the untwisted diagrams, the duals for B_n, C_n, F₄, G₂ and S(BC_n) the twisted ones"
+  ],
+  [
+   "W21",
+   "def",
+   "relative root",
+   "a nonzero weight on Lie(G) of a maximal split torus S over k. The relative roots form a root system that may be nonreduced"
+  ],
+  [
+   "W21",
+   "def",
+   "quasi-split group",
+   "has a Borel subgroup over k, equivalently no simple root restricts trivially to S"
+  ],
+  [
+   "W21",
+   "def",
+   "Tits index",
+   "the Dynkin diagram with the set Δ₀ of simple roots trivial on S and the Galois action α ↦ wσ(α)"
+  ],
+  [
+   "W21",
+   "thm",
+   "semisimple group over a field",
+   "determined by its root datum, its index, its anisotropic kernel and the identification of the diagram of the kernel with Δ₀, which cannot be left out"
+  ],
+  [
+   "W21",
+   "num",
+   "group of real rank one",
+   "multiplicities of a and 2a: n−1, 0 for SO(n,1), 2n−2, 1 for SU(n,1), 4n−4, 3 for Sp(n,1), 8, 7 for F₄₍₋₂₀₎. G(ℝ)/P(ℝ) is a sphere of dimension n−1, 2n−1, 4n−1, 15"
+  ],
+  [
+   "W21",
+   "num",
+   "restricted roots of SU(p,q)",
+   "type BC_q for p > q ≥ 1 with multiplicities 2(p−q) for ±eᵢ, 1 for ±2eᵢ and 2 for ±eᵢ±eⱼ"
+  ],
+  [
+   "W21",
+   "num",
+   "relative roots of SL_n(D)",
+   "type A_{n−1} with all multiplicities d² for a central division algebra D of dimension d²"
+  ],
+  [
+   "W21",
+   "def",
+   "anisotropic group",
+   "the maximal split torus S is trivial. G is split exactly if S is a maximal torus"
+  ],
+  [
+   "Y06",
+   "def",
+   "algebraic group",
+   "group scheme of finite type over a field k, abelian varieties included. The table takes smooth ones"
+  ],
+  [
+   "Y06",
+   "thm",
+   "smoothness of an algebraic group",
+   "automatic in characteristic zero (Cartier). Always dim Lie(G) ≥ dim G, with equality exactly for smooth G"
+  ],
+  [
+   "Y06",
+   "num",
+   "group scheme μ_p",
+   "in characteristic p of dimension 0 with a Lie algebra of dimension 1"
+  ],
+  [
+   "Y07",
+   "def",
+   "linear algebraic group",
+   "affine group scheme of finite type over k, smooth or not, equivalently a closed subgroup scheme of some GL_n. The table takes smooth ones"
+  ],
+  [
+   "Y07",
+   "thm",
+   "Tannakian reconstruction",
+   "G is the group of tensor automorphisms of the forgetful functor over all k-algebras. For μ_p in characteristic p those over k itself are trivial"
+  ],
+  [
+   "Y07",
+   "num",
+   "ℤ_p as an affine group scheme",
+   "its coordinate ring is not finitely generated, so it is a limit of linear algebraic groups and is not linear"
+  ],
+  [
+   "Y11",
+   "def",
+   "Dedekind scheme",
+   "locally Noetherian normal scheme of dimension at most one, so fields and several components are allowed. The table takes integral Noetherian ones of dimension one"
+  ],
+  [
+   "Y11",
+   "conv",
+   "Dedekind scheme",
+   "Bosch, Lütkebohmert and Raynaud ask for Noetherian, others for connected or for dimension exactly one"
+  ],
+  [
+   "Y11",
+   "thm",
+   "Dedekind scheme",
+   "a separated integral one of dimension one is determined by its function field and the places at its closed points"
+  ],
+  [
+   "Y11",
+   "num",
+   "Spec ℤ[√−3]",
+   "integral and Noetherian of dimension one, its local ring at (2,1+√−3) is not normal"
+  ],
+  [
+   "Y16",
+   "def",
+   "determinantal variety",
+   "the closed subscheme where all minors of size r+1 vanish, for a map φ of vector bundles where Λʳ⁺¹φ = 0, with 0 ≤ r ≤ min(e,f)"
+  ],
+  [
+   "Y16",
+   "num",
+   "determinantal variety",
+   "generic m by n matrices of rank at most r have dimension r(m+n−r). In general each component has codimension at most (e−r)(f−r)"
+  ],
+  [
+   "Y16",
+   "num",
+   "symmetric and alternating determinantal variety",
+   "generic codimension (n−r)(n−r+1)/2 for symmetric matrices of rank at most r, (n−2s)(n−2s−1)/2 for alternating ones of rank at most 2s"
+  ],
+  [
+   "Y17",
+   "def",
+   "Schubert variety",
+   "in Gr(d,n) the W with dim(W ∩ F_{i_j}) ≥ j for 1 ≤ i₁ < … < i_d ≤ n, the closure of an orbit of the stabilizer B of the flag F, reduced"
+  ],
+  [
+   "Y17",
+   "num",
+   "Schubert variety",
+   "dimension Σ(i_j−j), the number of inversions of the permutation, inclusion by the componentwise order of indices"
+  ],
+  [
+   "Y17",
+   "num",
+   "Schubert divisor in Gr(2,4)",
+   "indices (2,4), the planes that meet F₂ in at least a line, dimension three, singular at F₂"
+  ],
+  [
+   "Y17",
+   "num",
+   "Schubert surface in Gr(2,4)",
+   "the indices (1,4) and (2,3) both give projective planes"
+  ],
+  [
+   "Y18",
+   "def",
+   "spectrum of a ring",
+   "prime ideals of a commutative unital ring with basic opens D(f) and structure sheaf by localization. Ring maps act by contraction"
+  ],
+  [
+   "Y18",
+   "num",
+   "dimension of an affine scheme",
+   "supremum of the lengths of strict chains of primes"
+  ],
+  [
+   "Y30",
+   "def",
+   "Schubert variety",
+   "closure of BwP/P in G/P with reduced structure, G split connected reductive over k, T ⊂ B ⊂ P, one for each coset in W/W_P"
+  ],
+  [
+   "Y30",
+   "num",
+   "Schubert variety",
+   "dimension ℓ(w) for the shortest representative w of wW_P, and X_v ⊂ X_w exactly if v ≤ w in the Bruhat order"
+  ],
+  [
+   "Y30",
+   "thm",
+   "Schubert variety",
+   "normal and Cohen–Macaulay in all characteristics, cut out by linear equations in the projective embedding by an ample line bundle"
+  ],
+  [
+   "Y30",
+   "def",
+   "affine Schubert variety",
+   "closure of an orbit of positive loops, indexed by dominant cocharacters μ with dimension ⟨2ρ,μ⟩, or of an Iwahori subgroup, indexed by cosets of the Iwahori–Weyl group"
+  ],
+  [
+   "Y30",
+   "thm",
+   "normality of affine Schubert varieties",
+   "holds if the characteristic does not divide the order of π₁ of the derived group. For PGL₂ in characteristic two only the closures of dimension at most one are normal"
+  ],
+  [
+   "Y30",
+   "num",
+   "Schubert varieties of Sp₄",
+   "each G/P with P maximal has four, of dimensions 0, 1, 2, 3. The surface is a plane in ℙ³ and a quadric cone in the Lagrangian Grassmannian"
+  ],
+  [
+   "ZD03",
+   "def",
+   "Krull dimension",
+   "supremum of the lengths of strict chains of nonempty irreducible closed subsets, counted by inclusions. The empty scheme gets −∞"
+  ],
+  [
+   "ZD03",
+   "num",
+   "Krull dimension",
+   "0 for a field, 1 for ℤ and 2 for ℤ[x]"
+  ],
+  [
+   "ZD17",
+   "def",
+   "relative dimension",
+   "of a smooth morphism of locally Noetherian schemes at a point: the rank of the relative differentials, equal to the local dimension of the geometric fiber"
+  ],
+  [
+   "ZD17",
+   "num",
+   "relative dimension of an elliptic scheme",
+   "one, for E × ℙ¹ → ℙ¹ with total dimension two"
+  ],
+  [
+   "ZD25",
+   "num",
+   "elliptic curve over ℚ",
+   "dimension one, a regular proper flat model over ℤ has dimension two, the complex points form a real surface, H¹ has rank two"
+  ],
+  [
+   "ZD25",
+   "num",
+   "tensor power of H¹ of an elliptic curve",
+   "rank 2ⁿ, so eight for n = 3"
+  ],
+  [
+   "ZD25",
+   "num",
+   "elliptic moduli stack",
+   "dimension one over ℂ"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "LC06",
+   "title": "Schubert cells of SL₂ belong to cocharacters, not to all coweights of the root system",
+   "code": "from itertools import product\nq = 2\n\n\ndef cells(d, m):  # lattices spanned by (z^i,0) and (f,z^(d-i)) inside z^-m times the standard one, sorted by type\n    n = {}\n    for i in range(-m, m + d + 1):\n        for f in product(range(q), repeat=i + m):\n            v = next((k - m for k, c in enumerate(f) if c), i)\n            b = min(i, d - i, v)\n            n[d - b, b] = n.get((d - b, b), 0) + 1\n    return n\n\n\ndef dim(size):  # a cell of dimension e > 0 is a bundle over the projective line with q^e+q^(e-1) points\n    return next(e for e in range(30) if size == (q**e + q ** (e - 1) if e else 1))\n\n\nsl2 = {t: dim(s) for t, s in cells(0, 3).items()}\npgl2 = {t: dim(s) for t, s in cells(1, 3).items()}\nassert sl2 == {(m, -m): 2 * m for m in range(4)}\nassert pgl2 == {(m + 1, -m): 2 * m + 1 for m in range(4)}\nassert 1 not in sl2.values()  # half the coroot is a coweight of the root system and gives no cell of SL2"
+  }
+ ]
+}

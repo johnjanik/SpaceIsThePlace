@@ -25,7 +25,9 @@ if [ "${1:-}" != --continue ]; then
   git diff --quiet HEAD -- published.txt || { echo 'The last publication is not committed yet. Commit it first.'; exit 1; }
   for b in "$@"; do
     if grep -q "^$b " published.txt; then echo "$b is published. A correction of it needs no argument."; exit 1; fi
-    python3 validate.py "$b" --second > work/validate.log || { echo "$b does not pass validate.py --second:"; head -n 20 work/validate.log; exit 1; }
+    case $b in S*) check='consistency.py check';; *) check=validate.py;; esac      # S01 and up: the consistency reading
+    # shellcheck disable=SC2086
+    python3 $check "$b" --second > work/validate.log || { echo "$b does not pass $check --second:"; head -n 20 work/validate.log; exit 1; }
   done
   git worktree remove --force "$copy" 2> /dev/null || rm -rf "$copy"
   git worktree add -q -f -f --detach "$copy" "$base"

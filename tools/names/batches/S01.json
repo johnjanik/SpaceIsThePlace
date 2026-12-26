@@ -1,0 +1,1990 @@
+{
+ "batch": "S01",
+ "pairs": {
+  "K01": {
+   "K02": "same: finite sets are the full subcategory, ∅ included in both",
+   "K03": "same: discrete spaces as an equivalence with sets, left adjoint to forgetting the topology",
+   "P03": "same: the discrete functor is left adjoint and the indiscrete one right adjoint to the underlying set",
+   "PR01": "same: elements are the maps from a singleton",
+   "SX04": "same: left adjoint of the underlying-set functor, Hom(FS,X) ≅ Hom(S,UX)",
+   "ZD01": "same: cardinality counts up to bijection and is no geometric dimension, edit 10 links them"
+  },
+  "K02": {
+   "SX03": "same: finite cardinality is monotone for inclusions",
+   "ZD01": "same: cardinality of finite sets"
+  },
+  "SX03": {
+   "L01": "same: a full subcategory takes every arrow, and the inclusion of manifolds into spaces is fully faithful"
+  },
+  "SX01": {
+   "SX02": "same: an instance satisfies a definition, membership concerns an element of a set, and SX02 separates the two",
+   "SX03": "same: elements against subsets, membership is not transitive and inclusion is",
+   "ZD01": "same: a map from a singleton selects an element"
+  },
+  "PR01": {
+   "PR02": "same: element, and element with its neighborhoods, edit 11 links them",
+   "SX01": "same: x ∈ X as a map from a singleton, compared by equality"
+  },
+  "K04": {
+   "K13": "translated: K04 says that the points of an incidence geometry have their own definition",
+   "PR01": "same: maps from the terminal object",
+   "PR02": "same: indiscrete and discrete pairs have the same points",
+   "PR07": "same: frame map from the opens to {0,1}, regular open sets without points",
+   "PR08": "same: points of a topos are compared by isomorphism",
+   "ZD04": "same: a point has covering dimension zero"
+  },
+  "PR07": {
+   "PR08": "same: the topos of sheaves on the regular open sets has no point because the locale has none",
+   "ST16": "same: subterminal sheaves return the locale"
+  },
+  "P22": {
+   "K19": "same: an order isomorphism preserves joins and meets",
+   "PR07": "same: maps preserve finite meets and arbitrary joins, completely prime filters, edit 7 links them",
+   "ST16": "same: subterminal sheaves form the frame of opens"
+  },
+  "P21": {
+   "P22": "same: locale maps are frame maps in the other direction, edit 6 links them",
+   "PR07": "same: a point is a frame map to {0,1}, spatial means that points separate the opens",
+   "PR08": "same: the inverse image runs against the map in both",
+   "ST16": "same: the locale is recovered from subterminal objects, the space only if it is sober"
+  },
+  "PR08": {
+   "ST16": "same: the inverse image is left adjoint and preserves finite limits, edit 8 links them",
+   "ST17": "same: a point is a geometric morphism from sets, and from spaces in the higher case",
+   "ST20": "apart: PR08 concerns Grothendieck topoi only"
+  },
+  "ST16": {
+   "ST17": "same: 0-truncated objects are the sheaves of sets",
+   "ST20": "same: every Grothendieck topos is elementary, finite sets show that the converse fails, edit 9 links them",
+   "ZD06": "same: the coefficients have to be named",
+   "ZD18": "same: cohomology as derived global sections of abelian sheaves",
+   "ZD19": "same: the coefficients have to be named, here discrete torsion modules"
+  },
+  "ST20": {
+   "ST17": "apart: only the family T43 names both"
+  },
+  "J14": {
+   "FL14": "apart: ℍP³ satisfies the axioms of J14 as ℙ(V) over a skew field, FL14 counts its real dimension",
+   "FL16": "same: F₄/Spin(9), real dimension 16, a real form of E₆ as the group of the plane, edit 14 links back",
+   "J13": "apart: incidence geometry against manifolds with projective charts",
+   "K05": "apart: only the family T03 names both",
+   "K06": "apart: only the family T03 names both",
+   "K11": "apart: only the family T03 names both",
+   "K12": "apart: only the family T03 names both",
+   "K13": "same: one line through two points, K13 asks for two points on a line and J14 for three in the projective case and two in the affine case",
+   "K14": "apart: only the family T03 names both",
+   "K15": "apart: only the family T03 names both",
+   "K16": "apart: only the family T03 names both",
+   "PH10": "apart: subspaces of a Hilbert space with orthogonal complements against transition probabilities",
+   "ST17": "apart: only the family T43 names both",
+   "ST20": "apart: only the family T43 names both",
+   "SX19": "same: (mx)x⁻¹=m and m⁻¹(mx)=x hold in the octonions, recalculated together with the two triangles",
+   "W06": "apart: flag varieties of algebraic groups against incidence axioms",
+   "W20": "apart: only the family T03 names both",
+   "Y19": "apart: collineations against morphisms of schemes",
+   "Y20": "apart: collineations against morphisms of schemes"
+  },
+  "K13": {
+   "K14": "apart: the types of cosets are no incidence geometry in either text",
+   "K15": "same: the rank is the number of types",
+   "K16": "apart: only the family T03 names both",
+   "W20": "apart: only the family T03 names both",
+   "Y19": "apart: only the family T15 names both",
+   "Y20": "apart: only the family T15 names both"
+  },
+  "J01": {
+   "J12": "same: the chart x ↦ [x:1] and the hyperplane of directions",
+   "J14": "translated: affine maps in J01 and bijections that preserve lines and parallelism in J14, semiaffine for dim V ≥ 2, said in J01. The exception 𝔽₂ and the planes without a skew field agree",
+   "K13": "apart: affine maps against an incidence relation without axioms",
+   "Y19": "translated: J01 says that the scheme 𝔸ⁿ has all polynomial maps as morphisms",
+   "Y20": "apart: only the family T15 names both"
+  },
+  "Y19": {
+   "U09": "same: ℤ has no nilpotent functions, so only x ↦ ±x+b remain, total dimension two with the same chain",
+   "Y20": "same: ratios of the sections give the coordinates of a standard chart"
+  },
+  "J12": {
+   "FL14": "same: quaternionic lines in ℍ⁴, real dimension twelve, edit 15 links them",
+   "FL16": "same: 𝕆P² is no ℙ(V)",
+   "J14": "translated: maps are linear in J12 and collineations in J14, which are semilinear for dim V ≥ 3, said in both. Right vector spaces in both, linear maps modulo the center, semilinear ones modulo Kˣ",
+   "K13": "same: points, lines and planes as three types",
+   "PH10": "same: transition probability and Wigner's theorem, separable is the scope of PH10",
+   "Y19": "apart: only the family T15 names both",
+   "Y20": "translated: subspaces in J12 and quotients in Y20, said in both"
+  },
+  "W20": {
+   "G20": "same: complete CAT(0) space with a metric invariant under the relative Weyl group"
+  },
+  "K14": {
+   "K15": "conflict: edit 2, the pair w, ws is a panel of cotype s in K14 and of type s in K15",
+   "K16": "apart: only the family T03 names both",
+   "W20": "same: δ(v,w)=v⁻¹w, the pair w, ws, checked for S₃"
+  },
+  "K15": {
+   "K16": "apart: only the family T03 names both",
+   "W08": "same: S may be infinite in both",
+   "W20": "same: panels are the classes of δ(c,d) ∈ {1,s}, checked on the flags of 𝔽₂³, edit 2 adds the pointer"
+  },
+  "K06": {
+   "K07": "same: an ordering of the vertices gives a simplicial set, dimension by nondegenerate simplices",
+   "K09": "same: weak topology",
+   "K11": "same: independence complex on the elements that are no loops, dimension rank − 1, so −1 for rank zero",
+   "K12": "apart: only the family T03 names both",
+   "K13": "apart: only the family T03 names both",
+   "K14": "same: W is the empty face, dimension card(S) − 1, infinite vertex sets",
+   "K15": "apart: only the family T03 names both",
+   "K16": "apart: cones have no empty face, K06 counts ∅",
+   "L02": "same: triangulations, L02 asks in addition for compatibility with the PL atlas",
+   "L26": "same: a complex homeomorphic to a manifold need not be a PL manifold, K06 claims nothing on manifolds",
+   "W20": "same: a locally finite complex, where the weak topology comes from a metric"
+  },
+  "DG02": {
+   "J14": "apart: only the family T03 names both",
+   "K05": "apart: only the family T03 names both",
+   "K06": "translated: DG02 counts nonempty faces and K06 counts ∅, each says so",
+   "K10": "same: the faces form a poset under inclusion",
+   "K11": "apart: only the family T03 names both",
+   "K12": "apart: only the family T03 names both",
+   "K13": "apart: only the family T03 names both",
+   "K14": "apart: only the family T03 names both",
+   "K15": "apart: only the family T03 names both",
+   "K16": "same: a fan is a polyhedral complex whose cells are cones, with common faces and the maximal cell dimension",
+   "W20": "apart: only the family T03 names both"
+  },
+  "K16": {
+   "W20": "apart: only the family T03 names both",
+   "Y08": "same: cones in the cocharacter lattice, charts from dual cones, strongly convex and rational in both tables"
+  },
+  "K05": {
+   "FL03": "same: dimension one as soon as there is an edge, FL03 restricts to locally finite graphs",
+   "G09": "same: exactly one path between two vertices, one arc between two points",
+   "K06": "translated: maps of complexes may collapse edges, and the realizations agree for simple graphs, said in K05",
+   "K09": "same: triangle with three vertices and three edges as a circle",
+   "K11": "conflict: edit 3, a loop is an edge with one end in K05 and an element of a matroid in K11",
+   "K12": "translated: K05 says that directed graphs are quivers",
+   "K13": "same: the incidence graph with colored vertices",
+   "K14": "apart: only the family T03 names both",
+   "K15": "apart: only the family T03 names both",
+   "K16": "apart: only the family T03 names both",
+   "PH19": "same: a finite graph with an orientation of each edge",
+   "W08": "apart: diagrams carry labels, and their edges mean m(s,t) ≥ 3",
+   "W14": "same: infinite tree with edges of length one",
+   "W20": "same: the tree with seven edges at each vertex is a tree in the sense of K05"
+  },
+  "K12": {
+   "K13": "apart: only the family T03 names both",
+   "K14": "apart: only the family T03 names both",
+   "K15": "apart: only the family T03 names both",
+   "K16": "apart: only the family T03 names both",
+   "W20": "apart: only the family T03 names both"
+  },
+  "K11": {
+   "K12": "conflict: edit 3, loops are arrows in K12 and elements of a matroid in K11",
+   "K13": "apart: only the family T03 names both",
+   "K14": "apart: only the family T03 names both",
+   "K15": "apart: only the family T03 names both",
+   "K16": "apart: only the family T03 names both",
+   "W20": "apart: only the family T03 names both"
+  },
+  "W14": {
+   "FL03": "same: the realization with its edges has dimension one",
+   "G09": "same: a tree with edges of length one is a real tree",
+   "U13": "same: residue field 𝔽₂ gives three neighbors over ℚ₂",
+   "W20": "same: qᵈ+1 chambers at a panel, 3 and 1 for the unramified SU₃, recounted for q=2 as nine and three"
+  },
+  "W07": {
+   "W14": "same: chains πL ⊂ L′ ⊂ L, for n=2 the tree",
+   "W20": "conflict: edit 0, exponent vectors and the coordinates of the apartment have opposite signs"
+  },
+  "K03": {
+   "P03": "same: both are determined by cardinality, with all permutations as symmetries",
+   "P04": "same: the cofinite topology of a finite set is discrete",
+   "P07": "same: discrete spaces are Hausdorff",
+   "P16": "same: covering dimension zero if nonempty, compact only if finite",
+   "ZD01": "same: homeomorphic exactly if the cardinals agree",
+   "ZD04": "same: singletons refine every open cover, nonempty in both"
+  },
+  "P16": {
+   "P17": "same: Stone spaces and profinite spaces, no group",
+   "P18": "same: a connected Stone space has at most one point",
+   "ZD04": "same: disjoint clopen refinements give zero"
+  },
+  "K17": {
+   "K18": "same: bounded distributive lattices, with complements and with implication",
+   "P16": "same: duality by clopens and ultrafilters, the trivial algebra belongs to ∅",
+   "PR07": "translated: maps of Boolean algebras preserve finite joins and frame maps all joins, each names its maps, so ultrafilters exist where the frame has no point"
+  },
+  "K18": {
+   "P22": "translated: frames are the complete Heyting algebras, and each names its maps"
+  },
+  "ZD04": {
+   "U13": "same: ℚ_p is totally disconnected of covering dimension zero, one as an analytic line or p-adic Lie group"
+  },
+  "FL02": {
+   "FL03": "same: the same rules for ZD03 and ZD04",
+   "K02": "same: finite sets have covering dimension zero if nonempty",
+   "K03": "same: covering dimension zero for nonempty discrete spaces of any cardinality",
+   "K04": "same: a point has dimension zero",
+   "MA01": "same: Krull dimension zero of the finite étale source, the rank is separate, edit 13 links them",
+   "OS01": "apart: a summability exponent against vector dimensions",
+   "P12": "same: the specialization chain has length one",
+   "P15": "same: covering dimension zero, a Hausdorff dimension needs the metric",
+   "ST21": "same: dim BG = −dim G is zero for a finite étale group",
+   "U10": "same: Krull dimension zero for every field",
+   "Y31": "same: spectrum of an Artinian ring, finite disjoint union of local ones, zero if nonempty, edit 12 links them",
+   "ZD04": "same: paracompact Hausdorff in ZD04, so FL02 leaves the Sierpiński space out and says so"
+  },
+  "P15": {
+   "P16": "same: compact with a clopen basis",
+   "P17": "same: inverse limit of finite sets",
+   "ZD01": "same: cardinality of the continuum",
+   "ZD04": "same: covering dimension zero"
+  },
+  "P12": {
+   "ZD04": "same: P12 gives a chain length and no covering dimension, ZD04 asks for Hausdorff spaces"
+  },
+  "P05": {
+   "P06": "same: T₁ implies T₀ and the Sierpiński space shows that the converse fails",
+   "P07": "same: the chain T₂, T₁, T₀",
+   "P08": "same: sober spaces are T₀ because the generic point is unique",
+   "P12": "same: one proper nonempty open set",
+   "PR02": "same: distinct points have distinct neighborhood filters exactly in T₀ spaces"
+  },
+  "P06": {
+   "P10": "same: x ≤ y if x lies in the closure of {y}",
+   "P12": "same: the Sierpiński space is not T₁"
+  },
+  "P04": {
+   "P06": "same: cofinite spaces are T₁",
+   "P08": "same: an infinite cofinite space is irreducible without a generic point, so not sober"
+  },
+  "P08": {
+   "P21": "same: the points of the locale of a space form its sobrification",
+   "P22": "same: frame maps to {0,1} are the points",
+   "P24": "same: spectral spaces are sober, the real line is sober and not quasi-compact, edit 16 links them",
+   "PR02": "same: sober spaces are T₀, so filters separate points",
+   "PR07": "same: for a sober space the points of the frame are the points of the space"
+  },
+  "P03": {
+   "P04": "same: open sets of both topologies, all maps into an indiscrete space are continuous",
+   "PR02": "same: two indiscrete points have identical neighborhoods",
+   "SX04": "same: the indiscrete topology is the right adjoint"
+  },
+  "SX04": {
+   "AC06": "same: fully faithful means bijective on Hom sets",
+   "DC09": "same: a left adjoint to an inclusion",
+   "L01": "same: being a manifold is a condition, so the inclusion is fully faithful"
+  },
+  "L03": {
+   "L04": "translated: L04 drops the Hausdorff axiom and says so",
+   "L26": "same: maximal smooth atlases on a topological manifold",
+   "SX04": "same: the smooth atlas is dropped and the map is kept"
+  },
+  "L04": {
+   "L01": "translated: L04 drops the Hausdorff axiom and in general second countability, and says so",
+   "P02": "translated: L04 includes Hausdorff manifolds and says that others reserve the name for the rest",
+   "P11": "same: locally Hausdorff and T₁",
+   "P13": "same: identity gluing off zero, two origins that no function separates",
+   "P14": "same: étalé spaces are locally Euclidean over a manifold and need not be Hausdorff"
+  },
+  "P02": {
+   "P07": "same: disjoint neighborhoods, one the negation of the other",
+   "P11": "same: locally Hausdorff spaces need not be Hausdorff",
+   "PR02": "same: inseparable points can have different neighborhood filters"
+  },
+  "P07": {
+   "P11": "same: Hausdorff implies locally Hausdorff, and P13 shows that the converse fails",
+   "PH23": "same: nonempty compact Hausdorff X as the character space of C(X)",
+   "PH29": "apart: a source line in common"
+  },
+  "P14": {
+   "ST15": "same: local homeomorphisms over X are the sheaves of sets, with the germs as fibers"
+  },
+  "ST15": {
+   "DC07": "same: gluing for covers, for profinite sets the finite jointly surjective ones"
+  },
+  "ZD18": {
+   "D03": "same: derived functors of global sections",
+   "ST15": "same: sheaves on a site, ZD18 takes the abelian ones",
+   "U11": "translated: U11 names a prime ℓ and has one, ZD18 takes all sheaves and gets two, explained in edit 1",
+   "ZD19": "conflict: edit 1, for a finite field all discrete modules give two and torsion modules give one"
+  },
+  "ZD06": {
+   "D03": "same: group cohomology with modules over ℤ[G], ZD06 has every coefficient ring",
+   "U11": "apart: discrete groups against a profinite group",
+   "ZD14": "apart: vanishing of cohomology against vanishing of homotopy groups",
+   "ZD18": "same: for R = ℤ the topos of G-sets has the same bound, edit 5 says so",
+   "ZD19": "translated: all modules of a discrete group against discrete torsion modules of a profinite group, each names them"
+  },
+  "ZD19": {
+   "D03": "same: continuous cochains with values in a discrete module",
+   "U10": "same: the spectrum of a field has Krull dimension zero, whatever its Galois group is",
+   "U11": "same: one for every prime ℓ, also for ℓ = p"
+  },
+  "K10": {
+   "K07": "same: simplices are weak chains, height is the largest degree of a nondegenerate one",
+   "P09": "same: posets are the T₀ Alexandrov spaces, monotone maps the continuous ones",
+   "PH19": "same: partial orders up to order isomorphism",
+   "SX06": "same: an isomorphism has a monotone inverse, bijective is not enough"
+  },
+  "P09": {
+   "P10": "same: x ≤ y if x lies in the closure of {y}, Scott open sets are upper sets"
+  },
+  "P10": {
+   "P24": "same: the source line of P10 states the recovery of a spectral space as P24 does"
+  },
+  "K20": {
+   "L25": "same: a directed set contains an upper bound of any two of its elements",
+   "P10": "same: nonempty directed suprema, no least element, the singleton {ℕ} is not Scott open"
+  },
+  "SX06": {
+   "DC13": "same: a two-sided inverse"
+  },
+  "P01": {
+   "L01": "same: manifolds form a full subcategory",
+   "P24": "same: spectral maps are continuous with one more condition",
+   "PR02": "same: small sets with open sets, every map from a point is continuous",
+   "SX06": "same: a continuous bijection need not be an isomorphism"
+  },
+  "P23": {
+   "P25": "translated: P23 compares frames of saturated subsets and P25 relations between basic open sets, said in both",
+   "PR07": "same: completely prime filters, recovery only for spatial locales"
+  },
+  "P25": {
+   "PR07": "same: the regular open subsets of ℝ have no point, neither as a frame nor as a formal topology"
+  },
+  "L02": {
+   "L26": "same: PL chart changes, PL homeomorphism, x ↦ x³ is not PL"
+  },
+  "L26": {
+   "L01": "same: Hausdorff, second countable, without boundary",
+   "SX35": "same: Θ₇ ≅ ℤ/28, 28 oriented structures on S⁷, 14 exotic types without orientation, recounted"
+  },
+  "W15": {
+   "SX19": "same: triality of Spin(8), order three and part of S₃"
+  }
+ },
+ "edits": [
+  {
+   "at": "W07",
+   "kind": "convention",
+   "with": [
+    "W20"
+   ],
+   "old": "In a chosen basis diagonal lattices give exponent vectors in ℤⁿ modulo common translation. Their real apartment carries the affine walls x_i−x_j = m for integral m.",
+   "new": "In a chosen basis e_i the lattices with basis π^{k_i}e_i give exponent vectors (k_i) in ℤⁿ modulo common translation. The norm of such a lattice has the value −k_i at e_i, and x_i=−k_i are its coordinates in the apartment of [W20](OBJECTS_11_BUILDINGS.md#w20), with the affine walls x_i−x_j = m for integral m.",
+   "why": "W20 lets a diagonal matrix z act on the apartment as the translation with χ(ν(z))=−v(χ(z)). On the exponent vectors of W07 the same z adds +v(z_i), and neither text named the change of sign.",
+   "witness": "z=diag(z_i) carries the lattice with basis π^{k_i}e_i to the one with exponents k_i+v(z_i). The norm of L at e_i is the largest m with e_i ∈ πᵐL, which is −k_i. With (zα)(y)=α(z⁻¹y) the value of a norm α at e_i changes to α(e_i)−v(z_i), the rule of W20. The matrix u=1+cE_ij preserves L exactly if v(c)+k_j ≥ k_i, that is x_i−x_j+v(c) ≥ 0. This is the condition α_u(x) ≥ 0 of W20 for the root χ_i−χ_j. With the exponents k_i as coordinates both signs would be reversed.",
+   "source": "derivation"
+  },
+  {
+   "at": "ZD19",
+   "kind": "convention",
+   "with": [
+    "ZD18",
+    "U11"
+   ],
+   "old": "Use the ordinary ℓ-cohomological dimension with this torsion convention",
+   "new": "Use the ordinary ℓ-cohomological dimension with this torsion convention. The bound of [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) for the small étale site of the field runs over all discrete modules and can be larger. For a finite field it is two, since H²(ℤ̂,ℤ) ≅ ℚ/ℤ",
+   "why": "ZD18 asks for vanishing on all abelian sheaves. For the étale site of a finite field this gives two, while ZD19 and U11 give one with torsion modules, and no text named the difference.",
+   "witness": "Let G=ℤ̂. Cohomology in positive degrees vanishes on ℚ-vector spaces, so 0 → ℤ → ℚ → ℚ/ℤ → 0 gives H²(G,ℤ) ≅ H¹(G,ℚ/ℤ), the continuous homomorphisms G → ℚ/ℤ, a group isomorphic to ℚ/ℤ. Torsion modules have no cohomology above degree one. For a discrete module M with torsion submodule T the group M/T embeds into a ℚ-vector space with torsion quotient, so Hⁱ(G,M/T)=0 and Hⁱ(G,M)=0 for i ≥ 3. The bound over all discrete modules is therefore exactly two.",
+   "source": "Serre, *Galois Cohomology*, chapter I, on strict cohomological dimension, and derivation"
+  },
+  {
+   "at": "K15",
+   "kind": "convention",
+   "with": [
+    "K14",
+    "W20"
+   ],
+   "old": "Building axioms would impose further conditions. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s.",
+   "new": "[W20](OBJECTS_11_BUILDINGS.md#w20) states the further conditions of a building with a distance δ, and there c and d lie in one panel of type s if δ(c,d) is 1 or s. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s. K14 calls such a pair a panel of cotype s.",
+   "why": "The pair w, ws is a panel of type s in K15 and of cotype s in K14, and no text translated the two words. K15 mentioned building axioms without a pointer, and W20 now states them.",
+   "witness": "If δ(c′,c)=s, the first axiom of W20 with d=c′ gives 1 ∈ {w, sw} for w=δ(c,c′), so w=s because c ≠ c′. If also δ(c,d)=s, then δ(c′,d) is s or 1. So the condition that δ(c,d) is 1 or s is an equivalence relation, as K15 requires for each type. For δ(v,w)=v⁻¹w its classes are the pairs w, ws. In K14 this pair is the coset of the subgroup generated by s, a simplex with a vertex of every type except s, so s is its cotype.",
+   "source": "Abramenko and Brown, *Buildings: Theory and Applications* (2008), as cited in W20, and derivation"
+  },
+  {
+   "at": "K11",
+   "kind": "wording",
+   "with": [
+    "K05",
+    "K12"
+   ],
+   "old": "Adding a loop leaves that complex unchanged and increases ground-set size.",
+   "new": "Adding a loop, an element that lies in no independent set, leaves that complex unchanged and increases ground-set size.",
+   "why": "K05 defines a loop as an edge with one end, and K12 uses the word for arrows. K11 uses it for elements of a matroid and did not say what it means there.",
+   "witness": "Subsets of independent sets are independent, so e lies in no independent set exactly if {e} is dependent. Then {e} is no face, and the complex does not change. In the matroid of a finite graph the independent sets are the edge sets without cycles, and {e} is dependent exactly if e has one end, the loop of K05.",
+   "source": "Oxley, *Matroid Theory*, and derivation"
+  },
+  {
+   "at": "K04",
+   "kind": "reference",
+   "with": [
+    "PR18",
+    "PR19"
+   ],
+   "old": "(CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17.",
+   "new": "(CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR19.",
+   "why": "The sentence says where the substitutes for points in noncommutative geometry stand. PR18 and PR19 treat the same name, and PR19 compares the substitutes in a table, so the range of the pointer was too short.",
+   "witness": "The last column of the table in PR19 has the title In place of points. It lists pure states, irreducible representations, projections and normal states, states with the distance of D, and perfect modules. PR18 defines the strong Morita equivalence of its second reading.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "ZD06",
+   "kind": "reference",
+   "with": [
+    "ZD18",
+    "ZD19"
+   ],
+   "old": "Resolve the invariants functor in modules.",
+   "new": "Resolve the invariants functor in modules. For R = ℤ these are the abelian sheaves on the topos of G-sets, so the bound of [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) for this topos is the same number. [ZD19](CLASSIFIERS_03_DEGREES.md#zd19) treats Galois groups with continuous cohomology.",
+   "why": "ZD06, ZD18 and ZD19 define the same name of the manuscript for three kinds of objects, and none of them pointed to another.",
+   "witness": "An abelian group object in the category of G-sets is a ℤ[G]-module M, and the maps from the terminal object to it are the elements fixed by G. So the derived functors of global sections are the groups Hⁱ(G,M), and both texts take the least d ≥ 0 above which they vanish for all M.",
+   "source": "derivation"
+  },
+  {
+   "at": "P21",
+   "kind": "reference",
+   "with": [
+    "P22"
+   ],
+   "old": "Loc is the opposite of the category of frames.",
+   "new": "Loc is the opposite of the category of frames of [P22](OBJECTS_02_LOCALES.md#p22).",
+   "why": "The definition of a locale map rests on the maps of frames. P22 defines them, and neither review pointed to the other.",
+   "witness": "P21 takes a map X → Y as a frame map ΩY → ΩX. Which maps of lattices these are, those that preserve arbitrary joins and finite meets with the empty ones, stands in P22 only.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "PR07",
+   "kind": "reference",
+   "with": [
+    "P22"
+   ],
+   "old": "The frame stores opens and their operations",
+   "new": "The frame stores opens and their operations, see [P22](OBJECTS_02_LOCALES.md#p22)",
+   "why": "Both reviews define the name of the manuscript for a point of a locale, and neither pointed to the other.",
+   "witness": "P22 has the axioms of a frame and its maps, and it identifies the maps to {0,1} with the completely prime filters, as PR07 does.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "PR08",
+   "kind": "reference",
+   "with": [
+    "ST16"
+   ],
+   "old": "Take a geometric morphism Set → E",
+   "new": "Take a geometric morphism Set → E as defined in [ST16](OBJECTS_15_TOPOI.md#st16)",
+   "why": "Both reviews define the name of the manuscript for a point of a topos, and neither pointed to the other.",
+   "witness": "ST16 defines a geometric morphism by an inverse image that is left adjoint to the direct image and preserves finite limits. PR08 states the same for E → Set, and ST16 names the points of a presheaf topos.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "ST20",
+   "kind": "reference",
+   "with": [
+    "ST16"
+   ],
+   "old": "Every Grothendieck topos is elementary.",
+   "new": "Every Grothendieck topos of [ST16](OBJECTS_15_TOPOI.md#st16) is elementary.",
+   "why": "ST16 and ST20 are the two reviews of the name topoi, and neither pointed to the other.",
+   "witness": "ST16 defines a Grothendieck topos as a category equivalent to the sheaves of sets on a small site. ST20 uses the word without a definition and shows with finite sets that the converse fails.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "K01",
+   "kind": "reference",
+   "with": [
+    "ZD01"
+   ],
+   "old": "Cardinality, with no geometric dimension imposed",
+   "new": "Cardinality as in [ZD01](CLASSIFIERS_03_SPACES.md#zd01), with no geometric dimension imposed",
+   "why": "Both reviews define the name of the manuscript for the cardinality of a set, and neither pointed to the other.",
+   "witness": "ZD01 defines the cardinal of X as its size up to bijection and keeps it apart from every geometric dimension. K01 says the same in its rows on dimension and classification.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "PR01",
+   "kind": "reference",
+   "with": [
+    "PR02"
+   ],
+   "old": "The set alone specifies no neighborhoods.",
+   "new": "The set alone specifies no neighborhoods. [PR02](CLASSIFIERS_05_TESTS.md#pr02) keeps them.",
+   "why": "PR01 and PR02 are the two halves of one entry of the manuscript, an element and an element with neighborhoods, and neither pointed to the other.",
+   "witness": "PR02 keeps the open sets that contain x. Its Check has two indiscrete points with different maps and identical neighborhoods, which the set of PR01 cannot express.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "FL02",
+   "kind": "reference",
+   "with": [
+    "Y31"
+   ],
+   "old": "Its topological space is finite and discrete.",
+   "new": "Its topological space is finite and discrete. See [Y31](OBJECTS_10_SCHEMES.md#y31).",
+   "why": "Y31 has the general case with maps, lengths and counterexamples and links FL02, and the row had no link back.",
+   "witness": "Both define an Artinian scheme as the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of local Artinian rings, and both give Krull dimension zero if it is nonempty.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "FL02",
+   "kind": "reference",
+   "with": [
+    "MA01"
+   ],
+   "old": "Realization rank is separate.",
+   "new": "Realization rank is separate. [MA01](OBJECTS_22_MOTIVES.md#ma01) defines Artin motives over every field.",
+   "why": "The row speaks about Artin motives over Spec k without a definition, and MA01 has it for every field.",
+   "witness": "MA01 defines an Artin motive over k as a direct summand of h(X) for a finite étale k-scheme X. It gives Krull dimension zero to the source and the degree as rank of the representation, as FL02 does.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "FL16",
+   "kind": "reference",
+   "with": [
+    "J14"
+   ],
+   "old": "The idempotent model uses the exceptional Jordan algebra.",
+   "new": "The idempotent model uses the exceptional Jordan algebra. The points and lines of the plane stand in [J14](OBJECTS_07_AFFINE.md#j14).",
+   "why": "J14 constructs the plane by its points and lines and links FL16, and the row had no link back.",
+   "witness": "J14 names the same quotient F₄/Spin(9) of real dimension sixteen. Its group of collineations is the real form of E₆ that FL16 describes, with maximal compact subgroup F₄.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "FL14",
+   "kind": "reference",
+   "with": [
+    "J12"
+   ],
+   "old": "so ℍP³ has twelve real dimensions.",
+   "new": "so ℍP³ has twelve real dimensions. [J12](OBJECTS_07_AFFINE.md#j12) defines ℙ(V) for right vector spaces over a skew field, with ℍP³=ℙ(ℍ⁴).",
+   "why": "Lines over a noncommutative skew field need a side for the scalars. J12 fixes it and has the projective group, and FL14 had no link to it.",
+   "witness": "J12 gives ℍP³=ℙ(ℍ⁴) the real dimension 4·3=12. FL14 finds the same number from 36−(21+3)=12.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "P24",
+   "kind": "reference",
+   "with": [
+    "P08"
+   ],
+   "old": "Sober quasi-compact spaces with a basis of quasi-compact opens stable under finite intersections.",
+   "new": "Quasi-compact spaces that are sober in the sense of [P08](OBJECTS_02_ORDER.md#p08), with a basis of quasi-compact opens stable under finite intersections.",
+   "why": "P24 rests on the word sober and did not say where it is defined. P08 has the definition and belongs to the same name of the manuscript.",
+   "witness": "P08 calls a space sober if each nonempty irreducible closed subset is the closure of exactly one point. The other conditions of P24 do not imply this. In an infinite cofinite space every open subset is quasi-compact, so the open subsets form a basis as required, and the space is not sober by the Check of P08.",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {
+  "N002": "declined: K05 and FL03 agree, and the condition locally finite in FL03 only qualifies its row on the covering dimension",
+  "N003": "done: the Range lines of T03 and T15 link K05 and K13",
+  "N004": "done: the question about Ziegler, section 7.1, stands under src-names in the review queue. One search found no text of the definition",
+  "N023": "done: O05-008 is ambiguous and waits for the author under fractals in the review queue, and K20 needs no change",
+  "N025": "done: the Range line of T15 names J01, J12, J14 and K13",
+  "N029": "edit: 14 and 15",
+  "N032": "declined: J12 and PH10 agree on the transition probability and on Wigner's theorem, and separable is the scope that PH10 states",
+  "N039": "done: FL02 and Y31 have the same definition with the same equivalent form, and Z13 treats analytic spaces with nilpotents without the word Artinian",
+  "N050": "edit: 12",
+  "N058": "done: the comparison with Huruguen stands under src-names in the review queue. A search confirms that the paper adds a condition (ii) to Galois-stable fans, and its wording was not visible",
+  "N060": "edit: 2. K14 stays as it is, since W08 and W20 link it",
+  "N068": "done: both surveys stand under src-names in the review queue. The action, the walls and the condition for the root groups were calculated again for GL_n, see edit 0",
+  "N161": "edit: 13",
+  "N179": "declined: J12 links PH10 and the two agree"
+ },
+ "facts": [
+  [
+   "K01",
+   "def",
+   "set",
+   "the objects are the sets of a fixed universe, ∅ included, with all functions as arrows. Isomorphism classes are the cardinals"
+  ],
+  [
+   "K01",
+   "thm",
+   "discrete space",
+   "the functor that gives a set the discrete topology is left adjoint to forgetting the topology of arbitrary spaces"
+  ],
+  [
+   "K01",
+   "thm",
+   "condensed set",
+   "a discrete set gives a condensed set by its locally constant maps"
+  ],
+  [
+   "ZD01",
+   "def",
+   "cardinality",
+   "the size of the underlying set up to bijection, for finite and infinite sets. It is no geometric dimension and never the height of a manifold"
+  ],
+  [
+   "ZD01",
+   "num",
+   "Cantor set",
+   "cardinality of the continuum and covering dimension 0. The interval has the same cardinality and covering dimension 1"
+  ],
+  [
+   "K02",
+   "def",
+   "finite set",
+   "full subcategory of the sets, ∅ included. The automorphism group of a set with n elements is Sₙ"
+  ],
+  [
+   "K02",
+   "num",
+   "empty set",
+   "one function ∅ → ∅ and none from a point to ∅. Its function algebra is the zero algebra, which F02 leaves out"
+  ],
+  [
+   "SX01",
+   "def",
+   "membership",
+   "x ∈ A, given by a map from a singleton to A"
+  ],
+  [
+   "SX01",
+   "thm",
+   "membership",
+   "not transitive: ∅ ∈ {∅} and {∅} ∈ {{∅}}, but ∅ is no element of {{∅}}"
+  ],
+  [
+   "PR01",
+   "def",
+   "element of a set",
+   "a map from a singleton to X. Two elements are compared by equality of the maps. The empty set has none"
+  ],
+  [
+   "PR01",
+   "conv",
+   "point of a set",
+   "an element without neighborhoods. Maps from a singleton and elements correspond bijectively"
+  ],
+  [
+   "PR02",
+   "def",
+   "point of a topological space",
+   "an element with the filter of its neighborhoods, transported by homeomorphisms"
+  ],
+  [
+   "PR02",
+   "thm",
+   "T₀ space",
+   "distinct points have distinct neighborhood filters exactly in T₀ spaces"
+  ],
+  [
+   "PR02",
+   "thm",
+   "fiber functor",
+   "on a connected space the stalk at a point is a fiber functor on local systems of finite rank over a field"
+  ],
+  [
+   "PR02",
+   "thm",
+   "character of C(X)",
+   "for compact Hausdorff X evaluation at a point is a character of C(X)"
+  ],
+  [
+   "K04",
+   "def",
+   "point",
+   "a map from the terminal object 1, compared by equality. For sets and spaces an element, for locales a frame map to {0,1}"
+  ],
+  [
+   "K04",
+   "conv",
+   "point of a topos, a groupoid or a stack",
+   "the points are the objects of a category and are compared by isomorphisms"
+  ],
+  [
+   "K04",
+   "num",
+   "one-point space",
+   "covering dimension 0, trivial automorphism group, C(1)=ℂ"
+  ],
+  [
+   "K04",
+   "num",
+   "Spec ℚ",
+   "one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ"
+  ],
+  [
+   "PR07",
+   "def",
+   "point of a locale",
+   "a frame map L → {0,1}, equivalently a completely prime filter, the opens with value 1"
+  ],
+  [
+   "PR07",
+   "def",
+   "spatial locale",
+   "the points separate the opens: the map from opens to sets of points is injective"
+  ],
+  [
+   "PR07",
+   "thm",
+   "regular open subsets of ℝ",
+   "the sets equal to the interior of their closure form a complete Boolean algebra, a nontrivial frame without points"
+  ],
+  [
+   "P22",
+   "def",
+   "frame",
+   "complete lattice in which finite meets distribute over arbitrary joins. Maps preserve arbitrary joins and finite meets, the empty ones included"
+  ],
+  [
+   "P22",
+   "conv",
+   "infinite meet of open sets",
+   "the interior of the intersection. The intervals (−1/n,1/n) have the meet ∅ and the intersection {0}"
+  ],
+  [
+   "P22",
+   "thm",
+   "frame",
+   "an order isomorphism of frames is a frame isomorphism"
+  ],
+  [
+   "P21",
+   "def",
+   "locale",
+   "the category of locales is the opposite of the category of frames. A map X → Y is given by the inverse image ΩY → ΩX"
+  ],
+  [
+   "P21",
+   "thm",
+   "sobrification",
+   "the points of the locale of a space form its sobrification. An indiscrete pair and a singleton have the same locale"
+  ],
+  [
+   "P08",
+   "def",
+   "sober space",
+   "every nonempty irreducible closed subset is the closure of exactly one point. Arrows are continuous maps"
+  ],
+  [
+   "P08",
+   "thm",
+   "sober space",
+   "T₁ does not imply sober, as an infinite cofinite space shows. The real line is sober and not quasi-compact"
+  ],
+  [
+   "P08",
+   "conv",
+   "Krull dimension of a space",
+   "counted by chains of irreducible closed subsets"
+  ],
+  [
+   "P24",
+   "def",
+   "spectral space",
+   "sober and quasi-compact with a basis of quasi-compact opens that is stable under finite intersections"
+  ],
+  [
+   "P24",
+   "conv",
+   "Krull dimension of a space",
+   "counted by strict chains of irreducible closed subsets"
+  ],
+  [
+   "P24",
+   "def",
+   "spectral map",
+   "continuous, and the inverse image of a quasi-compact open is quasi-compact"
+  ],
+  [
+   "P24",
+   "thm",
+   "spectral space",
+   "the prime spectrum of the bounded distributive lattice of its quasi-compact opens gives the space back, in classical mathematics"
+  ],
+  [
+   "P10",
+   "def",
+   "Scott topology",
+   "on a dcpo a set is open if it is an upper set and meets every nonempty directed set whose supremum it contains"
+  ],
+  [
+   "P10",
+   "def",
+   "directed-complete partial order",
+   "every nonempty directed subset has a supremum, no least element required. Maps preserve order and these suprema"
+  ],
+  [
+   "P10",
+   "conv",
+   "specialization order",
+   "for the Scott topology it is the given order, since the complement of the lower set of y is open"
+  ],
+  [
+   "K20",
+   "def",
+   "domain",
+   "in general a dcpo with Scott-continuous maps. The table takes the continuous dcpos. No least element is required"
+  ],
+  [
+   "K20",
+   "def",
+   "way below relation",
+   "a ≪ x if every nonempty directed family with supremum ≥ x has a member ≥ a"
+  ],
+  [
+   "K20",
+   "def",
+   "algebraic domain",
+   "dcpo in which every x is the directed supremum of the compact elements below it, those with c ≪ c. [0,1] is continuous and not algebraic"
+  ],
+  [
+   "K20",
+   "def",
+   "Scott domain",
+   "algebraic, with a least element, and two elements with an upper bound have a supremum. Many authors also ask for countably many compact elements"
+  ],
+  [
+   "K20",
+   "conv",
+   "cpo",
+   "an ω-complete poset for some authors and a dcpo with a least element for others"
+  ],
+  [
+   "P09",
+   "def",
+   "Alexandrov space",
+   "topological space in which arbitrary intersections of opens are open. No relation to Alexandrov curvature"
+  ],
+  [
+   "P09",
+   "conv",
+   "specialization order",
+   "x ≤ y if x lies in the closure of {y}. Open sets are the upper sets, and the smallest open set around x is ↑x"
+  ],
+  [
+   "P09",
+   "thm",
+   "Alexandrov space",
+   "equivalent to preorders with monotone maps, the T₀ ones to posets"
+  ],
+  [
+   "K10",
+   "def",
+   "partially ordered set",
+   "reflexive, antisymmetric and transitive relation with monotone maps. A bijective monotone map need not be an isomorphism"
+  ],
+  [
+   "K10",
+   "conv",
+   "height of a poset",
+   "number of strict steps, equal to the largest degree of a nondegenerate simplex of the nerve, possibly infinite"
+  ],
+  [
+   "K10",
+   "conv",
+   "nerve of a poset",
+   "the simplices are the weak chains"
+  ],
+  [
+   "K06",
+   "def",
+   "abstract simplicial complex",
+   "vertices of any number and a family of finite subsets that contains ∅, all singletons and the subsets of its members. Maps may identify vertices of a face"
+  ],
+  [
+   "K06",
+   "num",
+   "abstract simplicial complex",
+   "dimension is the supremum of card F − 1 over the faces, so −1 for {∅}, and it can be infinite"
+  ],
+  [
+   "K06",
+   "thm",
+   "geometric realization",
+   "the weak topology comes from a metric exactly if every vertex lies in finitely many faces"
+  ],
+  [
+   "DG02",
+   "def",
+   "polyhedral complex",
+   "polyhedra with all their nonempty faces, two of them disjoint or meeting in a common face. In general infinite with arbitrary slopes, in the table finite with integral slopes"
+  ],
+  [
+   "DG02",
+   "thm",
+   "polyhedral complex",
+   "the topology glued from the cells is the induced one exactly if every point of the support has a neighborhood that meets finitely many cells"
+  ],
+  [
+   "DG02",
+   "num",
+   "polyhedral complex",
+   "dimension is the largest dimension of a cell. Pure means that all maximal cells have the same dimension"
+  ],
+  [
+   "K16",
+   "def",
+   "fan",
+   "polyhedral cones with all faces, two of them meeting in a common face. In general infinite, irrational or with lines, in the table finite, rational and strongly convex"
+  ],
+  [
+   "K16",
+   "num",
+   "fan",
+   "dimension is the largest dimension of a cone and differs from the rank of the lattice. The zero cone alone in rank two gives the torus of dimension two"
+  ],
+  [
+   "K16",
+   "conv",
+   "fan",
+   "it lies in the lattice of one-parameter subgroups of the torus, and the characters form the dual lattice"
+  ],
+  [
+   "K16",
+   "thm",
+   "fan",
+   "five lines in the plane at equal angles form a fan that is rational for no lattice, by the cross ratio (1+√5)/2"
+  ],
+  [
+   "Y08",
+   "def",
+   "toric variety",
+   "a variety with an open torus T whose multiplication extends to an action. In general T may be nonsplit and X not normal, the table takes T split and X normal"
+  ],
+  [
+   "Y08",
+   "conv",
+   "toric variety",
+   "the fan lies in the cocharacter lattice, and the charts are the spectra of the monoid algebras of the dual cones"
+  ],
+  [
+   "Y08",
+   "num",
+   "torus orbit",
+   "a cone of dimension d gives an orbit of dimension n−d, with n the rank of the lattice"
+  ],
+  [
+   "Y08",
+   "thm",
+   "toric variety",
+   "a fan that is stable under Galois comes from a toric variety over k exactly if the translates of each cone span a subfan with quasi-projective variety"
+  ],
+  [
+   "Y08",
+   "num",
+   "real conic x²+y²=z²",
+   "toric for the circle group. The conic x²+y²+z²=0 has no real point and is toric only if the open orbit may be a torsor"
+  ],
+  [
+   "K14",
+   "def",
+   "Coxeter complex",
+   "the cosets wW_J for all J ⊆ S under reverse inclusion, with W as empty face. S is finite and nonempty, W may be infinite"
+  ],
+  [
+   "K14",
+   "num",
+   "Coxeter complex",
+   "dimension card(S) − 1. For A₂ it is a hexagon with six chambers"
+  ],
+  [
+   "K14",
+   "thm",
+   "Coxeter complex",
+   "W acts by left multiplication, simply transitively on the chambers"
+  ],
+  [
+   "K14",
+   "conv",
+   "panel",
+   "the chambers w and ws share the panel of cotype s. Every panel has two chambers"
+  ],
+  [
+   "K15",
+   "def",
+   "chamber system",
+   "a set of chambers and a set of types, each of any size, with one equivalence relation on the chambers for each type"
+  ],
+  [
+   "K15",
+   "num",
+   "chamber system",
+   "the rank is the number of types, different from a simplicial dimension"
+  ],
+  [
+   "K15",
+   "conv",
+   "panel",
+   "a class of the relation for the type s is a panel of type s. For a Coxeter group these are the pairs w, ws"
+  ],
+  [
+   "W20",
+   "def",
+   "Bruhat–Tits building",
+   "for a connected reductive G over a non-Archimedean local field the quotient of G(F) × A by (g,x) ~ (h,y) if some n ∈ N(F) has y=nx and g⁻¹hn ∈ U_x"
+  ],
+  [
+   "W20",
+   "conv",
+   "apartment",
+   "z ∈ Z(F) acts as the translation ν(z) with χ(ν(z)) = −v(χ(z)). U_x is generated by the u ≠ 1 in root groups with α_u(x) ≥ 0"
+  ],
+  [
+   "W20",
+   "num",
+   "Bruhat–Tits building",
+   "the reduced building has as dimension the F-rank of the derived group, the enlarged one the F-rank of G"
+  ],
+  [
+   "W20",
+   "conv",
+   "facet",
+   "the walls cut the apartment into facets of every dimension. The open ones are the chambers"
+  ],
+  [
+   "W20",
+   "num",
+   "panel",
+   "a facet of codimension one lies in qᵈ+1 chambers with d ≥ 1, and d=1 for split G"
+  ],
+  [
+   "W20",
+   "def",
+   "parahoric subgroup",
+   "the elements of G(F) that fix a facet pointwise and lie in the kernel of the Kottwitz homomorphism, for a chamber an Iwahori subgroup"
+  ],
+  [
+   "W20",
+   "def",
+   "building",
+   "for a Coxeter system (W,S) a nonempty set of chambers with δ to W: δ(c,d)=1 only for c=d, and δ(c′,c)=s implies δ(c′,d) ∈ {w,sw} for w=δ(c,d), with sw if it is longer"
+  ],
+  [
+   "W20",
+   "thm",
+   "Bruhat–Tits building",
+   "complete CAT(0) space, locally finite for a finite residue field. Compact subgroups have fixed points, and the stabilizers in the enlarged building are compact and open"
+  ],
+  [
+   "W14",
+   "def",
+   "Bruhat–Tits tree",
+   "for PGL₂(F) the vertices are the homothety classes of lattices in F², and L, L′ are neighbors if πL ⊂ L′ ⊂ L with both inclusions strict"
+  ],
+  [
+   "W14",
+   "num",
+   "Bruhat–Tits tree",
+   "q+1 neighbors for PGL₂ and SL₂, three over ℚ₂, qᵈ+1 for SL₂(D) with D of dimension d², q³+1 and q+1 for SU₃ of an unramified quadratic extension"
+  ],
+  [
+   "W14",
+   "thm",
+   "Bruhat–Tits tree",
+   "the reduced building of G is a tree exactly if the derived group has F-rank one. Its ends are G(F)/P(F), and ℙ¹(F) for PGL₂"
+  ],
+  [
+   "W14",
+   "thm",
+   "Iwahori subgroup",
+   "in PGL₂(F) the pointwise stabilizer of an edge of the tree is an Iwahori subgroup"
+  ],
+  [
+   "W14",
+   "num",
+   "distance in the Bruhat–Tits tree",
+   "abs(a−b) for the relative elementary divisors a, b of two lattices, so scaling a lattice changes nothing"
+  ],
+  [
+   "W14",
+   "conv",
+   "spherical Hecke algebra",
+   "with volume one for the vertex stabilizer the first double coset acts on functions on the vertices as the adjacency operator"
+  ],
+  [
+   "W07",
+   "def",
+   "building of PGL_n",
+   "the vertices are the homothety classes of lattices in Fⁿ, the simplices come from strict chains between L and πL. Dimension n−1"
+  ],
+  [
+   "W07",
+   "def",
+   "norm on Fⁿ",
+   "α(x+y) ≥ min(α(x),α(y)) and α(cx)=v(c)+α(x), with the value ∞ only at 0. The norms form the enlarged building of GL_n"
+  ],
+  [
+   "W07",
+   "conv",
+   "norm of a lattice",
+   "its value at x is the largest m with x ∈ πᵐL, so the lattice with basis π^{k_i}e_i has the value −k_i at e_i"
+  ],
+  [
+   "W07",
+   "num",
+   "vertex of the building of PGL_n",
+   "the stabilizer of the standard vertex is PGL_n(𝒪). GL_n(F) is transitive on the vertices, SL_n(F) has n orbits"
+  ],
+  [
+   "J14",
+   "def",
+   "projective geometry",
+   "points and lines, exactly one line through two points, the axiom of Veblen and Young, at least three points on each line. Maps are the collineations"
+  ],
+  [
+   "J14",
+   "thm",
+   "theorem of Desargues",
+   "a projective plane is ℙ(V) over a skew field exactly if it holds. From dimension three on it always holds, and every geometry is a ℙ(V)"
+  ],
+  [
+   "J14",
+   "thm",
+   "theorem of Pappus",
+   "holds in ℙ(V) exactly if the skew field is commutative. It implies the theorem of Desargues, and ℍP² shows that the converse fails"
+  ],
+  [
+   "J14",
+   "num",
+   "octonionic projective plane",
+   "𝕆P²=F₄/Spin(9) has real dimension 16 and a collineation group of dimension 78, a real form of E₆. The theorem of Desargues fails"
+  ],
+  [
+   "J14",
+   "def",
+   "affine plane",
+   "two points lie on exactly one line, through a point outside a line goes exactly one line that does not meet it, and some three points lie on no common line"
+  ],
+  [
+   "J14",
+   "num",
+   "finite projective plane",
+   "every line has q+1 points for order q. All planes of order at most eight are ℙ(V), and three of the four planes of order nine are not"
+  ],
+  [
+   "J14",
+   "thm",
+   "collineation",
+   "for dim V ≥ 3 the collineations of ℙ(V) are the semilinear automorphisms of V modulo the maps x ↦ xλ with λ ∈ Kˣ"
+  ],
+  [
+   "K13",
+   "def",
+   "incidence geometry",
+   "elements with a type map and a symmetric reflexive relation in which incident elements of equal type are equal. Any set of types, any size"
+  ],
+  [
+   "K13",
+   "conv",
+   "incidence geometry",
+   "Buekenhout and Cohen call this an incidence system, and a geometry only if every maximal flag has an element of each type"
+  ],
+  [
+   "K13",
+   "num",
+   "incidence geometry",
+   "the rank is the number of types, 3 for the points, lines and planes of a projective 3-space. It implies no geometric dimension"
+  ],
+  [
+   "K13",
+   "def",
+   "flag",
+   "a set of pairwise incident elements"
+  ],
+  [
+   "J01",
+   "def",
+   "affine space",
+   "a nonempty set with a simply transitive action of a vector space V over a field or skew field, of any dimension. Maps are f(p+v)=f(p)+L(v) with L linear"
+  ],
+  [
+   "J01",
+   "thm",
+   "affine map",
+   "for dim V ≥ 2 the bijections that preserve lines and parallelism both ways are the semiaffine ones. For K ≠ 𝔽₂ the lines determine parallelism"
+  ],
+  [
+   "J01",
+   "num",
+   "affine space 𝔽₂³",
+   "every pair of points is a line, so all 40320 permutations preserve lines, and 1344 of them are affine"
+  ],
+  [
+   "J01",
+   "conv",
+   "affine chart",
+   "x ↦ [x:1], and the omitted hyperplane parametrizes the directions"
+  ],
+  [
+   "J12",
+   "def",
+   "projective space",
+   "the one-dimensional subspaces of a right vector space V ≠ 0 over a field or skew field, of dimension dim V − 1"
+  ],
+  [
+   "J12",
+   "num",
+   "quaternionic projective space ℍP³",
+   "ℙ(ℍ⁴), real dimension 12, with the group GL(4,ℍ)/ℝˣ of projective maps"
+  ],
+  [
+   "J12",
+   "def",
+   "projective Hilbert space",
+   "ℙ(H) for any complex Hilbert space H ≠ 0 with the transition probability. Its symmetries come from unitary and antiunitary maps"
+  ],
+  [
+   "J12",
+   "thm",
+   "projective space",
+   "for dim V ≥ 2 a linear automorphism acts trivially exactly if it multiplies by an element of the center of K"
+  ],
+  [
+   "Y19",
+   "def",
+   "affine space",
+   "the scheme Spec R[x₁,…,xₙ] over Spec R, over S by base change from ℤ. A T-point is n global functions on T"
+  ],
+  [
+   "Y19",
+   "thm",
+   "automorphism of affine space",
+   "there are polynomial ones beyond the affine group for n ≥ 2, and for n=1 when S has nonzero nilpotent functions"
+  ],
+  [
+   "Y19",
+   "num",
+   "affine line over ℤ",
+   "total dimension two and relative dimension one, by the chain (0) ⊂ (p) ⊂ (p,x)"
+  ],
+  [
+   "Y20",
+   "def",
+   "projective space",
+   "a T-point is a line bundle on T with n+1 generating sections up to isomorphism, the universal invertible quotient of the trivial bundle of rank n+1"
+  ],
+  [
+   "Y20",
+   "conv",
+   "projective space",
+   "over a field a point is a one-dimensional quotient, equivalently a line in the dual space. The identity of ℙ¹ corresponds to 𝒪(1) with two sections"
+  ],
+  [
+   "Y20",
+   "num",
+   "projective space",
+   "relative dimension n, and the complex points have real dimension 2n"
+  ],
+  [
+   "K12",
+   "def",
+   "quiver",
+   "sets of vertices and arrows of any size with source and target maps. Loops and parallel arrows are allowed"
+  ],
+  [
+   "K12",
+   "def",
+   "representation of a quiver",
+   "a functor from the path category to vector spaces over k"
+  ],
+  [
+   "K12",
+   "thm",
+   "path algebra",
+   "spanned by all paths, and it has a unit exactly if there are finitely many vertices"
+  ],
+  [
+   "K11",
+   "def",
+   "matroid",
+   "a finite ground set with a hereditary family of independent sets that contains ∅ and satisfies augmentation"
+  ],
+  [
+   "K11",
+   "num",
+   "independence complex of a matroid",
+   "dimension rank − 1, on the elements that are no loops. For U₂,₃ it is the boundary of a triangle"
+  ],
+  [
+   "K11",
+   "def",
+   "loop",
+   "in a matroid an element that lies in no independent set"
+  ],
+  [
+   "K05",
+   "def",
+   "graph",
+   "vertices and edges of any number, each edge with one or two ends. Loops and parallel edges are allowed in general, the table takes finite simple graphs"
+  ],
+  [
+   "K05",
+   "def",
+   "tree",
+   "a nonempty connected graph without cycles. It is simple, and exactly one path joins two vertices"
+  ],
+  [
+   "K05",
+   "conv",
+   "cycle in a graph",
+   "a closed walk of positive length without a repeated edge and without a repeated vertex except its end, so a loop is a cycle of length one"
+  ],
+  [
+   "K05",
+   "def",
+   "loop",
+   "an edge with one end"
+  ],
+  [
+   "K05",
+   "num",
+   "graph",
+   "dimension one if there is an edge, zero for a nonempty graph without edges"
+  ],
+  [
+   "K05",
+   "thm",
+   "adjacency operator",
+   "bounded on ℓ²(V) exactly if the degrees are bounded"
+  ],
+  [
+   "K03",
+   "def",
+   "discrete space",
+   "all subsets are open. Two are homeomorphic exactly if they have the same cardinality"
+  ],
+  [
+   "K03",
+   "num",
+   "discrete space",
+   "covering dimension 0 if nonempty, for every cardinality. Infinite ones are not compact"
+  ],
+  [
+   "P16",
+   "def",
+   "Stone space",
+   "compact Hausdorff space with a basis of clopen sets. Maps are continuous"
+  ],
+  [
+   "P16",
+   "thm",
+   "Stone duality",
+   "Stone spaces are dual to Boolean algebras by clopen sets and ultrafilters, and ∅ corresponds to the trivial algebra"
+  ],
+  [
+   "P16",
+   "num",
+   "Stone space",
+   "covering dimension 0 if nonempty"
+  ],
+  [
+   "K17",
+   "def",
+   "Boolean algebra",
+   "bounded distributive lattice with complements. Maps are the bounded lattice maps, which preserve finite joins and meets"
+  ],
+  [
+   "K17",
+   "thm",
+   "Stone duality",
+   "a homomorphism goes to the inverse image on ultrafilters. For infinite algebras the Boolean prime ideal theorem is assumed"
+  ],
+  [
+   "K17",
+   "num",
+   "finite Boolean algebra",
+   "the power set of its atoms. With three atoms it has eight elements and three ultrafilters"
+  ],
+  [
+   "K18",
+   "def",
+   "Heyting algebra",
+   "bounded distributive lattice with c ≤ (a ⇒ b) iff c ∧ a ≤ b. Maps preserve the implication too"
+  ],
+  [
+   "K18",
+   "thm",
+   "Heyting algebra",
+   "in the opens of a space U ⇒ V is the interior of the union of V and the complement of U. In 0 < a < 1 one has ¬a=0, so excluded middle fails"
+  ],
+  [
+   "ZD04",
+   "def",
+   "covering dimension",
+   "least n such that every open cover has an open refinement of multiplicity at most n+1, or infinity. For nonempty paracompact Hausdorff spaces"
+  ],
+  [
+   "ZD04",
+   "num",
+   "field of p-adic numbers ℚ_p",
+   "covering dimension 0. The analytic affine line over ℚ_p has analytic dimension one"
+  ],
+  [
+   "ZD04",
+   "num",
+   "Cantor set",
+   "covering dimension 0, by a countable basis of clopen sets"
+  ],
+  [
+   "FL02",
+   "num",
+   "Sierpiński space",
+   "no covering dimension by the convention here, since it is not Hausdorff. The refinement definition would give 0. The specialization chain has length one"
+  ],
+  [
+   "FL02",
+   "num",
+   "Cantor set",
+   "covering dimension 0, and Hausdorff dimension log 2/log 3 for the middle-thirds set"
+  ],
+  [
+   "FL02",
+   "num",
+   "classifying stack BΓ",
+   "dimension 0 over the field for a finite étale group Γ"
+  ],
+  [
+   "FL02",
+   "def",
+   "Artinian scheme",
+   "the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings. Krull dimension 0 if nonempty"
+  ],
+  [
+   "FL02",
+   "num",
+   "dual numbers",
+   "one prime ideal, Krull dimension 0 and a tangent space of dimension one"
+  ],
+  [
+   "FL02",
+   "conv",
+   "Artin motive",
+   "dimension zero belongs to the finite étale source, and the rank of the realization is a separate number"
+  ],
+  [
+   "Y31",
+   "def",
+   "Artinian scheme",
+   "the spectrum of a commutative Artinian ring, equivalently a Noetherian scheme whose points are all closed. So affine with finitely many points"
+  ],
+  [
+   "Y31",
+   "num",
+   "commutative algebra of dimension n",
+   "over an algebraically closed field there are finitely many isomorphism classes exactly if n ≤ 6"
+  ],
+  [
+   "Y31",
+   "thm",
+   "Artinian scheme",
+   "Krull dimension zero does not suffice, as k[x₁,x₂,…]/(x₁²,x₂²,…) shows. Finite over a field k is stronger, as Spec k(t) shows"
+  ],
+  [
+   "Y31",
+   "num",
+   "length of an Artinian scheme",
+   "the sum of the lengths ℓ(A_x) of the local rings. If A is finite over a field k, then dim_k A is the sum of ℓ(A_x)[κ(x):k]"
+  ],
+  [
+   "Y31",
+   "num",
+   "Spec ℤ/4",
+   "one point, residue field 𝔽₂ and length two, not isomorphic to the spectrum of 𝔽₂[ε]/(ε²)"
+  ],
+  [
+   "P15",
+   "def",
+   "Cantor space",
+   "infinite binary sequences with the product topology, the inverse limit of the finite binary strings"
+  ],
+  [
+   "P15",
+   "num",
+   "Cantor space",
+   "covering dimension 0, cardinality of the continuum, no isolated point. A Hausdorff dimension needs a metric"
+  ],
+  [
+   "P17",
+   "def",
+   "profinite space",
+   "a space homeomorphic to an inverse limit of finite discrete spaces, the same as a Stone space. No group structure is assumed"
+  ],
+  [
+   "P17",
+   "num",
+   "profinite space",
+   "covering dimension 0 if nonempty"
+  ],
+  [
+   "P17",
+   "conv",
+   "condensed site",
+   "the covers are the finite jointly surjective families"
+  ],
+  [
+   "P03",
+   "def",
+   "indiscrete space",
+   "only ∅ and X are open. Every function into it is continuous"
+  ],
+  [
+   "P03",
+   "thm",
+   "indiscrete space",
+   "the indiscrete topology is right adjoint to the underlying set. A nonempty one has the same sheaves as a point"
+  ],
+  [
+   "P04",
+   "def",
+   "cofinite topology",
+   "the open sets are ∅ and the complements of finite sets. On a finite set it is discrete"
+  ],
+  [
+   "P04",
+   "thm",
+   "cofinite topology",
+   "an infinite cofinite space is T₁, two nonempty open sets meet, and continuous scalar functions are constant"
+  ],
+  [
+   "P06",
+   "def",
+   "T₁ space",
+   "every singleton is closed, equivalently the specialization order is equality"
+  ],
+  [
+   "P06",
+   "conv",
+   "Fréchet space",
+   "as a separation axiom the name means T₁, different from the Fréchet–Urysohn property"
+  ],
+  [
+   "P12",
+   "def",
+   "Sierpiński space",
+   "two points 0 and 1 with {1} as the only proper nonempty open set. The point 1 is the nonzero orbit in S01"
+  ],
+  [
+   "P12",
+   "thm",
+   "Sierpiński space",
+   "continuous maps from X to it correspond to the open subsets of X"
+  ],
+  [
+   "P12",
+   "num",
+   "Sierpiński space",
+   "the specialization chain has length one, and every continuous complex function is constant"
+  ],
+  [
+   "P05",
+   "def",
+   "T₀ space",
+   "for two distinct points some open set contains exactly one of them. Also called Kolmogorov space"
+  ],
+  [
+   "P05",
+   "conv",
+   "specialization order",
+   "x ≤ y if x lies in the closure of {y}. A space is T₀ exactly if this is antisymmetric"
+  ],
+  [
+   "P05",
+   "thm",
+   "T₀ quotient",
+   "it identifies points with the same open sets and keeps the frame of opens and the sheaves"
+  ],
+  [
+   "P07",
+   "def",
+   "Hausdorff space",
+   "distinct points have disjoint open neighborhoods, equivalently the diagonal is closed in X × X"
+  ],
+  [
+   "P07",
+   "thm",
+   "compact Hausdorff space",
+   "a nonempty one is the character space of the algebra C(X) of all continuous complex functions"
+  ],
+  [
+   "P02",
+   "def",
+   "non-Hausdorff space",
+   "some two distinct points have no disjoint open neighborhoods. It can still be T₀ or T₁"
+  ],
+  [
+   "P02",
+   "thm",
+   "non-Hausdorff space",
+   "every continuous map to a Hausdorff space identifies an inseparable pair"
+  ],
+  [
+   "L04",
+   "def",
+   "non-Hausdorff manifold",
+   "locally homeomorphic to open subsets of ℝⁿ without a separation axiom, so Hausdorff manifolds are included. The table takes second-countable smooth ones"
+  ],
+  [
+   "L04",
+   "thm",
+   "non-Hausdorff manifold",
+   "always T₁ and locally Hausdorff. Two copies of ℝ glued away from 0 by x and by x³ are homeomorphic and not diffeomorphic"
+  ],
+  [
+   "L04",
+   "thm",
+   "étalé space of the sheaf of smooth functions on ℝ",
+   "it is not second countable, so authors who include it drop this axiom for non-Hausdorff manifolds"
+  ],
+  [
+   "P13",
+   "def",
+   "line with two origins",
+   "two copies of ℝ glued by the identity away from zero, with the quotient topology"
+  ],
+  [
+   "P13",
+   "thm",
+   "line with two origins",
+   "locally Euclidean of dimension one, not Hausdorff. The projection to ℝ is a local homeomorphism that identifies the origins"
+  ],
+  [
+   "P11",
+   "def",
+   "locally Hausdorff space",
+   "every point has an open Hausdorff neighborhood. The charts need no common dimension"
+  ],
+  [
+   "P11",
+   "thm",
+   "locally Hausdorff space",
+   "it is T₁ and need not be Hausdorff, as the line with two origins shows"
+  ],
+  [
+   "P14",
+   "def",
+   "étalé space",
+   "a local homeomorphism E → X, not necessarily surjective. Maps are maps over X"
+  ],
+  [
+   "P14",
+   "thm",
+   "étalé space",
+   "equivalent to sheaves of sets on X, and the fiber over x is the stalk"
+  ],
+  [
+   "ST16",
+   "def",
+   "Grothendieck topos",
+   "a category equivalent to the sheaves of sets on a small site"
+  ],
+  [
+   "ST16",
+   "def",
+   "geometric morphism",
+   "the inverse image is left adjoint to the direct image and preserves finite limits"
+  ],
+  [
+   "ST16",
+   "thm",
+   "point of a topos",
+   "a geometric morphism from sets, its inverse image is a stalk functor. For a presheaf topos the points are the flat covariant functors on the indexing category"
+  ],
+  [
+   "ST16",
+   "conv",
+   "cohomological dimension of a topos",
+   "the coefficients have to be named. A site gives no manifold dimension"
+  ],
+  [
+   "ST20",
+   "def",
+   "elementary topos",
+   "a category with finite limits, exponentials and a subobject classifier"
+  ],
+  [
+   "ST20",
+   "thm",
+   "elementary topos",
+   "every Grothendieck topos is one. The category of finite sets is one and is no Grothendieck topos"
+  ],
+  [
+   "PR08",
+   "def",
+   "point of a topos",
+   "a geometric morphism from sets, compared by isomorphism. Its inverse image preserves finite limits and has a right adjoint"
+  ],
+  [
+   "PR08",
+   "def",
+   "topos with enough points",
+   "the inverse images of the points jointly detect isomorphisms"
+  ],
+  [
+   "PR08",
+   "thm",
+   "topos without points",
+   "the sheaves on the locale of regular open subsets of ℝ, since the points are those of the locale"
+  ],
+  [
+   "ZD18",
+   "def",
+   "cohomological dimension of a site",
+   "the least d ≥ 0 with Hⁱ(X,F)=0 for all i > d and all abelian sheaves F, or infinity"
+  ],
+  [
+   "ZD18",
+   "num",
+   "circle",
+   "H¹ with constant coefficients ℤ is ℤ, so the cohomological dimension is at least one"
+  ],
+  [
+   "ZD06",
+   "def",
+   "cohomological dimension of a discrete group",
+   "the projective dimension of the trivial R[G]-module R, equivalently the least d ≥ 0 with Hⁱ(G,M)=0 for i > d and all R[G]-modules M"
+  ],
+  [
+   "ZD06",
+   "num",
+   "cyclic group of order p",
+   "cohomological dimension 0 over ℚ and infinite over 𝔽_p"
+  ],
+  [
+   "ZD19",
+   "def",
+   "ℓ-cohomological dimension of a field",
+   "the supremum of the degrees with nonzero continuous cohomology of the absolute Galois group over all discrete ℓ-primary torsion modules"
+  ],
+  [
+   "ZD19",
+   "num",
+   "finite field",
+   "ℓ-cohomological dimension one at ℓ. With all discrete modules the bound is two, since H²(ℤ̂,ℤ) ≅ ℚ/ℤ"
+  ],
+  [
+   "P01",
+   "def",
+   "topological space",
+   "a small set with open sets closed under arbitrary unions and finite intersections, ∅ and X among them. Maps are continuous"
+  ],
+  [
+   "P01",
+   "thm",
+   "topological space",
+   "inverse image gives a contravariant functor to frames. A continuous bijection need not be an isomorphism"
+  ],
+  [
+   "P23",
+   "def",
+   "formal space",
+   "a formal topology, basic opens with a cover relation a ◁ U, compared by the frame of saturated subsets. Maps are opposite frame maps"
+  ],
+  [
+   "P23",
+   "conv",
+   "formal space",
+   "some authors mean the space of formal points. The formal spaces of rational homotopy theory and formal schemes are other notions"
+  ],
+  [
+   "P25",
+   "def",
+   "formal topology",
+   "a set S with a relation a ◁ U that is reflexive, transitive and satisfies the law for U ↓ V. A positivity predicate is not required"
+  ],
+  [
+   "P25",
+   "def",
+   "formal point",
+   "an inhabited set of basic opens that meets {a} ↓ {b} for its members a, b and meets every cover of a member"
+  ],
+  [
+   "P25",
+   "thm",
+   "formal topology",
+   "equivalent to locales where power sets are available"
+  ],
+  [
+   "P25",
+   "conv",
+   "formal topology",
+   "the first definition of Sambin and that of Maietti and Valentini include a positivity predicate, which restricts to overt locales"
+  ],
+  [
+   "L02",
+   "def",
+   "PL manifold",
+   "second-countable Hausdorff manifold with piecewise linear chart changes, compared up to PL homeomorphism"
+  ],
+  [
+   "L02",
+   "thm",
+   "PL map",
+   "x ↦ x³ is a homeomorphism of ℝ and is not PL for any subdivision"
+  ],
+  [
+   "L26",
+   "thm",
+   "PL structure",
+   "for n ≥ 5 a topological manifold M has one exactly if ks(M)=0 in H⁴(M,ℤ/2). Then H³(M,ℤ/2) acts simply transitively on them up to concordance"
+  ],
+  [
+   "L26",
+   "num",
+   "seven-sphere S⁷",
+   "28 oriented smooth structures up to diffeomorphism, all smoothings of one PL sphere. Γ₇=ℤ/28 and Γᵢ=0 for i ≤ 6"
+  ],
+  [
+   "L26",
+   "thm",
+   "triangulation of a smooth manifold",
+   "every smooth structure is a smoothing of a PL structure that is unique up to PL homeomorphism"
+  ],
+  [
+   "L26",
+   "thm",
+   "double suspension",
+   "that of a homology three-sphere with nontrivial fundamental group is S⁵, a triangulation that is no PL manifold"
+  ],
+  [
+   "L26",
+   "num",
+   "E₈ manifold",
+   "the closed simply connected topological four-manifold with form E₈ has no PL structure. With form E₈ ⊕ E₈ one has ks=0 and no smooth structure"
+  ],
+  [
+   "L26",
+   "conv",
+   "form E₈",
+   "even, positive definite and unimodular of rank 8, so signature 8"
+  ],
+  [
+   "L26",
+   "thm",
+   "smooth structure",
+   "unique up to diffeomorphism for n ≤ 3, where it always exists. ℝ⁴ has uncountably many"
+  ],
+  [
+   "L26",
+   "thm",
+   "smoothing of a PL manifold",
+   "exists for n ≤ 7 and is unique for n ≤ 6. From n=8 on some PL manifolds have none"
+  ],
+  [
+   "L03",
+   "def",
+   "smooth manifold",
+   "topological manifold, Hausdorff and second countable, with a maximal smooth atlas and smooth maps"
+  ],
+  [
+   "L03",
+   "thm",
+   "diffeomorphism",
+   "the inverse has to be smooth. x ↦ x³ is a smooth bijection of ℝ without smooth inverse"
+  ],
+  [
+   "P18",
+   "def",
+   "continuum",
+   "nonempty compact connected Hausdorff space in general, metrizable in the table. One point is allowed"
+  ],
+  [
+   "P18",
+   "thm",
+   "continuum",
+   "with more than one point it has at least as many points as ℝ. A connected Stone space has at most one point"
+  ],
+  [
+   "PH29",
+   "def",
+   "Koszul algebra",
+   "graded, A₀=k, generated by a finite-dimensional A₁, with Extⁱ_A(k,k) in internal degree −i only"
+  ],
+  [
+   "PH29",
+   "thm",
+   "Koszul dual",
+   "the quadratic dual of Sym(V) is the exterior algebra on V∨ for finite-dimensional V. In general it is the Ext algebra up to the order of products"
+  ],
+  [
+   "PH29",
+   "thm",
+   "Koszul duality",
+   "under finiteness conditions the derived categories of graded modules of both algebras are equivalent (Beilinson, Ginzburg and Soergel)"
+  ],
+  [
+   "SX02",
+   "def",
+   "instance of a class",
+   "an object that satisfies the defining data of the class. The relation gives no embedding into the class"
+  ],
+  [
+   "SX02",
+   "conv",
+   "instance of a class",
+   "an editorial relation. The property has to be invariant under the chosen isomorphisms"
+  ],
+  [
+   "SX03",
+   "def",
+   "inclusion",
+   "every element of A lies in B, with the canonical injection. An arbitrary injection is no inclusion"
+  ],
+  [
+   "SX03",
+   "def",
+   "subcategory",
+   "some objects and some arrows between them, with identities and closed under composition. Full if it takes every arrow between its objects"
+  ],
+  [
+   "SX03",
+   "conv",
+   "subobject",
+   "a monomorphism up to isomorphism over its target"
+  ],
+  [
+   "SX04",
+   "def",
+   "forgetful functor",
+   "it drops a structure or a condition on the objects and keeps the underlying map of each arrow"
+  ],
+  [
+   "SX04",
+   "conv",
+   "adjoint functor",
+   "F is left adjoint to U if Hom(FS,X) ≅ Hom(S,UX) naturally in S and X"
+  ],
+  [
+   "SX04",
+   "thm",
+   "underlying-set functor of topological spaces",
+   "faithful and not full. The discrete topology is left adjoint and the indiscrete one right adjoint"
+  ],
+  [
+   "SX04",
+   "def",
+   "fully faithful functor",
+   "bijective on Hom sets. Faithful means injective and full means surjective"
+  ],
+  [
+   "SX06",
+   "def",
+   "isomorphism",
+   "an arrow with a two-sided inverse, which is unique in an ordinary category. A one-sided inverse does not suffice"
+  ],
+  [
+   "SX06",
+   "conv",
+   "composition",
+   "gf is first f and then g, for f: X → Y and g: Y → Z"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "W07",
+   "title": "Exponent vectors of lattices and coordinates of the apartment have opposite signs",
+   "code": "from fractions import Fraction as Q\ndef v(x, p=3):\n    x, k = Q(x), 0\n    while x.numerator % p == 0: x, k = x / p, k + 1\n    while x.denominator % p == 0: x, k = x * p, k - 1\n    return k\nk = [2, -1, 0]                               # L has the basis p^k_i e_i\nz = [Q(9), Q(1, 3), Q(5)]                    # a diagonal matrix over Q_3\nnorm = lambda e: [-a for a in e]             # values at e_i of the norm of a lattice\nafter = [a + v(c) for a, c in zip(k, z)]     # exponents of zL\nx, y = norm(k), norm(after)\n# W20: z moves the apartment by the translation with chi(nu(z)) = -v(chi(z))\nassert y == [a - v(c) for a, c in zip(x, z)]\nassert after != [a - v(c) for a, c in zip(k, z)]\n# u = 1 + c E_12 maps L into L exactly if x_1 - x_2 + v(c) >= 0 in norm coordinates\nC = [Q(3) ** i for i in range(-5, 6)]\nstable = [v(c) + k[1] >= k[0] for c in C]\nassert stable == [x[0] - x[1] + v(c) >= 0 for c in C]\nassert stable != [k[0] - k[1] + v(c) >= 0 for c in C]"
+  },
+  {
+   "review": "ZD19",
+   "title": "The profinite completion of the integers has H² with integral and none with torsion coefficients",
+   "code": "# H^2(C_n, M) = M/nM for trivial M. The class of a cocycle f is the sum of f(i,1) over i.\ndef f(n, m):\n    return lambda a, b: m if a % n + b % n >= n else 0\ndef value(g, N):\n    return sum(g(i, 1) for i in range(N))\nfor n in range(2, 8):\n    for m in range(1, n):\n        g = f(n, m)\n        R = range(n)\n        assert all(g(b, c) - g(a + b, c) + g(a, b + c) - g(a, b) == 0 for a in R for b in R for c in R)\n        # over Z the class survives inflation to every C_nk, so H^2 of the limit is not zero\n        assert all(value(g, n * k) % (n * k) != 0 for k in range(1, 9))\n        # over Z/l it dies after inflation of index l, so torsion modules give no H^2 in the limit\n        for l in (2, 3, 5, 7):\n            assert value(g, n * l) % l == 0\nassert value(f(3, 1), 3) % 3 != 0            # before inflation the class mod 3 is not zero"
+  }
+ ]
+}

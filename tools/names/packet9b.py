@@ -66,6 +66,19 @@ PARTS = [
     ('t', 'T01 to T45'),
     ('pages', 'Outside the reviews'),
 ]
+SIDE = [
+    ('side-o01-o09', 'Reviews side by side, O01 to O09'),
+    ('side-o10-o18', 'Reviews side by side, O10 to O18'),
+    ('side-o19-o22', 'Reviews side by side, O19 to O22'),
+    ('side-q01-q11', 'Reviews side by side, Q01 to Q11'),
+    ('side-other', 'Reviews side by side, other pages'),
+]
+VERDICTS = [
+    ('same', 'Both say something about the same thing, and they agree.'),
+    ('translated', 'They use different conventions, and the text says how to translate.'),
+    ('conflict', 'They disagreed. A change settles it, or a question asks.'),
+    ('apart', 'They share a name or a word and make no statement in common.'),
+]
 
 
 def part(row):
@@ -73,6 +86,13 @@ def part(row):
     if row[0] in 'XT':
         return row[0].lower()
     return next(p for p, _ in PARTS if '-' in p and p[0] == row[0].lower() and int(p[1:3]) <= int(row[1:3]) <= int(p[5:7]))
+
+
+def side(row):
+    """The page that holds the changes made when the reviews were read side by side."""
+    if row[0] in 'XTp':
+        return 'side-other'
+    return next(p for p, _ in SIDE if p[5] == row[0].lower() and int(p[6:8]) <= int(row[1:3]) <= int(p[10:12]))
 
 
 def group(row):
@@ -152,11 +172,13 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
     put(C + 'r-09b-ledger.md', '\n'.join(led).rstrip() + '\n')
 
     # ------------------------------------------------ the packet
+    late = {b: F for b, F in FS.items() if b[0] == 'S'}  # the reviews side by side
+    compared = [(b, e) for b, F in late.items() for e in F['edits']]
     n_after = collections.Counter(byk[k]['resolution'] for k in OPEN if way[k] != 'later')
     n_before = collections.Counter(before[k]['resolution'] for k in OPEN)
     read = sum(way[k] != 'later' for k in OPEN)
     wait = len(OPEN) - read
-    edits = [(b, e) for b, F in FS.items() for e in F['edits']]
+    edits = [(b, e) for b, F in FS.items() for e in F['edits'] if b not in late]
     ranges = sum('range' in e for _, e in edits)
     second = sum(bool(e.get('amended')) for _, e in edits)
     extra = sum(e.get('by') == 'second' for _, e in edits)
@@ -211,6 +233,8 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         ]
     else:
         out.append('None of the names read so far.')
+    if late:
+        out += beside_section(late, byk, before, cell, pack)
     out += ['', '## New reviews', '', '| Review | Model | Row | Why the name needs it |', '|---|---|---|---|'] + [
         f"| {url(n['id'], newids)} | {cell(n['model'])} | {n['row']} | {cell(pack(n['why']))} |" for n in new
     ]
@@ -236,13 +260,16 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             '|---|---|',
         ]
         out += [f'| [{q}](../REVIEW_QUEUE.md#{q}) | {cell(pack(how))} |' for q, how in sorted(done.items())]
-    order = sorted((e for _, e in edits), key=lambda e: rank(row_of(e['at'])) if not e['at'].startswith('page:') else (9, e['at']))
+    where = lambda e: rank(row_of(e['at'])) if not e['at'].startswith('page:') else (9, e['at'])
+    order = [(e, False) for e in sorted((e for _, e in edits), key=where)] + [
+        (e, True) for e in sorted((e for _, e in compared), key=where)
+    ]
     text = {}
     last = {}
     n_in = collections.Counter()
-    for e in order:
+    for e, beside in order:
         page = e['at'].startswith('page:')
-        f = 'pages' if page else part(row_of(e['at']))
+        f = (side if beside else part)(row_of(e['at'])) if not page else 'side-other' if beside else 'pages'
         g = title(get, e['at'][5:]) if page else group(row_of(e['at']))
         o = text.setdefault(f, [])
         n_in[f] += 1
@@ -250,6 +277,8 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             o += ([''] if last.get(f) else []) + [f'## {g}', '']
             last[f] = g
         src = '' if e['source'].strip().lower().rstrip('.') == 'derivation' else f" Source: {pack(e['source']).strip().rstrip('.')}."
+        if beside:
+            src += ' Compared with ' + ', '.join(link(k) for k in e['with']) + '.' if e['with'] != ['own check'] else ''
         now = f"**Range.** {e['range']}" if 'range' in e else e['new']
         tail = ''
         if '\n' in now:
@@ -270,30 +299,66 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         '| Part | Changes | Of them general definitions |',
         '|---|---|---|',
     ]
-    for f, name in PARTS:
+    for f, name in PARTS + SIDE:
         if f not in text:
             continue
         body = '\n'.join(text[f])
         out.append(f"| [{name}](r-09b-{f}.md) | {n_in[f]} | {len(re.findall(r'(?m)^- .+? range · ', body))} |")
+        how = 'A Range line stands above the table of its review, gives the general definition and has no earlier words.'
+        if f.startswith('side'):
+            how = 'The reviews named at the end of an entry are those that disagreed or that a reader needs beside this one. [How the reviews were compared](r-09b.md#reviews-side-by-side).'
         put(
             C + f'r-09b-{f}.md',
-            f'# R09b · Changes · {name}\n\n[Packet](r-09b.md) · [Ledger](r-09b-ledger.md) · [Coverage matrix](../../COVERAGE_MATRIX.md)\n\nEach entry gives the earlier words, the reason and a check, then the words that now stand in the review. A Range line stands above the table of its review, gives the general definition and has no earlier words.\n\n{body}\n',
+            f'# R09b · Changes · {name}\n\n[Packet](r-09b.md) · [Ledger](r-09b-ledger.md) · [Coverage matrix](../../COVERAGE_MATRIX.md)\n\nEach entry gives the earlier words, the reason and a check, then the words that now stand in the review. {how}\n\n{body}\n',
         )
     ask = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS]
     out += ['', '## Open questions for a person', ''] + (
         [f"- {' · '.join(link(r) for r in x['refs'])}: {pack(x['text'])} → [{x['queue']}](../REVIEW_QUEUE.md#{x['queue']})" for x in ask]
         or ['None.']
     )
-    out.append(delta(G, before, byk, len(FS)))
+    out.append(delta(G, before, byk, len(FS) - len(late), late))
     put(C + 'r-09b.md', '\n'.join(out).rstrip() + '\n')
-    others(G, read, wait, n_after, len(new), len(edits))
+    others(G, read, wait, n_after, len(new), len(edits), len(compared))
+
+
+def beside_section(late, byk, before, cell, pack):
+    """How related reviews were read next to each other, and what came out of it."""
+    v = collections.Counter(t.split(':')[0] for F in late.values() for l in F.get('pairs', {}).values() for t in l.values())
+    edits = [e for F in late.values() for e in F['edits']]
+    kinds = collections.Counter('link' if e['kind'] == 'reference' else 'other' for e in edits)
+    slices = sum(bool(F.get('pairs')) for F in late.values())
+    across = ' Then the definitions, conventions, numbers and open statements of all reviews were sorted by their subject and compared across the groups, and so were the statuses of similar names, the implications, the claims and the introductions of the pages.'
+    across = across if slices < len(late) else ''
+    out = [
+        '',
+        '## Reviews side by side',
+        '',
+        f'After the names every review was read once more, this time next to the reviews of the same object. Two reviews form a pair if one links the other, if both define the same name, if one defines a name that the other illustrates or compares, or if they share rare words. {sum(v.values())} pairs were read in {slices} groups.{across} A second reader tried to refute each change.',
+        '',
+        '| Verdict | Pairs | Meaning |',
+        '|---|---|---|',
+        *[f'| {k} | {v[k]} | {t} |' for k, t in VERDICTS if v[k]],
+        '',
+        f'{number(len(edits), "change", "changes")} came out of it, {number(kinds["link"], "of them only adds or corrects a link", "of them only add or correct a link")}. They have pages of their own in the [list of corrections](#corrections).',
+    ]
+    moved = [
+        (k, x)
+        for F in late.values()
+        for x in F['names']
+        for k in [x['key']]
+        if before[k]['resolution'] != byk[k]['resolution'] or x.get('was')
+    ]
+    if moved:
+        out += ['', '| Component | Name | Status now | Why it changed |', '|---|---|---|---|']
+        out += [f"| {k} | {cell(byk[k]['spelling'])} | {byk[k]['resolution']} | {cell(pack(x['why']))} |" for k, x in moved]
+    return out
 
 
 def title(get, page):
     return re.match(r'# (.+)', get(f'docs/{page}.md'))[1]
 
 
-def delta(G, before, byk, batches):
+def delta(G, before, byk, batches, late):
     ORDER = G['ORDER']
 
     def count(cs):
@@ -315,16 +380,17 @@ def delta(G, before, byk, batches):
     return (
         '\n## Coverage delta\n\n| Count | Before | After |\n|---|---|---|\n'
         + '\n'.join(f'| {k} | {a[k]} | {b[k]} |' for k in a)
-        + f'\n\n**Effort.** {batches} groups of names with two readings each, then one integration. **Consumers.** The reviews, the matrix, the crosswalk, the ledgers of R02b to R09 and the links in `check_coverage.py`. The viewer shows none of them. **Next consumer.** The [review queue](../REVIEW_QUEUE.md).'
+        + f'\n\n**Effort.** {batches} groups of names with two readings each, then one integration{f", then {len(late)} readers side by side with a second reading" if late else ""}. **Consumers.** The reviews, the matrix, the crosswalk, the ledgers of R02b to R09 and the links in `check_coverage.py`. The viewer shows none of them. **Next consumer.** The [review queue](../REVIEW_QUEUE.md).'
     )
 
 
-def others(G, read, wait, n, new, edits):
+def others(G, read, wait, n, new, edits, beside):
     """Lines on other pages that lead to the packet."""
     swap = G['swap']
+    changes = f'{edits} changes' + (f', then {beside} changes after all reviews were read side by side' if beside else '')
     m = 'docs/COVERAGE_MATRIX.md'
     t = G['get'](m)
-    line = f"**[R09b · Names, second round](review/charts/r-09b.md)** · {read} names read again after R09: {n['resolved']} resolved, {n['partial']} partial and {n['ambiguous']} ambiguous. {new} new reviews and {edits} changes. No claims, relations or decisions. Independent review pending."
+    line = f"**[R09b · Names, second round](review/charts/r-09b.md)** · {read} names read again after R09: {n['resolved']} resolved, {n['partial']} partial and {n['ambiguous']} ambiguous. {new} new reviews and {changes}. No claims, relations or decisions. Independent review pending."
     if '**[R09b · Names, second round]' in t:
         t = re.sub(r'\*\*\[R09b · Names, second round\].*', lambda _: line, t)
     else:
@@ -341,7 +407,7 @@ def others(G, read, wait, n, new, edits):
     swap(
         f,
         a,
-        f"| [R09b](review/charts/r-09b.md) | {read} names that R09 left open, read again: {n['resolved']} resolved, {n['partial']} partial, {n['ambiguous']} ambiguous. {new} new reviews and {edits} changes, each with a reason and a check.{rest} | Read the general definitions and decide the [open questions](review/charts/r-09b.md#open-questions-for-a-person). |\n{a}",
+        f"| [R09b](review/charts/r-09b.md) | {read} names that R09 left open, read again: {n['resolved']} resolved, {n['partial']} partial, {n['ambiguous']} ambiguous. {new} new reviews and {changes}, each with a reason and a check.{rest} | Read the general definitions and decide the [open questions](review/charts/r-09b.md#open-questions-for-a-person). |\n{a}",
     )
     swap(
         G['C'] + 'r-10.md',

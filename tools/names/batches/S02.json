@@ -1,0 +1,1656 @@
+{
+ "batch": "S02",
+ "pairs": {
+  "MA10": {
+   "AC01": "same: the base has no dimension, no chosen test objects and no constructed comparison in both",
+   "MA19": "same: normalized weight laws do not separate the unit and the sign line, and a pure weight has variance zero",
+   "MA21": "same: normalized rank is kept apart from rank, period and weight, and no motivic reconstruction is claimed",
+   "MA22": "same: MA10 asks for defects of reduction under Q11-005, MA22 defines defect and length",
+   "MA25": "same: square-zero extensions and a representing object are required and not constructed in both"
+  },
+  "AC08": {
+   "AC09": "same: norms and degrees need separate input in both, unit and sign line of ℚ(i) in both",
+   "AC11": "same: index 2 of the eigenlattice and 4 elements of Ω belong to different objects, and AC08 says that its lattice is not the ring ℤ[i]",
+   "FL17": "translated: AC08 names the integer-valued form of FL17 as another use of the word integral lattice",
+   "MA22": "same: defect and length at 2 are both 1/2 for N=2, by the definitions in MA22. Edit 1 adds the link and the calculation",
+   "SX61": "same: 𝒪-lattice in the Betti realization with Galois-stable completions, and SX61 has the promised rule for sameness",
+   "U23": "same: degree 0 for orthonormal e₁, e₂ and −log 2 for the sublattice of index two"
+  },
+  "AC09": {
+   "AC12": "same: the sign line has the weight law of the unit, and its return at 3 is another datum",
+   "I03": "apart: weight laws of tensor powers and normal laws on ℝⁿ, a law of variance zero is a point mass in both",
+   "I15": "apart: finite weight laws and Gaussian measures on vector spaces",
+   "MA19": "same: multiplicities divided by the total dimension, two factors have variance 1/2 and after √2 the value σ²=1/4",
+   "MA20": "same: independent blocks realize a prescribed covariance, with choices from outside in both",
+   "MA21": "same: normalized rank and fluctuation variance are kept apart",
+   "MA23": "same: Theorem 8.1 is the split case and Conjecture 11.1 the open one in both",
+   "ZD22": "same: ranks are divided by the total dimension, (dim D)ⁿ for tensor powers"
+  },
+  "AC10": {
+   "AC11": "conflict: edit 4, AC10 wrote H₀ where AC11 and the Check of AC10 count cohomological degrees",
+   "MA10": "same: a cotangent theory needs square-zero extensions and a representing object, open together with the base",
+   "MA25": "same: derivations are sections of A ⊕ M → A, degree zero gives Kähler differentials. Edit 5 adds the link"
+  },
+  "AC12": {
+   "MA10": "same: six components, no total dimension, comparison only conjectural",
+   "MA23": "same: MA23 has the split case, AC12 lists the general inequality as a separate obligation",
+   "MA25": "same: Problem 7.2 and Conjecture 8.1 of the same note, no implication for Artin holomorphy, abc or zeta zeros in both",
+   "SX21": "same: no implication for abc in AC12, an unverified target in SX21"
+  },
+  "P18": {
+   "DY04": "same: a solenoid is compact, connected, metrizable and of covering dimension one"
+  },
+  "I04": {
+   "DY10": "same: H¹ paths are absolutely continuous with square-integrable derivative, uniform topology on [0,1]. I04 fixes the start at zero",
+   "I05": "apart: one law on path space and the space of all laws",
+   "I06": "apart: path space and transport distances",
+   "I12": "apart: Brownian law and finite Gibbs laws",
+   "I15": "same: separable Banach space with a centered law of full support, and the same Cameron–Martin space",
+   "MA20": "same: the kernel min of two numbers, min(s,t) for Brownian motion and min(H(π),H(π′)) for nested partitions"
+  },
+  "SX61": {
+   "FL17": "translated: SX61 names the integer-valued form of FL17 as the use in the theory of quadratic forms",
+   "MA12": "same: Galois-stable lattice in étale cohomology, and four points of y²=x³−x over 𝔽₃",
+   "U23": "same: Hermitian bundle over the ring of integers with metrics compatible with conjugation, volume e^(−deg T)",
+   "W07": "conflict: edit 2, multiplicative norm in SX61 and additive norm in W07"
+  },
+  "G01": {
+   "G02": "same: isometries and nonexpanding maps, forgetting the measure gives G01",
+   "G05": "same: distances are finite in G01, and G05 names the case where the path distance is infinite",
+   "G07": "same: nonexpanding maps and surjective isometries, the strong inequality implies the triangle inequality",
+   "I06": "same: Wₚ is finite by the moment condition, nonexpanding maps push forward to nonexpanding maps",
+   "OS21": "translated: OS21 calls the distance at m=0 extended, G01 takes finite values",
+   "P20": "same: pairs of nearby points give a separated uniformity since the distance vanishes only on the diagonal",
+   "ZD05": "same: Hausdorff dimension belongs to the distance and covering dimension to the topology",
+   "ZD13": "same: metric space without further conditions, bounded spaces have asymptotic dimension zero"
+  },
+  "G02": {
+   "I01": "same: maps push one measure to the other, total mass one for probability spaces, infinite mass allowed",
+   "I02": "same: null sets are ignored, G02 through the support and I02 through classes of events",
+   "I05": "same: Borel probabilities on a complete separable space",
+   "I06": "same: complete separable base",
+   "ZD05": "same: the exponent of the mass of balls bounds the Hausdorff exponent in ZD05 and is a local number in G02"
+  },
+  "G03": {
+   "G04": "same: distances at least and at most the comparison distances, equality for Euclidean space in both",
+   "G05": "same: complete length space, joining shortest curves not required",
+   "G06": "apart: lower curvature bound at all scales and thinness of large triangles",
+   "G09": "same: the unit tripod satisfies CAT(0) and fails CBB(0)",
+   "G16": "conflict: edit 3, geodesic space means joined by segments, G16 calls locally shortest curves geodesics",
+   "G20": "same: comparison surface of curvature κ, perimeter below 2π/√κ=2D, and each links the other for the opposite bound",
+   "P09": "translated: both say that the topological and the curvature notion of Alexandrov are different"
+  },
+  "G04": {
+   "G05": "same: CAT(0) spaces are uniquely geodesic, so they are length spaces",
+   "G06": "same: the Euclidean plane is CAT(0) and not hyperbolic",
+   "G09": "same: real trees are CAT(0) by tripod comparison",
+   "G20": "same: κ=0 and D=∞ give G04, completeness is no part of the definition in both"
+  },
+  "G05": {
+   "G07": "apart: ultrametric spaces with two or more points have no paths between them",
+   "G09": "same: arcs isometric to intervals give a length space",
+   "G16": "same: opposite points of the punctured plane are joined by no shortest curve, and by no locally shortest one",
+   "G20": "same: a CAT(κ) space with κ>0 need not be a length space, and for κ ≤ 0 the covering carries the length metric",
+   "V07": "same: a space with conical points is a length space, cones are defined by their distance"
+  },
+  "G09": {
+   "G06": "same: δ=0 for real trees",
+   "G20": "same: a real tree is CAT(κ) for every κ",
+   "G21": "apart: finite trees of Hausdorff dimension one and fractals",
+   "ZD16": "apart: ZD16 has no statement on trees"
+  },
+  "G20": {
+   "G06": "apart: CAT(κ) for a given κ and hyperbolicity with some δ, no implication is stated",
+   "V07": "same: arc distance on circles, V07 states no curvature bound for cones"
+  },
+  "G08": {
+   "G21": "same: attractor of contractions of a nonempty complete metric space, and the affine example has two different dimensions",
+   "ZD05": "conflict: edit 7, ZD05 named a separation condition that no review defines, G08 has the open set condition",
+   "ZD16": "same: both dimensions equal s for self-similar sets, and the reciprocals of ZD16 show that this fails in general"
+  },
+  "G13": {
+   "G16": "same: forward distance as infimum of F-lengths, reversal can destroy the geodesic property"
+  },
+  "G16": {
+   "G19": "same: horizontal curves with one initial velocity and different curvature",
+   "G20": "conflict: edit 3, the sides of the triangles in G20 are segments"
+  },
+  "ZD05": {
+   "G19": "same: ball mass c·r⁴ gives Hausdorff dimension 4",
+   "ZD12": "same: log 2/log 3 for the middle-thirds set and for the uniform law on it",
+   "ZD16": "same: nonempty spaces, and covers of one size can give the larger exponent"
+  },
+  "G21": {
+   "I06": "same: the distance √abs(x−y) on an interval has Hausdorff dimension 2",
+   "ZD04": "same: covering dimension of a nonempty metric space",
+   "ZD05": "same: Hausdorff dimension at least covering dimension, nonempty separable spaces",
+   "ZD16": "same: Hausdorff dimension at most the lower box dimension for nonempty totally bounded spaces"
+  },
+  "I01": {
+   "I02": "same: one point of mass one and two points of masses one and zero, infinite total mass allowed in both",
+   "I03": "apart: general measure spaces and normal laws",
+   "I04": "apart: general measure spaces and the Brownian law",
+   "I05": "same: laws push forward along measurable maps",
+   "I06": "apart: no metric in I01",
+   "I07": "apart: relative entropy of finite vectors",
+   "I10": "same: probability space of total mass one, measure-preserving maps",
+   "I12": "apart: finite Gibbs laws",
+   "I15": "apart: Gaussian laws need the linear structure",
+   "PH05": "apart: PH05 keeps the counting measure as reference and makes no statement on maps"
+  },
+  "I02": {
+   "I10": "same: partitions up to null sets, sameness by isomorphism of measure algebras",
+   "K17": "same: Boolean algebra with complements, I02 adds suprema of sequences and the measure"
+  },
+  "I03": {
+   "I04": "same: covariance matrix min(s,t) at finitely many times, rows (1/2,1/2) and (1/2,1)",
+   "I05": "apart: single normal laws and the space of all laws",
+   "I06": "apart: I06 has no statement on normal laws",
+   "I12": "apart: normal laws and finite Gibbs laws",
+   "I15": "same: N(m,Σ) with semidefinite Σ, the image of Σ is H and dim H=rank Σ",
+   "MA19": "same: the limit is the centered normal law of variance σ², a point mass for σ²=0",
+   "MA20": "same: Σ=CCᵀ for the matrix C with entries cᵢⱼ√hⱼ, linear images of standard normal vectors"
+  },
+  "I05": {
+   "I06": "same: weak convergence of (1−1/n)δ₀+(1/n)δₙ to δ₀ while W₁ stays 1",
+   "I12": "same: a simplex of dimension n−1 on n outcomes",
+   "I15": "same: Radon means inner regular for compact sets, automatic on Polish spaces",
+   "PR12": "same: states of C(X) are the regular Borel probabilities and pure states the point masses",
+   "ZD12": "apart: the space of laws and one number of a law"
+  },
+  "I06": {
+   "I09": "same: Hausdorff dimension two for W₂ and one for Fisher–Rao on the Bernoulli interval, said in both",
+   "I12": "apart: transport distances and Gibbs laws",
+   "I15": "apart: I06 has no statement on Gaussian laws",
+   "ZD05": "same: the distance d^(1/p) multiplies the Hausdorff exponent by p"
+  },
+  "I07": {
+   "I08": "same: the second variation of D is ∫ ∂ᵢp ∂ⱼp/p",
+   "I09": "same: the second derivative of D(p+tu∥p) at 0 is Σ uᵢ²/pᵢ, without a factor 1/2",
+   "I10": "apart: D is asymmetric and no distance, VI is a metric on partitions",
+   "I12": "same: D(q∥p) with the Gibbs law p in the second place, nats in both",
+   "I13": "same: natural logarithms, monotone under merging, additive for independent laws",
+   "I16": "apart: I07 has no connection",
+   "PH05": "same: finite positive laws, the second derivative of D in β is the energy variance",
+   "ZD24": "same: finite positive laws and the Fisher form"
+  },
+  "I08": {
+   "I09": "same: four times the L² product of √p is the metric of the sphere of radius two",
+   "I10": "apart: families of laws and partitions of one probability space",
+   "I13": "apart: Fisher metric and entropy of one law",
+   "I16": "translated: I08 names the second meaning of statistical manifold and I16 defines it",
+   "ZD24": "same: regular models have full rank, ZD24 also counts unused parameters, a+b in I08 has rank one"
+  },
+  "I09": {
+   "I10": "apart: metric on laws and metric on partitions",
+   "I13": "apart: I09 has no statement on entropy values",
+   "I16": "same: exponential and mixture connection are flat and dual, g=1/(s(1−s)) for Bernoulli laws",
+   "PH05": "same: Fisher information 1/4 in β at β=0 is 1/(s(1−s))=4 times (ds/dβ)²=1/16",
+   "ZD24": "same: 1/(p(1−p)) for Bernoulli laws, independent observations add"
+  },
+  "I10": {
+   "I13": "same: conditional entropies along nested partitions, and the four uses of entropy space are named in both",
+   "I16": "apart: partitions and connections",
+   "MA20": "same: for nested partitions the mutual information is the smaller entropy, and VI is the difference",
+   "ZD12": "apart: metric on partitions and growth of the entropy of quantizations"
+  },
+  "I12": {
+   "I13": "same: Shannon entropy in nats, linked",
+   "I15": "apart: finite Gibbs laws and Gaussian measures",
+   "ZD12": "apart: ZD12 has no energies"
+  },
+  "I13": {
+   "I16": "apart: entropy and connections",
+   "MA20": "same: a fair binary partition has entropy log 2 in nats",
+   "MA23": "same: −x log x with value 0 at 0",
+   "ZD12": "same: limit of H(floor(mX))/log m, 1 for the uniform law and 0 for finite support. Edit 6 adds the link",
+   "ZD24": "same: each law of finite support has information dimension zero"
+  },
+  "I15": {
+   "MA19": "apart: Gaussian measures on vector spaces and a limit of finite laws on ℝ",
+   "MA20": "same: the closed span of the variables is a Gaussian Hilbert space of dimension rank K",
+   "PH12": "same: the free field is a Gaussian measure on tempered distributions, its covariance a form on test functions"
+  },
+  "I16": {
+   "J02": "same: charts with ∇ as standard connection exist exactly if ∇ is flat and torsion-free",
+   "ZD24": "same: g_ij=E[∂ᵢl ∂ⱼl], where ZD24 also allows a degenerate form"
+  },
+  "K19": {
+   "MA21": "same: sum and intersection are join and meet, and the dimension formula gives modularity"
+  },
+  "MA19": {
+   "MA12": "same: graded ranks one and one, so the weights 0 and 1 each occur once",
+   "MA20": "same: independent blocks standardized by √n and σ, positive variance needed",
+   "MA21": "same: division by dⁿ",
+   "MA22": "apart: limits of ranks and lengths at one prime",
+   "MA23": "same: joint ranks need a common splitting, and the source map lists Theorems 4.1–4.2 and 8.1",
+   "ZD22": "same: the denominator is (dim D)ⁿ",
+   "ZD25": "same: the nth tensor power has dimension 2ⁿ for d=2"
+  },
+  "ZD25": {
+   "MA12": "same: curve of dimension one, first cohomology of rank two"
+  },
+  "MA22": {
+   "MA18": "apart: reduction of an integral matrix and equal ranks of a matrix and its entrywise p-power",
+   "MA23": "same: length over ℤ_p of a saturated lattice modulo an image, divided by N",
+   "SX61": "same: the intersection of a lattice with a subspace is a lattice in the subspace"
+  },
+  "MA23": {
+   "MA18": "same: the product bound is an axiom in MA18, MA23 has only coordinate subspaces and says so",
+   "SX21": "same: SX21 says that the split inequality has different hypotheses"
+  },
+  "MA20": {
+   "MA23": "same: entropy in nats with −x log x",
+   "ZD12": "same: Shannon entropy, the base of the logarithm cancels in ZD12"
+  },
+  "MA21": {
+   "MA22": "apart: ultralimits of ranks and lengths at one prime",
+   "MA23": "same: dimensions divided by the size of one copy, dⁿ or N, so k or J copies have total k or J",
+   "ZD22": "translated: MA21 divides by dⁿ and says that the top has dimension k, ZD22 divides by the full dimension and asks to record the denominator"
+  },
+  "P20": {
+   "P18": "apart: uniform structures and connected compact spaces"
+  },
+  "PH13": {
+   "PH12": "same: PH12 lists functors on bordism categories as framework (e) and PH13 has the functor of Segal"
+  },
+  "ZD10": {
+   "ZD16": "apart: growth of an algebra and covers of a metric space"
+  },
+  "ZD12": {
+   "ZD16": "same: entropy k log 2 of the Cantor law and 2ᵏ cells at scale 3^(−k)",
+   "ZD24": "same: information dimension belongs to one law and Fisher rank to a family"
+  }
+ },
+ "edits": [
+  {
+   "at": "page:OBJECTS_22_GAUSSIAN",
+   "kind": "definition",
+   "with": [
+    "MA19",
+    "MA20",
+    "MA21",
+    "MA22",
+    "MA23"
+   ],
+   "old": "Here rank means normalized subspace dimension, distinct from minimum tensor decomposition length.",
+   "new": "Here the rank of a subspace is its dimension, divided by a normalizing number where the record says so, and the rank of a matrix is the dimension of its image. Both are distinct from minimum tensor decomposition length.",
+   "why": "The introduction says for all records of the page that rank means normalized subspace dimension. MA20 bounds the rank of a covariance matrix by a number of blocks, and MA22 counts ordinary ranks before it divides by N.",
+   "witness": "In the Check of MA22 the matrix u=diag(1,p²) has a saturated image of rank two and a modular image of rank one. With N=2 the normalized numbers are 1 and 1/2, and the text divides only the defect (2−1)/2=1/2. In MA20 two chains with linearly independent step functions have a covariance matrix of rank two, and nothing is divided there. MA19 and MA21 divide by dⁿ and MA23 by N, and each of them says so.",
+   "source": "derivation"
+  },
+  {
+   "at": "AC08",
+   "kind": "source",
+   "with": [
+    "MA22"
+   ],
+   "old": "At 2 the normalized image defect and normalized saturation length are both 1/2 by Proposition 7.1 of the Gaussian note.",
+   "new": "At 2 the normalized image defect and the normalized saturation length of [MA22](OBJECTS_22_GAUSSIAN.md#ma22) are both 1/2. The map from ℤv₊ ⊕ ℤv₋ to Λ has rank one modulo 2, its cokernel has length one, and both numbers are divided by the rank two of Λ. The two notions follow Proposition 7.1 of the Gaussian note.",
+   "why": "AC08 uses two notions that only MA22 defines, without a link, and rests two numbers on a note that no reader can open. A calculation gives the numbers.",
+   "witness": "The rows (1,1) and (1,−1) have determinant −2 and entries with greatest common divisor 1, so the Smith invariants are 1 and 2. Modulo 2 the rank is 1, so the image loses rank 2−1=1. The rational image is everything, its saturation is Λ, and Λ modulo the image is ℤ/2 of length 1. Division by N=2 gives 1/2 twice. At odd p the determinant is a unit and both numbers are 0.",
+   "source": "derivation"
+  },
+  {
+   "at": "SX61",
+   "kind": "convention",
+   "with": [
+    "W07"
+   ],
+   "old": "for x ≠ 0 in M_λ has T_λ as its unit ball.",
+   "new": "for x ≠ 0 in M_λ has T_λ as its unit ball, and −log_q ‖x‖ is the norm that [W07](OBJECTS_11_BUILDINGS.md#w07) gives for the lattice T_λ, written additively.",
+   "why": "Both reviews attach a norm to a lattice, and SX61 sends the reader to W07 for lattices up to scaling. In SX61 the norm is multiplicative, in W07 it is a function α with α(x+y) ≥ min(α(x),α(y)).",
+   "witness": "W07 sends x ≠ 0 to the largest m with x ∈ πᵐL, here called α(x). In SX61 the minimum of q^(−m) over all m with x ∈ ϖ^m T_λ is taken at the same m, so ‖x‖=q^(−α(x)). Then ‖x+y‖ ≤ max(‖x‖,‖y‖) is the rule for α, ‖cx‖=q^(−v(c))‖x‖ is α(cx)=v(c)+α(x), and ‖x‖ ≤ 1 means α(x) ≥ 0, that is x ∈ T_λ.",
+   "source": "derivation"
+  },
+  {
+   "at": "G16",
+   "kind": "definition",
+   "with": [
+    "G03",
+    "G04",
+    "G06",
+    "G09",
+    "G20",
+    "L05",
+    "SX73"
+   ],
+   "old": "A segment satisfies this for all s and t. Two points need not be joined by a geodesic, see [G05](OBJECTS_05_COMPARISON.md#g05)",
+   "new": "A segment satisfies this for all s and t. Two points need not be joined by a geodesic, see [G05](OBJECTS_05_COMPARISON.md#g05). A geodesic space, as in [G03](OBJECTS_05_COMPARISON.md#g03), [G04](OBJECTS_05_COMPARISON.md#g04) and [G06](OBJECTS_05_METRICS.md#g06), is a metric space in which any two points are joined by a segment. The sides of a geodesic triangle, as in [G20](OBJECTS_05_COMPARISON.md#g20), are segments, and a geodesic ray is a curve on [0,∞) that satisfies the equation for all s and t with v=1",
+   "why": "G16 calls every locally shortest curve of constant speed a geodesic. G03, G04, G06 and G09 speak of geodesic spaces, G06 of geodesic rays and G20 of geodesic triangles, and all of them mean curves that are shortest between any two of their points. No review defined these words.",
+   "witness": "A circle with arc distance is bounded, so it is hyperbolic and its boundary by the sequences in G06 is empty. The curve that winds around it forever is locally shortest, so with the wide meaning it would be a geodesic ray and give a boundary point. The speed of a ray is fixed because c(t) and c(2t) do not stay at bounded distance. For geodesic spaces take the flat torus ℝ²/ℤ² without the image of 0. Any two of its points have lifts in the convex square [0,1)², whose only point of ℤ² is the corner 0. The straight line between the lifts stays in the square and misses this corner, so it gives a locally shortest curve. For 0<a<1/4 the points (a,0) and (−a,0) have distance 2a, and the only curve of this length in the torus runs through 0. So no segment joins them.",
+   "source": "Bridson and Haefliger, Metric Spaces of Non-Positive Curvature (1999), chapter I.1, and derivation"
+  },
+  {
+   "at": "AC10",
+   "kind": "convention",
+   "with": [
+    "AC11"
+   ],
+   "old": "where H₀ is Ω_{A/R}",
+   "new": "where H⁰ is Ω_{A/R}",
+   "why": "The page counts cohomological degrees. The Check of AC10 finds the relation of 𝔽ₚ in degree −1, and AC11 writes H⁻¹ and H⁰ for the same complex. Only this place used the homological index.",
+   "witness": "For ℤ → 𝔽ₚ the complex is 𝔽ₚ[1], with H⁻¹=𝔽ₚ and H⁰=Ω=0. In homological notation the same groups are H₁ and H₀, and the relation would stand in degree 1. For ℤ → ℤ[i] AC11 has H⁻¹=0 and H⁰=Ω with four elements.",
+   "source": "derivation"
+  },
+  {
+   "at": "MA25",
+   "kind": "reference",
+   "with": [
+    "AC10"
+   ],
+   "old": "a split extension A ⊕ M with square-zero ideal M",
+   "new": "a split extension A ⊕ M with square-zero ideal M, as defined in general in [AC10](CLASSIFIERS_11_DIFFERENTIAL.md#ac10)",
+   "why": "Both reviews stand for the same two names, X10-045 and Q11-006, and neither linked the other. AC10 has the general definition of modules, split extensions, derivations and the cotangent complex.",
+   "witness": "A section of A ⊕ M → A over R is a ↦ (a,d(a)). It is multiplicative exactly if d(ab)=a·d(b)+b·d(a), since M has square zero. This is the derivation in the reading G of MA25 and in the Range line of AC10.",
+   "source": "derivation"
+  },
+  {
+   "at": "I13",
+   "kind": "reference",
+   "with": [
+    "ZD12"
+   ],
+   "old": "is the limit of H(floor(mX))/log m as integers m tend to infinity",
+   "new": "is the limit of H(floor(mX))/log m as integers m tend to infinity, see [ZD12](CLASSIFIERS_03_GROWTH.md#zd12) for random vectors and for lower and upper values",
+   "why": "Both reviews define the information dimension of Q03-012 and neither linked the other. ZD12 has the condition for its existence and the general case.",
+   "witness": "For a real X with finite H(floor(X)) both texts use H(floor(mX))/log m. For X uniform on [0,1) both give 1, and for finite support both give 0.",
+   "source": "Rényi, On the dimension and entropy of probability distributions (1959), and derivation"
+  },
+  {
+   "at": "ZD05",
+   "kind": "wording",
+   "with": [
+    "G08"
+   ],
+   "old": "The middle-thirds set satisfies the separation condition for two similarities of ratio 1/3",
+   "new": "The middle-thirds set satisfies the open set condition of [G08](OBJECTS_05_METRICS.md#g08) for two similarities of ratio 1/3",
+   "why": "No review defines a separation condition. G08 defines the open set condition, which gives the dimension formula that ZD05 uses. The old word could also mean the stronger condition that the pieces are disjoint.",
+   "witness": "The maps x/3 and (x+2)/3 send V=(0,1) onto (0,1/3) and (2/3,1), which are disjoint and lie in V. The formula 2·3^(−s)=1 gives s=log 2/log 3, as in the Checks of ZD05 and G08.",
+   "source": "Hutchinson, Fractals and self-similarity (1981), and derivation"
+  },
+  {
+   "at": "G04",
+   "kind": "reference",
+   "with": [
+    "G16",
+    "G20"
+   ],
+   "old": "Geodesic spaces in which distances between points on triangle sides are at most",
+   "new": "Geodesic spaces, as defined in [G16](OBJECTS_05_HOMOGENEOUS.md#g16), in which distances between points on triangle sides are at most",
+   "why": "G04 defines CAT(0) spaces by the word geodesic space, which the table Settings of G16 now explains.",
+   "witness": "For κ=0 the number D of G20 is ∞, so G20 asks that any two points are joined by a segment. This is the definition of a geodesic space in G16.",
+   "source": "derivation"
+  }
+ ],
+ "names": [
+  {
+   "key": "Q11-005#ma10",
+   "how": "open",
+   "status": "partial",
+   "maps": [
+    [
+     "SX61",
+     "qualifies"
+    ]
+   ],
+   "reason": "SX61 defines lattices in realizations of motives, U23 Hermitian bundles over Spec 𝒪_F with degrees, MA22 local lengths. Which objects on 𝒳 carry lattices and norms, and which degree extends that of U23 to 𝒳, are not chosen, since 𝒳 and 𝒞_mot are open.",
+   "covers": "SX61 defines the integral structures on a motive, U23 lattices with norms at the infinite places and their degrees over rings of integers, U05 metrized line bundles, and MA22 and AC08 defects and lengths at a prime.",
+   "why": "The name begins with integral lattices. SX61 defines them for motives, AC08 refers to it for the definition, and the row did not list it."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N016": "done: the row O05-008 is ambiguous now, its reason lists the four uses of G21, and the queue entry fractals asks the author for use (a)",
+  "N019": "done: the Range line of T12 takes any probability space, names I03, I04, I05, I06, I12 and I15, and says which rows hold beyond finite spaces",
+  "N021": "done: ZD02, ZD04, ZD05, ZD13 and ZD16 ask for a nonempty object, ZD03 and ZD08 let the supremum over the empty set count as −∞, and the queue entry empty-dimension asks for a yes",
+  "N022": "done: the Range line of T40 takes laws on any sample space with parameters in a manifold and names I08 for the metric and I16 for the connection",
+  "N024": "done: as for N021, ZD05 asks for a nonempty space, so its infimum no longer gives the empty space the value 0",
+  "N055": "done: ZD05 asks for a nonempty metric space",
+  "N057": "done: ZD05 asks for a nonempty metric space, so the value 0 no longer arises, and the queue entry empty-dimension asks for the choice",
+  "N071": "done: the Range line of AC08 has both degrees with a link to U23, and they agree with the area 2 in its Check",
+  "N159": "done: U23 stands on Q11-005 already, and the names entry of this file adds SX61",
+  "N162": "edit: 1, the numbers now rest on the calculation of the note and on the definitions in MA22",
+  "N164": "done: AC08 links U23 with both degrees, and AC09 uses no degree and no covolume, so it needs no link",
+  "N166": "done: X10-035 is partial with this reason, and the queue entry notes-online asks a person to read the weights in the note",
+  "N170": "done: read again and agreed. The category of local models, its modules and 𝒳 determine L_𝒳 in AC10, while Q11-002 to Q11-005 need choices that these data do not make",
+  "N171": "done: the Range line of MA20 has the example on {0,1}² and restricts the minimum to nested partitions, and the reason of X10-035 says that the rule stands only in the note"
+ },
+ "facts": [
+  [
+   "AC08",
+   "def",
+   "integral structure on a motive",
+   "lattice T over the integers 𝒪 of the coefficient field E in the Betti realization such that all completions of T are stable under the Galois group in the étale realizations"
+  ],
+  [
+   "AC08",
+   "num",
+   "permutation lattice of ℚ(i)",
+   "Λ=ℤe₁⊕ℤe₂ with e₁ and e₂ exchanged by conjugation. The span of e₁+e₂ and e₁−e₂ has index 2 and Smith invariants 1 and 2"
+  ],
+  [
+   "AC08",
+   "num",
+   "degree of a Hermitian bundle",
+   "with orthonormal e₁ and e₂ the lattice ℤ² has degree 0, and the sublattice of index two spanned by e₁+e₂ and e₁−e₂ has degree −log 2 and covolume 2"
+  ],
+  [
+   "AC08",
+   "num",
+   "image defect",
+   "for the two eigenvectors of the permutation lattice of ℚ(i) the normalized image defect and the normalized saturation length are both 1/2 at the prime 2, and the basis change is invertible at odd primes"
+  ],
+  [
+   "AC08",
+   "conv",
+   "integral lattice",
+   "two uses: a Galois-stable lattice in a motive, and in the theory of quadratic forms a lattice with an integer-valued form as in FL17"
+  ],
+  [
+   "AC09",
+   "conv",
+   "normalized weight law",
+   "filtration multiplicities divided by the total dimension. Tensor products give the convolution of the weight laws"
+  ],
+  [
+   "AC09",
+   "num",
+   "normalized weight law",
+   "for weights 0 and 1 with equal multiplicities two tensor factors have the probabilities 1/4, 1/2, 1/4, with variance 1/2 before and 1/4 after division by √2"
+  ],
+  [
+   "AC09",
+   "num",
+   "sign line of ℚ(i)",
+   "the unit and the sign line both have the point mass at zero as weight law in every tensor power, so weight laws do not separate them"
+  ],
+  [
+   "AC09",
+   "conv",
+   "normalized rank",
+   "normalized rank and fluctuation variance are different quantities"
+  ],
+  [
+   "AC09",
+   "open",
+   "product inequality",
+   "the general non-split comparison is Conjecture 11.1 of the Gaussian note, and functoriality for arbitrary morphisms is open"
+  ],
+  [
+   "AC10",
+   "def",
+   "cotangent complex",
+   "the module L_{A/R} with Map(L_{A/R},M) ≃ Der_R(A,M) for all M. It depends on the category of local models with its modules and split square-zero extensions A ⊕ M → A"
+  ],
+  [
+   "AC10",
+   "def",
+   "derivation",
+   "an R-derivation of A into M is a section of A ⊕ M → A under R"
+  ],
+  [
+   "AC10",
+   "conv",
+   "cotangent complex",
+   "cohomological degrees: H⁰ is Ω_{A/R}, relations stand in degree −1, and maps L_{A/R} → M[1] classify square-zero extensions of A by M over R"
+  ],
+  [
+   "AC10",
+   "num",
+   "cotangent complex of 𝔽ₚ over ℤ",
+   "𝔽ₚ[1], so the relation p survives in degree −1 and the Kähler differentials vanish"
+  ],
+  [
+   "AC10",
+   "thm",
+   "topological cotangent complex",
+   "the complex built with spectrum objects agrees with the complex of Illusie if ℚ ⊂ A and differs for ℤ → ℤ[x]. L_ℤ=0 in commutative rings, and L_{ℤ/𝕊} ≠ 0 over the sphere spectrum"
+  ],
+  [
+   "AC10",
+   "open",
+   "cotangent complex of the absolute base",
+   "the category of local models, its modules and 𝒳 determine L_𝒳, and the existence of L_𝒳 is open together with the base"
+  ],
+  [
+   "AC11",
+   "num",
+   "cotangent complex of ℤ[i] over ℤ",
+   "two free ℤ[i]-modules of rank one in degrees −1 and 0 with the map 2i dt. H⁻¹=0, and H⁰=ℤ[i]/(2i)·dt has four elements"
+  ],
+  [
+   "AC11",
+   "num",
+   "cotangent complex of ℤ[i] over ℤ",
+   "after derived pullback to the residue field at 2 it has dimension one in degree −1 and dimension one in degree 0"
+  ],
+  [
+   "AC11",
+   "num",
+   "ramification of ℤ[i]",
+   "2i is invertible locally at every odd prime, and at 2 the relation t²+1 becomes (t+1)²"
+  ],
+  [
+   "AC12",
+   "open",
+   "motivic dynamical Gestalt",
+   "the reconstruction from the three shadows is Conjecture 8.1 of the project note. A prime circle, a local shtuka and a rank limit are different targets now"
+  ],
+  [
+   "AC12",
+   "open",
+   "absolute arithmetic base",
+   "the six components give no total dimension, and a common category with typed comparison functors is still required"
+  ],
+  [
+   "AC12",
+   "num",
+   "sign line of ℚ(i)",
+   "it has the pure weight law of the unit and another return at 3, so no reconstruction from the numerical image alone separates the two lines"
+  ],
+  [
+   "AC12",
+   "open",
+   "abc conjecture",
+   "no implication for Artin holomorphy, abc or the Riemann hypothesis for Dedekind zeta functions is claimed"
+  ],
+  [
+   "AC12",
+   "def",
+   "conjectural comparison",
+   "names its two sides, the relation expected between them, its hypotheses and its evidence. Only a proof turns it into a theorem"
+  ],
+  [
+   "G01",
+   "def",
+   "metric space",
+   "finite symmetric distance with the triangle inequality that vanishes exactly on the diagonal. Maps are nonexpanding, and sameness is a surjective isometry"
+  ],
+  [
+   "G01",
+   "conv",
+   "dimension of a metric space",
+   "Hausdorff dimension uses the distance, covering dimension uses the topology"
+  ],
+  [
+   "G01",
+   "thm",
+   "Lipschitz function",
+   "on compact metric spaces d(x,y) is the supremum of the differences of real 1-Lipschitz functions"
+  ],
+  [
+   "G02",
+   "def",
+   "metric measure space",
+   "complete separable metric space with a nonzero Borel measure that is finite on some ball around every point. Total mass may be infinite. The table takes total mass one and full support"
+  ],
+  [
+   "G02",
+   "conv",
+   "isomorphism of metric measure spaces",
+   "measure-preserving isometry between the supports. Arrows are nonexpanding maps between supports that push one measure to the other"
+  ],
+  [
+   "G02",
+   "def",
+   "support of a measure",
+   "the set of points all of whose balls have positive mass. It carries all of the mass of a metric measure space"
+  ],
+  [
+   "G02",
+   "def",
+   "local mass exponent",
+   "limit of log μ(B(x,r))/log r for r to 0, when it exists. At 0 in [0,1] it is 1 for uniform mass and 2 for the density 2x"
+  ],
+  [
+   "G03",
+   "def",
+   "Alexandrov space",
+   "complete length space of any dimension in which for all points p, x, y, z the three comparison angles at p, if defined, have sum at most 2π. The table takes locally compact geodesic spaces of finite dimension"
+  ],
+  [
+   "G03",
+   "conv",
+   "lower curvature bound",
+   "distances between points on triangle sides are at least the comparison distances on the surface of curvature κ, for κ>0 with perimeter below 2π/√κ"
+  ],
+  [
+   "G03",
+   "thm",
+   "globalization of a lower curvature bound",
+   "if every point of a complete length space has a neighborhood with the bound κ, then the space has it"
+  ],
+  [
+   "G03",
+   "num",
+   "lower curvature bound κ>0 in dimension one",
+   "it holds for ℝ, half-lines, segments longer than π/√κ and circles longer than 2π/√κ, which many authors exclude. All other examples have diameter at most π/√κ"
+  ],
+  [
+   "G03",
+   "num",
+   "unit tripod",
+   "fails CBB(0): two side midpoints of the leaf triangle coincide, and the comparison midpoints have distance one"
+  ],
+  [
+   "G03",
+   "thm",
+   "curvature of a Hilbert space",
+   "every Hilbert space satisfies the lower bound κ=0"
+  ],
+  [
+   "G04",
+   "def",
+   "CAT(0) space",
+   "geodesic space in which distances between points on triangle sides are at most the Euclidean comparison distances. Neither completeness nor finite dimension is assumed"
+  ],
+  [
+   "G04",
+   "thm",
+   "CAT(0) space",
+   "every CAT(0) space is uniquely geodesic and hence a length space, and squared distances to fixed points are convex along geodesics"
+  ],
+  [
+   "G04",
+   "num",
+   "circle with arc distance",
+   "it is locally an interval and has two minimizing arcs between antipodes, so it is not CAT(0)"
+  ],
+  [
+   "G05",
+   "def",
+   "length space",
+   "the distance is the infimum of the lengths of joining curves, which need not be attained. A length is a supremum of partition sums"
+  ],
+  [
+   "G05",
+   "num",
+   "punctured Euclidean plane",
+   "a length space in which opposite points across zero have no minimizing curve"
+  ],
+  [
+   "G05",
+   "conv",
+   "path distance",
+   "at least the given distance, and infinite if no curve of finite length joins two points, even in a connected space"
+  ],
+  [
+   "G08",
+   "def",
+   "self-similar set",
+   "attractor of finitely many contracting similarities of a Euclidean space, in the table with the open set condition"
+  ],
+  [
+   "G08",
+   "def",
+   "open set condition",
+   "a nonempty bounded open set V contains all fᵢ(V), and these are pairwise disjoint"
+  ],
+  [
+   "G08",
+   "thm",
+   "dimension of a self-similar set",
+   "under the open set condition Hausdorff and Minkowski dimension both equal s with Σ rᵢˢ=1. Without the condition s is only an upper bound for both"
+  ],
+  [
+   "G08",
+   "num",
+   "Cantor set",
+   "dimension log 2/log 3 ≈ 0.63 for the middle-thirds set. Retaining the two outer quarters gives 1/2"
+  ],
+  [
+   "G08",
+   "num",
+   "self-similar set with overlaps",
+   "x/3, (x+2)/3 and x/9 give s=log(1+√2)/log 3 ≈ 0.80, while the attractor is the middle-thirds set of dimension 0.63"
+  ],
+  [
+   "G09",
+   "def",
+   "real tree",
+   "between distinct points there is a unique embedded arc, and it is isometric to a real interval. Maps are isometries"
+  ],
+  [
+   "G09",
+   "thm",
+   "real tree",
+   "real trees are the geodesic spaces with tripod triangles. They are hyperbolic with δ=0 and CAT(0)"
+  ],
+  [
+   "G09",
+   "num",
+   "finite metric tree",
+   "a nontrivial finite metric tree has Hausdorff dimension 1, which is not required of all real trees"
+  ],
+  [
+   "G09",
+   "num",
+   "unit tripod",
+   "satisfies CAT(0) and fails CBB(0)"
+  ],
+  [
+   "G13",
+   "def",
+   "Finsler manifold",
+   "connected smooth manifold with F continuous, positive and smooth off zero, positively one-homogeneous, and with positive definite fiber Hessian of F²/2 off zero. F need not be reversible"
+  ],
+  [
+   "G13",
+   "conv",
+   "Finsler distance",
+   "infimum of F-lengths, a forward distance. It is symmetric for reversible F, that is F(v)=F(−v)"
+  ],
+  [
+   "G13",
+   "num",
+   "Finsler metric on ℝ",
+   "F(v)=abs(v)+v/2 gives distance 3/2 from 0 to 1 and 1/2 from 1 to 0"
+  ],
+  [
+   "G13",
+   "thm",
+   "dimension of a Finsler manifold",
+   "for reversible F the length metric of an n-manifold has Hausdorff dimension n"
+  ],
+  [
+   "G16",
+   "def",
+   "geodesic",
+   "curve on an interval that is locally shortest with constant speed. For a connection or an indefinite metric the condition is zero covariant acceleration. Closed geodesics and full great circles are included"
+  ],
+  [
+   "G16",
+   "def",
+   "metric segment",
+   "curve with d(c(s),c(t))=v·abs(s−t) for all s and t of its interval, also called a minimizing geodesic"
+  ],
+  [
+   "G16",
+   "def",
+   "geodesic space",
+   "metric space in which any two points are joined by a metric segment"
+  ],
+  [
+   "G16",
+   "thm",
+   "geodesic",
+   "initial point and velocity determine a geodesic of a smooth connection. This fails in metric spaces and for horizontal curves of the Heisenberg group"
+  ],
+  [
+   "G16",
+   "num",
+   "great circle",
+   "a full unit-speed great circle of the unit sphere solves the geodesic equation, has length 2π and is no metric segment"
+  ],
+  [
+   "G16",
+   "conv",
+   "sub-Riemannian geodesic",
+   "horizontal, of constant speed and locally shortest. Projections of the solutions of Hamilton’s equations are geodesics, some authors keep only these, and there are shortest curves of another kind"
+  ],
+  [
+   "G20",
+   "def",
+   "CAT(κ) space",
+   "points at distance below D are joined by a segment, and in geodesic triangles of perimeter below 2D distances are at most the comparison distances. D=π/√κ for κ>0, else ∞. Completeness is not required"
+  ],
+  [
+   "G20",
+   "def",
+   "upper curvature bound",
+   "every point is the center of a ball of positive radius that is CAT(κ)"
+  ],
+  [
+   "G20",
+   "num",
+   "circle with arc distance",
+   "a circle of length ℓ has curvature ≤ κ for every κ and is CAT(κ) exactly for κ ≥ 4π²/ℓ²"
+  ],
+  [
+   "G20",
+   "thm",
+   "Cartan–Hadamard theorem",
+   "for κ ≤ 0 the universal covering of a complete connected space of curvature ≤ κ is CAT(κ) with the induced length metric"
+  ],
+  [
+   "G20",
+   "thm",
+   "upper curvature bound",
+   "a connected Riemannian manifold with its path distance has curvature ≤ κ iff all sectional curvatures are ≤ κ"
+  ],
+  [
+   "G20",
+   "conv",
+   "upper curvature bound",
+   "multiplying distances by c>0 turns κ into κ/c², and CAT(κ) implies CAT(κ′) for every κ′ ≥ κ"
+  ],
+  [
+   "G21",
+   "def",
+   "fractal",
+   "no standard definition. Four uses: Hausdorff dimension above covering dimension, attractor of contractions, statistically self-similar random set, Julia set or limit set"
+  ],
+  [
+   "G21",
+   "thm",
+   "Hausdorff dimension",
+   "at least the covering dimension for nonempty separable metric spaces, at most the lower box dimension for nonempty totally bounded ones"
+  ],
+  [
+   "G21",
+   "def",
+   "attractor",
+   "the one nonempty compact set K with K=⋃ fᵢ(K) for finitely many contractions fᵢ of a nonempty complete metric space"
+  ],
+  [
+   "G21",
+   "num",
+   "Mandelbrot set",
+   "Hausdorff and covering dimension 2. Its boundary has Hausdorff dimension 2 and covering dimension 1"
+  ],
+  [
+   "G21",
+   "num",
+   "Brownian path",
+   "almost surely Hausdorff dimension 2 and covering dimension 1 for d ≥ 2. For d=1 the path is an interval"
+  ],
+  [
+   "G21",
+   "num",
+   "Sierpiński tetrahedron",
+   "four maps of ratio 1/2, Hausdorff dimension 2 and covering dimension 1"
+  ],
+  [
+   "G21",
+   "num",
+   "self-affine set",
+   "digits (0,0), (1,1), (2,0) in the bases 3 and 2 give Hausdorff dimension log₂(1+2^(log₃2)) ≈ 1.350 and box dimension 2−log₃2 ≈ 1.369"
+  ],
+  [
+   "G21",
+   "num",
+   "graph of the Cantor function",
+   "attractor of three affine maps and a curve of length 2, with Hausdorff and covering dimension 1"
+  ],
+  [
+   "I01",
+   "def",
+   "measure space",
+   "(X,Σ,μ) with a σ-algebra and a countably additive μ to [0,∞] with μ(∅)=0. Maps are measurable with pushforward equal to the target measure"
+  ],
+  [
+   "I01",
+   "conv",
+   "isomorphism of measure spaces",
+   "strict: a bimeasurable measure-preserving bijection of points. The weaker notions ignore null sets"
+  ],
+  [
+   "I01",
+   "def",
+   "probability space",
+   "measure space of total mass one"
+  ],
+  [
+   "I01",
+   "num",
+   "interval with an extra null point",
+   "strictly isomorphic to [0,1] with Lebesgue measure, by a shift along a sequence of distinct points"
+  ],
+  [
+   "I02",
+   "def",
+   "measure algebra",
+   "Boolean algebra in which every sequence has a supremum, with μ to [0,∞] that is zero exactly at 0 and countably additive. The table takes total mass one"
+  ],
+  [
+   "I02",
+   "conv",
+   "map of measure algebras",
+   "Boolean homomorphism that preserves μ and suprema of sequences. For finite total mass the second condition follows from the first, for infinite mass it does not"
+  ],
+  [
+   "I02",
+   "thm",
+   "measure algebra",
+   "every measure algebra is isomorphic to the events of a measure space compared up to null sets"
+  ],
+  [
+   "I02",
+   "num",
+   "measure algebra",
+   "one outcome of mass one and two outcomes of masses one and zero have isomorphic measure algebras with two elements"
+  ],
+  [
+   "I03",
+   "def",
+   "Gaussian law",
+   "the laws N(m,Σ) of m+Σ^(1/2)Z on ℝⁿ for any vector m and any symmetric positive semidefinite Σ. A point mass is included"
+  ],
+  [
+   "I03",
+   "thm",
+   "Gaussian law",
+   "a law on ℝⁿ is Gaussian iff every linear function uᵀx is normal or constant. Normal coordinates alone do not suffice"
+  ],
+  [
+   "I03",
+   "conv",
+   "Gaussian law",
+   "x ↦ Ax+b sends N(m,Σ) to N(Am+b,AΣAᵀ)"
+  ],
+  [
+   "I03",
+   "num",
+   "Gaussian law",
+   "the support has dimension rank Σ, and up to invertible affine maps only n and rank Σ remain"
+  ],
+  [
+   "I04",
+   "def",
+   "Wiener space",
+   "continuous paths from zero on [0,1] with the uniform norm and the law of standard Brownian motion. In general paths in ℝᵈ on [0,T] or [0,∞)"
+  ],
+  [
+   "I04",
+   "conv",
+   "Brownian motion",
+   "covariance min(s,t) times the identity matrix. At the times 1/2 and 1 the matrix has rows (1/2,1/2) and (1/2,1)"
+  ],
+  [
+   "I04",
+   "def",
+   "Cameron–Martin space",
+   "for Wiener space the absolutely continuous paths from zero with square-integrable derivative. Translations by them preserve the measure class"
+  ],
+  [
+   "I04",
+   "def",
+   "abstract Wiener space",
+   "separable Banach space with a centered Gaussian law of full support"
+  ],
+  [
+   "I05",
+   "def",
+   "space of probability measures",
+   "all laws on a measurable space with the smallest σ-algebra that makes the evaluations μ ↦ μ(A) measurable. For Polish X the topology is tested by bounded continuous functions"
+  ],
+  [
+   "I05",
+   "def",
+   "Radon law",
+   "Borel probability that is inner regular for compact sets. On a Polish space every Borel law is Radon"
+  ],
+  [
+   "I05",
+   "conv",
+   "total variation distance",
+   "sup abs(μ(A)−ν(A)) over all events A, so two different point masses have distance 1"
+  ],
+  [
+   "I05",
+   "num",
+   "probability simplex",
+   "the laws on n outcomes form a closed simplex of affine dimension n−1"
+  ],
+  [
+   "I05",
+   "thm",
+   "extreme point of the space of laws",
+   "on Polish X exactly the point masses. Without a topology a law with values 0 and 1, which need not be a point mass"
+  ],
+  [
+   "I06",
+   "def",
+   "Wasserstein distance",
+   "Wₚ is the pth root of the infimum over couplings of the expected pth power of the distance, 1 ≤ p < ∞, for laws with finite pth moment on a nonempty complete separable metric space"
+  ],
+  [
+   "I06",
+   "thm",
+   "Wasserstein distance",
+   "convergence for Wₚ is weak convergence plus convergence of the pth moments about one basepoint"
+  ],
+  [
+   "I06",
+   "num",
+   "Wasserstein space of two points at distance one",
+   "Wₚ=abs(s−t)^(1/p), so affine dimension 1 and Hausdorff dimension p"
+  ],
+  [
+   "I06",
+   "num",
+   "Wasserstein distance",
+   "(1−1/n)δ₀+(1/n)δₙ converges weakly to δ₀, and W₁ to δ₀ is 1 for every n"
+  ],
+  [
+   "I07",
+   "def",
+   "relative entropy",
+   "D(p∥q)=Σ pᵢ log(pᵢ/qᵢ) in nats, for strictly positive finite probability vectors. It is asymmetric and no distance"
+  ],
+  [
+   "I07",
+   "thm",
+   "relative entropy",
+   "D is nonincreasing under coarse-graining by the log-sum inequality, and D=0 only for equal laws"
+  ],
+  [
+   "I07",
+   "num",
+   "relative entropy",
+   "(1/2,1/4,1/4) and (1/4,1/2,1/4) have divergence log(2)/4, and merging the first two outcomes makes them equal"
+  ],
+  [
+   "I08",
+   "def",
+   "statistical model",
+   "densities p_θ for a σ-finite measure ν with different laws for different θ in a smooth k-manifold. Regular if θ ↦ √p_θ is a smooth immersion into the real space L²(ν)"
+  ],
+  [
+   "I08",
+   "conv",
+   "Fisher metric",
+   "entries ∫ ∂ᵢp ∂ⱼp/p dν, which is four times the pullback of the inner product of L²(ν) along √p"
+  ],
+  [
+   "I08",
+   "num",
+   "normal law on ℝ",
+   "the Fisher metric is (dm²+2dσ²)/σ² for mean m and σ>0"
+  ],
+  [
+   "I08",
+   "num",
+   "uniform law on [0,θ]",
+   "the family is not regular, since the squared distance from √p_θ to √p_(θ+h) is of order h"
+  ],
+  [
+   "I08",
+   "conv",
+   "statistical manifold",
+   "two meanings: a regular model with its Fisher metric, and a metric with a torsion-free connection ∇ for which ∇g is symmetric"
+  ],
+  [
+   "I08",
+   "num",
+   "dimension of a statistical model",
+   "k ≤ n−1 for a model in the positive simplex on n outcomes, distinct from the raw parameter count"
+  ],
+  [
+   "I09",
+   "conv",
+   "Fisher metric",
+   "gₚ(u,v)=Σ uᵢvᵢ/pᵢ on the positive simplex, the second derivative of D(p+tu∥p) at t=0 without a factor 1/2"
+  ],
+  [
+   "I09",
+   "thm",
+   "Fisher metric",
+   "p ↦ 2√p identifies the positive simplex isometrically with the positive orthant of the sphere of radius two. The distance is 2 arccos Σ √(pᵢqᵢ)"
+  ],
+  [
+   "I09",
+   "num",
+   "Bernoulli law",
+   "g=ds²/(s(1−s)) with the coordinate 2 arcsin √s, and Hausdorff dimension one"
+  ],
+  [
+   "I09",
+   "thm",
+   "Chentsov’s theorem",
+   "up to a factor the Fisher metric is the only metric on finite models that is invariant under sufficient statistics"
+  ],
+  [
+   "I09",
+   "num",
+   "normal law on ℝ",
+   "the Fisher metric gives a hyperbolic plane"
+  ],
+  [
+   "I10",
+   "conv",
+   "entropy space",
+   "four uses: partitions with variation of information, joint entropies of n random variables, laws with their entropy, thermodynamic state spaces. The table takes the first"
+  ],
+  [
+   "I10",
+   "def",
+   "variation of information",
+   "VI(P,Q)=H(P given Q)+H(Q given P), a complete metric on the countable partitions of finite entropy up to null sets. It is separable for standard probability spaces"
+  ],
+  [
+   "I10",
+   "num",
+   "variation of information",
+   "on four equiprobable outcomes 12/34 and 13/24 each have entropy log 2 and VI equals 2 log 2"
+  ],
+  [
+   "I10",
+   "thm",
+   "thermodynamic entropy",
+   "the axioms of Lieb and Yngvason with comparable states of equal total scale give an entropy function that is unique up to aS+b with a>0"
+  ],
+  [
+   "I10",
+   "num",
+   "space of partitions",
+   "covering dimension zero for a finite probability space and for the integers with masses 2^(−n), positive for [0,1] with Lebesgue measure"
+  ],
+  [
+   "I12",
+   "def",
+   "Gibbs law",
+   "pᵢ=exp(−βEᵢ)/Z on n outcomes with real energies Eᵢ and fixed β>0"
+  ],
+  [
+   "I12",
+   "thm",
+   "Gibbs variational principle",
+   "the Gibbs law p is the only minimum of mean energy minus H/β, and at q the functional exceeds the minimum by D(q∥p)/β"
+  ],
+  [
+   "I12",
+   "num",
+   "dimension of the Gibbs laws",
+   "n−1 independent coordinates at fixed β for varying energies, at most one for the temperature family at fixed energies"
+  ],
+  [
+   "I12",
+   "conv",
+   "energy shift",
+   "at fixed β equal Gibbs laws determine the energies up to a common additive constant"
+  ],
+  [
+   "I13",
+   "def",
+   "Shannon entropy",
+   "H(p)=−Σ pᵢ log pᵢ with natural logarithms and contribution zero of zero masses"
+  ],
+  [
+   "I13",
+   "def",
+   "information dimension",
+   "for a real random variable X the limit of H(floor(mX))/log m for integers m tending to infinity, when it exists"
+  ],
+  [
+   "I13",
+   "num",
+   "information dimension",
+   "1 for the uniform law on [0,1), and 0 for every real law of finite support"
+  ],
+  [
+   "I13",
+   "thm",
+   "Shannon entropy",
+   "on n outcomes the maximum log n is attained only by the uniform law, and deterministic merging does not increase H"
+  ],
+  [
+   "I15",
+   "def",
+   "Gaussian measure",
+   "Borel probability on a real locally convex Hausdorff space that is inner regular for compact sets and for which every continuous linear function is normal or almost surely constant"
+  ],
+  [
+   "I15",
+   "def",
+   "Cameron–Martin space",
+   "the vectors h=∫ g(x)(x−m) dγ(x) for g in the L²(γ)-closure of the centered continuous linear functions, with the norm of g"
+  ],
+  [
+   "I15",
+   "thm",
+   "Cameron–Martin theorem",
+   "translation by h preserves the null sets of γ iff h lies in H, otherwise the two laws are mutually singular. If dim H is infinite, m+H has measure zero"
+  ],
+  [
+   "I15",
+   "def",
+   "abstract Wiener space",
+   "separable Banach space B with a centered Gaussian law of support B. After Gross an injective map j: H → B with dense image and a measurable norm, for Hilbert B a Hilbert–Schmidt map"
+  ],
+  [
+   "I15",
+   "def",
+   "Gaussian Hilbert space",
+   "closed linear subspace of the real space L² of a probability space in which every element is normal with mean zero, the constant 0 included"
+  ],
+  [
+   "I15",
+   "conv",
+   "characteristic function of a Gaussian measure",
+   "∫ exp(if) dγ=exp(if(m)−R(f,f)/2) with mean m and covariance R"
+  ],
+  [
+   "I15",
+   "thm",
+   "Gaussian measure",
+   "up to translations and linear maps defined almost everywhere dim H is the only invariant, and it is finite or countably infinite"
+  ],
+  [
+   "I16",
+   "def",
+   "statistical manifold",
+   "Riemannian metric g with a torsion-free connection ∇ for which (∇_X g)(Y,Z) is symmetric in X, Y, Z. This is the same as g with a symmetric cubic form C"
+  ],
+  [
+   "I16",
+   "conv",
+   "cubic form of a statistical manifold",
+   "C=∇g and g(∇_X Y,Z)=g(∇⁰_X Y,Z)−C(X,Y,Z)/2. For a model C_ijk=E[∂ᵢl ∂ⱼl ∂ₖl] with l=log p"
+  ],
+  [
+   "I16",
+   "conv",
+   "α-connection",
+   "∇^(α) has the cubic form αC: α=1 is the exponential, α=−1 the mixture and α=0 the Levi-Civita connection. Signs of C and α differ in the literature"
+  ],
+  [
+   "I16",
+   "thm",
+   "flat statistical manifold",
+   "∇ is flat iff its dual is flat, and then g has the entries ∂ᵢ∂ⱼψ in local affine coordinates of ∇"
+  ],
+  [
+   "I16",
+   "num",
+   "Bernoulli law",
+   "g=1/(s(1−s)) and C=(1−2s)/(s²(1−s)²)=−dg/ds, so s is an affine coordinate of the mixture connection and log(s/(1−s)) one of the exponential connection"
+  ],
+  [
+   "I16",
+   "thm",
+   "statistical manifold",
+   "by Lê every one is induced by an immersion into the positive laws on a countable set, and on a finite set if M is compact"
+  ],
+  [
+   "I16",
+   "num",
+   "cubic form of a statistical manifold",
+   "at a point the cubic forms have dimension k(k+1)(k+2)/6 and the metrics form an open cone in dimension k(k+1)/2"
+  ],
+  [
+   "K19",
+   "def",
+   "modular lattice",
+   "x ∨ (y ∧ z)=(x ∨ y) ∧ z for x ≤ z, with maps that preserve meets and joins. No bounds are asked for"
+  ],
+  [
+   "K19",
+   "num",
+   "lattice of subspaces",
+   "modular, with sum as join and intersection as meet. Three distinct lines in a plane violate distributivity"
+  ],
+  [
+   "MA10",
+   "open",
+   "motivic dynamical Gestalt",
+   "existence and uniqueness are unresolved. Six components are required: base, period structures, rescaling, motivic coefficients, lattices with norms, cotangent theory"
+  ],
+  [
+   "MA10",
+   "open",
+   "absolute arithmetic base",
+   "the proposed base has no assigned dimension. Test objects, coverings and a comparison with Spec ℤ still have to be defined"
+  ],
+  [
+   "MA10",
+   "num",
+   "sign line of ℚ(i)",
+   "a functor that keeps only normalized weight laws identifies the unit and the sign line"
+  ],
+  [
+   "MA19",
+   "conv",
+   "normalized weight law",
+   "each weight has the probability graded multiplicity divided by d, and ranks in the nth tensor power are divided by dⁿ"
+  ],
+  [
+   "MA19",
+   "thm",
+   "Gaussian limit of tensor powers",
+   "for a split filtration with σ²>0 the sum of n weights minus nμ, divided by √n, has in the limit the tail of a centered normal law of variance σ²"
+  ],
+  [
+   "MA19",
+   "num",
+   "Hodge filtration on H¹ of an elliptic curve",
+   "the weights 0 and 1 each occur once"
+  ],
+  [
+   "MA19",
+   "num",
+   "normalized weight law",
+   "four binary weights have the multiplicities 1,4,6,4,1, and the fraction at or above the mean is 11/16"
+  ],
+  [
+   "MA20",
+   "def",
+   "Gaussian covariance",
+   "real function K on I × I whose matrix over every finite subset of I is symmetric and positive semidefinite. It fixes the law of a centered Gaussian family"
+  ],
+  [
+   "MA20",
+   "num",
+   "mutual information of partitions",
+   "no covariance on all partitions: on uniform {0,1}² the partitions into points and by x, y, x+y with coefficients 1,−1,−1,−1 would have variance −log 2"
+  ],
+  [
+   "MA20",
+   "conv",
+   "covariance of step functions",
+   "Cov(Yᵢ,Yₖ)=Σⱼ cᵢⱼcₖⱼhⱼ for values cᵢⱼ on blocks of width hⱼ. Nested partitions have the covariance min(H(π),H(π′))"
+  ],
+  [
+   "MA20",
+   "thm",
+   "Gaussian Hilbert space",
+   "the closed span in L² of a centered Gaussian family with covariance K has dimension rank K"
+  ],
+  [
+   "MA20",
+   "open",
+   "entropy subdivision",
+   "it is supplied from outside, and its functorial derivation from motives is open"
+  ],
+  [
+   "MA21",
+   "def",
+   "metric ultraproduct of subspace lattices",
+   "sequences of subspaces of k copies of the nth tensor power of D, dim D>1, up to distance zero along a nonprincipal ultrafilter"
+  ],
+  [
+   "MA21",
+   "conv",
+   "normalized rank",
+   "the distance dim(S+T)−dim(S∩T) is divided by dⁿ, so the top of k copies has dimension k"
+  ],
+  [
+   "MA21",
+   "num",
+   "normalized rank",
+   "every a between zero and one is the limit for subspaces of dimension floor(a dⁿ), and a line has limit zero"
+  ],
+  [
+   "MA22",
+   "def",
+   "specialization of a subspace",
+   "intersect the p-adic span of a rational subspace with the lattice L over ℤ_p and reduce this saturated lattice modulo p"
+  ],
+  [
+   "MA22",
+   "def",
+   "image defect",
+   "image rank lost modulo p. It is the number of positive exponents eᵢ of the image A in its saturation B and at most their sum, the length of B/A"
+  ],
+  [
+   "MA22",
+   "num",
+   "image defect",
+   "u=diag(1,p²) has a saturation of rank two, a modular image of rank one and length two. With N=2 the defect is 1/2 and the length 1"
+  ],
+  [
+   "MA23",
+   "thm",
+   "product inequality",
+   "split case: for coordinate subspaces and integral columns the sum of eₚᵢ log p divided by N is at most the maximum over admissible weights of an expression in entropies and log abs(vⱼᵢ)"
+  ],
+  [
+   "MA23",
+   "conv",
+   "entropy function",
+   "η(x)=−x log x with natural logarithm and η(0)=0"
+  ],
+  [
+   "MA23",
+   "num",
+   "product inequality",
+   "for N=1, a zero subspace and the column 12 both sides equal log 12, with length 2 at p=2 and 1 at p=3"
+  ],
+  [
+   "MA23",
+   "open",
+   "product inequality",
+   "the extension from coordinate subspaces to all distinguished subspaces of MA18 is a separate requirement"
+  ],
+  [
+   "MA25",
+   "def",
+   "derivation",
+   "sections of A ⊕ M → A over R have the form a ↦ (a,d(a)) for an R-derivation d"
+  ],
+  [
+   "MA25",
+   "open",
+   "cotangent complex of the absolute base",
+   "no representing object on the proposed absolute base has been constructed"
+  ],
+  [
+   "MA25",
+   "num",
+   "cotangent module of a polynomial ring",
+   "for R[t] over R it is free on dt"
+  ],
+  [
+   "P20",
+   "def",
+   "uniform space",
+   "set with a nonempty family of entourages, closed under supersets and finite intersections, each containing the diagonal, with inverses and square refinements. The table takes separated ones"
+  ],
+  [
+   "P20",
+   "def",
+   "separated uniform space",
+   "the intersection of all entourages is the diagonal, equivalently the topology is Hausdorff"
+  ],
+  [
+   "P20",
+   "thm",
+   "separated uniform space",
+   "every uniformly continuous map to a separated space factors in exactly one way through the quotient by the intersection of all entourages"
+  ],
+  [
+   "P20",
+   "num",
+   "uniform structure on ℝ",
+   "the distance after arctan induces the usual topology, and its completion adds two endpoints"
+  ],
+  [
+   "SX21",
+   "def",
+   "abc conjecture",
+   "for every ε>0 there is Cε with c ≤ Cε rad(abc)^(1+ε) for all coprime positive integers a, b with c=a+b"
+  ],
+  [
+   "SX21",
+   "open",
+   "abc conjecture",
+   "an unverified target. The split product inequality of MA23 has different hypotheses"
+  ],
+  [
+   "SX21",
+   "num",
+   "abc triple 1+8=9",
+   "the product is 72 and the radical 6, so the bound fails with constant one and exponent one"
+  ],
+  [
+   "SX61",
+   "def",
+   "integral structure on a motive",
+   "𝒪-lattice T in M_B such that T ⊗ 𝒪_λ is stable under G_k for every finite place λ of E. Two are the same if an automorphism of M carries one to the other"
+  ],
+  [
+   "SX61",
+   "num",
+   "integral structure on a motive",
+   "h¹ of the curve y²=x³−x over ℚ has four, one for each curve over ℚ isogenous to it, among them y²=x³+4x"
+  ],
+  [
+   "SX61",
+   "thm",
+   "stable lattice",
+   "for M ≠ 0 the stable lattices in M_λ form finitely many classes up to scaling exactly if M_λ is irreducible"
+  ],
+  [
+   "SX61",
+   "conv",
+   "norm of a lattice",
+   "‖x‖=min{q^(−m) : x ∈ ϖ^m T_λ} is multiplicative, and −log_q ‖x‖ is the additive norm used for buildings"
+  ],
+  [
+   "SX61",
+   "conv",
+   "degree of a Hermitian bundle",
+   "for coefficients ℚ the volume of (T ⊗ ℝ)/T is e^(−deg T), and its Laplace operator has the eigenvalues 4π²‖ξ‖² for ξ in the dual lattice"
+  ],
+  [
+   "SX61",
+   "thm",
+   "Fontaine–Laffaille theory",
+   "for i ≤ p−2 and k_v unramified over ℚ_p the crystalline lattice with filtration and Frobenius determines the lattice of étale cohomology in degree i"
+  ],
+  [
+   "SX61",
+   "def",
+   "integral lattice",
+   "in the theory of quadratic forms a lattice with a symmetric bilinear form whose values are integers"
+  ],
+  [
+   "SX61",
+   "num",
+   "point count of an elliptic curve",
+   "y²=x³−x and y²=x³+4x both have four points over 𝔽₃, with the groups (ℤ/2)² and ℤ/4"
+  ],
+  [
+   "ZD05",
+   "def",
+   "Hausdorff dimension",
+   "infimum of the s ≥ 0 with limiting Hausdorff measure zero, from countable covers of diameters at most δ with cost diameter to the power s. The space is nonempty"
+  ],
+  [
+   "ZD05",
+   "conv",
+   "Hausdorff dimension",
+   "replacing d by its power α with 0<α≤1 divides the exponent by α and keeps the topology"
+  ],
+  [
+   "ZD05",
+   "num",
+   "Cantor set",
+   "the middle-thirds set has Hausdorff dimension log 2/log 3"
+  ],
+  [
+   "ZD05",
+   "thm",
+   "Hausdorff dimension",
+   "bi-Lipschitz maps preserve it, and the homeomorphism type does not fix it"
+  ],
+  [
+   "ZD10",
+   "def",
+   "Gelfand–Kirillov dimension",
+   "limsup of log(dimₖ Vⁿ)/log n for a finite-dimensional generating subspace V containing 1 of a nonzero finitely generated unital associative algebra"
+  ],
+  [
+   "ZD10",
+   "num",
+   "Gelfand–Kirillov dimension",
+   "2 for k[x,y], infinite for the free algebra on two generators, 0 for finite-dimensional algebras"
+  ],
+  [
+   "ZD12",
+   "def",
+   "information dimension",
+   "liminf and limsup of H(floor(mX))/log m for a random vector X in ℝᵈ whose integer part has finite Shannon entropy. The values lie in [0,d]"
+  ],
+  [
+   "ZD12",
+   "num",
+   "information dimension",
+   "d for a law with a density, rank Σ for N(a,Σ), log 2/log 3 for the Cantor law, a for a point mass mixed with the uniform law of weight a"
+  ],
+  [
+   "ZD12",
+   "thm",
+   "information dimension",
+   "invariant under bi-Lipschitz changes of coordinates and no invariant of the probability space up to null sets"
+  ],
+  [
+   "ZD12",
+   "num",
+   "law of infinite entropy",
+   "the integers n ≥ 2 with weights proportional to 1/(n log² n), so the information dimension has no value"
+  ],
+  [
+   "ZD16",
+   "def",
+   "box dimension",
+   "liminf and limsup of log N(ε)/log(1/ε), where N(ε) is the minimum number of balls of radius ε that cover a nonempty totally bounded metric space"
+  ],
+  [
+   "ZD16",
+   "num",
+   "box dimension",
+   "{0} ∪ {1/n for n ≥ 1} has Hausdorff dimension 0 and box dimension 1/2"
+  ],
+  [
+   "ZD16",
+   "num",
+   "Cantor set",
+   "the scale 3^(−k) needs of the order of 2ᵏ balls"
+  ],
+  [
+   "ZD22",
+   "def",
+   "normalized rank",
+   "ultralimit of subspace dimensions divided by Nₙ=dim Vₙ, with Nₙ tending to infinity, for sequences identified at limiting distance zero"
+  ],
+  [
+   "ZD22",
+   "conv",
+   "normalized rank",
+   "the denominator is the full dimension, (dim D)ⁿ for the nth tensor power of D"
+  ],
+  [
+   "ZD22",
+   "num",
+   "normalized rank",
+   "the first floor(Nₙ/3) basis vectors give 1/3, the complements 2/3, and nonzero lines 0"
+  ],
+  [
+   "ZD24",
+   "def",
+   "Fisher rank",
+   "rank of the Fisher quadratic form at a parameter, for a smooth positive likelihood on a finite sample space. It equals the rank of the differential of the probability map"
+  ],
+  [
+   "ZD24",
+   "num",
+   "Bernoulli law",
+   "the Fisher value is 1/(p(1−p)) with rank one, and each fixed law has information dimension zero"
+  ],
+  [
+   "ZD24",
+   "conv",
+   "Fisher rank",
+   "it belongs to a parameter point in a family, information dimension to an individual law. An unused parameter leaves the rank unchanged"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "G16",
+   "title": "a flat torus without one point has locally shortest curves between all points and is no geodesic space",
+   "code": "from fractions import Fraction as F\nfrom itertools import product\n# the flat torus R^2/Z^2 without the image of 0, points with denominator 7 in the square [0,1)^2\nP = [(F(a, 7), F(b, 7)) for a, b in product(range(7), repeat=2) if a or b]\ndef hits(p, q):  # does the straight line from p to q contain a lattice point\n    for i, j in product(range(-2, 3), repeat=2):\n        u, w = (q[0] - p[0], q[1] - p[1]), (i - p[0], j - p[1])\n        if u[0] * w[1] == u[1] * w[0] and 0 <= u[0] * w[0] + u[1] * w[1] <= u[0] ** 2 + u[1] ** 2:\n            return True\n    return False\n# any two points are joined by a straight curve, and it is locally shortest\nassert not any(hits(p, q) for p in P for q in P if p != q)\n# (a,0) and (-a,0) have distance 2a in the torus, for one straight curve only\na = F(1, 7)\nsquares = sorted((i - 2 * a) ** 2 + j ** 2 for i, j in product(range(-2, 3), repeat=2))\nassert squares[0] == (2 * a) ** 2 < squares[1]\n# wrong version: this shortest curve stays in the space, so the two points are joined by a segment\nassert hits((a, F(0)), (-a, F(0)))\n"
+  },
+  {
+   "review": "SX61",
+   "title": "the multiplicative norm of a lattice is q to the minus additive norm",
+   "code": "from fractions import Fraction as F\nfrom itertools import product\np = 3\ndef v(x):\n    n, d, k = x.numerator, x.denominator, 0\n    while n % p == 0: n //= p; k += 1\n    while d % p == 0: d //= p; k -= 1\n    return k\n# the lattice spanned by (1,1) and (0,3), alpha(x) is the largest m with x in p^m L\ndef alpha(x): return min(v(c) for c in (x[0], (x[1] - x[0]) / p) if c)\nnorm = lambda x: F(p) ** -alpha(x)\nV = [(F(a, 3), F(b)) for a, b in product(range(-4, 5), repeat=2) if a or b]\nS = [(x, y, (x[0] + y[0], x[1] + y[1])) for x in V for y in V if (x[0] + y[0], x[1] + y[1]) != (0, 0)]\nassert all(alpha(s) >= min(alpha(x), alpha(y)) and norm(s) <= max(norm(x), norm(y)) for x, y, s in S)\nassert all(alpha((p * x[0], p * x[1])) == 1 + alpha(x) and norm((p * x[0], p * x[1])) == norm(x) / p for x in V)\n# wrong version: log_q of the norm without the sign satisfies the rule for additive norms\nassert any(-alpha(s) < min(-alpha(x), -alpha(y)) for x, y, s in S)\n"
+  },
+  {
+   "review": "AC08",
+   "title": "image defect and saturation length at 2 are both one half",
+   "code": "from fractions import Fraction as F\nfrom math import gcd\nU = [(1, 1), (1, -1)]  # the images of the two eigenvectors in the basis e1, e2\ndet = U[0][0] * U[1][1] - U[0][1] * U[1][0]\ng = gcd(*(abs(x) for r in U for x in r))\ndef rank(p): return 2 if det % p else int(any(x % p for r in U for x in r))\ndef length(p): return sum(det % p ** k == 0 for k in range(1, 9))\nassert (g, abs(det) // g) == (1, 2)\nassert F(2 - rank(2), 2) == F(length(2), 2) == F(1, 2)\nassert (rank(3), length(3)) == (2, 0)\n# wrong version: a map with nonzero determinant keeps its rank modulo every prime\nassert rank(2) != 2\n"
+  }
+ ]
+}

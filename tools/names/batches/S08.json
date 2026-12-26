@@ -1,0 +1,2363 @@
+{
+ "batch": "S08",
+ "pairs": {
+  "K07": {
+   "K08": "same: presheaves of sets, dimension as the supremum of nondegenerate degrees for a nonempty object, weak equivalence coarser than isomorphism"
+  },
+  "D09": {
+   "DC01": "apart: Kan complexes against ringed spaces with simplicial rings",
+   "DC02": "same: the values of a derived stack are spaces, which D09 models, and equivalences are tested on every ring",
+   "DC03": "apart: Kan complexes against spectral schemes",
+   "DC04": "apart: Kan complexes against stacks on E∞-rings",
+   "DC06": "apart: Kan complexes against complexes of modules",
+   "K07": "same: D09 takes the simplicial sets of K07 with fillable horns and inverts weak equivalences",
+   "PR11": "same: S² in one and K(ℤ,2) in the other have the fundamental groupoid of a point and a different second homotopy group",
+   "ST17": "same: the ∞-topos of a point is the ∞-category of spaces, whose objects D09 models",
+   "ZD14": "same: an n-type has no homotopy groups above n at any base point"
+  },
+  "D01": {
+   "D07": "apart: spaces against spectra, homotopy groups in nonnegative and in all degrees",
+   "D09": "same: singular complex and realization are inverse after localization at weak equivalences, the links promise this",
+   "DC01": "apart: spaces against ringed spaces with simplicial rings",
+   "DC02": "same: the values of a derived stack are spaces up to weak equivalence",
+   "DC03": "apart: spaces against spectral schemes",
+   "DC04": "apart: spaces against stacks on E∞-rings",
+   "DC06": "apart: spaces against complexes of modules",
+   "K07": "same: weak homotopy equivalence is coarser than isomorphism, the interval and Δ[1] are contractible",
+   "K09": "same: the dimension of a CW complex belongs to the presentation and is no homotopy invariant, as the link promises",
+   "PR11": "same: equivalences of mapping spaces, and the fundamental groupoid misses higher groups",
+   "ST17": "same: the ∞-topos of a point is the ∞-category of the spaces of D01"
+  },
+  "ST17": {
+   "DC04": "same: the spectral Deligne–Mumford stacks of DC04 are ∞-topoi with a sheaf of E∞-rings, in the sense of ST17",
+   "PH14": "apart: sheaves of spaces against (∞,n)-categories of bordisms",
+   "ST23": "same: descent as a limit over the Čech nerve, truncation levels 0 and 1",
+   "SX40": "same: descent for covers in ST17 and hyperdescent as the stronger condition in both"
+  },
+  "SX40": {
+   "DC04": "same: étale covers of connective E∞-rings, representable functors are sheaves",
+   "Z08": "same: v-covers of perfectoid spaces of characteristic p, subcanonical in both"
+  },
+  "ST15": {
+   "MD01": "same: a fine moduli scheme represents a set-valued sheaf, and Yoneda gives the universal family",
+   "ST17": "same: sheaves of sets are the 0-truncated sheaves of spaces",
+   "ST23": "same: isomorphisms form a sheaf of sets, and sheafified components lose global gluing",
+   "SX40": "same: unique gluing for every covering sieve is the limit condition of SX40 for sets",
+   "Z08": "same: unique gluing, and a presheaf of constants has two sections in place of four in both"
+  },
+  "DC21": {
+   "NQ01": "apart: descent of coefficients against perfect modules over one dg algebra",
+   "PH27": "apart: descent of coefficients against Tannakian reconstruction",
+   "PR04": "apart: descent of coefficients against the functor of points",
+   "PR10": "same: the limit condition over the Čech nerve with values in groupoids is effective descent",
+   "ST15": "same: the condition of DC21 with set values, as its link says",
+   "ST17": "same: the condition of DC21 with values in spaces, as its link says",
+   "ST23": "same: the condition of DC21 with values in groupoids, as its link says",
+   "SX05": "apart: descent of coefficients against Gelfand duality",
+   "SX40": "same: sheaf condition as a limit over the Čech nerve, SX40 sends to DC21 for coefficients that descend",
+   "W11": "apart: descent of coefficients against representations of one group"
+  },
+  "ST23": {
+   "SX40": "same: descent with values in groupoids, line bundles are no sheaf after taking classes"
+  },
+  "PR10": {
+   "DC05": "same: BG for GL_n with stack dimension −n², DC05 adds the shifted form",
+   "L13": "same: orbifolds are stacks in groupoids on manifolds, maps have 2-isomorphisms",
+   "MD12": "same: G-torsors on C × T with isomorphisms, the values of a stack on T",
+   "OS22": "apart: descent on a site against Borel groupoids modulo null sets",
+   "ST01": "same: the value on a test is a groupoid in the sense of ST01",
+   "ST02": "same: descent of bundles along a surjective submersion is a case of the descent of PR10",
+   "ST04": "same: ST04 takes the stacks of PR10 on manifolds and adds an atlas",
+   "ST05": "same: ST05 adds the conditions on diagonal and atlas, and PR10 says that dimension needs geometric hypotheses",
+   "ST14": "same: a gerbe is a stack of PR10 with local objects that are locally isomorphic",
+   "ST15": "same: automorphisms over a test form a sheaf of sets",
+   "ST17": "same: stacks in groupoids are the 1-truncated sheaves of spaces",
+   "ST21": "same: fppf torsors with equivariant isomorphisms, edit 3 adds the link",
+   "ST23": "same: 𝒪 and 𝒪(1) on ℙ¹ are locally isomorphic and globally distinct",
+   "SX40": "same: descent as a limit over covers with values in groupoids",
+   "Z09": "same: descent for objects and arrows, dimension only under extra hypotheses",
+   "ZD08": "same: BG as the stack of torsors, of dimension −dim G for smooth G over a field"
+  },
+  "Z09": {
+   "L13": "apart: perfectoid tests against manifolds",
+   "OS22": "apart: v-stacks against Borel groupoids"
+  },
+  "CL16": {
+   "CL23": "same: BG classifies the groupoid of torsors, B𝔾_m has dimension −1",
+   "D05": "translated: algebraic BG with dimension −dim G against topological BG up to homotopy, D05 names B01 and B02 for this",
+   "L18": "same: torsors with equivariant maps, algebraic in CL16 and smooth in L18",
+   "MD01": "same: the coarse space of BG is a point and loses torsors, over ℂ in both",
+   "MD12": "same: Bun_G(C) has the G-torsors on C × T as objects, which are the maps C × T → BG",
+   "PH27": "same: representations of G are vector bundles on BG, fppf and fpqc torsors agree for G of finite type",
+   "PR10": "same: fppf G-torsors with equivariant isomorphisms, 𝒪 and 𝒪(1) on ℙ¹ as example",
+   "ST07": "same: BG is the quotient stack of a point, dimension 0 − dim G",
+   "ST21": "same: smooth affine G of finite type, fppf torsors, dimension −dim G, edit 2 adds the link",
+   "Z09": "same: the trivial torsor has automorphism group G, each names its topology",
+   "ZD08": "same: atlas from a point of relative dimension dim G, dimension −dim G"
+  },
+  "ST21": {
+   "DC05": "same: BGL_n has dimension −n²",
+   "ST06": "same: BH for a finite constant group has a finite étale atlas and dimension zero, and μ_p in characteristic p is excluded by smoothness",
+   "ST07": "same: BG is [Spec k/G] with right torsors, smooth affine G over k",
+   "ZD08": "same: −dim G, −n² for GL_n and 0 for finite étale groups"
+  },
+  "CL06": {
+   "CL07": "same: unbased homotopy classes of maps from a CW complex classify by pullback of a universal object",
+   "CL16": "translated: topological BG has no stack dimension and counts isomorphism classes, algebraic BG has −dim G and keeps the groupoid, CL06 links CL16 for this",
+   "CL23": "same: isomorphism classes with homotopy classes of maps, the automorphisms are lost",
+   "D05": "same: [X,BG] for every topological group G and CW X, contractible total space",
+   "D10": "same: BG of a group agrees with the realized nerve under the cofibration condition, and ΩBG has the homotopy type of G",
+   "L17": "same: numerable bundles with fiber F are classified by BHomeo(F) for compact Hausdorff F, as the link promises",
+   "L18": "same: right action, local triviality, equivariant maps over the base, edit 1 adds the link",
+   "MD01": "apart: homotopy classes of maps from CW complexes against moduli functors on schemes",
+   "MD12": "same: principal G-bundles, topological over CW complexes and algebraic over a curve, both scopes are named",
+   "PR10": "translated: homotopy classes into the space BG against the groupoid of fppf torsors, CL06 links CL16 for this",
+   "ST21": "translated: the space BG without a stack dimension against the stack BG of dimension −dim G, CL06 links CL16 for this"
+  },
+  "D05": {
+   "D10": "same: the realized nerve of the one-object groupoid, both definitions agree for discrete G",
+   "PR10": "translated: topological BG of a discrete group against the fppf stack BG, D05 names B01 and B02 for this",
+   "ST01": "same: the realized nerve of a groupoid is a 1-type with fundamental group the automorphism group",
+   "ST13": "same: BG is a K(G,1) also for nonabelian G, higher deloopings need abelian G",
+   "ST21": "translated: a 1-type with cells in all dimensions against a stack of dimension −dim G, D05 names B01 and B02 for this",
+   "SX16": "same: BSₙ is BG for the discrete group Sₙ, unbased maps are homomorphisms up to conjugation, edit 6 adds the link",
+   "ZD14": "same: BG of a discrete group is a connected 1-type"
+  },
+  "D10": {
+   "ST01": "same: a groupoid is a small category and its nerve has π₁ = Aut(x)"
+  },
+  "ST01": {
+   "L13": "apart: groupoids without topology up to equivalence against proper étale Lie groupoids up to Morita equivalence",
+   "OS22": "same: with one orbit the stabilizer determines the groupoid, up to equivalence in ST01 and up to similarity in OS22",
+   "ST02": "same: a Lie groupoid is a groupoid with smooth structure, isotropy groups are automorphism groups",
+   "ST04": "translated: equivalence of categories for small groupoids, Morita equivalence for Lie groupoids, each names its notion",
+   "ST05": "apart: one groupoid against groupoids over all test schemes",
+   "ST14": "apart: a small groupoid against a stack with a band",
+   "SX05": "same: equivalence of categories, for groupoids given by components and automorphism groups",
+   "Z09": "apart: a small groupoid against stacks on perfectoid spaces"
+  },
+  "PR09": {
+   "PR10": "same: objects with invertible arrows, classes lose automorphisms, one groupoid and a family over tests",
+   "ST01": "same: functors from the terminal groupoid pick objects, natural isomorphisms are the arrows, edit 4 adds the link"
+  },
+  "CL23": {
+   "D05": "same: a universal class u with f ↦ f*u bijective, Brown's theorem on pointed connected complexes",
+   "DC06": "apart: classifiers against derived categories",
+   "DC11": "apart: classifiers against Gestalten",
+   "DC14": "apart: classifiers against six operations",
+   "DC21": "apart: classifiers against descent of coefficients",
+   "L18": "same: principal G-bundles as families, pullback along a map of bases",
+   "MD01": "same: a fine moduli space is a classifier with a universal family, a coarse one has none in general",
+   "MD12": "same: Bun_G(X) is Map(X,BG), the G-torsors on X × T",
+   "NQ01": "apart: classifiers against perfect modules over a dg algebra",
+   "PH27": "same: maps to BG are exact tensor functors from representations, fiber functors are the case of a point",
+   "PR04": "same: Yoneda, T-points of B are the families over T",
+   "PR10": "same: a moduli problem in groupoids with descent is a stack",
+   "PR11": "same: values in spaces with paths as identifications, as the link promises",
+   "ST13": "same: Hⁿ(T,A) as components of maps into K(A,n) for a sheaf A, as the link promises",
+   "SX05": "apart: classifiers against Gelfand duality",
+   "SX40": "same: Yoneda on a site, representable functors are sheaves for a subcanonical topology",
+   "W11": "same: representations of G are vector bundles on BG, so a map to BG pulls them back"
+  },
+  "MD01": {
+   "FL07": "same: a moduli problem is a stack of families, as the link promises"
+  },
+  "ST05": {
+   "DC04": "same: diagonal representable by algebraic spaces and a smooth atlas, over schemes and over connective E∞-rings",
+   "L13": "apart: algebraic stacks over schemes against stacks on manifolds with real dimension",
+   "MD01": "same: a scheme as a stack has trivial inertia, equivalence keeps families and pullbacks",
+   "OS22": "apart: algebraic stacks against Borel groupoids",
+   "ST06": "same: a Deligne–Mumford stack is an algebraic stack with an étale atlas, r = 0 in the dimension",
+   "ST14": "same: the root gerbe has relative dimension zero by the rule dim U − r, since μ_r is finite étale over ℂ",
+   "SX40": "same: atlas and diagonal are read with algebraic spaces, as the link says",
+   "Y01": "apart: algebraic stacks against integral separated schemes",
+   "Y09": "same: a scheme is an algebraic stack with only identity arrows on its sections",
+   "Y12": "same: diagonal and atlas, smooth with groupoid values in ST05 and étale with set values in Y12",
+   "Y13": "apart: algebraic stacks against formal schemes",
+   "Y14": "apart: algebraic stacks against ind-schemes",
+   "Y15": "apart: algebraic stacks against pro-schemes",
+   "Z09": "apart: fppf stacks on schemes against v-stacks on perfectoid spaces",
+   "ZD08": "same: atlas dimension minus relative atlas dimension, edit 9 adds the link"
+  },
+  "Y12": {
+   "ST06": "same: étale charts give the dimension, trivial inertia in Y12 and unramified stabilizers in ST06",
+   "Y13": "apart: étale quotients of schemes against formal completions",
+   "Y14": "apart: étale quotients of schemes against filtered colimits",
+   "Y15": "apart: étale quotients of schemes against cofiltered systems"
+  },
+  "DC01": {
+   "DC02": "same: simplicial commutative k-algebras over any commutative ring k, virtual rank of the cotangent complex",
+   "DC03": "translated: simplicial commutative rings against connective E∞-rings, the same over ℚ and different over ℤ, said in both",
+   "DC04": "same: dimension of the truncation, theories that agree over ℚ and differ over the integers and the sphere",
+   "DC06": "same: derived tensor product by a resolution in degrees −1 and 0",
+   "DC16": "same: derived intersection with virtual dimension by ranks, −1 for the origin of the line and 0 for a critical locus",
+   "DG09": "apart: simplicial rings against monoids",
+   "FL01": "same: a negative virtual rank with a nonempty truncation",
+   "MD19": "same: the rank of a perfect complex is a virtual invariant, separate from the dimension of the truncation",
+   "PH15": "same: derived intersection by a Koszul resolution, spaces with sheaves of simplicial rings",
+   "PR04": "same: tests by k-algebras, with mapping spaces in the derived case as PR04 asks",
+   "ST05": "apart: derived schemes against algebraic stacks",
+   "ST17": "apart: derived schemes against ∞-topoi",
+   "SX08": "same: the pullback is a limit, homotopy limit in DC01 as the head of its page says",
+   "U03": "same: Tor₁ of 𝔽_p with itself over ℤ is 𝔽_p, the rank of Spec 𝔽_p over ℤ is −1, as the link promises",
+   "Y01": "apart: derived schemes against varieties",
+   "Y09": "same: schemes are the derived schemes with πᵢ𝒪 = 0 for i > 0",
+   "Y12": "apart: derived schemes against algebraic spaces",
+   "Y13": "apart: derived schemes against formal schemes",
+   "Y14": "apart: derived schemes against ind-schemes",
+   "Y15": "apart: derived schemes against pro-schemes",
+   "ZD07": "same: the origin of the line met with itself has virtual dimension −1, edit 8 adds the link back",
+   "ZD26": "same: the rank of the cotangent complex restricted to the truncation, with obstructions in degree −1"
+  },
+  "ZD07": {
+   "DC16": "same: tangent complex in degrees 0 and 1, virtual dimension zero by equal ranks",
+   "MD19": "same: Σ(−1)ⁱ dim Hⁱ of the tangent complex, −1+2g−1 = 2g−2 at rank one, edit 11 adds the link",
+   "ZD08": "same: for a smooth Artin stack the virtual dimension is the stack dimension, −dim G for BG",
+   "ZD26": "same: rk E⁰ − rk E⁻¹ equals the Euler rank, the case d = 1 and r = 2 gives −1 in both"
+  },
+  "ZD26": {
+   "DC16": "same: two-term complex with rank zero, the zero locus of df with r = d",
+   "MD19": "same: a third term for automorphisms, −1+2g−1 at rank one"
+  },
+  "FL01": {
+   "FL20": "apart: negative numbers with a convention against the unplaced number 196",
+   "NQ01": "same: perfect modules and derived Morita equivalence, edit 13 drops the words on a field because NQ01 takes every commutative ring",
+   "PR10": "same: BG as the stack of torsors, −dim G for smooth G over a field",
+   "ST21": "same: −dim G",
+   "ZD07": "same: ambient dimension minus rank, −1 for a rank-two bundle on a line",
+   "ZD26": "same: rank d − r, 1 − 2 = −1 on the line",
+   "ZD27": "same: dg algebras up to quasi-isomorphism and graded algebras with 1 ∈ A₀ over a commutative ring, edit 0 adds the link"
+  },
+  "DG09": {
+   "ST05": "apart: monoids against algebraic stacks",
+   "Y01": "apart: monoids against varieties",
+   "Y09": "apart: spectra of monoids against spectra of rings, integral extension leads from one to the other",
+   "Y12": "apart: monoids against algebraic spaces",
+   "Y13": "apart: monoids against formal schemes",
+   "Y14": "apart: monoids against ind-schemes",
+   "Y15": "apart: monoids against pro-schemes"
+  },
+  "Y14": {
+   "Y15": "same: limᵢ colimⱼ for ind-objects and limⱼ colimᵢ for pro-objects, finite support against all sequences"
+  },
+  "DY15": {
+   "DY21": "same: the two morphism formulas are exchanged by the opposite category",
+   "Y14": "same: limᵢ colimⱼ, and Y14 names the closed immersions as the strict case of the filtered diagrams of DY15",
+   "Y15": "same: maps out of a filtered system and into a cofiltered one, with the limit outside each time"
+  },
+  "DY21": {
+   "Y14": "same: limⱼ colimᵢ against limᵢ colimⱼ, as the two definitions ask",
+   "Y15": "same: limⱼ colimᵢ Hom(Xᵢ,Yⱼ), the all-ones sequence lies in the limit"
+  },
+  "Y13": {
+   "LC21": "same: p-adic formal schemes are glued from Spf R for p-adically complete R, as the link promises",
+   "Y14": "same: Spf A is the colimit of the Spec(A/J) on affine tests",
+   "Y15": "apart: colimits of thickenings against limits of schemes"
+  },
+  "Y09": {
+   "Y12": "same: schemes over S are the tests and atlases of algebraic spaces over S",
+   "Y13": "apart: schemes against formal schemes",
+   "Y14": "apart: schemes against ind-schemes",
+   "Y15": "apart: schemes against pro-schemes"
+  },
+  "Y01": {
+   "Y09": "same: a variety is an integral separated scheme of finite type over k with maps over k",
+   "Y12": "apart: varieties against algebraic spaces",
+   "Y13": "apart: varieties against formal schemes",
+   "Y14": "apart: varieties against ind-schemes",
+   "Y15": "apart: varieties against pro-schemes",
+   "Y21": "same: integral over k, dimension as transcendence degree, quasi-projective as open in a projective variety of Y21",
+   "ZD03": "same: for a variety over k the transcendence degree is the Krull dimension"
+  },
+  "Y21": {
+   "ZD03": "same: for a projective variety over k the transcendence degree is the Krull dimension"
+  },
+  "PR04": {
+   "MD01": "same: a fine moduli scheme represents the functor by Yoneda, the identity gives the universal family",
+   "NQ01": "apart: functors of points against perfect modules",
+   "PR11": "same: evaluation on a test by Yoneda, with values in sets and in spaces",
+   "ST05": "same: values on test schemes, sets in PR04 and groupoids in ST05",
+   "ST15": "same: Yoneda, maps from h_T to F are F(T)",
+   "SX05": "apart: functors of points against Gelfand duality",
+   "SX40": "same: X(T) = Hom(T,X), and field points miss nilpotents in both",
+   "W11": "apart: functors of points against representations",
+   "Y09": "same: an S-scheme is recovered from its functor of points, dual numbers detect nilpotents"
+  },
+  "W11": {
+   "NQ01": "apart: tensor categories of representations against module categories without a tensor product"
+  },
+  "PH27": {
+   "NQ01": "apart: Tannakian categories against module categories without a tensor product",
+   "PR04": "apart: fiber functors against functors of points",
+   "PR10": "same: tensor isomorphisms of fiber functors form a torsor, which is a T-point of BG",
+   "ST21": "same: bundles on BG are representations, pullback to the atlas is the fiber functor",
+   "SX05": "apart: tensor reconstruction against Gelfand duality",
+   "W11": "same: finite-dimensional representations with the forgetful functor recover G"
+  },
+  "DC14": {
+   "DC21": "same: D of DC14 with its operations, base change f^∗g_! = q_!h^∗ and the projection formula",
+   "NQ01": "apart: six operations against perfect modules",
+   "PH27": "apart: six operations against Tannakian reconstruction",
+   "PR04": "apart: six operations against functors of points",
+   "SX05": "apart: six operations against Gelfand duality",
+   "SX08": "same: the Cartesian square of base change is the pullback of SX08",
+   "W11": "apart: six operations against representations"
+  },
+  "SX05": {
+   "NQ01": "apart: commutative C*-algebras against dg algebras",
+   "W11": "apart: Gelfand duality against representations"
+  },
+  "DC11": {
+   "DC13": "same: the second level is the presentable category of kernels, its unit has the endomorphisms D(X)",
+   "DC14": "same: D(X) with tensor and pullback is the first level, the exceptional operations need more",
+   "DC21": "apart: Gestalten against descent",
+   "NQ01": "apart: Gestalten against dg algebras",
+   "PH27": "apart: DC11 assumes no fiber functor",
+   "PR04": "apart: Gestalten against functors of points",
+   "SX05": "apart: Gestalten against Gelfand duality",
+   "W11": "apart: Gestalten against representations"
+  },
+  "DC06": {
+   "DC04": "apart: derived categories against stacks on E∞-rings",
+   "DC11": "apart: derived categories against Gestalten",
+   "DC14": "apart: derived categories against six operations",
+   "DC21": "same: the stable ∞-category glues and its homotopy category does not, DC06 keeps the two apart",
+   "NQ01": "same: D^b of ℙ¹ and of the quiver with two parallel arrows agree, the category does not determine its source",
+   "PH14": "apart: derived categories against bordisms",
+   "PH27": "apart: derived categories against Tannakian categories",
+   "PR04": "apart: derived categories against functors of points",
+   "ST17": "apart: stable categories against ∞-topoi",
+   "SX05": "apart: derived categories against Gelfand duality",
+   "W11": "apart: derived categories against representations",
+   "ZD23": "same: cohomological degrees, V[2] in degree −2, a resolution in degrees −1 and 0",
+   "ZD27": "same: complexes with quasi-isomorphisms inverted, D(A) for A in degree 0 is the derived category of right modules"
+  },
+  "D07": {
+   "D09": "apart: spectra against Kan complexes",
+   "DC01": "apart: spectra against simplicial rings",
+   "DC02": "apart: spectra against derived stacks",
+   "DC03": "same: HR has R in degree 0, connective means no negative homotopy groups",
+   "DC04": "apart: spectra against stacks on E∞-rings",
+   "DC06": "apart: spectra against complexes of modules",
+   "ST17": "same: stabilization of spaces gives spectra as coefficients",
+   "ZD23": "same: πᵢ(ΣE) = πᵢ₋₁(E), so Σ⁻¹Hℤ has ℤ in degree −1, and HA has A in degree zero"
+  },
+  "ZD23": {
+   "ZD27": "same: differential of degree +1, shift by M(r)ₙ = Mₙ₊ᵣ and Hⁱ(K[r]) = Hⁱ⁺ʳ(K)"
+  },
+  "ZD14": {
+   "ZD23": "same: homotopy level of a space and stable degree of a spectrum, neither is a geometric dimension",
+   "ZD27": "apart: homotopy groups of spaces against gradings of algebras"
+  },
+  "D06": {
+   "D09": "same: truncation at one forgets π₂ of the sphere, whose second stage is K(ℤ,2)",
+   "ZD14": "same: universal maps to n-truncated spaces, as the link promises"
+  },
+  "D03": {
+   "CL03": "same: line bundles are H²(X,ℤ), since BU(1) is a K(ℤ,2)",
+   "D04": "same: Hⁿ(X,A) with constant coefficients as [X,K(A,n)] for CW X",
+   "D06": "same: local coefficients for connected X with a module over ℤ[π₁], as the link promises",
+   "K09": "same: cellular and singular chains compute the same groups",
+   "PH24": "same: cup product and integration on an oriented manifold, on the torus the coordinate classes give a generator",
+   "ST13": "same: Hⁿ with constant coefficients over CW complexes and with a sheaf A over a site, scopes named",
+   "ZD14": "apart: cohomological degree against truncation level"
+  },
+  "D04": {
+   "CL03": "same: K(ℤ,2) is ℂP^∞ = BU(1)",
+   "D05": "same: for abelian G and n = 1 the space BG is K(G,1), with based self-equivalences Aut(G)",
+   "D07": "same: the spaces K(A,n) are the levels of HA",
+   "ST13": "same: one nonzero positive homotopy group A in degree n, as a space and as an object over a site",
+   "ZD14": "same: K(ℤ,2) has level two and cells in all even dimensions"
+  },
+  "CL07": {
+   "CL03": "same: for n = 2 and A = ℤ the classes are those of line bundles, as the Check says",
+   "CL23": "same: classes as homotopy classes of maps, K(A,n) as classifier",
+   "D03": "same: singular cohomology with constant coefficients, n ≥ 0, edit 5 adds the link",
+   "D04": "same: [X,K(A,n)] = Hⁿ(X,A), unbased, K(A,0) discrete, edit 5 adds the link",
+   "D05": "same: Hⁿ( ,A) is a homotopy functor with the CW classifying space K(A,n)",
+   "MD01": "apart: cohomology classes of spaces against moduli of families of schemes",
+   "ST13": "same: constant coefficients and CW complexes against a sheaf on a site, mapping spaces hold lower cohomology in both",
+   "ZD14": "same: K(A,n) has no homotopy groups above n"
+  },
+  "ST13": {
+   "FL07": "same: K(𝔾ₘ,2) classifies gerbes banded by 𝔾ₘ, as the link promises",
+   "ST14": "same: B²A classifies A-banded gerbes, the 2-group of N → Aut N those locally equivalent to BN",
+   "ST17": "same: BG is connected with loop object G, B C₂ has one component",
+   "ST26": "same: a complex of abelian sheaves gives the gerbes with connection, as the link promises"
+  },
+  "ST14": {
+   "L13": "same: an ineffective orbifold is a gerbe over an effective one, objects exist locally and are locally isomorphic",
+   "OS22": "apart: gerbes against Borel groupoids",
+   "PH18": "translated: degree two with coefficients in the band against characters of degree three, ST26 says how they correspond and both link it",
+   "ST26": "same: band the sheaf U(1), classes H²(M,U(1)) = H³(M,ℤ), connections added in ST26",
+   "Z09": "apart: gerbes with a band against v-stacks"
+  },
+  "ST26": {
+   "PH18": "conflict: edit 7, H has periods in 2πiℤ and the curvature F of a character has integral periods. The degrees two, three and four agree"
+  },
+  "OS22": {
+   "L13": "apart: Borel groupoids against proper étale Lie groupoids"
+  },
+  "ST04": {
+   "DC04": "apart: atlases by submersions of manifolds against atlases by maps of ring spectra",
+   "L13": "same: an orbifold is a differentiable stack with a proper étale presentation, dimension 2d₀ − d₁ = d₀",
+   "OS22": "apart: smooth presentations against Borel groupoids",
+   "ST05": "same: atlas dimension minus relative dimension, U ×_X U as arrows, submersions in ST04 and smooth maps of schemes in ST05",
+   "ST07": "same: right torsors P with f(pg) = g⁻¹f(p), dimension dim X − dim G",
+   "ST14": "apart: presentations by Lie groupoids against bands and classes",
+   "ST21": "same: a lift to the atlas trivializes the torsor, shown by the Hopf bundle and by 𝒪 ⊕ 𝒪(1)",
+   "Z09": "apart: manifolds as tests against perfectoid spaces",
+   "ZD08": "same: atlas dimension minus relative dimension, real in ST04 and over a field in ZD08"
+  },
+  "ST02": {
+   "L13": "same: an étale Lie groupoid has d₁ = d₀, isotropy groups are Lie groups and here finite",
+   "OS22": "apart: smooth against Borel structure, Haar systems exist in both and no side is fixed in ST02",
+   "ST04": "same: d₀ and d₁, the presentation M × ℝ² ⇉ M × ℝ has 2(m+1) − (m+2) = m",
+   "ST05": "same: U ×_X U ⇉ U presents the base, for submersions and for smooth atlases",
+   "ST14": "apart: Lie groupoids against gerbes with a band",
+   "Z09": "apart: Lie groupoids against v-stacks"
+  },
+  "ZD08": {
+   "FL07": "same: the conjugation stack of a five-dimensional torus under GL₁ has dimension 5 − 1 = 4",
+   "ZD03": "same: the empty scheme has dimension −∞, as the link promises"
+  },
+  "L18": {
+   "L17": "same: a principal bundle is a fiber bundle with fiber G, total dimension base plus fiber",
+   "MD12": "same: G-bundles with associated vector bundles, smooth in L18 and algebraic in MD12",
+   "PR10": "same: torsors with equivariant maps and gluing of isomorphisms",
+   "ST04": "same: right principal G-bundles, the classifying stack has them as objects"
+  },
+  "K08": {
+   "K09": "same: dimension as the supremum of cell degrees for a nonempty presentation"
+  },
+  "CL01": {
+   "D05": "same: BSₙ is BG for the discrete group Sₙ, a 1-type",
+   "SX16": "same: [X,BSₙ] is the set of n-sheeted covers, disconnected ones included, conjugacy by relabeling"
+  },
+  "D02": {
+   "D03": "same: singular chains over ℤ, the torus and the wedge have equal groups and different cup products",
+   "K09": "same: cellular chains compute singular homology on CW complexes",
+   "PH24": "same: homology in degree n − k, covariant, with the fundamental class in degree n"
+  },
+  "N14": {
+   "FL07": "same: S⁵ has dimension 2n+1 = 5 and the cone ℂ³ without the origin, edit 12 adds the link"
+  },
+  "U03": {
+   "SX08": "same: base change to ℚ and to 𝔽_p is the pullback functor of SX08"
+  },
+  "PR11": {
+   "FL07": "same: the third meaning of FL07 is a space-valued functor with étale descent, as the link promises",
+   "ST05": "same: groupoid values are the 1-truncated case",
+   "ST13": "same: BⁿA is a higher stack with mapping spaces as values",
+   "ST15": "same: Yoneda for a sheafified representable test, sets are the 0-truncated case",
+   "ST17": "same: descent and hyperdescent are named separately in both"
+  },
+  "DC02": {
+   "DC03": "translated: simplicial commutative rings against connective E∞-rings, DC03 asks for a comparison functor",
+   "DC04": "same: space-valued functors with étale descent, smooth in DC02 is fiber smooth in DC04, which names the second notion",
+   "DC06": "apart: derived stacks against derived categories",
+   "MD19": "same: a mapping stack with tangent complex shifted by one, dimension by its rank",
+   "PH15": "same: derived intersection in derived affines, degree −1 of functions and degree 1 of tangents",
+   "PR04": "same: functor of points on derived tests, which PR04 asks for",
+   "PR11": "same: space-valued, the descent convention is named",
+   "ST17": "same: descent for Čech covers, hypercovers as the stronger condition",
+   "ST21": "same: tangent complex gl_n[1] gives −n², the dimension of BGL_n",
+   "SX40": "same: étale covers, levels by diagonal and atlas, as the link promises"
+  },
+  "PH15": {
+   "DC05": "same: a (−1)-shifted form in the sense of DC05, edit 10 adds the link",
+   "DC16": "same: graph of df met with the zero section, for f = 0 on the line a generator of degree −1 survives, edit 10 adds the link"
+  },
+  "DC03": {
+   "DC04": "same: connective E∞-rings, π₁ of the sphere is ℤ/2 and π₁ of Hℤ is 0",
+   "DC06": "apart: spectral schemes against derived categories",
+   "ST17": "apart: spectral schemes against ∞-topoi"
+  },
+  "DC13": {
+   "DC14": "same: a kernel acts by pullback along the first leg, tensor and exceptional pushforward along the second",
+   "DC18": "same: (p₁₃)_!(p₁₂^∗K ⊗ p₂₃^∗L) is the sum over y of K(x,y) ⊗ L(y,z), K first",
+   "ST17": "same: associativity by coherent comparison maps, coherence as a map from a nerve"
+  }
+ },
+ "edits": [
+  {
+   "at": "FL01",
+   "old": "A derived noncommutative algebra is a unital associative dg algebra over a commutative ring, up to quasi-isomorphism.",
+   "new": "A derived noncommutative algebra is a unital associative dg algebra over a commutative ring, up to quasi-isomorphism, as in [ZD27](CLASSIFIERS_03_DEGREES.md#zd27).",
+   "kind": "reference",
+   "with": [
+    "ZD27"
+   ],
+   "why": "FL01 states the definitions of ZD27 in short form without a link to it. ZD27 has the maps, the modules and the comparison of the two kinds of sameness.",
+   "witness": "ZD27 has a commutative ring k, the rule AₘAₙ ⊂ Aₘ₊ₙ with 1 ∈ A₀ and dg algebras up to quasi-isomorphism. These are the choices of FL01.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "L18",
+   "old": "On CW bases the topological classification uses [B01](DIMENSIONS.md).",
+   "new": "On CW bases the topological classification is that of [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06), see also [B01](DIMENSIONS.md).",
+   "kind": "reference",
+   "with": [
+    "CL06"
+   ],
+   "why": "L18 and CL06 both define principal bundles, and neither linked the other. CL06 has the definition for every topological group and the classification by [X,BG] over every space.",
+   "witness": "Both take a right action, local triviality and equivariant maps over the base. Over a CW complex or a manifold every principal bundle is numerable by CL06, so the classes over B are [B,BG]. L18 adds a Lie group, smooth cocycles and the total dimension dim B + dim G.",
+   "source": "derivation from the two texts. The page of CL06 names Dold, Partitions of Unity in the Theory of Fibrations (1963), for numerable bundles, and the paper was left unopened for this edit"
+  },
+  {
+   "at": "CL16",
+   "old": "Use fppf G-torsors",
+   "new": "Use fppf G-torsors, as in [ST21](OBJECTS_15_ALGEBRAIC.md#st21)",
+   "kind": "reference",
+   "with": [
+    "ST21"
+   ],
+   "why": "CL16 and ST21 review the same stack BG, and neither linked the other. ST21 fixes right torsors and describes their automorphism groups.",
+   "witness": "Both take G smooth and affine of finite type, fppf torsors with equivariant isomorphisms and the atlas given by the trivial torsor. This atlas has relative dimension dim G, so dim BG = −dim G in both, which is −4 for GL₂. CL16 works over ℂ as its page says, ST21 over a field k.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "PR10",
+   "old": "For a group scheme G use the fppf stack BG of locally trivial G-torsors",
+   "new": "For a group scheme G use the fppf stack BG of locally trivial G-torsors, see [ST21](OBJECTS_15_ALGEBRAIC.md#st21) for smooth affine G",
+   "kind": "reference",
+   "with": [
+    "ST21",
+    "CL16"
+   ],
+   "why": "PR10 takes BG as its example of a stack and led to no review of BG. ST21 is the review of this stack and gives the dimension for which PR10 asks for geometric hypotheses.",
+   "witness": "The groupoid BG(T) of PR10 consists of fppf G-torsors with equivariant isomorphisms, the objects and arrows of ST21. For G = 𝔾_m on ℙ¹ the frame torsors of 𝒪 and 𝒪(1) differ in PR10. In ST21 the bundle 𝒪 ⊕ 𝒪(1) has no global frame for the same reason, a determinant of degree one.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "PR09",
+   "old": "Keep objects and all invertible arrows",
+   "new": "Keep objects and all invertible arrows, as in [ST01](OBJECTS_15_GROUPOIDS.md#st01)",
+   "kind": "reference",
+   "with": [
+    "ST01"
+   ],
+   "why": "PR09 speaks of a small groupoid H without a definition. ST01 defines groupoids for the same manuscript name, and neither linked the other.",
+   "witness": "A functor from the terminal groupoid to H is an object of H, and a natural transformation between two such functors is one arrow of H. ST01 says this in its reading G, PR09 in its Classification row. The groupoids with one object and the groups 1 and C₂ are the example in both.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "CL07",
+   "old": "Use unreduced singular cohomology with constant coefficients",
+   "new": "Use unreduced singular cohomology with constant coefficients as in [D03](OBJECTS_03_INVARIANTS.md#d03) and the spaces K(A,n) of [D04](OBJECTS_03_CLASSIFIERS.md#d04)",
+   "kind": "reference",
+   "with": [
+    "D03",
+    "D04"
+   ],
+   "why": "CL07 uses Hⁿ(X,A) and K(A,n) without a definition. D03 and D04 define them for the same manuscript name, and no link led there.",
+   "witness": "D03 takes Hom over ℤ from singular chains to a constant abelian group A in degrees n ≥ 0. D04 has [X,K(A,n)] = Hⁿ(X,A) for CW X with unbased classes and the discrete space A for n = 0. For n = 0 and a space of two points both sides are A × A, the Check of CL07.",
+   "source": "comparison of the three texts"
+  },
+  {
+   "at": "SX16",
+   "old": "Use a contractible free Sₙ-CW complex modulo Sₙ",
+   "new": "Use a contractible free Sₙ-CW complex modulo Sₙ, which is the space BG of [D05](OBJECTS_03_CLASSIFIERS.md#d05) for G = Sₙ",
+   "kind": "reference",
+   "with": [
+    "D05",
+    "CL01"
+   ],
+   "why": "SX16 reviews the case G = Sₙ of D05, and neither linked the other. D05 has the definition of a classifying space and the general statement on unbased maps.",
+   "witness": "The realized nerve of the one-object groupoid of Sₙ in D05 is the quotient of a contractible free Sₙ-CW complex, whose cells are the strings of group elements. Two such quotients are homotopy equivalent, since both are K(Sₙ,1). For connected X the unbased classes of maps to BG are the homomorphisms π₁(X) → G modulo conjugation, and for G = Sₙ these are actions on n letters up to conjugacy.",
+   "source": "comparison of the texts and derivation"
+  },
+  {
+   "at": "ST26",
+   "old": "It is the group of differential characters of degree three of [PH18](CLASSIFIERS_08_GRAVITY.md#ph18).",
+   "new": "It is the group of differential characters h of degree three of [PH18](CLASSIFIERS_08_GRAVITY.md#ph18), where exp(2πi h(Σ)) is the holonomy of the Realization row and H/(2πi) is the curvature of h.",
+   "kind": "convention",
+   "with": [
+    "PH18"
+   ],
+   "why": "ST26 uses imaginary forms, so H has periods in 2πiℤ. PH18 uses characters with values in ℝ/ℤ and a real curvature with integral periods. Both name the same group, and neither said how the two curvatures and the holonomy correspond.",
+   "witness": "Let Σ be the boundary of V and let the gerbe on V have an object with ∇. By Stokes ∫_Σ B(∇) = ∫_V H, so the holonomy is exp ∫_V H. PH18 asks h(∂V) = ∫_V F modulo ℤ. With exp(2πi h(Σ)) = exp ∫_Σ B(∇) this gives F = H/(2πi). In the Check of ST26 ∫ H over S³ is ±2πik, so ∫ F is the integer ±k, as PH18 asks.",
+   "source": "derivation from the definitions in the two reviews. PH18 names Cheeger and Simons for characters and ST26 names Brylinski for gerbes, and both were left unopened for this edit"
+  },
+  {
+   "at": "DC01",
+   "old": "separately from the virtual rank of a perfect cotangent complex.",
+   "new": "separately from the virtual rank of a perfect cotangent complex. [ZD07](CLASSIFIERS_03_MODULI.md#zd07) defines this rank over a field as the virtual dimension.",
+   "kind": "reference",
+   "with": [
+    "ZD07",
+    "ZD26"
+   ],
+   "why": "DC01 uses the virtual rank and the virtual dimension without a definition. ZD07 defines the number for derived schemes and takes its example from the Check of DC01, but only ZD07 had a link.",
+   "witness": "Let k be a field. For the origin of the line met with itself the cotangent complex at the point is k[1], with cohomology in degree −1 and rank −1. The tangent complex is k[−1], with cohomology in degree 1, so Σ(−1)ⁱ dim Hⁱ(T_x) = −1 in ZD07. Both numbers agree because dualizing keeps the parity of a degree. ZD07 links ZD26 for the pair (X,E) on a classical space.",
+   "source": "comparison of the texts and derivation"
+  },
+  {
+   "at": "ZD08",
+   "old": "More generally use local atlas dimension minus relative atlas dimension",
+   "new": "More generally use local atlas dimension minus relative atlas dimension, as in [ST05](OBJECTS_15_ALGEBRAIC.md#st05)",
+   "kind": "reference",
+   "with": [
+    "ST05"
+   ],
+   "why": "ZD08 names the rule for algebraic stacks that are not given as quotients. ST05 defines these stacks and has the same rule, and neither linked the other.",
+   "witness": "ST05 has dim U − r for a pure-dimensional smooth atlas U of constant relative dimension r. The atlas R → [R/G] is a G-torsor, so r = dim G and the rule gives dim R − dim G. For R a point this is −dim G.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "PH15",
+   "old": "The derived intersection carries a (−1)-shifted symplectic structure.",
+   "new": "The derived intersection is the derived critical locus of [DC16](OBJECTS_16_DERIVED.md#dc16). It carries a (−1)-shifted symplectic structure in the sense of [DC05](OBJECTS_16_DERIVED.md#dc05).",
+   "kind": "reference",
+   "with": [
+    "DC16",
+    "DC05"
+   ],
+   "why": "PH15 and DC16 review the same derived critical locus, and neither linked the other. PH15 also uses the shifted symplectic structure that DC05 defines.",
+   "witness": "Both intersect the graph of df with the zero section in the cotangent bundle of a smooth variety in characteristic zero. The tangent complex is T → T^∨ in degrees 0 and 1 with the Hessian. Its dual shifted by −1 sits in the same degrees and has the same terms, which is the equivalence T_X → L_X[−1] of DC05. For f constant on the line the differential vanishes in both reviews.",
+   "source": "derivation from the three texts. The pages name Pantev, Toën, Vaquié and Vezzosi, Shifted symplectic structures, arXiv 1111.3209, for the theorem, and the paper was left unopened for this edit"
+  },
+  {
+   "at": "MD19",
+   "old": "This is a virtual invariant of the derived stack.",
+   "new": "This is the virtual dimension of [ZD07](CLASSIFIERS_03_MODULI.md#zd07), an invariant of the derived stack.",
+   "kind": "reference",
+   "with": [
+    "ZD07"
+   ],
+   "why": "MD19 uses the virtual dimension of a derived Artin stack without a definition. ZD07 defines it for such stacks, and neither linked the other.",
+   "witness": "ZD07 takes Σ(−1)ⁱ dim Hⁱ(T_x) for the tangent complex. At rank one MD19 has the dimensions 1, 2g, 1 in degrees −1, 0, 1, so the sum is −1 + 2g − 1 = 2g − 2. For G this is −χ(C) dim G = (2g−2) dim G.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "FL07",
+   "old": "Real five, with contact distribution of rank four.",
+   "new": "Real five, with contact distribution of rank four. The general definitions stand in [N06](OBJECTS_08_INTEGRABILITY.md#n06) and [N14](OBJECTS_08_HOLONOMY.md#n14).",
+   "kind": "reference",
+   "with": [
+    "N14",
+    "N06"
+   ],
+   "why": "The heading of FL07 names Sasakian and contact manifolds, and its table has only the sphere S⁵. N14 and N06 define the two notions. The row on character varieties names its general review in this way.",
+   "witness": "N14 has real dimension 2n+1 with a Kähler cone of dimension 2n+2, N06 real dimension 2m+1 with planes of rank 2m. For n = m = 2 this gives five, six and four, the numbers of FL07. The cone on the unit S⁵ is ℂ³ without the origin in N14 and in FL07.",
+   "source": "comparison of the three texts"
+  },
+  {
+   "at": "FL01",
+   "old": "Over a field [NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules",
+   "new": "[NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules",
+   "kind": "hypothesis",
+   "with": [
+    "NQ01",
+    "ZD27"
+   ],
+   "why": "The restriction to a field is narrower than NQ01, whose Range line takes a dg algebra over any commutative ring k. FL01 itself defines its algebras over a commutative ring in the sentence before.",
+   "witness": "NQ01 defines its objects as Perf(A) for a dg algebra A over a commutative ring k, with exact k-linear functors as maps. For every k ≠ 0 the idempotent e₁₁ gives equivalent perfect modules over k and M₂(k), while their cohomology has ranks one and four. So over every such k the relation of NQ01 is coarser than quasi-isomorphism, as ZD27 says for k ≠ 0.",
+   "source": "comparison of the three texts and derivation"
+  }
+ ],
+ "names": [
+  {
+   "key": "X05-015#ac06",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "T45",
+     "illustrates"
+    ]
+   ],
+   "covers": "SX05 defines natural transformations and natural isomorphisms by the square G(f)η_x = η_yF(f). T45 uses them as the maps between functors of small categories.",
+   "why": "The Structure row of T45 works with functors and natural transformations and its Range line links SX05, so T45 illustrates the name."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N006": "declined: B01 holds as it stands for Lie groups and CW bases, and claims rest on DIMENSIONS.md. D05 names CL06 for every topological group, and with edit 1 L18 does so too",
+  "N040": "done: the last row of FL01 defines derived noncommutative algebras up to quasi-isomorphism and names the coarser derived Morita equivalences of NQ01",
+  "N052": "done: LC21 links Y13, DY15 and Y14 link each other, and the Range line of Y14 covers the ind-scheme of opers",
+  "N054": "edit: 8 and 11, DC01 and MD19 link ZD07, which defines the number for derived objects and leads to ZD26 for a classical space with its pair (X,E)",
+  "N077": "done: U24 links SX40 where it says that the site is a choice",
+  "N081": "done: the Range line of T32 has stacks on any site, differentiable stacks, orbifolds, algebraic stacks without a condition on the base, and gerbes. ST24, ST25 and ST26 are cases of these, a connection is an extra datum on a gerbe",
+  "N091": "done: the Structure row of T34 says that k is a commutative ring, and its Range line has a ring k ≠ 0",
+  "N095": "edit: 0 and 13, FL01 links ZD27 and drops the restriction of NQ01 to a field. NQ01 has the link already, and ZD23 keeps the conventions for shifts",
+  "N185": "done: T45 links SX05, and the entry of names changes the map of X05-015 to illustrates"
+ },
+ "facts": [
+  [
+   "CL01",
+   "thm",
+   "covering space",
+   "isomorphism classes of coverings with n points in each fiber over a CW complex X are [X,BSₙ], n ≥ 1, unbased, disconnected total spaces allowed"
+  ],
+  [
+   "CL01",
+   "thm",
+   "monodromy of a covering",
+   "over connected X the n-sheeted covers are the homomorphisms π₁(X) → Sₙ modulo conjugation"
+  ],
+  [
+   "CL01",
+   "thm",
+   "automorphism group of a covering",
+   "the centralizer of the monodromy image in Sₙ, for connected X"
+  ],
+  [
+   "CL01",
+   "num",
+   "double cover of the circle",
+   "two isomorphism classes, one connected and one not. Pullback along the degree-two map makes both trivial"
+  ],
+  [
+   "CL06",
+   "def",
+   "principal bundle",
+   "for any topological group G a space P over X with a continuous right G-action over X and an open cover of X over which P is equivariantly homeomorphic to U × G"
+  ],
+  [
+   "CL06",
+   "def",
+   "numerable bundle",
+   "some trivializing open cover has a subordinate locally finite partition of unity. Over a paracompact Hausdorff space every principal bundle is numerable"
+  ],
+  [
+   "CL06",
+   "thm",
+   "classifying space of a topological group",
+   "pullback is a bijection from [X,BG] to isomorphism classes of numerable principal G-bundles over every space X, unbased, for every topological group G"
+  ],
+  [
+   "CL06",
+   "thm",
+   "universal bundle",
+   "a numerable principal G-bundle is universal exactly when its total space is contractible, so BG is unique up to homotopy equivalence"
+  ],
+  [
+   "CL06",
+   "num",
+   "line with two origins",
+   "it carries a nontrivial principal ℝ-bundle with transition function 1/x, although Bℝ is contractible. The bundle is not numerable"
+  ],
+  [
+   "CL06",
+   "thm",
+   "loop space of BG",
+   "the based loop space of BG has the homotopy type of G"
+  ],
+  [
+   "CL07",
+   "thm",
+   "representability of singular cohomology",
+   "[X,K(A,n)] ≅ Hⁿ(X,A) for a CW complex X, an abelian group A and n ≥ 0, unbased classes and unreduced cohomology with constant coefficients"
+  ],
+  [
+   "CL07",
+   "conv",
+   "Eilenberg–Mac Lane space",
+   "K(A,0) is the discrete space A, so maps from a two-point space give A × A"
+  ],
+  [
+   "CL16",
+   "def",
+   "classifying stack",
+   "BG for a smooth affine algebraic group G of finite type over ℂ: maps T → BG form the groupoid of fppf G-torsors over T with equivariant isomorphisms"
+  ],
+  [
+   "CL16",
+   "num",
+   "dimension of BG",
+   "−dim G, since the atlas from a point has relative dimension dim G"
+  ],
+  [
+   "CL16",
+   "thm",
+   "torsor under the multiplicative group",
+   "a line bundle with its zero section removed. On ℙ¹ the degrees zero and one give distinct torsors"
+  ],
+  [
+   "CL23",
+   "def",
+   "classifier of a moduli problem",
+   "object B with a family u over it such that f ↦ f*u is an equivalence from maps T → B to M(T) for every test T. The kind of equivalence is part of the statement"
+  ],
+  [
+   "CL23",
+   "thm",
+   "Brown representability theorem",
+   "for contravariant functors from pointed connected CW complexes to pointed sets with the homotopy, wedge and Mayer–Vietoris properties. It fails without base points or connectedness"
+  ],
+  [
+   "CL23",
+   "thm",
+   "map to a classifying stack",
+   "for an affine group scheme G of finite type over a field maps T → BG are the exact tensor functors from finite-dimensional representations of G to vector bundles on T"
+  ],
+  [
+   "CL23",
+   "thm",
+   "Atiyah–Jänich theorem",
+   "[T,Fred] = K⁰(T) for compact T, with Fred the Fredholm operators on a separable infinite-dimensional Hilbert space"
+  ],
+  [
+   "CL23",
+   "thm",
+   "classifying space of a gauge group",
+   "for a principal G-bundle P over a finite CW complex X the component of its classifying map in Map(X,BG) is a classifying space of the gauge group of P"
+  ],
+  [
+   "CL23",
+   "num",
+   "dimension of B𝔾_m",
+   "−1 as a stack, while ℂP^∞ is an infinite-dimensional CW complex"
+  ],
+  [
+   "CL23",
+   "num",
+   "universal line bundle",
+   "on ℂP^∞ both 𝒪(1) and 𝒪(−1) are universal, and the two classifications differ by the dual"
+  ],
+  [
+   "D01",
+   "def",
+   "homotopy type",
+   "object of the localization of spaces at weak homotopy equivalences, with derived mapping spaces"
+  ],
+  [
+   "D01",
+   "def",
+   "weak homotopy equivalence",
+   "map that is bijective on path components and an isomorphism on every homotopy group at every base point"
+  ],
+  [
+   "D01",
+   "thm",
+   "Whitehead theorem",
+   "a weak homotopy equivalence between CW complexes is a homotopy equivalence"
+  ],
+  [
+   "D01",
+   "num",
+   "interval",
+   "contractible with CW dimension one and nonconstant functions, so CW dimension and C(X) are no invariants of the homotopy type"
+  ],
+  [
+   "D02",
+   "def",
+   "singular homology",
+   "singular chains over ℤ tensored with a constant abelian group A, degrees n ≥ 0, covariant in the space"
+  ],
+  [
+   "D02",
+   "num",
+   "homology of the torus",
+   "ℤ, ℤ², ℤ in degrees 0, 1, 2, with fundamental group ℤ²"
+  ],
+  [
+   "D02",
+   "num",
+   "wedge of two circles and a 2-sphere",
+   "integral homology ℤ, ℤ², ℤ as for the torus, with a free fundamental group on two generators"
+  ],
+  [
+   "D03",
+   "def",
+   "singular cohomology",
+   "Hom over ℤ from singular chains to a constant abelian group A, degrees n ≥ 0, contravariant by precomposition"
+  ],
+  [
+   "D03",
+   "def",
+   "cohomology with local coefficients",
+   "for connected X with universal cover X̃ and a module M over ℤ[π₁] the cohomology of Hom over ℤ[π₁] from the chains of X̃ to M"
+  ],
+  [
+   "D03",
+   "def",
+   "group cohomology",
+   "cohomology of BG with local coefficients for a discrete group G. For a profinite group one takes continuous cochains with values in a discrete module"
+  ],
+  [
+   "D03",
+   "def",
+   "Galois cohomology",
+   "continuous cochain cohomology of the absolute Galois group of a field with values in a discrete module"
+  ],
+  [
+   "D03",
+   "def",
+   "sheaf cohomology",
+   "derived functor of global sections"
+  ],
+  [
+   "D03",
+   "num",
+   "cup product on the torus",
+   "the two integral coordinate classes multiply to a generator of H². On the wedge of two circles and a 2-sphere all products of two degree-one classes vanish"
+  ],
+  [
+   "D04",
+   "def",
+   "Eilenberg–Mac Lane space",
+   "K(A,n) for abelian A and n ≥ 1: connected pointed CW complex with πₙ = A and the other positive homotopy groups zero. K(A,0) is the discrete space A"
+  ],
+  [
+   "D04",
+   "thm",
+   "representability of singular cohomology",
+   "[X,K(A,n)] = Hⁿ(X,A) for every CW complex X, unbased homotopy classes and constant coefficients, by pullback of the universal class"
+  ],
+  [
+   "D04",
+   "thm",
+   "self-equivalence of an Eilenberg–Mac Lane space",
+   "based self-equivalence classes of K(A,n) form Aut(A) for n ≥ 1"
+  ],
+  [
+   "D04",
+   "num",
+   "Eilenberg–Mac Lane space",
+   "K(ℤ,1) is the circle and K(ℤ,2) is ℂP^∞ up to homotopy"
+  ],
+  [
+   "D05",
+   "def",
+   "classifying space",
+   "CW complex B with a class u in F(B) such that f ↦ f*u is a bijection [X,B] → F(X) for every CW complex X, unbased, for a contravariant homotopy functor F to sets"
+  ],
+  [
+   "D05",
+   "thm",
+   "Brown representability theorem",
+   "a homotopy functor on pointed connected CW complexes with pointed maps is representable if it satisfies the wedge and Mayer–Vietoris axioms"
+  ],
+  [
+   "D05",
+   "def",
+   "classifying space of a discrete group",
+   "realized nerve of the one-object groupoid, a K(G,1) and connected 1-type, also for nonabelian G"
+  ],
+  [
+   "D05",
+   "thm",
+   "self-equivalence of BG",
+   "for discrete G based self-equivalence classes form Aut(G) and unbased ones Out(G)"
+  ],
+  [
+   "D05",
+   "num",
+   "classifying space",
+   "BU(1) is a K(ℤ,2) and no 1-type. Bℝ is contractible for ℝ with its usual topology"
+  ],
+  [
+   "D06",
+   "def",
+   "Postnikov tower",
+   "universal maps X → PₙX to n-truncated spaces, PₙX keeps πᵢ for i ≤ n. P₀X is π₀X and P₁X the classifying space of the fundamental groupoid"
+  ],
+  [
+   "D06",
+   "thm",
+   "k-invariant",
+   "for n ≥ 2 the stage PₙX over Pₙ₋₁X has fiber K(πₙX,n) and is classified in Hⁿ⁺¹(Pₙ₋₁X,πₙX), with local coefficients in general"
+  ],
+  [
+   "D06",
+   "thm",
+   "principal Postnikov tower",
+   "for connected X the stages n ≥ 2 can be chosen as principal fibrations exactly when π₁ acts trivially on πₙ for every n ≥ 2"
+  ],
+  [
+   "D06",
+   "thm",
+   "convergence of the Postnikov tower",
+   "every space X is weakly equivalent to the homotopy limit of its tower"
+  ],
+  [
+   "D06",
+   "num",
+   "real projective plane",
+   "π₁ = ℤ/2 acts by −1 on π₂ = ℤ. The k-invariant is the nonzero element of H³(ℝP^∞,ℤ⁻) = ℤ/2, and H³(ℝP^∞,ℤ) = 0"
+  ],
+  [
+   "D06",
+   "num",
+   "homotopy group of the 2-sphere",
+   "π₂ = ℤ and π₃ = ℤ. P₂S² is K(ℤ,2), and P₃S² is no product because its H³ with integral coefficients is zero"
+  ],
+  [
+   "D07",
+   "def",
+   "spectrum",
+   "pointed spaces Eₙ for n ≥ 0 with equivalences Eₙ ≃ ΩEₙ₊₁. Maps preserve these coherently"
+  ],
+  [
+   "D07",
+   "conv",
+   "connective spectrum",
+   "stable homotopy groups vanish in negative degrees"
+  ],
+  [
+   "D07",
+   "thm",
+   "equivalence of spectra",
+   "a map is an equivalence iff it induces isomorphisms on all stable homotopy groups, which are indexed by all integers"
+  ],
+  [
+   "D07",
+   "num",
+   "Eilenberg–Mac Lane spectrum",
+   "HA has π₀ = A and no other stable homotopy groups, and its nonnegative levels are the spaces K(A,n)"
+  ],
+  [
+   "D07",
+   "conv",
+   "cohomology represented by a spectrum",
+   "for pointed CW X the maps from the suspension spectrum of X to ΣⁿE give the reduced E-cohomology of X in degree n"
+  ],
+  [
+   "D09",
+   "def",
+   "∞-groupoid",
+   "Kan simplicial set, with simplicial maps localized at weak equivalences. A model for homotopy types, with no claim on strict higher groupoids"
+  ],
+  [
+   "D09",
+   "def",
+   "n-type",
+   "space without homotopy groups above n at any base point"
+  ],
+  [
+   "D09",
+   "thm",
+   "singular complex",
+   "singular complexes are Kan, and singular complex and geometric realization induce inverse equivalences after localization"
+  ],
+  [
+   "D09",
+   "num",
+   "2-sphere",
+   "S² and a point have equivalent fundamental groupoids and different π₂"
+  ],
+  [
+   "D10",
+   "def",
+   "classifying space of a category",
+   "geometric realization of the nerve of a small category. A monoid is a category with one object"
+  ],
+  [
+   "D10",
+   "thm",
+   "classifying space of a category",
+   "natural transformations give homotopies and adjoint functors homotopy equivalences. BC and BCᵒᵖ are homeomorphic, and an initial or terminal object makes BC contractible"
+  ],
+  [
+   "D10",
+   "thm",
+   "covering space of BC",
+   "coverings correspond to functors from C to sets that send every arrow to a bijection. π₁(BC,x) is the automorphism group of x after all arrows are inverted"
+  ],
+  [
+   "D10",
+   "thm",
+   "classifying space of a monoid",
+   "every connected CW complex is homotopy equivalent to BM for a discrete monoid M (McDuff), and every CW complex to BC for a poset C"
+  ],
+  [
+   "D10",
+   "thm",
+   "loop space of BM",
+   "for a topological monoid M whose unit is included by a closed cofibration M → ΩBM is a weak equivalence exactly when π₀(M) is a group"
+  ],
+  [
+   "D10",
+   "thm",
+   "sheaf of C-sets",
+   "[X,BC] for CW X corresponds to concordance classes of sheaves of C-sets on X with representable stalks, a C-set being a contravariant functor from C to sets (Weiss)"
+  ],
+  [
+   "D10",
+   "num",
+   "classifying space of a monoid",
+   "Bℕ and Bℤ are circles up to homotopy, and B{1,e} with e² = e is contractible"
+  ],
+  [
+   "DC01",
+   "def",
+   "derived scheme",
+   "space with a sheaf 𝒪 of simplicial commutative k-algebras up to homotopy, locally Spec A, for any commutative ring k. (X,π₀𝒪) is a scheme and πᵢ𝒪 are quasi-coherent"
+  ],
+  [
+   "DC01",
+   "thm",
+   "derived scheme",
+   "connective E∞-algebras give the same theory if k contains ℚ and a different one over ℤ, where the free one on a generator of degree 0 has 2-torsion in π₁"
+  ],
+  [
+   "DC01",
+   "conv",
+   "virtual rank of a derived scheme",
+   "rank of the perfect cotangent complex relative to k: Spec 𝔽_p has rank 0 over 𝔽_p and −1 over ℤ"
+  ],
+  [
+   "DC01",
+   "num",
+   "derived self-intersection of the origin of the line",
+   "Tor₀ = Tor₁ = k, truncation Spec k and virtual dimension −1 over k"
+  ],
+  [
+   "DC01",
+   "thm",
+   "truncation of a derived scheme",
+   "right adjoint to the inclusion of schemes, which are the case πᵢ𝒪 = 0 for i > 0"
+  ],
+  [
+   "DC02",
+   "def",
+   "derived stack",
+   "functor from simplicial commutative k-algebras to spaces with finite products and descent for Čech nerves of étale covers. Toën and Vezzosi ask for all étale hypercovers"
+  ],
+  [
+   "DC02",
+   "def",
+   "geometric derived stack",
+   "level n: diagonal representable by level n−1 and an atlas of smooth maps from affines, with affines of level −1. Derived Artin stacks are the geometric ones"
+  ],
+  [
+   "DC02",
+   "def",
+   "smooth map of simplicial commutative rings",
+   "π₀A → π₀B is smooth and πᵢB = πᵢA ⊗ π₀B over π₀A for all i"
+  ],
+  [
+   "DC02",
+   "num",
+   "tangent complex of BGLₙ",
+   "gl_n[1] at the trivial bundle, so the virtual rank is −n²"
+  ],
+  [
+   "DC02",
+   "num",
+   "derived stack without an atlas",
+   "over ℚ the functor A ↦ (π₀A)_red"
+  ],
+  [
+   "DC03",
+   "def",
+   "spectral scheme",
+   "glued from spectra of connective E∞-rings along Zariski opens, with homotopy sheaves in nonnegative degrees only"
+  ],
+  [
+   "DC03",
+   "conv",
+   "dimension of a spectral scheme",
+   "Krull dimension of π₀ for the underlying scheme"
+  ],
+  [
+   "DC03",
+   "num",
+   "sphere spectrum",
+   "π₀ = ℤ and π₁ = ℤ/2, while Hℤ has π₀ = ℤ and π₁ = 0"
+  ],
+  [
+   "DC06",
+   "def",
+   "derived category",
+   "complexes in an abelian category with quasi-isomorphisms inverted. Maps form a set for a Grothendieck category, where D(𝒜) is the homotopy category of a presentable stable ∞-category"
+  ],
+  [
+   "DC06",
+   "def",
+   "quasi-isomorphism",
+   "chain map that is an isomorphism on cohomology"
+  ],
+  [
+   "DC06",
+   "thm",
+   "perfect complex",
+   "for Noetherian X the perfect complexes lie in D^b(Coh X), with equality exactly if X is regular"
+  ],
+  [
+   "DC06",
+   "thm",
+   "derived category of ℙ¹",
+   "D^b(Coh ℙ¹) is D^b of the finite-dimensional representations of the quiver with two parallel arrows"
+  ],
+  [
+   "DC06",
+   "num",
+   "Tor over the dual numbers",
+   "k ⊗ᴸ k over k[ε]/(ε²) is unbounded, and k is not perfect there"
+  ],
+  [
+   "DC11",
+   "def",
+   "Stefanich ring",
+   "symmetric monoidal presentable categories A_n of level (∞,n) for n ≥ 1 with coherent identifications of A_n with the endomorphisms of the unit of A_{n+1}"
+  ],
+  [
+   "DC11",
+   "def",
+   "Gestalt",
+   "object of the opposite category of Stefanich rings, so maps Gest(B) → Gest(A) are maps A → B"
+  ],
+  [
+   "DC11",
+   "thm",
+   "Gestalt of a space",
+   "[X]_D starts with D(X) and the presentable category of kernels over X, and X ↦ [X]_D preserves finite limits over the base Gestalt"
+  ],
+  [
+   "DC11",
+   "open",
+   "recovery of exceptional operations from a Gestalt",
+   "the recovery of all exceptional operations is not claimed and needs separate justification"
+  ],
+  [
+   "DC13",
+   "def",
+   "category of kernels",
+   "objects are bases, the arrows X → Y are D(X × Y), and maps of kernels are the next level"
+  ],
+  [
+   "DC13",
+   "conv",
+   "composition of kernels",
+   "for K on X × Y and L on Y × Z the composite is (p₁₃)_!(p₁₂^∗K ⊗ p₂₃^∗L), so K comes first"
+  ],
+  [
+   "DC13",
+   "conv",
+   "action of a kernel",
+   "K on X × Y sends M in D(X) to (p₂)_!(p₁^∗M ⊗ K). The graph kernel of f: X → Y acts by f_!"
+  ],
+  [
+   "DC13",
+   "thm",
+   "identity kernel",
+   "Δ_! of the unit, for the diagonal Δ of X"
+  ],
+  [
+   "DC14",
+   "def",
+   "six-functor formalism",
+   "closed symmetric monoidal categories D(X) with adjunctions f^∗ ⊣ f_∗, f_! ⊣ f^! and tensor ⊣ Hom, base change and projection formula, all coherent"
+  ],
+  [
+   "DC14",
+   "thm",
+   "base change",
+   "g^∗f_! ≃ f′_!g′^∗ for a Cartesian square of allowed maps"
+  ],
+  [
+   "DC14",
+   "thm",
+   "projection formula",
+   "f_!(M ⊗ f^∗N) = f_!M ⊗ N"
+  ],
+  [
+   "DC14",
+   "conv",
+   "correspondence",
+   "a span X ← S → Y goes from X to Y and acts by pullback to S followed by exceptional pushforward to Y. Spans count up to isomorphism over X and Y"
+  ],
+  [
+   "DC14",
+   "num",
+   "pushforward from the discrete natural numbers to a point",
+   "ordinary pushforward is the product and compactly supported pushforward the direct sum"
+  ],
+  [
+   "DC18",
+   "conv",
+   "matrix of a kernel",
+   "rows are inputs and columns outputs, and K followed by L is the matrix product K·L"
+  ],
+  [
+   "DC18",
+   "def",
+   "kernel on finite sets",
+   "family of perfect complexes over a field indexed by pairs (x,y), with composite ⊕ K(x,y) ⊗ L(y,z) over y"
+  ],
+  [
+   "DC18",
+   "num",
+   "composite of two finite kernels",
+   "rows (1,2,0), (0,1,1) followed by rows (1,0), (0,1), (2,1) give rows (1,2), (2,2)"
+  ],
+  [
+   "DC21",
+   "def",
+   "descent for a six-functor formalism",
+   "∗-descent along f: Y → X: D(X) is the limit of the D(Yₙ) over the Čech nerve under ∗-pullback. !-descent uses f^! in place of f^∗"
+  ],
+  [
+   "DC21",
+   "def",
+   "suave map",
+   "f^!M = f^∗M ⊗ f^!1 for all M, for f and its base changes, and f^!1 commutes with base change"
+  ],
+  [
+   "DC21",
+   "def",
+   "descendable algebra",
+   "the unit is a retract of a finite iterated extension of modules over the algebra"
+  ],
+  [
+   "DC21",
+   "thm",
+   "descent along a suave map",
+   "if f is suave and f^∗ conservative, universal ∗-descent and !-descent hold (Heyer and Mann)"
+  ],
+  [
+   "DC21",
+   "thm",
+   "étale descent of motivic spectra",
+   "SH has Nisnevich descent and no étale descent, since W(ℝ)[1/2] = ℤ[1/2] and W(ℂ)[1/2] = 0"
+  ],
+  [
+   "DC21",
+   "thm",
+   "fpqc descent",
+   "quasi-coherent complexes on derived schemes satisfy ∗-descent for fpqc covers, with derived fiber products"
+  ],
+  [
+   "DC21",
+   "thm",
+   "exceptional pullback for a smooth map",
+   "f^! = f^∗(d)[2d] for f smooth of relative dimension d and étale sheaves with coefficients ℤ/ℓⁿ, ℓ invertible"
+  ],
+  [
+   "DG09",
+   "def",
+   "monoid scheme",
+   "glued from spectra of commutative monoids with an absorbing zero that all maps preserve. Kato and Deitmar take commutative monoids without this condition"
+  ],
+  [
+   "DG09",
+   "def",
+   "integral extension of a monoid scheme",
+   "ℤ₀[M], the monoid ring modulo the basis element of the absorbing zero. In the version without zero it is ℤ[M]"
+  ],
+  [
+   "DG09",
+   "thm",
+   "adding a zero to a monoid scheme",
+   "M ↦ M ∪ {0} is faithful and reflects isomorphism, and it is not full"
+  ],
+  [
+   "DG09",
+   "conv",
+   "prime ideal of a monoid",
+   "contains the zero and has a multiplicatively closed complement. Without zero ∅ counts as a prime ideal"
+  ],
+  [
+   "DG09",
+   "num",
+   "affine line over 𝔽₁",
+   "the free pointed monoid on t has the two primes {0} and (t), and integral extension gives ℤ[t]"
+  ],
+  [
+   "DY15",
+   "def",
+   "ind-object",
+   "small filtered diagram in an essentially small category C, up to the maps of Ind(C)"
+  ],
+  [
+   "DY15",
+   "conv",
+   "map of ind-objects",
+   "Hom((Xᵢ),(Yⱼ)) = limᵢ colimⱼ Hom(Xᵢ,Yⱼ)"
+  ],
+  [
+   "DY15",
+   "num",
+   "colimit of the spaces kⁿ",
+   "along kⁿ → kⁿ⁺¹ that adds a zero coordinate it is the direct sum of countably many copies of k, without the sequence of all ones"
+  ],
+  [
+   "DY21",
+   "def",
+   "pro-object",
+   "small cofiltered system in C, the opposite of an ind-object of the opposite category"
+  ],
+  [
+   "DY21",
+   "conv",
+   "map of pro-objects",
+   "Hom((Xᵢ),(Yⱼ)) = limⱼ colimᵢ Hom(Xᵢ,Yⱼ)"
+  ],
+  [
+   "DY21",
+   "num",
+   "product of countably many copies of k",
+   "limit of the truncations kⁿ⁺¹ → kⁿ. For a finite field k a Cantor space of covering dimension zero"
+  ],
+  [
+   "FL01",
+   "conv",
+   "negative dimension",
+   "−dim G for BG of a smooth algebraic group of finite type over a field, or ambient dimension minus rank for a derived zero locus. No nonempty manifold has one"
+  ],
+  [
+   "FL01",
+   "def",
+   "derived noncommutative algebra",
+   "unital associative dg algebra over a commutative ring, up to quasi-isomorphism"
+  ],
+  [
+   "FL01",
+   "def",
+   "graded algebra",
+   "direct sum of pieces Aₙ, n ∈ ℤ, with AₘAₙ ⊂ Aₘ₊ₙ and 1 ∈ A₀. A negative degree is a grading only"
+  ],
+  [
+   "FL01",
+   "num",
+   "derived zero locus",
+   "the zero section of a rank-two bundle on a line has virtual dimension −1 and a classical locus of dimension one"
+  ],
+  [
+   "FL20",
+   "open",
+   "moduli space of ambient dimension 196",
+   "the manuscript mentions the number 196 as a possible ambient dimension without a construction. It stays unplaced"
+  ],
+  [
+   "FL20",
+   "num",
+   "square matrix of size 14",
+   "it has 196 entries, which gives no evidence for a moduli space with this number"
+  ],
+  [
+   "K07",
+   "def",
+   "simplicial set",
+   "presheaf of sets on Δ, the category of nonempty finite ordinals and monotone maps, with natural transformations as maps"
+  ],
+  [
+   "K07",
+   "def",
+   "dimension of a simplicial set",
+   "supremum of the degrees of nondegenerate simplices, for a nonempty simplicial set, possibly infinite"
+  ],
+  [
+   "K07",
+   "num",
+   "standard 1-simplex",
+   "Δ[1] is contractible and has two vertices. Δ[0] has one simplex in every degree and only one nondegenerate simplex"
+  ],
+  [
+   "K08",
+   "def",
+   "cubical set",
+   "presheaf of sets on a category of cubes that is fixed in advance. The table takes faces and projections only, without connections, symmetries, reversals or diagonals"
+  ],
+  [
+   "K08",
+   "def",
+   "dimension of a cubical set",
+   "supremum of the degrees of nondegenerate cubes, for a nonempty object. Cubes obtained by a projection or a connection are degenerate"
+  ],
+  [
+   "K08",
+   "thm",
+   "realization of a product of cubical sets",
+   "with faces and projections only, also with symmetries and reversals, realization does not preserve products: the product of two 1-cubes has an extra loop"
+  ],
+  [
+   "K08",
+   "thm",
+   "realization of a product of cubical sets",
+   "with connections only, products are preserved up to weak equivalence. With symmetries and diagonals Iᵐ × Iⁿ = Iᵐ⁺ⁿ, and finite products are preserved in compactly generated spaces"
+  ],
+  [
+   "K09",
+   "def",
+   "CW complex",
+   "closure-finite cell attachments with the weak topology. The chosen cells are part of the data and maps are cellular"
+  ],
+  [
+   "K09",
+   "def",
+   "dimension of a CW complex",
+   "supremum of the cell dimensions of a nonempty presentation"
+  ],
+  [
+   "K09",
+   "thm",
+   "cellular homology",
+   "cellular chains of a CW complex compute integral homology"
+  ],
+  [
+   "K09",
+   "num",
+   "cell structure on the circle",
+   "one vertex and one edge give a CW structure that is not regular. Three vertices and three edges give another one"
+  ],
+  [
+   "L18",
+   "def",
+   "smooth principal bundle",
+   "locally trivial right G-torsor over B for a Lie group G, with equivariant maps over B"
+  ],
+  [
+   "L18",
+   "num",
+   "dimension of a principal bundle",
+   "the total space has dimension dim B + dim G"
+  ],
+  [
+   "L18",
+   "thm",
+   "smooth principal bundle",
+   "over a manifold every continuous principal bundle for a Lie group is isomorphic to a smooth one, and continuously isomorphic smooth bundles are smoothly isomorphic"
+  ],
+  [
+   "L18",
+   "thm",
+   "section of a principal bundle",
+   "a global section s gives the trivialization (b,g) ↦ s(b)g, so a principal bundle is trivial exactly if it has a section"
+  ],
+  [
+   "PH27",
+   "def",
+   "neutral Tannakian category",
+   "rigid abelian symmetric tensor category with End(1) = k and an exact faithful k-linear symmetric tensor functor to finite-dimensional k-vector spaces"
+  ],
+  [
+   "PH27",
+   "thm",
+   "Tannakian reconstruction",
+   "the tensor automorphisms of the fiber functor form an affine group scheme over k whose finite-dimensional representations are the category"
+  ],
+  [
+   "PH27",
+   "thm",
+   "fiber functor",
+   "tensor isomorphisms between two fiber functors over k form an fpqc torsor, and the group can change with the functor"
+  ],
+  [
+   "PH27",
+   "def",
+   "motivic Galois group",
+   "tensor automorphisms of Betti cohomology on pure motives over ℚ defined by absolute Hodge cycles"
+  ],
+  [
+   "PH27",
+   "num",
+   "motivic Galois group of an elliptic curve",
+   "for h¹(E) over ℚ the identity component is GL₂ without complex multiplication and a torus of rank two with it"
+  ],
+  [
+   "PH27",
+   "conv",
+   "graded vector space",
+   "a tensor automorphism scales degree n by uⁿ for a unit u, so the Tannakian group is 𝔾_m"
+  ],
+  [
+   "PR04",
+   "def",
+   "functor of points",
+   "X(T) = Hom over S from T to X, natural in the S-scheme T"
+  ],
+  [
+   "PR04",
+   "thm",
+   "Yoneda lemma",
+   "an S-scheme is recovered from its functor of points on all S-schemes"
+  ],
+  [
+   "PR04",
+   "thm",
+   "field-valued point",
+   "factors through the reduction, so field tests miss nilpotents"
+  ],
+  [
+   "PR09",
+   "thm",
+   "object of a groupoid",
+   "functors from the terminal groupoid to a small groupoid H with their natural transformations recover H"
+  ],
+  [
+   "PR09",
+   "num",
+   "component of a groupoid",
+   "components give isomorphism classes and discard automorphisms: the one-object groupoids of the trivial group and of C₂ have one component each"
+  ],
+  [
+   "PR10",
+   "def",
+   "stack",
+   "groupoids over the tests of a site with pullbacks and effective descent for objects and arrows, so automorphisms form a sheaf over the test"
+  ],
+  [
+   "PR10",
+   "def",
+   "classifying stack",
+   "BG for a group scheme G is the fppf stack of locally trivial G-torsors with equivariant isomorphisms"
+  ],
+  [
+   "PR10",
+   "conv",
+   "dimension of a stack",
+   "needs geometric hypotheses, a stack on a site has none by itself"
+  ],
+  [
+   "PR11",
+   "def",
+   "higher stack",
+   "space-valued functor on a site with a stated descent convention, where hyperdescent is named if it is required"
+  ],
+  [
+   "PR11",
+   "num",
+   "K(ℤ,2)",
+   "on the one-point site it has the fundamental groupoid of a point and a different second homotopy group"
+  ],
+  [
+   "ST01",
+   "def",
+   "groupoid",
+   "small category in which every arrow is invertible"
+  ],
+  [
+   "ST01",
+   "thm",
+   "equivalence of groupoids",
+   "a groupoid is determined up to equivalence by its components and one automorphism group, up to isomorphism, for each"
+  ],
+  [
+   "ST01",
+   "thm",
+   "nerve of a groupoid",
+   "a homotopy 1-type whose fundamental groups are the automorphism groups"
+  ],
+  [
+   "ST01",
+   "num",
+   "pair groupoid",
+   "on two points it is equivalent to the terminal groupoid, and its convolution algebra is M₂(ℂ)"
+  ],
+  [
+   "ST02",
+   "def",
+   "Lie groupoid",
+   "smooth manifolds of objects and arrows with source and target submersions, smooth composition, units and inversion"
+  ],
+  [
+   "ST02",
+   "conv",
+   "dimension of a Lie groupoid",
+   "d₀ is the dimension of the objects, d₁ of the arrows, and source fibers have dimension d₁ − d₀"
+  ],
+  [
+   "ST02",
+   "def",
+   "Lie algebroid of a Lie groupoid",
+   "the tangent spaces along the source fibers at the units"
+  ],
+  [
+   "ST02",
+   "num",
+   "Čech groupoid",
+   "for U = M × ℝ over M the arrows are M × ℝ², and the groupoid presents M"
+  ],
+  [
+   "ST04",
+   "def",
+   "differentiable stack",
+   "stack on smooth manifolds with descent for surjective submersions and a representable surjective submersion atlas from a manifold"
+  ],
+  [
+   "ST04",
+   "conv",
+   "dimension of a differentiable stack",
+   "2d₀ − d₁ for a presentation with objects of dimension d₀ and arrows of dimension d₁, the atlas dimension minus the relative dimension"
+  ],
+  [
+   "ST04",
+   "conv",
+   "quotient stack",
+   "[M/G] on T is a right principal G-bundle P → T with a map f: P → M such that f(pg) = g⁻¹f(p)"
+  ],
+  [
+   "ST04",
+   "thm",
+   "Morita equivalence of Lie groupoids",
+   "Morita equivalent Lie groupoids present equivalent differentiable stacks"
+  ],
+  [
+   "ST04",
+   "num",
+   "Hopf bundle",
+   "the free circle action on S³ presents S², with stack dimension 3 − 1 = 2, and the bundle has no global section"
+  ],
+  [
+   "ST05",
+   "def",
+   "algebraic stack",
+   "stack in groupoids for the fppf topology on schemes with a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. Artin stack means the same"
+  ],
+  [
+   "ST05",
+   "conv",
+   "dimension of an algebraic stack",
+   "dim U − r for a pure-dimensional smooth atlas U of constant relative dimension r, for a locally Noetherian stack"
+  ],
+  [
+   "ST05",
+   "thm",
+   "presentation of an algebraic stack",
+   "an atlas U gives the groupoid U ×_X U ⇉ U, whose arrows can form an algebraic space"
+  ],
+  [
+   "ST13",
+   "def",
+   "higher classifying stack",
+   "BⁿA for an abelian sheaf A and n ≥ 1, the n-fold delooping and Eilenberg–Mac Lane object K(A,n), with A as only nonzero homotopy sheaf in degree n"
+  ],
+  [
+   "ST13",
+   "thm",
+   "sheaf cohomology",
+   "the components of Map(T,BⁿA) are Hⁿ(T,A), for a representable test T on a subcanonical site"
+  ],
+  [
+   "ST13",
+   "def",
+   "crossed module",
+   "∂: H → P of sheaves of groups gives a 2-group G with π₁(BG) = coker ∂ and π₂(BG) = ker ∂. For N → Aut N these are Out N and Z(N)"
+  ],
+  [
+   "ST13",
+   "thm",
+   "delooping",
+   "for a sheaf of ordinary groups G the object B²G exists exactly if G is abelian. For a 2-group it needs a braiding"
+  ],
+  [
+   "ST13",
+   "thm",
+   "classification of gerbes",
+   "BA classifies A-torsors, B²A gerbes banded by A, and the 2-group of N → Aut N the gerbes locally equivalent to BN"
+  ],
+  [
+   "ST13",
+   "thm",
+   "group object of an ∞-topos",
+   "B is an equivalence from group objects to pointed connected objects, and the homotopy sheaves of BG are those of G shifted up by one"
+  ],
+  [
+   "ST14",
+   "def",
+   "gerbe",
+   "stack in groupoids that has objects locally, any two of them locally isomorphic. The band is formed by the automorphism sheaves up to inner automorphisms"
+  ],
+  [
+   "ST14",
+   "thm",
+   "classification of gerbes",
+   "for an abelian sheaf A as band the classes form H²(X,A), and the zero class is the one with a global object"
+  ],
+  [
+   "ST14",
+   "thm",
+   "gerbe with nonabelian band",
+   "H²(X,L) can be empty, and otherwise H²(X,Z(L)) acts on it simply transitively (Giraud). Several classes can have global objects"
+  ],
+  [
+   "ST14",
+   "num",
+   "root gerbe",
+   "the square roots of 𝒪(1) on ℙ¹ over ℂ form a μ₂-gerbe with nonzero class in H²(ℙ¹,μ₂) and relative dimension zero"
+  ],
+  [
+   "ST14",
+   "num",
+   "extension of C₂ by Q₈",
+   "for the trivial outer action Q₈ × C₂ and the central product of Q₈ with C₄ give two classes, and both split"
+  ],
+  [
+   "ST15",
+   "def",
+   "sheaf of sets",
+   "contravariant set-valued functor on a site with unique gluing of matching sections for every covering sieve"
+  ],
+  [
+   "ST15",
+   "thm",
+   "sheafification",
+   "on a small site left adjoint to the inclusion of sheaves into presheaves, and it preserves finite limits"
+  ],
+  [
+   "ST15",
+   "thm",
+   "stalk",
+   "a map of sheaves on a topological space is an isomorphism exactly when all its stalk maps are bijective"
+  ],
+  [
+   "ST15",
+   "def",
+   "étalé space",
+   "space of germs of a sheaf on a topological space with its local homeomorphism to the base"
+  ],
+  [
+   "ST15",
+   "num",
+   "constant presheaf",
+   "the constant functions to {0,1} on two disjoint nonempty intervals do not glue, and the sheafification has four sections there"
+  ],
+  [
+   "ST17",
+   "def",
+   "∞-topos",
+   "accessible left exact localization of the presheaves of spaces on a small ∞-category"
+  ],
+  [
+   "ST17",
+   "conv",
+   "descent in an ∞-topos",
+   "ordinary descent for covers unless hyperdescent is stated. Hypercompletion is a further localization"
+  ],
+  [
+   "ST17",
+   "thm",
+   "truncated object of an ∞-topos",
+   "the 0-truncated sheaves of spaces on a topological space are the sheaves of sets"
+  ],
+  [
+   "ST17",
+   "def",
+   "homotopy coherent diagram",
+   "a diagram of shape J in an ∞-category is a map from the nerve of J"
+  ],
+  [
+   "ST17",
+   "num",
+   "∞-topos of a point",
+   "the ∞-category of spaces, in which B C₂ is connected with loop space C₂"
+  ],
+  [
+   "ST21",
+   "def",
+   "classifying stack",
+   "quotient of Spec k by a smooth affine group G of finite type, whose objects over T are the fppf G-torsors"
+  ],
+  [
+   "ST21",
+   "conv",
+   "automorphism of the trivial torsor",
+   "torsors are right torsors, and the automorphism group G of the trivial one acts by left multiplication. Other automorphism groups are inner twists"
+  ],
+  [
+   "ST21",
+   "num",
+   "dimension of BG",
+   "−dim G over a field k, so BGL₂ has dimension −4"
+  ],
+  [
+   "ST21",
+   "thm",
+   "vector bundle on BG",
+   "finite-rank bundles on BG are the finite-dimensional algebraic representations of G. Pullback to the atlas is the fiber functor"
+  ],
+  [
+   "ST21",
+   "thm",
+   "frame torsor",
+   "BGLₙ classifies rank-n vector bundles by their frame torsors, and torsors on T up to isomorphism are H¹_fppf(T,G)"
+  ],
+  [
+   "ST23",
+   "def",
+   "stack of line bundles",
+   "B𝔾_m on schemes for the Zariski topology: T goes to the groupoid of line bundles on T, with components Pic(T). It is 1-truncated"
+  ],
+  [
+   "ST23",
+   "thm",
+   "sheafification of the Picard functor",
+   "the Zariski sheafification of the presheaf T ↦ Pic(T) is terminal"
+  ],
+  [
+   "ST23",
+   "num",
+   "line bundle on ℙ¹",
+   "𝒪 and 𝒪(1) are isomorphic on each standard chart and have different degrees"
+  ],
+  [
+   "ST26",
+   "def",
+   "connective structure on a gerbe",
+   "torsor Co(x) under the imaginary one-forms iΩ¹ for each local object x, where an automorphism g adds g⁻¹dg. The band is the sheaf of smooth U(1)-valued functions"
+  ],
+  [
+   "ST26",
+   "def",
+   "curving of a gerbe",
+   "imaginary two-form B(∇) for each ∇ in Co(x) with B(∇+a) = B(∇)+da. The curvature H = dB(∇) is a global closed three-form with periods in 2πiℤ"
+  ],
+  [
+   "ST26",
+   "thm",
+   "gerbe with connection",
+   "classes form Ȟ²(M; U(1) → iΩ¹ → iΩ²), map onto H³(M;ℤ) and have the kernel iΩ²(M) modulo closed forms with periods in 2πiℤ"
+  ],
+  [
+   "ST26",
+   "conv",
+   "differential character",
+   "n-gerbes with connection are the differential characters of degree n+2, so gerbes have degree three and 2-gerbes degree four"
+  ],
+  [
+   "ST26",
+   "conv",
+   "holonomy of a gerbe",
+   "exp ∫_Σ B(∇) over a closed oriented surface Σ"
+  ],
+  [
+   "ST26",
+   "num",
+   "basic gerbe on SU(2)",
+   "the class k = 1 on S³, with ∫ H = ±2πik for the class k. For k ≠ 0 there is no global B with H = dB"
+  ],
+  [
+   "ST26",
+   "num",
+   "relative dimension of a gerbe",
+   "−1 for a U(1)-gerbe over M as a differentiable stack, since the fiber is BU(1)"
+  ],
+  [
+   "SX05",
+   "def",
+   "antiequivalence",
+   "equivalence from the opposite category, so it reverses arrows"
+  ],
+  [
+   "SX05",
+   "thm",
+   "Gelfand duality",
+   "compact Hausdorff spaces are antiequivalent to commutative unital complex C*-algebras with unital ∗-homomorphisms, by continuous functions and characters"
+  ],
+  [
+   "SX05",
+   "def",
+   "natural transformation",
+   "arrows η_x: F(x) → G(x) with G(f)η_x = η_yF(f) for every arrow f: x → y. A natural isomorphism if every η_x is invertible"
+  ],
+  [
+   "SX05",
+   "def",
+   "equivalence of categories",
+   "a functor with a functor back such that both composites are naturally isomorphic to the identity"
+  ],
+  [
+   "SX16",
+   "def",
+   "classifying space of the symmetric group",
+   "a contractible free Sₙ-CW complex modulo Sₙ, with fundamental group Sₙ and no higher homotopy groups"
+  ],
+  [
+   "SX16",
+   "thm",
+   "covering space",
+   "for a connected CW base unbased homotopy classes of maps to BSₙ correspond to conjugacy classes of actions of the fundamental group on n letters"
+  ],
+  [
+   "SX16",
+   "thm",
+   "connected covering",
+   "the total space over a connected base is connected exactly when the monodromy action is transitive"
+  ],
+  [
+   "SX40",
+   "def",
+   "Grothendieck topology",
+   "covering sieves: the sieve of all arrows covers, pullbacks of covering sieves cover, and a sieve covers if its pullbacks along all arrows of one covering sieve do"
+  ],
+  [
+   "SX40",
+   "def",
+   "sheaf on a site",
+   "F(T) is the limit of F over every covering sieve of T, with values in any category with limits. For sets this is the equalizer over double overlaps"
+  ],
+  [
+   "SX40",
+   "def",
+   "functor of points",
+   "h_X(T) = Hom(T,X), or the mapping space for an ∞-category. F is representable if it is isomorphic to some h_X"
+  ],
+  [
+   "SX40",
+   "def",
+   "subcanonical topology",
+   "a topology for which every representable presheaf is a sheaf"
+  ],
+  [
+   "SX40",
+   "num",
+   "subcanonical topology",
+   "yes for Zariski, étale, fppf and fpqc covers of affine schemes, v-covers in characteristic p and étale covers of simplicial or E∞-rings. No for arc-covers of Banach rings"
+  ],
+  [
+   "SX40",
+   "thm",
+   "comparison lemma",
+   "restriction to a full subcategory whose objects cover all others is an equivalence for sheaves of sets and for hypersheaves. Sheaves of spaces need more"
+  ],
+  [
+   "SX40",
+   "def",
+   "atlas",
+   "family of representable maps h_U → F with a property P, stable under base change and local on the target, that covers F"
+  ],
+  [
+   "SX40",
+   "thm",
+   "hyperdescent",
+   "for values in spaces the sheaf condition for all hypercovers is stronger than the one for covers"
+  ],
+  [
+   "W11",
+   "def",
+   "representation category",
+   "finite-dimensional comodules of 𝒪(G) for an affine group scheme G over a field k, with intertwiners as maps"
+  ],
+  [
+   "W11",
+   "thm",
+   "semisimple representation category",
+   "holds for reductive G in characteristic 0. Fails for 𝔾_a and for SL₂ in characteristic p, where xᵖ and yᵖ span a submodule without complement"
+  ],
+  [
+   "W11",
+   "def",
+   "smooth representation",
+   "complex representation in which every vector has an open stabilizer, for reductive groups over non-Archimedean local fields"
+  ],
+  [
+   "W11",
+   "def",
+   "admissible (𝔤,K)-module",
+   "sum of irreducible representations of K, each finitely often, with a compatible action of 𝔤"
+  ],
+  [
+   "W11",
+   "thm",
+   "highest weight theorem",
+   "for connected reductive G over ℂ with a Borel subgroup and torus the simple representations are indexed by the dominant characters"
+  ],
+  [
+   "W11",
+   "thm",
+   "Tannaka–Krein duality",
+   "for a compact group the tensor automorphisms of the forgetful functor form its complexification, and the unitary ones form the group"
+  ],
+  [
+   "W11",
+   "num",
+   "representation of PGL₂",
+   "the standard representation of SL₂ does not descend to PGL₂ since −I acts by −1, and its symmetric square does"
+  ],
+  [
+   "Y01",
+   "def",
+   "variety",
+   "integral separated scheme of finite type over a field k with maps over k. Geometric integrality is stated separately, and some authors allow several components"
+  ],
+  [
+   "Y01",
+   "def",
+   "quasi-projective variety",
+   "open subscheme of a projective variety"
+  ],
+  [
+   "Y01",
+   "conv",
+   "dimension of a variety",
+   "transcendence degree of the function field over k, equal for all nonempty open subsets"
+  ],
+  [
+   "Y01",
+   "num",
+   "plane without the origin",
+   "quasi-projective, neither affine nor projective, with the same global functions as 𝔸²"
+  ],
+  [
+   "Y01",
+   "num",
+   "curve x²+y²=0",
+   "integral over ℝ and two lines over ℂ"
+  ],
+  [
+   "Y09",
+   "def",
+   "scheme",
+   "locally ringed space locally isomorphic to spectra of commutative rings. Schemes over S have a structure map to S that arrows respect"
+  ],
+  [
+   "Y09",
+   "thm",
+   "Tannaka duality for schemes",
+   "for quasi-compact quasi-separated X maps T → X are the cocontinuous tensor functors from quasi-coherent sheaves on X to those on T"
+  ],
+  [
+   "Y09",
+   "thm",
+   "Yoneda lemma",
+   "an S-scheme is recovered from its functor of points on S-schemes, and affine tests suffice by gluing"
+  ],
+  [
+   "Y09",
+   "num",
+   "dual numbers",
+   "Spec k and Spec k[ε]/(ε²) have one point each, and maps from the dual numbers distinguish them"
+  ],
+  [
+   "Y12",
+   "def",
+   "algebraic space",
+   "fppf sheaf of sets over a base scheme S with scheme-representable diagonal and an étale surjection from a scheme"
+  ],
+  [
+   "Y12",
+   "thm",
+   "presentation of an algebraic space",
+   "quotient of U by the étale equivalence relation U ×_X U. Geometric points have trivial inertia"
+  ],
+  [
+   "Y12",
+   "num",
+   "squaring map on the multiplicative group",
+   "over ℂ an étale atlas with two sheets, the quotient by the free sign action"
+  ],
+  [
+   "Y13",
+   "def",
+   "formal scheme",
+   "space with a sheaf of topological rings, locally Spf A for an admissible ring A. The table takes A Noetherian and adic"
+  ],
+  [
+   "Y13",
+   "def",
+   "ideal of definition",
+   "open ideal I such that every neighborhood of 0 contains a power of I"
+  ],
+  [
+   "Y13",
+   "def",
+   "p-adic formal scheme",
+   "locally Spf A with A p-adically complete and separated, no Noetherian condition"
+  ],
+  [
+   "Y13",
+   "thm",
+   "map of formal spectra",
+   "maps Spf B → Spf A are the continuous ring maps A → B, and on affine tests Spf A is the colimit of the Spec(A/J) over the open ideals J"
+  ],
+  [
+   "Y13",
+   "num",
+   "ring of integers of ℂ_p",
+   "Spf 𝒪 is one point, 𝒪 has Krull dimension one, and there is no largest ideal of definition"
+  ],
+  [
+   "Y14",
+   "def",
+   "ind-scheme",
+   "functor on affine schemes over S that is a pointwise filtered colimit of schemes along closed immersions. Some authors allow any filtered diagram and call this case strict"
+  ],
+  [
+   "Y14",
+   "conv",
+   "map of ind-schemes",
+   "limᵢ colimⱼ Hom(Xᵢ,Yⱼ) if the stages Xᵢ are quasi-compact"
+  ],
+  [
+   "Y14",
+   "def",
+   "ind-scheme of ind-finite type",
+   "some presentation along closed immersions has stages of finite type"
+  ],
+  [
+   "Y14",
+   "thm",
+   "loop group",
+   "R ↦ G(R((t))) is ind-affine for an affine algebraic group G. For the additive group no presentation has stages of finite type"
+  ],
+  [
+   "Y14",
+   "num",
+   "infinite-dimensional affine space",
+   "the colimit of 𝔸ⁿ along appending zero has the finite-support sequences in R as R-points"
+  ],
+  [
+   "Y15",
+   "def",
+   "pro-scheme",
+   "small cofiltered diagram of finite-type k-schemes. With affine transitions it has a scheme limit"
+  ],
+  [
+   "Y15",
+   "conv",
+   "map of pro-objects",
+   "limⱼ colimᵢ Hom(Xᵢ,Yⱼ) for maps to a tower Yⱼ"
+  ],
+  [
+   "Y15",
+   "num",
+   "limit of affine spaces",
+   "along the projections that drop the last coordinate it is Spec of a polynomial ring in countably many variables, with all sequences as points"
+  ],
+  [
+   "Y21",
+   "def",
+   "projective variety",
+   "integral closed subvariety of projective space over k. The embedding is optional data"
+  ],
+  [
+   "Y21",
+   "num",
+   "conic",
+   "[s:t] ↦ [s²:st:t²] identifies it with ℙ¹, and the hyperplane bundle pulls back to 𝒪(2)"
+  ],
+  [
+   "Y21",
+   "conv",
+   "dimension of a projective variety",
+   "transcendence degree of the function field"
+  ],
+  [
+   "Z08",
+   "def",
+   "v-cover",
+   "family of maps such that every quasi-compact open of the target is the union of images of finitely many quasi-compact opens of its members"
+  ],
+  [
+   "Z08",
+   "def",
+   "v-sheaf",
+   "sheaf of sets for the v-topology on perfectoid spaces of characteristic p"
+  ],
+  [
+   "Z08",
+   "thm",
+   "v-topology",
+   "subcanonical: a perfectoid space of characteristic p represents a v-sheaf, and one over ℚ_p enters through its tilt"
+  ],
+  [
+   "Z09",
+   "def",
+   "v-stack",
+   "stack in groupoids for the v-topology on perfectoid spaces of characteristic p"
+  ],
+  [
+   "Z09",
+   "conv",
+   "dimension of a v-stack",
+   "assigned only with extra geometric hypotheses and a stated convention"
+  ],
+  [
+   "Z09",
+   "num",
+   "torsor under C₂",
+   "the trivial torsor on a nonempty connected test has two automorphisms, and the sheaf of isomorphism classes of BC₂ is terminal"
+  ],
+  [
+   "ZD07",
+   "def",
+   "virtual dimension",
+   "Σ(−1)ⁱ dim Hⁱ(T_x) for the tangent complex at x of a derived scheme or derived Artin stack over a field with perfect cotangent complex"
+  ],
+  [
+   "ZD07",
+   "conv",
+   "tangent complex",
+   "degree −1 holds infinitesimal automorphisms, degree 0 tangent directions, positive degrees obstructions"
+  ],
+  [
+   "ZD07",
+   "num",
+   "derived zero locus",
+   "a section of a rank-r bundle on a smooth d-fold gives virtual dimension d − r"
+  ],
+  [
+   "ZD07",
+   "thm",
+   "perfect cotangent complex of a classical scheme",
+   "exactly for a local complete intersection (Avramov), and the virtual dimension is then the local dimension"
+  ],
+  [
+   "ZD14",
+   "def",
+   "n-truncated space",
+   "no homotopy groups above n at any base point, for n ≥ 0. A proposition is −1-truncated and a contractible space −2-truncated"
+  ],
+  [
+   "ZD14",
+   "thm",
+   "Postnikov truncation",
+   "universal for maps to n-truncated spaces"
+  ],
+  [
+   "ZD14",
+   "num",
+   "K(ℤ,2)",
+   "truncation level exactly two, with the model ℂP^∞ that has cells in unbounded dimensions"
+  ],
+  [
+   "ZD23",
+   "conv",
+   "shift of a complex",
+   "Hⁱ(K[r]) = Hⁱ⁺ʳ(K) with differentials of degree +1, so V[2] sits in degree −2 for V in degree 0"
+  ],
+  [
+   "ZD23",
+   "conv",
+   "suspension of a spectrum",
+   "πᵢ(ΣE) = πᵢ₋₁(E), so the double suspension of Hℤ has ℤ in degree 2"
+  ],
+  [
+   "ZD23",
+   "num",
+   "Eilenberg–Mac Lane spectrum",
+   "HA has A in stable degree zero"
+  ],
+  [
+   "ZD26",
+   "def",
+   "obstruction theory",
+   "map φ: E → L_X with hⁱ(E) = 0 for i > 0, coherent for i = 0 and −1, h⁰(φ) an isomorphism and h⁻¹(φ) surjective"
+  ],
+  [
+   "ZD26",
+   "def",
+   "perfect obstruction theory",
+   "obstruction theory with E locally a complex of vector bundles in degrees −1 and 0, on a scheme or Deligne–Mumford stack locally of finite type over a field"
+  ],
+  [
+   "ZD26",
+   "def",
+   "virtual dimension",
+   "rk E⁰ − rk E⁻¹ for a pair (X,E), on an Artin stack minus rk E¹. Every component of X has at least this dimension on a scheme or Deligne–Mumford stack"
+  ],
+  [
+   "ZD26",
+   "num",
+   "moduli space of stable maps",
+   "virtual dimension (1−g)(n−3)+∫_β c₁(V) over ℂ for target dimension n, which is 2 for lines in ℙ²"
+  ],
+  [
+   "ZD26",
+   "thm",
+   "virtual class",
+   "for X of finite type it lies in the Chow group of dimension rk E, with rational coefficients for a stack, and it is zero for negative rank"
+  ],
+  [
+   "ZD26",
+   "thm",
+   "quasi-smooth derived scheme",
+   "its cotangent complex restricts to a perfect obstruction theory on the classical truncation, with the same virtual dimension"
+  ]
+ ],
+ "tests": []
+}

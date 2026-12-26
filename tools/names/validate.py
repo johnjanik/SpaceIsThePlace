@@ -475,6 +475,23 @@ def merged(d, s):
     return d
 
 
+def both(d, x):
+    """The file of a consistency reader with the verdicts of the second reader applied."""
+    for y in x.get('edits', []):  # an amendment may move or widen the replaced words
+        if y['verdict'] == 'amend':
+            y['fix'] = {**(y.get('fix') or {}), **{f: y[f] for f in ('old', 'at') if f in y}}
+    names = {y['key']: y for y in x.get('names', [])}
+    kept = [n for n in d.get('names', []) if names.get(n['key'], {}).get('verdict') != 'reject']
+    m = merged({**d, 'names': kept, 'new': [], 'points': {}}, x)
+    asks = {y['index']: y for y in x.get('asks', [])}
+    m['asks'] = [
+        {**a, **{f: asks[i][f] for f in ('text', 'refs') if asks.get(i, {}).get('verdict') == 'amend' and f in asks[i]}}
+        for i, a in enumerate(d.get('asks', []))
+        if asks.get(i, {}).get('verdict') != 'reject'
+    ] + x.get('addedAsks', [])
+    return m
+
+
 # What an amendment can change. Every other field would have no effect.
 READ = {
     'edits': {'new', 'fix'},

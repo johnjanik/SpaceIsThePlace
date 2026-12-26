@@ -1,0 +1,1482 @@
+{
+ "batch": "S04",
+ "pairs": {
+  "AM01": {
+   "L13": "same: Γ∖G/K is an orbifold of L13, possibly ineffective because Γ can act with a finite kernel, and free actions give manifolds",
+   "SX23": "same: homogeneous model with compact stabilizer, Γ discrete and free, quotients equal up to conjugation. SX23 asks for a maximal G and a compact quotient, AM01 for a symmetric X"
+  },
+  "AM02": {
+   "AM03": "same: coarse curve and stack of the same pairs (E,C) over ℚ, automorphisms are lost on the coarse side",
+   "AM18": "same: Y₀(N) is Y_K for lower left entry divisible by N, coarse space over ℚ, and H¹ does not descend because −1 lies in K",
+   "FL04": "same: complex dimension one and real dimension two for Y₀(N)",
+   "U06": "same: Γ₀(N)-orbits in the upper half-plane, coarse point without stabilizer, cusps after compactification",
+   "Z11": "same: τ gives ℂ/(ℤ+τℤ), and level one is SL₂(ℤ) on the upper half-plane"
+  },
+  "AM03": {
+   "AM18": "same: AM03 is the level Γ₀(N) of AM18 over ℚ, generic stabilizer ±1, degree ℓ+1 at prime level. Edit 2 links them",
+   "CL09": "same: arrows preserve the origin, inversion survives, rank-two Betti local system on the stack",
+   "MD08": "conflict: edit 0. AM03 works over ℚ and points to MD08 for level one, which had only statements over ℂ",
+   "ST24": "same: after division by ±1 a stacky curve, as ST24 computes for N = 13",
+   "U06": "same: analytic stack of Γ₀(N) with ±I acting trivially",
+   "Y05": "same: elliptic curve with origin, and isomorphisms preserve it"
+  },
+  "AM18": {
+   "FL04": "same: modular curves have complex dimension one",
+   "MD08": "conflict: edit 0. AM18 takes the elliptic stack of MD08 over ℤ[1/N] and over ℤ, and MD08 had only statements over ℂ",
+   "ST24": "same: a stacky curve exactly if −1 is not in K, else a gerbe with band ±1, and the numbers for Γ₀(13) agree",
+   "U06": "same: Γ₀(N) by the lower left entry, stabilizer of order four at i for level one"
+  },
+  "CL09": {
+   "FL04": "same: elliptic stack and elliptic fiber have complex dimension one",
+   "MD08": "same: smooth proper genus-one curves with a section over ℂ, coarse j-line, dimension one. Edit 4 links them",
+   "ST08": "same: the stack is an open part of ℙ(4,6) over ℂ, dimension one in both",
+   "Y05": "same: genus one, geometrically connected, chosen section. Edit 5 links them",
+   "ZD17": "same: an elliptic family is smooth of relative dimension one",
+   "ZD25": "same: elliptic stack over ℂ of dimension one, first cohomology of rank two"
+  },
+  "DC03": {
+   "U08": "same: π₀ of the sphere spectrum and of Hℤ is ℤ, and the underlying scheme is Spec ℤ"
+  },
+  "DG14": {
+   "V04": "same: the special fiber xy = 0 is singular at the crossing point, and the total space is regular"
+  },
+  "DY17": {
+   "L07": "same: smooth curves and plots give the usual smooth functions on ℝⁿ by the theorem of Boman, and L07 shows that curves alone do not give all plots",
+   "L08": "apart: calculus by smooth curves there, an algebra of functions on a set here",
+   "L09": "apart: infinite-dimensional manifolds there, ringed spaces with local models in ℝⁿ here",
+   "L10": "apart: no statement in common",
+   "L11": "apart: no statement in common",
+   "L12": "apart: no statement in common",
+   "V05": "apart: no statement in common"
+  },
+  "FL02": {
+   "FL05": "same: the sources of FL05 on Artinian schemes support the row of FL02, Krull dimension zero there and three here"
+  },
+  "FL03": {
+   "FL04": "same: real dimension for manifolds and orbifold charts, Krull one for Spec ℤ and two for Spec ℤ[x]",
+   "FL05": "same: the trefoil has dimension one and its complement three",
+   "FL11": "same: real dimension by ZD02 in both, for different objects",
+   "FL21": "same: ℝ and S¹ are the case n = 1",
+   "ST09": "same: dimension one, mirrors allowed, two endpoints for the reflection. Edit 7 links them",
+   "ST10": "same: free rotations give a circle, and a common stabilizer appears for gcd(n,k) > 1. Edit 7 links them",
+   "SX24": "same: knot of dimension one in S³, and SX24 gives both trefoils by embeddings as FL03 says",
+   "SX25": "same: trefoil of dimension one in S³",
+   "U08": "same: Spec ℤ has Krull dimension one",
+   "Y02": "same: integral curves have Krull dimension one"
+  },
+  "FL04": {
+   "FL05": "same: spectral dimension two for the Podleś sphere, which FL04 takes over from floor three",
+   "FL12": "same: complex dimension m gives real 2m under smooth realization",
+   "FL21": "same: S² and T² are the case n = 2, and one elliptic stack has complex dimension one",
+   "MD08": "same: elliptic stack of complex dimension one. Edit 9 links them",
+   "N03": "same: a Riemann surface has complex dimension one and real dimension two",
+   "NQ15": "same: spectral dimension two, for the standard sphere and for every κ",
+   "ST08": "same: dimension 2−1 = 1 over ℂ. Edit 9 links them",
+   "ST24": "same: the lines of Geigle and Lenzing have dimension one too. Edit 9 names them",
+   "Y05": "same: elliptic curve over ℂ of complex dimension one"
+  },
+  "FL05": {
+   "FL11": "same: contact field of corank one, rank two in dimension three and rank eight in dimension nine",
+   "FL21": "same: S³ is the case n = 3, and SL₂(ℝ)/SO(2) follows dim G − dim H",
+   "L13": "same: a three-orbifold has charts of dimension three. Edit 10 links them",
+   "N06": "same: contact rank 2m in dimension 2m+1 with m = 1",
+   "ST25": "same: base of dimension two and circle fibers. Edit 10 links them",
+   "SX24": "same: open complement, compact exterior with torus boundary",
+   "SX25": "same: the complement is SL₂(ℤ)∖SL₂(ℝ), of dimension three",
+   "SX26": "same: filling the exterior along a slope gives a closed three-manifold"
+  },
+  "FL11": {
+   "FL12": "same: orbit dimension from group and stabilizer, algebraic dimension kept apart from real dimension",
+   "FL21": "same: dim G − dim H for closed H, real 2n for complex n",
+   "G18": "same: U(5)/U(4) and U(3)/U(2) with closed stabilizers and dimension dim G − dim H",
+   "V04": "same: Krull dimension nine for ℙ⁹ and real dimension eighteen",
+   "Y01": "same: dimension is the transcendence degree, nine for ℙ⁹",
+   "Y21": "same: ℙ⁹ is projective of algebraic dimension nine"
+  },
+  "FL12": {
+   "FL21": "same: Sp(2)/Sp(1) has dimension 10−3 = 7, real 2n for complex n",
+   "V04": "same: smooth complex fivefold with real dimension ten after analytification"
+  },
+  "FL21": {
+   "N03": "same: a complex torus of genus one has real dimension two",
+   "ST12": "same: S³ has real dimension three",
+   "V04": "same: Krull dimension of affine space over a field",
+   "Y01": "same: affine n-space is an affine variety of dimension n",
+   "Y09": "same: affine space as a scheme, absolute dimension n over a field",
+   "Y21": "same: algebraic dimension by the function field",
+   "ZD02": "same: real chart dimension n, complex n gives real 2n, and S⁰ is nonempty"
+  },
+  "K10": {
+   "V01": "same: S ≤ R when S lies in the closure of R is reflexive and transitive, and antisymmetric by the dimensions"
+  },
+  "L05": {
+   "V01": "same: three open rays and their vertex satisfy (a) and (b)",
+   "V02": "same: no strata of codimension one, so pseudomanifolds do not branch",
+   "V03": "same: conical charts ℝᵏ × C(L), and the tripod is the cone on three points",
+   "V05": "apart: L05 compares by homeomorphism, V05 by a sheaf of smooth functions"
+  },
+  "L07": {
+   "L08": "same: functions from plots and plots from functions, and the curve diffeology of ℝ² returns the standard plane",
+   "L09": "translated: plots on Euclidean opens and the plots of Chen on convex sets, L09 says how the second give the first",
+   "L10": "apart: no statement in common",
+   "L11": "apart: no statement in common",
+   "L12": "apart: no statement in common",
+   "V05": "apart: plots there, a sheaf of functions with strata here"
+  },
+  "L08": {
+   "L09": "translated: functions with the initial topology, and the sheaf of Mostow on a given topology, which L09 calls close to L08",
+   "L10": "apart: no statement in common",
+   "L11": "apart: no statement in common",
+   "L12": "apart: no statement in common",
+   "V05": "same: restrictions of smooth functions are closed under superposition and localization, and V05 links L08 for comparison"
+  },
+  "L09": {
+   "L10": "apart: commuting nilpotents there, odd generators here",
+   "L11": "apart: no statement in common",
+   "L12": "apart: no statement in common",
+   "V05": "same: closed ideal with its zero set, nilpotents allowed, reduced if the ideal contains every function that vanishes there",
+   "Y09": "same: locally ringed spaces, and the dual numbers have one point and one tangent direction",
+   "Z01": "same: Z01 takes the ideal of all vanishing functions, the reduced case of L09 for analytic functions",
+   "Z13": "same: nilpotents belong to the structure sheaf, and x² = 0 has tangent dimension one"
+  },
+  "L10": {
+   "L11": "translated: parity is the degree modulo two, L11 says when the result lies in L10 and that the word of Kostant means L10",
+   "L12": "same: a Q-manifold is a supermanifold with an odd Q and Q² = 0",
+   "V05": "apart: no statement in common"
+  },
+  "L11": {
+   "L12": "same: degrees and sign rule of L11, Q of degree one, and NQ means nonnegative degrees",
+   "V05": "apart: no statement in common"
+  },
+  "L12": {
+   "V05": "apart: no statement in common"
+  },
+  "L13": {
+   "L16": "same: the sources beside L16 on ineffective orbifolds and on the recovery from smooth functions support L13",
+   "ST09": "same: possibly ineffective orbifolds, reflections allowed",
+   "ST10": "same: the common stabilizer acts trivially, so the orbifold is ineffective for gcd(n,k) > 1",
+   "ST11": "same: effective chart, order n recovered from smooth functions. Edit 13 links them",
+   "U06": "same: ±I acts trivially, so the stack is ineffective",
+   "V01": "apart: L13 has no embedding and no Whitney condition",
+   "V02": "apart: no statement in common",
+   "V03": "apart: isotropy groups there, topological charts here",
+   "V04": "apart: no statement in common",
+   "V05": "apart: no statement in common",
+   "V06": "same: z ↦ zᵐ gives the coarse space, the stack keeps the order m, and a sphere with one cone point is an orbifold and no global quotient",
+   "V07": "apart: isotropy in L13 and a metric in V07, and V06 compares the two"
+  },
+  "L16": {
+   "ST12": "apart: shared sources on orbifolds, no shared statement"
+  },
+  "L18": {
+   "ST12": "same: pulled back to a test S³ is a principal circle bundle, locally trivial with free action"
+  },
+  "MD08": {
+   "ST08": "same: weights 4 and 6, stabilizers μ₄ at b = 0 and μ₆ at a = 0, generic μ₂",
+   "ST24": "same: generic stabilizer μ₂, so a gerbe over a stacky curve with points of orders 2 and 3",
+   "SX25": "same: [𝓛/ℂˣ] with weights 4 and 6, square lattices at j = 1728 and hexagonal ones at j = 0",
+   "Y05": "same: the section is part of the data, and j classifies over algebraically closed fields. Edit 6 links them",
+   "ZD25": "same: the elliptic stack over ℂ has dimension one"
+  },
+  "ST08": {
+   "ST19": "same: for coprime a and b the line is a root stack of ℙ¹ with stabilizers μ_a and μ_b",
+   "ST24": "translated: two meanings of the name, and both say that they share the ℙ(a,b) with coprime weights",
+   "ST25": "same: S³ fibers over ℙ(a,b) for every coprime pair"
+  },
+  "ST09": {
+   "ST10": "same: rotations of ℤₙ give circles, a reflection gives an interval"
+  },
+  "ST10": {
+   "ST11": "same: finite cyclic isotropy, coarse space a manifold",
+   "V06": "same: cyclic rotations, free on the circle for k = 1, stabilizer of order m at the tip of the plane"
+  },
+  "ST11": {
+   "V06": "same: angle 2π/n, circle length 2πρ/n, coarse space by z ↦ zⁿ. The axis is no isolated cone point, as V06 says"
+  },
+  "ST12": {
+   "ST25": "same: structure group O(2), a manifold exactly if stabilizers act freely on fibers, and ±1/(ab) fits e = −Σβᵢ/αᵢ up to orientation",
+   "SX24": "same: the trefoil is an orbit of weights 2 and 3 on S³"
+  },
+  "ST19": {
+   "ST24": "same: charts x = uʳ, stabilizer μ_r, trivial generic stabilizer"
+  },
+  "ST24": {
+   "ST25": "same: closed orientable orbifolds without mirrors, χ = 1/30 for (2,3,5) and −1/42 for (2,3,7)",
+   "U06": "same: generic stabilizer ±1, and level 13 has χ = −14/6 = −7/3"
+  },
+  "ST25": {
+   "SX23": "same: six geometries by χ(B) and e, and the closed quotients listed in SX23 fit",
+   "SX25": "same: orbifold base and unit tangent bundle, no Euler number for an open manifold. Edit 12 links them",
+   "SX26": "same: orders 2, 3, abs(6−p) and order abs(p) of H₁ give the geometries of the table. Edit 11 links them"
+  },
+  "SX23": {
+   "SX25": "same: U and ℍ²×ℝ both complete of finite volume on the trefoil complement, one geometry only for closed manifolds"
+  },
+  "SX24": {
+   "SX25": "same: right-handed trefoil, group with center (xy)³, fiber a torus without one point, monodromy of order six",
+   "SX26": "same: meridian x, λ = (xyx)²x⁻⁶, orientation of S³ as boundary of the ball"
+  },
+  "SX25": {
+   "SX26": "same: a general orbit has linking number 6 with the trefoil",
+   "U21": "same: SL₂(ℤ)∖SL₂(ℝ) is the quotient with trivial compact subgroup"
+  },
+  "U06": {
+   "Z11": "same: τ gives ℂ/(ℤ+τℤ), and SL₂(ℤ) at level one"
+  },
+  "V01": {
+   "V02": "same: V03 notes that the tripod satisfies V01 and is excluded in V02 by codimension one",
+   "V03": "same: rays and vertex satisfy both, and V03 needs no embedding",
+   "V04": "apart: V04 leaves the choice of a stratification open",
+   "V05": "same: locally finite partition with frontier condition, and V05 says that (a) and (b) are additional",
+   "V06": "apart: no statement in common",
+   "V07": "apart: no statement in common"
+  },
+  "V02": {
+   "V03": "same: charts ℝᵏ × C(L), link of dimension n−k−1, no codimension one in V02",
+   "V04": "apart: homeomorphism type there, local rings here",
+   "V05": "apart: topological filtration there, smooth functions here",
+   "V06": "same: the tip is a point stratum of codimension two, which V02 allows",
+   "V07": "apart: V07 adds a metric, V02 has none"
+  },
+  "V03": {
+   "V04": "apart: no statement in common",
+   "V05": "same: V05 treats a conical atlas as an additional condition",
+   "V06": "same: the cone on a circle is locally a plane, and angle and isotropy are extra data",
+   "V07": "translated: the same cone without and with a metric, and both say how the metric is forgotten"
+  },
+  "V04": {
+   "V05": "translated: the cusp over ℂ by local rings and over ℝ by smooth functions, as the paragraph after V05 says",
+   "V06": "same: ℂ[zᵐ] is regular and ℂ[t²,t³] is not, so a cone point is no singular point of the variety",
+   "V07": "apart: metric singularity there, algebraic singularity here",
+   "Y01": "translated: variety means integral in both tables, and V04 also allows reducible X and says so",
+   "Y02": "same: cusp and normalization have one function field and different local rings",
+   "Y21": "same: integral closed subschemes of projective space are varieties in the sense of V04",
+   "Z13": "same: analytic local rings for complex spaces, dimension of the local ring",
+   "ZD02": "same: complex m gives real 2m for smooth complex varieties",
+   "ZD03": "same: Krull dimension by chains, unchanged by reduction"
+  },
+  "V05": {
+   "V06": "apart: no statement in common",
+   "V07": "apart: no statement in common",
+   "Z01": "translated: smooth functions in V05 and analytic ones in Z01, both restrict functions to the set, and each table says so"
+  },
+  "V06": {
+   "V07": "same: cone on the circle of length 2π/m, link Sⁿ⁻¹/G"
+  },
+  "Y01": {
+   "Y22": "same: the proper threefold of Hironaka is not projective, so not quasi-projective"
+  },
+  "Y02": {
+   "Y05": "same: genus one with a marked point, genus g ≥ 2 without"
+  },
+  "Y05": {
+   "ZD17": "same: an elliptic scheme is smooth of relative dimension one",
+   "ZD25": "same: elliptic curve over ℚ, complex points a real surface, first cohomology of rank two"
+  },
+  "Y24": {
+   "ZD02": "same: complex dimension two and real dimension four"
+  }
+ },
+ "edits": [
+  {
+   "at": "MD08",
+   "old": "The section is part of the moduli data.",
+   "new": "The section is part of the moduli data. The base here is ℂ. The same objects over any scheme form the stack over ℤ, the level K = GL₂(ℤ̂) of [AM18](OBJECTS_18_MODULAR.md#am18), and the equation below presents it where 6 is invertible.",
+   "kind": "hypothesis",
+   "why": "AM18 takes the elliptic stack of MD08 over ℤ[1/N] and over ℤ, and AM03 sends a reader who works over ℚ to MD08. The page of MD08 works over ℂ by its introduction, and MD08 had no word on another base.",
+   "witness": "For K = GL₂(ℤ̂) and N = 1 the definition of AM18 asks for an elliptic curve over any scheme S and a section of a sheaf with one element, so it is the stack of elliptic curves over ℤ. Where 6 is invertible, completing the square and the cube gives y² = x³+ax+b, unique up to (a,b) ↦ (u⁴a,u⁶b). In characteristic 2 every curve y² = x³+ax+b is singular, at the point with x² = a, because the derivative in y vanishes there identically.",
+   "source": "Derivation. Silverman, The Arithmetic of Elliptic Curves, chapter III, for the change of variables",
+   "with": [
+    "AM18",
+    "AM03"
+   ]
+  },
+  {
+   "at": "ST25",
+   "old": "Let M be a closed oriented three-manifold fibered over a base without mirrors whose surface is orientable of genus g.",
+   "new": "Let M be a closed oriented three-manifold fibered over an effective base without mirrors whose surface is orientable of genus g.",
+   "kind": "hypothesis",
+   "why": "The Structure row allows ineffective bases under a manifold M. Over such a base every point has a nontrivial stabilizer, so the finite list of pairs (αᵢ,βᵢ) with the orders αᵢ ≥ 2 of the stabilizers does not exist.",
+   "witness": "Let ℤ/2 act trivially on U and by the rotation through π on S¹. Then (U×S¹)/(ℤ/2) is a manifold over the ineffective base U × Bℤ/2. Globally let t in S¹ act on S³ as multiplication by t². The map S³ → [S³/S¹] is a circle bundle, and its base is a gerbe over S² with stabilizers of order two everywhere. Over an effective base without mirrors the points with nontrivial stabilizer are isolated, so a closed base has finitely many of them.",
+   "source": "derivation",
+   "with": [
+    "own check"
+   ]
+  },
+  {
+   "at": "AM03",
+   "old": "For the level-one stack see [MD08](OBJECTS_17_CURVES.md#md08).",
+   "new": "For the level-one stack see [MD08](OBJECTS_17_CURVES.md#md08). [AM18](OBJECTS_18_MODULAR.md#am18) has the other levels, the cusps and the models over ℤ, and its level Γ₀(N) over ℚ is the stack above.",
+   "kind": "reference",
+   "why": "AM03 and AM18 review the same name, modular curve stacks, and neither had a link to the other.",
+   "witness": "Let K be the matrices in GL₂(ℤ̂) with lower left entry divisible by N. For k in K one has (0,1)k = (0,d) modulo N with a unit d, so φ and φ∘k give the same subgroup generated by φ(0,1). Two bases φ and φ′ with the same subgroup differ by a matrix whose lower row is (0,d), so it lies in K modulo N. A section of the quotient sheaf is therefore a cyclic subgroup of order N, as in AM03.",
+   "source": "derivation",
+   "with": [
+    "AM18"
+   ]
+  },
+  {
+   "at": "U06",
+   "old": "The moduli stack retains automorphisms.",
+   "new": "The moduli stack retains automorphisms. [AM02](OBJECTS_18_MODULAR.md#am02) has the curve and [AM03](OBJECTS_18_MODULAR.md#am03) the stack over ℚ, and [AM18](OBJECTS_18_MODULAR.md#am18) the other levels and the cusps.",
+   "kind": "reference",
+   "why": "U06 names the coarse curve Y₀(N), its stack and the cusps, and had no link to the reviews that define them.",
+   "witness": "All four take the matrices of determinant one with lower left entry divisible by N and the pairs of an elliptic curve and a cyclic subgroup of order N. In all four ±I acts trivially, which gives the generic stabilizer of order two of AM03 and the gerbe with band {±1} of AM18.",
+   "source": "derivation",
+   "with": [
+    "AM02",
+    "AM03",
+    "AM18"
+   ]
+  },
+  {
+   "at": "CL09",
+   "old": "The stack represents the groupoid of elliptic families with origin",
+   "new": "The stack, which [MD08](OBJECTS_17_CURVES.md#md08) presents by Weierstrass equations, represents the groupoid of elliptic families with origin",
+   "kind": "reference",
+   "why": "CL09 and MD08 review the same stack M₁,₁ under two rows, and neither had a link to the other.",
+   "witness": "Both take smooth proper genus-one families with a section over ℂ, arrows that preserve the section, complex dimension one for the stack and the j-line, and the j-line as coarse space. The twist along s² = t in the Check of CL09 is an instance of the last sentence in the Classification row of MD08.",
+   "source": "derivation",
+   "with": [
+    "MD08"
+   ]
+  },
+  {
+   "at": "CL09",
+   "old": "An elliptic curve is a smooth proper genus-one family with geometrically connected fibers and a chosen section",
+   "new": "An elliptic curve is a smooth proper genus-one family with geometrically connected fibers and a chosen section, see [Y05](OBJECTS_10_GROUPS.md#y05)",
+   "kind": "reference",
+   "why": "The row of CL09 names elliptic curves and their stack. Y05 is the review of elliptic curves, and the two had no link.",
+   "witness": "Y05 asks for a smooth proper geometrically connected genus-one curve with a rational point O, and for a section in families. This is the definition of CL09 with the base a field.",
+   "source": "derivation",
+   "with": [
+    "Y05"
+   ]
+  },
+  {
+   "at": "Y05",
+   "old": "The smooth pointed moduli stack M₁,₁ retains automorphisms.",
+   "new": "The smooth pointed moduli stack M₁,₁ of [MD08](OBJECTS_17_CURVES.md#md08) retains automorphisms.",
+   "kind": "reference",
+   "why": "Y05 speaks about the stack M₁,₁ and had no link to the review that defines it.",
+   "witness": "The twist in the Check of Y05 shows what the stack keeps. The curves y² = x³−x and y² = x³−4x have j = 1728, and u⁴ = 4 has no rational solution, so they are two objects over ℚ with one j. MD08 has the automorphism group μ₄ at j = 1728, whose twists over ℚ are the classes in ℚˣ modulo fourth powers.",
+   "source": "derivation",
+   "with": [
+    "MD08"
+   ]
+  },
+  {
+   "at": "FL03",
+   "old": "Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors.",
+   "new": "Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors. [ST10](OBJECTS_15_ORBIFOLDS.md#st10) defines stacky circles and [ST09](OBJECTS_15_ORBIFOLDS.md#st09) stacky intervals.",
+   "kind": "reference",
+   "why": "FL03 lists stacky circles and intervals and had no link to their definitions.",
+   "witness": "ST10 lets C_n act through rotations and ST09 through a reflection, and both give dimension one. The two fixed endpoint orbits in the Check of FL03 are the two mirror ends of ST09.",
+   "source": "derivation",
+   "with": [
+    "ST09",
+    "ST10"
+   ]
+  },
+  {
+   "at": "FL03",
+   "old": "No spectral value follows for the algebra.",
+   "new": "No spectral value follows for the algebra. [NQ02](OBJECTS_19_DYNAMICS.md#nq02) has the algebras of all actions of a finite cyclic group on the circle.",
+   "kind": "reference",
+   "why": "The row speaks about free rotations only. Rotations with a common stabilizer and the reflection of the name C(S¹) ⋊ ℤₙ are in the Range line of NQ02.",
+   "witness": "For a rotation through k/n turns with d = gcd(n,k) NQ02 finds d copies of M_{n/d}(C(S¹)), so for d = 1 the orbit circle of FL03. For the reflection it finds matrix-valued functions on [0,1] that are diagonal at both ends, which fits the two fixed endpoint orbits in the Check of FL03.",
+   "source": "derivation",
+   "with": [
+    "NQ02"
+   ]
+  },
+  {
+   "at": "FL04",
+   "old": "Both stacks have real two-dimensional orbifold charts.",
+   "new": "Both stacks have real two-dimensional orbifold charts. [MD08](OBJECTS_17_CURVES.md#md08) has the elliptic stack, [ST08](OBJECTS_15_ORBIFOLDS.md#st08) the quotients ℙ(a,b), and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) the weighted projective lines with any number of points, which have the same dimension.",
+   "kind": "reference",
+   "why": "The name weighted projective line has two meanings in ST08 and ST24. FL04 computed the dimension for ℙ(a,b) only and had no link to either review.",
+   "witness": "A line of Geigle and Lenzing is a root stack of ℙ¹. It equals ℙ¹ outside of finitely many points and has étale charts x = uʳ by curves at these points, so its complex dimension is one, the value 2−1 of ℙ(a,b).",
+   "source": "derivation",
+   "with": [
+    "MD08",
+    "ST08",
+    "ST24"
+   ]
+  },
+  {
+   "at": "FL05",
+   "old": "A Seifert three-manifold has a two-dimensional orbifold base and circle fibers.",
+   "new": "A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. [L13](OBJECTS_04_FOLIATIONS.md#l13) defines orbifolds and [ST25](OBJECTS_15_ORBIFOLDS.md#st25) Seifert fibrations over every base.",
+   "kind": "reference",
+   "why": "FL05 lists orbifolds and Seifert fibered stacks and had no link to their definitions.",
+   "witness": "ST25 has total dimension three, base dimension two and fiber dimension one, and L13 has the real chart dimension, as in the row of FL05.",
+   "source": "derivation",
+   "with": [
+    "L13",
+    "ST25"
+   ]
+  },
+  {
+   "at": "SX26",
+   "old": "For p ≠ 6 the result is a Seifert manifold over the sphere with cone points of orders 2, 3 and the absolute value of 6−p.",
+   "new": "For p ≠ 6 the result is a Seifert manifold over the sphere with cone points of orders 2, 3 and the absolute value of 6−p, and [ST25](OBJECTS_15_ORBIFOLDS.md#st25) gives its geometry from these orders and H₁.",
+   "kind": "reference",
+   "why": "The table of SX26 states geometries of Seifert manifolds without the rule behind them, which ST25 has.",
+   "witness": "Put n = abs(6−p). By ST25 χ(B) = 2 − 1/2 − 2/3 − (1−1/n) = 1/n − 1/6, which is positive for n < 6, zero for n = 6 and negative for n > 6. The order of H₁ is 6n·abs(e) = abs(p), so e = 0 exactly for p = 0. Slopes 1, 2 and 5 have n = 5, 4, 1 and give S³, slope 12 has n = 6 and e ≠ 0 and gives Nil, slope 0 has n = 6 and e = 0 and gives 𝔼³, and slope −1 has n = 7 and gives the universal cover of SL₂(ℝ), as in the table.",
+   "source": "derivation",
+   "with": [
+    "ST25"
+   ]
+  },
+  {
+   "at": "SX25",
+   "old": "The Euler number of a Seifert fibration, which decides between U and ℍ²×ℝ on a closed manifold, is not defined for this open manifold.",
+   "new": "The Euler number of a Seifert fibration in [ST25](OBJECTS_15_ORBIFOLDS.md#st25), which decides between U and ℍ²×ℝ on a closed manifold, is not defined for this open manifold.",
+   "kind": "reference",
+   "why": "SX25 uses the Euler number of a Seifert fibration, and no review that it links defines this number.",
+   "witness": "ST25 defines e = −Σβᵢ/αᵢ for closed M and takes the universal cover of SL₂(ℝ) for χ(B) < 0 and e ≠ 0 and ℍ²×ℝ for χ(B) < 0 and e = 0. On the open complement of the trefoil a section near the end can be changed by any integer, so the sum has no fixed value.",
+   "source": "derivation",
+   "with": [
+    "ST25"
+   ]
+  },
+  {
+   "at": "ST11",
+   "old": "Use [ℝ³/C_n] for n ≥ 2 acting by rotation through 2π/n about an axis.",
+   "new": "Use [ℝ³/C_n] for n ≥ 2 acting by rotation through 2π/n about an axis. [L13](OBJECTS_04_FOLIATIONS.md#l13) defines orbifolds in general.",
+   "kind": "reference",
+   "why": "ST11 answers the name 3D orbifolds with one chart and had no link to the general definition.",
+   "witness": "A rotation through 2π/n of order n acts faithfully on every ball centered on the axis, so the chart is effective in the sense of L13. L13 says that an effective orbifold is recovered from the smooth functions on its quotient space, and ST11 says the same about n.",
+   "source": "derivation",
+   "with": [
+    "L13"
+   ]
+  },
+  {
+   "at": "page:OBJECTS_15_ORBIFOLDS",
+   "old": "ST08 and ST19 use complex algebraic stacks, and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) stacky curves over any field.",
+   "new": "ST08 and ST19 use complex algebraic stacks in their tables. The Range line of ST08 takes any base scheme, and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) treats stacky curves over any field.",
+   "kind": "hypothesis",
+   "why": "The introduction puts ST08 over ℂ, and the Range line of ST08 defines ℙ(a,b) over any base scheme and says when it is a Deligne–Mumford stack.",
+   "witness": "The stabilizer μ₂ of ℙ(1,2) on the axis of weight two is not étale over 𝔽₂. This statement of the Range line of ST08 has no content over ℂ, so the review is wider than the introduction said.",
+   "source": "comparison of the two texts",
+   "with": [
+    "ST08"
+   ]
+  },
+  {
+   "at": "FL05",
+   "old": "[ZD07 and ZD08](CLASSIFIERS_03_MODULI.md)",
+   "new": "[ZD03, ZD07 and ZD08](CLASSIFIERS_03_MODULI.md), [ZD09](CLASSIFIERS_03_GROWTH.md#zd09)",
+   "kind": "reference",
+   "why": "The tables of the page take Krull dimensions by ZD03 and spectral dimensions by ZD09, and the list of the conventions at the end of the page had neither.",
+   "witness": "ZD03 stands in the rows for Spec k, Artin motives, Spec ℤ, Spec ℤ[x] and arithmetic threefolds. ZD09 stands in the rows for matrix algebras, the rotation algebra, the foliation algebra and SU_q(2). Both reviews belong to Q03 and stand on the pages of the two links.",
+   "source": "comparison of the texts",
+   "with": [
+    "ZD03",
+    "ZD09"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "key": "O04-009#l09",
+   "how": "readings",
+   "status": "ambiguous",
+   "maps": [
+    [
+     "L09",
+     "defines"
+    ]
+   ],
+   "reason": "Three inequivalent definitions, each in L09: ringed spaces after Spallek (table), spaces with plots after Chen and function sheaves after Mostow (Range). tex:254 lists the name without a choice. The author can answer with one of the three names.",
+   "covers": "L09 defines all three notions with their maps and gives examples that separate them. L07 is the neighbor of the second and L08 of the third.",
+   "why": "L09 says that inequivalent definitions share the name. Fractals, quantum groups, entropy spaces and branching spaces are in the same position, with all readings defined and no choice in the manuscript, and they count as ambiguous."
+  }
+ ],
+ "asks": [
+  {
+   "refs": [
+    "L09",
+    "L07",
+    "L08"
+   ],
+   "text": "The manuscript lists differentiable spaces beside diffeological spaces and differential spaces (tex:253-254). L09 defines three inequivalent notions with this name, after Spallek, after Chen and after Mostow. Which one does O04-009 mean? The ringed spaces after Spallek are the natural answer, because Chen’s spaces are close to the diffeological spaces of L07 and Mostow’s are close to the differential spaces of L08, which have their own names in the same list. One of the three names settles it.",
+   "queue": "differentiable-spaces"
+  },
+  {
+   "refs": [
+    "AM18"
+   ],
+   "text": "Katz and Mazur, *Arithmetic Moduli of Elliptic Curves* (1985), Theorems 5.1.1 and 6.6.1. AM18 cites 5.1.1 for the regularity and the flatness of the stacks over ℤ for Γ(N), Γ₁(N) and Γ₀(N). Some texts that quote the book cite 5.1.1 for Γ₀(N) as well, others cite 6.6.1. Does 5.1.1 state all three cases, or does Γ₀(N) need 6.6.1 beside it?",
+   "queue": "src-names"
+  }
+ ],
+ "notes": {
+  "N007": "done: the Range line of L09 defines the spaces of Chen by plots on convex sets and links L07 as the diffeology that they generate. Which meaning is wanted is ask 0",
+  "N008": "done: the Check of L24 has the bundle of tripods with cyclic monodromy, L05 links L24 and V03, and the Check of V03 links the tripod of L05",
+  "N009": "done: the Range lines of L11 and L12 allow generators of negative degree, L12 names DC16 and PH15, and L11 says that sums are finite unless even generators of both signs occur",
+  "N013": "ask: 0, together with the change of O04-009#l09 to ambiguous",
+  "N033": "done: the varieties of floors 9 and 10 and of the row for arbitrary n (Q04-011, Q04-012, Q04-021) have V04 as a defining review, and the Range line of Y01 treats a reducible X",
+  "N036": "done: the Range line of T25 names V02, V03 and V07",
+  "N042": "declined: SX24 links ST12 for the orbit, and SX25 takes its linking numbers for a common choice of directions, so no statement depends on the direction of the rotation",
+  "N082": "edit: 7, 9 and 10",
+  "N084": "done: AM03 and AM18 say that the stacks with −1 are gerbes over stacky curves and link ST24, and ST24 has the numbers for N = 13",
+  "N085": "edit: 11, and 12 for SX25",
+  "N113": "edit: 0 for MD08 and 3 for U06, and 2 links AM03 with AM18",
+  "N124": "done: FL04 and FL05 give dimension two for the sphere triple, and the Range line of NQ15 has it for every member of the family",
+  "N132": "edit: 8"
+ },
+ "facts": [
+  [
+   "AM02",
+   "def",
+   "modular curve Y₀(N)",
+   "coarse space over ℚ of pairs (E,C) with C a cyclic subgroup of order N, N ≥ 1. Its complex points are the Γ₀(N)-orbits in the upper half-plane. Open curve, X₀(N) adds the cusps"
+  ],
+  [
+   "AM02",
+   "num",
+   "modular curve Y₀(N)",
+   "complex dimension one, real dimension two"
+  ],
+  [
+   "AM02",
+   "num",
+   "j-line",
+   "Y₀(1) is the affine line with coordinate j. The points 0 and 1728 are ordinary points of it"
+  ],
+  [
+   "AM02",
+   "conv",
+   "Hecke correspondence",
+   "the two maps from Y₀(N) to the j-line send (E,C) to E and to E/C"
+  ],
+  [
+   "AM02",
+   "thm",
+   "local system on a modular curve",
+   "H¹ of the elliptic fibers lives on the stack and does not descend to the coarse curve, because of inversion"
+  ],
+  [
+   "AM03",
+   "def",
+   "modular stack of level Γ₀(N)",
+   "over ℚ-schemes an elliptic scheme with a finite étale subgroup of order N that is étale locally cyclic. Arrows preserve origin and subgroup"
+  ],
+  [
+   "AM03",
+   "num",
+   "generic stabilizer of a modular stack",
+   "±1 of order two at level Γ₀(N) for every N. Division by it gives a stacky curve"
+  ],
+  [
+   "AM03",
+   "num",
+   "modular stack of level Γ₀(N)",
+   "relative dimension one over ℚ, Deligne–Mumford, coarse curve Y₀(N)"
+  ],
+  [
+   "AM03",
+   "num",
+   "cyclic subgroup of an elliptic curve",
+   "ℓ+1 subgroups of prime order ℓ over an algebraically closed field of characteristic zero"
+  ],
+  [
+   "AM18",
+   "def",
+   "modular stack of level K",
+   "K open in GL₂(ℤ̂) with K ⊃ K(N). Over a ℤ[1/N]-scheme: E with a section of Isom((ℤ/N)²,E[N]) modulo φ ~ φ∘k. (ℤ/N)² are row vectors with K acting from the right"
+  ],
+  [
+   "AM18",
+   "conv",
+   "congruence subgroup Γ₁(N)",
+   "lower row (0,1) modulo N. The level structure is the point φ(0,1) of exact order N, on ℂ/(ℤτ+ℤ) the class of 1/N"
+  ],
+  [
+   "AM18",
+   "num",
+   "degree over the elliptic stack",
+   "Γ(N): order of GL₂(ℤ/N). Γ₁(N): N²∏(1−p⁻²). Γ₀(N): N∏(1+p⁻¹). All stabilizers are trivial for N ≥ 3, for N ≥ 4 and for no N"
+  ],
+  [
+   "AM18",
+   "num",
+   "modular curve of level 13",
+   "X₁(13): genus 2, 12 cusps, degree 84 over the j-line. X₀(13): genus 0, two cusps, two elliptic points of order 2 and two of order 3, degree 14"
+  ],
+  [
+   "AM18",
+   "thm",
+   "modular curve of level K",
+   "Y_K over ℚ is a smooth affine curve, geometrically connected exactly if det K = ℤ̂^×. Over ℂ the components are Γ_c∖ℍ for c in ℤ̂^×/det K"
+  ],
+  [
+   "AM18",
+   "thm",
+   "Drinfeld level structure",
+   "the stacks over ℤ for Γ(N), Γ₁(N) and Γ₀(N) are regular of dimension two, finite and flat over the elliptic stack"
+  ],
+  [
+   "AM18",
+   "def",
+   "compactified modular stack",
+   "normalization in 𝒴_K of the stack of generalized elliptic curves with irreducible geometric fibers, smooth and proper over ℤ[1/N]. The cusps are the added points of X_K"
+  ],
+  [
+   "AM18",
+   "num",
+   "hyperbolic area of a modular curve",
+   "π/3 times the index of the image of Γ in PSL₂(ℤ), curvature −1"
+  ],
+  [
+   "CL09",
+   "def",
+   "elliptic curve",
+   "smooth proper genus-one family with geometrically connected fibers and a chosen section"
+  ],
+  [
+   "CL09",
+   "def",
+   "moduli stack of elliptic curves",
+   "over schemes over ℂ the groupoid of elliptic families with origin. Arrows preserve the section. The j-invariant is the map to the coarse affine line"
+  ],
+  [
+   "CL09",
+   "num",
+   "moduli stack of elliptic curves",
+   "fiber, stack and coarse j-line have complex dimension one"
+  ],
+  [
+   "CL09",
+   "num",
+   "quadratic twist family",
+   "descending a constant curve along s² = t by inversion gives monodromy −I on H₁ and the same j-map as the constant family"
+  ],
+  [
+   "FL03",
+   "num",
+   "trefoil knot",
+   "real dimension one in S³ of dimension three"
+  ],
+  [
+   "FL03",
+   "num",
+   "graph",
+   "a locally finite geometric realization with an edge has covering dimension one"
+  ],
+  [
+   "FL03",
+   "num",
+   "Bruhat–Tits tree",
+   "tree of PGL₂ over ℚ_p, the realization with edges has dimension one"
+  ],
+  [
+   "FL03",
+   "num",
+   "spectrum of the integers",
+   "Krull dimension one, as for integral algebraic curves"
+  ],
+  [
+   "FL03",
+   "num",
+   "stacky interval",
+   "real orbifold dimension one, mirrors allowed, as for stacky circles"
+  ],
+  [
+   "FL03",
+   "conv",
+   "crossed product of the circle by a finite group",
+   "covering dimension one belongs to the orbit circle of free rotations. No spectral dimension follows for the algebra"
+  ],
+  [
+   "FL04",
+   "num",
+   "moduli stack of elliptic curves",
+   "complex dimension one, real dimension two. The universal family has real dimension four"
+  ],
+  [
+   "FL04",
+   "num",
+   "weighted projective line",
+   "complex dimension 2−1 = 1 over ℂ, real two-dimensional orbifold charts"
+  ],
+  [
+   "FL04",
+   "num",
+   "Podleś sphere",
+   "spectral dimension two for the isospectral triple, placed on floor two"
+  ],
+  [
+   "FL04",
+   "num",
+   "rotation algebra",
+   "spectral dimension two for the flat torus triple"
+  ],
+  [
+   "FL04",
+   "num",
+   "arithmetic affine line",
+   "Spec ℤ[x] has Krull dimension two"
+  ],
+  [
+   "FL05",
+   "def",
+   "arithmetic threefold",
+   "integral scheme, separated, flat and of finite type over ℤ, generic fiber of dimension two. Krull dimension three. Regularity and properness are extra, threefolds over a finite field are excluded"
+  ],
+  [
+   "FL05",
+   "num",
+   "Thurston geometry",
+   "eight model geometries, all of real dimension three"
+  ],
+  [
+   "FL05",
+   "num",
+   "quantum SU(2)",
+   "the isospectral triple of SU_q(2), 0 < q < 1, has spectral dimension three. The Podleś sphere has dimension two"
+  ],
+  [
+   "FL05",
+   "num",
+   "contact three-manifold",
+   "contact field of rank two"
+  ],
+  [
+   "FL05",
+   "conv",
+   "knot exterior",
+   "compact with torus boundary, the complement is open. Filling along a slope gives a closed three-manifold"
+  ],
+  [
+   "FL05",
+   "num",
+   "SL₂(ℝ)",
+   "real dimension three. The quotient by SO(2) is the hyperbolic plane"
+  ],
+  [
+   "FL11",
+   "num",
+   "unitary group U(3)",
+   "real dimension nine. It acts transitively on S⁵ with stabilizer U(2), 9−4 = 5"
+  ],
+  [
+   "FL11",
+   "num",
+   "contact sphere",
+   "S⁹ = U(5)/U(4), 25−16 = 9, standard contact field of rank eight"
+  ],
+  [
+   "FL11",
+   "num",
+   "projective space",
+   "ℙ⁹ over ℂ has Krull dimension nine and real dimension eighteen"
+  ],
+  [
+   "FL21",
+   "num",
+   "sphere",
+   "Sⁿ, the torus (S¹)ⁿ and ℝⁿ have real dimension n, n ≥ 0. S⁰ has two points, the zero-torus one"
+  ],
+  [
+   "FL21",
+   "num",
+   "homogeneous space",
+   "dim G − dim H for a Lie group G and closed H. SO(n+1)/SO(n) = Sⁿ for n ≥ 1"
+  ],
+  [
+   "FL21",
+   "num",
+   "affine space",
+   "Krull dimension n over a field. The complex points have real dimension 2n"
+  ],
+  [
+   "FL21",
+   "num",
+   "product of elliptic stacks",
+   "n copies of the elliptic stack have complex dimension n"
+  ],
+  [
+   "L05",
+   "def",
+   "branching space",
+   "Hausdorff space with a conical stratification whose n-dimensional strata have dense union and a point with a neighborhood ℝⁿ⁻¹ × C(k), k ≥ 3. Sameness is homeomorphism"
+  ],
+  [
+   "L05",
+   "open",
+   "branching space",
+   "no standard definition exists. L05 fixes one. Other uses: branched manifolds, non-Hausdorff manifolds, branching geodesics"
+  ],
+  [
+   "L05",
+   "def",
+   "branch locus",
+   "closure of the set of points with a neighborhood ℝⁿ⁻¹ × C(k), k ≥ 3. The number k may vary along it"
+  ],
+  [
+   "L05",
+   "num",
+   "local homology at a branch point",
+   "rank k−1 in degree n at ℝⁿ⁻¹ × C(k)"
+  ],
+  [
+   "L05",
+   "thm",
+   "pseudomanifold",
+   "never branches, because it has no strata of codimension one"
+  ],
+  [
+   "L07",
+   "def",
+   "diffeological space",
+   "set with plots on Euclidean opens of all dimensions: constants, closed under smooth precomposition, local gluing. Maps preserve plots"
+  ],
+  [
+   "L07",
+   "def",
+   "D-topology",
+   "final topology of all plots"
+  ],
+  [
+   "L07",
+   "thm",
+   "diffeology generated by curves",
+   "on ℝ² it has the usual smooth real functions by the theorem of Boman, and the identity of an open disk is no plot"
+  ],
+  [
+   "L08",
+   "def",
+   "differential space",
+   "Sikorski: set with a family of real functions with constants, closed under smooth superposition and under localization for the initial topology. Maps pull the functions back"
+  ],
+  [
+   "L08",
+   "conv",
+   "diffeology of a differential space",
+   "a parametrization is a plot if every given function pulls back smoothly"
+  ],
+  [
+   "L09",
+   "def",
+   "differentiable space",
+   "after Spallek: locally ringed space modeled on closed subsets of Euclidean opens, functions modulo a closed ideal with exactly this zero set, nilpotents allowed. Maps are local C∞-ringed morphisms"
+  ],
+  [
+   "L09",
+   "def",
+   "reduced differentiable space",
+   "the ideal contains every smooth function that vanishes on the subset"
+  ],
+  [
+   "L09",
+   "def",
+   "Chen space",
+   "set with plots on convex sets with nonempty interior in any ℝⁿ: constants, smooth precomposition, local for open convex covers"
+  ],
+  [
+   "L09",
+   "conv",
+   "differentiable space",
+   "three inequivalent definitions share the name: ringed spaces after Spallek, plots after Chen, function sheaves after Mostow"
+  ],
+  [
+   "L10",
+   "def",
+   "supermanifold",
+   "Hausdorff second-countable locally ringed space, locally smooth functions tensored with an exterior algebra on q odd generators. Maps preserve parity"
+  ],
+  [
+   "L10",
+   "num",
+   "superdimension",
+   "p even and q odd coordinates. The quotient by the ideal of the odd functions is a p-manifold"
+  ],
+  [
+   "L10",
+   "num",
+   "odd line",
+   "one ordinary point. Its maps to itself can scale the odd coordinate by any real number"
+  ],
+  [
+   "L11",
+   "def",
+   "graded manifold",
+   "ℤ-graded: locally smooth functions with finitely many generators of nonzero integer degrees, sign rule of the degree, Hausdorff and second countable. The table takes positive degrees"
+  ],
+  [
+   "L11",
+   "thm",
+   "function on a graded manifold",
+   "a finite sum of monomials of one degree unless even generators of both signs occur. Then it is a formal power series"
+  ],
+  [
+   "L11",
+   "conv",
+   "parity of a graded generator",
+   "degree modulo two. The graded manifolds of Kostant are graded by ℤ/2 and are supermanifolds"
+  ],
+  [
+   "L12",
+   "def",
+   "Q-manifold",
+   "supermanifold with an odd vector field Q with Q² = ½[Q,Q] = 0. In the graded version Q has degree +1. NQ means that all degrees are nonnegative"
+  ],
+  [
+   "L12",
+   "num",
+   "shifted tangent bundle",
+   "the functions on T[1]M are the differential forms on M and Q is the exterior derivative"
+  ],
+  [
+   "L12",
+   "thm",
+   "zero of a homological vector field",
+   "on an NQ-manifold Q vanishes at every point of the body. With ξᵢ of degree −1 and Qξᵢ = ∂S/∂xᵢ it vanishes only at critical points of S"
+  ],
+  [
+   "L12",
+   "num",
+   "odd vector field",
+   "∂/∂θ + θ ∂/∂t has square ∂/∂t"
+  ],
+  [
+   "L13",
+   "def",
+   "orbifold",
+   "differentiable stack of a proper étale Lie groupoid, locally [U/Γ] with Γ finite, possibly ineffective. Sameness is equivalence of stacks, Morita equivalence of groupoids"
+  ],
+  [
+   "L13",
+   "def",
+   "effective orbifold",
+   "every Γ acts faithfully on connected charts. Satake requires it and excludes fixed sets of codimension one, Thurston admits reflections"
+  ],
+  [
+   "L13",
+   "thm",
+   "effective orbifold",
+   "determined by the invariant smooth functions on its quotient space. An ineffective one is a gerbe over an effective one and is not determined"
+  ],
+  [
+   "MD08",
+   "def",
+   "moduli stack of elliptic curves",
+   "smooth proper genus-one curves with a section, over ℂ the open part 4a³+27b² ≠ 0 of ℙ(4,6) by y² = x³+ax+b"
+  ],
+  [
+   "MD08",
+   "num",
+   "automorphism group of an elliptic curve",
+   "over ℂ order two generically, four at j = 1728 (b = 0) and six at j = 0 (a = 0)"
+  ],
+  [
+   "MD08",
+   "num",
+   "moduli stack of elliptic curves",
+   "complex dimension one, generic stabilizer of order two, coarse space the j-line"
+  ],
+  [
+   "MD08",
+   "thm",
+   "j-invariant",
+   "classifies elliptic curves over ℂ. Families with twisting need the stack"
+  ],
+  [
+   "ST08",
+   "def",
+   "weighted projective line",
+   "ℙ(a,b), the quotient stack of 𝔸² minus the origin by 𝔾_m with positive weights a and b, over any base, also for weights that are not coprime"
+  ],
+  [
+   "ST08",
+   "num",
+   "stabilizer on a weighted projective line",
+   "μ_a and μ_b on the two axes and μ_gcd(a,b) elsewhere. ℙ(4,6) has generic order 2 and special orders 4 and 6"
+  ],
+  [
+   "ST08",
+   "thm",
+   "weighted projective stack",
+   "no Deligne–Mumford stack over a base on which a prime dividing a is not invertible. Stabilizers are finite linearly reductive"
+  ],
+  [
+   "ST08",
+   "thm",
+   "root gerbe",
+   "ℙ(a,b) → ℙ(a/d,b/d) is the gerbe of dth roots of 𝒪(1) for d = gcd(a,b)"
+  ],
+  [
+   "ST08",
+   "conv",
+   "weighted projective line",
+   "two meanings: ℙ(a,b) and the lines of Geigle and Lenzing. They share exactly the ℙ(a,b) with coprime a and b"
+  ],
+  [
+   "ST09",
+   "def",
+   "stacky interval",
+   "connected orbifold of dimension one, possibly ineffective, whose coarse space is an interval. A mirror end is [(−ε,ε)/H] with K ⊂ H of index two acting trivially"
+  ],
+  [
+   "ST09",
+   "num",
+   "fundamental group of a stacky interval",
+   "H₀ *_K H₁ for a compact interval with two mirror ends"
+  ],
+  [
+   "ST09",
+   "num",
+   "circle modulo conjugation",
+   "interval [−1,1] with isotropy of order two at both ends"
+  ],
+  [
+   "ST09",
+   "thm",
+   "action of a finite cyclic group on the circle",
+   "ℤₙ acts through rotations or, for even n, through a reflection with kernel ℤ_{n/2}. The second quotient is an interval times BK exactly if n/2 is odd"
+  ],
+  [
+   "ST10",
+   "def",
+   "stacky circle",
+   "[S¹/C_n] with ζ acting as multiplication by ζᵏ"
+  ],
+  [
+   "ST10",
+   "num",
+   "common stabilizer of a rotation action",
+   "order gcd(n,k), and n for the trivial action. The coarse quotient is a circle by z ↦ z^(n/d)"
+  ],
+  [
+   "ST11",
+   "def",
+   "cyclic orbifold chart of dimension three",
+   "[ℝ³/C_n], n ≥ 2, rotation through 2π/n about an axis. Effective"
+  ],
+  [
+   "ST11",
+   "num",
+   "cyclic orbifold chart of dimension three",
+   "singular stratum of dimension one with isotropy C_n, coarse space homeomorphic to ℝ³, a normal circle of radius ρ has length 2πρ/n"
+  ],
+  [
+   "ST12",
+   "def",
+   "Seifert fibration of the three-sphere",
+   "S¹ acts on S³ ⊂ ℂ² with coprime positive weights a and b. The base is the orbifold ℙ(a,b)"
+  ],
+  [
+   "ST12",
+   "num",
+   "Euler number of a Seifert fibration",
+   "±1/(ab) for S³ over ℙ(a,b), with fibers of orders a and b"
+  ],
+  [
+   "ST12",
+   "thm",
+   "Seifert fibration",
+   "the total space is a manifold exactly if every stabilizer of the base acts freely on its fiber"
+  ],
+  [
+   "ST19",
+   "def",
+   "root stack",
+   "rth root stack, r ≥ 2, of the line bundle and canonical section of a point D of a smooth complex curve. Stabilizer μ_r over D, trivial elsewhere"
+  ],
+  [
+   "ST19",
+   "conv",
+   "chart of a root stack",
+   "x = uʳ with μ_r acting on u by multiplication"
+  ],
+  [
+   "ST24",
+   "def",
+   "stacky curve",
+   "smooth separated Deligne–Mumford stack of finite type over a field, geometrically connected, dimension one, with a dense open scheme. Tame if stabilizers have order prime to the characteristic"
+  ],
+  [
+   "ST24",
+   "num",
+   "orbifold Euler characteristic",
+   "χ = 2 − 2g − Σ(1−1/eᵢ)deg Pᵢ for a proper stacky curve, minus one for each puncture. The canonical divisor has degree −χ"
+  ],
+  [
+   "ST24",
+   "num",
+   "triangle orbifold",
+   "orders (2,3,7): χ = −1/42, quotient of the Klein quartic of genus 3 by PSL₂(𝔽₇) of order 168. Orders (2,3,5): χ = 1/30"
+  ],
+  [
+   "ST24",
+   "num",
+   "modular stack of level Γ₀(13)",
+   "rigidification of genus zero with two punctures and points of orders 2, 2, 3, 3, χ = −7/3"
+  ],
+  [
+   "ST24",
+   "def",
+   "weighted projective line of Geigle and Lenzing",
+   "root stack of ℙ¹ at λ₁ = ∞, λ₂ = 0, λ₃, … with orders pᵢ ≥ 1, relations Xᵢ^{pᵢ} = X₂^{p₂} − λᵢX₁^{p₁}. No ℙ(a,b) for three points of order at least two"
+  ],
+  [
+   "ST24",
+   "thm",
+   "uniformization of stacky curves",
+   "over ℂ a proper stacky curve is [Y/G] with G finite unless it is ℙ¹ with one stacky point or with two of different orders"
+  ],
+  [
+   "ST24",
+   "num",
+   "K-theory of a stacky curve",
+   "rank 2+Σ(eᵢ−1) in even and 2g in odd degree for a proper one over ℂ"
+  ],
+  [
+   "ST25",
+   "def",
+   "Seifert fibration",
+   "bundle with fiber S¹ and structure group O(2) over an orbifold of dimension two. Mirrors, ineffective bases and isotropy on the total space are allowed"
+  ],
+  [
+   "ST25",
+   "conv",
+   "Euler number of a Seifert fibration",
+   "e = −Σβᵢ/αᵢ with cᵢ^{αᵢ}h^{βᵢ} = 1 and [a₁,b₁]⋯[a_g,b_g]c₁⋯c_r = 1, total space oriented. Reversing the orientation changes its sign"
+  ],
+  [
+   "ST25",
+   "num",
+   "Poincaré homology sphere",
+   "orders 2, 3, 5 with data (2,1),(3,1),(5,−4), e = −1/30, fundamental group of order 120"
+  ],
+  [
+   "ST25",
+   "num",
+   "Brieskorn sphere Σ(2,3,7)",
+   "as the link of x²+y³+z⁷ = 0 it has e = −1/42. Geometry of the universal cover of SL₂(ℝ)"
+  ],
+  [
+   "ST25",
+   "thm",
+   "geometry of a Seifert manifold",
+   "closed orientable: S³, Nil, universal cover of SL₂(ℝ) for χ(B) > 0, = 0, < 0 if e ≠ 0, and S²×ℝ, 𝔼³, ℍ²×ℝ if e = 0"
+  ],
+  [
+   "ST25",
+   "num",
+   "first homology of a Seifert manifold",
+   "orientable base of genus g: b₁ = 2g if e ≠ 0 and 2g+1 if e = 0. For g = 0 and e ≠ 0 the order is α₁⋯α_r·abs(e)"
+  ],
+  [
+   "ST25",
+   "num",
+   "unit tangent bundle",
+   "e = ±χ(B) for a closed orientable orbifold B of dimension two without mirrors"
+  ],
+  [
+   "SX18",
+   "thm",
+   "Bott periodicity",
+   "period 2 for reduced complex K-theory and 8 for KO on finite pointed CW complexes. The Bott classes shift the cohomological degree by −2 and −8"
+  ],
+  [
+   "SX18",
+   "num",
+   "K-theory of a sphere",
+   "reduced complex K⁰ of S² and of S⁴ is ℤ"
+  ],
+  [
+   "SX24",
+   "def",
+   "knot",
+   "image of a smooth embedding S¹ → M, without direction, up to ambient isotopy. A link is a finite disjoint union of knots"
+  ],
+  [
+   "SX24",
+   "def",
+   "knot exterior",
+   "M without the interior of a closed tubular neighborhood. The complement M∖K is diffeomorphic to its interior"
+  ],
+  [
+   "SX24",
+   "conv",
+   "trefoil knot",
+   "right-handed: z³ = w² in S³, oriented as the boundary of the unit ball of ℂ², an orbit of weights (2,3). Left-handed: its image under w ↦ w̄"
+  ],
+  [
+   "SX24",
+   "num",
+   "trefoil group",
+   "⟨x,y : xyx = yxy⟩ = ⟨a,b : a² = b³⟩ with a = xyx and b = xy, for both hands. The center is generated by a²"
+  ],
+  [
+   "SX24",
+   "num",
+   "fibration of the trefoil complement",
+   "fiber a torus without one point, monodromy of order six"
+  ],
+  [
+   "SX24",
+   "thm",
+   "Gordon–Luecke theorem",
+   "knots in S³ are isotopic exactly if an orientation-preserving diffeomorphism between their complements exists. It fails for links"
+  ],
+  [
+   "SX25",
+   "num",
+   "space of unimodular lattices",
+   "SL₂(ℝ)/SL₂(ℤ) ≅ S³ minus the right-handed trefoil by (g₂,g₃), with K: u³ = 27v². Real dimension three"
+  ],
+  [
+   "SX25",
+   "conv",
+   "Weierstrass invariant",
+   "g₂ = 60Σω⁻⁴, g₃ = 140Σω⁻⁶, Δ = g₂³−27g₃²"
+  ],
+  [
+   "SX25",
+   "thm",
+   "geometry of the trefoil complement",
+   "complete of finite volume both as a quotient of the universal cover of SL₂(ℝ) and of ℍ²×ℝ"
+  ],
+  [
+   "SX25",
+   "num",
+   "linking number with the trefoil",
+   "3 for v = 0 (square lattices), 2 for u = 0 (hexagonal lattices), 6 for a general rotation orbit"
+  ],
+  [
+   "SX25",
+   "num",
+   "rotation of a lattice",
+   "period π in general, π/2 for square and π/3 for hexagonal lattices"
+  ],
+  [
+   "SX25",
+   "conv",
+   "modular form of level one",
+   "f(cΛ) = c⁻ᵏf(Λ) on lattices, bounded at the cusp. Over all weights the ring ℂ[g₂,g₃]"
+  ],
+  [
+   "SX26",
+   "def",
+   "Dehn surgery",
+   "remove the interiors of tubular neighborhoods of a link and glue solid tori so that {1}×∂D² goes to the slope. The gluing alone is Dehn filling"
+  ],
+  [
+   "SX26",
+   "conv",
+   "surgery coefficient",
+   "p/q is the slope ±(pμ+qλ) with μ·λ = 1 on ∂N, outward normal first. ∞ = 1/0 is the meridian. Reversing the orientation changes the sign"
+  ],
+  [
+   "SX26",
+   "num",
+   "surgery on the right-handed trefoil",
+   "slope 1: Poincaré sphere, order 120. 2: order 48. 5: lens space. 6: ℝP³ # lens space. 12: Nil. 0: Euclidean torus bundle. −1: universal cover of SL₂(ℝ)"
+  ],
+  [
+   "SX26",
+   "num",
+   "first homology of a surgery",
+   "ℤ/p for slope p/q on a knot in S³, ℤ for p = 0"
+  ],
+  [
+   "SX26",
+   "thm",
+   "Lickorish–Wallace theorem",
+   "every closed connected oriented three-manifold is surgery on a link in S³ with integral slopes"
+  ],
+  [
+   "U06",
+   "conv",
+   "congruence subgroup Γ₀(N)",
+   "integral matrices of determinant one with lower left entry divisible by N, acting on the upper half-plane"
+  ],
+  [
+   "U06",
+   "num",
+   "stabilizer of i",
+   "order four in SL₂(ℤ), two in PSL₂(ℤ)"
+  ],
+  [
+   "U06",
+   "num",
+   "modular quotient",
+   "complex dimension one, real dimension two. ±I acts trivially"
+  ],
+  [
+   "V01",
+   "def",
+   "Whitney stratified space",
+   "locally closed subset of a smooth manifold with a locally finite partition in connected locally closed smooth strata, frontier condition and (a), (b)"
+  ],
+  [
+   "V01",
+   "conv",
+   "Whitney condition",
+   "(a) the tangent space of S lies in τ, (b) every limiting secant through xᵢ in R and yᵢ in S lies in τ, the limit of the tangent spaces of R"
+  ],
+  [
+   "V01",
+   "conv",
+   "frontier order",
+   "S ≤ R when S lies in the closure of R"
+  ],
+  [
+   "V02",
+   "def",
+   "pseudomanifold",
+   "locally compact second-countable Hausdorff, filtered with manifold strata, dense n-dimensional part, no stratum of codimension one, conical charts with compact pseudomanifold links, no boundary"
+  ],
+  [
+   "V02",
+   "num",
+   "dimension of a link",
+   "n−k−1 at a k-stratum"
+  ],
+  [
+   "V02",
+   "thm",
+   "simplicial pseudomanifold",
+   "is one in the topological sense. The converse fails for the E₈ manifold of Freedman, which has no triangulation"
+  ],
+  [
+   "V03",
+   "def",
+   "conical stratified space",
+   "charts ℝᵏ × C(L) with L a compact stratified link, C(L) = L×[0,1) with L×{0} collapsed. The cone on the empty link is a point"
+  ],
+  [
+   "V03",
+   "num",
+   "dimension of a conical chart",
+   "k+ℓ+1 for a nonempty link of top dimension ℓ"
+  ],
+  [
+   "V03",
+   "conv",
+   "conical chart with arbitrary factor",
+   "Z × C(L) with Z any space and L any stratified space, the sets r < ε as neighborhood base at the tip"
+  ],
+  [
+   "V04",
+   "def",
+   "singular variety",
+   "reduced separated scheme of finite type over a field with a local ring that is not regular. The table takes integral ones over ℂ"
+  ],
+  [
+   "V04",
+   "num",
+   "cuspidal cubic",
+   "y² = x³ has Krull dimension one and tangent dimension two at the origin. t ↦ (t²,t³) is the normalization and a homeomorphism on complex points"
+  ],
+  [
+   "V04",
+   "thm",
+   "regular and smooth scheme",
+   "smooth over k implies regular, the converse holds for perfect k. y² = xᵖ−t over 𝔽_p(t) is regular and not smooth at y = 0"
+  ],
+  [
+   "V04",
+   "thm",
+   "singular locus",
+   "closed without interior points. A point on two components is singular"
+  ],
+  [
+   "V05",
+   "def",
+   "differentiable stratified space",
+   "differentiable space, Hausdorff and second countable, with a locally finite partition in embedded connected smooth manifolds and the frontier condition. The table takes the reduced case"
+  ],
+  [
+   "V05",
+   "conv",
+   "Whitney condition",
+   "no part of the definition of a differentiable stratified space"
+  ],
+  [
+   "V05",
+   "num",
+   "thickened line",
+   "C∞(ℝ²)/(y²) has point derivations of dimension two, and y ↦ 2y is an automorphism that fixes every point"
+  ],
+  [
+   "V06",
+   "def",
+   "cone-point quotient",
+   "M/Γ near a point whose isotropy G ⊂ O(n) is nontrivial and has no g ≠ 1 that fixes a unit vector, n ≥ 2. The link is Sⁿ⁻¹/G"
+  ],
+  [
+   "V06",
+   "num",
+   "cone angle",
+   "2π/m for rotations of order m. PSL₂(ℤ) on ℍ² gives the angles π and 2π/3"
+  ],
+  [
+   "V06",
+   "thm",
+   "coarse space of a cone point",
+   "z ↦ zᵐ identifies ℂ modulo rotations with ℂ. For n ≥ 3 no neighborhood of a cone point is a ball"
+  ],
+  [
+   "V07",
+   "def",
+   "metric cone",
+   "L × [0,∞) with L×{0} collapsed and distance √(s²+t²−2st cos min(d(x,y),π))"
+  ],
+  [
+   "V07",
+   "def",
+   "space with conical points",
+   "length space, smooth Riemannian n-manifold, n ≥ 2, outside a closed discrete set, with metric dr²+r²h(r) near it, L closed and h smooth up to r = 0"
+  ],
+  [
+   "V07",
+   "conv",
+   "cone angle",
+   "the length θ of the link circle. Holonomy is the rotation by θ, and the tip is smooth exactly for θ = 2π"
+  ],
+  [
+   "V07",
+   "thm",
+   "Laplacian on a cone",
+   "on functions supported away from the tip essentially self-adjoint exactly if dim L ≥ 3"
+  ],
+  [
+   "Y05",
+   "def",
+   "elliptic curve",
+   "smooth proper geometrically connected genus-one curve with a rational point O. In families a section"
+  ],
+  [
+   "Y05",
+   "num",
+   "twist of an elliptic curve",
+   "y² = x³−x and y² = x³−4x have j = 1728 and are not isomorphic over ℚ"
+  ],
+  [
+   "Y05",
+   "conv",
+   "dual of an elliptic curve",
+   "E is identified with its degree-zero Picard functor by P ↦ [P−O]"
+  ],
+  [
+   "Y05",
+   "thm",
+   "j-invariant",
+   "classifies elliptic curves over algebraically closed fields"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "SX26",
+   "title": "The orders 2, 3, abs(6−p) and the order abs(p) of H₁ give the geometries in the surgery table by the rule of ST25",
+   "code": "from fractions import Fraction as F\ntable = {1: 'S3', 2: 'S3', 5: 'S3', 12: 'Nil', 0: 'E3', -1: 'cover of SL2(R)'}\ndef geometry(p, n):  # Seifert over the sphere with orders 2, 3, n, and H1 of order |p|, infinite for p = 0\n    chi = 2 - F(1, 2) - F(2, 3) - (1 - F(1, n))\n    e = F(abs(p), 6 * n)  # the order of H1 is 2*3*n*|e|\n    s = (chi > 0) - (chi < 0)\n    return {1: 'S3', 0: 'Nil', -1: 'cover of SL2(R)'}[s] if e else {1: 'S2xR', 0: 'E3', -1: 'H2xR'}[s]\nassert all(geometry(p, abs(6 - p)) == g for p, g in table.items())\n# with orders 2, 3, |6+p|, the left-handed trefoil, slope 1 would leave S3 and slope -1 would enter it\nassert geometry(1, abs(6 + 1)) != table[1] and geometry(-1, abs(6 - 1)) != table[-1]"
+  }
+ ]
+}

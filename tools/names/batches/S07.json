@@ -1,0 +1,1461 @@
+{
+ "batch": "S07",
+ "pairs": {
+  "L01": {
+   "N02": "same: real dimension 2m",
+   "SX73": "same: half-space charts, ∂M of dimension n−1. Edit 9 adds the link",
+   "ZD02": "same: chart dimension"
+  },
+  "ZD02": {
+   "L03": "same: chart dimension"
+  },
+  "N02": {
+   "N26": "same: a complex manifold has real dimension 2m and an underlying real analytic manifold",
+   "Z02": "same: compact connected complex manifolds have only constant holomorphic functions",
+   "Z13": "same: complex manifolds are the smooth complex spaces",
+   "ZD02": "same: complex dimension m and real dimension 2m"
+  },
+  "Z02": {
+   "Z03": "apart",
+   "Z04": "apart",
+   "Z05": "apart",
+   "Z13": "same: complex spaces with nilpotents",
+   "Z21": "apart"
+  },
+  "Z13": {
+   "Z21": "conflict: edit 2"
+  },
+  "Z01": {
+   "Z02": "same: the sources of Z02 name both choices of the ideal",
+   "Z03": "apart",
+   "Z04": "apart",
+   "Z05": "apart",
+   "Z13": "translated: chosen ideal in Z13 and in the Range line of Z01, vanishing ideal in the table of Z01, said there",
+   "Z21": "apart"
+  },
+  "N26": {
+   "L03": "same: a real analytic manifold has an underlying smooth manifold",
+   "Z01": "same: smooth points have real analytic charts"
+  },
+  "DC20": {
+   "DC17": "same: DC17 names DC20 for the stacks glued from analytic rings",
+   "DC21": "same: D(X) as a limit over affine tests, exceptional descent, descendable maps",
+   "SX40": "same: covers along which complete modules descend, hypercovers against Čech nerves",
+   "Z01": "apart",
+   "Z02": "apart",
+   "Z03": "apart",
+   "Z04": "apart",
+   "Z05": "same: adic spaces give examples of analytic stacks",
+   "Z13": "same: complex spaces are named as examples",
+   "Z21": "apart"
+  },
+  "DC10": {
+   "DC11": "same: complete modules are the first level D(X) of a Gestalt",
+   "DC15": "same: condensed rings and modules over them",
+   "DC20": "same: maps of analytic rings, complete modules and light rings",
+   "Z01": "apart",
+   "Z02": "apart",
+   "Z03": "apart",
+   "Z04": "apart",
+   "Z05": "apart",
+   "Z13": "apart",
+   "Z21": "apart"
+  },
+  "DC08": {
+   "DC09": "same: unique extension from S to a measure object, with different measure objects, as DC09 says",
+   "DC10": "same: solid over ℤ and solid over ℤ[T] give two analytic ring structures on ℤ[T]",
+   "DC15": "same: limits of condensed groups are taken objectwise",
+   "DC20": "same: ℤ((T⁻¹)) separates solid over ℤ from solid over ℤ[T]"
+  },
+  "DC09": {
+   "DC10": "same: one p-liquid structure on ℝ for each 0 < p ≤ 1",
+   "DC15": "same: modules over the condensed ring ℝ",
+   "DC17": "apart",
+   "DC20": "apart"
+  },
+  "DC15": {
+   "DC20": "apart",
+   "SX08": "apart"
+  },
+  "DC07": {
+   "DC08": "same: profinite tests, and the definition of a solid module works under every bound",
+   "DC09": "same: profinite tests, and DC09 fixes no bound",
+   "DC10": "same: the light bound of DC10 is one of the three bounds in DC07",
+   "DC15": "same: a condensed group is a condensed object as in DC07, S ↦ C(S,G), and light means metrizable tests",
+   "DC20": "same: light rings, and hypercovers for values in spaces",
+   "P17": "same: profinite sets as limits of finite sets, covers are finite and jointly surjective",
+   "SX40": "same: the site of profinite sets below a bound, where representable presheaves are sheaves",
+   "U24": "same: condensed groups are condensed objects as in DC07"
+  },
+  "SX40": {
+   "AC01": "same: both use sites with covers and descent",
+   "DY12": "same: a space as the presheaf T ↦ Map(T,X)",
+   "L07": "same: sheaves on open subsets of ℝⁿ"
+  },
+  "U24": {
+   "SX40": "same: open covers as one site among several"
+  },
+  "DC12": {
+   "PR05": "same: bounded multiplicative seminorms as points",
+   "SX40": "same: arc-covers as a site that is not subcanonical",
+   "Z03": "apart",
+   "Z14": "same: ℳ(A) with the topology of pointwise values",
+   "Z21": "same: arc-covers are finite families whose spectra fill ℳ(A), and nilpotents vanish at every point. Edit 0 adds the link"
+  },
+  "PR05": {
+   "PR06": "same: powers differ as seminorms and agree as valuation classes, said in both",
+   "Z03": "same: completed residue fields",
+   "Z04": "apart",
+   "Z05": "same: the maximal generization of rank one compares the two kinds of points",
+   "Z06": "apart",
+   "Z14": "same: bounded seminorms that extend the absolute value of K. Edit 7 adds the link",
+   "Z21": "same: the bounds with any constant C and with 1 give the same points"
+  },
+  "Z14": {
+   "Z21": "same: bounded multiplicative seminorms, with ℤ as example without a base field"
+  },
+  "Z03": {
+   "P02": "same: two origins without disjoint neighborhoods",
+   "Z04": "same: strict affinoid algebras",
+   "Z05": "same: the sources compare good Berkovich spaces with adic spaces",
+   "Z06": "apart",
+   "Z07": "apart",
+   "Z10": "apart",
+   "Z13": "apart",
+   "Z14": "same: arbitrary radii and trivially valued K in the Range lines, strict algebras in the tables",
+   "Z21": "same: spaces over A are those of Z03 without boundary"
+  },
+  "Z04": {
+   "Z05": "same: algebras topologically of finite type over K",
+   "Z06": "apart",
+   "Z07": "apart",
+   "Z10": "apart",
+   "Z13": "apart",
+   "Z14": "same: the Gauss norm is no classical point",
+   "Z21": "apart"
+  },
+  "Z05": {
+   "Y13": "same: locally Noetherian formal schemes, finitely generated ideal of definition",
+   "Z06": "same: perfectoid pairs are sheafy",
+   "Z07": "same: analytic adic spaces over ℤ_p give diamonds",
+   "Z10": "apart",
+   "Z13": "apart",
+   "Z14": "same: the maximal generization of rank one",
+   "Z21": "apart"
+  },
+  "Z06": {
+   "AM17": "same: the level of the tower counts stages and gives no dimension, and the limit over ℂ_p is perfectoid",
+   "Z07": "same: Perf has all perfectoid spaces of characteristic p",
+   "Z10": "apart",
+   "Z14": "apart",
+   "Z15": "same: the definition without a base field stands in Z06"
+  },
+  "G07": {
+   "P16": "same: covering dimension zero",
+   "U13": "same: d(x,y) = |x−y| with ‖p‖ = 1/p",
+   "Z03": "apart",
+   "Z04": "apart",
+   "Z05": "apart",
+   "Z06": "apart",
+   "Z07": "apart",
+   "Z10": "apart",
+   "Z14": "apart"
+  },
+  "Z07": {
+   "Z10": "same: a locally spatial diamond as atlas",
+   "Z14": "apart"
+  },
+  "Z10": {
+   "ST05": "apart",
+   "Z14": "apart"
+  },
+  "U13": {
+   "Z03": "apart",
+   "Z04": "same: −1 is no square in ℚ₃",
+   "Z05": "same: v(p) > 0 and Spa(ℤ_p,ℤ_p)",
+   "Z06": "same: ℚ_p is discretely valued and is excluded",
+   "Z07": "same: untilts over ℚ_p",
+   "Z10": "apart",
+   "Z13": "apart",
+   "Z14": "apart"
+  },
+  "Z15": {
+   "AM17": "apart"
+  },
+  "L07": {
+   "L03": "same: isomorphisms need a smooth inverse"
+  },
+  "G06": {
+   "J08": "same: conformal class for CAT(−1) spaces, round sphere for hyperbolic space. Edit 8 adds the link",
+   "L01": "apart",
+   "SX73": "same: geodesic rays or sequences that converge to infinity. Edit 8 adds the link",
+   "ZD13": "same: quasi-isometry and word metrics"
+  },
+  "J08": {
+   "L01": "same: the completion is a manifold with boundary",
+   "SX73": "same: the set Ω = 0, and ℝ × S³ for AdS₅"
+  },
+  "DG16": {
+   "G06": "apart",
+   "J08": "apart",
+   "L01": "apart",
+   "SX73": "same: a manifold with corners whose interior is X",
+   "Z13": "same: complex dimension d gives real dimension 2d"
+  },
+  "DG08": {
+   "DG14": "apart",
+   "DG15": "apart",
+   "DG16": "same: phases need ℂ",
+   "Z03": "conflict: edit 1"
+  },
+  "DG04": {
+   "DG05": "same: a log structure on an algebraic stack is one of DG04 on an atlas with descent data",
+   "DG06": "same: fine and saturated monoids, and the example ⟨2,3⟩",
+   "DG08": "same: charts and the words fine and saturated are taken from DG04",
+   "DG14": "same: divisorial log structures, characteristic ranks and dlog",
+   "DG15": "same: toric charts and the log structure that descends to the quotient",
+   "G06": "apart",
+   "J08": "apart",
+   "L01": "apart",
+   "SX73": "conflict: edit 10"
+  },
+  "DG05": {
+   "DG06": "apart",
+   "DG07": "same: the exchange of the axes gives the quadrant modulo (a,b) ↦ (b,a)",
+   "DG08": "apart",
+   "DG14": "apart",
+   "DG15": "same: the toric log structure descends to the quotient, and the exchange of the axes has monodromy",
+   "DG16": "apart",
+   "ST18": "same: algebraic stacks with stabilizers of positive dimension and residual gerbes"
+  },
+  "DG15": {
+   "DG16": "apart",
+   "DG18": "apart",
+   "ST18": "same: [𝔸¹/𝔾_m] has dimension zero"
+  },
+  "DG06": {
+   "DG07": "same: cones Hom(P,ℝ≥0) of dimension rank Pᵍᵖ",
+   "DG08": "same: characteristic monoids",
+   "DG09": "translated: stalks modulo units in DG06 and full localizations in DG09, said in DG06",
+   "DG14": "apart",
+   "DG15": "same: both are built from the same monoid P, and the faces correspond",
+   "K16": "same: the rank equals the dimension of the cone, and faces correspond to prime ideals"
+  },
+  "DG07": {
+   "DG02": "same: gluing along faces, with lattices in DG07 only",
+   "DG14": "same: the chart 1 ↦ (1,1) gives (a,b) ↦ a+b",
+   "DG15": "conflict: edit 4",
+   "DG16": "same: the interval over c > 0 in the cone and the circle over the phase of the base are different fibers",
+   "DG18": "same: stable tropical curves form a generalized cone complex",
+   "K16": "same: an embedded fan has one ambient lattice"
+  },
+  "DG14": {
+   "DG15": "same: the diagonal map of monoids tensors two lines and multiplies their sections"
+  },
+  "DG18": {
+   "DG02": "same: the complexes of DG02 with rational slopes, an end vertex obstructs balancing",
+   "U07": "apart",
+   "U19": "apart"
+  },
+  "DG01": {
+   "DG02": "same: finite complexes with rational slopes, compared after a common subdivision",
+   "DG03": "apart",
+   "DG12": "same: minus the logarithm of the seminorm gives the valuation, the image has dimension d",
+   "DG13": "same: min-plus convention, and balancing does not imply realizability",
+   "DG18": "same: positive weights and the balancing condition",
+   "U07": "apart",
+   "U19": "apart"
+  },
+  "DG12": {
+   "DG02": "apart",
+   "DG13": "conflict: edit 3",
+   "DG18": "same: points at infinity on unbounded rays",
+   "PR05": "same: seminorms without a bound on affine schemes",
+   "U07": "apart",
+   "U19": "apart",
+   "Y08": "same: fan, lattice, and orbits of codimension dim σ",
+   "Z03": "same: the analytification of a toric variety is a Berkovich space",
+   "Z14": "same: points are seminorms, and 1 and 1+a give T the same norm",
+   "Z21": "same: topology of pointwise values"
+  },
+  "DG13": {
+   "DG02": "apart",
+   "DG18": "same: realizability after Katz and Payne",
+   "MA08": "same: ℤ_max with multiplication by n",
+   "MA14": "same: ℝ_max with real scaling",
+   "U07": "same: ℤ_max and the Boolean semifield {−∞,0}",
+   "U19": "same: real scaling belongs to the extended setting"
+  },
+  "U07": {
+   "DG02": "apart",
+   "MA16": "same: points over ℝ_max are the quotient by finite units",
+   "PR08": "same: a point is a geometric morphism from the topos of sets",
+   "ST16": "same: the semiring is additional data on the topos",
+   "U19": "same: scalar extension from ℤ_max to ℝ_max"
+  },
+  "MA08": {
+   "MA14": "same: points over ℝ_max",
+   "ST16": "same: presheaf topos and flat functors as points",
+   "U07": "same: the same topos, points and rule for sameness",
+   "U19": "same: points over ℝ_max"
+  },
+  "U19": {
+   "DG02": "apart",
+   "MA16": "same: stabilizer p^ℤ and period log p",
+   "SC01": "apart",
+   "U20": "same: the period and the return maps on coefficients are independent"
+  },
+  "MA14": {
+   "MA16": "same: quotient by finite units, and the circle ℝ/(log p)ℤ",
+   "U07": "same: points over ℝ_max",
+   "U19": "same: half-line, dilations and integral slopes. Edit 5 adds the link"
+  },
+  "DG03": {
+   "DG02": "apart",
+   "DG10": "same: commutative semirings are blueprints",
+   "DG12": "apart",
+   "DG13": "same: ℝ_max satisfies a+a = a. Edit 6 adds the link",
+   "DG18": "apart",
+   "MA08": "same: idempotent semiring with ℤ_max as example",
+   "U07": "same: endomorphisms preserve both operations and both identities",
+   "U19": "apart"
+  },
+  "DG10": {
+   "DG09": "same: the smallest relation on a monoid gives the monoid schemes",
+   "DG11": "same: DG11 has no additive relations",
+   "DG17": "same: ℤ⊗ℤ over 𝔽₁ is ℤ for blueprints",
+   "DG19": "same: two kinds of blue schemes, and rings give their usual schemes only in the first",
+   "SX08": "apart"
+  },
+  "DG19": {
+   "AC01": "same: both list the inequivalent definitions of a scheme over 𝔽₁",
+   "DG09": "same: versions with and without a zero element",
+   "MA07": "same: the product with Spec ℤ in reading 2 is a Witt space"
+  },
+  "DG17": {
+   "DG09": "same: contracted monoid rings carry the lifts [m] ↦ [mᵖ]",
+   "DG19": "same: reading 2, schemes with a Λ-structure",
+   "U08": "same: ℤ has only the identity endomorphism",
+   "U09": "apart",
+   "U20": "same: the lifts on ℤ carry no choice of coefficients, and return maps are extra data"
+  },
+  "DG11": {
+   "DG09": "same: base {0,1} and extension ℤ₀[M]",
+   "DG17": "same: Spec ℤ as the extension of a point and as the terminal Λ-scheme",
+   "DG19": "same: reading 1, and the translation t ↦ t+1 exists only after extension",
+   "SX08": "apart",
+   "U08": "same: Spec ℤ is terminal among schemes and has dimension one",
+   "Y08": "same: fans of dual cones and split toric schemes"
+  },
+  "U09": {
+   "DG09": "same: the free pointed monoid on t gives ℤ[t] of dimension two"
+  },
+  "PR06": {
+   "Z03": "apart",
+   "Z05": "translated: multiplicative notation in PR06, and the Check of Z05 names its additive coordinates",
+   "Z14": "same: points of rank one normalized on K",
+   "Z21": "same: powers of one absolute value form one valuation class"
+  },
+  "ST18": {
+   "ST05": "same: ST18 uses the definition of ST05"
+  },
+  "DC11": {
+   "AC01": "same: AC01 only asks to compare its objects with the Gestalten that DC11 defines"
+  }
+ },
+ "edits": [
+  {
+   "at": "DC12",
+   "kind": "reference",
+   "with": [
+    "Z21"
+   ],
+   "old": "finitely many induced maps of Berkovich spectra jointly surject onto ℳ(A)",
+   "new": "finitely many induced maps of the Berkovich spectra of [Z21](OBJECTS_13_AFFINOIDS.md#z21) jointly surject onto ℳ(A)",
+   "why": "DC12 uses ℳ(A) of a general commutative Banach ring and has no pointer to a definition. Z21 defines it and links DC12, so the pair had a link in one direction only.",
+   "witness": "Z21 takes commutative Banach rings with ‖1‖ ≤ 1 and no base field, and its reading Sch states the same covers: finitely many maps A → Bᵢ for which the images of the ℳ(Bᵢ) together fill ℳ(A). The Check of DC12 agrees with the Loss of Z21, since x(ε)² = x(ε²) = 0 for a square-zero ε.",
+   "source": "Scholze, Berkovich Motives (2024, arXiv 2412.03382), definition of the arc-topology, and Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields (1990), chapter 1"
+  },
+  {
+   "at": "DG08",
+   "kind": "reference",
+   "with": [
+    "Z03",
+    "Z14"
+   ],
+   "old": "[Z04, Z14 and Z05](OBJECTS_13_AFFINOIDS.md)",
+   "new": "[Z04, Z03 and Z05](OBJECTS_13_AFFINOIDS.md)",
+   "why": "DG08 speaks of Berkovich spaces and pointed to Z14, which has only the spectrum of one affinoid algebra. General Berkovich spaces are defined in the Range line of Z03.",
+   "witness": "The spectrum of an affinoid algebra is compact. The analytic affine line over K is covered by the discs of all radii and is not compact, so it is no space of Z14. It is a space of Z03, and it carries the log structure given by the origin.",
+   "source": "derivation"
+  },
+  {
+   "at": "Z21",
+   "kind": "hypothesis",
+   "with": [
+    "Z13"
+   ],
+   "old": "For A = ℂ this gives the complex spaces of [Z13](OBJECTS_13_CLASSICAL.md#z13).",
+   "new": "For A = ℂ the definition gives the complex spaces of [Z13](OBJECTS_13_CLASSICAL.md#z13) when the space is Hausdorff.",
+   "why": "Z13 asks for a Hausdorff space. The definition in Z21 is local and does not ask for it, so for A = ℂ it gives more than the spaces of Z13.",
+   "witness": "Glue two copies of ℂ by the identity on ℂ∖{0}. Each point has a neighborhood that is an open part of the affine line over ℂ, so this is an analytic space over ℂ in the sense of Z21. The two origins have no disjoint neighborhoods, so it is no complex space in the sense of Z13. For a Hausdorff space both definitions ask locally for the zero set of finitely many holomorphic functions with the quotient sheaf, which is a quotient by a coherent ideal by the theorem of Oka.",
+   "source": "derivation"
+  },
+  {
+   "at": "DG13",
+   "kind": "reference",
+   "with": [
+    "DG12"
+   ],
+   "old": "DG12 uses a single embedding. The inverse-limit theorem uses a system of embeddings.",
+   "new": "The table of DG12 uses a single embedding. The inverse-limit theorem in its Range line uses a system of embeddings.",
+   "why": "The sentence contrasts DG12 with the limit theorem. The Range line of DG12 now states that theorem, so the contrast holds only for its table.",
+   "witness": "The last but one sentence of the Range line of DG12 says that X^an is the limit of the images over all closed embeddings of a quasiprojective X in quasiprojective toric varieties. The first row of its table fixes one torus embedding.",
+   "source": "Payne, Analytification is the limit of all tropicalizations (2009, arXiv 0805.1916)"
+  },
+  {
+   "at": "DG15",
+   "kind": "definition",
+   "with": [
+    "DG07",
+    "DG05",
+    "T31"
+   ],
+   "old": "Glue such charts along face opens in the fan case.",
+   "new": "Glue such charts along face opens in the fan case. In general an Artin fan is an algebraic stack with log structure that has a strict étale cover by a disjoint union of such quotients.",
+   "why": "DG07 says that cone stacks are equivalent to the Artin fans of DG15. DG15 only glued quotients along open faces, which gives no Artin fan for a cone that is divided by automorphisms.",
+   "witness": "Let the group with two elements exchange the factors of 𝒜 = [𝔸²/𝔾_m²] and divide by this action. The map from 𝒜 to the quotient is a strict étale cover of degree two. The closed point of the quotient has the automorphism group 𝔾_m² ⋊ ℤ/2, which is not connected. A point of [Spec ℂ[P]/Spec ℂ[Pᵍᵖ]] has a torus as automorphism group. So no open part around the closed point is one of the quotients of the table, and gluing along opens does not give this stack. Its cone stack is the quadrant with the exchange of the two coordinates, the example of DG05 and DG07.",
+   "source": "Abramovich and Wise, Birational invariance in logarithmic Gromov–Witten theory (arXiv 1306.1222), and Cavalieri, Chan, Ulirsch and Wise, A moduli stack of tropical curves (arXiv 1704.03806), for the general definition and the equivalence with cone stacks"
+  },
+  {
+   "at": "MA14",
+   "kind": "reference",
+   "with": [
+    "U19"
+   ],
+   "old": "Point classes correspond to arithmetic-site points over ℝ_max, compatibly with scaling",
+   "new": "Point classes correspond to arithmetic-site points over ℝ_max, compatibly with scaling. [U19](OBJECTS_12_QUOTIENTS.md#u19) writes them as an adelic quotient",
+   "why": "MA14 and U19 both define the scaling site of Connes and Consani, and neither linked the other.",
+   "witness": "Both take the half-line [0,∞) with dilations by positive integers, scalar extension to ℝ_max and convex piecewise affine functions with integral slopes, and both state the correspondence of point classes. U19 adds the quotient of the finite and real adeles by ℚ× and the finite units in its Realization row.",
+   "source": "Connes and Consani, The Scaling Site (2015, arXiv 1507.05818)"
+  },
+  {
+   "at": "DG03",
+   "kind": "reference",
+   "with": [
+    "DG13"
+   ],
+   "old": "the n×n matrices over ℝ_max",
+   "new": "the n×n matrices over the ℝ_max of [DG13](OBJECTS_14_TROPICAL.md#dg13)",
+   "why": "DG03 uses ℝ_max without a definition. DG13 defines it and stands under the same name of the manuscript, and the two had no link.",
+   "witness": "In DG13 the operations of ℝ_max are max and ordinary addition, with −∞ as neutral element of max and 0 as unit. Then max(a,a) = a, so ℝ_max satisfies the laws of DG03, and so do n×n matrices over it.",
+   "source": "derivation"
+  },
+  {
+   "at": "PR05",
+   "kind": "reference",
+   "with": [
+    "Z14"
+   ],
+   "old": "The table takes A affinoid over a complete non-Archimedean field.",
+   "new": "The table takes A affinoid over a complete non-Archimedean field, as in [Z14](OBJECTS_13_AFFINOIDS.md#z14).",
+   "why": "The tables of PR05 and Z14 describe the points of the same spectrum, and the two had no link.",
+   "witness": "Both take bounded multiplicative seminorms on a K-affinoid algebra that extend the absolute value of K, and both complete the fraction field of the quotient by the kernel.",
+   "source": "derivation"
+  },
+  {
+   "at": "G06",
+   "kind": "reference",
+   "with": [
+    "J08",
+    "SX73"
+   ],
+   "old": "two of them identified when they stay at bounded distance from each other",
+   "new": "two of them identified when they stay at bounded distance from each other. [J08](OBJECTS_07_BOUNDARIES.md#j08) treats metrics on it, and [SX73](SUPPLEMENTAL_05_RELATIONS.md#sx73) compares it with other boundaries",
+   "why": "J08 and SX73 both use the boundary defined in G06 and link it. G06 linked neither, so a reader could not find the conformal class on the boundary or the comparison of the meanings.",
+   "witness": "J08 states that on a proper CAT(−1) space the metrics exp(−(ξ,η)ₓ) on this boundary are conformal for all x. SX73 lists it as reading (f) and names J08 and G06.",
+   "source": "derivation"
+  },
+  {
+   "at": "L01",
+   "kind": "reference",
+   "with": [
+    "SX73"
+   ],
+   "old": "Boundary requires its own convention.",
+   "new": "The Range line fixes the convention for a boundary, and [SX73](SUPPLEMENTAL_05_RELATIONS.md#sx73) compares it with other uses of the word.",
+   "why": "The closing sentence asked for a convention that the Range line of the same review now fixes. SX73 links L01 for reading (b), and L01 did not link back.",
+   "witness": "The Range line of L01 has the half-space charts, the set ∂M of dimension n−1 and the collar. Reading (b) of SX73 has the same charts and the same dimension.",
+   "source": "derivation"
+  },
+  {
+   "at": "SX73",
+   "kind": "definition",
+   "with": [
+    "DG04"
+   ],
+   "old": "the boundary is the union of its components, and their intersections give its strata, see [DG04](OBJECTS_14_LOG.md#dg04).",
+   "new": "the boundary is the union of its components. Its strata are the connected components of the sets of points on exactly r branches, r ≥ 1, and r is the rank of M̄ᵍᵖ in [DG04](OBJECTS_14_LOG.md#dg04).",
+   "why": "The sentence promised strata in DG04, which defines none and records ranks. It also spoke of all divisors with normal crossings, and if a component crosses itself, the intersections of components do not give all strata.",
+   "witness": "The nodal cubic in ℙ² is a divisor with normal crossings and one component. Two branches meet at its node, so the node is a stratum, and it lies on no two components. At a point on r branches the boundary is x₁⋯x_r = 0 in étale coordinates, and the functions that are invertible off it are u·x₁^(a₁)⋯x_r^(a_r) with a unit u and aᵢ ≥ 0. So M̄ = ℕ^r and M̄ᵍᵖ = ℤ^r. The Check of DG04 has r = 1 at the origin of the marked line and r = 0 elsewhere.",
+   "source": "derivation"
+  },
+  {
+   "at": "DC20",
+   "kind": "source",
+   "with": [
+    "own check"
+   ],
+   "old": "section 21, for functors with values in sets.",
+   "new": "section 21, after lecture 19 of this course, for functors with values in sets.",
+   "why": "The question whether Kedlaya and the lecture course fix the same descent condition is open, and the review did not say which lecture has the definition.",
+   "witness": "The section of Kedlaya says that it is based on lecture 19 of the course, and its Definition 21.1.1 takes accessible functors with a descent condition for hypercovers by !-able maps, as the Structure row does.",
+   "source": "Kedlaya, Notes on condensed mathematics, section 21, https://kskedlaya.org/condensed/sec_analytic_stacks2.html, read in search excerpts"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {
+  "N031": "edit: 8",
+  "N072": "done: the Range line of MA08 links U07 for the general definition and for the rule when two arithmetic sites are the same",
+  "N073": "edit: 0",
+  "N078": "done: the Range lines of T27, T28 and T29 link U05 for metrics at infinite places, Z01 for real analytic spaces, Z21 for Banach rings without a base field and Z06 for perfectoid spaces",
+  "N079": "done: the Range line of T30 links DG01, DG02, DG03, DG12, DG13 and DG18",
+  "N080": "done: the Range line of T31 links DG04, DG05, DG06 and DG08 and keeps the fine saturated case in the table",
+  "N086": "done: X10-013 and X10-014 rest on DG13, and DG19 says nothing about these semifields",
+  "N088": "done: the question stands in the list of printed texts in R09b, with DG05 and arXiv 1103.2140. No excerpt with the words of Gillam was found",
+  "N089": "done: the question stands in the list of printed texts in R09b, with both choices of the test rings. The definition as quoted in arXiv 0903.2173 takes the rings that are finite and flat over ℤ, as DG19 does",
+  "N090": "done: the question stands in the list of printed texts in R09b, once for DG17 and once for the paper of 2026 named in AC01. The abstract of that paper names no product of Spec ℤ with itself",
+  "N092": "done: the Range line of T35 links DC07 for the three bounds",
+  "N097": "done: Z21 defines the spectrum of a Banach ring, and edit 0 links it from DC12",
+  "N099": "edit: 11. Kedlaya follows lecture 19 of the course, and the review now says so. The question whether the two conditions agree word for word stays in R09b",
+  "N175": "edit: 8 and 9. G06 and L01 link SX73. DG04 and J08 stay as they are, because SX73 links both and each of them fixes its own meaning"
+ },
+ "facts": [
+  [
+   "DC07",
+   "def",
+   "condensed set",
+   "sheaf of sets on profinite sets with finite jointly surjective covers below a bound: fewer than κ points (κ uncountable strong limit), metrizable, or union over κ with sheaves left Kan extended from some κ"
+  ],
+  [
+   "DC07",
+   "def",
+   "light condensed set",
+   "tests are metrizable profinite sets. Left Kan extension embeds them fully faithfully into κ-condensed sets"
+  ],
+  [
+   "DC07",
+   "def",
+   "condensed object",
+   "𝒞-valued sheaf T on profinite sets: T(∅) terminal, T(S ⊔ S′) = T(S)×T(S′), equalizer over S′×_S S′. For spaces and spectra limits over hypercovers"
+  ],
+  [
+   "DC07",
+   "thm",
+   "condensed set of a topological space",
+   "S ↦ C(S,X). With the union of all bounds X must be T₁, the Sierpinski space gives none"
+  ],
+  [
+   "DC08",
+   "def",
+   "solid abelian group",
+   "condensed abelian group M for which every S → M extends uniquely along the Dirac map to ℤ[S]□ = lim ℤ[S_i]"
+  ],
+  [
+   "DC08",
+   "def",
+   "solid module",
+   "over (A,A⁺) with A discrete: for each finitely generated subring B of A⁺ every S → M extends uniquely to a B-linear map lim B[S_i] → M"
+  ],
+  [
+   "DC08",
+   "num",
+   "ℤ((T⁻¹))",
+   "solid over ℤ, not solid over ℤ[T]"
+  ],
+  [
+   "DC09",
+   "def",
+   "p-liquid vector space",
+   "condensed real vector space, 0 < p ≤ 1: every S → V extends uniquely to M_{<p}(S) = colim M_q(S) over q < p, equivalently to each M_q(S) with 0 < q < p"
+  ],
+  [
+   "DC09",
+   "conv",
+   "liquid parameter",
+   "a real number with 0 < p ≤ 1, no prime and no dimension"
+  ],
+  [
+   "DC10",
+   "def",
+   "analytic ring",
+   "pair (A^▷, D(A)): light condensed commutative ring, animated or connective E∞, with a full subcategory of complete modules closed under limits, colimits and Hom(K,−), containing A^▷, whose completion preserves connective objects"
+  ],
+  [
+   "DC10",
+   "def",
+   "map of analytic rings",
+   "map A^▷ → B^▷ for which every complete B-module is complete over A"
+  ],
+  [
+   "DC10",
+   "num",
+   "solidification of ℝ",
+   "0. For the p-liquid structure ℝ is complete"
+  ],
+  [
+   "DC12",
+   "def",
+   "arc-topology",
+   "on opposite Banach rings: A → B_i is a cover if finitely many ℳ(B_i) → ℳ(A) are jointly surjective. Not subcanonical"
+  ],
+  [
+   "DC12",
+   "def",
+   "arc-stack",
+   "small sheaf of spaces for the arc-topology on Banach rings"
+  ],
+  [
+   "DC15",
+   "def",
+   "condensed group",
+   "group object in condensed sets, may be nonabelian. S ↦ C(S,G) is fully faithful on metrizable groups"
+  ],
+  [
+   "DC15",
+   "def",
+   "cohomology of a condensed set",
+   "Hⁱ(X,M) = Extⁱ(ℤ[X],M). For compact Hausdorff X (metrizable under the light bound) and discrete M it is sheaf cohomology"
+  ],
+  [
+   "DC15",
+   "num",
+   "condensed cohomology of the circle",
+   "H¹ is ℤ for ℤ, ℝ for discrete ℝ, 0 for ℝ with its topology"
+  ],
+  [
+   "DC20",
+   "def",
+   "analytic stack",
+   "accessible functor from light analytic rings to spaces that respects finite products, with X(A) = lim X(Aₙ) for hypercovers by !-able maps along which complete modules glue under exceptional pullback"
+  ],
+  [
+   "DC20",
+   "conv",
+   "descent condition of an analytic stack",
+   "three in use: Čech nerves only, hypercovers along which modules glue (taken here), all hypercovers by covers. They agree for n-truncated values"
+  ],
+  [
+   "DC20",
+   "def",
+   "!-able map",
+   "f = p∘j with an open immersion j and a proper map p. Then f_! = p_∗j_!, and f^! is its right adjoint"
+  ],
+  [
+   "DC20",
+   "def",
+   "descendable map",
+   "A^▷ is a retract of a finite iterated extension of complete B-modules"
+  ],
+  [
+   "DC20",
+   "num",
+   "derived category of BC₂ over ℂ",
+   "D(ℂ)×D(ℂ), as for two points, with another tensor product"
+  ],
+  [
+   "DG01",
+   "def",
+   "tropicalization",
+   "for X ⊂ 𝔾_mⁿ with ideal I, v possibly trivial: all w such that for every nonzero Σc_u x^u in I the minimum of v(c_u)+⟨u,w⟩ occurs at least twice"
+  ],
+  [
+   "DG01",
+   "conv",
+   "tropical addition",
+   "min-plus for valuations"
+  ],
+  [
+   "DG01",
+   "thm",
+   "dimension of a tropicalization",
+   "pure of dimension d for an integral d-dimensional closed subvariety of a torus"
+  ],
+  [
+   "DG01",
+   "num",
+   "tropical line",
+   "1+x+y has the rays (1,0), (0,1), (−1,−1) with weight one"
+  ],
+  [
+   "DG03",
+   "def",
+   "idempotent semiring",
+   "(+,0) commutative monoid with a+a = a, (·,1) monoid, both distributive laws, 0a = a0 = 0. Multiplication need not commute, 0 = 1 is allowed, the table is commutative"
+  ],
+  [
+   "DG03",
+   "conv",
+   "canonical order of an idempotent semiring",
+   "a ≤ b when a+b = b"
+  ],
+  [
+   "DG04",
+   "def",
+   "log structure",
+   "sheaf of commutative monoids M on the étale site with α: M → (𝒪_X,·) that maps α⁻¹(𝒪_X×) isomorphically to 𝒪_X×"
+  ],
+  [
+   "DG04",
+   "def",
+   "fine log structure",
+   "étale local charts by finitely generated cancellative monoids, fs if they are also saturated"
+  ],
+  [
+   "DG04",
+   "conv",
+   "map of log schemes",
+   "(X,M) → (Y,N) is f with f⁻¹N → M over f⁻¹𝒪_Y → 𝒪_X"
+  ],
+  [
+   "DG04",
+   "num",
+   "fiber product of log schemes",
+   "t ↦ tⁿ with itself over the marked line: xⁿ = yⁿ for fine structures, μₙ×𝔸¹ for fs ones"
+  ],
+  [
+   "DG05",
+   "def",
+   "log stack",
+   "(a) algebraic stack with a log structure on a smooth atlas and descent data, (b) stack on fs log schemes with the strict étale topology. (a) with fs structure embeds fully faithfully in (b)"
+  ],
+  [
+   "DG05",
+   "def",
+   "minimal object of a log stack",
+   "z such that any two arrows w → z, w → z′ over the identity of the underlying scheme are completed by a unique z′ → z"
+  ],
+  [
+   "DG05",
+   "num",
+   "logarithmic multiplicative group",
+   "T ↦ Γ(T,M_Tᵍᵖ) is a stack of kind (b) without enough minimal objects"
+  ],
+  [
+   "DG06",
+   "def",
+   "Kato fan",
+   "space with a sheaf of sharp commutative monoids covered by opens Spec P. Points are the prime ideals with ∅, stalks are localizations modulo units"
+  ],
+  [
+   "DG06",
+   "thm",
+   "dimension of a Kato fan",
+   "the maximal chains of faces of a chart have length rank Pᵍᵖ for sharp cancellative finitely generated P. False for the nonnegative elements of ℤ+ℤ√2"
+  ],
+  [
+   "DG06",
+   "num",
+   "Spec ℕ²",
+   "four points with stalk ranks 2, 1, 1, 0"
+  ],
+  [
+   "DG07",
+   "def",
+   "cone complex",
+   "cones Hom(P,ℝ≥0) with lattices Hom(Pᵍᵖ,ℤ) glued along integral faces, without gluing a cone to itself. The diagram is a partially ordered set"
+  ],
+  [
+   "DG07",
+   "def",
+   "generalized cone complex",
+   "colimit of cones with lattices along isomorphisms onto faces. Faces of one cone may be glued and a cone may be divided by automorphisms"
+  ],
+  [
+   "DG07",
+   "thm",
+   "cone stack",
+   "keeps the automorphisms. Cone stacks are equivalent to Artin fans (Cavalieri, Chan, Ulirsch, Wise)"
+  ],
+  [
+   "DG08",
+   "def",
+   "logarithmic analytic space",
+   "log structure on the analytic topology over ℂ, and on the étale site for rigid, Berkovich and adic spaces"
+  ],
+  [
+   "DG08",
+   "thm",
+   "finite étale cover of a punctured disc",
+   "over an algebraically closed field of characteristic zero it is on a smaller disc a disjoint union of covers z ↦ zⁿ (Lütkebohmert)"
+  ],
+  [
+   "DG08",
+   "num",
+   "cover yᵖ = 1+cz",
+   "over ℂ_p on 0 < |z| ≤ 1 connected for p^(−p/(p−1)) ≤ |c| < 1, and no cover z ↦ zⁿ"
+  ],
+  [
+   "DG10",
+   "def",
+   "blueprint",
+   "commutative monoid with an equivalence relation on finite formal sums closed under sums and products. Proper with zero: a ≡ b implies a = b"
+  ],
+  [
+   "DG10",
+   "def",
+   "blue scheme",
+   "geometric kind: spectra of prime ideals that respect the relations. Subcanonical kind: schemes of Toën and Vaquié relative to blue 𝔽₁-modules"
+  ],
+  [
+   "DG10",
+   "thm",
+   "ring as a blue scheme",
+   "rings give their usual schemes only in the geometric kind"
+  ],
+  [
+   "DG11",
+   "def",
+   "scheme over 𝔽₁",
+   "reading by monoids with zero: a monoid scheme over {0,1} with extension ℤ₀[M]. Spec 𝔽₁ gives Spec ℤ"
+  ],
+  [
+   "DG11",
+   "num",
+   "𝔽_{1ⁿ}",
+   "{0} ∪ μₙ, with extension Spec ℤ[x]/(xⁿ−1)"
+  ],
+  [
+   "DG12",
+   "def",
+   "extended tropicalization",
+   "for a toric variety Y: glued from Hom(S_σ,ℝ∪{∞}), disjoint union of the spaces N_ℝ/span σ. Y^an → Trop(Y) is continuous, proper and surjective"
+  ],
+  [
+   "DG12",
+   "conv",
+   "tropicalization map",
+   "a seminorm goes to u ↦ −log|x^u|"
+  ],
+  [
+   "DG12",
+   "thm",
+   "limit of tropicalizations",
+   "for quasiprojective X over an algebraically closed complete K, X^an is the limit over all closed embeddings in quasiprojective toric varieties (Payne)"
+  ],
+  [
+   "DG13",
+   "def",
+   "ℝ_max",
+   "ℝ∪{−∞} with max and ordinary addition, −∞ absorbing, unit 0"
+  ],
+  [
+   "DG13",
+   "def",
+   "Boolean semifield",
+   "{−∞,0} in max-plus notation"
+  ],
+  [
+   "DG13",
+   "conv",
+   "min-plus and max-plus",
+   "negation exchanges them and carries +∞ to −∞"
+  ],
+  [
+   "DG14",
+   "def",
+   "degeneration",
+   "flat family over a base with a marked point. The fiber over that point is the special fiber"
+  ],
+  [
+   "DG14",
+   "num",
+   "nodal family xy = t",
+   "total dimension 2, fibers of dimension 1, chart 1 ↦ (1,1), characteristic rank 1 on the base and 2 at the node"
+  ],
+  [
+   "DG15",
+   "def",
+   "Artin cone",
+   "[Spec ℂ[P]/Spec ℂ[Pᵍᵖ]] with the descending toric log structure, stack dimension zero"
+  ],
+  [
+   "DG15",
+   "def",
+   "Artin fan",
+   "algebraic stack with log structure that has a strict étale cover by a disjoint union of Artin cones"
+  ],
+  [
+   "DG15",
+   "num",
+   "[𝔸¹/𝔾_m]",
+   "classifies line bundles with a section, dimension zero"
+  ],
+  [
+   "DG16",
+   "def",
+   "Kato–Nakayama space",
+   "pairs (x,h) with h: M_xᵍᵖ → S¹ equal to the phase on units. The fiber over a point of rank r is a torsor for (S¹)^r"
+  ],
+  [
+   "DG16",
+   "num",
+   "dimension of the Kato–Nakayama space",
+   "2d, with corners, for a smooth complex d-fold with normal crossings boundary"
+  ],
+  [
+   "DG17",
+   "def",
+   "Λ-ring",
+   "a section s: A → W(A) of the first component of the big Witt vectors, compatible with the comultiplication. ψ_p is the ghost component at p"
+  ],
+  [
+   "DG17",
+   "thm",
+   "theorem of Wilkerson",
+   "on a torsion-free ring each commuting family of Frobenius lifts comes from exactly one Λ-structure"
+  ],
+  [
+   "DG17",
+   "num",
+   "Λ-structure on 𝔽_p",
+   "none exists"
+  ],
+  [
+   "DG17",
+   "open",
+   "Spec ℤ over 𝔽₁",
+   "no framework is known in which Spec ℤ is a curve over 𝔽₁ with a self-product of dimension two and an intersection theory"
+  ],
+  [
+   "DG18",
+   "def",
+   "tropical cycle",
+   "pure locally finite complex with rational slopes and integer weights, balanced at every cell of codimension one, up to subdivision and cells of weight zero"
+  ],
+  [
+   "DG18",
+   "def",
+   "abstract tropical curve",
+   "finite connected graph with edge lengths in (0,∞] and vertex genera g(v) ≥ 0. Genus b₁(Γ)+Σg(v)"
+  ],
+  [
+   "DG18",
+   "num",
+   "stable tropical curve",
+   "at most 3g−3 edges, with equality exactly if all vertices have valence three and genus zero. The moduli have dimension 3g−3+n"
+  ],
+  [
+   "DG18",
+   "conv",
+   "edge length of a node",
+   "uv = f gives −log|f|"
+  ],
+  [
+   "DG18",
+   "num",
+   "matroid cycle of the Fano plane",
+   "2-cycle in ℝ⁷/ℝ(1,…,1), realizable exactly in characteristic two"
+  ],
+  [
+   "DG19",
+   "def",
+   "scheme over 𝔽₁",
+   "six inequivalent readings: monoid schemes, Λ-schemes, blue schemes, Soulé, Connes–Consani, Durov"
+  ],
+  [
+   "DG19",
+   "num",
+   "Spec ℤ[i] over 𝔽₁",
+   "has a model in the reading of Soulé, none in the readings 1, 2 and 5"
+  ],
+  [
+   "DG19",
+   "num",
+   "SL₂ over 𝔽₁",
+   "has a model in reading 5, none in reading 1"
+  ],
+  [
+   "DG19",
+   "num",
+   "ℙⁿ over 𝔽₁",
+   "n+1 closed points. 2ⁿ⁺¹−1 maps from Spec 𝔽₁ with zero, one map without"
+  ],
+  [
+   "DG19",
+   "def",
+   "generalized ring",
+   "commutative monad on sets that preserves filtered colimits (Durov)"
+  ],
+  [
+   "G06",
+   "def",
+   "Gromov hyperbolic space",
+   "d(x,y)+d(z,w) ≤ max(d(x,z)+d(y,w), d(x,w)+d(y,z))+2δ for any four points. For geodesic spaces equivalent to thin triangles with another constant"
+  ],
+  [
+   "G06",
+   "thm",
+   "quasi-isometry invariance of hyperbolicity",
+   "holds among geodesic spaces only. The graph of abs(x) in the plane is bi-Lipschitz to ℝ and not hyperbolic"
+  ],
+  [
+   "G06",
+   "def",
+   "Gromov boundary",
+   "geodesic rays from a basepoint up to bounded distance for proper geodesic spaces, in general classes of sequences with d(xᵢ,w)+d(xⱼ,w)−d(xᵢ,xⱼ) → ∞"
+  ],
+  [
+   "G07",
+   "def",
+   "ultrametric space",
+   "d(x,z) ≤ max(d(x,y),d(y,z))"
+  ],
+  [
+   "G07",
+   "num",
+   "covering dimension of an ultrametric space",
+   "0 for every nonempty one, separable or not"
+  ],
+  [
+   "J08",
+   "def",
+   "conformal boundary",
+   "the set Ω = 0 where Ω²g extends as a nondegenerate metric, Ω > 0 inside and dΩ ≠ 0. The table takes smooth extensions and dΩ not null"
+  ],
+  [
+   "J08",
+   "num",
+   "conformal boundary of AdS₅",
+   "for the universal cover ℝ × S³ with −dt²+dΩ₃²"
+  ],
+  [
+   "J08",
+   "num",
+   "null infinity of Minkowski space",
+   "ℝ × S² with the degenerate form dσ², from Ω = 1/r"
+  ],
+  [
+   "J08",
+   "thm",
+   "boundary of a CAT(−1) space",
+   "for proper ones the metrics exp(−(ξ,η)ₓ) are conformal to each other for all x. For hyperbolic spaces in general only a quasisymmetric class"
+  ],
+  [
+   "J08",
+   "conv",
+   "defining function",
+   "replacing Ω by exp(f)Ω rescales the boundary metric by exp(2f)"
+  ],
+  [
+   "L01",
+   "def",
+   "topological manifold",
+   "Hausdorff, second countable, locally ℝⁿ, without boundary unless said. The empty space is an n-manifold for every n"
+  ],
+  [
+   "L01",
+   "def",
+   "manifold with boundary",
+   "charts onto open parts of ℝⁿ⁻¹×[0,∞). ∂M is an (n−1)-manifold without boundary and has a collar ∂M×[0,1)"
+  ],
+  [
+   "L01",
+   "def",
+   "closed manifold",
+   "compact manifold without boundary"
+  ],
+  [
+   "MA08",
+   "def",
+   "arithmetic site",
+   "presheaf topos on ℕ^× with an idempotent semiring R on which ℕ^× acts by endomorphisms. The table takes R = ℤ_max"
+  ],
+  [
+   "MA08",
+   "thm",
+   "point of the arithmetic site",
+   "nonzero ordered subgroups of ℚ up to isomorphism, the same for every R. Points over ℝ_max, for ℤ_max, form the adelic quotient by finite units"
+  ],
+  [
+   "MA14",
+   "def",
+   "scaling site",
+   "[0,∞) with dilations by positive integers and the sheaf of convex piecewise affine functions with integral slopes, scalar extension to ℝ_max"
+  ],
+  [
+   "MA14",
+   "thm",
+   "point of the scaling site",
+   "classes correspond to arithmetic-site points over ℝ_max, compatibly with scaling"
+  ],
+  [
+   "N02",
+   "def",
+   "complex manifold",
+   "atlas into ℂᵐ with biholomorphic transitions, complex dimension m, real dimension 2m"
+  ],
+  [
+   "N02",
+   "thm",
+   "holomorphic function on a compact complex manifold",
+   "constant if the manifold is connected"
+  ],
+  [
+   "N26",
+   "def",
+   "real analytic manifold",
+   "transitions are locally given by convergent real power series, maps are real analytic"
+  ],
+  [
+   "N26",
+   "num",
+   "exp(−1/x²)",
+   "smooth with zero Taylor series at 0, not analytic there"
+  ],
+  [
+   "PR05",
+   "def",
+   "multiplicative seminorm",
+   "A → ℝ≥0 with |0| = 0, |1| = 1, |ab| = |a||b|, |a+b| ≤ |a|+|b|. The kernel is a prime ideal"
+  ],
+  [
+   "PR05",
+   "def",
+   "point of the Berkovich spectrum",
+   "bounded multiplicative seminorm, |a| ≤ C‖a‖, and then C = 1 works. The analytification of an affine scheme uses no bound"
+  ],
+  [
+   "PR06",
+   "def",
+   "point of the adic spectrum",
+   "class of continuous valuations with v(a) ≤ 1 on A⁺, multiplicative notation. Two are the same if they give the same comparisons"
+  ],
+  [
+   "PR06",
+   "num",
+   "Gauss norm and its square",
+   "one point of Spa(ℚ_p⟨T⟩,ℤ_p⟨T⟩), two different seminorms"
+  ],
+  [
+   "SX73",
+   "def",
+   "boundary",
+   "six readings: frontier of a subset, manifold, chain, compactification, conformal boundary, boundary at infinity"
+  ],
+  [
+   "SX73",
+   "def",
+   "frontier",
+   "cl(A) ∩ cl(X∖A). Empty exactly if A is open and closed"
+  ],
+  [
+   "SX73",
+   "def",
+   "boundary of a manifold with corners",
+   "pairs of a point and a local boundary component (Joyce). For a square four closed intervals"
+  ],
+  [
+   "SX73",
+   "conv",
+   "boundary of a chain",
+   "∂σ = Σ(−1)ʲσ∘dⱼ. For a path σ(1)−σ(0)"
+  ],
+  [
+   "SX73",
+   "num",
+   "conformal boundary of anti-de Sitter space",
+   "for dimension d+1 and the universal cover ℝ × Sᵈ⁻¹ with a Lorentzian class"
+  ],
+  [
+   "SX73",
+   "num",
+   "boundary of a regular tree",
+   "a Cantor set for finite degree at least three"
+  ],
+  [
+   "SX73",
+   "def",
+   "stratum of a normal crossings divisor",
+   "connected component of the set of points on exactly r ≥ 1 branches, where r is the rank of M̄ᵍᵖ. For the nodal cubic the node is one"
+  ],
+  [
+   "U07",
+   "def",
+   "arithmetic site",
+   "presheaf topos on ℕ^× with an idempotent semiring R and Fr_m Fr_n = Fr_mn. Same if an equivalence of topoi carries one semiring to the other. The table takes ℤ_max"
+  ],
+  [
+   "U07",
+   "num",
+   "stalk of the arithmetic site",
+   "H ∪ {−∞} for ℤ_max, {h ≥ 0} ∪ {∞} for ℕ∪{∞} with min and +"
+  ],
+  [
+   "U07",
+   "thm",
+   "point of the arithmetic site",
+   "nonzero ordered subgroups of ℚ up to isomorphism. ℤ and ℤ[1/p] give different points"
+  ],
+  [
+   "U13",
+   "conv",
+   "p-adic absolute value",
+   "‖p‖ = 1/p"
+  ],
+  [
+   "U13",
+   "num",
+   "automorphism of ℚ_p",
+   "only the identity is continuous"
+  ],
+  [
+   "U13",
+   "conv",
+   "Haar measure on ℚ_p",
+   "ℤ_p has volume one, pⁿℤ_p has volume p^(−n)"
+  ],
+  [
+   "U19",
+   "def",
+   "scaling site",
+   "scalar extension to ℝ_max, half-line [0,∞) with dilations by positive integers, convex piecewise affine functions with integral slopes"
+  ],
+  [
+   "U19",
+   "num",
+   "period of the prime orbit",
+   "log p after dividing by finite units. Without them the rational multiplier is 1"
+  ],
+  [
+   "U19",
+   "open",
+   "shtuka over Spec ℤ",
+   "the point correspondence identifies no topoi and constructs none"
+  ],
+  [
+   "Z01",
+   "def",
+   "real analytic space",
+   "Hausdorff, locally (V,𝒪_U/I) with I generated by finitely many functions. The table takes the vanishing ideal, so no nilpotents"
+  ],
+  [
+   "Z01",
+   "num",
+   "x²+y² = 0 in ℝ²",
+   "one point. The local ring is a domain of dimension one for the chosen ideal and ℝ for the vanishing ideal"
+  ],
+  [
+   "Z01",
+   "num",
+   "Cartan umbrella x³ = z(x²+y²)",
+   "its vanishing ideal is not locally finitely generated near the origin"
+  ],
+  [
+   "Z02",
+   "def",
+   "Stein space",
+   "complex space, countable topology, nilpotents allowed, holomorphically convex, global functions separate points. Equivalent: coherent sheaves have no cohomology in positive degrees"
+  ],
+  [
+   "Z02",
+   "num",
+   "ℂ²∖{0}",
+   "not Stein"
+  ],
+  [
+   "Z02",
+   "thm",
+   "compact Stein space",
+   "a compact complex space is Stein exactly if it is finite"
+  ],
+  [
+   "Z03",
+   "def",
+   "Berkovich space",
+   "locally Hausdorff with a net of compact affinoid parts ℳ(A_V), arbitrary radii, K may be trivially valued. The table takes good strict spaces over nontrivially valued K"
+  ],
+  [
+   "Z03",
+   "def",
+   "good Berkovich space",
+   "every point has an affinoid neighborhood. Analytifications of schemes are good"
+  ],
+  [
+   "Z03",
+   "num",
+   "closed bidisc without the open one",
+   "compact and not good at the Gauss point"
+  ],
+  [
+   "Z04",
+   "def",
+   "rigid analytic space",
+   "affinoids glued along admissible opens with the admissible Grothendieck topology. Points are maximal ideals"
+  ],
+  [
+   "Z04",
+   "num",
+   "T²+1 over ℚ₃",
+   "gives a point of degree two"
+  ],
+  [
+   "Z05",
+   "def",
+   "Huber ring",
+   "topological ring with an open subring whose topology is I-adic for a finitely generated ideal I. A pair adds an open integrally closed A⁺ ⊂ A°"
+  ],
+  [
+   "Z05",
+   "def",
+   "adic space",
+   "locally Spa(A,A⁺) of a sheafy pair, with a sheaf of complete topological rings and valuation classes on the stalks"
+  ],
+  [
+   "Z05",
+   "thm",
+   "sheafy Huber pair",
+   "discrete, of finite type over a Noetherian ring of definition, strongly Noetherian Tate, perfectoid. Some pairs are not sheafy"
+  ],
+  [
+   "Z05",
+   "num",
+   "Spa(ℤ_p,ℤ_p)",
+   "two points, one closed and one open"
+  ],
+  [
+   "Z06",
+   "def",
+   "perfectoid ring",
+   "complete Tate ring with R° bounded and a topologically nilpotent unit ϖ, ϖᵖ divides p in R° and x ↦ xᵖ gives R°/ϖ ≅ R°/ϖᵖ. No base field"
+  ],
+  [
+   "Z06",
+   "def",
+   "perfectoid field",
+   "complete, rank one, nondiscrete value group, residue characteristic p, Frobenius surjective on 𝒪_K/p. This excludes ℚ_p"
+  ],
+  [
+   "Z06",
+   "def",
+   "integral perfectoid ring",
+   "a different notion, for example 𝔽_p and 𝒪_K"
+  ],
+  [
+   "Z07",
+   "def",
+   "diamond",
+   "pro-étale sheaf X/R on Perf with X perfectoid and R a perfectoid pro-étale equivalence relation. Every diamond is a v-sheaf"
+  ],
+  [
+   "Z07",
+   "def",
+   "Spd ℚ_p",
+   "S-points are the classes of untilts of S over ℚ_p"
+  ],
+  [
+   "Z10",
+   "def",
+   "Artin v-stack",
+   "small v-stack with diagonal representable in locally spatial diamonds and a surjective separated cohomologically smooth atlas from a locally spatial diamond"
+  ],
+  [
+   "Z10",
+   "conv",
+   "ℓ-dimension",
+   "d with f^!𝔽_ℓ locally isomorphic to 𝔽_ℓ[2d], ℓ ≠ p"
+  ],
+  [
+   "Z13",
+   "def",
+   "complex analytic space",
+   "Hausdorff, locally a closed analytic subspace of a domain in ℂⁿ with the quotient by a coherent ideal. Nilpotents allowed"
+  ],
+  [
+   "Z13",
+   "def",
+   "analytification",
+   "functor on separated complex schemes of finite type. Maps S → Xᵃⁿ are the maps S → X of locally ringed spaces over ℂ"
+  ],
+  [
+   "Z13",
+   "def",
+   "realization functor",
+   "functor from one kind of geometry, or from motives, to another geometry or to a coefficient category"
+  ],
+  [
+   "Z14",
+   "def",
+   "Berkovich spectrum of an affinoid algebra",
+   "bounded multiplicative seminorms that extend |·| of K, pointwise topology, compact Hausdorff. The table takes strict algebras over nontrivially valued K"
+  ],
+  [
+   "Z14",
+   "thm",
+   "analytic dimension of an affinoid algebra",
+   "Krull dimension for strict algebras, in general after an extension of K that makes it strict"
+  ],
+  [
+   "Z14",
+   "num",
+   "field K_r",
+   "for r with no power in the values of K: Krull dimension 0, analytic dimension 1, one point"
+  ],
+  [
+   "Z21",
+   "def",
+   "Banach ring",
+   "commutative with 1, complete, ‖a+b‖ ≤ ‖a‖+‖b‖, ‖ab‖ ≤ ‖a‖‖b‖, ‖1‖ ≤ 1"
+  ],
+  [
+   "Z21",
+   "def",
+   "Berkovich spectrum",
+   "multiplicative maps x: A → ℝ≥0 with x(0) = 0, x(1) = 1, the triangle inequality and x(a) ≤ ‖a‖, weakest topology. Compact Hausdorff, nonempty if A ≠ 0"
+  ],
+  [
+   "Z21",
+   "num",
+   "ℳ(ℤ)",
+   "one segment for every place of ℚ, meeting in the trivial absolute value. Covering dimension one"
+  ],
+  [
+   "Z21",
+   "thm",
+   "spectral radius",
+   "lim ‖aⁿ‖^(1/n) = max x(a). For complete A an element a is a unit exactly if x(a) ≠ 0 for all x"
+  ],
+  [
+   "ZD02",
+   "conv",
+   "real and complex dimension",
+   "a complex chart of dimension m has 2m real coordinates"
+  ],
+  [
+   "ZD02",
+   "num",
+   "K3 surface",
+   "complex dimension 2, real dimension 4"
+  ],
+  [
+   "ZD13",
+   "def",
+   "asymptotic dimension",
+   "least n such that for each R > 0 there is a cover by n+1 families of uniformly bounded sets, with sets of one family at distance greater than R"
+  ],
+  [
+   "ZD13",
+   "num",
+   "asymptotic dimension of ℤ",
+   "1, with covering dimension 0"
+  ],
+  [
+   "ZD13",
+   "num",
+   "asymptotic dimension of a bounded space",
+   "0 for every nonempty one"
+  ]
+ ],
+ "tests": []
+}

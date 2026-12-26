@@ -1,0 +1,1967 @@
+{
+ "batch": "S03",
+ "pairs": {
+  "CL02": {
+   "CL03": "same: realification U(n) → SO(2n), and w₂ is the reduction of c₁ for a complex line",
+   "CL04": "same: w₁ or the determinant is the only obstruction to an orientation",
+   "G10": "same: a metric reduces the frames to O(n)",
+   "L17": "same: local triviality, with structure group O(n) or GL(n,ℝ)",
+   "L21": "same: a nontrivial real line has w₁ ≠ 0",
+   "SG02": "same: metrics on the tangent bundle are reductions to O(n)",
+   "SG12": "same: SG12 takes the classifier in BO(n) from CL02",
+   "SX15": "same: finite stages have dimension n(N−n), real in CL02 and complex in SX15"
+  },
+  "CL03": {
+   "CL04": "same: a complex structure gives an orientation of the real bundle",
+   "L17": "same: local triviality, with structure group U(n) or GL(n,ℂ)",
+   "SX15": "same: [X,BU(n)] classifies complex bundles of rank n"
+  },
+  "CL04": {
+   "CL05": "same: w₁ for the orientation, then w₂ for the spin lift",
+   "SG01": "same: w₁, and two orientations on a connected space",
+   "SX17": "same: lifts of a fixed bundle against absolute homotopy classes"
+  },
+  "CL05": {
+   "G12": "same: G12 calls a spin lift additional structure",
+   "OS07": "same: ℂP² has no spin structure, and the bundle is oriented",
+   "PH07": "conflict: edit 4. PH07 used spin structures of a Lorentzian metric without a definition, CL05 has the Euclidean ones. The two notions agree",
+   "SG10": "same: the lift in SG10 is the one of CL05",
+   "SX08": "apart",
+   "SX17": "same: lifts through BSpin(n) → BSO(n), n ≥ 1, torsor under H¹(X,ℤ/2)"
+  },
+  "CL06": {
+   "SX17": "same: classifying space of a topological group"
+  },
+  "DC05": {
+   "DC16": "same: shift −1 and virtual dimension zero, link by edit 13",
+   "N05": "same: a smooth symplectic variety is the case of shift zero"
+  },
+  "DC16": {
+   "L12": "same: the Koszul complex of the partial derivatives",
+   "L20": "same: T*M with its canonical form",
+   "PH02": "same: dimension 2n of T*M, zero section and graph of df are Lagrangian"
+  },
+  "DY20": {
+   "SG12": "apart"
+  },
+  "FL08": {
+   "J07": "same: total real dimension six. FL08 left the integrability condition open, now stated by edit 5",
+   "N01": "same: the standard J on S⁶ is almost complex and not integrable",
+   "SG04": "same: the standard structure of S⁶ is not integrable"
+  },
+  "FL14": {
+   "N11": "same: a complex fourfold has real dimension eight",
+   "N13": "same: ℍP³ has real dimension twelve",
+   "N15": "same: a quaternionic coordinate counts four real ones, as for S⁷ → ℍP¹",
+   "SG11": "same: Sp(3) × Sp(1) has dimension 21+3, the value of m(2m+1)+3 for m = 3",
+   "ZD17": "same: an elliptic fibration has relative dimension one"
+  },
+  "G10": {
+   "SG02": "same: positive definite, c²g multiplies lengths by c, link by edit 11",
+   "SG06": "same: the metric of a U(m)-reduction is Riemannian",
+   "SG12": "same: connected Riemannian manifold with its Levi-Civita connection"
+  },
+  "G11": {
+   "G12": "same: G12 is the case q = 1 with a time orientation",
+   "J04": "same: p positive and q negative directions",
+   "PH07": "same: signature (3,1)",
+   "PH18": "same: a Lorentzian metric is the case q = 1",
+   "SG03": "same: p and q both nonzero, group O(p,q), link by edit 12"
+  },
+  "G12": {
+   "L06": "same: time-oriented Lorentzian manifolds of dimension 1+d",
+   "PH06": "same: metric −dt²+Σdxᵢ²",
+   "PH07": "same: signature (3,1) with a time orientation, link by edit 4",
+   "SG03": "same: q = 1, a time orientation is a further choice"
+  },
+  "G13": {
+   "G14": "same: connected manifolds, distance as infimum of lengths"
+  },
+  "G14": {
+   "N06": "same: ker(dz−x dy) has growth (2,3)",
+   "N14": "apart",
+   "N19": "apart"
+  },
+  "J02": {
+   "J13": "same: a flat torsion-free connection gives a flat projective structure"
+  },
+  "J03": {
+   "J05": "same: the wider Weyl structures live on Cartan geometries of parabolic type",
+   "J13": "same: PGL(n+1,ℝ) with the stabilizer of a line is the model of projective geometry"
+  },
+  "J04": {
+   "J05": "same: g′=exp(2f)g sends θ to θ−df",
+   "J07": "same: the twistor space depends on the conformal class only",
+   "J08": "same: conformal classes of every signature, Lorentzian on the boundary of AdS₅",
+   "N03": "same: oriented conformal surfaces are Riemann surfaces",
+   "SG03": "same: null vectors determine the metric up to a factor, for p = q also up to sign"
+  },
+  "J05": {
+   "J07": "apart",
+   "J08": "apart",
+   "J13": "same: for a projective structure the Weyl structures are the connections in the class",
+   "L22": "same: principal connections",
+   "N03": "apart"
+  },
+  "J06": {
+   "N01": "same: CR codimension zero gives an involutive (0,1) distribution",
+   "ZD02": "same: a complex m-manifold has real dimension 2m, the case k = 0 of 2m+k"
+  },
+  "J07": {
+   "J08": "same: both constructions depend on a conformal class only",
+   "N01": "same: almost complex structure and integrability",
+   "N13": "same: W₊ in the orientation of the complex structures, sphere bundle of N13 for m ≥ 2",
+   "SG04": "same: J² = −1 with an orientation, integrability by the Nijenhuis tensor"
+  },
+  "J09": {
+   "J10": "same: compact convex sets, J10 with the empty set",
+   "J11": "same: widths are h(u)+h(−u)",
+   "J15": "same: compact convex sets",
+   "J16": "same: (1−t)x+ty and tx+(1−t)y differ by the exchange of x and y, the set is the same",
+   "PH04": "same: convex subset of ℝ³"
+  },
+  "J10": {
+   "J11": "same: the perimeter is 2V₁",
+   "J15": "same: intrinsic volumes and additivity",
+   "J16": "apart"
+  },
+  "J11": {
+   "J15": "translated: dt dθ is π times the measure of J15, said in J11. With it the Crofton formula of J15 gives the perimeter",
+   "J16": "apart"
+  },
+  "J13": {
+   "L22": "same: connections on TM",
+   "Y21": "same: J13 sends the reader to Y21 for projective manifolds in complex geometry"
+  },
+  "J15": {
+   "J16": "apart"
+  },
+  "J16": {
+   "PH04": "same: mixing tx+(1−t)y and a concave entropy"
+  },
+  "L01": {
+   "L17": "same: L17 says where it allows fibers with boundary, as L01 states",
+   "L21": "same: the band has a boundary and dimension two",
+   "L23": "same: manifolds with boundary"
+  },
+  "L03": {
+   "L19": "same: tangent bundle of a smooth manifold",
+   "OS07": "same: smooth manifolds without boundary"
+  },
+  "L06": {
+   "L23": "same: gluing histories against a cobordism, time-oriented Lorentzian metrics",
+   "L25": "same: gluing along t < 0 violates the principle of 1992, along t ≤ 0 it holds and gives no manifold",
+   "PH06": "same: Minkowski metric",
+   "PH07": "same: L06 allows any curvature and imposes no field equations"
+  },
+  "L12": {
+   "N22": "same: the de Rham differential is the one of A = TM"
+  },
+  "L16": {
+   "N14": "apart: the Reeb foliation and the Reeb field are different notions",
+   "N15": "apart: the Reeb foliation and the Reeb field are different notions"
+  },
+  "L17": {
+   "L22": "same: L22 takes its fiber bundles and surjective submersions from L17"
+  },
+  "L19": {
+   "L20": "same: rank n, total dimension 2n, T*M is the dual",
+   "PH01": "same: velocities in TQ, 2n initial data",
+   "SG01": "same: orientation of the tangent frames"
+  },
+  "L20": {
+   "N05": "same: ω=−dλ is closed and nondegenerate",
+   "PH02": "same: ω=−dλ=Σdqᵢ∧dpᵢ in both, link by edit 15",
+   "PH35": "apart"
+  },
+  "L21": {
+   "SG01": "same: the transverse line reverses, w₁ ≠ 0"
+  },
+  "L22": {
+   "SG02": "apart",
+   "SG12": "same: holonomy of a connection, a flat one can have holonomy"
+  },
+  "L23": {
+   "L25": "apart",
+   "PH07": "apart",
+   "PH14": "same: cobordism with incoming and outgoing boundary"
+  },
+  "N01": {
+   "N02": "same: integrable J and complex charts",
+   "N07": "same: J² = −Id, N07 adds a compatible metric",
+   "N09": "same: each of I, J, K is an almost complex structure",
+   "SG04": "same: GL(m,ℂ), orientation and the criterion of Newlander and Nirenberg, link by edit 6",
+   "SG06": "same: a U(m)-reduction contains an almost complex structure"
+  },
+  "N02": {
+   "N03": "same: complex dimension one",
+   "N08": "same: complex manifold with a Kähler metric",
+   "SG04": "same: Newlander–Nirenberg"
+  },
+  "N03": {
+   "N08": "same: every Hermitian metric on a surface is Kähler"
+  },
+  "N04": {
+   "N05": "same: N05 adds dω=0",
+   "N09": "apart",
+   "SG05": "same: nondegenerate two-form with group Sp(2m,ℝ), link by edit 10",
+   "SG06": "same: ω of an almost Hermitian structure is nondegenerate"
+  },
+  "N05": {
+   "N17": "same: a symplectic form gives a Poisson structure, its sign is now fixed by edit 1",
+   "PH02": "same: closed nondegenerate form, flows preserve ω",
+   "PH35": "apart",
+   "SG05": "same: dω=0 is the extra condition, link by edit 10",
+   "SG06": "same: a compatible J reduces the frames to U(m)"
+  },
+  "N06": {
+   "N14": "same: a Sasakian structure gives a contact form, and its Reeb field satisfies the equations of edit 20",
+   "N17": "conflict: edit 1. N06 sends the reader to N17 for the inverse construction, which N17 did not have",
+   "N19": "same: the Reeb field ∂z gives {1,z}=1. N19 looks for the notion in N06, which defines it since edit 20",
+   "PH04": "same: dimension 2r+1, α = dU−Σpᵢdqᵢ is a contact form"
+  },
+  "N07": {
+   "N08": "same: N08 adds integrable J and dω=0",
+   "N09": "same: each unit combination gives an almost Hermitian structure",
+   "N12": "same: N12 adds (∇ₓJ)X=0",
+   "SG06": "same: ω(X,Y)=g(JX,Y) in both, link by edit 7",
+   "SG07": "same: SG07 adds a normalized (m,0)-form"
+  },
+  "N08": {
+   "N10": "same: ∇J=0 for each complex structure",
+   "N11": "same: Kähler with a parallel volume form",
+   "N12": "same: Kähler manifolds satisfy the nearly Kähler equation",
+   "SG06": "same: N_J=0 and dω=0, equivalently ∇J=0, link by edit 7",
+   "SG07": "same: ∇J=0"
+  },
+  "N09": {
+   "N10": "same: N10 adds that the triple is parallel",
+   "N12": "apart",
+   "N13": "same: a global ordered triple against its span",
+   "SG08": "same: I²=J²=K²=IJK=−1 and compact Sp(m), link by edit 8",
+   "SG11": "same: a triple gives the bundle Q",
+   "SG13": "same: Sp(m) as compact group"
+  },
+  "N10": {
+   "N13": "same: hyperkähler metrics are Ricci-flat and allowed in N13",
+   "SG08": "same: parallel triple, link by edit 8",
+   "SG11": "same: Q may be parallel without a parallel triple",
+   "SG13": "same: holonomy in Sp(m), real dimension 4m"
+  },
+  "N11": {
+   "SG07": "same: parallel normalized volume form, holonomy in SU(m)",
+   "SG13": "same: SU(m) for real dimension 2m"
+  },
+  "N12": {
+   "N13": "same: N12 names the parallel span of N13 as a different condition",
+   "SG06": "same: Kähler means ∇J=0, a strict example has ∇J ≠ 0"
+  },
+  "N13": {
+   "SG08": "same: ordered triple against the span",
+   "SG11": "same: parallel rank-three bundle, m ≥ 2, link by edit 9",
+   "SG13": "same: Sp(2) of SG13 lies in Sp(2)Sp(1), and N13 allows the hyperkähler case"
+  },
+  "N14": {
+   "N15": "same: one complex structure of the triple gives a Sasakian structure",
+   "N19": "same: the contact form and its Reeb field"
+  },
+  "N16": {
+   "SG07": "apart"
+  },
+  "N17": {
+   "N18": "conflict: edits 0, 1 and 2. N18 quoted from N17 a field X_f that N17 did not define and that has the opposite sign in PH02",
+   "N19": "same: E=0 gives {f,g}=π(df,dg)",
+   "N20": "same: the base of a symplectic groupoid is Poisson",
+   "N22": "same: the cotangent algebroid has the anchor π♯",
+   "PH02": "conflict: edit 1. The Hamiltonian field had two signs in the atlas, N17 now has the one of PH02",
+   "PH35": "same: linear Poisson structure with symplectic leaves",
+   "SG05": "same: the inverse of a closed nondegenerate form"
+  },
+  "N18": {
+   "N22": "same: restriction of anchor and bracket gives a Lie algebroid",
+   "N23": "same: Dorfman operation with H, the shift by B gives H−dB",
+   "N24": "same: a graph of B is involutive exactly if dB=−H",
+   "N25": "apart",
+   "N28": "apart",
+   "N30": "apart",
+   "OS07": "same: both say that Dirac structures and Dirac operators are different notions"
+  },
+  "N19": {
+   "N22": "same: the first jet bundle carries a Lie algebroid",
+   "PH35": "same: constants have zero Poisson bracket"
+  },
+  "N20": {
+   "N22": "same: differentiation gives the cotangent algebroid"
+  },
+  "N21": {
+   "N22": "apart",
+   "PH35": "same: two-spheres and the origin for SO(3), link by edit 16"
+  },
+  "N22": {
+   "N23": "same: Dorfman operation and Courant bracket agree on isotropic subbundles",
+   "N24": "apart",
+   "PH35": "apart"
+  },
+  "N23": {
+   "N24": "same: exact Courant algebroid with H, forms shift by B",
+   "N25": "same: rank 14 in dimension seven against 56",
+   "N28": "same: exact Courant algebroid and its class",
+   "N30": "same: M × S¹ gives N23 with F=H∧dθ"
+  },
+  "N24": {
+   "N25": "apart",
+   "N28": "translated: (−J,J*) and (J,−J*). The Evidence of N25 names the change of sign, and edit 19 puts it into the Check of N28. Link by edit 14",
+   "N30": "apart"
+  },
+  "N25": {
+   "N28": "same: the Evidence of N25 translates the sign in N28",
+   "N30": "same: case d=7 with rank 56 and one splitting",
+   "PH18": "apart"
+  },
+  "N28": {
+   "N30": "apart: generalized metric means a metric with a two-form in N28 and the reduction to H_d in N30, each review defines its own"
+  },
+  "N29": {
+   "SG07": "same: c₁ in H²(ℤ) decides smooth triviality of the canonical line",
+   "SG13": "same: holonomy in Sp(m/2) lies in SU(m), here Sp(2) ⊂ SU(4)"
+  },
+  "N30": {
+   "PH18": "same: even forms for type IIA, circle reduction of M-theory"
+  },
+  "PH01": {
+   "PH02": "same: 2n initial data and momenta p=mv",
+   "PH06": "same: inertial frames, related by Galilean transformations in PH01 and by Poincaré transformations in PH06",
+   "PH35": "apart"
+  },
+  "PH02": {
+   "PH35": "same: Hamiltonian motion on symplectic and Poisson manifolds"
+  },
+  "PH04": {
+   "PH05": "same: sign of the chemical potential, μ dN in dU and exp(−β(E−μN)) as weight"
+  },
+  "PH06": {
+   "PH07": "same: signature (−,+,+,+) and c=1",
+   "SG03": "same: O(3,1) of dimension six, link by edit 17"
+  },
+  "PH07": {
+   "SG03": "same: a time orientation is a further choice",
+   "SX17": "same: the lifts form a torsor under H¹"
+  },
+  "PH21": {
+   "PH35": "apart"
+  },
+  "SG01": {
+   "SG02": "apart",
+   "SG03": "same: an orientation and a time orientation are separate choices",
+   "SG04": "same: J determines an orientation",
+   "SG05": "same: ωᵐ determines an orientation",
+   "SG11": "apart",
+   "SG12": "same: an orientation is a lift through BSO(n) → BO(n)"
+  },
+  "SG02": {
+   "SG03": "same: dimension n(n+1)/2 of forms at a point in both",
+   "SG05": "apart",
+   "SG06": "same: O(2m) contains U(m)",
+   "SG12": "same: Levi-Civita connection"
+  },
+  "SG04": {
+   "SG05": "apart",
+   "SG06": "same: SG06 uses the J of SG04 and calculates N_J ≠ 0",
+   "SG07": "same: Ψ has type (m,0) for J",
+   "SG08": "same: J² = −1 for each of the three"
+  },
+  "SG05": {
+   "SG06": "same: a compatible J exists, and the example has dω=0",
+   "SG08": "same: SG08 separates compact Sp(m) from Sp(2m,ℝ)",
+   "SG10": "apart"
+  },
+  "SG06": {
+   "SG07": "same: dimensions 3m² and 3m²+1 of the pointwise choices",
+   "SG08": "same: each unit combination is Kähler if the triple is parallel",
+   "W18": "same: dim U(m) = m²"
+  },
+  "SG07": {
+   "SG08": "same: Sp(m) lies in SU(2m)",
+   "SG11": "same: the pointwise choice has dimension n² minus the group dimension in both",
+   "SG12": "same: parallel tensors are the invariants of full holonomy",
+   "SG13": "same: dimensions m²−1",
+   "W18": "same: dim SU(m) = m²−1"
+  },
+  "SG08": {
+   "SG11": "same: 14m²−m and 14m²−m−3",
+   "SG13": "same: dim Sp(m) = m(2m+1)",
+   "W18": "same: compact Sp(m) of dimension m(2m+1)"
+  },
+  "SG09": {
+   "SG12": "same: a fixed tensor extends by parallel transport"
+  },
+  "SG11": {
+   "SG12": "same: full holonomy against restricted holonomy",
+   "SG13": "same: wedge products of parallel fundamental forms are parallel"
+  },
+  "SG13": {
+   "SX03": "apart"
+  },
+  "W01": {
+   "W18": "same: compact connected Lie groups are the compact ones among those of W01"
+  }
+ },
+ "edits": [
+  {
+   "at": "N17",
+   "old": "Bivector π whose bracket on smooth functions satisfies Jacobi.",
+   "new": "Bivector π whose bracket {f,g}=π(df,dg) on smooth functions satisfies Jacobi.",
+   "kind": "definition",
+   "with": [
+    "N18",
+    "PH02",
+    "N19",
+    "T37"
+   ],
+   "why": "N18 and PH02 calculate with {f,g} and N18 names N17 as the place of the convention. N17 used the bracket without a formula.",
+   "witness": "N18 writes {f,g}=π(df,dg), and the Jacobi bracket of N19 with E=0 is the same expression. With β(π♯α)=π(α,β) in N17 this gives {f,g}=dg(π♯df).",
+   "source": "derivation"
+  },
+  {
+   "at": "N17",
+   "old": "Its image integrates to symplectic leaves",
+   "new": "Its image integrates to symplectic leaves. The Hamiltonian field of f is X_f=−π♯df, so X_f g={g,f} as in [PH02](CLASSIFIERS_08_CLASSICAL.md#ph02). A symplectic form ω gives the π for which −π♯ is the inverse of X ↦ ι_Xω, and then {f,g}=ω(X_f,X_g)",
+   "kind": "convention",
+   "with": [
+    "PH02",
+    "N18",
+    "N06",
+    "N05",
+    "SG05",
+    "T37"
+   ],
+   "why": "PH02 takes ι_Xω=dH, ḟ={f,H} and {f,g}=ω(X_f,X_g), so X_f g={g,f}. N18 took X_f=π♯df with reference to N17, which has the opposite sign, and N17 fixed no sign. N06 sends the reader to N17 for the inverse of a symplectic form, which was missing.",
+   "witness": "Let ι_{X_f}ω=df. Then ω(X_f,X_g)=df(X_g)=X_g f, so {f,g}=ω(X_f,X_g) gives X_f g={g,f}. From {f,g}=π(df,dg)=dg(π♯df)=(π♯df)g follows π♯df=−X_f, hence −π♯(ι_Xω)=X. On ℝ² with ω=dq∧dp this gives X_f=f_p ∂q−f_q ∂p, {q,p}=1 and ḟ={f,H}. T37 needs the same sign: for a connection d−(i/ħ)p dq with curvature iω/ħ the operators Q(f)=f−iħ∇ along X_f give Q(q)=q+iħ∂p and Q(p)=−iħ∂q with commutator iħ, and the opposite field gives −3iħ.",
+   "source": "derivation"
+  },
+  {
+   "at": "N18",
+   "old": "= −H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=π♯df as in [N17](OBJECTS_08_POISSON.md#n17)",
+   "new": "= H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=−π♯df as in [N17](OBJECTS_08_POISSON.md#n17)",
+   "kind": "convention",
+   "with": [
+    "N17",
+    "PH02",
+    "N23"
+   ],
+   "why": "The letter X_f had the opposite sign to the Hamiltonian field of PH02, and N17 did not contain the sign that N18 quoted from it. The condition is the same, since three signs change in the last term.",
+   "witness": "Take ω=dx∧dy+eˣdz∧dt on ℝ⁴ from N04 with ι_{X_f}ω=df and {f,g}=ω(X_f,X_g). Then X_y=∂x, X_z=−e⁻ˣ∂t, X_t=e⁻ˣ∂z, {z,t}=e⁻ˣ and {y,{z,t}}+{z,{t,y}}+{t,{y,z}}=e⁻ˣ. The graph of π is the graph of B=−ω, which is involutive for H=−dB=dω=eˣdx∧dz∧dt, and H(X_y,X_z,X_t)=e⁻ˣ. With π♯df in place of X_f the sign is the opposite one. The test calculates the involutivity of the graph as well.",
+   "source": "derivation. The condition is that of Ševera and Weinstein, Poisson geometry with a 3-form background (2001)"
+  },
+  {
+   "at": "N17",
+   "old": "By Kontsevich every π has a formal star product, canonical up to gauge equivalence.",
+   "new": "By Kontsevich every π has a formal star product as in [T37](FAMILIES_31_45.md#t37), canonical up to gauge equivalence.",
+   "kind": "reference",
+   "with": [
+    "T37"
+   ],
+   "why": "N17 uses the words formal star product and gauge equivalence, and only the Range line of T37 defines them.",
+   "witness": "T37 defines the product f⋆g=fg+ΣħⁿBₙ(f,g) with bidifferential Bₙ and f⋆g−g⋆f=iħ{f,g}+O(ħ²), up to maps f ↦ f+ΣħⁿDₙf.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "PH07",
+   "old": "A spin choice is extra structure for spinorial matter.",
+   "new": "The manifold is one of [G12](OBJECTS_05_TENSORS.md#g12) with d = 3 and an orientation. A spin structure lifts its bundle of oriented and time-oriented orthonormal frames from SO₀(3,1) to the double cover SL(2,ℂ). These lifts correspond to the spin structures of [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) for any Riemannian metric on the same manifold. The choice is extra structure for spinorial matter.",
+   "kind": "definition",
+   "with": [
+    "CL05",
+    "G12",
+    "SX17"
+   ],
+   "why": "CL05 defines spin structures for oriented Euclidean bundles and Riemannian metrics only. PH07 used the word for a Lorentzian metric without saying which frames are lifted, and its numbers rest on the agreement of the two notions.",
+   "witness": "The time orientation gives a future timelike unit field T. The frames (T,e₁,e₂,e₃) form an SO(3)-bundle P, which reduces the Lorentzian frame bundle and also the oriented frame bundle of the Riemannian metric with the sign of g on T changed. The preimage of SO(3) is SU(2)=Spin(3) both in SL(2,ℂ) and in Spin(4). So both kinds of lifts are the lifts of P to SU(2). They exist exactly for w₂(TM)=0 and form a torsor under H¹(M,ℤ/2), which has eight elements for ℝ × T³.",
+   "source": "derivation. That an oriented time-oriented Lorentzian manifold is spin exactly for w₂=0 is quoted from Baum in Avetisyan, Fang, Saveliev and Vassiliev, Analytic definition of spin structure (arXiv 1611.08297), read in a search excerpt"
+  },
+  {
+   "at": "FL08",
+   "old": "The sphere bundle adds two real directions. Complex integrability needs extra curvature conditions.",
+   "new": "The sphere bundle adds two real directions. Its almost complex structure is integrable exactly when one half of the Weyl curvature vanishes, W₊ or W₋ according to the orientation that the complex structures induce, see [J07](OBJECTS_07_BOUNDARIES.md#j07).",
+   "kind": "reference",
+   "with": [
+    "J07",
+    "N13"
+   ],
+   "why": "FL08 left the curvature condition open that J07 states, and neither review of the twistor space linked the other.",
+   "witness": "J07 takes the orthogonal complex structures compatible with the orientation, where the condition is W₊=0. The structures of the opposite orientation, used by Atiyah, Hitchin and Singer, need W₋=0. The round S⁴ has W=0 and gives ℂP³ for both.",
+   "source": "Atiyah, Hitchin and Singer, Self-duality in four-dimensional Riemannian geometry (1978), read through search excerpts of later papers on twistor spaces"
+  },
+  {
+   "at": "N01",
+   "old": "Vanishing Nijenhuis tensor is equivalent to integrability for smooth J",
+   "new": "Vanishing of the Nijenhuis tensor of [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) is equivalent to integrability for smooth J",
+   "kind": "reference",
+   "with": [
+    "SG04"
+   ],
+   "why": "N01 and SG04 define the same object and did not link each other. The formula of the tensor stands in SG04 only.",
+   "witness": "SG04 states N_J(X,Y)=[JX,JY]−J[JX,Y]−J[X,JY]−[X,Y] and the same criterion.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "SG06",
+   "old": "Kähler means N_J=0 and dω=0 together, equivalently ∇ᵍJ=0.",
+   "new": "The reduction alone gives the manifolds of [N07](OBJECTS_08_HERMITIAN.md#n07). Kähler as in [N08](OBJECTS_08_HERMITIAN.md#n08) means N_J=0 and dω=0 together, equivalently ∇ᵍJ=0.",
+   "kind": "reference",
+   "with": [
+    "N07",
+    "N08"
+   ],
+   "why": "SG06 is the second review of the almost Hermitian manifolds of N07 and the Kähler manifolds of N08, and no link led from one to the other.",
+   "witness": "N07 has g(JX,JY)=g(X,Y) and ω(X,Y)=g(JX,Y), the convention of the page of SG06. N08 adds integrable J and dω=0.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "SG08",
+   "old": "Require ∇I=∇J=∇K=0 for the specified hyperkähler triple.",
+   "new": "The reduction alone gives the manifolds of [N09](OBJECTS_08_HERMITIAN.md#n09). Require ∇I=∇J=∇K=0 for the specified triple to be hyperkähler as in [N10](OBJECTS_08_HERMITIAN.md#n10).",
+   "kind": "reference",
+   "with": [
+    "N09",
+    "N10"
+   ],
+   "why": "SG08 is the second review of the objects of N09 and N10, and no link led from one to the other.",
+   "witness": "N09 has the metric and the ordered orthogonal triple with I²=J²=K²=IJK=−Id, N10 asks that all three are parallel for the Levi-Civita connection.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "SG11",
+   "old": "For quaternionic-Kähler geometry require ∇Q contained in one-forms with values in Q. The special four-dimensional convention is outside this comparison.",
+   "new": "For quaternionic-Kähler geometry as in [N13](OBJECTS_08_HOLONOMY.md#n13) require ∇Q contained in one-forms with values in Q. The special four-dimensional convention, stated there, is outside this comparison.",
+   "kind": "reference",
+   "with": [
+    "N13"
+   ],
+   "why": "SG11 and N13 define the same geometry and did not link each other. SG11 mentions the four-dimensional convention, which N13 states.",
+   "witness": "A subbundle Q of endomorphisms is parallel exactly if the covariant derivative of each section of Q is a one-form with values in Q. Both reviews ask for m ≥ 2.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "SG05",
+   "old": "Closedness dω=0 is the extra condition for a symplectic structure.",
+   "new": "The reduction alone gives the manifolds of [N04](OBJECTS_08_INTEGRABILITY.md#n04). Closedness dω=0 is the extra condition for a symplectic structure as in [N05](OBJECTS_08_INTEGRABILITY.md#n05).",
+   "kind": "reference",
+   "with": [
+    "N04",
+    "N05"
+   ],
+   "why": "SG05 is the second review of the almost symplectic manifolds of N04 and the symplectic ones of N05, and no link led from one to the other.",
+   "witness": "N04 takes a smooth nondegenerate two-form with frame group Sp(2m,ℝ), N05 adds dω=0.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "SG02",
+   "old": "The metric gives lengths and a Levi-Civita connection",
+   "new": "The metric gives lengths as in [G10](OBJECTS_05_TENSORS.md#g10) and a Levi-Civita connection",
+   "kind": "reference",
+   "with": [
+    "G10"
+   ],
+   "why": "SG02 and G10 define Riemannian metrics and did not link each other.",
+   "witness": "G10 defines the distance as the infimum of curve lengths and has the same scaling: c²g multiplies lengths by c, and the factor four in the Check of SG02 doubles them.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "SG03",
+   "old": "No further differential equation defines a pseudo-Riemannian metric.",
+   "new": "No further differential equation defines a pseudo-Riemannian metric as in [G11](OBJECTS_05_TENSORS.md#g11).",
+   "kind": "reference",
+   "with": [
+    "G11"
+   ],
+   "why": "SG03 and G11 define pseudo-Riemannian metrics and did not link each other.",
+   "witness": "Both take p positive and q negative directions with p and q nonzero and the frame group O(p,q).",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "DC16",
+   "old": "The canonical symplectic shift is −1.",
+   "new": "The canonical symplectic form has shift −1 in the sense of [DC05](OBJECTS_16_DERIVED.md#dc05).",
+   "kind": "reference",
+   "with": [
+    "DC05"
+   ],
+   "why": "DC16 is an example of the shifted symplectic stacks that DC05 defines, and neither linked the other.",
+   "witness": "At a critical point the tangent complex T → T* sits in degrees 0 and 1, the cotangent complex is T → T* in degrees −1 and 0, so T_X ≃ L_X[−1] as DC05 asks for n=−1. The rank is zero, as DC05 says for odd shifts.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "N28",
+   "old": "Two commuting integrable generalized complex structures on the same Courant bundle",
+   "new": "Two commuting integrable generalized complex structures as in [N24](OBJECTS_08_GENERALIZED.md#n24) on the same Courant bundle",
+   "kind": "reference",
+   "with": [
+    "N24"
+   ],
+   "why": "N28 uses the notion that N24 defines, both belong to one name of the manuscript, and neither linked the other.",
+   "witness": "N24 defines an orthogonal 𝒥 with 𝒥²=−Id and involutive +i eigenbundle. Both 𝒥 and −𝒥 have this property, so the structure (J,−J*) in the Check of N28 is one.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "PH02",
+   "old": "On T*Q use ω = −dθ for the tautological form θ",
+   "new": "On T*Q use ω = −dθ for the tautological form θ of [L20](OBJECTS_04_BUNDLES.md#l20), called λ there",
+   "kind": "reference",
+   "with": [
+    "L20"
+   ],
+   "why": "PH02 uses the tautological form that L20 defines under another letter, and neither linked the other.",
+   "witness": "L20 has λ=Σ pᵢ dqᵢ and ω=−dλ=Σ dqᵢ∧dpᵢ, the same sign as PH02.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "PH35",
+   "old": "Coadjoint action preserves leaves",
+   "new": "Coadjoint action preserves leaves, which are the orbits of [N21](OBJECTS_08_POISSON.md#n21)",
+   "kind": "reference",
+   "with": [
+    "N21"
+   ],
+   "why": "PH35 and the Check of N21 treat the same leaves in the dual of so(3), and neither linked the other.",
+   "witness": "N21 says that coadjoint orbits are the leaves of the linear Poisson structure and lists the two-spheres and the origin for SO(3), the leaves of dimension two and zero in PH35.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "PH06",
+   "old": "Lorentz transformations fix the origin, translations complete Poincaré symmetry",
+   "new": "Lorentz transformations fix the origin and form the group O(3,1) of [SG03](CLASSIFIERS_02_FRAMES.md#sg03), translations complete Poincaré symmetry",
+   "kind": "reference",
+   "with": [
+    "SG03"
+   ],
+   "why": "Both reviews define the Lorentz groups of the manuscript. PH06 named no group, and SG03 has the general one.",
+   "witness": "SG03 writes O(p,q) with p positive and q negative directions. The signature (−,+,+,+) of PH06 has p=3 and q=1, and 4·3/2=6 is the dimension in both.",
+   "source": "comparison of the two texts"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "N23 uses the untwisted exact model and N25 a local seven-dimensional splitting.",
+   "new": "The table of N23 takes the untwisted exact model, and its Range line defines Courant algebroids in general. N25 uses a local seven-dimensional splitting, and N30 covers the internal dimensions three to seven.",
+   "kind": "reference",
+   "with": [
+    "N23",
+    "N25",
+    "N30"
+   ],
+   "why": "The note describes an older state. N23 now defines Courant algebroids in general, and N30 is missing.",
+   "witness": "The Range line of N23 begins with the general axioms and has the twist by a closed three-form. N30 takes 3 ≤ d ≤ 7.",
+   "source": "comparison of the texts"
+  },
+  {
+   "at": "N28",
+   "old": "take 𝒥₁=(J,−J*) diagonally and",
+   "new": "take 𝒥₁=(J,−J*) diagonally, the negative of the structure that N24 gives to J, and",
+   "kind": "convention",
+   "with": [
+    "N24",
+    "N25"
+   ],
+   "why": "N24 lets a complex structure act by (−J,J*), N28 takes (J,−J*). Only the Evidence paragraph of N25 names the change of sign, and a reader of N28 does not see it there.",
+   "witness": "On ℝ⁴ with the standard J, the Euclidean metric and ω(X,Y)=g(JX,Y) the pair in N28 gives −𝒥₁𝒥₂(X,α)=(g⁻¹α,gX), which is positive. With (−J,J*) in place of 𝒥₁ the product changes its sign and is negative.",
+   "source": "derivation"
+  },
+  {
+   "at": "N06",
+   "old": "The Reeb vector is ∂z.",
+   "new": "The Reeb vector R, given by α(R)=1 and dα(R,·)=0, is ∂z.",
+   "kind": "definition",
+   "with": [
+    "N19",
+    "N14",
+    "T19"
+   ],
+   "why": "N19 takes the Reeb field of a contact form as the field E of its bracket and sends the reader to N06, which used the word without saying what it is. N14 and N15 use it as well, and no other review defines it.",
+   "witness": "With α=dz−x dy and dα=−dx∧dy the two equations give R=∂z, and 2α gives half of it, as the Check says. With E=R the bracket of N19 gives {1,z}=E(z)=1. On the unit sphere of N14 the complex image ξ=ix of r∂ᵣ has the metric dual η(v)=⟨ix,v⟩ with η(ξ)=1 and dη(ξ,v)=−2⟨x,v⟩=0.",
+   "source": "derivation. Geiges, An Introduction to Contact Topology, has the same definition"
+  }
+ ],
+ "names": [],
+ "asks": [
+  {
+   "refs": [
+    "L25",
+    "L06"
+   ],
+   "queue": "src-names",
+   "text": "L25 states the axioms of Belnap (1992), and search excerpts of later papers by Müller agree with each of them, also with the absence of maximal elements. For the theory of 2021 L25 names only the choice sets. Do Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://kops.uni-konstanz.de/entities/publication/97f603f8-f2d7-45ef-a475-7af7ada873ae/full), section 2, also ask that any two histories meet, and that two chains with upper bounds inside h₁ ∩ h₂ have their suprema in the same order in h₁ and in h₂? Their book *Branching Space-Times* has the second one as Weiner’s postulate and says that the paper of 1992 does not have it. If the paper of 2021 has them, L25 should name them next to the choice sets."
+  }
+ ],
+ "notes": {
+  "N011": "ask: 0. Search excerpts agree with every axiom of 1992 in L25, also with the absence of maximal elements. The two papers could not be opened, so one look into print remains",
+  "N014": "ask: 0. The further axiom on suprema is Weiner’s postulate, a later addition that the paper of 1992 does not have. L25 states the theory of 1992 and is right without it",
+  "N026": "done: the Range line of T16 takes nondegenerate metrics of every signature, and angles need the definite case",
+  "N027": "done: the Range line of T24 covers J09, J10, J11, J15, J16 and PH04",
+  "N028": "done: the matrix note to O07 points to the Range line of J13",
+  "N030": "edit: 5. J07 already states the dimension 2m+1 and links N13",
+  "N035": "done: the Range line of T21 cites N18, N23, N24, N28 and N30",
+  "N145": "done: the Cn line of N18 and the text of OS07 keep the two notions apart",
+  "N186": "edit: 3. N17 now links the definitions in T37. A section of its own would repeat them"
+ },
+ "facts": [
+  [
+   "CL02",
+   "def",
+   "real vector bundle",
+   "rank n over a CW complex X, isomorphisms linear on fibers over X, classes [X,BO(n)] of unbased maps"
+  ],
+  [
+   "CL02",
+   "num",
+   "real Grassmannian",
+   "Grₙ(ℝᴺ) has real dimension n(N−n)"
+  ],
+  [
+   "CL02",
+   "thm",
+   "second Stiefel–Whitney class",
+   "for the real plane bundle under a complex line w₂ is c₁ modulo 2, nonzero for the Hopf line on S²"
+  ],
+  [
+   "CL03",
+   "def",
+   "complex vector bundle",
+   "rank n over a CW complex X, classes [X,BU(n)] of unbased maps, realification by U(n) → SO(2n)"
+  ],
+  [
+   "CL03",
+   "num",
+   "BU(1)",
+   "a K(ℤ,2)"
+  ],
+  [
+   "CL03",
+   "thm",
+   "first Chern class",
+   "adds under tensor products of lines. On S² the lines with Chern numbers 1 and −1 differ, and conjugation identifies their unoriented real planes"
+  ],
+  [
+   "SX15",
+   "def",
+   "BU(n)",
+   "colimit of the complex Grassmannians Grₙ(ℂᴺ) over N for fixed n ≥ 1, classifies complex bundles of rank n"
+  ],
+  [
+   "SX15",
+   "num",
+   "complex Grassmannian",
+   "Grₙ(ℂᴺ) has complex dimension n(N−n), and BU(n) has no finite manifold dimension"
+  ],
+  [
+   "CL04",
+   "def",
+   "orientation of a vector bundle",
+   "for a fixed real bundle of rank n ≥ 1 a lift of its classifier from BO(n) to BSO(n), the obstruction is w₁"
+  ],
+  [
+   "CL04",
+   "num",
+   "orientation of a vector bundle",
+   "two choices for an orientable bundle on a connected nonempty space"
+  ],
+  [
+   "CL04",
+   "conv",
+   "oriented vector bundle",
+   "[X,BSO(n)] classifies up to oriented isomorphism and forgets the identification with a fixed bundle, so −1 identifies the two orientations of a line over a point"
+  ],
+  [
+   "SG01",
+   "def",
+   "orientation of a manifold",
+   "continuous choice of a component of each frame fiber, a reduction to GL⁺(n,ℝ), exists exactly if w₁ = 0, with no differential equation"
+  ],
+  [
+   "SG01",
+   "num",
+   "GL⁺(n,ℝ)",
+   "dimension n², the pointwise choice of an orientation is discrete with two elements"
+  ],
+  [
+   "L21",
+   "def",
+   "Möbius band",
+   "[0,1] × [−1,1] with (0,t) ~ (1,−t), the compact unit disk bundle of the nontrivial real line bundle over S¹"
+  ],
+  [
+   "L21",
+   "num",
+   "first Stiefel–Whitney class",
+   "nonzero in H¹(S¹,ℤ/2) for the Möbius line, so every section has a zero"
+  ],
+  [
+   "SG04",
+   "def",
+   "almost complex structure",
+   "endomorphism J of TM with J² = −1 on a smooth 2m-manifold, a reduction to GL(m,ℂ), it determines an orientation"
+  ],
+  [
+   "SG04",
+   "conv",
+   "Nijenhuis tensor",
+   "N_J(X,Y) = [JX,JY]−J[JX,Y]−J[X,JY]−[X,Y]"
+  ],
+  [
+   "SG04",
+   "thm",
+   "Newlander–Nirenberg theorem",
+   "a smooth J comes from complex coordinates exactly if N_J = 0, always true in real dimension two"
+  ],
+  [
+   "SG04",
+   "num",
+   "almost complex structure",
+   "pointwise choice has dimension 2m², and GL(m,ℂ) has real dimension 2m²"
+  ],
+  [
+   "N01",
+   "def",
+   "almost complex manifold",
+   "smooth J on TM with J² = −Id, maps intertwine J through their derivatives, isomorphisms are J-preserving diffeomorphisms, real dimension 2m"
+  ],
+  [
+   "N01",
+   "thm",
+   "integrability of an almost complex structure",
+   "for smooth J equivalent to vanishing Nijenhuis tensor and to an involutive (0,1) distribution"
+  ],
+  [
+   "J07",
+   "def",
+   "twistor space",
+   "for an oriented Riemannian M of dimension 2m all orthogonal complex structures on tangent spaces compatible with the orientation, fiber SO(2m)/U(m) of real dimension m(m−1), depends only on the conformal class"
+  ],
+  [
+   "J07",
+   "thm",
+   "integrability of the twistor space",
+   "for a four-manifold exactly if W₊ = 0. With the complex structures of the opposite orientation, as in Atiyah–Hitchin–Singer, exactly if W₋ = 0"
+  ],
+  [
+   "J07",
+   "thm",
+   "twistor space in dimension at least six",
+   "for 2m ≥ 6 the almost complex structure is integrable exactly if M is locally conformally flat"
+  ],
+  [
+   "J07",
+   "thm",
+   "twistor space of a quaternionic-Kähler manifold",
+   "for dimension 4m, m ≥ 2, the sphere bundle is always a complex manifold of complex dimension 2m+1, for ℍPᵐ it is ℂP²ᵐ⁺¹"
+  ],
+  [
+   "J07",
+   "num",
+   "twistor space of the four-sphere",
+   "ℂP³ over ℍP¹ ≅ S⁴ with fibers ℂP¹"
+  ],
+  [
+   "J07",
+   "conv",
+   "Penrose twistor space",
+   "ℂP³ = ℙ(ℂ⁴) with a Hermitian form of signature (2,2). Lines are points of complexified compactified Minkowski space, null lines the real points, null points the light rays"
+  ],
+  [
+   "N13",
+   "def",
+   "quaternionic-Kähler manifold",
+   "Riemannian 4m-manifold, m ≥ 2, with a parallel rank-three subbundle of endomorphisms locally spanned by orthogonal quaternionic triples, hyperkähler case allowed, holonomy in Sp(m)Sp(1)"
+  ],
+  [
+   "N13",
+   "conv",
+   "quaternionic-Kähler four-manifold",
+   "Einstein with W₊ = 0 in the orientation of the triples, called self-dual in the opposite orientation"
+  ],
+  [
+   "N13",
+   "num",
+   "quaternionic projective space",
+   "ℍP³ has real dimension 12, positive scalar curvature and is not hyperkähler"
+  ],
+  [
+   "SG11",
+   "def",
+   "Sp(m)Sp(1)-structure",
+   "a metric and a rank-three subbundle Q locally generated by orthogonal quaternionic triples, m ≥ 2. Quaternionic-Kähler if ∇Q lies in one-forms with values in Q"
+  ],
+  [
+   "SG11",
+   "num",
+   "Sp(m)Sp(1)",
+   "dimension m(2m+1)+3, pointwise choice of dimension 14m²−m−3"
+  ],
+  [
+   "SG11",
+   "thm",
+   "quaternionic four-form",
+   "the sum of the three squared fundamental forms does not depend on the local oriented orthonormal frame of Q"
+  ],
+  [
+   "SG08",
+   "def",
+   "almost hyper-Hermitian structure",
+   "a metric and an ordered orthogonal triple with I² = J² = K² = IJK = −1 on a real 4m-manifold, a reduction to compact Sp(m)"
+  ],
+  [
+   "SG08",
+   "num",
+   "compact symplectic group",
+   "Sp(m) has dimension m(2m+1), pointwise choice of dimension 14m²−m"
+  ],
+  [
+   "SG08",
+   "def",
+   "hyperkähler structure",
+   "∇I = ∇J = ∇K = 0 for the Levi-Civita connection, then every constant unit combination is Kähler"
+  ],
+  [
+   "N09",
+   "def",
+   "almost hyper-Hermitian manifold",
+   "Riemannian metric with an ordered orthogonal triple I,J,K, isomorphisms preserve triple and metric, real dimension 4m"
+  ],
+  [
+   "N09",
+   "conv",
+   "quaternion relations",
+   "I² = J² = K² = IJK = −Id"
+  ],
+  [
+   "N10",
+   "def",
+   "hyperkähler manifold",
+   "almost hyper-Hermitian with I, J, K parallel, maps are isometries preserving the triple, holonomy contained in Sp(m), so flat tori count"
+  ],
+  [
+   "N10",
+   "thm",
+   "holomorphic symplectic form",
+   "for the complex structure I the other two fundamental forms combine to a holomorphic symplectic form"
+  ],
+  [
+   "N08",
+   "def",
+   "Kähler manifold",
+   "almost Hermitian with integrable J and dω = 0, equivalently ∇J = 0, maps are holomorphic isometries, holonomy in U(m)"
+  ],
+  [
+   "N08",
+   "thm",
+   "Hermitian metric on a Riemann surface",
+   "always Kähler, since three-forms vanish"
+  ],
+  [
+   "SG06",
+   "def",
+   "U(m)-structure",
+   "positive metric g and g-orthogonal J, or ω with a compatible J, on a 2m-manifold"
+  ],
+  [
+   "SG06",
+   "conv",
+   "fundamental two-form",
+   "ω(X,Y) = g(JX,Y) and g(X,Y) = ω(X,JY)"
+  ],
+  [
+   "SG06",
+   "num",
+   "unitary group",
+   "U(m) has dimension m², pointwise choice of dimension 3m², over a fixed metric m(m−1)"
+  ],
+  [
+   "N07",
+   "def",
+   "almost Hermitian manifold",
+   "J with J² = −Id and a Riemannian metric with g(JX,JY) = g(X,Y), compared by J-preserving isometries, no integrability and no closure"
+  ],
+  [
+   "N07",
+   "conv",
+   "fundamental two-form",
+   "ω(X,Y) = g(JX,Y)"
+  ],
+  [
+   "SG07",
+   "def",
+   "SU(m)-structure",
+   "U(m)-structure with a smooth normalized nowhere zero complex (m,0)-form Ψ, m ≥ 2, torsion-free if ∇J = 0 and ∇Ψ = 0"
+  ],
+  [
+   "SG07",
+   "num",
+   "special unitary group",
+   "SU(m) has dimension m²−1, pointwise choice of dimension 3m²+1"
+  ],
+  [
+   "SG07",
+   "thm",
+   "canonical line bundle",
+   "smoothly trivial exactly if its first Chern class vanishes"
+  ],
+  [
+   "N12",
+   "def",
+   "nearly Kähler manifold",
+   "almost Hermitian with (∇ₓJ)X = 0 for all X, Kähler included. Strict means that ∇ₓJ is nonzero for every nonzero X"
+  ],
+  [
+   "N12",
+   "num",
+   "six-sphere",
+   "strict nearly Kähler for the unit sphere of imaginary octonions with Jₓv = x×v"
+  ],
+  [
+   "SG12",
+   "def",
+   "restricted holonomy",
+   "parallel transport around null-homotopic loops, full holonomy uses all loops. Both have the same Lie algebra"
+  ],
+  [
+   "SG12",
+   "thm",
+   "parallel tensor",
+   "a tensor at one point extends to a parallel one exactly if full holonomy fixes it"
+  ],
+  [
+   "SG12",
+   "num",
+   "flat Klein bottle",
+   "trivial restricted holonomy, full holonomy generated by a reflection"
+  ],
+  [
+   "SG12",
+   "conv",
+   "Berger’s list",
+   "concerns restricted holonomy of irreducible nonsymmetric metrics"
+  ],
+  [
+   "SG02",
+   "def",
+   "Riemannian metric",
+   "smooth symmetric positive definite form on each tangent space, a reduction to O(n), exists on every manifold, any two are joined by convex interpolation"
+  ],
+  [
+   "SG02",
+   "num",
+   "Riemannian metric",
+   "n(n+1)/2 parameters at a point, O(n) has dimension n(n−1)/2"
+  ],
+  [
+   "SG02",
+   "thm",
+   "Levi-Civita connection",
+   "the unique torsion-free metric connection always exists"
+  ],
+  [
+   "G10",
+   "def",
+   "Riemannian manifold",
+   "connected smooth manifold with positive definite metric, maps are Riemannian isometries, distance is the infimum of curve lengths"
+  ],
+  [
+   "G10",
+   "conv",
+   "scaling of a metric",
+   "c²g with constant c > 0 multiplies lengths by c"
+  ],
+  [
+   "G10",
+   "num",
+   "Hausdorff dimension of a Riemannian manifold",
+   "equal to the dimension n for the induced distance"
+  ],
+  [
+   "N19",
+   "def",
+   "Jacobi manifold",
+   "Lie bracket of functions Λ(df,dg)+fE(g)−gE(f) for a bivector Λ and a vector field E, on a trivial line bundle. E = 0 is Poisson"
+  ],
+  [
+   "N19",
+   "conv",
+   "Jacobi bracket of a contact form",
+   "E is the Reeb field, and {1,z} = 1 for dz−x dy"
+  ],
+  [
+   "N14",
+   "def",
+   "Sasakian manifold",
+   "Riemannian M of dimension 2n+1 with a complex structure on the cone (0,∞) × M that makes dr²+r²g Kähler, maps preserve cone structure and radius"
+  ],
+  [
+   "N14",
+   "conv",
+   "Reeb field of a Sasakian manifold",
+   "the complex image of r∂ᵣ at r = 1, its metric dual is a contact form"
+  ],
+  [
+   "N14",
+   "num",
+   "cone on the unit sphere",
+   "for the round S²ⁿ⁺¹ it is ℂⁿ⁺¹ without zero"
+  ],
+  [
+   "N15",
+   "def",
+   "3-Sasakian manifold",
+   "an ordered hyperkähler triple on the metric cone, base of dimension 4m−1, maps preserve triple and radius"
+  ],
+  [
+   "N15",
+   "num",
+   "seven-sphere",
+   "cone ℍ² without zero, the unit quaternions act freely with quotient ℍP¹ ≅ S⁴"
+  ],
+  [
+   "N06",
+   "def",
+   "contact manifold",
+   "dimension 2m+1 with a field ker α, α∧(dα)ᵐ nowhere zero, cooriented in the table. Without coorientation a hyperplane field that is locally of this form"
+  ],
+  [
+   "N06",
+   "conv",
+   "symplectization",
+   "the form d(exp(t)α) on ℝ × M"
+  ],
+  [
+   "N06",
+   "def",
+   "Reeb field",
+   "the vector field R of a contact form α with α(R) = 1 and dα(R,·) = 0. It depends on the form"
+  ],
+  [
+   "N06",
+   "num",
+   "standard contact form on three-space",
+   "α = dz−x dy has dα = −dx∧dy and Reeb vector ∂z, and 2α has half the Reeb vector"
+  ],
+  [
+   "N17",
+   "def",
+   "Poisson manifold",
+   "bivector π whose bracket {f,g} = π(df,dg) satisfies Jacobi, maps preserve brackets by pullback"
+  ],
+  [
+   "N17",
+   "conv",
+   "Hamiltonian field",
+   "β(π♯α) = π(α,β) and X_f = −π♯df, so X_f g = {g,f}. For symplectic ω it solves ι_{X_f}ω = df, and {f,g} = ω(X_f,X_g)"
+  ],
+  [
+   "N17",
+   "thm",
+   "formal star product",
+   "exists for every π by Kontsevich, canonical up to gauge equivalence"
+  ],
+  [
+   "N17",
+   "num",
+   "x ∂x∧∂y on the plane",
+   "the leaves are the two open half-planes and the points of x = 0"
+  ],
+  [
+   "PH35",
+   "def",
+   "Lie–Poisson bracket",
+   "on the dual of so(3) ≅ ℝ³ the leaves are the spheres and the origin, the squared radius is a Casimir function"
+  ],
+  [
+   "PH35",
+   "num",
+   "dual of so(3)",
+   "dimension three, regular leaves of dimension two"
+  ],
+  [
+   "PH02",
+   "conv",
+   "canonical symplectic form",
+   "ω = −dθ on T*Q for the tautological form θ"
+  ],
+  [
+   "PH02",
+   "conv",
+   "Hamiltonian field",
+   "ι_Xω = dH, ḟ = {f,H}+∂f/∂t and {f,g} = ω(X_f,X_g)"
+  ],
+  [
+   "PH02",
+   "num",
+   "free particle",
+   "L = mv²/2 gives p = mv and H = p²/(2m)"
+  ],
+  [
+   "L20",
+   "def",
+   "cotangent bundle",
+   "fiberwise dual of TM, rank n and total dimension 2n, f: M → N gives f*T*N → T*M over M"
+  ],
+  [
+   "L20",
+   "conv",
+   "tautological one-form",
+   "λ = Σ pᵢ dqᵢ and ω = −dλ = Σ dqᵢ∧dpᵢ"
+  ],
+  [
+   "N05",
+   "def",
+   "symplectic manifold",
+   "real dimension 2m with a closed nondegenerate two-form, maps are symplectomorphisms"
+  ],
+  [
+   "N05",
+   "thm",
+   "Darboux theorem",
+   "one local model in each dimension"
+  ],
+  [
+   "N05",
+   "num",
+   "area form on the two-sphere",
+   "two positive ones with different total area are not related by a diffeomorphism"
+  ],
+  [
+   "N04",
+   "def",
+   "almost symplectic manifold",
+   "smooth nondegenerate two-form, not necessarily closed, real dimension 2m, frame group Sp(2m,ℝ)"
+  ],
+  [
+   "N04",
+   "num",
+   "dx∧dy+exp(x)dz∧dt on four-space",
+   "nondegenerate and not closed"
+  ],
+  [
+   "SG05",
+   "def",
+   "Sp(2m,ℝ)-structure",
+   "nondegenerate alternating two-form on a 2m-manifold, symplectic if dω = 0, which is automatic in dimension two"
+  ],
+  [
+   "SG05",
+   "num",
+   "real symplectic group",
+   "Sp(2m,ℝ) is noncompact of dimension m(2m+1), pointwise choice of dimension m(2m−1)"
+  ],
+  [
+   "J06",
+   "def",
+   "CR structure",
+   "type (m,k) in real dimension 2m+k: complex rank m subbundle T¹⁰ of the complexified tangent bundle, disjoint from its conjugate and involutive. Without the bracket condition almost CR"
+  ],
+  [
+   "J06",
+   "conv",
+   "Levi form",
+   "i[Z, conjugate(W)] modulo T¹⁰ and its conjugate, for k = 1 with signature (p,q) up to exchange"
+  ],
+  [
+   "J06",
+   "num",
+   "S³ × S³ in ℂ⁴",
+   "type (2,2), some covectors give signature (2,0) and others (1,1)"
+  ],
+  [
+   "J06",
+   "num",
+   "unit sphere in ℂᵐ⁺¹",
+   "S²ᵐ⁺¹ has CR dimension m and CR codimension one"
+  ],
+  [
+   "DC05",
+   "def",
+   "shifted symplectic stack",
+   "characteristic zero, derived Artin stack locally of finite presentation, closed two-form of degree n that gives T_X ≃ L_X[n], closedness with coherent data"
+  ],
+  [
+   "DC05",
+   "num",
+   "BG of a reductive group",
+   "2-shifted symplectic by an invariant form, BGL_n has dimension −n²"
+  ],
+  [
+   "DC05",
+   "thm",
+   "odd shift",
+   "a symplectic form of odd shift forces virtual dimension zero"
+  ],
+  [
+   "DC16",
+   "def",
+   "derived critical locus",
+   "derived intersection of the zero section and the graph of df in T*M, f regular on a smooth variety M over characteristic zero"
+  ],
+  [
+   "DC16",
+   "num",
+   "derived critical locus",
+   "virtual dimension zero and a symplectic form of shift −1"
+  ],
+  [
+   "DC16",
+   "conv",
+   "tangent complex of the critical locus",
+   "at a critical point T → T* in degrees 0 and 1 with the Hessian as differential"
+  ],
+  [
+   "N22",
+   "def",
+   "Lie algebroid",
+   "vector bundle with a Lie bracket on sections and a bracket-preserving anchor ρ, [a,fb] = f[a,b]+ρ(a)(f)b"
+  ],
+  [
+   "N22",
+   "thm",
+   "integration of a Lie algebroid",
+   "every Lie groupoid has a Lie algebroid, and the converse needs conditions"
+  ],
+  [
+   "N22",
+   "conv",
+   "Chevalley–Eilenberg differential",
+   "square-zero of degree one on exterior forms of A, the functions on A[1]. For A = TM it is de Rham"
+  ],
+  [
+   "N23",
+   "def",
+   "Courant algebroid",
+   "pairing, anchor ρ and ℝ-bilinear operation with [a,[b,c]] = [[a,b],c]+[b,[a,c]], ρ(a)⟨b,c⟩ = ⟨[a,b],c⟩+⟨b,[a,c]⟩ and 2⟨[a,a],b⟩ = ρ(b)⟨a,a⟩"
+  ],
+  [
+   "N23",
+   "conv",
+   "Dorfman operation",
+   "[X+α,Y+β] = [X,Y]+ℒₓβ−ιᵧdα+H(X,Y,·), pairing (α(Y)+β(X))/2"
+  ],
+  [
+   "N23",
+   "conv",
+   "B-field shift",
+   "X+α ↦ X+α+B(X,·) replaces H by H−dB"
+  ],
+  [
+   "N23",
+   "thm",
+   "exact Courant algebroid",
+   "classified over the identity of M by the class of H in H³(M,ℝ)"
+  ],
+  [
+   "N23",
+   "num",
+   "TM ⊕ T*M",
+   "rank 2n and signature (n,n) over a base of dimension n"
+  ],
+  [
+   "N18",
+   "def",
+   "Dirac structure",
+   "maximal isotropic subbundle, closed under the Dorfman operation, of an exact Courant algebroid. Rank n. Table with H = 0"
+  ],
+  [
+   "N18",
+   "thm",
+   "graph of a two-form",
+   "H-twisted Dirac exactly if dB = −H"
+  ],
+  [
+   "N18",
+   "thm",
+   "graph of a bivector",
+   "H-twisted Dirac exactly if {f,{g,h}}+{g,{h,f}}+{h,{f,g}} = H(X_f,X_g,X_h) with {f,g} = π(df,dg) and X_f = −π♯df"
+  ],
+  [
+   "N18",
+   "num",
+   "TM and T*M",
+   "Dirac structures for H = 0 with anchor ranks n and 0, and T*M is one for every H"
+  ],
+  [
+   "N24",
+   "def",
+   "generalized complex structure",
+   "orthogonal 𝒥 with 𝒥² = −Id on an exact Courant algebroid with involutive +i eigenbundle, base of real dimension 2m"
+  ],
+  [
+   "N24",
+   "conv",
+   "type of a generalized complex structure",
+   "complex dimension of the +i eigenbundle meeting T*M ⊗ ℂ: m for a complex structure, taken as (−J,J*), and 0 for a symplectic form"
+  ],
+  [
+   "N24",
+   "thm",
+   "twisted generalized complex structure",
+   "a complex structure is one for H exactly if H has no (0,3) part, type zero everywhere needs [H] = 0"
+  ],
+  [
+   "N28",
+   "def",
+   "generalized Kähler structure",
+   "two commuting generalized complex structures on one exact Courant algebroid with −𝒥₁𝒥₂ positive"
+  ],
+  [
+   "N28",
+   "thm",
+   "bi-Hermitian description",
+   "metric g with orthogonal complex structures I₊, I₋ and dᶜ₊ω₊ = −dᶜ₋ω₋ closed, where ω± = g(I±·,·) and dᶜ = i(∂̄−∂)"
+  ],
+  [
+   "N28",
+   "num",
+   "SU(2) × U(1)",
+   "twisted generalized Kähler with nonzero three-form, no Kähler metric since b₂ = 0"
+  ],
+  [
+   "N28",
+   "conv",
+   "complex structure as a generalized one",
+   "(J,−J*) in the pair with ω(X,Y) = g(JX,Y), the opposite sign to N24"
+  ],
+  [
+   "N25",
+   "def",
+   "exceptional generalized tangent bundle",
+   "for d = 7 in M-theory form TM ⊕ Λ²T*M ⊕ Λ⁵T*M ⊕ (T*M ⊗ Λ⁷T*M) with frame group E₇₍₇₎ × ℝ⁺ and one splitting"
+  ],
+  [
+   "N25",
+   "num",
+   "exceptional generalized tangent bundle",
+   "rank 56 = 7+21+21+7 for d = 7. For d = 8 the four summands have rank 156, not 248"
+  ],
+  [
+   "N30",
+   "def",
+   "exceptional generalized geometry",
+   "bundle over an oriented manifold with frames reduced to G_d × ℝ⁺, 3 ≤ d ≤ 7, anchor and ℝ-bilinear operation, locally an M-theory form over dimension d or a type II form over d−1"
+  ],
+  [
+   "N30",
+   "num",
+   "exceptional generalized tangent bundle",
+   "rank 6, 10, 16, 27, 56 for d = 3, 4, 5, 6, 7"
+  ],
+  [
+   "N30",
+   "num",
+   "exceptional generalized metric",
+   "8, 15, 26, 43, 71 parameters for d = 3 to 7, H_d = SO(3)×SO(2), SO(5), (Sp(2)×Sp(2))/ℤ₂, Sp(4)/ℤ₂, SU(8)/ℤ₂"
+  ],
+  [
+   "N30",
+   "thm",
+   "twisted gluing of an exceptional bundle",
+   "for d ≤ 6 in M-theory form classified over the identity by the class of a closed four-form in H⁴(M,ℝ)"
+  ],
+  [
+   "N30",
+   "conv",
+   "Ramond–Ramond part",
+   "forms of even degree for type IIA and of odd degree for type IIB"
+  ],
+  [
+   "G12",
+   "def",
+   "Lorentzian manifold",
+   "signature (d,1), d ≥ 1, with a continuous choice of future cones, maps preserve metric and time orientation"
+  ],
+  [
+   "G12",
+   "conv",
+   "Minkowski metric",
+   "g = −dt²+Σ dxᵢ²"
+  ],
+  [
+   "G12",
+   "def",
+   "time separation",
+   "supremum of proper times over future causal curves, zero if there is none, may be infinite"
+  ],
+  [
+   "PH07",
+   "def",
+   "spacetime of general relativity",
+   "oriented time-oriented Lorentzian four-manifold with Einstein equations"
+  ],
+  [
+   "PH07",
+   "conv",
+   "Einstein equations",
+   "Ric−½Rg+Λg = 8πG T with c = 1 and signature (3,1)"
+  ],
+  [
+   "PH07",
+   "def",
+   "spin structure of a Lorentzian manifold",
+   "lift of the oriented time-oriented orthonormal frames from SO₀(3,1) to SL(2,ℂ), the same as a spin structure for a Riemannian metric"
+  ],
+  [
+   "PH07",
+   "num",
+   "flat ℝ × T³",
+   "eight spin structures"
+  ],
+  [
+   "PH07",
+   "def",
+   "black hole",
+   "in an asymptotically flat spacetime the region outside the causal past of future null infinity"
+  ],
+  [
+   "CL05",
+   "def",
+   "spin structure",
+   "on an oriented Euclidean bundle E of rank n ≥ 1 a principal Spin(n)-bundle with an equivariant map to SO(E) over X, isomorphisms commute with the map"
+  ],
+  [
+   "CL05",
+   "thm",
+   "existence of a spin structure",
+   "exactly if w₂ = 0, and then the classes form a torsor under H¹(X,ℤ/2)"
+  ],
+  [
+   "CL05",
+   "conv",
+   "Spin(n) in low rank",
+   "Spin(1) = {±1} → 1, Spin(2) → SO(2) is the squaring map, the universal cover from n = 3 on"
+  ],
+  [
+   "CL05",
+   "num",
+   "spin structures on a surface",
+   "2²ᵍ on a closed connected oriented surface of genus g, two on the circle. The disk induces the connected double cover"
+  ],
+  [
+   "SX17",
+   "def",
+   "BSpin(n)",
+   "classifying space of Spin(n), n ≥ 1, the homotopy fiber of BSpin(n) → BSO(n) is B(ℤ/2)"
+  ],
+  [
+   "SX17",
+   "num",
+   "BSpin(n)",
+   "ℝP^∞ for n = 1, ℂP^∞ for n = 2, 3-connected for n ≥ 3"
+  ],
+  [
+   "SX17",
+   "num",
+   "spin structures on a torus",
+   "four lifts for the trivial oriented rank-three bundle on T²"
+  ],
+  [
+   "L06",
+   "def",
+   "branching spacetime",
+   "connected time-oriented Lorentzian histories of equal dimension glued along open subsets by isometries, a non-Hausdorff manifold, the histories are part of the data"
+  ],
+  [
+   "L06",
+   "conv",
+   "standard branching spacetime",
+   "two copies of Minkowski space glued along t < 0 with both slices t = 0 kept"
+  ],
+  [
+   "L25",
+   "def",
+   "branching space-time of Belnap",
+   "strict partial order on point events, dense and without maximal elements, histories are maximal directed subsets, infima of chains with a lower bound, suprema in each history, prior choice principle of 1992"
+  ],
+  [
+   "L25",
+   "def",
+   "choice point",
+   "maximal element of the intersection of two histories. In the theory of 2021 choice sets replace choice points"
+  ],
+  [
+   "L25",
+   "thm",
+   "order isomorphism of Minkowski spaces",
+   "for equal dimension at least three a Poincaré transformation composed with a dilation"
+  ],
+  [
+   "L25",
+   "num",
+   "de Sitter space",
+   "two antipodal events have no common later event"
+  ],
+  [
+   "L23",
+   "def",
+   "topology change",
+   "compact smooth W of dimension d+1 with boundary M₀ ⊔ M₁, closed d-manifolds that are not diffeomorphic"
+  ],
+  [
+   "L23",
+   "thm",
+   "Lorentzian cobordism",
+   "a connected W has a time-oriented Lorentzian metric with spacelike boundary, M₀ past and M₁ future, exactly if χ(W) = χ(M₀): χ(W) = 0 for odd d, χ(M₀) = χ(M₁) for even d"
+  ],
+  [
+   "L23",
+   "thm",
+   "Geroch’s theorem",
+   "such a metric without closed timelike curves forces W ≅ M₀ × [0,1]"
+  ],
+  [
+   "L23",
+   "num",
+   "pair of pants",
+   "Euler characteristic −1, no Lorentzian metric with three spacelike boundary circles"
+  ],
+  [
+   "PH06",
+   "conv",
+   "Minkowski metric",
+   "signature (−,+,+,+) and c = 1, a particle of mass m has η(p,p) = −m²"
+  ],
+  [
+   "PH06",
+   "num",
+   "Lorentz group",
+   "O(3,1) has dimension six and fixes the origin, translations give the Poincaré group"
+  ],
+  [
+   "SG03",
+   "def",
+   "pseudo-Riemannian metric",
+   "p positive and q negative directions, both at least one, a reduction to O(p,q), no differential equation"
+  ],
+  [
+   "SG03",
+   "thm",
+   "existence of a pseudo-Riemannian metric",
+   "exactly if the tangent bundle splits into subbundles of ranks p and q"
+  ],
+  [
+   "SG03",
+   "num",
+   "Lorentzian metric on a surface",
+   "none on S², one on the torus"
+  ],
+  [
+   "SG03",
+   "thm",
+   "null cone",
+   "determines the form up to a positive factor, for p = q also up to sign"
+  ],
+  [
+   "G11",
+   "def",
+   "pseudo-Riemannian manifold",
+   "smooth nondegenerate symmetric form with p positive and q negative directions, both nonzero, maps are isometries, frame group O(p,q)"
+  ],
+  [
+   "G11",
+   "thm",
+   "Levi-Civita connection",
+   "exists for every signature, while an indefinite metric gives no path metric"
+  ],
+  [
+   "J04",
+   "def",
+   "conformal manifold",
+   "class of the metrics exp(2f)g for a nondegenerate g of fixed signature, maps with φ*g′ in [g]. Table positive definite with n ≥ 2, frame group ℝ₊ × O(n)"
+  ],
+  [
+   "J04",
+   "thm",
+   "null vectors of a conformal class",
+   "for p, q ≥ 1 they determine the class up to sign on a connected manifold, and for p ≠ q the signature fixes the sign"
+  ],
+  [
+   "J05",
+   "def",
+   "Weyl structure",
+   "torsion-free connection D with Dg = −2θ⊗g for a metric g in the conformal class"
+  ],
+  [
+   "J05",
+   "conv",
+   "change of scale",
+   "g ↦ exp(2f)g keeps D and sends θ to θ−df, so dθ does not depend on the scale"
+  ],
+  [
+   "J05",
+   "thm",
+   "space of Weyl connections",
+   "for a fixed class an affine space modeled on the one-forms"
+  ],
+  [
+   "J05",
+   "def",
+   "Weyl structure of a parabolic geometry",
+   "Čap and Slovák: smooth G₀-equivariant section of P → P/Q₊"
+  ],
+  [
+   "J03",
+   "def",
+   "Cartan geometry",
+   "type (G,H): principal H-bundle with a Lie(G)-valued coframe ω, equivariant and equal to the Maurer–Cartan values on fundamental fields, base dimension dim G−dim H"
+  ],
+  [
+   "J03",
+   "conv",
+   "curvature of a Cartan geometry",
+   "dω+½[ω,ω], zero exactly if locally the model G/H"
+  ],
+  [
+   "J13",
+   "def",
+   "projective structure",
+   "n ≥ 2: class of torsion-free connections with the same geodesics up to parametrization. Flat ones are atlases into ℝPⁿ with changes in PGL(n+1,ℝ)"
+  ],
+  [
+   "J13",
+   "thm",
+   "flat projective structure",
+   "obstruction is the projective Weyl tensor for n ≥ 3 and the projective Cotton tensor for n = 2. For a metric it vanishes exactly if the sectional curvature is constant on each component"
+  ],
+  [
+   "J13",
+   "num",
+   "product metric on S² × S¹",
+   "its projective class is not flat"
+  ],
+  [
+   "J02",
+   "def",
+   "affine manifold",
+   "atlas into ℝⁿ with locally affine changes, the same as a flat torsion-free connection. In a wider use any manifold with a linear connection"
+  ],
+  [
+   "J02",
+   "thm",
+   "flat affine structure",
+   "none on a nonempty compact simply connected manifold of dimension n ≥ 1"
+  ],
+  [
+   "L19",
+   "def",
+   "tangent bundle",
+   "classes of curves by first-order velocity, Tf by composition, rank n and total dimension 2n"
+  ],
+  [
+   "L19",
+   "thm",
+   "bundle isomorphism of tangent bundles",
+   "it need not be the derivative of a map of the bases"
+  ],
+  [
+   "PH01",
+   "def",
+   "Newtonian mechanics",
+   "second-order vector field on TQ, in an inertial frame mᵢẍᵢ = Fᵢ(x,ẋ,t)"
+  ],
+  [
+   "PH01",
+   "num",
+   "initial data",
+   "2n for n coordinates without constraints"
+  ],
+  [
+   "J09",
+   "def",
+   "convex set",
+   "subset of a real vector space that contains (1−t)x+ty for 0 ≤ t ≤ 1, possibly empty. Table nonempty and compact in ℝⁿ"
+  ],
+  [
+   "J09",
+   "conv",
+   "support function",
+   "h(u) = sup of u·x over the set, with values in (−∞,+∞]"
+  ],
+  [
+   "J09",
+   "thm",
+   "support function",
+   "determines the closure of a nonempty convex set and adds under Minkowski sums"
+  ],
+  [
+   "J16",
+   "def",
+   "convex space",
+   "set with operations x +ₜ y, read tx+(1−t)y, for 0 ≤ t ≤ 1 with the axioms of Stone"
+  ],
+  [
+   "J16",
+   "thm",
+   "embedding of a convex space",
+   "isomorphic to a convex subset of a real vector space exactly if cancellative"
+  ],
+  [
+   "J16",
+   "num",
+   "state space of M₂(ℂ)",
+   "a closed ball in ℝ³"
+  ],
+  [
+   "PH04",
+   "conv",
+   "thermodynamic contact form",
+   "α = dU−T dS+P dV, work −P dV, each species adds μ dN"
+  ],
+  [
+   "PH04",
+   "thm",
+   "thermodynamic stability",
+   "where ∂S/∂U > 0, S is locally concave in (U,V) exactly if U is locally convex in (S,V)"
+  ],
+  [
+   "PH04",
+   "def",
+   "equilibrium states",
+   "Legendrian submanifold of dimension r in ℝ²ʳ⁺¹ with α = dU−Σ pᵢ dqᵢ"
+  ],
+  [
+   "J10",
+   "def",
+   "valuation on convex bodies",
+   "V(∅) = 0 and V(K∪L)+V(K∩L) = V(K)+V(L) where all four sets lie in the family"
+  ],
+  [
+   "J10",
+   "thm",
+   "Hadwiger’s theorem",
+   "the continuous valuations on compact convex sets in ℝⁿ invariant under all motions have dimension n+1, basis V₀ to Vₙ"
+  ],
+  [
+   "J10",
+   "thm",
+   "McMullen’s decomposition",
+   "continuous translation-invariant real valuations split into degrees 0 to n, of infinite dimension for n ≥ 2"
+  ],
+  [
+   "J10",
+   "num",
+   "Dehn invariant",
+   "zero on boxes and nonzero on the regular tetrahedron, in ℝ ⊗ ℝ/πℤ"
+  ],
+  [
+   "J15",
+   "def",
+   "Radon transform",
+   "integrals of a function over the sets of a family with an incidence relation, for ℝⁿ over hyperplanes u·x = t"
+  ],
+  [
+   "J15",
+   "conv",
+   "measure on planes and motions",
+   "total mass one for directions or rotations times Lebesgue measure for translations"
+  ],
+  [
+   "J15",
+   "thm",
+   "Crofton formula",
+   "∫Vⱼ(K∩E)dE over k-planes in ℝⁿ equals c(j;p,k)Vₚ(K), p = n+j−k, c(j;p,r) = p!κₚ r!κᵣ/(j!κⱼ n!κₙ)"
+  ],
+  [
+   "J15",
+   "num",
+   "space of planes",
+   "the k-planes in ℝⁿ have dimension (k+1)(n−k)"
+  ],
+  [
+   "J15",
+   "thm",
+   "inversion of the Radon transform",
+   "n = 3: f(x) = −(1/8π²)Δ∫Rf(u,u·x)du over the unit sphere, f smooth with compact support"
+  ],
+  [
+   "J11",
+   "thm",
+   "planar Crofton formula",
+   "the perimeter of a convex body with interior is half the integral of the number of boundary points on x·(cos θ,sin θ) = t for dt dθ, 0 ≤ θ < π"
+  ],
+  [
+   "J11",
+   "conv",
+   "measure on lines of the plane",
+   "dt dθ with 0 ≤ θ < π is π times the measure with total mass one for directions"
+  ],
+  [
+   "J11",
+   "num",
+   "perimeter",
+   "2V₁ in terms of intrinsic volumes"
+  ],
+  [
+   "N20",
+   "def",
+   "symplectic groupoid",
+   "Lie groupoid with symplectic ω and m*ω = pr₁*ω+pr₂*ω, arrows of dimension 2n over a base of dimension n, Lagrangian units"
+  ],
+  [
+   "N20",
+   "conv",
+   "base of a symplectic groupoid",
+   "target map Poisson and source map anti-Poisson, for symplectic M arrows (x,y) from y to x with pr₁*ω−pr₂*ω"
+  ],
+  [
+   "N20",
+   "thm",
+   "integration of a Poisson manifold",
+   "the source-simply-connected symplectic groupoid is unique up to isomorphism if it exists, possibly non-Hausdorff"
+  ],
+  [
+   "N21",
+   "def",
+   "coadjoint orbit",
+   "orbit of ξ in the dual Lie algebra of a connected Lie group G, dimension dim G−dim G_ξ, form ξ([X,Y]) on generators with a consistent sign"
+  ],
+  [
+   "N21",
+   "num",
+   "coadjoint orbits of SO(3)",
+   "two-spheres and the origin"
+  ],
+  [
+   "PH21",
+   "conv",
+   "Fourier transform",
+   "kernel exp(−ip·x) and factor (2π)^(−n/2) with ℏ = 1, −i∂x becomes multiplication by p"
+  ],
+  [
+   "PH21",
+   "num",
+   "square of the Fourier transform",
+   "sends ψ(x) to ψ(−x)"
+  ],
+  [
+   "N03",
+   "def",
+   "Riemann surface",
+   "connected complex manifold of complex dimension one, the same as an oriented conformal surface"
+  ],
+  [
+   "N03",
+   "num",
+   "square and hexagonal torus",
+   "4 and 6 shortest lattice vectors, not isomorphic as complex tori"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "N18",
+   "title": "The sign in the twisted Jacobi identity for the Hamiltonian fields of N17",
+   "code": "from itertools import product\nR = range(4)                                            # coordinates x, y, z, t\ndef add(*ts):                                           # functions of x as {power of exp(x): number}\n    r = {}\n    for s, f in ts:\n        for n, c in f.items(): r[n] = r.get(n, 0) + s*c\n    return {n: c for n, c in r.items() if c}\ndef mul(*fs):\n    r = {0: 1}\n    for f in fs: r = add(*((c, {m+n: b}) for m, c in r.items() for n, b in f.items()))\n    return r\ndef dx(f): return {n: n*c for n, c in f.items() if n}\ndef w(u, v): return add((1, mul(u[0], v[1])), (-1, mul(u[1], v[0])), (1, mul({1: 1}, u[2], v[3])), (-1, mul({1: 1}, u[3], v[2])))\ndef H(u, v, s): return add(*((e, mul({1: 1}, u[a], v[b], s[c])) for e, a, b, c in ((1,0,2,3), (1,2,3,0), (1,3,0,2), (-1,0,3,2), (-1,3,2,0), (-1,2,0,3))))\nE = [[{0: 1} if i == j else {} for i in R] for j in R]\nX = [[{}, {0: -1}, {}, {}], E[0], [{}, {}, {}, {-1: -1}], [{}, {}, {-1: 1}, {}]]\nassert all(w(X[k], E[m]) == E[k][m] for k in R for m in R)            # the fields of x, y, z, t for w = dx dy + exp(x) dz dt, H = dw\nP = [[w(X[j], X[k]) for k in R] for j in R]                           # brackets of the coordinates\ndef involutive(s):                                                    # the sections (-X_j, dx_j) of the graph of pi, three-form s*H\n    a = {(j, k): [add((1, dx(P[j][k]) if l == 0 else {}), (s, H(X[j], X[k], E[l]))) for l in R] for j in R for k in R}\n    return all(add((1, mul(X[j][0], dx(X[k][m]))), (-1, mul(X[k][0], dx(X[j][m]))), *((1, mul(a[j, k][l], X[l][m])) for l in R)) == {} for j, k in a for m in R)\nassert involutive(1) and not involutive(-1) and not involutive(0)\ndef jacobi(i, j, k): return add(*((1, mul(dx(P[b][c]), P[a][0])) for a, b, c in ((i, j, k), (j, k, i), (k, i, j))))\nassert all(jacobi(*t) == H(*(X[i] for i in t)) for t in product(R, repeat=3))\nassert jacobi(1, 2, 3) == {-1: 1} != H(*([add((-1, c)) for c in X[i]] for i in (1, 2, 3)))   # tempting and wrong: the fields pi#(df)"
+  },
+  {
+   "review": "N28",
+   "title": "The sign of the first structure of a generalized Kähler pair against N24",
+   "code": "def mul(A, B): return [[sum(a*b for a, b in zip(r, c)) for c in zip(*B)] for r in A]\ndef neg(A): return [[-x for x in r] for r in A]\ndef block(A, B, C, D): return [a+b for a, b in zip(A, B)] + [c+d for c, d in zip(C, D)]\nO, I, J = [[0, 0], [0, 0]], [[1, 0], [0, 1]], [[0, -1], [1, 0]]      # the plane with J e1 = e2 and the Euclidean metric\nJt = [list(r) for r in zip(*J)]                                      # J* on covectors\nfirst = block(J, O, O, neg(Jt))                                      # (J, -J*) of N28\nsecond = block(O, J, J, O)                                           # (X, a) -> (-w^-1 a, wX), where wX = g(JX, .) and w^-1 = -J\nof_n24 = block(neg(J), O, O, Jt)                                     # (-J, J*) of N24\nfor s in (first, second, of_n24): assert mul(s, s) == neg(block(I, O, O, I))\nassert of_n24 == neg(first) and mul(first, second) == mul(second, first)\nassert neg(mul(first, second)) == block(O, I, I, O)                  # (X, a) -> (g^-1 a, gX), positive for the pairing\n# tempting and wrong: the structure of N24 forms a generalized Kaehler pair with the same second structure\nassert neg(mul(of_n24, second)) == neg(block(O, I, I, O))"
+  },
+  {
+   "review": "N17",
+   "title": "The sign of the Hamiltonian field in the prequantum rule of T37",
+   "code": "from itertools import product\ndef add(*ts):                                                        # polynomials in q, p as {(exponents): number}\n    r = {}\n    for s, f in ts:\n        for m, c in f.items(): r[m] = r.get(m, 0) + s*c\n    return {m: c for m, c in r.items() if c}\ndef mul(f, g): return add(*((c, {(a+k, b+l): e}) for (a, b), c in f.items() for (k, l), e in g.items()))\ndef d(f, i): return {((a-1, b) if i == 0 else (a, b-1)): c*(a, b)[i] for (a, b), c in f.items() if (a, b)[i]}\none, q, p = {(0, 0): 1}, {(1, 0): 1}, {(0, 1): 1}\ndef field(f): return d(f, 1), add((-1, d(f, 0)))                     # the solution X_f of i_X w = df for w = dq dp\ndef bracket(f, g):                                                   # {f,g} = w(X_f,X_g)\n    u, v = field(f), field(g)\n    return add((1, mul(u[0], v[1])), (-1, mul(u[1], v[0])))\ndef Q(f, h, s):                                                      # f - i nabla along s*X_f, nabla = d - i p dq has curvature i w, hbar = 1\n    u, v = field(f)\n    return add((1, mul(f, h)), (-1j*s, mul(u, d(h, 0))), (-1j*s, mul(v, d(h, 1))), (-s, mul(mul(p, u), h)))\nsome = [one, q, p, mul(q, q), mul(q, p), mul(p, p), add((1, mul(q, mul(q, p))), (3, p))]\ndef rule(s): return all(not add((1, Q(f, Q(g, h, s), s)), (-1, Q(g, Q(f, h, s), s)), (-1j, Q(bracket(f, g), h, s))) for f, g, h in product(some, repeat=3))\nassert bracket(q, p) == one\nassert rule(1)                                                       # [Q(f),Q(g)] = i Q({f,g})\nassert not rule(-1)                                                  # tempting and wrong: the opposite field"
+  }
+ ]
+}

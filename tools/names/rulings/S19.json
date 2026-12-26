@@ -21,5 +21,12 @@
    "covers": "The other words of the row in tex:1054, worldsheet, target spaces and moduli of curves, speak about the perturbative theory. PH16 defines its backgrounds for the bosonic string and all five superstrings, the sum over worldsheets and its weights, and says that beyond this series definitions are only proposed.",
    "why": "Type IIA (X09-034), F-theory (X09-033) and the six-dimensional theory (X09-031) are resolved by reviews with the same gap, and one rule has to hold for all names. M-theory (Q08-018) stays partial, because only its low-energy limit is defined."
   }
+ },
+ {
+  "in": "names",
+  "id": "X09-034#type-iia",
+  "set": {
+   "why": "PH16 defines the type by its worldsheet theory and was not linked."
+  }
  }
 ]

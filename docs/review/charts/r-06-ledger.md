@@ -82,8 +82,8 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | O04-002 | [L26](../../OBJECTS_04_MANIFOLDS.md#l26) | 57Q25 57R10 57R55 | Existence and uniqueness of PL and smooth structures on a topological manifold, by dimension | ET03.forget-structure → L01 | resolved |
 | O04-003 | [L03](../../OBJECTS_04_MANIFOLDS.md#l03) | 58A05 58C25 | Hausdorff second-countable n-manifolds with a maximal smooth atlas, no boundary, smooth maps | ET03.forget-structure → L01 | resolved |
 | O04-004 | [L04](../../OBJECTS_04_MANIFOLDS.md#l04) | 54D10 58A05 | Second-countable spaces with a smooth n-dimensional atlas, Hausdorffness not required, smooth maps | ET03.forget-structure → P11 | resolved |
-| O04-005 | [L05](../../OBJECTS_04_MANIFOLDS.md#l05) | 58A35 57N80 | Products of the three-arm star with ℝᵐ, m ≥ 0, stratum-preserving homeomorphisms | ET01.instance-of → V03 | ambiguous |
-| O04-005 | [L24](../../OBJECTS_04_MANIFOLDS.md#l24) | 57N80 37C70 | Branched manifolds with one tangent space at every point, as they occur for expanding attractors | ET03.forget-structure → L05 | ambiguous |
+| O04-005 | [L05](../../OBJECTS_04_MANIFOLDS.md#l05) | 58A35 57N80 | Products of the three-arm star with ℝᵐ, m ≥ 0, stratum-preserving homeomorphisms | ET01.instance-of → V03 | resolved |
+| O04-005 | [L24](../../OBJECTS_04_MANIFOLDS.md#l24) | 57N80 37C70 | Branched manifolds with one tangent space at every point, as they occur for expanding attractors | ET03.forget-structure → L05 | resolved |
 | O04-006 | [L06](../../OBJECTS_04_MANIFOLDS.md#l06) | 53C50 54D10 | Two copies of Minkowski space of dimension 1+d glued along t < 0, history-preserving isometries | ET07.quotient → L05 | resolved |
 | O04-006 | [L23](../../OBJECTS_04_MANIFOLDS.md#l23) | 57R70 57Z05 | Compact pair of pants with a Morse height with one saddle, one circle in and two circles out | ET07.limit → L03 | resolved |
 | O04-006 | [L25](../../OBJECTS_04_MANIFOLDS.md#l25) | 06A06 83A05 | Branching histories defined by the causal order of possible events | ET01.subclass-of → K10 | resolved |
@@ -272,8 +272,8 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-048 | Cayley projective plane | [FL16](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl16) | resolved | The linked review defines the name. |
 | X08-049 | quaternionic projective space | [N13](../../OBJECTS_08_HOLONOMY.md#n13) [SG11](../../CLASSIFIERS_02_HOLONOMY.md#sg11) [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved | The linked review defines the name. |
 | X08-064 | A₁ × A₁ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
-| X08-065 | M₂ | [MD07](../../OBJECTS_17_CURVES.md#md07) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
-| X08-066 | A₂ | [MD09](../../OBJECTS_17_CURVES.md#md09) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
+| X08-065 | M₂ | [MD07](../../OBJECTS_17_CURVES.md#md07) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) [CL08](../../CLASSIFIERS_01_MODULI.md#cl08) | resolved | The linked reviews define the name. |
+| X08-066 | A₂ | [MD09](../../OBJECTS_17_CURVES.md#md09) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) [CL10](../../CLASSIFIERS_01_MODULI.md#cl10) | resolved | The linked reviews define the name. |
 | X09-033 | F-theory | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved | The linked review defines the name. |
 
 ## Proposed links

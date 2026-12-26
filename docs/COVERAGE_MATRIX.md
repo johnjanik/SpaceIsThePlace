@@ -9,7 +9,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 **Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
 
 <!-- snapshot -->
-**[Component crosswalk](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. By row: 752 resolved, 20 partial, 22 ambiguous, 1 out of scope, 0 without a component. These are mapping counts, independent of acceptance.
+**[Component crosswalk](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. By row: 759 resolved, 21 partial, 14 ambiguous, 1 out of scope, 0 without a component. These are mapping counts, independent of acceptance.
 
 **[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · [claims to read](review/RELEASE_CLAIMS.md) · 354 claims: 0 accepted, 325 proposed, 29 blocked.
 <!-- /snapshot -->
@@ -26,7 +26,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[R08 · Operators, absolute families and motives](review/charts/r-08.md)** · 172 rows, 129 reviews read twice. 176 new components, 65 corrections, 10 code changes. Rows at publication: 67 resolved, 102 partial and 3 ambiguous. No claims, relations or decisions. Independent review pending.
 
-**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 357 resolved, 21 partial and 28 ambiguous. 88 new reviews and 547 changes, then 307 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
+**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 345 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
 
 **[R09 · Cross-family sweep](review/charts/r-09.md)** · 140 rows, 95 reviews read twice. 180 new components, 246 corrections, 11 code changes. Rows at publication: 121 resolved, 14 partial and 5 ambiguous. Three claims are more precise and none is new. No relations or decisions. Independent review pending.
 
@@ -786,7 +786,7 @@ O17 covers [moduli functors and schemes](OBJECTS_17_FUNCTORS.md), [curves and bu
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| O17-001 | Moduli spaces and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [MD23](OBJECTS_17_FUNCTORS.md#md23) 14D22 14D23 14L24 58D27 · [ZD21](CLASSIFIERS_03_MODULI.md#zd21) 14L30 14D22 14D23 | Not assessed |
+| O17-001 | Moduli spaces and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST05](OBJECTS_15_ALGEBRAIC.md#st05) 14A20 14D23 · [MD01](OBJECTS_17_FUNCTORS.md#md01) 14D22 14D23 · [MD23](OBJECTS_17_FUNCTORS.md#md23) 14D22 14D23 14L24 58D27 · [ZD21](CLASSIFIERS_03_MODULI.md#zd21) 14L30 14D22 14D23 · [PR10](CLASSIFIERS_05_DESCENT.md#pr10) 14D23 18F20 | Not assessed |
 | O17-002 | Hilbert schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD02](OBJECTS_17_FUNCTORS.md#md02) 14C05 14D22 · [MD16](OBJECTS_17_POLARIZED.md#md16) 14J42 14J35 14J10 · [CL14](CLASSIFIERS_01_MODULI.md#cl14) 14C05 14D22 | Not assessed |
 | O17-003 | Quot schemes | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD03](OBJECTS_17_FUNCTORS.md#md03) 14D20 14C05 | Not assessed |
 | O17-004 | Picard schemes and stacks | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ST22](OBJECTS_15_ALGEBRAIC.md#st22) 14D20 14H60 · [ST23](OBJECTS_15_TOPOI.md#st23) 18F20 14D23 · [MD04](OBJECTS_17_FUNCTORS.md#md04) 14K30 14H40 · [MD15](OBJECTS_17_FUNCTORS.md#md15) 14K30 14D23 · [MD22](OBJECTS_17_GAUGE.md#md22) 14H60 14H70 14K30 · [CL11](CLASSIFIERS_01_MODULI.md#cl11) 14K30 14D23 · [CL17](CLASSIFIERS_01_MODULI.md#cl17) 14K30 14C22 | Not assessed |
@@ -953,7 +953,7 @@ Finalized: 0 / 10.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
-| Q01-001 | Degree-$n$ covering spaces — $BS_n$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL01](CLASSIFIERS_01_TOPOLOGY.md#cl01) 55R15 55R35 · [SX16](SUPPLEMENTAL_08_TOPOLOGY.md#sx16) 55R35 55R15 20B30 | Not assessed |
+| Q01-001 | Degree-$n$ covering spaces — $BS_n$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [D05](OBJECTS_03_CLASSIFIERS.md#d05) 55R35 55P20 · [CL01](CLASSIFIERS_01_TOPOLOGY.md#cl01) 55R15 55R35 · [SX16](SUPPLEMENTAL_08_TOPOLOGY.md#sx16) 55R35 55R15 20B30 | Not assessed |
 | Q01-002 | Rank-$n$ real vector bundles — $BO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL02](CLASSIFIERS_01_TOPOLOGY.md#cl02) 55R25 55R35 · [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [SG02](CLASSIFIERS_02_FRAMES.md#sg02) 53C10 53B20 53C20 | Not assessed |
 | Q01-003 | Rank-$n$ complex vector bundles — $BU(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL03](CLASSIFIERS_01_TOPOLOGY.md#cl03) 55R25 55R35 55R40 · [SX15](SUPPLEMENTAL_08_TOPOLOGY.md#sx15) 55R35 55R25 55R40 | Not assessed |
 | Q01-004 | Oriented bundles — $BSO(n)$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [CL04](CLASSIFIERS_01_TOPOLOGY.md#cl04) 55R15 55R40 · [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) 55R37 57R15 55R40 · [SG01](CLASSIFIERS_02_FRAMES.md#sg01) 53C10 55R40 | Not assessed |
@@ -1215,7 +1215,7 @@ FT08 records the continuous-core theorem. FT09–FT11 apply the distinctions to 
 | Q09-001 | $\mathrm I_n,\mathrm I_\infty$ — Minimal projections; $B(\mathcal H)$ with usual trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS04](OBJECTS_20_FACTORS.md#os04) 46L10 46L36 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) 46L36 46L10 · [FT02](CLASSIFIERS_09_SEMIFINITE.md#ft02) 46L36 46L10 | Not assessed |
 | Q09-002 | $\mathrm{II}_1$ — No minimal projections; normalized finite faithful trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT09](CLASSIFIERS_09_GRAVITY.md#ft09) 46L60 81T20 83F05 · [FT03](CLASSIFIERS_09_SEMIFINITE.md#ft03) 46L36 46L10 06C20 | Not assessed |
 | Q09-003 | $\mathrm{II}_\infty$ — No minimal projections; faithful normal semifinite trace with infinite unit trace | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FT08](CLASSIFIERS_09_GRAVITY.md#ft08) 46L55 46L36 · [FT10](CLASSIFIERS_09_GRAVITY.md#ft10) 83C40 81T35 46L60 · [FT11](CLASSIFIERS_09_GRAVITY.md#ft11) 83C57 83C47 46L60 · [FT04](CLASSIFIERS_09_SEMIFINITE.md#ft04) 46L36 46L10 46L06 | Not assessed |
-| Q09-004 | $\mathrm{III}_0,\mathrm{III}_\lambda,\mathrm{III}_1$ — No nonzero normal semifinite trace; type subdivision by modular invariants, $0<\lambda<1$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT05](CLASSIFIERS_09_MODULAR.md#ft05) 46L36 46L55 11R58 · [FT06](CLASSIFIERS_09_MODULAR.md#ft06) 46L36 46L55 11R58 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
+| Q09-004 | $\mathrm{III}_0,\mathrm{III}_\lambda,\mathrm{III}_1$ — No nonzero normal semifinite trace; type subdivision by modular invariants, $0<\lambda<1$ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [OS14](OBJECTS_20_FACTORS.md#os14) 46L36 46L10 · [ZD11](CLASSIFIERS_03_RANKS.md#zd11) 46L10 46L08 06C20 · [FT05](CLASSIFIERS_09_MODULAR.md#ft05) 46L36 46L55 11R58 · [FT06](CLASSIFIERS_09_MODULAR.md#ft06) 46L36 46L55 11R58 · [FT07](CLASSIFIERS_09_MODULAR.md#ft07) 46L36 46L55 11M55 | Not assessed |
 
 Finalized: 0 / 4.
 
@@ -1383,7 +1383,7 @@ Finalized: 0 / 30.
 | X06-026 | Baxter Q-operators | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12) 22E57 47B07 14D24 · [SC14](CLASSIFIERS_10_GEOMETRIC.md#sc14) 81R12 82B23 | Not assessed |
 | X06-027 | Maass forms | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC06](CLASSIFIERS_10_AUTOMORPHIC.md#sc06) 11F72 11F37 58J50 | Not assessed |
 | X06-028 | Selberg trace formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LC17](CLASSIFIERS_06_SPECTRAL.md#lc17) 11F72 22E40 · [SC08](CLASSIFIERS_10_AUTOMORPHIC.md#sc08) 11F72 11M36 | Not assessed |
-| X06-029 | Weil explicit formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC05](CLASSIFIERS_10_SCALING.md#sc05) 11M06 11M26 11M55 | Not assessed |
+| X06-029 | Weil explicit formula | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [SC05](CLASSIFIERS_10_SCALING.md#sc05) 11M06 11M26 11M55 · [SC15](CLASSIFIERS_10_SCALING.md#sc15) 11R42 11M26 11R56 | Not assessed |
 | X06-030 | spectral action | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15) 11S37 22E50 14D24 · [LI05](CLASSIFIERS_07_GEOMETRIC.md#li05) 14G45 14D24 11S37 | Not assessed |
 | X06-031 | arithmetic and geometric Frobenius | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [A10](ARITHMETIC.md) 11R37 11R32 · [U20](OBJECTS_12_COVERS.md#u20) 11R32 11S15 · [U11](OBJECTS_12_FIELDS.md#u11) 12E20 14G15 · [MD20](OBJECTS_17_SYSTEMS.md#md20) 14F20 14F35 · [DY16](OBJECTS_21_FLOWS.md#dy16) 37C27 11R37 11M55 · [MA24](OBJECTS_22_ABSOLUTE.md#ma24) 14C15 11R37 11S40 · [MA02](OBJECTS_22_MOTIVES.md#ma02) 14C15 14F20 14F40 · [AC04](CLASSIFIERS_11_BASE.md#ac04) 37C27 11R37 11R18 | Not assessed |
 
@@ -1481,8 +1481,8 @@ Finalized: 0 / 17.
 | X08-062 | E₈ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [W18](OBJECTS_11_GROUPS.md#w18) 22C05 22E15 · [FL19](CLASSIFIERS_04_EXCEPTIONAL.md#fl19) 20G41 | Not assessed |
 | X08-063 | SL₃/B | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [Y17](OBJECTS_10_INCIDENCE.md#y17) 14M15 14M12 · [W03](OBJECTS_11_FLAGS.md#w03) 14M15 14M17 · [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) 14M15 | Not assessed |
 | X08-064 | A₁ × A₁ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL06](CLASSIFIERS_04_MIDDLE.md#fl06) 14K10 | Not assessed |
-| X08-065 | M₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 · [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) 14H10 | Not assessed |
-| X08-066 | A₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 · [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) 14K10 | Not assessed |
+| X08-065 | M₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD07](OBJECTS_17_CURVES.md#md07) 14H10 14D23 · [CL08](CLASSIFIERS_01_MODULI.md#cl08) 14H10 14D23 · [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) 14H10 | Not assessed |
+| X08-066 | A₂ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [MD09](OBJECTS_17_CURVES.md#md09) 14K10 14G35 · [CL10](CLASSIFIERS_01_MODULI.md#cl10) 14K10 14D23 · [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) 14K10 | Not assessed |
 
 Finalized: 0 / 66.
 
@@ -1523,7 +1523,7 @@ Finalized: 0 / 66.
 | X09-031 | 6D (2,0) theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH32](CLASSIFIERS_08_CORRESPONDENCES.md#ph32) 81T13 81T60 81T35 | Not assessed |
 | X09-032 | M-theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL13](CLASSIFIERS_04_PHYSICS.md#fl13) 83E50 · [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) 83E50 81T33 | Not assessed |
 | X09-033 | F-theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL14](CLASSIFIERS_04_PHYSICS.md#fl14) 14J27 | Not assessed |
-| X09-034 | type IIA string theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) 83E50 81T33 | Not assessed |
+| X09-034 | type IIA string theory | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH16](CLASSIFIERS_08_GRAVITY.md#ph16) 81T30 14H10 · [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) 83E50 81T33 | Not assessed |
 | X09-035 | BFSS matrix model | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH38](CLASSIFIERS_08_GRAVITY.md#ph38) 81T32 83E50 | Not assessed |
 | X09-036 | C₃ gauge field | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [FL13](CLASSIFIERS_04_PHYSICS.md#fl13) 83E50 · [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) 83E50 81T33 | Not assessed |
 | X09-037 | higher differential cohomology | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡/🟡/🟡/🟡 | 🔍 [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) 83E50 81T33 | Not assessed |

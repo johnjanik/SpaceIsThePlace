@@ -34,11 +34,11 @@ A row counts once, with its least settled component. Resolved identifies what th
 
 | Family | Rows | Components | Resolved | Partial | Ambiguous | Missing | Out of scope | Without a component |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Objects | 334 | 383 | 325 | 1 | 8 | 0 | 0 | 0 |
-| Classifiers and comparisons | 152 | 428 | 133 | 10 | 8 | 0 | 1 | 0 |
+| Objects | 334 | 383 | 326 | 2 | 6 | 0 | 0 | 0 |
+| Classifiers and comparisons | 152 | 428 | 138 | 9 | 4 | 0 | 1 | 0 |
 | Families | 45 | 45 | 45 | 0 | 0 | 0 | 0 | 0 |
-| Further names | 264 | 273 | 249 | 9 | 6 | 0 | 0 | 0 |
-| All | 795 | 1129 | 752 | 20 | 22 | 0 | 1 | 0 |
+| Further names | 264 | 273 | 250 | 10 | 4 | 0 | 0 | 0 |
+| All | 795 | 1129 | 759 | 21 | 14 | 0 | 1 | 0 |
 
 ## Decisions
 

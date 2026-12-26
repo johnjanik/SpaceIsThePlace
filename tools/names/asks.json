@@ -911,5 +911,101 @@
   ],
   "text": "Ambrosino and Teschner, [Analytic Langlands Correspondence from Separation of Variables](https://arxiv.org/abs/2510.06991), section 2: which operator is the unitary K in Q_y = K H_y? Its definition in the paper settles whether K is the modification at one of the marked points, as in the parabolic study of Etingof, Frenkel and Kazhdan. SC12 could then define K, and LI07 could say that both use the same identification. The two texts are right for either answer.",
   "queue": "src-langlands"
+ },
+ {
+  "batch": "S19",
+  "refs": [
+   "NQ01"
+  ],
+  "text": "Which noncommutative schemes does tex:331 mean? NQ01 defines five uses, each with a letter: (a) dg categories with one generator, (b) the graded quotient categories of Artin and Zhang, (c) Grothendieck categories, (d) schemes with a sheaf of algebras, (e) the NC schemes of Kapranov. Recommended is (a), because the same row goes on with noncommutative Calabi–Yau geometries, Landau–Ginzburg categories and noncommutative motives, which are built on it. A letter settles O19-001.",
+  "queue": "noncommutative-schemes"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "CLM-0011",
+   "CLM-0315"
+  ],
+  "text": "CLM-0011 is blocked with the reason that the card of F02 specifies no spectral triple and no summability convention. The card names both now: ℂⁿ acting diagonally on ℂⁿ with D = 0 and the infimum over positive s. CLM-0315 states the value 0 for them. Corrected reason: The algebra alone fixes no exponent. CLM-0315 has the value for the triple on the card.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "CLM-0096",
+   "M04"
+  ],
+  "text": "CLM-0096 gives the sign motive M04 the value 1 in the lane LN-SY01, because its automorphisms are the scalars 𝔾ₘ. Pilot 6 says the same, and the card of M03 has 2 there for the scalars on its two summands. The card of M04 and its row in section 5 of LANES.md still have 0 in this lane and the order 2 of C₂ in LN-SY02. C₂ is the image of the Galois group and belongs to M05, see CLM-0102. The claim is right. Corrected words for both places: 1 (SY01: scalars 𝔾ₘ); 1 component (SY02); 0 (SY03: finite image). The sentence below the table says that E01 against M04 separates on LN-SY03 alone. The word “alone” goes, because the two then differ on LN-SY01 and LN-SY02 as well.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "CLM-0087",
+   "E01"
+  ],
+  "text": "The row E01 in section 5 of LANES.md parks the lane LN-D01 with the reason that there is no canonical real structure. A curve over ℚ has one by ℚ ⊂ ℝ. CLM-0087 uses it, E(ℝ) is a real manifold of dimension 1, and Pilot 5 corrects the reason in words. Corrected reason: parked, because the card is about the scheme and names no real realization. E(ℝ) has real dimension 1, and E(ℂ), the record E02, has 2.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "CLM-0098",
+   "CLM-0034",
+   "LN-C01"
+  ],
+  "text": "The lane LN-C01 in section 3 of LANES.md says “stacky negatives allowed; rigid = 0”. For a rigid object with automorphisms of positive dimension the two rules contradict each other. The sign line M04 is rigid, and in the stack of one-dimensional representations it has dimension −1 because of its scalars. Corrected words: a rigid object has 0 for a coarse classifier and −dim Aut for a stack. The rows F01 and C01 keep their 0 with both, because their automorphism groups have dimension 0. Three rows of section 5 give a value in this lane that a blocked claim leaves open. M04 has “0, rigid” and gets the classifier that is chosen for CLM-0098. H01 has “0, rigid” too, and its cell is parked with the correction for CLM-0141, because no moduli problem is declared for compact G₂. R04 has 1 for the angle, while CLM-0034 is blocked because no classifier is declared, and the card leaves the dimension open. Corrected words for R04: parked (C01: no moduli problem declared); classified by the angle up to sign and integers, Rieffel (C03).",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "CLM-0036",
+   "CLM-0030",
+   "R04"
+  ],
+  "text": "CLM-0036 gives the full automorphism group of the rotation algebra the value 2 in the lane LN-SY01. It is blocked because equality with the two-torus is not proved, and the card and Pilot 3 call the dimension open. Equality is false. Let h = Σ tₖ(Uᵏ + U⁻ᵏ) with k from 1 to n and real tₖ. The conjugations by exp(ih) are a continuous homomorphism from ℝⁿ to the group of ∗-automorphisms with the point-norm topology of CLM-0030. It is injective. The center of the algebra consists of the scalars, and if exp(ih) is a scalar, the real function h on the circle has values in a discrete set, so it is constant and all tₖ are 0. The group therefore contains a homeomorphic copy of a closed ball of ℝⁿ for every n, and no finite value fits. Corrected value: ∞ for the full group. The 2 belongs to the torus action of CLM-0030. The cell “≥ 2” of R04 in section 5 of LANES.md and the words “Full automorphism dimension unresolved” on the card can then give ∞ as well.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "LN-SY02",
+   "LN-I06"
+  ],
+  "text": "Two lines of section 3 of LANES.md lack a hypothesis. The law of Hurwitz, order at most 84(g−1), needs characteristic zero. The curve y³ + y = x⁴ over an algebraic closure of 𝔽₃ has genus 3 and 6048 automorphisms, and 84(g−1) is 168. LN-I06, holonomy dimension at most the dimension of the structure group, needs a parallel G-structure. The round seven-sphere has a G₂-structure, and its Levi-Civita holonomy group SO(7) has dimension 21, more than 14. Corrected hypotheses: smooth projective curves of genus g ≥ 2 over an algebraically closed field of characteristic zero, and Riemannian manifolds with a parallel G-structure. No claim uses the wider wording.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S20",
+  "refs": [
+   "LN-D06",
+   "LN-D07",
+   "G19"
+  ],
+  "text": "Section 1 of LANES.md gives “covering = Hausdorff dimension on manifolds” as an example of an identification. This holds for the distance of a Riemannian metric, as in G10, and can fail for other distances with the same topology. The Heisenberg group with its sub-Riemannian distance in G19 is a manifold of covering dimension 3 and Hausdorff dimension 4, and the reading paths of COVERAGE_MATRIX.md compare G15 with G19 for this reason. The general statement is the inequality LN-I01. Corrected words: covering = Hausdorff dimension on Riemannian manifolds.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S21",
+  "refs": [
+   "CLM-0141",
+   "CLM-0188",
+   "H01",
+   "A05"
+  ],
+  "text": "Two cells in section 5 of LANES.md give a value that a claim leaves open. The row H01 has “0, rigid” in the lane LN-C01, which section 3 keeps for points of a reviewed moduli problem. No moduli problem is declared for compact G₂, and CLM-0141 is blocked for this reason. A coarse classifier of compact Lie groups gives 0 and their stack gives −14, because the automorphism group of G₂ has dimension 14. The row A05 has 1 in the lane LN-SY01, which section 3 keeps for records with a declared automorphism object. None is declared for the adèle class space, and CLM-0188 is blocked for this reason. The 1 belongs to the subgroup of positive real scalings and stands in CLM-0165. The claims are right. Pilots 7 and 8 say the same, and the cards of H01 and A05 restrict both values in words. Corrected words for H01: parked (C01: no moduli problem declared); classified, Killing–Cartan (C03). Corrected words for A05: parked (SY01: no automorphism object declared); the positive real scalings act as a group of dimension 1.",
+  "queue": "claim-words"
+ },
+ {
+  "batch": "S21",
+  "refs": [
+   "CLM-0166",
+   "A05",
+   "LN-D06",
+   "ZD04"
+  ],
+  "text": "Section 3 of LANES.md gives the lane LN-D06, covering dimension, the domain “topological spaces”. The adèle class space is a topological space, and CLM-0166 parks it in this lane because its quotient topology is not Hausdorff. The row A05 in section 5, the card and Pilot 8 do the same. ZD04 defines the invariant for nonempty paracompact Hausdorff spaces, and FL02 keeps the Sierpiński space outside for this reason. The open decision on CLM-0166 in REVIEW_QUEUE.md recommends the same answer. The claim is right. Corrected words for the domain of LN-D06: nonempty paracompact Hausdorff spaces, as in ZD04. The recorded values 0 of F01, C01 and C02 and the identification LN-I01 on separable metric spaces lie inside this domain.",
+  "queue": "claim-words"
  }
 ]

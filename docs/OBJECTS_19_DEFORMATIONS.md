@@ -36,7 +36,7 @@ Irrational rotation algebra · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31
 | Symmetry | Independent phases rotate the generators |
 | Dimension | Flat smooth triple has spectral dimension two. The inducing circle has dimension one |
 | Classification | Let ℤ act on the circle with pullback z ↦ exp(2πiα)z. Isomorphism classes correspond to α up to sign and integers, strong Morita classes to GL₂(ℤ) orbits |
-| Realization | The crossed product identifies U with the coordinate and V with the implementer. [R04](FOUNDATIONS.md) writes the relation with U and V exchanged |
+| Realization | The crossed product identifies U with the coordinate and V with the implementer. In [R04](FOUNDATIONS.md) U is the coordinate too and V implements the pullback along the inverse rotation, as in [OS24](OBJECTS_20_FACTORS.md#os24), so the relation there is UV = exp(2πiα)VU |
 
 **G** A character would force the phase to equal one. **T** The gauge grading is by ℤ². **Cn** Use the trace selecting the constant mode. **Sch** The smooth algebra admits projective modules and index pairings.
 

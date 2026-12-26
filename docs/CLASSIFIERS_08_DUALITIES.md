@@ -149,7 +149,7 @@ Neutral Tannakian category over a field k · [T45](FAMILIES_31_45.md#t45) · [T2
 | Structure | On a rigid abelian symmetric tensor category with End(1) = k, fix an exact faithful k-linear symmetric tensor fiber functor to finite-dimensional vector spaces |
 | Symmetry | Take its tensor automorphism group functor |
 | Dimension | Object rank is the fiber dimension |
-| Classification | Recover an affine group scheme and its finite-dimensional representations. Tensor isomorphisms between two fiber functors over k form an fpqc torsor, and the group can change with the functor |
+| Classification | Recover an affine group scheme and its finite-dimensional representations. Tensor isomorphisms between two fiber functors over k form an fpqc torsor as in [ST21](OBJECTS_15_ALGEBRAIC.md#st21), and the group can change with the functor |
 | Realization | Evaluation gives the comparison functor |
 
 **G** Test automorphisms after scalar extension. **T** Retain the fiber functor. **Cn** No positivity is assumed. **Sch** Use tensor naturality over all k-algebras.

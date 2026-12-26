@@ -86,6 +86,8 @@ Quotient stack [X/G] for a smooth affine group over k · [T32](FAMILIES_31_45.md
 
 Algebraic classifying stack BG · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general G is a sheaf of groups on a site. A right G-torsor over T is a sheaf P over T with a right action of G such that over some cover of T it is equivariantly isomorphic to G with right multiplication. It is trivial, which means isomorphic to G over T, exactly if it has a section over T. Now let G be an affine group scheme over k and take the fpqc topology on schemes over k. Then P is a scheme that is affine over T, and P → T is itself a cover that trivializes P, because P ×_T P ≅ P × G. G need not be of finite type, and the torsors of tensor isomorphisms between two fiber functors in [PH27](CLASSIFIERS_08_DUALITIES.md#ph27) and [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) are of this kind. If G is of finite type, fppf covers give the same torsors. If G is also smooth, étale covers do, and for GLₙ, SLₙ and Sp₂ₙ Zariski covers. For μ_p in characteristic p étale covers are not enough, see [ST07](OBJECTS_15_ALGEBRAIC.md#st07). The table takes a smooth affine G of finite type over k.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Take the quotient of Spec k by a smooth affine group G of finite type. Objects over T are the right G-torsors: schemes P over T with a right action of G such that the pullback of P to some fppf cover T′ → T is equivariantly isomorphic over T′ to T′ × G with right multiplication. Arrows over T are the equivariant isomorphisms. |

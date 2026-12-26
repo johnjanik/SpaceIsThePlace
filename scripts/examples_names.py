@@ -2979,3 +2979,60 @@ def t42_1():
         assert abs(energy(cut, 2) - cut / (1 + cut)) < 1e-3  # 2k = dim: the energy stays below 1
         assert energy(cut, 1) > sup**2  # 2k > dim: the energy bounds the function
     assert math.log(1 + 300) ** 2 > 30 * energy(300, 2)  # so no such bound holds for 2k = dim
+
+
+def nq06_2():
+    """The inverse rotation, with the same U, gives the relation of R04."""
+    from cmath import exp, pi
+    n, k = 5, 2                                     # functions on the n-th roots of unity, turned by k/n
+    e = lambda x: exp(2j * pi * x)
+    U = lambda f: [e(j / n) * f[j] for j in range(n)]       # multiplication by the coordinate
+    V = lambda f: [f[(j + k) % n] for j in range(n)]        # pullback along z ↦ e(k/n)z, as in NQ06
+    W = lambda f: [f[(j - k) % n] for j in range(n)]        # pullback along the inverse rotation, as in R04 and OS24
+    c = e(k / n)
+    f = [1, 2j, -3, 0.5, 4]
+    same = lambda a, b: all(abs(x - y) < 1e-9 for x, y in zip(a, b))
+    assert same(V(U(f)), [c * x for x in U(V(f))])          # VU = exp(2πik/n)UV
+    assert same(U(W(f)), [c * x for x in W(U(f))])          # UW = exp(2πik/n)WU with the same U
+    assert not same(U(V(f)), [c * x for x in V(U(f))])      # the relation of R04 fails for the V of NQ06
+
+
+def nq17_1():
+    """A star product with ħ{f,g} becomes one with iħ{f,g} when iħ takes the place of ħ."""
+    from math import comb, factorial
+    def d(p, a, b):  # derivative of a polynomial {(i, j): c}, a times in x and b times in y
+        for v, m in ((0, a), (1, b)):
+            for _ in range(m):
+                p = {(i - (v == 0), j - (v == 1)): c * (i, j)[v] for (i, j), c in p.items() if (i, j)[v]}
+        return p
+    def add(r, p, q, s):  # r + s p q
+        for (i, j), c in p.items():
+            for (k, l), e in q.items():
+                r[i + k, j + l] = r.get((i + k, j + l), 0) + s * c * e
+    def star(f, g, u):  # exponential formula for the bracket {x, y} = 1 with parameter u
+        r = {}
+        for n in range(6):
+            for k in range(n + 1):
+                add(r, d(f, n - k, k), d(g, k, n - k), (u / 2) ** n / factorial(n) * comb(n, k) * (-1) ** k)
+        return r
+    f, g, h, one = {(2, 1): 1}, {(1, 2): 1}, 1e-3, {(0, 0): 1}
+    def error(u, factor):  # (f*g - g*f)/h - factor {f, g}
+        r = {}
+        add(r, star(f, g, u), one, 1 / h), add(r, star(g, f, u), one, -1 / h)
+        add(r, d(f, 1, 0), d(g, 0, 1), -factor), add(r, d(f, 0, 1), d(g, 1, 0), factor)
+        return max(map(abs, r.values()))
+    assert error(h, 1) < 1e-5 and error(1j * h, 1j) < 1e-5  # NQ17 with h, T37 with ih in its place
+    assert error(h, 1j) > 1  # the same parameter does not satisfy both conditions
+
+
+def z22_2():
+    """On the unit circle the action z^(p−q) is the inverse of the action z^(−p)z̄^(−q) of AC07."""
+    from cmath import exp, isclose
+    z = exp(0.7j)  # a point of the unit circle that is no root of unity
+    def z22(p, q): return z ** (p - q)
+    def ac07(p, q): return z ** -p * z.conjugate() ** -q
+    types = [(p, q) for p in range(-3, 4) for q in range(-3, 4)]
+    assert all(isclose(z22(p, q) * ac07(p, q), 1) for p, q in types)  # the two actions are inverse
+    assert not any(isclose(z22(p, q), ac07(p, q)) for p, q in types if p != q)  # they are not equal
+    h = 1.3 * z  # off the circle z^(-p) zbar^(-q) also sees the weight p + q
+    assert isclose(abs(h ** -1 * h.conjugate() ** -2), 1.3 ** -3)

@@ -23,7 +23,7 @@ OUT = WORK / 'consistency'
 FIXED = ('LI02', 'MA12')
 # Pages besides the register that a change may touch. Claims rest on the others, so a reader asks.
 OPEN_PAGES = re.compile(
-    r'COVERAGE_MATRIX|ONTOLOGY|(OBJECTS|CLASSIFIERS|SUPPLEMENTAL|FAMILIES)_\d\d_\w+|review/REVIEW_QUEUE|review/charts/r-0\w+-(ledger|names)'
+    r'COVERAGE_MATRIX|ONTOLOGY|(OBJECTS|CLASSIFIERS|SUPPLEMENTAL|FAMILIES)_\d\d_\w+|review/REVIEW_QUEUE|review/charts/r-0\w+-(ledger|names|charts)'
 )
 FAMILY = re.compile(r'T\d\d')
 VERDICTS = ('same', 'apart', 'translated', 'conflict')

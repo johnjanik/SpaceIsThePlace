@@ -1,0 +1,18 @@
+[
+ {
+  "in": "edits",
+  "id": "page:review/charts/r-09-charts",
+  "has": "says after edit 1 that",
+  "field": "why",
+  "old": "says after edit 1 that",
+  "new": "says that"
+ },
+ {
+  "in": "edits",
+  "id": "page:review/charts/r-09-charts",
+  "has": "named on the card of explicit",
+  "field": "new",
+  "old": "named on the card of explicit without an explanation or a source",
+  "new": "which the card of the arrow explicit names without an explanation or a source"
+ }
+]

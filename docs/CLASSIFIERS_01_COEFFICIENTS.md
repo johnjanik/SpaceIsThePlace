@@ -4,7 +4,7 @@
 
 CL records state a classification claim with its domain and equivalence relation. The first MSC2020 code is primary. Each row uses the five principles. G tests families, T examines tensor reconstruction, Cn operator models and Sch categorical coefficients. Loss refers only to the indicated comparison.
 
-Fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point. Compare rank one first. CL12 and CL18 compare over the analytic category. CL19 changes both the topology and the coefficients. CL13 and CL22 use the same curve. Their Hitchin map has a different target from the classifier of Higgs bundles.
+The tables fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point. The Range lines name their own spaces, bases and groups. Compare rank one first. CL12 and CL18 compare over the analytic category. CL19 changes both the topology and the coefficients. CL13 and CL22 use the same curve. Their Hitchin map has a different target from the classifier of Higgs bundles.
 
 ## CL12
 

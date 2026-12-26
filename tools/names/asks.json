@@ -1007,5 +1007,16 @@
   ],
   "text": "Section 3 of LANES.md gives the lane LN-D06, covering dimension, the domain “topological spaces”. The adèle class space is a topological space, and CLM-0166 parks it in this lane because its quotient topology is not Hausdorff. The row A05 in section 5, the card and Pilot 8 do the same. ZD04 defines the invariant for nonempty paracompact Hausdorff spaces, and FL02 keeps the Sierpiński space outside for this reason. The open decision on CLM-0166 in REVIEW_QUEUE.md recommends the same answer. The claim is right. Corrected words for the domain of LN-D06: nonempty paracompact Hausdorff spaces, as in ZD04. The recorded values 0 of F01, C01 and C02 and the identification LN-I01 on separable metric spaces lie inside this domain.",
   "queue": "claim-words"
+ },
+ {
+  "batch": "S31",
+  "refs": [
+   "C12",
+   "CLM-0309",
+   "MD19",
+   "PH14"
+  ],
+  "text": "C12 says under kwa and kwb that the circle states of the B-model contain the regular functions on the space of flat connections, an infinite-dimensional space. The word regular needs an algebraic structure. For the one of flat connections MD19 says that every regular function on the de Rham space for GL₁ is constant. Biswas and Raghavendra, Line bundles over a moduli space of logarithmic connections on a Riemann surface (2005), have the same for logarithmic connections of coprime rank and degree with fixed determinant and one fixed singular point, although their space is biholomorphic to a space of representations with nonconstant algebraic functions. The B-model uses the complex manifold with structure J and no algebraic structure on it, and this manifold has many holomorphic functions. Corrected words for the chart: “The targets are noncompact, and the circle states of the B-model contain the holomorphic functions on the space of flat connections, among them the traces of holonomies in the adjoint representation, an infinite-dimensional space.” The powers of one nonconstant trace are linearly independent, so the dimension is infinite. The sentence about PH14 and the words of CLM-0309 stay as they are.",
+  "queue": "claim-words"
  }
 ]

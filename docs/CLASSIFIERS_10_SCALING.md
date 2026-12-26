@@ -140,8 +140,8 @@ Hecke characters as automorphic representations of GL₁, their L-functions and 
 | Principle | Classifier review |
 |---|---|
 | Structure | GL₁ is the group scheme over ℤ with GL₁(R) = R^× for every commutative ring R. For a number field F the group GL₁(𝔸_F) = 𝔸_F^× is the idele group, and C_F = 𝔸_F^×/F^× is the idele class group. The automorphic representations of GL₁ over F in the sense of [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) are the continuous characters χ: C_F → ℂ^×, the Hecke characters |
-| Symmetry | χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with abs(ε(χ)) = 1 |
-| Dimension | C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ) |
+| Symmetry | χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with a number ε(χ) of absolute value one, the root number of χ |
+| Dimension | Let ‖·‖ be the idele norm, which the introduction writes a(g) for F = ℚ. C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ) |
 | Classification | Every Hecke character is a unitary one times a real power of the norm. Over ℚ the unitary ones are ω‖·‖^(iλ) with ω of finite order. The ω correspond to the primitive Dirichlet characters: the value of ω at the idele with component p at the prime p and 1 elsewhere is the value at p of the Dirichlet character, for p prime to the conductor |
 | Realization | Let χ be unitary with conductor 𝔣, and let χ(𝔭) be its value at a uniformizer of a prime 𝔭 that does not divide 𝔣. Then L(s,χ) is the product of (1−χ(𝔭)N𝔭^(−s))⁻¹ over these 𝔭. With the factors at infinity below it gives Λ(s,χ) |
 

@@ -26,7 +26,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[R08 · Operators, absolute families and motives](review/charts/r-08.md)** · 172 rows, 129 reviews read twice. 176 new components, 65 corrections, 10 code changes. Rows at publication: 67 resolved, 102 partial and 3 ambiguous. No claims, relations or decisions. Independent review pending.
 
-**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 345 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
+**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 409 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
 
 **[R09 · Cross-family sweep](review/charts/r-09.md)** · 140 rows, 95 reviews read twice. 180 new components, 246 corrections, 11 code changes. Rows at publication: 121 resolved, 14 partial and 5 ambiguous. Three claims are more precise and none is new. No relations or decisions. Independent review pending.
 
@@ -60,7 +60,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[C11 · Quantum geometric Langlands](review/charts/chart-11.md)** · Claims 0299–0301. Global equivalence 0300 blocked. Principal W comparison uses its own endpoints. Independent review pending.
 
-[R02 family index](review/charts/r-02.md) · 45 navigation headings, 44 direct consumer examples. T43 has a proposed comparison only. Heading resolution carries no object approval.
+[R02 family index](review/charts/r-02.md) · 45 navigation headings, 44 direct consumer examples. There T43 has a proposed comparison only. Since R09b the heading of [ST20](OBJECTS_15_TOPOI.md#st20) names T43, and the Range line of [T43](FAMILIES_31_45.md#t43) has a model with the axiom of Kock and Lawvere. Heading resolution carries no object approval.
 
 **[C01 · Abelian / class field (GL₁)](review/charts/chart-01.md)** · real, reciprocity, heckeL, flow. Claims 0251–0259 await independent review.
 
@@ -339,7 +339,7 @@ Finalized: 0 / 45.
 
 **O01** · [Sets and graphs](OBJECTS_01_SETS.md) · [Cellular models](OBJECTS_01_CELLS.md) · [Incidence and fans](OBJECTS_01_INCIDENCE.md) · [Orders and lattices](OBJECTS_01_ORDER.md)
 
-All 21 mentions have draft models. This adds 20 newly linked rows because F01 already covered nonempty finite sets. K02 includes the empty set. These labels describe model scope and do not resolve all meanings of “point”, “graph” or “domain”.
+All 21 mentions have draft models. This adds 20 newly linked rows because F01 already covered nonempty finite sets. K02 includes the empty set. The tables fix one model each. The Range lines of K04, K05 and K20 give general definitions of a point, a graph and a domain and name other uses of these words.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
@@ -407,7 +407,7 @@ Finalized: 0 / 23.
 
 **O03** · [Types and invariants](OBJECTS_03_INVARIANTS.md) · [Classifiers and towers](OBJECTS_03_CLASSIFIERS.md) · [Spectra and higher groupoids](OBJECTS_03_STABLE.md)
 
-All nine O03 mentions have draft models. Q01-007 and X08-016 link the cohomology functor to its representing spaces. Q03-014 links reviews for truncation (D06, ZD14), stable degrees (D07, ZD23) and derived categories (DC06). D05 specializes [B01](DIMENSIONS.md) to discrete groups.
+All nine O03 mentions have draft models. Q01-007 and X08-016 link the cohomology functor to its representing spaces. Q03-014 links reviews for truncation (D06, ZD14), stable degrees (D07, ZD23) and derived categories (DC06). Next to [B01](DIMENSIONS.md) for Lie groups, the table of D05 takes discrete groups, its Range line every topological group, and D10 small categories and monoids.
 
 **Reading paths.** Compare D02 and D03 on the same pair of spaces to see the effect of retaining products. Follow D04 → D06 to see how Eilenberg–Mac Lane spaces supply the fibers of the Postnikov tower. Follow D07 → D08 to see why recovering a spectrum from its infinite loop space requires connectivity and the coherent operations.
 
@@ -429,7 +429,7 @@ Finalized: 0 / 9.
 
 **O04** · [Manifolds and branching](OBJECTS_04_MANIFOLDS.md) · [Generalized smooth models](OBJECTS_04_SMOOTH.md) · [Orbifolds and foliations](OBJECTS_04_FOLIATIONS.md) · [Bundles and connections](OBJECTS_04_BUNDLES.md)
 
-All 22 mentions have draft models. O04-006 separates a branching spacetime (L06) from topology change through a smooth cobordism (L23). L05 fixes a stratified branching space, L04 defines the non-Hausdorff one and L24 the branched manifolds of Williams. L25 defines branching space-times by the causal order alone. Q01-006 retains B01 and gains the principal bundle model. Q01-012 covers flat Betti data only. Q08-001, Q08-002, Q08-008 and Q08-009 link the underlying geometry. Dynamics, gauge stacks and field equations remain outside this pass.
+All 22 mentions have draft models. O04-006 separates a branching spacetime (L06) from topology change through a smooth cobordism (L23). L05 fixes a stratified branching space, L04 defines the non-Hausdorff one and L24 the branched manifolds of Williams. L25 defines branching space-times by the causal order alone. Q01-006 retains B01 and gains the principal bundle model. On Q01-012 the review L22 covers flat Betti data only, and CL12, CL18 and CL19 define the Betti, de Rham and étale versions. Q08-001, Q08-002, Q08-008 and Q08-009 link the underlying geometry. Dynamics, gauge stacks and field equations remain outside this pass.
 
 **Reading paths.** Compare L07 → L08 → L07 on the curve-generated plane to test whether scalar functions recover all plots. Compare L13 and L16 to see which symmetries and return maps are lost on passing to a quotient. Follow L03 → L19 → L20 for the change of variance between derivatives and pullback of covectors.
 
@@ -497,7 +497,7 @@ Finalized: 0 / 18.
 
 All 13 mentions have draft models. O06-012 separates classical Gibbs laws (I12) and quantum equilibrium in a finite matrix algebra (I14). I10 works partitions with variation of information and defines three other uses of the name entropy spaces. I13 treats Shannon entropy as an invariant. The tables of the Gaussian and Wiener reviews use a finite-dimensional centered law and classical real Brownian paths, and I15 defines Gaussian measures on vector spaces of any dimension. I08 defines statistical models and I16 manifolds with a metric, a connection and a cubic form.
 
-**Cross-references.** Q03-012 concerns information dimension under quantization. Q03-015 distinguishes Hilbert dimension from state-space dimension. For X10-034 through X10-036 the reviews of O06 cover ordinary covariance, partition refinements and entropy only. MA19 to MA23 treat finite numerical parts of the arithmetic Gaussian framework and OS19 the classification of Bost–Connes KMS states (X10-010). X03-005 covers matrix states here.
+**Cross-references.** Q03-012 concerns information dimension under quantization. Q03-015 distinguishes Hilbert dimension from state-space dimension. For X10-034 through X10-036 the reviews of O06 cover ordinary covariance, partition refinements and entropy only. MA19 to MA23 treat partial numerical constructions of the arithmetic Gaussian framework and OS19 the classification of Bost–Connes KMS states (X10-010). X03-005 covers matrix states here.
 
 **Reading paths.** Compare weak convergence (I05) with moment control (I06). On the Bernoulli interval compare Wasserstein and Fisher–Rao distances (I06 and I09). Follow a classical probability law from diagonal observables in I11 to the two equilibrium models in I12 and I14.
 
@@ -523,7 +523,7 @@ Finalized: 0 / 13.
 
 **O07** · [Spaces and atlases](OBJECTS_07_AFFINE.md) · [Cartan and Weyl geometry](OBJECTS_07_CONFORMAL.md) · [CR, twistors and boundaries](OBJECTS_07_BOUNDARIES.md) · [Convexity and integral geometry](OBJECTS_07_CONVEX.md)
 
-All 11 mentions have draft coverage. O07-001 separates real affine and projective model spaces. O07-002 separates the corresponding flat manifold structures. The Range line of J13 defines the curved projective classes. J14 gives projective and affine geometries by incidence axioms, J15 treats invariant measures, kinematic formulas and Radon transforms, and J16 convex spaces with an abstract operation of mixing. J05 uses the conformal connection convention for Weyl structures. J10 covers valuations on convex sets.
+All 11 mentions have draft coverage. On O07-001 the tables of J01 and J12 take real affine and projective spaces, and their Range lines every field or skew field. O07-002 separates the corresponding flat manifold structures. The Range line of J13 defines the curved projective classes. J14 gives projective and affine geometries by incidence axioms, J15 treats invariant measures, kinematic formulas and Radon transforms, and J16 convex spaces with an abstract operation of mixing. The table of J05 uses the conformal connection convention for Weyl structures, and its Range line adds the wider use of Čap and Slovák. J10 covers valuations on convex sets.
 
 **Reading paths.** Compare J01 → J12 with J02 → J13 to test whether a hyperplane at infinity can be chosen globally. J07 covers the twistor example on the six-dimensional floor Q04-008. J08 links hyperbolic conformal infinity and the boundary of global AdS₅. PH33 reviews the field theory and duality side of Q08-033 and keeps the duality a conjecture. Compare J09 through J11 to see how integrating directional widths gives perimeter while discarding the direction profile.
 
@@ -585,7 +585,7 @@ Finalized: 0 / 25.
 
 **O09** · [Strata and links](OBJECTS_09_STRATA.md) · [Algebraic and differentiable singularities](OBJECTS_09_SINGULARITIES.md) · [Cone points and quotients](OBJECTS_09_QUOTIENTS.md)
 
-All six mentions have draft models. V02 excludes codimension-one strata. V04 uses complex algebraic varieties and V05 uses reduced smooth functions on locally embedded spaces. V06 fixes an effective finite cyclic rotation action. The O10-002 and O15-007 links cover one curve and one quotient respectively. Q05-006 records test objects in the quotient example.
+All six mentions have draft models. V02 excludes codimension-one strata. The table of V04 takes complex algebraic varieties, that of V05 reduced smooth functions on locally embedded spaces and that of V06 an effective finite cyclic rotation action. Their Range lines treat other fields, functions with nilpotents and quotients by discrete groups of isometries. V07 defines metric cones and Riemannian spaces with conical points. The O10-002 and O15-007 links cover one curve and one quotient respectively. Q05-006 records test objects in the quotient example.
 
 **Reading paths.** Test V01–V03 on the tripod and compare it with the suspension of a torus. Compare the same cusp parametrization in V04 and V05 using local rings and smooth germs. V06 shows how an orbifold stabilizer and a metric cone angle can survive when the coarse algebraic curve is regular.
 
@@ -602,7 +602,7 @@ Finalized: 0 / 6.
 
 ## Algebraic geometry
 
-O10 covers [schemes](OBJECTS_10_SCHEMES.md), [varieties and curves](OBJECTS_10_VARIETIES.md), [surfaces](OBJECTS_10_SURFACES.md), [groups and toric varieties](OBJECTS_10_GROUPS.md), [descent and limits](OBJECTS_10_LIMITS.md), [incidence loci](OBJECTS_10_INCIDENCE.md). The seven surface models overlap and use smooth complex projective examples. Y28 links to X08-040 only to compare the quintic threefold with a quintic surface. Y17 covers the finite flag example in Q04-008. Y14 and Y15 distinguish a filtered union from a cofiltered diagram.
+O10 covers [schemes](OBJECTS_10_SCHEMES.md), [varieties and curves](OBJECTS_10_VARIETIES.md), [surfaces](OBJECTS_10_SURFACES.md), [groups and toric varieties](OBJECTS_10_GROUPS.md), [descent and limits](OBJECTS_10_LIMITS.md), [incidence loci](OBJECTS_10_INCIDENCE.md). The seven surface models overlap. Their tables use smooth complex projective examples, and Y29 defines surfaces over every field. Y28 links to X08-040 only to compare the quintic threefold with a quintic surface. Y17 covers the finite flag example in Q04-008. Y14 and Y15 distinguish a filtered union from a cofiltered diagram.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
@@ -782,7 +782,7 @@ Finalized: 0 / 14.
 
 O17 covers [moduli functors and schemes](OBJECTS_17_FUNCTORS.md), [curves and bundles](OBJECTS_17_CURVES.md), [polarized varieties and a Shimura example](OBJECTS_17_POLARIZED.md), [representations and local systems](OBJECTS_17_SYSTEMS.md), and [Higgs bundles, instantons and Hitchin systems](OBJECTS_17_GAUGE.md). Cross-links cover the named examples only. Q04-010 distinguishes real dimension eight of the fourfold fibers in MD16–MD17 from real dimension eight of the classifier in MD11. The table of MD20 uses fixed finite coefficients, and that of MD21 fixes the round four-sphere. MD23 separates the kinds of moduli spaces, MD24 defines instantons on four-manifolds and MD25 Higgs bundles for reductive groups.
 
-**Follow rank one on a genus-two complex curve.** [MD04](OBJECTS_17_FUNCTORS.md#md04) gives a two-dimensional Picard scheme in degree zero. [MD06](OBJECTS_17_GAUGE.md#md06) adds a two-dimensional space of Higgs fields. Its four-dimensional coarse moduli space corresponds by nonabelian Hodge theory to the character torus in [MD18](OBJECTS_17_SYSTEMS.md#md18). [MD13](OBJECTS_17_SYSTEMS.md#md13) restores scalar stabilizers, giving classical stack dimension three. [MD19](OBJECTS_17_SYSTEMS.md#md19) gives virtual dimension two for the derived de Rham problem. The two occurrences of dimension two measure different things.
+**Follow rank one on a genus-two complex curve.** [MD04](OBJECTS_17_FUNCTORS.md#md04) gives a two-dimensional Picard scheme in degree zero. [MD06](OBJECTS_17_GAUGE.md#md06) adds a two-dimensional space of Higgs fields. Its four-dimensional coarse moduli space corresponds by nonabelian Hodge theory to the character torus in [MD18](OBJECTS_17_SYSTEMS.md#md18). [MD13](OBJECTS_17_SYSTEMS.md#md13) restores scalar stabilizers, giving classical stack dimension three. [MD19](OBJECTS_17_SYSTEMS.md#md19) gives virtual dimension two for the derived de Rham problem. The three occurrences of dimension two measure different things.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
@@ -1047,7 +1047,7 @@ Finalized: 0 / 15.
 
 Read each heading as a source grouping. For placement, use the individual example and its [dimension convention](#dimension-conventions). For example, a K3 surface has real dimension four, while its fixed-degree polarized moduli problem has complex dimension 19. Arithmetic and quantum examples can accompany a floor without sharing its dimension. FL20 preserves the source label 196 pending identification of a construction. CL24 on the last page states when a moduli problem is infinite-dimensional.
 
-The 95 table entries include one unresolved question. Each MSC2020 code counts once per bundle in the snapshot. Links from individual objects carry the relevant subset of codes.
+The tables of examples have 97 entries in FL01–FL22 and seven in CL24. The entry of FL20 is an unresolved question. Each MSC2020 code counts once per bundle in the snapshot. Links from individual objects carry the relevant subset of codes.
 
 | ID | Entry / review scope | S | Sy | D | C | R | G/T/Cn/Sch | Review | Lean |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
@@ -1223,7 +1223,7 @@ Finalized: 0 / 4.
 
 [Scaling and explicit formulas](CLASSIFIERS_10_SCALING.md) · [Modular and adelic spectra](CLASSIFIERS_10_AUTOMORPHIC.md) · [Analytic geometric Langlands](CLASSIFIERS_10_GEOMETRIC.md)
 
-All four source rows have dedicated draft reviews. Select the space, coefficient system, operator, domain and normalization before comparing spectra. SC01–SC05 distinguish continuous dilation, periodic modes, absorption in a weighted quotient, possible resonances and arithmetic distributions. SC06–SC11 separate Laplace eigenvalues, Hecke characters and local factors. SC12–SC14 compare integral, differential and difference operators in specified models. SC15 treats GL₁ with its Hecke characters and explicit formulas. SX50 to SX52 state the spectral theorem with the parts of a spectrum, Stone's theorem and the Hamiltonian xp.
+All four source rows have dedicated draft reviews. Select the space, coefficient system, operator, domain and normalization before comparing spectra. SC01–SC05 distinguish continuous dilation, periodic modes, absorption in a weighted quotient, possible resonances and arithmetic distributions. SC06–SC11 separate Laplace eigenvalues, Hecke eigenvalues and local factors. SC12–SC14 compare integral, differential and difference operators in specified models. SC15 treats GL₁ with its Hecke characters and explicit formulas. SX50 to SX52 state the spectral theorem with the parts of a spectrum, Stone's theorem and the Hamiltonian xp.
 
 Compare [SC05](CLASSIFIERS_10_SCALING.md#sc05) with [SC08](CLASSIFIERS_10_AUTOMORPHIC.md#sc08) through primitive orbits and their repeats. The weights and spectral spaces differ. A formal resemblance supplies neither a common self-adjoint operator nor a proof of the Riemann hypothesis.
 

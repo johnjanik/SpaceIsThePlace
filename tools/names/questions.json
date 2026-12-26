@@ -256,8 +256,8 @@
     "state": "new",
     "after": "gl-twist-cards",
     "cells": [
-     "Do the claims and planning lines in the list get the corrected words?",
-     "Yes. The list gives the words for each line, with the calculation. One claim is false as stated, CLM-0036: its value 2 belongs to the torus action of CLM-0030, and the full automorphism group has infinite dimension. The other lines correct the reason for the block of CLM-0011, the card of M04 and some rules and rows of [LANES.md](../LANES.md). No other claim gets a new value.",
+     "Do the claims, the chart and the planning lines in the list get the corrected words?",
+     "Yes. The list gives the words for each line, with the calculation. One claim is false as stated, CLM-0036: its value 2 belongs to the torus action of CLM-0030, and the full automorphism group has infinite dimension. The other lines correct the reason for the block of CLM-0011, the card of M04, one sentence of the chart [C12](charts/chart-12.md) and some rules and rows of [LANES.md](../LANES.md). No other claim gets a new value.",
      "[R09b](charts/r-09b.md#open-questions-for-a-person)"
     ]
    }

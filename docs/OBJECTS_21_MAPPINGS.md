@@ -4,7 +4,7 @@
 
 DY-IDs distinguish models of O21 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Use compactly generated spaces for continuous mapping objects and convenient smooth manifolds for the smooth models. Forgetting regularity changes the test families. Taking a gauge quotient changes which data count as equivalent.
+Use the compact-open topology for sets of continuous maps and convenient smooth manifolds for the smooth models. DY12 says where one passes to compactly generated spaces. Forgetting regularity changes the test families. Taking a gauge quotient changes which data count as equivalent.
 
 ## DY10
 

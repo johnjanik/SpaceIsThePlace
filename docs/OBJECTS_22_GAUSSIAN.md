@@ -4,7 +4,7 @@
 
 MA-IDs distinguish models of O22 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-These records describe partial numerical constructions under O22-010. Their parent is conjectural. The calculations below require only the stated inputs. They do not provide the comparison functor sought in [MA07](OBJECTS_22_SHTUKAS.md#ma07). Here the rank of a subspace is its dimension, divided by a normalizing number where the record says so, and the rank of a matrix is the dimension of its image. Both are distinct from minimum tensor decomposition length.
+These records describe partial numerical constructions under O22-010. Their parent is conjectural. The calculations below require only the stated inputs. They do not provide the comparison functor sought in [MA07](OBJECTS_22_SHTUKAS.md#ma07). Here the rank of a subspace is its dimension, divided by a normalizing number where the record says so, and the rank of a matrix is the dimension of its image. No record here uses the length of a shortest decomposition of a tensor into pure tensors. For a tensor with two factors this length is the rank of its matrix, and for more factors it is a separate notion.
 
 ## MA19
 

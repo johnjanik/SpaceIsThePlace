@@ -4,7 +4,7 @@
 
 MD-IDs distinguish models of O17 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Work over ℂ with smooth proper geometrically connected curves. The dimensions in this register are complex algebraic dimensions of the indicated classifiers. The base curve in MD12 stays fixed.
+Work over ℂ with smooth proper geometrically connected curves. Beyond this MD07 defines stable curves, which can have nodes, and MD08 and MD09 name the stacks over ℤ. The dimensions in this register are complex algebraic dimensions of the indicated classifiers. The base curve in MD12 stays fixed.
 
 ## MD07
 

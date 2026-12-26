@@ -3036,3 +3036,67 @@ def z22_2():
     assert not any(isclose(z22(p, q), ac07(p, q)) for p, q in types if p != q)  # they are not equal
     h = 1.3 * z  # off the circle z^(-p) zbar^(-q) also sees the weight p + q
     assert isclose(abs(h ** -1 * h.conjugate() ** -2), 1.3 ** -3)
+
+
+def os07_1():
+    """On a plane wave of a flat torus D = Σ c(eⱼ)∂ⱼ acts by 2πi c(v)."""
+    from cmath import exp, pi
+    v = (3, -1)  # a dual lattice vector of a flat two-torus, |v|² = 10
+    c1, c2 = ((0, 1j), (1j, 0)), ((0, 1), (-1, 0))  # squares −1, anticommuting, as [D,f]² = −|df|² asks in OS07
+    apply = lambda A, s: [A[i][0] * s[0] + A[i][1] * s[1] for i in (0, 1)]
+    cv = [[v[0] * c1[i][j] + v[1] * c2[i][j] for j in (0, 1)] for i in (0, 1)]  # c(v)
+    def D(psi, x, y, h=1e-5):  # c(e₁)∂₁ + c(e₂)∂₂
+        dx = [(p - q) / (2 * h) for p, q in zip(psi(x + h, y), psi(x - h, y))]
+        dy = [(p - q) / (2 * h) for p, q in zip(psi(x, y + h), psi(x, y - h))]
+        return [p + q for p, q in zip(apply(c1, dx), apply(c2, dy))]
+    s = [1 + 2j, 0.5 - 1j]  # any spinor
+    wave = lambda x, y: [exp(2j * pi * (v[0] * x + v[1] * y)) * t for t in s]
+    size = lambda a, b: max(abs(p - q) for p, q in zip(a, b))
+    now, got = apply(cv, wave(0.2, 0.7)), D(wave, 0.2, 0.7)
+    assert size(got, [2j * pi * t for t in now]) < 1e-4  # D acts by 2πi c(v)
+    assert size(got, [2 * pi * t for t in now]) > 1      # and not by 2πc(v)
+    square = lambda z: z * z * cv[0][1] * cv[1][0]       # the square of z c(v) is this number
+    assert abs(square(2j * pi) - 4 * pi ** 2 * 10) < 1e-9  # eigenvalues 2π|v| and −2π|v|
+    assert square(2 * pi).real < 0                         # 2πc(v) has imaginary eigenvalues
+
+
+def sc15_2():
+    """The root number of an odd primitive Dirichlet character."""
+    import cmath, math
+
+    def theta(chi, N, t):
+        return sum(n * chi[n % N] * math.exp(-math.pi * n * n * t / N) for n in range(1, 80))
+
+    t, roots = 1.3, []
+    for N, chi in ((4, [0, 1, 0, -1]), (5, [0, 1, 1j, -1j, -1])):
+        inverse = [complex(c).conjugate() for c in chi]
+        gauss = sum(chi[a] * cmath.exp(2j * math.pi * a / N) for a in range(N))
+        root = gauss / (1j * math.sqrt(N))
+        roots.append(root)
+        # The Mellin transform turns this rule into the functional equation of SC15.
+        assert abs(theta(chi, N, 1 / t) - root * t**1.5 * theta(inverse, N, t)) < 1e-12
+        assert abs(abs(root) - 1) < 1e-12
+    # It is 1 for the character modulo 4 and another number for the character modulo 5.
+    assert abs(roots[0] - 1) < 1e-12 and abs(roots[1] - 1) > 0.1
+    # With the same character on both sides the rule fails modulo 5.
+    assert abs(theta(chi, 5, 1 / t) - roots[1] * t**1.5 * theta(chi, 5, t)) > 0.1
+
+
+def sc13_1():
+    """For four marked points with sᵣ = 0 the Hamiltonians are affine functions of the eigenvalue of the operator L
+    of LI07."""
+    from fractions import Fraction as F
+    # LI07 has L = d/dx P d/dx + x with P = x(x-1)(x-t). With f = P^(-1/2) y the equation (L - lam) f = 0 becomes y'' + T y = 0.
+    def T(x, t, lam):
+        q = sum(1/(x - a) for a in (0, 1, t))                 # q = P'/P
+        dq = -sum(1/(x - a)**2 for a in (0, 1, t))
+        return (x - lam)/(x*(x - 1)*(x - t)) - q*q/4 - dq/2   # y'' + (r - q^2/4 - q'/2) y = 0 for f'' + q f' + r f = 0
+    def hamiltonians(t, lam):                                 # simple-pole coefficients of T at 0, 1 and t
+        return ((1 + t)/2 - lam)/t, (t/2 - lam)/(1 - t), (F(1, 2) - lam)/(t*(t - 1))
+    for t in (F(3), F(-2, 5), F(1, 3)):
+        for lam in (F(0), F(2), F(-7, 3)):
+            H = hamiltonians(t, lam)
+            for x in (F(5), F(1, 2), F(-4, 7)):               # double poles 1/4 = -j(j+1) for j = -1/2, the case s = 0
+                assert T(x, t, lam) == sum(F(1, 4)/(x - a)**2 + h/(x - a) for a, h in zip((0, 1, t), H))
+            assert sum(H) == 0 and H[1] + t*H[2] == F(-1, 2)  # one of the three is independent, n - 3 = 1
+            assert lam not in H                               # the eigenvalue of L itself is none of them here

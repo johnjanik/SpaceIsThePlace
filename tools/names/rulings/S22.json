@@ -1,0 +1,18 @@
+[
+ {
+  "in": "edits",
+  "id": "page:COVERAGE_MATRIX",
+  "has": "The first reader noted it and left it.",
+  "field": "why",
+  "old": " The first reader noted it and left it.",
+  "new": ""
+ },
+ {
+  "in": "edits",
+  "id": "page:COVERAGE_MATRIX",
+  "has": "The first reader noted this and left it.",
+  "field": "why",
+  "old": " The first reader noted this and left it.",
+  "new": ""
+ }
+]

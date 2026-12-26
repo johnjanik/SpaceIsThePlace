@@ -1,0 +1,141 @@
+{
+ "batch": "S18",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Where p > 0 one has 4∂ᵢ√p ∂ⱼ√p = ∂ᵢp ∂ⱼp/p, so the metric needs the densities, and these now stand in the definition of regular. The class of regular models is the same as before and does not depend on ν, since another measure only multiplies √p by a fixed positive factor and corrects the norm of L² for it. The Bernoulli family of the Check, where (a,b) and (a+1,b−1) give the same law, and the unused parameter of ZD24 are now models that are not regular. T40 defines a model without densities, I16 uses only regular models of I08, and COVERAGE_MATRIX says that I08 defines statistical models. No other review defines the word. Notes on McCullagh found by a search write a model as a function P from the parameter set Θ to the laws on the sample space."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "W^(k,2)(K) lies in C⁰ and is closed under products exactly if 2k > dim K, which is the condition kp > d of DY25 for p = 2. The H¹ loops of DY11 are the case k = 1, dim K = 1, and DY12 asks for continuous maps. The integral of the example is 2π∫ ds/(1+s)² = 2π while log(1+s) has no bound, and the test runs. A search also gives a source for the Banach case of DY25: Feehan and Maridakis (arXiv 1903.01953) cite Palais, Theorem 13.5, for the smooth Banach manifold of W^(k,p) maps with kp > dim M. So DY25 has the right condition and T42 had to change."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Search results for the cited paper say that X ↦ D_mot(X) is a six-functor formalism in which smooth maps are cohomologically smooth. DC17 gives the exceptional operations for the allowed class of maps, MA27 gives f_! and f^! only for separated maps of finite type, and OBJECTS_16_OPERATIONS names the same paper as an example with restrictions on exceptional maps. Pullback exists for every map of bases, as the first sentence says. With this T44 and MA05 say the same."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "An infinite factor contains B(ℓ²) with the same suprema and infima of projections. There closed subspaces A and B with A ∩ B = 0 and A + B dense and not closed, a vector x outside A + B and C = A + ℂx give A ⊂ C, (A ∨ B) ∧ C = C and A ∨ (B ∧ C) = A. So the lattice is not modular in the types I∞, II∞ and III, and for finite factors it is, by Murray and von Neumann. Search results state the equivalence for every von Neumann algebra (arXiv 2107.05806 and quant-ph/0601158). For a finite p ≠ 0 in type II∞ the projections q ≤ p are those of the II₁ factor pNp, and D(q) = τ(q)/τ(p) is additive, has D(p) = 1 and takes every value in [0,1]. It does not depend on the scale of τ, which OS13 and FT04 leave free. FT03 writes the trace of a corner in the same way. OS13 uses the letter τ for the trace of R and τ ⊗ Tr for that of the factor, while τ in T39 is the trace of the factor in question, as in its table."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "new": "acts on a space, measure space, Hilbert space or operator algebra",
+   "why": "The content is right. The groups of SX51 and SC01 are actions of ℝ on a Hilbert space by unitary maps, the maps W with WUₜ = U′ₜW commute with the actions, and DY01 and T41 itself use Koopman unitaries. The shorter wording says the same. It leaves room for the hypothesis that the change after it would lose."
+  },
+  {
+   "index": 5,
+   "verdict": "amend",
+   "new": "the Koopman operator under Cn need only be an isometry",
+   "fix": {
+    "why": "The Range line has to stay below 1,100 characters after the change before. The shorter pointer keeps the hypothesis of an invariant probability, which stands in the reading Cn.",
+    "witness": "The Range line also names the nonsingular systems of DY06, and for these f ↦ f∘T need not map L² to itself. T(x) = 4x(1−x) on [0,1] is not bijective and carries Lebesgue measure to the density 1/(2√(1−y)), so it is nonsingular. For f(y) = (1−y)^(−1/4) the integral of f² is 2, and that of (f∘T)² is ∫ dy/(2(1−y)) = ∞. For an invariant probability the integrals of abs(f∘T)² and abs(f)² agree, so the operator is an isometry.",
+    "source": "DY06 for nonsingular systems. Derivation."
+   },
+   "why": "The change drops the only words that tie the sentence to an invariant probability. T41 names nonsingular systems a few sentences before, and for them the general statement is false: T(x) = 4x(1−x) with Lebesgue measure on [0,1] and f(y) = (1−y)^(−1/4) give ∫ f² = 2 and ∫ (f∘T)² = ∞. A pointer of two words keeps the hypothesis, and the line has 1,098 characters."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "By the formula of MA03 the maps ℚ → ℚ(−1) are CH⁻¹ of a point and vanish, so h(ℙ¹) = ℚ ⊕ ℚ(−1) is not ℚ ⊕ ℚ, while NQ19 gives ℙ¹ and two points the same U(k) ⊕ U(k). The Range line of NQ19 starts from a small stable category or dg category, and the theories in the Range line of T44 start from schemes or, in MA05, from Banach rings. The sentence agrees with the comparison of the Chow version in NQ19, where ℚ(1) becomes the unit."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "PH18 treats the same potential C₃ and names T14, T34 and T08. Gauge transformations of C₃ are two-forms, and one-forms relate two of them, so the fields have higher morphisms in the sense of T34. T45 puts a category with structure in the place of a space, and FL13 has none. The index of families does not use FL13 as an example of T45."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The objects are the space (ℂ²)^⊗L, commuting transfer matrices and the family Q(u). T38 names commuting families of operators and T37 quantum symmetry. No category, functor or fiber functor occurs in SC14, and SC12 and SC13 in the same row do not name T45."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The review computes covariances and the centered Gaussian laws that they fix, which T12 names with I03 and I15. No modular lattice and no rank with values in [0,1] occurs. I recomputed the example with four points: b ∧ c is the partition into points, a ∨ b the partition with one block, so a ∨ (b ∧ c) = a and (a ∨ b) ∧ c = c differ although a ≤ c. MA18, MA19, MA21 and MA22 divide ranks by a total dimension and keep T39."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "MA04 T44": "agree: both take SH(k) of pointed smooth k-schemes with the projective line inverted, sameness is equivalence, and S^(0,1) is the invertible Tate object",
+  "DY02 T41": "agree: (x,t+r(x)) and (f(x),t) are identified, translation in t commutes with this and gives an action of ℝ for a homeomorphism, only one of [0,∞) for a map without inverse. A periodic point returns after the sum of the roof along its orbit, so the time is part of the data as in T41",
+  "I10 T40": "agree: T40 names I10 for partitions only. VI(P,Q) = H(P given Q)+H(Q given P) uses the entropy of I13 with natural logarithms",
+  "I16 T40": "agree: E[∂ᵢl ∂ⱼl] = Σ ∂ᵢp ∂ⱼp/p has the normalization of p ↦ 2√p. The regular models that I16 takes from I08 are the same after edit 0",
+  "PR15 T39": "agree: common complement as the criterion for D(a) = D(b), D = τ for a II₁ factor and D = dim/n for subspaces of an n-dimensional space over a field or skew field, uniqueness of D for irreducible L with 0 ≠ 1",
+  "PH27 T45": "agree: rigid abelian symmetric tensor category with End(1) = k and an exact faithful tensor fiber functor to finite-dimensional spaces gives an affine group scheme. Without the fiber functor neither review claims this",
+  "DY07 T42": "agree: Hilbert manifolds with Fréchet derivatives are the case of a Hilbert model space among the Banach manifolds of the table. The unit sphere of ℓ² is one",
+  "DC21 T45": "agree: DC21 states descent for the coefficient categories D(X) of DC14 with their operations, which is what T45 names it for",
+  "MA01 T44": "agree: finite étale sources, representations with finite image, rank of the representation against Krull dimension zero. No Tate twist among Artin motives, since H² of the projective line has no finite image",
+  "ST03 T41": "agree: left action with ex = x and (hg)x = h(gx). For ℝ this is Φₛ₊ₜ = ΦₛΦₜ of DY01. T41 names ST03 for groups on spaces only",
+  "DY24 T41": "agree: the shift is an action of ℤ on a two-sided subshift. A one-sided shift is an action of ℕ in which a point has several preimages or none, the case that T41 describes for maps that are not bijective",
+  "MA03 T44": "agree: with contravariant h the maps ℚ(−1) → h(E) are CH¹(E) ⊗ ℚ. P−0 has degree 0 and infinite order in E(ℚ) = Pic⁰(E), so it is nonzero there and zero in every Weil cohomology",
+  "K21 T39": "agree: complete complemented modular lattices with both continuity conditions, irreducible and 0 ≠ 1 for the unique D. A normalized modular f has f(a)+f(c) = 1 for a common complement c, so f is a function of D and additive, hence equal to D",
+  "OS04 T39": "agree: B(ℓ²) is the infinite type I factor of OS04 and its lattice of closed subspaces is not modular. The matrix algebras stay in T39 with finitely many values of D",
+  "T39 ZD11": "agree: ZD11 uses the trace on Mₙ(M) without normalization, so Mⁿ has rank n, and says so. On the projections of M itself both use τ(p)",
+  "T39 ZD22": "agree: dimension divided by the dimension Nₙ of the space. The first floor(aNₙ) basis vectors have the limit a for every a in [0,1], and the sentence that a change of the page now adds to the Check of ZD22 says so",
+  "I07 T40": "agree: with f = p/q the integral ∫ f log f dq is Σ pᵢ log(pᵢ/qᵢ), in nats, and D does not increase under a stochastic map",
+  "I08 T40": "agree: conflict seen by edit 0 and settled by it",
+  "I09 T40": "agree: gₚ(u,v) = Σ uᵢvᵢ/pᵢ comes from p ↦ 2√p and the sphere of radius two and is the second derivative of D(p+tu∥p) at t = 0. The two forms of the theorem of Chentsov say the same for finite sample spaces",
+  "I13 T40": "agree: natural logarithms on both sides. h(2X) = h(X)+log 2 is the shift by log m of the m bins of width 1/m in I13",
+  "PH11 T40": "agree: diagonal density matrices are finite laws and stochastic matrices are channels on them. T40 names PH11 for the quantum case only",
+  "DY01 T41": "agree: a complete vector field gives an action of ℝ, conjugacy keeps the time, an invariant probability gives unitary Koopman operators",
+  "DY06 T41": "agree: measure-preserving and nonsingular maps, isomorphism modulo null sets. The statement on the isometry holds for an invariant measure only, and the amended edit 5 keeps this hypothesis",
+  "OS15 T41": "agree: the modular automorphisms are a flow on a von Neumann algebra that belongs to a faithful normal state",
+  "OS24 T41": "agree: a locally compact group acts by automorphisms on an operator algebra. On functions (αₛf)(x) = f(s⁻¹x) is the action that belongs to a left action on the space as in ST03",
+  "DY08 T42": "agree: C([0,1],ℝ) with the uniform norm is a Banach space, and the positive functions are an open cone in it",
+  "DY09 T42": "agree: closed bounded sets of C∞(S¹,ℝ) are compact, so no norm gives the topology, and the image of the exponential map of Diff(S¹) contains no neighborhood of the identity",
+  "DY11 T42": "agree: loops of class Cᵏ form a Banach, H¹ loops a Hilbert and smooth loops a Fréchet manifold. H¹ is k = 1 with 2k > dim S¹ = 1",
+  "DY12 T42": "agree: conflict seen by edit 1 and settled by it. The first meaning of DY12 needs no manifold",
+  "DY17 T42": "agree: smooth means smooth along smooth curves, which on Fréchet manifolds gives the usual smooth maps",
+  "DY25 T42": "agree: conflict seen by edit 1 and settled by it. For p = 2 the condition kp > d is 2k > dim K",
+  "J14 T43": "agree: J14 has incidence axioms for points and lines. The further axioms of Hilbert in T43 fix the plane ℝ², while the incidence axioms alone allow planes over every skew field and planes without the theorem of Desargues",
+  "ST17 T43": "agree: ∞-topoi as models of types. T43 claims no other property",
+  "ST20 T43": "agree: the internal logic of ST20 need not be Boolean. In the topos of sets it is, and there the argument of T43 forces R = 0",
+  "MA02 T44": "agree: contravariant h(ℙ¹) = Λ ⊕ Λ(−1), and Tate twists are absent among Artin motives only",
+  "MA05 T44": "agree: conflict seen by edit 2 and settled by it",
+  "MA11 T44": "agree: bounded complexes of finite correspondences between smooth schemes with the Tate object inverted. M(X) is covariant there, and T44 does not fix the direction",
+  "MA26 T44": "agree: iterated extensions of shifted twists inside DM_gm. T44 names iterated extensions without giving a wrong form of them",
+  "MA27 T44": "agree: f^*, f_*, f_!, f^!, tensor product and internal Hom over varying bases. Geometric Frobenius acts on 1(−1) as q in MA27 and arithmetic Frobenius as 1/q, as in MA02",
+  "MA28 T44": "agree: Nori motives over a field with an embedding into ℂ, with the Tate object inverted and realizations as functors",
+  "CL23 T45": "agree: a moduli problem is a contravariant functor of the tests, and a classifier represents it by a pair of an object and a universal family. The words that a change of the page adds on stacks do not touch T45",
+  "DC06 T45": "agree: the triangulated homotopy category of a stable ∞-category. T45 names triangles as one structure on a category, and DC06 keeps the triangulated category apart from the stable one",
+  "DC11 T45": "agree: Gestalten are the opposites of Stefanich rings, and [X]_D is built from a six-functor formalism as in DC14",
+  "DC14 T45": "agree: closed symmetric monoidal D(X) with the two adjoint pairs for f and tensor product with internal Hom, six operations",
+  "NQ01 T45": "agree: a small stable k-linear ∞-category takes the place of a space, and sameness is equivalence. T45 calls stability one of the structures",
+  "PR04 T45": "agree: X(T) = Hom(T,X) is contravariant in T, and the functor on all tests determines X by the lemma of Yoneda",
+  "SX05 T45": "agree: equivalence is a functor back with two natural isomorphisms. Gelfand duality keeps its analytic hypotheses in both",
+  "T45 W11": "agree: Rep(G) with its fiber functor is neutral Tannakian. The example of T45 is right: both groups have four simple objects of dimension one, and the simple objects form the groups ℤ/4 and ℤ/2 × ℤ/2 under the tensor product",
+  "I08 ZD24": "agree: both take the Fisher form as the pullback of the form on the simplex. ZD24 allows superfluous parameters, which are models that are not regular in I08 after edit 0",
+  "OS13 T39": "agree: after edit 3 a nonzero finite corner of a II∞ factor gives a continuous geometry with the renormalized trace as D",
+  "FT04 T39": "agree: the product trace takes all finite values, and dividing by the value at p gives [0,1] below p",
+  "FT03 T39": "agree: a corner pMp has the normalized trace τ(−)/τ(p), as in the new sentence of T39",
+  "MA21 T39": "agree: MA21 divides by dⁿ and gives the top the value k, a translation of D by the factor k that it states",
+  "SX51 T41": "agree: after edit 4 a one-parameter unitary group is an action of ℝ on a Hilbert space, with WUₜ = U′ₜW as maps",
+  "SC01 T41": "agree: Uₜf(x) = exp(t/2)f(exp(t)x) preserves the norm of L²(ℝ₊,dx) and Uₛ₊ₜ = UₛUₜ",
+  "NQ19 T44": "agree: edit 6 says that noncommutative motives start from categories, as NQ19 defines them",
+  "DC17 MA05": "agree: the same D_mot(X), finitary ball-invariant objects with the Tate object inverted, and exceptional functors for a class of maps after edit 2",
+  "FL13 PH18": "agree: a three-form potential with four-form field strength in eleven dimensions with one time. The families differ in one place, which edit 7 settles",
+  "FL22 T42": "agree: Hilbert, Banach and Fréchet models and manifolds of maps with sections as tangent vectors. FL22 separates the cardinality of a basis from the model of a manifold, and T42 records the model",
+  "CL24 T42": "agree: CL24 asks for infinite-dimensional spaces of first-order deformations or for unboundedly many parameters. T42 treats manifolds and gives no criterion for moduli problems",
+  "DY14 T42": "agree: sections over a closed base form a Fréchet manifold, for the trivial line bundle the Fréchet space of smooth functions",
+  "DY19 T42": "agree: charts by Hilbert–Schmidt maps give a Hilbert manifold, a case of the table",
+  "DY20 T42": "agree: the smooth connections form an affine space of infinite dimension, and only the quotient has dimension one",
+  "PR16 T44": "agree: geometric motives with rational coefficients over a field in ℂ, with the Betti realization for the embedding",
+  "SX60 T44": "agree: the group of the Artin motives is the Galois group and that of the powers of ℚ(1) is 𝔾_m, so no twist ℚ(n) with n ≠ 0 is an Artin motive",
+  "AC05 T44": "agree: Rep_ℚ(C₂) with the forgetful functor is the part of the category of T44 that the sign motive M04 generates",
+  "MA24 T44": "agree: the same representations of C₂, with the permutation object as the sum of the trivial and the sign line",
+  "OS12 T39": "agree: τ(p) takes every value in [0,1], and equal trace means that the projections are equivalent",
+  "OS16 T39": "agree: the core of a III₁ factor is a II∞ factor, and T39 applies to its finite corners after edit 3",
+  "I15 MA20": "agree: the closed span of the X(i) is a Gaussian Hilbert space of I15, and its dimension is the rank of K, or both are infinite"
+ },
+ "pairs": {},
+ "added": [],
+ "disputes": [
+  "The question of R02 in REVIEW_QUEUE and the line on the R02 family index in COVERAGE_MATRIX still say that no review serves T43 as an example, although the heading of ST20 names T43 since R09 and the Range line of T43 works out a model with the axiom of Kock and Lawvere, as r-02.md asked, so the comparison of the matrix and the queue has to decide whether ST20 counts as that example."
+ ]
+}

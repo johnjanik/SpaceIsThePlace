@@ -243,7 +243,7 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
         + (f'{read} of these {len(OPEN)} names again, and the other {wait} follow.' if wait else f'all {len(OPEN)} names again.')
         + f" {n_after['resolved']} of them are resolved now, {n_after['partial']} partial and {n_after['ambiguous']} ambiguous. The [ledger](r-09b-ledger.md) has one line for each name. No claim, relation, record or decision is added.",
         '',
-        '`resolved` and `partial` mean [the same as in R06](r-06.md#what-a-status-means). A definition with several usages counts as resolved when the text gives each usage its condition and an example that separates it from the others.',
+        '`resolved` and `partial` mean [the same as in R06](r-06.md#what-a-status-means). When authors use a name in several ways, it is `resolved` in three cases: the uses are variants of one definition and the review states the condition of each, the words around the name in the manuscript fit only the use that the review defines, or the manuscript asks for several notions and each of them is defined. When two or more uses are current, none is a case of another and the words around the name fit more than one, the name is `ambiguous`, and the author gets a question.',
         '',
         '## How the names were read',
         '',

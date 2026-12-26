@@ -104,7 +104,7 @@ def names(s):
         '',
         r06,
         '',
-        'A definition with several usages counts as resolved when the text gives each usage its condition and an example that separates it from the others.',
+        'When authors use a name in several ways, it is `resolved` in three cases: the uses are variants of one definition and the review states the condition of each, the words around the name in the manuscript fit only the use that the review defines, or the manuscript asks for several notions and each of them is defined. When two or more uses are current, none is a case of another and the words around the name fit more than one, the name is `ambiguous`, and the author gets a question.',
         '',
     ]
 

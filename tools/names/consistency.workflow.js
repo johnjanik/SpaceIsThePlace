@@ -59,7 +59,7 @@ The first reader compared the pairs in ${D}/work/consistency/${s}.md and wrote $
 
 If ${D}/work/consistency/doubts.md exists, it lists what the first readers of all slices could not settle. Settle the points that concern the reviews of your slice where a derivation or a search can do it, also those that another slice raises. A point that stays open and matters goes into \`disputes\`.
 
-Write ${D}/batches/${s}.second.json with a Python script, and do not change the first reader's file. Save early and extend. If your file already exists, an earlier reader was interrupted: check what is there and go on. Finish when \`cd ${D} && python3 consistency.py check ${s} --second\` prints OK.
+Write ${D}/batches/${s}.second.json with a Python script, and do not change the first reader's file. Save early and extend. If your file already exists, an earlier reader was interrupted: check what is there and go on. If ${D}/work/consistency/handover-${s}.md exists, that reader also left notes on what it had read, which verdicts it had reached and what was left. Read them right after the contract, as the work of a colleague: check a verdict again where a short derivation or a look at the text can do it, do not repeat the reading that is done, and finish what is left. Finish when \`cd ${D} && python3 consistency.py check ${s} --second\` prints OK.
 ${common(s + '-second')}`
 
 // The slices from S19 on compare one kind of statement in the whole register and have no pairs.
@@ -82,7 +82,7 @@ The first reader worked through ${D}/work/consistency/${s}.md and wrote ${D}/bat
 
 Then work on the lot that \`python3 consistency.py sample ${s}\` prints, before you read further in the dossier. After that read the dossier yourself from the first line to the last and look for what the first reader missed. If ${D}/work/consistency/doubts.md exists, settle the points that belong to the subject of the dossier where a derivation or a search can do it. A point that stays open and matters goes into \`disputes\`.
 
-Write ${D}/batches/${s}.second.json with a Python script, and do not change the first reader's file. Save early and extend. If your file already exists, an earlier reader was interrupted: check what is there and go on. Finish when \`cd ${D} && python3 consistency.py check ${s} --second\` prints OK.
+Write ${D}/batches/${s}.second.json with a Python script, and do not change the first reader's file. Save early and extend. If your file already exists, an earlier reader was interrupted: check what is there and go on. If ${D}/work/consistency/handover-${s}.md exists, that reader also left notes on what it had read, which verdicts it had reached and what was left. Read them right after the contract, as the work of a colleague: check a verdict again where a short derivation or a look at the text can do it, do not repeat the reading that is done, and finish what is left. Finish when \`cd ${D} && python3 consistency.py check ${s} --second\` prints OK.
 ${common(s + '-second')}`
 
 const prompt = s => what === 'read' ? (whole(s) ? readAll(s) : read(s)) : (whole(s) ? secondAll(s) : second(s))

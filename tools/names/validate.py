@@ -482,7 +482,9 @@ def both(d, x):
             y['fix'] = {**(y.get('fix') or {}), **{f: y[f] for f in ('old', 'at') if f in y}}
     names = {y['key']: y for y in x.get('names', [])}
     kept = [n for n in d.get('names', []) if names.get(n['key'], {}).get('verdict') != 'reject']
+    more = lambda f: [{k: v for k, v in y.items() if k != 'verdict'} for y in x.get(f, []) if y['verdict'] == 'add']
     m = merged({**d, 'names': kept, 'new': [], 'points': {}}, x)
+    m['names'] += more('names')
     asks = {y['index']: y for y in x.get('asks', [])}
     m['asks'] = [
         {**a, **{f: asks[i][f] for f in ('text', 'refs') if asks.get(i, {}).get('verdict') == 'amend' and f in asks[i]}}
@@ -494,13 +496,13 @@ def both(d, x):
         q: {**v, **{f: said[q][f] for f in ('state', 'how') if q in said and said[q].get(f)}}
         for q, v in d.get('questions', {}).items()
         if said.get(q, {}).get('verdict') != 'reject'
-    }
-    said = {y['index']: y for y in x.get('oldAsks', [])}
+    } | {y['key']: {'state': y.get('state'), 'how': y.get('how')} for y in more('questions')}
+    said = {y['index']: y for y in x.get('oldAsks', []) if y['verdict'] != 'add'}
     m['oldAsks'] = [
         {**a, **({'new': said[i]['new']} if 'new' in said.get(i, {}) else {})}
         for i, a in enumerate(d.get('oldAsks', []))
         if said.get(i, {}).get('verdict') != 'reject'
-    ]
+    ] + more('oldAsks')
     again = {e: 'conflict' + v[6:] for e, v in x.get('reread', {}).items() if v.startswith('missed')} | x.get('pairs', {})
     again = {frozenset(e.split()): v for e, v in again.items()}
     m['pairs'] = {a: {b: again.get(frozenset((a, b)), v) for b, v in l.items()} for a, l in m.get('pairs', {}).items()}

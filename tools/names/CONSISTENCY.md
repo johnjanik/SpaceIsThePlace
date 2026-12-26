@@ -120,4 +120,6 @@ You check the changes of another reader. Assume that each change is wrong, and t
 }
 ```
 
+In a slice without pairs, `sample` prints twelve names, claims, pages, lines, charts or questions of the dossier. Compare each of them with everything that the register says about it now, and put it into `reread`. Then go through the whole dossier yourself for what the first reader missed. A name, a question or a line of `r-09b.md` that only you find goes into `names`, `questions` or `oldAsks` as a complete entry with `"verdict": "add"`.
+
 One verdict for every edit, name and ask, and in a slice on the queue also for every entry of `questions` (with its `key`) and `oldAsks` (with its `index`). `amend` carries the full corrected text. An amendment that has to replace other words gives them in `old`. `python3 consistency.py check <slice> --second` has to print OK.

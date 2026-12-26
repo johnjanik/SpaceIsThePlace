@@ -875,5 +875,32 @@
   ],
   "text": "Fremlin, *Measure Theory*, sections 122 and 211, Arnold, *Mathematical Methods of Classical Mechanics*, Appendix 4, and Schneider, *Convex Bodies* (2014), section 1.7. Only the numbers have to be compared.",
   "queue": "src-names"
+ },
+ {
+  "batch": "S03",
+  "refs": [
+   "L25",
+   "L06"
+  ],
+  "text": "L25 states the axioms of Belnap (1992), and search excerpts of later papers by Müller agree with each of them, also with the absence of maximal elements. For the theory of 2021 L25 names only the choice sets. Do Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://kops.uni-konstanz.de/entities/publication/97f603f8-f2d7-45ef-a475-7af7ada873ae/full), section 2, also ask that any two histories meet, and that two chains with upper bounds inside h₁ ∩ h₂ have their suprema in the same order in h₁ and in h₂? Their book *Branching Space-Times* has the second one as Weiner’s postulate and says that the paper of 1992 does not have it. If the paper of 2021 has them, L25 should name them next to the choice sets.",
+  "queue": "src-names"
+ },
+ {
+  "batch": "S04",
+  "refs": [
+   "L09",
+   "L07",
+   "L08"
+  ],
+  "text": "The manuscript lists differentiable spaces beside diffeological spaces and differential spaces (tex:253-254). L09 defines three inequivalent notions with this name, after Spallek, after Chen and after Mostow. Which one does O04-009 mean? The ringed spaces after Spallek are the natural answer, because Chen’s spaces are close to the diffeological spaces of L07 and Mostow’s are close to the differential spaces of L08, which have their own names in the same list. One of the three names settles it.",
+  "queue": "differentiable-spaces"
+ },
+ {
+  "batch": "S04",
+  "refs": [
+   "AM18"
+  ],
+  "text": "Katz and Mazur, *Arithmetic Moduli of Elliptic Curves* (1985), Theorems 5.1.1 and 6.6.1. AM18 cites 5.1.1 for the regularity and the flatness of the stacks over ℤ for Γ(N), Γ₁(N) and Γ₀(N). In search excerpts Edixhoven, in notes on modular parametrisations (2001), cites 5.1.1 for all three, Česnavičius, [A modular description of 𝒳₀(n)](https://arxiv.org/abs/1511.07475), cites it for Γ₀(N), and Buzzard, in notes on X₀(N), cites 6.6.1 for Γ₀(N). The book was not opened. Does 5.1.1 state all three cases, or does Γ₀(N) need 6.6.1 beside it?",
+  "queue": "src-names"
  }
 ]

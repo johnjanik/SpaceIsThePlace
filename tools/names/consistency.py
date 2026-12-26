@@ -2,7 +2,7 @@
 """consistency.py plan            fix which reviews are read side by side and cut them into slices: consistency.json
 consistency.py write [S01 ...]  write the dossiers of the slices to work/consistency/
 consistency.py check S01 [--second]   check the file of a reader, or of the second reader. Prints OK when nothing is wrong
-consistency.py sample S01             print twelve pairs, chosen by lot, that the second reader has to compare again
+consistency.py sample S01             print twelve pairs, or lines of a slice without pairs, that the second reader has to compare again
 consistency.py asks S01 S02 ...       print the questions of these slices that asks.json does not have yet, after both readings
 consistency.py together S01 S02 ...   apply the changes of several slices one after the other, name those that touch the same words, and
                                       write every changed review as it would stand then to work/consistency/together-<last>.md
@@ -28,6 +28,7 @@ OPEN_PAGES = re.compile(
 FAMILY = re.compile(r'T\d\d')
 VERDICTS = ('same', 'apart', 'translated', 'conflict')
 FACTS = ('def', 'conv', 'num', 'thm', 'open')
+AMENDS = {'new', 'fix', 'status', 'reason', 'maps', 'covers', 'text', 'old', 'at', 'state', 'how'}  # what an amendment can carry
 NOW, HEAD = {}, {}  # the present sections, and what stands above the first one of a page
 for p in sorted((ROOT / 'docs').glob('*_[0-9][0-9]_*.md')):
     if p.name.startswith(('FAMILIES', 'OBJECTS', 'CLASSIFIERS', 'SUPPLEMENTAL')):
@@ -509,8 +510,14 @@ def together(ids):
 
 
 def sample(s):
-    """Pairs without a finding, chosen by lot, so that the share of missed contradictions can be estimated."""
+    """Pairs without a finding, chosen by lot, so that the share of missed contradictions can be estimated. A slice that compares the
+    whole register has items instead of pairs: names, claims, pages, implications, facts, charts or questions."""
     d = json.load(open(file(s), encoding='utf8'))
+    items = json.load(open(PLAN, encoding='utf8')).get(s, {}).get('items')
+    if items:
+        found = json.dumps([d.get(f) for f in ('edits', 'names', 'asks', 'questions', 'oldAsks')], ensure_ascii=False)
+        free = [i for i in items if not re.search(rf'(?<![\w-]){re.escape(i)}(?![\w-])', found)]
+        return random.Random(s).sample(free, min(12, len(free)))
     said = sorted((' '.join(sorted((a, b))), t.split(':')[0]) for a, l in d.get('pairs', {}).items() for b, t in l.items())
     rnd = random.Random(s)
     near, far = [e for e, t in said if t in ('same', 'translated')], [e for e, t in said if t == 'apart']
@@ -522,12 +529,13 @@ def second(s, x):
     d = json.load(open(file(s), encoding='utf8'))
     again = {' '.join(sorted(e.split())): t for e, t in x.get('reread', {}).items()}
     if set(sample(s)) - set(again):
-        bad('reread: a word on each pair of the sample, missing', sorted(set(sample(s)) - set(again)))
+        bad('reread: a word on each pair or line of the sample, missing', sorted(set(sample(s)) - set(again)))
+    more = [y for f in ('names', 'questions', 'oldAsks') for y in x.get(f, []) if y.get('verdict') == 'add']
     for e, t in again.items():
         if t.split(':')[0] not in ('agree', 'missed'):
             bad('reread', e, 'must start with agree or missed')
-        elif t.startswith('missed') and not x.get('added') and not x.get('addedAsks'):
-            bad('reread', e, 'is missed without an entry in added or addedAsks')
+        elif t.startswith('missed') and not (x.get('added') or x.get('addedAsks') or more):
+            bad('reread', e, 'is missed without an entry in added or addedAsks, or one with the verdict add')
     for f, want in (
         ('edits', range(len(d['edits']))),
         ('names', [n['key'] for n in d.get('names', [])]),
@@ -535,13 +543,15 @@ def second(s, x):
         ('questions', list(d.get('questions', {}))),
         ('oldAsks', range(len(d.get('oldAsks', [])))),
     ):
-        have = [y.get('index', y.get('key')) for y in x.get(f, [])]
+        have = [y.get('index', y.get('key')) for y in x.get(f, []) if y not in more]
+        if {y.get('key') for y in more if f != 'oldAsks' and y in x.get(f, [])} & set(want):
+            bad(f, ': the first reader has this entry, amend it in place of adding it')
         if sorted(map(str, have)) != sorted(map(str, want)):
             bad(f, ': one verdict each, missing', sorted(set(want) - set(have), key=str), 'extra', sorted(set(have) - set(want), key=str))
         for y in x.get(f, []):
-            if y.get('verdict') not in ('accept', 'amend', 'reject') or not y.get('why'):
+            if y.get('verdict') not in ('accept', 'amend', 'reject') + (('add',) if y in more else ()) or not y.get('why'):
                 bad(f, y.get('index', y.get('key')), 'needs a verdict and why')
-            if y.get('verdict') == 'amend' and not {'new', 'fix', 'status', 'reason', 'maps', 'covers', 'text', 'old', 'at', 'state', 'how'} & set(y):
+            if y.get('verdict') == 'amend' and not AMENDS & set(y):
                 bad(f, y.get('index', y.get('key')), 'amend needs the corrected text')
     known = {frozenset((a, b)) for a, l in d.get('pairs', {}).items() for b in l}
     for e, t in x.get('pairs', {}).items():

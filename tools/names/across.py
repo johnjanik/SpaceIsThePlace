@@ -56,9 +56,10 @@ def title(k):
     return re.search(r'(?m)^\*\*(.+?)\*\*', NOW[k][1])[1]
 
 
-def save(s, name, text, pairs=()):
+def save(s, name, text, items):
+    """items: the names, claims, pages or lines of the dossier, from which consistency.py sample draws a lot for the second reader."""
     plan = json.load(open(PLAN, encoding='utf8'))
-    plan[s] = {'about': name, 'own': [], 'guests': [], 'pairs': list(pairs), 'notes': []}
+    plan[s] = {'about': name, 'own': [], 'guests': [], 'pairs': [], 'notes': [], 'items': list(items)}
     plan['rest'] = plan.pop('rest')
     new = PLAN.with_suffix('.tmp')  # a reader may be checking a file at this moment
     new.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
@@ -110,7 +111,7 @@ def names(s):
     }
     for k, x in order(bags):
         t += ([''] if x < 0.12 else []) + [line(byk[k])]
-    save(s, 'Names and statuses', '\n'.join(t))
+    save(s, 'Names and statuses', '\n'.join(t), sorted(byk))
 
 
 # ---------------------------------------------------------------- claims and records
@@ -154,7 +155,7 @@ def subjects(s, part, by, R, near, reviews):
     t += ['## The reviews', '']
     for k in reviews([k.split()[1] for k in part]):
         t.append(f'<!-- {NOW[k][0]}.md -->\n{NOW[k][1].rstrip()}\n')
-    save(s, f'Claims and records, {part[0]} to {part[-1]}', '\n'.join(t))
+    save(s, f'Claims and records, {part[0]} to {part[-1]}', '\n'.join(t), sorted(c['id'] for k in part for c in by[k]))
 
 
 # ---------------------------------------------------------------- introductions of the pages, matrix paragraphs, register tables
@@ -182,7 +183,7 @@ def heads(s, pages, more):
                 t.append(f'- **{k}** {title(k)} · {" ".join(model)[:400]} · Structure: {row[1] if row else "none"}')
                 t += [f'  {y[0]}' for y in (g, scope) if y]
         t.append('')
-    save(s, 'Introductions, ' + pages[0] + ' to ' + pages[-1], '\n'.join(t))
+    save(s, 'Introductions, ' + pages[0] + ' to ' + pages[-1], '\n'.join(t), pages)
 
 
 # ---------------------------------------------------------------- implications
@@ -194,13 +195,15 @@ def implications(s):
             if len(c) == 6:
                 rows[f'{p.stem[:-7]} {c[0]} {len(rows)}'] = c
     t = [
-        'Each line: the packet, the review, the implication, where it holds, and whether the converse holds. The witness stands in the ledger of the packet, `docs/review/charts/<packet>-ledger.md`. Similar implications follow each other.',
+        'Each line: its number, the packet, the review, the implication, where it holds, and whether the converse holds. The witness stands in the ledger of the packet, `docs/review/charts/<packet>-ledger.md`. Similar implications follow each other.',
         '',
     ]
+    ids = []
     for k, x in order({k: bag(' '.join(c[1:4]), [c[0]]) for k, c in rows.items()}):
         c = [re.sub(r'\]\([^)]*\)', ']', y) for y in rows[k]]
-        t += ([''] if x < 0.12 else []) + [f"- {k.split()[0]} **{c[0]}** {c[1]} ⇒ {c[2]} · on {c[3]} · converse {c[4]}"]
-    save(s, 'Implications', '\n'.join(t))
+        ids.append(f'imp-{len(ids) + 1:03}')
+        t += ([''] if x < 0.12 else []) + [f"- {ids[-1]} {k.split()[0]} **{c[0]}** {c[1]} ⇒ {c[2]} · on {c[3]} · converse {c[4]}"]
+    save(s, 'Implications', '\n'.join(t), ids)
 
 
 # ---------------------------------------------------------------- the thirteen charts, and the questions for a person
@@ -213,9 +216,9 @@ def cited(text):
     return list(dict.fromkeys(out))
 
 
-def with_reviews(s, name, t, ids):
+def with_reviews(s, name, t, ids, items):
     t += ['', '## The reviews', ''] + [f'<!-- {NOW[k][0]}.md -->\n{NOW[k][1].rstrip()}\n' for k in ids]
-    save(s, name, '\n'.join(t))
+    save(s, name, '\n'.join(t), items)
 
 
 def charts(slots):
@@ -239,9 +242,8 @@ def charts(slots):
         ]
         t += ['## r-09-charts.md', '', both]
         own = [k for f in fs for k in ids[f]] + [k for k in rest if (k[:2] == 'SC') == (fs is half[1])]
-        with_reviews(
-            s, f'Charts C{fs[0].stem[-2:]} to C{fs[-1].stem[-2:]} and the reviews of the same settings', t, list(dict.fromkeys(own))
-        )
+        name = f'Charts C{fs[0].stem[-2:]} to C{fs[-1].stem[-2:]} and the reviews of the same settings'
+        with_reviews(s, name, t, list(dict.fromkeys(own)), [f.stem for f in fs])
 
 
 def questions(slots):
@@ -249,9 +251,8 @@ def questions(slots):
     a, b = q.split('\n## 10. ')
     b = b.split('\n## 11. ')[0]
     asks = (CHARTS / 'r-09b.md').read_text(encoding='utf8').split('\n## Open questions for a person\n')[1].split('\n## ')[0]
-    with_reviews(
-        slots[0], 'Questions that wait for a person', ['## REVIEW_QUEUE.md, sections 1 to 9', '', a.split('\n', 1)[1].strip()], cited(a)
-    )
+    t = ['## REVIEW_QUEUE.md, sections 1 to 9', '', a.split('\n', 1)[1].strip()]
+    with_reviews(slots[0], 'Questions that wait for a person', t, cited(a), re.findall(r'<a id="([\w-]+)">', a))
     t = [
         '## REVIEW_QUEUE.md, section 10',
         '',
@@ -260,15 +261,17 @@ def questions(slots):
         '## Open questions of r-09b.md, each with the sentences of its reviews that share its words',
         '',
     ]
+    ids = re.findall(r'<a id="([\w-]+)">', b)
     spread = collections.Counter(w for k in NOW for w in set(words(NOW[k][1])))
     for l in asks.strip().splitlines():
         rare = {w for w in words(l) if spread[w] < 12}
-        t.append(l)
+        ids.append(f'line-{len(t):04}')
+        t.append(f'- {ids[-1]} {l[2:]}')
         for k in cited(l.split(': ')[0]):
             for x in re.split(r'(?<=[.!?]) (?=[A-Z])|\n', NOW[k][1]):
                 if len(rare & set(words(x))) > 1:
                     t.append(f'  - {k}: {x.strip()}')
-    with_reviews(slots[1], 'Settled questions, and the texts to look up', t, cited(b))
+    with_reviews(slots[1], 'Settled questions, and the texts to look up', t, cited(b), ids)
 
 
 # ---------------------------------------------------------------- facts of all slices
@@ -291,14 +294,14 @@ def facts(first, n):
         parts[-1].append((i, x))
     for j, part in enumerate(parts):
         t = [
-            'Each line: the review, the kind of statement, the notion and what the review says about it. Similar ones follow each other, and a blank line separates groups. A pair that a reader has already compared is no new find.',
+            'Each line: its number, the review, the kind of statement, the notion and what the review says about it. Similar ones follow each other, and a blank line separates groups. A pair that a reader has already compared is no new find. The facts were written down before the changes of the first slices, so the present text of a review can already say more.',
             '',
         ]
         for i, x in part:
             k, kind, notion, text = F[i]
-            t += ([''] if x < 0.2 else []) + [f'- **{k}** {kind} · {notion} · {text}']
-        s = f'S{first + j:02}'
-        save(s, f'Definitions, conventions and numbers, part {j + 1} of {len(parts)}', '\n'.join(t))
+            t += ([''] if x < 0.2 else []) + [f'- fact-{i:04} **{k}** {kind} · {notion} · {text}']
+        name = f'Definitions, conventions and numbers, part {j + 1} of {len(parts)}'
+        save(f'S{first + j:02}', name, '\n'.join(t), [f'fact-{i:04}' for i, _ in part])
     print(len(F), 'facts,', len(done), 'pairs compared before')
 
 

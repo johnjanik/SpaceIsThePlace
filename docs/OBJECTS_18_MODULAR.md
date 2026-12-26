@@ -62,7 +62,7 @@ Modular stack of cyclic subgroups · [T27](FAMILIES_16_30.md#t27) · [T32](FAMIL
 
 **Check.** For prime ℓ the fiber with the source elliptic curve identified has ℓ+1 geometric choices, the lines in 𝔽_ℓ². Passing to the coarse fiber may identify choices under additional automorphisms of E.
 
-**References.** Diamond and Shurman, *A First Course in Modular Forms*, chapters 1–3, Katz and Mazur, *Arithmetic Moduli of Elliptic Curves*, and Milne, [Introduction to Shimura Varieties](https://jmilne.org/math/xnotes/svi.pdf). For the level-one stack see [MD08](OBJECTS_17_CURVES.md#md08).
+**References.** Diamond and Shurman, *A First Course in Modular Forms*, chapters 1–3, Katz and Mazur, *Arithmetic Moduli of Elliptic Curves*, and Milne, [Introduction to Shimura Varieties](https://jmilne.org/math/xnotes/svi.pdf). For the level-one stack see [MD08](OBJECTS_17_CURVES.md#md08). [AM18](OBJECTS_18_MODULAR.md#am18) has the other levels, the cusps and the models over ℤ, and its level Γ₀(N) over ℚ is the stack above.
 
 ## AM18
 

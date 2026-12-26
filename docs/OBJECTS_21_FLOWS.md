@@ -71,8 +71,8 @@ Prime circle with arithmetic coefficients · [T41](FAMILIES_31_45.md#t41) · [T2
 | Structure | Use the Riemann-sector orbit Cₚ of [OS20](OBJECTS_20_ARITHMETIC.md#os20) with L=log p. Choose a finite-image Galois representation V over ℂ and use arithmetic Frobenius Aₚ on inertia invariants |
 | Symmetry | Changing basis conjugates Aₚ. Different Frobenius lifts act identically on the invariant space |
 | Dimension | The real base dimension is one. The complex fiber rank is the dimension of the inertia-fixed subspace at p |
-| Classification | Apply DY03 to the coefficient space with forward gluing Aₚ. Retain the flat structure since a bare complex bundle on a circle loses monodromy |
-| Realization | The local Artin factor is det(1−exp(−sL)Aₚ on inertia invariants)⁻¹ |
+| Classification | Apply DY03 to the coefficient space with forward gluing Aₚ. If V has abelian image, this is the return of the lifted orbit in [AC04](CLASSIFIERS_11_BASE.md#ac04) after positive time, by the unit 1/p that the reciprocity map of [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) sends to arithmetic Frobenius. Read as ζ ↦ ζᵘ, as in AC04, the same unit gives the inverse of Aₚ. Retain the flat structure since a bare complex bundle on a circle loses monodromy |
+| Realization | The local Artin factor is det(1−exp(−sL)Aₚ on inertia invariants)⁻¹. With geometric Frobenius, as in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04) and in the Bridge of [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02), the same formula is the factor of the dual of V |
 
 **G** Parallel transport around k turns acts by Aₚᵏ. **T** Take tensor products of representations before forming inertia invariants at ramified primes. **Cn** For unitary transport the lifted time action on square-integrable sections is unitary. **Sch** The local system remembers transport up to isomorphism.
 

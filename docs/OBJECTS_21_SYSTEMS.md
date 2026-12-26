@@ -60,7 +60,7 @@ Irrational circle rotation with Lebesgue probability · [T41](FAMILIES_31_45.md#
 | Classification | Ergodicity means invariant measurable sets have measure zero or one modulo null sets. Compare by measure-preserving conjugacy modulo null sets |
 | Realization | The first return of [DY01](OBJECTS_21_FLOWS.md#dy01) on the vertical circle realizes this map |
 
-**G** Invariant indicators test ergodicity. **T** Fourier characters multiply by adding frequencies. **Cn** The Koopman operator f ↦ f ∘ R has eigenvalues exp(2πikα) in the Fourier basis. **Sch** [OS09](OBJECTS_20_FACTORS.md#os09) passes to the measured action groupoid and its von Neumann algebra.
+**G** Invariant indicators test ergodicity. **T** Fourier characters multiply by adding frequencies. **Cn** The Koopman operator f ↦ f ∘ R has eigenvalues exp(2πikα) in the Fourier basis. **Sch** [OS09](OBJECTS_20_FACTORS.md#os09) passes to the measured action groupoid and its von Neumann algebra, and [OS22](OBJECTS_20_FACTORS.md#os22) does so for every nonsingular action of a locally compact second countable group.
 
 **Check.** Only k=0 has eigenvalue one. The first nonconstant character has zero mean but its autocorrelation has modulus one for every iterate, so the system is ergodic without being mixing.
 

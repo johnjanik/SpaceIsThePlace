@@ -114,7 +114,7 @@ Elliptic surfaces with section · [T26](FAMILIES_16_30.md#t26)
 
 | Principle | Model under review |
 |---|---|
-| Structure | A relatively minimal fibration onto a smooth projective curve with smooth genus-one generic fiber and a marked section. Use isomorphisms respecting fibration and section |
+| Structure | A relatively minimal fibration, in the sense (c) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42), onto a smooth projective curve with smooth genus-one generic fiber and a marked section. Use isomorphisms respecting fibration and section |
 | Symmetry | Translations of the generic fiber need not preserve the chosen zero |
 | Dimension | Total 2, base 1, generic fiber 1 |
 | Classification | The fibration and zero section are extra data. A genus-one fibration can lack a section |
@@ -171,7 +171,7 @@ Algebraic surfaces over a field and their Kodaira dimension · [T26](FAMILIES_16
 
 A bielliptic surface over ℂ is a quotient (A × B)/G with elliptic curves A and B and a finite group G. It acts freely on the product, by translations on A, and B/G is ℙ¹. In characteristics two and three G can be a nonreduced finite group scheme, and B can be a cuspidal cubic. In every case the projection to B/G is elliptic. So each smooth projective surface over an algebraically closed field is birational to a member of one of the seven classes, unless κ=1 and the fibration is quasi-elliptic.
 
-The classes overlap. Every rational surface is ruled. Rational surfaces, K3 surfaces and abelian surfaces can be elliptic. No surface with κ=2 is elliptic, since K has degree zero on the fibers. Compact complex surfaces that are not algebraic, such as Hopf surfaces and general complex two-tori, lie outside this notion. So do the arithmetic surfaces of [U17](OBJECTS_12_MODELS.md#u17), which have dimension two and no base field. Some authors allow several components, or ask that X stays integral over an algebraic closure, as for varieties in [Y01](OBJECTS_10_VARIETIES.md#y01).
+The classes overlap. Every rational surface is ruled. Rational surfaces, K3 surfaces and abelian surfaces can be elliptic. No surface with κ=2 is elliptic, since K has degree zero on the fibers. Compact complex surfaces that are not algebraic, such as Hopf surfaces and general complex two-tori, lie outside this notion. So do the arithmetic surfaces of [U17](OBJECTS_12_MODELS.md#u17) over ℤ, over the integers of a number field or over ℤ_p, which have dimension two and no base field. Some authors allow several components, or ask that X stays integral over an algebraic closure, as for varieties in [Y01](OBJECTS_10_VARIETIES.md#y01).
 
 **Evidence.** Beauville, *Complex Algebraic Surfaces*, and Barth, Hulek, Peters and Van de Ven, *Compact Complex Surfaces*, for k=ℂ. Mumford, *Enriques' classification of surfaces in char p: I* (1969), and Bombieri and Mumford, *Enriques' classification of surfaces in char. p, II* (1977) and *III* (1976), for every algebraically closed field. Lipman, *Desingularization of two-dimensional schemes* (1978), for the regular model. Schröer, *On non-projective normal surfaces* (1999). Katsura and Ueno, *On elliptic surfaces in characteristic p* (1985), and Liedtke, [Arithmetic moduli and lifting of Enriques surfaces](https://arxiv.org/abs/1007.0787), for families. Donaldson, *Irrationality and the h-cobordism conjecture* (1987). Orlov, *Derived categories of coherent sheaves and equivalences between them* (2003).
 

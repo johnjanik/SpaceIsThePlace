@@ -42,7 +42,7 @@ Positive definite metric · [T08](FAMILIES_01_15.md#t08) · [T13](FAMILIES_01_15
 | Symmetry | O(n) preserves a chosen model form. The global isometry group depends on g |
 | Dimension | Group dimension n(n−1)/2 and pointwise metric dimension n(n+1)/2 |
 | Classification | Orthonormal frames give the reduction. Partitions of unity give global metrics and convex interpolation connects any two |
-| Realization | The metric gives lengths and a Levi-Civita connection |
+| Realization | The metric gives lengths as in [G10](OBJECTS_05_TENSORS.md#g10) and a Levi-Civita connection |
 
 **G** Pull back by local diffeomorphisms to preserve nondegeneracy automatically. **T** Contraction with g identifies tangent and cotangent bundles. **Cn** The scalar Laplacian uses g and its volume density. **Sch** The sheaf of metrics glues compatible local forms.
 
@@ -68,7 +68,7 @@ Indefinite metric of fixed signature · [T08](FAMILIES_01_15.md#t08) · [T14](FA
 
 **G** A family must keep signature constant. **T** The bilinear form identifies tangent vectors with covectors. **Cn** The inverse form gives the wave operator principal symbol in Lorentz signature. **Sch** Local negative lines may fail to admit a global choice of future direction.
 
-**Condition.** No further differential equation defines a pseudo-Riemannian metric. Einstein equations are extra conditions.
+**Condition.** No further differential equation defines a pseudo-Riemannian metric as in [G11](OBJECTS_05_TENSORS.md#g11). Einstein equations are extra conditions.
 
 **Loss.** Passing to the null cones forgets positive conformal scale, and for p=q also the sign of the form.
 

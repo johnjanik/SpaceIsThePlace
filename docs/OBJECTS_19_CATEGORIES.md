@@ -111,7 +111,7 @@ Localizing noncommutative motives · [T36](FAMILIES_31_45.md#t36) · [T44](FAMIL
 
 **G** Test by maps from the motive of finite spectra to recover K-theory. **T** The tensor unit in this setting comes from finite spectra. **Cn** Comparison with analytic operator K-theory needs an explicit functor. **Sch** A split exact sequence gives a direct sum of motives.
 
-**Versions.** The categories of noncommutative motives in use differ in their objects and their maps. Here F is a commutative ring of coefficients, and a tensor product 𝒜ᵒᵖ⊗ℬ is derived and taken over k.
+**Versions.** The categories of noncommutative motives in use differ in their objects and their maps. Here F is a commutative ring of coefficients, a tensor product 𝒜ᵒᵖ⊗ℬ is derived and taken over k, and the words smooth and proper are those of [NQ01](OBJECTS_19_CATEGORIES.md#nq01).
 
 | Version | Objects | Maps from the motive of 𝒜 to that of ℬ |
 |---|---|---|
@@ -120,7 +120,7 @@ Localizing noncommutative motives · [T36](FAMILIES_31_45.md#t36) · [T44](FAMIL
 | Chow (Kontsevich, Tabuada) | Smooth proper dg categories over k and their formal direct summands | K₀(𝒜ᵒᵖ⊗ℬ)⊗F, composed by the tensor product of bimodules |
 | Numerical (Kontsevich, Marcolli and Tabuada) | The same, k a field | The quotient of the Chow version by the maps f such that g∘f has trace zero for every g: ℬ → 𝒜 |
 
-The trace of a bimodule is the Euler characteristic of the Hochschild homology of 𝒜 with coefficients in it. For a smooth proper scheme X over a field k the Chow version forgets the Tate twist: ℚ-linear Chow motives with ℚ(1) identified with the unit form a full subcategory (Tabuada). For k of characteristic zero and F = ℚ the numerical version is abelian and semisimple (Marcolli and Tabuada).
+The trace of a bimodule is the Euler characteristic of the Hochschild homology of 𝒜 with coefficients in it. For smooth projective schemes over a field k the Chow version forgets the Tate twist: the ℚ-linear Chow motives of [MA03](OBJECTS_22_MOTIVES.md#ma03) with ℚ(1) identified with the unit form a full subcategory (Tabuada). For k of characteristic zero and F = ℚ the numerical version is abelian and semisimple (Marcolli and Tabuada).
 
 **Check.** Applying additivity to NQ17 gives the motive of Perf(X) as the component motive plus three copies of the motive of Perf(ℂ). These summands record exceptional objects.
 

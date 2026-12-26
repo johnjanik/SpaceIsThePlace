@@ -14,7 +14,7 @@ Schematic Fargues–Fontaine curve X for F and E · [T26](FAMILIES_16_30.md#t26)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use Proj of the graded ring with degree d ≥ 0 piece the analytic functions on Y of Z17 satisfying φ(f) = p^d f. |
+| Structure | Use Proj of the graded ring with degree d ≥ 0 piece the analytic functions on Y of Z17 satisfying φ(f) = p^d f. [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05) takes every p-adic field E in place of ℚ_p. |
 | Symmetry | Frobenius on the period space determines the grading. Automorphisms of F act functorially. |
 | Dimension | Regular Noetherian scheme of Krull dimension one. The usual finite-type curve hypothesis over E is absent. |
 | Classification | For this F, vector bundles split into stable rational-slope summands. Multiplicities and slopes classify isomorphism classes. A reduced slope a/b with b positive gives rank b and degree a. |
@@ -54,7 +54,7 @@ Single-point bundle modification at x on the curve · [T29](FAMILIES_16_30.md#t2
 | Symmetry | After a frame choice the positive loop group GL_n(B_dR⁺) changes an integral basis. |
 | Dimension | Record rank, degree change and relative position separately from curve dimension. |
 | Classification | Writing B⁺ = B_dR⁺(C) and B = Frac(B⁺), framed lattice choices form GL_n(B)/GL_n(B⁺). Double cosets record elementary divisors. |
-| Realization | The B_dR⁺ affine Grassmannian parametrizes these local choices in families. A Hecke correspondence remembers both endpoint bundles. |
+| Realization | The B_dR⁺ affine Grassmannian of [AM13](OBJECTS_18_HECKE.md#am13) parametrizes these local choices in families. A Hecke correspondence remembers both endpoint bundles. |
 
 **G** An untilt in a family supplies the Cartier divisor for the modification. **T** Representations of G transport a G-modification to compatible vector bundle modifications. **Cn** A lattice in a period field does not specify a complex Hilbert space. **Sch** Gluing the bundle off x to a new lattice at x constructs V′.
 
@@ -74,7 +74,7 @@ One-leg integral local shtuka over the geometric perfectoid point · [T29](FAMIL
 | Classification | Use the untwisted convention of Scholze–Weinstein, Theorem 11.4.5. At this geometric point finite free Breuil–Kisin–Fargues modules give the corresponding algebraic description. |
 | Realization | For ξ generating ker θ, the module description gives a linearized Frobenius isomorphism after inverting ξ. Other conventions shift the divisor by Frobenius. |
 
-**G** A test with a marked untilt supplies the leg. Forgetting it loses the specified divisor. **T** Tensor products carry induced Frobenius comparisons. **Cn** Neither a return time nor a unitary operator specifies the integral lattice and divisor. **Sch** Away from the leg the comparison is invertible. At the leg its relative position records the modification.
+**G** A test with a marked untilt supplies the leg. Forgetting it loses the specified divisor. [LC02](CLASSIFIERS_06_ARITHMETIC.md#lc02) defines shtukas over every perfectoid test and for other groups. **T** Tensor products carry induced Frobenius comparisons. **Cn** Neither a return time nor a unitary operator specifies the integral lattice and divisor. **Sch** Away from the leg the comparison is invertible. At the leg its relative position records the modification.
 
 **Check.** Take the trivial line and compare linearized Frobenius given by 1 or by ξ. Both are invertible off D. At D their orders are zero and one. In the second case the comparison has a length-one cokernel, so the two shtukas cannot be isomorphic.
 

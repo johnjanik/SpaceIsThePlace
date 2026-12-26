@@ -66,7 +66,7 @@ Compact Hausdorff spaces and unital commutative complex C*-algebras · [T04](FAM
 
 **G** Test points by functions. **T** Products use the spatial tensor product. **Cn** Keep the C*-norm and involution. **Sch** Functions pull back.
 
-**Scope.** Theorem. The two contravariant constructions are inverse up to natural isomorphism. This is duality in the sense (c) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41).
+**Scope.** Theorem. The two contravariant constructions are inverse up to natural isomorphism. This is duality in the sense (c) of [SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41). [OS03](OBJECTS_20_ALGEBRAS.md#os03) has the version for locally compact Hausdorff spaces and algebras with or without unit.
 
 **Loss.** Characters cannot reconstruct arbitrary noncommutative algebras.
 
@@ -110,7 +110,7 @@ Vector bundle E on a smooth projective n-fold X over a field · [T26](FAMILIES_1
 
 **G** Vary the bundle. **T** Use the tensor dual. **Cn** No Hilbert completion is required. **Sch** The canonical twist is essential.
 
-**Scope.** Theorem. Perfectness and finite-dimensional biduality give the reverse identification. The same duality holds for holomorphic vector bundles on compact complex manifolds. On a proper Cohen–Macaulay scheme of pure dimension n the dualizing sheaf replaces ω_X, in general the dualizing complex does.
+**Scope.** Theorem. Perfectness and finite-dimensional biduality give the reverse identification. The same duality holds for holomorphic vector bundles on compact complex manifolds. On a proper Cohen–Macaulay scheme of pure dimension n the dualizing sheaf replaces ω_X, in general the dualizing complex of coherent sheaves does, which is ω_X[n] for smooth X. The dualizing complex of [PH26](CLASSIFIERS_08_DUALITIES.md#ph26) belongs to constructible sheaves, and on a smooth n-fold over ℂ it is the constant sheaf shifted by 2n.
 
 **Loss.** Omitting the canonical twist changes the dual for some E unless ω_X is trivial.
 
@@ -120,7 +120,7 @@ Vector bundle E on a smooth projective n-fold X over a field · [T26](FAMILIES_1
 
 **Verdier — Sheaf categories** · Q08-026 · MSC2020 55N30 18F20
 
-Bounded constructible complexes over a field on a finite triangulated space · [T33](FAMILIES_31_45.md#t33) · [T06](FAMILIES_01_15.md#t06)
+Bounded constructible complexes over a field on a finite triangulated space · [T33](FAMILIES_31_45.md#t33) · [T25](FAMILIES_16_30.md#t25)
 
 | Principle | Physics review |
 |---|---|

@@ -15,7 +15,7 @@ Almost complex manifolds · [T08](FAMILIES_01_15.md#t08) · [T17](FAMILIES_16_30
 | Structure | A smooth endomorphism J of TM with J²=−Id. Maps intertwine J via their derivatives |
 | Symmetry | Adapted frames have group GL(m,ℂ) |
 | Dimension | Real 2m, complex tangent rank m |
-| Classification | Isomorphisms are J-preserving diffeomorphisms. Vanishing Nijenhuis tensor is equivalent to integrability for smooth J |
+| Classification | Isomorphisms are J-preserving diffeomorphisms. Vanishing of the Nijenhuis tensor of [SG04](CLASSIFIERS_02_COMPATIBILITY.md#sg04) is equivalent to integrability for smooth J |
 | Realization | J induces an orientation and a complex splitting of the complexified tangent bundle |
 
 **G** Complex-linear derivatives test maps. **T** Complex frames give associated tensors. **Cn** No preferred Hilbert structure. **Sch** Sections of the (0,1) distribution test involutivity.
@@ -128,6 +128,6 @@ Cooriented contact manifolds · [T19](FAMILIES_16_30.md#t19) · [T18](FAMILIES_1
 
 **G** Curves test tangency to the field. **T** The contact planes carry a conformal symplectic structure. **Cn** Reeb dynamics need a chosen form. **Sch** Local defining forms glue up to positive factors. Without a coorientation a contact structure is a field of hyperplanes that is locally the kernel of such a form, glued up to nonzero factors. An example is ker(cos(θ/2)dx + sin(θ/2)dy) on ℝ² × S¹.
 
-**Check.** For α=dz−x dy on ℝ³, dα=−dx∧dy and α∧dα never vanishes. The Reeb vector is ∂z. Doubling α halves the Reeb vector while leaving the planes unchanged.
+**Check.** For α=dz−x dy on ℝ³, dα=−dx∧dy and α∧dα never vanishes. The Reeb vector R, given by α(R)=1 and dα(R,·)=0, is ∂z. Doubling α halves the Reeb vector while leaving the planes unchanged.
 
 **Evidence.** Newlander–Nirenberg, *Complex analytic coordinates in almost complex manifolds* (1957), Forster, *Lectures on Riemann Surfaces*, Cannas da Silva, *Lectures on Symplectic Geometry*, sections on Darboux coordinates and contact geometry, and Geiges, *An Introduction to Contact Topology*, for fields without coorientation. See [N07–N12](OBJECTS_08_HERMITIAN.md) for the compatibility conditions and [N17](OBJECTS_08_POISSON.md#n17) for the inverse construction.

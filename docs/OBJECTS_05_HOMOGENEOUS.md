@@ -15,7 +15,7 @@ Riemannian Nil geometry · [T13](FAMILIES_01_15.md#t13) · [T23](FAMILIES_16_30.
 | Principle | Model under review |
 |---|---|
 | Structure | Declare X,Y,Z orthonormal everywhere on H. This fixes a standard left-invariant Riemannian model of Thurston Nil |
-| Symmetry | Left translations act transitively by isometries |
+| Symmetry | Left translations act transitively by isometries. The full isometry group Nil⋊O(2) and a closed quotient stand in [SX23](SUPPLEMENTAL_08_THREE.md#sx23) |
 | Dimension | Real dimension 3 and Hausdorff dimension 3 |
 | Classification | Compare by Riemannian isometry. A compact quotient would require a lattice choice |
 | Realization | The tensor is dx²+dy²+(dz−x dy)². All tangent directions are admissible |
@@ -30,7 +30,7 @@ Riemannian Nil geometry · [T13](FAMILIES_01_15.md#t13) · [T23](FAMILIES_16_30.
 
 Sub-Riemannian Heisenberg geometry · [T10](FAMILIES_01_15.md#t10) · [T23](FAMILIES_16_30.md#t23)
 
-**Range.** In general let V be a real vector space of dimension 2n ≥ 2 with a symplectic form ω. The Heisenberg group is V × ℝ with product (v,s)·(w,t)=(v+w, s+t+ω(v,w)/2). For n=1 the coordinate s=z−xy/2 gives the product above. An inner product on V, moved by left translations, gives a sub-Riemannian metric with horizontal curves ds=ω(v,dv)/2. An inner product on V ⊕ ℝ gives a left-invariant Riemannian metric, as in [G15](OBJECTS_05_HOMOGENEOUS.md#g15). Write ω(v,w)=⟨Jv,w⟩ and let ±iλⱼ be the eigenvalues of J, with λ₁ ≥ … ≥ λₙ > 0. Two of the sub-Riemannian metrics are isometric iff their λ agree up to a common factor. So up to isometry there is one for n=1, and there are infinitely many for n ≥ 2, the standard one having equal λⱼ. An automorphism and a rescaling of s make (0,1) a unit vector orthogonal to V. Then the λⱼ themselves classify the Riemannian metrics. The dimension is 2n+1, the horizontal rank 2n and the Hausdorff dimension 2n+2, but 2n+1 for Riemannian metrics. Arrows are nonexpanding maps. Horizontal frames have group O(2n). The table keeps n=1.
+**Range.** In general let V be a real vector space of dimension 2n ≥ 2 with a symplectic form ω. The Heisenberg group is V × ℝ with product (v,s)·(w,t)=(v+w, s+t+ω(v,w)/2). For n=1 the coordinate s=z−xy/2 gives the product above. An inner product on V, moved by left translations, gives a sub-Riemannian metric with horizontal curves ds=ω(v,dv)/2. An inner product on V ⊕ ℝ gives a left-invariant Riemannian metric, as in [G15](OBJECTS_05_HOMOGENEOUS.md#g15). Write ω(v,w)=⟨Jv,w⟩ and let ±iλⱼ be the eigenvalues of J, with λ₁ ≥ … ≥ λₙ > 0. Two of the sub-Riemannian metrics are isometric iff their λ agree up to a common factor. So up to isometry there is one for n=1, and there are infinitely many for n ≥ 2, the standard one having equal λⱼ. An automorphism and a rescaling of s make (0,1) a unit vector orthogonal to V. Then the λⱼ themselves classify the Riemannian metrics. The dimension is 2n+1, the horizontal rank 2n and the Hausdorff dimension 2n+2, but 2n+1 for Riemannian metrics. Arrows are smooth nonexpanding maps. Horizontal frames have group O(2n). The table keeps n=1.
 
 | Principle | Model under review |
 |---|---|
@@ -66,7 +66,7 @@ Geodesics in two conventions · [T10](FAMILIES_01_15.md#t10) · [T13](FAMILIES_0
 
 | Setting | Condition on c | What holds there |
 |---|---|---|
-| Metric space | Every parameter has a neighborhood on which d(c(s),c(t))=v·abs(s−t) | A segment satisfies this for all s and t. Two points need not be joined by a geodesic, see [G05](OBJECTS_05_COMPARISON.md#g05) |
+| Metric space | Every parameter has a neighborhood on which d(c(s),c(t))=v·abs(s−t) | A segment satisfies this for all s and t. Two points need not be joined by a geodesic, see [G05](OBJECTS_05_COMPARISON.md#g05). A geodesic space, as in [G03](OBJECTS_05_COMPARISON.md#g03), [G04](OBJECTS_05_COMPARISON.md#g04) and [G06](OBJECTS_05_METRICS.md#g06), is a metric space in which any two points are joined by a segment. The sides of a geodesic triangle, as in [G20](OBJECTS_05_COMPARISON.md#g20), are segments, and a geodesic ray is a curve on [0,∞) that satisfies the equation for all s and t with v=1 |
 | Connection ∇ on the tangent bundle | ∇ċ ċ=0 | No length is needed. The torsion of ∇ has no influence |
 | Riemannian metric | ∇ċ ċ=0 for the Levi-Civita connection | Equivalent to the condition of the first row |
 | Pseudo-Riemannian or Lorentzian metric g | ∇ċ ċ=0 for the Levi-Civita connection | g(ċ,ċ) is constant, so c stays timelike, null or spacelike. Timelike geodesics of a Lorentzian manifold locally maximize proper time. There is no path distance, so the first row does not apply |

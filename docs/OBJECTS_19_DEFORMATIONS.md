@@ -17,7 +17,7 @@ Higher smooth quantum torus · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_31
 | Structure | Fix a real skew d by d matrix Θ. Use rapidly decreasing Fourier coefficients with UⱼUₖ = exp(2πiΘⱼₖ) UₖUⱼ |
 | Symmetry | The gauge torus acts by phases |
 | Dimension | Flat spectral dimension d from lattice growth. There are d(d−1)/2 independent real skew entries before identifications |
-| Classification | The ordered generators fix the relations. Integral skew shifts preserve the phases |
+| Classification | The ordered generators fix the relations. Integral skew shifts preserve the phases. The relation of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) with U₁ = U and U₂ = V is the case d = 2 with Θ₁₂ = −α |
 | Realization | Represent by left multiplication on the trace Hilbert space tensored with spinors |
 
 **G** The coefficient at zero gives a trace state. **T** Fourier weights add under twisted multiplication. **Cn** The C∗-completion retains the gauge action. **Sch** Smooth projective modules carry connection data.
@@ -36,7 +36,7 @@ Irrational rotation algebra · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31
 | Symmetry | Independent phases rotate the generators |
 | Dimension | Flat smooth triple has spectral dimension two. The inducing circle has dimension one |
 | Classification | Let ℤ act on the circle with pullback z ↦ exp(2πiα)z. Isomorphism classes correspond to α up to sign and integers, strong Morita classes to GL₂(ℤ) orbits |
-| Realization | The crossed product identifies U with the coordinate and V with the implementer |
+| Realization | The crossed product identifies U with the coordinate and V with the implementer. [R04](FOUNDATIONS.md) writes the relation with U and V exchanged |
 
 **G** A character would force the phase to equal one. **T** The gauge grading is by ℤ². **Cn** Use the trace selecting the constant mode. **Sch** The smooth algebra admits projective modules and index pairings.
 
@@ -52,7 +52,7 @@ Nondegenerate Moyal plane · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_31_4
 
 | Principle | Model under review |
 |---|---|
-| Structure | Deform Schwartz functions on ℝ²ᵐ by a constant invertible skew form using the Moyal product |
+| Structure | Deform Schwartz functions on ℝ²ᵐ by a constant invertible skew form using the Moyal product. With ħθ in place of θ the products for small real ħ form a strict quantization as in [T37](FAMILIES_31_45.md#t37), with the bracket {xⱼ,xₖ} = θⱼₖ |
 | Symmetry | Translations preserve the product |
 | Dimension | Localized spectral dimension 2m for the flat nonunital triple |
 | Classification | Fix the form and the Schwartz algebra. The operator norm closure loses smooth information |
@@ -88,7 +88,7 @@ Toric odd spheres · [T36](FAMILIES_31_45.md#t36) · [T37](FAMILIES_31_45.md#t37
 
 Connes–Landi isospectral deformation · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES_31_45.md#t38)
 
-**Range.** In general M is a complete Riemannian spin manifold, compact or not, with an isometric action of a torus T that lifts to the spinors. The twist of [NQ09](OBJECTS_19_DEFORMATIONS.md#nq09) acts on the weight components of the compactly supported smooth functions, D is kept, and the localized spectral dimension of [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) is dim M. Two deformations are the same if a unitary map carries algebra and D over. The product of Rieffel, f⋆g = ∬ α_(Θu)(f) α_v(g) exp(2πiu·v) du dv for an isometric action α of ℝᵈ, contains this case and translations. So two spaces are written ℝ⁴_θ. Translations of ℝ⁴ give the Moyal space of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) with constant commutators. Rotations of ℂ² by T² give the Connes–Landi plane, with z₁, z₂ normal, z₁z₂ = λz₂z₁, z₁z₂∗ = λ̄z₂∗z₁ and abs(λ) = 1. On the second one f ↦ f(0) is a character, and the first has no character for θ ≠ 0. Both have dimension four. The quantum spheres that are q-deformations are defined in [NQ26](OBJECTS_19_QUANTUM.md#nq26). The table takes M closed and a torus of rank at least two.
+**Range.** In general M is a complete Riemannian spin manifold, compact or not, with an isometric action of a torus T that lifts to the spinors. The twist of [NQ09](OBJECTS_19_DEFORMATIONS.md#nq09) acts on the weight components of the compactly supported smooth functions, D is kept, and the localized spectral dimension of [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) is dim M. Two deformations are the same if a unitary map carries algebra and D over. Rieffel’s product f⋆g = ∬ α_(Ju)(f) α_v(g) exp(2πiu·v) du dv for an isometric action α of ℝᵈ contains this case with J = −Θ/2. Two spaces are written ℝ⁴_θ. Translations of ℝ⁴ with J = πθ give the Moyal space of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) with constant commutators. Rotations of ℂ² by T² give the Connes–Landi plane, with z₁, z₂ normal, z₁z₂ = λz₂z₁, z₁z₂∗ = λ̄z₂∗z₁ and abs(λ) = 1. On the second one f ↦ f(0) is a character, and the first has no character for θ ≠ 0. Both have dimension four. The quantum spheres that are q-deformations are defined in [NQ26](OBJECTS_19_QUANTUM.md#nq26). The table takes M closed and a torus of rank at least two.
 
 | Principle | Model under review |
 |---|---|

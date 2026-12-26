@@ -22,7 +22,7 @@ Compact symplectic group acting on ℍᵐ · [T13](FAMILIES_01_15.md#t13) · [T2
 
 **G** Check each endomorphism separately along the manifold fibers. **T** With I fixed the other two forms combine into a complex symplectic form on each tangent space. **Cn** A parallel triple yields three Kähler descriptions of the same metric Laplacian. **Sch** The three parallel sections trivialize their rank-three span.
 
-**Condition.** Require ∇I=∇J=∇K=0 for the specified hyperkähler triple. Compact Sp(m) differs from the real symplectic group of [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05).
+**Condition.** The reduction alone gives the manifolds of [N09](OBJECTS_08_HERMITIAN.md#n09). Require ∇I=∇J=∇K=0 for the specified triple to be hyperkähler as in [N10](OBJECTS_08_HERMITIAN.md#n10). Compact Sp(m) differs from the real symplectic group of [SG05](CLASSIFIERS_02_COMPATIBILITY.md#sg05).
 
 **Loss.** Forgetting the ordered basis permits rotations of that span, as in SG11.
 
@@ -44,7 +44,7 @@ Comparison with quaternionic-Kähler geometry, m ≥ 2 · [T13](FAMILIES_01_15.m
 
 **G** On overlaps compare local triples by SO(3) rotations. **T** The invariant four-form descends under these rotations. **Cn** Parallel transport may act nontrivially on Q. **Sch** Local choices glue as a bundle even without a global parallel frame.
 
-**Condition.** For quaternionic-Kähler geometry require ∇Q contained in one-forms with values in Q. The special four-dimensional convention is outside this comparison.
+**Condition.** For quaternionic-Kähler geometry as in [N13](OBJECTS_08_HOLONOMY.md#n13) require ∇Q contained in one-forms with values in Q. The special four-dimensional convention, stated there, is outside this comparison.
 
 **Loss.** A parallel span need not supply three globally parallel sections.
 
@@ -102,7 +102,7 @@ Eight-dimensional chain with compatible tensors · [T22](FAMILIES_16_30.md#t22) 
 
 | Principle | Classification claim |
 |---|---|
-| Structure | Start with a hyperkähler eight-manifold, fix I and write its Kähler form ω. Choose the normalized complex volume Ψ=(ω_J+iω_K)²/2 with wedge products understood |
+| Structure | Start with a hyperkähler eight-manifold as in [N10](OBJECTS_08_HERMITIAN.md#n10), fix I and write its Kähler form ω. Choose the normalized complex volume Ψ=(ω_J+iω_K)²/2 with wedge products understood |
 | Symmetry | For the compatible models Sp(2) ⊂ SU(4) ⊂ Spin(7) ⊂ SO(8) |
 | Dimension | All act on the same eight-space. Group dimensions are 10,15,21,28. Pointwise orbit dimensions in GL(8,ℝ) are 54,49,43,36 |
 | Classification | For each inclusion extend the structure group. Reversing an arrow requires an additional reduction |

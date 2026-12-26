@@ -69,7 +69,7 @@ Elementary topos · [T33](FAMILIES_31_45.md#t33) · [T43](FAMILIES_31_45.md#t43)
 | Structure | A category with finite limits, exponentials and a subobject classifier Ω. |
 | Symmetry | Equivalences transport the classifier together with its truth arrow. |
 | Dimension | The internal logic need not be Boolean. No numerical dimension follows from the axioms. |
-| Classification | Every Grothendieck topos is elementary. The converse fails in general. |
+| Classification | Every Grothendieck topos of [ST16](OBJECTS_15_TOPOI.md#st16) is elementary. The converse fails in general. |
 | Realization | In Sh(X) the classifier on an open U consists of the opens of U, with restriction by intersection. |
 
 **G** Subobjects of T correspond naturally to arrows T → Ω. **T** Classification by a truth arrow uses finite limits and differs from tensor reconstruction. **Cn** No norm or involution is specified by these logical operations. **Sch** Pullback of a subobject amounts to precomposing its classifying arrow.

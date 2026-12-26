@@ -4,7 +4,7 @@
 
 ST-IDs distinguish models of O15 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-ST08 and ST19 use complex algebraic stacks, and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) stacky curves over any field. ST09–ST12 use smooth quotient stacks. The Seifert model specifies both the three-dimensional total space and the orbifold base, in ST12 for one family and in [ST25](OBJECTS_15_ORBIFOLDS.md#st25) in general. Keep real and complex dimensions explicit.
+ST08 and ST19 use complex algebraic stacks in their tables. The Range line of ST08 takes any base scheme, and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) treats stacky curves over any field. ST09–ST12 use smooth quotient stacks. The Seifert model specifies both the three-dimensional total space and the orbifold base, in ST12 for one family and in [ST25](OBJECTS_15_ORBIFOLDS.md#st25) in general. Keep real and complex dimensions explicit.
 
 ## ST08
 
@@ -90,7 +90,7 @@ Effective three-dimensional cyclic orbifold chart · [T32](FAMILIES_31_45.md#t32
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use [ℝ³/C_n] for n ≥ 2 acting by rotation through 2π/n about an axis. |
+| Structure | Use [ℝ³/C_n] for n ≥ 2 acting by rotation through 2π/n about an axis. [L13](OBJECTS_04_FOLIATIONS.md#l13) defines orbifolds in general. |
 | Symmetry | The axis has full cyclic isotropy and the complement has trivial isotropy. |
 | Dimension | Real chart dimension three, singular stratum dimension one. |
 | Classification | Keep the normal-plane representation together with the group along the axis. |
@@ -158,9 +158,9 @@ Seifert fibrations over two-dimensional orbifolds · [T32](FAMILIES_31_45.md#t32
 |---|---|
 | Structure | A Seifert fibration is a map p: M → B of smooth stacks onto an orbifold B of dimension two that is a bundle with fiber S¹ and structure group O(2). Over a chart [U/Γ] of B it is [(U×S¹)/Γ] for a homomorphism Γ → O(2). B may have mirrors or be ineffective, and M may have isotropy. M is a three-manifold exactly if every stabilizer Γ_u acts freely on S¹, that is, injectively through rotations, so that Γ_u is cyclic |
 | Symmetry | Isomorphisms are isomorphisms of M that carry fibers to fibers and cover an isomorphism of B. Reversing the orientation of M replaces every βᵢ below by −βᵢ and e by −e |
-| Dimension | M has dimension three, B dimension two and the fibers dimension one. Near an exceptional fiber of a manifold M with stabilizer of order α the regular fibers wind α times around it |
-| Classification | Let M be a closed oriented three-manifold fibered over a base without mirrors whose surface is orientable of genus g. Its data are coprime pairs (α₁,β₁),…,(α_r,β_r) with αᵢ ≥ 1, where the αᵢ ≥ 2 are the orders of the stabilizers, and its Euler number is e = −Σβᵢ/αᵢ. Two data give fibrations that are isomorphic by a map that preserves the orientation of the total space exactly if they have the same g, the same classes βᵢ/αᵢ modulo ℤ with αᵢ ≥ 2, counted with multiplicity, and the same e (Neumann and Raymond). Every datum occurs |
-| Realization | One manifold can carry several fibrations: S³ fibers over the orbifold of [ST08](OBJECTS_15_ORBIFOLDS.md#st08) for every coprime pair a, b, as in ST12. The unit tangent bundle of a closed orientable orbifold B of dimension two without mirrors is fibered over B with e = ±χ(B) |
+| Dimension | M has dimension three, B dimension two and the fibers dimension one. If M is a manifold and B is effective, the regular fibers near an exceptional fiber with stabilizer of order α wind α times around it |
+| Classification | Let M be a closed oriented three-manifold fibered over an effective base without mirrors whose surface is orientable of genus g. Its data are coprime pairs (α₁,β₁),…,(α_r,β_r) with αᵢ ≥ 1, where the αᵢ ≥ 2 are the orders of the stabilizers, and its Euler number is e = −Σβᵢ/αᵢ. Two data give fibrations that are isomorphic by a map that preserves the orientation of the total space exactly if they have the same g, the same classes βᵢ/αᵢ modulo ℤ with αᵢ ≥ 2, counted with multiplicity, and the same e (Neumann and Raymond). Every datum occurs |
+| Realization | One manifold can carry several fibrations: S³ fibers over the orbifold of [ST08](OBJECTS_15_ORBIFOLDS.md#st08) for every coprime pair a, b, as in ST12. The unit tangent bundle of a closed orientable orbifold B of dimension two without mirrors is fibered over B with e = ±χ(B), where χ(B) = χ(F) − Σ(1 − 1/αᵢ) for the surface F under B, as in [ST24](OBJECTS_15_ORBIFOLDS.md#st24) |
 
 **G** A test map T → B pulls p back to a bundle of circles over T with structure group O(2). It is a principal S¹-bundle exactly if the structure group reduces to SO(2), which an action of S¹ on M with quotient B provides. **T** If the structure group reduces to SO(2), M is the unit circle bundle of an orbifold line bundle on B whose degree is e up to sign. Otherwise the nontrivial characters of S¹ give no line bundles on B. **Cn** If S¹ acts on M with quotient B, the crossed product C(M) ⋊ S¹ is Morita equivalent to the groupoid C∗-algebra of B, so it forgets e. **Sch** If M and B are orientable, the class h of a regular fiber is central in π₁(M), and local systems on M restrict to representations of h. Over a nonorientable surface with M orientable, loops that reverse the orientation of the base invert h.
 

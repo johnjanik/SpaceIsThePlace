@@ -14,7 +14,7 @@ Category of small sets · [T01](FAMILIES_01_15.md#t01)
 |---|---|
 | Structure | Fix a universe. Objects are its sets and arrows are all functions |
 | Symmetry | Permutations of X |
-| Dimension | Cardinality, with no geometric dimension imposed |
+| Dimension | Cardinality as in [ZD01](CLASSIFIERS_03_SPACES.md#zd01), with no geometric dimension imposed |
 | Classification | Bijection classes are cardinals |
 | Realization | The discrete-space functor into Top, with values in K03, is left adjoint to forgetting topology on arbitrary spaces |
 
@@ -64,7 +64,7 @@ Discrete topological spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMILIES_01
 
 Terminal object in ordinary spaces · [T04](FAMILIES_01_15.md#t04) · [T01](FAMILIES_01_15.md#t01)
 
-**Range.** In a category with a terminal object 1 a point of X is a map 1 → X, and two points are the same if the maps are equal. For sets and spaces this is an element of X, see [PR01](CLASSIFIERS_05_TESTS.md#pr01) and PR02, and for locales a frame map from the opens to {0,1}, see [PR07](CLASSIFIERS_05_DESCENT.md#pr07). Other uses of the word have their own definitions: points of an incidence geometry in [K13](OBJECTS_01_INCIDENCE.md#k13), of schemes in PR03 and PR04, of Berkovich and adic spaces in PR05 and PR06, of topoi in PR08, of groupoids and stacks in PR09 to PR11. What takes the place of points in noncommutative, continuous, motivic and Gestalt geometry stands in [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR17. The Realization row fails for schemes and locales. The scheme Spec ℚ has one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ. The frame of regular open subsets of ℝ has no point. Points of a topos, a groupoid or a stack are the objects of a category and are compared by isomorphisms. The table keeps the one-point space.
+**Range.** In a category with a terminal object 1 a point of X is a map 1 → X, and two points are the same if the maps are equal. For sets and spaces this is an element of X, see [PR01](CLASSIFIERS_05_TESTS.md#pr01) and PR02, and for locales a frame map from the opens to {0,1}, see [PR07](CLASSIFIERS_05_DESCENT.md#pr07). Other uses of the word have their own definitions: points of an incidence geometry in [K13](OBJECTS_01_INCIDENCE.md#k13), of schemes in PR03 and PR04, of Berkovich and adic spaces in PR05 and PR06, of topoi in PR08, of groupoids and stacks in PR09 to PR11. What takes the place of points in noncommutative, continuous, motivic and Gestalt geometry stands in [PR12](CLASSIFIERS_05_REPRESENTATIONS.md#pr12) to PR19. The Realization row fails for schemes and locales. The scheme Spec ℚ has one underlying point and no map from the terminal scheme Spec ℤ, since ℚ has no ring map to ℤ. The frame of regular open subsets of ℝ has no point. Points of a topos, a groupoid or a stack are the objects of a category and are compared by isomorphisms. The table keeps the one-point space.
 
 | Principle | Model under review |
 |---|---|

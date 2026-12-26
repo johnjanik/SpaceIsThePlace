@@ -22,7 +22,7 @@ State of a unital C*-algebra A · [T36](FAMILIES_31_45.md#t36) · [T38](FAMILIES
 | Classification | Pure states are extreme points of the state space |
 | Realization | For compact Hausdorff X pure states on C(X) are point evaluations |
 
-**G** Restrict states along unital star homomorphisms. **T** A state need not preserve products. **Cn** GNS supplies a cyclic vector. **Sch** No six operations are assumed.
+**G** Restrict states along unital star homomorphisms. **T** A state need not preserve products. **Cn** The GNS construction of [OS17](OBJECTS_20_ALGEBRAS.md#os17) supplies a cyclic vector. **Sch** No six operations are assumed.
 
 **Probe.** Compare states by equality on every observable of the fixed algebra.
 
@@ -43,7 +43,7 @@ Hilbert space representation of a unital C*-algebra A · [T36](FAMILIES_31_45.md
 | Structure | Use a unital star homomorphism A → B(H) |
 | Symmetry | Unitary intertwiners compare actions |
 | Dimension | Hilbert dimension belongs to H |
-| Classification | Cyclic GNS triples include a designated unit vector |
+| Classification | Cyclic GNS triples, defined in [OS17](OBJECTS_20_ALGEBRAS.md#os17), include a designated unit vector |
 | Realization | Recover the state by the vector expectation |
 
 **G** Precompose along unital star homomorphisms. **T** A tensor product of actions of the same A needs extra structure. **Cn** Purity corresponds to irreducibility in GNS. **Sch** An intertwiner category retains maps.
@@ -110,13 +110,13 @@ Rational motivic coefficients over a field k embedded in ℂ · [T44](FAMILIES_3
 
 | Principle | Point or representation |
 |---|---|
-| Structure | Use geometric motives with rational coefficients |
+| Structure | Use the geometric motives DM_gm(k,ℚ) of [MA11](OBJECTS_22_MOTIVES.md#ma11) |
 | Symmetry | Isomorphisms transport objects and endomorphisms |
 | Dimension | Cohomological degree and realization rank are separate |
 | Classification | Compare objects in the chosen motivic category |
 | Realization | Betti realization uses the embedding |
 
-**G** A map Spec k → X is a geometric input. **T** A neutral Tannakian heart needs hypotheses. **Cn** Realization gives no preferred spectral triple. **Sch** The base indexes a category of coefficients.
+**G** A map Spec k → X is a geometric input. **T** A neutral Tannakian heart needs hypotheses, and [MA28](OBJECTS_22_MOTIVES.md#ma28) defines Nori motives without them. **Cn** Realization gives no preferred spectral triple. **Sch** The base indexes a category of coefficients, with pullbacks to its points as in [MA27](OBJECTS_22_MOTIVES.md#ma27).
 
 **Probe.** Distinguish a section, its induced map of motives and the resulting realization. Record which arrow is under study.
 

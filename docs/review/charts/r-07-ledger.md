@@ -328,7 +328,7 @@ One line per review of [R07](r-07.md): its row, its codes, the scope it covers, 
 | X08-061 | E₇ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | ambiguous | W18 defines both compact connected groups of type E₇, the simply connected one with center ℤ/2, which acts faithfully on ℂ⁵⁶, and its adjoint quotient. The manuscript gives only the dimension 133, which both share. The author has to choose. |
 | X08-062 | E₈ | [W18](../../OBJECTS_11_GROUPS.md#w18) [FL19](../../CLASSIFIERS_04_EXCEPTIONAL.md#fl19) | resolved | The linked review defines the name. |
 | X08-063 | SL₃/B | [Y17](../../OBJECTS_10_INCIDENCE.md#y17) [W03](../../OBJECTS_11_FLAGS.md#w03) [FL08](../../CLASSIFIERS_04_MIDDLE.md#fl08) | resolved | The linked review defines the name. |
-| X09-038 | gerbes | [ST14](../../OBJECTS_15_GERBES.md#st14) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |
+| X09-038 | gerbes | [ST14](../../OBJECTS_15_GERBES.md#st14) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) [ST26](../../OBJECTS_15_GERBES.md#st26) | resolved | The linked reviews define the name. |
 | X10-013 | Boolean semifield | [U07](../../OBJECTS_12_QUOTIENTS.md#u07) [DG13](../../OBJECTS_14_TROPICAL.md#dg13) | resolved | The linked review defines the name. |
 | X10-015 | Spec(Z) over F₁ | [DG11](../../OBJECTS_14_ABSOLUTE.md#dg11) [DG17](../../OBJECTS_14_ABSOLUTE.md#dg17) | partial | DG11 and DG17 give Spec ℤ as extension of a point and as terminal Λ-scheme. The manuscript means a base under ℤ over which Spec ℤ is a curve with a self-product of dimension two (tex:124-126, tex:1253-1258). No category with these properties is known. |
 

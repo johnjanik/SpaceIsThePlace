@@ -133,8 +133,8 @@ An entry such as Q08-023#f02 is a component of the crosswalk: the intake row, th
 | conformal nets | X09-005#ph37 “conformal nets” · Q08-013#conformal-nets “conformal nets” | [PH37](../../CLASSIFIERS_08_QUANTUM.md#ph37) | resolved |
 | vertex operator algebras | X09-001#ph13 “VOA” · Q08-013#vertex-operator-algebras “vertex operator algebras” | [PH13](../../CLASSIFIERS_08_QUANTUM.md#ph13) | resolved |
 | M-theory | Q08-018#m-theory “M-theory” · X09-032#m-theory “M-theory” | none yet | partial |
-| higher gauge fields | Q04-013#higher-gauge “Higher gauge fields” · Q08-018#higher-gauge-fields “higher gauge fields” | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved |
-| F-theory | Q04-014#f-theory “Elliptic fibrations in F-theory (not literal 12D spacetime)” · X09-033#fl14 “F-theory” | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) | resolved |
+| higher gauge fields | Q04-013#higher-gauge “Higher gauge fields” · Q08-018#higher-gauge-fields “higher gauge fields” | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) [ST26](../../OBJECTS_15_GERBES.md#st26) | resolved |
+| F-theory | Q04-014#f-theory “Elliptic fibrations in F-theory (not literal 12D spacetime)” · X09-033#fl14 “F-theory” | [FL14](../../CLASSIFIERS_04_PHYSICS.md#fl14) [N29](../../OBJECTS_08_HERMITIAN.md#n29) | resolved |
 | mirror symmetry | Q08-017#mirror-symmetry “Mirror symmetry” · Q08-030#ph30 “Mirror symmetry” · X09-041#ph30 “mirror symmetry” | [PH30](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph30) | resolved |
 | T-duality | Q08-031#ph31 “T-duality” · X09-040#ph31 “T-duality” | [PH31](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph31) | resolved |
 | S-duality | Q08-032#ph32 “S-duality” · Q07-009#electric-magnetic “Physical — Gauge theories — Electric-magnetic duality” · X09-039#ph32 “S-duality” | [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved |

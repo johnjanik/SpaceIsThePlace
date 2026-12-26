@@ -4,7 +4,7 @@
 
 MA-IDs distinguish models of O22 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-These records describe partial numerical constructions under O22-010. Their parent is conjectural. The calculations below require only the stated inputs. They do not provide the comparison functor sought in [MA07](OBJECTS_22_SHTUKAS.md#ma07). Here rank means normalized subspace dimension, distinct from minimum tensor decomposition length.
+These records describe partial numerical constructions under O22-010. Their parent is conjectural. The calculations below require only the stated inputs. They do not provide the comparison functor sought in [MA07](OBJECTS_22_SHTUKAS.md#ma07). Here the rank of a subspace is its dimension, divided by a normalizing number where the record says so, and the rank of a matrix is the dimension of its image. Both are distinct from minimum tensor decomposition length.
 
 ## MA19
 
@@ -28,9 +28,9 @@ Tensor-power filtration and Gaussian limit · [T39](FAMILIES_31_45.md#t39) · [T
 
 **conjectural motivic dynamical Gestalt** · O22-010 · MSC2020 94A17 60G15 60F05
 
-Entropy-calibrated covariance for a finite family · [T40](FAMILIES_31_45.md#t40) · [T11](FAMILIES_01_15.md#t11) · [T39](FAMILIES_31_45.md#t39)
+Entropy-calibrated covariance for a finite family · [T40](FAMILIES_31_45.md#t40) · [T11](FAMILIES_01_15.md#t11) · [T12](FAMILIES_01_15.md#t12)
 
-**Range.** In general a Gaussian covariance on a set I is a real function K on I × I whose matrix over each finite subset of I is symmetric and positive semidefinite. By Kolmogorov’s extension theorem it is the covariance of a centered Gaussian family X(i), i ∈ I, whose law it fixes. The closed span of the X(i) in L² is a Gaussian Hilbert space as in [I15](OBJECTS_06_MEASURES.md#i15), and its dimension is the rank of K. Equivalently K(i,k) = ⟨vᵢ,vₖ⟩ for vectors vᵢ of a real Hilbert space. A map f: J → I pulls K back to K∘(f×f), and two covariances are the same if a bijection of index sets carries one to the other. If a group acts on I with K(gi,gk) = K(i,k), then i ↦ X(gi) has the law of i ↦ X(i). The table keeps finitely many chains on one support, and vᵢ is the step function with value cᵢⱼ on a block of width hⱼ. The indicators of [0,H(π)] give min(H(π),H(π′)), for nested partitions π, π′ their mutual information. On all partitions mutual information is no covariance: for uniform {0,1}² the partitions into points and by x, y and x+y with coefficients 1,−1,−1,−1 would have variance −log 2.
+**Range.** In general a Gaussian covariance on a set I is a real function K on I × I whose matrix over each finite subset of I is symmetric and positive semidefinite. By Kolmogorov’s extension theorem it is the covariance of a centered Gaussian family X(i), i ∈ I, whose law it fixes. The closed span of the X(i) in L² is a Gaussian Hilbert space as in [I15](OBJECTS_06_MEASURES.md#i15). Its dimension is the rank of K, or both are infinite. Equivalently K(i,k) = ⟨vᵢ,vₖ⟩ in a real Hilbert space. A map f: J → I pulls K back to K∘(f×f), and two covariances are the same if a bijection of index sets carries one to the other. If a group acts on I with K(gi,gk) = K(i,k), then i ↦ X(gi) has the law of i ↦ X(i). The table keeps finitely many chains on one support, and vᵢ is the step function with value cᵢⱼ on a block of width hⱼ. The indicators of [0,H(π)] give min(H(π),H(π′)), for nested partitions π, π′ their mutual information. On all partitions mutual information is no covariance: for uniform {0,1}² the partitions into points and by x, y and x+y with coefficients 1,−1,−1,−1 would have variance −log 2.
 
 | Principle | Model under review |
 |---|---|

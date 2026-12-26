@@ -18,7 +18,7 @@ Reduced affine building of PGL_n over a non-Archimedean local field F, n ≥ 2 �
 | Symmetry | PGL_n(F) acts on classes. The stabilizer of the standard vertex is PGL_n(𝒪). |
 | Dimension | Apartment and building dimension n−1, the split rank of PGL_n. The scalar direction has been removed. |
 | Classification | Retain the action, facet incidence and apartment system. Vertex orbits alone lose adjacency. |
-| Realization | In a chosen basis diagonal lattices give exponent vectors in ℤⁿ modulo common translation. Their real apartment carries the affine walls x_i−x_j = m for integral m. |
+| Realization | In a chosen basis e_i the lattices with basis π^{k_i}e_i give exponent vectors (k_i) in ℤⁿ modulo common translation. The norm of such a lattice has the value −k_i at e_i, and x_i=−k_i are its coordinates in the apartment of [W20](OBJECTS_11_BUILDINGS.md#w20), with the affine walls x_i−x_j = m for integral m. |
 
 **G** Lattices give integral models of a fixed generic vector space. **T** A lattice in one representation is only part of a tensor-compatible system. **Cn** Compact open stabilizers define convolution algebras using Haar measure. **Sch** Equivariant coefficient systems on faces give cellular chain complexes.
 

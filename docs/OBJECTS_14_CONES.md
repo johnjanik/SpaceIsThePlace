@@ -54,7 +54,7 @@ Artin cone and its gluing into an Artin fan · [T31](FAMILIES_31_45.md#t31) · [
 
 | Principle | Model under review |
 |---|---|
-| Structure | Over ℂ use the quotient of Spec ℂ[P] by the torus Spec ℂ[Pᵍᵖ] acting by the grading. Give it the descending toric log structure. Glue such charts along face opens in the fan case. |
+| Structure | Over ℂ use the quotient of Spec ℂ[P] by the torus Spec ℂ[Pᵍᵖ] acting by the grading. Give it the descending toric log structure. Glue such charts along face opens in the fan case. In general an Artin fan is an algebraic stack with log structure that has a strict étale cover by a disjoint union of such quotients. |
 | Symmetry | Orbits retain torus stabilizers. The rank of the stabilizer equals the codimension of the toric stratum. |
 | Dimension | The quotient has stack dimension zero since atlas and torus have equal dimension. The associated real cone can have positive dimension. |
 | Classification | The local quotient stack retains boundary symmetries. Its orbit poset drops the stabilizers. |

@@ -33,7 +33,7 @@ Equilibrium states and their GNS factors over ℚ · [T36](FAMILIES_31_45.md#t36
 | Principle | Model under review |
 |---|---|
 | Structure | Fix inverse temperature β>0 and evolution α of OS11. For analytic observables require φ(ab)=φ(b α_{iβ}(a)), where the imaginary time is i times β |
-| Symmetry | The unit group Ẑ× permutes extremal low-temperature states and identifies with the abelian Galois group via reciprocity with a chosen convention |
+| Symmetry | The unit group Ẑ× permutes the extremal low-temperature states, where u takes the state with index w to the state with index uw. It is identified with the abelian Galois group by letting u act as ζ ↦ ζᵘ on roots of unity, the inverse of its image under the reciprocity map of [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) |
 | Dimension | The temperature threshold β=1 is a phase boundary. Factor type belongs to the represented weak closure |
 | Classification | For 0<β≤1 there is one KMS state and its GNS factor is III₁. For β>1 extremal states indexed by Ẑ× give I∞ factors |
 | Realization | For β>1 take the normalized Gibbs trace in the representation indexed by w. General equilibrium states integrate the extremal ones |

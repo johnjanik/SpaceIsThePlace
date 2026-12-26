@@ -1,4 +1,4 @@
-# D04–D06 · Representing spaces and Postnikov towers
+# D04–D06 and D10 · Representing spaces and Postnikov towers
 
 [Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
 

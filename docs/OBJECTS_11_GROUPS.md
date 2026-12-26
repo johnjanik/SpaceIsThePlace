@@ -78,7 +78,7 @@ Real forms of a connected complex semisimple group · [T23](FAMILIES_16_30.md#t2
 | Symmetry | Conjugation transports the real structure. The real points may have several components. |
 | Dimension | Real dimension of the fixed group equals complex dimension of the original group. |
 | Classification | Compare involutions up to complex algebraic group automorphisms. Record compactness and real split rank separately. |
-| Realization | On SL₂(ℂ), entrywise conjugation gives SL₂(ℝ) and inverse conjugate transpose gives SU(2). |
+| Realization | On SL₂(ℂ), entrywise conjugation gives SL₂(ℝ) and inverse conjugate transpose gives SU(2). The points of a compact form are a compact connected group as in [W18](OBJECTS_11_GROUPS.md#w18). |
 
 **G** Descent from ℂ to ℝ determines points on real test algebras. **T** A complex representation requires compatible real descent to define a real representation of that form. **Cn** Compact and noncompact groups have different regular harmonic analysis. **Sch** Descent acts on the coefficient category as well as on points.
 

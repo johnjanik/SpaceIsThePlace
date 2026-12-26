@@ -32,7 +32,7 @@ Pointed elliptic curve stack · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_3
 
 | Principle | Model under review |
 |---|---|
-| Structure | A smooth proper genus-one curve with a section acquires the elliptic group law. The section is part of the moduli data. |
+| Structure | A smooth proper genus-one curve with a section acquires the elliptic group law. The section is part of the moduli data. The base here is ℂ. The same objects over any scheme form the stack over ℤ, the level K = GL₂(ℤ̂) of [AM18](OBJECTS_18_MODULAR.md#am18), and the equation below presents it where 6 is invertible. |
 | Symmetry | Pointed automorphisms have order two generically and orders four and six at j=1728 and j=0 respectively, meaning orders of the full stabilizer groups. |
 | Dimension | The stack and coarse j-line each have complex dimension one. |
 | Classification | The j-invariant classifies complex geometric isomorphism classes. Families with twisting require the stack. |
@@ -50,11 +50,11 @@ Principally polarized abelian varieties of dimension g · [T26](FAMILIES_16_30.m
 
 | Principle | Model under review |
 |---|---|
-| Structure | Take abelian schemes with principal polarization as an isomorphism to the dual induced fiberwise by ample line bundles. |
+| Structure | Take abelian schemes with principal polarization as an isomorphism to the dual induced fiberwise by ample line bundles. The base here is ℂ. The same objects over any scheme form the stack 𝒜_g over ℤ. |
 | Symmetry | Automorphisms are the group automorphisms that preserve the polarization. Inversion remains a stabilizer with no level structure. |
 | Dimension | Classifier dimension g(g+1)/2. Each abelian variety has dimension g. |
 | Classification | Use isomorphisms of polarized abelian schemes. Full symplectic level N ≥ 3 with chosen pairing convention rigidifies the complex problem. |
-| Realization | Analytically take the quotient stack of Siegel upper half-space by Sp(2g,ℤ). Compare [Z11](OBJECTS_13_PERIODS.md#z11). |
+| Realization | Analytically take the quotient stack of Siegel upper half-space by Sp(2g,ℤ). Compare [Z11](OBJECTS_13_PERIODS.md#z11) and [CL10](CLASSIFIERS_01_MODULI.md#cl10). [AM05](OBJECTS_18_SHIMURA.md#am05) defines the coarse variety and the varieties with level. |
 
 **G** A test family is an abelian scheme over T with the specified principal polarization. **T** The integral first cohomology with polarization retains information lost by rationalization. **Cn** A compact complex fiber admits Fourier analysis on its underlying real torus. **Sch** The Hodge filtration of the universal family produces a rank-g subbundle of rank-2g de Rham coefficients.
 
@@ -71,10 +71,10 @@ Bun_G(C) for a fixed smooth projective curve · [T32](FAMILIES_31_45.md#t32) · 
 | Structure | Fix a connected reductive complex group G and a curve C of genus g. Include all principal bundles unless a component or stability condition is selected. |
 | Symmetry | At P the infinitesimal automorphisms are H⁰(C,ad P). The full stabilizer is the bundle automorphism group. |
 | Dimension | The tangent complex is RΓ(C,ad P)[1]. Since ad P has degree zero and H² vanishes, the stack dimension is (g−1) dim G. |
-| Classification | Compare by isomorphism over C. The stack is smooth and locally of finite type. Stable coarse moduli have a different dimension calculation. |
-| Realization | For GL_n this gives [ST22](OBJECTS_15_ALGEBRAIC.md#st22). For the multiplicative group it gives the Picard stack with all degrees. |
+| Classification | Compare by isomorphism over C. The stack is smooth and locally of finite type. [LC09](CLASSIFIERS_06_GEOMETRY.md#lc09) has the D-modules on it, and the stack for every smooth affine group and every projective scheme over a field, where it need not be smooth. Stable coarse moduli have a different dimension calculation. |
+| Realization | For GL_n this gives [ST22](OBJECTS_15_ALGEBRAIC.md#st22). For the multiplicative group it gives the Picard stack of [MD15](OBJECTS_17_FUNCTORS.md#md15) with all degrees. |
 
-**G** On a test T use a G-torsor on C × T. **T** Representations of G give associated vector bundles compatibly with tensor operations. **Cn** Analytic gauge quotients need a choice of smooth bundle and analytic setting. **Sch** Hecke modifications compare two bundles identified away from a marked point. Pullback and pushforward require the chosen coefficient theory.
+**G** On a test T use a G-torsor on C × T. **T** Representations of G give associated vector bundles compatibly with tensor operations. **Cn** Analytic gauge quotients need a choice of smooth bundle and analytic setting. **Sch** Hecke modifications compare two bundles identified away from one point, the leg of [LC08](CLASSIFIERS_06_GEOMETRY.md#lc08). Pullback and pushforward require the chosen coefficient theory.
 
 **Check.** For GL₂ and genus two the stack has dimension four. A stable degree-one bundle has one dimension of scalar automorphisms and a five-dimensional first-order deformation space. This gives local coarse dimension five at that stable class.
 

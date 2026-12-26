@@ -18,7 +18,7 @@ Finite-order characters over a number field F · [T27](FAMILIES_16_30.md#t27) ·
 | Symmetry | Reciprocity sends local units into inertia |
 | Dimension | Character rank one is independent of field degree |
 | Classification | Compare continuous finite-order complex characters by pullback |
-| Realization | Normalize a uniformizer at an unramified place to arithmetic Frobenius |
+| Realization | Normalize a uniformizer at an unramified place to arithmetic Frobenius. The matches for GLₙ in the Bridge of [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02) and in [LI04](CLASSIFIERS_07_ARITHMETIC.md#li04) take geometric Frobenius. For n = 1 they give the inverse of the Galois character used here |
 
 **G** Test each finite abelian extension by its norm subgroup. **T** Character products correspond to tensor products. **Cn** Unitary characters give one-dimensional actions. **Sch** Passing to coefficients requires a choice of coefficient field.
 
@@ -88,7 +88,7 @@ Classical local Langlands for GLₙ over a non-Archimedean local field F · [T27
 | Classification | A Weil–Deligne representation is a finite-dimensional smooth representation r of W_F with a nilpotent N such that r(w)Nr(w)⁻¹ = ‖w‖N. Retain both. Frobenius-semisimple means that r is semisimple |
 | Realization | Choose uniformizer to geometric Frobenius with norm q⁻¹ for residue size q |
 
-**G** An individual isomorphism class supplies no family. **T** GL₁ fixes reciprocity normalization. **Cn** Smooth representations need no chosen Hilbert completion. **Sch** Compare the semisimple invariant in [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15).
+**G** An individual isomorphism class supplies no family. **T** GL₁ fixes reciprocity normalization. This normalization is the inverse of the one in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01), which sends a uniformizer to arithmetic Frobenius. **Cn** Smooth representations need no chosen Hilbert completion. **Sch** Compare the semisimple invariant in [LC15](CLASSIFIERS_06_SPECTRAL.md#lc15).
 
 **Bridge.** Theorem. For GLₙ the normalized correspondence is a bijection on these isomorphism classes. For a general reductive group the conjectural correspondence is a map with finite fibers, the L-packets, from irreducible smooth representations to parameters with values in the L-group. Enhancements of a parameter are meant to label the members of its packet. An ℓ-adic representation ρ of the Weil group with ℓ ≠ p gives a Weil–Deligne representation (r,N) by Grothendieck’s monodromy theorem. With a tame character t_ℓ and geometric Frobenius Φ one has ρ(Φᵐu) = r(Φᵐu) exp(t_ℓ(u)N) for u in inertia, and r is then made Frobenius-semisimple.
 

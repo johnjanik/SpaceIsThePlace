@@ -26,7 +26,7 @@ Krull dimension · [T26](FAMILIES_16_30.md#t26) · [T27](FAMILIES_16_30.md#t27)
 
 **Loss.** The value misses infinitesimal thickening.
 
-**Check.** In ℤ the chain (0) ⊊ (p) is maximal. In ℤ[x] one can append (p,x) after (p), and the Noetherian polynomial dimension theorem gives dimension two.
+**Check.** In ℤ the chain (0) ⊊ (p) is maximal for every prime p, so Spec ℤ ([U08](OBJECTS_12_POINTS.md#u08)) has dimension one. In ℤ[x] one can append (p,x) after (p), and the Noetherian polynomial dimension theorem gives dimension two.
 
 ## ZD17
 
@@ -107,7 +107,7 @@ Dimension of an algebraic quotient stack · [T32](FAMILIES_31_45.md#t32) · [T26
 | Structure | Take a smooth algebraic group G acting on a pure-dimensional finite-type scheme R over a field |
 | Symmetry | Stabilizers remain part of the stack |
 | Dimension | The atlas R → [R/G] has relative dimension dim G, so stack dimension is dim R − dim G. For empty R the stack is empty and gets −∞ as in [ZD03](CLASSIFIERS_03_MODULI.md#zd03) |
-| Classification | More generally use local atlas dimension minus relative atlas dimension |
+| Classification | More generally use local atlas dimension minus relative atlas dimension, see [ST05](OBJECTS_15_ALGEBRAIC.md#st05) for a pure-dimensional atlas of constant relative dimension |
 | Realization | At R a point the stack is BG |
 
 **G** A test scheme carries a torsor and an equivariant map. **T** Representations give associated bundles. **Cn** A transformation algebra would be a further realization. **Sch** Descent retains stabilizers even for a single geometric class.
@@ -128,7 +128,7 @@ Bundle and curve classifier dimensions · [T32](FAMILIES_31_45.md#t32) · [T26](
 |---|---|
 | Structure | Fix a smooth projective connected curve C of genus g over an algebraically closed field and connected reductive G |
 | Symmetry | Infinitesimal automorphisms of P contribute H⁰(C,ad P) |
-| Dimension | The bundle stack has dimension (g−1) dim G, independent of the degree of P |
+| Dimension | The bundle stack, reviewed over ℂ in [MD12](OBJECTS_17_CURVES.md#md12) and for GLₙ over every field in [ST22](OBJECTS_15_ALGEBRAIC.md#st22), has dimension (g−1) dim G, independent of the degree of P |
 | Classification | The tangent complex RΓ(C,ad P)[1] gives h¹−h⁰. The adjoint bundle has degree zero and H² vanishes on the curve |
 | Realization | Riemann–Roch evaluates this difference |
 

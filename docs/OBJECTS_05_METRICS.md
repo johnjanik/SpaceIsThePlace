@@ -18,7 +18,7 @@ Geodesic Gromov-hyperbolic spaces · [T10](FAMILIES_01_15.md#t10)
 | Symmetry | Isometries preserve the set of admissible δ |
 | Dimension | Thinness is a length bound, independent of dimension |
 | Classification | Use isometry for exact geometry. Quasi-isometry preserves hyperbolicity among geodesic spaces but can change the constant |
-| Realization | A proper geodesic hyperbolic space has a boundary made of the geodesic rays from a fixed basepoint, two of them identified when they stay at bounded distance from each other |
+| Realization | A proper geodesic hyperbolic space has a boundary made of the geodesic rays from a fixed basepoint, two of them identified when they stay at bounded distance from each other. [J08](OBJECTS_07_BOUNDARIES.md#j08) treats metrics on it, and [SX73](SUPPLEMENTAL_05_RELATIONS.md#sx73) compares it with other boundaries |
 
 **G** Large triangles probe uniform thinness. **T** No tensor data chosen. **Cn** Distance observables measure deviations from a tripod. **Sch** Boundary sheaves require the boundary topology.
 

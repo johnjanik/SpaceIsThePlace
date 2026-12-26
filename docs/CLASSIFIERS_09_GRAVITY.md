@@ -73,7 +73,7 @@ Asymptotic energy and large-N algebras in two AdS/CFT constructions · [T36](FAM
 | Symmetry | Boundary time translations have a generator whose energy origin requires a convention |
 | Dimension | N is the gauge-theory parameter and the energy window has its own scale |
 | Classification | Witten studies corrections to the emergent III₁ description of Leutheusser and Liu, while Chandrasekaran, Penington and Witten construct a microcanonical II∞ algebra at large N |
-| Realization | In the latter setup h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary. The energy of each end is defined in [SX71](SUPPLEMENTAL_09_GRAVITY.md#sx71) |
+| Realization | In the latter setup H_L and H_R are the Hamiltonians of the left and right boundary theory, and h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary. The energy of each end is defined in [SX71](SUPPLEMENTAL_09_GRAVITY.md#sx71) |
 
 **G** Specify the energy window. **T** Keep left and right actions distinct. **Cn** An unbounded generator may be affiliated with the algebra. **Sch** Specify which limit defines the observables.
 

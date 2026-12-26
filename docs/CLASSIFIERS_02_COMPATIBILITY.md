@@ -44,7 +44,7 @@ Real symplectic group on the standard 2m-dimensional representation · [T08](FAM
 
 **G** Test nondegeneracy on each tangent space and closure on the smooth field. **T** The alternating pairing identifies the tangent and cotangent bundles. **Cn** A quantization requires further choices. **Sch** Darboux charts exist locally in the closed case.
 
-**Condition.** Closedness dω=0 is the extra condition for a symplectic structure. In dimension two it is automatic.
+**Condition.** The reduction alone gives the manifolds of [N04](OBJECTS_08_INTEGRABILITY.md#n04). Closedness dω=0 is the extra condition for a symplectic structure as in [N05](OBJECTS_08_INTEGRABILITY.md#n05). In dimension two it is automatic.
 
 **Loss.** The volume form alone loses the original pairing for m greater than one.
 
@@ -66,7 +66,7 @@ Unitary reduction and the Kähler test · [T13](FAMILIES_01_15.md#t13) · [T17](
 
 **G** Test the two differential equations on the same triple. **T** A unitary frame preserves the Hermitian pairing. **Cn** The Kähler identities relate the de Rham and Dolbeault Laplacians when both tests pass. **Sch** For integrable J the type decomposition gives the Dolbeault complex.
 
-**Condition.** Kähler means N_J=0 and dω=0 together, equivalently ∇ᵍJ=0.
+**Condition.** The reduction alone gives the manifolds of [N07](OBJECTS_08_HERMITIAN.md#n07). Kähler as in [N08](OBJECTS_08_HERMITIAN.md#n08) means N_J=0 and dω=0 together, equivalently ∇ᵍJ=0.
 
 **Loss.** Closure alone misses failure of complex integrability. Integrability alone misses failure of closure.
 

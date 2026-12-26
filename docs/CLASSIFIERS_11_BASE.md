@@ -47,7 +47,7 @@ Integral crystalline benchmark · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILIES
 | Structure | Fix a complete discretely valued mixed-characteristic field K with perfect residue field and absolute Galois group G_K |
 | Symmetry | Morphisms must intertwine Frobenius and the realized Galois action |
 | Dimension | Lattice rank is separate from the dimension of a period space |
-| Classification | Use prismatic F-crystals on the ring of integers of K |
+| Classification | Use prismatic F-crystals on the ring of integers of K, over the absolute prismatic site of [LC21](CLASSIFIERS_06_REALIZATIONS.md#lc21) |
 | Realization | Étale realization gives G_K-stable lattices in crystalline representations |
 
 **G** Specify the prisms and base change. **T** Check unit and tensor maps. **Cn** No scaling flow is recovered by this equivalence. **Sch** Keep the Frobenius isomorphism after inverting the prism ideal.
@@ -74,7 +74,7 @@ Archimedean and filtered comparison · [T27](FAMILIES_16_30.md#t27) · [T44](FAM
 
 **G** Pullback must commute with comparison. **T** Fix the Tate convention. **Cn** A real-time action supplies no period matrix. **Sch** Record the comparison over the extended scalars.
 
-**Evidence.** Benchmark. In cohomological conventions ℚ(−1) has Hodge type (1,1). Its de Rham generator represented by dz/z on the multiplicative group integrates to 2πi on the positive unit circle. This is a separate example of comparison for a smooth open variety.
+**Evidence.** Benchmark. In cohomological conventions ℚ(−1) has Hodge type (1,1). Its de Rham generator represented by dz/z on the multiplicative group integrates to 2πi on the positive unit circle, as in [LC19](CLASSIFIERS_06_REALIZATIONS.md#lc19). This is a separate example of comparison for a smooth open variety.
 
 **Loss.** The rational vector space alone cannot distinguish the Tate line from the unit. A complex comparison alone omits the integral model.
 

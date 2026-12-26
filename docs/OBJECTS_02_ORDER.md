@@ -30,7 +30,7 @@ Spectral spaces and spectral maps · [T04](FAMILIES_01_15.md#t04) · [T26](FAMIL
 
 | Principle | Model under review |
 |---|---|
-| Structure | Sober quasi-compact spaces with a basis of quasi-compact opens stable under finite intersections. Spectral maps are continuous and pull quasi-compact opens back to quasi-compact opens |
+| Structure | Quasi-compact spaces that are sober in the sense of [P08](OBJECTS_02_ORDER.md#p08), with a basis of quasi-compact opens stable under finite intersections. Spectral maps are continuous and pull quasi-compact opens back to quasi-compact opens |
 | Symmetry | Homeomorphisms |
 | Dimension | Krull dimension via strict irreducible closed chains |
 | Classification | The bounded distributive lattice of quasi-compact opens recovers the space by prime spectrum in classical mathematics |

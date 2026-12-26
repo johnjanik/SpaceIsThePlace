@@ -852,7 +852,7 @@
    "DY16",
    "conv",
    "local system on the prime circle",
-   "forward gluing by arithmetic Frobenius on a circle of length log p. The lift of AC04 returns by the unit 1/p, which acts as its inverse on abelian V"
+   "forward gluing by arithmetic Frobenius Aₚ on a circle of length log p. The lift of AC04 returns by the unit 1/p, which LI01 sends to arithmetic Frobenius. Read as ζ ↦ ζᵘ, as in AC04, the same unit gives the inverse of Aₚ"
   ],
   [
    "AC07",

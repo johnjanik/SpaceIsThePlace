@@ -38,7 +38,7 @@ Finite matroids · [T03](FAMILIES_01_15.md#t03) · [T02](FAMILIES_01_15.md#t02)
 
 **G** Restrictions to subsets test rank. **T** Linear representations require a field and may fail to exist. **Cn** No canonical operator model chosen. **Sch** Face diagrams on the independence complex omit loops.
 
-**Check.** U₂,₃ has the triangle boundary as independence complex. Adding a loop leaves that complex unchanged and increases ground-set size.
+**Check.** U₂,₃ has the triangle boundary as independence complex. Adding a loop, an element that lies in no independent set, leaves that complex unchanged and increases ground-set size.
 
 ## K12
 
@@ -112,7 +112,7 @@ Typed chamber systems · [T03](FAMILIES_01_15.md#t03)
 
 **G** Pairs of chambers test typed adjacency. **T** Tensor comparison needs a representation category. **Cn** Finite panels give averaging operators on chamber functions. **Sch** Panel diagrams carry coefficients.
 
-**Check.** A three-chamber panel is allowed. It cannot occur in K14 where every panel has two chambers. Building axioms would impose further conditions. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s.
+**Check.** A three-chamber panel is allowed. It cannot occur in K14 where every panel has two chambers. [W20](OBJECTS_11_BUILDINGS.md#w20) states the further conditions of a building with a distance δ. In a building c and d lie in one panel of type s exactly if δ(c,d) is 1 or s. A Coxeter group with infinitely many generators gives infinitely many types, with the pairs w, ws as panels of type s. K14 calls such a pair a panel of cotype s.
 
 ## K16
 

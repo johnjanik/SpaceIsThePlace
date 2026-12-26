@@ -38,7 +38,7 @@ Regular smooth foliations · [T08](FAMILIES_01_15.md#t08) · [T32](FAMILIES_31_4
 | Classification | Frobenius identifies these distributions with regular foliations. Compare up to foliated diffeomorphism |
 | Realization | Holonomy groupoids retain transverse transport lost in the leaf set |
 
-**G** Foliation charts exhibit plaques. **T** Linear holonomy acts on normal fibers. **Cn** Foliation algebras use convolution on the groupoid. **Sch** Equivariant coefficients retain transport.
+**G** Foliation charts exhibit plaques. **T** Linear holonomy acts on normal fibers. **Cn** Foliation algebras use convolution on the groupoid, see [NQ30](OBJECTS_19_DYNAMICS.md#nq30) for their definition. **Sch** Equivariant coefficients retain transport.
 
 **Check.** On ℝ³ the kernel of α=dz−x dy is a plane field but α∧dα is nowhere zero. The distribution fails integrability.
 
@@ -74,7 +74,7 @@ Standard Reeb foliation on the three-sphere · [T08](FAMILIES_01_15.md#t08) · [
 | Classification | Fix this construction up to foliated diffeomorphism. The list of leaves omits holonomy |
 | Realization | Plane leaves accumulate on the shared torus |
 
-**G** Transversals test return germs. **T** Linearization can lose nonlinear return data. **Cn** The holonomy groupoid supplies convolution operators. **Sch** Transverse coefficients can retain returns.
+**G** Transversals test return germs. **T** Linearization can lose nonlinear return data. **Cn** The holonomy groupoid is not Hausdorff and supplies convolution operators as in [NQ30](OBJECTS_19_DYNAMICS.md#nq30). **Sch** Transverse coefficients can retain returns.
 
 **Check.** A plane leaf is not closed. Its singleton in the leaf space therefore fails to be closed, so the quotient fails T₁.
 

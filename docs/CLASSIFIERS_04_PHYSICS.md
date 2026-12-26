@@ -65,14 +65,14 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **11 — M-theory spacetime — Higher gauge fields** · Q04-013 · MSC2020 83E50 81T30
 
-[T14](FAMILIES_01_15.md#t14) · [T08](FAMILIES_01_15.md#t08) · [T45](FAMILIES_31_45.md#t45)
+[T14](FAMILIES_01_15.md#t14) · [T08](FAMILIES_01_15.md#t08) · [T34](FAMILIES_31_45.md#t34)
 
 | Principle | Floor review |
 |---|---|
 | Structure | Use the eleven-dimensional supergravity setting of M-theory |
 | Symmetry | Local orthonormal transformations preserve Lorentz signature |
 | Dimension | The count belongs to the spacetime base |
-| Classification | Higher gauge potentials require a separate gauge problem |
+| Classification | Higher gauge potentials require a separate gauge problem, for C₃ that of [PH18](CLASSIFIERS_08_GRAVITY.md#ph18). [ST26](OBJECTS_15_GERBES.md#st26) defines gerbes with connection in every degree |
 | Realization | Locally the three-form potential gives a four-form field strength |
 
 | Example | MSC2020 | Convention | Placement or qualification |
@@ -104,8 +104,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| Quaternionic projective space ℍP³ | 53C35 22F30 | ZD02 | ℍPᵐ is the space of quaternionic lines in ℍᵐ⁺¹. Its charts have m quaternionic coordinates, so ℍP³ has twelve real dimensions. |
-| Elliptic fibration and F-theory | 14J27 81T30 | ZD17 | Over a complex b-fold the smooth relative curve gives total complex dimension b+1. A fourfold over a threefold is real eight on smooth charts. F-theory on a Calabi–Yau total space is type IIB theory compactified on the base, with the fiber modulus up to SL₂(ℤ) as axio-dilaton and seven-branes along the discriminant. Its 10−2b extended dimensions and the 2b+2 real dimensions of the total space add up to twelve. No twelve-dimensional spacetime is asserted. |
+| Quaternionic projective space ℍP³ | 53C35 22F30 | ZD02 | ℍPᵐ is the space of quaternionic lines in ℍᵐ⁺¹. Its charts have m quaternionic coordinates, so ℍP³ has twelve real dimensions. [J12](OBJECTS_07_AFFINE.md#j12) defines ℙ(V) for right vector spaces over a skew field, with ℍP³=ℙ(ℍ⁴). |
+| Elliptic fibration and F-theory | 14J27 81T30 | ZD17 | [N29](OBJECTS_08_HERMITIAN.md#n29) defines elliptic fibrations. Over a complex b-fold the smooth relative curve gives total complex dimension b+1. A fourfold over a threefold is real eight on smooth charts. F-theory on a Calabi–Yau total space is type IIB theory compactified on the base, with the fiber modulus up to SL₂(ℤ) as axio-dilaton and seven-branes along the discriminant. Its 10−2b extended dimensions and the 2b+2 real dimensions of the total space add up to twelve. No twelve-dimensional spacetime is asserted. |
 
 **G** Singular fibers require local analysis. **T** Quaternionic lines have four real coordinates per affine parameter. **Cn** No extra physical time is inferred. **Sch** An elliptic modulus encodes additional data.
 

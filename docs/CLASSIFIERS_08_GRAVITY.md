@@ -19,7 +19,7 @@ Closed perturbative string with Euclidean worldsheet · [T17](FAMILIES_16_30.md#
 | Structure | Use maps from a Riemann surface Σ to a target Y |
 | Symmetry | Divide by worldsheet diffeomorphisms and Weyl symmetry where anomaly cancellation permits |
 | Dimension | Σ has two real dimensions, a critical flat superstring target ten |
-| Classification | For genus g ≥ 2 unmarked smooth curves have moduli dimension 3g−3 over ℂ |
+| Classification | For genus g ≥ 2 unmarked smooth curves have moduli dimension 3g−3 over ℂ. [MD07](OBJECTS_17_CURVES.md#md07) has these stacks and defines stable curves with marked points |
 | Realization | Worldsheet fields include the map and additional theory-dependent fields |
 
 **G** Vary curves and maps. **T** Tensor sectors depend on the theory. **Cn** States require quantization. **Sch** Keep spin data when required.
@@ -46,7 +46,7 @@ A-model branes in an elliptic mirror example · [T18](FAMILIES_16_30.md#t18) · 
 
 **G** Vary branes. **T** Products count polygons. **Cn** No universal Hilbert norm follows. **Sch** Retain higher compositions.
 
-**Scope.** Framework. This row describes the input geometry to homological mirror symmetry. The Fukaya category of a compact symplectic manifold has as objects closed Lagrangians with spin structure and local system whose counts of holomorphic discs are unobstructed. For 2c₁ = 0 they also have to carry a grading, and the morphisms are graded by ℤ. Otherwise the morphisms are graded by ℤ/2, the disc count of an object may be a multiple λ of the unit, and each λ has a category of its own. Morphisms are Floer complexes over a Novikov field, and counts of holomorphic polygons give the A∞ operations. The split-closed derived category adds cones and direct summands. Exact Lagrangians in an exact manifold bound no nonconstant holomorphic discs and need no Novikov field (Seidel). The A-branes of physics also include coisotropic submanifolds of larger dimension with a suitable curved line bundle, which this category leaves out. On a surface there are none.
+**Scope.** Framework. This row describes the input geometry to homological mirror symmetry. The Fukaya category of a compact symplectic manifold has as objects closed Lagrangians with spin structure and local system whose counts of holomorphic discs are unobstructed. For 2c₁ = 0 they also have to carry a grading, and the morphisms are graded by ℤ. Otherwise the morphisms are graded by ℤ/2, the disc count of an object may be a multiple λ of the unit, and each λ has a category of its own. Morphisms are Floer complexes over the Novikov field, whose elements are the formal sums Σ zᵢT^(rᵢ) with zᵢ in ℂ and real rᵢ → ∞. Counts of holomorphic polygons, each weighted by T^a for its area a and by the holonomy along its boundary, give the A∞ operations. The split-closed derived category adds cones and direct summands. Exact Lagrangians in an exact manifold bound no nonconstant holomorphic discs and need no Novikov field (Seidel). The A-branes of physics also include coisotropic submanifolds of larger dimension with a suitable curved line bundle, which this category leaves out. On a surface there are none.
 
 **Loss.** The support alone forgets the local system.
 
@@ -186,7 +186,7 @@ Asymptotically AdS geometry and boundary observables · [T14](FAMILIES_01_15.md#
 
 | Principle | Physics review |
 |---|---|
-| Structure | Use a conformal compactification and specify boundary conditions |
+| Structure | Use a conformal completion as in [J08](OBJECTS_07_BOUNDARIES.md#j08), also called a conformal compactification, and specify boundary conditions |
 | Symmetry | Changing defining function rescales the boundary metric |
 | Dimension | The AdS factor has dimension d+1 and its conformal boundary d |
 | Classification | Retain the conformal class and distinguish the choice of state |

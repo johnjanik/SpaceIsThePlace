@@ -34,7 +34,7 @@ Small arc-stacks on Banach rings · [T33](FAMILIES_31_45.md#t33) · [T28](FAMILI
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use small sheaves of spaces for the arc-topology on opposite Banach rings. A family A → B_i covers if finitely many induced maps of Berkovich spectra jointly surject onto ℳ(A). Fix size bounds for tests. |
+| Structure | Use small sheaves of spaces for the arc-topology on opposite Banach rings. A family A → B_i covers if finitely many induced maps of the Berkovich spectra of [Z21](OBJECTS_13_AFFINOIDS.md#z21) jointly surject onto ℳ(A). Fix size bounds for tests. |
 | Symmetry | Self-equivalences respect all restriction maps and coherent descent. |
 | Dimension | Distinguish the topology of ℳ(A) from cohomological dimensions of coefficient functors. |
 | Classification | Use equivalence after arc-sheafification. This topology is not subcanonical. |
@@ -86,7 +86,7 @@ General analytic stacks glued from analytic affines · [T35](FAMILIES_31_45.md#t
 
 **Conventions.** Three conditions are in use. The weakest asks for the limit along Čech nerves of covers only. The strongest asks for it along all hypercovers by covers, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40), whether or not complete modules glue along them. The condition of the Structure row lies between them. All three agree for functors whose values are n-truncated for some n. Accessible is a condition of size: X commutes with κ-filtered colimits for some cardinal κ. Rings are light condensed as in [DC10](OBJECTS_16_ANALYTIC.md#dc10). Schemes, adic spaces, complex-analytic spaces and light condensed sets all give examples.
 
-**Evidence.** Clausen and Scholze, [Analytic Stacks](https://people.mpim-bonn.mpg.de/scholze/AnalyticStacks.html) (lecture course, 2023–24). The definition by hypercovers is written down by Kedlaya, [Notes on condensed mathematics](https://kskedlaya.org/condensed/sec_analytic_stacks2.html), section 21, for functors with values in sets. For solid coefficients and the six operations see Rodríguez Camargo, [The analytic de Rham stack in rigid geometry](https://arxiv.org/abs/2401.07738) (2024) and [Notes on Solid Geometry](https://arxiv.org/abs/2603.03012) (2026).
+**Evidence.** Clausen and Scholze, [Analytic Stacks](https://people.mpim-bonn.mpg.de/scholze/AnalyticStacks.html) (lecture course, 2023–24). The definition by hypercovers is written down by Kedlaya, [Notes on condensed mathematics](https://kskedlaya.org/condensed/sec_analytic_stacks2.html), section 21, after lecture 19 of this course, for functors with values in sets. For solid coefficients and the six operations see Rodríguez Camargo, [The analytic de Rham stack in rigid geometry](https://arxiv.org/abs/2401.07738) (2024) and [Notes on Solid Geometry](https://arxiv.org/abs/2603.03012) (2026).
 
 **Loss.** The ring of functions forgets the complete modules: AnSpec(ℤ[T],ℤ)□ and AnSpec ℤ[T]□ both have the ring ℤ[T], and the second is an open part of the first, the unit disc. Rings with all condensed modules complete are too few as tests: AnSpec ℤ□ has no point with values in such a ring other than 0.
 

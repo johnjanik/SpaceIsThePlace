@@ -24,7 +24,7 @@ Element of a set X · [T01](FAMILIES_01_15.md#t01)
 
 **Probe.** A singleton returns one value, with equality as comparison.
 
-**Loss.** The set alone specifies no neighborhoods.
+**Loss.** The set alone specifies no neighborhoods. [PR02](CLASSIFIERS_05_TESTS.md#pr02) keeps them.
 
 **Check.** The empty set has no such maps. A two-element set has two.
 
@@ -58,7 +58,7 @@ Underlying point of Spec A · [T26](FAMILIES_16_30.md#t26)
 
 | Principle | Point or representation |
 |---|---|
-| Structure | Choose a prime p in a commutative ring A |
+| Structure | Choose a prime p in a commutative ring A, a point of Spec A as in [Y18](OBJECTS_10_SCHEMES.md#y18) |
 | Symmetry | Ring maps pull primes back by contraction |
 | Dimension | The local ring has dimension equal to the height of p |
 | Classification | A field-valued point gives a kernel and an embedding of the residue field |
@@ -100,7 +100,7 @@ Relative functor of points over S · [T26](FAMILIES_16_30.md#t26) · [T45](FAMIL
 
 Berkovich affinoid point · [T29](FAMILIES_16_30.md#t29)
 
-**Range.** In general a multiplicative seminorm on a commutative ring A is a map a ↦ |a| from A to ℝ≥0 with |0| = 0, |1| = 1, |ab| = |a||b| and |a+b| ≤ |a|+|b|. Its kernel is a prime ideal. A point of the spectrum of a Banach ring (A,‖·‖) is a multiplicative seminorm that is bounded, |a| ≤ C‖a‖ for some C, as in [Z21](OBJECTS_13_AFFINOIDS.md#z21). Then C = 1 also works, because |a|ⁿ = |aⁿ| ≤ C‖a‖ⁿ. No base field is needed, and the triangle inequality need not be the strong one: on ℤ the usual absolute value is a point beside the p-adic ones. If A contains a field k on which the norm of A is an absolute value, every bounded multiplicative seminorm extends it. The analytification of an affine scheme of finite type over k uses all multiplicative seminorms on its coordinate ring that extend the absolute value of k, with no bound. Powers of a non-Archimedean seminorm are in general different points here and one class of valuations in [PR06](CLASSIFIERS_05_TESTS.md#pr06). The table takes A affinoid over a complete non-Archimedean field.
+**Range.** In general a multiplicative seminorm on a commutative ring A is a map a ↦ |a| from A to ℝ≥0 with |0| = 0, |1| = 1, |ab| = |a||b| and |a+b| ≤ |a|+|b|. Its kernel is a prime ideal. A point of the spectrum of a Banach ring (A,‖·‖) is a multiplicative seminorm that is bounded, |a| ≤ C‖a‖ for some C, as in [Z21](OBJECTS_13_AFFINOIDS.md#z21). Then C = 1 also works, because |a|ⁿ = |aⁿ| ≤ C‖a‖ⁿ. No base field is needed, and the triangle inequality need not be the strong one: on ℤ the usual absolute value is a point beside the p-adic ones. If A contains a field k on which the norm of A is an absolute value, every bounded multiplicative seminorm extends it. The analytification of an affine scheme of finite type over k uses all multiplicative seminorms on its coordinate ring that extend the absolute value of k, with no bound. Powers of a non-Archimedean seminorm are in general different points here and one class of valuations in [PR06](CLASSIFIERS_05_TESTS.md#pr06). The table takes A affinoid over a complete non-Archimedean field, as in [Z14](OBJECTS_13_AFFINOIDS.md#z14).
 
 | Principle | Point or representation |
 |---|---|

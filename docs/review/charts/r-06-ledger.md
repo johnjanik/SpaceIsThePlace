@@ -89,7 +89,7 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | O04-006 | [L25](../../OBJECTS_04_MANIFOLDS.md#l25) | 06A06 83A05 | Branching histories defined by the causal order of possible events | ET01.subclass-of → K10 | resolved |
 | O04-007 | [L07](../../OBJECTS_04_SMOOTH.md#l07) | 58A40 18F20 | Sets with a diffeology, plots on Euclidean opens of all dimensions, and plot-preserving maps | ET03.functor → L08 | resolved |
 | O04-008 | [L08](../../OBJECTS_04_SMOOTH.md#l08) | 58A40 | Sets with a Sikorski family of real functions, maps pulling these functions back | ET03.functor → L07 | resolved |
-| O04-009 | [L09](../../OBJECTS_04_SMOOTH.md#l09) | 58A40 18F20 | Zero sets of closed ideals with smooth functions modulo the ideal, glued as locally ringed spaces | ET03.forget-structure → L08 | resolved |
+| O04-009 | [L09](../../OBJECTS_04_SMOOTH.md#l09) | 58A40 18F20 | Zero sets of closed ideals with smooth functions modulo the ideal, glued as locally ringed spaces | ET03.forget-structure → L08 | ambiguous |
 | O04-010 | [L10](../../OBJECTS_04_SMOOTH.md#l10) | 58A50 | Real smooth supermanifolds with Hausdorff second-countable body and parity-preserving maps | ET03.functor → L03 | resolved |
 | O04-011 | [L11](../../OBJECTS_04_SMOOTH.md#l11) | 58A50 | Manifolds with finitely many graded-commutative generators in positive degrees, degree-preserving maps | ET03.functor → L10 | resolved |
 | O04-012 | [L12](../../OBJECTS_04_SMOOTH.md#l12) | 58A50 58A12 | Nonnegatively graded manifolds with a degree-one derivation Q of square zero | ET03.forget-structure → L11 | resolved |
@@ -258,7 +258,7 @@ One line per review of [R06](r-06.md): its row, its codes, the scope it covers, 
 | X08-029 | Dehn surgery | [FL05](../../CLASSIFIERS_04_LOW.md#fl05) [SX26](../../SUPPLEMENTAL_08_THREE.md#sx26) | resolved | The linked reviews define the name. |
 | X08-030 | exotic R⁴ | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
 | X08-031 | E₈ intersection form manifold | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) | resolved | The linked review defines the name. |
-| X08-032 | Milnor exotic spheres | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) | resolved | The linked reviews define the name. |
+| X08-032 | Milnor exotic spheres | [FL09](../../CLASSIFIERS_04_MIDDLE.md#fl09) [SX35](../../SUPPLEMENTAL_08_COMPLEX.md#sx35) | resolved | The linked reviews define the name. |
 | X08-033 | Hopf surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX30](../../SUPPLEMENTAL_08_COMPLEX.md#sx30) | resolved | The linked reviews define the name. |
 | X08-034 | Kodaira–Thurston | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX31](../../SUPPLEMENTAL_08_COMPLEX.md#sx31) | resolved | The linked reviews define the name. |
 | X08-035 | primary Kodaira surface | [FL06](../../CLASSIFIERS_04_MIDDLE.md#fl06) [SX32](../../SUPPLEMENTAL_08_COMPLEX.md#sx32) | resolved | The linked reviews define the name. |

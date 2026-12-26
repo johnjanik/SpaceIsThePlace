@@ -19,7 +19,7 @@ Continuous paths with variable endpoints · [T06](FAMILIES_01_15.md#t06) · [T04
 | Structure | Take C([0,1],M) with compact-open topology for a connected smooth manifold M |
 | Symmetry | Increasing endpoint-preserving reparametrizations act by precomposition |
 | Dimension | The interval has dimension one. For M=ℝ the path space is an infinite-dimensional Banach space |
-| Classification | The pair of endpoint evaluations is a fibration over M × M |
+| Classification | The pair of endpoint evaluations is a fibration over M × M in the sense (a) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42) |
 | Realization | The fiber at (x,y) is the fixed-endpoint path space. For y=x it models based loops |
 
 **G** A family over B corresponds to a continuous map B × [0,1] → M. **T** No tensor data specified. **Cn** Endpoint evaluations pull functions back to path observables. **Sch** Fixing endpoints is a pullback of the evaluation map.
@@ -60,7 +60,7 @@ Continuous based loop space Ω(M,x) · [T06](FAMILIES_01_15.md#t06) · [T04](FAM
 | Classification | Components are indexed by the fundamental group. Higher homotopy at the constant loop satisfies πₖΩM ≅ πₖ₊₁M |
 | Realization | Use the fiber of evaluation at the end of the contractible based path space |
 
-**G** Test by based maps out of a reduced suspension via adjunction. **T** Local systems supply transport along based loops. **Cn** A unitary monodromy representation acts by bounded operators. **Sch** An ordinary based loop space need not carry the coherent deloopings of an infinite loop space.
+**G** Test by based maps out of a reduced suspension via adjunction. **T** Local systems supply transport along based loops. **Cn** A unitary monodromy representation acts by bounded operators. **Sch** An ordinary based loop space need not carry the coherent deloopings of an infinite loop space, see [D08](OBJECTS_03_STABLE.md#d08).
 
 **Check.** For M=S¹ based at 1, lifting paths to ℝ starting at zero makes the endpoint an integer. Each fixed-endpoint lift space contracts linearly onto t ↦ nt.
 

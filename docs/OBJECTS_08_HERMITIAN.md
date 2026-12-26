@@ -74,7 +74,7 @@ Hyperkähler manifolds · [T22](FAMILIES_16_30.md#t22) · [T17](FAMILIES_16_30.m
 
 **G** The sphere parametrizes choices on the same metric. **T** Parallel tensors restrict holonomy. **Cn** The metric defines Laplacians on forms. **Sch** Each complex choice gives a holomorphic structure sheaf.
 
-**Check.** A flat quaternionic torus of real dimension eight has complex dimension four and trivial holonomy. It satisfies this metric convention but is not an irreducible holomorphic symplectic fourfold.
+**Check.** A flat quaternionic torus of real dimension eight has complex dimension four and trivial holonomy. It satisfies this metric convention but is not an irreducible holomorphic symplectic fourfold as in [MD16](OBJECTS_17_POLARIZED.md#md16).
 
 ## N11
 
@@ -144,7 +144,7 @@ From (e) to (d) one uses that SU(m) fixes no nonzero form of type (i,0) with 0<i
 
 For m = 1 all five conditions describe curves of genus one. For m = 2 both (d) and (e) describe K3 surfaces, projective or not. For m ≥ 3 condition (d) makes X projective because H²(X,𝒪_X)=0, so asking for a projective X restricts (d) and (e) only for m = 2. A simply connected X with (c) satisfies (e) for m = 2 and m = 3. A product S × S′ of two K3 surfaces shows that this ends at m = 4. If θ and θ′ are fixed-point-free involutions of S and S′, each changes the sign of the holomorphic two-form, and the quotient of S × S′ by θ × θ′ satisfies (d) and fails (e). Products of an Enriques surface or a bielliptic surface with an elliptic curve or a K3 surface separate (a), (b) and (c) for threefolds and fourfolds. Many authors add π₁(X)=1 to (d), which gives (e). Under (e) with m ≥ 2 the group π₁(X) is finite, and for even m it is trivial, because χ(X,𝒪_X)=2 is multiplied by the degree of a cover. The Fermat quintic modulo the free action xⱼ ↦ ζʲxⱼ of the fifth roots of unity has (e) and a fundamental group of order five.
 
-The Kähler hypothesis matters: a primary Kodaira surface has trivial K_X and no Kähler metric, and a Hopf surface has c₁=0 while no positive power of K_X is trivial.
+The Kähler hypothesis matters: a primary Kodaira surface has trivial K_X and no Kähler metric, and a Hopf surface has c₁=0 in H²(X,ℝ) while no positive power of K_X is trivial.
 
 An elliptic fibration on X is a surjective holomorphic map with connected fibers onto a normal compact complex space of dimension m−1 whose general fiber is a curve of genus one. Under (a) the genus is automatic, since K_X restricts to the canonical bundle of a general fiber. A general hypersurface of bidegree (3,4) in ℂP² × ℂP³ is a fourfold with (e), fibered over ℂP³ in plane cubics. F-theory often asks for a section in addition.
 

@@ -18,7 +18,7 @@ Full matrix algebra over ℂ · [T36](FAMILIES_31_45.md#t36) · [T39](FAMILIES_3
 | Classification | The size determines the ∗-isomorphism type. Every size is strongly Morita equivalent to ℂ |
 | Realization | Write a state as Tr(ρa) with ρ positive of trace one |
 
-**G** Pure states correspond to rays. **T** Tensor products multiply matrix sizes. **Cn** The algebra is a type Iₙ factor. **Sch** A minimal projection implements the Morita equivalence.
+**G** Pure states correspond to rays. **T** Tensor products multiply matrix sizes. **Cn** The algebra is a type Iₙ factor, which [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) treats with the ordinary trace. **Sch** A minimal projection implements the Morita equivalence.
 
 **Check.** For n=2 the density matrices form a real three-dimensional ball. The pure states form its two-dimensional boundary. A minimal projection has normalized trace 1/2.
 
@@ -54,7 +54,7 @@ Complex C∗-algebras and commutative reconstruction · [T36](FAMILIES_31_45.md#
 | Classification | Gelfand duality identifies commutative examples with C₀(X) for locally compact Hausdorff X. Here C₀(X) consists of the continuous functions f: X → ℂ such that the set where abs(f) ≥ ε is compact for every ε > 0 |
 | Realization | The Gelfand transform evaluates at nonzero characters |
 
-**G** For compact X and Y unital ∗-homomorphisms C(X) → C(Y) test continuous maps Y → X. For locally compact X and Y the nondegenerate ∗-homomorphisms C₀(X) → C₀(Y) are the pullbacks along proper maps Y → X. A general ∗-homomorphism is the pullback along a proper map from an open subset of Y, extended by zero. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of state representations is faithful. **Sch** Morita equivalence preserves the Hilbert module theory while allowing different algebras.
+**G** For compact X and Y unital ∗-homomorphisms C(X) → C(Y) test continuous maps Y → X. For locally compact X and Y the nondegenerate ∗-homomorphisms C₀(X) → C₀(Y) are the pullbacks along proper maps Y → X. A general ∗-homomorphism is the pullback along a proper map from an open subset of Y, extended by zero. The nondegenerate ∗-homomorphisms from C₀(X) to the multiplier algebra of C₀(Y), the maps in reading (a) of [PR19](CLASSIFIERS_05_REPRESENTATIONS.md#pr19), are the pullbacks along all continuous maps Y → X. **T** No representation tensor product follows from a general algebra alone. **Cn** The direct sum of the state representations is faithful. [OS17](OBJECTS_20_ALGEBRAS.md#os17) constructs them for algebras with unit and [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) for algebras without. **Sch** Strong Morita equivalence, see [PR18](CLASSIFIERS_05_REPRESENTATIONS.md#pr18), preserves the Hilbert module theory while allowing different algebras.
 
 **Check.** C([0,1]) and M₂(C([0,1])) have homeomorphic primitive spectra. Only the first has characters. The primitive spectrum alone loses the block size.
 
@@ -62,7 +62,7 @@ Complex C∗-algebras and commutative reconstruction · [T36](FAMILIES_31_45.md#
 
 **$C^*$-algebras** · O20-003 · MSC2020 46L30 46L10
 
-Gelfand–Naimark–Segal construction · [T36](FAMILIES_31_45.md#t36) · [T11](FAMILIES_01_15.md#t11)
+Gelfand–Naimark–Segal construction · [T36](FAMILIES_31_45.md#t36) · [T12](FAMILIES_01_15.md#t12)
 
 | Principle | Model under review |
 |---|---|

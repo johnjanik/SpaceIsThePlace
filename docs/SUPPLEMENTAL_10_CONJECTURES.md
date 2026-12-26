@@ -18,7 +18,7 @@ Artin holomorphy for nontrivial irreducible complex representations · [T27](FAM
 | Symmetry | Isomorphic representations give the same local polynomials |
 | Dimension | The local degree is the dimension of inertia invariants |
 | Classification | The target is entire continuation of the finite Artin L-function L(s,ρ) |
-| Realization | Use inverse Frobenius determinants on inertia invariants for the Euler product in Re s > 1 |
+| Realization | Use inverse determinants of arithmetic Frobenius on inertia invariants, as in [DY16](OBJECTS_21_FLOWS.md#dy16), for the Euler product in Re s > 1. Geometric Frobenius, as in the Bridge of [LI02](CLASSIFIERS_07_ARITHMETIC.md#li02), gives the L-function of the dual of ρ |
 
 **G** Vary the finite extension and representation. **T** Direct sums multiply L-functions. **Cn** Local unitary matrices alone imply no global pole cancellation. **Sch** Keep the representation with its inertia action.
 

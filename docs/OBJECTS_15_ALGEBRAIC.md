@@ -14,7 +14,7 @@ Algebraic stack via descent and an atlas · [T32](FAMILIES_31_45.md#t32) · [T26
 
 | Principle | Model under review |
 |---|---|
-| Structure | Require a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. The diagonal represents comparison of objects. |
+| Structure | Take a stack in groupoids on the fppf site of schemes over a base, as in [PR10](CLASSIFIERS_05_DESCENT.md#pr10), and require a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. The diagonal represents comparison of objects. |
 | Symmetry | Pulling the diagonal back along a pair of test objects gives their isomorphism space. On equal objects it gives automorphisms. |
 | Dimension | For a locally Noetherian stack and a pure-dimensional smooth atlas of constant relative dimension r use dim U−r. |
 | Classification | Equivalence over the base preserves families and arrows, including pullbacks. |
@@ -36,7 +36,7 @@ Deligne–Mumford condition · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16
 | Symmetry | Geometric stabilizers are unramified. Finiteness needs suitable quasi-compactness, and tameness imposes further conditions. |
 | Dimension | Étale charts have relative dimension zero, so the stack has the chart dimension locally. |
 | Classification | Check the diagonal or exhibit a surjective étale atlas. Stabilizer size alone can be misleading in positive characteristic. |
-| Realization | For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g is Deligne–Mumford. |
+| Realization | For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g, reviewed over ℂ in [MD07](OBJECTS_17_CURVES.md#md07), is Deligne–Mumford. |
 
 **G** Tests are families of curves with isomorphisms after base change. **T** Stabilizers act on the fibers of the Hodge bundle. **Cn** Complex orbifold charts can support groupoid convolution with appropriate analytic hypotheses. **Sch** The relative dualizing sheaf gives the Hodge bundle by pushforward in this smooth proper family.
 
@@ -88,7 +88,7 @@ Algebraic classifying stack BG · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES
 
 | Principle | Model under review |
 |---|---|
-| Structure | Take the quotient of Spec k by a smooth affine group G of finite type. Objects are G-torsors. |
+| Structure | Take the quotient of Spec k by a smooth affine group G of finite type. Objects over T are the right G-torsors: schemes P over T with a right action of G such that the pullback of P to some fppf cover T′ → T is equivariantly isomorphic over T′ to T′ × G with right multiplication. Arrows over T are the equivariant isomorphisms. |
 | Symmetry | The automorphism group of the trivial right torsor acts by left multiplication. Other automorphism groups are inner twists. |
 | Dimension | The trivial-torsor atlas has relative dimension dim G, so dim BG = −dim G. |
 | Classification | Isomorphism classes of torsors on T form the pointed set H¹_fppf(T,G). The stack also keeps their arrows. |

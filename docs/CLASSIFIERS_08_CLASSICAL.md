@@ -36,7 +36,7 @@ Canonical symplectic phase space · [T18](FAMILIES_16_30.md#t18) · [T41](FAMILI
 
 | Principle | Physics review |
 |---|---|
-| Structure | On T*Q use ω = −dθ for the tautological form θ |
+| Structure | On T*Q use ω = −dθ for the tautological form θ of [L20](OBJECTS_04_BUNDLES.md#l20), called λ there |
 | Symmetry | Symplectomorphisms preserve ω |
 | Dimension | Real dimension 2n |
 | Classification | Solve ι_Xω = dH |
@@ -59,7 +59,7 @@ Degenerate Poisson phase space · [T20](FAMILIES_16_30.md#t20) · [T18](FAMILIES
 | Principle | Physics review |
 |---|---|
 | Structure | Use the Lie–Poisson bracket on the dual of so(3) |
-| Symmetry | Coadjoint action preserves leaves |
+| Symmetry | Coadjoint action preserves leaves, which are the orbits of [N21](OBJECTS_08_POISSON.md#n21) |
 | Dimension | Ambient dimension three, regular leaves two, origin zero |
 | Classification | Casimir levels organize symplectic leaves here |
 | Realization | Hamiltonian motion stays on a leaf |
@@ -100,7 +100,7 @@ Real Klein–Gordon field on globally hyperbolic spacetime with compact Cauchy s
 
 Energy representation at fixed particle number · [T19](FAMILIES_16_30.md#t19) · [T24](FAMILIES_16_30.md#t24)
 
-**Range.** In general a system with r pairs of conjugate variables has the contact space ℝ²ʳ⁺¹ with α = dU−Σpᵢdqᵢ, and its equilibrium states form a Legendrian submanifold of dimension r. Variable particle number adds the pair (μ,N). The states also form a convex space in the sense of [J16](OBJECTS_07_CONVEX.md#j16). Mixing is its operation, and the entropy S is a concave function on it, S(tx+(1−t)y) ≥ tS(x)+(1−t)S(y) for 0 < t < 1. For the extensive coordinates U, V, N this space is a convex subset of ℝ³ as in [J09](OBJECTS_07_CONVEX.md#j09). The abstract notion is needed when values of S in [−∞,+∞] are mixed as well, since this set with its mixtures lies in no vector space. Where S is smooth and ∂S/∂U > 0, S is locally concave in (U,V) exactly if U is locally convex in (S,V), because the graph is the same surface and the points with smaller S are those with larger U. This is the stability condition of the Realization row. The table takes r = 2.
+**Range.** In general a system with r pairs of conjugate variables has the contact space ℝ²ʳ⁺¹ with α = dU−Σpᵢdqᵢ, and its equilibrium states form a submanifold of dimension r on which α vanishes, called Legendrian. Variable particle number adds the pair (μ,N). The states also form a convex space in the sense of [J16](OBJECTS_07_CONVEX.md#j16). Mixing is its operation, and the entropy S is a concave function on it, S(tx+(1−t)y) ≥ tS(x)+(1−t)S(y) for 0 < t < 1. For the extensive coordinates U, V, N this space is a convex subset of ℝ³ as in [J09](OBJECTS_07_CONVEX.md#j09). The abstract notion is needed when values of S in [−∞,+∞] are mixed as well, since this set with its mixtures lies in no vector space. Where S is smooth and ∂S/∂U > 0, S is locally concave in (U,V) exactly if U is locally convex in (S,V), because the graph is the same surface and the points with smaller S are those with larger U. This is the stability condition of the Realization row. The table takes r = 2.
 
 | Principle | Physics review |
 |---|---|
@@ -126,7 +126,7 @@ Finite canonical ensemble in units with Boltzmann constant one · [T12](FAMILIES
 
 | Principle | Physics review |
 |---|---|
-| Structure | Normalize exp(−βE) by Z |
+| Structure | Normalize exp(−βE) by Z, for β > 0 the law of [I12](OBJECTS_06_STATES.md#i12) |
 | Symmetry | Relabeling preserves the ensemble with energies transported |
 | Dimension | One temperature parameter for fixed nonconstant energies |
 | Classification | Probabilities form an exponential family |
@@ -149,7 +149,7 @@ Minkowski spacetime · [T14](FAMILIES_01_15.md#t14) · [T23](FAMILIES_16_30.md#t
 | Principle | Physics review |
 |---|---|
 | Structure | Fix signature (−,+,+,+) and c = 1 |
-| Symmetry | Lorentz transformations fix the origin, translations complete Poincaré symmetry |
+| Symmetry | Lorentz transformations fix the origin and form the group O(3,1) of [SG03](CLASSIFIERS_02_FRAMES.md#sg03), translations complete Poincaré symmetry |
 | Dimension | Four spacetime coordinates and six Lorentz group dimensions |
 | Classification | Separate timelike, null and spacelike vectors |
 | Realization | Interval measurements use the quadratic form |
@@ -178,7 +178,7 @@ Oriented time-oriented Lorentzian four-manifold · [T14](FAMILIES_01_15.md#t14) 
 
 **G** Vary metrics and lifts. **T** Spinors use a lifted frame representation. **Cn** Dirac operators require domain data. **Sch** Track gluing of local frames.
 
-**Scope.** Model. A spin choice is extra structure for spinorial matter. The equations are Ric − ½Rg + Λg = 8πG T with c = 1. Freely falling test bodies follow timelike geodesics, and initial data on a three-manifold that satisfy the vacuum constraint equations determine a maximal globally hyperbolic vacuum development up to isometry. In an asymptotically flat spacetime a black hole is the region outside the causal past of future null infinity.
+**Scope.** Model. The manifold is one of [G12](OBJECTS_05_TENSORS.md#g12) with d = 3 and an orientation. A spin structure lifts its bundle of oriented and time-oriented orthonormal frames from SO₀(3,1) to the double cover SL(2,ℂ). These lifts correspond to the spin structures of [CL05](CLASSIFIERS_01_TOPOLOGY.md#cl05) for any Riemannian metric on the same manifold. The choice is extra structure for spinorial matter. The equations are Ric − ½Rg + Λg = 8πG T with c = 1. Freely falling test bodies follow timelike geodesics, and initial data on a three-manifold that satisfy the vacuum constraint equations determine a maximal globally hyperbolic vacuum development up to isometry. In an asymptotically flat spacetime a black hole is the region outside the causal past of future null infinity.
 
 **Loss.** Curvature alone can miss global spin choices.
 
@@ -198,13 +198,13 @@ Electromagnetic connection on a principal U(1)-bundle · [T08](FAMILIES_01_15.md
 | Classification | Keep gauge classes of connections |
 | Realization | Holonomy measures transport along loops |
 
-**G** Use local potentials with transition functions. **T** Charges label characters. **Cn** Wilson loops give observables. **Sch** Differential cohomology retains integral data.
+**G** Use local potentials with transition functions. **T** Charges label characters. **Cn** Wilson loops give observables. **Sch** Differential cohomology, defined in [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) with curvature F/(2π), retains integral data.
 
 **Scope.** Model. The image of the first Chern class in real cohomology is represented by F/(2π). The field equations are dF = 0 and d⋆F = ⋆J for a current J, up to units and the sign convention of ⋆, and a charge q feels the Lorentz force q(E + v × B).
 
 **Loss.** Curvature misses flat holonomy.
 
-**Check.** On a circle of period 2π the flat potential a dθ gives phase exp(2πia) for the covariant derivative d−iA. The sign of F/(2π) above belongs to the same derivative.
+**Check.** On a circle of period 2π the flat potential a dθ gives phase exp(2πia) for the covariant derivative d−iA. The sign of F/(2π) above belongs to the same derivative. With d+iA, the form of [DY20](OBJECTS_21_MAPPINGS.md#dy20) and of the Check of [L22](OBJECTS_04_BUNDLES.md#l22), both signs change.
 
 ## PH09
 
@@ -214,7 +214,7 @@ Classical SU(2) gauge theory on a closed Riemannian four-manifold · [T08](FAMIL
 
 | Principle | Physics review |
 |---|---|
-| Structure | Fix a principal bundle and connection A |
+| Structure | Fix a principal bundle and connection A, see [L18](OBJECTS_04_BUNDLES.md#l18) and [L22](OBJECTS_04_BUNDLES.md#l22) |
 | Symmetry | Gauge transformations conjugate curvature |
 | Dimension | The connection space is affine and generally infinite-dimensional |
 | Classification | Use its quotient groupoid with stabilizers |
@@ -222,7 +222,7 @@ Classical SU(2) gauge theory on a closed Riemannian four-manifold · [T08](FAMIL
 
 **G** Test families of connections. **T** Representations give associated bundles. **Cn** Traced holonomies give observables. **Sch** Retain descent for the quotient.
 
-**Scope.** Model. The Yang–Mills equation restricts the configuration stack to solutions. The theory has the same form for every compact gauge group with an invariant inner product on its Lie algebra, in every dimension and signature, with matter fields as sections of associated bundles. The gauge orbit stack assigns to a test manifold T the groupoid of G-bundles on T × M with connection along M. For a compact simple group it is an open problem whether the quantum theory on ℝ⁴ exists with a mass gap.
+**Scope.** Model. The Yang–Mills equation restricts the configuration stack to solutions. The theory has the same form for every compact gauge group with an invariant inner product on its Lie algebra, in every dimension and signature, with matter fields as sections of associated bundles. The gauge orbit stack assigns to a test manifold T the groupoid of G-bundles on T × M with connection along M. For a compact simple group it is an open problem whether the quantum theory on ℝ⁴ exists with a mass gap, and [PH12](CLASSIFIERS_08_QUANTUM.md#ph12) says what is known.
 
 **Loss.** Orbit sets discard residual symmetries.
 

@@ -1,0 +1,89 @@
+{
+ "batch": "S23",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "page:OBJECTS_17_CURVES",
+   "old": "Work over ℂ with smooth proper geometrically connected curves.",
+   "new": "Work over ℂ with smooth proper geometrically connected curves. Beyond this MD07 defines stable curves, which can have nodes, and MD08 and MD09 name the stacks over ℤ.",
+   "kind": "hypothesis",
+   "with": [
+    "MD07",
+    "MD08",
+    "MD09"
+   ],
+   "why": "The introduction takes smooth curves over ℂ for the whole page. The Classification row of MD07 now defines the stack of stable curves, whose members can be singular, and MD08 and MD09 say that their objects over any scheme form the stacks over ℤ.",
+   "witness": "Glue two points of an elliptic curve transversally. The result is a proper connected nodal curve of arithmetic genus two with finitely many automorphisms, so it is a stable curve in the sense of MD07, and it is not smooth. An elliptic curve over 𝔽₅ with its origin is an object of the stack over ℤ in MD08, and with its principal polarization an object of 𝒜₁ over ℤ in MD09. Neither lives over ℂ.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "The two occurrences of dimension two measure different things.",
+   "new": "The three occurrences of dimension two measure different things.",
+   "kind": "false",
+   "with": [
+    "MD04",
+    "MD06",
+    "MD19"
+   ],
+   "why": "The paragraph names dimension two three times: for the Picard scheme, for the space of Higgs fields and as the virtual dimension of the derived de Rham stack.",
+   "witness": "Take g = 2 and n = 1. The Picard scheme in degree zero has dimension g = 2 (MD04). The Higgs fields form H⁰(C,K), a vector space of dimension g = 2 (MD06). The derived stack has virtual dimension −χ(C)n² = (2g−2)n² = 2 (MD19). The other numbers of the paragraph are 4 = 2g for the coarse spaces and 3 = 2g−1 for the classical stack.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:OBJECTS_21_MAPPINGS",
+   "old": "Use compactly generated spaces for continuous mapping objects and convenient smooth manifolds for the smooth models.",
+   "new": "Use the compact-open topology for sets of continuous maps and convenient smooth manifolds for the smooth models. DY12 says where one passes to compactly generated spaces.",
+   "kind": "convention",
+   "with": [
+    "DY10",
+    "DY11",
+    "DY12"
+   ],
+   "why": "DY10, DY11 and reading (a) of DY12 give C(X,Y) the compact-open topology for all spaces. DY12 passes to compactly generated spaces only where the exponential law fails. The introduction asks for compactly generated spaces throughout.",
+   "witness": "Let X be ℝ with the topology whose closed sets are ℝ and the countable sets. Compact subsets of X are finite, because every countable subset is closed and discrete, so every path is constant. With the compact-open topology C([0,1],X) is X, which is not discrete. The compactly generated topology on X is discrete, since maps from compact Hausdorff spaces to X have finite image and closed fibers, and there the path space is the discrete set ℝ. For a manifold both conventions give the same space, because C([0,1],M) is metrizable.",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [],
+ "verdicts": {
+  "OBJECTS_16_ANALYTIC": "agree: DC10 and DC20 take light condensed rings, DC12, DC17 and MA05 the arc-site of Banach rings and Z08 the v-site of perfectoid spaces, as the introduction says. The matrix paragraph on O16 names DC10, DC20 and DC12 the same way",
+  "OBJECTS_16_CONDENSED": "agree: finite jointly surjective covers as in T35 and DC07. The three size bounds of DC07 fit DC08, DC09 and DC15, DC10 takes the light one, and the introduction of SUPPLEMENTAL_01_DESCENT asks for no other bound",
+  "OBJECTS_16_DERIVED": "agree: the shift [1] moves degree 0 to degree −1 in the Checks of DC01, DC02 and DC05, in DC16 and MD19 and in the introduction of CLASSIFIERS_11_DIFFERENTIAL. DC01 and DC02 take k = ℤ as the absolute case, DC05 names characteristic zero",
+  "OBJECTS_16_OPERATIONS": "agree: DC11, DC13, DC14, DC18, DC19 and DC21 use f_! for the exceptional pushforward and f^! for the exceptional pullback, as DC17 and MA05 do. The matrix paragraph on the tensor unit fits DC18, DC13, DC11 and DC19",
+  "OBJECTS_16_SPECTRAL": "agree: DC03 and DC04 use connective E∞-rings, and the matrix sentence on the table and the Range line of DC04 is right. DC01 has the comparison with simplicial rings",
+  "OBJECTS_17_CURVES": "edit: 0. Compared with MD07 (stable curves, genus 0 and 1), MD08 and MD09 (stacks over ℤ) and MD12 (one fixed curve). The dimensions 3g−3, 1, g(g+1)/2 and (g−1)dim G are complex dimensions of the classifiers, as the introduction says",
+  "OBJECTS_17_FUNCTORS": "agree: the tables of MD02, MD03, MD04 and MD15 use X, P, T, C and c as fixed there. The Range lines of MD01 to MD04 and MD15 and the whole of MD23 name their base scheme",
+  "OBJECTS_17_GAUGE": "agree: MD06, MD14 and MD22 use C, K, n, d and GLₙ with varying determinant, and the table of MD21 takes SU(2) on the round four-sphere. MD24 with 8k−3(1−b₁+b₊) and MD25 with 2(g−1)dim G+2 dim Z(G) give the values 8k−3 of MD21 and 2n²(g−1)+2 of MD06",
+  "OBJECTS_17_POLARIZED": "agree: polarizations are classes in MD10 and MD16, as in FL07, and the count h¹(E)−h⁰(E)+1 of MD17 leaves out the scalars. Real dimension eight belongs to the fibers in MD16 and MD17 and to the classifier in MD11, as in row Q04-010 and in the matrix",
+  "OBJECTS_17_SYSTEMS": "edit: 1, in the matrix paragraph on rank one. The introduction itself agrees with MD05, MD13, MD18 and MD19 for C, Γ and GLₙ with (2g−1)n²+1, (2g−2)n²+1, (2g−2)n²+2 and (2g−2)n², and with the introduction of CLASSIFIERS_01_COEFFICIENTS. MD20 names its own base",
+  "OBJECTS_18_HECKE": "agree: the introduction has the standard lines only. The type convention of AM08 is the one that AM09, AM10 and AM15 use, with (0,…,0,−1) for an upward step, AM13 and AM14 describe lattices and kernels without a type, and the path AM08 → AM09 → AM10 of the matrix fits",
+  "OBJECTS_18_LOCAL": "agree: the introduction has the standard lines only. AM07 works over W(k) with formal dimension d(h−d), and AM12 is the case d = 1 with h−1 parameters. Z23 has the same tower",
+  "OBJECTS_18_MODULAR": "agree: AM02 and AM03 take elliptic curves over ℚ with a cyclic subgroup of order N, AM18 every level with cusps and integral models, and AM01 the Riemannian quotient. The matrix sentence on AM18 says the same",
+  "OBJECTS_18_SHIMURA": "agree: the introduction has the standard lines only. AM04 names SL₂(𝒪_F) as the case that AM19 gives by 𝔠 = 𝔡⁻¹, AM05 and AM06 name MD09, MD01, MD11 and LC03 for their variants, and the matrix sentence on AM19 fits",
+  "OBJECTS_18_SHTUKAS": "agree: in AM10, CL15, LC01 and MA06 the last bundle is the Frobenius pullback, while AM15, CL20, MA13, LC02 and Z20 use σ*M → M and say so. AM16 gives lattices and translates its step into the μ of Z23",
+  "OBJECTS_19_CATEGORIES": "agree: the introduction has the standard lines only. The matrix sentences on NQ17 (Serre shift), NQ18, NQ31 and NQ32 and the row Q04-008 fit the Dimension rows of these reviews",
+  "OBJECTS_19_DEFORMATIONS": "agree: on an infinite-dimensional space with compact resolvent the abscissa of convergence is the infimum of ZD09 and OS05. NQ07 and NQ10 use the localized dimension, NQ05 counts d(d−1)/2 entries before equivalence, NQ25 and NQ28 name their numbers",
+  "OBJECTS_19_DYNAMICS": "agree: the introduction has the standard lines only. The matrix sentences on NQ30, NQ33 and NQ34 fit their Dimension rows, and NQ12 and NQ33 keep apart tilings up to translation and tilings up to isometry, with K₀ = ℤ⁹ and ℤ²",
+  "OBJECTS_19_QUANTUM": "agree: 0 < q < 1 in NQ15, NQ22, NQ24 and NQ26 and in the table of NQ14, whose Range line has the other values. NQ20 and the algebraic parts of NQ27 name their own q. The rows Q04-004 and Q04-005 and the matrix place the Podleś sphere the same way",
+  "OBJECTS_20_ALGEBRAS": "agree: the introduction has the standard lines only. The matrix sentence that OS17 changes the Hilbert dimension with the state fits its dimension nr, and OS01, OS02 and OS03 use the same words for blocks, characters and Morita equivalence",
+  "OBJECTS_20_ARITHMETIC": "agree: OS11, OS19 and OS20 answer the three questions. The sign of the KMS condition is the one of OS15, the period log p is the one of A08, A09, MA16 and U19, and reciprocity is named as in LI01 and AC04",
+  "OBJECTS_20_COHOMOLOGY": "agree: OS10 is algebraic with values in a bimodule, OS18 uses continuous cyclic cochains, and OS23 connects the two kinds. The index sign in OS18 is the one of NQ04",
+  "OBJECTS_20_FACTORS": "agree: the introduction has the standard lines only. OS14 and OS16 fit the introduction of CLASSIFIERS_09_MODULAR on S(M) and the flow of weights, and the matrix sentences on OS12, OS15, OS16, OS22 and OS24 fit",
+  "OBJECTS_20_SPECTRAL": "agree: the infimum of positive s is the definition of ZD09, with the value 1 for the circle in OS05 and OS06 and 0 for the finite triple of OS21. NQ07 localizes. The matrix sentences on OS06 and OS08 fit",
+  "OBJECTS_21_FLOWS": "agree: the introduction has the standard lines only. DY01, DY03 and DY16 fit the matrix paragraph on the prime circle of OS20 and the two local factors, and DY16 translates its gluing to LI01, AC04, LI04 and LI02. MA24 glues the same way",
+  "OBJECTS_21_LIMITS": "agree: DY13 names the polarization and matches the bases before it compares with DY19, and the embedding of DY19 into the algebraic model keeps the index, kernel minus cokernel of the projection. DY15 and DY21 name diagram, arrows and category as the matrix asks",
+  "OBJECTS_21_MANIFOLDS": "agree: DY07, DY08, DY09 and DY17 name model space and calculus, and the row Q04-022 links them and no Hilbert scheme or Hilbert modular surface",
+  "OBJECTS_21_MAPPINGS": "edit: 2. Compared with DY10, DY11, DY12 (a), DY18 and DY25 for the topology on continuous maps, with DY17 and DY25 for convenient manifolds and with the matrix sentences on DY20 and DY25",
+  "OBJECTS_21_SYSTEMS": "agree: the introduction has the standard lines only. The matrix sentences on DY04, DY23 and DY24 fit these reviews",
+  "OBJECTS_22_ABSOLUTE": "agree: MA10 and MA25 list data that are missing, MA24 calculates in known categories, and both matrix paragraphs fit. M05, M09, AC04, DY16 and MA16 use the same Frobenius elements and the same period",
+  "OBJECTS_22_GAUSSIAN": "agree: MA19 to MA23 stand under O22-010, each names its hypotheses and says where a rank is divided by a normalizing number. MA07 is the proposal for the functor, and the matrix paragraph says the same",
+  "OBJECTS_22_MOTIVES": "agree: MA01, MA02, MA03 and MA12 use contravariant h(X) with ℚ(−1) in h(ℙ¹), MA11, MA26 and MA27 covariant M(X) with ℚ(1)[2] in M(ℙ¹), and MA28 names the variance. MA11 embeds the Chow motives with arrows reversed. MA02 and MA24 use arithmetic Frobenius, MA12 and MA27 name geometric Frobenius where they use it",
+  "OBJECTS_22_SHTUKAS": "agree: MA06 and MA13 have rank one as CL15, CL20 and AM15, MA17 is the local target of Z20, LC02 and AM16, MA07 is a proposal and MA18 a source with its axioms. The row O22-007 links the last three",
+  "OBJECTS_22_SITES": "agree: MA08, MA14, MA09, MA15 and MA16 keep quotient set, groupoid and topos apart as U07, U19, A04 to A09 and OS20 do. The quotient by K is the Riemann sector in the introduction of CLASSIFIERS_10_SCALING, and DG13 translates the min-plus convention of the introduction of OBJECTS_14_TROPICAL to the max-plus scalars used here"
+ }
+}

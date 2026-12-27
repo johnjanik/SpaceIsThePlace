@@ -4,6 +4,29 @@
   "cells": {
    "2": "All three, as separate names. [L05](../OBJECTS_04_MANIFOLDS.md#l05) defines the stratified one, [L04](../OBJECTS_04_MANIFOLDS.md#l04) the non-Hausdorff one and [L24](../OBJECTS_04_MANIFOLDS.md#l24) the branched manifolds of Williams. No standard definition of a branching space was found, so L05 fixes one. A yes accepts it.",
    "3": "O04-005"
+  },
+  "with": {
+   "S19": {
+    "state": "needed",
+    "cells": {
+     "1": "Does the definition of a branching space in [L05](../OBJECTS_04_MANIFOLDS.md#l05) stand?",
+     "2": "Yes. tex:252 asks to distinguish definitions, so the name means all of them: the branched manifolds of Williams in [L24](../OBJECTS_04_MANIFOLDS.md#l24), non-Hausdorff manifolds in [L04](../OBJECTS_04_MANIFOLDS.md#l04), and in [L05](../OBJECTS_04_MANIFOLDS.md#l05) geodesic spaces with branching geodesics and spaces with conical strata. No standard definition was found for the last kind, so this review fixes one. A yes accepts it."
+    }
+   }
+  }
+ },
+ "differentiable-spaces": {
+  "with": {
+   "S04": {
+    "state": "new",
+    "after": "branching",
+    "cells": [
+     "Which of the three kinds of “differentiable spaces” does tex:254 mean?",
+     "The ringed spaces after Spallek, which are the table of [L09](../OBJECTS_04_SMOOTH.md#l09). The spaces of Chen are close to the diffeological spaces of [L07](../OBJECTS_04_SMOOTH.md#l07) and those of Mostow to the differential spaces of [L08](../OBJECTS_04_SMOOTH.md#l08), and both of these have their own names in the same list. One word settles O04-009.",
+     "O04-009",
+     "[R09b](charts/r-09b.md#names-that-stay-open)"
+    ]
+   }
   }
  },
  "fractals": {
@@ -46,6 +69,13 @@
   "cells": {
    "2": "The deformation of [NQ16](../OBJECTS_19_DEFORMATIONS.md#nq16) for floor 7, and the quantum group of [NQ24](../OBJECTS_19_QUANTUM.md#nq24) under its own name. [FL09](../CLASSIFIERS_04_MIDDLE.md#fl09) lists both uses and a third one, the quantum homogeneous spaces of this group, which [NQ23](../OBJECTS_19_QUANTUM.md#nq23) defines in general. Only the first has dimension seven.",
    "3": "O19-016 Q04-009"
+  },
+  "with": {
+   "S19": {
+    "state": "answered",
+    "how": "tex:337 calls the name framework-dependent, and each framework has its definition: the deformation of NQ16, the quantum group of NQ24 and its homogeneous spaces in NQ23. Only the first has dimension seven, so it is the one on floor 7.",
+    "from": "[R08](charts/r-08.md#open-questions-for-a-person), [R03b](charts/r-03b.md#open-questions-for-a-person)"
+   }
   }
  },
  "niemeier-moduli": {
@@ -64,6 +94,13 @@
   "state": "needed",
   "cells": {
    "2": "Yes, as for the other groups of the list. [W18](../OBJECTS_11_GROUPS.md#w18) defines both groups of each type, the simply connected one and its quotient by the center, so one word settles the rows. The two components of Q04-019 follow."
+  },
+  "with": {
+   "S19": {
+    "state": "answered",
+    "how": "W18 defines both groups of each type, the simply connected one and its quotient by the center. The manuscript uses only the dimensions 78 and 133, which both share, so no statement depends on the choice.",
+    "from": "[R07](charts/r-07.md#open-questions-for-a-person), [R03b](charts/r-03b.md#open-questions-for-a-person)"
+   }
   }
  },
  "relation-words": {
@@ -103,6 +140,13 @@
   "cells": {
    "2": "No. tex:806 says framework dependent. [PR19](../CLASSIFIERS_05_REPRESENTATIONS.md#pr19) defines five readings, each with a letter, so every use can name its framework. A yes settles the name.",
    "3": "Q05-008"
+  },
+  "with": {
+   "S19": {
+    "state": "answered",
+    "how": "tex:806-807 calls the name framework dependent, and PR19 defines five readings, each with a letter. So no framework has to be fixed.",
+    "from": "[R09, ambiguous names](charts/r-09-lists.md#ambiguous-names)"
+   }
   }
  },
  "notes-online": {
@@ -123,6 +167,13 @@
   "cells": {
    "2": "Yes, as Q01-012 does. For general G and X the Betti version is defined in [CL12](../CLASSIFIERS_01_COEFFICIENTS.md#cl12), the de Rham version in [CL18](../CLASSIFIERS_01_COEFFICIENTS.md#cl18) and [MD19](../OBJECTS_17_SYSTEMS.md#md19), and the étale version in [CL19](../CLASSIFIERS_01_COEFFICIENTS.md#cl19). MD19 shows by an example that their algebraic structures differ. Naming one of the three settles the two entries as well.",
    "3": "O17-013 Q07-006"
+  },
+  "with": {
+   "S19": {
+    "state": "answered",
+    "how": "tex:404-405 names the Betti, the de Rham and the étale variant of LocSys_G(X), and tex:996-997 asks to distinguish them. CL12, CL18 with MD19, and CL19 define the three for general G and X, so nothing has to be chosen for O17-013 and Q07-006.",
+    "from": "[R07](charts/r-07.md#open-questions-for-a-person)"
+   }
   }
  },
  "dirac": {
@@ -171,6 +222,44 @@
      "2": "The status of any proved theorem, after a person has compared the formal statement with the review and recorded the release, the checker and the axioms. Until then [SX20](../SUPPLEMENTAL_10_CONJECTURES.md#sx20), [SX21](../SUPPLEMENTAL_10_CONJECTURES.md#sx21) and [SX22](../SUPPLEMENTAL_10_CONJECTURES.md#sx22) keep the words “Unverified target”. Lean releases of December 2026 claim the Riemann hypothesis for all number fields and Artin holomorphy. After such a reading the open converses of [SX20](../SUPPLEMENTAL_10_CONJECTURES.md#sx20) and [SX22](../SUPPLEMENTAL_10_CONJECTURES.md#sx22) in the ledger of R09 hold. [PH12](../CLASSIFIERS_08_QUANTUM.md#ph12) treats the two constructions of four-dimensional Yang–Mills theory of autumn 2026 in the same way. It calls them announced and not refereed, and names an assessment of the first.",
      "3": "[X10](../SUPPLEMENTAL_10_CONJECTURES.md), [R09b](charts/r-09b.md#open-questions-for-a-person)"
     }
+   }
+  }
+ },
+ "src-langlands": {
+  "with": {
+   "S09": {
+    "state": "needed",
+    "cells": {
+     "1": "Theorems I.9.6 and X.0.1 of Fargues and Scholze ([LI05](../CLASSIFIERS_07_GEOMETRIC.md#li05)), Proposition 3.11 and Theorem 3.17 of the parabolic study ([LI07](../CLASSIFIERS_07_GEOMETRIC.md#li07)), Proposition 3.4.5 of the local quantum paper ([LI08](../CLASSIFIERS_07_DUALITIES.md#li08)), Conjecture 4.2 of the quantum program ([LI09](../CLASSIFIERS_07_DUALITIES.md#li09)) and the operator K in section 2 of Ambrosino and Teschner ([SC12](../CLASSIFIERS_10_GEOMETRIC.md#sc12))",
+     "2": "The numbers agree with excerpts and with C07, C10 and C11. For coefficients ℤ_ℓ two versions of the first paper state different conditions on ℓ. [LI05](../CLASSIFIERS_07_GEOMETRIC.md#li05) uses ℚ̄_ℓ and needs none. CLM-0311 points to section 5.5 of the parabolic study and C10 to its equation (5.5), and one look settles which is meant. The definition of K settles whether it is the modification at one marked point. [SC12](../CLASSIFIERS_10_GEOMETRIC.md#sc12) and [LI07](../CLASSIFIERS_07_GEOMETRIC.md#li07) hold for either answer."
+    }
+   }
+  }
+ },
+ "noncommutative-schemes": {
+  "with": {
+   "S19": {
+    "state": "new",
+    "after": "nc-threefolds",
+    "cells": [
+     "What does tex:331 call a noncommutative scheme?",
+     "A dg category with one generator, use (a) of the five that [NQ01](../OBJECTS_19_CATEGORIES.md#nq01) defines, because the same row goes on with noncommutative Calabi–Yau geometries, Landau–Ginzburg categories and noncommutative motives, which are built on it. One letter settles O19-001.",
+     "O19-001",
+     "[R09b](charts/r-09b.md#names-that-stay-open)"
+    ]
+   }
+  }
+ },
+ "claim-words": {
+  "with": {
+   "S20": {
+    "state": "new",
+    "after": "gl-twist-cards",
+    "cells": [
+     "Do the claims, the chart and the planning lines in the list get the corrected words?",
+     "Yes. The list gives the words for each line, with the calculation. One claim is false as stated, CLM-0036: its value 2 belongs to the torus action of CLM-0030, and the full automorphism group has infinite dimension. The other lines correct the reason for the block of CLM-0011, the card of M04, one sentence of the chart [C12](charts/chart-12.md) and some rules and rows of [LANES.md](../LANES.md). No other claim gets a new value.",
+     "[R09b](charts/r-09b.md#open-questions-for-a-person)"
+    ]
    }
   }
  }

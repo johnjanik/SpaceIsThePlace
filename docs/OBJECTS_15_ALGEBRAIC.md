@@ -14,7 +14,7 @@ Algebraic stack via descent and an atlas · [T32](FAMILIES_31_45.md#t32) · [T26
 
 | Principle | Model under review |
 |---|---|
-| Structure | Require a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. The diagonal represents comparison of objects. |
+| Structure | Take a stack in groupoids on the fppf site of schemes over a base, as in [PR10](CLASSIFIERS_05_DESCENT.md#pr10), and require a diagonal representable by algebraic spaces and a smooth surjective atlas from a scheme. The diagonal represents comparison of objects. |
 | Symmetry | Pulling the diagonal back along a pair of test objects gives their isomorphism space. On equal objects it gives automorphisms. |
 | Dimension | For a locally Noetherian stack and a pure-dimensional smooth atlas of constant relative dimension r use dim U−r. |
 | Classification | Equivalence over the base preserves families and arrows, including pullbacks. |
@@ -36,7 +36,7 @@ Deligne–Mumford condition · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16
 | Symmetry | Geometric stabilizers are unramified. Finiteness needs suitable quasi-compactness, and tameness imposes further conditions. |
 | Dimension | Étale charts have relative dimension zero, so the stack has the chart dimension locally. |
 | Classification | Check the diagonal or exhibit a surjective étale atlas. Stabilizer size alone can be misleading in positive characteristic. |
-| Realization | For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g is Deligne–Mumford. |
+| Realization | For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g, reviewed over ℂ in [MD07](OBJECTS_17_CURVES.md#md07), is Deligne–Mumford. |
 
 **G** Tests are families of curves with isomorphisms after base change. **T** Stabilizers act on the fibers of the Hodge bundle. **Cn** Complex orbifold charts can support groupoid convolution with appropriate analytic hypotheses. **Sch** The relative dualizing sheaf gives the Hodge bundle by pushforward in this smooth proper family.
 
@@ -86,9 +86,11 @@ Quotient stack [X/G] for a smooth affine group over k · [T32](FAMILIES_31_45.md
 
 Algebraic classifying stack BG · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16_30.md#t26) · [T45](FAMILIES_31_45.md#t45)
 
+**Range.** In general G is a sheaf of groups on a site. A right G-torsor over T is a sheaf P over T with a right action of G such that over some cover of T it is equivariantly isomorphic to G with right multiplication. It is trivial, which means isomorphic to G over T, exactly if it has a section over T. Now let G be an affine group scheme over a field k and take the fpqc topology on schemes over k. Then P is a scheme that is affine over T, and P → T is itself a cover that trivializes P, because P ×_T P ≅ P × G. G need not be of finite type, and the torsors of tensor isomorphisms between two fiber functors in [PH27](CLASSIFIERS_08_DUALITIES.md#ph27) and [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) are of this kind. If G is of finite type, fppf covers give the same torsors. If G is also smooth, étale covers do, and for GLₙ, SLₙ and Sp₂ₙ Zariski covers. For μ_p in characteristic p étale covers are not enough, see [ST07](OBJECTS_15_ALGEBRAIC.md#st07). The table takes a smooth affine G of finite type over k.
+
 | Principle | Model under review |
 |---|---|
-| Structure | Take the quotient of Spec k by a smooth affine group G of finite type. Objects are G-torsors. |
+| Structure | Take the quotient of Spec k by a smooth affine group G of finite type. Objects over T are the right G-torsors: schemes P over T with a right action of G such that the pullback of P to some fppf cover T′ → T is equivariantly isomorphic over T′ to T′ × G with right multiplication. Arrows over T are the equivariant isomorphisms. |
 | Symmetry | The automorphism group of the trivial right torsor acts by left multiplication. Other automorphism groups are inner twists. |
 | Dimension | The trivial-torsor atlas has relative dimension dim G, so dim BG = −dim G. |
 | Classification | Isomorphism classes of torsors on T form the pointed set H¹_fppf(T,G). The stack also keeps their arrows. |

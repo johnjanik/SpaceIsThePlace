@@ -12,7 +12,7 @@ Locales · [T05](FAMILIES_01_15.md#t05) · [T33](FAMILIES_31_45.md#t33)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Loc is the opposite of the category of frames. A locale map X → Y specifies inverse image ΩY → ΩX |
+| Structure | Loc is the opposite of the category of frames of [P22](OBJECTS_02_LOCALES.md#p22). A locale map X → Y specifies inverse image ΩY → ΩX |
 | Symmetry | Invertible locale maps dualize to frame automorphisms |
 | Dimension | No point-set dimension inferred |
 | Classification | Isomorphism is equivalent to isomorphism of frames. A locale is spatial when points distinguish its opens |

@@ -26,7 +26,7 @@ Reduced Coleman–Mazur eigencurve at fixed tame level prime to p · [T27](FAMIL
 
 **Loss.** Weight forgets eigenvalues. A reduced eigenvariety also loses nilpotent Hecke structure.
 
-**Check.** An eigenform of positive weight and of level prime to p with two distinct nonzero roots of its p-Hecke polynomial has two p-stabilizations of the same weight distinguished by Uₚ.
+**Check.** An eigenform of positive weight and of level prime to p with two distinct nonzero roots of its Hecke polynomial at p, as in [SC07](CLASSIFIERS_10_AUTOMORPHIC.md#sc07), has two p-stabilizations of the same weight distinguished by Uₚ.
 
 ## LC14
 
@@ -86,7 +86,7 @@ Local endoscopic transfer on the Lie algebra side · [T23](FAMILIES_16_30.md#t23
 | Classification | Match strongly regular semisimple elements through invariant data |
 | Realization | Compare stable orbital integrals on H with transfer-factor-weighted orbital integrals on G |
 
-**G** Centralizers control rational forms. **T** The endoscopic datum involves dual groups. **Cn** Orbital integrals are distributions on test functions. **Sch** Hitchin fibers enter the geometric proof of the fundamental lemma.
+**G** Centralizers control rational forms. **T** The endoscopic datum involves the dual groups of [W12](OBJECTS_11_DUALITY.md#w12) and the L-groups of [PH34](CLASSIFIERS_08_CORRESPONDENCES.md#ph34). **Cn** Orbital integrals are distributions on test functions. **Sch** Hitchin fibers enter the geometric proof of the fundamental lemma.
 
 **Comparison.** Theorem. In the unramified fundamental lemma setting with the required field hypotheses and compatible normalization, the hyperspecial lattice characteristic functions match. Over local fields of characteristic zero the transfer also holds on the group, where its transpose turns stable distributions on H into invariant distributions on G. Globally Arthur writes the trace formula of G as a weighted sum of stable trace formulas of its elliptic endoscopic groups. Endoscopic transfer is a case of Langlands functoriality, which asks that a homomorphism ᴸH → ᴸG over the Weil group carry automorphic representations of H to those of a quasisplit G, with matching Satake parameters at almost all places. Cyclic base change for GLₙ by Arthur and Clozel is a proved case.
 

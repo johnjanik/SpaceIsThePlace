@@ -38,7 +38,7 @@ Scaling site · [T30](FAMILIES_16_30.md#t30) · [T33](FAMILIES_31_45.md#t33) · 
 | Symmetry | Real scaling acts on the point classes |
 | Dimension | A prime circle has one real direction. The half-line presentation does not assign a dimension to all objects of the topos |
 | Classification | Keep the sheaf and site when comparing with the point classification |
-| Realization | Point classes correspond to arithmetic-site points over ℝ_max, compatibly with scaling |
+| Realization | Point classes correspond to arithmetic-site points over ℝ_max, compatibly with scaling. [U19](OBJECTS_12_QUOTIENTS.md#u19) writes them as an adelic quotient |
 
 **G** Restrict local functions along inclusions of intervals. **T** No neutral Tannakian category is specified. **Cn** The scaling action on the quotient supplies a dynamical realization. **Sch** Descent of sections is stronger than a bijection of point classes.
 

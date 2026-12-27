@@ -28,7 +28,7 @@ Information geometry through relative entropy · [T40](FAMILIES_31_45.md#t40) ·
 
 Regular finite statistical models · [T40](FAMILIES_31_45.md#t40) · [T13](FAMILIES_01_15.md#t13)
 
-**Range.** In general a statistical model is a family of probability densities p_θ for a σ-finite measure ν on a measurable space, indexed by the points θ of a smooth k-manifold, with different laws for different θ. It is regular if θ ↦ √p_θ is a smooth immersion into the real space L²(ν). The Fisher metric is four times the pullback of the inner product of L²(ν), with entries ∫ ∂ᵢp ∂ⱼp/p dν. Two models are the same if a diffeomorphism of the parameters and an isomorphism of the sample spaces up to null sets match the laws. The normal laws on ℝ have the metric (dm²+2dσ²)/σ² for mean m and σ>0. The uniform laws on [0,θ] are not regular, since the squared distance from √p_θ to √p_(θ+h) is of order h. The simplex and the bound k ≤ n−1 belong to finite sample spaces. In a second meaning a statistical manifold has a metric g and a torsion-free connection ∇ with ∇g symmetric. [I16](OBJECTS_06_INFORMATION.md#i16) defines it, and models whose scores have smooth third moments give examples. The table keeps finite sample spaces and positive laws.
+**Range.** In general a statistical model is a family of probability laws on a measurable space, indexed by the points θ of a smooth k-manifold. It is regular if the laws have densities p_θ for one σ-finite measure ν, different θ give different laws and θ ↦ √p_θ is a smooth immersion into the real space L²(ν). The Fisher metric is four times the pullback of the inner product of L²(ν), with entries ∫ ∂ᵢp ∂ⱼp/p dν. Two models are the same if a diffeomorphism of the parameters and an isomorphism of the sample spaces up to null sets match the laws. The normal laws on ℝ have the metric (dm²+2dσ²)/σ² for mean m and σ>0. The uniform laws on [0,θ] are not regular, since the squared distance from √p_θ to √p_(θ+h) is of order h. The simplex and the bound k ≤ n−1 belong to finite sample spaces. In a second meaning a statistical manifold has a metric g and a torsion-free connection ∇ with ∇g symmetric. [I16](OBJECTS_06_INFORMATION.md#i16) defines it, and models whose scores have smooth third moments give examples. The table keeps finite sample spaces and positive laws.
 
 | Principle | Model under review |
 |---|---|
@@ -99,7 +99,7 @@ Shannon entropy as an invariant · [T40](FAMILIES_31_45.md#t40) · [T12](FAMILIE
 |---|---|
 | Structure | H(p)=−Σ pᵢ log pᵢ with natural logarithms and zero contribution from zero masses. Use finite laws and deterministic coarse-grainings |
 | Symmetry | Relabelling leaves H unchanged |
-| Dimension | Entropy is in nats. For a real random variable X the Rényi information dimension, when defined, is the limit of H(floor(mX))/log m as integers m tend to infinity |
+| Dimension | Entropy is in nats. For a real random variable X the Rényi information dimension, when defined, is the limit of H(floor(mX))/log m as integers m tend to infinity, see [ZD12](CLASSIFIERS_03_GROWTH.md#zd12) for random vectors and for lower and upper values |
 | Classification | Entropy is not a complete invariant of laws or partitions. On n outcomes its maximum log n is attained only by the uniform law |
 | Realization | Deterministic merging decreases or preserves H. Entropy differences along nested partitions are conditional entropies |
 

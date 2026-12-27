@@ -1,0 +1,25 @@
+[
+ {
+  "in": "edits",
+  "id": "page:review/REVIEW_QUEUE",
+  "has": "Five typed rows and four questions",
+  "drop": true
+ },
+ {
+  "in": "edits",
+  "id": "page:review/REVIEW_QUEUE",
+  "has": "The baseline of 44 records stays, and both",
+  "drop": true
+ },
+ {
+  "in": "edits",
+  "id": "page:review/REVIEW_QUEUE",
+  "has": "The reviews that the crosswalk names for each component say",
+  "set": {
+   "new": "Yes, if they cover different parts. In Q02-002, Q02-008, Q03-006 and Q03-012 all components have the same defining reviews, and R03b says that they can be merged. In the other rows the key or the reviews that the crosswalk names say which part each component covers, as in Q07-003, Q01-011, Q01-012 and Q01-015.",
+   "why": "The components of the three rows are resolved, and a resolved name carries no reason, as section 11 of the queue says. The keys and the linked reviews show the part. The condition “where the row has no words for the parts” fails for two of the three examples. In four other rows the components cover no different parts.",
+   "source": "The crosswalk, section 11 of the queue and the open questions of R03b",
+   "witness": "Eleven rows have such components. In four of them, Q02-002, Q02-008, Q03-006 and Q03-012, all components have the same defining reviews, and R03b says that they can be merged. In the other seven the keys or the reviews tell the components apart. In a twelfth row, Q07-008, two components share a part of the name, and their keys local-whittaker and global-twist tell them apart. Q01-011 links CL11 with MD15 and CL17 with MD04, Q01-012 links CL12 with MD13, CL18 with MD19 and CL19 with MD20, and Q01-015 links CL15 with AM10, CL20 with AM15 and CL21 with AM16. In Q07-003 the components gln and excursion share the defining review LI03, and their keys tell them apart. Q01-012 reads “with Betti, de Rham or étale variant” and Q01-011 “Picard schemes/stacks”, so both rows have words for the parts, and their components carry the whole name all the same."
+  }
+ }
+]

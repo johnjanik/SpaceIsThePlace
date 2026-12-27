@@ -1,0 +1,30 @@
+{
+ "batch": "S26",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "NQ17",
+   "old": "f⋆g−g⋆f = ħ{f,g}+O(ħ²)",
+   "new": "f⋆g−g⋆f = ħ{f,g}+O(ħ²), where ħ stands for the iħ of [T37](FAMILIES_31_45.md#t37)",
+   "kind": "convention",
+   "with": [
+    "T37",
+    "NQ07"
+   ],
+   "why": "T37 defines a formal quantization by f⋆g−g⋆f = iħ{f,g}+O(ħ²), and the Moyal products of NQ07 follow it. NQ17 writes the same condition without i, as Kashiwara and Schapira do, and neither text says how to translate.",
+   "witness": "The map ħ ↦ iħ is an automorphism of ℂ[[ħ]]. If f⋆g−g⋆f = ħ{f,g}+O(ħ²), then iħ in the place of ħ gives a product with iħ{f,g}+O(ħ²) for the same bracket, and every product of the second kind arises in this way. For {x,y} = 1 the exponential formula gives x⋆y−y⋆x = ħ in the first convention and iħ in the second. The test compares both for f = x²y and g = xy².",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [
+  {
+   "review": "NQ17",
+   "title": "A star product with ħ{f,g} becomes one with iħ{f,g} when iħ takes the place of ħ",
+   "code": "from math import comb, factorial\ndef d(p, a, b):  # derivative of a polynomial {(i, j): c}, a times in x and b times in y\n    for v, m in ((0, a), (1, b)):\n        for _ in range(m):\n            p = {(i - (v == 0), j - (v == 1)): c * (i, j)[v] for (i, j), c in p.items() if (i, j)[v]}\n    return p\ndef add(r, p, q, s):  # r + s p q\n    for (i, j), c in p.items():\n        for (k, l), e in q.items():\n            r[i + k, j + l] = r.get((i + k, j + l), 0) + s * c * e\ndef star(f, g, u):  # exponential formula for the bracket {x, y} = 1 with parameter u\n    r = {}\n    for n in range(6):\n        for k in range(n + 1):\n            add(r, d(f, n - k, k), d(g, k, n - k), (u / 2) ** n / factorial(n) * comb(n, k) * (-1) ** k)\n    return r\nf, g, h, one = {(2, 1): 1}, {(1, 2): 1}, 1e-3, {(0, 0): 1}\ndef error(u, factor):  # (f*g - g*f)/h - factor {f, g}\n    r = {}\n    add(r, star(f, g, u), one, 1 / h), add(r, star(g, f, u), one, -1 / h)\n    add(r, d(f, 1, 0), d(g, 0, 1), -factor), add(r, d(f, 0, 1), d(g, 1, 0), factor)\n    return max(map(abs, r.values()))\nassert error(h, 1) < 1e-5 and error(1j * h, 1j) < 1e-5  # NQ17 with h, T37 with ih in its place\nassert error(h, 1j) > 1  # the same parameter does not satisfy both conditions"
+  }
+ ]
+}

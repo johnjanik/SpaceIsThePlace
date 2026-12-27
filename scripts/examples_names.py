@@ -2495,3 +2495,608 @@ def t45_1():
     assert len(A) == len(B) == 4                                # four simple objects, so equivalent as linear categories
     assert not matches(A, B)                                    # and not as tensor categories
     assert len(matches(A, A)) == 2 and len(matches(B, B)) == 6  # the automorphisms of the two groups
+
+
+def w07_1():
+    """Exponent vectors of lattices and coordinates of the apartment have opposite signs."""
+    from fractions import Fraction as Q
+    def v(x, p=3):
+        x, k = Q(x), 0
+        while x.numerator % p == 0: x, k = x / p, k + 1
+        while x.denominator % p == 0: x, k = x * p, k - 1
+        return k
+    k = [2, -1, 0]                               # L has the basis p^k_i e_i
+    z = [Q(9), Q(1, 3), Q(5)]                    # a diagonal matrix over Q_3
+    norm = lambda e: [-a for a in e]             # values at e_i of the norm of a lattice
+    after = [a + v(c) for a, c in zip(k, z)]     # exponents of zL
+    x, y = norm(k), norm(after)
+    # W20: z moves the apartment by the translation with chi(nu(z)) = -v(chi(z))
+    assert y == [a - v(c) for a, c in zip(x, z)]
+    assert after != [a - v(c) for a, c in zip(k, z)]
+    # u = 1 + c E_12 maps L into L exactly if x_1 - x_2 + v(c) >= 0 in norm coordinates
+    C = [Q(3) ** i for i in range(-5, 6)]
+    stable = [v(c) + k[1] >= k[0] for c in C]
+    assert stable == [x[0] - x[1] + v(c) >= 0 for c in C]
+    assert stable != [k[0] - k[1] + v(c) >= 0 for c in C]
+
+
+def zd19_1():
+    """The profinite completion of the integers has H² with integral and none with torsion coefficients."""
+    # H^2(C_n, M) = M/nM for trivial M. The class of a cocycle f is the sum of f(i,1) over i.
+    def f(n, m):
+        return lambda a, b: m if a % n + b % n >= n else 0
+    def value(g, N):
+        return sum(g(i, 1) for i in range(N))
+    for n in range(2, 8):
+        for m in range(1, n):
+            g = f(n, m)
+            R = range(n)
+            assert all(g(b, c) - g(a + b, c) + g(a, b + c) - g(a, b) == 0 for a in R for b in R for c in R)
+            # over Z the class survives inflation to every C_nk, so H^2 of the limit is not zero
+            assert all(value(g, n * k) % (n * k) != 0 for k in range(1, 9))
+            # over Z/l it dies after inflation of index l, so torsion modules give no H^2 in the limit
+            for l in (2, 3, 5, 7):
+                assert value(g, n * l) % l == 0
+    assert value(f(3, 1), 3) % 3 != 0            # before inflation the class mod 3 is not zero
+
+
+def g16_1():
+    """a flat torus without one point has locally shortest curves between all points and is no geodesic space."""
+    from fractions import Fraction as F
+    from itertools import product
+    # the flat torus R^2/Z^2 without the image of 0, points with denominator 7 in the square [0,1)^2
+    P = [(F(a, 7), F(b, 7)) for a, b in product(range(7), repeat=2) if a or b]
+    def hits(p, q):  # does the straight line from p to q contain a lattice point
+        for i, j in product(range(-2, 3), repeat=2):
+            u, w = (q[0] - p[0], q[1] - p[1]), (i - p[0], j - p[1])
+            if u[0] * w[1] == u[1] * w[0] and 0 <= u[0] * w[0] + u[1] * w[1] <= u[0] ** 2 + u[1] ** 2:
+                return True
+        return False
+    # any two points are joined by a straight curve, and it is locally shortest
+    assert not any(hits(p, q) for p in P for q in P if p != q)
+    # (a,0) and (-a,0) have distance 2a in the torus, for one straight curve only
+    a = F(1, 7)
+    squares = sorted((i - 2 * a) ** 2 + j ** 2 for i, j in product(range(-2, 3), repeat=2))
+    assert squares[0] == (2 * a) ** 2 < squares[1]
+    # wrong version: this shortest curve stays in the space, so the two points are joined by a segment
+    assert hits((a, F(0)), (-a, F(0)))
+
+
+def sx61_2():
+    """the multiplicative norm of a lattice is q to the minus additive norm."""
+    from fractions import Fraction as F
+    from itertools import product
+    p = 3
+    def v(x):
+        n, d, k = x.numerator, x.denominator, 0
+        while n % p == 0: n //= p; k += 1
+        while d % p == 0: d //= p; k -= 1
+        return k
+    # the lattice spanned by (1,1) and (0,3), alpha(x) is the largest m with x in p^m L
+    def alpha(x): return min(v(c) for c in (x[0], (x[1] - x[0]) / p) if c)
+    norm = lambda x: F(p) ** -alpha(x)
+    V = [(F(a, 3), F(b)) for a, b in product(range(-4, 5), repeat=2) if a or b]
+    S = [(x, y, (x[0] + y[0], x[1] + y[1])) for x in V for y in V if (x[0] + y[0], x[1] + y[1]) != (0, 0)]
+    assert all(alpha(s) >= min(alpha(x), alpha(y)) and norm(s) <= max(norm(x), norm(y)) for x, y, s in S)
+    assert all(alpha((p * x[0], p * x[1])) == 1 + alpha(x) and norm((p * x[0], p * x[1])) == norm(x) / p for x in V)
+    # wrong version: log_q of the norm without the sign satisfies the rule for additive norms
+    assert any(-alpha(s) < min(-alpha(x), -alpha(y)) for x, y, s in S)
+
+
+def ac08_1():
+    """image defect and saturation length at 2 are both one half."""
+    from fractions import Fraction as F
+    from math import gcd
+    U = [(1, 1), (1, -1)]  # the images of the two eigenvectors in the basis e1, e2
+    det = U[0][0] * U[1][1] - U[0][1] * U[1][0]
+    g = gcd(*(abs(x) for r in U for x in r))
+    def rank(p): return 2 if det % p else int(any(x % p for r in U for x in r))
+    def length(p): return sum(det % p ** k == 0 for k in range(1, 9))
+    assert (g, abs(det) // g) == (1, 2)
+    assert F(2 - rank(2), 2) == F(length(2), 2) == F(1, 2)
+    assert (rank(3), length(3)) == (2, 0)
+    # wrong version: a map with nonzero determinant keeps its rank modulo every prime
+    assert rank(2) != 2
+
+
+def n18_1():
+    """The sign in the twisted Jacobi identity for the Hamiltonian fields of N17."""
+    from itertools import product
+    R = range(4)                                            # coordinates x, y, z, t
+    def add(*ts):                                           # functions of x as {power of exp(x): number}
+        r = {}
+        for s, f in ts:
+            for n, c in f.items(): r[n] = r.get(n, 0) + s*c
+        return {n: c for n, c in r.items() if c}
+    def mul(*fs):
+        r = {0: 1}
+        for f in fs: r = add(*((c, {m+n: b}) for m, c in r.items() for n, b in f.items()))
+        return r
+    def dx(f): return {n: n*c for n, c in f.items() if n}
+    def w(u, v): return add((1, mul(u[0], v[1])), (-1, mul(u[1], v[0])), (1, mul({1: 1}, u[2], v[3])), (-1, mul({1: 1}, u[3], v[2])))
+    def H(u, v, s): return add(*((e, mul({1: 1}, u[a], v[b], s[c])) for e, a, b, c in ((1,0,2,3), (1,2,3,0), (1,3,0,2), (-1,0,3,2), (-1,3,2,0), (-1,2,0,3))))
+    E = [[{0: 1} if i == j else {} for i in R] for j in R]
+    X = [[{}, {0: -1}, {}, {}], E[0], [{}, {}, {}, {-1: -1}], [{}, {}, {-1: 1}, {}]]
+    assert all(w(X[k], E[m]) == E[k][m] for k in R for m in R)            # the fields of x, y, z, t for w = dx dy + exp(x) dz dt, H = dw
+    P = [[w(X[j], X[k]) for k in R] for j in R]                           # brackets of the coordinates
+    def involutive(s):                                                    # the sections (-X_j, dx_j) of the graph of pi, three-form s*H
+        a = {(j, k): [add((1, dx(P[j][k]) if l == 0 else {}), (s, H(X[j], X[k], E[l]))) for l in R] for j in R for k in R}
+        return all(add((1, mul(X[j][0], dx(X[k][m]))), (-1, mul(X[k][0], dx(X[j][m]))), *((1, mul(a[j, k][l], X[l][m])) for l in R)) == {} for j, k in a for m in R)
+    assert involutive(1) and not involutive(-1) and not involutive(0)
+    def jacobi(i, j, k): return add(*((1, mul(dx(P[b][c]), P[a][0])) for a, b, c in ((i, j, k), (j, k, i), (k, i, j))))
+    assert all(jacobi(*t) == H(*(X[i] for i in t)) for t in product(R, repeat=3))
+    assert jacobi(1, 2, 3) == {-1: 1} != H(*([add((-1, c)) for c in X[i]] for i in (1, 2, 3)))   # tempting and wrong: the fields pi#(df)
+
+
+def n28_2():
+    """The sign of the first structure of a generalized Kähler pair against N24."""
+    def mul(A, B): return [[sum(a*b for a, b in zip(r, c)) for c in zip(*B)] for r in A]
+    def neg(A): return [[-x for x in r] for r in A]
+    def block(A, B, C, D): return [a+b for a, b in zip(A, B)] + [c+d for c, d in zip(C, D)]
+    O, I, J = [[0, 0], [0, 0]], [[1, 0], [0, 1]], [[0, -1], [1, 0]]      # the plane with J e1 = e2 and the Euclidean metric
+    Jt = [list(r) for r in zip(*J)]                                      # J* on covectors
+    first = block(J, O, O, neg(Jt))                                      # (J, -J*) of N28
+    second = block(O, J, J, O)                                           # (X, a) -> (-w^-1 a, wX), where wX = g(JX, .) and w^-1 = -J
+    of_n24 = block(neg(J), O, O, Jt)                                     # (-J, J*) of N24
+    for s in (first, second, of_n24): assert mul(s, s) == neg(block(I, O, O, I))
+    assert of_n24 == neg(first) and mul(first, second) == mul(second, first)
+    assert neg(mul(first, second)) == block(O, I, I, O)                  # (X, a) -> (g^-1 a, gX), positive for the pairing
+    # tempting and wrong: the structure of N24 forms a generalized Kaehler pair with the same second structure
+    assert neg(mul(of_n24, second)) == neg(block(O, I, I, O))
+
+
+def n17_1():
+    """The sign of the Hamiltonian field in the prequantum rule of T37."""
+    from itertools import product
+    def add(*ts):                                                        # polynomials in q, p as {(exponents): number}
+        r = {}
+        for s, f in ts:
+            for m, c in f.items(): r[m] = r.get(m, 0) + s*c
+        return {m: c for m, c in r.items() if c}
+    def mul(f, g): return add(*((c, {(a+k, b+l): e}) for (a, b), c in f.items() for (k, l), e in g.items()))
+    def d(f, i): return {((a-1, b) if i == 0 else (a, b-1)): c*(a, b)[i] for (a, b), c in f.items() if (a, b)[i]}
+    one, q, p = {(0, 0): 1}, {(1, 0): 1}, {(0, 1): 1}
+    def field(f): return d(f, 1), add((-1, d(f, 0)))                     # the solution X_f of i_X w = df for w = dq dp
+    def bracket(f, g):                                                   # {f,g} = w(X_f,X_g)
+        u, v = field(f), field(g)
+        return add((1, mul(u[0], v[1])), (-1, mul(u[1], v[0])))
+    def Q(f, h, s):                                                      # f - i nabla along s*X_f, nabla = d - i p dq has curvature i w, hbar = 1
+        u, v = field(f)
+        return add((1, mul(f, h)), (-1j*s, mul(u, d(h, 0))), (-1j*s, mul(v, d(h, 1))), (-s, mul(mul(p, u), h)))
+    some = [one, q, p, mul(q, q), mul(q, p), mul(p, p), add((1, mul(q, mul(q, p))), (3, p))]
+    def rule(s): return all(not add((1, Q(f, Q(g, h, s), s)), (-1, Q(g, Q(f, h, s), s)), (-1j, Q(bracket(f, g), h, s))) for f, g, h in product(some, repeat=3))
+    assert bracket(q, p) == one
+    assert rule(1)                                                       # [Q(f),Q(g)] = i Q({f,g})
+    assert not rule(-1)                                                  # tempting and wrong: the opposite field
+
+
+def sx26_3():
+    """The orders 2, 3, abs(6−p) and the order abs(p) of H₁ give the geometries in the surgery table by the rule of
+    ST25."""
+    from fractions import Fraction as F
+    table = {1: 'S3', 2: 'S3', 5: 'S3', 12: 'Nil', 0: 'E3', -1: 'cover of SL2(R)'}
+    def geometry(p, n):  # Seifert over the sphere with orders 2, 3, n, and H1 of order |p|, infinite for p = 0
+        chi = 2 - F(1, 2) - F(2, 3) - (1 - F(1, n))
+        e = F(abs(p), 6 * n)  # the order of H1 is 2*3*n*|e|
+        s = (chi > 0) - (chi < 0)
+        return {1: 'S3', 0: 'Nil', -1: 'cover of SL2(R)'}[s] if e else {1: 'S2xR', 0: 'E3', -1: 'H2xR'}[s]
+    assert all(geometry(p, abs(6 - p)) == g for p, g in table.items())
+    # with orders 2, 3, |6+p|, the left-handed trefoil, slope 1 would leave S3 and slope -1 would enter it
+    assert geometry(1, abs(6 + 1)) != table[1] and geometry(-1, abs(6 - 1)) != table[-1]
+
+
+def lc06_1():
+    """Schubert cells of SL₂ belong to cocharacters, not to all coweights of the root system."""
+    from itertools import product
+    q = 2
+
+
+    def cells(d, m):  # lattices spanned by (z^i,0) and (f,z^(d-i)) inside z^-m times the standard one, sorted by type
+        n = {}
+        for i in range(-m, m + d + 1):
+            for f in product(range(q), repeat=i + m):
+                v = next((k - m for k, c in enumerate(f) if c), i)
+                b = min(i, d - i, v)
+                n[d - b, b] = n.get((d - b, b), 0) + 1
+        return n
+
+
+    def dim(size):  # a cell of dimension e > 0 is a bundle over the projective line with q^e+q^(e-1) points
+        return next(e for e in range(30) if size == (q**e + q ** (e - 1) if e else 1))
+
+
+    sl2 = {t: dim(s) for t, s in cells(0, 3).items()}
+    pgl2 = {t: dim(s) for t, s in cells(1, 3).items()}
+    assert sl2 == {(m, -m): 2 * m for m in range(4)}
+    assert pgl2 == {(m + 1, -m): 2 * m + 1 for m in range(4)}
+    assert 1 not in sl2.values()  # half the coroot is a coweight of the root system and gives no cell of SL2
+
+
+def md01_1():
+    """B(ℤ/p) over 𝔽_p has an adequate moduli space that is not good."""
+    from itertools import product
+    # Z/p permutes x_0, ..., x_(p-1) in A = F_p[x_0, ..., x_(p-1)]. All x_i go to x in B = F_p[x], where Z/p acts trivially.
+    def images(p, m, n):
+        """Coefficients mod p of x^n in the images of the orbit sums of degree n, for Z/m acting on m variables."""
+        out = set()
+        for e in product(range(n + 1), repeat=m):
+            if sum(e) == n:
+                orbit = {e[i:] + e[:i] for i in range(m)}
+                out.add(len(orbit) % p)   # each monomial of the orbit goes to x^n
+        return out
+    for p in (2, 3, 5):
+        # x is invariant in B, and every invariant of degree one in A goes to 0: taking invariants is not exact, no good space
+        assert images(p, p, 1) == {0}
+        # the p-th power of x lifts, by the product of all x_i: the space is adequate
+        assert 1 in images(p, p, p)
+    # for a group of order prime to p the average lifts x itself, so the two kinds agree there
+    assert all(images(p, m, 1) != {0} for p in (2, 3, 5) for m in (2, 3, 4, 5, 6) if m % p)
+
+
+def sc07_1():
+    """Arithmetic Frobenius has the Hecke polynomial of the cusp form of weight 12."""
+    def tau(n):
+        a = [1] + [0] * n
+        for m in range(1, n + 1):
+            for _ in range(24):
+                for k in range(n, m - 1, -1):
+                    a[k] -= a[k - m]
+        return a[n - 1]
+
+    # arithmetic Frobenius acts on 1 + chi^11 with trace 1 + p^11, geometric Frobenius with trace 1 + p^(-11)
+    for p in (2, 3, 5, 7, 11):
+        assert (tau(p) - 1 - p**11) % 691 == 0
+    assert (tau(2) - 1 - pow(2, -11, 691)) % 691 != 0
+    # the constant term of X^2 - tau(p) X + p^11 is the product 1 * p^11, not 1 * p^(-11)
+    assert pow(2, 11, 691) != pow(2, -11, 691)
+
+
+def sx20_1():
+    """Arithmetic Frobenius gives the L-function of a character and geometric Frobenius that of its dual."""
+    chi = {1: 1, 2: 1j, 3: -1j, 4: -1}  # the character modulo 5 with chi(2) = i
+    N, s = 4000, 3
+    series = sum(chi[n % 5] / n**s for n in range(1, N) if n % 5)
+    arithmetic = geometric = 1
+    for p in range(2, N):
+        if p != 5 and all(p % d for d in range(2, int(p**0.5) + 1)):
+            arithmetic /= 1 - chi[p % 5] / p**s  # p acts on fifth roots of unity by z -> z^p
+            geometric /= 1 - chi[pow(p, -1, 5)] / p**s  # the inverse
+    assert abs(arithmetic - series) < 1e-5
+    assert abs(geometric - series.conjugate()) < 1e-5
+    assert abs(geometric - series) > 0.1  # the two products differ
+
+
+def sc02_1():
+    """The boundary phase of a section is the inverse of the forward return."""
+    import cmath, math
+
+    L, alpha = math.log(3), 1.0
+    A = cmath.exp(1j * alpha)  # DY03 glues (t + L, v) to (t, A v)
+    for k in range(-3, 4):
+        right = (2 * math.pi * k - alpha) / L  # phase 1/A
+        wrong = (2 * math.pi * k + alpha) / L  # phase A
+        for t in (0.0, 0.4):
+            assert abs(A * cmath.exp(1j * right * (t + L)) - cmath.exp(1j * right * t)) < 1e-12
+            assert abs(A * cmath.exp(1j * wrong * (t + L)) - cmath.exp(1j * wrong * t)) > 0.1
+
+
+def nq10_1():
+    """Matrix of Rieffel’s product for the torus twist and for the Moyal product."""
+    import cmath, math
+
+
+    def pairing(p, q, e=1e-4):
+        # integral of exp(2πi(pu+qv+uv)) over u and v with the factor exp(−e(u²+v²)), the one over v done by hand
+        s = math.sqrt(e) / math.pi / 20
+        g = lambda u: cmath.exp(2j * math.pi * p * u - e * u * u) * math.exp(-((math.pi * (q + u)) ** 2) / e)
+        return s * math.sqrt(math.pi / e) * sum(g(i * s - q) for i in range(-400, 401))
+
+
+    def rieffel(a, b, j):  # J has the entry j in place (1,2)
+        return pairing(-j * a[1], b[0]) * pairing(j * a[0], b[1])
+
+
+    t = 0.3
+    for a, b in [((1, 0), (0, 1)), ((1, 2), (-1, 1)), ((2, -1), (1, 1))]:
+        det = a[0] * b[1] - a[1] * b[0]
+        twist = cmath.exp(1j * math.pi * t * det)  # exp(πi aᵀΘb) of NQ09
+        assert abs(rieffel(a, b, -t / 2) - twist) < 1e-3
+        assert abs(rieffel(a, b, t) - twist) > 0.1  # the same matrix in both formulas
+        p, q = [x / (2 * math.pi) for x in a], [x / (2 * math.pi) for x in b]
+        assert abs(rieffel(p, q, math.pi * t) - cmath.exp(-0.5j * t * det)) < 1e-3  # plane waves in NQ07
+
+
+def nq05_1():
+    """Sign of the phase of the rotation algebra in three reviews."""
+    import cmath
+
+    n, k = 5, 2  # α = 2/5, the relation is the same for irrational α
+    phase = lambda x: cmath.exp(2j * cmath.pi * x)
+    alpha = k / n
+    U = [[phase(i * alpha) if i == j else 0 for j in range(n)] for i in range(n)]
+    V = [[1 if j == (i + 1) % n else 0 for j in range(n)] for i in range(n)]
+    mul = lambda A, B: [[sum(A[i][l] * B[l][j] for l in range(n)) for j in range(n)] for i in range(n)]
+    star = lambda A: [[complex(A[j][i]).conjugate() for j in range(n)] for i in range(n)]
+    close = lambda A, c, B: all(abs(A[i][j] - c * B[i][j]) < 1e-9 for i in range(n) for j in range(n))
+    one = [[int(i == j) for j in range(n)] for i in range(n)]
+    assert close(mul(V, U), phase(alpha), mul(U, V))  # NQ06
+    assert close(mul(U, V), phase(-alpha), mul(V, U))  # NQ05 with U₁ = U, U₂ = V has Θ₁₂ = −α
+    assert not close(mul(U, V), phase(alpha), mul(V, U))
+    assert close(mul(mul(V, U), mul(star(V), star(U))), phase(alpha), one)  # NQ34 (c) with u₁ = V, v₁ = U
+
+
+def os22_2():
+    """δ^(−1/2) translates the involution of OS22 into the one of OS24."""
+    from fractions import Fraction as F
+    # one element s with δ(s) = 4, so the root is 2. c is the conjugate of f(s⁻¹)
+    root, c = F(2), F(3)
+    def sides(e):  # the map f ↦ δ^(e/2) f
+        star_first = root**e * c                        # f* has no factor in OS22
+        star_last = root**(-2) * root**(-e) * c         # f* has the factor δ(s)⁻¹ in OS24
+        return star_first, star_last
+    assert sides(-1)[0] == sides(-1)[1]
+    assert sides(1)[0] != sides(1)[1]
+    assert sides(0)[0] != sides(0)[1]
+
+
+def nq06_1():
+    """VU = exp(2πiα)UV for the coordinate U and the implementer V."""
+    q, p = 7, 3  # rotation through 3/7 turns, phases as exponents modulo 7
+    def U(k, a): return k, (a + k) % q          # multiplies the indicator of the point k by its coordinate
+    def V(k, a): return (k - p) % q, a          # (Vf)(z) = f(exp(2πi p/q) z)
+    def phase(S, T):  # the c with TS = c·ST
+        x, y = T(*S(1, 0)), S(*T(1, 0))
+        assert x[0] == y[0]
+        return (x[1] - y[1]) % q
+    assert phase(U, V) == p                     # VU = exp(2πiα)UV
+    assert phase(V, U) != p                     # UV = exp(2πiα)VU fails for the same letters
+
+
+def z16_1():
+    """The flag variety of a type and the cell of its lattices have the same dimension exactly for minuscule types."""
+    from itertools import product
+
+    def dimensions(mu):
+        pairs = [(a, b) for i, a in enumerate(mu) for b in mu[i + 1:]]
+        flags = sum(a > b for a, b in pairs)    # roots with positive value on mu
+        lattices = sum(a - b for a, b in pairs) # value of the sum of positive roots on mu
+        return flags, lattices
+
+    assert dimensions((1, 0)) == (1, 1)
+    assert dimensions((2, 0)) == (1, 2)
+    for n in range(1, 6):
+        for mu in product(range(4), repeat=n):
+            if list(mu) == sorted(mu, reverse=True):
+                flags, lattices = dimensions(mu)
+                minuscule = max(mu) - min(mu) <= 1
+                assert (flags == lattices) == minuscule
+    # The two dimensions differ for some type, so a filtration does not determine a lattice in general.
+    assert any(len(set(dimensions(mu))) == 2 for mu in [(2, 0), (2, 1, 0), (1, 0, -1)])
+
+
+def ph08_1():
+    """Transport of a dθ around the circle for d−iA and d+iA."""
+    import cmath, math
+
+
+    def transport(sign, a, n=20000):
+        """Solve ds/dθ + sign·i·a·s = 0 around the circle by the midpoint rule."""
+        h = 2 * math.pi / n
+        s = 1 + 0j
+        for _ in range(n):
+            k = sign * 1j * a * h / 2
+            s *= (1 - k) / (1 + k)
+        return s
+
+
+    a = 0.3
+    minus, plus = transport(-1, a), transport(+1, a)
+    assert abs(minus - cmath.exp(2j * math.pi * a)) < 1e-6
+    assert abs(plus - cmath.exp(-2j * math.pi * a)) < 1e-6
+    assert abs(plus - cmath.exp(2j * math.pi * a)) > 1
+    assert abs(transport(-1, a + 1) - minus) < 1e-5
+
+
+def t20_1():
+    """A Jacobi bracket misses the Leibniz rule by ghE(f)."""
+    def mul(a,b):
+        r=[0]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b): r[i+j]+=x*y
+        return r
+    def add(a,b,s=1):
+        n=max(len(a),len(b))
+        r=[(a[i] if i<len(a) else 0)+s*(b[i] if i<len(b) else 0) for i in range(n)]
+        while len(r)>1 and r[-1]==0: r.pop()
+        return r
+    def d(a): return [i*x for i,x in enumerate(a)][1:] or [0]
+    def br(f,g): return add(mul(f,d(g)),mul(g,d(f)),-1)  # {f,g}=fE(g)-gE(f) on the line, E=d/dx
+    f,g,h=[1,2,0,3],[0,1,5],[2,0,0,1]  # polynomials by their coefficients
+    E=br([1],f)
+    left=br(f,mul(g,h))
+    leibniz=add(mul(g,br(f,h)),mul(h,br(f,g)))
+    defect=mul(mul(g,h),E)
+    assert E==d(f)
+    assert add(add(br(f,br(g,h)),br(g,br(h,f))),br(h,br(f,g)))==[0]  # Jacobi identity
+    assert left==add(leibniz,defect)
+    assert left!=leibniz  # the Leibniz rule without the last term is wrong
+    assert left!=add(leibniz,defect,-1)  # and so is the other sign
+
+
+def t05_1():
+    """A frame map need not preserve the implication."""
+    def imp(F,a,b): return max(c for c in F if min(c,a)<=b)  # join of all c with c and a below b
+    F,two=[0,1,2],[0,1]  # the chain 0 < a < 1 written as 0,1,2 and the frame of truth values
+    point={0:0,1:0,2:1}  # the point with a -> 0
+    other={0:0,1:1,2:1}
+    for p in (point,other):
+        assert p[0]==0 and p[2]==1
+        assert all(p[min(x,y)]==min(p[x],p[y]) and p[max(x,y)]==max(p[x],p[y]) for x in F for y in F)
+    keeps=lambda p: all(p[imp(F,x,y)]==imp(two,p[x],p[y]) for x in F for y in F)
+    assert not keeps(point)  # so frame maps and maps of Heyting algebras differ
+    assert keeps(other)
+
+
+def nq07_1():
+    """The Moyal product with ħθ has the bracket {x₁,x₂} = θ₁₂ to first order in ħ."""
+    from cmath import exp, pi
+    a, N, s = (1.0, 0.5), 40, 0.2
+    gauss = lambda c: lambda y: exp(-((y[0] - c[0]) ** 2 + (y[1] - c[1]) ** 2) / 2)
+    f, g = gauss((0, 0)), gauss(a)
+
+    def star(p, c, x, t):  # the integral for p and the Gauss function with center c, theta = ((0, t), (-t, 0))
+        total = 0
+        for i in range(-N, N + 1):
+            for j in range(-N, N + 1):
+                u, w = i * s, j * s
+                ft = 2 * pi * exp(-(u * u + w * w) / 2 - 1j * (u * c[0] + w * c[1]))  # integral over v
+                total += p((x[0] - t * w / 2, x[1] + t * u / 2)) * ft * exp(1j * (u * x[0] + w * x[1]))
+        return total * s * s / (2 * pi) ** 2
+
+    x, theta, h = (0.3, -0.4), 2.0, 1e-3
+    assert abs(star(f, a, x, 0) - f(x) * g(x)) < 1e-9
+    c = (star(f, a, x, h * theta) - star(g, (0, 0), x, h * theta)) / h
+    df, dg = [-x[k] * f(x) for k in (0, 1)], [(a[k] - x[k]) * g(x) for k in (0, 1)]
+    bracket = theta * (df[0] * dg[1] - df[1] * dg[0])
+    assert abs(c - 1j * bracket) < 1e-4  # {x1, x2} = theta
+    assert abs(c + 1j * bracket) > 0.1  # the opposite sign fails
+
+
+def t42_1():
+    """On a surface maps with square-integrable derivative need not be bounded, on an interval they are."""
+    import math
+
+    def energy(cut, dim, steps=20000):  # u = log(1+log(1/r)), cut off where s = log(1/r) reaches cut
+        h, total = cut / steps, 0.0
+        for i in range(steps):
+            s = (i + 0.5) * h
+            r, du = math.exp(-s), math.exp(s) / (1 + s)  # du = |du/dr|
+            total += du**2 * r ** (dim - 1) * r * h  # dr = r ds, up to the area of the unit sphere
+        return total
+
+    for cut in (5, 50, 300):
+        sup = math.log(1 + cut)
+        assert abs(energy(cut, 2) - cut / (1 + cut)) < 1e-3  # 2k = dim: the energy stays below 1
+        assert energy(cut, 1) > sup**2  # 2k > dim: the energy bounds the function
+    assert math.log(1 + 300) ** 2 > 30 * energy(300, 2)  # so no such bound holds for 2k = dim
+
+
+def nq06_2():
+    """The inverse rotation, with the same U, gives the relation of R04."""
+    from cmath import exp, pi
+    n, k = 5, 2                                     # functions on the n-th roots of unity, turned by k/n
+    e = lambda x: exp(2j * pi * x)
+    U = lambda f: [e(j / n) * f[j] for j in range(n)]       # multiplication by the coordinate
+    V = lambda f: [f[(j + k) % n] for j in range(n)]        # pullback along z ↦ e(k/n)z, as in NQ06
+    W = lambda f: [f[(j - k) % n] for j in range(n)]        # pullback along the inverse rotation, as in R04 and OS24
+    c = e(k / n)
+    f = [1, 2j, -3, 0.5, 4]
+    same = lambda a, b: all(abs(x - y) < 1e-9 for x, y in zip(a, b))
+    assert same(V(U(f)), [c * x for x in U(V(f))])          # VU = exp(2πik/n)UV
+    assert same(U(W(f)), [c * x for x in W(U(f))])          # UW = exp(2πik/n)WU with the same U
+    assert not same(U(V(f)), [c * x for x in V(U(f))])      # the relation of R04 fails for the V of NQ06
+
+
+def nq17_1():
+    """A star product with ħ{f,g} becomes one with iħ{f,g} when iħ takes the place of ħ."""
+    from math import comb, factorial
+    def d(p, a, b):  # derivative of a polynomial {(i, j): c}, a times in x and b times in y
+        for v, m in ((0, a), (1, b)):
+            for _ in range(m):
+                p = {(i - (v == 0), j - (v == 1)): c * (i, j)[v] for (i, j), c in p.items() if (i, j)[v]}
+        return p
+    def add(r, p, q, s):  # r + s p q
+        for (i, j), c in p.items():
+            for (k, l), e in q.items():
+                r[i + k, j + l] = r.get((i + k, j + l), 0) + s * c * e
+    def star(f, g, u):  # exponential formula for the bracket {x, y} = 1 with parameter u
+        r = {}
+        for n in range(6):
+            for k in range(n + 1):
+                add(r, d(f, n - k, k), d(g, k, n - k), (u / 2) ** n / factorial(n) * comb(n, k) * (-1) ** k)
+        return r
+    f, g, h, one = {(2, 1): 1}, {(1, 2): 1}, 1e-3, {(0, 0): 1}
+    def error(u, factor):  # (f*g - g*f)/h - factor {f, g}
+        r = {}
+        add(r, star(f, g, u), one, 1 / h), add(r, star(g, f, u), one, -1 / h)
+        add(r, d(f, 1, 0), d(g, 0, 1), -factor), add(r, d(f, 0, 1), d(g, 1, 0), factor)
+        return max(map(abs, r.values()))
+    assert error(h, 1) < 1e-5 and error(1j * h, 1j) < 1e-5  # NQ17 with h, T37 with ih in its place
+    assert error(h, 1j) > 1  # the same parameter does not satisfy both conditions
+
+
+def z22_2():
+    """On the unit circle the action z^(p−q) is the inverse of the action z^(−p)z̄^(−q) of AC07."""
+    from cmath import exp, isclose
+    z = exp(0.7j)  # a point of the unit circle that is no root of unity
+    def z22(p, q): return z ** (p - q)
+    def ac07(p, q): return z ** -p * z.conjugate() ** -q
+    types = [(p, q) for p in range(-3, 4) for q in range(-3, 4)]
+    assert all(isclose(z22(p, q) * ac07(p, q), 1) for p, q in types)  # the two actions are inverse
+    assert not any(isclose(z22(p, q), ac07(p, q)) for p, q in types if p != q)  # they are not equal
+    h = 1.3 * z  # off the circle z^(-p) zbar^(-q) also sees the weight p + q
+    assert isclose(abs(h ** -1 * h.conjugate() ** -2), 1.3 ** -3)
+
+
+def os07_1():
+    """On a plane wave of a flat torus D = Σ c(eⱼ)∂ⱼ acts by 2πi c(v)."""
+    from cmath import exp, pi
+    v = (3, -1)  # a dual lattice vector of a flat two-torus, |v|² = 10
+    c1, c2 = ((0, 1j), (1j, 0)), ((0, 1), (-1, 0))  # squares −1, anticommuting, as [D,f]² = −|df|² asks in OS07
+    apply = lambda A, s: [A[i][0] * s[0] + A[i][1] * s[1] for i in (0, 1)]
+    cv = [[v[0] * c1[i][j] + v[1] * c2[i][j] for j in (0, 1)] for i in (0, 1)]  # c(v)
+    def D(psi, x, y, h=1e-5):  # c(e₁)∂₁ + c(e₂)∂₂
+        dx = [(p - q) / (2 * h) for p, q in zip(psi(x + h, y), psi(x - h, y))]
+        dy = [(p - q) / (2 * h) for p, q in zip(psi(x, y + h), psi(x, y - h))]
+        return [p + q for p, q in zip(apply(c1, dx), apply(c2, dy))]
+    s = [1 + 2j, 0.5 - 1j]  # any spinor
+    wave = lambda x, y: [exp(2j * pi * (v[0] * x + v[1] * y)) * t for t in s]
+    size = lambda a, b: max(abs(p - q) for p, q in zip(a, b))
+    now, got = apply(cv, wave(0.2, 0.7)), D(wave, 0.2, 0.7)
+    assert size(got, [2j * pi * t for t in now]) < 1e-4  # D acts by 2πi c(v)
+    assert size(got, [2 * pi * t for t in now]) > 1      # and not by 2πc(v)
+    square = lambda z: z * z * cv[0][1] * cv[1][0]       # the square of z c(v) is this number
+    assert abs(square(2j * pi) - 4 * pi ** 2 * 10) < 1e-9  # eigenvalues 2π|v| and −2π|v|
+    assert square(2 * pi).real < 0                         # 2πc(v) has imaginary eigenvalues
+
+
+def sc15_2():
+    """The root number of an odd primitive Dirichlet character."""
+    import cmath, math
+
+    def theta(chi, N, t):
+        return sum(n * chi[n % N] * math.exp(-math.pi * n * n * t / N) for n in range(1, 80))
+
+    t, roots = 1.3, []
+    for N, chi in ((4, [0, 1, 0, -1]), (5, [0, 1, 1j, -1j, -1])):
+        inverse = [complex(c).conjugate() for c in chi]
+        gauss = sum(chi[a] * cmath.exp(2j * math.pi * a / N) for a in range(N))
+        root = gauss / (1j * math.sqrt(N))
+        roots.append(root)
+        # The Mellin transform turns this rule into the functional equation of SC15.
+        assert abs(theta(chi, N, 1 / t) - root * t**1.5 * theta(inverse, N, t)) < 1e-12
+        assert abs(abs(root) - 1) < 1e-12
+    # It is 1 for the character modulo 4 and another number for the character modulo 5.
+    assert abs(roots[0] - 1) < 1e-12 and abs(roots[1] - 1) > 0.1
+    # With the same character on both sides the rule fails modulo 5.
+    assert abs(theta(chi, 5, 1 / t) - roots[1] * t**1.5 * theta(chi, 5, t)) > 0.1
+
+
+def sc13_1():
+    """For four marked points with sᵣ = 0 the Hamiltonians are affine functions of the eigenvalue of the operator L
+    of LI07."""
+    from fractions import Fraction as F
+    # LI07 has L = d/dx P d/dx + x with P = x(x-1)(x-t). With f = P^(-1/2) y the equation (L - lam) f = 0 becomes y'' + T y = 0.
+    def T(x, t, lam):
+        q = sum(1/(x - a) for a in (0, 1, t))                 # q = P'/P
+        dq = -sum(1/(x - a)**2 for a in (0, 1, t))
+        return (x - lam)/(x*(x - 1)*(x - t)) - q*q/4 - dq/2   # y'' + (r - q^2/4 - q'/2) y = 0 for f'' + q f' + r f = 0
+    def hamiltonians(t, lam):                                 # simple-pole coefficients of T at 0, 1 and t
+        return ((1 + t)/2 - lam)/t, (t/2 - lam)/(1 - t), (F(1, 2) - lam)/(t*(t - 1))
+    for t in (F(3), F(-2, 5), F(1, 3)):
+        for lam in (F(0), F(2), F(-7, 3)):
+            H = hamiltonians(t, lam)
+            for x in (F(5), F(1, 2), F(-4, 7)):               # double poles 1/4 = -j(j+1) for j = -1/2, the case s = 0
+                assert T(x, t, lam) == sum(F(1, 4)/(x - a)**2 + h/(x - a) for a, h in zip((0, 1, t), H))
+            assert sum(H) == 0 and H[1] + t*H[2] == F(-1, 2)  # one of the three is independent, n - 3 = 1
+            assert lam not in H                               # the eigenvalue of L itself is none of them here

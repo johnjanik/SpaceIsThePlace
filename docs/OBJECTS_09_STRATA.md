@@ -26,7 +26,7 @@ Embedded Whitney stratifications · [T25](FAMILIES_16_30.md#t25) · [T08](FAMILI
 
 **pseudomanifolds** · O09-002 · MSC2020 55N33 57N80
 
-Stratified topological pseudomanifolds without boundary · [T25](FAMILIES_16_30.md#t25) · [T06](FAMILIES_01_15.md#t06)
+Stratified topological pseudomanifolds without boundary · [T25](FAMILIES_16_30.md#t25) · [T04](FAMILIES_01_15.md#t04)
 
 **Range.** Without a chosen filtration a pseudomanifold of dimension n is a space that admits one as in the table, compared by homeomorphisms. The filtration is not unique: a point of ℝⁿ with n ≥ 2 may be declared a stratum. The older simplicial notion takes a countable locally finite simplicial complex in which every simplex lies in an n-simplex and every (n−1)-simplex lies in exactly two, n ≥ 1, often with the condition that n-simplices are joined through (n−1)-simplices. Filtered by its skeleta below dimension n−1 it is an example of the first notion. The converse fails: Freedman’s closed four-manifold with intersection form E₈ has no triangulation. With boundary one takes a closed B ⊂ X such that X∖B and B are pseudomanifolds of dimension n and n−1 and B has a neighborhood B × [0,1) respecting the filtrations. The simplicial condition “at most two” is wider. A closed disc with two boundary points identified satisfies it and has no such neighborhood at the common point. Some authors also admit strata of codimension one. The table takes a chosen filtration, no boundary and no such strata.
 

@@ -82,7 +82,7 @@ Hausdorff dimension · [T10](FAMILIES_01_15.md#t10) · [T11](FAMILIES_01_15.md#t
 | Symmetry | Bi-Lipschitz maps preserve the exponent |
 | Dimension | Take the infimum of s ≥ 0 for which the limiting Hausdorff measure is zero as δ decreases to zero |
 | Classification | Cover sizes may vary within a single cover |
-| Realization | The middle-thirds set satisfies the separation condition for two similarities of ratio 1/3 |
+| Realization | The middle-thirds set satisfies the open set condition of [G08](OBJECTS_05_METRICS.md#g08) for two similarities of ratio 1/3 |
 
 **G** Test upper bounds by covers and lower bounds by measures with controlled ball mass. **T** Self-similar pieces alone need separation hypotheses for the similarity formula. **Cn** A spectral realization would need independent summability data. **Sch** The invariant uses metric diameters beyond the lattice of opens.
 

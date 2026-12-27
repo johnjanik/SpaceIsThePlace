@@ -30,7 +30,7 @@ Normalization in a finite Galois extension of number fields · [T27](FAMILIES_16
 
 | Principle | Model under review |
 |---|---|
-| Structure | For L/K use Spec 𝒪_L → Spec 𝒪_K, finite and generically étale. Remove the ramified primes to obtain U16. |
+| Structure | For L/K use Spec 𝒪_L → Spec 𝒪_K, finite and generically étale. Remove the ramified primes to obtain a cover as in [U16](OBJECTS_12_COVERS.md#u16). |
 | Symmetry | The stabilizer D of a prime above p maps onto the residue Galois group with inertia kernel I. |
 | Dimension | For a prime of K, degree equals efg with ramification index e, residue degree f and number of primes above it g. |
 | Classification | Retain the extension over K and decomposition and inertia groups up to conjugacy. |

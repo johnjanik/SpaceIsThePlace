@@ -1,0 +1,1685 @@
+{
+ "batch": "S15",
+ "pairs": {
+  "D02": {
+   "SX73": "same: ∂ on singular chains, SX73 (c) calls the chains ∂c the boundaries of D02, which divides cycles by them"
+  },
+  "DY14": {
+   "DY20": "same: smooth fields on a closed base with infinite-dimensional configuration space, sections in DY14 and connections in DY20",
+   "PH03": "same: fields are smooth sections of a fiber bundle in both. DY14 has the Laplace equation on a closed Riemannian base, PH03 the Klein–Gordon equation on spacetime",
+   "PH09": "same: configurations, solutions of the field equation and the quotient by symmetries are kept apart in both",
+   "PH36": "same: PH36 links DY14 for the space of all fields and separates it from k-tuples of distinct points, and DY14 has the sections that it promises"
+  },
+  "DY20": {
+   "L18": "same: principal U(1)-bundle, trivial in DY20, with gauge transformations over the identity",
+   "L22": "same: d+iA with real A and transport exp(−i∮A), exp(−2πia) for A = a dθ, and a counts modulo integers in both",
+   "PH08": "conflict: edit 1, exp(−i∫A) for d+iA in DY20 and exp(2πia) for d−iA in PH08. Both are right, and no text translated the sign",
+   "PH09": "same: affine infinite-dimensional space of connections, quotient groupoid that keeps the constant gauge transformations as stabilizers",
+   "PH36": "same: PH36 names the connections of DY20 as another space with the name configuration space, infinite-dimensional in both"
+  },
+  "FL07": {
+   "J08": "same: AdS₅ of real dimension five, J08 on the universal cover, and FL07 says that passing to it keeps the dimension",
+   "PH33": "translated: FL07 writes signature (2,4) and says two time and four space directions, PH33 writes SO(4,2) for the same form. Universal cover in both"
+  },
+  "FL12": {
+   "FL13": "apart: ten and eleven count targets of different theories",
+   "FL14": "same: compact Sp(n) of dimension n(2n+1), 10 for Sp(2) in FL12 and 36, 21 and 3 for Sp(4), Sp(3) and Sp(1) in FL14",
+   "FL18": "same: matter cancels ghosts in each chiral sector, 15 against −15 for the superstring and 26 against −26 for the bosonic string",
+   "PH16": "same: D+D/2 = 15 at D = 10 in FL12, c = 15 on both sides and a flat target of dimension ten in PH16",
+   "PH33": "same: AdS₅ × S⁵ with five Lorentzian and five Riemannian dimensions for type IIB"
+  },
+  "FL13": {
+   "FL14": "same: eleven dimensions with one time in FL13, and FL14 asserts neither a spacetime of dimension twelve nor a further time",
+   "FL18": "apart: supergravity in dimension eleven and the bosonic string in dimension 26",
+   "G11": "same: G11 counts p positive and q negative directions, FL13 ten space directions and one time",
+   "G12": "same: signature (d,1) with one negative direction in G12, ten space directions and one time in FL13",
+   "PH08": "apart: a potential of degree three with field strength of degree four, and a connection with curvature of degree two",
+   "PH18": "same: eleven Lorentzian dimensions, C₃ as local potential of a four-form. Edit 0 links the two",
+   "PH38": "apart: FL13 counts the dimensions of spacetime, PH38 has nine matrices that depend on time",
+   "SX74": "same: 165 components of C₃ at a point in FL13 and 84 polarizations in SX74. FL13 says that components are no physical degrees of freedom"
+  },
+  "FL14": {
+   "FL18": "apart: elliptic fibrations and the bosonic string",
+   "SX74": "same: F-theory is type IIB theory on the base of the elliptic fibration, with a scalar field that varies and has monodromy"
+  },
+  "FL18": {
+   "PH16": "same: c = 26 for the bosonic string against the ghosts, 26 free scalars for a flat target",
+   "PH18": "apart: 26 and eleven belong to different theories",
+   "PH20": "apart: a count of target coordinates and conformal boundaries"
+  },
+  "FT01": {
+   "FT02": "same: minimal projections of ordinary trace 1 in both, finite unit against infinite unit",
+   "FT03": "same: normalized projection traces are multiples of 1/n in FT01 and fill [0,1] in FT03",
+   "FT04": "same: minimal projections in FT01 and none in FT04, tensoring with a full matrix algebra keeps a finite unit finite in both",
+   "OS01": "translated: ordinary trace in FT01 and rank/n in OS01 for the same algebra. FT01 gives both values in its Check, and edit 8 links it from OS01",
+   "OS04": "same: a factor with minimal projections and finite unit is Mₙ(ℂ), and the multiplicity of a representation does not change its type. Edit 7 links them",
+   "OS13": "same: minimal projections in FT01 and none in OS13",
+   "ZD11": "translated: a minimal projection of M₂(ℂ) has ordinary trace 1 in FT01 and dimension 1/2 for the normalized trace in ZD11. FT01 names both traces"
+  },
+  "FT02": {
+   "FT03": "same: infinite unit with integer traces against finite unit with traces in [0,1]. FT02 has no tracial state, FT03 exactly one",
+   "FT04": "same: the unit has infinite trace in both, and minimal projections decide between I∞ and II∞, as the Loss of FT04 says",
+   "FT08": "same: infinite unit trace in both, integer traces of finite projections in FT02 and all positive real values in the core of FT08",
+   "OS01": "same: the finite-rank corners of B(ℓ²) are the matrix algebras of OS01",
+   "OS04": "same: B(ℓ²) with rank-one projections is a type I∞ factor. Edit 7 links them",
+   "OS13": "same: infinite trace of the unit in both, traces of finite projections are integers in FT02 and fill [0,∞) in OS13",
+   "OS19": "same: the extremal states for β > 1 generate a type I∞ factor, and their density gives a state that is no trace"
+  },
+  "FT03": {
+   "FT04": "same: corners of finite trace of a II∞ factor are II₁ factors, no minimal projections in both",
+   "FT09": "same: FT09 takes the corner trace τ(−)/τ(p) from FT03, finite unit without minimal projections in both",
+   "K21": "same: the normalized trace has range [0,1] on the projections of a II₁ factor",
+   "OS01": "same: τ(1) = 1 in both, with values k/n in OS01 and all of [0,1] in FT03",
+   "OS06": "same: the II₁ factor R of OS06 carries the normalized trace of FT03",
+   "OS09": "same: the factor of an irrational rotation is hyperfinite of type II₁ with normalized trace, and FT03 says that it is unique for separable predual",
+   "OS12": "same: uniqueness of the hyperfinite II₁ factor with separable predual and other II₁ factors, linked from FT03",
+   "OS15": "same: a trace has trivial modular flow",
+   "PR15": "same: projection traces fill [0,1], and equal trace means Murray–von Neumann equivalence",
+   "ZD11": "same: normalized τ on the factor and unnormalized outer matrix trace, linked from FT03"
+  },
+  "FT04": {
+   "FT08": "same: type II∞ with a trace that is unique up to scale, and FT08 rescales it by exp(−s)",
+   "FT09": "same: a nonzero projection of finite trace cuts a II₁ factor out of a II∞ factor",
+   "FT10": "same: FT10 uses type II∞ as FT04 defines it and claims no further property of the factor",
+   "FT11": "same: the trace is unique up to a positive scalar in FT04, and FT11 derives the additive constant of the entropy from this",
+   "OS12": "same: any II₁ factor R in FT04 and the hyperfinite one in OS12, and each text says which",
+   "OS13": "same: R ⊗̄ B(ℓ²) with trace τ ⊗ Tr, unique up to scale, 1 ⊗ e₁₁ of trace one with corner R. Edit 6 says which R is meant and links them",
+   "OS16": "same: the core of a III₁ factor is a II∞ factor with a trace that automorphisms can scale",
+   "PR15": "same: the corners in FT04 are II₁ factors, whose projection lattice PR15 treats with normalized trace"
+  },
+  "FT05": {
+   "FT06": "same: S(M) = {0,1} with properly ergodic flow against {0} ∪ λ^ℤ with periodic flow",
+   "FT07": "same: S(M) = {0,1} against [0,∞), flow without conull orbit against a one-point flow",
+   "FT08": "same: the dual action on the center of the core is properly ergodic for III₀, and the center is scalar for III₁",
+   "OS14": "same: {0,1} for III₀ after the test for type III. The Range line of OS14 compares states and weights and defines T(M), as FT05 promises",
+   "OS16": "same: the flow of weights is the dual action on the center of the core",
+   "ZD11": "same: a type III factor has no faithful normal semifinite trace, so no trace dimension"
+  },
+  "FT06": {
+   "FT07": "same: λ < 1 with period −log λ against a one-point flow, and FT07 says why λ = 1 does not fit the cyclic formula",
+   "FT08": "same: the center of the core is not scalar for IIIλ, and FT08 needs III₁ for a core that is a factor",
+   "OS14": "same: λ^ℤ as positive part of S(M). The period −log λ of the flow gives the eigenvalues exp(−ist) for t in (2π/log λ)ℤ, which is T(M) in OS14",
+   "ZD11": "same: λ is a period and no dimension in FT06, and ZD11 calls the trace dimension inapplicable for type III"
+  },
+  "FT07": {
+   "FT08": "same: scalar center and II∞ core for III₁, one-point flow on the center with an action on the core that scales the trace",
+   "OS09": "apart: type III₁ factors, and a II₁ factor of an action that preserves a probability measure",
+   "OS11": "same: one C∗-dynamical system, and the type depends on the state and not on the system",
+   "OS14": "same: S(M) = [0,∞) for III₁, intersection over weights in both",
+   "OS16": "same: the core of a III₁ factor is a II∞ factor",
+   "OS19": "same: III₁ at β = 1 and I∞ for extremal states at β = 2, as OS19 has for 0 < β ≤ 1 and β > 1",
+   "ZD11": "same: no semifinite trace for type III, and the subscript one is no trace of the unit"
+  },
+  "FT08": {
+   "FT09": "same: the crossed product by the flow of a KMS state is II∞, and FT09 compresses it by a projection of finite trace",
+   "FT10": "same: a III₁ algebra whose crossed product is II∞, and FT10 names two routes to it without a claim for finite N",
+   "FT11": "same: a trace that is fixed up to scale. The factor exp(−s) of FT08 and the factor c of FT11 change the entropy by a constant only",
+   "OS14": "same: FT08 needs the subtype III₁, which OS14 defines by [0,∞)",
+   "OS15": "same: modular flow of a faithful normal state as input of the crossed product",
+   "OS16": "same: λ(t) ↦ exp(−ist)λ(t) with trace scaled by exp(−s), II∞ core for III₁, stabilization after crossing again. FT08 links OS16"
+  },
+  "FT09": {
+   "FT10": "apart: an observer in de Sitter space and two boundary theories in AdS/CFT, with different constraints",
+   "FT11": "same: a finite trace has a state of largest entropy in FT09, and the entropy is fixed up to the scale of the trace in FT11",
+   "SX70": "same: static patch of a complete timelike geodesic with β = 2πℓ, and the type needs observer and constraint in both"
+  },
+  "FT10": {
+   "FT11": "same: microcanonical large-N algebra with a semifinite trace, entropy and energies up to additive constants",
+   "OS03": "apart: FT10 names no abstract C∗-algebra",
+   "OS04": "apart: OS04 treats type I, FT10 types II∞ and III₁",
+   "PH05": "same: canonical and microcanonical ensemble as in PH05, and an additive constant of the energy changes neither the law nor the dynamics",
+   "PH20": "apart: algebras at large N and conformal boundaries",
+   "PH33": "same: II∞ belongs to a limit in FT10, and PH33 gives type I for the global algebra at finite N and expects III₁ for smaller regions",
+   "PH38": "same: each review states its own large-N limit, an energy band in FT10 and growing N/R in PH38",
+   "SX71": "conflict: edit 14, SX71 refers to H_L and H_R in FT10, which named only H_R. The energies themselves agree, one for each end, and FT10 subtracts E₀"
+  },
+  "FT11": {
+   "OS16": "same: a density with respect to a semifinite trace, which every core has",
+   "PH33": "same: expansion in small G_N around a classical solution, with A/(4G_N) as first term",
+   "SX70": "apart: entropy in FT11, region, horizon and temperature in SX70",
+   "SX71": "apart: entropy and energy",
+   "SX72": "same: A/(4G) at the horizon as first term of the generalized entropy, area theorem and generalized second law, linked both ways"
+  },
+  "G12": {
+   "PH18": "same: Lorentzian metric with spin structure as extra data"
+  },
+  "G17": {
+   "J08": "same: curvature −1 for hyperbolic space, 4 dx²/(1−r²)² in the ball with the round sphere at infinity"
+  },
+  "I11": {
+   "I14": "same: density matrices of full rank on ℂᵈ have real dimension d²−1",
+   "OS01": "same: states Tr(ρa) with ρ ≥ 0 of trace one, three-dimensional ball and two-sphere for a qubit",
+   "PH10": "same: pure states of ℂⁿ form a projective space of real dimension 2n−2",
+   "PH11": "same: density matrices with completely positive trace-preserving maps, dimension d²−1. Edit 11 links them"
+  },
+  "I12": {
+   "I14": "same: a diagonal H gives the classical law, and at fixed β the energies and H are determined up to one constant",
+   "PH05": "same: exp(−βE)/Z on finitely many outcomes, common shift of the energies lost. Edit 9 links them"
+  },
+  "I14": {
+   "NQ03": "same: observables evolve by exp(itH)a exp(−itH)",
+   "OS11": "same: time acts on observables by conjugation with exp(itH)",
+   "OS19": "same: φ(ab) = φ(b α_{iβ}(a)) is φ(A α(iβ)(B)) = φ(BA) with the letters exchanged, same sign of imaginary time",
+   "PH05": "same: one KMS condition and ρ = exp(−βH)/Z, matrices in I14 and trace class in PH05",
+   "PH10": "same: exp(−itH/ħ) on vectors and exp(itH)A exp(−itH) on observables give the same expectations for ħ = 1",
+   "PH11": "same: faithful states are the interior of dimension d²−1, and a pure state for d > 1 is no Gibbs state at finite β",
+   "SX70": "same: KMS at β = 2πℓ for the translations of t in the convention of I14, so the modular flow is translation by −2πℓs"
+  },
+  "J08": {
+   "PH20": "conflict: edit 10, conformal completion in J08 and conformal compactification in PH20 for one construction, which is not compact for the universal cover of AdS₅. Dimensions d+1 and d and the factor exp(2f) agree",
+   "PH33": "same: universal cover of AdS₅ with boundary ℝ × S³, the spacetime of the gauge theory on S³ in PH33"
+  },
+  "K17": {
+   "K21": "same: the four-element Boolean algebra has two atoms, and K21 uses it as a reducible example"
+  },
+  "K21": {
+   "OS04": "apart: K21 takes only the projection lattice of a factor and reconstructs no factor from it",
+   "OS12": "same: projection dimension τ(p) with range [0,1], equal trace means equivalence of projections in the factor",
+   "P10": "apart: directed suprema occur in both, as a condition on meets in K21 and on maps and open sets in P10",
+   "PR15": "same: one normalized dimension function for an irreducible geometry with range [0,1] or {0,1/n,…,1}, not unique for reducible ones. PR15 links K21",
+   "ZD11": "same: the normalized trace is the dimension function on the projections of a finite factor. Edit 12 links them",
+   "ZD22": "same: modular identity and dimension divided by that of the whole space for subspaces"
+  },
+  "L12": {
+   "PH15": "same: generators of degree −1 with Qξ = ∂S/∂x over the critical points of S, linked from L12"
+  },
+  "L18": {
+   "L22": "same: right principal bundle with an equivariant horizontal complement, comparison over a fixed bundle",
+   "PH08": "same: principal U(1)-bundle with circle fibers",
+   "PH09": "same: principal bundle with associated bundles, gauge automorphisms kept in the quotient. Edit 4 links them"
+  },
+  "L22": {
+   "PH08": "conflict: edit 1, exp(−2πia) for d+ia dθ in L22 and exp(2πia) for d−iA in PH08 on the same circle. Both are right, and no text translated the sign"
+  },
+  "L25": {
+   "SX70": "same: antipodal events of de Sitter space have no common later event, and the opposite patch X₁ < −abs(X₀) is disjoint from the patch"
+  },
+  "LC08": {
+   "LI10": "same: ’t Hooft lines act by Hecke correspondences at Ψ = 0, and LC08 defines these"
+  },
+  "LI10": {
+   "P19": "apart: compactification of a theory and of a space, and LI10 says that they are different notions",
+   "PH09": "same: gauge fields on a four-manifold modulo gauge transformations",
+   "PH18": "same: the dimensions of the compact factor are subtracted, four minus two in LI10 and eleven minus seven in PH18",
+   "PH32": "same: τ ↦ −1/τ exchanges Wilson and ’t Hooft lines, Ψ = ∞ with Ψ = 0. The words weights and coweights are exchanged in both, which holds for the lattices of the torus and of the roots",
+   "SX10": "same: two meanings of the word compactification, and each review names and links the other",
+   "SX74": "same: masses from the Laplace eigenvalues ν of the compact factor, fixed metric in LI10 and metric as a field in SX74. Edit 5 links back"
+  },
+  "MD07": {
+   "PH16": "same: 3g−3 for smooth curves of genus g ≥ 2, stable curves with n marked points for 2g−2+n > 0. Edit 13 links them"
+  },
+  "NQ03": {
+   "OS03": "same: the observables of an infinite chain form a C∗-algebra, the norm completion of the finite regions",
+   "OS04": "same: a state gives a representation, and only its weak closure is a von Neumann algebra",
+   "PH10": "same: Hilbert space ℂⁿ with observables Mₙ(ℂ), dimensions four and sixteen for two spins, and the two pictures of time evolution fit",
+   "PH12": "same: local algebras with inclusions that commute for disjoint sites or spacelike regions, and odd elements anticommute in both"
+  },
+  "OS01": {
+   "OS04": "same: Mₙ(ℂ) is the type I factor of a Hilbert space of dimension n",
+   "PH11": "same: states are density matrices, positive of trace one"
+  },
+  "OS03": {
+   "PH10": "apart: commutative C∗-algebras and pure states of a matrix algebra",
+   "PH20": "apart: function algebras and conformal boundaries",
+   "SX05": "same: Gelfand duality reverses arrows, for compact spaces and unital algebras in SX05 and for locally compact spaces and proper maps in OS03"
+  },
+  "OS04": {
+   "OS12": "same: weak closure of a ∗-algebra in a representation, scalar center, minimal projections for type I and none in R",
+   "OS13": "same: minimal projections define type I in OS04 and are missing in OS13, spatial tensor product in both",
+   "OS14": "same: factors up to normal ∗-isomorphism, and a type III factor has only infinite nonzero projections, so no minimal ones",
+   "OS15": "same: von Neumann algebra with normal states, conjugation by ρ^(it) on B(H)",
+   "OS16": "same: von Neumann algebra as input and spatial tensor product with a type I factor",
+   "OS19": "same: the type belongs to the weak closure in a chosen representation, I∞ for β > 1",
+   "PH10": "same: rank-one projections of B(H) are the pure states",
+   "PH20": "same: a von Neumann algebra of observables needs a representation",
+   "PR15": "same: a partial isometry in M witnesses the equivalence of two projections",
+   "ZD11": "same: projections are compared inside the factor, and ZD11 adds the trace",
+   "ZD22": "apart: operator algebras and ranks of subspaces"
+  },
+  "OS06": {
+   "OS16": "same: a type III factor has no faithful normal semifinite trace, and its core has one"
+  },
+  "OS09": {
+   "OS12": "same: hyperfinite II₁ factor with separable predual, so isomorphic to R. Projections of trace 1/3 occur in both"
+  },
+  "OS11": {
+   "OS19": "same: μₙ is multiplied by n^(it), so φ(μₙμₙ*) = n^(−β), and ζ(β) normalizes the Gibbs states for β > 1"
+  },
+  "OS12": {
+   "OS13": "same: OS13 amplifies the factor R of OS12. Edit 6 says so",
+   "PR15": "same: equal trace means equivalence of projections in a II₁ factor",
+   "ZD11": "same: normalized τ with the unnormalized matrix extension for projective modules"
+  },
+  "OS13": {
+   "OS14": "same: OS13 has a faithful normal semifinite trace, so S(M) = {1} by the Range line of OS14",
+   "OS15": "same: the flow of a trace is trivial, and automorphisms scale it by a constant",
+   "OS16": "same: the core of a III₁ factor is of type II∞, and the dual action scales its trace as OS13 allows"
+  },
+  "OS14": {
+   "OS15": "same: spectra of the operators Δ of faithful normal semifinite weights, defined in the Range line of OS15",
+   "OS16": "same: T(M) consists of the t with eigenvalue exp(−ist) of the flow of weights, which fits λ(t) ↦ exp(−ist)λ(t) in OS16",
+   "OS19": "same: OS14 classifies type III factors by S(M), and OS19 has III₁ for 0 < β ≤ 1"
+  },
+  "OS15": {
+   "OS16": "same: modular flow of a weight as input of the core, and Connes’ cocycle compares two weights in both",
+   "OS19": "translated: σₜ is conjugation by ρ^(it) in both, and OS19 says that it equals α_(−βt) for its time evolution"
+  },
+  "OS16": {
+   "OS19": "same: the III₁ factors of OS19 have cores as in OS16, which OS19 names for the comparison"
+  },
+  "OS19": {
+   "PH05": "same: φ(ab) = φ(b α_{iβ}(a)) is the KMS condition of PH05 with the letters exchanged, several states for β > 1 as phase transition"
+  },
+  "P19": {
+   "PH18": "apart: spaces and a theory with gravity",
+   "SX10": "same: dense embedding into a compact space, Hausdorff in both tables, two and one remainder points for an open interval. SX10 links P19",
+   "SX73": "same: the remainder of the embedding is the boundary (d) of SX73, which links both definitions",
+   "SX74": "apart: spaces and a theory with gravity"
+  },
+  "PH03": {
+   "PH08": "apart: a real scalar field and a gauge field",
+   "SX70": "same: globally hyperbolic spacetimes with compact Cauchy surface, which SX70 calls closed universes"
+  },
+  "PH05": {
+   "PH09": "apart: ensembles and classical gauge fields"
+  },
+  "PH06": {
+   "SX71": "same: η(p,p) = −m² with signature (−,+,+,+) and m² = E²−abs(P)²"
+  },
+  "PH07": {
+   "SX70": "same: Ric−½Rg+Λg = 0 for dSₙ with Λ = (n−1)(n−2)/(2ℓ²), since Ric = (n−1)g/ℓ²",
+   "SX71": "same: the field equation with 8πG T and Λ = 0 gives the constraints for μ and J in SX71",
+   "SX72": "same: the black hole of PH07 is bounded by the event horizon of SX72, G and c as in the field equation"
+  },
+  "PH08": {
+   "PH09": "same: connections modulo gauge, and conjugation leaves F unchanged for U(1)",
+   "PH18": "translated: F has periods in 2πℤ in PH08 and integral periods in PH18, which says that its F is the field strength divided by 2π. Edit 2 links them"
+  },
+  "PH09": {
+   "PH15": "apart: PH15 treats a finite-dimensional model and excludes fields on spacetime",
+   "PH32": "same: Yang–Mills theory in dimension four, with adjoint scalars and fermions in PH32"
+  },
+  "PH10": {
+   "PH11": "same: rays and density operators of a Hilbert space, dimensions 2n−2 and n²−1"
+  },
+  "PH12": {
+   "PH14": "same: functors on bordisms are framework (e) in PH12, and PH14 defines them",
+   "PH15": "same: perturbative theories after Costello, with a finite-dimensional model in PH15",
+   "PH36": "same: factorization algebras belong to framework (d) in PH12, and PH36 defines them and compares them with nets",
+   "PH37": "same: isotone nets that commute for spacelike or disjoint regions, C∗-algebras in PH12 and von Neumann algebras in PH37",
+   "SX70": "same: nets over open regions, and the vacuum of a free field continues Euclidean correlation functions in both"
+  },
+  "PH14": {
+   "PH36": "apart: functors on bordisms and assignments on open sets of one manifold"
+  },
+  "PH15": {
+   "PH20": "apart: BV formalism and conformal boundaries",
+   "PH36": "apart: a derived critical locus and assignments on open sets",
+   "PH37": "apart: a derived critical locus and conformal nets"
+  },
+  "PH16": {
+   "PH18": "same: opposite chirality for type IIA, ten dimensions and a string coupling g_s in both",
+   "PH20": "apart: perturbative strings and conformal boundaries",
+   "PH31": "same: T-dual circles are one background in PH16 because their theories are isomorphic by PH31",
+   "PH33": "same: AdS₅ × S⁵ with Ramond–Ramond flux, which adds a source to the leading equation of PH16",
+   "SX74": "same: the leading equation of PH16 gives Ricci-flat X if H and the gradient of Φ vanish"
+  },
+  "PH18": {
+   "PH20": "apart: supergravity in dimension eleven and conformal boundaries",
+   "PH31": "apart: g_s = R/√α′ belongs to the circle of M-theory, g_s√α′/R to T-duality on another circle",
+   "PH32": "same: the theory on five-branes is conformal in dimension six, and PH32 describes the (2,0) theory",
+   "PH33": "same: AdS₄ × S⁷ and AdS₇ × S⁴ belong to membranes and five-branes, whose charges PH18 measures over S⁷ and S⁴",
+   "PH38": "same: the matrix model is a proposal for M-theory in both",
+   "SX10": "apart: PH18 uses the word compactification in the physical sense, which SX10 names with its reviews",
+   "SX74": "same: seven internal dimensions leave four, 32 supercharges, fields g, B, Φ, C₁ and C₃ on a circle. PH18 links SX74"
+  },
+  "PH20": {
+   "PH33": "same: the conformal boundary is geometry, and the duality is a further conjecture in both",
+   "SX73": "same: boundary of dimension d for AdS in dimension d+1 with a conformal class. Edit 10 takes over the word completion of SX73"
+  },
+  "PH31": {
+   "PH32": "apart: T-duality of a compact boson and S-duality of a gauge theory",
+   "PH33": "apart: a free boson on a circle and AdS₅ × S⁵",
+   "SX74": "same: circles of radius R and α′/R give the same theory of closed strings"
+  },
+  "PH32": {
+   "PH33": "same: g² = 4πg_s turns τ = θ/2π+4πi/g² into θ/2π+i/g_s, gauge group SU(N) as one simply laced case"
+  },
+  "PH33": {
+   "PH38": "same: the ’t Hooft limit fixes g²N in PH33, and PH38 says that its own limit differs",
+   "SX74": "same: equal radii of AdS₅ and S⁵, symmetry group SO(6) of S⁵"
+  },
+  "PR15": {
+   "ZD11": "same: normalized trace as dimension of a projection, equal trace means equivalence",
+   "ZD22": "same: for subspaces the dimension divided by that of the whole space"
+  },
+  "PR17": {
+   "ZD11": "same: PR17 sends to ZD11 for projection dimensions, and ZD11 has them"
+  },
+  "SX05": {
+   "Y10": "same: an anti-equivalence between spaces and algebras of functions, arrows reversed in both"
+  },
+  "SX10": {
+   "SX73": "same: the remainder K∖X is the boundary (d) of SX73",
+   "SX74": "same: two meanings of one word, and SX10 sends to SX74 for theories with gravity"
+  },
+  "SX70": {
+   "SX71": "same: a closed universe has no infinity and so no ADM energy, linked both ways",
+   "SX72": "translated: T = κ/2π in both, with ∂ₜ normalized at infinity in SX72 and at r = 0 in SX70, and each text says so. The area 4πℓ² gives πℓ²/G",
+   "SX74": "apart: SX74 allows de Sitter space for M and uses neither patch nor temperature"
+  },
+  "SX71": {
+   "SX72": "same: the mass of the Schwarzschild solution is its ADM energy. The black hole in dimension three lies outside the range n ≥ 3 of SX71, and neither review claims it"
+  },
+  "ZD11": {
+   "ZD22": "same: normalized dimensions, by a trace in ZD11 and by a quotient of integers in ZD22"
+  }
+ },
+ "edits": [
+  {
+   "at": "FL13",
+   "old": "Higher gauge potentials require a separate gauge problem",
+   "new": "Higher gauge potentials require a separate gauge problem, for C₃ that of [PH18](CLASSIFIERS_08_GRAVITY.md#ph18). [ST26](OBJECTS_15_GERBES.md#st26) defines gerbes with connection in every degree",
+   "kind": "reference",
+   "with": [
+    "PH18",
+    "ST26"
+   ],
+   "why": "FL13 and PH18 treat the same potential C₃ in eleven dimensions without a link between them, and FL13 names a gauge problem that it does not state.",
+   "witness": "ST26 classifies n-gerbes with connection by differential characters of degree n+2. For n = 2 this is degree four, the degree of the field strength of C₃ in FL13. PH18 takes the same characters for the C-field, with the shift by λ/2 on a spin background.",
+   "source": "Comparison of the three reviews. Cheeger and Simons, Differential characters and geometric invariants (1985)."
+  },
+  {
+   "at": "PH08",
+   "old": "The sign of F/(2π) above belongs to the same derivative.",
+   "new": "The sign of F/(2π) above belongs to the same derivative. With d+iA, the form of [DY20](OBJECTS_21_MAPPINGS.md#dy20) and of the Check of [L22](OBJECTS_04_BUNDLES.md#l22), both signs change.",
+   "kind": "convention",
+   "with": [
+    "L22",
+    "DY20"
+   ],
+   "why": "On the same circle with the same potential a dθ PH08 has the phase exp(2πia), while L22 and DY20 have exp(−2πia). Each text names its derivative, and none said how the results are related.",
+   "witness": "Parallel sections of d−iA satisfy ds = iAs, so transport around the circle is exp(i∮A) = exp(2πia). For d+iA it is exp(−i∮A) = exp(−2πia). The first Chern class is represented by iΩ/2π for the curvature Ω of the derivative. With F = dA this is F/(2π) for Ω = −iF and −F/(2π) for Ω = iF.",
+   "source": "derivation"
+  },
+  {
+   "at": "PH08",
+   "old": "Differential cohomology retains integral data.",
+   "new": "Differential cohomology, defined in [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) with curvature F/(2π), retains integral data.",
+   "kind": "reference",
+   "with": [
+    "PH18"
+   ],
+   "why": "PH08 uses differential cohomology without a definition. PH18 defines it with a curvature of integral periods, while F in PH08 has periods in 2πℤ.",
+   "witness": "For a U(1) field PH18 takes the field strength divided by 2π as curvature. If ∮F lies in 2πℤ, then ∮F/(2π) lies in ℤ, and F/(2π) represents the first Chern class as in the Scope of PH08.",
+   "source": "Comparison of the two reviews. Cheeger and Simons, Differential characters and geometric invariants (1985)."
+  },
+  {
+   "at": "PH09",
+   "old": "whether the quantum theory on ℝ⁴ exists with a mass gap.",
+   "new": "whether the quantum theory on ℝ⁴ exists with a mass gap, and [PH12](CLASSIFIERS_08_QUANTUM.md#ph12) says what is known.",
+   "kind": "reference",
+   "with": [
+    "PH12"
+   ],
+   "why": "PH09 calls existence with a mass gap open. PH12 reports two constructions of the theory from 2026, not refereed and without a mass gap. A reader of PH09 alone does not learn of them.",
+   "witness": "Both statements hold together. PH12 says that the assessment of the first construction leaves the mass gap open, so existence with a mass gap stays open as in PH09.",
+   "source": "Comparison of the two reviews. A search on 26 December 2026 found a status note of 30 November 2026 on nLab, which also reports existence without a mass gap."
+  },
+  {
+   "at": "PH09",
+   "old": "Fix a principal bundle and connection A",
+   "new": "Fix a principal bundle and connection A, see [L18](OBJECTS_04_BUNDLES.md#l18) and [L22](OBJECTS_04_BUNDLES.md#l22)",
+   "kind": "reference",
+   "with": [
+    "L18",
+    "L22"
+   ],
+   "why": "PH09 uses principal bundles and connections and links no definition. L18 and L22 define both with their maps.",
+   "witness": "L18 has right G-torsors with gauge transformations over the identity, L22 the G-invariant horizontal complement with adjoint-valued one-forms as differences. This is the affine space of connections and the gauge action in the table of PH09.",
+   "source": "Comparison of the three reviews"
+  },
+  {
+   "at": "LI10",
+   "old": "a two-dimensional sigma model with Hitchin target",
+   "new": "a two-dimensional sigma model with Hitchin target. For theories with gravity see [SX74](SUPPLEMENTAL_05_RELATIONS.md#sx74)",
+   "kind": "reference",
+   "with": [
+    "SX74"
+   ],
+   "why": "LI10 defines the compactification of a field theory and SX74 the one with gravity. SX74 links LI10, and LI10 did not name the other case.",
+   "witness": "In LI10 Y and its metric belong to the definition M ↦ Z(M × Y). In SX74 the metric of X is a field that solves the field equations, and its deformations are fields on M. SX74 says this in its paragraph on fixed and dynamical metrics.",
+   "source": "Comparison of the two reviews"
+  },
+  {
+   "at": "OS13",
+   "old": "Tensor R spatially with B(ℓ²) and choose τ ⊗ Tr",
+   "new": "Tensor the factor R of [OS12](OBJECTS_20_FACTORS.md#os12) with trace τ spatially with B(ℓ²) and choose τ ⊗ Tr. [FT04](CLASSIFIERS_09_SEMIFINITE.md#ft04) takes any II₁ factor",
+   "kind": "reference",
+   "with": [
+    "OS12",
+    "FT04"
+   ],
+   "why": "OS13 did not say what R and τ are. OS12 uses the letter for the hyperfinite II₁ factor and FT04 for any II₁ factor.",
+   "witness": "OS13 stands after OS12 on one page under one entry, and OS12 is headed “Hyperfinite type II₁ factor R” with normalized trace τ. The statements of OS13 on traces, corners and minimal projections hold for every II₁ factor, as FT04 has them.",
+   "source": "Comparison of the three reviews"
+  },
+  {
+   "at": "OS04",
+   "old": "Distinguish finite Iₙ and infinite I∞ in the separable case",
+   "new": "Distinguish finite Iₙ, see [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01), and infinite I∞ in the separable case, see [FT02](CLASSIFIERS_09_SEMIFINITE.md#ft02)",
+   "kind": "reference",
+   "with": [
+    "FT01",
+    "FT02"
+   ],
+   "why": "OS04 treats type I factors and names Iₙ and I∞ without a definition. FT01 and FT02 are the reviews of these two types, and no review linked them.",
+   "witness": "FT01 has a minimal projection and a finite unit, FT02 a minimal projection and an infinite unit. OS04 asks for a minimal nonzero projection, so the unit decides between the two.",
+   "source": "Comparison of the three reviews"
+  },
+  {
+   "at": "OS01",
+   "old": "The algebra is a type Iₙ factor.",
+   "new": "The algebra is a type Iₙ factor, which [FT01](CLASSIFIERS_09_SEMIFINITE.md#ft01) treats with the ordinary trace.",
+   "kind": "reference",
+   "with": [
+    "FT01"
+   ],
+   "why": "OS01 and FT01 both treat Mₙ(ℂ) and count projections by different traces. OS01 has rank/n, FT01 has the rank, and neither linked the other.",
+   "witness": "For a projection of rank k the ordinary trace is k and the normalized trace is k/n. FT01 gives 2 and 2/3 for diag(1,1,0) in M₃(ℂ), and OS01 gives 1/2 for a minimal projection in M₂(ℂ).",
+   "source": "Comparison of the two reviews"
+  },
+  {
+   "at": "PH05",
+   "old": "Normalize exp(−βE) by Z",
+   "new": "Normalize exp(−βE) by Z, for finitely many outcomes the law of [I12](OBJECTS_06_STATES.md#i12)",
+   "kind": "reference",
+   "with": [
+    "I12"
+   ],
+   "why": "I12 and PH05 define the same finite Gibbs law, and neither linked the other. I12 also has the variational characterization.",
+   "witness": "I12 has pᵢ = exp(−βEᵢ)/Z on n outcomes for β > 0, which is the law of PH05. Both say that a common shift of all energies does not change it. PH05 also allows β = 0, as in its Check.",
+   "source": "Comparison of the two reviews"
+  },
+  {
+   "at": "PH20",
+   "old": "Use a conformal compactification and specify boundary conditions",
+   "new": "Use a conformal completion as in [J08](OBJECTS_07_BOUNDARIES.md#j08), also called a conformal compactification, and specify boundary conditions",
+   "kind": "wording",
+   "with": [
+    "J08",
+    "SX73",
+    "SX10"
+   ],
+   "why": "PH20 calls the extension a compactification, J08 and SX73 call it a completion, and SX10 asks for a compact space. The head of the page of PH20 also keeps compactification and conformal boundary apart.",
+   "witness": "For the universal cover of AdS₅ the Check of J08 has −dt²+dρ²+sin²ρ dΩ₃² with 0 ≤ ρ ≤ π/2. This is ℝ times a closed four-ball with boundary ℝ × S³, and it is not compact. So the space with its boundary is no compactification in the sense of SX10. The ledger line of PH20 already says conformal completion.",
+   "source": "derivation"
+  },
+  {
+   "at": "I11",
+   "old": "acting on states",
+   "new": "acting on states, the channels of [PH11](CLASSIFIERS_08_QUANTUM.md#ph11)",
+   "kind": "reference",
+   "with": [
+    "PH11"
+   ],
+   "why": "I11 and PH11 treat the same finite-dimensional state spaces with the same maps, and neither linked the other. PH11 also has the general notion of a state.",
+   "witness": "Both have density matrices of real dimension d²−1 as interior and completely positive trace-preserving maps as arrows. PH11 calls these maps channels and adds trace-class operators and states of C*-algebras.",
+   "source": "Comparison of the two reviews"
+  },
+  {
+   "at": "ZD11",
+   "old": "The trace gives a real valuation on the projection lattice.",
+   "new": "The trace gives a real valuation on the projection lattice, for that of M the dimension function D of [K21](OBJECTS_01_ORDER.md#k21).",
+   "kind": "reference",
+   "with": [
+    "K21",
+    "PR15"
+   ],
+   "why": "The entry of ZD11 names continuous rank and projection lattices. K21 defines continuous geometries and their dimension function, and ZD11 did not refer to it.",
+   "witness": "The projections of a finite factor M form an irreducible continuous geometry. The normalized trace has τ(0) = 0, τ(1) = 1 and τ(p∨q)+τ(p∧q) = τ(p)+τ(q), and K21 says that exactly one function to [0,1] has these properties. On Mₙ(M) the unnormalized outer trace gives nD.",
+   "source": "derivation"
+  },
+  {
+   "at": "PH16",
+   "old": "For genus g ≥ 2 unmarked smooth curves have moduli dimension 3g−3 over ℂ",
+   "new": "For genus g ≥ 2 unmarked smooth curves have moduli dimension 3g−3 over ℂ. [MD07](OBJECTS_17_CURVES.md#md07) has these stacks and defines stable curves with marked points",
+   "kind": "reference",
+   "with": [
+    "MD07"
+   ],
+   "why": "PH16 integrates over the moduli of stable curves with n marked points and defines neither the curves nor the moduli problem. MD07 has both.",
+   "witness": "MD07 gives dimension 3g−3 for smooth curves of genus g ≥ 2 and 3g−3+n for stable curves with n marked points and 2g−2+n > 0, the same condition as in the Scope of PH16.",
+   "source": "Comparison of the two reviews"
+  },
+  {
+   "at": "FT10",
+   "old": "In the latter setup h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary.",
+   "new": "In the latter setup H_L and H_R are the Hamiltonians of the left and right boundary theory, and h_R = H_R − E₀ corresponds to renormalized right ADM energy in the boundary dictionary.",
+   "kind": "reference",
+   "with": [
+    "SX71"
+   ],
+   "why": "SX71 refers to H_L and H_R in FT10 as the energies of the two ends. FT10 named only H_R and did not say what it is.",
+   "witness": "The setup has two copies of the boundary theory, one for each end of the black hole spacetime. SX71 assigns an energy to each end, and FT10 subtracts E₀ from the right one.",
+   "source": "Witten, Gravity and the crossed product, arXiv 2112.12828, for the left and right copies, and arXiv 2512.04435 for H_L and H_R as left and right ADM Hamiltonians, both from search results. The papers were not opened."
+  }
+ ],
+ "names": [
+  {
+   "key": "X09-038#st14",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST26",
+     "defines"
+    ]
+   ],
+   "covers": "ST14 defines gerbes banded by a group and PH18 the 2-gerbes with connection of the C-field. ST26 defines gerbes with connection in every degree, and tex:1103 needs the case n = 2 for C₃.",
+   "why": "The manuscript treats C₃ with higher differential cohomology and gerbes. ST26 defines gerbes with connection in every degree, and the row did not list it."
+  },
+  {
+   "key": "Q04-013#higher-gauge",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST26",
+     "defines"
+    ]
+   ],
+   "covers": "PH18 describes the C-field by differential cohomology of degree four, and ST26 defines gerbes with connection in every degree with their maps and gauge transformations.",
+   "why": "The row had ST14 for gerbes without connection. A higher gauge field is the connection, which ST26 defines, and FL13 now links it."
+  },
+  {
+   "key": "Q08-018#higher-gauge-fields",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "ST26",
+     "defines"
+    ]
+   ],
+   "covers": "PH18 describes the C-field by differential cohomology of degree four, and ST26 defines gerbes with connection in every degree with their maps and gauge transformations.",
+   "why": "This is the same notion as in Q04-013, so it gets the same defining reviews. The row had ST14 for gerbes without connection."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N001": "done: PR15 and T39 state the dimension function of K21 for irreducible geometries and link K21, and the names rest on it",
+  "N083": "edit: 0, FL13 links PH18 and ST26. PH18 already links ST26 for the degrees three and four, and the row X09-038 gets ST26 in names",
+  "N116": "done: SX10 links LI10 and SX74 for the physical meaning, and PH18 links SX74, which treats theories with gravity and links LI10",
+  "N140": "done: FT03 links OS12, FT05 links the Range line of OS14, FT08 links OS24 and OS16",
+  "N173": "edit: 5",
+  "N174": "edit: 0, and the row X09-038 gets ST26 in names",
+  "N176": "declined: the missing subtype belongs to the question relation-types of the review queue, and neither SX74 nor LI10 depends on the answer",
+  "N180": "edit: 3, PH09 points to PH12. Whether results without a refereed paper belong in the atlas stays with the author, and the text is right for both answers"
+ },
+ "facts": [
+  [
+   "K21",
+   "def",
+   "continuous geometry",
+   "complete complemented modular lattice whose meet is continuous over increasing directed joins, and dually. Irreducibility is not assumed, sameness is complete lattice isomorphism"
+  ],
+  [
+   "K21",
+   "thm",
+   "dimension function of a continuous geometry",
+   "an irreducible one with 0 ≠ 1 has exactly one D to [0,1] with D(0) = 0, D(1) = 1 and D(a∨b)+D(a∧b) = D(a)+D(b). The range is [0,1] or {0,1/n,…,1}"
+  ],
+  [
+   "K21",
+   "num",
+   "four-element Boolean algebra",
+   "reducible as a continuous geometry, D can take any value at an atom"
+  ],
+  [
+   "PR15",
+   "thm",
+   "dimension function of a continuous geometry",
+   "for irreducible L D(a) = D(b) holds exactly if a and b have a common complement. For projections of a II₁ factor this is Murray–von Neumann equivalence"
+  ],
+  [
+   "PR15",
+   "num",
+   "subspace lattice of a finite-dimensional vector space",
+   "over a field or skew field D is the dimension divided by n"
+  ],
+  [
+   "PR15",
+   "thm",
+   "reducible continuous geometry",
+   "the dimension function is not unique, and continuous functions on the Stone space of the center take the place of numbers"
+  ],
+  [
+   "ZD11",
+   "def",
+   "von Neumann dimension",
+   "the right module pMⁿ over a finite factor M with normalized trace τ has the dimension Σ τ(pᵢᵢ)"
+  ],
+  [
+   "ZD11",
+   "conv",
+   "trace on a matrix amplification",
+   "τ(1) = 1 on M and the outer matrix trace is unnormalized, so M has dimension 1 and Mⁿ has dimension n"
+  ],
+  [
+   "ZD11",
+   "num",
+   "minimal projection of M₂(ℂ)",
+   "module dimension 1/2, its right ideal has complex dimension two"
+  ],
+  [
+   "ZD11",
+   "thm",
+   "type III factor",
+   "no faithful normal semifinite trace, so a trace dimension is inapplicable"
+  ],
+  [
+   "FT03",
+   "def",
+   "type II₁ factor",
+   "finite unit and no minimal projections. The faithful normal trace with τ(1) = 1 is unique, and its values on projections fill [0,1]"
+  ],
+  [
+   "FT03",
+   "thm",
+   "hyperfinite II₁ factor",
+   "unique up to isomorphism if the predual is separable, and other II₁ factors exist"
+  ],
+  [
+   "FT03",
+   "conv",
+   "corner of a II₁ factor",
+   "pMp has the normalized trace τ(−)/τ(p)"
+  ],
+  [
+   "OS12",
+   "def",
+   "hyperfinite factor",
+   "weak closure of an increasing union of finite-dimensional ∗-subalgebras"
+  ],
+  [
+   "OS12",
+   "thm",
+   "hyperfinite II₁ factor",
+   "every hyperfinite II₁ factor with separable predual is isomorphic to R (Murray and von Neumann)"
+  ],
+  [
+   "OS12",
+   "num",
+   "free group factor",
+   "the von Neumann algebra of the free group on two generators is a II₁ factor and not hyperfinite"
+  ],
+  [
+   "FT04",
+   "def",
+   "type II∞ factor",
+   "a nonzero finite projection, no minimal projections and infinite unit. The model is R ⊗̄ B(ℓ²) for any II₁ factor R"
+  ],
+  [
+   "FT04",
+   "thm",
+   "semifinite trace on a factor",
+   "a faithful normal semifinite trace is unique up to a positive scalar"
+  ],
+  [
+   "FT04",
+   "conv",
+   "trace on a II∞ factor",
+   "product trace τ_R ⊗ Tr, so 1 ⊗ e has trace k for a projection e of rank k"
+  ],
+  [
+   "OS13",
+   "thm",
+   "semifinite trace on a factor",
+   "unique up to a positive scalar, and an automorphism scales it by a factor independent of that choice"
+  ],
+  [
+   "OS13",
+   "num",
+   "type II∞ factor",
+   "the traces of finite projections fill [0,∞), and the identity has infinite trace"
+  ],
+  [
+   "FT01",
+   "def",
+   "type Iₙ factor",
+   "factor with minimal projections and finite unit. It is Mₙ(ℂ), and the unit is a sum of n orthogonal minimal projections"
+  ],
+  [
+   "FT01",
+   "conv",
+   "trace on a type I factor",
+   "ordinary matrix trace, so the unit of Mₙ(ℂ) has trace n. Normalized, a minimal projection has trace 1/n"
+  ],
+  [
+   "FT01",
+   "num",
+   "M₃(ℂ)",
+   "the projection diag(1,1,0) has ordinary trace 2 and normalized trace 2/3"
+  ],
+  [
+   "FT02",
+   "def",
+   "type I∞ factor",
+   "factor with a minimal projection and infinite unit, B(ℓ²(ℕ)) in the separable case"
+  ],
+  [
+   "FT02",
+   "conv",
+   "trace on a type I factor",
+   "the usual trace is 1 on every minimal projection"
+  ],
+  [
+   "FT02",
+   "thm",
+   "tracial state on B(H)",
+   "B(ℓ²) has none"
+  ],
+  [
+   "OS04",
+   "def",
+   "von Neumann algebra",
+   "unital ∗-subalgebra M of B(H) equal to its bicommutant, sameness by normal ∗-isomorphisms"
+  ],
+  [
+   "OS04",
+   "def",
+   "factor",
+   "von Neumann algebra with scalar center"
+  ],
+  [
+   "OS04",
+   "def",
+   "type I factor",
+   "factor with a minimal nonzero projection. It is B(K), classified by the Hilbert dimension of K, and may act with multiplicity"
+  ],
+  [
+   "OS04",
+   "num",
+   "ℂ ⊕ ℂ",
+   "von Neumann algebra with nontrivial central projections, no factor"
+  ],
+  [
+   "OS16",
+   "def",
+   "continuous core",
+   "crossed product of any von Neumann algebra by the modular flow of a faithful normal semifinite weight. Two weights give isomorphic cores with the same dual action"
+  ],
+  [
+   "OS16",
+   "conv",
+   "dual action on the core",
+   "θₛ sends λ(t) to exp(−ist)λ(t) and scales the canonical trace by exp(−s)"
+  ],
+  [
+   "OS16",
+   "thm",
+   "type of the continuous core",
+   "semifinite for every M, a II∞ factor if M is a III₁ factor, M ⊗ L∞(ℝ) if M is semifinite"
+  ],
+  [
+   "OS16",
+   "thm",
+   "Takesaki duality",
+   "crossing the core by the dual action gives M spatially tensored with B(L²(ℝ))"
+  ],
+  [
+   "FT08",
+   "thm",
+   "type of the continuous core",
+   "a II∞ factor for a III₁ factor with separable predual"
+  ],
+  [
+   "FT08",
+   "conv",
+   "dual action on the core",
+   "τ after θₛ is exp(−s)τ, so τ(θ_{log 2}(e)) = 1/2 for τ(e) = 1"
+  ],
+  [
+   "FT07",
+   "def",
+   "type III₁ factor",
+   "S(M) = [0,∞). The core has scalar center, and the flow of weights acts on one point"
+  ],
+  [
+   "FT07",
+   "num",
+   "Bost–Connes system",
+   "type III₁ at β = 1, type I∞ for an extremal equilibrium state at β = 2"
+  ],
+  [
+   "OS14",
+   "def",
+   "Connes invariant S(M)",
+   "intersection of the spectra of Δ over all faithful normal semifinite weights. It contains 0 exactly for type III and is {1} otherwise"
+  ],
+  [
+   "OS14",
+   "def",
+   "Connes invariant T(M)",
+   "the real t with σₜ inner. It is ℝ for semifinite M, (2π/log λ)ℤ for type IIIλ, {0} for III₁, and for III₀ with separable predual a proper subgroup of ℝ that can be {0}"
+  ],
+  [
+   "OS14",
+   "thm",
+   "Connes invariant S(M)",
+   "for σ-finite M of type III the faithful normal states give the same set. For σ-finite factors of type I∞ and II∞ states alone give {0,1}"
+  ],
+  [
+   "OS14",
+   "num",
+   "subtype of a type III factor",
+   "S(M) = {0,1} for III₀, {0} ∪ λ^ℤ for IIIλ with 0 < λ < 1, [0,∞) for III₁"
+  ],
+  [
+   "FT05",
+   "def",
+   "type III₀ factor",
+   "S(M) = {0,1} after the test for type III. The flow of weights is properly ergodic, so ergodic without a conull orbit"
+  ],
+  [
+   "FT05",
+   "num",
+   "Bost–Connes system of a function field",
+   "an extension with infinite constant degree gives type III₀ at β = 1"
+  ],
+  [
+   "FT06",
+   "def",
+   "type IIIλ factor",
+   "0 < λ < 1, the positive part of S(M) is generated by λ, and the least positive period of the flow of weights is −log λ"
+  ],
+  [
+   "FT06",
+   "num",
+   "Bost–Connes system of a function field",
+   "constant degree n gives type IIIλ with λ = q^(−βn), so 1/4 for 𝔽₂(t), n = 2 and β = 1"
+  ],
+  [
+   "OS15",
+   "def",
+   "weight on a von Neumann algebra",
+   "additive homogeneous map from the positive elements to [0,∞]. Normal: respects suprema of bounded increasing nets. Faithful: 0 only at 0. Semifinite: the x with φ(x*x) < ∞ are σ-weakly dense"
+  ],
+  [
+   "OS15",
+   "conv",
+   "modular automorphism group",
+   "σₜ(x) = Δ^(it)xΔ^(−it), for a density matrix ρ conjugation by ρ^(it)"
+  ],
+  [
+   "OS15",
+   "conv",
+   "KMS condition for the modular flow",
+   "F(t) = φ(σₜ(x)y) and F(t+i) = φ(yσₜ(x)) for a function F analytic on 0 < Im z < 1"
+  ],
+  [
+   "OS15",
+   "thm",
+   "faithful normal state",
+   "exists exactly if M is σ-finite, while a faithful normal semifinite weight always exists"
+  ],
+  [
+   "OS15",
+   "thm",
+   "inner modular flow",
+   "some σ-weakly continuous unitary group in M implements σ exactly if M is semifinite, and σ is trivial exactly if the weight is a trace"
+  ],
+  [
+   "OS19",
+   "def",
+   "KMS state",
+   "φ(ab) = φ(b α_{iβ}(a)) for analytic a and inverse temperature β > 0"
+  ],
+  [
+   "OS19",
+   "num",
+   "Bost–Connes system",
+   "one KMS state for 0 < β ≤ 1 with a III₁ factor, extremal states indexed by Ẑ× with I∞ factors for β > 1"
+  ],
+  [
+   "OS19",
+   "conv",
+   "modular flow of a Gibbs state",
+   "σₜ(x) = ρ^(it)xρ^(−it) is α_(−βt)"
+  ],
+  [
+   "OS19",
+   "thm",
+   "values of Bost–Connes states",
+   "on the arithmetic subalgebra the extremal limit states for β → ∞ have Galois equivariant values in ℚᵃᵇ, and at β = 2 this fails"
+  ],
+  [
+   "I14",
+   "def",
+   "Gibbs state",
+   "ρ = exp(−βH)/Tr(exp(−βH)) for self-adjoint H on ℂᵈ and β > 0"
+  ],
+  [
+   "I14",
+   "conv",
+   "time evolution of observables",
+   "αₜ(A) = exp(itH)A exp(−itH)"
+  ],
+  [
+   "I14",
+   "conv",
+   "KMS condition",
+   "φ(A α(iβ)(B)) = φ(BA) with α(iβ)(B) = ρBρ⁻¹"
+  ],
+  [
+   "I14",
+   "num",
+   "space of faithful quantum states",
+   "real dimension d²−1, and at fixed β the state determines H up to a scalar"
+  ],
+  [
+   "PH05",
+   "def",
+   "Gibbs state",
+   "weights exp(−βE)/Z, for a quantum system exp(−βH)/Z with exp(−βH) of trace class. Infinite systems use the DLR equations or the KMS condition"
+  ],
+  [
+   "PH05",
+   "thm",
+   "Fisher information",
+   "in the parameter β it equals the variance of the energy"
+  ],
+  [
+   "PH05",
+   "def",
+   "phase transition",
+   "several equilibrium states at one inverse temperature"
+  ],
+  [
+   "PH05",
+   "def",
+   "statistical ensemble",
+   "canonical fixes β, microcanonical fixes the energy, grand canonical has weight exp(−β(E−μN))"
+  ],
+  [
+   "FT10",
+   "open",
+   "type of the algebra of a large-N theory",
+   "two routes to type II∞ use different ensembles and limits, and neither gives a type for every finite-N theory"
+  ],
+  [
+   "FT10",
+   "conv",
+   "ADM energy in the microcanonical model",
+   "h_R = H_R − E₀ corresponds to the renormalized right energy"
+  ],
+  [
+   "FT11",
+   "def",
+   "generalized entropy",
+   "S_gen(σ) = A(σ)/(4G_N)+S_bulk(R), σ compact spacelike of codimension two that divides a Cauchy surface, R one side, spacetime dimension at least three"
+  ],
+  [
+   "FT11",
+   "thm",
+   "generalized second law",
+   "S_gen of the outside does not decrease if σ moves to the future on an event horizon, for semiclassical fields (Wall)"
+  ],
+  [
+   "FT11",
+   "conv",
+   "entropy in a semifinite algebra",
+   "−τ(ρ log ρ) with τ(ρ) = 1. The trace cτ adds log c, and the density p/τ(p) has entropy log τ(p)"
+  ],
+  [
+   "FT11",
+   "open",
+   "entropy of a gravitational algebra",
+   "expected to equal S_gen up to a constant, shown for several horizons and for compact regions under a conjecture on states"
+  ],
+  [
+   "SX72",
+   "def",
+   "Bekenstein–Hawking entropy",
+   "S = A/(4G) for the volume A of a cross-section of a Killing horizon with compact cross-sections, spacetime dimension at least three"
+  ],
+  [
+   "SX72",
+   "conv",
+   "Hawking temperature",
+   "T = κ/2π with ∂ₜ normalized at infinity, c = ħ = k_B = 1"
+  ],
+  [
+   "SX72",
+   "num",
+   "Schwarzschild black hole",
+   "in dimension four A = 16πG²M², S = 4πGM² and T = 1/(8πGM)"
+  ],
+  [
+   "SX72",
+   "num",
+   "Kerr–Newman black hole",
+   "for G = 1 r± = M±√(M²−a²−Q²), A = 4π(r₊²+a²) and M = 2TS+2ΩJ+ΦQ"
+  ],
+  [
+   "SX72",
+   "num",
+   "BTZ black hole",
+   "for J = 0 S = πr₊/(2G), M = r₊²/(8Gℓ²) and T = r₊/(2πℓ²)"
+  ],
+  [
+   "SX72",
+   "num",
+   "entropy of de Sitter space",
+   "πℓ²/G in dimension four"
+  ],
+  [
+   "SX70",
+   "def",
+   "static patch",
+   "I⁺(γ) ∩ I⁻(γ) for a complete timelike geodesic γ of dSₙ with n ≥ 2, the set X₁ > abs(X₀) in the hyperboloid"
+  ],
+  [
+   "SX70",
+   "num",
+   "temperature of the static patch",
+   "1/(2πℓ) for the clock at r = 0, so β = 2πℓ"
+  ],
+  [
+   "SX70",
+   "num",
+   "de Sitter space",
+   "constant curvature 1/ℓ² and Λ = (n−1)(n−2)/(2ℓ²), for n = 4 Λ = 3/ℓ²"
+  ],
+  [
+   "SX70",
+   "def",
+   "closed universe",
+   "spacetime with a compact Cauchy surface without boundary. It has no ADM energy"
+  ],
+  [
+   "SX70",
+   "conv",
+   "surface gravity of the de Sitter horizon",
+   "κ = 1/ℓ on the future and −1/ℓ on the past horizon for the boost with unit speed at r = 0"
+  ],
+  [
+   "SX71",
+   "def",
+   "ADM energy",
+   "E = (1/16πG) lim ∫(∂ᵢgᵢⱼ−∂ⱼgᵢᵢ)νʲdA for slices of dimension n ≥ 3 with g−δ = O₂(r^(−p)), k = O₁(r^(−p−1)), p > (n−2)/2 and integrable μ and J"
+  ],
+  [
+   "SX71",
+   "conv",
+   "second fundamental form of initial data",
+   "k(X,Y) = −⟨∇_X N,Y⟩ for the future unit normal N, and 8πG J = div(k−(tr k)g)"
+  ],
+  [
+   "SX71",
+   "thm",
+   "positive energy theorem",
+   "complete (M,g) with μ ≥ abs(J) has E ≥ abs(P) at every end, proved for spin manifolds and for 3 ≤ n < 8"
+  ],
+  [
+   "SX71",
+   "num",
+   "energy of anti-de Sitter space",
+   "0 in the convention of Chruściel and Herzlich, 3πℓ²/(32G) for AdS₅ in that of Balasubramanian and Kraus"
+  ],
+  [
+   "SX71",
+   "conv",
+   "mass of an isolated system",
+   "m = √(E²−abs(P)²) if E ≥ abs(P)"
+  ],
+  [
+   "FT09",
+   "thm",
+   "observer algebra of the static patch",
+   "the constraint H+q = 0 with q ≥ 0 gives a II₁ factor, without the bound a II∞ factor"
+  ],
+  [
+   "FT09",
+   "conv",
+   "trace on the observer algebra",
+   "weight β exp(−βq) dq on q ≥ 0 with integral 1"
+  ],
+  [
+   "FT09",
+   "num",
+   "temperature of the static patch",
+   "β = 2πℓ for the translation of time"
+  ],
+  [
+   "PH33",
+   "open",
+   "AdS/CFT correspondence",
+   "conjecture that type IIB theory on AdS₅ × S⁵ with flux N equals the N = 4 theory with group SU(N)"
+  ],
+  [
+   "PH33",
+   "num",
+   "AdS₅ × S⁵",
+   "both radii are L with L⁴ = 4πg_sNα′², and G_N/L³ = π/(2N²) in dimension five"
+  ],
+  [
+   "PH33",
+   "conv",
+   "Yang–Mills coupling of the N = 4 theory",
+   "g² = 4πg_s, and λ = g²N is fixed in the ’t Hooft limit"
+  ],
+  [
+   "PH33",
+   "num",
+   "type of the algebra of a finite-N theory",
+   "type I for the global algebra, type III₁ expected for smaller regions"
+  ],
+  [
+   "PH20",
+   "def",
+   "holographic principle",
+   "the entropy of an isolated stable system in a sphere of area A is at most A/4G_N. In general light sheets of the surface replace the region (Bousso)"
+  ],
+  [
+   "PH20",
+   "conv",
+   "conformal boundary",
+   "the defining function exp(f)z rescales the boundary metric by exp(2f). Bulk dimension d+1, boundary dimension d"
+  ],
+  [
+   "PH38",
+   "def",
+   "BFSS matrix model",
+   "nine Hermitian N × N matrices in time with sixteen fermionic partners, unitary conjugation is gauge redundancy"
+  ],
+  [
+   "PH38",
+   "open",
+   "BFSS matrix model",
+   "conjectured to describe M-theory for N → ∞ with R and N/R unbounded"
+  ],
+  [
+   "SX10",
+   "def",
+   "compactification of a space",
+   "dense embedding into a compact Hausdorff space K, the embedding is part of the object and K∖X is the remainder"
+  ],
+  [
+   "SX10",
+   "thm",
+   "compactification of a scheme",
+   "separated of finite type over a quasi-compact quasi-separated base: a dense open immersion into a proper scheme exists and is not unique"
+  ],
+  [
+   "SX10",
+   "num",
+   "map from ideles to adeles",
+   "injective with dense image and no embedding, and the adeles are not compact"
+  ],
+  [
+   "P19",
+   "def",
+   "compactification of a space",
+   "homeomorphism onto a dense subspace of a compact space, where compact does not include Hausdorff"
+  ],
+  [
+   "P19",
+   "thm",
+   "Hausdorff compactification",
+   "exists exactly for completely regular Hausdorff X. Each one receives exactly one arrow from βX, and this arrow is onto"
+  ],
+  [
+   "P19",
+   "thm",
+   "one-point compactification",
+   "Hausdorff exactly if X is Hausdorff and locally compact, so not for ℚ"
+  ],
+  [
+   "LI10",
+   "def",
+   "compactification of a field theory",
+   "Z_Y(M) = Z(M × Y) for a closed manifold Y with the structure that Z needs"
+  ],
+  [
+   "LI10",
+   "num",
+   "Kaluza–Klein mass",
+   "mass squared m²+ν for each eigenvalue ν of the Laplace operator, on a circle of radius R ν = n²/R²"
+  ],
+  [
+   "LI10",
+   "def",
+   "Kapustin–Witten twist",
+   "(A,B) ↦ diag(A,B) from SU(2) × SU(2) to SU(4). It leaves one supercharge of each chirality invariant"
+  ],
+  [
+   "LI10",
+   "conv",
+   "canonical parameter Ψ",
+   "Ψ = Re τ+i Im τ(t²−1)/(t²+1). Wilson lines are invariant at t = ±i with Ψ = ∞, ’t Hooft lines at Ψ = 0"
+  ],
+  [
+   "LI10",
+   "open",
+   "S-duality of N = 4 super Yang–Mills theory",
+   "physical prediction"
+  ],
+  [
+   "SX74",
+   "def",
+   "compactification of a theory with gravity",
+   "fluctuations around a solution e^(2A)g_M+g_X on M × X, X closed and connected, M Minkowski, anti-de Sitter or de Sitter space"
+  ],
+  [
+   "SX74",
+   "num",
+   "supersymmetry of special holonomy",
+   "G₂ leaves 4 of 32 supercharges, Spin(7) 2 of 32, SU(3) 8 of 32 for type II and 4 of 16 for heterotic strings"
+  ],
+  [
+   "SX74",
+   "num",
+   "polarization count of supergravity",
+   "44+84 = 128 in dimension eleven, 35+8+1+56+28 = 128 on a circle"
+  ],
+  [
+   "SX74",
+   "conv",
+   "Newton constant after compactification",
+   "1/G_d = vol(X)/G_D for A = 0"
+  ],
+  [
+   "PH32",
+   "conv",
+   "complex coupling of N = 4 super Yang–Mills theory",
+   "τ = θ/2π+4πi/g²"
+  ],
+  [
+   "PH32",
+   "conv",
+   "S-duality transformation",
+   "τ ↦ −1/τ and (e,m) ↦ (−m,e), twice (−e,−m). For lacing number r τ ↦ −1/(rτ) with the dual algebra"
+  ],
+  [
+   "PH32",
+   "open",
+   "S-duality of N = 4 super Yang–Mills theory",
+   "physical prediction"
+  ],
+  [
+   "PH32",
+   "def",
+   "(2,0) theory",
+   "superconformal theory in dimension six with sixteen Poincaré supercharges of one chirality, for a simply laced algebra or a free tensor multiplet. No known Lagrangian with interaction"
+  ],
+  [
+   "PH31",
+   "thm",
+   "T-duality",
+   "exchange of n and w with R ↦ α′/R preserves the spectrum of the free compact boson"
+  ],
+  [
+   "PH31",
+   "conv",
+   "left and right momentum of a compact boson",
+   "p_L and p_R are n/R plus and minus wR/α′. T-duality fixes p_L and negates p_R"
+  ],
+  [
+   "PH31",
+   "num",
+   "self-dual radius",
+   "√α′. A lift of T-duality that fixes the left-moving operators squares to (−1)ⁿ⁺ʷ"
+  ],
+  [
+   "PH31",
+   "num",
+   "string coupling under T-duality",
+   "g_s becomes g_s√α′/R"
+  ],
+  [
+   "PH18",
+   "open",
+   "M-theory",
+   "no definition is known. Its low-energy limit is eleven-dimensional supergravity"
+  ],
+  [
+   "PH18",
+   "conv",
+   "action of eleven-dimensional supergravity",
+   "(1/2κ²)∫(R⋆1−½G∧⋆G−⅙C∧G∧G) with d⋆G+½G∧G = 0"
+  ],
+  [
+   "PH18",
+   "def",
+   "differential cohomology",
+   "degree k: characters of smooth (k−1)-cycles in ℝ/ℤ with h(∂c) = ∫_c F modulo ℤ. F has integral periods and is the field strength over 2π for a U(1) field"
+  ],
+  [
+   "PH18",
+   "num",
+   "flux quantization of the C-field",
+   "on a spin background G₄/(2π) is shifted by λ/2 with λ = p₁/2"
+  ],
+  [
+   "PH18",
+   "def",
+   "type IIA string theory",
+   "closed superstring with two supersymmetries of opposite chirality, fields g, B, Φ, C₁ and C₃, D-branes with even p, g_s = R/√α′"
+  ],
+  [
+   "PH16",
+   "def",
+   "string background",
+   "conformal field theory with c = 26 for the bosonic string, N = 1 and c = 15 on both sides for types IIA and IIB, one side of each for heterotic strings"
+  ],
+  [
+   "PH16",
+   "conv",
+   "weight of a worldsheet",
+   "g_s^(2h−2+b+m) for h handles, b boundary circles and m crosscaps, g_s^(2g−2+n) with n closed strings"
+  ],
+  [
+   "PH16",
+   "conv",
+   "leading string equation",
+   "R_{ij}+2∇ᵢ∇ⱼΦ = ¼HᵢₖₗHⱼᵏˡ where the Ramond–Ramond fields vanish"
+  ],
+  [
+   "PH16",
+   "open",
+   "nonperturbative string theory",
+   "the sum over genus diverges for the bosonic string, and definitions beyond it are only proposed"
+  ],
+  [
+   "FL18",
+   "num",
+   "critical dimension of the bosonic string",
+   "26, since 26 free scalars cancel −26 from the ghosts in each chiral sector"
+  ],
+  [
+   "FL18",
+   "def",
+   "critical dimension",
+   "number of free target coordinates in the flat model whose central charge cancels that of the ghosts"
+  ],
+  [
+   "FL12",
+   "num",
+   "critical dimension of the superstring",
+   "10, since D+D/2−15 = 0 in each chiral sector"
+  ],
+  [
+   "FL12",
+   "num",
+   "compact symplectic group Sp(2)",
+   "real dimension ten, transitive on S⁷ with stabilizer Sp(1)"
+  ],
+  [
+   "FL13",
+   "num",
+   "M-theory spacetime",
+   "eleven real Lorentzian dimensions, one time and ten space directions"
+  ],
+  [
+   "FL13",
+   "num",
+   "three-form in dimension eleven",
+   "165 independent coefficients at a point, field strength of degree four"
+  ],
+  [
+   "FL14",
+   "num",
+   "quaternionic projective space ℍP³",
+   "twelve real dimensions, 36−24 for Sp(4) and Sp(3) × Sp(1)"
+  ],
+  [
+   "FL14",
+   "def",
+   "F-theory",
+   "type IIB theory on the base of an elliptic Calabi–Yau manifold, with the fiber modulus up to SL₂(ℤ) as axio-dilaton and seven-branes along the discriminant"
+  ],
+  [
+   "FL14",
+   "num",
+   "F-theory on a complex b-fold base",
+   "10−2b extended dimensions, and no spacetime of dimension twelve"
+  ],
+  [
+   "PH15",
+   "def",
+   "derived critical locus",
+   "derived intersection of the graph of dS with the zero section in the cotangent bundle, with a (−1)-shifted symplectic structure"
+  ],
+  [
+   "PH15",
+   "conv",
+   "BV bracket",
+   "degree +1, ghosts in degree 1 and their antifields in degree −2"
+  ],
+  [
+   "PH15",
+   "def",
+   "quantum master equation",
+   "½{S,S}+ħΔS = 0, classically {S,S} = 0. An obstruction to a solution is an anomaly"
+  ],
+  [
+   "PH12",
+   "def",
+   "Haag–Kastler net",
+   "unital C∗-algebra for each double cone with inclusions, covariance and commutation at spacelike separation"
+  ],
+  [
+   "PH12",
+   "def",
+   "Wightman theory",
+   "unitary representation of the universal cover of the Poincaré group, spectrum in the closed forward cone, cyclic invariant vacuum unique up to phase, fields with tempered distributions as matrix elements"
+  ],
+  [
+   "PH12",
+   "open",
+   "four-dimensional Yang–Mills theory",
+   "two constructions announced in 2026, not refereed as of December 2026. Uniqueness of the limit in infinite volume and a mass gap are open"
+  ],
+  [
+   "PH12",
+   "thm",
+   "Osterwalder–Schrader reconstruction",
+   "Euclidean functions with the linear growth condition come from exactly one Wightman theory, and the condition is not necessary"
+  ],
+  [
+   "PH12",
+   "thm",
+   "φ⁴ theory in dimension four",
+   "scaling limits of the critical nearest-neighbor Ising and φ⁴ lattice models are Gaussian (Aizenman and Duminil-Copin)"
+  ],
+  [
+   "PH36",
+   "def",
+   "factorization algebra",
+   "complexes on open sets with operations for disjoint inputs and Weiss descent. That F(U) ⊗ F(V) → F(U ⊔ V) is an equivalence is asked in addition"
+  ],
+  [
+   "PH36",
+   "def",
+   "configuration space of points",
+   "k-tuples of pairwise distinct points of M, open in Mᵏ and of dimension kd, with free action of S_k. The homotopy type of M does not determine it"
+  ],
+  [
+   "DY14",
+   "def",
+   "field configuration",
+   "smooth section of a fiber bundle E → B. Over closed B these form a Fréchet manifold"
+  ],
+  [
+   "DY14",
+   "num",
+   "real scalar field on the circle",
+   "2n+1 coordinates for the Fourier cutoff at frequency n"
+  ],
+  [
+   "DY20",
+   "conv",
+   "U(1) connection",
+   "d+iA with real A, gauge action A ↦ A−i g⁻¹dg, holonomy exp(−i∫A)"
+  ],
+  [
+   "DY20",
+   "num",
+   "gauge orbit space of U(1) connections on the circle",
+   "a real circle, stabilizer of real dimension one"
+  ],
+  [
+   "PH09",
+   "open",
+   "quantum Yang–Mills theory",
+   "existence on ℝ⁴ with a mass gap is open for compact simple groups"
+  ],
+  [
+   "PH09",
+   "def",
+   "gauge orbit stack",
+   "sends a test manifold T to the groupoid of G-bundles on T × M with connection along M"
+  ],
+  [
+   "PH09",
+   "conv",
+   "Yang–Mills equation",
+   "d_A ⋆F_A = 0 for a connection A on a closed Riemannian four-manifold"
+  ],
+  [
+   "PH08",
+   "conv",
+   "curvature of a U(1) connection",
+   "real F with periods in 2πℤ, and F/(2π) represents the first Chern class for the derivative d−iA"
+  ],
+  [
+   "PH08",
+   "conv",
+   "holonomy of a flat U(1) connection",
+   "exp(2πia) for d−iA with A = a dθ on a circle of period 2π"
+  ],
+  [
+   "PH08",
+   "conv",
+   "Maxwell equations",
+   "dF = 0 and d⋆F = ⋆J up to units and the sign convention of ⋆"
+  ],
+  [
+   "PH03",
+   "def",
+   "jet bundle",
+   "JᵏE records the Taylor polynomials of order k of the sections of E"
+  ],
+  [
+   "PH03",
+   "def",
+   "covariant phase space",
+   "space of solutions with the closed two-form of Lee and Wald, the integral of the symplectic current over a Cauchy surface"
+  ],
+  [
+   "PH03",
+   "num",
+   "first jet of a real scalar field",
+   "d+1 fiber coordinates over a base of dimension d"
+  ],
+  [
+   "I11",
+   "def",
+   "quantum state",
+   "density matrix ρ ≥ 0 of trace one on ℂᵈ, arrows are completely positive trace-preserving maps"
+  ],
+  [
+   "I11",
+   "num",
+   "space of quantum states",
+   "real dimension d²−1, pure states ℂP^(d−1) of real dimension 2d−2"
+  ],
+  [
+   "PH11",
+   "def",
+   "quantum state",
+   "positive trace-class operator of trace one, a normal state of B(H). A state of a C*-algebra is a positive functional of norm one"
+  ],
+  [
+   "PH11",
+   "def",
+   "tensor category",
+   "linear monoidal category with bilinear tensor product. Etingof, Gelaki, Nikshych and Ostrik also ask for locally finite, abelian, rigid and simple unit"
+  ],
+  [
+   "PH11",
+   "num",
+   "space of quantum states",
+   "the interior of full rank has real dimension n²−1"
+  ],
+  [
+   "PH11",
+   "def",
+   "entropy of a quantum state",
+   "−Tr ρ log ρ"
+  ],
+  [
+   "PH10",
+   "def",
+   "pure state",
+   "ray of a separable Hilbert space, transition probability abs(⟨x,y⟩)² for unit vectors"
+  ],
+  [
+   "PH10",
+   "num",
+   "space of pure states",
+   "real dimension 2n−2 for ℂⁿ, a two-sphere for n = 2"
+  ],
+  [
+   "PH10",
+   "conv",
+   "time evolution of vectors",
+   "exp(−itH/ħ) for a Hamiltonian H"
+  ],
+  [
+   "OS01",
+   "num",
+   "matrix algebra",
+   "Mₙ(ℂ) has vector dimension n², irreducible dimension n and automorphism group PU(n), all automorphisms inner"
+  ],
+  [
+   "OS01",
+   "conv",
+   "trace of a projection in a matrix algebra",
+   "normalized, rank/n"
+  ],
+  [
+   "OS01",
+   "num",
+   "qubit state space",
+   "real three-dimensional ball with the pure states as two-dimensional boundary"
+  ],
+  [
+   "NQ03",
+   "def",
+   "quantum spin chain",
+   "sites in an interval of ℤ, in ℕ, ℤ or ℤ/N, algebras B(⊗Hₓ) for finite sets of sites, observables their norm completion, interaction with self-adjoint terms"
+  ],
+  [
+   "NQ03",
+   "num",
+   "quasi-local algebra of a spin chain",
+   "UHF of type d^∞ for site dimension d, and 2^∞ for fermions with one mode per site"
+  ],
+  [
+   "NQ03",
+   "conv",
+   "time evolution of observables",
+   "norm limit of exp(itH_X)a exp(−itH_X) for bounded interactions of finite range"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "PH08",
+   "title": "Transport of a dθ around the circle for d−iA and d+iA",
+   "code": "import cmath, math\n\n\ndef transport(sign, a, n=20000):\n    \"\"\"Solve ds/dθ + sign·i·a·s = 0 around the circle by the midpoint rule.\"\"\"\n    h = 2 * math.pi / n\n    s = 1 + 0j\n    for _ in range(n):\n        k = sign * 1j * a * h / 2\n        s *= (1 - k) / (1 + k)\n    return s\n\n\na = 0.3\nminus, plus = transport(-1, a), transport(+1, a)\nassert abs(minus - cmath.exp(2j * math.pi * a)) < 1e-6\nassert abs(plus - cmath.exp(-2j * math.pi * a)) < 1e-6\nassert abs(plus - cmath.exp(2j * math.pi * a)) > 1\nassert abs(transport(-1, a + 1) - minus) < 1e-5"
+  }
+ ]
+}

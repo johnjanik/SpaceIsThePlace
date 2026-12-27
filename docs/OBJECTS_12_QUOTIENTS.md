@@ -15,7 +15,7 @@ Modular quotient at level Γ₀(N), N ≥ 1 · [T27](FAMILIES_16_30.md#t27) · [
 | Structure | Take the upper half-plane modulo integral determinant-one matrices whose lower left entry is divisible by N. Keep coarse and stack presentations separate. |
 | Symmetry | The center ±I acts trivially on points. The effective action can still have elliptic stabilizers. |
 | Dimension | Complex dimension one, real dimension two. |
-| Classification | Over ℂ the coarse curve Y₀(N) records isomorphism classes of elliptic curves with a cyclic subgroup of order N. The moduli stack retains automorphisms. |
+| Classification | Over ℂ the coarse curve Y₀(N) records isomorphism classes of elliptic curves with a cyclic subgroup of order N. The moduli stack retains automorphisms. [AM02](OBJECTS_18_MODULAR.md#am02) has the curve and [AM03](OBJECTS_18_MODULAR.md#am03) the stack over ℚ, and [AM18](OBJECTS_18_MODULAR.md#am18) the other levels and the cusps. |
 | Realization | The quotient has the hyperbolic metric in the orbifold sense. Compactification adds cusps. |
 
 **G** Families of elliptic curves with level data give stack-valued tests. **T** The universal family on the stack gives an H¹ local system with monodromy. **Cn** The hyperbolic metric defines the area measure, the scalar L² space and the Laplacian. **Sch** Hecke correspondences act by pulling and pushing coefficients between level spaces.

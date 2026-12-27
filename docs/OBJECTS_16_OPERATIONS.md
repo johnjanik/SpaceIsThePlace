@@ -86,7 +86,7 @@ The motivic Gestalt [Spec ℤ]_SH · [T44](FAMILIES_31_45.md#t44) · [T45](FAMIL
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use Morel–Voevodsky stable motivic homotopy theory SH on separated finite-type schemes over Spec ℤ as in lecture IX. Apply DC11 at the terminal base. |
+| Structure | Use Morel–Voevodsky stable motivic homotopy theory SH ([MA27](OBJECTS_22_MOTIVES.md#ma27)) on separated finite-type schemes over Spec ℤ as in lecture IX. Apply DC11 at the terminal base. |
 | Symmetry | The construction retains compatible pullbacks and tensor structures. No particular real scaling action is specified here. |
 | Dimension | Spec ℤ has Krull dimension one. The 2-affineness statement in Proposition 9.9 is a categorical property. |
 | Classification | Proposition 9.9 identifies this Gestalt with the one generated from the SH kernel category. Theorem 9.10 supplies a moduli interpretation with additional conditions on ring objects. |
@@ -124,9 +124,9 @@ With ∗-descent alone internal Hom need not be local. For a field extension K o
 
 **Stacks.** If the covers of a topology on the bases have universal ∗-descent, D extends to stacks by D(X) = lim D(S) over all maps S → X from bases S. With universal !-descent the exceptional functors extend to a larger class of maps between stacks. This gives the coefficients of [DC20](OBJECTS_16_ANALYTIC.md#dc20) and of higher Artin stacks.
 
-**Topologies.** Quasi-coherent complexes on derived schemes satisfy ∗-descent for fpqc covers. SH satisfies Nisnevich descent and no étale descent: inverting 2 and η in the unit of SH(ℝ) gives an object with endomorphism ring W(ℝ)[1/2] = ℤ[1/2] in degree 0, and its pullback to ℂ is zero, because W(ℂ)[1/2] = 0.
+**Topologies.** Quasi-coherent complexes on derived schemes satisfy ∗-descent for fpqc covers. SH of [MA27](OBJECTS_22_MOTIVES.md#ma27) satisfies Nisnevich descent and no étale descent: inverting 2 and η in the unit of SH(ℝ) gives an object with endomorphism ring W(ℝ)[1/2] = ℤ[1/2] in degree 0, and its pullback to ℂ is zero, because W(ℂ)[1/2] = 0.
 
-**Evidence.** Scholze, [Six-Functor Formalisms](https://arxiv.org/abs/2510.26269) (2025), appendices on suave or prim descent and on passage to stacks. Heyer and Mann, [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038) (2024), sections 4.4 and 4.5. Liu and Zheng, [Enhanced six operations and base change theorem for higher Artin stacks](https://arxiv.org/abs/1211.5948) (2012). Mathew, [The Galois group of a stable homotopy theory](https://arxiv.org/abs/1404.2156) (2016), for descendable algebras. Morel, *On the motivic π₀ of the sphere spectrum* (2004), for the Witt rings.
+**Evidence.** Scholze, [Six-Functor Formalisms](https://arxiv.org/abs/2510.26269) (2025), appendices on suave or prim descent and on passage to stacks. Heyer and Mann, [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038) (2024), sections 4.4, 4.5 and 4.7. Liu and Zheng, [Enhanced six operations and base change theorem for higher Artin stacks](https://arxiv.org/abs/1211.5948) (2012). Mathew, [The Galois group of a stable homotopy theory](https://arxiv.org/abs/1404.2156) (2016), for descendable algebras. Morel, *On the motivic π₀ of the sphere spectrum* (2004), for the Witt rings.
 
 **Loss.** Homotopy categories lose descent. Cover S² by two open discs U and V. A nonzero class in H²(S²,ℤ) = ℤ is a nonzero map ℤ → ℤ[2] in D(S²) that vanishes on U and on V. The mapping spaces do glue, and the class comes from H¹(U ∩ V,ℤ) = ℤ. Underived fiber products lose it as well: k[ε]/(ε²) is an extension of k by k, so quasi-coherent complexes descend along Spec k → Spec k[ε]/(ε²) with derived fiber products, while all underived ones are Spec k and give D(k).
 

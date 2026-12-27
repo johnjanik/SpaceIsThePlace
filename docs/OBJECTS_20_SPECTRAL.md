@@ -38,7 +38,7 @@ Finite two-point spectral metric · [T38](FAMILIES_31_45.md#t38) · [T10](FAMILI
 | Symmetry | Interchanging points preserves D |
 | Dimension | Summability threshold zero. The single distance varies with m |
 | Classification | The algebra alone fixes no length scale |
-| Realization | Use the two evaluation states |
+| Realization | Use the two evaluation states with the distance of [OS05](OBJECTS_20_SPECTRAL.md#os05) |
 
 **G** Convex combinations give the entire state interval. **T** No tensor reconstruction required. **Cn** The commutator norm for values a,b is m times their absolute difference. **Sch** The diagonal grading anticommutes with D.
 
@@ -77,7 +77,7 @@ Spin Dirac geometry on a closed connected Riemannian manifold · [T13](FAMILIES_
 | Structure | Choose a spin structure and metric. Represent smooth functions on square-integrable spinors and use the spin Dirac operator |
 | Symmetry | A spin-preserving isometry lifts to a unitary equivalence |
 | Dimension | The spectral threshold equals the real manifold dimension by elliptic Weyl growth |
-| Classification | Connes reconstruction requires extra commutative axioms including regularity, finiteness and orientability. Here the manifold is given |
+| Classification | Connes reconstruction requires extra commutative axioms including regularity, finiteness and orientability, see the conditions of [NQ28](OBJECTS_19_DEFORMATIONS.md#nq28). Here the manifold is given |
 | Realization | Clifford multiplication by df gives the commutator, with phase depending on convention |
 
 **G** Point evaluations recover geodesic distance by the spectral formula. **T** Spinors arise from a spin representation. **Cn** For real f the commutator norm is the supremum norm of df. **Sch** The Dirac class supports K-theoretic index pairings.

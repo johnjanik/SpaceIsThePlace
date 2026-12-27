@@ -97,7 +97,7 @@ Woronowicz compact quantum group · [T37](FAMILIES_31_45.md#t37) · [T36](FAMILI
 | Structure | A nonzero unital C∗-algebra A with coassociative unital coproduct such that Δ(A)(1⊗A) and Δ(A)(A⊗1) have dense linear spans |
 | Symmetry | Left and right invariance specify the Haar state |
 | Dimension | Intrinsic tensor dimension can differ from underlying Hilbert dimension |
-| Classification | Distinguish universal and reduced completions of the polynomial Hopf algebra |
+| Classification | Distinguish universal and reduced completions of the polynomial Hopf algebra. [NQ27](OBJECTS_19_QUANTUM.md#nq27) compares this use of the name quantum group with four others |
 | Realization | Unitary coefficient spaces span a dense subalgebra |
 
 **G** Characters detect only classical symmetries. **T** Use rigid unitary representations with their concrete fiber functor for reconstruction of the core. **Cn** The Haar GNS representation defines the reduced completion. **Sch** The forgetful tensor functor is extra data beyond fusion rules.
@@ -155,7 +155,7 @@ q-deformed spheres of all dimensions · [T37](FAMILIES_31_45.md#t37) · [T36](FA
 | Principle | Model under review |
 |---|---|
 | Structure | For 0 < q < 1 and n ≥ 1 the sphere S_q^(2n−1) is the universal C∗-algebra with generators z₁, …, zₙ and relations zⱼzᵢ = q zᵢzⱼ for i < j, zⱼ∗zᵢ = q zᵢzⱼ∗ for i ≠ j, zᵢ∗zᵢ = zᵢzᵢ∗+(1−q²) Σ zⱼzⱼ∗ with the sum over j > i, and Σ zᵢzᵢ∗ = 1. For n ≥ 0 the sphere S_q^(2n) is the quotient of S_q^(2n+1) by zₙ₊₁ = zₙ₊₁∗ |
-| Symmetry | Phases zᵢ ↦ λᵢzᵢ act, with λₙ₊₁ = ±1 on an even sphere. The quantum group SU_q(n) coacts on S_q^(2n−1) for n ≥ 2, and quantum orthogonal groups coact on the even spheres |
+| Symmetry | Phases zᵢ ↦ λᵢzᵢ act, with λₙ₊₁ = ±1 on an even sphere. The quantum group SU_q(n) of [NQ24](OBJECTS_19_QUANTUM.md#nq24) coacts on S_q^(2n−1) for n ≥ 2, and quantum orthogonal groups coact on the even spheres |
 | Dimension | N = 2n−1 or N = 2n is the real dimension at q = 1. A spectral dimension belongs to a chosen operator. The isospectral triple of D'Andrea, Dąbrowski and Landi on S_q⁴ has the value four |
 | Classification | Maps are unital ∗-homomorphisms, for quantum homogeneous spaces those that respect the coaction. For fixed N the C∗-algebras of all q in (0,1) are isomorphic. For N ≥ 2 the ∗-algebra of polynomials determines q |
 | Realization | S_q³ is SU_q(2) with z₁ = a∗ and z₂ = c∗ in [NQ14](OBJECTS_19_QUANTUM.md#nq14). In general zᵢ = uᵢ₁∗ for the fundamental unitary u of SU_q(n), and for n ≥ 2 the sphere S_q^(2n−1) is the quotient of SU_q(n) by SU_q(n−1) in the sense of [NQ23](OBJECTS_19_QUANTUM.md#nq23) |

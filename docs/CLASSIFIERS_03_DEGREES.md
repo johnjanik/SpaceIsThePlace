@@ -20,7 +20,7 @@ Discrete group cohomological dimension over R · [T06](FAMILIES_01_15.md#t06) ·
 | Classification | Equivalently take the least nonnegative d above which Hⁱ(G,M) vanishes for all modules M. Use infinity if unbounded |
 | Realization | A projective resolution computes these derived invariants |
 
-**G** One nonzero group witnesses a lower bound. An upper bound needs all allowed modules. **T** The trivial representation is the tensor unit. **Cn** No Hilbert completion is part of this definition. **Sch** Resolve the invariants functor in modules.
+**G** One nonzero group witnesses a lower bound. An upper bound needs all allowed modules. **T** The trivial representation is the tensor unit. **Cn** No Hilbert completion is part of this definition. **Sch** Resolve the invariants functor in modules. For R = ℤ these are the abelian sheaves on the topos of G-sets, so the bound of [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) for this topos is the same number. [ZD19](CLASSIFIERS_03_DEGREES.md#zd19) treats Galois groups with continuous cohomology.
 
 **Placement.** Record group and coefficient ring together. Do not infer an upper bound from one module.
 
@@ -61,7 +61,7 @@ Continuous ℓ-cohomological dimension · [T27](FAMILIES_16_30.md#t27) · [T33](
 | Structure | Take the profinite absolute Galois group of a field and discrete ℓ-primary torsion modules with continuous action |
 | Symmetry | Changing the separable closure preserves the invariant |
 | Dimension | Take the supremum, possibly infinite, of the nonvanishing degrees of continuous cohomology over all such modules |
-| Classification | Use the ordinary ℓ-cohomological dimension with this torsion convention |
+| Classification | Use the ordinary ℓ-cohomological dimension with this torsion convention. The bound of [ZD18](CLASSIFIERS_03_DEGREES.md#zd18) for the small étale site of the field runs over all discrete modules and can be larger. For a finite field it is two, since H²(ℤ̂,ℤ) ≅ ℚ/ℤ |
 | Realization | For a finite field the Galois group is procyclic, isomorphic to the profinite completion of ℤ |
 
 **G** Nonzero continuous homomorphisms to ℤ/ℓ give nonzero first cohomology with trivial action. **T** Finite coefficient systems include tensor powers of finite characters. **Cn** No operator topology replaces continuity of the action. **Sch** The field’s small étale topos realizes discrete continuous Galois modules.

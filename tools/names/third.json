@@ -1,0 +1,542 @@
+{
+ "S01~2": {
+  "verdict": "right",
+  "why": "The first axiom of W20 gives δ(c,c′)=s if δ(c′,c)=s, and δ(c′,d) ∈ {1,s} if also δ(c,d)=s, so the condition is an equivalence relation, as K15 asks for each type. Its classes are the pairs w, ws for δ(v,w)=v⁻¹w, the cosets w⟨s⟩ of cotype s in K14, and sets of three flags for the 21 flags of the plane over 𝔽₂."
+ },
+ "S02~1": {
+  "verdict": "right",
+  "why": "The matrix with rows (1,1) and (1,−1) was recomputed: rank 2 over ℚ, rank 1 modulo 2, determinant −2 and Smith invariants 1 and 2, so the lost rank and the length of the cokernel are both 1 and give 1/2 after division by N=2 as in MA22. For diag(1,1,2) the lost rank is 1 and the remaining rank 2, so the sentence is right to name the loss."
+ },
+ "S02+0": {
+  "verdict": "right",
+  "why": "The quotient floor(aNₙ)/Nₙ lies between a−1/Nₙ and a, and the Structure row has Nₙ → ∞, so the limit is a, also for a = 0 and a = 1. T39 and MA21 agree with it."
+ },
+ "S02+1": {
+  "verdict": "right",
+  "why": "Σaᵢ X(i)=0 holds exactly if Σₖ K(i,k)aₖ=0 for all i, so a finite rank of K is the dimension of the span, which is then closed. For min(s,t) on [0,1] the columns with t>0 are linearly independent, so the rank is uncountable while the Hilbert dimension is countable, and the added words cover this case."
+ },
+ "S02+2": {
+  "verdict": "right",
+  "why": "A lattice T_λ alone defines ‖x‖ = min{q^(−m) : x ∈ ϖ^m T_λ}, which was checked for ℤ_p² as the maximum of the absolute values of the coordinates. The terms −½ log det of the degree in U23 need the scalar products at the infinite places, and scaling one of them changes the degree while T stays the same."
+ },
+ "S03~5": {
+  "verdict": "right",
+  "why": "The Kähler form of an orientation-compatible J is self-dual, so these structures form the sphere bundle of Λ⁺ and the condition is W₊=0 as in J07; the curvature tensor of ℂP² gives W₋=0 and W₊=diag(4,−2,−2) in the complex orientation, so only the opposite structures give an integrable twistor space there. With reversed fibers the structure is never integrable, because the map from J to its (0,1)-space in T⊗ℂ is not constant and is holomorphic for one orientation of the fiber only."
+ },
+ "S03~18": {
+  "verdict": "right",
+  "why": "The Range line of N23 has the general axioms and calls its table the case of class zero with a splitting for which H=0. The table of N25 keeps d=7 with one global splitting, and N30 takes 3 ≤ d ≤ 7."
+ },
+ "S03+0": {
+  "verdict": "right",
+  "why": "N30 glues local copies by closed three-forms and six-forms, states the forms of type II and classifies the result. The O08 pages name quantization only in readings Cn, as N17 with a pointer to T37, and treat no field theory."
+ },
+ "S03+1": {
+  "verdict": "right",
+  "why": "A Legendrian submanifold of a contact space of dimension 2r+1 is one of dimension r on which α vanishes, and r is the largest possible dimension. The graph of U(S,V) in the table has dimension two in dimension five and satisfies dU−T dS+P dV = 0."
+ },
+ "S03+2": {
+  "verdict": "right",
+  "why": "The headings on the page are L01 to L06 and L23 to L26, and the script over all 42 titles finds no gap."
+ },
+ "S03*0": {
+  "verdict": "right",
+  "why": "The headings on the page are D04, D05, D06 and D10. A script over all 42 titles that name a range finds no title that differs from the headings of its page."
+ },
+ "S04~15": {
+  "verdict": "right",
+  "why": "A search by rows finds ZD03 in FL02 to FL05, ZD09 in FL02, FL04 and FL05, and ZD23 in FL01, and the anchors stand on the linked pages. The changed words are right, but the last sentence of the check is false: the rows use nine reviews of Q03, and one of them, ZD27, is missing from the list."
+ },
+ "S04+0": {
+  "verdict": "right",
+  "why": "A manifold M makes the stabilizer cyclic of order α and lets it act freely on S¹, and an effective base makes the nearby stabilizers trivial, so a regular fiber covers S¹/Γ with degree α. For the weights (2,4) on S³ the orbit z = 0 has a stabilizer of order 4 and the regular fibers wind twice, so both hypotheses are needed."
+ },
+ "S04+1": {
+  "verdict": "wrong",
+  "why": "The formula is false for an ineffective base, which the Structure row admits. S¹ ⊂ SU(2) acts on S³/Q₈ with the base [S²/Q₈], whose stabilizers have order 2 in general and order 4 at three points. With αᵢ = 4 the formula gives 2−3·(3/4) = −1/4, so the rule on geometries gives the universal cover of SL₂(ℝ) for a quotient of S³. For effective B the formula and e = ±χ(B) are right, also for the orders (2,3,7), (2,3,5), (2,3,6) and one cone point."
+ },
+ "S05+0": {
+  "verdict": "right",
+  "why": "Principally polarized abelian schemes of relative dimension g over a scheme T pull back and satisfy effective descent, because (1,λ)^∗𝒫 is relatively ample, so they form a stack over ℤ whose restriction to schemes over ℂ is the stack of the table. This agrees with the page introduction, MD08, Y04, CL10 and AM05."
+ },
+ "S05+1": {
+  "verdict": "right",
+  "why": "MD16 defines the irreducible holomorphic symplectic manifolds as simply connected with one holomorphic two-form up to multiples. The flat torus of complex dimension four has fundamental group ℤ⁸ and C(4,2) = 6 independent holomorphic two-forms."
+ },
+ "S08~6": {
+  "verdict": "right",
+  "why": "A contractible free Sₙ-CW complex is the universal cover of its quotient, so the quotient is a CW complex of type K(Sₙ,1), as the realized nerve of D05 is. Both are homotopy equivalent by the theorem of Whitehead. For n = 1 an interval and a point show that they need not be equal."
+ },
+ "S08~8": {
+  "verdict": "right",
+  "why": "Under this hypothesis the cotangent complex L is perfect, and duality over the residue field sends degree i to −i, so the rank of L at x is Σ(−1)ⁱ dim Hⁱ(T_x), the number of ZD07, with the value −1 for the origin of the line met with itself. The perfect ring 𝔽_p[t^(1/p^∞)] has L=0 and is not finitely presented, so the hypothesis of ZD07 has to be repeated."
+ },
+ "S08~9": {
+  "verdict": "right",
+  "why": "The Dimension row of ST05 has dim U−r for a pure-dimensional atlas of constant relative dimension r over a locally Noetherian stack. An atlas of B𝔾ₘ ⊔ point with constant r has parts of dimension r−1 and r, so the hypothesis named with the link is needed, and tag 0AFN of the Stacks Project has the local rule."
+ },
+ "S08~10": {
+  "verdict": "right",
+  "why": "PH15 and DC16 intersect the graph of df with the zero section in the cotangent bundle of a smooth variety in characteristic zero. The tangent complex T → T^∨ in degrees 0 and 1 equals its dual shifted by −1, which is T_X → L_X[−1] in DC05. The existence of the form is the theorem of Pantev, Toën, Vaquié and Vezzosi on Lagrangian intersections."
+ },
+ "S08+0": {
+  "verdict": "right",
+  "why": "The Range line of MD01 and the Structure row of MD23 say that a moduli problem is a stack, while CL23 admits every assignment of sets, groupoids, categories or spaces with pullback. The functor of isomorphism classes of line bundles separates the two uses, since 𝒪 and 𝒪(1) agree on the two standard charts of ℙ¹ and differ on ℙ¹."
+ },
+ "S08+1": {
+  "verdict": "right",
+  "why": "For affine G every fppf sheaf that is locally isomorphic to G is a scheme, by descent of affine morphisms, so the words describe all objects. The empty scheme over T ≠ ∅ is excluded, and the left multiplications in the Symmetry row are the automorphisms of T × G with right multiplication."
+ },
+ "S08+2": {
+  "verdict": "right",
+  "why": "The three conditions are those of Definition 94.12.1 in the Stacks Project, tag 026O. Without descent the prestack with one object and automorphisms 𝔾ₘ(T) over every T satisfies the conditions on diagonal and atlas, and the gluing datum z on ℙ¹ has no glued object, because units on an affine line over a field are constants."
+ },
+ "S09~0": {
+  "verdict": "wrong",
+  "why": "The count and the words on adequate spaces are right: MD23 has five kinds, every good space is adequate, and B(ℤ/p) over 𝔽_p is adequate and not good. But the sentence now claims for adequate spaces over any base scheme S that objects are identified if their closures in 𝓜 meet. Take S = Spec ℤ and 𝓜 = M = 𝔸¹, which is fine, good and adequate. The objects 0 and 2 over ℚ̄ have closures in 𝔸¹ over ℤ that meet in characteristic two, and M separates them. The theorem of Alper takes closures in the base change of 𝓜 to the algebraically closed field k."
+ },
+ "S09~1": {
+  "verdict": "right",
+  "why": "LC08 records x, two G-bundles and an isomorphism away from x, calls x the leg and lets it move over the curve, for the connected reductive G of its page as in MD12. LC09, SC12 and LI07 keep marked point for parabolic structure or parameters."
+ },
+ "S09~4": {
+  "verdict": "right",
+  "why": "In SC12 H_y maps Hᵢ to Hᵢ₊₁ and only Q_y = K H_y acts on one space, while Hₓ in LI07 contains the modification at ∞, and search excerpts of both papers confirm the map of one marked point here and the operator K there. The formula for z, the discriminant and the relation of the kernel with L were recomputed, and the double-pole coefficient is 1/4 in LI07 and 1/4+sᵣ² with real sᵣ ≠ 0 in the setting of SC12."
+ },
+ "S09~7": {
+  "verdict": "right",
+  "why": "The page of MD07 works over ℂ. A smooth curve of genus g ≥ 2 over any field has a tangent bundle of degree 2−2g < 0, so its automorphism group scheme is unramified, and the statement holds over every base."
+ },
+ "S09~8": {
+  "verdict": "right",
+  "why": "The weights of the adjoint action of a connected reductive group add up to zero, so deg ad P = 0 and Riemann–Roch gives h¹−h⁰ = (g−1) dim G in every characteristic. MD12 works over ℂ and ST22 takes GLₙ over any field, as the sentence says."
+ },
+ "S09~9": {
+  "verdict": "right",
+  "why": "LC09 has the D-modules on Bun_G and says that the functor is an algebraic stack, locally of finite type, for every smooth affine algebraic group and every projective scheme over a field. Smoothness needs H²(X,ad P) = 0, which holds on curves. For 𝔾_m and an Enriques surface with h¹(𝒪) = 1 in characteristic two the Picard scheme has dimension 0 and tangent dimension one, so the stack is not smooth there."
+ },
+ "S09~15": {
+  "verdict": "right",
+  "why": "LC12 states that Hom(Γ,G) is an affine scheme, closed in Gʳ for r generators, for every finitely generated Γ and every complex reductive G. The page of MD05 fixes Γ as the surface group and G as GLₙ, so the relation of the first sentence stays with its group. MD18 says the same of the quotient."
+ },
+ "S10~1": {
+  "verdict": "right",
+  "why": "Inertia acts through a finite group, so (V*)ᴵ is the dual of Vᴵ, and det(1−Φ⁻¹T) on Vᴵ equals det(1−ΦT) on (V*)ᴵ for arithmetic Frobenius Φ. Artin’s convention is the arithmetic one, and the Bridge of LI02 takes the geometric one. The character modulo 5 with χ(2) = i has different factors at 2 for the two choices."
+ },
+ "S10~3": {
+  "verdict": "right",
+  "why": "The uniformizers generate F×, so a reciprocity map is fixed by the Frobenius class to which it sends them, and the two choices differ by x ↦ x⁻¹. This holds for finite extensions of ℚ_p and for 𝔽_q((z)), and the new words name no local form of LI01."
+ },
+ "S10~5": {
+  "verdict": "right",
+  "why": "In the bundle with (t,u) ~ (t+L,pu) the vector [(0,1),v] travels to [(L,1),v] = [(0,1),ρ(1/p)v], and the idèle with 1/p away from p equals the uniformizer p at p modulo ℚ× and ℝ>0, so the forward return is Aₚ in the normalization of LI01, at a ramified prime on the inertia invariants. For the character modulo 5 with χ(2)=i this return is i, and the reading ζ ↦ ζᵘ of the unit 1/2=3 gives χ(3)=−i."
+ },
+ "S10~6": {
+  "verdict": "right",
+  "why": "For a finite image (V*)^I is the dual of V^I, so geometric Frobenius on V^I has the eigenvalues of arithmetic Frobenius on (V*)^I. For the character modulo 5 with χ(2)=i the factors at 2 are 1/(1−i·2^(−s)) and 1/(1+i·2^(−s)), and SX20 states the same rule."
+ },
+ "S10~7": {
+  "verdict": "right",
+  "why": "With t = s+m/2 the map s ↦ 1−s becomes t ↦ m+1−t, which is the symmetry of LI02. Numerical integration over the imaginary axis gives Λ(s+11/2) = Λ(1−s+11/2) for Δ and Λ(s+1/2) = Λ(1−s+1/2) for y² = x³−x with conductor 32."
+ },
+ "S10~9": {
+  "verdict": "right",
+  "why": "A linear algebraic group over a field is affine, flat and of finite presentation, so CL12 applies and gives the stack [Hom(π₁,G)/G], whose objects with trivial torsor are the representations of L22 up to conjugation. An elliptic curve is not affine, and the word linear excludes it."
+ },
+ "S10~14": {
+  "verdict": "right",
+  "why": "Uₜf(x) = exp(t/2)f(exp(t)x) is exp(t/2) times f composed with x ↦ exp(t)x, and MA16 multiplies the real coordinate by exp(t). A numerical integration gives the same norm for t = 0, 0.7 and −1.3, and the derivative at t = 0 is xf′+f/2, which is iD for the D of the table."
+ },
+ "S10+0": {
+  "verdict": "right",
+  "why": "LI01 gives ρ(Frobᵥ)=χᵥ(ϖᵥ) for arithmetic Frobenius, while LI02 for n=1 and LI04 give the value χᵥ(ϖᵥ) at geometric Frobenius, so the two Galois characters are inverse to each other at almost all places and by Chebotarev everywhere. For the character modulo 5 with χ(2)=i the values at Frob₂ are i and −i."
+ },
+ "S11~6": {
+  "verdict": "right",
+  "why": "Counting eigenvalues with multiplicity gives the exponent 3 for the spectrum of the round S³, 2 for ±(l+½) with multiplicity 2l+1, and 0 for eigenvalues that grow like q^(−l), so the word isospectral is needed. The abstract of Dąbrowski, D’Andrea, Landi and Wagner states metric dimension 2 for all Podleś spheres, and FL04 and NQ28 use the same word."
+ },
+ "S11~11": {
+  "verdict": "right",
+  "why": "VU = exp(2πiα)UV gives UV = exp(−2πiα)VU, and UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ with U₁ = U, U₂ = V gives Θ₁₂ = −α up to integers. Clock and shift matrices for α = 1/3 give Θ₁₂ = −1/3. Only the relations are compared, since the two algebras differ by completion."
+ },
+ "S11+0": {
+  "verdict": "right",
+  "why": "SG13 fixes the ordered triple and uses its three forms, which is the definition of N10. For the forms on ℍ² the stabilizers of the triple, of (ω,Ψ) and of Ω = ω²/2+Re Ψ in gl(8,ℝ) have dimensions 10, 15 and 21 by exact linear algebra. The torus ℍ²/ℤ⁸ has six independent holomorphic two-forms and is excluded by MD16."
+ },
+ "S12~8": {
+  "verdict": "right",
+  "why": "In MA03 the maps h(X) → h(Y)(n) are CH^(d+n)(X×Y)_ℚ. Their sum over n is K₀(X×Y)_ℚ by the Chern character times the root of the Todd class, compatibly with composition by Grothendieck–Riemann–Roch, and this is the group in the Chow row of NQ19 for Perf(X) and Perf(Y). Both functors are contravariant, and smooth projective is the class of schemes in MA03."
+ },
+ "S12~12": {
+  "verdict": "right",
+  "why": "OS17 constructs the representation of a state on a unital algebra, and the Range line of PR13 has it for every state with an approximate unit in place of 1. For a ≠ 0 some state has φ(a*a) = ‖a‖², also without unit, so the direct sum is faithful."
+ },
+ "S12+0": {
+  "verdict": "right",
+  "why": "For the circles of slope 0, 1 and 2 the triangles have the area (n/2)², and with exp(2πiτ·area) as weight the products are the coefficients in θ(τ,z)² = A·θ₀(2τ,2z)+B·θ₁(2τ,2z), confirmed numerically. A convex polygon with sides of finitely many slopes has only polynomially many positions below a given area, which a count for triangles, trapezoids, rectangles, quadrilaterals and pentagons agrees with. So the sums converge for Im τ > 0 with the unitary local systems of Polishchuk and Zaslow, the conventions that PH30 names. Over the Novikov field the endomorphisms of a circle are that field, so X has to be defined over it."
+ },
+ "S12+1": {
+  "verdict": "right",
+  "why": "The sums Σ zᵢT^(rᵢ) with rᵢ → ∞ have finitely many terms below each exponent, so they multiply, and a nonzero sum is a monomial times 1 plus positive exponents and can be inverted. By compactness finitely many classes of discs lie below each area, so the counts weighted by T^a lie in this field."
+ },
+ "S12+2": {
+  "verdict": "right",
+  "why": "arXiv 1111.0632 is the paper of Nick Sheridan with this title. It proves homological mirror symmetry for smooth Calabi–Yau hypersurfaces of dimension d ≥ 3 with the split-closed derived Fukaya category over the universal Novikov field, which is the situation of the new sentence in PH30."
+ },
+ "S13~2": {
+  "verdict": "right",
+  "why": "With F(g)(y) = f(g,g⁻¹y) the products agree and the involution of OS22 becomes α_g(F(g⁻¹))* without δ(g)⁻¹. Multiplication by δᵃ respects products and matches the two involutions exactly for a = −1−a, confirmed numerically on the affine group of the line. Since ν⁻¹ = δ(g)⁻¹dg dμ, ξ ↦ δ^(−1/2)ξ carries the action to the regular representation of OS24. L²(G,ν⁻¹) is the integral of the spaces L²(G_x), so C∗_r(G) acts, and dominated limits reach all Borel f in the definition if G is second countable. NQ30 says the same."
+ },
+ "S14~17": {
+  "verdict": "right",
+  "why": "AM13 treats GL_n(B)/GL_n(B⁺) for an untilt over ℚ_p, which is the case G=GL_n and E=ℚ_p of the sentence in LC06. The dimension n−1 for colength one agrees with ⟨2ρ,μ⟩=n−1 for μ=(1,0,…,0)."
+ },
+ "S14+0": {
+  "verdict": "right",
+  "why": "Z20, AM15, CL20 and MA13 have the arrow from the Frobenius pullback to the bundle, and LC01 chains the modifications from the first bundle to its pullback, so both sentences agree with the other reviews. On the trivial line the arrow φ*𝓔 → 𝓔 given by ξ has order 1 and its inverse has order −1, so the direction decides the sign."
+ },
+ "S14+1": {
+  "verdict": "right",
+  "why": "Every object of the smallest full triangulated subcategory that contains the F(n) is an iterated extension of shifts F(n)[i], since a cone of X → Y is an extension of X[1] by Y. An iterated extension of unshifted twists has gr^W_(−2)M = F(1)^m in degree 0, so F(1)[2] is none, because Hom(F(1)[2],F(1)) = H^(−2)(k,F(0)) = 0. The heading agrees with the Structure row, with MA02 and with the row on the heart, which keeps the unshifted twists."
+ },
+ "S14+2": {
+  "verdict": "right",
+  "why": "The condition g·bσ=bσ·g is g⁻¹bσ(g)=b, the equation of J_b(ℚ_p) in Z23, and for b=1 it gives G(F). By Fargues and Scholze the lisse category on the stratum of b is the derived category of smooth representations of this group, and extension by zero from an open stratum stays in the lisse category."
+ },
+ "S15~6": {
+  "verdict": "right",
+  "why": "OS12 is the hyperfinite II₁ factor R with its normalized trace τ, and FT04 starts from any II₁ factor. The product with B(ℓ²) and the trace τ ⊗ Tr is a II∞ factor with corner R at 1 ⊗ e₁₁, as the Check of OS13 says."
+ },
+ "S15~9": {
+  "verdict": "right",
+  "why": "I12 has pᵢ = exp(−βEᵢ)/Z on finitely many outcomes with β > 0, the same formula as PH05. The Check of PH05 uses β = 0, which I12 excludes, so the restriction is needed."
+ },
+ "S15+0": {
+  "verdict": "right",
+  "why": "The state with index w has the value Σ k^(−β)f(kw)/ζ(β), so multiplication of Ẑ by u takes index w to uw, and for β → ∞ the value exp(2πirw) goes to its image under ζ ↦ ζᵘ. With uniformizers sent to arithmetic Frobenius the unit u acts by ζ ↦ ζ^(1/u), recomputed for all units modulo N < 60 through u/a with a ≡ u. AC04 reads units in the same way."
+ },
+ "S15+1": {
+  "verdict": "right",
+  "why": "With τ = θ/2π+4πi/g² of PH32 the formula of LI10 equals θ/2π+(4πi/g²)(t−t⁻¹)/(t+t⁻¹), the canonical parameter of Kapustin and Witten, which was also checked numerically. Its value is θ/2π at t=±1 and ∞ at t=±i."
+ },
+ "S15+2": {
+  "verdict": "right",
+  "why": "A flow of weights with the least period P=−log λ has the eigenvalues t with exp(itP)=1, so t lies in (2π/P)ℤ=(2π/log λ)ℤ. The Range line of OS14 defines T(M) and gives this value for type IIIλ."
+ },
+ "S16~3": {
+  "verdict": "right",
+  "why": "d(x,y) ≥ 0 follows from symmetry, the triangle inequality and d(x,x) = 0. The theorem of Myers and Steenrod (Annals 1939) says that surjective distance-preserving maps between connected Riemannian manifolds are smooth isometries. The metrization theorem needs separation and a countable base. For Finsler functions d(x,x+tv)/t tends to F(v), and the example of G13 has distances 3/2 and 1/2."
+ },
+ "S16~5": {
+  "verdict": "right",
+  "why": "Joining curves gives a strict partial order exactly if no such curve is closed. A bijection between Minkowski spaces of dimension at least three that preserves the order both ways is a Poincaré transformation followed by a dilation (Zeeman 1964, Alexandrov). In dimension two (u,v) ↦ (a(u),b(v)) with increasing a and b preserves the order, so the bound on the dimension is needed."
+ },
+ "S16~7": {
+  "verdict": "right",
+  "why": "The Pfaffian of d(eᵗα) is ±1 times a power of eᵗ for the standard contact forms in dimensions 1, 3, 5 and 7, and the real part of a nondegenerate complex form has twice its rank. Coprime rank and degree make every semistable pair stable. For rank two, degree zero and genus two the local model has dimension 8+2 = 10 with the singular factor xy = z², so the condition is needed."
+ },
+ "S18~4": {
+  "verdict": "right",
+  "why": "A strongly continuous one-parameter unitary group is an action of ℝ on a Hilbert space by unitary maps, the operators W with WUₜ = U′ₜW are the equivariant maps, and SC01 acts in this way on L²(ℝ₊,dx). The Range line has 1,098 characters."
+ },
+ "S18~5": {
+  "verdict": "right",
+  "why": "Recomputed: T(x) = 4x(1−x) carries Lebesgue measure to the density 1/(2√(1−y)), and f = (1−y)^(−1/4) has ∫f² = 2 and ∫(f∘T)² = ∫dy/(2(1−y)) = ∞, so the hypothesis of an invariant probability is needed. The Cn cell of the table states it, and z ↦ z² on the circle gives an isometry that is not onto."
+ },
+ "S19~12": {
+  "verdict": "right",
+  "why": "J10 defines valuations as functions on a family of sets with V(K∪L)+V(K∩L) = V(K)+V(L), PR06 the classes of continuous valuations of a Huber pair, so the word has two meanings, each with its defining review. With this row the table has the 34 rows that its first sentence counts, and the row stands in alphabetical order."
+ },
+ "S19+0": {
+  "verdict": "right",
+  "why": "A section s gives the equivariant map g ↦ sg, and any isomorphism with G gives a section. For k a field G is faithfully flat over k, so P → T is affine and faithfully flat and (p,g) ↦ (p,pg) trivializes P on itself. Finite presentation and smoothness descend, which gives fppf and étale covers, and frames exist Zariski locally for GLₙ, SLₙ and Sp₂ₙ. The later wording, a scheme that is affine over T, is the correct one."
+ },
+ "S19+1": {
+  "verdict": "right",
+  "why": "ST21 now defines torsors under an affine group scheme over k for the fpqc topology, without finite type, and names PH27 as a case. The tensor isomorphisms between two fiber functors over k form such a torsor under the automorphism group of the first (Deligne and Milne), and SX60 agrees."
+ },
+ "S19+2": {
+  "verdict": "right",
+  "why": "The crosswalk has L18, CL06, CL16, PR10 and ST21 as defining reviews of the four names of the row, and PH27 only illustrates the name torsors. A comparison of all 34 rows with the crosswalk finds no review in the last column that defines none of the names of its row."
+ },
+ "S19+3": {
+  "verdict": "right",
+  "why": "Both entries stand at tex:1381-1382, are partial with the same reason and have no defining review. Four of the six components have a second entry, X10-041, X10-042, X10-043 and X10-045, and now each of these four pairs has a row."
+ },
+ "S19+4": {
+  "verdict": "right",
+  "why": "The form α∧(dα)ᵐ has degree 2m+1, so every contact manifold has an odd dimension and the word odd-dimensional excludes none. N06 is a defining review of all four entries, and all four are resolved."
+ },
+ "S19+5": {
+  "verdict": "right",
+  "why": "G17 is the only defining review of both entries, both are resolved, and tex:649 and tex:757 write ℍ³. The Check of G17 has ℍⁿ = SO₀(n,1)/SO(n) with curvature −1, and this metric determines its isometry group, so space and geometry are one object."
+ },
+ "S19+6": {
+  "verdict": "right",
+  "why": "NQ02 is the only defining review of both entries, both are resolved, and its Range line defines the algebra as the crossed product C(S¹) ⋊ ℤ/n that tex:643 writes out. The check cites tex:332-333 for the noncommutative circles, and the name stands in tex:331-332."
+ },
+ "S19+7": {
+  "verdict": "right",
+  "why": "PH18 and G12 define the first entry, G11 and G12 the second, so G12 is the common defining review, and both are resolved. G12 takes signature (d,1) with d ≥ 1, and d = 10 gives the eleven dimensions of tex:678 and tex:1057."
+ },
+ "S19+8": {
+  "verdict": "right",
+  "why": "Both entries have exactly the defining reviews Y01, Y21 and V04 and are resolved. The dimension that tex:674 and tex:694 ask for is a number attached to a variety by the Dimension row of Y01, so the notion is the same."
+ },
+ "S20~2": {
+  "verdict": "right",
+  "why": "The representations of C₂ with multiplicities (1,1) form B(𝔾ₘ×𝔾ₘ) of dimension −2, the sign alone gives B𝔾ₘ of dimension −1, and both coarse points are isolated. CLM-0206 takes the coarse classifier for M03 with value 0 in the lane of CLM-0098."
+ },
+ "S22~1": {
+  "verdict": "right",
+  "why": "B01 is BG for a Lie group, the table of D05 takes G discrete, its Range line refers to every topological group as in CL06, and D10 takes small categories with monoids as the case of one object. Discrete ℝ has no countable basis, so the table of D05 is no special case of B01."
+ },
+ "S22+0": {
+  "verdict": "right",
+  "why": "The Range lines of J01 and J12 begin with a field or skew field K, and both tables take K=ℝ in finite dimension. The numbers 1344 = 8·168 and 40320 = 8! are right."
+ },
+ "S22+1": {
+  "verdict": "right",
+  "why": "The table of J05 takes connections D with Dg = −2θ⊗g for a positive-definite class, and its Range line has the definition for parabolic geometries. A search confirms Čap and Slovák, Weyl structures for parabolic geometries, Mathematica Scandinavica 93 (2003)."
+ },
+ "S23+0": {
+  "verdict": "right",
+  "why": "A sum of r pure tensors with two factors has a matrix of rank at most r, and a matrix of rank r is such a sum, so the two numbers agree. For e₁⊗e₁⊗e₂+e₁⊗e₂⊗e₁+e₂⊗e₁⊗e₁ the plane of slices has determinant −s² and only one line of rank one, so the length is 3 while every grouping has rank 2, and MA19 to MA23 use the word rank for dimensions and matrices only."
+ },
+ "S23+1": {
+  "verdict": "right",
+  "why": "MA19 takes a limit over all tensor powers and MA21 an ultraproduct, which has an element of rank 1/√2 that no finite stage has, since the normalized ranks there are k/2ⁿ. The introduction of the page uses the same words."
+ },
+ "S24~4": {
+  "verdict": "right",
+  "why": "A script finds 283 Range lines, each above a table, and in every one a sentence on the table or its rows, most of them with the case taken and some, as Y03, W04, MA04, ZD12 and SX17, with the generality in which the rows hold. The introductions that fix a base, a space or a group were compared with the Structure rows below them, and each review that leaves the frame names its own data."
+ },
+ "S25+0": {
+  "verdict": "right",
+  "why": "Homomorphisms of strictly affinoid algebras over a nontrivially valued K are continuous. For a radius r without a power in the value group the map a+bε ↦ a+(b+E(a))ε on F[ε]/(ε²) is an unbounded automorphism, and search excerpts of Yoshikawa, arXiv 2505.18428, have an unbounded map of the same kind from a derivation into K_r{T}/(T²)."
+ },
+ "S25+1": {
+  "verdict": "right",
+  "why": "The same example a+bε ↦ a+(b+E(a))ε on F[ε]/(ε²) respects products and is unbounded, so the word strictly is needed. T29 says that the table keeps strict affinoids, and r-03b-ledger takes strictly k-affinoid algebras in its line on PR05 too."
+ },
+ "S25+2": {
+  "verdict": "right",
+  "why": "With speed v = 1 the local equation d(c(s),c(t)) = abs(s−t) characterizes unit-speed geodesics. The curves of speed 2 and speed 0 on ℝ satisfy the general equation and fail this one."
+ },
+ "S25+3": {
+  "verdict": "right",
+  "why": "With constant ranks dᵢ the Hausdorff dimension is Σ i(dᵢ−dᵢ₋₁), which equals n only for d₁ = n. The Grushin plane has Hausdorff dimension 2 = n although D is smaller than the tangent space on the line x = 0, so the hypothesis of constant ranks is needed."
+ },
+ "S25+4": {
+  "verdict": "right",
+  "why": "In the reduced case X lies near x in a submanifold N of dimension dim S, so S is open in N and near x equal to X, which gives a manifold. C∞(ℝ²)/(y²) has one stratum of dimension 1 and point derivations of dimension 2 and shows that reducedness is needed."
+ },
+ "S25+5": {
+  "verdict": "right",
+  "why": "For K complete, algebraically closed and nontrivially valued the K-points are dense in the analytification and tropicalization is proper, so the closure of their image is the whole tropical variety. For x² = p over ℚ_p the weight 1/2 occurs and no rational point has it."
+ },
+ "S25+6": {
+  "verdict": "right",
+  "why": "The slopes of the Newton polygon give all valuations of roots when K is algebraically closed, for the trivial valuation too. 1+x² over ℚ₃ has tropical root 0 and no zero in ℚ₃, so the hypothesis is needed."
+ },
+ "S25+7": {
+  "verdict": "right",
+  "why": "The fans {ℝ} in ℤ and {ℝ²} in ℤ² both have dual monoid 0 and give a point, so N is lost without strong convexity. With strongly convex cones the torus and the cones are recovered from the variety with torus action."
+ },
+ "S30~1": {
+  "verdict": "right",
+  "why": "C03 to C07, the Bridge of LI02, LI03 and LI04 take geometric Frobenius, and C02, the table of LI02 and M04 the arithmetic one, by CLM-0283, CLM-0116 and CLM-0119. For a₅ = −2 the Euler polynomial is 1+2T+5T², and the inverse eigenvalues give 1+(2/5)T+T²/5, so the convention has to be named."
+ },
+ "S30+0": {
+  "verdict": "right",
+  "why": "Pilot 6, CLM-0217, CLM-0219 and the Realization row of SX20 take arithmetic Frobenius. For χ₋₄ the value at p is ±1 and equals its inverse, so the character does not show the convention."
+ },
+ "S30+1": {
+  "verdict": "right",
+  "why": "The card of the arrow explicit names Langlands and Shahidi in a list of constructions and gives neither an explanation nor a source. C03 never mentions the method, and the only packet with the name Shahidi is C06, in the reference to Cogdell, Shahidi and Tsai."
+ },
+ "S30+2": {
+  "verdict": "right",
+  "why": "LC01 has semisimple global parameters compatible with the Satake data at unramified places and level N with legs outside N. LI03 and C04 fix geometric Frobenius and a level, as the words say."
+ },
+ "S30+3": {
+  "verdict": "right",
+  "why": "CLM-0078 cites Pilot 5 and MA12, and CLM-0115 cites Pilot 6. Pilot 5 calls E06 the linear dual of the rational Tate module."
+ },
+ "S30+4": {
+  "verdict": "right",
+  "why": "The inverse image of the periodic orbit C_p in the cover is the mapping torus of the multiplication by Frobenius at p, as search excerpts of Connes and Consani, Knots, Primes and the adele class space, state in Theorem 1.1. C01 cites their second paper for the same statement, and the monodromy and the orbit length log p agree."
+ },
+ "S30+5": {
+  "verdict": "right",
+  "why": "SC15 has 4^(s/2)β(s)Γ_ℝ(s+1), and C01 with CLM-0284 has (4/π)^((s+1)/2)Γ((s+1)/2)β(s). The quotient is 4^(1/2) = 2 for every s, and at s = 1 the values are 1/2 and 1 because β(1) = π/4."
+ },
+ "S31~7": {
+  "verdict": "right",
+  "why": "The pairing ⟨e,m′⟩−⟨e′,m⟩ modulo ℤ on weights and coweights has the root and coroot lattices as its kernel, so every maximal group contains them. For su(N), 2 ≤ N ≤ 12, an enumeration gives σ₁(N) maximal groups, all with N classes and permuted by S. For su(2) they are SU(2), SO(3)₊ and SO(3)₋, and S exchanges the first two and fixes the third, as in Aharony, Seiberg and Tachikawa."
+ },
+ "S31+0": {
+  "verdict": "right",
+  "why": "C12, CLM-0308, LI10 and LC11 take genus at least two. LC09 takes every smooth projective connected curve, and its dimension (g−1) dim G holds for genus zero and one too, for 𝔾ₘ with the values −1 and 0."
+ },
+ "S31+1": {
+  "verdict": "right",
+  "why": "CLM-0299, the transform c ↦ −1/c of the twist, is established, and CLM-0300, the global equivalence, is conjectural and blocked. C11 and LI09 say the same, with č = −1/(rc) and r = 1 for simply laced groups."
+ },
+ "S32~12": {
+  "verdict": "wrong",
+  "why": "The three examples are right, and the general statement is false: Q07-003#gln and Q07-003#excursion both carry the whole name of the row and have LI03 as their only defining review, so the review does not say which part each covers. The three components of Q03-006 all name ZD06, ZD18 and ZD19 as defining, and in both rows only the keys tell the parts apart."
+ },
+ "S32+0": {
+  "verdict": "right",
+  "why": "Let G be the constant group ℤ over a nonempty base S. It is étale, so flat and locally of finite presentation, and ST07 makes Bℤ algebraic. The pullback of the diagonal along two trivial torsors is ℤ×S → S, which is not quasi-compact, so Bℤ fails the condition of Laumon and Moret-Bailly. ST05, ST06 and ST08 to ST22 use affine groups of finite type, finite groups, 𝔾_m or stacks of bundles with affine diagonal, or claim no algebraicity, so they hold in both conventions."
+ },
+ "S32+1": {
+  "verdict": "right",
+  "why": "With b(α∨,α∨) = 2 for the short coroots the inverse form gives the short roots the squared length 2/m, so the basic form of the dual group is m·b⁻¹ and κ̌ = −κ⁻¹ = −(1/(mc))·b̌ for κ = c·b. LI09, PH32, C11 and the table of units in r-09-charts agree, and LI08 has the formula without the sign."
+ },
+ "S32+2": {
+  "verdict": "right",
+  "why": "The section Outside the reviews of r-09 has the calculation once, and the packet C12 states only the result. Recomputed: δ(A+cφ) = i(1+ct)ψ + i(t−c)ψ̃ vanishes only for t = c with c² = −1, where Ψ = ∞, and S turns this into ’t Hooft lines at Ψ = 0."
+ },
+ "S32+3": {
+  "verdict": "right",
+  "why": "The section What the representation keeps of VI03 quotes the sentence of the card and applies it to E06. By the comparison isomorphism the ℓ-adic representation of the decomposition group at ℓ gives H_dR ⊗ ℚℓ with its filtration, so the sentence has to change there with the card."
+ },
+ "S32+4": {
+  "verdict": "right",
+  "why": "The Range line of DG11 says that in this reading an 𝔽₁-scheme is the same as a monoid scheme of DG09, with the same maps. The manuscript lists monoid schemes, blue schemes and 𝔽₁-schemes side by side, and the crosswalk gives the first two names to DG09 and DG10."
+ },
+ "S32+5": {
+  "verdict": "right",
+  "why": "T^p−t is irreducible over 𝔽_p(t) by the criterion of Eisenstein at t, and over k̄ it equals (T−t^(1/p))^p. So the closed point has degree p and one point over k̄. The root is purely inseparable of degree p, so a separable closure contains no root. The new words hold in both conventions for geometric points and fit X(k̄) in the rest of the Range line. The separable degree of κ(x) is 1, as the sentence before says."
+ },
+ "S32+6": {
+  "verdict": "right",
+  "why": "For a proper flat morphism of finite presentation with geometrically reduced and geometrically connected fibers the global functions on a fiber over an algebraically closed field are the constants, and base change gives the statement. An excerpt of [Separated quotients of Picard schemes](https://arxiv.org/abs/1802.00618) has the same criterion. The example k(t^(1/p)) over k = 𝔽_p(t) is right: over a separable closure the fiber is one reduced point, and f_∗𝒪_X has rank p."
+ },
+ "S32+7": {
+  "verdict": "right",
+  "why": "The theorem of Grothendieck on the Picard scheme asks for integral fibers over algebraically closed fields, which is geometrically integral. Spec k(t^(1/p)) over k = 𝔽_p(t) and the conic x²+sy² = 0 over 𝔽₂(s) are integral over a separable closure and not reduced over an algebraic closure. So the old words depend on the convention and the new ones do not. The conic x²+y² = tz² of the next sentence has a closed fiber that is integral over ℝ and not geometrically integral, so it still marks the limit of the theorem."
+ },
+ "S32+8": {
+  "verdict": "right",
+  "why": "The example was calculated again. The discriminant of y² = x³+πx+t is −64π³, which is −π³ in characteristic three. At x³ = −t, y = 0 the ring of the closed fiber y² = x³+t has the maximal ideal (y), so the fiber is regular over a separable closure. Over κ(t^(1/3)) it has a cusp. So with fibers over a separable closure W would be semistable and lose this after a base change, against the last cell of the row. The rows on stable and Weierstrass models hold in both conventions, since nodes and components of a semistable fiber are defined over a separable closure and Weierstrass cubics are always geometrically integral."
+ },
+ "S32+9": {
+  "verdict": "right",
+  "why": "DEC-0000 is the baseline with 34 IDs, DEC-0001 registers 10 more, and records.json has 44 records. The packet VI01 has the condition of a separate registration decision, and the entry cubics recommends two more records."
+ },
+ "S32+11": {
+  "verdict": "right",
+  "why": "A search over the 354 claims finds DG17 in CLM-0185 only, and this claim is blocked."
+ },
+ "S32+12": {
+  "verdict": "right",
+  "why": "A search confirms title, authors, version 3 and a section 6 on Hecke eigensheaves, and no excerpt shows the formula. The count of dimensions gives the same shift for every G: a perverse eigensheaf has its coefficient over Bun_N in degree dim Bun_G − dim Bun_N, so the object with coefficient ℂ in degree 0 becomes perverse after the shift by −dim Bun_G + dim Bun_N."
+ },
+ "S32+13": {
+  "verdict": "right",
+  "why": "The claim stream has twelve claims with status conjectural, all blocked: 0173, 0174, 0183, 0184, 0185, 0187, 0282, 0300, 0307, 0308, 0309, 0312, and the release report counts twelve too. The table of R08 lists the first six as claims about the absolute program, and neither the route file nor the relation file names any of the twelve."
+ },
+ "S33~1": {
+  "verdict": "right",
+  "why": "MA01 takes any field k and coefficients in a field of characteristic zero, MA03 any field and any commutative ring, MA02 any commutative ring under the conditions of MA03, MA11 or MA27, and all tables take ℚ. MA11 needs a perfect field or a characteristic that is invertible in R, and H¹(C₂, sign lattice) = ℤ/2 shows that MA01 needs its condition on the coefficients."
+ },
+ "S33~2": {
+  "verdict": "right",
+  "why": "T12 and T40 link PH11, T38 takes any self-adjoint operator, T37 has quantization by operators, and the links of I11, I14, PH10, PH14, PH20, PH31 to PH33, PH37, PH38, PH40 and SX19 stand as the entry says. R02b states that a family link is navigation and asserts no inclusion."
+ },
+ "S33+0": {
+  "verdict": "right",
+  "why": "PR12 calls a positive functional of norm one a state, and for an algebra with unit this norm is ω(1). PR13 calls every ∗-homomorphism A → B(H) a representation and says when it is nondegenerate, for unital A exactly if π(1) = 1. The homomorphism ℂ → B(ℂ²) with 1 ↦ e₁₁ is a representation in the sense of PR13 with π(1) ≠ 1. So the old words are false for PR13 and the new words agree with both Range lines."
+ },
+ "S33+1": {
+  "verdict": "right",
+  "why": "R07 and R03b have lines under “Open questions for a person” that ask for the numbers of the notes on Gestalten in DC11 and DC19, and R03b narrows them to 9.5. The third column of section 10 names the packet that asked, and this row is the only one of the section whose third cell is empty. The order R07, R03b is the one of the other entries."
+ },
+ "S33+2": {
+  "verdict": "right",
+  "why": "Search excerpts of arXiv 1006.0092 say that the functor that forgets the Λ-structure should be seen as base change from 𝔽₁ to ℤ, and that it is natural to interpret the Witt space of X as X ×_{𝔽₁} Spec ℤ. The adjunction agrees: maps of Λ-rings A → W(B) are ring maps A → B, so the Witt space is the left adjoint of base change followed by base change. The words fit the paragraph on Spec ℤ in DG17 and the product in MA07."
+ },
+ "S33+3": {
+  "verdict": "right",
+  "why": "In the usual normalization the vanishing cycles of W = 0 are the constant sheaf shifted by one. The normalization with the cohomology of X for W = 0 therefore moves the reduced cohomology of a Milnor fiber from degree n−1 to degree n. This agrees with the forms on X with the differential dW∧, whose cohomology at an isolated point has degree n, and with W = x², where the odd class of ε spans the Hochschild homology and the Milnor fiber has two points."
+ },
+ "S33+4": {
+  "verdict": "right",
+  "why": "Excerpts of arXiv 2510.15196 and 2604.09116 give this definition. They say that the !-equivalences are stable under diagonals and base change, that analytic stacks in this sense are sheaves for the covers, and that every hypersheaf is one. The step to the condition with Čech nerves was checked. The realization of the Čech nerve of a cover maps to the affine by a monomorphism, so its diagonal is an equivalence, and descent holds after every base change. So this map is a !-equivalence, and both sides are countably presented. A sheaf with n-truncated values is a hypersheaf, so all four conditions agree there. A remark of the paper says that its category is the one of Clausen and Scholze up to questions of size. The new words leave open whether the third and the fourth condition are equivalent, and this does not make them wrong."
+ },
+ "S33+5": {
+  "verdict": "right",
+  "why": "A search excerpt of section 4.2 of arXiv 2510.15196 has the definition: analytic stacks arise from presheaves on affines by localizing at the countably presented !-equivalences. Its Remark 4.2.2 says that every hypersheaf for the covers of Clausen and Scholze is one. Authors, title and year agree with the arXiv listing. The old words stand once in DC20. The term !-equivalence is explained in DC20 only by the change S33+4 of the paragraph Conventions, so the two changes have to be adopted together."
+ },
+ "S33+6": {
+  "verdict": "right",
+  "why": "Search excerpts of arXiv 2410.13038 place universal !-covers and the criterion with a descendable f_∗1 in section 4.7 on exceptional descent. Corollary 4.7.5 has the hypotheses prim and descendable, and arXiv 2504.01780 cites Lemma 4.7.4 for the criterion. Sections 4.4 and 4.5 define suave and prim objects and maps, so they stay in the list. A map with f_! = f_∗ after every base change is prim, so the criterion covers the sentence of DC21."
+ },
+ "S33+7": {
+  "verdict": "right",
+  "why": "The published abstract of Moser (search excerpt) sorts the surgeries of type (p,q) on the torus knot of type (r,s) by abs(rsp+q). In SX26 slope p/q gives abs(rsq−p), so up to orientation her type (p,q) is the slope −q/p there. The order 120 for slope 1 and the map onto PSL₂(𝔽₇) for slope −1 were computed from the presentation."
+ },
+ "S33+8": {
+  "verdict": "right",
+  "why": "The abstract page of arXiv 1502.06582 says that an appendix points out a gap in the proofs of the theorems of Kay and Wald (1991) and partially fills it. The paper appeared in Classical and Quantum Gravity 33 (2016), 215001, so the year fits. The same paper still states that Kay and Wald proved the statement on Kerr spacetime, so the sentence in the row stays right."
+ },
+ "S33*0": {
+  "verdict": "wrong",
+  "why": "The words are false for 𝓜 = M = 𝔸¹/ℤ over ℂ, where every point is dense. They hold for a quasi-separated M, and MD23 asks for that now."
+ },
+ "S33*1": {
+  "verdict": "right",
+  "why": "The action of Q₈ on S² was recalculated: the stabilizers have order 2 in general and order 4 at six points, which form three points of the quotient. The old words give −1/4, the effective quotient with the orders 2, 2, 2 gives 1/2, and the value of χ for [S²/Q₈] is 2/8 = 1/4. Over the effective base S³/Q₈ has e = ±1/2, because H₁ has order 4, so the rule on geometries gives S³. ST24 has the formula for a trivial generic stabilizer."
+ },
+ "S33*2": {
+  "verdict": "right",
+  "why": "Apart from the new words no line of ST21 and no line at the head of its page says that k is a field. ℤ[x]/(2x) has the torsion element x, so G is not flat over ℤ and G → Spec ℤ is no fpqc cover. Over a field the algebra of G is nonzero and free, so every torsor P → T is affine and faithfully flat. The other sentences of the Range line hold over a field."
+ },
+ "S33*3": {
+  "verdict": "right",
+  "why": "Search excerpts give the paper with this author, title and year and its theorem on the group generated by the orthochronous Lorentz group, the translations and the dilations. The excerpt of Kim, arXiv 1003.0503, states it for dimension at least three and says that it fails in dimension two, as the maps (a(u),b(v)) show. L25 and T14 named no source."
+ },
+ "S33*4": {
+  "verdict": "right",
+  "why": "The crosswalk has Z14 and Z21 as defining reviews of O13-003#spectra and D07 as that of O03-007#d07, so the row is complete. Z14 sends the general commutative Banach ring to Z21, and Z21 defines its spectrum and describes ℳ(ℤ). ℤ contains no field."
+ },
+ "S33*5": {
+  "verdict": "right",
+  "why": "The link and the reason are right. The witness now says why the Kummer motive of 2 does not split."
+ },
+ "S33*6": {
+  "verdict": "right",
+  "why": "The crosswalk has ST26 as defining review of O15-014#st14 and of X09-038#st14, and ST14 and PH18 both send connections to ST26. ST26 defines connective structure and curving for the band U(1). The exterior derivative of i x dy∧dz is i dx∧dy∧dz and that of 0 is 0."
+ },
+ "S33*7": {
+  "verdict": "right",
+  "why": "The crosswalk has AM04 and AM19 as defining reviews of O18-004#stacks and of Q04-006#hilbert-stack, and the row now has all defining reviews of its six entries. AM19 defines both stacks for every totally real field. 2cos(2π/7) is a root of x³+x²−2x−1, which is irreducible with discriminant 49 and three real roots, so n = 3."
+ },
+ "S33*8": {
+  "verdict": "right",
+  "why": "The new words are true, have 68 characters and fit the sentence before them. The bracket rule for x², x³, p², p³ and the symmetric products was checked in the Weyl algebra, and the two values of Q(x²p²) differ by ħ²/3. The example on ℝ²∖{0} satisfies the rule and is irreducible for bounded operators. One step of the witness needs more: the brackets with x, p and xp leave a constant in Q(xp), since xp+c, x²p+2cx and xp²+2cp satisfy all of them. The bracket {x²,p²}=4xp removes it. The sentence for the page of evidence is true."
+ },
+ "S33*9": {
+  "verdict": "right",
+  "why": "The spaces 𝔉(K,N) are separable and metrizable for all three classes, the theorem holds for such manifolds, and without the condition the sentence is false."
+ },
+ "S33*10": {
+  "verdict": "right",
+  "why": "Over ℂ the torus and the unipotent group bring every oper of an adjoint group to one normal form with r Laurent series. For PGL₂ the changes x+2u and y−u²−xu−u′ were checked over ℚ and modulo 2 and 3. In characteristic two u = 1/t fixes the oper with x = y = 0, so the old words are false there. The new words fit the sentence and the paper over ℂ."
+ },
+ "S33*11": {
+  "verdict": "right",
+  "why": "The example 𝔸¹/ℤ and both directions of the argument were derived again, and every sentence of MD23, MD01, CL22 and the pages that link them stays true for a quasi-separated M, also for a stack 𝓜 with any diagonal as ST05 allows, while the fine and coarse kinds need no condition because their definitions fix the points."
+ },
+ "S33*12": {
+  "verdict": "right",
+  "why": "The new links agree with the crosswalk. The reason and the witness now name the four other rows with a gap."
+ },
+ "S33*13": {
+  "verdict": "right",
+  "why": "The statement is exact for algebraically closed k. Over other perfect fields a constant factor and stabilizers that are no constant groups occur."
+ }
+}

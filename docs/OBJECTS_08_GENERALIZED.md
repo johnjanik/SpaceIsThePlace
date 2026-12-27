@@ -54,7 +54,7 @@ Generalized Kähler manifolds · [T21](FAMILIES_16_30.md#t21) · [T17](FAMILIES_
 
 | Principle | Model under review |
 |---|---|
-| Structure | Two commuting integrable generalized complex structures on the same Courant bundle with −𝒥₁𝒥₂ positive in the sense that pairing a nonzero e with its image is positive |
+| Structure | Two commuting integrable generalized complex structures as in [N24](OBJECTS_08_GENERALIZED.md#n24) on the same Courant bundle with −𝒥₁𝒥₂ positive in the sense that pairing a nonzero e with its image is positive |
 | Symmetry | Common stabilizer of the ordered pair |
 | Dimension | Base real 2m, positive and negative subbundles each rank 2m |
 | Classification | Compare ordered pairs up to common Courant isomorphism. The induced generalized metric alone forgets the pair |
@@ -62,7 +62,7 @@ Generalized Kähler manifolds · [T21](FAMILIES_16_30.md#t21) · [T17](FAMILIES_
 
 **G** Evaluate the product pairing on vectors and covectors. **T** A generalized metric reduces the split orthogonal group. **Cn** No canonical operator realization selected. **Sch** Both eigenbundles must satisfy involutivity.
 
-**Check.** With ω(X,Y)=g(JX,Y), take 𝒥₁=(J,−J*) diagonally and 𝒥₂(X,α)=(−ω⁻¹α,ωX) using contraction. Then −𝒥₁𝒥₂(X,α)=(g⁻¹α,gX). Pairing with (X,α) gives half the sum of the squared norms, strictly positive away from zero.
+**Check.** With ω(X,Y)=g(JX,Y), take 𝒥₁=(J,−J*) diagonally, the negative of the structure that N24 gives to J, and 𝒥₂(X,α)=(−ω⁻¹α,ωX) using contraction. Then −𝒥₁𝒥₂(X,α)=(g⁻¹α,gX). Pairing with (X,α) gives half the sum of the squared norms, strictly positive away from zero.
 
 ## N25
 

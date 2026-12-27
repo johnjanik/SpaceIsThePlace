@@ -1,0 +1,244 @@
+{
+ "batch": "S30",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The Realization row of LI02 has arithmetic Frobenius on the covariant Tate module and its Bridge has geometric Frobenius Φᵥ. So LI02 belongs to both sides of the row."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "new": "geometric in [C03](chart-03.md) (arithmetic for M04), [C04](chart-04.md), [C05](chart-05.md), [C06](chart-06.md), [C07](chart-07.md), the Bridge of [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02), [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03)",
+   "why": "The content is right: C03 has geometric Frobenius on the arrow congruences and CLM-0079, and CLM-0116 and CLM-0119 have arithmetic Frobenius for M04. The words “apart from M04, C04, C05” can be read as one list of exceptions. The bracket removes this. C06 sends a uniformizer to geometric Frobenius Φ and C07 has Φ = diag(1/q,1), so a reader who comes from C01 needs them in this row too."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The Range line of SC07 has Tₚ on aₙ and the polynomial X²−aₚX+ψ(p)p^(k−1), whose roots have the product ψ(p)p^(k−1). These are the classical coefficients."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "C03 has 1−λₚT+ξ(p)T² on converse and X²−aₚX+χ(p)p^(w−1) on congruences, SC11 has the first form, and the table of SC07 has αₚβₚ = 1. Since λₙ = aₙ/n^((k−1)/2), the series Σλₙn^(−s) is the classical one at s+(k−1)/2, as the last cell says."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "I put h(u) = ‖u‖^(−1/2)g(log ‖u‖) into the local term of C02. For ‖u‖ = p^(−m) one has ‖1−u‖ = 1 and h(u⁻¹) = p^(−m/2)g(m log p). For ‖u‖ = p^m one has ‖1−u‖ = p^m and h(u⁻¹) = p^(m/2)g(−m log p). With volume log p for the units both give (log p)p^(−m/2) times g at ±m log p, the prime term of SC05 with the sign changed. The g of the last cell is therefore the h of SC05."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "C01 speaks of the circle, of logarithmic time and of the length, and the word period does not occur there. SC02 has “The return period is L = log p” and C13 has the log period."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "LI07 identifies its two parity components by the modification at one marked point, in its formulas the one at ∞, and C10 says the same. Its Hecke operators and those of SC12 sit at unmarked points. SC12 has the unitary K in this role, and the new sentence names only C10 and LI07."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "After edit 8 SC15 has the number with its name. No review has a Gauss sum, so this word stays in the list."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "For χ times ‖·‖^(iλ) the functional equation gives ε(χ‖·‖^(iλ)) = ε(χ)(abs(d)N𝔣)^(−iλ), again of absolute value one, so the sentence holds for every unitary χ. For χ₋₄ the theta rule of C01 gives 1, as C02 says. Search excerpts of a survey of Tate’s work use the name for the constant W(χ) of absolute value one in this functional equation. SC11 has the word for the numbers ε_χ of its twists, in the same meaning."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The Range line of LI03 creates legs by an invariant vector, lets Galois elements act and annihilates the legs by an invariant form. This is as much as C04 has. Partial Frobenius is used there without a definition, and no review names Drinfeld’s lemma."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "C01 has “§3 preceding Theorem 3.12” and “Theorem 3.12(iii)” and never Theorem 1.1. Pilot 6 and the six claims of the row cite Theorem 1.1 of arXiv 2501.06560, AC04 and MA16 Theorem 1.1 of arXiv 2401.08401."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Three searches of my own give the same statements with these numbers: Theorem 64.20.2 for the L-function of a ℚ_ℓ-sheaf on a scheme of finite type over a finite field as a product of determinants on compactly supported cohomology, and Theorem 64.20.5 for the finite dimensions, the range 0 ≤ i ≤ 2 dim X and the trace formula. The section reduces the first to the second. These are the statements of C05. The same excerpts give the permanent tags 03V0 and 03V2 of the two theorems. The check refuses tags that the corpus does not have, so the text stays without them."
+  },
+  {
+   "index": 12,
+   "verdict": "accept",
+   "why": "Counted by a script from the review heads and the links of the tables: 111 reviews, 49 in the last table, 61 in the list, SC15 in neither. SC15 and SC07 enter the table and SC07 leaves the list, so 51 and 60 add up to 111. S31 and its second reader do not change either table."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "SC07 has the newform of CLM-0302 and the polynomial of CLM-0304, so it stands behind two arrows."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "SC15 has the characters of the arrow heckeL with their conductor, factors at infinity and functional equation."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "SX12 is entire for n ≥ 2 only, because the trivial character has a pole. AC07 has the factor 1 at 2 and Γℝ(s+1) and no continuation. For χ₋₄ the function of SC15 is 4^(s/2)Γℝ(s+1)β(s) with ε = 1."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "SC11 has all hypotheses of CLM-0302 and SC07 the word newform of its conclusion."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "I compared the hypotheses of SC11 with C03 one by one: weight, parity of ξ, bound O(√n), Euler factors, λₚ = ξ(p)·conjugate(λₚ), twists of conductor prime to N, factor εχ(Nq²)^(1/2−s), polynomial for the trivial character. SX13 asks for entire functions that are bounded in vertical strips, with given functional equations. SC11 asks for meromorphic ones with some ε_χ. So Weil asks more on the analytic side, and Booker asks for the Euler product."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "The Range line of SC07 has the polynomial of this row and says to which Frobenius it belongs."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "If arithmetic Frobenius has the eigenvalues α and β on V, geometric Frobenius has α and β on the dual of V. C03 takes geometric Frobenius on its representation, and it calls the one of SX14 dual to its own."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "row-085": "agree: C02, SC05, LC17, CLM-0285 and CLM-0286. I derived the terms at p from the substitution. They are minus those of SC05, and LC17 has other operators.",
+  "row-104": "agree: LC05, Z19, LI05 and C07 with CLM-0293, CLM-0294 and CLM-0298. LC05 allows every local field, and G(F) belongs to the trivial bundle in all of them.",
+  "row-030": "agree: one orbit of length log p in all five places. Only DY16 has the letter Cₚ, for the orbit that it takes from OS20.",
+  "row-069": "agree: the two theorem numbers of edit 11, found again by three searches of my own.",
+  "row-058": "missed: added 1. C03 neither explains nor cites the method of Langlands and Shahidi.",
+  "row-004": "agree: C04 has T for q^(−s deg v) and says that C05 and CLM-0289 have T for q^(−s). C05 writes T^deg(v).",
+  "row-049": "agree: N in C06 and LI04, the monodromy of an oper in C10 and SC13.",
+  "row-003": "agree: the card of modularity is unchanged and its queue entry is open. C03, SX20 and LI02 have the hypotheses that the row names.",
+  "row-005": "agree: C07, LI05 and CLM-0291 fix the root. The other root changes the parameter of GL₂ by the unramified quadratic character, as LI05 says.",
+  "row-077": "agree: 34 of the 40 reviews of Q08, counted by a script.",
+  "row-052": "agree: open stabilizers in C06, C07 and LI04, and t^N𝔤[[t]] for large N in C08.",
+  "row-078": "agree: all 11 reviews of Q09, counted by a script.",
+  "row-016": "agree: beside edits 0 and 1. I compared every sentence of the register with a Frobenius element. U11, U20, MA01, MA02, MA26, MD20 and OS19 are arithmetic or name both, MA27 and LC15 geometric. Each names its choice.",
+  "row-018": "missed: added 5. The quotient 2 and the values 1 and 1/2 are right, and SC15 has the second form without a place in the row.",
+  "row-068": "agree: beside edit 10. Added 4 says what search excerpts give for the question.",
+  "row-020": "agree: f(t+L) = exp(iθ)f(t) against the gluing of DY03 gives A⁻¹, as SC02 says.",
+  "row-021": "agree: C01 has rec(r,u) = u⁻¹, AC04 and OS19 read u as ζ ↦ ζᵘ and call it the inverse.",
+  "row-031": "agree: CLM-0251, 0254, 0255, 0283 and 0258 against CLM-0115 to CLM-0119, one by one.",
+  "row-033": "agree: the vectors fixed by all r(u)exp(t_ℓ(u)N) are the inertia invariants of ker N.",
+  "row-080": "agree: MA01 and AC05 have the projectors, the permutation representation and coefficients of characteristic zero.",
+  "row-083": "agree: DY03, DY16, MA16, MA24 and AC04 with C01. AC04 and MA24 invert the unit 1/p before they read it as ζ ↦ ζᵘ, which row-021 translates.",
+  "row-084": "agree: SX20, AC07 and LI02 with C02. The row says itself that the sign hides the choice of Frobenius.",
+  "row-087": "agree: LC03, AM06 and AM11 ask for small or neat level, and the principal level N is neat for N ≥ 3.",
+  "row-088": "agree: beside edits 18 and 19. SX14 has the general statement on two eigenforms, and C03 its hypothesis at one prime.",
+  "row-089": "agree: SX12 and LI02 have a₁ = 1 and the polynomials 1−τ(p)T+p¹¹T² and 1−aₚT+pT².",
+  "row-090": "missed: added 0. The row puts geometric Frobenius on M04, where Pilot 6 and SX20 have the arithmetic one.",
+  "row-091": "missed: added 3. The sign character stands in Pilot 6.",
+  "row-092": "agree: LI02 has aₚ on both sides of the duality, and LI01 is arithmetic like CLM-0116.",
+  "row-095": "agree: the Bridge of LI03 has all hypotheses of CLM-0260 to CLM-0262.",
+  "row-096": "missed: added 2. LC01 names no Frobenius element and no condition on ramification.",
+  "row-097": "agree: Frobenius on the test base in LC01, AM10, MA06 and CL15, ℓ prime to q in AM10 and LC01.",
+  "row-098": "agree: H¹_c of 𝔾ₘ has the eigenvalue 1 and H²_c the eigenvalue q, derived from the exact sequence and from the qⁿ−1 points.",
+  "row-100": "agree: LI04, LC15 and SC11 with C06. With diag(‖w‖^(1/2), ‖w‖^(−1/2)) the matrix E₁₂ is multiplied by ‖w‖.",
+  "row-101": "agree: ΦNΦ⁻¹ = N/q for Φ = diag(q⁻¹,1), and the inverse factors are (1−q⁻¹T)(1−T) and 1−q⁻¹T.",
+  "row-102": "agree: the substitution u = ay gives χ(a)‖a‖^(s−1/2), hence −1 for a = 3 and s = 1/2.",
+  "row-103": "agree: LI05, LC15 and LI04 with C07, CLM-0291 and CLM-0292.",
+  "row-105": "agree: Z20 has the convention and the test of 1 against ξ, MA17 refers to Z20 and has the order zero."
+ },
+ "added": [
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "for E with i = 1 and for M04 with i = 0.",
+   "new": "for E with i = 1 and for M04 with i = 0. Pilot 6 and [SX20](../../SUPPLEMENTAL_10_CONJECTURES.md#sx20) take arithmetic Frobenius for M04, which acts on the sign line by the same number.",
+   "kind": "convention",
+   "with": [
+    "SX20",
+    "LI02",
+    "CLM-0217",
+    "CLM-0118"
+   ],
+   "why": "The row names geometric Frobenius for E and for M04. The first table of the page says after edit 1 that C03 is arithmetic for M04, and SX20, which stands in this row, takes arithmetic Frobenius.",
+   "witness": "CLM-0217 and CLM-0219 have arithmetic Frobenius on the inertia invariants of M05, and SX20 has the same choice in its table. At an odd prime the sign line has the scalar χ₋₄(p) = ±1, which is its own inverse, so both choices give 1/(1−χ₋₄(p)p^(−s)). The character of order four modulo 5 would give i and −i at 2.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": " · the method of Langlands and Shahidi",
+   "new": " · the method of Langlands and Shahidi, named on the card of explicit without an explanation or a source",
+   "kind": "false",
+   "with": [
+    "own check"
+   ],
+   "why": "The sentence above the list says that the packet explains each name or cites a source for it. C03 never mentions this method.",
+   "witness": "A search for Shahidi finds the body of the card explicit in global.json, “Standard and automorphic L-functions (Godement–Jacquet; Langlands–Shahidi; Rankin–Selberg)”, this list, and a paper of Cogdell, Shahidi and Tsai in C06 on another subject. The line of C03 on explicit has only the claims CLM-0080 and CLM-0117.",
+   "source": "Search for the name in the packets, the cards and the reviews"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "semisimple parameters unramified outside N and Satake compatibility with geometric Frobenius agree in [C04](chart-04.md), [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03) and [LC01](../../CLASSIFIERS_06_ARITHMETIC.md#lc01).",
+   "new": "semisimple parameters and Satake compatibility at the unramified places agree in [C04](chart-04.md), [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03) and [LC01](../../CLASSIFIERS_06_ARITHMETIC.md#lc01). C04 and LI03 name geometric Frobenius, and C04 adds that the parameters are unramified outside N.",
+   "kind": "false",
+   "with": [
+    "LC01",
+    "LI03",
+    "CLM-0263",
+    "CLM-0264"
+   ],
+   "why": "The row says that LC01 has geometric Frobenius and parameters that are unramified outside N. LC01 names neither, and LI03 has only the first.",
+   "witness": "LC01 has “semisimple global parameters compatible with unramified Satake data” and puts the legs outside N. LI03 has “Fix geometric Frobenius and the matching Satake normalization here” and a fixed level. The condition on ramification stands in C04 and in CLM-0263, geometric Frobenius also in CLM-0264.",
+   "source": "Comparison of the texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "and Pilot 5 describe them.",
+   "new": "and Pilot 5 describe them for E and Pilot 6 for the sign.",
+   "kind": "reference",
+   "with": [
+    "LC19",
+    "MA12",
+    "CLM-0115"
+   ],
+   "why": "The row says that LC19, MA12 and Pilot 5 describe the realization of the sign character. None of them speaks of it.",
+   "witness": "LC19 has the ℓ-adic cohomology of a variety over ℚ, MA12 the summand h¹(E), and Pilot 5 is about E. The source line of CLM-0115 is Pilot 6, section Transport.",
+   "source": "Comparison of the texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "Which theorem stands where?",
+   "new": "Which theorem stands where? Search excerpts give the mapping torus as Theorem 1.1 of arXiv 2401.08401. For arXiv 2501.06560 they describe finite covers in which the return along the orbit is Frobenius, the statement that [C01](chart-01.md) uses.",
+   "kind": "source",
+   "with": [
+    "AC04",
+    "MA16",
+    "CLM-0112",
+    "CLM-0119"
+   ],
+   "why": "Search excerpts answer a part of the question, and the lists of R08 already have the first half. The person who opens the two papers learns what to look for in each. The number in arXiv 2501.06560 stays open.",
+   "witness": "The abstract of a lecture of Connes in 2024 and a survey of 2026 have the inverse image of the orbit as the mapping torus of multiplication by Frobenius on a Galois group. The lists of R08 have this from excerpts as Theorem 1.1 of arXiv 2401.08401, and an excerpt of the same paper gives Theorem 1.2 as the version for S = {p, q, ∞}. Excerpts of arXiv 2501.06560 say that finite abelian extensions of ℚ give finite covers of the sector of ℚ and that the monodromy of the orbit of length log p is the Frobenius at p. C01 takes this from its Theorem 3.12(iii).",
+   "source": "Search excerpts of arXiv 2401.08401, arXiv 2501.06560, the lecture abstract and the survey, no page opened"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "4^(s/2) Γℝ(s+1) β(s) in Pilot 6, with the real factor of",
+   "new": "4^(s/2) Γℝ(s+1) β(s) in Pilot 6 and in [SC15](../../CLASSIFIERS_10_SCALING.md#sc15), with the real factor of",
+   "kind": "convention",
+   "with": [
+    "SC15",
+    "CLM-0284"
+   ],
+   "why": "SC15 is newer than this table. Its completed function for χ₋₄ is half of the one of C01, and no text says so.",
+   "witness": "For F = ℚ, d = 1, N𝔣 = 4 and the odd character SC15 gives Λ(s,χ) = 4^(s/2)β(s)Γℝ(s+1) = 4^(s/2)π^(−(s+1)/2)Γ((s+1)/2)β(s). C01 has (4/π)^((s+1)/2)Γ((s+1)/2)β(s), which is 4^(1/2) = 2 times this. At s = 1 the values are 1/2 and 1. Both satisfy Λ(s) = Λ(1−s), because the factor is constant.",
+   "source": "derivation"
+  }
+ ],
+ "tests": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The code runs. The transformation factor is 1 modulo 4 and another number of absolute value one for the character of order four modulo 5, and the wrong rule with the same character on both sides fails there."
+  }
+ ],
+ "disputes": [
+  "Which theorem of arXiv 2501.06560 the sources mean stays open under src-sites: C01 cites 3.12(iii), Pilot 6 and six claims 1.1, and no page with the text could be opened.",
+  "Theorem 11.4.5 and Remark 11.4.6 of the Berkeley lectures (C07, Z20) are still not confirmed; for Theorem I.9.6 of Fargues and Scholze a search excerpt of arXiv 2609.16387 cites part (viii) for parabolic induction, and part (ix) was not found."
+ ]
+}

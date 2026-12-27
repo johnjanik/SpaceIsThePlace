@@ -12,7 +12,7 @@ Finite-dimensional quantum state spaces · [T36](FAMILIES_31_45.md#t36) · [T37]
 
 | Principle | Model under review |
 |---|---|
-| Structure | Density matrices ρ ≥ 0 of trace one on ℂᵈ. Arrows are completely positive trace-preserving linear maps on matrix algebras acting on states |
+| Structure | Density matrices ρ ≥ 0 of trace one on ℂᵈ. Arrows are completely positive trace-preserving linear maps on matrix algebras acting on states, the channels of [PH11](CLASSIFIERS_08_QUANTUM.md#ph11) |
 | Symmetry | Unitary conjugation preserves the spectrum |
 | Dimension | Hilbert dimension d, full state space affine real dimension d²−1, pure-state manifold ℂP^(d−1) of real dimension 2d−2 |
 | Classification | Unordered eigenvalues classify unitary orbits. The entire matrix is needed for a state in a fixed basis |

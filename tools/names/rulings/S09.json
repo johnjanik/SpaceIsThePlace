@@ -1,0 +1,10 @@
+[
+ {
+  "in": "edits",
+  "id": "MD01",
+  "has": "More kinds are in use",
+  "field": "witness",
+  "old": "An adequate space identifies two objects over an algebraically closed field exactly if their closures meet, over every base.",
+  "new": "An adequate space identifies two objects over an algebraically closed field k exactly if their closures in the base change to k meet."
+ }
+]

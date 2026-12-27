@@ -53,7 +53,7 @@ Projective schemes over S · [T26](FAMILIES_16_30.md#t26)
 | Structure | Here require a closed immersion into some ℙⁿ over S. Compare by S-isomorphism unless an embedding is explicitly marked |
 | Symmetry | Automorphisms need not preserve a chosen polarization |
 | Dimension | Fiber dimensions can differ from ambient projective dimension |
-| Classification | Embedded flat families with fixed Hilbert polynomial are parametrized by the appropriate Hilbert scheme over a field |
+| Classification | Embedded flat families with fixed Hilbert polynomial are parametrized by the Hilbert scheme of [MD02](OBJECTS_17_FUNCTORS.md#md02) over every locally Noetherian base S |
 | Realization | Forget the immersion to retain a proper S-scheme |
 
 **G** A test scheme carries a family of closed subschemes in the embedded problem. **T** A chosen ample line bundle supplies tensor powers. **Cn** Complex projective points give a compact analytic space over ℂ. **Sch** The homogeneous ideal sheaf retains nonreduced equations.

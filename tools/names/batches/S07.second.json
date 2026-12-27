@@ -1,0 +1,163 @@
+{
+ "batch": "S07",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Z21 defines ℳ(A) for every commutative Banach ring with ‖1‖ ≤ 1 and without a base field, and its reading Sch states the same finite covers. The square-zero ε of the Check has x(ε)² = x(ε²) = 0 at every point, so ℳ(A) and ℳ(A/ε) agree, as DC12 says. A search excerpt of Berkovich Motives has the same definition of an arc-cover, with a finite subset of the family."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "The spectrum of an affinoid algebra is compact, so the analytic affine line is no space of Z14 and is one of Z03. The order rigid, Berkovich, adic now fits Z04, Z03, Z05. The log structure in DG08 lives on the étale site, which Z03 supports for spaces that are not good too."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "The gluing of two copies of ℂ along ℂ∖{0} satisfies the local definition of Z21 and has two points without disjoint neighborhoods. Affine n-space over ℂ is ℂⁿ, because by Gelfand and Mazur every multiplicative seminorm on ℂ[T₁,…,T_n] that extends the absolute value of ℂ is evaluation at a point. Finitely many sections generate a coherent ideal by Oka, so for a Hausdorff space the two definitions agree. T28 asks for Hausdorff too. The next sentence on Z03 needs no such hypothesis, since the Range line of Z03 asks only for locally Hausdorff spaces."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "The Range line of DG12 states the limit over all closed embeddings of a quasiprojective X in quasiprojective toric varieties, and its table fixes the torus embedding of DG01. So the contrast holds for the table only."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "Search excerpts give this definition as Definition 6.8 of arXiv 1704.03806 and Definition 2.3.2 of arXiv 1306.1222. Divide 𝒜 = [𝔸²/𝔾_m²] by the exchange of the factors. The closed point has the automorphism group 𝔾_m² ⋊ ℤ/2, which is disconnected, and an open neighborhood of it in the quotient is the whole stack, so gluing along opens gives no such stack. The map from 𝒜 is étale, strict and of degree two. Strict maps from an Artin cone are faithful on automorphisms, because Hom(Pᵍᵖ,𝔾_m) acts faithfully on the log structure at the closed point, so the word representable of some sources is implied. The dimension stays zero under étale covers, so the Dimension row still holds, and the equivalence with cone stacks in DG07 becomes true as it stands."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The Realization row of U19 has the quotient ℚ×∖𝔸_ℚ/∏ℤ_ℓ×, and U07 and MA16 use the same quotient for the points over ℝ_max. MA14 has the same half-line, dilations and sheaf."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "DG13 defines ℝ_max with max, ordinary addition, −∞ as zero and 0 as unit. From max(a,a) = a follows A+A = A for matrices, and matrix products distribute because addition of reals distributes over max. For n ≥ 2 the matrices do not commute, as DG03 says."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "Both tables take bounded multiplicative seminorms on an affinoid algebra over a complete non-Archimedean field that extend its absolute value, with the same residue field ℋ(x). The Range line of Z14 allows arbitrary radii and a trivially valued field, which PR05 does not exclude."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The Range line of J08 has the metrics exp(−(ξ,η)ₓ) on the boundary of a proper CAT(−1) space and links G06. Reading (f) of SX73 has classes of geodesic rays and links G06. Both new pointers lead to the boundary of the Realization row."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The Range line of L01 has the half-space charts, ∂M of dimension n−1 and the collar, so the old sentence asked for something the review contains. Reading (b) of SX73 has the same charts and the same dimension."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "At a geometric point on exactly r branches the divisor is x₁⋯x_r = 0 in étale coordinates and M̄ = ℕ^r, so the rank is r. The nodal cubic has one component and a node on two branches, which the old wording misses. The set of points on exactly r branches is smooth of codimension r, so its connected components are irreducible. DG04 has the rank and no strata, and DG08 counts the vanishing coordinates in the same way. DG15 says the same on the toric side, where the rank of the stabilizer is the codimension of the stratum."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "Two searches restricted to the site of Kedlaya return section 21 with the statement that it is based on lecture 19 of the course, and Definition 21.1.1 with accessible functors from analytic rings to sets and a limit condition for hypercovers of AnSpec(A) by !-able maps. The page itself could not be opened."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "AC01 DG19": "agree: AC01 speaks of six definitions of schemes over 𝔽₁ in DG19, and DG19 has six readings. Neither chooses one of them as the base.",
+  "DG01 DG02": "agree: Both take finite complexes with rational slopes and real constants, up to common subdivision. The segment [0,2] with weight one is a complex of DG02 and fails the balancing of DG01 at its ends.",
+  "DG19 MA07": "agree: Reading 2 forgets the Λ-structure, and MA07 lifts the Frobenius maps to the Witt space of a ring over ℤ. For flat schemes both use commuting lifts ψ_p.",
+  "Z04 Z05": "agree: Both use algebras topologically of finite type over K. −1 is no square in 𝔽₃, so T²+1 gives a point of degree two in Z04, and the valuation with v(p)=(1,0) and v(T)=(0,1) in Z05 is bounded on the unit ball and specializes the Gauss point.",
+  "DG12 PR05": "agree: DG12 takes u ↦ −log|x^u| on seminorms without a bound, which the Range line of PR05 allows for schemes of finite type. The points 1 and 1+a both have |T| = 1.",
+  "U13 Z06": "agree: ℚ_p is discretely valued, and Z06 excludes it by name.",
+  "DG03 MA08": "agree: The maps a ↦ na preserve max, sum, 0 and −∞, so ℤ_max with ℕ× acting satisfies the laws of DG03.",
+  "DC20 Z13": "agree: DC20 names complex spaces as examples and makes no other statement on them.",
+  "DG06 DG08": "agree: ℤ[1/p]≥0 is saturated, of rank one, with two faces and without finite generation, which the Range line of DG06 allows. The rank of ℕ^r counts vanishing coordinates.",
+  "Z02 Z03": "agree: Complex manifolds and non-Archimedean spaces have no object in common, and neither review says anything on the other.",
+  "Z04 Z13": "agree: The two reviews share the word analytic only. Z04 has a Grothendieck topology on maximal ideals, Z13 a Hausdorff space.",
+  "G07 Z06": "agree: An absolute value gives an ultrametric space of covering dimension zero, and Z06 speaks of adic spaces. No statement overlaps.",
+  "Z01 Z13": "agree: x²+y² = 0 in ℝ² has the complex local ring of two lines with real part a domain of dimension one. Both reviews choose the ideal and use the Krull dimension of the local ring.",
+  "Z01 N26": "agree: A smooth point has real analytic charts, and the Cartan umbrella shows that the ideal of functions zero on the set need not be coherent.",
+  "Z02 Z13": "agree: The compact connected reduced spaces have constant functions only, and Z13 allows nilpotents, which Z02 names.",
+  "Z05 Z06": "agree: Both need a sheafy pair, and Z06 has the definition of Fontaine and Scholze for a complete uniform Tate ring.",
+  "Z05 Y13": "agree: Both ask for a finitely generated ideal of definition where a comparison is made.",
+  "PR06 Z05": "agree: The same valuation class, written multiplicatively in PR06 and additively in the Check of Z05, which names its coordinates.",
+  "PR05 PR06": "agree: Powers of a seminorm are different points in PR05 and one class in PR06, and both say so.",
+  "PR05 Z14": "agree: The same points and the same completed residue field.",
+  "PR05 Z21": "agree: |a|ⁿ = |aⁿ| ≤ C‖a‖ⁿ gives C = 1 in both, and ℤ is the example without a base field in both.",
+  "Z14 Z21": "agree: Z14 takes the affinoid case of Z21. A bounded multiplicative seminorm restricted to K is bounded by the absolute value and so equal to it.",
+  "Z03 Z14": "agree: The parts of a space in Z03 are the spectra of Z14, with arbitrary radii in both Range lines and strict algebras in both tables.",
+  "Z03 Z21": "agree: A locally closed subspace of an affine space has no boundary, and the closed disc has the Gauss point as boundary, so it does not occur in Z21. Z03 asks only for locally Hausdorff spaces, which fits the local definition.",
+  "Z05 Z14": "agree: The points of rank one of Spa(A,A°) are the points of ℳ(A), and ℳ(A) is the largest Hausdorff quotient.",
+  "Z06 Z07": "agree: Perf has the perfectoid spaces of characteristic p in both, and tilting gives the same topological space.",
+  "Z06 Z15": "agree: The same condition on Frobenius modulo p. Z15 lists towers whose limit is perfectoid.",
+  "Z06 AM17": "agree: The limit of the modular curves over ℂ_p is perfectoid as a tilde-limit, and the level gives no dimension.",
+  "Z07 Z10": "agree: A diamond is a quotient of a perfectoid space by a pro-étale relation in both.",
+  "Z10 ST05": "agree: Artin v-stacks and algebraic stacks have different sites and atlases, and no statement of one is used for the other.",
+  "U13 G07": "agree: ‖p‖ = 1/p in both.",
+  "U13 Z04": "agree: −1 is no square in ℚ₃ in both.",
+  "U13 Z05": "agree: Spa(ℤ_p,ℤ_p) has the points v(p) > 0 and v(p) = ∞ in both.",
+  "DC07 DC08": "agree: The definition of a solid module works under each of the three bounds, and products of copies of ℤ are the test objects.",
+  "DC07 DC10": "agree: DC10 takes light condensed rings, which is one of the bounds of DC07.",
+  "DC07 DC15": "agree: Limits of condensed groups are computed on each test in both.",
+  "DC07 DC20": "agree: DC20 uses light profinite sets, and compact metrizable spaces have such covers.",
+  "DC07 SX40": "agree: The equalizer condition for sets, and hypercovers for values in spaces.",
+  "DC07 P17": "agree: Finite jointly surjective families of profinite sets are the covers in both.",
+  "DC08 DC10": "agree: Solid over ℤ is the structure (ℤ[T],ℤ)□ after restriction, and solid over ℤ[T] is its localization away from ℤ((T⁻¹)).",
+  "DC08 DC20": "agree: The complement of the unit disc is ℤ((T⁻¹)) in both, and ℝ becomes zero, since φ(x) = 1+φ(x) for the shift.",
+  "DC08 DC09": "agree: The same extension property with other measures, and the real line is liquid and has solidification zero.",
+  "DC09 DC10": "agree: One p-liquid structure on ℝ for each 0 < p ≤ 1 in both.",
+  "DC10 DC20": "agree: The same rings and complete modules, and the difference between (ℤ[T],ℤ)□ and ℤ[T]□ is stated in the same way.",
+  "DC20 DC21": "agree: Descent along exceptional pullback and descendable maps in both.",
+  "DC20 SX40": "agree: The condition for hypercovers is stronger than the one for covers and agrees with it on truncated values, in both.",
+  "DC12 Z21": "agree: The same spectrum and the same finite covers.",
+  "DC12 SX40": "agree: The arc-topology is a site whose representable functors are no sheaves, which SX40 allows.",
+  "DG04 DG05": "agree: Reading (a) of DG05 is DG04 on an atlas. A map w → z over the identity is a map of log structures from that of z to that of w, so the pulled-back structure f*M is the last object of its component, as the definition of minimal says. A search excerpt of arXiv 2204.09460 gives the same direction for the definition of Gillam.",
+  "DG04 DG06": "agree: The monoid ⟨2,3⟩ is fine and not saturated in both.",
+  "DG04 DG08": "agree: The same axioms on other sites, and the word fs is that of DG04.",
+  "DG04 DG14": "agree: The chart 1 ↦ (1,1) and the rank jump from one to two at the node.",
+  "DG05 DG07": "agree: The exchange of the axes gives the quadrant modulo (a,b) ↦ (b,a).",
+  "DG05 DG15": "agree: The quotient of the plane by the exchange of the axes needs the action, and DG15 names it with a link.",
+  "DG06 DG07": "agree: Cones Hom(P,ℝ≥0) have dimension rank Pᵍᵖ, and faces of P correspond to faces of the cone in reverse order.",
+  "DG06 DG09": "agree: DG06 divides stalks by units, DG09 keeps them, and DG06 says so.",
+  "DG06 K16": "agree: The cone of K16 is dual to the monoid, and a finitely generated saturated monoid without units comes from a rational strongly convex cone.",
+  "DG07 DG14": "agree: The map (a,b) ↦ a+b of cones has the fiber over c with c+1 integral points.",
+  "DG07 DG16": "agree: The torus of phases Hom(Pᵍᵖ,S¹) and the cone Hom(P,ℝ≥0) belong to the same monoid.",
+  "DG07 DG18": "agree: 3g−3+n edges for a trivalent stable graph in both.",
+  "DG14 DG15": "agree: The diagonal of ℕ² corresponds to tensoring two lines and multiplying the sections.",
+  "DG15 ST18": "agree: [𝔸¹/𝔾_m] has dimension zero and residual gerbe B𝔾_m at zero in both.",
+  "DG16 SX73": "agree: A manifold with corners whose interior is the open part, in both.",
+  "DG08 DG16": "agree: Phases need ℂ in both.",
+  "DG01 DG12": "agree: The same map with minus the logarithm, the minimum convention and a d-dimensional image for a closed subvariety of dimension d.",
+  "DG01 DG13": "agree: Minimum and sum are exchanged with maximum and sum by negation, in both.",
+  "DG01 DG18": "agree: The line has rays (1,0), (0,1) and (−1,−1) in the maximum convention of one review and the opposite rays in the other, and each names its convention.",
+  "DG12 Y08": "agree: The fan lies in the cocharacter lattice N and the characters are regular on the chart of the dual cone, in both.",
+  "DG12 DG18": "agree: A line gets a point at infinity on each unbounded ray in both.",
+  "DG12 Z14": "agree: 1 and 1+a with |a| < 1 give the same norms and are separated by T−1.",
+  "DG18 DG02": "agree: An end vertex of a segment obstructs balancing. At most 3g−3 bounded edges, and the lattice index of the directions is the absolute value 2 of the determinant.",
+  "DG13 U07": "agree: ℤ_max as the structure sheaf of the arithmetic site in both.",
+  "DG13 MA08": "agree: The same integer semifield with multiplication by n.",
+  "MA08 U07": "agree: The same topos, the same points and the same rule for the action.",
+  "U07 U19": "agree: Points over ℝ_max as the quotient by the finite units in both.",
+  "MA14 U19": "agree: The same half-line, dilations, slopes and point classes.",
+  "U19 MA16": "agree: The stabilizer of the class is p^ℤ and the period log p in both.",
+  "MA14 MA16": "agree: The circle ℝ/(log p)ℤ in both.",
+  "U19 SC01": "agree: The period of a closed orbit and the coefficients on it are independent data in both.",
+  "DG10 DG19": "agree: Two kinds of blue schemes in both.",
+  "DG10 DG17": "agree: 2⊗1 = 1⊗2 in ℤ⊗ℤ over 𝔽₁, so the product is ℤ in both.",
+  "DG11 DG09": "agree: Base {0,1} and extension ℤ₀[M] in both.",
+  "DG11 DG19": "agree: Reading 1 with zero in both.",
+  "DG11 DG17": "agree: Spec ℤ as the extension of a point and as the last Λ-scheme, of dimension one in both.",
+  "DG17 DG19": "agree: ℤ[i] has no Λ-structure, since ψ₂(i) = ±i is not congruent to i² = −1 modulo 2. ℚ has one with ψ_p the identity.",
+  "DG17 U20": "agree: The identity lifts on ℤ give no choice between the two Frobenius actions in both.",
+  "G06 J08": "agree: The boundary of a proper space, with a conformal class for curvature at most −1.",
+  "G06 SX73": "agree: Classes of rays at bounded distance, or of sequences, in both.",
+  "G06 ZD13": "agree: The same four-point condition and constant. The graph of |x| with the distance of the plane violates it.",
+  "J08 SX73": "agree: The set Ω = 0 with the class of Ω²g in both, and ℝ × S^(d−1) for anti-de Sitter space of dimension d+1.",
+  "L01 SX73": "agree: Half-space charts and dimension n−1 in both."
+ },
+ "pairs": {},
+ "added": [],
+ "disputes": []
+}

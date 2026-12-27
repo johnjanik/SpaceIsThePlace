@@ -12,7 +12,7 @@ Equal characteristic GL_n affine Grassmannian · [T26](FAMILIES_16_30.md#t26) ·
 
 | Principle | Model under review |
 |---|---|
-| Structure | Fix a coordinate z over a field k. Take the fpqc quotient GL_n(R((z)))/GL_n(R[[z]]) after sheafification |
+| Structure | Fix a coordinate z over a field k. Take the fpqc quotient GL_n(R((z)))/GL_n(R[[z]]) after sheafification. [LC06](CLASSIFIERS_06_GEOMETRY.md#lc06) takes every connected reductive group in place of GL_n |
 | Symmetry | Positive loops change ambient integral coordinates |
 | Dimension | For dominant μ the Schubert cell has dimension Σ over i<j of (μᵢ−μⱼ). Bounds matter. The closure of the cell, a Schubert variety as in [Y30](OBJECTS_10_INCIDENCE.md#y30), adds the cells of all dominant λ ≠ μ with the same sum and λ₁+…+λᵢ ≤ μ₁+…+μᵢ for all i |
 | Classification | Points describe lattices in the punctured trivial bundle, locally between zᴺ and z⁻ᴺ times the standard lattice |
@@ -51,7 +51,7 @@ One-leg Hecke stack on a smooth projective curve C · [T26](FAMILIES_16_30.md#t2
 | Structure | A section x and rank n bundles E,E′ with an isomorphism off its graph. Fix the upward elementary bound E ⊂ E′ with line quotient on the graph |
 | Symmetry | Isomorphisms of both bundles commute with the modification |
 | Dimension | Relative dimension n−1 over fixed source and leg, plus one if the leg moves |
-| Classification | The two projections to the bundle stack remember source and target separately |
+| Classification | The two projections to the bundle stack remember source and target separately. [LC08](CLASSIFIERS_06_GEOMETRY.md#lc08) allows other groups and several legs |
 | Realization | Over fixed (E,x), choose a line in E(x)/E and take its inverse image in E(x) |
 
 **G** On tests the line must be a subbundle with locally free quotient. **T** The determinant gains the divisor x. **Cn** Over finite fields the correspondence gives a summation operator with chosen counting convention. **Sch** Pull back along source, tensor with a kernel and push forward along target.
@@ -70,7 +70,7 @@ Cyclic prime-degree isogeny span over ℚ · [T27](FAMILIES_16_30.md#t27) · [T3
 | Symmetry | Automorphisms preserving the subgroup act on the quotient. Dual isogeny reverses the span |
 | Dimension | Source fibers are finite étale of degree ℓ+1 |
 | Classification | Send (E,H) to E and E/H respectively |
-| Realization | Index-ℓ sublattices up to homothety give the adjacent vertices in the PGL₂ tree |
+| Realization | Index-ℓ sublattices up to homothety give the adjacent vertices in the PGL₂ tree [W14](OBJECTS_11_BUILDINGS.md#w14) |
 
 **G** An identified source keeps each subgroup separately. **T** The isogeny induces an isomorphism on rational first cohomology with polarization scaling. **Cn** Use the unnormalized sum over H. **Sch** Pullback from the target and trace to the source give an operator on constant coefficients.
 

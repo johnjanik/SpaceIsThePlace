@@ -36,7 +36,7 @@ Connected complex dual group of a split connected reductive group · [T23](FAMIL
 | Symmetry | The Weyl groups identify via corresponding reflections. A pinning lifts automorphisms of the based root datum to the dual group. |
 | Dimension | Rank and root count are preserved, hence so is algebraic dimension. |
 | Classification | The dual datum determines the complex dual group up to isomorphism. Dualizing twice restores the datum. |
-| Realization | The full L-group additionally involves a Galois or Weil group with specified action, trivial on the dual group in the split convention here. |
+| Realization | The full L-group, defined in [PH34](CLASSIFIERS_08_CORRESPONDENCES.md#ph34), additionally involves a Galois or Weil group with specified action, trivial on the dual group in the split convention here. |
 
 **G** Dual torus points over ℂ are homomorphisms from Y to ℂ×. **T** Dominant cocharacters of G label irreducible representations of its dual. **Cn** Spherical convolution gives an analytic route to dual-group characters under the unramified Satake isomorphism. **Sch** W17 provides a geometric tensor category whose fiber functor reconstructs the dual.
 
@@ -53,7 +53,7 @@ Classical geometric Satake for complex connected reductive G · [T45](FAMILIES_3
 | Structure | Use the affine Grassmannian Gr_G = G(ℂ((t)))/G(ℂ[[t]]) on complex points and its ind-scheme model. Take positive-loop-equivariant perverse sheaves with complex coefficients and support in finitely many orbits. |
 | Symmetry | Positive-loop orbits are indexed by dominant cocharacters λ. |
 | Dimension | Orbit dimension is ⟨2ρ,λ⟩ over ℂ for 2ρ the sum of positive roots. There is no uniform finite bound for semisimple groups of positive rank. |
-| Classification | Geometric Satake identifies this convolution category with Rep of the complex dual group. Orbit closure intersection complexes correspond to irreducibles. |
+| Classification | Geometric Satake identifies this convolution category with Rep of the complex dual group. Orbit closure intersection complexes correspond to irreducibles. [LC07](CLASSIFIERS_06_GEOMETRY.md#lc07) names the versions for other coefficients and base fields. |
 | Realization | A point describes a G-bundle on the formal disc with a trivialization on the punctured disc, hence a local modification. |
 
 **G** On test algebras use the fpqc sheaf quotient of loops by positive loops. **T** Total cohomology with the parity-adjusted symmetric constraint gives the ordinary tensor fiber functor. **Cn** The sheaf equivalence by itself supplies no canonical C*-norm. **Sch** Convolution uses successive modifications. Fusion supplies the commutativity constraint.

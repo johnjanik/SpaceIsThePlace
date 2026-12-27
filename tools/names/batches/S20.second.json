@@ -1,0 +1,121 @@
+{
+ "batch": "S20",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "Derived: with U the coordinate, the pullback along z ↦ exp(2πiα)z gives VUV* = exp(2πiα)U, the Structure row of NQ06, and the pullback along the inverse rotation gives VUV* = exp(−2πiα)U, the relation UV = exp(2πiα)VU. CLM-0029 and Pilot 3 name U as the coordinate and V as the pullback along x ↦ x−θ, which is the rule (αₛf)(x) = f(s⁻¹x) of OS24 for x ↦ x+nα. The words of FOUNDATIONS, “with generator orientation chosen accordingly”, fit this. NQ05, NQ13 and NQ34 fit as well."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "For D = 0 on ℂⁿ the trace is n for every positive s, so the infimum is 0, and CLM-0315 says exactly this. Countably many copies with D equal to the index have the threshold 1 for the same algebra. Pilots 1 and 2 and the page of R04 keep CLM-0011 blocked for this reason, and T36 infers no spectral dimension from the algebra alone."
+  },
+  {
+   "index": 2,
+   "verdict": "amend",
+   "new": "The stack of one-dimensional representations of Gal(ℚ(i)/ℚ), with value −1. The lane allows negative values and asks for the classifier by name. CLM-0206 takes the coarse classifier for M03 and has the value 0 there, while the stack of two-dimensional representations has dimension −2 at M03. The values of M03 and M04 can be compared only with the same kind of classifier for both, so decide the two claims together.",
+   "why": "The statement is true. The unit plus the sign has the automorphism group 𝔾ₘ × 𝔾ₘ and no first-order deformations, so its stack has dimension −2 there. In the sentence of the row “the stack” was the one of one-dimensional representations, and M03 has rank 2, so the sentence names its stack now."
+  }
+ ],
+ "names": [],
+ "asks": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The card of F02 names the diagonal action, D = 0 and the positive summability infimum, and says itself that the algebra alone does not fix the exponent. The reason of CLM-0011 says that the card specifies none."
+  },
+  {
+   "index": 1,
+   "verdict": "amend",
+   "text": "CLM-0096 gives the sign motive M04 the value 1 in the lane LN-SY01, because its automorphisms are the scalars 𝔾ₘ. Pilot 6 says the same, and the card of M03 has 2 there for the scalars on its two summands. The card of M04 and its row in section 5 of LANES.md still have 0 in this lane and the order 2 of C₂ in LN-SY02. C₂ is the image of the Galois group and belongs to M05, see CLM-0102. The claim is right. Corrected words for both places: 1 (SY01: scalars 𝔾ₘ); 1 component (SY02); 0 (SY03: finite image). The sentence below the table says that E01 against M04 separates on LN-SY03 alone. The word “alone” goes, because the two then differ on LN-SY01 and LN-SY02 as well.",
+   "why": "The values are right: the equivariant automorphisms of a line are 𝔾ₘ, of dimension 1 and connected. The rest of the sentence below the table, 4 against 0 on LN-SY03, stays true, so only one word has to go."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "Pilot 5 says that E over ℚ already has a real form by ℚ ⊂ ℝ and keeps LN-D01 parked on the scheme card until a real realization is named. CLM-0087 has dimension 1 for E(ℝ) and CLM-0062 has 2 for E(ℂ)."
+  },
+  {
+   "index": 3,
+   "verdict": "amend",
+   "text": "The lane LN-C01 in section 3 of LANES.md says “stacky negatives allowed; rigid = 0”. For a rigid object with automorphisms of positive dimension the two rules contradict each other. The sign line M04 is rigid, and in the stack of one-dimensional representations it has dimension −1 because of its scalars. Corrected words: a rigid object has 0 for a coarse classifier and −dim Aut for a stack. The rows F01 and C01 keep their 0 with both, because their automorphism groups have dimension 0. Three rows of section 5 give a value in this lane that a blocked claim leaves open. M04 has “0, rigid” and gets the classifier that is chosen for CLM-0098. H01 has “0, rigid” too, and its cell is parked with the correction for CLM-0141, because no moduli problem is declared for compact G₂. R04 has 1 for the angle, while CLM-0034 is blocked because no classifier is declared, and the card leaves the dimension open. Corrected words for R04: parked (C01: no moduli problem declared); classified by the angle up to sign and integers, Rieffel (C03).",
+   "why": "The rule is right: at a rigid object the stack is locally B Aut, of dimension −dim Aut. The count was wrong. CLM-0141 is the third blocked claim behind a value of this lane in section 5. The two other rigid rows are named, so that nobody has to test them again."
+  },
+  {
+   "index": 4,
+   "verdict": "amend",
+   "text": "CLM-0036 gives the full automorphism group of the rotation algebra the value 2 in the lane LN-SY01. It is blocked because equality with the two-torus is not proved, and the card and Pilot 3 call the dimension open. Equality is false. Let h = Σ tₖ(Uᵏ + U⁻ᵏ) with k from 1 to n and real tₖ. The conjugations by exp(ih) are a continuous homomorphism from ℝⁿ to the group of ∗-automorphisms with the point-norm topology of CLM-0030. It is injective. The center of the algebra consists of the scalars, and if exp(ih) is a scalar, the real function h on the circle has values in a discrete set, so it is constant and all tₖ are 0. The group therefore contains a homeomorphic copy of a closed ball of ℝⁿ for every n, and no finite value fits. Corrected value: ∞ for the full group. The 2 belongs to the torus action of CLM-0030. The cell “≥ 2” of R04 in section 5 of LANES.md and the words “Full automorphism dimension unresolved” on the card can then give ∞ as well.",
+   "why": "The statement is true and matters, because it settles a blocked claim. The step from a scalar exp(ih) to a constant h was missing. It needs that the circle is connected. The cell and the card that repeat the open question are named."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The curve y³ + y = x⁴ is the Hermitian curve for q = 3, of genus 3, with 28 points over 𝔽₉ and the group PGU₃(3) of order 27·28·8 = 6048, and 84(g−1) = 168. The round sphere S⁷ has a positive three-form that induces its metric and the holonomy SO(7), as T22 says, and 21 > 14. No claim in the lanes LN-SY02 and LN-SY04 uses the wider words."
+  }
+ ],
+ "reread": {
+  "CLM-0354": "agree: multiplication by 2 has degree 4 and all four rational points of E go to the marked section, so the induced map to the pullback is no isomorphism.",
+  "CLM-0054": "agree: Y05, CL09 and the row E01 of DIMENSIONS have the same definition with a rational origin.",
+  "CLM-0044": "agree: MD12 and ST22 give scalars only for a stable bundle, and Pilot 4 has 1, 5 and 4.",
+  "CLM-0026": "agree: FL02, ZD04 and P15 have covering dimension 0. The card stores it under the combined selector that Pilots 1 and 2 name.",
+  "CLM-0329": "agree: discriminant 2⁶, type III with two components, exponent 6−2+1 = 5, conductor 32.",
+  "CLM-0104": "agree: U20, LI01, DY16, MA24, LC22 and LI11 have −1 at 3 and +1 at 5.",
+  "CLM-0064": "agree: ZD25, U04 and the row E03 of DIMENSIONS give 2 for a flat model over ℤ with a generic fiber of dimension 1.",
+  "CLM-0007": "agree: ∗-automorphisms permute the minimal projections, as the characters in PH23 and the finite sets in K02.",
+  "CLM-0058": "agree: LC19, MA12, AC03 and Pilot 5 compare the two theories only after the extension of scalars to ℂ.",
+  "CLM-0072": "agree: MA12 and Pilot 5 subtract the same two projectors of the origin from the diagonal.",
+  "CLM-0323": "agree: over 𝔽₅ the counts are 1, 0, 1, 1, 0, with the point at infinity 4 points, so the trace is 2.",
+  "CLM-0091": "agree: CL09, MD08 and CLM-0352 have the same map, and (u⁴a, u⁶b) has the same j.",
+  "CLM-0011": "agree: the claim stays blocked, T36 and ZD09 need an operator as well.",
+  "CLM-0315": "agree: the trace is n for every positive s, and FL02 has the summability threshold zero for finite spectral data.",
+  "CLM-0025": "agree: 2·3^(−s) = 1 gives log 2/log 3, as in ZD05, FL02 and G08.",
+  "CLM-0028": "agree: ternary digits 0 and 2 give the homeomorphism, and FOUNDATIONS has the same with the ratio 1/4.",
+  "CLM-0029": "agree: V is the pullback along x ↦ x−θ, so VUV* = exp(−2πiθ)U. NQ06 has the other rotation.",
+  "CLM-0030": "agree: independent phases keep the relation. NQ06 has the same symmetry.",
+  "CLM-0031": "agree: 8k modes on the shell k give the threshold 2, as in NQ06.",
+  "CLM-0034": "agree: blocked for the missing classifier. The cell of LANES is corrected in ask 3.",
+  "CLM-0036": "agree: blocked and false for the full group, see ask 4.",
+  "CLM-0038": "agree: the inertia of BGL₂ at a point is GL₂, of dimension 4, and CLM-0039 has −4.",
+  "CLM-0045": "agree: Aut(𝒪 ⊕ 𝒪) = GL₂ has dimension 4.",
+  "CLM-0050": "agree: 4(g−1) for every genus, as in ST22, MD15 and the law in LANES.",
+  "CLM-0052": "agree: h¹(End E) = 4(g−1)+1 = 5 at a stable bundle of genus 2, and 5−1 = 4.",
+  "CLM-0053": "agree: h¹(End) = 4g = 8 at 𝒪 ⊕ 𝒪, and 8−4 = 4.",
+  "CLM-0082": "agree: ±1 outside j = 0 and 1728. CLM-0348 has the order 2 over ℚ and 4 over an algebraic closure for j = 1728.",
+  "CLM-0087": "agree: Pilot 5 has the same real locus. The parked reason in LANES is corrected in ask 2.",
+  "CLM-0096": "agree: automorphisms of the sign line are the scalars. The card and the cell of LANES are corrected in ask 1.",
+  "CLM-0098": "agree: blocked for the choice of the classifier, 0 coarse and −1 for the stack.",
+  "CLM-0102": "agree: 2 is the order of the image and no automorphism group.",
+  "CLM-0316": "agree: u⁴ = 4 has no rational solution.",
+  "CLM-0317": "agree: (2x, 2√2y) sends y² = x³−x to y² = x³−4x.",
+  "CLM-0320": "agree: 1, 1, 1 and the point at infinity give 4 points over 𝔽₃, trace 0.",
+  "CLM-0321": "agree: 1, 1, 2, 2, 1 and the point at infinity give 8 points over 𝔽₅, trace −2.",
+  "CLM-0322": "agree: modulo 3 the two equations coincide.",
+  "CLM-0324": "agree: the partial derivatives vanish at (1,0) modulo 2, discriminant 64.",
+  "CLM-0325": "agree: modulo 2 the equation is y² = x³ with the cusp at (0,0), discriminant 4096.",
+  "CLM-0330": "agree: discriminant 2¹², type I₂* with seven components, exponent 12−7+1 = 6, conductor 64.",
+  "CLM-0331": "agree: the coefficients at all primes below 60 were compared with point counts on y² = x³−x.",
+  "CLM-0332": "agree: the coefficients at all primes below 60 were compared with point counts on y² = x³−4x.",
+  "CLM-0346": "agree: E(ℚ) consists of the four points of order at most 2, and CLM-0320 has 4 points modulo 3.",
+  "CLM-0347": "agree: the line through (0,0) and (x,y) has the slope y/x, which gives (−1/x, y/x²).",
+  "CLM-0349": "agree: 2 automorphisms with the origin times 4 translations.",
+  "CLM-0350": "agree: a real point has w = u = t = 0 and then z = 0.",
+  "CLM-0351": "agree: checked by calculation. The two conjugate values of the first coordinate have the product −1, which is the translation by (0,0).",
+  "CLM-0353": "agree: 64y² = 64x³−64x on both sides, and a′ = 2⁴·(−1) = −16.",
+  "LN-I01": "missed: added ask 0. The inequality of LN-I01 is right, and section 1 of LANES.md has an equality on all manifolds, against G19, G21 and the reading paths of COVERAGE_MATRIX.md."
+ },
+ "pairs": {},
+ "added": [],
+ "addedAsks": [
+  {
+   "refs": [
+    "LN-D06",
+    "LN-D07",
+    "G19"
+   ],
+   "text": "Section 1 of LANES.md gives “covering = Hausdorff dimension on manifolds” as an example of an identification. This holds for the distance of a Riemannian metric, as in G10, and can fail for other distances with the same topology. The Heisenberg group with its sub-Riemannian distance in G19 is a manifold of covering dimension 3 and Hausdorff dimension 4, and the reading paths of COVERAGE_MATRIX.md compare G15 with G19 for this reason. The general statement is the inequality LN-I01. Corrected words: covering = Hausdorff dimension on Riemannian manifolds.",
+   "queue": "claim-words"
+  }
+ ],
+ "disputes": []
+}

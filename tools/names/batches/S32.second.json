@@ -1,0 +1,409 @@
+{
+ "batch": "S32",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "FL04 and FL05 give the isospectral triple of the standard sphere dimension two. The equivariant triple of Dąbrowski and Sitarz on the standard sphere has eigenvalues that grow exponentially and hence dimension zero, so “its equivariant spectral triples have dimension two” was false. “None has dimension three” was too strong as well: for the isospectral D the operator sign(D)·abs(D)^(2/3) is equivariant and gives dimension three. The new sentence speaks of the two triples that the reviews give, and NQ15 agrees."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "Recomputed with flat tori. T⁸ has the trivial group as holonomy, isometry dimension 8 and a moduli space of flat metrics of dimension 8·9/2 = 36, while torsion-free Spin(7)-structures up to diffeomorphism isotopic to the identity have dimension 43 = 1 + 7 + 35. The formula 1 + b⁴₋ gives 36, so H04 needs full holonomy or a restriction on b¹. For T⁷ the formula b³ = 35 = 49 − 14 holds, so it is right to name H04 only. The claims CLM-0145, 0146, 0245, 0246 and 0249 all carry “connected compact boundaryless” and “full holonomy”."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "K06 defines the dimension as the largest cardinality minus one, so {∅} has −1, and K11 needs this for rank zero. ZD18 asks for the least nonnegative bound, which is 0 for the empty space. A search over docs for “empty” finds no other review with a number for an empty object, and the entry stays right for every answer."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "tex:339-340 lists quantum groups, Hopf algebras, compact quantum groups and quantum homogeneous spaces one after the other, and O19-021 and O19-022 are resolved with NQ21 and NQ22. With use (d) the line would name compact quantum groups twice. r-08 makes the same point."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "AM10, AM15, CL15 and CL20 name their count now. MA06 points to AM10 in its Classification row and MA13 to AM15 in its Realization row, and neither has the clause. The rule of the entry agrees with LC06, LC07, LC08, AM08, AM09 and C09."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "The second problem of SX36 starts from the lattice II₂,₂₆, which is unique, so it needs no choice either. Only the groupoid has the 24 lattices as its objects."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "The words “entropy spaces” stand at tex:267. tex:359-360 asks for objects and morphisms of a geometry of entropy."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "ST20 is the only review whose heading links T43, and the Range line of T43 has the model with D(A) = {a : a² = 0}."
+  },
+  {
+   "index": 8,
+   "verdict": "accept",
+   "why": "The sources of the page OBJECTS_22_MOTIVES name §9 of the note only to say that MA12 does not depend on it. The sources of CLASSIFIERS_03_RANKS cite its Proposition 5.1, on which ZD22 rests."
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "The page of SX20 to SX22 cites only the paper Shtukas over Spec Z, its introduction, §§11–13 and appendix D, which is the note that is online."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "Counted again: four links on OBJECTS_20_SPECTRAL (0810.2088, 1107.0805, 2110.09457, math/0411019) and four on OBJECTS_20_ARITHMETIC (0710.3452, 0907.1456, 2401.08401, math/9911134). Search results confirm the titles of all of them except 0907.1456, which my search did not return."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "The headings read N02 32Q57 32C15, T17 32Q99 32C15 and L01 57N99 54D10."
+  },
+  {
+   "index": 12,
+   "verdict": "amend",
+   "old": "Yes, where the row has no words for the parts. The reason of each component then says which part it covers, as in Q01-011, Q01-012 and Q01-015.",
+   "new": "Yes. The reviews that the crosswalk names for each component say which part it covers, as in Q01-011, Q01-012 and Q01-015.",
+   "fix": {
+    "why": "The components of the three rows are resolved, and a resolved name carries no reason, as section 11 of the queue says. The linked reviews show the part. The condition “where the row has no words for the parts” fails for two of the three examples.",
+    "witness": "Q01-011 links CL11 with MD15 and CL17 with MD04, Q01-012 links CL12 with MD13, CL18 with MD19 and CL19 with MD20, and Q01-015 links CL15 with AM10, CL20 with AM15 and CL21 with AM16. Q01-012 reads “with Betti, de Rham or étale variant” and Q01-011 “Picard schemes/stacks”, so both rows have words for the parts, and their components carry the whole name all the same. Q03-006 with “Groups, sheaves and Galois groups” is a further case."
+   },
+   "why": "The sentence on the reasons is out of date, as the first reader says. The condition before it is wrong too: Q01-011 and Q01-012 have words for their parts and still serve as examples. With the condition the author’s yes would forbid what the crosswalk does in these rows. A display name for each part stays possible by the last sentence."
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "The rows of the table run from tex:962 to tex:978."
+  },
+  {
+   "index": 14,
+   "verdict": "accept",
+   "why": "The head of CLASSIFIERS_10_GEOMETRIC takes n > 3 marked points and jᵣ = −1/2 + isᵣ with real nonzero sᵣ, and it warns against the zero-parameter case. For s = 0 one has −j(j+1) = 1/4 and both exponents are 1/2, the case of C10. For s = 1 one has 5/4 and 1/2 ± i as in the Check of SC13."
+  },
+  {
+   "index": 15,
+   "verdict": "accept",
+   "why": "The part “Outside the reviews” of r-09.md has the counterexample, the twist of ρ by ωˢ with s = 1/(1+ℓ). C03 itself has none. For etale-card the packet does have the argument."
+  },
+  {
+   "index": 16,
+   "verdict": "accept",
+   "why": "r07-cubics.json holds 14 claims, two records and three relations, ten and four claims in the two parts of the draft."
+  },
+  {
+   "index": 17,
+   "verdict": "accept",
+   "why": "The packet has two questions. Decision 8 of the draft amendment R05 answers the first one."
+  },
+  {
+   "index": 18,
+   "verdict": "accept",
+   "why": "Its questions 1 to 3 are the entries instance-or-map, class-records and forgetful-depth."
+  },
+  {
+   "index": 19,
+   "verdict": "accept",
+   "why": "Question 3 is the entry universal-record, and question 4 waits for the draft amendment. VI06 asks only whether its four rows are right."
+  },
+  {
+   "index": 20,
+   "verdict": "accept",
+   "why": "tex:1210-1213 names abc, the Riemann hypothesis for Dedekind zeta functions and Artin holomorphy as reported from the formal source. The search results of December 2026 report formal proofs and an independent check of the code, and they leave open whether the statements say what the conjectures say. The word claim fits that."
+  },
+  {
+   "index": 21,
+   "verdict": "accept",
+   "why": "The question stands in r-08.md under “Open questions for a person”, on the statements without a source in SC03 to SC05 and SC12 to SC14."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "questions": [
+  {
+   "key": "am10",
+   "verdict": "accept",
+   "why": "The Dimension row of AM10 gives Σ(1+⟨2ρ,μᵢ⟩) for distinct legs. For one elementary step ⟨2ρ,μ⟩ = n−1, so two legs give 2n. This is the number of C07 and CL15."
+  },
+  {
+   "key": "hypercovers",
+   "verdict": "accept",
+   "why": "DC02 fixes descent for covers and says where hypercovers ask for more. For geometric stacks both agree: affine stacks have descent for hypercovers, the values on rings with bounded homotopy are truncated, and a geometric stack is the limit of its values on Postnikov stages. The recommendation of the queue, hypercovers, contradicts the Range line, so the entry has to leave section 4."
+  }
+ ],
+ "oldAsks": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "The words “entropy spaces” stand at tex:267 only."
+  }
+ ],
+ "reread": {
+  "same-spelling": "missed: Q01-011 and Q01-012 have words for their parts, so the condition of the rule excludes its own examples. Corrected in the amendment of edit 12.",
+  "higher-moduli": "agree: first of the three meanings of FL07, dim 𝓜₂,₂ = 3·2−3+2 = 5, Q04-007 is ambiguous.",
+  "nc-threefolds": "agree: second of the three uses of FL08, Serre functor the shift by three, and tex:665 goes on with quantum Calabi–Yau and Landau–Ginzburg categories. Regular algebras of dimension four belong to the first use.",
+  "higher-shimura": "agree: tex:671-672 lists the name on floor eight, MD11 reads higher as dim X ≥ 2 and says that the stacks are 1-truncated. Both names are resolved, and only the author can confirm the reading.",
+  "loop-names": "agree: tex:348 has the words path and loop LM, DY10 defines the space of paths and DY11 the free loop manifold LM.",
+  "regime-selector": "agree: SCHEMA.md lists identity, prime and primeClass and no regime. CLM-0307 to 0309 are physical, CLM-0312 is general-program, and check_chart_12.py refuses a theorem path through a physical arrow.",
+  "src-nets": "agree: PH37 states the way from strongly local vertex operator algebras to nets and calls strong locality a conjecture of the four authors. A search confirms the title of 2507.20735.",
+  "src-osarith": "agree: eight links, as edit 10 says.",
+  "src-motivic": "agree: 2411.10248, 0810.0821 and the Berkeley Lectures stand on the page of MA06, MA13 and MA17, 2401.08401 on that of MA24 and MA25. A search confirms the titles of 2411.10248 and 2401.08401.",
+  "preamble": "agree: the introduction of ONTOLOGY says that the conventions at the head of a page hold for all reviews on it. The heads of OBJECTS_15_ALGEBRAIC, OBJECTS_22_MOTIVES, CLASSIFIERS_10_GEOMETRIC and the derived page fix topology, variance, weights and base ring, and single reviews rely on them. R07 asks for the same on Z07 to Z10 and Z19.",
+  "src-langlands": "agree: C07 cites I.9.6 and R09 the number X.0.1, LI07 and C10 have 3.11 and 3.17, LI08 has 3.4.5 and LI09 has 4.2. CLM-0311 says section 5.5 and C10 equation (5.5). LI05 works with ℚ̄_ℓ. SC12 leaves K open.",
+  "stack-diagonal": "missed: the Range line of ST07 depends on the convention, with Bℤ as witness. Corrected in added 0.",
+  "gl-twist-cards": "missed: the calculation stands in R09 and LI10 and not in the packet C12. Corrected in added 2.",
+  "etale-card": "agree: the proposed words are right. VI03 repeats the sentence that they correct, which the first reader saw and left in the doubts. Added 3 writes it into the entry.",
+  "f1-schemes": "agree: reading 1 is the category of O14-009, which stands in the same list. The first reader saw this and left it in the doubts. Added 4 writes it into the entry.",
+  "geometric-points": "missed: the Range lines of U18 and MD04 and the table of U22 speak of geometric points and geometric fibers and are false over a separable closure, which the entry recommends. Corrected in added 5 to 8. MD10, AM18, W05, ZD17, CL14 and Y29 are right in both conventions.",
+  "class-records": "missed: the baseline DEC-0000 has 34 records and not 44, and cubics recommends two more. Corrected in added 9.",
+  "universal-record": "missed: the same number for the baseline. Corrected in added 10.",
+  "R08 DG17": "missed: CLM-0185 names DG17. Corrected in added 11.",
+  "C08": "missed: −1/c is the dual parameter for lacing number one only. Corrected in added 1.",
+  "branching": "agree: L24 has the branched manifolds of Williams, L04 the non-Hausdorff manifolds, L05 the spaces with conical strata and geodesic spaces whose geodesics part, and L05 says that no standard definition exists.",
+  "differentiable-spaces": "agree: L09 defines the three kinds and keeps the first in its table. It compares Chen with L07 and Mostow with L08.",
+  "fractals": "agree: usage (a) of G21 is the condition on the two dimensions, and (b), (c) and (d) are attractors, random sets and limits of conformal systems. None of them implies (a).",
+  "noncommutative-schemes": "agree: NQ01 lists five uses, (a) is the category Perf(A) with one generator, and no step from (b), (c) or (d) to it can be reversed.",
+  "infinite-moduli": "agree: CL24 has the conditions (a) on the tangent space and (b) on the number of parameters and calls a problem genuinely infinite-dimensional if both hold.",
+  "configuration-spaces": "agree: DY14 says that a field configuration is in general a smooth section of a fiber bundle, DY20 has connections, and PH36 gives Conf_k(M) the dimension kd.",
+  "relation-words": "agree: SX41 has the letters (a) to (f), SX42 (a) to (e), SX73 (a) to (f). P19 and SX10 define the dense embedding, and SX10 points to LI10 and SX74 for the physical use.",
+  "floor-196": "agree: tex:691-692 calls the row a placeholder that needs a specific construction.",
+  "gaussian-note": "agree: the source map of the page of MA19 to MA23 names Theorems 4.1 and 4.2, 6.1 and 8.1 and Propositions 5.1 and 7.1 in the same places.",
+  "f1": "agree: DG17 names the properties that are asked for and gives the product of Spec ℤ with itself for the frameworks of DG19. X10-015 is partial.",
+  "sober": "agree: T₂ implies sober and sober implies T₀. In an infinite cofinite space the whole space is irreducible and has no generic point.",
+  "hopf": "agree: the group generated by 2 and −1 is ℤ × ℤ/2, and the quotient of ℂ²∖0 is S¹ × ℝP³. Every Hopf surface has b₂ = 0, so none carries a symplectic form, which is the conclusion of tex:746-747.",
+  "specialization": "agree: T02, P05, P09 and P10 use x ≤ y for x in the closure of {y}, U15 and Y18 go from the generic to the special point. A search for the word over all pages finds no other order.",
+  "empty-dimension": "agree: with K06 and ZD18 of edit 2 the list is complete. L01 calls the empty space a manifold of every dimension and gives no number.",
+  "residual-codes": "agree: L01 is the only review whose first code ends in 99, and N02 and T17 carry 32Q57 and 32Q99 as edit 11 says.",
+  "preprint-proofs": "agree: C09 names Part I v3 and Part V v3.",
+  "cubics": "agree: the draft counts records, claims and relations as edit 16 does, and its open points leave the ambient stacks for later.",
+  "bundle-stack-card": "agree: records.json has Z20 and no Z19, and the chart text cites both as in the entry.",
+  "formal-disc-name": "agree: the chart names are the quoted ones, and the Loss line of LI05 names the difference.",
+  "colimit": "agree: ET07 has the subtypes mapping object, chosen model, gluing, quotient and limit, and none for colimits.",
+  "relation-types": "agree: ET08.morphism exists, and no subtype covers analogy, the compactification of a theory or the duality of theories.",
+  "instance-chain": "agree: the list of forbidden inferences of ET01 says nothing about composing instance-of.",
+  "instance-or-map": "agree: question 1 of VI01 with the same answer.",
+  "forgetful-depth": "agree: question 3 of VI01 and the calculation after it give the chain from pairs to curves, spaces and sets with three steps.",
+  "claim-words": "agree: of the ten lines in the list only the one on CLM-0036 changes the value of a claim. The line on LN-C01 gives M04 the classifier that is chosen for CLM-0098 and parks the cell of H01, which fits the row on CLM-0098 in section 8.",
+  "CLM-0098 CLM-0206": "agree: the coarse classifier gives 0 for M03, and the stack has the dimensions −1 for M04 and −2 for M03, as the card of M03 says.",
+  "CLM-0011 CLM-0315": "agree: CLM-0315 has D = 0 on ℂⁿ and the value 0. CLM-0011 names no triple.",
+  "CLM-0115 CLM-0251": "agree: this pair and the four others, 0254 with 0116, 0255 with 0117, 0283 with 0118 and 0258 with 0119, say the same of M04 on two charts. 325 claims are ready and 29 are blocked.",
+  "src-mirror": "agree: the three arXiv numbers stand on the page of PH30 to PH32.",
+  "src-buildings": "agree: the link is still cited for K14.",
+  "src-berkovich": "agree: the page of MA05 cites sections 1 to 3, and Definition 1.11 is cited for DC12 and DC17. Search results put the finitary arc-sheaves into section 4 and the motives into sections 5 and 9.",
+  "src-geometrization": "agree: the numbers are those of R07. The disputes say what a search could confirm.",
+  "R08 claims": "missed: twelve claims are conjectural and blocked, and the row means the six of R08 without saying so. Corrected in added 13."
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "No statement of [ST05](../OBJECTS_15_ALGEBRAIC.md#st05) to [ST22](../OBJECTS_15_ALGEBRAIC.md#st22) depends on it.",
+   "new": "The Range line of [ST07](../OBJECTS_15_ALGEBRAIC.md#st07) needs it. There [X/G] is algebraic for every flat group that is locally of finite presentation, so Bℤ is algebraic too. With the separated and quasi-compact diagonal of Laumon and Moret-Bailly it is not. No other statement of [ST05](../OBJECTS_15_ALGEBRAIC.md#st05) to [ST22](../OBJECTS_15_ALGEBRAIC.md#st22) depends on it.",
+   "kind": "false",
+   "with": [
+    "ST05",
+    "ST07"
+   ],
+   "why": "ST07 received a Range line after the question was written, and its statement on [X/G] holds in one of the two conventions only. The author has to know this before choosing.",
+   "witness": "Let S be a nonempty base and G the constant group ℤ over S. It is the disjoint union of copies of S indexed by ℤ, so it is étale and hence flat and locally of finite presentation, and ST07 makes [S/G] = Bℤ algebraic. The pullback of the diagonal of Bℤ along the pair of trivial torsors is the scheme of their isomorphisms, which is G itself. G is not quasi-compact over S, so the diagonal is not quasi-compact. Champs algébriques, Définition 4.1, asks for a separated and quasi-compact diagonal. ST05, ST06, ST08 to ST22 were read for other uses: ST06 adds an unramified diagonal, ST18 takes the definition of ST05, ST21 and ST22 have affine groups with affine diagonals.",
+   "source": "Derivation. Stacks Project, tag 026O, and Laumon and Moret-Bailly, Champs algébriques, Définition 4.1, as quoted in R07."
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "−1/c for global twists, 1/(mu) for W-algebras and for the local theorem of LI08.",
+   "new": "−1/(mc) for global twists and 1/(mu) for W-algebras and for the local theorem of LI08, with the lacing number m.",
+   "kind": "hypothesis",
+   "with": [
+    "LI09",
+    "LI08",
+    "CLM-0299",
+    "CLM-0301"
+   ],
+   "why": "The row states a convention for all charts, and −1/c is the dual twist of simply laced groups only. The second formula of the same sentence has the lacing number already, without saying what m is.",
+   "witness": "Let b be the form with b(α∨,α∨) = 2 for the short coroots, so that long roots have squared length 2 for b⁻¹. The short roots then have squared length 2/m for b⁻¹, and the short coroots of the dual group are the short roots of G, hence its basic form is b̌ = m·b⁻¹. For κ = c·b the dual parameter is κ̌ = −κ⁻¹ = −(1/c)·b⁻¹ = −(1/(mc))·b̌. This is č = −1/(rc) in the Range line of LI09. CLM-0299 has the lacing number 1 in its domain, and the table of units in r-09-charts.md has −1/(mc) for twists on the stack of bundles.",
+   "source": "Derivation, with LI09 and chart C11."
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The packet has the calculation.",
+   "new": "[R09](charts/r-09.md#outside-the-reviews) has the calculation.",
+   "kind": "reference",
+   "with": [
+    "LI10",
+    "PH32"
+   ],
+   "why": "The packet C12 states which lines survive at which value of Ψ and calculates nothing. The calculation stands in R09, as the counterexample for modularity-card does.",
+   "witness": "R09, outside the reviews, on C12: δA = iψ + itψ̃ and δφ = itψ − iψ̃, so in δ(A+cφ) the coefficients are i(1+ct) and i(t−c), and both vanish only for t = c and c² = −1, where Ψ = ∞. S sends Wilson lines to ’t Hooft lines and Ψ to −1/Ψ. LI10 has the result.",
+   "source": "r-09.md, chart-12.md"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The packet has the argument.",
+   "new": "The packet has the argument. The text of [VI03](visualization/VI03_SIGNATURES.md#what-the-representation-keeps) repeats the present sentence for the representation E06 and has to change with the card.",
+   "kind": "reference",
+   "with": [
+    "E06",
+    "LC19"
+   ],
+   "why": "The sentence that the entry calls false for Galois representations stands in a second place, in a packet that waits for a signature in section 6.",
+   "witness": "VI03, What the representation keeps: “The global chart card for etale records that this realization forgets the Hodge filtration that de Rham retains.” E06 is the ℓ-adic representation of E01 and not only its space, and at ℓ the functor D_dR gives H_dR ⊗ ℚℓ with its filtration.",
+   "source": "docs/review/visualization/VI03_SIGNATURES.md"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The other four can follow under their own names. A number for each component settles O14-011.",
+   "new": "Reading 1 is the same category as the monoid schemes of [DG09](../OBJECTS_14_ABSOLUTE.md#dg09), which O14-009 names in the same list, so 2 alone would give each name a notion of its own. The other four can follow under their own names. A number for each component settles O14-011.",
+   "kind": "reference",
+   "with": [
+    "DG11",
+    "DG09",
+    "DG10",
+    "DG19",
+    "DG17"
+   ],
+   "why": "The entries differentiable-spaces and quantum-groups leave out a reading that has a name of its own in the same list. Here the recommended reading 1 is such a reading, and the entry does not say so. The author can still choose both.",
+   "witness": "tex:308-309 reads monoid schemes, blue schemes, 𝔽₁-schemes. DG11: “In this reading an 𝔽₁-scheme is the same as a monoid scheme of DG09 … Maps, products and isomorphisms are those of DG09.” O14-009 is resolved with DG09 and O14-010, which is reading 3, with DG10.",
+   "source": "DG11, r-07.md on DG09 and DG11"
+  },
+  {
+   "at": "U18",
+   "old": "defines a closed point of degree p with one geometric point.",
+   "new": "defines a closed point of degree p with one point over k̄.",
+   "kind": "convention",
+   "with": [
+    "F03",
+    "U10",
+    "geometric-points"
+   ],
+   "why": "The queue recommends to take geometric points over a separable closure, as F03 and U10 do. In this convention the closed point of the example has no geometric point. The new words are right for both answers.",
+   "witness": "T^p − t is irreducible over k = 𝔽_p(t) and has one root t^(1/p) in k̄, of multiplicity p. The root generates a purely inseparable extension of degree p, so it does not lie in a separable closure, and X(kˢ) is empty for X = Spec k[T]/(T^p − t). The Range line speaks of X(k̄) everywhere else.",
+   "source": "derivation"
+  },
+  {
+   "at": "MD04",
+   "old": "as it does for reduced and connected geometric fibers.",
+   "new": "as it does for geometrically reduced and geometrically connected fibers.",
+   "kind": "convention",
+   "with": [
+    "F03",
+    "U10",
+    "geometric-points"
+   ],
+   "why": "If geometric points are taken over a separable closure, as the queue recommends, the sentence is false. It needs the fibers over algebraically closed fields, and the new words say this in either convention.",
+   "witness": "Let k = 𝔽_p(t), S = Spec k and X = Spec k(t^(1/p)). The map is finite and flat. The fiber over a separable closure kˢ is the spectrum of the field kˢ(t^(1/p)), so it is reduced and connected. Yet f_∗𝒪_X = k(t^(1/p)) has dimension p over k and not 1. Over k̄ the fiber is Spec k̄[x]/(xᵖ), which is not reduced. For geometrically reduced and geometrically connected fibers H⁰ of the fiber over k̄ is k̄, and base change gives the statement.",
+   "source": "derivation, with Kleiman, The Picard scheme, for the use of the condition"
+  },
+  {
+   "at": "MD04",
+   "old": "with integral geometric fibers (Grothendieck)",
+   "new": "with geometrically integral fibers (Grothendieck)",
+   "kind": "convention",
+   "with": [
+    "F03",
+    "U10",
+    "geometric-points"
+   ],
+   "why": "The theorem of Grothendieck asks for integral fibers over algebraically closed fields. Integral over a separable closure is weaker, so the sentence must not depend on the open convention.",
+   "witness": "Spec k(t^(1/p)) over k = 𝔽_p(t) is integral over a separable closure of k and not reduced over an algebraic closure. The same holds for the plane conic x² + sy² = 0 over 𝔽₂(s), which over an algebraic closure is the double line (x + √s·y)² = 0.",
+   "source": "Kleiman, The Picard scheme, on the existence theorem of Grothendieck, and derivation"
+  },
+  {
+   "at": "U22",
+   "old": "The geometric fibers are reduced and have at most ordinary double points.",
+   "new": "Over an algebraic closure of the residue field each fiber is reduced and has at most ordinary double points.",
+   "kind": "convention",
+   "with": [
+    "F03",
+    "U10",
+    "Y11",
+    "geometric-points"
+   ],
+   "why": "S is any Dedekind scheme here, so residue fields can be imperfect. With geometric points over a separable closure, as the queue recommends, a model with a cusp over the algebraic closure would count as semistable, and the last cell of the row would fail for it.",
+   "witness": "Let κ = 𝔽₃(t), S = Spec κ[[π]] and W: y² = x³ + πx + t. The discriminant is −64π³ = −π³, so the generic fiber is an elliptic curve. The closed fiber is y² = x³ + t. Over a separable closure of κ it is integral, and at the point with x³ = −t, y = 0 the maximal ideal is generated by y, so it is regular and has no double point at all. Over κ(t^(1/3)) it is y² = (x + t^(1/3))³ with a cusp. So W would be semistable in the separable convention and lose this after a dominant change of base.",
+   "source": "derivation, with Deligne and Mumford, The irreducibility of the space of curves of given genus, for the definition"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The baseline of 44 records stays. Register a class when",
+   "new": "The 44 records stay fixed until a separate decision such as cubics. Register a class when",
+   "kind": "false",
+   "with": [
+    "DEC-0000",
+    "DEC-0001",
+    "cubics"
+   ],
+   "why": "The baseline of the decision log has 34 records, and 44 is the number of live records after DEC-0001. The entry cubics recommends two more, so a yes to both entries would contradict the sentence. The packet VI01 has the condition that is missing here.",
+   "witness": "DEC-0000 has the action baseline and 34 IDs, DEC-0001 the action register and 10 IDs. The release report says 44 record identities (DEC-0000, DEC-0001). VI01, question 2: “the 44 records stay fixed until a separate registration decision”.",
+   "source": "data/decisions/log.jsonl, docs/review/RELEASE_REPORT.md, docs/review/visualization/VI01_SIGNATURES.md"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "The baseline of 44 records stays, and both are named inside the packet.",
+   "new": "The 44 records stay fixed until a separate decision, and both are named inside the packet.",
+   "kind": "false",
+   "with": [
+    "DEC-0000",
+    "DEC-0001",
+    "class-records",
+    "cubics"
+   ],
+   "why": "The same wrong number for the baseline as in class-records. The packet VI02 has the words of the new sentence.",
+   "witness": "The baseline DEC-0000 has 34 IDs. VI02, question 3: “the 44 records stay fixed until a separate registration decision”.",
+   "source": "data/decisions/log.jsonl, docs/review/visualization/VI02_SIGNATURES.md"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "and no claim needs it now.",
+   "new": "and only the blocked claim CLM-0185 names it.",
+   "kind": "reference",
+   "with": [
+    "DG17",
+    "CLM-0185"
+   ],
+   "why": "One claim does name DG17, and the dispatch note behind this row says that the answer decides how the comparison in this claim can be documented.",
+   "witness": "CLM-0185, hypotheses: “Distinguish monoid schemes DG11 and torsion-free affine Λ-rings DG17.” Its status is blocked. A search in the claim stream finds DG17 in no other claim. DISPATCH_READINESS, R08: the registration “determines how CLM-0185’s base comparison can be documented”.",
+   "source": "data/claims/claims.jsonl, docs/review/DISPATCH_READINESS.md"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "and one look settles which is meant.",
+   "new": "and one look settles which is meant. C09 and CLM-0306 take the shift −dim Bun_G + dim Bun_{N,ρ(ω_X)} from section 6.1.1 of [Gaitsgory and Raskin, part I](https://arxiv.org/abs/2405.03599v3), and nobody has compared it with the text.",
+   "kind": "source",
+   "with": [
+    "LI06",
+    "CLM-0306"
+   ],
+   "why": "The entry collects the numbers of the Langlands pages that a person should compare, and this one was missing. CLM-0306 is ready for a reviewer and names the section in its hypotheses.",
+   "witness": "For a torus T of rank r the stack Bun_N is a point and dim Bun_T = r(g−1). The coefficient is then the !-fiber at one bundle. The dualizing sheaf of a smooth stack of dimension d has !-fiber in degree 0 and lies in perverse degree −d, so the eigensheaf with coefficient ℂ in degree 0 becomes perverse after the shift by −dim Bun_T. Sign and size fit for tori. Two extended searches confirm the paper and its section on Hecke eigensheaves and do not show the formula.",
+   "source": "chart-09.md, derivation for tori"
+  },
+  {
+   "at": "page:review/REVIEW_QUEUE",
+   "old": "Do the six conjectural claims stay blocked?",
+   "new": "Do the six conjectural claims about the absolute program stay blocked?",
+   "kind": "reference",
+   "with": [
+    "CLM-0173",
+    "CLM-0174",
+    "CLM-0187",
+    "CLM-0282",
+    "CLM-0300",
+    "CLM-0307",
+    "CLM-0312"
+   ],
+   "why": "The register has twelve conjectural claims now, and all of them are blocked. The row and its answer speak only of the six that R08 treats, and a yes must not decide the others.",
+   "witness": "In the claim stream the status conjectural stands at CLM-0173, 0174, 0183, 0184, 0185, 0187, 0282, 0300, 0307, 0308, 0309 and 0312, and the release report counts twelve. R08, Six conjectural claims: “Six claims about the absolute program stay blocked.” Its table has the first six, and its check covers the sentence that no route step and no relation uses them. The other six belong to C08, C10, C11 and C12.",
+   "source": "data/claims/claims.jsonl, docs/review/charts/r-08.md, docs/review/RELEASE_REPORT.md"
+  }
+ ],
+ "disputes": [
+  "src-sites: no search shows the text that has the mapping torus. Excerpts give Theorem 1.1 with equation (3) for arXiv 2401.08401, AC04 cites equation (4), and six claims and Pilot 6 cite Theorem 1.1 of arXiv 2501.06560, so somebody has to open both papers.",
+  "src-geometrization: the formula −⟨2ρ, ν_b⟩ is confirmed without its number IV.1.22, and the numbers 11.4.5, 11.4.6 and 17.1.6 of the Berkeley Lectures were not found. Only 10.2.3 is quoted in a later paper, for the embedding of seminormal rigid spaces.",
+  "geometric-points: three reviews needed algebraically closed fields and now say so in neutral words, which speaks for the convention of the Stacks Project as the rule of the atlas. The recommendation of a separable closure is left as it is, because the author decides.",
+  "f1-schemes: reading 1 is the category that O14-009 names already. Only the author can say whether two names of one list may share it.",
+  "C09 and CLM-0306: the shift −dim Bun_G + dim Bun_{N,ρ(ω_X)} is right for tori by derivation, and for other groups it depends on how Part I normalizes the coefficient functor, which no search result shows.",
+  "Two closed pages still say that T43 has no consumer, r-02b.md line 104 and DISPATCH_READINESS.md line 62, while r-02.md has a dated note. The integrator has to decide whether they get one too.",
+  "formal-proofs: the sentence on the Lean releases of December 2026 rests on search results, and nobody has opened the releases."
+ ]
+}

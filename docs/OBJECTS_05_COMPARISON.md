@@ -70,7 +70,7 @@ Global CAT(0) comparison · [T10](FAMILIES_01_15.md#t10)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Geodesic spaces in which distances between points on triangle sides are at most the corresponding Euclidean comparison distances. Completeness is an additional property |
+| Structure | Geodesic spaces, as defined in [G16](OBJECTS_05_HOMOGENEOUS.md#g16), in which distances between points on triangle sides are at most the corresponding Euclidean comparison distances. Completeness is an additional property |
 | Symmetry | Isometries |
 | Dimension | No finite dimension assumed |
 | Classification | Global comparison is invariant under isometry. Local comparison alone is weaker |

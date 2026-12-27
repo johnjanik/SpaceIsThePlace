@@ -90,7 +90,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Check.** Finite-support sequences and all sequences agree at every finite truncation. Only the product contains the all-ones sequence. Over a finite field its product topology has covering dimension zero.
 
-**Sources.** Compare [DY07–DY09](OBJECTS_21_MANIFOLDS.md#dy07), [DY11, DY12 and DY14](OBJECTS_21_MAPPINGS.md#dy11) and [DY15 and DY21](OBJECTS_21_LIMITS.md#dy15). See Kriegl and Michor, *The Convenient Setting of Global Analysis*, and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6.
+**Sources.** Compare [DY07–DY09](OBJECTS_21_MANIFOLDS.md#dy07), [DY11, DY12, DY14 and DY25](OBJECTS_21_MAPPINGS.md#dy11) and [DY15 and DY21](OBJECTS_21_LIMITS.md#dy15). See Kriegl and Michor, *The Convenient Setting of Global Analysis*, and Kashiwara and Schapira, *Categories and Sheaves*, chapter 6.
 
 ## CL24
 

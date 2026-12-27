@@ -1,0 +1,29 @@
+{
+ "batch": "S29",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "Z22",
+   "old": "Let U(1) act on H^(p,q) by z^(p−q).",
+   "new": "Let U(1) act on H^(p,q) by z^(p−q), the inverse of the action of the unit circle in [AC07](CLASSIFIERS_11_COEFFICIENTS.md#ac07).",
+   "kind": "convention",
+   "with": [
+    "AC07"
+   ],
+   "why": "AC07 lets z in ℂ× act on H^(p,q) by z^(−p)z̄^(−q), and Z22 lets the unit circle act on the same spaces by z^(p−q). The directions are opposite, the two reviews do not link each other, and neither says so.",
+   "witness": "For |z| = 1 one has z̄ = z⁻¹, so z^(−p)z̄^(−q) = z^(q−p), the inverse of z^(p−q). On H^(1,0) of an elliptic curve z acts as z in Z22 and as z⁻¹ in AC07. Both choices are in use. The image of the circle is the same subgroup for either sign, so the Mumford–Tate group in Z22 stays the same. The test compares the two for all p, q between −3 and 3.",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [
+  {
+   "review": "Z22",
+   "title": "On the unit circle the action z^(p−q) is the inverse of the action z^(−p)z̄^(−q) of AC07",
+   "code": "from cmath import exp, isclose\nz = exp(0.7j)  # a point of the unit circle that is no root of unity\ndef z22(p, q): return z ** (p - q)\ndef ac07(p, q): return z ** -p * z.conjugate() ** -q\ntypes = [(p, q) for p in range(-3, 4) for q in range(-3, 4)]\nassert all(isclose(z22(p, q) * ac07(p, q), 1) for p, q in types)  # the two actions are inverse\nassert not any(isclose(z22(p, q), ac07(p, q)) for p, q in types if p != q)  # they are not equal\nh = 1.3 * z  # off the circle z^(-p) zbar^(-q) also sees the weight p + q\nassert isclose(abs(h ** -1 * h.conjugate() ** -2), 1.3 ** -3)"
+  }
+ ]
+}

@@ -22,7 +22,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 |---|---|---|---|
 | Algebraic BG | 14D23 | ZD08 | −dim G for smooth algebraic G of finite type over a field. |
 | Derived zero locus | 14A30 | ZD07 | Ambient dimension minus bundle rank in this model. |
-| Derived or graded noncommutative algebra | 18G80 14A22 | ZD23 | A derived noncommutative algebra is a unital associative dg algebra over a commutative ring, up to quasi-isomorphism. Over a field [NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules and inverts derived Morita equivalences. A graded algebra is a direct sum of pieces Aₙ, n ∈ ℤ, with AₘAₙ ⊂ Aₘ₊ₙ and 1 ∈ A₀. Negative degree is a grading only. |
+| Derived or graded noncommutative algebra | 18G80 14A22 | ZD23 | A derived noncommutative algebra is a unital associative dg algebra over a commutative ring, up to quasi-isomorphism, as in [ZD27](CLASSIFIERS_03_DEGREES.md#zd27). [NQ01](OBJECTS_19_CATEGORIES.md#nq01) passes to its perfect modules and inverts derived Morita equivalences. A graded algebra is a direct sum of pieces Aₙ, n ∈ ℤ, with AₘAₙ ⊂ Aₘ₊ₙ and 1 ∈ A₀. Negative degree is a grading only. |
 
 **G** Test stabilizers and square-zero extensions. **T** Ranks add with signs in complexes. **Cn** Operator gradings need their own index. **Sch** Shifts change cohomological degrees.
 
@@ -51,9 +51,9 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Point, nonempty discrete set with discrete metric | 54F45 | ZD04 | Covering dimension zero, independently of cardinality. |
 | Middle-thirds Cantor set | 54F45 28A80 | ZD04 ZD05 | Zero for covers and log 2/log 3 for Euclidean Hausdorff dimension. |
 | Sierpiński space | 54D10 | ZD04 | Outside its scope, since the space is not Hausdorff. Under the open refinement definition every cover contains the whole space, giving zero. Its specialization chain has length one. |
-| Spec k, nonzero Artinian affine schemes, nonempty finite étale schemes over k | 14A15 | ZD03 | Krull zero, even in the presence of nilpotents in the Artinian case. An Artinian scheme is the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings. Its topological space is finite and discrete. |
+| Spec k, nonzero Artinian affine schemes, nonempty finite étale schemes over k | 14A15 | ZD03 | Krull zero, even in the presence of nilpotents in the Artinian case. An Artinian scheme is the spectrum of an Artinian ring, equivalently a finite disjoint union of spectra of Artinian local rings. Its topological space is finite and discrete. See [Y31](OBJECTS_10_SCHEMES.md#y31). |
 | Classifying stack BΓ of a finite étale group | 14D23 | ZD08 | Stack zero over the field. |
-| Artin motive | 14C15 | ZD03 | Zero belongs to the finite étale source. Realization rank is separate. |
+| Artin motive | 14C15 | ZD03 | Zero belongs to the finite étale source. Realization rank is separate. [MA01](OBJECTS_22_MOTIVES.md#ma01) defines Artin motives over every field. |
 | Matrix algebra with finite spectral data | 46L05 58B34 | ZD09 | Zero summability threshold for a finite-dimensional representation with finite trace and self-adjoint D. |
 
 **G** Probe with dual numbers. **T** Artin realizations keep the permutation representation, which nonisomorphic finite étale schemes can share. **Cn** A finite triple has a finite trace for every positive exponent. **Sch** The stack retains finite automorphisms.
@@ -85,8 +85,8 @@ The bold heading preserves the source bundle. Each example below names the measu
 | Graphs and trees | 05C05 54F45 | ZD04 | Locally finite geometric realizations with an edge have covering dimension one. Vertex sets alone may be discrete. |
 | Bruhat–Tits tree of PGL₂ over ℚ_p | 20E42 | ZD04 | The edge realization is one-dimensional. |
 | Spec ℤ and integral algebraic curves | 13C15 14H05 | ZD03 | Krull one. |
-| Stacky circle or interval | 57R18 | ZD02 | Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors. |
-| Circle crossed product and Toeplitz algebra | 46L55 47L80 | ZD04 | One applies to the orbit circle for free finite rotations or to the Toeplitz symbol circle. No spectral value follows for the algebra. |
+| Stacky circle or interval | 57R18 | ZD02 | Real orbifold dimension one in the finite transformation-groupoid models, allowing mirrors. [ST10](OBJECTS_15_ORBIFOLDS.md#st10) defines stacky circles and [ST09](OBJECTS_15_ORBIFOLDS.md#st09) stacky intervals. |
+| Circle crossed product and Toeplitz algebra | 46L55 47L80 | ZD04 | One applies to the orbit circle for free finite rotations or to the symbol circle of the Toeplitz algebra, see [NQ04](OBJECTS_19_DYNAMICS.md#nq04). No spectral value follows for the algebra. [NQ02](OBJECTS_19_DYNAMICS.md#nq02) has the algebras of all actions of a finite cyclic group on the circle. |
 
 **G** Test local branches or prime chains. **T** Transport around loops can act on coefficients. **Cn** A symbol map retains a boundary. **Sch** Groupoid sheaves keep endpoint inertia.
 
@@ -114,10 +114,10 @@ The bold heading preserves the source bundle. Each example below names the measu
 |---|---|---|---|
 | S², T², hyperbolic plane, Riemann and symplectic surfaces | 57K20 53D05 | ZD02 | Real two. A Riemann surface has complex dimension one. |
 | Elliptic curves, Y₀(N), modular curves | 14H52 14G35 | ZD02 | Complex one under smooth complex realization. |
-| Elliptic stack and weighted projective line | 14D23 | ZD08 ZD02 | Over ℂ the weighted quotient of the punctured affine plane by positive-weight multiplicative scaling has dimension 2−1=1 complex. Both stacks have real two-dimensional orbifold charts. |
+| Elliptic stack and weighted projective line | 14D23 | ZD08 ZD02 | Over ℂ the weighted quotient of the punctured affine plane by positive-weight multiplicative scaling has dimension 2−1=1 complex. Both stacks have real two-dimensional orbifold charts. [MD08](OBJECTS_17_CURVES.md#md08) has the elliptic stack, [ST08](OBJECTS_15_ORBIFOLDS.md#st08) the quotients ℙ(a,b), and [ST24](OBJECTS_15_ORBIFOLDS.md#st24) the weighted projective lines with any number of points, which have the same dimension. |
 | Torus quotient by finite Γ | 57R18 | ZD02 | A smooth finite group action gives real two-dimensional orbifold charts. |
-| Rotation algebra and Podleś sphere | 58B34 58B32 | ZD09 | Two for the flat torus triple and the isospectral sphere triple respectively. |
-| Spec ℤ[x] | 13C15 | ZD03 | Krull two. No real surface asserted. |
+| Rotation algebra and Podleś sphere | 58B34 58B32 | ZD09 | Two for the flat torus triple and the isospectral sphere triple respectively. [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) and [NQ15](OBJECTS_19_QUANTUM.md#nq15) define the algebras. |
+| Spec ℤ[x] | 13C15 | ZD03 | Krull two, see [U09](OBJECTS_12_POINTS.md#u09). No real surface asserted. |
 
 **G** Test chart dimension and isotropy. **T** A symplectic form pairs two tangent directions. **Cn** Use the specified Dirac triple. **Sch** Stack descent remembers orbifold points.
 
@@ -147,9 +147,9 @@ The bold heading preserves the source bundle. Each example below names the measu
 | SU(2) and SL₂(ℝ) | 22E15 | ZD02 | Both real three. SU(2) is diffeomorphic to S³. |
 | Trefoil complement and Dehn surgery | 57K10 57K30 | ZD02 | The open complement is three-dimensional. Filling its compact exterior along a slope produces a closed three-manifold. [SX24](SUPPLEMENTAL_08_THREE.md#sx24) defines complement and exterior, [SX26](SUPPLEMENTAL_08_THREE.md#sx26) defines slopes and surgery on links, and [SX25](SUPPLEMENTAL_08_THREE.md#sx25) compares the complement with SL₂(ℤ)∖SL₂(ℝ). |
 | Contact three-manifold | 53D10 | ZD02 | Three-dimensional base with a two-plane contact field. |
-| Orbifold and Seifert examples | 57R18 57K35 55R10 | ZD02 | A three-orbifold has three-dimensional charts. A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. |
-| Foliation algebra | 57R30 46L55 | ZD09 | An ambient three-manifold alone supplies no summability threshold. |
-| Quantum SU_q(2) and Podleś sphere | 58B32 58B34 | ZD09 | For 0<q<1 the isospectral SU_q(2) triple has dimension three. The indicated sphere triple has dimension two. |
+| Orbifold and Seifert examples | 57R18 57K35 55R10 | ZD02 | A three-orbifold has three-dimensional charts. A Seifert three-manifold has a two-dimensional orbifold base and circle fibers. [L13](OBJECTS_04_FOLIATIONS.md#l13) defines orbifolds and [ST25](OBJECTS_15_ORBIFOLDS.md#st25) Seifert fibrations over every base. |
+| Foliation algebra | 57R30 46L55 | ZD09 | An ambient three-manifold alone supplies no summability threshold. [NQ30](OBJECTS_19_DYNAMICS.md#nq30) defines the algebras of a foliation. |
+| Quantum SU_q(2) and Podleś sphere | 58B32 58B34 | ZD09 | For 0<q<1 the isospectral triple on the quantum group SU_q(2) of [NQ14](OBJECTS_19_QUANTUM.md#nq14) has dimension three. The isospectral triple on the Podleś sphere of [NQ15](OBJECTS_19_QUANTUM.md#nq15) has dimension two. |
 | Arithmetic threefold | 14G40 | ZD03 | Krull three as total dimension. The name means an integral scheme, separated, flat and of finite type over ℤ, with generic fiber of dimension two. Flatness excludes threefolds over a finite field. Regularity and properness are extra conditions. Spec ℤ[x,y] is affine, and [U02](OBJECTS_12_MODELS.md#u02) takes projective models. |
 
 **G** Use three-coordinate charts away from the removed knot. **T** The defining complex representation of SU(2) has rank two. **Cn** Spectral dimension requires an operator. **Sch** Orbifold charts retain isotropy.
@@ -160,4 +160,4 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 **Check.** SL₂(ℝ) has four matrix coordinates and one regular determinant equation. Quotient by SO(2) gives the two-dimensional hyperbolic plane.
 
-**Sources.** See [ZD01, ZD02, ZD04, ZD05 and ZD16](CLASSIFIERS_03_SPACES.md), [ZD07 and ZD08](CLASSIFIERS_03_MODULI.md), Scott, *The geometries of 3-manifolds*, Grothendieck and Dieudonné, *Éléments de géométrie algébrique I*, 6.2.1, and Atiyah and Macdonald, *Introduction to Commutative Algebra*, chapter 8, for Artinian schemes, Keller, [On differential graded categories](https://arxiv.org/abs/math/0601185), Moriwaki, [Arithmetic height functions over finitely generated fields](https://arxiv.org/abs/math/9809016), for flat integral schemes over ℤ, [The Dirac operator on SU_q(2)](https://arxiv.org/abs/math/0411609) and [Dirac operators on all Podleś quantum spheres](https://arxiv.org/abs/math/0606480).
+**Sources.** See [ZD01, ZD02, ZD04, ZD05 and ZD16](CLASSIFIERS_03_SPACES.md), [ZD03, ZD07 and ZD08](CLASSIFIERS_03_MODULI.md), [ZD09](CLASSIFIERS_03_GROWTH.md#zd09), [ZD23](CLASSIFIERS_03_DEGREES.md#zd23), Scott, *The geometries of 3-manifolds*, Grothendieck and Dieudonné, *Éléments de géométrie algébrique I*, 6.2.1, and Atiyah and Macdonald, *Introduction to Commutative Algebra*, chapter 8, for Artinian schemes, Keller, [On differential graded categories](https://arxiv.org/abs/math/0601185), Moriwaki, [Arithmetic height functions over finitely generated fields](https://arxiv.org/abs/math/9809016), for flat integral schemes over ℤ, [The Dirac operator on SU_q(2)](https://arxiv.org/abs/math/0411609) and [Dirac operators on all Podleś quantum spheres](https://arxiv.org/abs/math/0606480).

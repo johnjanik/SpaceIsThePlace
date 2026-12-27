@@ -14,7 +14,7 @@ Framed representation scheme and variety · [T26](FAMILIES_16_30.md#t26) · [T23
 
 | Principle | Model under review |
 |---|---|
-| Structure | The affine scheme Hom(Γ,G) imposes the surface relation that the product of g commutators equals the identity on 2g matrices. |
+| Structure | The affine scheme Hom(Γ,G) imposes the surface relation that the product of g commutators equals the identity on 2g matrices. [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12) defines such a scheme for every finitely generated group and every complex reductive group. |
 | Symmetry | Changing the frame acts by simultaneous conjugation. The stabilizer is the centralizer of the image. |
 | Dimension | At a complex irreducible representation the scheme is smooth of dimension (2g−1)n²+1. At other points compute tangent and local dimensions separately. |
 | Classification | Classify homomorphisms in a fixed basis. For g ≥ 2 the scheme is irreducible and reduced, so the variety keeps all its infinitesimal tests. |
@@ -32,7 +32,7 @@ Affine character variety · [T26](FAMILIES_16_30.md#t26) · [T23](FAMILIES_16_30
 
 | Principle | Model under review |
 |---|---|
-| Structure | Take the affine geometric invariant theory quotient of the representation variety by conjugation. |
+| Structure | Take the affine geometric invariant theory quotient of the representation variety [MD05](OBJECTS_17_SYSTEMS.md#md05) by conjugation. [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12) defines it for every finitely generated group and every complex reductive group. |
 | Symmetry | The closed orbit in a quotient fiber has reductive stabilizer. Scalars fix every representation. |
 | Dimension | At an irreducible class the complex dimension is (2g−2)n²+2 after subtracting n²−1 orbit directions. |
 | Classification | Complex points correspond to completely reducible representations up to conjugation. A nonclosed orbit maps to the class of its semisimplification. |
@@ -74,7 +74,7 @@ Derived de Rham local-system stack · [T34](FAMILIES_31_45.md#t34) · [T32](FAMI
 |---|---|
 | Structure | Use the mapping stack from the de Rham prestack of C into BG in characteristic zero. Its classical objects are principal bundles with flat algebraic connection. |
 | Symmetry | Horizontal automorphisms stabilize a connection. In the geometric Langlands application take the indicated dual group as coefficient group. |
-| Dimension | The tangent complex is RΓ_dR(C,ad P)[1]. Its virtual rank is (2g−2) dim G. This is a virtual invariant of the derived stack. |
+| Dimension | The tangent complex is RΓ_dR(C,ad P)[1]. Its virtual rank is (2g−2) dim G. This is the virtual dimension of [ZD07](CLASSIFIERS_03_MODULI.md#zd07), an invariant of the derived stack. |
 | Classification | Record whether the test problem is derived or truncated. Riemann–Hilbert on complex points does not by itself give an algebraic isomorphism of moduli spaces. |
 | Realization | For dual GL_n this gives a spectral parameter stack for global geometric Langlands. The term spectral here labels a role in the correspondence. |
 

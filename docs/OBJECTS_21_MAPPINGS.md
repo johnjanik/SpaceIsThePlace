@@ -4,7 +4,7 @@
 
 DY-IDs distinguish models of O21 entries. The first MSC2020 code is primary. G describes test objects, T tensor reconstruction, Cn operator algebras and Sch categorical coefficients. Dimensions use the convention in each record.
 
-Use compactly generated spaces for continuous mapping objects and convenient smooth manifolds for the smooth models. Forgetting regularity changes the test families. Taking a gauge quotient changes which data count as equivalent.
+Use the compact-open topology for sets of continuous maps and convenient smooth manifolds for the smooth models. DY12 says where one passes to compactly generated spaces. Forgetting regularity changes the test families. Taking a gauge quotient changes which data count as equivalent.
 
 ## DY10
 
@@ -19,7 +19,7 @@ Continuous paths with variable endpoints · [T06](FAMILIES_01_15.md#t06) · [T04
 | Structure | Take C([0,1],M) with compact-open topology for a connected smooth manifold M |
 | Symmetry | Increasing endpoint-preserving reparametrizations act by precomposition |
 | Dimension | The interval has dimension one. For M=ℝ the path space is an infinite-dimensional Banach space |
-| Classification | The pair of endpoint evaluations is a fibration over M × M |
+| Classification | The pair of endpoint evaluations is a fibration over M × M in the sense (a) of [SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42) |
 | Realization | The fiber at (x,y) is the fixed-endpoint path space. For y=x it models based loops |
 
 **G** A family over B corresponds to a continuous map B × [0,1] → M. **T** No tensor data specified. **Cn** Endpoint evaluations pull functions back to path observables. **Sch** Fixing endpoints is a pullback of the evaluation map.
@@ -60,7 +60,7 @@ Continuous based loop space Ω(M,x) · [T06](FAMILIES_01_15.md#t06) · [T04](FAM
 | Classification | Components are indexed by the fundamental group. Higher homotopy at the constant loop satisfies πₖΩM ≅ πₖ₊₁M |
 | Realization | Use the fiber of evaluation at the end of the contractible based path space |
 
-**G** Test by based maps out of a reduced suspension via adjunction. **T** Local systems supply transport along based loops. **Cn** A unitary monodromy representation acts by bounded operators. **Sch** An ordinary based loop space need not carry the coherent deloopings of an infinite loop space.
+**G** Test by based maps out of a reduced suspension via adjunction. **T** Local systems supply transport along based loops. **Cn** A unitary monodromy representation acts by bounded operators. **Sch** An ordinary based loop space need not carry the coherent deloopings of an infinite loop space, see [D08](OBJECTS_03_STABLE.md#d08).
 
 **Check.** For M=S¹ based at 1, lifting paths to ℝ starting at zero makes the endpoint an integer. Each fixed-endpoint lift space contracts linearly onto t ↦ nt.
 
@@ -146,6 +146,6 @@ Manifolds of maps of class Cᵏ, of Sobolev class and of class C∞ · [T42](FAM
 
 **Evidence.** Palais, *Foundations of Global Non-Linear Analysis* (1968), for the classes with continuous maps, and Eliasson, *Geometry of manifolds of maps* (1967). For C∞ see Hamilton, *The inverse function theorem of Nash and Moser* (1982), for noncompact sources Kriegl and Michor, *The Convenient Setting of Global Analysis* (1997), Theorem 42.1, and for sources with corners Michor, [Manifolds of mappings for continuum mechanics](https://arxiv.org/abs/1909.00445) (2019). For homotopy types see Palais, *Homotopy theory of infinite dimensional manifolds* (1966), for homeomorphism types Henderson, *Infinite-dimensional manifolds are open subsets of Hilbert space* (1969), and Henderson and Schori, *Topological classification of infinite dimensional manifolds by homotopy type* (1970), and for density below the range Bethuel, *The approximation problem for Sobolev maps between two manifolds* (1991).
 
-**Loss.** The homotopy type is that of C(K,N) and forgets the class. The underlying topological space forgets it as well: for d ≥ 1 and dim N ≥ 1 these spaces are separable manifolds modeled on Fréchet spaces of infinite dimension, and by Anderson, Kadec, Henderson and Schori such manifolds are homeomorphic if they are homotopy equivalent. The smooth structure keeps the model space up to isomorphism, because derivatives of diffeomorphisms are invertible.
+**Loss.** The homotopy type is that of C(K,N) and forgets the class. The underlying topological space forgets it as well: for d ≥ 1 and dim N ≥ 1 these spaces are separable metrizable manifolds modeled on Fréchet spaces of infinite dimension, and by Anderson, Kadec, Henderson and Schori such manifolds are homeomorphic if they are homotopy equivalent. The smooth structure keeps the model space up to isomorphism, because derivatives of diffeomorphisms are invertible.
 
 **Check.** Every map S¹ → S¹ of class 𝔉 has the form z ↦ czⁿexp(iv(z)) with one c ∈ S¹, one n ∈ ℤ and one real v ∈ 𝔉(S¹,ℝ) with v(1)=0. So 𝔉(S¹,S¹) is S¹ × ℤ × E for the linear space E of these v, a Banach space for C⁰, a Hilbert space for H¹ and a Fréchet space for C∞. All three are homotopy equivalent to S¹ × ℤ. Rotating the source is not smooth on H¹: let v(x)=abs(x) on [−1,1] be the tent function with period 2. The derivative of (v(x+t)−v(x))/t is ±2/t on two intervals of length t and zero elsewhere. Its squared L² norm is 8/t, so the curve t ↦ v(·+t) has no derivative at t = 0.

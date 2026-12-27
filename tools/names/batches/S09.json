@@ -1,0 +1,1451 @@
+{
+ "batch": "S09",
+ "pairs": {
+  "AM03": {
+   "AM05": "same: both keep −1 as an automorphism of every object, and Γ₀(N) is a group Γ of AM05 for g = 1"
+  },
+  "AM05": {
+   "MD01": "same: the points of the coarse space are isomorphism classes, and a family and its twist by inversion give one map to it"
+  },
+  "AM09": {
+   "LC09": "same: two projections of the span of modifications to the bundle stack, none of them a map of bundles that is preferred",
+   "MD12": "same: bundles identified away from one point, edit 1 names the leg of AM09"
+  },
+  "CL02": {
+   "W04": "same: real Grassmannians of dimension n(N−n) and d(n−d), their union for fixed rank is BO"
+  },
+  "CL08": {
+   "CL23": "same: families of curves up to given isomorphisms, CL23 lists CL08 among the problems with values in groupoids",
+   "MD07": "same: 3g−3 and finite automorphism groups for g ≥ 2, edit 6 links them",
+   "ST06": "same: Deligne–Mumford for g ≥ 2, smooth proper geometrically connected curves in both",
+   "ST22": "apart: varying curves against bundles on a fixed curve",
+   "Y02": "same: restriction to smooth proper geometrically connected curves with g ≥ 2, dimension 3g−3",
+   "ZD20": "same: curves of dimension one, the curve stack has 3g−3 = 6 at genus three",
+   "ZD21": "same: ZD21 sends the reader to CL08 for g ≥ 2, and the heading line of CL08 has this restriction"
+  },
+  "CL10": {
+   "CL23": "same: polarized abelian schemes up to given isomorphisms, CL23 lists CL10 among the problems with values in groupoids"
+  },
+  "CL11": {
+   "CL17": "same: g−1 for the stack and g for the scheme, the trivialization along c removes the scalars",
+   "LC09": "same: g−1 for the multiplicative group, the Picard variety of dimension g less the scalars",
+   "MD04": "same: one condition on the pushforward of 𝒪_X in both, two copies of ℙ¹ violate it",
+   "MD12": "same: line bundles as 𝔾_m-torsors, dimension g−1 in each degree",
+   "MD15": "same: units of the functions as automorphisms, −2 for two copies of ℙ¹ is dim Pic − h⁰(𝒪) with values 0 and 2",
+   "ST14": "same: the Picard stack is a gerbe with band 𝔾_m over the Picard space exactly under the condition that CL11 names",
+   "ST22": "same: rank one of ST22 is the Picard stack of dimension g−1",
+   "ST23": "same: line bundles on a test with all isomorphisms, units as automorphisms",
+   "ST26": "apart: line bundles on a curve against gerbes with connection on a manifold"
+  },
+  "CL13": {
+   "CL22": "same: GLᵣ, degree zero, g ≥ 2, stack 2r²(g−1)+1 and coarse space 2r²(g−1)+2, fixed determinant 2(r²−1)(g−1) in both",
+   "LC11": "same: the base is the sum of the sections of K_C to the powers 1 to r",
+   "MD06": "same: slope at most d/r for invariant subbundles, stack dimension one below the coarse one, edit 13 links them",
+   "MD14": "same: characteristic coefficients through degree r",
+   "MD25": "same: for the parabolic subgroup of F with rank s one has deg ad P_Q = r deg F − s deg E, so both conditions of semistability agree"
+  },
+  "CL14": {
+   "MD02": "same: closed subschemes flat over T with polynomial P over a locally Noetherian base, edit 5 links them",
+   "MD03": "same: quotients of 𝒪_X are closed subschemes, same base and same tests",
+   "MD12": "apart: subschemes of a projective family against bundles on a curve",
+   "MD16": "same: the Hilbert square is the Hilbert scheme with polynomial 2",
+   "PR04": "same: a scheme that represents a functor on S-schemes, locally Noetherian tests in CL14 suffice for its scheme of finite type",
+   "ST22": "apart: subschemes of a projective family against bundles on a curve",
+   "Y22": "conflict: edit 2. Y22 had the Hilbert scheme over a field, CL14 has it over every locally Noetherian base"
+  },
+  "CL17": {
+   "CL22": "same: Pic⁰(C) of dimension g as factor of the rank-one Higgs space",
+   "CL23": "same: normalized line bundles have only the identity as automorphism, so the problem has values in sets",
+   "MD04": "same: relative Picard functor, tangent space H¹(𝒪), dimension statement restricted to curves and characteristic zero in CL17 and failing for the Enriques surface in MD04",
+   "MD15": "same: a normalized universal bundle trivializes the gerbe",
+   "MD22": "same: a universal line on a family of Picard schemes needs a rigidification",
+   "MD23": "same: normalized line bundles are the second example of a fine moduli space in MD23"
+  },
+  "CL22": {
+   "LC11": "same: rank one has a total space of dimension 2g over a base of dimension g",
+   "LC12": "same: semisimple representations, rank one of complex dimension 2g on both sides",
+   "MD04": "same: Pic⁰(C) of dimension g, distinct line bundles are distinct points",
+   "MD06": "same: S-equivalence classes with a polystable representative, 2n²(g−1)+2 is 2g for n = 1, edit 12 links them",
+   "MD14": "same: n²(g−1)+1 is g for n = 1, edit 12 links them",
+   "MD23": "same: good moduli space with S-equivalence classes as points, coarse on the stable part",
+   "MD25": "same: quotient of the product with T^∗Pic⁰(C) by the r-torsion points, 2(r²−1)(g−1)+2g = 2r²(g−1)+2"
+  },
+  "CL23": {
+   "FL21": "same: FL21 names CL23 for the notion of a classifier",
+   "MD02": "same: embedded subschemes form sets, and the universal closed subscheme is the universal family",
+   "MD23": "same: a fine space is a classifier with universal family, a coarse one is named as weaker in both",
+   "ST20": "same: subobjects are classified by Ω, the true arrow is the universal family"
+  },
+  "DC04": {
+   "ST06": "same: étale atlas and unramified diagonal, BH for a finite constant group, ST06 has the classical test as DC04 says",
+   "ST18": "same: a smooth atlas in the general definition, an étale one in the Deligne–Mumford case"
+  },
+  "FL07": {
+   "LC12": "same: a free group on five generators gives (ℂ×)⁵ in rank one, LC12 has the general definition as the link says",
+   "MD18": "same: affine quotient by conjugation, trivial action in rank one, so dimension 5 for the free group and 2g for the surface group"
+  },
+  "FL21": {
+   "MD01": "same: a stack and its coarse space get separate dimensions",
+   "MD23": "same: FL21 names MD23 for the notion of a moduli space",
+   "Y10": "same: affine n-space over a field has Krull dimension n, the dimension of its coordinate ring"
+  },
+  "LC06": {
+   "LC12": "apart: loop group quotients against representations of a discrete group",
+   "LI08": "same: Gr = G((z))/G[[z]] with the coordinate named t in LC06, D-modules on its ind-scheme"
+  },
+  "LC09": {
+   "LC10": "same: D-modules on the bundle stack and ind-coherent sheaves on the dual local systems as the two sides",
+   "LI06": "same: half-twisted D-modules by the canonical bundle of Bun_G, no choice of a square root needed",
+   "LI09": "translated: the constant of LC09 multiplies a line bundle, with the half-twist at 1/2 for K. LI09 counts from the critical level, with the half-twist at κ = 0, and says so",
+   "MD12": "same: (g−1) dim G and the complex RΓ(ad P)[1] for connected reductive G, edit 9 links them",
+   "MD15": "same: the Picard stack of dimension g−1 is the case of the multiplicative group",
+   "SC12": "same: marked points carry the parabolic structure, modifications happen at the others",
+   "SC13": "same: one square root of the canonical bundle for simply connected G, so the operators of SC13 need no further choice",
+   "ST22": "same: n²(g−1) is (g−1) dim GL_n, smooth and locally of finite type",
+   "Z19": "apart: bundles on a curve over a field against bundles on the Fargues–Fontaine curve",
+   "ZD20": "same: (g−1) dim G from h¹−h⁰ of the adjoint bundle of degree zero"
+  },
+  "LC10": {
+   "LI06": "same: derived de Rham stack of the dual group, ind-coherent sheaves with nilpotent singular support"
+  },
+  "LC11": {
+   "LC12": "same: total dimension 2g in rank one for Higgs bundles and for representations",
+   "MD06": "same: E → E ⊗ K, conjugation, rank-one space Picᵈ × H⁰(K) of dimension 2g",
+   "MD14": "same: base of dimension n²(g−1)+1, edit 11 links them",
+   "MD22": "same: a Picard torsor over a smooth integral spectral curve, g in rank one is 1+n²(g−1) for n = 1",
+   "MD25": "same: K(D) in place of K for poles, invariant polynomials for reductive G",
+   "SC13": "same: fixed residue orbits along a reduced D give symplectic spaces, n−3 is half of 2(n−3)"
+  },
+  "LC12": {
+   "MD05": "same: the affine scheme Hom(Γ,G) inside G²ᵍ, edit 15 links them",
+   "MD06": "same: central value exp(2πid/n) in degree d in both",
+   "MD18": "same: affine quotient with completely reducible representations as points, 2g in rank one, edit 14 links them",
+   "MD25": "same: homomorphisms with image of reductive Zariski closure, as the link in MD25 says"
+  },
+  "LC14": {
+   "MD02": "apart: deformations of Galois representations against embedded subschemes"
+  },
+  "LI04": {
+   "LI07": "same: the non-Archimedean local fields of LI04 in both characteristics, LI07 adds ℝ and ℂ",
+   "SC12": "apart: smooth representations of p-adic groups against half-densities on the punctured sphere"
+  },
+  "LI06": {
+   "LI07": "same: LI06 is an equivalence of categories without a spectrum, LI07 has the Hilbert space and calls the general case a conjecture",
+   "LI08": "same: a nondegenerate character of the unipotent group in both, global coefficient in LI06 and local category in LI08",
+   "LI09": "same: κ = 0 is the half-twist of LI06, the limit c → 0 is expected and the formula at c = 0 undefined",
+   "Y02": "same: smooth projective connected curves over ℂ, every genus in LI06"
+  },
+  "LI07": {
+   "SC12": "conflict: edit 4. LI07 said that SC12 uses the modification at one marked point, SC12 has a unitary K without this description, and H stands before the identification there",
+   "SC13": "same: with f = u/√(y(y−1)(y−t)) the equation (L−μ)f = 0 becomes u″+Tu = 0 with double poles of coefficient 1/4, the case sᵣ = 0 of SC13, one-dimensional joint eigenspaces in both",
+   "SC14": "apart: half-densities on parabolic bundles against a finite spin chain",
+   "Y02": "same: smooth projective curves over a field, LI07 takes ℙ¹ and names the general case"
+  },
+  "LI08": {
+   "LI09": "translated: 1/(mu) in the local statement and −1/(rc) in the global one, both counted from the critical level, LI08 and LI09 say this",
+   "PH13": "same: form with long roots of square length two, critical level −h∨, so u = k+h∨"
+  },
+  "LI09": {
+   "PH32": "same: −1/(rc) and −1/(rτ) with the lacing number r, two different parameters with one rule"
+  },
+  "MD01": {
+   "MD23": "conflict: edit 0. MD01 counted two further kinds of moduli spaces, MD23 has three, the adequate ones included",
+   "ZD08": "same: BH for a group of order two has dimension zero and its coarse point too",
+   "ZD21": "same: dimensions of stack and coarse target are calculated separately"
+  },
+  "MD02": {
+   "MD03": "same: Quot for F = 𝒪_X, same base, same tests, Hom(I,𝒪_Z) is Hom(K,Q)",
+   "MD16": "same: subschemes of length two, Sym²(ℙ¹) for a line and the smooth fourfold for a K3 surface",
+   "MD23": "same: the Hilbert scheme is the first example of a fine moduli space in MD23",
+   "Y22": "conflict: edit 2. MD02 takes its notion of projective from Y22 and has the Hilbert scheme over every locally Noetherian base, Y22 had it over a field"
+  },
+  "MD03": {
+   "W04": "translated: quotients of rank r correspond to their kernels of rank n−r, said in both"
+  },
+  "MD04": {
+   "MD15": "same: the 𝔾_m-gerbe over the Picard space, nontrivial in degree one for the real conic in both",
+   "MD22": "same: degree component of the Picard scheme as torsor under the Jacobian, without an origin",
+   "Y25": "same: h¹(𝒪) = 1 occurs for the types μ₂ and α₂ in characteristic two, and the numerically trivial line bundles form a finite group scheme of dimension 0"
+  },
+  "MD05": {
+   "MD18": "same: (2g−1)n²+1 less n²−1 gives (2g−2)n²+2, edit 14 links them"
+  },
+  "MD06": {
+   "MD14": "same: 2N = 2n²(g−1)+2, scaling of the field by λ gives λⁱ",
+   "MD23": "same: semistable pairs as example of a good moduli space",
+   "MD25": "same: 2(g−1) dim G + 2 dim Z(G) is 2n²(g−1)+2 for GL_n, fixed determinant 2(n²−1)(g−1)",
+   "SC13": "same: K(D) with weights in place of K, for D empty the notions agree as SC13 says"
+  },
+  "MD07": {
+   "MD08": "same: dimension 1 with one marked point and 0 without, 3g−3+n for g = n = 1",
+   "MD12": "apart: varying curves against bundles on a fixed curve",
+   "ST06": "same: Deligne–Mumford for g ≥ 2, edit 7 links them",
+   "Y02": "same: 3g−3 for g ≥ 2, automorphisms as stabilizers",
+   "ZD20": "same: 3g−3 = 6 at genus three"
+  },
+  "MD08": {
+   "MD23": "same: the j-line is coarse and not fine, twists give equal maps"
+  },
+  "MD12": {
+   "MD15": "same: line bundles as 𝔾_m-torsors, g−1 in each degree, edit 10 links them",
+   "SC12": "conflict: edit 1. A marked point is the place of a modification in MD12 and carries parabolic structure in SC12, which modifies at unmarked points",
+   "ST22": "same: (g−1) dim G is n²(g−1) for GL_n, 4 for n = g = 2",
+   "Y02": "apart: bundles on a fixed curve against the notion of a curve",
+   "Z19": "apart: bundles on a complex curve against bundles on the Fargues–Fontaine curve",
+   "ZD20": "same: complex RΓ(C,ad P)[1] with deg ad P = 0, edit 8 links them"
+  },
+  "MD14": {
+   "MD22": "same: fiber dimension 1+n²(g−1) is half of the total dimension, 5 of 10 for n = g = 2",
+   "MD25": "same: proper on semistable pairs in MD25, on the smooth coprime space in MD14",
+   "SC13": "same: coefficients of the characteristic polynomial as commuting functions, only tr Φ² for rank two and trace zero"
+  },
+  "MD15": {
+   "ST22": "same: rank one of ST22 with dimension g−1",
+   "ST23": "same: groupoid of line bundles on a test, twists by a line from the base are seen by the stack only"
+  },
+  "MD18": {
+   "MD22": "same: MD22 names MD18 as target in degree zero, both total spaces have dimension 2n²(g−1)+2",
+   "MD23": "same: affine quotient as good moduli space, a class has one closed orbit, the semisimple representations"
+  },
+  "MD22": {
+   "MD24": "apart: spectral curves against instantons on four-manifolds",
+   "MD25": "same: spectral data for GL_n over the general base point, MD25 has the map for every G"
+  },
+  "MD23": {
+   "MD25": "same: quasi-projective good moduli space of semistable pairs, polystable representative",
+   "SX40": "same: test objects of another kind with their own notion of space",
+   "ZD08": "same: [𝔸ⁿ/𝔾_m] has dimension n−1 in both conventions",
+   "ZD21": "same: the scaling action on the plane has only constant invariants, so the good space is a point and the geometric quotient of the nonzero part is ℙ¹"
+  },
+  "MD24": {
+   "MD25": "same: on a Kähler surface F⁺ = 0 says that F has type (1,1) and ΛF = 0, the equation of MD25 with φ = 0 and c = 0"
+  },
+  "MD25": {
+   "SC13": "same: weights in [0,1), simple poles, residues that preserve the filtrations, parabolic degree zero, edit 16 links them"
+  },
+  "N03": {
+   "PH13": "same: complex curves with holomorphic maps, without boundary in N03 and with parametrized boundary circles in the functor of PH13"
+  },
+  "SC12": {
+   "SC13": "same: Q_y is one family, compact in SC12 and a solution of the oper equation in SC13, eigenspaces of dimension one",
+   "SC14": "same: Q_y commutes with itself and with the Hamiltonians, SC14 names it as the differential case",
+   "Y02": "apart: operators for the punctured sphere against the notion of a curve"
+  },
+  "SC13": {
+   "SC14": "same: differential equation for the Gaudin system and difference equation for the spin chain, kept distinct in both"
+  },
+  "ST05": {
+   "ZD21": "same: dim U − r for an atlas of relative dimension r, so dim R − dim G for the stack in ZD21"
+  },
+  "ST06": {
+   "ST18": "same: unramified diagonal as the test, B𝔾_m and Bμ_p in characteristic p fail it",
+   "Y02": "same: smooth proper geometrically connected curves with g ≥ 2",
+   "ZD20": "apart: the test for an étale atlas against dimension counts"
+  },
+  "ST07": {
+   "ST22": "same: frames of a rank n bundle are a GL_n-torsor, isomorphisms commute with the group",
+   "SX09": "apart: torsors with equivariant maps against quotients of sets"
+  },
+  "ST14": {
+   "ST19": "same: a root of a line bundle gives a band everywhere, a root of a line bundle with section only along the divisor"
+  },
+  "ST18": {
+   "ST19": "same: residual gerbes B𝔾_m of dimension −1 and Bμ_r of dimension 0",
+   "ZD08": "same: n−d for a smooth group of dimension d on a pure n-dimensional scheme of finite type over a field"
+  },
+  "ST22": {
+   "Y02": "apart: bundles on a fixed curve against the notion of a curve",
+   "Z19": "same: ST22 points to the other base, and Z19 has it with dimension zero in the sense of its source",
+   "ZD20": "same: n²(g−1), value 4 for n = g = 2, edit 8 links them"
+  },
+  "SX09": {
+   "ZD21": "same: a quotient receives the maps that agree on related points, in sets its points are the orbits and in schemes a categorical quotient can have fewer"
+  },
+  "Y10": {
+   "Y22": "apart: spectra of rings against closed subschemes of projective space"
+  },
+  "ZD08": {
+   "ZD20": "same: atlas dimension less relative dimension and h¹−h⁰ give one number, negative values allowed",
+   "ZD21": "same: dim R − dim G for the stack and s more for the geometric quotient"
+  },
+  "ZD20": {
+   "ZD21": "same: the stack has h¹−h⁰, and at a stable bundle the coarse space has h¹, so the difference h⁰ is the stabilizer dimension s of ZD21"
+  },
+  "ZD21": {
+   "ZD26": "same: BG has dimension −dim G in both"
+  }
+ },
+ "edits": [
+  {
+   "at": "MD01",
+   "old": "Two more kinds are in use. A good moduli space identifies objects",
+   "new": "More kinds are in use. A good moduli space, or an adequate one in positive characteristic, identifies objects",
+   "kind": "definition",
+   "with": [
+    "MD23"
+   ],
+   "why": "MD01 counts two further kinds of moduli spaces and sends the reader to MD23 for them. MD23 has three, since adequate moduli spaces stand there as well.",
+   "witness": "Over 𝔽_p the stack B(ℤ/p) has the coarse space Spec 𝔽_p. The surjection 𝔽_p[ℤ/p] → 𝔽_p of representations sends every invariant to 0, since the invariants are the multiples of the norm, so the space is not good. It is adequate: if b is an invariant element of a quotient algebra and a lifts it, then the product of the p translates of a is invariant and lifts bᵖ. In characteristic zero both notions agree. An adequate space also identifies two objects over an algebraically closed field exactly if their closures meet.",
+   "source": "Alper, *Adequate moduli spaces and geometrically reductive group schemes* (2014), as MD23 cites it, and derivation for B(ℤ/p)"
+  },
+  {
+   "at": "MD12",
+   "old": "Hecke modifications compare two bundles identified away from a marked point.",
+   "new": "Hecke modifications compare two bundles identified away from one point, the leg of [AM09](OBJECTS_18_HECKE.md#am09).",
+   "kind": "wording",
+   "with": [
+    "AM09",
+    "SC12",
+    "LC09"
+   ],
+   "why": "In LC09, SC12 and LI07 a marked point carries a level or parabolic structure, and Hecke modifications happen at the other points. MD12 used the word for the place of the modification.",
+   "witness": "In SC12 the points zᵣ carry the parameters jᵣ, and H_y modifies the bundle at a point y different from all of them. In AM09 the place of the modification is the section x, called the leg, and the bundles on the curve have no marked points.",
+   "source": "comparison of the four texts"
+  },
+  {
+   "at": "Y22",
+   "old": "Embedded flat families with fixed Hilbert polynomial are parametrized by the appropriate Hilbert scheme over a field",
+   "new": "Embedded flat families with fixed Hilbert polynomial are parametrized by the Hilbert scheme of [MD02](OBJECTS_17_FUNCTORS.md#md02) over every locally Noetherian base S",
+   "kind": "hypothesis",
+   "with": [
+    "MD02",
+    "CL14"
+   ],
+   "why": "Y22 has the Hilbert scheme over a field only. MD02 and CL14 have it over every locally Noetherian base, and the model of Y22 allows such a base.",
+   "witness": "Take X = ℙ² over Spec ℤ and the constant polynomial 1. A closed Z ⊂ ℙ²_T that is flat over T with this polynomial is finite and locally free of rank one over T, so Z → T is an isomorphism and Z is the image of a section. The Hilbert scheme is therefore ℙ² over Spec ℤ, so it exists over a base that is no field.",
+   "source": "Grothendieck, *Techniques de construction et théorèmes d’existence en géométrie algébrique IV*, as the page of MD02 cites it, and derivation for the example"
+  },
+  {
+   "at": "MD25",
+   "old": "with Λ(F+[φ,φ^∗]) = c, where c is a constant in the center of the Lie algebra (Hitchin, Simpson).",
+   "new": "with Λ(F+[φ,φ^∗]) = c, where Λ contracts with the Kähler form and c is a constant in the center of the Lie algebra (Hitchin, Simpson).",
+   "kind": "wording",
+   "with": [
+    "MD06",
+    "CL13",
+    "CL22"
+   ],
+   "why": "The letter Λ in this equation had no explanation. Two paragraphs later, and in MD06, CL13 and CL22, Λ is a line bundle, the fixed determinant.",
+   "witness": "On a Kähler manifold of dimension m with Kähler form ω the contraction satisfies (Λα)ωᵐ = m α∧ωᵐ⁻¹ for two-forms α. For a line bundle and φ = 0 the equation ΛF = c then fixes c by the degree: the integral of cωᵐ is m times the integral of F∧ωᵐ⁻¹.",
+   "source": "Simpson, *Higgs bundles and local systems* (1992), as MD25 cites it, and derivation"
+  },
+  {
+   "at": "LI07",
+   "old": ", with its two parity components identified by the modification at one marked point, as in [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12)",
+   "new": ", with its two parity components identified by the modification at one marked point. In [SC12](CLASSIFIERS_10_GEOMETRIC.md#sc12) a unitary K has this role, and Q_y = K H_y there corresponds to Hₓ here",
+   "kind": "reference",
+   "with": [
+    "SC12"
+   ],
+   "why": "LI07 said that SC12 identifies the two components by the modification at one marked point. SC12 has a unitary identification K and does not describe it. The letter H also stands for the operator after the identification in LI07 and before it in SC12.",
+   "witness": "The Range line of LI07 takes the modification at x and then the one at ∞, so Hₓ maps half-densities on the component of degree zero to half-densities on the same component. In SC12 H_y maps Hᵢ to Hᵢ₊₁, and only Q_y = K H_y maps Hᵢ to itself. So Q_y at y = x takes the place of Hₓ.",
+   "source": "comparison of the two texts. The formula for z in LI07 was derived again from the two modifications"
+  },
+  {
+   "at": "CL14",
+   "old": "The relative Hilbert scheme represents closed subschemes of X ×_S T flat over T with polynomial P on geometric fibers",
+   "new": "The relative Hilbert scheme represents closed subschemes of X ×_S T flat over T with polynomial P on geometric fibers. [MD02](OBJECTS_17_FUNCTORS.md#md02) adds quasi-projective X and algebraic spaces",
+   "kind": "reference",
+   "with": [
+    "MD02"
+   ],
+   "why": "CL14 and MD02 review the same Hilbert scheme, and neither linked the other. MD02 has the larger generality.",
+   "witness": "Both take a locally Noetherian base S, X projective over S with a relatively very ample line bundle, locally Noetherian tests T and closed subschemes that are flat over T. CL14 tests the polynomial on geometric fibers and MD02 on fibers, which is the same, since h⁰ of a twist does not change under an extension of the field.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "CL08",
+   "old": "The Deligne–Mumford stack of smooth curves carries the universal family",
+   "new": "The Deligne–Mumford stack of smooth curves carries the universal family. [MD07](OBJECTS_17_CURVES.md#md07) has genus 0 and 1 and the stable curves",
+   "kind": "reference",
+   "with": [
+    "MD07"
+   ],
+   "why": "CL08 and MD07 review the same stack, and neither linked the other. MD07 also has the cases that the heading line of CL08 excludes.",
+   "witness": "Both have dimension 3g−3 for g ≥ 2 and finite automorphism groups. In genus 0 the stack is BPGL₂ of dimension −3. In genus 1 the pointed stack of dimension 1 is the universal curve over the unpointed one, which therefore has dimension 0.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "ST06",
+   "old": "For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g is Deligne–Mumford.",
+   "new": "For g ≥ 2 the stack of smooth proper geometrically connected curves of genus g, reviewed in [MD07](OBJECTS_17_CURVES.md#md07), is Deligne–Mumford.",
+   "kind": "reference",
+   "with": [
+    "MD07",
+    "CL08"
+   ],
+   "why": "ST06 uses the stack of curves as its example without a link to the review of this stack.",
+   "witness": "The tangent bundle of a curve C of genus g has degree 2−2g, which is negative for g ≥ 2. So H⁰(C,T_C) = 0, the automorphism group schemes are unramified, and the diagonal satisfies the condition of ST06. MD07 and CL08 state the same with the same hypotheses.",
+   "source": "Deligne and Mumford, *The irreducibility of the space of curves of given genus* (1969), as the page cites it, and derivation"
+  },
+  {
+   "at": "ZD20",
+   "old": "The bundle stack has dimension (g−1) dim G, independent of the degree of P",
+   "new": "The bundle stack of [MD12](OBJECTS_17_CURVES.md#md12), for GLₙ that of [ST22](OBJECTS_15_ALGEBRAIC.md#st22), has dimension (g−1) dim G, independent of the degree of P",
+   "kind": "reference",
+   "with": [
+    "MD12",
+    "ST22"
+   ],
+   "why": "ZD20 calculates the dimension of the stack that MD12 and ST22 define, and it linked neither of them.",
+   "witness": "For GL₂ the formula gives 4(g−1), which is −4, 0, 4, 8, 36 for genus 0, 1, 2, 3, 10. The value 4 at genus two is the Check of MD12 and of ST22.",
+   "source": "comparison of the three texts and derivation"
+  },
+  {
+   "at": "MD12",
+   "old": "The stack is smooth and locally of finite type. Stable coarse moduli",
+   "new": "The stack is smooth and locally of finite type. [LC09](CLASSIFIERS_06_GEOMETRY.md#lc09) has it for other groups and base schemes, with the D-modules on it. Stable coarse moduli",
+   "kind": "reference",
+   "with": [
+    "LC09"
+   ],
+   "why": "MD12 and LC09 review the same stack, and neither linked the other. LC09 has the larger generality.",
+   "witness": "Both have dimension (g−1) dim G and the tangent complex RΓ(C,ad P)[1] for connected reductive G, where deg ad P = 0. For other groups the degree enters: for a Borel subgroup of PGL₂ with root line bundle of degree d Riemann–Roch gives 2(g−1)−d.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "MD12",
+   "old": "For the multiplicative group it gives the Picard stack with all degrees.",
+   "new": "For the multiplicative group it gives the Picard stack of [MD15](OBJECTS_17_FUNCTORS.md#md15) with all degrees.",
+   "kind": "reference",
+   "with": [
+    "MD15"
+   ],
+   "why": "MD12 uses the Picard stack without a link to its definition.",
+   "witness": "For 𝔾_m the bundle ad P is trivial of rank one, so the dimension is h¹(𝒪)−h⁰(𝒪) = g−1 in every degree, as in MD15.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "MD14",
+   "old": "Use the characteristic coefficients of Φ to map MD06 into the direct sum of H⁰(C,K^i) for i from 1 to n.",
+   "new": "Use the characteristic coefficients of Φ to map MD06 into the direct sum of H⁰(C,K^i) for i from 1 to n. [LC11](CLASSIFIERS_06_GEOMETRY.md#lc11) has the base for other reductive groups and for fields with poles.",
+   "kind": "reference",
+   "with": [
+    "LC11"
+   ],
+   "why": "MD14 and LC11 review the same map, and neither linked the other. LC11 has the larger generality.",
+   "witness": "Both bases are the sum of H⁰(C,Kⁱ) for i from 1 to n. Its dimension is g + Σᵢ₌₂ⁿ (2i−1)(g−1) = n²(g−1)+1, the number of MD14, and g for n = 1, the number of LC11. An exact calculation confirms this for g from 2 to 7 and n from 1 to 6.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "CL22",
+   "old": "For r=1 the coarse space has dimension 2g and the Hitchin base dimension g",
+   "new": "For r=1 the coarse space has dimension 2g and the Hitchin base dimension g. [MD06](OBJECTS_17_GAUGE.md#md06) and [MD14](OBJECTS_17_GAUGE.md#md14) have the dimensions for every rank",
+   "kind": "reference",
+   "with": [
+    "MD06",
+    "MD14"
+   ],
+   "why": "CL22 reviews the coarse space of MD06 and uses the map of MD14, and no link joined CL22 with either of them.",
+   "witness": "MD06 has 2n²(g−1)+2 for the coarse space and MD14 has n²(g−1)+1 for the base. For n = 1 these are 2g and g, the numbers of CL22.",
+   "source": "comparison of the three texts and derivation"
+  },
+  {
+   "at": "MD06",
+   "old": "The corresponding stable stack dimension is one less.",
+   "new": "The stack of stable pairs, as in [CL13](CLASSIFIERS_01_COEFFICIENTS.md#cl13), has dimension one less.",
+   "kind": "reference",
+   "with": [
+    "CL13"
+   ],
+   "why": "MD06 speaks of the stack of stable pairs, which CL13 reviews, without a link to it.",
+   "witness": "A stable pair for GLₙ has only scalar automorphisms. So the stack has dimension 2n²(g−1)+1, the number in CL13, and the coarse space one more. In rank one these are 2g−1 and 2g.",
+   "source": "comparison of the two texts and derivation"
+  },
+  {
+   "at": "MD18",
+   "old": "Take the affine geometric invariant theory quotient of the representation variety by conjugation.",
+   "new": "Take the affine geometric invariant theory quotient of the representation variety [MD05](OBJECTS_17_SYSTEMS.md#md05) by conjugation. [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12) defines it for every finitely generated group and every complex reductive group.",
+   "kind": "reference",
+   "with": [
+    "MD05",
+    "LC12"
+   ],
+   "why": "MD18 and LC12 review the same character variety, and neither linked the other. LC12 has the general definition, and MD05 has the variety whose quotient is taken.",
+   "witness": "At an irreducible class MD05 has the dimension (2g−1)n²+1. The scalars act trivially, so the orbits have dimension n²−1, and the quotient has dimension (2g−2)n²+2, the number of MD18. For n = 1 this is 2g, the number in the Dimension row of LC12.",
+   "source": "comparison of the three texts and derivation"
+  },
+  {
+   "at": "MD05",
+   "old": "The affine scheme Hom(Γ,G) imposes the surface relation",
+   "new": "The affine scheme Hom(Γ,G), defined in [LC12](CLASSIFIERS_06_GEOMETRY.md#lc12) for every finitely generated Γ and complex reductive G, imposes the surface relation",
+   "kind": "reference",
+   "with": [
+    "LC12",
+    "FL07"
+   ],
+   "why": "MD05 takes surface groups and GLₙ. The scheme for a general group stands in LC12, and MD05 had no link to it.",
+   "witness": "For 2g generators Hom(Γ,G) is closed in G²ᵍ, given by the one relation of the surface group. A free group on r generators has no relation, so the scheme is Gʳ, as in FL07 with (ℂ×)⁵ for five generators.",
+   "source": "comparison of the three texts and derivation"
+  },
+  {
+   "at": "MD25",
+   "old": "Polystable ones of parabolic degree zero correspond to polystable filtered local systems of degree zero on C∖D (Simpson).",
+   "new": "Polystable ones of parabolic degree zero correspond to polystable filtered local systems of degree zero on C∖D (Simpson). [SC13](CLASSIFIERS_10_GEOMETRIC.md#sc13) defines the parabolic degree and counts the parameters on ℙ¹.",
+   "kind": "reference",
+   "with": [
+    "SC13"
+   ],
+   "why": "MD25 and SC13 both define parabolic Higgs bundles, and neither linked the other. MD25 speaks of the parabolic degree, and SC13 defines it.",
+   "witness": "Both take weights in [0,1), simple poles along D and residues that preserve the filtrations. On ℙ¹ with n points, rank two and fixed nonscalar residue classes the n conjugacy classes have dimension 2 each. The condition on the sum of the residues and the conjugation by PGL₂ each remove 3, which leaves 2(n−3), the number of SC13.",
+   "source": "comparison of the two texts and derivation"
+  }
+ ],
+ "names": [],
+ "asks": [
+  {
+   "refs": [
+    "SC12",
+    "LI07"
+   ],
+   "text": "Ambrosino and Teschner, [Analytic Langlands Correspondence from Separation of Variables](https://arxiv.org/abs/2510.06991), section 2: which operator is the unitary K in Q_y = K H_y? Its definition in the paper settles whether K is the modification at one of the marked points, as in the parabolic study of Etingof, Frenkel and Kazhdan. SC12 could then define K, and LI07 could say that both use the same identification. The two texts are right for either answer.",
+   "queue": "src-langlands"
+  }
+ ],
+ "notes": {
+  "N104": "done: T45 links CL23 and T32 links MD23. T42 defines manifolds of infinite dimension, its Range line has no room for a further sentence, and CL24 links T42 in its heading line",
+  "N108": "done: the references next to MD12 cite sections 12 and 13 of Milne for the theorem of Torelli, and MD07 does not depend on the answer",
+  "N109": "done: search excerpts agree with the three texts. The criterion of Alper, Halpern-Leistner and Heinloth is stated in characteristic 0 for finite presentation, affine stabilizers and separated diagonal, and an affine diagonal implies the last two. Kraan and van Baal find ℝ³ × S¹ × Taub–NUT up to a group of order two, which has dimension eight. García-Prada, Gothen and Mundet i Riera treat every connected real reductive group, and MD25 needs the semisimple ones with finite center",
+  "N115": "edit: 16, the section on poles in MD25 now links SC13 for the parabolic degree. The Range line of SC13 stays, since it has the correspondence of Simpson and the count of parameters",
+  "N119": "done: a search excerpt of the first proof paper has both conditions of LI06 on the functor, the Whittaker normalization and values bounded below on compact objects. An excerpt of the quantum paper says that its local conjecture is meant literally for irrational c only, which agrees with the sentence of LI09 on rational c. A paper of Bogdanova states the global conjecture for the levels κ and −κ̌ with the local dual level κ̌, which are the signs of LI08 and LI09"
+ },
+ "facts": [
+  [
+   "Y10",
+   "def",
+   "affine scheme",
+   "Spec of any commutative unital R-algebra, with maps over Spec R. Anti-equivalent to commutative R-algebras by global sections, with no finiteness condition"
+  ],
+  [
+   "Y10",
+   "num",
+   "dimension of an affine scheme",
+   "the Krull dimension of the coordinate ring, possibly infinite"
+  ],
+  [
+   "Y10",
+   "thm",
+   "principal open subset",
+   "D(f) in Spec A has coordinate ring A localized at f. A test map factors through it exactly when f maps to a unit"
+  ],
+  [
+   "Y22",
+   "def",
+   "projective scheme",
+   "closed immersion over S into ℙ(E) with E quasi-coherent of finite type on S (EGA). The table takes E = 𝒪ⁿ⁺¹ (Hartshorne). A weaker notion asks for the first one locally on S"
+  ],
+  [
+   "Y22",
+   "thm",
+   "projective scheme",
+   "both definitions agree if S is quasi-compact with an ample invertible sheaf, for example affine. The union of all ℙⁿ over a disjoint union of points separates them. All notions imply proper"
+  ],
+  [
+   "Y22",
+   "conv",
+   "projective scheme",
+   "without a named base it means projective over a field or a ring"
+  ],
+  [
+   "Y22",
+   "num",
+   "double point in ℙ¹",
+   "X₁²=0 has one point and length two, so projective schemes can be nonreduced"
+  ],
+  [
+   "MD23",
+   "def",
+   "moduli problem",
+   "a stack over a base scheme S"
+  ],
+  [
+   "MD23",
+   "def",
+   "moduli space",
+   "an algebraic space M over S with a map from the stack, of a named kind: fine, coarse, good or adequate. In gauge theory the topological space of solutions modulo gauge transformations"
+  ],
+  [
+   "MD23",
+   "def",
+   "coarse moduli space",
+   "the map is universal for maps to algebraic spaces and bijective from isomorphism classes to points over every algebraically closed field"
+  ],
+  [
+   "MD23",
+   "def",
+   "good moduli space",
+   "the map is quasi-compact, its pushforward is exact on quasi-coherent sheaves, and 𝒪_M is the pushforward of 𝒪. Points are classes of objects whose closures meet, each with one closed object, called polystable"
+  ],
+  [
+   "MD23",
+   "def",
+   "adequate moduli space",
+   "as good, with exactness weakened: for a surjection of quasi-coherent algebras sections of the pushforward have locally a power that lifts"
+  ],
+  [
+   "MD23",
+   "thm",
+   "coarse moduli space",
+   "exists for every algebraic stack with finite inertia (Keel and Mori, Rydh)"
+  ],
+  [
+   "MD23",
+   "thm",
+   "good moduli space",
+   "characteristic zero, finite type over a field, affine diagonal: a separated one exists exactly if the stack is Θ-reductive and S-complete (Alper, Halpern-Leistner and Heinloth)"
+  ],
+  [
+   "MD23",
+   "num",
+   "moduli space of marked K3 surfaces",
+   "fine in the analytic category, a complex manifold of dimension 20 that is not Hausdorff"
+  ],
+  [
+   "MD01",
+   "def",
+   "moduli problem",
+   "a stack over any scheme S that sends T to the families over T with their isomorphisms and pullbacks"
+  ],
+  [
+   "MD01",
+   "def",
+   "fine moduli space",
+   "an algebraic space M over S, often a scheme, whose map from the stack is an equivalence. Families over T are the maps T → M"
+  ],
+  [
+   "MD01",
+   "def",
+   "coarse moduli space",
+   "universal for maps to algebraic spaces and bijective on isomorphism classes over every algebraically closed field. It gives no universal family by itself"
+  ],
+  [
+   "MD01",
+   "num",
+   "classifying stack of a group of order two",
+   "has a point as coarse space and is not fine"
+  ],
+  [
+   "MD02",
+   "def",
+   "Hilbert scheme",
+   "represents closed subschemes of X ×_S T flat over T with fiber Hilbert polynomial P, for S and T locally Noetherian, X projective over S and 𝒪(1) very ample. Projective over affine opens of S"
+  ],
+  [
+   "MD02",
+   "thm",
+   "Hilbert functor",
+   "for a separated algebraic space X of finite presentation an algebraic space (Artin), in general no scheme (example of Hironaka). For nonseparated X even that can fail"
+  ],
+  [
+   "MD02",
+   "num",
+   "tangent space of the Hilbert scheme",
+   "Hom_X(I_Z,𝒪_Z) at Z. Its dimension may exceed the local dimension"
+  ],
+  [
+   "MD02",
+   "num",
+   "Hilbert scheme of two points on ℙ¹",
+   "Sym²(ℙ¹) ≅ ℙ²"
+  ],
+  [
+   "CL14",
+   "def",
+   "Hilbert scheme",
+   "represents closed subschemes of X ×_S T flat over T with polynomial P on geometric fibers, S any locally Noetherian scheme, X → S projective with a relatively very ample line bundle, T locally Noetherian"
+  ],
+  [
+   "CL14",
+   "num",
+   "Hilbert scheme",
+   "a nonempty fiber of the family has dimension deg P. The Hilbert scheme of one point in ℙ² is ℙ²"
+  ],
+  [
+   "CL14",
+   "thm",
+   "closed immersion",
+   "has no nonidentity automorphism over its ambient scheme"
+  ],
+  [
+   "MD03",
+   "def",
+   "Quot scheme",
+   "coherent quotients of F on X ×_S T that are flat over T with Hilbert polynomial P, F any coherent sheaf on X, flat over S or not. Projective over affine opens of S (Grothendieck)"
+  ],
+  [
+   "MD03",
+   "conv",
+   "Grassmannian",
+   "Quot over a point has the quotients of rank r. The kernel of the quotient gives the subspaces of codimension r"
+  ],
+  [
+   "MD03",
+   "num",
+   "tangent space of the Quot scheme",
+   "Hom_X(K,Q) for kernel K and quotient Q. Smooth over S at Q if F is flat over S and Ext¹(K,Q)=0 on the fiber"
+  ],
+  [
+   "MD03",
+   "num",
+   "Quot scheme of ℤ/p over Spec ℤ",
+   "for rank one it is Spec 𝔽_p"
+  ],
+  [
+   "DC04",
+   "def",
+   "spectral algebraic stack",
+   "functor from connective E∞-rings to spaces with étale descent, diagonal representable by spectral algebraic spaces, and a smooth atlas by spectral affines. The table has an étale atlas"
+  ],
+  [
+   "DC04",
+   "def",
+   "fiber smooth map of E∞-rings",
+   "B is flat over A and π₀A → π₀B is smooth"
+  ],
+  [
+   "DC04",
+   "def",
+   "differentially smooth map of E∞-rings",
+   "B is locally finitely presented over A with projective cotangent complex. Equal to fiber smooth over ℚ. S[t] is only fiber smooth, the free E∞-ring on one generator only differentially smooth"
+  ],
+  [
+   "DC04",
+   "num",
+   "sphere spectrum",
+   "π₁ = ℤ/2, and 0 for Hℤ. Both truncate to ℤ"
+  ],
+  [
+   "ST06",
+   "def",
+   "Deligne–Mumford stack",
+   "algebraic stack with an étale surjection from a scheme, equivalently with unramified diagonal. No finiteness, separation or tameness is asked"
+  ],
+  [
+   "ST06",
+   "thm",
+   "stack of smooth curves",
+   "for g ≥ 2 Deligne–Mumford, for smooth proper geometrically connected curves"
+  ],
+  [
+   "ST06",
+   "num",
+   "classifying stack",
+   "BH for a finite constant group is Deligne–Mumford in every characteristic. Bμ_p in characteristic p is not"
+  ],
+  [
+   "ST18",
+   "def",
+   "Artin stack",
+   "the same as algebraic stack, with a smooth atlas. Deligne–Mumford stacks are included"
+  ],
+  [
+   "ST18",
+   "num",
+   "quotient stack of the line by scaling",
+   "classifies line bundles with a section. Dimension 0, with residual gerbe B𝔾_m of dimension −1 at zero"
+  ],
+  [
+   "ST18",
+   "num",
+   "dimension of a quotient stack",
+   "n−d for a smooth group of dimension d on a pure n-dimensional scheme of finite type over a field"
+  ],
+  [
+   "ST07",
+   "def",
+   "quotient stack",
+   "objects over T are pairs of a G-torsor P → T, locally trivial in the topology, and an equivariant map P → X. It is the stack associated with the action groupoid"
+  ],
+  [
+   "ST07",
+   "conv",
+   "quotient stack",
+   "G acts on X on the left, P is a right torsor, and f(pg) = g⁻¹f(p)"
+  ],
+  [
+   "ST07",
+   "thm",
+   "quotient stack",
+   "algebraic in the fppf topology for X an algebraic space and G flat and locally of finite presentation. Étale torsors suffice for smooth G, and not for μ_p in characteristic p"
+  ],
+  [
+   "ST07",
+   "thm",
+   "quotient stack",
+   "[X/G] ≅ [Y/H] exactly if some Z is an H-torsor over X and a G-torsor over Y, equivariantly. Some algebraic stacks are no quotient by a linear algebraic group"
+  ],
+  [
+   "ST22",
+   "def",
+   "stack of vector bundles",
+   "all bundles of rank n ≥ 1 on a smooth projective geometrically connected curve over a field, all degrees, no stability. Smooth and locally of finite type"
+  ],
+  [
+   "ST22",
+   "num",
+   "stack of vector bundles",
+   "dimension n²(g−1), so 4 for n = g = 2, and g−1 for the Picard stack at n = 1"
+  ],
+  [
+   "MD12",
+   "def",
+   "stack of principal bundles",
+   "all G-bundles on a fixed smooth projective connected complex curve, G connected reductive, no stability. Smooth and locally of finite type"
+  ],
+  [
+   "MD12",
+   "num",
+   "stack of principal bundles",
+   "dimension (g−1) dim G, from the tangent complex RΓ(C,ad P)[1]"
+  ],
+  [
+   "MD12",
+   "num",
+   "moduli space of stable bundles",
+   "for GL₂, genus two and degree one the coarse dimension is 5 and the stack dimension 4"
+  ],
+  [
+   "MD12",
+   "conv",
+   "Hecke modification",
+   "two bundles identified away from one point, the leg. The point carries no parabolic structure"
+  ],
+  [
+   "ZD20",
+   "num",
+   "stack of principal bundles",
+   "dimension (g−1) dim G in every degree and genus, for GL₂ −4, 0, 4, 8, 36 at genus 0, 1, 2, 3, 10. G connected reductive, algebraically closed field"
+  ],
+  [
+   "ZD20",
+   "conv",
+   "tangent complex",
+   "RΓ(C,ad P)[1] has the infinitesimal automorphisms in degree −1 and the deformations in degree 0"
+  ],
+  [
+   "ZD20",
+   "num",
+   "stack of smooth curves",
+   "3g−3 = 6 at genus three"
+  ],
+  [
+   "ZD08",
+   "def",
+   "dimension of an algebraic stack",
+   "atlas dimension minus relative dimension of the atlas, locally. For [R/G] with G smooth and R pure-dimensional of finite type over a field dim R − dim G"
+  ],
+  [
+   "ZD08",
+   "num",
+   "classifying stack",
+   "BGLₙ has dimension −n², BΓ for a finite étale group dimension 0"
+  ],
+  [
+   "ZD08",
+   "conv",
+   "empty stack",
+   "gets the dimension −∞"
+  ],
+  [
+   "ZD21",
+   "thm",
+   "dimension of a geometric quotient",
+   "dim R − dim G + s on a dense invariant open of an irreducible variety, with s the generic stabilizer dimension. The difference from the stack dimension is s"
+  ],
+  [
+   "ZD21",
+   "num",
+   "trivial action of 𝔾_m on the line",
+   "ambient 1, stack 0, geometric quotient 1"
+  ],
+  [
+   "ZD21",
+   "thm",
+   "categorical quotient",
+   "may collapse distinct orbit closures. For scaling on the plane the invariant ring consists of constants, and the nonzero locus has geometric quotient ℙ¹"
+  ],
+  [
+   "LC09",
+   "def",
+   "twisted D-module",
+   "twist by c·ℒ: flat connections ∇_s for local generators s of ℒ with ∇_(gs) = ∇_s − c·dg/g. For c = 1 these are ℒ ⊗ N with a D-module N"
+  ],
+  [
+   "LC09",
+   "def",
+   "half-twisted D-module",
+   "c = 1/2 and ℒ the canonical bundle of Bun_G. No square root is needed. A root K^(1/2) gives the equivalence N ↦ K^(1/2) ⊗ N with D-modules"
+  ],
+  [
+   "LC09",
+   "thm",
+   "square root of the canonical bundle of Bun_G",
+   "a root of the canonical bundle of the curve gives one (Beilinson and Drinfeld). It is unique for simply connected G. For a torus the canonical bundle is constant"
+  ],
+  [
+   "LC09",
+   "def",
+   "D-module on a stack",
+   "the limit of the DG categories of D-modules over the varieties with a smooth map to the stack"
+  ],
+  [
+   "LC09",
+   "thm",
+   "stack of principal bundles",
+   "algebraic and locally of finite type for every smooth affine algebraic group over a field and every projective scheme over it. Dimension (g−1) dim G for connected reductive G on a curve"
+  ],
+  [
+   "LI06",
+   "thm",
+   "geometric Langlands equivalence",
+   "half-twisted D-modules on Bun_G ≃ ind-coherent sheaves with nilpotent singular support on the de Rham local systems of the dual group, unramified, G connected reductive, characteristic zero"
+  ],
+  [
+   "LI06",
+   "def",
+   "Langlands functor",
+   "linear over QCoh(LocSys), with global sections the vacuum Whittaker coefficient up to a shift, lifted so that compact objects go to complexes bounded below"
+  ],
+  [
+   "LI06",
+   "def",
+   "Betti geometric Langlands",
+   "sheaves with nilpotent singular support on the analytic Bun_G and representations of the fundamental group (Ben-Zvi and Nadler)"
+  ],
+  [
+   "LI06",
+   "thm",
+   "nilpotent singular support",
+   "for a torus it is zero singular support"
+  ],
+  [
+   "LI07",
+   "thm",
+   "analytic Langlands correspondence",
+   "PGL₂, ℙ¹ over ℂ, four marked points: commuting compact self-adjoint Hecke operators on L²(ℂ), joint eigenspaces of dimension one, indexed by the μ for which L−μ has real monodromy"
+  ],
+  [
+   "LI07",
+   "open",
+   "analytic Langlands correspondence",
+   "for general simple G compactness, normality and, over ℂ, the index by opers with real monodromy are conjectures of Etingof, Frenkel and Kazhdan"
+  ],
+  [
+   "LI07",
+   "def",
+   "half-density",
+   "section of a square root of the bundle of densities on the F-points of a locus in Bun_G"
+  ],
+  [
+   "LI07",
+   "def",
+   "very stable bundle",
+   "a bundle without nonzero nilpotent Higgs field"
+  ],
+  [
+   "LI07",
+   "def",
+   "Hecke operator on half-densities",
+   "for a coweight λ and a point x it integrates a half-density over the modifications of type λ at x. The point x is unmarked"
+  ],
+  [
+   "LI07",
+   "conv",
+   "Hecke operator on half-densities",
+   "Hₓ contains the modification at ∞ that identifies the two parity components, so it acts on one space L²(ℂ)"
+  ],
+  [
+   "LI07",
+   "conv",
+   "local field",
+   "ℝ, ℂ or a non-Archimedean local field"
+  ],
+  [
+   "LI08",
+   "thm",
+   "fundamental local equivalence",
+   "spherical κ-twisted Whittaker D-modules on the affine Grassmannian of G ≃ affine modules of the dual level integrable under Ǧ[[z]], proved at good levels, the irrational ones included (Campbell, Dhillon, Raskin)"
+  ],
+  [
+   "LI08",
+   "conv",
+   "dual level",
+   "inverse forms on the Cartan subalgebras, both counted from the critical level, without a sign: u ↦ 1/(mu) with the lacing number m"
+  ],
+  [
+   "LI08",
+   "conv",
+   "twisted D-module",
+   "those of level κ on the affine Grassmannian have global sections of level κ"
+  ],
+  [
+   "LI08",
+   "num",
+   "fundamental local equivalence",
+   "at irrational level both sides are semisimple, with simple objects indexed by the dominant coweights of G"
+  ],
+  [
+   "LI09",
+   "open",
+   "quantum geometric Langlands",
+   "the equivalence of κ-twisted D-modules on Bun_G with κ̌-twisted ones on Bun of the dual group is a conjecture. For rational c the categories may need a modification"
+  ],
+  [
+   "LI09",
+   "conv",
+   "dual level",
+   "κ̌ = −κ⁻¹, counted from the critical level. In scalars −1/(rc) with the lacing number r, and −1/c for simply laced G"
+  ],
+  [
+   "LI09",
+   "conv",
+   "level",
+   "κ = 0 is the half-twist, the critical level. For simple G κ = c·b with b(α,α) = 2 for short coroots"
+  ],
+  [
+   "LI09",
+   "open",
+   "quantum geometric Langlands",
+   "the limit c → 0 is expected to be the unramified equivalence. The formula is undefined at c = 0"
+  ],
+  [
+   "LC11",
+   "def",
+   "Hitchin base",
+   "sum of H⁰(X,Kⁱ) for i = 1 to n for GLₙ, and of H⁰(X,Kᵈ) over the degrees d of generators of the invariant polynomials for connected reductive G"
+  ],
+  [
+   "LC11",
+   "num",
+   "Hitchin fibration",
+   "in rank one base g, fiber Picᵈ(X) of dimension g, total coarse space 2g"
+  ],
+  [
+   "LC11",
+   "thm",
+   "Hitchin fibration",
+   "for a simple group and its dual the bases agree and over general points the fibers in the neutral components are dual abelian varieties (Donagi and Pantev)"
+  ],
+  [
+   "LC11",
+   "thm",
+   "Higgs bundle with poles",
+   "K(D) in place of K gives a Poisson space, and fixed adjoint orbits of the residues along a reduced D symplectic systems"
+  ],
+  [
+   "MD14",
+   "num",
+   "Hitchin base",
+   "dimension n²(g−1)+1 for GL_n, half of the stable coarse total space. For n = g = 2 it is 5 of 10"
+  ],
+  [
+   "MD14",
+   "thm",
+   "Hitchin fibration",
+   "for coprime rank and degree a proper algebraically completely integrable system with generic Lagrangian fibers"
+  ],
+  [
+   "MD14",
+   "conv",
+   "Hitchin fibration",
+   "scaling the field by λ multiplies the coefficient i by λⁱ"
+  ],
+  [
+   "MD22",
+   "num",
+   "spectral curve",
+   "genus 1+n²(g−1), so 5 for n = g = 2"
+  ],
+  [
+   "MD22",
+   "num",
+   "spectral correspondence",
+   "a line bundle of degree d+n(n−1)(g−1) on Σ gives E = π_∗L of degree d. For n = g = 2 and d = 1 the degree is 3"
+  ],
+  [
+   "MD22",
+   "thm",
+   "Hitchin fiber",
+   "over a smooth connected spectral curve a torsor under its Jacobian, without a chosen origin"
+  ],
+  [
+   "MD25",
+   "def",
+   "Higgs bundle",
+   "principal G-bundle P with φ ∈ H⁰(X, ad P ⊗ Ω¹) and φ∧φ = 0, on a connected smooth projective variety over ℂ, G connected reductive"
+  ],
+  [
+   "MD25",
+   "def",
+   "semistable Higgs bundle",
+   "deg ad P_Q ≤ 0 for all reductions to proper parabolic Q outside codimension two with φ in ad P_Q ⊗ Ω¹. Stable if always strict. For GLᵣ: r deg F ≤ s deg E for invariant F of rank s"
+  ],
+  [
+   "MD25",
+   "num",
+   "moduli space of Higgs bundles",
+   "stable part on a curve 2(g−1) dim G + 2 dim Z(G), so 2r²(g−1)+2 for GLᵣ and 2(r²−1)(g−1) for SLᵣ. The derived stack has virtual dimension 2(g−1) dim G"
+  ],
+  [
+   "MD25",
+   "thm",
+   "nonabelian Hodge correspondence",
+   "vanishing rational characteristic classes: polystable pairs ↔ homomorphisms π₁(X) → G with image of reductive Zariski closure. A homeomorphism with the character variety"
+  ],
+  [
+   "MD25",
+   "def",
+   "parabolic Higgs bundle",
+   "flags at the points of D with weights in [0,1) and φ: E → E ⊗ K(D) with residues that preserve the flags. Semistability uses the degree plus the sum of the weights"
+  ],
+  [
+   "MD25",
+   "thm",
+   "Hitchin fibration",
+   "proper on semistable pairs on a curve (Hitchin in rank two, Nitsure for GLᵣ, Faltings for reductive G)"
+  ],
+  [
+   "MD25",
+   "thm",
+   "Higgs bundle with fixed determinant",
+   "all pairs are (M_Λ × T^∗Pic⁰(C)) modulo the r-torsion points of Pic⁰(C). The quotient of M_Λ is a component for PGLᵣ"
+  ],
+  [
+   "MD25",
+   "num",
+   "moduli space of Higgs bundles on an abelian surface",
+   "rank two with vanishing rational Chern classes: Sym²(T^∗Pic⁰(X)) of dimension 8, as the character variety of ℤ⁴ in GL₂"
+  ],
+  [
+   "MD06",
+   "def",
+   "Higgs bundle",
+   "bundle E of rank n on a curve with Φ: E → E ⊗ K, slope stability on Φ-invariant subbundles. GLₙ with varying determinant, g ≥ 2"
+  ],
+  [
+   "MD06",
+   "num",
+   "moduli space of Higgs bundles",
+   "stable coarse dimension 2n²(g−1)+2, the stack one less. In rank one Picᵈ(C) × H⁰(C,K) of dimension 2g"
+  ],
+  [
+   "MD06",
+   "conv",
+   "twisted character variety",
+   "degree d goes with the central value exp(2πid/n)"
+  ],
+  [
+   "MD06",
+   "thm",
+   "nonabelian Hodge correspondence",
+   "degree zero polystable pairs correspond to semisimple representations. Depends on the complex curve and is generally not algebraic"
+  ],
+  [
+   "CL22",
+   "def",
+   "coarse moduli space of Higgs bundles",
+   "good moduli space of the semistable stack. Its points are S-equivalence classes, and it is coarse in the strict sense only on the stable part"
+  ],
+  [
+   "CL22",
+   "num",
+   "moduli space of Higgs bundles",
+   "in rank one dimension 2g with Hitchin base of dimension g"
+  ],
+  [
+   "CL22",
+   "thm",
+   "moduli space of Higgs bundles",
+   "in degree prime to the rank all semistable pairs are stable and the space is smooth"
+  ],
+  [
+   "CL13",
+   "def",
+   "semistable Higgs bundle",
+   "slope at most d/r for every nonzero proper invariant subbundle. The table takes degree zero"
+  ],
+  [
+   "CL13",
+   "num",
+   "stack of Higgs bundles",
+   "stable pairs 2r²(g−1)+1, with fixed determinant 2(r²−1)(g−1). In rank one 2g−1"
+  ],
+  [
+   "CL13",
+   "thm",
+   "automorphism of a stable Higgs bundle",
+   "the scalars, and with fixed determinant the r-th roots of unity"
+  ],
+  [
+   "LC12",
+   "def",
+   "character variety",
+   "affine quotient of Hom(Γ,G) by conjugation, the spectrum of the invariants, Γ finitely generated, G complex reductive. Points are the closed orbits, the classes with image of reductive Zariski closure"
+  ],
+  [
+   "LC12",
+   "def",
+   "representation variety",
+   "the affine scheme Hom(Γ,G), closed in Gʳ for r generators"
+  ],
+  [
+   "LC12",
+   "conv",
+   "twisted character variety",
+   "the product of commutators equals exp(2πid/n) in degree d"
+  ],
+  [
+   "LC12",
+   "num",
+   "character variety",
+   "in rank one (ℂ×)²ᵍ of complex dimension 2g"
+  ],
+  [
+   "MD18",
+   "def",
+   "character variety",
+   "affine GIT quotient of Hom(Γ,GL_n) by conjugation, Γ a surface group, g ≥ 2. Points are the completely reducible representations up to conjugation"
+  ],
+  [
+   "MD18",
+   "num",
+   "character variety",
+   "complex dimension (2g−2)n²+2 at an irreducible class"
+  ],
+  [
+   "MD18",
+   "thm",
+   "group C*-algebra of a surface group",
+   "the full one has finite-dimensional ∗-representations from unitary representations. The reduced one has no nonzero ones for g ≥ 2, since Γ is nonamenable"
+  ],
+  [
+   "MD05",
+   "def",
+   "representation variety",
+   "the affine scheme Hom(Γ,GL_n) of a surface group, 2g matrices whose product of commutators is the identity, in a fixed basis"
+  ],
+  [
+   "MD05",
+   "num",
+   "representation variety",
+   "smooth of dimension (2g−1)n²+1 at an irreducible representation, (ℂ×)²ᵍ for n = 1"
+  ],
+  [
+   "MD05",
+   "thm",
+   "representation variety",
+   "irreducible and reduced for g ≥ 2 and GL_n"
+  ],
+  [
+   "SC12",
+   "thm",
+   "Baxter operator",
+   "Q_y = K H_y are commuting compact self-adjoint operators for PSL₂(ℂ) on ℙ¹ with n > 3 marked points and jᵣ = −1/2+isᵣ, sᵣ real and nonzero. Joint eigenspaces are finite-dimensional"
+  ],
+  [
+   "SC12",
+   "conv",
+   "Hecke operator on half-densities",
+   "H_y maps Hᵢ to Hᵢ₊₁ with indices modulo two, at an unmarked point y. The unitary K leads back to Hᵢ"
+  ],
+  [
+   "SC13",
+   "def",
+   "oper",
+   "principal bundle with flat connection and a reduction to a Borel subgroup that the connection moves in the simple root directions only, every component nowhere zero"
+  ],
+  [
+   "SC13",
+   "def",
+   "parabolic Higgs bundle",
+   "filtrations at the points of D with weights in [0,1) and Φ in End(E) ⊗ K(D) with residues that preserve them. Parabolic degree is deg E plus all weights with multiplicity"
+  ],
+  [
+   "SC13",
+   "num",
+   "moduli space of parabolic Higgs bundles",
+   "ℙ¹, n ≥ 4 points, rank two, fixed nonscalar residue classes: complex dimension 2(n−3) with n−3 Hamiltonians"
+  ],
+  [
+   "SC13",
+   "conv",
+   "oper",
+   "(∂ᵧ²+T(y))Q = 0 with double-pole coefficient −j(j+1). For j = −1/2+i it is 5/4 and the local exponents are 1/2 ± i"
+  ],
+  [
+   "SC13",
+   "thm",
+   "real oper",
+   "one-dimensional joint eigenspaces in bijection with opers of real monodromy (Ambrosino and Teschner, Theorem 1)"
+  ],
+  [
+   "SC13",
+   "thm",
+   "quantum Hitchin system",
+   "genus at least two, G simple and simply connected: differential operators on a root of the canonical bundle of Bun_G are the functions on the opers of the dual group (Beilinson and Drinfeld)"
+  ],
+  [
+   "SC14",
+   "def",
+   "Baxter operator",
+   "family Q(u) that commutes with itself and the transfer matrices and solves a linear difference or differential equation in u with transfer matrices as coefficients"
+  ],
+  [
+   "SC14",
+   "conv",
+   "TQ relation",
+   "t(u)q(u) = (u+i/2)ᴸ q(u−i) + (u−i/2)ᴸ q(u+i) for the twisted spin-1/2 XXX chain with L sites, twist absorbed in q"
+  ],
+  [
+   "SC14",
+   "num",
+   "spin chain",
+   "the spin space has dimension 2ᴸ"
+  ],
+  [
+   "CL08",
+   "def",
+   "stack of smooth curves",
+   "smooth proper geometrically connected unmarked curves of genus g ≥ 2 over T with isomorphisms over T. Deligne–Mumford with a universal family"
+  ],
+  [
+   "CL08",
+   "num",
+   "stack of smooth curves",
+   "dimension 3g−3 for g ≥ 2, with H⁰ and H² of the tangent bundle zero. At genus two it is 3"
+  ],
+  [
+   "MD07",
+   "num",
+   "stack of smooth curves",
+   "3g−3 for g ≥ 2. Also algebraic in genus 0 and 1, of dimension −3 and 0, with stabilizers PGL₂ and extensions of finite groups by elliptic curves"
+  ],
+  [
+   "MD07",
+   "def",
+   "stable curve",
+   "proper connected nodal curve with n distinct smooth marked points and finitely many automorphisms that fix them, 2g−2+n > 0"
+  ],
+  [
+   "MD07",
+   "num",
+   "stack of stable curves",
+   "proper smooth Deligne–Mumford stack of dimension 3g−3+n"
+  ],
+  [
+   "MD07",
+   "thm",
+   "genus one curve",
+   "a family without a section may be an algebraic space over its base"
+  ],
+  [
+   "MD07",
+   "thm",
+   "Torelli morphism",
+   "sends a curve to its principally polarized Jacobian. In genus two products of elliptic curves lie outside the image, and every curve is hyperelliptic"
+  ],
+  [
+   "Y02",
+   "def",
+   "algebraic curve",
+   "integral separated scheme of finite type of dimension one over a field. Smooth, proper and geometrically connected are added for moduli, with g ≥ 2"
+  ],
+  [
+   "Y02",
+   "num",
+   "stack of smooth curves",
+   "dimension 3g−3 over ℂ for g ≥ 2"
+  ],
+  [
+   "Y02",
+   "thm",
+   "function field of a curve",
+   "determines a smooth projective curve over ℂ up to isomorphism over ℂ"
+  ],
+  [
+   "CL11",
+   "def",
+   "Picard stack",
+   "line bundles on X ×_S T with all isomorphisms. The table takes degree d on a smooth connected projective curve over ℂ"
+  ],
+  [
+   "CL11",
+   "num",
+   "Picard stack",
+   "dimension g−1 in each degree, −1 for ℙ¹, and −2 for each component of two disjoint copies of ℙ¹"
+  ],
+  [
+   "CL11",
+   "thm",
+   "Picard stack",
+   "a 𝔾_m-gerbe over the Picard space if 𝒪_S is the pushforward of 𝒪_X after every base change, and only then"
+  ],
+  [
+   "MD15",
+   "def",
+   "Picard stack",
+   "groupoid of line bundles on X_T with all isomorphisms, for X → S flat, proper and of finite presentation. An algebraic stack, locally of finite presentation"
+  ],
+  [
+   "MD15",
+   "thm",
+   "Picard stack",
+   "its 𝔾_m-gerbe over the Picard space is trivial exactly if a universal line bundle exists, for example with a section. For the real conic without points it is not, over degree one"
+  ],
+  [
+   "MD15",
+   "num",
+   "Picard stack",
+   "over a field dim Pic − h⁰(𝒪_X), for a proper curve −χ(𝒪_X), so 0 for a nodal plane cubic and g−1 for a smooth curve"
+  ],
+  [
+   "MD04",
+   "def",
+   "relative Picard functor",
+   "fppf sheaf attached to T ↦ Pic(X ×_S T), X → S flat, proper, of finite presentation with 𝒪_S the pushforward of 𝒪_X after every base change. An algebraic space (Artin)"
+  ],
+  [
+   "MD04",
+   "thm",
+   "Picard scheme",
+   "a scheme if X is locally projective with integral geometric fibers, or S is a field. For x²+y²=tz² over ℝ[[t]] it is no scheme (Mumford)"
+  ],
+  [
+   "MD04",
+   "thm",
+   "relative Picard functor",
+   "with a section its T-points are Pic(X_T)/Pic(T). In general an obstruction lies in H²(T,𝔾_m): the conic without real points has line bundles of even degree only"
+  ],
+  [
+   "MD04",
+   "num",
+   "Picard scheme",
+   "tangent space H¹(X,𝒪_X), dimension g for a smooth curve. Dimension 0 for Enriques surfaces in characteristic 2 with h¹(𝒪) = 1"
+  ],
+  [
+   "CL17",
+   "def",
+   "normalized line bundle",
+   "line bundle on X ×_S T with a trivialization along the section c. It has only the identity as automorphism if 𝒪_S is the pushforward of 𝒪_X after every base change"
+  ],
+  [
+   "CL17",
+   "thm",
+   "Picard scheme",
+   "with a section it carries a normalized universal line bundle, in every dimension. Without one a point can come from no line bundle"
+  ],
+  [
+   "CL17",
+   "num",
+   "Picard scheme",
+   "dimension g for a smooth curve, components indexed by the degree"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "MD01",
+   "title": "B(ℤ/p) over 𝔽_p has an adequate moduli space that is not good",
+   "code": "from itertools import product\n# Z/p permutes x_0, ..., x_(p-1) in A = F_p[x_0, ..., x_(p-1)]. All x_i go to x in B = F_p[x], where Z/p acts trivially.\ndef images(p, m, n):\n    \"\"\"Coefficients mod p of x^n in the images of the orbit sums of degree n, for Z/m acting on m variables.\"\"\"\n    out = set()\n    for e in product(range(n + 1), repeat=m):\n        if sum(e) == n:\n            orbit = {e[i:] + e[:i] for i in range(m)}\n            out.add(len(orbit) % p)   # each monomial of the orbit goes to x^n\n    return out\nfor p in (2, 3, 5):\n    # x is invariant in B, and every invariant of degree one in A goes to 0: taking invariants is not exact, no good space\n    assert images(p, p, 1) == {0}\n    # the p-th power of x lifts, by the product of all x_i: the space is adequate\n    assert 1 in images(p, p, p)\n# for a group of order prime to p the average lifts x itself, so the two kinds agree there\nassert all(images(p, m, 1) != {0} for p in (2, 3, 5) for m in (2, 3, 4, 5, 6) if m % p)\n"
+  }
+ ]
+}

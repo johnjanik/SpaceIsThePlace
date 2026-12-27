@@ -15,7 +15,7 @@ Real quadratic multiplication over ℂ · [T27](FAMILIES_16_30.md#t27) · [T17](
 | Structure | Fix a real quadratic field F. Use polarized abelian surfaces with a self-adjoint action of its integers, each embedding occurring once on Lie. Fix polarization type and compatible lattice |
 | Symmetry | Isomorphisms preserve all data. Without level, inversion survives |
 | Dimension | Two upper half-planes give complex dimension 2 and real dimension 4 |
-| Classification | For the standard free lattice with determinant pairing the analytic group is SL₂(𝒪_F), acting through both embeddings. Other lattice data may change the group |
+| Classification | For the standard free lattice with determinant pairing the analytic group is SL₂(𝒪_F), acting through both embeddings. Other lattice data may change the group, see [AM19](OBJECTS_18_SHIMURA.md#am19) for the general case |
 | Realization | Keep the quotient stack and its coarse surface distinct |
 
 **G** Pull back the surface, action and polarization together. **T** Rational first homology is rank two over F with a compatible pairing. **Cn** The arithmetic action groupoid records isotropy. **Sch** The two eigenlines of the Hodge bundle distinguish the embeddings.
@@ -50,7 +50,7 @@ Finite level Shimura datum · [T27](FAMILIES_16_30.md#t27) · [T26](FAMILIES_16_
 
 | Principle | Model under review |
 |---|---|
-| Structure | Take connected reductive G over ℚ and a G(ℝ)-class X of Deligne torus maps satisfying the Shimura axioms. Fix neat compact open K in G(𝔸_f) |
+| Structure | Take connected reductive G over ℚ and a G(ℝ)-class X of Deligne torus maps satisfying the Shimura axioms. Fix neat compact open K in G(𝔸_f). For every compact open K [MD11](OBJECTS_17_POLARIZED.md#md11) has the quotient stack and [LC03](CLASSIFIERS_06_ARITHMETIC.md#lc03) the normal quasi-projective variety |
 | Symmetry | Rational left action and right level action |
 | Dimension | Complex dimension of X |
 | Classification | Complex points are G(ℚ)∖(X × G(𝔸_f)/K). The canonical model is over the reflex field |

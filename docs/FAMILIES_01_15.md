@@ -36,7 +36,7 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 
 **Combinatorial geometry** · MSC2020 05C60 51A05
 
-**Range.** In general the family holds sets of any size with a relation of adjacency or incidence. Each review fixes its maps and isomorphisms. Graphs may be infinite and have loops and parallel edges ([K05](OBJECTS_01_SETS.md#k05)). Incidence geometries have elements of several types ([K13](OBJECTS_01_INCIDENCE.md#k13)), and [J14](OBJECTS_07_AFFINE.md#j14) adds axioms on points and lines. A simplicial complex names the finite vertex sets that span a face ([K06](OBJECTS_01_CELLS.md#k06)). Matroids, quivers, Coxeter complexes, chamber systems and fans stand in [K11 to K16](OBJECTS_01_INCIDENCE.md), buildings in [W20](OBJECTS_11_BUILDINGS.md#w20), polyhedral complexes in [DG02](OBJECTS_14_TROPICAL.md#dg02). A line with three points and a point on three lines have the same incidence graph and different types. The rows Dimension and Classification are about simple graphs, since a filled triangle and its boundary have the same edges. The Realization row needs finitely many edges at each vertex, and an automorphism of an infinite graph preserves edges both ways. The table keeps finite simple graphs.
+**Range.** In general the family holds sets of any size with a relation of adjacency or incidence. Each review fixes its maps and isomorphisms. Graphs may be infinite and have loops and parallel edges ([K05](OBJECTS_01_SETS.md#k05)). Incidence geometries have elements of several types ([K13](OBJECTS_01_INCIDENCE.md#k13)), and [J14](OBJECTS_07_AFFINE.md#j14) adds axioms on points and lines. A simplicial complex names the finite vertex sets that span a face ([K06](OBJECTS_01_CELLS.md#k06)). Simplicial and cubical sets stand in [K07 and K08](OBJECTS_01_CELLS.md), matroids, quivers, Coxeter complexes, chamber systems and fans in [K11 to K16](OBJECTS_01_INCIDENCE.md), root systems in [W09](OBJECTS_11_ROOTS.md#w09), buildings in [W20](OBJECTS_11_BUILDINGS.md#w20), polyhedral and cone complexes in [DG02](OBJECTS_14_TROPICAL.md#dg02) and [DG07](OBJECTS_14_CONES.md#dg07). The rows Dimension and Classification are about simple graphs. The Realization row needs finitely many edges at each vertex, and an automorphism of an infinite graph preserves edges both ways. The table keeps finite simple graphs.
 
 | Principle | Working scope |
 |---|---|
@@ -66,6 +66,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 
 **Point-free geometry** · MSC2020 18F70 06D22
 
+**Range.** In general a locale is given by its frame, a complete lattice in which finite meets distribute over all joins ([P22](OBJECTS_02_LOCALES.md#p22)), or by basic opens with a relation of covering ([P23](OBJECTS_02_LOCALES.md#p23), [P25](OBJECTS_02_LOCALES.md#p25)). Where power sets are available the two are equivalent. The frames are the complete Heyting algebras ([K18](OBJECTS_01_ORDER.md#k18)), with a ⇒ b the join of all c with c ∧ a ≤ b. The isomorphisms agree and the maps differ, since a frame map need not preserve ⇒. In the chain 0 < a < 1 one has ¬a = 0, the point with a ↦ 0 sends it to 0, and ¬0 = 1. The ideals of a Boolean algebra B ([K17](OBJECTS_01_ORDER.md#k17)) form a frame whose complemented elements form B. The points of this frame are the ultrafilters of B, and by the Boolean prime ideal theorem it is the frame of opens of the Stone space ([P16](OBJECTS_02_COMPACT.md#p16)). The regular open sets of ℝ form a frame without points ([PR07](CLASSIFIERS_05_DESCENT.md#pr07)). The table holds for all locales.
+
 | Principle | Working scope |
 |---|---|
 | Structure | Locales, with arrows opposite to frame maps preserving arbitrary joins and finite meets |
@@ -79,6 +81,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 ## T06
 
 **Homotopy geometry** · MSC2020 55P15 18N60
+
+**Range.** In general a homotopy type is a topological space up to weak homotopy equivalence ([D01](OBJECTS_03_INVARIANTS.md#d01)). By CW approximation and Whitehead’s theorem the table describes all of them. Simplicial and cubical sets ([K07 and K08](OBJECTS_01_CELLS.md)) present homotopy types by their realizations, and Kan simplicial sets are the ∞-groupoids of [D09](OBJECTS_03_STABLE.md#d09). The types without homotopy groups above degree one are those of groupoids ([ST01](OBJECTS_15_GROUPOIDS.md#st01)). Groups and small categories have classifying spaces ([D05](OBJECTS_03_CLASSIFIERS.md#d05), [D10](OBJECTS_03_CLASSIFIERS.md#d10)), and [X,BG] classifies principal G-bundles on a CW complex X. A spectrum ([D07](OBJECTS_03_STABLE.md#d07)) consists of pointed spaces Eₙ with equivalences Eₙ ≃ ΩEₙ₊₁ and can have homotopy groups in negative degrees. Sheaves of homotopy types on a site form an ∞-topos ([ST17](OBJECTS_15_TOPOI.md#st17)). In the (∞,n)-categories of [PH14](CLASSIFIERS_08_QUANTUM.md#ph14) arrows of degree at most n need not be invertible. The table keeps single homotopy types.
 
 | Principle | Working scope |
 |---|---|
@@ -110,6 +114,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 
 **Differential geometry** · MSC2020 58A05 58C25
 
+**Range.** In general the objects are smooth manifolds, with or without boundary, and data on them such as bundles, foliations, metrics or almost complex structures, which maps then respect. Some reviews change the class. [L04](OBJECTS_04_MANIFOLDS.md#l04) drops the Hausdorff condition: on the line with two origins ([P13](OBJECTS_02_LOCAL.md#p13)) every continuous real function has equal values at both. [N26](OBJECTS_08_INTEGRABILITY.md#n26) asks for transition maps given by convergent power series, and [Z01](OBJECTS_13_CLASSICAL.md#z01) admits singular zero sets of such series. [L24](OBJECTS_04_MANIFOLDS.md#l24) lets sheets branch. Lie groupoids ([ST02](OBJECTS_15_GROUPOIDS.md#st02)) present orbifolds and differentiable stacks ([ST04](OBJECTS_15_GROUPOIDS.md#st04)), whose points can have automorphisms. Spaces of maps such as C∞(S¹,N) are manifolds of infinite dimension if dim N > 0 ([DY25](OBJECTS_21_MAPPINGS.md#dy25)), and [L12](OBJECTS_04_SMOOTH.md#l12) adds coordinates of nonzero degree. The table keeps Hausdorff second-countable manifolds of finite dimension without boundary.
+
 | Principle | Working scope |
 |---|---|
 | Structure | Hausdorff second-countable smooth real manifolds and smooth maps |
@@ -139,6 +145,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 ## T10
 
 **Metric geometry** · MSC2020 54E35 51F30
+
+**Range.** In general a distance is symmetric and finite, satisfies the triangle inequality and is zero exactly between equal points ([G01](OBJECTS_05_COMPARISON.md#g01)). Length spaces, trees, hyperbolic spaces, spaces with curvature bounds and fractals are metric spaces with extra conditions, and [G02](OBJECTS_05_COMPARISON.md#g02) adds a measure. Some reviews use fewer maps, such as the isometries of [G10](OBJECTS_05_TENSORS.md#g10). By Myers and Steenrod the surjective isometries between connected Riemannian manifolds are the diffeomorphisms that preserve the metric tensor. A uniform structure ([P20](OBJECTS_02_COMPACT.md#p20)) is weaker and only says which pairs of points are close. A separated one comes from a distance exactly if it has a countable base of entourages. The distances d, 2d and min(d,1) give the same one. A Finsler function F ([G13](OBJECTS_05_TENSORS.md#g13)) gives the infimum of the lengths of curves from x to y. This satisfies the triangle inequality and is symmetric exactly if F(−v)=F(v) for all v. The table keeps metric spaces.
 
 | Principle | Working scope |
 |---|---|
@@ -170,7 +178,7 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 
 **Probability geometry** · MSC2020 60A10 60A05
 
-**Range.** In general a probability space is a measure space of total mass one with any set of outcomes and any σ-algebra of events. Maps push law to law, and sameness has the three strengths of [T11](FAMILIES_01_15.md#t11). A probability distribution is a law on a measurable space E, such as the law of an E-valued random variable. [I05](OBJECTS_06_TRANSPORT.md#i05) defines the space of all laws on E, [I06](OBJECTS_06_TRANSPORT.md#i06) transport distances, [I03](OBJECTS_06_MEASURES.md#i03) and [I15](OBJECTS_06_MEASURES.md#i15) Gaussian laws, [I04](OBJECTS_06_MEASURES.md#i04) the law of Brownian paths, [I12](OBJECTS_06_STATES.md#i12) Gibbs laws. The rows Symmetry and Realization also hold for countable spaces with all subsets as events, the Dimension row only for finite ones. The uniform law on [0,1] gives every point weight zero, but x ↦ x² does not preserve it and a constant map has an image of mass one. The Classification row holds for Borel laws on Polish spaces and not for all laws. The table keeps finite spaces with all subsets as events.
+**Range.** In general a probability space is a measure space of total mass one. Maps push law to law, and sameness has the three strengths of [T11](FAMILIES_01_15.md#t11). A probability distribution is a law on a measurable space E, such as the law of an E-valued random variable. [I05](OBJECTS_06_TRANSPORT.md#i05) defines the space of all laws on E, [I06](OBJECTS_06_TRANSPORT.md#i06) transport distances, [I03](OBJECTS_06_MEASURES.md#i03) and [I15](OBJECTS_06_MEASURES.md#i15) Gaussian laws, [I04](OBJECTS_06_MEASURES.md#i04) the law of Brownian paths, [I12](OBJECTS_06_STATES.md#i12) Gibbs laws, [PH11](CLASSIFIERS_08_QUANTUM.md#ph11) density matrices in place of laws. The rows Symmetry and Realization also hold for countable spaces with all subsets as events, the Dimension row only for finite ones. The uniform law on [0,1] gives every point weight zero, but x ↦ x² does not preserve it and a constant map has an image of mass one. The Classification row holds for Borel laws on Polish spaces and not for all laws. The table keeps finite spaces with all subsets as events.
 
 | Principle | Working scope |
 |---|---|
@@ -186,6 +194,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 
 **Riemannian geometry** · MSC2020 53C20 53B20
 
+**Range.** In general a Riemannian metric is a smoothly varying inner product on the tangent spaces of a smooth manifold ([SG02](CLASSIFIERS_02_FRAMES.md#sg02)). If the manifold is not connected, the Realization row holds on each component. Some reviews add data, such as an almost complex structure ([N07](OBJECTS_08_HERMITIAN.md#n07)) or a cubic form ([I16](OBJECTS_06_INFORMATION.md#i16)), and [J04](OBJECTS_07_CONFORMAL.md#j04) keeps the metric only up to positive functions. Others change the class. A Finsler function F ([G13](OBJECTS_05_TENSORS.md#g13)) comes from a Riemannian metric exactly if F² is a quadratic form on every tangent space. The unit sphere of ℓ² ([DY07](OBJECTS_21_MANIFOLDS.md#dy07)) has infinite dimension. [V07](OBJECTS_09_STRATA.md#v07) admits conical points, where the metric need not extend. The quotient of the hyperbolic plane by the modular group ([SC08](CLASSIFIERS_10_AUTOMORPHIC.md#sc08)) has two points with cone angles π and 2π/3. The table keeps connected Riemannian manifolds of finite dimension.
+
 | Principle | Working scope |
 |---|---|
 | Structure | Connected Riemannian manifolds with isometries |
@@ -199,6 +209,8 @@ Each T-ID indexes an overlapping family. Where a line named Range stands above a
 ## T14
 
 **Pseudo-Riemannian geometry** · MSC2020 53C50 53B30
+
+**Range.** In general a pseudo-Riemannian metric is a smoothly varying nondegenerate symmetric form of constant signature (p,q) on the tangent spaces of a manifold ([G11](OBJECTS_05_TENSORS.md#g11)). It is Lorentzian if p ≥ 1 and q = 1, and a time orientation is then a continuous choice of one of the two cones of vectors v with g(v,v) < 0 ([G12](OBJECTS_05_TENSORS.md#g12)). Nets of observables ([PH12](CLASSIFIERS_08_QUANTUM.md#ph12)) are indexed by regions of such a spacetime, and [J08](OBJECTS_07_BOUNDARIES.md#j08) keeps only the conformal class of a metric on the boundary at infinity. Some reviews leave the class. [L06](OBJECTS_04_MANIFOLDS.md#l06) glues Lorentzian manifolds along open sets without the Hausdorff condition. [L25](OBJECTS_04_MANIFOLDS.md#l25) starts from a partial order of events without a metric. The curves whose tangents are future-directed with g(v,v) ≤ 0 give such an order if none of them is closed. Among Minkowski spaces of dimension at least three this order determines the metric up to a constant factor. The table keeps metrics with both signs present.
 
 | Principle | Working scope |
 |---|---|

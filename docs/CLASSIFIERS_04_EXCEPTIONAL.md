@@ -51,7 +51,7 @@ The bold heading preserves the source bundle. Each example below names the measu
 
 | Example | MSC2020 | Convention | Placement or qualification |
 |---|---|---|---|
-| Compact octonionic projective plane 𝕆P² | 53C35 17C40 | ZD02 | F₄/Spin(9) has real dimension sixteen. The idempotent model uses the exceptional Jordan algebra. |
+| Compact octonionic projective plane 𝕆P² | 53C35 17C40 | ZD02 | F₄/Spin(9) has real dimension sixteen. The idempotent model uses the exceptional Jordan algebra. The points and lines of the plane stand in [J14](OBJECTS_07_AFFINE.md#j14). |
 | Complex Cayley plane | 14M17 20G41 | ZD02 | E₆/P₁ in Bourbaki numbering has complex dimension 16 and real dimension 32. The opposite minuscule node gives the dual presentation. |
 
 **G** Test at the identity coset. **T** The real spin module of Spin(9) models its tangent space. **Cn** Invariant Laplacians depend on the metric. **Sch** The stabilizer representation gives the tangent bundle.

@@ -58,7 +58,7 @@ Quantum Hitchin Hamiltonians and real opers · [T17](FAMILIES_16_30.md#t17) · [
 
 **Analytic geometric Langlands — $\operatorname{Bun}_G(X)$ / suitable open loci — Half-densities, integral Hecke operators, quantum Hitchin Hamiltonians, opers, spectral questions** · Q10-004 · MSC2020 81R12 82B23
 
-Comparison model outside bundle geometry, the twisted spin-1/2 XXX chain · [T37](FAMILIES_31_45.md#t37) · [T38](FAMILIES_31_45.md#t38) · [T45](FAMILIES_31_45.md#t45)
+Comparison model outside bundle geometry, the twisted spin-1/2 XXX chain · [T37](FAMILIES_31_45.md#t37) · [T38](FAMILIES_31_45.md#t38)
 
 | Principle | Spectral comparison |
 |---|---|

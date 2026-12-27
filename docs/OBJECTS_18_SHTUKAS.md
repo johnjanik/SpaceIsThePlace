@@ -20,7 +20,7 @@ Global GL_n shtukas over a function field · [T27](FAMILIES_16_30.md#t27) · [T3
 | Classification | Take the 2-fiber product of the multi-leg [Hecke stack](OBJECTS_18_HECKE.md#am09) over Bun × Bun with the graph E ↦ (E,σ*E) |
 | Realization | Completion at a rational leg gives local data as in AM15. The other legs and global gluing are lost |
 
-**G** An S-family includes the isomorphism of the terminal bundle with σ*E. **T** The determinant forces total signed degree change zero on geometric fibers since σ preserves degree. **Cn** Hecke operators away from the legs act by additional compatible modifications. **Sch** Use compactly supported ℓ-adic cohomology for ℓ prime to q with truncations specified.
+**G** An S-family includes the isomorphism of the terminal bundle with σ*E. [LC01](CLASSIFIERS_06_ARITHMETIC.md#lc01) has other reductive groups and level structures. **T** The determinant forces total signed degree change zero on geometric fibers since σ preserves degree. **Cn** Hecke operators away from the legs act by additional compatible modifications. **Sch** Use compactly supported ℓ-adic cohomology for ℓ prime to q with truncations specified.
 
 **Check.** For distinct rational x,y on ℙ¹, take E trivial. The terminal line 𝒪(x−y) is trivializable. Scalar choices are identified via a ↦ a^(q−1) over an algebraic closure, leaving stabilizer 𝔽_q×. A single upward step fails the degree test. The orders here count the change of degree. In the convention of [AM08](OBJECTS_18_HECKE.md#am08) the step from E to a bundle E′ with E ⊂ E′ ⊂ E(x) and E′/E of length one has the type (0,…,0,−1).
 
@@ -58,7 +58,7 @@ Framed mixed characteristic local shtuka diamond, one leg · [T27](FAMILIES_16_3
 
 **G** On perfectoid tests vary the untilt, modification and level compatibly by descent. **T** The framing is an isocrystal. The target gives a rational local system. **Cn** The tower admits commuting Hecke and framing actions. **Sch** Take the v-sheaf of modifications with level over the completed unramified reflex base.
 
-**Check.** For n=1 choose b giving 𝒪(1) and take a degree-one untilt divisor. Replacing the source lattice by ξ times itself gives 𝒪(1)(−D) ≅ 𝒪 on the geometric curve. Reversing the step gives degree two and fails triviality.
+**Check.** For n=1 choose b giving 𝒪(1) and take a degree-one untilt divisor. Replacing the source lattice by ξ times itself gives 𝒪(1)(−D) ≅ 𝒪 on the geometric curve. Reversing the step gives degree two and fails triviality. By [Z19](OBJECTS_13_DESCENT.md#z19) b has valuation −1, so in [Z23](OBJECTS_13_PERIODS.md#z23) the step to 𝒪(1)(−D) belongs to μ = −1, and μ = 1 raises the degree.
 
 **Boundary for the absolute project.** AM10 uses Frobenius on the test scheme over a finite field. AM15 keeps the disc parameter fixed. AM16 uses Frobenius descent in the construction of the curve and a chosen untilt. An adelic scaling flow alone supplies none of these moduli comparisons. A proposed absolute classifier still needs a test category, a specialization functor with compatible legs and bounds at each prime, and a proof that it recovers the required local objects. Q06-021 remains conjectural.
 

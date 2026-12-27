@@ -14,7 +14,7 @@ Global GL₁ on a curve over 𝔽_q · [T27](FAMILIES_16_30.md#t27) · [T32](FAM
 
 | Principle | Classification claim |
 |---|---|
-| Structure | Fix C=ℙ¹, no auxiliary level, two distinct ordered legs x,y of orders +1,−1. On an 𝔽_q-scheme S use a line bundle L on C × S and L(x−y) ≅ σ*L with σ=id_C × Frob_q,S |
+| Structure | Fix C=ℙ¹, no auxiliary level, two distinct ordered legs x,y of orders +1,−1, the changes of degree as in [AM10](OBJECTS_18_SHTUKAS.md#am10). On an 𝔽_q-scheme S use a line bundle L on C × S and L(x−y) ≅ σ*L with σ=id_C × Frob_q,S |
 | Symmetry | Arrows are bundle isomorphisms intertwining the comparison |
 | Dimension | The curve has dimension one. The stack has dimension two with moving legs and zero-dimensional fibers over fixed legs |
 | Classification | Take the groupoid-valued fiber product of the bounded Hecke stack and the graph of Frobenius over the two bundle endpoints |
@@ -34,7 +34,7 @@ Local equal-characteristic GL₁ · [T27](FAMILIES_16_30.md#t27) · [T29](FAMILI
 
 | Principle | Classification claim |
 |---|---|
-| Structure | At a fixed rational leg and uniformizer z take an invertible R[[z]] module M on an 𝔽_q-algebra R and an isomorphism σ*M → M after inverting z. Fix order +1 by requiring the image lattice zM. No framing or level |
+| Structure | At a fixed rational leg and uniformizer z take an invertible R[[z]] module M on an 𝔽_q-algebra R and an isomorphism σ*M → M after inverting z. Fix order +1 by requiring the image lattice zM, as in [AM15](OBJECTS_18_SHTUKAS.md#am15). No framing or level |
 | Symmetry | In a basis the matrix changes by b ↦ g⁻¹bσ(g) for an integral unit g |
 | Dimension | The order here is one. The dimension of a deformation problem requires more data |
 | Classification | Use the groupoid of these pairs with compatible integral isomorphisms. Frobenius fixes z and raises coefficients to q |

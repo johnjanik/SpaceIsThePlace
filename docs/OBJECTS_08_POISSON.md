@@ -12,13 +12,13 @@ Poisson manifolds · [T20](FAMILIES_16_30.md#t20)
 
 | Principle | Model under review |
 |---|---|
-| Structure | Bivector π whose bracket on smooth functions satisfies Jacobi. Maps preserve brackets by pullback |
+| Structure | Bivector π whose bracket {f,g}=π(df,dg) on smooth functions satisfies Jacobi. Maps preserve brackets by pullback |
 | Symmetry | Poisson diffeomorphisms |
 | Dimension | Ambient n and possibly varying even rank |
 | Classification | Poisson isomorphisms match bivectors. Leaf dimensions alone omit symplectic forms |
-| Realization | Define π♯ by β(π♯α)=π(α,β). Its image integrates to symplectic leaves |
+| Realization | Define π♯ by β(π♯α)=π(α,β). Its image integrates to symplectic leaves. The Hamiltonian field of f is X_f=−π♯df, so X_f g={g,f} as in [PH02](CLASSIFIERS_08_CLASSICAL.md#ph02). A symplectic form ω gives the π for which −π♯ is the inverse of X ↦ ι_Xω, and then {f,g}=ω(X_f,X_g) |
 
-**G** Pairs of scalar functions test π. **T** The cotangent Lie algebroid packages the bracket. **Cn** By Kontsevich every π has a formal star product, canonical up to gauge equivalence. A quantization by operators needs extra input. **Sch** Local Poisson brackets restrict to opens.
+**G** Pairs of scalar functions test π. **T** The cotangent Lie algebroid packages the bracket. **Cn** By Kontsevich every π has a formal star product as in [T37](FAMILIES_31_45.md#t37), canonical up to gauge equivalence. A quantization by operators needs extra input. **Sch** Local Poisson brackets restrict to opens.
 
 **Check.** On ℝ² take π=x ∂x∧∂y. The Jacobi trivector vanishes by dimension. Each open half-plane is a leaf. Every point on x=0 is a zero-dimensional leaf.
 
@@ -28,7 +28,7 @@ Poisson manifolds · [T20](FAMILIES_16_30.md#t20)
 
 Dirac structures in an untwisted exact Courant bundle · [T20](FAMILIES_16_30.md#t20) · [T21](FAMILIES_16_30.md#t21)
 
-**Range.** The same definition applies to every exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23). In a splitting its operation contains a closed three-form H, and the subbundles are called H-twisted Dirac structures. Rank, Lie algebroid and comparison stay as in the table. The Classification row changes. The graph of a two-form B is involutive exactly if dB=−H. The graph of a bivector π is involutive exactly if {f,{g,h}}+{g,{h,f}}+{h,{f,g}} = −H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=π♯df as in [N17](OBJECTS_08_POISSON.md#n17). In the Check T*M is a Dirac structure for every H, while TM is one only for H=0. Shifts by closed two-forms preserve H, and the shift by any two-form B replaces H by H−dB. So for exact H the twisted structures correspond to the untwisted ones. If the class of H in H³(M,ℝ) is nonzero, no two-form has an involutive graph. The table takes H=0, the notion of Courant.
+**Range.** The same definition applies to every exact Courant algebroid of [N23](OBJECTS_08_GENERALIZED.md#n23). In a splitting its operation contains a closed three-form H, and the subbundles are called H-twisted Dirac structures. Rank, Lie algebroid and comparison stay as in the table. The Classification row changes. The graph of a two-form B is involutive exactly if dB=−H. The graph of a bivector π is involutive exactly if {f,{g,h}}+{g,{h,f}}+{h,{f,g}} = H(X_f,X_g,X_h) for all smooth functions f, g, h, with {f,g}=π(df,dg) and X_f=−π♯df as in [N17](OBJECTS_08_POISSON.md#n17). In the Check T*M is a Dirac structure for every H, while TM is one only for H=0. Shifts by closed two-forms preserve H, and the shift by any two-form B replaces H by H−dB. So for exact H the twisted structures correspond to the untwisted ones. If the class of H in H³(M,ℝ) is nonzero, no two-form has an involutive graph. The table takes H=0, the notion of Courant.
 
 | Principle | Model under review |
 |---|---|

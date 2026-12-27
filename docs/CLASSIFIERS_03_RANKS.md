@@ -18,7 +18,7 @@ Trace dimension of a projective module · [T36](FAMILIES_31_45.md#t36) · [T39](
 | Classification | This gives dimension one to M and n to Mⁿ. Projection comparison in a finite factor is governed by trace |
 | Realization | In a II₁ factor subprojections of the identity have every dimension in [0,1] |
 
-**G** Test additivity on orthogonal projections. **T** Normalization must be tracked under amplification. **Cn** The trace gives a real valuation on the projection lattice. **Sch** Equivalent projective modules have equal dimensions.
+**G** Test additivity on orthogonal projections. **T** Normalization must be tracked under amplification. **Cn** The trace gives a real valuation on the projection lattice, for that of M the dimension function D of [K21](OBJECTS_01_ORDER.md#k21). **Sch** Equivalent projective modules have equal dimensions.
 
 **Placement.** A type III factor has no such faithful normal semifinite trace. Record inapplicability there, not zero or infinity.
 
@@ -46,7 +46,7 @@ Normalized subspace rank and metric ultraproduct · [T39](FAMILIES_31_45.md#t39)
 
 **Loss.** A sequence of nonzero lines becomes equal to zero in the metric quotient.
 
-**Check.** Subspaces spanned by the first floor(Nₙ/3) basis vectors have limiting rank 1/3. Complementary coordinate spaces have limiting rank 2/3.
+**Check.** Subspaces spanned by the first floor(Nₙ/3) basis vectors have limiting rank 1/3. Complementary coordinate spaces have limiting rank 2/3. In the same way the first floor(aNₙ) basis vectors give the limiting rank a, for every a in [0,1].
 
 ## ZD15
 

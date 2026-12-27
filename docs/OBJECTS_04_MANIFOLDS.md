@@ -1,4 +1,4 @@
-# L01–L06 and L23 · Manifolds, branching and topology change
+# L01–L06 and L23–L26 · Manifolds, branching and topology change
 
 [Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript](SpaceIsThePlace.tex) · Draft for human review. Lean unassessed.
 
@@ -22,7 +22,7 @@ Topological manifolds · [T04](FAMILIES_01_15.md#t04)
 
 **G** Open chart embeddings cover the space. **T** Local systems need coefficients. **Cn** C₀(M) recovers the locally compact Hausdorff space. **Sch** Sheaves glue over chart overlaps.
 
-**Check.** An interval endpoint has a half-interval neighborhood. Deleting the endpoint leaves a connected half-interval, unlike deleting the center of an open interval. Boundary requires its own convention.
+**Check.** An interval endpoint has a half-interval neighborhood. Deleting the endpoint leaves a connected half-interval, unlike deleting the center of an open interval. The Range line fixes the convention for a boundary, and [SX73](SUPPLEMENTAL_05_RELATIONS.md#sx73) compares it with other uses of the word.
 
 ## L02
 
@@ -154,7 +154,7 @@ Nonsingular branched manifolds in the sense of Williams · [T08](FAMILIES_01_15.
 | Symmetry | Cᵏ diffeomorphisms. They act on the tangent bundle TK, the vector bundle of rank n glued from the pullbacks of the TCᵢ by the derivatives of the cocycle |
 | Dimension | n, for every sheet and for TK. The branch set consists of the points where no sheet is a neighborhood. It is closed and nowhere dense, and the components of its complement are Cᵏ manifolds. Two disks glued along a closed set A branch along the frontier of A, so the codimension of the branch set can be any number from 1 to n |
 | Classification | Cᵏ diffeomorphism. A compact connected K with n = 1 and finitely many branch points is a finite graph whose half-edges at each vertex are divided into two nonempty sides, or a circle, and this division determines K up to Cᵏ diffeomorphism. Without the nonsingular condition one side may be empty, as at a cusp of a curve |
-| Realization | The underlying space forgets which sheets share a tangent direction. The inverse limit of an expanding immersion K → K can be an expanding attractor, locally a product of a Cantor set and ℝⁿ |
+| Realization | The underlying space forgets which sheets share a tangent direction. The inverse limit of an expanding immersion K → K can be an expanding attractor, locally a product of a Cantor set and ℝⁿ. [DY23](OBJECTS_21_SYSTEMS.md#dy23) states the conditions on the immersion and the classification |
 
 **G** Disks in single sheets probe K, and πᵢ reads them in Euclidean coordinates. **T** Tensor bundles and differential forms are built from TK and are defined at branch points. **Cn** Continuous functions agree where sheets are glued. **Sch** Functions of class Cᵏ form a sheaf. Where two sheets meet, the two restrictions have the same derivatives up to order k.
 
@@ -180,7 +180,7 @@ Branching space-times in the sense of Belnap · [T02](FAMILIES_01_15.md#t02) · 
 
 **G** Chains and their suprema probe events. **T** No tensor category is chosen. **Cn** No algebra of observables is part of the data. **Sch** Histories are closed under passing to earlier events, so the sets of histories through e shrink as e grows and form a presheaf on the order.
 
-**Evidence.** Belnap, *Branching space-time* (1992), and Wroński and Placek, [On Minkowskian Branching Structures](https://arxiv.org/abs/0706.1572) (2009). Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://link.springer.com/article/10.1007/s11225-020-09905-2) (2021), replace choice points by choice sets, whose elements are minimal in the difference of two histories.
+**Evidence.** Belnap, *Branching space-time* (1992), and Wroński and Placek, [On Minkowskian Branching Structures](https://arxiv.org/abs/0706.1572) (2009). Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://link.springer.com/article/10.1007/s11225-020-09905-2) (2021), replace choice points by choice sets, whose elements are minimal in the difference of two histories. On order isomorphisms of Minkowski spaces see Zeeman, *Causality implies the Lorentz group* (1964).
 
 **Loss.** The order forgets the scale of the metric and all fields on the events. A spacetime whose causal order is not directed is not a single history: in de Sitter space two antipodal events have no common later event.
 

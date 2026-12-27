@@ -66,7 +66,7 @@ Positive three-forms and torsion-free G₂ structures · [T22](FAMILIES_16_30.md
 
 | Principle | Model under review |
 |---|---|
-| Structure | A smooth three-form φ pointwise equivalent to the compact G₂ model. Use diffeomorphisms preserving φ |
+| Structure | A smooth three-form φ pointwise equivalent to the compact G₂ model, the constant form written out in [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16). [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) counts the parameters of such forms. Use diffeomorphisms preserving φ |
 | Symmetry | Frame stabilizer G₂, dimension 14 |
 | Dimension | Real base dimension seven |
 | Classification | The torsion-free test is dφ=0 and d(★φ)=0 with the induced metric and orientation. Equivalently ∇φ=0 |
@@ -84,7 +84,7 @@ Admissible Cayley forms and torsion-free Spin(7) structures · [T22](FAMILIES_16
 
 | Principle | Model under review |
 |---|---|
-| Structure | A four-form Ω pointwise in the GL(8,ℝ) orbit of the standard Cayley form. Compare by form-preserving diffeomorphisms |
+| Structure | A four-form Ω pointwise in the GL(8,ℝ) orbit of the standard Cayley form, which [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) writes out. [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) counts the parameters of such forms. Compare by form-preserving diffeomorphisms |
 | Symmetry | Frame stabilizer Spin(7), dimension 21 |
 | Dimension | Real base dimension eight |
 | Classification | For an admissible form, closure dΩ=0 is equivalent to ∇Ω=0. Full Spin(7) holonomy requires additional evidence |

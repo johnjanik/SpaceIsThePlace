@@ -26,10 +26,10 @@ Real-coordinate dilation before passing to a quotient · [T38](FAMILIES_31_45.md
 | Structure | Take Uₜf(x) = exp(t/2) f(exp(t)x) on L²(ℝ₊,dx) |
 | Symmetry | The Jacobian cancels the squared amplitude factor |
 | Dimension | One real time parameter gives no spatial floor for the adèle quotient |
-| Classification | Stone convention Uₜ = exp(itD) |
+| Classification | Stone convention Uₜ = exp(itD) as in [SX51](SUPPLEMENTAL_10_SPECTRA.md#sx51) |
 | Realization | D = −i(x∂ₓ+1/2) is the symmetric ordering of xp with ℏ = 1 |
 
-**G** Vary a compactly supported smooth input. **T** Tensor with the identity on the finite-adèle coordinates. **Cn** The logarithmic unitary Wf(u) = exp(u/2)f(exp u) transports D to −i∂ᵤ. **Sch** Keep the domain W⁻¹H¹(ℝ).
+**G** Vary a compactly supported smooth input. **T** Tensor with the identity on the finite-adèle coordinates. Then Uₜ is exp(t/2) times the pullback along the scaling by exp(t) of [MA16](OBJECTS_22_SITES.md#ma16). **Cn** The logarithmic unitary Wf(u) = exp(u/2)f(exp u) transports D to −i∂ᵤ. **Sch** Keep the domain W⁻¹H¹(ℝ).
 
 **Spectrum.** Continuous. The self-adjoint closure from smooth compact support has purely absolutely continuous spectrum ℝ. The Berry–Keating analogy alone imposes no arithmetic boundary conditions.
 
@@ -53,7 +53,7 @@ Periodic scaling orbit in the Riemann sector · [T27](FAMILIES_16_30.md#t27) · 
 
 **G** Check the stabilizer place by place as in [OS20](OBJECTS_20_ARITHMETIC.md#os20). **T** A character supplies additional transport. **Cn** Use periodic Fourier modes. **Sch** Keep the quotient and coefficient system separate.
 
-**Spectrum.** Discrete. The scalar frequencies are 2πk/L for integers k. A chosen unitary boundary phase exp(iθ) changes them to (2πk+θ)/L in the convention f(t+L) = exp(iθ)f(t).
+**Spectrum.** Discrete. The scalar frequencies are 2πk/L for integers k. A chosen unitary boundary phase exp(iθ) changes them to (2πk+θ)/L in the convention f(t+L) = exp(iθ)f(t). For a line glued with forward return A as in [DY03](OBJECTS_21_FLOWS.md#dy03) this phase is A⁻¹.
 
 **Loss.** The period leaves θ undetermined. The shift illustrates transport and supplies no construction of a Frobenius functor.
 
@@ -140,12 +140,12 @@ Hecke characters as automorphic representations of GL₁, their L-functions and 
 | Principle | Classifier review |
 |---|---|
 | Structure | GL₁ is the group scheme over ℤ with GL₁(R) = R^× for every commutative ring R. For a number field F the group GL₁(𝔸_F) = 𝔸_F^× is the idele group, and C_F = 𝔸_F^×/F^× is the idele class group. The automorphic representations of GL₁ over F in the sense of [SC09](CLASSIFIERS_10_AUTOMORPHIC.md#sc09) are the continuous characters χ: C_F → ℂ^×, the Hecke characters |
-| Symmetry | χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with abs(ε(χ)) = 1 |
-| Dimension | C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ) |
+| Symmetry | χ ↦ χ⁻¹ together with s ↦ 1−s. The completed function of a unitary χ satisfies Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹) with a number ε(χ) of absolute value one, the root number of χ |
+| Dimension | Let ‖·‖ be the idele norm, which the introduction writes a(g) for F = ℚ. C_F is the product of its compact subgroup of norm one and a copy of ℝ>0. So the characters come in families with one continuous parameter λ, given by χ‖·‖^(iλ) |
 | Classification | Every Hecke character is a unitary one times a real power of the norm. Over ℚ the unitary ones are ω‖·‖^(iλ) with ω of finite order. The ω correspond to the primitive Dirichlet characters: the value of ω at the idele with component p at the prime p and 1 elsewhere is the value at p of the Dirichlet character, for p prime to the conductor |
 | Realization | Let χ be unitary with conductor 𝔣, and let χ(𝔭) be its value at a uniformizer of a prime 𝔭 that does not divide 𝔣. Then L(s,χ) is the product of (1−χ(𝔭)N𝔭^(−s))⁻¹ over these 𝔭. With the factors at infinity below it gives Λ(s,χ) |
 
-**G** For a finite extension E of F the composition of χ with the norm C_E → C_F is a Hecke character of E. **T** Characters multiply. By class field theory those of finite order correspond to the continuous complex characters of the absolute Galois group of F, as in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01) for F = ℚ. **Cn** Translation on L²(C_F) is a unitary representation of C_F, the direct integral of all unitary χ. **Sch** The adele class space of [MA09](OBJECTS_22_SITES.md#ma09) also contains classes of adeles that are not invertible. No such adele lies in GL₁(𝔸_F).
+**G** For a finite extension E of F the composition of χ with the norm C_E → C_F is a Hecke character of E. **T** Characters multiply. By class field theory those of finite order correspond to the continuous complex characters of the absolute Galois group of F, as in [LI01](CLASSIFIERS_07_ARITHMETIC.md#li01), and χ(𝔭) is the value at arithmetic Frobenius. **Cn** Translation on L²(C_F) is a unitary representation of C_F, the direct integral of all unitary χ. **Sch** The adele class space of [MA09](OBJECTS_22_SITES.md#ma09) also contains classes of adeles that are not invertible. No such adele lies in GL₁(𝔸_F).
 
 **Factors at infinity.** Put Γ_ℝ(s) = π^(−s/2)Γ(s/2) and Γ_ℂ(s) = 2(2π)^(−s)Γ(s). At a real place v let χ_v(x) = sgn(x)^a abs(x)^(iλ) with a = 0 or 1. The factor is γ_v(s,χ_v) = Γ_ℝ(s+iλ+a). At a complex place let χ_v(z) = (z/abs(z))^k abs(z)^(2iλ) with an integer k. The factor is γ_v(s,χ_v) = Γ_ℂ(s+iλ+abs(k)/2). With the discriminant d of F the completed function is Λ(s,χ) = (abs(d)N𝔣)^(s/2) L(s,χ) ∏γ_v(s,χ_v), the product over all infinite places. It is entire unless χ = ‖·‖^(iλ), and then it has two simple poles, at −iλ and 1−iλ.
 

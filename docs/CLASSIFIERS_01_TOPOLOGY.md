@@ -138,7 +138,7 @@ Ordinary cohomology with fixed abelian coefficients A, n ≥ 0 · [T06](FAMILIES
 
 | Principle | Classification claim |
 |---|---|
-| Structure | Use unreduced singular cohomology with constant coefficients |
+| Structure | Use unreduced singular cohomology with constant coefficients as in [D03](OBJECTS_03_INVARIANTS.md#d03) and the spaces K(A,n) of [D04](OBJECTS_03_CLASSIFIERS.md#d04) |
 | Symmetry | Coefficient automorphisms act on cohomology |
 | Dimension | n is cohomological degree. K(A,0) is the discrete space A |
 | Classification | Pulling back the universal class gives [X,K(A,n)] ≅ Hⁿ(X,A) |

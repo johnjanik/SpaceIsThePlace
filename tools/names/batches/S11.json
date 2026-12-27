@@ -1,0 +1,1731 @@
+{
+ "batch": "S11",
+ "pairs": {
+  "ZD09": {
+   "NQ06": "same: the flat triple has dimension two, and the sum over ℤ² converges exactly for s > 2, which is the exponent of ZD09"
+  },
+  "OS05": {
+   "NQ06": "same: the flat triple of the smooth algebra with unit is a case of the table of OS05"
+  },
+  "PH39": {
+   "OS05": "same: represented algebra, self-adjoint D, compact resolvent, bounded commutators, distance by the commutator seminorm, sameness by unitary maps",
+   "OS07": "same: distance from the commutator norm, on a manifold the supremum norm of df and on two points the difference of the two entries",
+   "PH20": "apart",
+   "PH40": "same: neither has an established limit to general relativity in dimension four. The models are different"
+  },
+  "NQ28": {
+   "OS05": "same: a unital triple of OS05 with more conditions. The grading has the same rules under the names χ and γ",
+   "OS07": "same: the extra axioms in OS07 are conditions (3), (4) and (5) of NQ28 in the commutative case. Edit 3 links them",
+   "PH39": "same: PH39 sends the reader to NQ28 for the definition of a noncommutative manifold, and it stands there",
+   "ZD09": "same: condition (1) bounds the exponent of ZD09 by p and (5) attains it. Without unit both multiply by elements of the algebra",
+   "ZD24": "apart: only the sources of their pages have common titles"
+  },
+  "NQ10": {
+   "FL06": "same: complex coordinates that commute up to phases, and dimension four for both planes ℝ⁴_θ. Edit 4 links the definition",
+   "NQ16": "same: effective torus of rank at least two, twist by weights, dimension of M kept, invariant forms of weight zero stay central",
+   "NQ25": "same: NQ25 takes the spectral dimension n of the toric spheres from NQ10, which keeps the Dirac operator",
+   "NQ26": "translated: quantum sphere can mean a torus deformation or a q-deformation. Each text names the other family, and the faithful trace separates them",
+   "NQ28": "same: deformations of closed spin manifolds satisfy the conditions of NQ28 and keep the dimension",
+   "PH39": "apart"
+  },
+  "NQ07": {
+   "FL06": "same: localized dimension four on ℝ⁴ and constant commutators of the real coordinates. Edit 5 links the convention",
+   "NQ10": "conflict: edit 18. The matrix in Rieffel’s formula is πθ for the product of NQ07, and no text said so. The two planes ℝ⁴_θ agree in both",
+   "NQ16": "apart: the Moyal planes occur in NQ16 as a source only",
+   "NQ23": "apart",
+   "NQ27": "apart",
+   "NQ28": "translated: NQ07 has no unit, and NQ28 says how its conditions are read then. (1) is asked after multiplication by elements of the algebra, as for the localized dimension",
+   "OS05": "same: triple without unit, a(D−i)⁻¹ compact for every a, spectrum of D not discrete",
+   "OS07": "same: for θ = 0 NQ07 is the flat Dirac operator on the complete manifold ℝⁿ, with localized dimension n",
+   "PH39": "same: [x^μ,x^ν] = iθ^μν with a constant real skew matrix in both",
+   "ZD09": "conflict: edit 0. ZD09 gave the rank 2m, NQ07 gives n for every rank, and n is right"
+  },
+  "NQ16": {
+   "NQ23": "translated: NQ16 names the homogeneous spaces of the quantum group of type G₂ as another use of the name, and NQ23 defines homogeneous spaces of every compact quantum group",
+   "NQ24": "translated: two uses of one name, with dimension seven and classical dimension fourteen, and each text names the other",
+   "NQ25": "apart: the toric spheres occur in NQ16 as a source only",
+   "NQ28": "same: the flat seven-torus of NQ16 is a quantum torus with p = 7, an example of NQ28",
+   "SG09": "same: by calculation the form of NQ16 is positive, with stabilizer of dimension 14 and orbit of dimension 35. Both ask dφ = 0 and d⋆φ = 0"
+  },
+  "FL09": {
+   "FL10": "apart: dimension seven with G₂ and dimension eight with Spin(7)",
+   "FL15": "same: the compact group has dimension fourteen and acts on the imaginary octonions of dimension seven",
+   "FL16": "same: Spin(9) acts on 𝕆² of real dimension sixteen and is the isotropy group of the plane 𝕆P²",
+   "N16": "same: the structures are the positive three-forms with stabilizer G₂, and being parallel is an extra condition",
+   "N27": "same: dimension eight with the group Spin(7) acting on 𝕆",
+   "NQ16": "same: deformation along a torus that preserves the three-form, dimension seven",
+   "NQ23": "same: unital C∗-algebra with an ergodic coaction, up to equivariant isomorphisms. Edit 1 links the definition",
+   "NQ24": "same: classical dimension fourteen, and G₂ has no closed subgroup of dimension seven",
+   "SG09": "same: φ(u,v,w) = ⟨u×v,w⟩ in both, stabilizer G₂ in GL₇(ℝ)",
+   "ST04": "same: 2d₀−d₁ with d₀ = 7 and d₁ = 7+dim G is 7−dim G",
+   "SX19": "same: 𝕆 is the real division algebra of dimension eight with positive definite norm",
+   "SX35": "same: 27 exotic types with orientation and 14 without, 10 of the 14 from S³ bundles over S⁴, counted again"
+  },
+  "NQ24": {
+   "NQ26": "same: SU_q(n) is K_q for K = SU(n), and the relations of the first column agree. Edit 16 links the definition",
+   "NQ27": "same: for 0 < q < 1 the involution of NQ24 makes O_q(G) the core of a compact quantum group"
+  },
+  "NQ23": {
+   "N17": "apart",
+   "NQ24": "same: ergodic coactions of K_q on unital C∗-algebras, with the quotient by the maximal torus as an example",
+   "NQ26": "same: the first column of the fundamental unitary satisfies (id⊗π)Δx = x⊗1 for π onto SU_q(n−1), so S_q^(2n−1) is a quotient in the convention of NQ23",
+   "NQ27": "same: left coideals, Δ(B) ⊂ A⊗B for compact and Δ(N) ⊂ M⊗̄N for locally compact quantum groups, called embeddable in both"
+  },
+  "NQ27": {
+   "N17": "apart"
+  },
+  "NQ22": {
+   "NQ23": "same: NQ23 uses the compact quantum groups and the Haar state of NQ22",
+   "NQ24": "same: NQ24 completes the polynomial core in the Haar representation, the reduced completion of NQ22",
+   "NQ27": "same: use (d) of NQ27 is NQ22, with the core spanned by coefficients of unitary corepresentations. Edit 17 links back"
+  },
+  "NQ14": {
+   "FL05": "same: dimension three for the isospectral triple and for the classical group. Edit 6 links the algebra",
+   "NQ15": "same: A and B written in a and c satisfy the relations of NQ15 for κ = 0, for two values κ > 0 and for κ = ∞, checked with matrices",
+   "NQ20": "same: the pairing with ΔE = E⊗1+K⊗E gives ab = qba for the same q, which is ac∗ = qc∗a in NQ14",
+   "NQ21": "same: S(c) = −qc in NQ14, so S² multiplies c∗ by q⁻², as S²(E) = q⁻²E in NQ21 requires",
+   "NQ22": "same: the fundamental representation has ordinary dimension two and intrinsic dimension q+q⁻¹",
+   "NQ23": "same: the diagonal circle of NQ14 is a quantum subgroup in the sense of NQ23, and its quotient is the standard sphere",
+   "NQ24": "same: NQ14 is K_q for sl₂ and 0 < q < 1. NQ14 also allows q = 1 and negative q",
+   "NQ25": "same: ch₁/₂ = (q²−1)(c∗⊗c−c⊗c∗) derived again from the matrix of NQ14. One circle of points for 0 < abs(q) < 1 and two for q = −1",
+   "NQ26": "translated: the generators are z₁ = a∗ and z₂ = c∗, said in NQ26. They satisfy all its relations for n = 2",
+   "NQ27": "same: with b = −qc∗ and d = a∗ the relations of O_q(SL₂) are those of NQ14, and both have only the diagonal circle or torus as points for q² ≠ 1"
+  },
+  "NQ20": {
+   "NQ21": "same: ΔE = E⊗1+K⊗E gives S(E) = −K⁻¹E, hence S²(E) = q⁻²E as NQ21 says",
+   "NQ22": "apart: an algebra without norm and a C∗-algebra with coproduct, two of the uses that NQ27 compares",
+   "NQ24": "same: type-one modules in both, and Kᵢ∗ = Kᵢ, Eᵢ∗ = FᵢKᵢ respects the relations and the coproduct of NQ20",
+   "NQ27": "same: use (a) of NQ27 is NQ20, for complex q and over ℂ[[ħ]]"
+  },
+  "NQ21": {
+   "NQ22": "same: the polynomial core in NQ22 is a Hopf algebra in the sense of NQ21",
+   "NQ27": "same: use (c) of NQ27 is NQ21, with a quasitriangular structure as extra data"
+  },
+  "NQ15": {
+   "FL05": "same: spectral dimension two. Edit 6 names NQ15 where FL05 spoke of an indicated triple",
+   "FL21": "same: at q = 1 the sphere S² of real dimension two",
+   "NQ23": "same: every member is a left coideal, and only κ = 0 is a quotient by a quantum subgroup",
+   "NQ24": "same: the standard sphere is the quotient of K_q by the maximal torus for sl₂",
+   "NQ26": "translated: the relations of S_q² are those of NQ15 for κ = ∞ with √q in place of q, and the Check of NQ26 says so",
+   "NQ27": "same: left coideals of a compact quantum group, which NQ27 calls embeddable for locally compact ones",
+   "NQ28": "same: dimension two, and NQ28 says that the rules for a real structure hold only modulo an ideal"
+  },
+  "NQ26": {
+   "NQ28": "same: the isospectral triple on S_q⁴ has dimension four, and it is a manifold only in the weaker sense of NQ28"
+  },
+  "NQ25": {
+   "NQ26": "same: one circle of points from dimension one on, and S_q³ = SU_q(2) is no sphere in the sense of NQ25 for 0 < q < 1",
+   "NQ28": "same: the top Chern chain is the candidate for the orientation cycle in condition (4)"
+  },
+  "NQ09": {
+   "FL21": "same: 2r−1 is the real dimension of the unit sphere in ℂʳ, three for r = 2",
+   "NQ10": "conflict: edit 18. NQ10 wrote the matrix of Rieffel’s product as Θ, and the twist exp(πi aᵀΘb) of NQ09 has the matrix −Θ/2 there",
+   "NQ14": "same: only the toric family has a faithful trace. The two families meet at q = 1 and at q = −1, where NQ14 has the two circles of points of the toric sphere with phase −1",
+   "NQ16": "same: twist by weights of a torus with a real skew matrix in both",
+   "NQ25": "same: αβ = exp(−2iφ₁)βα and αβ∗ = exp(2iφ₁)β∗α have the pattern λ and λ̄ of NQ09, derived again",
+   "NQ26": "same: the integral is a faithful trace on toric spheres, and q-deformed spheres have none from dimension two on"
+  },
+  "NQ05": {
+   "FL06": "same: flat spectral dimension four for d = 4. Edit 5 links NQ05",
+   "NQ06": "conflict: edit 11. With U₁ = U and U₂ = V the matrix has Θ₁₂ = −α, and no text said so",
+   "NQ07": "apart: Fourier modes on a lattice against Schwartz functions, phases of unitaries against constant commutators",
+   "NQ09": "same: λⱼₖ = exp(2πiΘⱼₖ) is the phase of UⱼUₖ in NQ05, with the same order of the generators",
+   "NQ16": "same: NQ16 uses the flat triple of NQ05 with d = 7 and a matrix of rank two",
+   "NQ28": "same: the flat triple with d = p satisfies the conditions, and the cycle of the Check was derived again"
+  },
+  "NQ04": {
+   "FL03": "same: the symbol circle has covering dimension one, and no spectral dimension of the algebra follows. Edit 7 links NQ04",
+   "NQ08": "same: symbols in C(S¹) with kernel the compact operators. NQ08 takes the symbols that factor through the graph",
+   "NQ15": "same: pairs of elements with equal symbols for κ > 0, scalars plus compact operators for κ = 0",
+   "NQ34": "same: the generator of the quantum disc is a weighted shift and generates the Toeplitz algebra for every r > 1"
+  },
+  "NQ08": {
+   "FL03": "apart: covering dimension of the symbol circle and of a graph",
+   "NQ15": "same: extensions by compact operators with the K-groups of S². The points form a circle or one point in NQ15 and an interval for the word aa⁻¹, so they are different algebras",
+   "NQ34": "conflict: edit 13. NQ08 spoke of quantizations of the complex structure, and NQ34 quantizes the functions and lists five other uses of the name"
+  },
+  "NQ34": {
+   "NQ06": "conflict: edit 14. NQ34 allows every θ and pointed to NQ06, which treats irrational α only"
+  },
+  "FL21": {
+   "FL06": "same: 𝒜₁ × 𝒜₁ has complex dimension two, the case n = 2 of the product of elliptic moduli stacks"
+  },
+  "FL19": {
+   "FL11": "apart",
+   "FL12": "apart",
+   "FL21": "apart",
+   "SG09": "apart: FL19 names SG09 for comparison only",
+   "W02": "same: split groups correspond to root data over every field, and the dimension is the rank plus the number of roots",
+   "W13": "same: real forms up to isomorphism, exactly one of them compact",
+   "W16": "same: one root datum for F₄ and E₈, two for E₆ and E₇, separated by the lattices",
+   "W18": "same: centers μ₃ and μ₂ with the points ℤ/3 and ℤ/2, two compact groups each, dimensions 52, 78, 133 and 248",
+   "W21": "same: all groups of these types are forms of the split ones, classified by H¹(k,Aut(G₀))"
+  },
+  "FL15": {
+   "FL11": "apart",
+   "FL16": "same: FL16 takes the exceptional groups in the sense of FL15",
+   "FL19": "same: equal definitions, type G₂ in FL15 and the other four types in FL19",
+   "SX19": "same: 𝕆 is the division algebra of dimension eight, and its automorphism group is compact G₂",
+   "W02": "same: a semisimple group of type G₂ is a connected reductive group, and split has the meaning of W02",
+   "W13": "same: type G₂ has two real forms, one of them compact",
+   "W21": "same: no proper parabolic subgroup over k means anisotropic, and split means a split maximal torus"
+  },
+  "FL16": {
+   "FL19": "same: E₆ has dimension 78 and F₄ dimension 52, and F₄ has orbits of dimension 16 and 15 on E₆/P₁",
+   "W06": "same: the projective quotients are those by parabolic subgroups, and a form without a k-point is a twisted flag variety"
+  },
+  "W18": {
+   "FL03": "same: U(1) has dimension one, n² for n = 1",
+   "FL05": "same: SU(2) has dimension three, n²−1 for n = 2",
+   "FL11": "same: U(3) has dimension nine",
+   "FL12": "same: compact Sp(2) acts on ℍ² and has dimension ten",
+   "OS05": "apart",
+   "W16": "same: the lattices of the root datum separate the simply connected group from the adjoint one"
+  },
+  "W13": {
+   "FL05": "same: SU(2) and SL₂(ℝ) have real dimension three and are the two forms of SL₂(ℂ)",
+   "W02": "same: connected reductive groups over ℂ, tori included",
+   "W06": "same: maximal compact subgroups of G(ℂ) in W13 and of G(ℝ) in W06, with G(ℂ) as the case of a complex group",
+   "W18": "same: the points of a compact form are a compact connected group. Edit 15 links them",
+   "W21": "same: forms over ℝ, real split rank as dimension of a maximal split torus, and SU(2) is anisotropic"
+  },
+  "SG13": {
+   "W18": "same: Sp(2), SU(4), Spin(7) and SO(8) have dimension 10, 15, 21 and 28"
+  },
+  "FL10": {
+   "N27": "same: base of real dimension eight and group of dimension 21. Edit 10 links N27",
+   "NQ09": "same: S⁸ is the even sphere with r = 4 and a central real coordinate",
+   "NQ10": "same: the deformation keeps the Dirac spectrum, so S⁸ gives eight. Edit 2 links NQ10",
+   "NQ16": "apart: FL10 names NQ16 for comparison only",
+   "NQ26": "apart: FL10 speaks of the spheres of Connes and Landi, NQ26 of the q-deformed ones",
+   "NQ28": "same: a noncommutative eight-manifold is the case p = 8. Edit 2 links the conditions",
+   "SG13": "same: a parallel Cayley form comes from the parallel hyperkähler or Calabi–Yau tensors",
+   "W18": "same: SU(3) has dimension eight and Spin(7) dimension 21"
+  },
+  "N27": {
+   "N15": "same: N27 cites the survey for the definition by a hyperkähler metric cone, which is the definition in N15",
+   "SG09": "apart",
+   "SG10": "same: orbit of dimension 43 in dimension 70, Ω self-dual, dΩ = 0 equivalent to ∇Ω = 0 for admissible Ω. Edit 9 links them",
+   "SG13": "same: by calculation the form of SG13 has the orbit dimension 43 and the stabilizer dimension 21 of N27. Edit 9 names it as the standard form"
+  },
+  "SG10": {
+   "SG13": "same: by calculation the form of SG13 has the square 14 vol, and SG10 and SG13 both give the orbit dimension 43"
+  },
+  "N16": {
+   "N27": "apart",
+   "NQ16": "same: constant positive form on the flat torus with both derivatives zero and trivial holonomy",
+   "SG09": "same: positive form, stabilizer of dimension 14, both derivatives zero equivalent to ∇φ = 0, factor exp(3f) with the term 3 df∧φ. Edit 8 links them",
+   "SG10": "apart"
+  },
+  "SG09": {
+   "SG10": "apart",
+   "SX19": "apart: SX19 does not speak of G₂ or of a three-form"
+  },
+  "SX35": {
+   "DY07": "same: the exotic spheres are homotopy equivalent and not diffeomorphic to the standard one, as DY07 needs",
+   "FL06": "same: exotic means homeomorphic and not diffeomorphic to the standard manifold in both"
+  },
+  "Y20": {
+   "FL06": "same: ℂP² has real dimension four, 2n for n = 2"
+  },
+  "SX41": {
+   "LI10": "same: reading (f), and both call the electric–magnetic duality a prediction",
+   "PH23": "same: reading (c), two contravariant constructions that are inverse up to natural isomorphism",
+   "PH31": "same: reading (f), a theorem for the free boson, with a lift to vertex operators whose square is (−1)ⁿ⁺ʷ at the self-dual radius",
+   "PH34": "same: reading (e), roots and coroots with their lattices, and dualizing twice gives the datum back",
+   "SX05": "same: reading (c), an equivalence from the opposite category"
+  },
+  "SX07": {
+   "PH23": "apart",
+   "SX05": "same: a contravariant equivalence is an equivalence from the opposite category in both",
+   "SX41": "same: reading (a), evaluation and coevaluation with the triangle identities, and finite dimension is needed"
+  },
+  "SX05": {
+   "PH23": "same: compact Hausdorff spaces and commutative unital complex C∗-algebras, with functions and characters as inverse constructions"
+  },
+  "PH22": {
+   "PH23": "apart",
+   "PH31": "apart",
+   "SX05": "apart",
+   "SX07": "apart: evaluation into the double dual for groups and for vector spaces",
+   "SX41": "same: reading (c), continuous characters with values in the circle, and ℤ and the circle are dual"
+  },
+  "PH26": {
+   "SX41": "same: reading (c) for constructible complexes, with the exceptional pullback from a point as dualizing complex"
+  },
+  "PH25": {
+   "PH26": "conflict: edit 12. The dualizing complex of coherent sheaves is ω_X[n] and the one of constructible sheaves is shifted by 2n over ℂ, and one word stood for both"
+  },
+  "PH34": {
+   "PH30": "apart",
+   "PH31": "apart"
+  },
+  "PH30": {
+   "PH20": "apart"
+  },
+  "PH14": {
+   "PH40": "same: a functor on oriented bordisms. The table of PH14 has dimension two and the one of PH40 dimension three"
+  },
+  "PH40": {
+   "PH11": "same: a fusion category is a tensor category in the narrower sense that PH11 names",
+   "PH20": "apart"
+  },
+  "PH19": {
+   "PH20": "apart",
+   "PH39": "same: −(1/16πG)∫R in Riemannian signature in both, and no proved limit to general relativity in dimension four",
+   "PH40": "same: spin networks are the boundary states of spin foams, and neither text has an established dynamics or limit"
+  },
+  "PH24": {
+   "SX41": "same: reading (d), cup product with integration, degrees k and n−k"
+  }
+ },
+ "edits": [
+  {
+   "at": "ZD09",
+   "old": "For the Moyal planes of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) it is 2m.",
+   "new": "For the Moyal planes of [NQ07](OBJECTS_19_DEFORMATIONS.md#nq07) on ℝⁿ it is n, for every rank of θ.",
+   "kind": "hypothesis",
+   "with": [
+    "NQ07"
+   ],
+   "why": "NQ07 allows every real skew matrix θ on ℝⁿ, writes 2m for its rank and gives the dimension n for every rank. ZD09 gave 2m, which is right only for invertible θ, and did not say what m is.",
+   "witness": "On the plane wave exp(iξ·x) left multiplication by f after (1+D²)^(−s/2) has the symbol f(x−θξ/2)(1+abs(ξ)²)^(−s/2), by the formula of NQ07. In every integral over x the shift by θξ/2 drops out. So for s > n this symbol is integrable over ℝ²ⁿ with all its derivatives, and the operator is trace class. For s ≤ n and f ≠ 0 the operator f⋆(1+D²)^(−s/4) is not Hilbert–Schmidt, so f∗⋆f⋆(1+D²)^(−s/2) is not trace class. The value is n for every θ. For θ = 0 the rank is 0, and ZD09 itself gives n.",
+   "source": "derivation. Gayral and Iochum, The spectral action for Moyal planes (2004), treat every skew matrix"
+  },
+  {
+   "at": "FL09",
+   "old": "Third, a quantum homogeneous space of this quantum group:",
+   "new": "Third, a quantum homogeneous space of this quantum group as in [NQ23](OBJECTS_19_QUANTUM.md#nq23):",
+   "kind": "reference",
+   "with": [
+    "NQ23",
+    "NQ24",
+    "NQ16"
+   ],
+   "why": "FL09 links the reviews of the first two uses of the name. The third use had no link, and NQ23 has its general definition.",
+   "witness": "NQ23 takes a unital C∗-algebra with an ergodic coaction of a compact quantum group, up to isomorphisms that respect the coaction. For the group of NQ24 these are the words of FL09.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL10",
+   "old": "Eight for an isospectral torus deformation of round S⁸ with inherited spin Dirac spectrum.",
+   "new": "Eight for an isospectral torus deformation of round S⁸ as in [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10) with inherited spin Dirac spectrum. [NQ28](OBJECTS_19_DEFORMATIONS.md#nq28) states the conditions for a noncommutative manifold of dimension eight.",
+   "kind": "reference",
+   "with": [
+    "NQ10",
+    "NQ28"
+   ],
+   "why": "The row names noncommutative eight-manifolds and the spheres of Connes and Landi and had no link to a definition. NQ28 defines the first and NQ10 the second.",
+   "witness": "S⁸ is the unit sphere in ℂ⁴ × ℝ, and a torus of rank four acts on it by phases. NQ10 keeps the Dirac operator, so the exponent is eight, and NQ28 says that the deformations of closed spin manifolds satisfy its conditions, here with p = 8.",
+   "source": "derivation"
+  },
+  {
+   "at": "OS07",
+   "old": "extra commutative axioms including regularity, finiteness and orientability.",
+   "new": "extra commutative axioms including regularity, finiteness and orientability, see the conditions of [NQ28](OBJECTS_19_DEFORMATIONS.md#nq28).",
+   "kind": "reference",
+   "with": [
+    "NQ28"
+   ],
+   "why": "OS07 names axioms of the reconstruction theorem without saying where they stand. NQ28 states them.",
+   "witness": "Regularity is condition (3) of NQ28, finiteness is condition (5), and orientability is the Hochschild cycle of condition (4). NQ28 states the theorem for commutative 𝒜 with b° = b, which is the case of OS07.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL06",
+   "old": "whose complex coordinates commute up to phases.",
+   "new": "whose complex coordinates commute up to phases, see [NQ10](OBJECTS_19_DEFORMATIONS.md#nq10).",
+   "kind": "reference",
+   "with": [
+    "NQ10",
+    "NQ07"
+   ],
+   "why": "FL06 names the plane of Connes and Landi and linked only the other algebra with the name ℝ⁴_θ. The Range line of NQ10 defines both.",
+   "witness": "NQ10 has normal z₁, z₂ with z₁z₂ = λz₂z₁, z₁z₂∗ = λ̄z₂∗z₁ and abs(λ) = 1. The character f ↦ f(0) separates this algebra from the Moyal algebra of NQ07, which has no character for θ ≠ 0. Both have dimension four.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL06",
+   "old": "Four with the flat torus triple and the localized flat Moyal convention respectively.",
+   "new": "Four with the flat torus triple of [NQ05](OBJECTS_19_DEFORMATIONS.md#nq05) and the localized flat Moyal convention of [ZD09](CLASSIFIERS_03_GROWTH.md#zd09) respectively.",
+   "kind": "reference",
+   "with": [
+    "NQ05",
+    "ZD09",
+    "NQ07"
+   ],
+   "why": "The row uses two conventions for the dimension and did not say where they are defined.",
+   "witness": "NQ05 gives the flat spectral dimension d, here d = 4. The Range line of ZD09 defines the exponent for algebras without unit by a(1+D²)^(−s/2) for every a in the algebra, and for the Moyal algebra on ℝ⁴ it is four.",
+   "source": "derivation"
+  },
+  {
+   "at": "FL05",
+   "old": "the isospectral SU_q(2) triple has dimension three. The indicated sphere triple has dimension two.",
+   "new": "the isospectral triple on the quantum group SU_q(2) of [NQ14](OBJECTS_19_QUANTUM.md#nq14) has dimension three. The equivariant triple on the Podleś sphere of [NQ15](OBJECTS_19_QUANTUM.md#nq15) has dimension two.",
+   "kind": "reference",
+   "with": [
+    "NQ14",
+    "NQ15"
+   ],
+   "why": "FL05 spoke of an indicated sphere triple, and no text at this place indicates one. NQ15 has the triple, and NQ14 defines the algebra of the first triple.",
+   "witness": "The Range line of NQ15 gives an equivariant triple of spectral dimension two for every member of the family. Its Check has the series Σ n^(1−s), which converges for s > 2.",
+   "source": "derivation. FL05 cites The Dirac operator on SU_q(2) and Dirac operators on all Podleś quantum spheres for the two triples"
+  },
+  {
+   "at": "FL03",
+   "old": "or to the Toeplitz symbol circle.",
+   "new": "or to the symbol circle of the Toeplitz algebra, see [NQ04](OBJECTS_19_DYNAMICS.md#nq04).",
+   "kind": "reference",
+   "with": [
+    "NQ04"
+   ],
+   "why": "FL03 uses the symbol of the Toeplitz algebra and had no link to a definition. NQ04 has the algebra, the symbol map and the same dimension.",
+   "witness": "NQ04 takes C*(S) for the unilateral shift S. Its symbol map sends S to z and has the image C(S¹), and NQ04 says that the symbol circle has covering dimension one.",
+   "source": "derivation"
+  },
+  {
+   "at": "N16",
+   "old": "pointwise equivalent to the compact G₂ model.",
+   "new": "pointwise equivalent to the compact G₂ model, the constant form written out in [NQ16](OBJECTS_19_DEFORMATIONS.md#nq16). [SG09](CLASSIFIERS_02_HOLONOMY.md#sg09) counts the parameters of such forms.",
+   "kind": "reference",
+   "with": [
+    "SG09",
+    "NQ16"
+   ],
+   "why": "N16 and SG09 review the same structure, and neither had a link to the other. N16 did not say where the model form is written down.",
+   "witness": "For the seven terms of NQ16 the product of ι_uφ, ι_vφ and φ is 6⟨u,v⟩ times the volume form e¹²³⁴⁵⁶⁷, so the form is positive. Its stabilizer in GL₇(ℝ) has dimension 14 and its orbit dimension 35. These are the numbers of N16 and SG09.",
+   "source": "derivation, with a calculation in coordinates"
+  },
+  {
+   "at": "N27",
+   "old": "orbit of the standard Cayley form.",
+   "new": "orbit of the standard Cayley form, which [SG13](CLASSIFIERS_02_HOLONOMY.md#sg13) writes out. [SG10](CLASSIFIERS_02_HOLONOMY.md#sg10) counts the parameters of such forms.",
+   "kind": "reference",
+   "with": [
+    "SG10",
+    "SG13"
+   ],
+   "why": "N27 and SG10 review the same structure, and neither had a link to the other. N27 uses the standard Cayley form without an expression for it.",
+   "witness": "SG13 has Ω = ω²/2+Re Ψ with Ψ = (ω_J+iω_K)²/2. On ℍ² the orbit of this form under GL₈(ℝ) has dimension 43, and Ω∧Ω is 14 times the volume form. These are the numbers of N27 and SG10.",
+   "source": "derivation, with a calculation in coordinates"
+  },
+  {
+   "at": "FL10",
+   "old": "Real eight for an admissible Cayley form.",
+   "new": "Real eight for an admissible Cayley form, see [N27](OBJECTS_08_HOLONOMY.md#n27).",
+   "kind": "reference",
+   "with": [
+    "N27"
+   ],
+   "why": "The row names Spin(7) manifolds and admissible forms and had no link to N27, which defines them.",
+   "witness": "N27 takes a four-form in the orbit of the standard Cayley form on a base of real dimension eight. Its frame stabilizer is Spin(7) of dimension 21, as in FL10.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ05",
+   "old": "Integral skew shifts preserve the phases",
+   "new": "Integral skew shifts preserve the phases. The algebra of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) with U₁ = U and U₂ = V is the case d = 2 with Θ₁₂ = −α",
+   "kind": "convention",
+   "with": [
+    "NQ06"
+   ],
+   "why": "NQ05 and NQ06 write the phase on different sides of the commutation relation, so the generators in the same order have opposite signs. No text had the translation.",
+   "witness": "NQ06 has VU = exp(2πiα)UV, hence UV = exp(−2πiα)VU. The relation UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ of NQ05 with j = 1 and k = 2 then gives Θ₁₂ = −α up to integers. With U₁ = V and U₂ = U it is α.",
+   "source": "derivation"
+  },
+  {
+   "at": "PH25",
+   "old": "in general the dualizing complex does.",
+   "new": "in general the dualizing complex of coherent sheaves does, which is ω_X[n] for smooth X. The dualizing complex of [PH26](CLASSIFIERS_08_DUALITIES.md#ph26) belongs to constructible sheaves, and on a smooth n-fold over ℂ it is the constant sheaf shifted by 2n.",
+   "kind": "definition",
+   "with": [
+    "PH26"
+   ],
+   "why": "PH25 and PH26 use the words dualizing complex for two different objects with different shifts, and neither text said so.",
+   "witness": "For f: X → Spec k smooth of dimension n the coherent pullback f^!k is ω_X[n]. PH26 takes f^! of the coefficients from a point for sheaves on the space of complex points. This space is an oriented manifold of real dimension 2n, and the Check of PH26 gives the constant sheaf shifted by its dimension.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ08",
+   "old": "The name also stands for quantizations of the complex structure of a Riemann surface, see",
+   "new": "The name has five other uses, among them Toeplitz quantizations of the functions on a Riemann surface, see",
+   "kind": "wording",
+   "with": [
+    "NQ34"
+   ],
+   "why": "NQ34 lists six uses of the name, and NQ08 is use (d). In the uses (a), (b) and (f) the functions with their Poisson bracket are quantized. The complex structure is given there and stays as it is.",
+   "witness": "In NQ34 the operators T_f are indexed by functions f on the surface, and r(T_fT_h−T_hT_f) tends to a multiple of the operator of their Poisson bracket. The complex structure enters by the space of holomorphic functions, and the Loss line of NQ34 says that the weak closure forgets it.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ34",
+   "old": "For g = 1 it is the rotation algebra of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06).",
+   "new": "For g = 1 it is the rotation algebra, for irrational θ the one of [NQ06](OBJECTS_19_DEFORMATIONS.md#nq06) with α = θ.",
+   "kind": "hypothesis",
+   "with": [
+    "NQ06"
+   ],
+   "why": "NQ06 treats irrational α only, and use (c) of NQ34 allows every θ.",
+   "witness": "With u₁ = V and v₁ = U the relation VU = exp(2πiα)UV of NQ06 says u₁v₁u₁∗v₁∗ = exp(2πiα). For θ = 0 the algebra in (c) is C(T²), which has characters, while NQ06 says that a character would force the phase to equal one.",
+   "source": "derivation"
+  },
+  {
+   "at": "W13",
+   "old": "inverse conjugate transpose gives SU(2).",
+   "new": "inverse conjugate transpose gives SU(2). The points of a compact form are a compact connected group as in [W18](OBJECTS_11_GROUPS.md#w18).",
+   "kind": "reference",
+   "with": [
+    "W18"
+   ],
+   "why": "W13 and W18 stand for the compact groups of the same manuscript row, and neither had a link to the other.",
+   "witness": "The points of a compact form are a maximal compact subgroup of G(ℂ), and G(ℂ) retracts onto it. So they are connected if G is. For semisimple G they are the groups of W18 without a torus factor, and SU(2) is an example in both reviews.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ26",
+   "old": "The quantum group SU_q(n) coacts on S_q^(2n−1) for n ≥ 2",
+   "new": "The quantum group SU_q(n) of [NQ24](OBJECTS_19_QUANTUM.md#nq24) coacts on S_q^(2n−1) for n ≥ 2",
+   "kind": "reference",
+   "with": [
+    "NQ24",
+    "NQ14"
+   ],
+   "why": "NQ26 uses SU_q(n) for every n ≥ 2, and only the case n = 2 had a link to a definition. The Range line of NQ24 defines K_q for every compact, connected and simply connected K.",
+   "witness": "SU(n) is compact, connected and simply connected, so K_q with K = SU(n) is defined. For the first column of its fundamental unitary uᵢ₁uⱼ₁ = q uⱼ₁uᵢ₁ holds for i < j, and the adjoints zᵢ = uᵢ₁∗ satisfy zⱼzᵢ = q zᵢzⱼ as in NQ26. For n = 2 this is ac = qca in NQ14.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ22",
+   "old": "Distinguish universal and reduced completions of the polynomial Hopf algebra",
+   "new": "Distinguish universal and reduced completions of the polynomial Hopf algebra. [NQ27](OBJECTS_19_QUANTUM.md#nq27) compares this use of the name quantum group with four others",
+   "kind": "reference",
+   "with": [
+    "NQ27",
+    "NQ20",
+    "NQ21"
+   ],
+   "why": "NQ22 is one of the four reviews that define the name quantum groups, and it had no link to any of the others.",
+   "witness": "NQ27 lists NQ22 as use (d). It says how (d) is related to the enveloping algebras of NQ20, to the Hopf algebras of NQ21, to the quantized function algebras and to the locally compact quantum groups.",
+   "source": "derivation"
+  },
+  {
+   "at": "NQ10",
+   "old": "The product of Rieffel, f⋆g = ∬ α_(Θu)(f) α_v(g) exp(2πiu·v) du dv for an isometric action α of ℝᵈ, contains this case and translations. So two spaces are written ℝ⁴_θ. Translations of ℝ⁴ give the Moyal space",
+   "new": "Rieffel’s product f⋆g = ∬ α_(Ju)(f) α_v(g) exp(2πiu·v) du dv for an isometric action α of ℝᵈ contains this case with J = −Θ/2. Two spaces are written ℝ⁴_θ. Translations of ℝ⁴ with J = πθ give the Moyal space",
+   "kind": "convention",
+   "with": [
+    "NQ09",
+    "NQ07"
+   ],
+   "why": "NQ10 wrote the product of Rieffel with the letter Θ of NQ09. The same matrix in both formulas gives different phases, and the matrix θ of NQ07 has a third normalization. No text had the translation.",
+   "witness": "Let α_s multiply the components of weight a and b by exp(2πia·s) and exp(2πib·s). The integral over v gives u = −b, so the product carries the factor exp(−2πi aᵀJb). The twist of NQ09 is exp(πi aᵀΘb), hence J = −Θ/2. With u = −2πw the formula of NQ07 becomes ∬ f(x+πθw) g(x+v) exp(2πiw·v) dw dv, hence J = πθ.",
+   "source": "derivation, with a numerical check. The product is the one of Rieffel, Deformation quantization for actions of ℝᵈ (1993)"
+  }
+ ],
+ "names": [
+  {
+   "key": "X08-032#fl09",
+   "how": "linked",
+   "status": "resolved",
+   "maps": [
+    [
+     "SX35",
+     "defines"
+    ]
+   ],
+   "covers": "SX35 defines the total spaces M_h of the S³ bundles over S⁴ with Euler number 1 or −1 by their gluing maps and says with the invariant of Eells and Kuiper which of them are exotic. FL09 has the count 10 of 14.",
+   "why": "The manuscript speaks of Milnor’s exotic spheres. The row counted SX35 as a comparison, although it has the definition and the test, and the row Q04-009#exotic-spheres already counts it as a definition."
+  }
+ ],
+ "asks": [],
+ "notes": {
+  "N018": "edit: 5. The Range line of NQ07 already links ZD09",
+  "N044": "done: FL09 names the three uses, and FL09 and NQ24 both say that G₂ has no closed subgroup of dimension seven",
+  "N046": "done: the Range line of NQ10 defines both planes with the name ℝ⁴_θ, and edit 4 links it in FL06",
+  "N047": "done: SX35 defines all exotic 7-spheres and the bundles M_h of Milnor. The name X08-032#fl09 now counts SX35 as a definition",
+  "N064": "declined: J14 and FL16 agree on the real form of E₆ of dimension 78, real rank two and maximal compact subgroup F₄, and J14 links FL16. A link from FL16 to J14 is edit 14 of S01",
+  "N093": "done: SX05, SX07, PH22, PH23, PH24, PH31, PH34 and LI10 each link SX41 with the letter of their reading, and SX41 has the same letters",
+  "N120": "edit: 0",
+  "N121": "edit: 4",
+  "N122": "edit: 1",
+  "N123": "edit: 2 for FL10 and 3 for OS07",
+  "N126": "done: r-09b.md already asks a person to compare NQ25, NQ26 and NQ28 with the papers, with the K-groups, the independence of q and the hypotheses of the named theorems. The statements themselves were derived again for the pairs",
+  "N127": "done: the line on NQ25 in the open questions of r-09b.md asks how section 2 of the paper excludes quotients",
+  "N135": "done: the Range lines of T32, T34, T36, T41 and T45 now state the scope that NQ30 to NQ34 need, and the one of T37 covers quantization. Whether NQ03 and NQ18 keep the link to T37 is a point for the reading of the family rows",
+  "N137": "done: the line on NQ34 in the open questions of r-09b.md asks for the covering and its group in the paper of 1996",
+  "N177": "done: the heading lines now have T06, T08 and T45 for PH14 and T07 and T45 for PH40",
+  "N183": "done: PH14 has T06, T08 and T45, PH40 has T07 and T45, and SX19 has T21 and T23"
+ },
+ "facts": [
+  [
+   "FL09",
+   "num",
+   "exotic 7-sphere",
+   "27 types with orientation, 14 without. The S³ bundles over S⁴ give 10 of the 14"
+  ],
+  [
+   "FL09",
+   "def",
+   "octonionic geometry",
+   "geometry of manifolds modeled on Im 𝕆 with G₂ (dimension 7), 𝕆 with Spin(7) (dimension 8) or 𝕆² with Spin(9) (dimension 16): a reduction of the frame bundle. That it is parallel is an extra condition"
+  ],
+  [
+   "FL09",
+   "conv",
+   "positive three-form",
+   "φ(u,v,w) = ⟨u×v,w⟩, and v·w = −⟨v,w⟩+v×w for tangent vectors in ℝ ⊕ TM"
+  ],
+  [
+   "FL09",
+   "thm",
+   "G₂ structure",
+   "a seven-manifold has one exactly if it is orientable and spin"
+  ],
+  [
+   "FL09",
+   "def",
+   "quantum G₂ space",
+   "three uses: torus deformation of a seven-manifold with G₂ structure, compact quantum group of type G₂, unital C∗-algebra with an ergodic coaction of this group. Only the first gives dimension seven"
+  ],
+  [
+   "FL09",
+   "num",
+   "Berger space",
+   "SO(5)/SO(3) for the irreducible embedding on trace-free real symmetric 3 by 3 matrices, real dimension 7"
+  ],
+  [
+   "FL09",
+   "num",
+   "quotient stack [M⁷/G]",
+   "dimension 7−dim G for a Lie group action, seven for a finite group"
+  ],
+  [
+   "FL09",
+   "thm",
+   "closed subgroup of G₂",
+   "compact G₂ has none of dimension seven. S⁶ = G₂/SU(3)"
+  ],
+  [
+   "FL10",
+   "num",
+   "Spin(7) manifold",
+   "real dimension eight, with an admissible Cayley form. The group Spin(7) has dimension 21"
+  ],
+  [
+   "FL10",
+   "num",
+   "moduli stack 𝒜₄",
+   "complex dimension ten"
+  ],
+  [
+   "FL10",
+   "num",
+   "SU(3)",
+   "real dimension eight as a compact Lie group, standard complex representation of dimension three"
+  ],
+  [
+   "FL10",
+   "num",
+   "Connes–Landi sphere",
+   "eight for an isospectral torus deformation of the round S⁸ with its spin Dirac spectrum"
+  ],
+  [
+   "FL10",
+   "num",
+   "Calabi–Yau fourfold",
+   "complex dimension four, real dimension eight, as for hyperkähler fourfolds"
+  ],
+  [
+   "FL15",
+   "def",
+   "exceptional algebraic group",
+   "smooth connected affine group over a field k, semisimple of type G₂, F₄, E₆, E₇ or E₈ over an algebraic closure. Dimension over k: 14, 52, 78, 133 or 248"
+  ],
+  [
+   "FL15",
+   "def",
+   "octonion algebra",
+   "unital algebra of dimension eight over a field, associativity not required, with a quadratic form N that has nondegenerate polar form and N(xy) = N(x)N(y)"
+  ],
+  [
+   "FL15",
+   "thm",
+   "algebraic group of type G₂",
+   "over k exactly the groups Aut(C) of octonion algebras C over k, isomorphic exactly if the algebras are. Split if C has zero divisors, otherwise without proper parabolic subgroup over k"
+  ],
+  [
+   "FL15",
+   "num",
+   "form of G₂",
+   "one over algebraically closed, finite and non-Archimedean local fields, two over ℝ and two over ℚ"
+  ],
+  [
+   "FL15",
+   "num",
+   "compact G₂",
+   "real dimension 14, rank 2, 12 roots, acting on the imaginary octonions of dimension seven. The complex group has real dimension 28"
+  ],
+  [
+   "FL16",
+   "def",
+   "exceptional homogeneous variety",
+   "smooth variety over a field k with an action of an exceptional group that is transitive over an algebraic closure. With a k-point it is G/H, without one a form of such a quotient"
+  ],
+  [
+   "FL16",
+   "thm",
+   "quotient of an exceptional group",
+   "for smooth H the variety G/H is projective exactly if H is parabolic and affine exactly if the identity component of H is reductive"
+  ],
+  [
+   "FL16",
+   "num",
+   "octonionic projective plane",
+   "𝕆P² = F₄/Spin(9) of real dimension 16"
+  ],
+  [
+   "FL16",
+   "num",
+   "complex Cayley plane",
+   "E₆/P₁ in Bourbaki numbering, complex dimension 16, real dimension 32. F₄ has two orbits on it, of dimension 16 and 15"
+  ],
+  [
+   "FL16",
+   "thm",
+   "octonionic projective plane",
+   "it is the set of real points of a real form of E₆/P₁. The group is the real form of E₆ of real rank two with maximal compact subgroup F₄"
+  ],
+  [
+   "FL19",
+   "num",
+   "real form of an exceptional group",
+   "for each root datum of type F₄, E₆, E₇, E₈ there are 3, 5, 4, 3 forms over ℝ, exactly one of them compact"
+  ],
+  [
+   "FL19",
+   "num",
+   "root datum of exceptional type",
+   "one for F₄ and E₈. Two for E₆ and E₇, the simply connected one with center μ₃ or μ₂ and the adjoint one"
+  ],
+  [
+   "FL19",
+   "num",
+   "exceptional group",
+   "dimension 52, 78, 133, 248 = rank plus roots 4+48, 6+72, 7+126, 8+240 for F₄, E₆, E₇, E₈. The complex group has twice this real dimension"
+  ],
+  [
+   "FL19",
+   "thm",
+   "split group",
+   "exactly one split group over a field k for each root datum of type F₄, E₆, E₇ or E₈"
+  ],
+  [
+   "FL19",
+   "num",
+   "exceptional group over a finite field",
+   "each split group of type E₆ has one further form, types F₄, E₇ and E₈ have none"
+  ],
+  [
+   "FL19",
+   "num",
+   "Spin(13)",
+   "dimension 78 and rank 6, the numbers of compact Sp(6) and of E₆"
+  ],
+  [
+   "FL19",
+   "thm",
+   "algebraic group of type F₄",
+   "over a field these are the automorphism groups of Albert algebras"
+  ],
+  [
+   "N16",
+   "def",
+   "G₂ structure",
+   "smooth three-form φ on a seven-manifold, pointwise in the orbit of the compact G₂ model. Maps are diffeomorphisms preserving φ. The frame stabilizer is G₂ of dimension 14"
+  ],
+  [
+   "N16",
+   "thm",
+   "torsion-free G₂ structure",
+   "dφ = 0 and d(★φ) = 0 for the induced metric and orientation, equivalent to ∇φ = 0. The holonomy is then contained in G₂ and can be smaller"
+  ],
+  [
+   "N16",
+   "num",
+   "flat seven-torus",
+   "a constant positive form is torsion-free, and the holonomy is trivial"
+  ],
+  [
+   "N16",
+   "conv",
+   "conformal scaling of a G₂ structure",
+   "exp(3f)φ is positive with derivative 3 exp(3f) df∧φ for closed φ"
+  ],
+  [
+   "N27",
+   "def",
+   "Spin(7) structure",
+   "four-form Ω on an eight-manifold, pointwise in the GL(8,ℝ) orbit of the standard Cayley form. The frame stabilizer is Spin(7) of dimension 21, and Ω is self-dual for the induced metric and orientation"
+  ],
+  [
+   "N27",
+   "thm",
+   "torsion-free Spin(7) structure",
+   "for an admissible form dΩ = 0 is equivalent to ∇Ω = 0. Holonomy equal to Spin(7) needs more"
+  ],
+  [
+   "N27",
+   "num",
+   "Cayley form",
+   "orbit of dimension 64−21 = 43 in the four-forms, a space of dimension 70"
+  ],
+  [
+   "NQ04",
+   "def",
+   "Toeplitz algebra",
+   "C∗-algebra generated by the unilateral shift S on ℓ² of the nonnegative integers, S eⱼ = eⱼ₊₁"
+  ],
+  [
+   "NQ04",
+   "conv",
+   "Fredholm index",
+   "dimension of the kernel minus dimension of the cokernel, so the unilateral shift has index −1"
+  ],
+  [
+   "NQ04",
+   "thm",
+   "Toeplitz extension",
+   "the symbol map onto C(S¹) sends S to z and has the compact operators as kernel. Every character factors through it"
+  ],
+  [
+   "NQ04",
+   "num",
+   "Toeplitz algebra",
+   "covering dimension one belongs to the symbol circle. The algebra has infinite vector dimension"
+  ],
+  [
+   "NQ05",
+   "conv",
+   "quantum torus",
+   "UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ for a real skew d by d matrix Θ, rapidly decreasing Fourier coefficients"
+  ],
+  [
+   "NQ05",
+   "conv",
+   "rotation algebra",
+   "A_α with VU = exp(2πiα)UV is the quantum torus with d = 2, U₁ = U, U₂ = V and Θ₁₂ = −α"
+  ],
+  [
+   "NQ05",
+   "num",
+   "quantum torus",
+   "flat spectral dimension d, with d(d−1)/2 real parameters. Integral skew shifts of Θ keep the relations"
+  ],
+  [
+   "NQ07",
+   "def",
+   "Moyal plane",
+   "Schwartz functions on ℝⁿ with the Moyal product for any real skew n by n matrix θ of rank 2m and complex conjugation as involution. The algebra has no unit"
+  ],
+  [
+   "NQ07",
+   "conv",
+   "Moyal product",
+   "(f⋆g)(x) = (2π)^(−n) ∬ f(x−θu/2) g(x+v) exp(−iu·v) du dv, so [xⱼ,xₖ] = iθⱼₖ"
+  ],
+  [
+   "NQ07",
+   "num",
+   "Moyal plane",
+   "localized spectral dimension n for every rank of θ"
+  ],
+  [
+   "NQ07",
+   "thm",
+   "C∗-completion of a Moyal plane",
+   "C₀-functions on ℝⁿ⁻²ᵐ with values in the compact operators for m ≥ 1, and C₀(ℝⁿ) for θ = 0"
+  ],
+  [
+   "NQ07",
+   "thm",
+   "Moyal algebra",
+   "for fixed n only the rank of θ matters for the ∗-algebra. All invertible θ in all even dimensions give the ∗-algebra of rapidly decreasing matrices"
+  ],
+  [
+   "NQ08",
+   "def",
+   "quantum surface of a polygon",
+   "for a word in which N ≥ 1 letters occur twice each with exponents ±1: the elements of the Toeplitz algebra whose symbol factors through the graph formed by the glued boundary"
+  ],
+  [
+   "NQ08",
+   "num",
+   "quantum projective plane",
+   "the word aa, K₀ = ℤ⊕ℤ/2. For every word the K-groups are those of the glued surface"
+  ],
+  [
+   "NQ08",
+   "thm",
+   "quantum surface of a polygon",
+   "the algebra determines the graph as its space of characters, so aba⁻¹b⁻¹ and abca⁻¹b⁻¹c⁻¹ give different algebras for the torus"
+  ],
+  [
+   "NQ08",
+   "conv",
+   "quantum disc",
+   "the Toeplitz algebra, the case without any gluing"
+  ],
+  [
+   "NQ09",
+   "def",
+   "toric sphere",
+   "universal C∗-algebra with normal z₁, …, zᵣ, zⱼzₖ = λⱼₖzₖzⱼ, zⱼzₖ∗ = λ̄ⱼₖzₖ∗zⱼ, λⱼₖ = exp(2πiΘⱼₖ) and Σ zⱼ∗zⱼ = 1. In dimension 2r a central x = x∗ is added"
+  ],
+  [
+   "NQ09",
+   "conv",
+   "torus twist",
+   "products of components of weight a and b are multiplied by exp(πi aᵀΘb)"
+  ],
+  [
+   "NQ09",
+   "num",
+   "toric sphere",
+   "dimension 2r−1 or 2r from the spin Dirac spectrum of the classical sphere"
+  ],
+  [
+   "NQ09",
+   "thm",
+   "trace on a noncommutative sphere",
+   "the integral over the classical sphere is a faithful trace on every toric sphere. The q-deformed spheres have no faithful bounded trace from dimension two on"
+  ],
+  [
+   "NQ10",
+   "def",
+   "Connes–Landi deformation",
+   "complete Riemannian spin manifold M with an isometric torus action that lifts to spinors. Weight components of functions get the twisted product, D is kept, the localized spectral dimension is dim M"
+  ],
+  [
+   "NQ10",
+   "conv",
+   "Rieffel deformation",
+   "f⋆g = ∬ α_(Ju)(f) α_v(g) exp(2πiu·v) du dv. J = −Θ/2 gives the twist exp(πi aᵀΘb) of weights, J = πθ the Moyal product with [xⱼ,xₖ] = iθⱼₖ"
+  ],
+  [
+   "NQ10",
+   "def",
+   "noncommutative space ℝ⁴_θ",
+   "two algebras of dimension four: the Moyal space with constant commutators, and the Connes–Landi plane with z₁z₂ = λz₂z₁, z₁z₂∗ = λ̄z₂∗z₁. Only the second has a character for θ ≠ 0"
+  ],
+  [
+   "NQ10",
+   "num",
+   "deformed S⁴",
+   "two rotations in ℂ² × ℝ, the real coordinate stays central, the exponent stays four"
+  ],
+  [
+   "NQ14",
+   "conv",
+   "quantum group SU_q(2)",
+   "matrix with rows (a, −qc∗) and (c, a∗) unitary, c normal: ac = qca, aa∗+q²cc∗ = 1, a∗a+c∗c = 1. q real with 0 < abs(q) ≤ 1"
+  ],
+  [
+   "NQ14",
+   "thm",
+   "quantum group SU_q(2)",
+   "two nonzero real parameters give isomorphic quantum groups only if they are equal or inverse. The C∗-algebras without coproduct are isomorphic for all 0 < abs(q) < 1"
+  ],
+  [
+   "NQ14",
+   "num",
+   "character of SU_q(2)",
+   "the characters form one circle for q² ≠ 1 and two circles for q = −1"
+  ],
+  [
+   "NQ14",
+   "num",
+   "quantum group SU_q(2)",
+   "real dimension three of the classical group at q = 1, fundamental corepresentation of vector dimension two"
+  ],
+  [
+   "NQ14",
+   "num",
+   "antipode of SU_q(2)",
+   "eigenvalues 1, −1, −q and −1/q on the entries of the fundamental corepresentation"
+  ],
+  [
+   "NQ15",
+   "conv",
+   "Podleś sphere",
+   "0 < q < 1, 0 ≤ κ ≤ ∞, A = A∗, BA = q²AB, B∗B = A−A²+κ, BB∗ = q²A−q⁴A²+κ. Podleś writes c for κ. For κ = ∞: B∗B = 1−A², BB∗ = 1−q⁴A²"
+  ],
+  [
+   "NQ15",
+   "thm",
+   "Podleś sphere",
+   "every member is a left coideal of SU_q(2). Only the standard one, κ = 0, is a quotient by a quantum subgroup, the diagonal circle"
+  ],
+  [
+   "NQ15",
+   "num",
+   "Podleś sphere",
+   "equivariant triple of spectral dimension two for every κ"
+  ],
+  [
+   "NQ15",
+   "thm",
+   "C∗-algebra of a Podleś sphere",
+   "κ = 0: scalars plus compact operators. κ > 0: pairs of elements of the Toeplitz algebra with equal symbols"
+  ],
+  [
+   "NQ15",
+   "num",
+   "finite Podleś sphere",
+   "κ = −q²ⁿ/(1+q²ⁿ)² with n ≥ 1 gives Mₙ(ℂ)"
+  ],
+  [
+   "NQ16",
+   "def",
+   "quantum G₂ space",
+   "torus deformation of a seven-manifold with positive three-form and complete metric, for a torus of rank at least two that preserves the form. Spectral dimension seven"
+  ],
+  [
+   "NQ16",
+   "thm",
+   "manifold with holonomy G₂",
+   "a closed one has no torus of rank two preserving the form. The complete metric of Bryant and Salamon on S³×ℝ⁴ has one"
+  ],
+  [
+   "NQ16",
+   "conv",
+   "positive three-form",
+   "model form e¹²³+e¹⁴⁵+e¹⁶⁷+e²⁴⁶−e²⁵⁷−e³⁴⁷−e³⁵⁶"
+  ],
+  [
+   "NQ16",
+   "num",
+   "round S⁷",
+   "the group Spin(7) of rank three preserves a positive three-form that is not parallel"
+  ],
+  [
+   "NQ20",
+   "conv",
+   "quantized enveloping algebra",
+   "KEK⁻¹ = q²E, EF−FE = (K−K⁻¹)/(q−q⁻¹), ΔE = E⊗1+K⊗E, ΔF = F⊗K⁻¹+1⊗F, and qᵢ = q^(dᵢ) in general"
+  ],
+  [
+   "NQ20",
+   "def",
+   "quantized enveloping algebra",
+   "U_q(𝔤) for complex semisimple 𝔤 and complex q ≠ 0 with qᵢ² ≠ 1. Over ℂ[[ħ]] with q = exp(ħ/2) and Kᵢ = exp(ħdᵢHᵢ/2)"
+  ],
+  [
+   "NQ20",
+   "thm",
+   "module over U_q(𝔤)",
+   "for q no root of unity the finite-dimensional type-one modules are semisimple, with the highest weights and dimensions of 𝔤. At roots of unity this fails"
+  ],
+  [
+   "NQ20",
+   "num",
+   "simple module of U_q(sl₂)",
+   "type-one, highest weight n ≥ 0: vector dimension n+1"
+  ],
+  [
+   "NQ21",
+   "def",
+   "Hopf algebra",
+   "over a commutative ring k: unital algebra with coassociative counital Δ, ε and an antipode S. S need not be bijective. Maps respect Δ and ε, and then S"
+  ],
+  [
+   "NQ21",
+   "thm",
+   "antipode",
+   "it is unique and reverses products and coproducts. S² is the identity for commutative and for cocommutative Hopf algebras"
+  ],
+  [
+   "NQ21",
+   "conv",
+   "antipode of U_q(sl₂)",
+   "S²(E) = q⁻²E"
+  ],
+  [
+   "NQ21",
+   "thm",
+   "group-like element",
+   "over a field the group-like elements span the Hopf algebra only if it is a group algebra"
+  ],
+  [
+   "NQ21",
+   "thm",
+   "commutative Hopf algebra",
+   "function algebra of an affine group scheme"
+  ],
+  [
+   "NQ22",
+   "def",
+   "compact quantum group",
+   "nonzero unital C∗-algebra A with coassociative unital coproduct Δ such that Δ(A)(1⊗A) and Δ(A)(A⊗1) have dense linear spans"
+  ],
+  [
+   "NQ22",
+   "def",
+   "reduced completion",
+   "completion of the polynomial Hopf algebra in the GNS representation of the Haar state, which is invariant from the left and from the right"
+  ],
+  [
+   "NQ22",
+   "num",
+   "fundamental representation of SU_q(2)",
+   "intrinsic dimension q+q⁻¹ > 2 for 0 < q < 1, ordinary dimension two"
+  ],
+  [
+   "NQ23",
+   "def",
+   "quantum homogeneous space",
+   "for a compact quantum group (A,Δ) a unital C∗-algebra B ≠ 0 with an injective coaction δ: B → A⊗B, density of (A⊗1)δ(B), and only scalars invariant, called ergodic"
+  ],
+  [
+   "NQ23",
+   "def",
+   "embeddable quantum homogeneous space",
+   "isomorphic to a left coideal, a unital C∗-subalgebra B of A with Δ(B) ⊂ A⊗B"
+  ],
+  [
+   "NQ23",
+   "conv",
+   "quotient by a quantum subgroup",
+   "elements x with (id⊗π)Δx = x⊗1. The left coaction restricts to them"
+  ],
+  [
+   "NQ23",
+   "thm",
+   "quantum homogeneous space",
+   "quotients are embeddable, embeddable ones are ergodic, no converse holds: Podleś spheres with κ > 0, and M₂(ℂ) with conjugation by SU(2)"
+  ],
+  [
+   "NQ24",
+   "def",
+   "compact quantum group K_q",
+   "0 < q < 1, K compact, connected and simply connected. Core: matrix coefficients of the finite-dimensional type-one modules of U_q(𝔤), with Kᵢ∗ = Kᵢ and Eᵢ∗ = FᵢKᵢ"
+  ],
+  [
+   "NQ24",
+   "num",
+   "quantum group of type G₂",
+   "classical dimension 14, smaller fundamental representation of dimension 7, quotient by the maximal torus with a classical limit of dimension 12"
+  ],
+  [
+   "NQ24",
+   "thm",
+   "closed subgroup of G₂",
+   "compact G₂ has none of dimension seven, so no quotient of it has dimension seven"
+  ],
+  [
+   "NQ24",
+   "num",
+   "compact group of type G₂",
+   "one group, because the simply connected one has trivial center"
+  ],
+  [
+   "NQ25",
+   "def",
+   "noncommutative sphere",
+   "unital ∗-algebra generated by the entries of a unitary (dimension 2m+1) or a projection (dimension 2m) of size 2ᵐ whose Chern chains vanish exactly below the top one, no proper quotient of another solution"
+  ],
+  [
+   "NQ25",
+   "num",
+   "noncommutative sphere of low dimension",
+   "dimension one only the Laurent polynomials, dimension two only the classical S², dimension three the algebras A(φ) with three phases except one case"
+  ],
+  [
+   "NQ25",
+   "conv",
+   "toric 3-sphere",
+   "αβ = exp(−2iφ₁)βα and αβ∗ = exp(2iφ₁)β∗α for φ₁ = φ₂ and φ₃ = 0"
+  ],
+  [
+   "NQ25",
+   "thm",
+   "quantum group SU_q(2)",
+   "ch₁/₂ = (q²−1)(c∗⊗c−c⊗c∗). For real q ≠ 0 it is a sphere of Connes and Dubois-Violette only for q = 1 and q = −1"
+  ],
+  [
+   "NQ25",
+   "conv",
+   "fuzzy sphere",
+   "Mₙ(ℂ), n ≥ 2, with xₖ = 2Lₖ/√(n²−1), so Σ xₖ² = 1. It has no points"
+  ],
+  [
+   "NQ26",
+   "conv",
+   "q-deformed sphere",
+   "S_q^(2n−1), 0 < q < 1: zⱼzᵢ = q zᵢzⱼ for i < j, zⱼ∗zᵢ = q zᵢzⱼ∗ for i ≠ j, Σ zᵢzᵢ∗ = 1. S_q³ is SU_q(2) with z₁ = a∗ and z₂ = c∗"
+  ],
+  [
+   "NQ26",
+   "num",
+   "q-deformed sphere",
+   "K₀ and K₁ are ℤ and ℤ in odd dimension, ℤ² and 0 in even dimension. The points form one circle from dimension one on"
+  ],
+  [
+   "NQ26",
+   "thm",
+   "q-deformed sphere",
+   "for fixed dimension the C∗-algebras of all q in (0,1) are isomorphic. From dimension two on the polynomial ∗-algebra determines q"
+  ],
+  [
+   "NQ26",
+   "thm",
+   "q-deformed 2-sphere",
+   "S_q² is the equatorial Podleś sphere, κ = ∞, with the parameter √q"
+  ],
+  [
+   "NQ26",
+   "num",
+   "q-deformed 4-sphere",
+   "the isospectral triple of D’Andrea, Dąbrowski and Landi on S_q⁴ has spectral dimension four"
+  ],
+  [
+   "NQ26",
+   "thm",
+   "q-deformed sphere as quotient",
+   "S_q^(2n−1) is the quotient of SU_q(n) by SU_q(n−1) for n ≥ 2, with zᵢ = uᵢ₁∗"
+  ],
+  [
+   "NQ27",
+   "def",
+   "quantum group",
+   "five uses: quantized enveloping algebra, quantized function algebra, Hopf algebra, compact quantum group, locally compact quantum group"
+  ],
+  [
+   "NQ27",
+   "conv",
+   "quantized function algebra O_q(SL₂)",
+   "ab = qba, ac = qca, bd = qdb, cd = qdc, bc = cb, ad−qbc = 1, da−q⁻¹bc = 1"
+  ],
+  [
+   "NQ27",
+   "def",
+   "locally compact quantum group",
+   "von Neumann algebra M with coassociative injective normal Δ: M → M⊗̄M and normal semifinite faithful weights invariant from the left and from the right (Kustermans and Vaes)"
+  ],
+  [
+   "NQ27",
+   "def",
+   "quasitriangular Hopf algebra",
+   "invertible R in H⊗H with RΔ(h)R⁻¹ = Δ^op(h), (Δ⊗id)R = R₁₃R₂₃ and (id⊗Δ)R = R₁₃R₁₂"
+  ],
+  [
+   "NQ27",
+   "thm",
+   "quantized enveloping algebra of sl₂",
+   "not quasitriangular for q no root of unity, since its R exists only in a completion. Over ℂ[[ħ]] it is quasitriangular in the completed sense"
+  ],
+  [
+   "NQ27",
+   "thm",
+   "Sweedler algebra",
+   "Hopf algebra of dimension four that is the core of no compact quantum group"
+  ],
+  [
+   "NQ27",
+   "def",
+   "quantum homogeneous space",
+   "of a locally compact quantum group a von Neumann subalgebra N ⊂ M with Δ(N) ⊂ M⊗̄N, of a Hopf algebra a left coideal subalgebra over which it is faithfully flat"
+  ],
+  [
+   "NQ28",
+   "def",
+   "noncommutative manifold",
+   "unital spectral triple of dimension p ≥ 1 with five conditions: eigenvalues O(k^(−1/p)), order one, regularity, orientation by a Hochschild cycle of degree p, finiteness and absolute continuity"
+  ],
+  [
+   "NQ28",
+   "conv",
+   "real structure",
+   "antiunitary J with b° = Jb∗J⁻¹, J² = ±1, JD = ±DJ, Jχ = ±χJ and signs by p modulo 8. For p = 8 all three signs are +1"
+  ],
+  [
+   "NQ28",
+   "thm",
+   "reconstruction theorem",
+   "commutative triples with b° = b and the conditions in a slightly stronger form are the smooth functions on closed oriented manifolds (Connes)"
+  ],
+  [
+   "NQ28",
+   "num",
+   "quantum torus",
+   "the flat triple D = Σ γʲδⱼ with d = p satisfies the conditions with dimension p"
+  ],
+  [
+   "NQ28",
+   "thm",
+   "isospectral triple on a q-deformed space",
+   "on SU_q(2), the Podleś spheres and S_q⁴ the commutation rules for a real structure hold only modulo an ideal of operators"
+  ],
+  [
+   "NQ34",
+   "def",
+   "quantum disc",
+   "C∗-algebra generated by T_ζ on the holomorphic functions on the unit disc that are square integrable for ((r−1)/π)(1−abs(ζ)²)^(r−2)dxdy, r > 1. For every r it is the Toeplitz algebra"
+  ],
+  [
+   "NQ34",
+   "conv",
+   "quantum disc",
+   "z∗z−zz∗ = μ(1−z∗z)(1−zz∗) with μ = 1/(r−1)"
+  ],
+  [
+   "NQ34",
+   "def",
+   "quantum Riemann surface",
+   "six uses: Toeplitz operators on the universal cover, on sections of line bundles, on a cover with group ℤᵏ, twisted group algebra, extension by compact operators, quantum curve"
+  ],
+  [
+   "NQ34",
+   "num",
+   "twisted group algebra of a surface group",
+   "K₀ = ℤ² and K₁ = ℤ²ᵍ, product of commutators exp(2πiθ). For g = 1 the rotation algebra with α = θ"
+  ],
+  [
+   "NQ34",
+   "num",
+   "Bergman space over a surface group",
+   "dimension (r−1)(g−1) over the von Neumann algebra generated by the projective representation of the group"
+  ],
+  [
+   "NQ34",
+   "num",
+   "Toeplitz quantization by sections",
+   "matrices of size m·deg L+1−g if m·deg L > 2g−2. For g = 0 and deg L = 1 the fuzzy sphere of size m+1"
+  ],
+  [
+   "PH14",
+   "def",
+   "topological field theory",
+   "symmetric monoidal functor from n-dimensional bordisms between closed (n−1)-manifolds, with orientations, framings or spin structures as chosen, to vector spaces"
+  ],
+  [
+   "PH14",
+   "thm",
+   "oriented two-dimensional topological field theory",
+   "classified by commutative Frobenius algebras, for values in finite-dimensional complex vector spaces"
+  ],
+  [
+   "PH14",
+   "open",
+   "cobordism hypothesis",
+   "stated by Baez and Dolan, Lurie outlines a proof. Framed extended theories correspond to fully dualizable objects, oriented ones to homotopy fixed points of SO(n)"
+  ],
+  [
+   "PH14",
+   "def",
+   "(∞,n)-category",
+   "k-morphisms for every k ≥ 1, composed up to coherent equivalence and invertible for k > n. Complete n-fold Segal spaces are one model"
+  ],
+  [
+   "PH19",
+   "def",
+   "causal set",
+   "partial order in which for all x and y only finitely many z satisfy x ≤ z ≤ y, up to order isomorphism"
+  ],
+  [
+   "PH19",
+   "conv",
+   "Regge action",
+   "−(1/8πG) Σ δ_h vol(h) for −(1/16πG)∫R in Riemannian signature, δ_h = 2π minus the sum of the dihedral angles at the simplex h of codimension two. For n = 2 the sum of δ_h is 2πχ"
+  ],
+  [
+   "PH19",
+   "def",
+   "spin network",
+   "finite oriented graph with an irreducible representation of a compact Lie group on each edge and an equivariant map from incoming to outgoing ones at each vertex"
+  ],
+  [
+   "PH19",
+   "num",
+   "area operator",
+   "eigenvalue 8πγG Σ √(j(j+1)) with γ > 0 in loop quantum gravity"
+  ],
+  [
+   "PH19",
+   "open",
+   "discrete quantum gravity",
+   "no quantum dynamics on causal sets, triangulations or spin networks is proved to have general relativity in dimension four as a limit"
+  ],
+  [
+   "PH22",
+   "thm",
+   "Pontryagin duality",
+   "evaluation identifies a locally compact Hausdorff abelian group with its double dual. The duality is contravariant and exchanges compact and discrete groups"
+  ],
+  [
+   "PH22",
+   "conv",
+   "character of a topological group",
+   "continuous homomorphism into the circle. The dual group has the compact-open topology and the pointwise product"
+  ],
+  [
+   "PH22",
+   "num",
+   "dual of the circle",
+   "the discrete group ℤ, with n for z ↦ zⁿ"
+  ],
+  [
+   "PH24",
+   "thm",
+   "Poincaré duality",
+   "cap product with the fundamental class gives H_cᵏ(M;R) ≅ Hₙ₋ₖ(M;R) for every R-oriented n-manifold M without boundary and every commutative ring R"
+  ],
+  [
+   "PH24",
+   "thm",
+   "Poincaré–Lefschetz duality",
+   "Hᵏ(M;R) ≅ Hₙ₋ₖ(M,∂M;R) for compact R-oriented M with boundary"
+  ],
+  [
+   "PH24",
+   "thm",
+   "cup product pairing",
+   "perfect in degrees k and n−k with field coefficients on a closed connected oriented n-manifold"
+  ],
+  [
+   "PH25",
+   "thm",
+   "Serre duality",
+   "Hⁱ(E) is dual to Hⁿ⁻ⁱ(E∨ ⊗ ω_X) for a vector bundle E on a smooth projective n-fold X over a field, and for holomorphic bundles on compact complex manifolds"
+  ],
+  [
+   "PH25",
+   "conv",
+   "dualizing complex of coherent sheaves",
+   "ω_X[n] for smooth X of dimension n. The one of constructible sheaves on a smooth n-fold over ℂ is the constant sheaf shifted by 2n"
+  ],
+  [
+   "PH25",
+   "num",
+   "cohomology of ℙ¹",
+   "H⁰(𝒪) and H¹(𝒪(−2)) have dimension one, H¹(𝒪) vanishes"
+  ],
+  [
+   "PH26",
+   "thm",
+   "Verdier duality",
+   "F ≅ D(D(F)) for bounded constructible complexes over a field on a finite triangulated space, with D(F) the derived internal Hom into the dualizing complex"
+  ],
+  [
+   "PH26",
+   "conv",
+   "dualizing complex of constructible sheaves",
+   "f^! of the coefficients from a point. On an oriented n-manifold it is the constant sheaf shifted by n"
+  ],
+  [
+   "PH26",
+   "thm",
+   "exceptional pullback",
+   "Rf_! is left adjoint to f^! for maps of locally compact spaces of finite cohomological dimension"
+  ],
+  [
+   "PH39",
+   "def",
+   "noncommutative model of gravity",
+   "three kinds: spectral triple with an action that depends on the spectrum of D, finite or fuzzy geometry with a measure on the operators D, coordinates with nontrivial commutators"
+  ],
+  [
+   "PH39",
+   "conv",
+   "spectral action",
+   "Tr f(D/Λ) with f positive and even. In dimension four the term of order Λ² is a negative multiple of ∫R, as in the Einstein–Hilbert action in Riemannian signature"
+  ],
+  [
+   "PH39",
+   "num",
+   "two-point space",
+   "ℂ² on ℂ² with D swapping the coordinates: the two pure states have distance one"
+  ],
+  [
+   "PH39",
+   "open",
+   "noncommutative quantum gravity",
+   "no model is known to give a quantum theory with general relativity in dimension four as its limit"
+  ],
+  [
+   "PH39",
+   "num",
+   "fuzzy sphere",
+   "M_N(ℂ) with a Laplace operator with the eigenvalues l(l+1) for l < N"
+  ],
+  [
+   "PH40",
+   "thm",
+   "Turaev–Viro invariant",
+   "the state sum of a spherical fusion category over ℂ with nonzero normalization is invariant under Pachner moves and gives a topological theory of oriented three-dimensional bordisms"
+  ],
+  [
+   "PH40",
+   "thm",
+   "Crane–Yetter invariant",
+   "for a modular category it depends only on the signature and the Euler characteristic of the closed oriented four-manifold"
+  ],
+  [
+   "PH40",
+   "open",
+   "spin foam",
+   "the weights are not preserved by Pachner moves, the value depends on the triangulation, and no limit is established"
+  ],
+  [
+   "PH40",
+   "thm",
+   "Pachner theorem",
+   "two triangulations of a closed piecewise linear manifold are related by finitely many local moves"
+  ],
+  [
+   "PH40",
+   "num",
+   "Turaev–Viro invariant of vector spaces",
+   "one simple label of dimension one, normalized closed invariant one"
+  ],
+  [
+   "SG09",
+   "num",
+   "positive three-form",
+   "orbit of dimension 49−14 = 35, open in the three-forms on a seven-space"
+  ],
+  [
+   "SG09",
+   "thm",
+   "torsion-free G₂ structure",
+   "for positive φ the conditions dφ = 0 and d(★φ) = 0 together are equivalent to ∇φ = 0. The star varies with φ"
+  ],
+  [
+   "SG09",
+   "conv",
+   "cross product",
+   "g(u×v,w) = φ(u,v,w)"
+  ],
+  [
+   "SG09",
+   "conv",
+   "conformal scaling of a G₂ structure",
+   "exp(3f)φ has the metric exp(2f)g and the dual form exp(4f)★φ"
+  ],
+  [
+   "SG09",
+   "num",
+   "G₂ structure with given metric",
+   "SO(7)/G₂ of dimension 7 for fixed metric and orientation"
+  ],
+  [
+   "SG10",
+   "num",
+   "Cayley form",
+   "orbit of dimension 43 in the four-forms of dimension 70, codimension 27, stabilizer the image of Spin(7) in the spin representation"
+  ],
+  [
+   "SG10",
+   "thm",
+   "torsion-free Spin(7) structure",
+   "for admissible Ω the equation dΩ = 0 is equivalent to ∇Ω = 0"
+  ],
+  [
+   "SG10",
+   "conv",
+   "Cayley form",
+   "self-dual for the induced metric and orientation, Ω∧Ω is 14 times the induced volume form"
+  ],
+  [
+   "SG10",
+   "num",
+   "Spin(7) structure with given metric",
+   "SO(8)/Spin(7) of dimension 7 for fixed metric and orientation"
+  ],
+  [
+   "SG13",
+   "conv",
+   "Cayley form",
+   "Ω = ω²/2+Re Ψ with Ψ = (ω_J+iω_K)²/2 on a hyperkähler eight-manifold with ω = ω_I"
+  ],
+  [
+   "SG13",
+   "num",
+   "chain Sp(2) ⊂ SU(4) ⊂ Spin(7) ⊂ SO(8)",
+   "group dimensions 10, 15, 21, 28 and orbit dimensions 54, 49, 43, 36 in GL(8,ℝ)"
+  ],
+  [
+   "SG13",
+   "thm",
+   "restriction of holonomy tensors",
+   "parallel tensors for Sp(2) give parallel tensors for SU(4), Spin(7) and SO(8). Reversing a step needs a further reduction"
+  ],
+  [
+   "SX07",
+   "thm",
+   "dual vector space",
+   "dualization is a contravariant equivalence of the finite-dimensional vector spaces over a field, with a natural map to the double dual"
+  ],
+  [
+   "SX07",
+   "conv",
+   "trace of dual bases",
+   "Σ eⁱ(v)eᵢ = v, independent of the basis"
+  ],
+  [
+   "SX19",
+   "thm",
+   "Hurwitz theorem",
+   "the finite-dimensional unital real algebras with positive definite multiplicative quadratic norm are ℝ, ℂ, ℍ and 𝕆, of dimension 1, 2, 4 and 8"
+  ],
+  [
+   "SX19",
+   "def",
+   "triality",
+   "the triples (A,B,C) in SO(8) that preserve Re((xy)z) on 𝕆 form Spin(8), and permuting the entries cyclically is an automorphism of order three"
+  ],
+  [
+   "SX19",
+   "num",
+   "unit sphere of a division algebra",
+   "S⁰, S¹, S³ and S⁷. The product on S⁷ is not associative"
+  ],
+  [
+   "SX35",
+   "def",
+   "exotic 7-sphere",
+   "smooth manifold homeomorphic and not diffeomorphic to S⁷"
+  ],
+  [
+   "SX35",
+   "num",
+   "group of homotopy 7-spheres",
+   "Θ₇ ≅ ℤ/28 under connected sum, so 27 exotic types with orientation and 14 without"
+  ],
+  [
+   "SX35",
+   "num",
+   "S³ bundle over S⁴",
+   "M_h with gluing (u,v) ↦ (u,uʰvu¹⁻ʰ) has 28μ = h(h−1)/2: 15 nonzero values modulo 28, and 10 of the 14 types without orientation"
+  ],
+  [
+   "SX35",
+   "conv",
+   "Eells–Kuiper invariant",
+   "μ = (p₁²−4σ)/896 modulo 1 for a compact smooth spin eight-manifold with boundary the sphere"
+  ],
+  [
+   "SX35",
+   "thm",
+   "Brieskorn sphere",
+   "z₁²+z₂²+z₃²+z₄³+z₅⁶ᵏ⁻¹ = 0 in the unit sphere of ℂ⁵ for k = 1, …, 28 represents each class exactly once, and k = 28 is S⁷"
+  ],
+  [
+   "SX35",
+   "num",
+   "orientation reversal on a homotopy 7-sphere",
+   "possible only for S⁷ and the class 14"
+  ],
+  [
+   "SX41",
+   "def",
+   "duality",
+   "six readings: dual object, reflexive object, antiequivalence of categories, perfect pairing, exchanged halves of combinatorial data, duality of physical theories"
+  ],
+  [
+   "SX41",
+   "conv",
+   "left dual",
+   "ev: X^∨ ⊗ X → 1 and coev: 1 → X ⊗ X^∨ with the triangle identities"
+  ],
+  [
+   "SX41",
+   "thm",
+   "dualizable module",
+   "over a commutative ring R exactly the finitely generated projective modules, in D(R) the perfect complexes"
+  ],
+  [
+   "SX41",
+   "num",
+   "dual of ℤ/2",
+   "none in abelian groups with ⊗, ℤ/2[−1] in D(ℤ), ℤ/2 as Pontryagin dual"
+  ],
+  [
+   "SX41",
+   "def",
+   "perfect pairing",
+   "bilinear V × W → L for which V → Hom(W,L) and W → Hom(V,L) are both isomorphisms"
+  ],
+  [
+   "W13",
+   "def",
+   "real form",
+   "of a connected reductive group G over ℂ: a group G₀ over ℝ with G₀ ⊗ ℂ ≅ G, or an antiholomorphic involutive automorphism of G(ℂ)"
+  ],
+  [
+   "W13",
+   "thm",
+   "compact real form",
+   "exists and is unique up to conjugation by G(ℂ). Its points are a maximal compact subgroup of G(ℂ)"
+  ],
+  [
+   "W13",
+   "conv",
+   "Cartan involution",
+   "θ = σσ_c with σ_c compact and commuting with σ, so the compact form has θ = 1"
+  ],
+  [
+   "W13",
+   "num",
+   "real form of GL_n(ℂ)",
+   "U(p,q) with p+q = n and p ≥ q, GL_n(ℝ), and GL_{n/2}(ℍ) for even n. ℂˣ has two forms, U(1) and ℝˣ"
+  ],
+  [
+   "W13",
+   "thm",
+   "real form of a Lie algebra",
+   "forms of G and of its Lie algebra correspond if G is semisimple and simply connected or adjoint. This fails for ℂˣ and for SL₂ × PGL₂"
+  ],
+  [
+   "W18",
+   "def",
+   "compact connected Lie group",
+   "quotient of T × K₁ × ⋯ × K_r by a finite central subgroup, with T a torus and each Kᵢ compact and simply connected with simple Lie algebra"
+  ],
+  [
+   "W18",
+   "num",
+   "classical compact group",
+   "dimension n(n−1)/2, n², n²−1 and n(2n+1) for SO(n), U(n), SU(n) and Sp(n). Sp(n) is the compact group acting on ℍⁿ"
+  ],
+  [
+   "W18",
+   "num",
+   "exceptional compact group",
+   "rank 2, 4, 6, 7, 8, roots 12, 48, 72, 126, 240 and dimension 14, 52, 78, 133, 248 for G₂, F₄, E₆, E₇, E₈"
+  ],
+  [
+   "W18",
+   "num",
+   "center of an exceptional compact group",
+   "trivial for G₂, F₄ and E₈. ℤ/3 for simply connected E₆ and ℤ/2 for simply connected E₇, so two groups of each of these types"
+  ],
+  [
+   "W18",
+   "num",
+   "Spin(7)",
+   "dimension 21, double cover of SO(7), also when it acts on the spin module of dimension eight"
+  ]
+ ],
+ "tests": [
+  {
+   "review": "NQ10",
+   "title": "Matrix of Rieffel’s product for the torus twist and for the Moyal product",
+   "code": "import cmath, math\n\n\ndef pairing(p, q, e=1e-4):\n    # integral of exp(2πi(pu+qv+uv)) over u and v with the factor exp(−e(u²+v²)), the one over v done by hand\n    s = math.sqrt(e) / math.pi / 20\n    g = lambda u: cmath.exp(2j * math.pi * p * u - e * u * u) * math.exp(-((math.pi * (q + u)) ** 2) / e)\n    return s * math.sqrt(math.pi / e) * sum(g(i * s - q) for i in range(-400, 401))\n\n\ndef rieffel(a, b, j):  # J has the entry j in place (1,2)\n    return pairing(-j * a[1], b[0]) * pairing(j * a[0], b[1])\n\n\nt = 0.3\nfor a, b in [((1, 0), (0, 1)), ((1, 2), (-1, 1)), ((2, -1), (1, 1))]:\n    det = a[0] * b[1] - a[1] * b[0]\n    twist = cmath.exp(1j * math.pi * t * det)  # exp(πi aᵀΘb) of NQ09\n    assert abs(rieffel(a, b, -t / 2) - twist) < 1e-3\n    assert abs(rieffel(a, b, t) - twist) > 0.1  # the same matrix in both formulas\n    p, q = [x / (2 * math.pi) for x in a], [x / (2 * math.pi) for x in b]\n    assert abs(rieffel(p, q, math.pi * t) - cmath.exp(-0.5j * t * det)) < 1e-3  # plane waves in NQ07"
+  },
+  {
+   "review": "NQ05",
+   "title": "Sign of the phase of the rotation algebra in three reviews",
+   "code": "import cmath\n\nn, k = 5, 2  # α = 2/5, the relation is the same for irrational α\nphase = lambda x: cmath.exp(2j * cmath.pi * x)\nalpha = k / n\nU = [[phase(i * alpha) if i == j else 0 for j in range(n)] for i in range(n)]\nV = [[1 if j == (i + 1) % n else 0 for j in range(n)] for i in range(n)]\nmul = lambda A, B: [[sum(A[i][l] * B[l][j] for l in range(n)) for j in range(n)] for i in range(n)]\nstar = lambda A: [[complex(A[j][i]).conjugate() for j in range(n)] for i in range(n)]\nclose = lambda A, c, B: all(abs(A[i][j] - c * B[i][j]) < 1e-9 for i in range(n) for j in range(n))\none = [[int(i == j) for j in range(n)] for i in range(n)]\nassert close(mul(V, U), phase(alpha), mul(U, V))  # NQ06\nassert close(mul(U, V), phase(-alpha), mul(V, U))  # NQ05 with U₁ = U, U₂ = V has Θ₁₂ = −α\nassert not close(mul(U, V), phase(alpha), mul(V, U))\nassert close(mul(mul(V, U), mul(star(V), star(U))), phase(alpha), one)  # NQ34 (c) with u₁ = V, v₁ = U"
+  }
+ ]
+}

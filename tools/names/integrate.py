@@ -12,7 +12,7 @@ Running it twice gives the same result.
 
 import sys, os, re, json, subprocess, pathlib, collections, copy, textwrap
 import packet9b
-from validate import SEC, ROW, B, D, merged, render, put_range, build
+from validate import SEC, ROW, B, D, both, merged, render, put_range, build
 from plan import AUTO, BASE, file, git, published
 
 REPO = pathlib.Path(sys.argv[1]).resolve()
@@ -75,7 +75,7 @@ def load(b):
     d = json.load(open(file(b), encoding='utf8'))
     s = file(b, True)
     assert s.exists(), f'{b} has no second reading'
-    m = merged(d, json.load(open(s, encoding='utf8')))
+    m = (both if b[0] == 'S' else merged)(d, json.load(open(s, encoding='utf8')))  # S01 and up: the consistency reading
     r = D / f'rulings/{b}.json'
     for x in (json.load(open(r, encoding='utf8')) if r.exists() else []):
         apply_ruling(b, m, x)
@@ -128,16 +128,61 @@ NAV = '[Coverage](COVERAGE_MATRIX.md) · [Ontology](ONTOLOGY.md) · [Manuscript]
 KEYS = 'The first MSC2020 code is primary. G examines test objects, T tensor reconstruction, Cn operator models and Sch categorical coefficients.'
 
 
+HOME = {k: p for k, (p, _) in SEC.items()}  # the page of every review, new ones included
+
+
+QUEUE = 'page:review/REVIEW_QUEUE'
+
+
+def follow(FS, e, t):
+    """The packet prints the words that now stand on a page. So an earlier entry gets the words of a later change e.
+    t is the page before that change. If the two share only a part of their words, the earlier entry prints both."""
+    sheet = lambda at: at[5:] if at.startswith('page:') else HOME[at]
+
+    def place(at, words):  # where the words of an entry stand on the page, if they stand there once
+        s = t if at.startswith('page:') else section(t, at)
+        return t.index(s) + s.index(words) if words.strip() and s.count(words) == 1 else None
+
+    a = place(e['at'], e['old'])
+    z = a + len(e['old'])
+    for F in FS.values():
+        for x in F['edits']:
+            if x is e:
+                return
+            if sheet(x['at']) != sheet(e['at']) or x['at'] != e['at'] and 'page:' not in x['at'][:5] + e['at'][:5]:
+                continue
+            f = 'range' if 'range' in x else 'new'
+            b = place(x['at'], x[f])
+            if b is None:
+                x[f] = x[f].replace(e['old'], e['new'])
+            elif b < z and a < b + len(x[f]):
+                x[f] = t[min(a, b) : a] + e['new'] + t[z : max(z, b + len(x[f]))]
+
+
+def link_words(FS, newids):
+    """Readers write the reviews in the last column of the table of words as plain IDs, and the page shows links."""
+    for F in FS.values():
+        for e in F['edits']:
+            if e['at'] == 'page:review/charts/r-09-names':
+                e['new'] = re.sub(
+                    r'(?m)(?<=\| )(?:[A-Z]{1,2}\d\d )+(?=[|\[]|$)', lambda g: ''.join(url(k, newids) + ' ' for k in g[0].split()), e['new']
+                )
+
+
 def pages(FS):
     titles = {}
     for b, F in FS.items():
         for e in F['edits']:
             at = e['at']
+            if at == QUEUE:
+                continue  # queue() writes that page first
             if at.startswith('page:'):
                 p = f'docs/{at[5:]}.md'
+                t = get(p)
                 swap(p, e['old'], e['new'])
+                follow(FS, e, t)
                 continue
-            p = f'docs/{SEC[at][0]}.md'
+            p = f'docs/{HOME[at]}.md'
             t = get(p)
             s = section(t, at)
             if 'range' in e:
@@ -146,6 +191,7 @@ def pages(FS):
             else:
                 assert s.count(e['old']) == 1, (b, at, s.count(e['old']), e['old'][:100])
                 n = s.replace(e['old'], e['new'])
+                follow(FS, e, t)
             put(p, t.replace(s, n))
         for p, x in F.get('newPages', {}).items():
             f = f'docs/{p}.md'
@@ -157,6 +203,7 @@ def pages(FS):
             titles[f] = x['title']
             FILES[f] = f"# {x['title']}\n\n{NAV.format(date=DATES[b])}\n\n{x['intro'].strip()}\n\n{KEYS}\n"
         for n in F.get('new', []):
+            HOME[n['id']] = n['page']
             f = f"docs/{n['page']}.md"
             t = get(f) if f not in titles else FILES[f]
             put(f, t.rstrip('\n') + '\n\n' + render(n).rstrip('\n') + '\n')
@@ -310,6 +357,8 @@ def crosswalk(FS, newids):
     for b, F in FS.items():
         for x in F['names']:
             c = byk[x['key']]
+            if b[0] == 'S':
+                x['was'] = c['resolution']
             for m in c['maps']:  # early entries write a review as "docs/X.md · AC04"
                 g = re.fullmatch(r'docs/(\w+)\.md · ([A-Z]+\d\d)', m['to'])
                 if g and g[2] in SEC and SEC[g[2]][0] == g[1]:
@@ -327,6 +376,8 @@ def crosswalk(FS, newids):
                     else:
                         c['maps'].append(m)
                         at[m['to']] = m
+                if rel != 'defines' and at.get(k, {}).get('rel') == 'defines':
+                    at[k]['rel'] = rel  # the record of the same object follows its review
                 r = c['parent']
                 if rel == 'defines' and (k in SEC or k in newids) and not re.fullmatch(r'T\d\d', k):
                     gained[k].append(r)
@@ -380,7 +431,7 @@ def crosswalk(FS, newids):
 
 # ---------------------------------------------------------------- 4. ledgers
 def codes_of(k):
-    return re.search(r'(?m)^\*\*.+?\*\* · .*?MSC2020 (.+)$', section(get(f'docs/{SEC[k][0]}.md'), k))[1]
+    return re.search(r'(?m)^\*\*.+?\*\* · .*?MSC2020 (.+)$', section(get(f'docs/{HOME[k]}.md'), k))[1]
 
 
 def url(k, newids):
@@ -447,7 +498,7 @@ def ledgers(FS, byk, rows, newids):
         if not cs:
             trouble.append(f"{n['id']} is mapped from no component of its own row {r}")
             continue
-        line = f"| {r} | {url(n['id'], newids)} | {' '.join(n['msc'])} | {cell(n['scope'])} | {n['link']['type']} → {n['link']['to']} | {worst(cs)} |"
+        line = f"| {r} | {url(n['id'], newids)} | {codes_of(n['id'])} | {cell(n['scope'])} | {n['link']['type']} → {n['link']['to']} | {worst(cs)} |"
         at = [i for i, l in enumerate(lines) if re.match(r'\| ' + r[:3] + r'-\d{3} \| \[', l)]
         if at:
             i = max([i for i in at if lines[i][2:9] <= r] or [at[0] - 1])
@@ -526,6 +577,25 @@ def requote(FS):
         put(f, out)
 
 
+def stale(FS):
+    """An entry of this packet whose words a later change cut in two. quotes.json gives the present ones."""
+    fix = json.load(open(D / 'quotes.json', encoding='utf8'))
+    for b, F in FS.items():
+        for e in F['edits']:
+            f = 'range' if 'range' in e else 'new'
+            page = FILES[f"docs/{e['at'][5:] if e['at'].startswith('page:') else HOME[e['at']]}.md"]
+            words = e[f] if e['at'].startswith('page:') or not e[f].strip() else e[f].split('\n')[0]
+            if words in page:
+                continue
+            key = f"{b} {e['at']} {e[f][:40]}"
+            if fix.get(key, '\0') in page:
+                e[f] = fix[key]
+            else:
+                trouble.append(
+                    f'entry {b} {e["at"]}: “{e[f][:90]}…” Give the words that now stand there in quotes.json under the key {json.dumps(key, ensure_ascii=False)}'
+                )
+
+
 # ---------------------------------------------------------------- 6. tables of R09: names and lists
 def spelled(FS, byk, newids):
     f = f'{C}r-09-names.md'
@@ -573,11 +643,24 @@ def spelled(FS, byk, newids):
     return n, bare
 
 
-def open_points(FS):
-    """Settled points leave the lists of R09. Returns them for the packet."""
+def open_points(FS, rows, newids):
+    """Settled points leave the lists of R09, and the list of ambiguous names follows the crosswalk. Returns the settled ones."""
     f = f'{C}r-09-lists.md'
     t = get(f)
     state = {k: x for F in FS.values() for k, x in F.get('points', {}).items()}
+    named = {x['key']: x for F in FS.values() for x in F['names']}
+    linked = lambda s: re.sub(r'\b[A-Z]{1,2}\d\d\b', lambda m: url(m[0], newids) if m[0] in newids or m[0] in SEC else m[0], cell(s))
+    owner, listed = {}, set()
+
+    def covers(who, row):  # the owner whose rows include this one, or who has another name of the same group
+        g = re.search(r'\bO(\d\d) to O(\d\d)$', who)
+        same = {r[:3] for r in owner[who]}
+        return (
+            int(g[1]) <= int(row[1:3]) <= int(g[2])
+            if g and row[0] == 'O'
+            else row[:3] in same or row[:2] == 'Q0' and who == 'Editor of R03' and row[2] < '6'
+        )
+
     gone = []
     i = -1
     out = []
@@ -592,13 +675,43 @@ def open_points(FS):
             k = f'P{i:03}'
             x = state.get(k)
             c = split(l)
+            g = title == 'Ambiguous names' and re.fullmatch(r'([OQXT]\S+) “(.+)”', c[1])
+            if g:
+                part = next(p for p in rows[g[1]] if p['spelling'] == g[2])
+                owner.setdefault(c[0], set()).add(g[1])
+                listed.add(part['key'])
+                if part['resolution'] != 'resolved':
+                    x = None  # as long as the name needs a choice, its line stays, with the present reason
+                    if part['key'] in named:
+                        c[2] = linked(part['reason'])
+                        l = '| ' + ' | '.join(c) + ' |'
+                elif not x or x['state'] != 'settled':
+                    x = {'state': 'settled', 'how': named[part['key']]['covers']}
             if x and x['state'] == 'settled':
                 gone.append((k, title, c, x['how']))
                 continue
             n[title] += 1
             quoted += title == 'Ambiguous names' and '“' in c[1]
         out.append(l)
-    t = '\n'.join(out)
+    asks = {
+        r: q
+        for q, r in re.findall(
+            r'(?m)^\| <a id="([\w-]+)"></a>.* \| ([^|]*) \| [^|]*\|$', get('docs/review/REVIEW_QUEUE.md').split('\n## 10. ')[0]
+        )
+    }
+    asks = {r: q for rs, q in asks.items() for r in re.findall(r'\b[OQX]\d\d-\d{3}\b', rs)}
+    for p in [p for ps in rows.values() for p in ps if p['resolution'] == 'ambiguous' and p['key'] not in listed and p['key'] not in AUTO]:
+        r = p['parent']  # it became ambiguous in the second round
+        who, q = next((w for w in owner if covers(w, r)), None), asks.get(r)
+        if not who or not q:
+            trouble.append(f'{p["key"]} is ambiguous and has no owner in r-09-lists.md or no question in the queue')
+            continue
+        line = f"| {who} | {r} “{cell(p['spelling'])}” | {linked(p['reason'])} | [{q}](../REVIEW_QUEUE.md#{q}) |"
+        while not out[-1].strip():
+            out.pop()
+        out.append(line)
+        quoted, n['Ambiguous names'] = quoted + 1, n['Ambiguous names'] + 1
+    t = '\n'.join(out).rstrip() + '\n'
     rest = n['Ambiguous names'] - quoted
     rest = rest and packet9b.number(rest, 'remark on the way a row is split follows', 'remarks on the way a row is split follow')
     t, k = re.subn(
@@ -631,7 +744,7 @@ def queue(FS, byk, rows):
     for v in over.values():  # what rests on a later batch waits for it
         for b, x in v.pop('with', {}).items():
             if b in FS:
-                v.update({**x, 'cells': {**v.get('cells', {}), **x.get('cells', {})}})
+                v.update({**x, 'cells': x['cells'] if x.get('state') == 'new' else {**v.get('cells', {}), **x.get('cells', {})}})
     over = {q: v for q, v in over.items() if 'state' in v}
     done = {}
     lines = t.split('\n')
@@ -684,13 +797,19 @@ def queue(FS, byk, rows):
     mark = '\n\n## 11. After an answer'
     assert t.count(mark) == 1
     t = t.replace(mark, ('\n' + '\n'.join(moved) if moved else '') + mark)
-    asks = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS and x['queue'] == 'src-names']
+    lines, looked = packet9b.open_lines(FS)
+    asks = [x for x in lines if x['queue'] == 'src-names']
+    rest = (
+        f' {packet9b.number(len(looked), "more line is", "more lines are")} [settled](charts/r-09b-lookups.md) without opening the text.'
+        if looked
+        else ''
+    )
     if asks:  # one line for all printed texts that a person should open
         mark = '\n\n## 10. Settled since a packet asked'
         assert t.count(mark) == 1
         t = t.replace(
             mark,
-            f"\n| <a id=\"src-names\"></a>src-names | The printed texts in the [open questions of R09b](charts/r-09b.md#open-questions-for-a-person), {len(asks)} lines | Each line names the text and the sentence that rests on it. | [R09b](charts/r-09b.md#open-questions-for-a-person) |"
+            f"\n| <a id=\"src-names\"></a>src-names | The printed texts in the [open questions of R09b](charts/r-09b.md#open-questions-for-a-person), {len(asks)} lines | Each line names the text and the sentence that rests on it.{rest} | [R09b](charts/r-09b.md#open-questions-for-a-person) |"
             + mark,
         )
     n1 = len(re.findall(r'(?m)^\| <a id=', t.split('## 1. Conventions')[1].split('\n## 2.')[0]))
@@ -710,6 +829,12 @@ def queue(FS, byk, rows):
     t = t.replace(said, now if n2 else '')
     if not n1:
         t = re.sub(r'(?s)(## 1\. Conventions\n\n)\|.*?\n\n', r'\g<1>Nothing is left to decide here.\n\n', t, count=1)
+    for e in [e for F in FS.values() for e in F['edits'] if e['at'] == QUEUE]:
+        if t.count(e['old']) == 1:
+            t = t.replace(e['old'], e['new'])
+            done = {q: how.replace(e['old'], e['new']) for q, how in done.items()}  # the packet lists the same answers
+        else:
+            trouble.append(f'the queue holds these words {t.count(e["old"])} times, change them by hand: “{e["old"][:120]}”')
     put(f, t)
     return done
 
@@ -741,6 +866,7 @@ def tests(FS):
 if __name__ == '__main__':
     FS = {b: load(b) for b in DATES}
     newids = {n['id']: n['page'] for F in FS.values() for n in F.get('new', [])}
+    link_words(FS, newids)
     TITLES = pages(FS)
     FOCUS = {
         p[5:-3]: re.sub(r'\s+', ' ', next(x['intro'] for F in FS.values() for q, x in F.get('newPages', {}).items() if f'docs/{q}.md' == p))
@@ -763,8 +889,9 @@ if __name__ == '__main__':
     home = ledgers(FS, byk, rows, newids)
     requote(FS)
     names, bare = spelled(FS, byk, newids)
-    gone, left = open_points(FS)
     done = queue(FS, byk, rows)
+    gone, left = open_points(FS, rows, newids)
+    stale(FS)
     count = tests(FS)
     packet9b.build(globals(), FS, byk, before, rows, newids, gone, left, done, count)
     for path, text in FILES.items():

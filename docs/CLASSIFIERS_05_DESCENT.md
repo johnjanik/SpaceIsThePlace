@@ -14,7 +14,7 @@ Point of a locale with frame L · [T05](FAMILIES_01_15.md#t05) · [T02](FAMILIES
 
 | Principle | Point or representation |
 |---|---|
-| Structure | The frame stores opens and their operations |
+| Structure | The frame stores opens and their operations, see [P22](OBJECTS_02_LOCALES.md#p22) |
 | Symmetry | Frame isomorphisms transport points |
 | Dimension | No dimension follows from two truth values |
 | Classification | A frame map L → 2 preserves finite meets and arbitrary joins |
@@ -36,7 +36,7 @@ Point of a Grothendieck topos E · [T33](FAMILIES_31_45.md#t33)
 
 | Principle | Point or representation |
 |---|---|
-| Structure | Take a geometric morphism Set → E |
+| Structure | Take a geometric morphism Set → E as defined in [ST16](OBJECTS_15_TOPOI.md#st16) |
 | Symmetry | Compare points by isomorphism of geometric morphisms |
 | Dimension | Cohomological bounds need coefficients |
 | Classification | The inverse image E → Set preserves finite limits and has a right adjoint |
@@ -58,7 +58,7 @@ Object of a small groupoid H · [T32](FAMILIES_31_45.md#t32)
 
 | Principle | Point or representation |
 |---|---|
-| Structure | Keep objects and all invertible arrows |
+| Structure | Keep objects and all invertible arrows, as in [ST01](OBJECTS_15_GROUPOIDS.md#st01) |
 | Symmetry | Loops at x form Aut(x) |
 | Dimension | Isotropy size is separate from dimension |
 | Classification | Functors from the terminal groupoid and natural transformations recover H |
@@ -83,7 +83,7 @@ Stack in groupoids on a site · [T32](FAMILIES_31_45.md#t32)
 | Structure | Use pullbacks and effective descent for objects and arrows |
 | Symmetry | Automorphisms form a sheaf over the test |
 | Dimension | Stack dimension needs geometric hypotheses |
-| Classification | For a group scheme G use the fppf stack BG of locally trivial G-torsors |
+| Classification | For a group scheme G use the fppf stack BG of locally trivial G-torsors, see [ST21](OBJECTS_15_ALGEBRAIC.md#st21) for smooth affine G |
 | Realization | Pullback changes the base of a torsor |
 
 **G** Evaluate on T. **T** Representations give associated bundles. **Cn** A quotient algebra needs more choices. **Sch** Descent identifies compatible local data.

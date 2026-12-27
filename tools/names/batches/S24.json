@@ -1,0 +1,157 @@
+{
+ "batch": "S24",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "T43 has a proposed comparison only.",
+   "new": "There T43 has a proposed comparison only. Since R09b the heading of [ST20](OBJECTS_15_TOPOI.md#st20) names T43, and the Range line of [T43](FAMILIES_31_45.md#t43) has a model with the axiom of Kock and Lawvere.",
+   "kind": "false",
+   "with": [
+    "T43",
+    "ST20"
+   ],
+   "why": "The line gives the state of the family index R02 as the present one. The heading of ST20 names T43 since R09b, and the Range line of T43 works a model with the line R, the infinitesimals D and the axiom, which the index asked for.",
+   "witness": "The functors from finitely generated commutative k-algebras to sets form a topos. R is represented by k[x] and D by k[x]/(x²). Over A the maps D → R are the elements a+bε of A[ε]/(ε²) with a and b in A. So (a,b) ↦ (d ↦ a+bd) is an isomorphism R × R → R^D, which is the axiom for D. The entries of R09b on ST20 and T43 record both changes.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "The 95 table entries include one unresolved question.",
+   "new": "The tables of examples have 97 entries in FL01–FL22 and seven in CL24. The entry of FL20 is an unresolved question.",
+   "kind": "false",
+   "with": [
+    "FL07",
+    "FL09",
+    "FL20",
+    "CL24"
+   ],
+   "why": "The number 95 was right when the paragraph was written. Since then FL07 and FL09 have one more entry each, and CL24 stands on the last of the five pages with seven entries.",
+   "witness": "The tables with a column MSC2020 have 31 entries in FL01–FL05, 33 in FL06–FL10, 12 in FL11–FL14 and FL18, 10 in FL15–FL17 and FL19, and 11 in FL20–FL22. The sum is 97. The table of CL24 has seven.",
+   "source": "count of the entries on the five pages"
+  },
+  {
+   "at": "page:COVERAGE_MATRIX",
+   "old": "Hecke characters and local factors",
+   "new": "Hecke eigenvalues and local factors",
+   "kind": "definition",
+   "with": [
+    "SC07",
+    "SC10",
+    "SC15"
+   ],
+   "why": "SC15 defines Hecke characters as the continuous characters of the idele class group, and the same paragraph uses the word for SC15 two sentences later. In SC06 to SC11 the quantities are the eigenvalues of the Hecke operators.",
+   "witness": "The introduction above SC06 names the Laplace parameter r, the Hecke eigenvalue aₚ and the variable s of an L-function as the three quantities of these reviews. SC07 has the eigenvalues aₚ of Tₚ, and SC10 says that a character of the spherical Hecke algebra gives a semisimple dual conjugacy class. Dirichlet characters occur in SC11 as twists only.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:CLASSIFIERS_01_COEFFICIENTS",
+   "old": "Fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point.",
+   "new": "The tables fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point. The Range lines name their own spaces, bases and groups.",
+   "kind": "hypothesis",
+   "with": [
+    "CL12",
+    "CL18",
+    "CL19",
+    "CL13",
+    "CL22"
+   ],
+   "why": "The introduction fixes one curve for the whole page. The Range lines of all five reviews treat more: spaces with a universal cover, smooth schemes over a field, locally Noetherian schemes, and semisimple or reductive groups on smooth projective varieties.",
+   "witness": "CL12 gives the stack of a curve with punctures, CL18 the connections d and d + t dx on the affine line, and CL19 the sheaves on a nodal cubic. None of the three is a smooth projective curve of genus at least two. The last sentence of each Range line names that curve as the case of the table.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:ONTOLOGY",
+   "old": "* **Structure** fixes the variant, base and relevant maps.",
+   "new": "* **Range** is a line above some of the tables. It gives the general definition with its own base and hypotheses and says in which generality the table holds. What the introduction of a page fixes, such as a base, a space or a group, holds for the tables unless a row names its own.\n* **Structure** fixes the variant, base and relevant maps.",
+   "kind": "definition",
+   "with": [
+    "CL05",
+    "CL06",
+    "LC09",
+    "SC07",
+    "SC13",
+    "AC07",
+    "T01"
+   ],
+   "why": "The key to the register does not mention the Range line. The introductions of several pages fix one frame, a CW complex above CL05 and CL06, a complex curve above LC09, level one and weight zero above SC07 and a quadratic extension above AC07, and the Range lines below them leave it. The three pages of families state the rule for this, and a few other pages state it for their own lines.",
+   "witness": "CL05 and CL06 define their structures over every space X, LC09 twisted D-modules on a smooth stack over any algebraically closed field of characteristic zero, SC07 Hecke operators for every level and weight, SC13 parabolic Higgs bundles on a curve of any genus, and AC07 the factors at infinity of a pure motive over a number field. The tables below them take the CW complex, the stack Bun_G, level one with weight zero, the genus-zero case and p = q = 0. All 282 Range lines speak of their table. Most name the case that it takes, and a few, such as those of CL05 and ZD12, say that it holds in general.",
+   "source": "derivation"
+  },
+  {
+   "at": "SC15",
+   "old": "C_F is the product of its compact subgroup of norm one",
+   "new": "Let ‖·‖ be the idele norm, which the introduction writes a(g) for F = ℚ. C_F is the product of its compact subgroup of norm one",
+   "kind": "convention",
+   "with": [
+    "SC03"
+   ],
+   "why": "The introduction of the page asks for a(g) as the idelic norm, and SC03 uses it. SC15 writes ‖·‖ for the same function and does not say what the symbol stands for.",
+   "witness": "The idele norm is the product of the normalized absolute values, with abs(z)² at a complex place. The twist of χ by ‖·‖^(iλ) then has the local components abs(x)^(iλ) at a real and abs(z)^(2iλ) at a complex place, which are the ones that SC15 states under Factors at infinity.",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [],
+ "verdicts": {
+  "CLASSIFIERS_01_COEFFICIENTS": "edit: the introduction fixes a complex curve with g ≥ 2 while the Range lines of CL12, CL18, CL19, CL13 and CL22 treat general spaces, schemes and groups. The rank-one dimensions 2g and 2g−1 agree among the five",
+  "CLASSIFIERS_01_MODULI": "agree: compared with CL16, CL08 to CL11, CL17, CL14 and CL23. The introduction leaves base and tests of CL14, CL23 and the Range lines to them, and the stack dimensions agree with ZD08, ZD20 and FL08",
+  "CLASSIFIERS_01_SHTUKAS": "agree: CL15 and CL20 are integral in equal characteristic and CL21 is a rational framed diamond. CL20 says what inverting the arrow of CL15 does to the bound, and LC02 names the direction of its arrow and of the one in LC01",
+  "CLASSIFIERS_01_TOPOLOGY": "edit: the introduction fixes a CW complex X, and the Range lines of CL05 and CL06 take every space X. The rule added to ONTOLOGY covers both. CL01 to CL07 and SX15 to SX17 compared, the rest agrees",
+  "CLASSIFIERS_02_COMPATIBILITY": "agree: N07 has the same ω(X,Y) = g(JX,Y). The rule n² minus the stabilizer gives 2m², m(2m−1), 3m² and 3m²+1 for SG04 to SG07, and the metric of SG06 follows from its J and ω in this convention",
+  "CLASSIFIERS_02_FRAMES": "agree: compared with SG01, SG02, SG03, SG12, CL02 and CL04. The rule n² minus the stabilizer gives n(n+1)/2 for metrics of every signature, as SG02 and SG03 say",
+  "CLASSIFIERS_02_HOLONOMY": "agree: compared with SG08 to SG13 and T22. The dimensions 14m²−m, 14m²−m−3, 35 and 43 and the chain 54, 49, 43, 36 of the matrix were recomputed",
+  "CLASSIFIERS_03_DEGREES": "agree: compared with ZD06, ZD14, ZD18, ZD19, ZD23 and ZD27. ZD19 names the coefficient class for each of its numbers, and the shifts Hⁱ(K[r]) = Hⁱ⁺ʳ(K) in ZD23 and M(r)ₙ = Mₙ₊ᵣ in ZD27 agree",
+  "CLASSIFIERS_03_GROWTH": "agree: compared with ZD09, ZD10, ZD12, ZD13, ZD24 and the introduction of OBJECTS_20_SPECTRAL, which takes the same infimum of positive s and the value ∞ where there is none",
+  "CLASSIFIERS_03_MODULI": "agree: compared with ZD03, ZD07, ZD08, ZD17, ZD20, ZD21, ZD25, ZD26, CL11 and FL01. The signs of virtual and stack dimensions agree",
+  "CLASSIFIERS_03_RANKS": "agree: ZD11 gives Mⁿ the rank n and says so, ZD22, PR15 and T39 normalize to [0,1], and the introduction of OBJECTS_22_GAUSSIAN lets each record name its divisor. ZD15 and FT03 compared too",
+  "CLASSIFIERS_03_SPACES": "agree: compared with ZD01, ZD02, ZD04, ZD05, ZD16 and FL02, which keeps the Sierpiński space outside ZD04 because it is not Hausdorff",
+  "CLASSIFIERS_04_EXCEPTIONAL": "agree: a script finds the codes of each heading equal to the row codes in order of first use for FL15, FL16, FL17 and FL19. FL17 and AC08 use integral lattice in two senses, and AC08 says so",
+  "CLASSIFIERS_04_GENERAL": "edit: CL24 on this page has seven more entries, which the number 95 in the matrix leaves out. The heading codes of FL20, FL21, FL22 and CL24 follow the rows, and the entry of FL20 is still the one without a construction",
+  "CLASSIFIERS_04_LOW": "agree: the heading codes of FL01 to FL05 follow the rows in order of first use, and the 31 entries are those of the first count. Compared with the ZD reviews that the rows name",
+  "CLASSIFIERS_04_MIDDLE": "edit: FL07 and FL09 have one entry more than when the matrix counted 95. The heading codes of FL06 to FL10 follow the rows in order of first use",
+  "CLASSIFIERS_04_PHYSICS": "agree: the heading codes of FL11 to FL14 and FL18 follow the rows in order of first use, and the 12 entries are those of the first count. FL12, FL13, FL14 and FL18 compared with PH16, PH18 and SX74",
+  "CLASSIFIERS_05_DESCENT": "agree: the four outputs are those of PR07, PR08, PR09 with PR10, and PR11. PR08 says that enough points detect isomorphisms and need not recover the gluing, as the introduction does",
+  "CLASSIFIERS_05_REPRESENTATIONS": "agree: PR12 and PR13 test M₂(ℂ) as the introduction says, and the Range lines of PR12 and PR14 name algebras without unit. PR18 takes inner products linear in the second variable, like SUPPLEMENTAL_10_SPECTRA",
+  "CLASSIFIERS_05_TESTS": "agree: PR03 identifies field-valued points by their kernel and PR04 keeps all T-points over S, which are the two answers of the introduction. PR01, PR02, PR05 and PR06 compared with T28 and T29",
+  "CLASSIFIERS_06_ARITHMETIC": "agree: compared with LC01 to LC05, CL15 and CL21. In LC01 a leg adds one coordinate and in LC02 the bound μ gives ⟨2ρ,μ⟩, so neither the legs nor the level alone give the dimension",
+  "CLASSIFIERS_06_GEOMETRY": "edit: the introduction fixes a complex curve, and the Range line of LC09 takes any smooth stack over an algebraically closed field of characteristic zero. The rule added to ONTOLOGY covers it. The path LC09, LC08, LC09 with LC06 and LC07 is right",
+  "CLASSIFIERS_06_REALIZATIONS": "agree: the five tasks are those of LC18 to LC22, and the return scalars of LC22 at 3, 5 and 2 agree with the Checks of AC05 and AC07",
+  "CLASSIFIERS_06_SPECTRAL": "agree: compared with LC13 to LC17. The hyperbolic term and the area factor of LC17 agree with SC08",
+  "CLASSIFIERS_07_ARITHMETIC": "agree: LI01 takes arithmetic Frobenius, the Bridge of LI02 and LI03 and LI04 geometric Frobenius, and LI01, LI04 and SX20 name the inversion",
+  "CLASSIFIERS_07_DUALITIES": "agree: LI08 is labeled Theorem and concerns the disc, LI09 Conjecture and concerns the curve, both under Q07-008 as the matrix says. LI09 says that LI08 writes the dual level without the sign",
+  "CLASSIFIERS_07_GEOMETRIC": "agree: LI05 and LI06 use functors and LI07 integral operators, compared with LC08 to LC10, SC12 and SC13. The hypotheses for compactness stand in LI07, as the matrix says",
+  "CLASSIFIERS_08_CLASSICAL": "agree: compared with PH01 to PH09 and PH35. PH06 has the signature (−,+,+,+) of SUPPLEMENTAL_09_GRAVITY, and PH08 states the signs for d−iA and for d+iA",
+  "CLASSIFIERS_08_CORRESPONDENCES": "agree: compared with PH30 to PH34. Their Scope lines say Theorem, Physical prediction or Conjecture for the one comparison that each states, and the matrix calls the dictionary of PH33 proposed",
+  "CLASSIFIERS_08_DUALITIES": "agree: the four operations are those of PH21 to PH29, and PH22, PH23 and PH24 name their sense of duality as SX41 numbers it",
+  "CLASSIFIERS_08_GRAVITY": "agree: compared with PH16 to PH20, PH38 to PH40, SX74 and LI10 for the three operations. The matrix lists the Range lines of PH16, PH18, PH19, PH39 and PH40, and each says what is undefined",
+  "CLASSIFIERS_08_QUANTUM": "agree: PH12 and PH36 assign observables to regions by nets and by factorization algebras, PH13 and PH37 separate vertex algebras from conformal nets. PH10, PH11, PH14 and PH15 compared",
+  "CLASSIFIERS_09_GRAVITY": "agree: the four operations compared with FT08 to FT11, OS16, PH33, SX70 and SX72. OS16 has the same double crossed product and a II∞ core for type III₁",
+  "CLASSIFIERS_09_MODULAR": "agree: OS14 gives the same sets S(M) for the three subtypes, and T(M) = (2π/log λ)ℤ there fits the period −log λ of the flow. FT05 to FT07 and OS16 compared",
+  "CLASSIFIERS_09_SEMIFINITE": "agree: the table compared with FT01 to FT04, ZD11 and T39, with the normalizations that its last paragraph names",
+  "CLASSIFIERS_10_AUTOMORPHIC": "edit: the paragraph of the matrix speaks of Hecke characters where SC07 has Hecke eigenvalues, and SC15 defines Hecke characters as characters of the idele class group. The introduction agrees with the tables of SC06 to SC11, and SC07 names every level and weight in its Range line",
+  "CLASSIFIERS_10_GEOMETRIC": "edit: the introduction takes genus zero for SC12 and SC13, and the Range line of SC13 takes a curve of any genus. The rule added to ONTOLOGY covers it. SC12, SC14 and LI07 compared, the rest agrees",
+  "CLASSIFIERS_10_SCALING": "edit: SC15 writes ‖·‖ for the idele norm that the introduction calls a(g). The four rows of the table agree with SC01, SC02, SC03 and SC05, and SC15 names its own number field",
+  "CLASSIFIERS_11_BASE": "agree: compared with AC01 to AC04 and AC12. The orientation in AC04 is the one that the introduction of CLASSIFIERS_11_COEFFICIENTS uses",
+  "CLASSIFIERS_11_COEFFICIENTS": "edit: the introduction starts from ℚ(i)/ℚ, and the Range lines of AC05, AC07 and AC08 treat motives over number fields. The rule added to ONTOLOGY covers them. The finite comparison and its proof were checked against AC05 to AC09",
+  "CLASSIFIERS_11_DIFFERENTIAL": "agree: the four results 0, 2, 4 and one doubled root were recomputed and agree with AC07, AC08 and AC11 and with the script of finite checks",
+  "SUPPLEMENTAL_01_DESCENT": "agree: SX40 defines presheaves and sheaves as the introduction does, compared with PR04, PR10 and CL23",
+  "SUPPLEMENTAL_02_GALOIS": "agree: compared with SX60, AC05 and PH27, which has the reconstruction theorem to which the introduction points",
+  "SUPPLEMENTAL_05_MEANINGS": "agree: compared with SX41 and SX42 and with the reviews that cite their senses, PH22 to PH24 and LC11",
+  "SUPPLEMENTAL_05_RELATIONS": "agree: compared with SX01 to SX11, SX73 and SX74. SX01 and SX05 name source, target and meaning of their arrows",
+  "SUPPLEMENTAL_06_AUTOMORPHIC": "agree: the shift s+11/2 was recomputed from Λ(s) = Λ(12−s) and stands in SX12. SX13 and SX14 use the same Δ of weight 12",
+  "SUPPLEMENTAL_07_LATTICES": "agree: SX61 uses lattices over the integers of the coefficient field as the introduction defines them, and AC08 names the other use of integral lattice, the one of FL17",
+  "SUPPLEMENTAL_08_COMPLEX": "agree: compared with SX30 to SX36. The Hodge numbers follow the introduction, also for the surfaces of SX30 and SX32 without Kähler metric, and SX33 and SX34 name other base fields themselves",
+  "SUPPLEMENTAL_08_THREE": "agree: compared with SX23 to SX26. SX24 and SX26 state the orientation where they need it, and the surgery table of SX26 was recomputed",
+  "SUPPLEMENTAL_08_TOPOLOGY": "agree: compared with SX15 to SX19, CL01, CL03 and CL05. SX16 points to CL01 for covers that are not connected",
+  "SUPPLEMENTAL_09_GRAVITY": "agree: the surface gravities ±1/ℓ of SX70 follow from ∇_ξξ = κξ, SX72 restores the units of the introduction, and PH06, SG03 and T14 have the same signature",
+  "SUPPLEMENTAL_10_CONJECTURES": "agree: SX20, SX21 and SX22 carry the label Unverified target, and SX20 names the cases that are proved",
+  "SUPPLEMENTAL_10_SPECTRA": "agree: compared with SX50 to SX52, SC01 and SC02, which use exp(itA) as SX51 does, and with PR18 for the linear variable of an inner product",
+  "FAMILIES_01_15": "agree: compared with the tables and Range lines of T01 to T15. The sentence on Range fits all of them",
+  "FAMILIES_16_30": "agree: compared with T16 to T30. The Range line of T27 names stacks over arithmetic bases with AM03 and LC01, so T27 fits MD08 and MD09, which have stacks over ℤ",
+  "FAMILIES_31_45": "edit: the matrix gives T43 a proposed comparison only, while the heading of ST20 names T43 and the Range line of T43 has the model. T31 to T45 compared"
+ }
+}

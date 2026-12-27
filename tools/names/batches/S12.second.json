@@ -1,0 +1,271 @@
+{
+ "batch": "S12",
+ "edits": [
+  {
+   "index": 0,
+   "verdict": "accept",
+   "why": "NQ31 defines n-Calabi–Yau categories over a field and NQ32 the categories of a Landau–Ginzburg model. These are the two names in this row that the text below the table does not define. For a smooth proper category the condition of NQ31 says that the Serre functor is [n], so n = 3 is the second use in FL08. The cubic sevenfold gives 9(3−2)/3 = 3 in NQ32, with the six line bundles 𝒪 to 𝒪(5) that FL08 removes."
+  },
+  {
+   "index": 1,
+   "verdict": "accept",
+   "why": "NQ28 has the conditions (1) to (5) for a fixed integer p and names the torus deformations of closed spin manifolds as examples, so it is the definition behind the third use. The sentence claims only that NQ28 lists conditions. The weaker third use of FL08, a triple of dimension six, stays as it is. S03 changes another row of FL08, and the review reads well with both changes."
+  },
+  {
+   "index": 2,
+   "verdict": "accept",
+   "why": "NQ17 defines the name in its Range line by the Serre functor [2] and the dimensions 1, 22, 1, and its table has four frameworks. The next sentence of the row speaks of the shift two only, which abelian surfaces share: their Hodge numbers give 1, 4, 6, 4, 1. S05 and S11 change other rows of FL06."
+  },
+  {
+   "index": 3,
+   "verdict": "accept",
+   "why": "M(C₀(Y)) is the algebra C_b(Y). For a continuous h: Y → X and K compact in Y choose f in C_c(X) with f = 1 on h(K). Then (f∘h)g = g for every g with support in K, so f ↦ f∘h is nondegenerate. Conversely f ↦ φ(f)(y) is a nonzero character of C₀(X) for each y, because φ(C₀(X))C₀(Y) is dense. This gives h(y), and h is continuous because every f∘h is. The empty spaces fit too: C₀(∅) = 0 maps nondegenerately to M(C₀(Y)) only for empty Y. T36 with the zero map C₀(ℝ) → ℂ and SX42 with C₀(E) as an algebra over C₀(B) say nothing else."
+  },
+  {
+   "index": 4,
+   "verdict": "accept",
+   "why": "For compact X every continuous function vanishes at infinity, C₀(X) has a unit exactly if X is compact, and every continuous map between compact Hausdorff spaces is proper. So OS03 restricts to PH23. SX05 and SX41 state the compact case in the same way."
+  },
+  {
+   "index": 5,
+   "verdict": "accept",
+   "why": "With f(a₁,…,aₙ)(a₀) = φ(a₀,…,aₙ) the first and the last term of bf are φ(a₀a₁,…) and (−1)ⁿ⁺¹φ(aₙ₊₁a₀,…), so b of OS10 for M = A* is b of OS23. A script confirmed this for random cochains on M₂(ℚ) in degrees one and two. OS10 takes any commutative ring k, which contains the field of OS23. The sequence itself is unchanged and right."
+  },
+  {
+   "index": 6,
+   "verdict": "accept",
+   "why": "OS17 completes A modulo the left ideal of all a with φ(a*a) = 0 and takes the class of 1 as unit vector. The table of PR13 takes A with unit, so OS17 covers it, and the Range line of PR13 has the vector for algebras without unit."
+  },
+  {
+   "index": 7,
+   "verdict": "accept",
+   "why": "The table of PR12 takes A with unit, as OS17 does, and the class of 1 generates the completion of A because a·1 = a."
+  },
+  {
+   "index": 8,
+   "verdict": "amend",
+   "why": "The identification is right. MA03 has the maps CH^(d+n)(X×Y) with coefficients in ℚ, and after ℚ(1) becomes the unit the maps from X to Y are the sum over all n. The Chern character times the square root of the Todd class identifies it with K₀(X×Y)⊗ℚ, the maps of the Chow row. Both constructions are contravariant in X, by f∗. But the sentence starts with a smooth proper scheme, while MA03 and T44 define Chow motives from smooth projective ones. The amended sentence has the hypothesis of its target.",
+   "old": "For a smooth proper scheme X over a field k the Chow version forgets the Tate twist: ℚ-linear Chow motives with ℚ(1) identified with the unit",
+   "new": "For smooth projective schemes over a field k the Chow version forgets the Tate twist: the ℚ-linear Chow motives of [MA03](OBJECTS_22_MOTIVES.md#ma03) with ℚ(1) identified with the unit",
+   "fix": {
+    "with": [
+     "MA03",
+     "T44"
+    ],
+    "witness": "In MA03 the maps from (X,1,0) to (Y,1,n) are CH^(d+n)(X×Y) with coefficients in ℚ. If ℚ(1) becomes the unit, the maps from X to Y are the sum of these groups over all n. The Chern character, multiplied by the square root of the Todd class, identifies this sum with K₀(X×Y) ⊗ ℚ and respects composition. This is the group in the Chow row of NQ19 for Perf(X) and Perf(Y). The smooth proper threefold of Hironaka that is not projective has a smooth proper category Perf(X), and MA03 has no object (X,1,0) for it."
+   }
+  },
+  {
+   "index": 9,
+   "verdict": "accept",
+   "why": "NQ19 takes a commutative ring k, and NQ01 defines smooth and proper over every commutative ring. NQ31 has the same conditions over a field only, so NQ01 is the right target."
+  },
+  {
+   "index": 10,
+   "verdict": "accept",
+   "why": "NQ32 defines the pairs (X,W) with their algebraic and symplectic categories, has x+x⁻¹ as mirror of ℙ¹ and says which category belongs to which side."
+  },
+  {
+   "index": 11,
+   "verdict": "accept",
+   "why": "PR18 defines strong Morita equivalence by a full Hilbert A-module E with B ≅ K(E), and F ↦ F⊗E carries Hilbert modules of one algebra to those of the other. The equivalence of PR14 is compared with it for algebras with unit only, while OS03 also has C₀(ℝ)."
+  },
+  {
+   "index": 12,
+   "verdict": "amend",
+   "why": "The sentence is true, and its link covers only a part of it. OS17 constructs the representation for algebras with unit, and OS03 allows algebras without. The Range line of PR13 has the construction for every state, with an approximate unit in place of 1.",
+   "new": "The direct sum of the state representations is faithful. [OS17](OBJECTS_20_ALGEBRAS.md#os17) constructs them for algebras with unit and [PR13](CLASSIFIERS_05_REPRESENTATIONS.md#pr13) for algebras without.",
+   "fix": {
+    "with": [
+     "OS17",
+     "PR13"
+    ],
+    "witness": "For a ≠ 0 some state φ has φ(a*a) = ‖a‖². With unit the class of 1 is a vector Ω with φ(b) = ⟨Ω,bΩ⟩. Without unit the classes of an approximate unit converge to such an Ω. In both cases ‖aΩ‖² = φ(a*a) is not zero, so a acts by an operator that is not zero. C₀(ℝ) has no element 1, and its states include the point evaluations, whose sum is faithful."
+   }
+  },
+  {
+   "index": 13,
+   "verdict": "accept",
+   "why": "OS05 takes the supremum of the differences of two states over self-adjoint a with ‖[D,a]‖ ≤ 1. For a = diag(s,t) the commutator has norm m·abs(s−t), so the supremum is 1/m for m > 0 and infinite for m = 0, as in the Check of OS21. PH39 has the same value for m = 1."
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "reread": {
+  "OS10 PR14": "agree: both add a unit to an algebra without one, k acts in the same way from both sides, and M₂(ℂ) fits both Checks",
+  "NQ10 NQ17": "agree: Â(K3) = −σ/8 = 2, and a closed spin manifold with a nontrivial circle action has Â = 0",
+  "PH17 PH30": "missed: added 0 and 1. PH17 takes the Fukaya category over a Novikov field, PH30 compares it with coherent sheaves on a complex manifold, and neither names the change of coefficients",
+  "N05 PH17": "agree: a Lagrangian in real dimension 2m has dimension m, a circle in the torus",
+  "FL08 NQ31": "agree: [3] is a Serre functor exactly for trivial K_X, the cubic sevenfold has n = 3, and the algebra of the quantum quintic has Gelfand–Kirillov dimension four",
+  "PR18 PR19": "agree: the Hilbert B-modules with an action of A in (b) are those of the G entry, and row vectors of length two give M₂(ℂ) and ℂ in both",
+  "NQ32 PH17": "agree: the exact Lagrangians of NQ32 need no Novikov field, as PH17 says, and both ask for gradings and spin structures",
+  "PH10 ZD15": "agree: Hilbert dimension n against real dimension 2n−2 of the rays, and ZD15 separates the two",
+  "OS01 OS17": "agree: a density matrix of rank r on Mₙ gives nr, two and four for M₂(ℂ)",
+  "OS03 OS04": "agree: the weak closure needs a representation, which is no part of the data in OS03",
+  "OS03 OS05": "agree: OS03 gives no spectral dimension without an operator, and OS05 adds the operator",
+  "OS05 OS08": "agree: OS05 compares D together with the algebra, OS08 the spectrum of one operator",
+  "FL08 NQ32": "agree: 9(3−2)/3 = 3 and 9−3 = 6 line bundles 𝒪 to 𝒪(5)",
+  "NQ17 NQ32": "agree: 6(3−2)/3 = 2 and 6−3 = 3 line bundles 𝒪 to 𝒪(2)",
+  "NQ31 NQ32": "agree: S = twist by d−n with the shift [n−2] and [2] = (d) give S^d = [n(d−2)], and d = 3, n = 1 is A₂ with S³ = [1]",
+  "NQ17 NQ31": "agree: Hodge numbers give 1, 22, 1 and 1, 4, 6, 4, 1, and P(t) = 2t²+2 is even as n = 2 needs, recomputed",
+  "NQ18 NQ32": "agree: x² has the single object E = E[1], and W = 0 on a point gives graded vector spaces on one side and zero on the other",
+  "NQ01 NQ19": "agree: small categories up to Morita equivalence, and smooth and proper over a commutative ring, now linked by edit 9",
+  "NQ01 NQ31": "agree: over a field perfect means finite total cohomology, and smooth is the same condition on the bimodule",
+  "NQ01 ZD27": "agree: right dg modules, the same Perf(A), and quasi-isomorphism finer than derived Morita equivalence",
+  "NQ01 PR19": "agree: a map from the space of B to the space of A is a functor from Perf(A) to Perf(B) in both",
+  "NQ01 PR14": "agree: right and left modules differ by the opposite ring, as PR14 says, and M₂(k) and k agree by e₁₁",
+  "NQ01 PR18": "agree: for algebras with unit the strong equivalence gives a ℂ-linear one of the module categories, hence the derived one",
+  "FL08 NQ01": "agree: qgr(A) with 𝒪 and s, and the same rule for sameness",
+  "NQ01 NQ33": "agree: NQ33 says that its graded ring is not noetherian, the condition of use (b)",
+  "MA03 NQ19": "agree: the sum over n of CH^(d+n)(X×Y)⊗ℚ is K₀(X×Y)⊗ℚ, both are contravariant in X, and the amended edit 8 takes over the hypothesis projective of MA03",
+  "NQ17 NQ19": "agree: three exceptional objects give three copies of the motive of Perf(ℂ)",
+  "NQ05 NQ17": "agree: the flip inverts both generators and keeps UⱼUₖ = exp(2πiΘⱼₖ)UₖUⱼ",
+  "NQ10 NQ31": "agree: torus rank at least two, and b₁ ≥ 2 on a closed Ricci-flat manifold",
+  "DC06 NQ17": "agree: for a regular projective X the categories Perf(X) and D^b(Coh X) agree",
+  "FL06 NQ17": "agree: the shift two is a Serre functor and no metric dimension, and edit 2 adds the definition",
+  "FL08 NQ10": "agree: a closed spin six-manifold with an isometric torus action keeps the exponent six",
+  "FL08 NQ17": "agree: orthogonal to 𝒪 to 𝒪(2) in ℙ⁵ and to 𝒪 to 𝒪(5) in ℙ⁸, with the shifts [2] and [3]",
+  "FL08 PR19": "agree: the second and the third use are readings (e) and (d), and qgr(A) stands under other uses",
+  "FL08 ST06": "agree: the stack of curves of genus two is Deligne–Mumford and has étale charts of complex dimension three",
+  "FL08 ZD27": "agree: graded modules modulo finite-dimensional ones, with A₀ = k and no negative degrees",
+  "MA11 NQ19": "agree: MA11 names the variance against MA03, and NQ19 has motives of categories without 𝔸¹",
+  "NQ01 OS03": "agree: the only common case M₂(ℂ) and ℂ is equivalent in (a) and not isomorphic in OS03",
+  "NQ01 OS04": "agree: no common statement",
+  "NQ01 OS05": "agree: NQ01 asks for more data before an analytic completion, and OS05 is such data",
+  "NQ01 OS17": "agree: OS17 points to NQ01 for derived Morita equivalence, which stands there",
+  "NQ19 NQ31": "agree: over a field the bimodules over 𝒜⊗𝒜ᵒᵖ and the maps in K₀(𝒜ᵒᵖ⊗ℬ) use one convention",
+  "NQ19 NQ32": "agree: no common statement",
+  "NQ31 ZD09": "agree: a triple has an exponent and no Serre functor",
+  "NQ32 PH30": "agree: x+x⁻¹ on ℂ∖{0} is the mirror of ℙ¹, exact, so no Novikov field enters",
+  "PH30 Y09": "agree: no common statement",
+  "NQ10 ZD09": "agree: functions with compact support and a(1+D²)^(−s/2) give dim M, also for M that is not compact",
+  "NQ10 OS07": "agree: the spin Dirac operator on a complete manifold is essentially self-adjoint, and its exponent is dim M",
+  "NQ10 OS08": "agree: OS08 says that NQ10 keeps D and changes the algebra, a second meaning of isospectral",
+  "NQ02 NQ04": "agree: one relation with q = −1 for the free circle and −1 < q < 1 for the Toeplitz algebra",
+  "FL03 NQ02": "agree: covering dimension one belongs to the orbit circle, and a reflection gives an interval",
+  "NQ02 NQ13": "agree: for a finite group the full and the reduced crossed product agree",
+  "NQ02 PR18": "agree: the unital algebras strongly Morita equivalent to C(S¹) are M_m(C(S¹)) with m ≥ 1",
+  "NQ02 PR19": "agree: ∗-isomorphism and strong Morita equivalence as in (a) and (b)",
+  "NQ04 OS18": "agree: index −1 of the shift against winding number +1 of its symbol, stated with the convention",
+  "NQ04 OS03": "agree: characters kill the compact operators and form the circle",
+  "NQ13 OS03": "agree: both allow algebras without unit, and no statement is shared",
+  "NQ13 OS17": "agree: the weak closure is taken in the representation of a trace, the construction of OS17",
+  "OS05 ZD09": "agree: the same three conditions on 𝒜 and D, with and without unit, and exponent one for the circle",
+  "OS05 OS06": "agree: for N = B(H) the ideal of the projections of finite trace is that of the compact operators",
+  "OS05 OS07": "agree: [D,f]² = −abs(df)² holds for −i d/dθ, and closed manifolds give compact resolvent",
+  "OS05 OS18": "agree: the modes n ≥ 0 of the periodic circle and the shift of index −1",
+  "OS05 OS21": "agree: the supremum formula gives 1/m, recomputed for m = 1, 2 and 1/3",
+  "OS05 PR19": "agree: unitary equivalence with D, and the circles with D and 2D differ",
+  "OS06 ZD09": "agree: the same ideal, and exponent one for the circle tensored with a II₁ factor",
+  "OS06 OS13": "agree: the norm closed ideal of the projections of finite trace, and a trace unique up to a scalar",
+  "OS07 ZD09": "agree: eigenvalue growth gives the real dimension",
+  "OS07 OS08": "agree: OS08 names its operator, functions in the table and Dirac operators in the Range line",
+  "OS06 OS07": "agree: no common statement beyond the real dimension one of the circle",
+  "OS06 OS08": "agree: no common statement",
+  "OS08 ZD09": "agree: equal spectra give equal exponents, sixteen for the two tori",
+  "OS13 ZD09": "agree: the ideal of the projections of finite trace, and infinite trace of the identity of a II∞ factor",
+  "OS21 PR19": "agree: the two points with D are named in the Realization row of PR19",
+  "PR19 ZD09": "agree: reading (d) has the exponent of ZD09",
+  "OS01 ZD09": "agree: a normalized rank and a growth exponent are separate numbers",
+  "OS01 OS21": "agree: OS21 acts on ℂ² by the diagonal algebra and not by M₂(ℂ)",
+  "OS02 OS21": "agree: ℂ² with a representation and D is the finite spectral model that OS02 describes",
+  "OS04 OS05": "agree: no common statement",
+  "OS05 PR18": "agree: no common statement",
+  "OS05 ZD27": "agree: no common statement",
+  "OS05 SC07": "agree: no common statement",
+  "OS06 SC07": "agree: no common statement",
+  "OS07 SC07": "agree: no common statement",
+  "OS08 SC07": "agree: the common theta series has weight eight and constant term 1, so it is no cusp form and the Range line of SC07 does not speak about it",
+  "OS08 ZD24": "agree: only a list of sources is shared",
+  "SC07 ZD09": "agree: no common statement",
+  "OS10 OS23": "agree: the two formulas for b agree for M = A*, recomputed for M₂(ℚ)",
+  "OS10 OS18": "agree: jointly continuous forms in n+1 arguments are cochains with values in the dual",
+  "OS18 OS23": "agree: sign (−1)ⁿ, Sτ(a₀,a₁,a₂) = τ(a₀a₁a₂), and the values 1, 1, 2, 6 on an idempotent recomputed",
+  "OS17 PR12": "agree: ω(1) = 1 for algebras with unit, and the trace on M₂(ℂ) gives dimension four",
+  "OS17 PR13": "agree: the triple is unique up to a unitary that keeps the vector",
+  "OS17 PR14": "agree: OS17 points to PR14 for algebraic Morita equivalence, which stands there",
+  "OS17 PR18": "agree: OS17 points to PR18 for strong Morita equivalence, which stands there",
+  "OS17 PR19": "agree: M₂(ℂ) has many pure states and one irreducible representation",
+  "OS17 ZD15": "agree: two for the pure state and four for the trace on M₂(ℂ)",
+  "OS04 OS17": "agree: a type is assigned to the weak closure if its center is scalar",
+  "OS17 OS19": "agree: OS19 uses OS17 for its factors, and the type belongs to the weak closure",
+  "OS03 PH23": "agree: the compact case of OS03 is PH23, with the same direction of maps",
+  "OS03 PR18": "agree: Hilbert modules over algebras with or without unit",
+  "OS02 OS03": "agree: blocks of size one are C(X) for finite X, and the primitive spectrum forgets the block size",
+  "OS03 OS17": "agree: the state representations have a faithful sum, now with the case without unit by the amended edit 12",
+  "OS03 PR19": "agree: the conflict that edit 3 settles, and both statements about maps are right",
+  "OS03 ZD27": "agree: no common statement",
+  "PR12 PR13": "agree: a pure state is one with irreducible representation, and both cover algebras without unit",
+  "PR12 PR19": "agree: pure states in (a), characters for commutative algebras",
+  "OS04 PR12": "agree: PR12 points to OS04 for normal states, which stand there in the predual",
+  "OS15 PR12": "agree: a faithful normal state is a state, and OS15 keeps weights apart from states",
+  "I11 PR12": "agree: A ↦ Tr(ρA) is positive with value 1 at 1",
+  "K04 PR12": "agree: pure states of C(X) are the points of X",
+  "NQ22 PR12": "agree: the Haar state is a state of an algebra with unit",
+  "OS24 PR13": "agree: covariant pairs are the nondegenerate representations of the full crossed product",
+  "PR13 PR14": "agree: a zero part splits off in both, and with unit 1 acts as the identity",
+  "PR13 PR18": "agree: nondegenerate representations of C₀(X) are projection-valued measures in both",
+  "PR13 PR19": "agree: irreducible representations up to unitary equivalence in (b)",
+  "OS04 PR13": "agree: PR13 adds normality from OS04, which stands there as σ-weak continuity",
+  "NQ21 PR13": "agree: a coproduct is the extra structure that PR13 asks for a tensor product",
+  "PH23 PR13": "agree: characters are the nondegenerate representations on ℂ, and M₂(ℂ) has none",
+  "PR14 PR18": "agree: left against right modules, named in PR14, and the two equivalences compared for algebras with unit",
+  "PR14 ZD11": "agree: left against right modules, named in PR14",
+  "PR14 ZD27": "agree: left against right modules, named in PR14, and dg modules with their sign in ZD27",
+  "PR14 PR19": "agree: e₁₁ gives the equivalence for M₂(ℂ) and ℂ",
+  "PR18 ZD11": "agree: the right modules pAⁿ and pMⁿ with the trace dimension over a finite factor",
+  "PR18 ZD27": "agree: right modules over a noncommutative algebra have no tensor product in general",
+  "PR19 ZD27": "agree: quasi-isomorphism is finer than the sameness of (e)",
+  "OS24 PR18": "agree: C₀(X) ⋊ G and C₀(X/G) are strongly Morita equivalent for a free and proper action",
+  "OS01 OS02": "agree: one block of size n has dimension n²",
+  "OS01 PR19": "agree: M₂(ℂ) and ℂ agree in (b) and differ in (a)",
+  "OS04 OS24": "agree: normal means σ-weakly continuous in both",
+  "OS04 PR18": "agree: no common statement",
+  "OS04 PR19": "agree: normal unital ∗-homomorphisms in (c)",
+  "OS04 ZD27": "agree: no common statement",
+  "PR12 PR14": "agree: no common statement",
+  "PR12 PR18": "agree: a state takes values in ℂ, the form of PR18 in the algebra",
+  "DY07 ZD15": "agree: ℓ² has countable orthonormal dimension"
+ },
+ "pairs": {},
+ "added": [
+  {
+   "at": "PH30",
+   "old": "be equivalent to the split-closed derived Fukaya category of X∨.",
+   "new": "be equivalent to the split-closed derived Fukaya category of X∨. If the Fukaya category is taken over the Novikov field as in PH17, X is a variety over this field. On the torus of area one the polygon sums converge with exp(2πiτ) in place of T if Im τ > 0, and the mirror is the elliptic curve ℂ/(ℤ+ℤτ) over ℂ.",
+   "kind": "convention",
+   "with": [
+    "PH17"
+   ],
+   "why": "PH17 takes Floer complexes over a Novikov field, and its model is the torus. PH30 compares the Fukaya category of the same torus with coherent sheaves on a complex elliptic curve, where the maps are complex vector spaces. Neither review named the change of coefficients.",
+   "witness": "Take the circles of slope 0, 1 and 2 through the origin of ℝ²/ℤ². The triangles between them have the vertices (0,0), (n,n) and (n/2,0) and the area (n/2)². With the weight exp(2πiτ) to the power of the area, the triangles for even and for odd n give A = Σ q^(l²) and B = Σ q^((l+1/2)²) over the integers l, where q = exp(2πiτ). For Im τ > 0 both converge, and θ(τ,z)² = A·θ₀(2τ,2z)+B·θ₁(2τ,2z) is the product of the corresponding sections on ℂ/(ℤ+ℤτ). A script confirmed the areas and, for τ = 0.31+0.83i, the identity. With T in place of q the sums lie in the Novikov field and belong to the Tate curve over it. A circle with trivial local system has the endomorphisms ℂ in the first case and the Novikov field in the second.",
+   "source": "Polishchuk and Zaslow, Categorical mirror symmetry: the elliptic curve, arXiv math/9801119, and Sheridan, Homological mirror symmetry for Calabi–Yau hypersurfaces in projective space, arXiv 1111.0632, which has coherent sheaves on a mirror over the Novikov field, both seen in search results only, and derivation"
+  },
+  {
+   "at": "PH17",
+   "old": "Morphisms are Floer complexes over a Novikov field, and counts of holomorphic polygons give the A∞ operations.",
+   "new": "Morphisms are Floer complexes over the Novikov field, whose elements are the formal sums Σ zᵢT^(rᵢ) with zᵢ in ℂ and real rᵢ → ∞. Counts of holomorphic polygons, each weighted by T^a for its area a and by the holonomy along its boundary, give the A∞ operations.",
+   "kind": "definition",
+   "with": [
+    "PH30"
+   ],
+   "why": "PH30 now says which number takes the place of T, so PH17 has to say what T is. It used the words Novikov field without a definition.",
+   "witness": "On the torus a product of two maps is a sum over infinitely many triangles whose areas (n/2)² tend to infinity. So Σ T^((n/2)²) is a formal sum of the kind stated, and no convergence is needed. A nonzero sum has a term z·T^r of lowest exponent. Divided by this term it is 1 plus terms of positive exponent, and the geometric series inverts it. So the sums form a field.",
+   "source": "derivation, and Fukaya, Oh, Ohta and Ono, Lagrangian Intersection Floer Theory, which the page of PH17 lists, not opened"
+  },
+  {
+   "at": "PH34",
+   "old": "and [its completed proof](https://arxiv.org/abs/math/0012018) ·",
+   "new": "and [its completed proof](https://arxiv.org/abs/math/0012018) · Sheridan, [Homological mirror symmetry for Calabi–Yau hypersurfaces in projective space](https://arxiv.org/abs/1111.0632), over the Novikov field ·",
+   "kind": "source",
+   "with": [
+    "PH30",
+    "PH17"
+   ],
+   "why": "The list of sources of the page stands below PH34. The new sentence of PH30 on the Novikov field needs a source there.",
+   "witness": "The search results give the statement as an equivalence between the split-closed derived Fukaya category of a smooth Calabi–Yau hypersurface of dimension at least three and coherent sheaves on its mirror, with the universal Novikov field as coefficients.",
+   "source": "arXiv 1111.0632, title, author and statement seen in search results only"
+  }
+ ],
+ "disputes": []
+}

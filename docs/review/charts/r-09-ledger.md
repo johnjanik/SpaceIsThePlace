@@ -38,7 +38,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | Q07-003 | [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03) | 11G09 11F70 11R58 | Excursion parameters of cuspidal functions for split reductive G over a global function field | none | resolved |
 | Q07-004 | [LI04](../../CLASSIFIERS_07_ARITHMETIC.md#li04) | 11S37 22E50 | Local Langlands for GLₙ over a finite extension of ℚₚ with Weil–Deligne parameters | ET03.forget-structure → LC15 | resolved |
 | Q07-005 | [LI05](../../CLASSIFIERS_07_GEOMETRIC.md#li05) | 14G45 14D24 11S37 | Spectral action and semisimple parameters for split reductive G over a p-adic field F | ET12.commutes → LI04 | resolved |
-| Q07-006 | [LI06](../../CLASSIFIERS_07_GEOMETRIC.md#li06) | 14D24 14F10 14A30 | Unramified de Rham geometric Langlands equivalence for connected reductive G over ℂ | ET03.functor → LC10 | ambiguous |
+| Q07-006 | [LI06](../../CLASSIFIERS_07_GEOMETRIC.md#li06) | 14D24 14F10 14A30 | Unramified de Rham geometric Langlands equivalence for connected reductive G over ℂ | ET03.functor → LC10 | resolved |
 | Q07-007 | [LI07](../../CLASSIFIERS_07_GEOMETRIC.md#li07) | 22E57 47B07 | Hecke operators for PGL₂ on the complex projective line with four marked points | ET06.invariant-of → SC13 | resolved |
 | Q07-008 | [LI08](../../CLASSIFIERS_07_DUALITIES.md#li08) | 22E57 17B67 14D24 | Fundamental local equivalence at irrational level for a simple complex group | ET03.apply-functor → LC06 | resolved |
 | Q07-008 | [LI09](../../CLASSIFIERS_07_DUALITIES.md#li09) | 14D24 14F10 22E57 | Global quantum Langlands conjecture at irrational twist for a simple simply laced group | ET05.degenerates-to → LI06 | resolved |
@@ -67,7 +67,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | Q08-013 | [PH37](../../CLASSIFIERS_08_QUANTUM.md#ph37) | 81T40 81T05 | Local conformal nets of von Neumann algebras on proper intervals of the circle | ET12.reconstructs → PH13 | resolved |
 | Q08-014 | [PH14](../../CLASSIFIERS_08_QUANTUM.md#ph14) | 81T45 57R56 | Oriented two-dimensional theories with values in finite-dimensional complex vector spaces | ET03.apply-functor → L23 | resolved |
 | Q08-015 | [PH15](../../CLASSIFIERS_08_QUANTUM.md#ph15) | 81T70 14A30 | Derived critical locus of a function on a smooth variety in characteristic zero | ET01.instance-of → DC01 | resolved |
-| Q08-016 | [PH16](../../CLASSIFIERS_08_GRAVITY.md#ph16) | 81T30 14H10 | Closed perturbative strings, maps from compact Riemann surfaces to a fixed target | ET03.forget-structure → MD07 | partial |
+| Q08-016 | [PH16](../../CLASSIFIERS_08_GRAVITY.md#ph16) | 81T30 14H10 | Closed perturbative strings, maps from compact Riemann surfaces to a fixed target | ET03.forget-structure → MD07 | resolved |
 | Q08-017 | [PH17](../../CLASSIFIERS_08_GRAVITY.md#ph17) | 53D37 18G70 | Graded circles with rank-one local systems in a symplectic two-torus, A-side of the elliptic mirror pair | ET03.functor → PH30 | resolved |
 | Q08-018 | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | 83E50 81T33 | Eleven-dimensional supergravity on spin backgrounds with its C-field, flux in units G₄/(2π) | ET07.quotient → FL12 | partial |
 | Q08-018 | [PH38](../../CLASSIFIERS_08_GRAVITY.md#ph38) | 81T32 83E50 | BFSS quantum mechanics of nine Hermitian N × N matrices with U(N) gauge symmetry | ET07.limit → PH18 | partial |
@@ -141,7 +141,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | X02-001 | neutral Tannakian category | [W11](../../OBJECTS_11_DUALITY.md#w11) [PH27](../../CLASSIFIERS_08_DUALITIES.md#ph27) | resolved | The linked review defines the name. |
 | X02-002 | fiber functor | [MD13](../../OBJECTS_17_SYSTEMS.md#md13) [CL12](../../CLASSIFIERS_01_COEFFICIENTS.md#cl12) [CL19](../../CLASSIFIERS_01_COEFFICIENTS.md#cl19) [PH27](../../CLASSIFIERS_08_DUALITIES.md#ph27) | resolved | The linked review defines the name. |
 | X02-003 | tensor automorphism group | [PH27](../../CLASSIFIERS_08_DUALITIES.md#ph27) | resolved | The linked review defines the name. |
-| X03-001 | Gelfand–Naimark duality | [OS03](../../OBJECTS_20_ALGEBRAS.md#os03) [PH23](../../CLASSIFIERS_08_DUALITIES.md#ph23) | resolved | The linked review defines the name. |
+| X03-001 | Gelfand–Naimark duality | [OS03](../../OBJECTS_20_ALGEBRAS.md#os03) [PH23](../../CLASSIFIERS_08_DUALITIES.md#ph23) | resolved | The linked reviews define the name. |
 | X03-003 | C(X) | [OS03](../../OBJECTS_20_ALGEBRAS.md#os03) [PH23](../../CLASSIFIERS_08_DUALITIES.md#ph23) | resolved | The linked review defines the name. |
 | X06-002 | Galois representations | [LC14](../../CLASSIFIERS_06_SPECTRAL.md#lc14) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02) | resolved | The linked review defines the name. |
 | X06-004 | L-functions | [LC18](../../CLASSIFIERS_06_REALIZATIONS.md#lc18) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02) [SC05](../../CLASSIFIERS_10_SCALING.md#sc05) [SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) | resolved | The linked review defines the name. |
@@ -179,7 +179,7 @@ One line per review of [R09](r-09.md): its row, its codes, the scope it covers, 
 | X09-030 | Kapustin–Witten twist | [LI10](../../CLASSIFIERS_07_DUALITIES.md#li10) [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved | The linked review defines the name. |
 | X09-031 | 6D (2,0) theory | [PH32](../../CLASSIFIERS_08_CORRESPONDENCES.md#ph32) | resolved | The linked review defines the name. |
 | X09-032 | M-theory | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | partial | No definition is known. PH18 defines its low-energy limit, eleven-dimensional supergravity with the C-field, its branes and its boundaries with E₈ gauge fields, and PH38 and PH33 state the matrix and AdS proposals. Which theory they approximate is open. |
-| X09-034 | type IIA string theory | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |
+| X09-034 | type IIA string theory | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) [PH16](../../CLASSIFIERS_08_GRAVITY.md#ph16) | resolved | The linked reviews define the name. |
 | X09-035 | BFSS matrix model | [PH38](../../CLASSIFIERS_08_GRAVITY.md#ph38) | resolved | The linked review defines the name. |
 | X09-036 | C₃ gauge field | [FL13](../../CLASSIFIERS_04_PHYSICS.md#fl13) [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |
 | X09-037 | higher differential cohomology | [PH18](../../CLASSIFIERS_08_GRAVITY.md#ph18) | resolved | The linked review defines the name. |

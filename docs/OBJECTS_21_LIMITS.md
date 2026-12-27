@@ -37,7 +37,7 @@ Hilbert–Schmidt restricted Grassmannian · [T42](FAMILIES_31_45.md#t42) · [T3
 | Structure | Polarize a complex separable Hilbert space as H₊ ⊕ H₋ with both summands infinite-dimensional |
 | Symmetry | Unitaries whose commutator with the positive projection is Hilbert–Schmidt act on the restricted Grassmannian |
 | Dimension | The component label is a Fredholm index. The graph chart is infinite-dimensional |
-| Classification | Require a closed W whose projection onto H₊ is Fredholm and whose projection into H₋ is Hilbert–Schmidt |
+| Classification | Require a closed W whose projection onto H₊ is Fredholm and whose projection into H₋ is Hilbert–Schmidt. [DY13](OBJECTS_21_LIMITS.md#dy13) compares this model with the algebraic one and with the version that asks only for a compact projection into H₋ |
 | Realization | Graphs of Hilbert–Schmidt maps H₊ → H₋ form the chart around H₊ |
 
 **G** Test smooth families in the Hilbert–Schmidt chart norm. **T** The determinant line uses exterior powers of the finite kernel and cokernel. **Cn** The orthogonal projection onto W differs from the reference projection by a Hilbert–Schmidt operator. **Sch** The index is locally constant in norm-continuous Fredholm families.

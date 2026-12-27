@@ -36,7 +36,7 @@ Classifying space of the discrete symmetric group Sₙ · [T06](FAMILIES_01_15.m
 
 | Principle | Supplemental review |
 |---|---|
-| Structure | Use a contractible free Sₙ-CW complex modulo Sₙ |
+| Structure | Use a contractible free Sₙ-CW complex modulo Sₙ, which is up to homotopy equivalence the space BG of [D05](OBJECTS_03_CLASSIFIERS.md#d05) for G = Sₙ |
 | Symmetry | Relabeling a fiber conjugates monodromy |
 | Dimension | n counts sheets. The fundamental group is Sₙ and higher homotopy groups vanish |
 | Classification | Unbased maps up to homotopy correspond to conjugacy classes of actions of the base fundamental group on n letters |
@@ -100,7 +100,7 @@ Stable Bott periodicity · [T06](FAMILIES_01_15.md#t06) · [T23](FAMILIES_16_30.
 
 **real complex quaternion octonion division algebras** · X08-052 · MSC2020 17A75 17A35
 
-Finite-dimensional unital real normed division algebras · [T21](FAMILIES_16_30.md#t21) · [T23](FAMILIES_16_30.md#t23)
+Finite-dimensional unital real normed division algebras · [T23](FAMILIES_16_30.md#t23)
 
 | Principle | Supplemental review |
 |---|---|

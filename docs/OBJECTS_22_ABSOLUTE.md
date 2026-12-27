@@ -73,7 +73,7 @@ Cotangent and deformation test for a proposed absolute base · [T34](FAMILIES_31
 
 | Principle | Model under review |
 |---|---|
-| Structure | Require a notion of module M over a proposed local model A relative to R and a split extension A ⊕ M with square-zero ideal M |
+| Structure | Require a notion of module M over a proposed local model A relative to R and a split extension A ⊕ M with square-zero ideal M, as defined in general in [AC10](CLASSIFIERS_11_DIFFERENTIAL.md#ac10) |
 | Symmetry | Coordinate changes must transport derivations naturally |
 | Dimension | A homological degree is distinct from tangent dimension and the size of an automorphism group |
 | Classification | Ask for a relative cotangent complex representing derived derivations as maps from L over A relative to R into M |

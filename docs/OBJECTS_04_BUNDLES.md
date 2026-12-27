@@ -35,7 +35,7 @@ Smooth principal G-bundles · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_
 | Structure | Fixed Lie group G, locally trivial right G-torsors over B with equivariant maps over B |
 | Symmetry | Gauge transformations over the identity |
 | Dimension | Total dimension dim B + dim G |
-| Classification | Use smooth transition cocycles modulo change of sections and refinement. On CW bases the topological classification uses [B01](DIMENSIONS.md). Over a manifold every continuous principal G-bundle is isomorphic to a smooth one, and smooth bundles that are continuously isomorphic are smoothly isomorphic, so the two classifications agree |
+| Classification | Use smooth transition cocycles modulo change of sections and refinement. On CW bases the topological classification is that of [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06), see also [B01](DIMENSIONS.md). Over a manifold every continuous principal G-bundle is isomorphic to a smooth one, and smooth bundles that are continuously isomorphic are smoothly isomorphic, so the two classifications agree |
 | Realization | An action on F gives the associated bundle P ×ᴳ F |
 
 **G** Families of torsors define the smooth classifying stack. **T** A representation gives an associated vector bundle compatibly with tensor products. **Cn** Invariant functions descend to the base. **Sch** Descent retains gauge automorphisms.
@@ -109,7 +109,7 @@ Principal connections · [T08](FAMILIES_01_15.md#t08) · [T23](FAMILIES_16_30.md
 | Structure | A G-equivariant horizontal complement to vertical vectors on L18. Maps preserve the connection. Fix the principal bundle when comparing gauges |
 | Symmetry | Gauge group acts on connections by pullback |
 | Dimension | Horizontal rank dim B, vertical rank dim G. Connection differences are adjoint-valued one-forms on B |
-| Classification | Compare modulo gauge. On connected smooth B the flat Betti classification across bundles uses representations π₁(B) → G up to conjugation |
+| Classification | Compare modulo gauge. On connected smooth B the flat Betti classification across bundles uses representations π₁(B) → G up to conjugation. For a linear algebraic group G [CL12](CLASSIFIERS_01_COEFFICIENTS.md#cl12) has their stack with families |
 | Realization | Horizontal lifting gives parallel transport. Flatness ensures homotopy invariance relative to endpoints |
 
 **G** Paths and loops probe transport. **T** Associated bundles inherit compatible connections. **Cn** Unitary representations give unitary transports. **Sch** Flat connections give locally constant transport data.

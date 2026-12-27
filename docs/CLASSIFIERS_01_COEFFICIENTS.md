@@ -4,7 +4,7 @@
 
 CL records state a classification claim with its domain and equivalence relation. The first MSC2020 code is primary. Each row uses the five principles. G tests families, T examines tensor reconstruction, Cn operator models and Sch categorical coefficients. Loss refers only to the indicated comparison.
 
-Fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point. Compare rank one first. CL12 and CL18 compare over the analytic category. CL19 changes both the topology and the coefficients. CL13 and CL22 use the same curve. Their Hitchin map has a different target from the classifier of Higgs bundles.
+The tables fix a smooth connected projective complex curve C of genus g ≥ 2 and a base point. The Range lines name their own spaces, bases and groups. Compare rank one first. CL12 and CL18 compare over the analytic category. CL19 changes both the topology and the coefficients. CL13 and CL22 use the same curve. Their Hitchin map has a different target from the classifier of Higgs bundles.
 
 ## CL12
 
@@ -106,7 +106,7 @@ Coarse Higgs moduli and the rank-one comparison · [T17](FAMILIES_16_30.md#t17) 
 |---|---|
 | Structure | Use the same degree, curve and rank as CL13, with no fixed determinant |
 | Symmetry | The coarse space suppresses stabilizers |
-| Dimension | For r=1 the coarse space has dimension 2g and the Hitchin base dimension g |
+| Dimension | For r=1 the coarse space has dimension 2g and the Hitchin base dimension g. [MD06](OBJECTS_17_GAUGE.md#md06) and [MD14](OBJECTS_17_GAUGE.md#md14) have the dimensions for every rank |
 | Classification | Closed complex points represent S-equivalence classes with a unique polystable representative up to isomorphism |
 | Realization | Nonabelian Hodge theory matches polystable degree-zero Higgs bundles here with semisimple complex local systems. Compare coarse spaces topologically |
 

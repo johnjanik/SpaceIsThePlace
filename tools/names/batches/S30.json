@@ -1,0 +1,366 @@
+{
+ "batch": "S30",
+ "pairs": {},
+ "edits": [
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "[DY16](../../OBJECTS_21_FLOWS.md#dy16) and [SX14](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14)",
+   "new": "[DY16](../../OBJECTS_21_FLOWS.md#dy16), [SX14](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14) and the table of [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02)",
+   "kind": "convention",
+   "with": [
+    "LI02",
+    "SX20"
+   ],
+   "why": "The row lists LI02 on the geometric side only. The table of LI02 takes arithmetic Frobenius.",
+   "witness": "The Realization row of LI02 reads “Use arithmetic Frobenius on the covariant ℓ-adic Tate module at good p distinct from ℓ”. SX20 and LI01 quote the Bridge of LI02 when they mean its geometric Frobenius.",
+   "source": "Comparison of the texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "geometric in [C03](chart-03.md), [C04](chart-04.md), [C05](chart-05.md), [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02), [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03)",
+   "new": "geometric in [C03](chart-03.md) apart from M04, [C04](chart-04.md), [C05](chart-05.md), the Bridge of [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02), [LI03](../../CLASSIFIERS_07_ARITHMETIC.md#li03)",
+   "kind": "convention",
+   "with": [
+    "LI02",
+    "SX20",
+    "CLM-0116",
+    "CLM-0119"
+   ],
+   "why": "LI02 uses geometric Frobenius in its Bridge only, and C03 keeps arithmetic Frobenius for M04.",
+   "witness": "For E over ℚ and a good prime p arithmetic Frobenius on the rational Tate module and geometric Frobenius on its dual H¹ have the same polynomial 1−aₚT+pT². For y² = x³−x at 5 both give 1+2T+5T². Geometric Frobenius on the Tate module would give 1+(2/5)T+T²/5. C03 says “Do not silently reverse the arithmetic convention on M04”, and CLM-0116 and CLM-0119 name arithmetic Frobenius.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "classical aₚ in [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02) and CLM-0080",
+   "new": "classical aₚ in [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02), in the Range line of [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07) and in CLM-0080",
+   "kind": "convention",
+   "with": [
+    "SC07",
+    "LI02"
+   ],
+   "why": "The Range line of SC07 was added later. It uses the classical coefficients, and the row has SC07 on the other side only.",
+   "witness": "The Range line of SC07 has the Hecke polynomial X²−aₚX+ψ(p)p^(k−1), whose roots have the product ψ(p)p^(k−1). In its table αₚβₚ = 1. For Δ at p = 2 the first gives X²+24X+2048, the second −24/2^(11/2) for the sum of the roots.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "λₚ in [C03](chart-03.md), the eigenvalue in [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07)",
+   "new": "λₚ on the arrow converse of [C03](chart-03.md) and in [SC11](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc11), the eigenvalue in the table of [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07)",
+   "kind": "convention",
+   "with": [
+    "SC07",
+    "SC11"
+   ],
+   "why": "C03 has λₚ on the arrow converse and the classical aₚ on the arrow congruences. SC07 has the divided eigenvalue in its table and the classical coefficient in its Range line.",
+   "witness": "C03 writes 1−λₚT+ξ(p)T² for converse and X²−aₚX+χ(p)p^(w−1) for congruences. With λₚ = aₚ/p^((w−1)/2) the substitution X = p^((w−1)/2)Y turns the second into p^(w−1)(Y²−λₚY+χ(p)).",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "g on ℝ in [SC05](../../CLASSIFIERS_10_SCALING.md#sc05)",
+   "new": "the test on ℝ in [SC05](../../CLASSIFIERS_10_SCALING.md#sc05), called h there and g in [C02](chart-02.md)",
+   "kind": "convention",
+   "with": [
+    "SC05",
+    "SC15"
+   ],
+   "why": "SC05 calls its test function h. The letter g belongs to C02, and in SC05 it is the factor π^(−s/2)Γ(s/2).",
+   "witness": "SC05 has h smooth of compact support on ℝ and H(s) = ∫h(u)exp((s−1/2)u)du, and SC15 follows it. The translation in the last cell uses the letters of C02. It gives the term (log p)p^(−m/2)[g(m log p)+g(−m log p)] of C02, which is minus the term of SC05 with its h in the place of g.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "the length log p in [C01](chart-01.md) and [C13](chart-13.md)",
+   "new": "the length log p in [SC02](../../CLASSIFIERS_10_SCALING.md#sc02) and [C13](chart-13.md)",
+   "kind": "reference",
+   "with": [
+    "SC02"
+   ],
+   "why": "The packet C01 never uses the word period.",
+   "witness": "C01 glues (t+log p,v) to (t,χ₋₄(p)v) and speaks of a circle and of logarithmic time. SC02 says “The return period is L = log p”, and C13 says that the positive log period is log p on A07.",
+   "source": "Search for the word in the three texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "and [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12), where the modifications happen elsewhere",
+   "new": "and [SC12](../../CLASSIFIERS_10_GEOMETRIC.md#sc12). There the Hecke operators modify at unmarked points, and in C10 and LI07 the modification at one marked point identifies the two parity components",
+   "kind": "false",
+   "with": [
+    "LI07",
+    "SC12"
+   ],
+   "why": "LI07 and C10 use a modification at a marked point, so the modifications do not all happen elsewhere.",
+   "witness": "In LI07 the operator Hₓ is the modification at x followed by the one at ∞, and ∞ is one of the four marked points 0, t, 1, ∞. A single modification changes the parity of the degree, and the second one leads back to the first component. C10 says that the modification at infinity identifies the two parity spaces. In SC12 the unitary map K has this role.",
+   "source": "Etingof, Frenkel and Kazhdan, Analytic Langlands correspondence for PGL₂ on ℙ¹ with parabolic structures over local fields (2022), as quoted in LI07 and C10"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": " · Gauss sum · root number",
+   "new": " · Gauss sum",
+   "kind": "reference",
+   "with": [
+    "SC15",
+    "SC11"
+   ],
+   "why": "SC15 has the functional equation of every unitary Hecke character with its number ε(χ), which is the root number. So the list is out of date for this name.",
+   "witness": "For χ₋₄ the function of SC15 is Λ(s) = 4^(s/2)Γℝ(s+1)β(s). With β(1) = π/4 and β(0) = 1/2 one gets Λ(1) = 1/2 = Λ(0), hence ε = 1, the root number one of C02. The Gauss sum gives the same: i−(−i) = 2i and 2i/(i√4) = 1. No review has the Gauss sum.",
+   "source": "derivation"
+  },
+  {
+   "at": "SC15",
+   "old": "Λ(1−s,χ⁻¹) with abs(ε(χ)) = 1",
+   "new": "Λ(1−s,χ⁻¹) with a number ε(χ) of absolute value one, the root number of χ",
+   "kind": "definition",
+   "with": [
+    "SC11"
+   ],
+   "why": "SC11 and C02 speak of root numbers, and no review says what they are. SC15 defines the number without its name.",
+   "witness": "For a primitive odd character modulo N the theta series Σ nχ(n)exp(−πn²t/N) has the transformation factor τ(χ)/(i√N) under t ↦ 1/t, and the Mellin transform carries it into Λ(s,χ) = ε(χ)Λ(1−s,χ⁻¹). This number of absolute value one is what Booker leaves free in the theorem of SC11.",
+   "source": "Iwaniec and Kowalski, Analytic Number Theory (2004), chapter 5, for the name as later papers quote it. Derivation for the value"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "partial Frobenius · Drinfeld’s lemma · creation and annihilation of legs, from which the excursion operators are built",
+   "new": "partial Frobenius · Drinfeld’s lemma",
+   "kind": "reference",
+   "with": [
+    "LI03"
+   ],
+   "why": "The Range line of LI03 now describes how an excursion operator creates legs, lets Galois elements act and annihilates the legs. The list says that no review has this.",
+   "witness": "LI03 takes f(g) = ⟨ξ,gx⟩, creates legs by the invariant vector x and annihilates them by ξ, as C04 describes section 0 of Vincent Lafforgue’s paper. It uses partial Frobenius maps without a definition and never names Drinfeld’s lemma, so these two stay in the list.",
+   "source": "Comparison of LI03 with C04"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "The first group cites Theorem 1.1 of arXiv 2501.06560, [C01](chart-01.md) also its Theorem 3.12(iii)",
+   "new": "Pilot 6 and the claims cite Theorem 1.1 of arXiv 2501.06560, [C01](chart-01.md) its Theorem 3.12(iii)",
+   "kind": "false",
+   "with": [
+    "CLM-0112",
+    "AC04",
+    "MA16"
+   ],
+   "why": "C01 does not cite Theorem 1.1. The row says that it cites both theorems.",
+   "witness": "C01 cites this paper twice, “§3 preceding Theorem 3.12” under Reciprocity and “Theorem 3.12(iii)” under Transport. Pilot 6 cites “Theorem 1.1 and equation (4)”, and the source lines of CLM-0112, 0113, 0114, 0119, 0121 and 0122 cite Theorem 1.1.",
+   "source": "Search for the paper in the packet, the pilot and the claims"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "The corpus has the section and not the two numbers.",
+   "new": "The corpus has the section and not the two numbers. Search excerpts of the site have both numbers there, 64.20.2 for the L-function of a ℚ_ℓ-sheaf as a product of determinants and 64.20.5 for the finite dimensions in degrees 0 to 2 dim X and the trace formula.",
+   "kind": "source",
+   "with": [
+    "CLM-0287"
+   ],
+   "why": "The question of this row has an answer. Both numbers occur in the section that C05 cites, with the statements that C05 uses.",
+   "witness": "C05 uses the product of det(1−T Frob on Hⁱ_c) with exponents (−1)^(i+1), finite dimension and boundedness. The first theorem is the product for ℚ_ℓ-sheaves on a scheme of finite type over a finite field. The second says that Hⁱ_c is finite-dimensional and zero outside of 0 ≤ i ≤ 2 dim X, and that the traces at the rational points add up to the alternating trace.",
+   "source": "Search excerpts of The Stacks project, section 64.20"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "49 of the 110 reviews of Q06 to Q11 stand",
+   "new": "51 of the 111 reviews of Q06 to Q11 stand",
+   "kind": "false",
+   "with": [
+    "SC15",
+    "SC07",
+    "SC11"
+   ],
+   "why": "SC15 came later and is on none of the lists. SC07 now has two statements that the arrows converse and congruences use.",
+   "witness": "The floors Q06 to Q11 have 22+11+40+11+15+12 = 111 reviews. Without an arrow are 8 of Q06, 34 of Q08, 11 of Q09 and, once SC07 has left the list, 7 of Q10, together 60. The other 51 occur in the last table once SC15 stands at heckeL and SC07 at converse and congruences.",
+   "source": "Count of the review heads and of the links in the tables"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "[SC06](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc06) [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07) [SC08](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc08)",
+   "new": "[SC06](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc06) [SC08](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc08)",
+   "kind": "reference",
+   "with": [
+    "SC07",
+    "SC11",
+    "SX14"
+   ],
+   "why": "SC07 defines the newform of the arrow converse and has the Hecke polynomial of the arrow congruences. It stands in the list of reviews that have no place on a chart.",
+   "witness": "CLM-0302 ends with a newform, and SC11 refers to SC07 for this word. CLM-0304 compares the reductions of X²−aₚX+χ(p)p^(w−1), which is the Hecke polynomial in the Range line of SC07.",
+   "source": "Comparison of the texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "[SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) [SX20](../../SUPPLEMENTAL_10_CONJECTURES.md#sx20) [AC07](../../CLASSIFIERS_11_COEFFICIENTS.md#ac07)",
+   "new": "[SC15](../../CLASSIFIERS_10_SCALING.md#sc15) [SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) [SX20](../../SUPPLEMENTAL_10_CONJECTURES.md#sx20) [AC07](../../CLASSIFIERS_11_COEFFICIENTS.md#ac07)",
+   "kind": "reference",
+   "with": [
+    "SC15"
+   ],
+   "why": "SC15 is the review of Hecke characters and their completed L-functions. It is newer than this table and is missing at the arrow of Tate’s thesis.",
+   "witness": "For F = ℚ and the character of conductor 4 the function Λ(s,χ) of SC15 is 4^(s/2)Γℝ(s+1)β(s), half of the completion of C01, with no factor at 2. SC15 has its functional equation, and it is entire because χ is no power of the norm.",
+   "source": "derivation"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "entire continuation agree with [AC07](../../CLASSIFIERS_11_COEFFICIENTS.md#ac07), with [SX20](../../SUPPLEMENTAL_10_CONJECTURES.md#sx20) for nontrivial characters of finite order and with [SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) for n = 1.",
+   "new": "entire continuation agree with [SC15](../../CLASSIFIERS_10_SCALING.md#sc15), whose root number ε(χ) is 1 here. [AC07](../../CLASSIFIERS_11_COEFFICIENTS.md#ac07) has the two local factors, [SX20](../../SUPPLEMENTAL_10_CONJECTURES.md#sx20) the entire continuation for nontrivial characters of finite order, and [SX12](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx12) for n = 1 the symmetry and a meromorphic continuation.",
+   "kind": "false",
+   "with": [
+    "SX12",
+    "AC07",
+    "SC15",
+    "SX20"
+   ],
+   "why": "SX12 states an entire continuation for n ≥ 2 only, and AC07 has local factors and no continuation. SC15 states the whole sentence.",
+   "witness": "SX12 says that the completed product “continues meromorphically to ℂ and is entire for n ≥ 2”, since ζ has a pole for n = 1. SC15 separates the cases: entire unless χ = ‖·‖^(iλ). For χ₋₄ the values Λ(0) = Λ(1) = 1/2 give ε = 1, so Λ(s) = Λ(1−s).",
+   "source": "Tate, Fourier analysis in number fields and Hecke’s zeta-functions (1950), as in SC15"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "[SX13](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02)",
+   "new": "[SC11](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc11) [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07) [SX13](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02)",
+   "kind": "reference",
+   "with": [
+    "SC11",
+    "SC07"
+   ],
+   "why": "SC11 now states Booker’s theorem in full, which is the content of CLM-0302, and refers to SC07 for the word newform. The row names neither.",
+   "witness": "Both texts have k ≥ 2, ξ(−1) = (−1)ᵏ, λₙ = O(√n), the factors 1−λₚT+ξ(p)T² at all primes, λₚ = ξ(p)·conjugate(λₚ) away from N, all primitive χ of conductor q prime to N, Γ_ℂ(s+(k−1)/2), the factor ε_χ(Nq²)^(1/2−s) and the polynomial for trivial χ.",
+   "source": "Booker, A converse theorem without root numbers (2019), Theorem 1.1, as in C03"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "Twists by primitive characters of conductor prime to N, the analytic hypotheses and the direction from L-function to modular form agree with the sentence of [SX13](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) on Weil’s theorem, with the shift (k−1)/2 between the unitary variable of [C03](chart-03.md) and the classical one of SX13, and Booker’s version leaves the root numbers free.",
+   "new": "[SC11](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc11) states Booker’s theorem with the hypotheses and the unitary variable of [C03](chart-03.md), for newforms as in [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07). The sentence of [SX13](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx13) on Weil’s theorem has the same twists by primitive characters of conductor prime to N and the same direction from L-function to modular form. Weil’s analytic hypotheses are stronger. His completed functions are entire and bounded in vertical strips, and their root numbers are prescribed. Booker allows poles and any root numbers and uses the Euler product. The classical variable of SX13 is the unitary one plus (k−1)/2.",
+   "kind": "false",
+   "with": [
+    "SX13",
+    "SC11",
+    "SC07"
+   ],
+   "why": "The row says that the analytic hypotheses agree with those of Weil’s theorem in SX13. SX13 asks for entire functions bounded in vertical strips, C03 for a meromorphic continuation.",
+   "witness": "C03 and SC11 ask that all twists continue meromorphically and that a nonzero polynomial times the untwisted completion is entire of finite order. An entire Λ that is bounded in vertical strips, with a functional equation and an absolutely convergent series on the right, is at most of the size of the Γ-factor far right and far left, so it has finite order. Hence Weil’s hypotheses imply these. The converse fails: the Eisenstein series of weight 4 has the completed function (2π)^(−s)Γ(s)ζ(s)ζ(s−3) with simple poles at 0 and 4, which s(s−4) removes. Its coefficients break the bound O(√n), so it is no counterexample to Booker’s theorem. For weight 12 the symmetry s ↔ 12−s of SX13 becomes s ↔ 1−s after s = s′+11/2.",
+   "source": "Booker, A converse theorem without root numbers (2019), and Weil, Über die Bestimmung Dirichletscher Reihen durch Funktionalgleichungen (1967), as in C03, SC11 and SX13"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "[SX14](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02)",
+   "new": "[SX14](../../SUPPLEMENTAL_06_AUTOMORPHIC.md#sx14) [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07) [LI02](../../CLASSIFIERS_07_ARITHMETIC.md#li02)",
+   "kind": "reference",
+   "with": [
+    "SC07",
+    "SX14"
+   ],
+   "why": "SC07 now has the Hecke polynomial of a newform with its Frobenius on both sides. The row does not name it.",
+   "witness": "The polynomial X²−aₚX+ψ(p)p^(k−1) of SC07 is the one of CLM-0304 with ψ = χ and k = w.",
+   "source": "Comparison of the texts"
+  },
+  {
+   "at": "page:review/charts/r-09-charts",
+   "old": "and both texts deny a conclusion on lattices or extensions.",
+   "new": "and both texts deny a conclusion on lattices or extensions. [SC07](../../CLASSIFIERS_10_AUTOMORPHIC.md#sc07) has this polynomial for arithmetic Frobenius on the representation of a newform and for geometric Frobenius on its dual, which is the representation of [C03](chart-03.md).",
+   "kind": "convention",
+   "with": [
+    "SC07",
+    "SX14"
+   ],
+   "why": "SC07 and C03 give one polynomial to different Frobenius elements. The row should say that the two representations are dual.",
+   "witness": "If arithmetic Frobenius has the eigenvalues α and β on V, geometric Frobenius has α⁻¹ and β⁻¹ on V and again α and β on the dual of V. For Δ and p = 2 both descriptions give X²+24X+2048. C03 has the same remark for SX14.",
+   "source": "derivation"
+  }
+ ],
+ "names": [],
+ "asks": [],
+ "notes": {},
+ "facts": [],
+ "tests": [
+  {
+   "review": "SC15",
+   "title": "The root number of an odd primitive Dirichlet character",
+   "code": "import cmath, math\n\ndef theta(chi, N, t):\n    return sum(n * chi[n % N] * math.exp(-math.pi * n * n * t / N) for n in range(1, 80))\n\nt, roots = 1.3, []\nfor N, chi in ((4, [0, 1, 0, -1]), (5, [0, 1, 1j, -1j, -1])):\n    inverse = [complex(c).conjugate() for c in chi]\n    gauss = sum(chi[a] * cmath.exp(2j * math.pi * a / N) for a in range(N))\n    root = gauss / (1j * math.sqrt(N))\n    roots.append(root)\n    # The Mellin transform turns this rule into the functional equation of SC15.\n    assert abs(theta(chi, N, 1 / t) - root * t**1.5 * theta(inverse, N, t)) < 1e-12\n    assert abs(abs(root) - 1) < 1e-12\n# It is 1 for the character modulo 4 and another number for the character modulo 5.\nassert abs(roots[0] - 1) < 1e-12 and abs(roots[1] - 1) > 0.1\n# With the same character on both sides the rule fails modulo 5.\nassert abs(theta(chi, 5, 1 / t) - roots[1] * t**1.5 * theta(chi, 5, t)) > 0.1\n"
+  }
+ ],
+ "verdicts": {
+  "chart-01": "agree: LI01 and MA15 (reciprocity, uniformizer to arithmetic Frobenius), DY16, DY03, MA16, MA24 and AC04 (gluing, return by 1/p, zero invariants at 2), AC07 and SC15 (odd Γ-factor, conductor 4, entire), MA01 and AC05 (projector), CLM-0251 to 0259. The theta transformation was derived again.",
+  "chart-02": "agree: SC05 and SC15 (terms at p with the opposite sign, which the packet says), LC17 (other trace formulas), SX20 and AC07 (factors at 2, 3 and 5), CLM-0283 to 0286. Gauss sum 2i and root number one were calculated.",
+  "chart-03": "agree: SC11 (the hypotheses of Booker one by one), SC07 and SX14 (polynomial, dual representations), LC03, LC19, SX20, LI02, CLM-0302 to 0304. The cards etale and modularity wait in the queue, and the packet says so.",
+  "chart-04": "agree: LI03 (hypotheses for GLₙ, one direction for split G, creation and annihilation of legs), LC01 and AM10 (Frobenius on the test base, legs outside N, dimension of the leg space), CLM-0260 to 0266.",
+  "chart-05": "agree: MA27 (cohomology with compact support of 𝔾ₘ with 1 and q, q−1 points), LI03, CL19, SX12 and SC11 (standard factor), CLM-0287 to 0290.",
+  "chart-06": "agree: LI04 (pair (r,N), uniformizer to geometric Frobenius, example diag(1/q,1)), SC11 (pair factor), LC15, LI02 (inertia invariants), CLM-0267 to 0275.",
+  "chart-07": "agree: LI05 (square root of q, strata), LC05, Z19, Z20, MA17 and LC02 (order along the leg), LI04 (loss of N), Z23 (the group J_b), CLM-0291 to 0298.",
+  "row-001": "agree: C02 has the substitution and the minus sign, SC05 and SC15 isolate the sum over the zeros.",
+  "row-002": "agree: the card etale in global.json still has the sentence, C03 and LC19 recover the filtration from the Galois action, and the queue entry etale-card is open.",
+  "row-003": "agree: the card modularity in global.json is unchanged, C03 and SX20 have the theorem over finite fields and for finite image, LI02 has the conjecture, and the queue entry modularity-card is open.",
+  "row-004": "agree: C04 names both variables, and C05 and CLM-0289 use T = q^(−s) with T^deg(v) at v.",
+  "row-005": "agree: C07 and LI05 fix the square root of q, CLM-0291 the one of p for F = ℚₚ, and CLM-0292 a compatible one.",
+  "row-016": "edit: 0 and 1. LI02 has arithmetic Frobenius in its table and geometric Frobenius in its Bridge, and C03 keeps the arithmetic one for M04 (CLM-0116, CLM-0119). C01, C02, LI01, DY16, SX14, C04, C05, LI03 and LI04 are as stated.",
+  "row-017": "edit: 2 and 3. SC07 and C03 each have both coefficients, SC11 has λₚ. The rule in the last cell is right.",
+  "row-018": "agree: C01 and CLM-0284 against Pilot 6, AC07 and SC15. The quotient is 4^((s+1)/2)/4^(s/2) = 2, and the values at 1 are 1 and 1/2.",
+  "row-019": "edit: 4. SC05 and SC15 call the test h, and C02 calls it g.",
+  "row-020": "agree: SC02 has the phase A⁻¹ for the forward return A of DY03, and A = χ(p) in C01 and DY16.",
+  "row-021": "agree: C01 has rec(r,u) = u⁻¹, and AC04, OS19 and DY16 read u as ζ ↦ ζᵘ and name the inverse.",
+  "row-022": "agree: LI04 for (r,N) and ρ, SC11 for φ and E₁₂, LC15 for the cocycle.",
+  "row-023": "agree: the letters in LC02, LC05, LI04, LI05, LC15, C06 and C07.",
+  "row-030": "agree: C01, the record A08, OS20, DY16 and MA16 speak of one orbit of length log p.",
+  "row-031": "agree: the ends of the arrows in abelian.json and global.json and the texts of the five pairs of claims.",
+  "row-032": "agree: C04 (unramified outside N), C05 (lisse on an unramified open U) and CL19 (representations at a base point).",
+  "row-033": "agree: LI02, LI04 with ρ(u) = r(u)exp(t_ℓ(u)N) on inertia, and CLM-0269.",
+  "row-034": "agree: C07 and LI05 have G_b, AM07, AM16, CL21 and Z23 have J_b.",
+  "row-035": "agree: C03 and LC03. For constant coefficients the image of H¹ with compact support in H¹ is H¹ of the compact curve.",
+  "row-040": "agree: LI10, PH32, LC11 (dual abelian varieties over general points) and PH30.",
+  "row-041": "agree: A12, MA07, LC22 and LI11. Only MA07 asks for a field without 𝔽₉ or for descent data.",
+  "row-042": "agree: LC17 (Selberg and Arthur), C05 (traces of Frobenius on cohomology) and C02 (cutoff trace).",
+  "row-043": "agree: C03 with SC07, C04 with LC01, C08 with PH13.",
+  "row-044": "agree: C03, SC07 and C05. The product of the roots of X²−aₚX+χ(p)p^(w−1) has absolute value p^(w−1), and by Deligne each root has p^((w−1)/2), which is weight w−1.",
+  "row-045": "edit: 5. C01 has the length log p and never the word period, SC02 and C13 have both. LC19, AC03 and the slot Q11-002 of C13 are as stated.",
+  "row-046": "agree: C04 cites Laurent Lafforgue for gln and Vincent Lafforgue for excursion, as LI03 does.",
+  "row-047": "edit: 6. LI07 and C10 modify at the marked point ∞ to come back to the first component. SC12 has a unitary map K in this place.",
+  "row-048": "agree: the word in C06, C07, C09, C11, C12, Z20 and LI10.",
+  "row-049": "agree: C06 and LI04 have N, C10 and SC13 the monodromy of an oper.",
+  "row-052": "agree: LI04, C06 and C07 for p-adic groups, C08 for modules over the affine algebra.",
+  "row-053": "agree: CL19, C07 and LI05, and LI05 names the contrast to CL19.",
+  "row-057": "edit: 7 and 8. SC15 has the root number without its name. No review has the Gauss sum or the space of S-adeles.",
+  "row-058": "agree: searched in all reviews. SC07, SX14 and LC03 have the newform, its representation and the variety, and no review has its motive. The method stands on the card explicit of global.json.",
+  "row-059": "edit: 9. LI03 has creation and annihilation of legs, and it uses partial Frobenius without a definition.",
+  "row-060": "agree: searched in all reviews. MA27 only counts the points of 𝔾ₘ, and SX60 uses the word pure without a definition.",
+  "row-061": "agree: searched in all reviews. SC11 and LI04 have L-factors and no ε-factor.",
+  "row-062": "agree: LC15 and LI05 use the category and do not construct it.",
+  "row-068": "edit: 10. C01 cites Theorem 3.12(iii) only. Which theorem has the mapping torus stays open in the queue entry src-sites, which says the same as this row.",
+  "row-069": "edit: 11. Both numbers occur in search excerpts with the statements that C05 and CLM-0287 use.",
+  "row-070": "agree: C07 and Z20 cite these numbers. A later paper cites I.9.6(viii) for parabolic induction and (ix) for GLₙ, which fits the comparison for GLₙ in C07. The two numbers of the lectures wait in src-geometrization.",
+  "row-073": "agree: the present hypotheses of CLM-0291 have the new words, and CLM-0292 and LI05 have the choice of the root.",
+  "row-074": "agree: the present hypotheses of CLM-0277 have the new words, and PH13 has the central charge.",
+  "row-075": "agree: the present hypotheses of CLM-0174 have the new words, and MA07 has the reason.",
+  "row-076": "agree: the 22 reviews of Q06 against the last table, counted by a script. These 8 occur in no row.",
+  "row-077": "agree: the 40 reviews of Q08 against the last table, counted by a script. These 34 occur in no row.",
+  "row-078": "agree: the 11 reviews of Q09 against the last table, counted by a script. All of them occur in no row.",
+  "row-079": "edit: 12 and 13. SC07 belongs to the arrows converse and congruences, and SC15, which is on no list, to heckeL. So 7 of the 15 reviews of Q10 stay here.",
+  "row-080": "agree: MA01 and AC05 with the projector (1−c)/2 of C01 and CLM-0251.",
+  "row-081": "agree: LI01 and MA15 with C01 and CLM-0252 to 0254.",
+  "row-082": "edit: 14 and 15. SX12 has entire continuation for n ≥ 2 only, AC07 has no continuation, and SC15 has the whole statement.",
+  "row-083": "agree: DY03, DY16, MA16, MA24 and AC04 with C01, CLM-0258 and CLM-0259. Row 021 translates the reading of AC04, row 020 the phase of SC02.",
+  "row-084": "agree: SX20, AC07 and LI02 with C02, CLM-0283 and CLM-0284. SC15 has the same function in the normalization of Pilot 6.",
+  "row-085": "agree: SC05 and LC17 with C02, CLM-0285 and CLM-0286. The terms at 2, 3 and 5 were calculated from the substitution.",
+  "row-086": "edit: 16 and 17. SC11 has the theorem of C03 in full, and the analytic hypotheses of Weil in SX13 are stronger than those of Booker.",
+  "row-087": "agree: LC03, AM06 and AM11 with C03 and CLM-0303.",
+  "row-088": "edit: 18 and 19. SC07 has the polynomial for both Frobenius elements, on dual representations.",
+  "row-089": "agree: SX12, LI02 and SC11 with CLM-0080 and CLM-0117.",
+  "row-090": "agree: LI02 (Bridge), MA12 and SX20 with CLM-0081 and CLM-0118.",
+  "row-091": "agree: LC19, MA12 and AC02 with CLM-0078 and CLM-0115.",
+  "row-092": "agree: LI02 has both descriptions of aₚ as CLM-0079 does, and LI01 and SX20 have the sign character of CLM-0116.",
+  "row-093": "agree: AC06 and MA24 with Pilot 6. The space of maps from the unit to the sign line has dimension 0 at 3 and 1 at 5.",
+  "row-094": "agree: MA10, LC22, MA07, AC12, MA24 and DY16 with C03, C13 and CLM-0187.",
+  "row-095": "agree: LI03 has all hypotheses of C04 and CLM-0260 to 0262, LI02 the conjecture over number fields.",
+  "row-096": "agree: LI03 and LC01 with C04 and CLM-0263 to 0265. LC01 has the Satake compatibility and does not name the Frobenius element.",
+  "row-097": "agree: LC01, AM10, MA06 and CL15 with C04 and CLM-0266.",
+  "row-098": "agree: C05, CLM-0287, CLM-0288 and CL19, and MA27 has the same two eigenvalues.",
+  "row-099": "agree: SX12 and SC11 with C05, CLM-0289 and CLM-0290, and LI03 with the Satake normalization.",
+  "row-100": "agree: LI04, LC15 and SC11 with C06, CLM-0267 and CLM-0268.",
+  "row-101": "agree: LI04 and LI02 with CLM-0269 to 0271. Both inverse factors were calculated from the kernel of N.",
+  "row-102": "agree: SC11 and LI04 with CLM-0272 to 0275, χ(3) = −1.",
+  "row-103": "agree: LI05, LC15 and LI04 with C07, CLM-0291 and CLM-0292.",
+  "row-104": "agree: LC05, Z19 and LI05 with C07, CLM-0293, 0294 and 0298.",
+  "row-105": "agree: Z20, LC02 and MA17 with C07, CLM-0180 and CLM-0295 to 0297. MA17 has the order zero of the structure line only.",
+  "row-126": "agree: MA16 has the circle as a homogeneous space and the indiscrete quotient topology. A map from an indiscrete space to a discrete one is constant.",
+  "row-127": "agree: the arrow gl1flow of absolute.json is called GL₁ idèle class flow, CLM-0181 lets all of A04 act, and the table of T41 keeps real flows.",
+  "row-128": "agree: CLM-0184 depends on CLM-0174 and this on CLM-0173 with its Gaussian projection. MA07, LC22 and LI11 ask for none.",
+  "row-129": "agree: the arrow periods ends at the world of A12, and CLM-0186 compares with Z20."
+ }
+}

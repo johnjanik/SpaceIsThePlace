@@ -33,7 +33,7 @@ Infinite loop spaces with coherent deloopings · [T06](FAMILIES_01_15.md#t06) ·
 | Structure | Use grouplike E∞ spaces, with maps preserving coherent commutative multiplication. Grouplike means π₀ is a group |
 | Symmetry | Equivalences preserving the E∞ structure |
 | Dimension | Delooping shifts homotopy degrees. No manifold dimension implied |
-| Classification | These structured spaces are equivalent as an ∞-category to connective spectra |
+| Classification | These structured spaces are equivalent as an ∞-category to the connective spectra of [D07](OBJECTS_03_STABLE.md#d07) |
 | Realization | Ω∞ sends a spectrum to its structured zeroth space. On arbitrary spectra it factors through the connective cover |
 
 **G** Maps out of a suspension spectrum are adjoint to pointed maps into Ω∞. **T** Coherent multiplication on a space is distinct from a fiber functor on representations. **Cn** No C*-model specified. **Sch** The connective restriction is needed for inverse reconstruction.

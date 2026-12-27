@@ -44,7 +44,7 @@ One-leg mixed-characteristic local shtuka · [T27](FAMILIES_16_30.md#t27) · [T2
 
 **G** Test on perfectoid families. **T** Representations turn G-data into vector bundles. **Cn** A group action alone supplies no trace formula. **Sch** Use the relative curve construction.
 
-**Comparison.** Construction. Forget the framing and record the local lattice position in a chosen trivialization. Compare [CL21](CLASSIFIERS_01_SHTUKAS.md#cl21). In general let E be a non-Archimedean local field with residue field 𝔽_q and 𝒢 a smooth affine group scheme over 𝒪_E with reductive generic fiber. For a perfectoid space S over 𝔽_q a local shtuka is a 𝒢-torsor over S ×̇ Spa 𝒪_E with an isomorphism to its pullback by the q-Frobenius of S away from finitely many legs, meromorphic along them. For S = Spa(R,R⁺) with pseudouniformizer ϖ the space S ×̇ Spa 𝒪_E is the locus [ϖ] ≠ 0 in Spa W_{𝒪_E}(R⁺), see [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05). A leg S → Spd 𝒪_E is an untilt of S over 𝒪_E. It may lie in characteristic p, and E = 𝔽_q((z)) is the function-field case.
+**Comparison.** Construction. Forget the framing and record the local lattice position in a chosen trivialization. Compare [CL21](CLASSIFIERS_01_SHTUKAS.md#cl21) and [AM16](OBJECTS_18_SHTUKAS.md#am16). In general let E be a non-Archimedean local field with residue field 𝔽_q and 𝒢 a smooth affine group scheme over 𝒪_E with reductive generic fiber. For a perfectoid space S over 𝔽_q a local shtuka is a 𝒢-torsor 𝒫 over S ×̇ Spa 𝒪_E with an isomorphism φ*𝒫 → 𝒫 away from finitely many legs, meromorphic along them, for the q-Frobenius φ of S. The modifications of [LC01](CLASSIFIERS_06_ARITHMETIC.md#lc01) go the other way, from the bundle to its pullback. For S = Spa(R,R⁺) with pseudouniformizer ϖ the space S ×̇ Spa 𝒪_E is the locus [ϖ] ≠ 0 in Spa W_{𝒪_E}(R⁺), see [LC05](CLASSIFIERS_06_ARITHMETIC.md#lc05). A leg S → Spd 𝒪_E is an untilt of S over 𝒪_E. It may lie in characteristic p, and E = 𝔽_q((z)) is the function-field case.
 
 **Loss.** One lattice position cannot recover the framing. If the trivialization is only a basis at the leg, Frobenius descent is lost too.
 
@@ -58,11 +58,11 @@ Shimura datum (G,X) with sufficiently small compact open finite-adelic level K �
 
 | Principle | Langlands component |
 |---|---|
-| Structure | Use the canonical model over the reflex field |
+| Structure | Use the canonical model over the reflex field as in [AM06](OBJECTS_18_SHIMURA.md#am06) |
 | Symmetry | Changing level gives Hecke correspondences |
 | Dimension | Complex dimension comes from X at finite level |
 | Classification | Complex points are G(ℚ) orbits on X × G(𝔸f)/K |
-| Realization | Étale cohomology carries Galois actions and the tower carries Hecke actions |
+| Realization | Étale cohomology carries Galois actions and the tower of [AM11](OBJECTS_18_SHIMURA.md#am11) carries Hecke actions |
 
 **G** Moduli interpretations depend on the datum. **T** Hodge tensors can constrain the group. **Cn** Hecke convolution acts on suitable realizations. **Sch** Specify compact supports and coefficients.
 
@@ -88,7 +88,7 @@ Basic Lubin–Tate case of Rapoport–Zink theory · [T27](FAMILIES_16_30.md#t27
 
 **G** Test nilpotent thickenings. **T** Extra tensors change the deformation problem. **Cn** A tower action needs a representation space. **Sch** Compare the generic fiber with local shtukas in the corresponding datum.
 
-**Comparison.** Theorem. Lubin–Tate deformation theory gives h−1 formal parameters. Global uniformization requires compatible global data and a specified completion. In general fix a p-divisible group over an algebraically closed field of characteristic p with the action of an order and a polarization where wanted. The Rapoport–Zink space is the formal scheme that classifies its deformations with a quasi-isogeny on the special fiber, compatible with these structures and with Kottwitz’s determinant condition on the Lie algebra. After base change to the integers of the completed maximal unramified extension of the local reflex field, the completion of an integral model of a PEL Shimura variety along its basic locus is a quotient of such a space, times the prime-to-p level data, by the rational points of an inner form of the group.
+**Comparison.** Theorem. Lubin–Tate deformation theory gives h−1 formal parameters, see [AM12](OBJECTS_18_LOCAL.md#am12), and [AM07](OBJECTS_18_LOCAL.md#am07) has the space for a p-divisible group of every height and dimension. Global uniformization requires compatible global data and a specified completion. In general fix a p-divisible group over an algebraically closed field of characteristic p with the action of an order and a polarization where wanted. The Rapoport–Zink space is the formal scheme that classifies its deformations with a quasi-isogeny on the special fiber, compatible with these structures and with Kottwitz’s determinant condition on the Lie algebra. After base change to the integers of the completed maximal unramified extension of the local reflex field, the completion of an integral model of a PEL Shimura variety along its basic locus is a quotient of such a space, times the prime-to-p level data, by the rational points of an inner form of the group.
 
 **Loss.** A local chart omits global identifications and prime-to-p level.
 

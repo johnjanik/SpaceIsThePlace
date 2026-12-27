@@ -18,7 +18,7 @@ The first MSC2020 code is primary. G tracks families, T tensor reconstruction, C
 
 Rational quadratic Artin category · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 
-**Range.** In general the motivic Galois group of a Tannakian category of motives with a fiber functor ω is the affine group scheme of tensor automorphisms of ω. [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) gives the definition, says how the group depends on ω and what remains if no neutral fiber functor exists. For one motive M it is an algebraic subgroup of GL(ω(M)), and for a whole category it is the limit of these groups. The group C₂ of this section is the same for every fiber functor over ℚ, because it is commutative. The functors need not be isomorphic: Betti and de Rham cohomology of Spec ℚ(i) both give C₂, and their tensor isomorphisms form the torsor Spec ℚ(i), which has no rational point. The table takes the forgetful functor on Rep_ℚ(C₂).
+**Range.** In general the motivic Galois group of a Tannakian category of motives with a fiber functor ω is the affine group scheme of tensor automorphisms of ω. [SX60](SUPPLEMENTAL_02_GALOIS.md#sx60) gives the definition, says how the group depends on ω and what remains if no neutral fiber functor exists. For one motive M it is an algebraic subgroup of GL(ω(M)), and for a whole category it is the limit of these groups. The group C₂ of this section is the same for every fiber functor over ℚ, because it is commutative. The functors need not be isomorphic: Betti and de Rham cohomology of Spec ℚ(i) both give C₂, and their tensor isomorphisms form the torsor Spec ℚ(i), which has no rational point. The table takes the forgetful functor on Rep_ℚ(C₂), the rational Artin motives of [MA01](OBJECTS_22_MOTIVES.md#ma01) that Spec ℚ(i) generates.
 
 | Principle | Absolute candidate review |
 |---|---|
@@ -50,7 +50,7 @@ Naturality of prime return · [T44](FAMILIES_31_45.md#t44) · [T41](FAMILIES_31_
 | Classification | A morphism is tested against both source and target return matrices |
 | Realization | The chosen maps must commute with direct sums and duals |
 
-**G** Vary the object as well as the place. **T** Use A_{V⊗W} = A_V ⊗ A_W. **Cn** Scalar eigenvalues alone omit the morphisms. **Sch** Keep the naturality squares before taking traces.
+**G** Vary the object as well as the place. **T** Use A_{V⊗W} = A_V ⊗ A_W. **Cn** Scalar eigenvalues alone omit the morphisms. **Sch** Keep the naturality squares of [SX05](SUPPLEMENTAL_05_RELATIONS.md#sx05) before taking traces.
 
 **Evidence.** Finite comparison. The proof above computes exactly when Rₚ is fully faithful on this rational category. Its target is the category of local systems on one circle.
 
@@ -88,7 +88,7 @@ Ramification and the real place · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIE
 
 Integral splitting defect of the Artin permutation lattice · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIES_31_45.md#t44) · [T39](FAMILIES_31_45.md#t39)
 
-**Range.** In general an integral structure on a motive over a number field with coefficients in a number field E is a lattice T over the integers 𝒪 of E in its Betti realization such that all completions of T are stable under the Galois group in the étale realizations. [SX61](SUPPLEMENTAL_07_LATTICES.md#sx61) gives the definition with de Rham and crystalline lattices, comparison maps and the rule for when two structures are the same. Norms and degrees need a Hermitian metric in addition. [U23](OBJECTS_12_MODELS.md#u23) defines the degree in every rank and for every number field. With orthonormal e₁ and e₂ the lattice Λ has degree 0, and the sublattice spanned by v₊ and v₋ has degree −log 2. In the theory of quadratic forms an integral lattice is one with an integer-valued form, as in [FL17](CLASSIFIERS_04_EXCEPTIONAL.md#fl17), which is another use of the word. The table takes the permutation lattice of ℚ(i).
+**Range.** In general an integral structure on a motive over a number field with coefficients in a number field E is a lattice T over the integers 𝒪 of E in its Betti realization such that all completions of T are stable under the Galois group in the étale realizations. [SX61](SUPPLEMENTAL_07_LATTICES.md#sx61) gives the definition with de Rham and crystalline lattices, comparison maps and the rule for when two structures are the same. T gives a norm at every finite place of E. The norms at infinity and the degree need a Hermitian metric in addition. [U23](OBJECTS_12_MODELS.md#u23) defines the degree in every rank and for every number field. With orthonormal e₁ and e₂ the lattice Λ has degree 0, and the sublattice spanned by v₊ and v₋ has degree −log 2. In the theory of quadratic forms an integral lattice is one with an integer-valued form, as in [FL17](CLASSIFIERS_04_EXCEPTIONAL.md#fl17), which is another use of the word. The table takes the permutation lattice of ℚ(i).
 
 | Principle | Absolute candidate review |
 |---|---|
@@ -100,7 +100,7 @@ Integral splitting defect of the Artin permutation lattice · [T27](FAMILIES_16_
 
 **G** Compare specialization of the image with image after reduction. **T** The rational projectors (1±c)/2 have denominators at 2. **Cn** A rational orthogonal decomposition need not preserve a lattice. **Sch** Keep the cokernel of the integral map.
 
-**Evidence.** Finite calculation. At 2 the normalized image defect and normalized saturation length are both 1/2 by Proposition 7.1 of the Gaussian note. This permutation lattice is distinct from the ring of integers used in AC11.
+**Evidence.** Finite calculation. At 2 the normalized image defect and the normalized saturation length of [MA22](OBJECTS_22_GAUSSIAN.md#ma22) are both 1/2. Modulo 2 the rank of the map from ℤv₊ ⊕ ℤv₋ to Λ drops by one, the cokernel of the map has length one, and both numbers are divided by the rank two of Λ. The two notions follow Proposition 7.1 of the Gaussian note. This permutation lattice is distinct from the ring of integers used in AC11.
 
 **Loss.** Rationalization kills the index. Reducing the split lattice as an abstract module and reducing its image in Λ are different operations.
 

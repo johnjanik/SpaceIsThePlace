@@ -18,7 +18,7 @@ Derived scheme · [T34](FAMILIES_31_45.md#t34) · [T26](FAMILIES_16_30.md#t26)
 |---|---|
 | Structure | Glue affine spectra of simplicial commutative k-algebras along Zariski opens. Truncation takes the ordinary spectrum of π₀ on each chart. |
 | Symmetry | Self-equivalences act on the full structure sheaf including higher homotopy modules. |
-| Dimension | Give the Krull dimension of the truncation separately from the virtual rank of a perfect cotangent complex. |
+| Dimension | Give the Krull dimension of the truncation separately from the virtual rank of a perfect cotangent complex. For a derived scheme that is locally of finite presentation over a field in the derived sense, this rank is the virtual dimension of [ZD07](CLASSIFIERS_03_MODULI.md#zd07). |
 | Classification | Affine equivalence requires equivalence of the representing algebras. The ring π₀ alone can lose intersection data. |
 | Realization | The derived fiber product of affines uses the derived tensor product of rings. |
 
@@ -74,7 +74,7 @@ Derived critical locus and the classical BV example · [T34](FAMILIES_31_45.md#t
 |---|---|
 | Structure | For a regular function f on a smooth characteristic-zero variety M intersect the zero section and the graph of df in the cotangent bundle in the derived sense. |
 | Symmetry | Symmetries of the pair (M,f) induce symmetries of the critical locus. |
-| Dimension | Virtual dimension zero by the two Lagrangian dimensions. The canonical symplectic shift is −1. |
+| Dimension | Virtual dimension zero by the two Lagrangian dimensions. The canonical symplectic form has shift −1 in the sense of [DC05](OBJECTS_16_DERIVED.md#dc05). |
 | Classification | Keep the derived structure and the shifted form. The ordinary critical set omits obstruction groups. |
 | Realization | Locally the Koszul complex of the partial derivatives models the structure sheaf. |
 

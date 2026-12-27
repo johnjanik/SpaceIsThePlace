@@ -14,7 +14,7 @@ Algebraic classifying stack · [T32](FAMILIES_31_45.md#t32) · [T26](FAMILIES_16
 
 | Principle | Classification claim |
 |---|---|
-| Structure | Let G be a smooth affine algebraic group of finite type. Use fppf G-torsors |
+| Structure | Let G be a smooth affine algebraic group of finite type. Use fppf G-torsors, as in [ST21](OBJECTS_15_ALGEBRAIC.md#st21) |
 | Symmetry | The trivial torsor has automorphism group G |
 | Dimension | The smooth atlas point → BG has relative dimension dim G, so the stack has dimension −dim G |
 | Classification | Maps from T to BG form the groupoid of torsors and equivariant isomorphisms |
@@ -37,7 +37,7 @@ Unmarked curves, g ≥ 2 · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45
 | Structure | Smooth proper geometrically connected genus-g curves over T |
 | Symmetry | Isomorphisms over T retain finite automorphisms of fibers |
 | Dimension | Fiber dimension one. Stack dimension 3g−3 follows from H¹ of the tangent bundle by Riemann–Roch, with H⁰ and H² zero |
-| Classification | The Deligne–Mumford stack of smooth curves carries the universal family |
+| Classification | The Deligne–Mumford stack of smooth curves carries the universal family. [MD07](OBJECTS_17_CURVES.md#md07) has genus 0 and 1 and the stable curves |
 | Realization | Relative Jacobians give principally polarized abelian families |
 
 **G** Pullback preserves smoothness and genus. **T** First cohomology carries a symplectic pairing. **Cn** Harmonic representatives require an analytic realization. **Sch** The stack supports higher direct images of the universal family.
@@ -54,10 +54,10 @@ Pointed genus-one curves · [T26](FAMILIES_16_30.md#t26) · [T32](FAMILIES_31_45
 
 | Principle | Classification claim |
 |---|---|
-| Structure | An elliptic curve is a smooth proper genus-one family with geometrically connected fibers and a chosen section |
+| Structure | An elliptic curve is a smooth proper genus-one family with geometrically connected fibers and a chosen section, see [Y05](OBJECTS_10_GROUPS.md#y05) |
 | Symmetry | Arrows preserve the section. Inversion survives |
 | Dimension | Fiber, stack and coarse j-line each have dimension one over ℂ for different reasons |
-| Classification | The stack represents the groupoid of elliptic families with origin |
+| Classification | The stack, which [MD08](OBJECTS_17_CURVES.md#md08) presents by Weierstrass equations, represents the groupoid of elliptic families with origin |
 | Realization | The j-invariant is the map to the coarse affine line |
 
 **G** A pointed family is the pullback of the universal elliptic curve on the stack. **T** The Tate module carries a Weil pairing. **Cn** Complex uniformization permits a lattice description. **Sch** First relative cohomology gives a rank-two local system after analytification.
@@ -77,7 +77,7 @@ Principally polarized abelian schemes of relative dimension g ≥ 1 · [T26](FAM
 | Structure | Classify an abelian scheme A and a principal polarization λ to its dual |
 | Symmetry | Group isomorphisms must preserve λ. Inversion acts on every fiber |
 | Dimension | Object dimension g. Stack dimension g(g+1)/2 seen in symmetric complex period matrices |
-| Classification | The stack of principally polarized abelian varieties classifies families up to compatible isomorphism |
+| Classification | The stack of principally polarized abelian varieties classifies families up to compatible isomorphism. [MD09](OBJECTS_17_CURVES.md#md09) reviews the same stack, [AM05](OBJECTS_18_SHIMURA.md#am05) its coarse variety and the varieties with level, [Y04](OBJECTS_10_GROUPS.md#y04) abelian varieties over a field |
 | Realization | Full symplectic level N ≥ 3 with chosen pairing gives a fine cover in this setting |
 
 **G** Base change transports λ with A. **T** The polarization induces a perfect alternating pairing on torsion with roots-of-unity values. **Cn** No operator algebra is needed for representability. **Sch** Relative first homology with pairing varies in families.
@@ -141,7 +141,7 @@ Embedded flat families with fixed Hilbert polynomial · [T26](FAMILIES_16_30.md#
 | Structure | Fix projective X → S over any locally Noetherian scheme S, such as Spec ℤ or a curve over 𝔽_p, a relatively very ample line bundle and a polynomial P. Use locally Noetherian S-schemes T |
 | Symmetry | A closed immersion has no nonidentity automorphism over its ambient scheme |
 | Dimension | Fiber dimension for nonempty fibers is deg P. Dimension of the parameter scheme varies with the deformation problem |
-| Classification | The relative Hilbert scheme represents closed subschemes of X ×_S T flat over T with polynomial P on geometric fibers |
+| Classification | The relative Hilbert scheme represents closed subschemes of X ×_S T flat over T with polynomial P on geometric fibers. [MD02](OBJECTS_17_FUNCTORS.md#md02) adds quasi-projective X and algebraic spaces |
 | Realization | Pull back the universal closed subscheme |
 
 **G** Tests include dual numbers to detect first-order embedded deformations. **T** Twisting by the chosen ample bundle defines the polynomial. **Cn** No spectral interpretation assumed. **Sch** At a point with residue field κ over s ∈ S the tangent space relative to S is Hom of the ideal to the structure sheaf of the subscheme, taken on the fiber of X over κ.
@@ -176,7 +176,7 @@ Classifier of a moduli problem with its universal family · [T45](FAMILIES_31_45
 | Sets of isomorphism classes, with homotopy classes of maps | some isomorphism between them exists | [CL06](CLASSIFIERS_01_TOPOLOGY.md#cl06), [CL07](CLASSIFIERS_01_TOPOLOGY.md#cl07) |
 | Spaces | a path between them is given, and paths between paths are kept | [PR11](CLASSIFIERS_05_DESCENT.md#pr11), [ST13](OBJECTS_15_GERBES.md#st13) |
 
-**What the statement contains.** On a site every M with values in groupoids that satisfies descent is a stack and classifies itself by the Yoneda lemma, with the identity as universal family, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40). A classification theorem says more: that B belongs to a smaller class, for example that it is a scheme, an algebraic stack, a CW complex or the quotient of a manifold by a group.
+**What the statement contains.** On a site every M with values in groupoids that satisfies descent is a stack and classifies itself by the Yoneda lemma, with the identity as universal family, see [SX40](SUPPLEMENTAL_01_DESCENT.md#sx40). A classification theorem says more: that B belongs to a smaller class, for example that it is a scheme, an algebraic stack, a CW complex or the quotient of a manifold by a group. [MD01](OBJECTS_17_FUNCTORS.md#md01) and [MD23](OBJECTS_17_FUNCTORS.md#md23) use the words moduli problem for stacks only.
 
 **Existence.** For a topology in which representable functors are sheaves, a set-valued M with a classifier among the tests is a sheaf. The functor of isomorphism classes of line bundles is none, since every line bundle is locally trivial. Three repairs are in use. One keeps the isomorphisms, as in [CL16](CLASSIFIERS_01_MODULI.md#cl16). One adds a structure that only the identity preserves, as in [CL17](CLASSIFIERS_01_MODULI.md#cl17). One passes to homotopy classes: a contravariant functor from pointed connected CW complexes to pointed sets is represented by such a complex if it is homotopy invariant, takes wedges to products and has the Mayer–Vietoris property (Brown). Without base points or without connectedness this fails (Freyd and Heller).
 

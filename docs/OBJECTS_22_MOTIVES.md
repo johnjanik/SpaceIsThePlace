@@ -32,7 +32,7 @@ Rational Artin motives · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.m
 
 Tate twists and the Lefschetz summand · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.md#t27)
 
-**Range.** In general S is a scheme and Λ a commutative ring, and the ambient category is one of motives over S with coefficients in Λ, under the conditions of [MA03](OBJECTS_22_MOTIVES.md#ma03), [MA11](OBJECTS_22_MOTIVES.md#ma11) or [MA27](OBJECTS_22_MOTIVES.md#ma27). The projective line with a base point defines the Tate object: h(ℙ¹) = Λ ⊕ Λ(−1) for contravariant and M(ℙ¹) = Λ ⊕ Λ(1)[2] for covariant motives. It is invertible for the tensor product, so Λ(n) is defined for every integer n. Finite sums of twists are the pure Tate motives, and iterated extensions of twists are the mixed Tate motives of [MA26](OBJECTS_22_MOTIVES.md#ma26). Between the Chow motives of MA03 over a field there is no nonzero map Λ(a) → Λ(b) for a ≠ b. So for Λ ≠ 0 two finite sums of twists are isomorphic there exactly if each twist occurs equally often. The ℓ-adic row needs ℓ invertible on S, and the Hodge type needs a complex point. A realization can lose the twist: over an algebraically closed field Galois acts trivially on all ℚ_ℓ(n). The table takes S = Spec ℚ and Λ = ℚ.
+**Range.** In general S is a scheme and Λ a commutative ring, and the ambient category is one of motives over S with coefficients in Λ, under the conditions of [MA03](OBJECTS_22_MOTIVES.md#ma03), [MA11](OBJECTS_22_MOTIVES.md#ma11) or [MA27](OBJECTS_22_MOTIVES.md#ma27). The projective line with a base point defines the Tate object: h(ℙ¹) = Λ ⊕ Λ(−1) for contravariant and M(ℙ¹) = Λ ⊕ Λ(1)[2] for covariant motives. It is invertible for the tensor product, so Λ(n) is defined for every integer n. Finite sums of twists are the pure Tate motives, and iterated extensions of shifted twists are the mixed Tate motives of [MA26](OBJECTS_22_MOTIVES.md#ma26). Between the Chow motives of MA03 over a field there is no nonzero map Λ(a) → Λ(b) for a ≠ b. So for Λ ≠ 0 two finite sums of twists are isomorphic there exactly if each twist occurs equally often. The ℓ-adic row needs ℓ invertible on S, and the Hodge type needs a complex point. A realization can lose the twist: over an algebraically closed field Galois acts trivially on all ℚ_ℓ(n). The table takes S = Spec ℚ and Λ = ℚ.
 
 | Principle | Model under review |
 |---|---|
@@ -132,11 +132,11 @@ Berkovich motives on a small arc-stack X · [T35](FAMILIES_31_45.md#t35) · [T44
 
 | Principle | Model under review |
 |---|---|
-| Structure | Use Scholze’s D_mot(X) with integral coefficients on the arc-site of Banach rings |
+| Structure | Use Scholze’s D_mot(X) with integral coefficients on the arc-site of Banach rings in [DC12](OBJECTS_16_ANALYTIC.md#dc12) |
 | Symmetry | Equivalences of bases induce equivalent coefficient categories |
 | Dimension | Analytic dimensions of tests, complex degrees and Tate indices have different meanings |
 | Classification | Take finitary ball-invariant derived arc-hypersheaves for effective motives and tensor-invert the Tate object |
-| Realization | Pullback along a map of bases changes coefficients |
+| Realization | Pullback along a map of bases changes coefficients. The exceptional functors f_! and f^! exist for a class of maps f, see [DC17](OBJECTS_16_ANALYTIC.md#dc17) |
 
 **G** Test the effective object on a relative closed unit ball over Y and on Y. **T** Stabilization makes the Tate twist invertible. **Cn** No C∗ reconstruction of X is inferred. **Sch** Record descent, finitariness and ball invariance before stabilization. See [DC17](OBJECTS_16_ANALYTIC.md#dc17).
 
@@ -148,7 +148,7 @@ Berkovich motives on a small arc-stack X · [T35](FAMILIES_31_45.md#t35) · [T44
 
 **Tate** · O22-002 · MSC2020 14F42 19E15 11R70 18M25
 
-Mixed Tate motives, the iterated extensions of Tate twists · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
+Mixed Tate motives, the iterated extensions of shifted Tate twists · [T44](FAMILIES_31_45.md#t44) · [T27](FAMILIES_16_30.md#t27) · [T45](FAMILIES_31_45.md#t45)
 
 | Principle | Model under review |
 |---|---|

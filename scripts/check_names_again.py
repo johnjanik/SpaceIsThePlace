@@ -7,6 +7,7 @@ from intake_packet import charts, corrections, crosswalk, examples, matrix, must
 
 KEY = r'(?:[OQX]\d\d-\d{3}|T\d\d)#[\w-]+'
 WAYS = {'widened', 'linked', 'new', 'readings', 'open', 'parts', 'later'}
+SETTLED = {'derived', 'quoted', 'excerpt'}
 
 
 def cells(line):
@@ -55,10 +56,38 @@ def ranges(text):
     return count
 
 
-packet, ledger = ((charts / name).read_text(encoding='utf-8') for name in ('r-09b.md', 'r-09b-ledger.md'))
+def lookups(text, packet, queue):
+    """A settled look-up names its reviews, what settles it and the way. It is no open line any more, and the three pages count alike."""
+    head, *parts = text.split('\n## ')
+    said = {way.lower(): int(n) for way, n in re.findall(r'(?m)^\| (\w+) \| (\d+) \|', head)}
+    lines, open_lines, count = packet.split('\n## Open questions for a person\n')[1].split('\n## ')[0], [], {}
+    for line in re.findall(r'(?m)^- (.+)$', lines):
+        open_lines.append(line)
+    for part in parts:
+        way = part.split('\n')[0].lower()
+        entries = part.split('\n- ')[1:]
+        for entry in entries:
+            line, _, says = entry.partition('\n  *Settled:* ')
+            refs, _, what = line.partition(': ')
+            check(re.findall(r'\[(\w+)\]\(', refs) and all(key in known for key in re.findall(r'\[(\w+)\]\(', refs)), f'{refs} is no review')
+            check(says.strip() and '\n' not in says.strip(), f'{line[:90]} is settled by nothing')
+            check(not any(what[:60] in old for old in open_lines), f'{line[:90]} is settled and open')
+        count[way] = len(entries)
+    check(count == said and set(count) <= SETTLED, f'the table of the settled look-ups says {said}, and there are {count}')
+    total = sum(count.values())
+    check(re.search(rf'(?m)^{total} more lines named a printed text', lines), f'the packet does not say that {total} look-ups are settled')
+    names = sum(line.endswith('#src-names)') for line in open_lines)
+    row = next(line for line in queue.splitlines() if line.startswith('| <a id="src-names">'))
+    check(f', {names} lines |' in row and f' {total} more lines are [settled]' in row, f'the queue does not count {names} open and {total} settled look-ups')
+    return total
+
+
+packet, ledger, looked = ((charts / name).read_text(encoding='utf-8') for name in ('r-09b.md', 'r-09b-ledger.md', 'r-09b-lookups.md'))
+queue, known = (charts.parent / 'REVIEW_QUEUE.md').read_text(encoding='utf-8'), reviews()
 parts = [(charts / name).read_text(encoding='utf-8') for name in re.findall(r'\]\((r-09b-[a-z0-9-]+\.md)\) \| \d+ \| \d+ \|', packet)]
-check(len(parts) == len(list(charts.glob('r-09b-*.md'))) - 1, 'a page of changes is missing from the packet')
+check(len(parts) == len(list(charts.glob('r-09b-*.md'))) - 2, 'a page of changes is missing from the packet')
 found, fresh, general = names(ledger), written(packet), sum(map(ranges, parts))
+settled = lookups(looked, packet, queue)
 
 line = next(line for line in ledger.splitlines() if re.match(rf'\| {KEY} \|', line) and '→ resolved' in line)
 key = cells(line)[0]
@@ -69,5 +98,9 @@ still = next(line for line in ledger.splitlines() if re.match(rf'\| {KEY} \|', l
 must_fail(cells(still)[0], names, ledger.replace(still + '\n', ''))
 first = re.search(r'\| \[(\w+)\]\([^)]+\) \| .+? \| ([OQX]\d\d-\d{3}) \|', packet.split('\n## New reviews\n')[1])
 must_fail(first[1], written, packet.replace(first[0], first[0].replace(first[2], 'O01-001')))
+entry = looked.split('\n- ')[1]
+must_fail(entry.split('\n')[0][:60], lookups, looked.replace(entry, entry.split('\n  *Settled:* ')[0] + '\n', 1), packet, queue)
+must_fail('settled and open', lookups, looked, packet.replace('\n## Open questions for a person\n', f"\n## Open questions for a person\n\n- {entry.splitlines()[0]}"), queue)
+must_fail('the queue does not count', lookups, looked, packet, queue.replace(' more lines are [settled]', '0 more lines are [settled]'))
 print(f'R09b: {len(found)} names, {general} general definitions, {fresh} new reviews, {sum(map(corrections, parts))} changes in place, '
-      f'{examples(examples_names)} exact examples, 5 broken copies caught')
+      f'{settled} settled look-ups, {examples(examples_names)} exact examples, 8 broken copies caught')

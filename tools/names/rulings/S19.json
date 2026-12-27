@@ -28,5 +28,13 @@
   "set": {
    "why": "PH16 defines the type by its worldsheet theory and was not linked."
   }
+ },
+ {
+  "in": "edits",
+  "id": "page:review/charts/r-09-names",
+  "has": "| noncommutative circles |",
+  "field": "witness",
+  "old": "tex:332-333",
+  "new": "tex:331-332"
  }
 ]

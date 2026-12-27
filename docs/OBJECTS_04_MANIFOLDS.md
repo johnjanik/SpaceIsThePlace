@@ -180,7 +180,7 @@ Branching space-times in the sense of Belnap · [T02](FAMILIES_01_15.md#t02) · 
 
 **G** Chains and their suprema probe events. **T** No tensor category is chosen. **Cn** No algebra of observables is part of the data. **Sch** Histories are closed under passing to earlier events, so the sets of histories through e shrink as e grows and form a presheaf on the order.
 
-**Evidence.** Belnap, *Branching space-time* (1992), and Wroński and Placek, [On Minkowskian Branching Structures](https://arxiv.org/abs/0706.1572) (2009). Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://link.springer.com/article/10.1007/s11225-020-09905-2) (2021), replace choice points by choice sets, whose elements are minimal in the difference of two histories.
+**Evidence.** Belnap, *Branching space-time* (1992), and Wroński and Placek, [On Minkowskian Branching Structures](https://arxiv.org/abs/0706.1572) (2009). Belnap, Müller and Placek, [New Foundations for Branching Space-Times](https://link.springer.com/article/10.1007/s11225-020-09905-2) (2021), replace choice points by choice sets, whose elements are minimal in the difference of two histories. On order isomorphisms of Minkowski spaces see Zeeman, *Causality implies the Lorentz group* (1964).
 
 **Loss.** The order forgets the scale of the metric and all fields on the events. A spacetime whose causal order is not directed is not a single history: in de Sitter space two antipodal events have no common later event.
 

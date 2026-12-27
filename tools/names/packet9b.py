@@ -1,4 +1,4 @@
-"""packet9b.py   the pages r-09b.md and r-09b-ledger.md, and the lines on other pages that name the packet. Called by integrate.py."""
+"""packet9b.py   the pages r-09b.md, r-09b-ledger.md and r-09b-lookups.md, and the lines on other pages that name the packet. Called by integrate.py."""
 
 import re, json, collections, os
 from dossier import SEC, OPEN, D
@@ -78,6 +78,11 @@ VERDICTS = [
     ('translated', 'They use different conventions, and the text says how to translate.'),
     ('conflict', 'They disagreed. A change settles it, or a question asks.'),
     ('apart', 'They share a name or a word and make no statement in common.'),
+]
+LOOKED = [  # how a line on a printed text was settled although nobody opened the text, from the weakest to the strongest
+    ('excerpt', 'Only an abstract, a table of contents or a search excerpt of the listed text itself was seen.'),
+    ('quoted', 'A later text states the same, as a quotation of the listed one or as a theorem of its own. The entry names it.'),
+    ('derived', 'A proof or a calculation settles the statement, so that no text is needed for it.'),
 ]
 ACROSS = [  # the first word of a slice without pairs in consistency.json, and what its lines are
     ('Names', 'the status of all {} names'),
@@ -344,29 +349,69 @@ def build(G, FS, byk, before, rows, newids, gone, left, done, count):
             C + f'r-09b-{f}.md',
             f'# R09b · Changes · {name}\n\n[Packet](r-09b.md) · [Ledger](r-09b-ledger.md) · [Coverage matrix](../../COVERAGE_MATRIX.md)\n\nEach entry gives the earlier words, the reason and a check, then the words that now stand in the review. {how}\n\n{body}\n',
         )
-    ask = open_lines(FS)
-    out += ['', '## Open questions for a person', ''] + (
-        [f"- {' · '.join(link(r) for r in x['refs'])}: {pack(x['text'])} → [{x['queue']}](../REVIEW_QUEUE.md#{x['queue']})" for x in ask]
-        or ['None.']
-    )
+    ask, looked = open_lines(FS)
+    out += ['', '## Open questions for a person', '']
+    if looked:
+        out += [
+            f'{number(len(looked), "more line", "more lines")} named a printed text or a paper to compare. The statements are settled now, and nobody opened the texts. [Settled look-ups](r-09b-lookups.md) gives for each the proof, the later text or the excerpt.',
+            '',
+        ]
+        put(C + 'r-09b-lookups.md', lookups(looked, link, pack, row_of))
+    out += [
+        f"- {' · '.join(link(r) for r in x['refs'])}: {pack(x['text'])} → [{x['queue']}](../REVIEW_QUEUE.md#{x['queue']})" for x in ask
+    ] or ['None.']
     out.append(delta(G, before, byk, len(FS) - len(late), late))
     put(C + 'r-09b.md', '\n'.join(out).rstrip() + '\n')
     others(G, read, wait, n_after, len(new), len(edits), len(compared))
 
 
 def open_lines(FS):
-    """The questions for a person in asks.json, after what the consistency readers changed in the older ones."""
+    """The questions for a person in asks.json, after what the consistency readers changed in the older ones, and the lines on
+    printed texts that are settled. A reader who drops one gives a reason, a third reader tests it, and lookups.json has the result."""
     lines = [x for x in json.load(open(D / 'asks.json', encoding='utf8')) if x['batch'] in FS]
+    third = {x['text']: x for x in json.load(open(D / 'lookups.json', encoding='utf8'))}
+    was = {id(x): x['text'] for x in lines}
+    looked = []
     for b, F in FS.items():
         for o in F.get('oldAsks', []):
             hit = [x for x in lines if x['text'].startswith(o['text'])]
             if len(hit) != 1:
                 raise SystemExit(f'{b}: oldAsks "{o["text"][:80]}" is the beginning of {len(hit)} lines')
+            x = hit[0]
             if o.get('new'):
-                hit[0]['text'] = o['new']
+                x['text'] = o['new']
+                continue
+            found = third.get(was[id(x)], {}) if x['queue'] == 'src-names' else {'says': None}
+            if 'new' in found:
+                x['text'] = found['new']
+            elif 'says' in found:
+                lines.remove(x)
+                looked += [{**x, **found}] if found['says'] else []
             else:
-                lines.remove(hit[0])
-    return lines
+                raise SystemExit(f'{b}: lookups.json does not say how “{x["text"][:80]}” was settled')
+    return lines, looked
+
+
+def lookups(looked, link, pack, row_of):
+    """The page of the lines on printed texts that need nobody any more, the weakest evidence first."""
+    n = collections.Counter(x['way'] for x in looked)
+    out = [
+        '# R09b · Settled look-ups',
+        '',
+        '[Packet](r-09b.md) · [Lines that stay open](r-09b.md#open-questions-for-a-person) · [Review queue](../REVIEW_QUEUE.md#src-names)',
+        '',
+        'Each entry names a printed text or a paper that could not be opened when a review was written, and what a person should compare there. At least three readers, all of them language models, found that the statement can stand without it. None of these texts was opened for that. The entry says what takes its place, so that a mathematician can judge it. One more reader tested the words of each entry.',
+        '',
+        '| Settled by | Entries | Meaning |',
+        '|---|---|---|',
+        *[f'| {w} | {n[w]} | {t} |' for w, t in LOOKED if n[w]],
+    ]
+    for w, t in LOOKED:
+        if n[w]:
+            out += ['', f'## {w.capitalize()}', '']
+        for x in sorted((x for x in looked if x['way'] == w), key=lambda x: (rank(row_of(x['refs'][0])), x['refs'][0])):
+            out.append(f"- {' · '.join(link(r) for r in x['refs'])}: {pack(x['text'])}\n  *Settled:* {pack(x['says'])}")
+    return '\n'.join(out) + '\n'
 
 
 def beside_section(late, byk, cell, pack):
@@ -387,11 +432,17 @@ def beside_section(late, byk, cell, pack):
         else ''
     )
     again = collections.Counter(t.split(':')[0] for F in late.values() for t in F.get('reread', {}).values())
+    third = [x['verdict'] for k, x in json.load(open(D / 'third.json', encoding='utf8')).items() if k[:3] in late]
+    tested = (
+        f' In {len(third)} changes only one reader had seen the present words, mostly the second one. Another reader tested them, and {number(third.count("wrong"), "of them was", "of them were") if "wrong" in third else "none was"} corrected once more.'
+        if third
+        else ''
+    )
     out = [
         '',
         '## Reviews side by side',
         '',
-        f'After the names every review was read once more, this time next to the reviews of the same object. Two reviews form a pair if one links the other, if both define the same name, if one defines a name that the other illustrates or compares, or if they share rare words. {sum(v.values())} pairs were read in {slices} groups.{across} A second reader tried to refute each change, compared {sum(again.values())} pairs{" or lines" if kind else ""} again, twelve of each group drawn by lot, and found {number(again["missed"], "contradiction", "contradictions")} that the first reader had not seen.',
+        f'After the names every review was read once more, this time next to the reviews of the same object. Two reviews form a pair if one links the other, if both define the same name, if one defines a name that the other illustrates or compares, or if they share rare words. {sum(v.values())} pairs were read in {slices} groups.{across} A second reader tried to refute each change, compared {sum(again.values())} pairs{" or lines" if kind else ""} again, twelve of each group drawn by lot, and found {number(again["missed"], "contradiction", "contradictions")} that the first reader had not seen.{tested}',
         '',
         '| Verdict | Pairs | Meaning |',
         '|---|---|---|',

@@ -26,7 +26,7 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[R08 · Operators, absolute families and motives](review/charts/r-08.md)** · 172 rows, 129 reviews read twice. 176 new components, 65 corrections, 10 code changes. Rows at publication: 67 resolved, 102 partial and 3 ambiguous. No claims, relations or decisions. Independent review pending.
 
-**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 409 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
+**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 470 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
 
 **[R09 · Cross-family sweep](review/charts/r-09.md)** · 140 rows, 95 reviews read twice. 180 new components, 246 corrections, 11 code changes. Rows at publication: 121 resolved, 14 partial and 5 ambiguous. Three claims are more precise and none is new. No relations or decisions. Independent review pending.
 

@@ -118,5 +118,12 @@
   "field": "range",
   "old": "A measurable map f pushes μ to ν exactly if",
   "new": "A measurable f pushes μ to ν exactly if"
+ },
+ {
+  "in": "edits",
+  "id": "T37",
+  "field": "witness",
+  "old": "Irreducible means that only the multiples of the identity commute with Q(x) and Q(p).",
+  "new": "A linear operator on 𝒮(ℝ) that commutes with x and d/dx is a multiple of 1, so the brackets fix Q on all monomials of degree 2 and 3."
  }
 ]

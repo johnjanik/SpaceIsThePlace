@@ -797,13 +797,19 @@ def queue(FS, byk, rows):
     mark = '\n\n## 11. After an answer'
     assert t.count(mark) == 1
     t = t.replace(mark, ('\n' + '\n'.join(moved) if moved else '') + mark)
-    asks = [x for x in packet9b.open_lines(FS) if x['queue'] == 'src-names']
+    lines, looked = packet9b.open_lines(FS)
+    asks = [x for x in lines if x['queue'] == 'src-names']
+    rest = (
+        f' {packet9b.number(len(looked), "more line is", "more lines are")} [settled](charts/r-09b-lookups.md) without opening the text.'
+        if looked
+        else ''
+    )
     if asks:  # one line for all printed texts that a person should open
         mark = '\n\n## 10. Settled since a packet asked'
         assert t.count(mark) == 1
         t = t.replace(
             mark,
-            f"\n| <a id=\"src-names\"></a>src-names | The printed texts in the [open questions of R09b](charts/r-09b.md#open-questions-for-a-person), {len(asks)} lines | Each line names the text and the sentence that rests on it. | [R09b](charts/r-09b.md#open-questions-for-a-person) |"
+            f"\n| <a id=\"src-names\"></a>src-names | The printed texts in the [open questions of R09b](charts/r-09b.md#open-questions-for-a-person), {len(asks)} lines | Each line names the text and the sentence that rests on it.{rest} | [R09b](charts/r-09b.md#open-questions-for-a-person) |"
             + mark,
         )
     n1 = len(re.findall(r'(?m)^\| <a id=', t.split('## 1. Conventions')[1].split('\n## 2.')[0]))

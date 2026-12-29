@@ -96,7 +96,7 @@ Abelian orbit transport with a direction check · [T27](FAMILIES_16_30.md#t27) �
 
 **G** Track the base point and orientation. **T** Compose the chosen deck element with the coefficient representation. **Cn** Distinguish this action from KMS modular time. **Sch** Record gluing and comparison maps separately.
 
-**Evidence.** Cover theorem. Connes–Consani, Theorem 1.1 and equation (4), supply the mapping torus. The indicated loop choice reconciles that presentation with [MA24](OBJECTS_22_ABSOLUTE.md#ma24) using arithmetic Frobenius. Extending the lift beyond abelian transport remains open.
+**Evidence.** Cover theorem. Connes–Consani, Theorem 1.1 and equation (4), supply the mapping torus. The indicated loop choice reconciles that presentation with [MA24](OBJECTS_22_ABSOLUTE.md#ma24) using arithmetic Frobenius. On the adèle class space extending the lift beyond abelian transport remains open. Deninger’s dynamical systems for arithmetic schemes (2018) have a cover for every Galois extension of ℚ, and the return along a closed orbit over an unramified p acts there as a Frobenius element.
 
 **Loss.** Quadratic characters take equal values on an element and its inverse and cannot audit the direction. Arithmetic rescaling also differs from centering and dividing tensor weights by √n.
 
@@ -104,4 +104,4 @@ Abelian orbit transport with a direction check · [T27](FAMILIES_16_30.md#t27) �
 
 ### Sources and related records
 
-Project note *Three Shadows of Absolute Arithmetic Geometry*, §§2–3, 7–8 · [Connes–Consani, Theorem 1.1](https://arxiv.org/abs/2401.08401) · [Bhatt–Scholze, Theorem 5.6](https://arxiv.org/abs/2106.14735) · [Local models](OBJECTS_22_SHTUKAS.md#ma17) · [Periods](CLASSIFIERS_06_REALIZATIONS.md#lc19) · [Prime orbit](CLASSIFIERS_10_SCALING.md#sc02).
+Project note *Three Shadows of Absolute Arithmetic Geometry*, §§2–3, 7–8 · [Connes–Consani, Theorem 1.1](https://arxiv.org/abs/2401.08401) · Deninger, [Dynamical systems for arithmetic schemes](https://arxiv.org/abs/1807.06400), Corollary 3.3 and Theorem 6.1 · Morishita, [On a relation between Deninger’s foliated dynamical systems and Connes–Consani’s adelic spaces](https://arxiv.org/abs/2508.15971) (2025), section 2.2, and Theorem 3.6, which compares both spaces for abelian extensions and reverses the flow · [Bhatt–Scholze, Theorem 5.6](https://arxiv.org/abs/2106.14735) · [Local models](OBJECTS_22_SHTUKAS.md#ma17) · [Periods](CLASSIFIERS_06_REALIZATIONS.md#lc19) · [Prime orbit](CLASSIFIERS_10_SCALING.md#sc02).

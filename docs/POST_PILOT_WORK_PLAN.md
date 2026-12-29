@@ -19,6 +19,7 @@ The owner asked to work through the open packets first and to review once at the
 | [R04 roster](review/PROPOSAL_R04_MANIFESTATIONS.md) | A rule and a list of manifestations from which breadth can be counted. | Owner: the rule and the list. |
 | [R07 registration](review/PROPOSAL_R07_CUBICS.md) | The nodal and the cuspidal cubic, drafted as records with exact limits. | Owner: the registration. Mathematical reviewer: the statements. |
 | [R10](review/charts/r-10.md) | [Release report](review/RELEASE_REPORT.md), [matrix per ID](review/RELEASE_IDS.md) and [every claim in words](review/RELEASE_CLAIMS.md), a test that removes witnesses, a rehearsed first release, and [one page with every open question](review/REVIEW_QUEUE.md) and a recommendation for each. | Owner: answer the questions by ID, then name the accepted subset. |
+| [R11](review/charts/r-11.md) | 113 sentences that call something open or unknown, compared with the results announced up to 29 December 2026: 56 still open, 16 touched by an announced result, 7 corrected, 21 questions of the project, 13 with nothing open. 18 corrections in 16 reviews and one page head, each with a reason, and 42 additions to choose from. | Read the corrections and decide the [open questions](review/charts/r-11.md#open-questions-for-a-person). |
 
 ## Batch 4 handoff · 22 December 2026
 

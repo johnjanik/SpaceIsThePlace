@@ -16,9 +16,11 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
 
-[Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
+[Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 11 consistency packets.
 
 **[Review queue](review/REVIEW_QUEUE.md)** · every question of the packets that waits for a person, each with a recommendation and the rows that an answer resolves.
+
+**[R11 · Open statements and the results of autumn 2026](review/charts/r-11.md)** · 113 sentences read twice against what was announced up to 29 December 2026. No refereed proof settles one of them. 18 corrections and 42 additions to choose from. No claims, relations or decisions. Independent review pending.
 
 **[R06 · Foundations and geometry](review/charts/r-06.md)** · 185 rows, 157 reviews read twice. 185 new components, 72 corrections, 11 code changes. Rows at publication: 104 resolved, 79 partial and 2 ambiguous. No claims, relations or decisions. Independent review pending.
 

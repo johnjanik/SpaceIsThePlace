@@ -175,7 +175,7 @@ For each pilot save the initial discrepancy, expected answer, evidence locator, 
 
 ## 5. Rollout beyond the pilots
 
-See the [post-pilot work plan](POST_PILOT_WORK_PLAN.md) for assigned scopes, dependencies and failure tests, and the [chart inventory](review/CHART_INVENTORY.md) for current evidence coverage.
+See the [work plan](POST_PILOT_WORK_PLAN.md#what-is-left-to-do) for what is left to do, its [history](POST_PILOT_HISTORY.md#chart-packets) for the assigned scopes, dependencies and failure tests, and the [chart inventory](review/CHART_INVENTORY.md) for the current evidence.
 
 1. **First commit series.** Capture WP0. Submit the §2 decision separately. Crosswalk the 34 cards and triage the six relations. Take the finite and Cantor pilots through WP1–WP6 before scaling the method. Publish the first matrix diff and measure unresolved components, evidence gaps and review effort.
 2. **Complete the vertical slice.** Finish pilots 3–8, the chart inventory and the route. Record dependencies outside the pilots as such. Do not infer acceptance of a whole family from a representative.

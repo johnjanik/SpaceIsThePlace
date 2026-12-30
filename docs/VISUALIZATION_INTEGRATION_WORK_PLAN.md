@@ -6,6 +6,8 @@
 
 **Progress:** [checklist](review/visualization/CHECKLIST.md) · [baseline](review/visualization/BASELINE.md) · [E01 source manifest](review/visualization/E01_MANIFEST.md)
 
+**Status on 30 December 2026.** The units A to F of [section 5](#5-delivery-sequence-and-ownership) are built. They wait for readers and for tests on real devices. Unit G has not begun. The [work plan](POST_PILOT_WORK_PLAN.md#what-is-left-to-do) has the steps.
+
 ## 1. What a successful build looks like
 
 Select **E01** on floor 1. The viewer offers six questions about the same pointed elliptic curve. Each answer changes the visible diagram, carries the selection forward and lets the reader inspect why a line, placement or comparison is warranted. Returning restores the previous lens, focus and camera. A reader should be able to answer these questions without opening the repository.

@@ -64,7 +64,7 @@ A change of observation takes 4 ms of script, 6 ms at worst. A step on the compa
 - A mathematical reviewer for the four signatures, the proposed park reasons and the questions listed in [VI03_SIGNATURES.md](VI03_SIGNATURES.md).
 - Live relations for E01 → E05 and E01 → E06, if the signatures are approved.
 - Claims for what analytification loses. Today two review notes carry it.
-- LN-I02 is still evidence pending in the lane registry. LN-D04 has no selectable lane.
+- LN-I02 is still evidence pending in the lane registry. LN-D04 has no selectable lane, see [the queue](../REVIEW_QUEUE.md#relative-lane).
 - WebKit, a physical iPad in both orientations, and a physical Quest.
 
 ## Open before VI05 can close
@@ -77,5 +77,5 @@ A change of observation takes 4 ms of script, 6 ms at worst. A step on the compa
 - A mathematical reviewer for the four signature rows in [VI06_SIGNATURES.md](VI06_SIGNATURES.md).
 - An arithmetic reviewer to accept the continuation (CLM-0328). Diamond–Shurman, Theorem 5.10.2, gives it.
 - An arithmetic reviewer to accept the conductors and newforms (CLM-0329 to CLM-0332). They match two calculations and the table of Martin and Ono, 1997.
-- The chart prints ✓1 on the Gestalt arrow although its only claim is blocked. The mark counts claims of every status, on every chart. The circuit's card says blocked.
+- The chart prints ✓1 on the Gestalt arrow although its only claim is blocked. The mark counts claims of every status, on every chart. The circuit's card says blocked. See [the queue](../REVIEW_QUEUE.md#blocked-arrows).
 - WebKit, a physical iPad and a physical Quest, as above.

@@ -2,6 +2,8 @@
 
 **Baseline:** 19 December 2026 · **Repository:** [johnjanik/SpaceIsThePlace](https://github.com/johnjanik/SpaceIsThePlace) · **Reference:** [SpaceIsThePlace.tex](SpaceIsThePlace.tex) · **Review ledger:** [COVERAGE_MATRIX.md](COVERAGE_MATRIX.md)
 
+**Status on 30 December 2026.** Stages S0 to S2 of [section 3.4](#34-milestones-and-tests) are finished except for [two open items](POST_PILOT_WORK_PLAN.md#later-stages), and S4 has begun. S3, S5 and the Lean project have not begun. The [current work plan](POST_PILOT_WORK_PLAN.md#what-is-left-to-do) lists what is left to do. The text below is the plan of 19 December.
+
 ## Mission and design constraints
 
 The mathematical universe of spaces is not a tree of nested sets. It is a network of categories connected by functors, dualities, correspondences, realization maps, limits and equivalences. Three dimensions are a limitation of the interface, not the mathematical universe. Build a research atlas: a scaffold of planar triptychs at selected dimensional levels, with a rotatable **lens** that reveals this richer structure. The purpose is orientation across mathematics and physics and, ultimately, understanding the adèle class space as a candidate dynamical shadow of the geometry of Spec(Z) over F₁. The established adèle class space is the crown jewel; the absolute shtuka remains an open research target. Neither is assigned infinite dimension by prestige.

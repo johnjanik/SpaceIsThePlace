@@ -1,6 +1,6 @@
 # Packet drafts · rules of the room
 
-One file per packet: `chart-01.md` … `chart-13.md` for C packets, `r-01.md` … `r-10.md` for R packets. Created 21 December 2026 with the [dispatch map](../DISPATCH_READINESS.md); the contract is [POST_PILOT_WORK_PLAN.md](../../POST_PILOT_WORK_PLAN.md) §Assignment contract, which wins over this summary.
+One file per packet: `chart-01.md` … `chart-13.md` for C packets, `r-01.md` … `r-11.md` for R packets. Created 21 December 2026 with the [dispatch map](../DISPATCH_READINESS.md); the contract is [POST_PILOT_WORK_PLAN.md](../../POST_PILOT_WORK_PLAN.md) §Assignment contract, which wins over this summary.
 
 **Header, first lines of every packet file:** assignee · base SHA · reviewer · state (`drafting` · `review` · `integration` · `published`) · next dependency.
 
@@ -10,4 +10,4 @@ One file per packet: `chart-01.md` … `chart-13.md` for C packets, `r-01.md` �
 
 **Publication** is the integrator's, one packet (or one edge, if split) per atomic commit, per the plan's checklist: real IDs assigned against current main, stream appends, exact-edge `support.refs`, card corrections, tests, regenerated bundle, inventory and coverage, fixture updates per [PINNED_FIXTURES.md](../PINNED_FIXTURES.md). Acceptance afterward is the owner's, never the drafter's.
 
-**Ledgers.** The packets on intake rows, R02b, R03b, R06 to R09 and R09b, have a second file such as `r-06-ledger.md` with one line per review. The publisher writes both files from the merged reviews.
+**Ledgers.** The packets on intake rows, R02b, R03b, R06 to R09 and R09b, have a second file such as `r-06-ledger.md` with one line per review. The publisher writes both files from the merged reviews. R11 has two more files: `r-11-statements.md` with one line per sentence, and `r-11-additions.md` with sentences that the owner can choose.

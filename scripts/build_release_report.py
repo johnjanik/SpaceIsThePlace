@@ -4,7 +4,9 @@
 Typed, legacy, navigational, evidence-backed and accepted things are counted
 apart, because each word answers a different question. The starting revision is
 stored in docs/review/release-start.json, so the comparison works in a shallow
-clone. --write refreshes the pages, --start SHA records another start."""
+clone. The snapshots in the coverage matrix, the work plan and the README
+come from here too.
+--write refreshes the pages, --start SHA records another start."""
 import argparse
 import hashlib
 import json
@@ -15,10 +17,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT, IDS, CLAIMS, START = (ROOT / 'docs/review' / n for n in ('RELEASE_REPORT.md', 'RELEASE_IDS.md', 'RELEASE_CLAIMS.md', 'release-start.json'))
-MATRIX, OPEN, CLOSE = ROOT / 'docs/COVERAGE_MATRIX.md', '<!-- snapshot -->', '<!-- /snapshot -->'
+MATRIX, README, PLAN = ROOT / 'docs/COVERAGE_MATRIX.md', ROOT / 'README.md', ROOT / 'docs/POST_PILOT_WORK_PLAN.md'
+QUEUE = ROOT / 'docs/review/REVIEW_QUEUE.md'
+OPEN, CLOSE = '<!-- snapshot -->', '<!-- /snapshot -->'
 PRINCIPLES = ['structure', 'symmetry', 'dimension', 'classification', 'realization']
 FAMILY = {'O': 'Objects', 'Q': 'Classifiers and comparisons', 'T': 'Families', 'X': 'Further names'}
 RESOLUTIONS = ['resolved', 'partial', 'ambiguous', 'missing', 'out-of-scope']
+ASKED = (*range(1, 6), 8)  # the sections of the review queue that ask the owner something
+# Sentences beside the snapshots that hold only while no claim is accepted or no relation has a type.
+UNTIL = {'accepted': ['No review by a mathematician is recorded yet', 'no mathematical statement is accepted', 'No claim is accepted', 'none of it is accepted'],
+         'typed': ['No relation is typed yet', 'no relation has a type']}
 # The pages that explain the claims, in an order in which each one needs only itself and earlier ones.
 PAGES = ['PILOTS_01_02', *(f'PILOT_0{n}' for n in range(3, 9)), 'charts/r-04', 'PROPOSAL_R05_CLASSIF',
          'visualization/VI01_SIGNATURES', 'visualization/VI02_SIGNATURES',
@@ -40,7 +48,17 @@ def digest(value):
 
 
 def bucket(claim):
-    return claim['editStatus'] if claim['editStatus'] in ('accepted', 'blocked') else 'proposed'
+    """The state that the pages name. A claim that another one replaced counts apart and supports nothing."""
+    return {'accepted': 'accepted', 'blocked': 'blocked', 'superseded': 'replaced', 'na': 'replaced'}.get(claim['editStatus'], 'proposed')
+
+
+def usable(claim):
+    return bucket(claim) in ('accepted', 'proposed')
+
+
+def states(status):
+    """0 accepted, 325 proposed, 29 blocked. Replaced claims are named once there are any."""
+    return ', '.join(f'{status[b]} {b}' for b in ('accepted', 'proposed', 'blocked', 'replaced') if status[b] or b != 'replaced')
 
 
 class Source:
@@ -110,7 +128,7 @@ def connections(s):
 
     def row(label, items):
         """items: (typed, navigational, claims)"""
-        good = [any(bucket(c) != 'blocked' and c['mathStatus'] == 'established' for c in cs) for _, _, cs in items]
+        good = [any(usable(c) and c['mathStatus'] == 'established' for c in cs) for _, _, cs in items]
         return [label, len(items), sum(t for t, _, _ in items), sum(not t for t, _, _ in items), sum(n for _, n, _ in items),
                 sum(bool(cs) for _, _, cs in items), sum(good), sum(any(bucket(c) == 'accepted' for c in cs) for _, _, cs in items)]
 
@@ -145,6 +163,11 @@ def intake(s):
         rows.append([name, count['rows'], count['parts'], *(count[r] for r in RESOLUTIONS), count['none']])
     rows.append(['All', whole['rows'], whole['parts'], *(whole[r] for r in RESOLUTIONS), whole['none']])
     return rows
+
+
+def names(s):
+    """The intake rows by family. The release report and the coverage matrix show the same table."""
+    return table(['Family', 'Rows', 'Components', *(r.capitalize().replace('-', ' ') for r in RESOLUTIONS), 'Without a component'], intake(s))
 
 
 def changes(then, now):
@@ -183,9 +206,9 @@ def report(s, start):
     lines += ['## Claims', '']
     kinds = ['established', 'conjectural', 'contested', 'unknown']
     lines += table(['State of the entry', 'Total', *(k.capitalize() for k in kinds)],
-                   [[b.capitalize(), status[b], *(math[b, k] for k in kinds)] for b in ('accepted', 'proposed', 'blocked')])
+                   [[b.capitalize(), status[b], *(math[b, k] for k in kinds)] for b in ('accepted', 'proposed', 'blocked', *(['replaced'] if status['replaced'] else []))])
     lines += ['## Names from the manuscript', '', 'A row counts once, with its least settled component. Resolved identifies what the name refers to.', '']
-    lines += table(['Family', 'Rows', 'Components', *(r.capitalize().replace('-', ' ') for r in RESOLUTIONS), 'Without a component'], intake(s))
+    lines += names(s)
     lines += ['## Decisions', '']
     lines += table(['Event', 'Date', 'Action', 'IDs', 'Proposed by', 'Decided by', 'Status'],
                    [[d['event'], d['date'], d['action'], len(d['successors']), d['proposer']['name'], (d.get('reviewer') or {}).get('name', 'none'), d['status']] for d in s['decisions']])
@@ -223,7 +246,7 @@ def matrix(s):
     event = {i: d['event'] for d in s['decisions'] if d['status'] == 'accepted' for i in d['successors']}
     rows = []
     for rid in sorted(s['records'], key=lambda i: (re.match(r'\D*', i)[0], i)):
-        mine = claims[rid]
+        mine = [c for c in claims[rid] if bucket(c) != 'replaced']
         count = Counter(bucket(c) for c in mine)
         cells = [' '.join(c['id'][4:] + ('*' if bucket(c) == 'blocked' else '') for c in mine if c['predicate'] == p) or 'none' for p in PRINCIPLES]
         rows.append([rid, s['records'][rid]['name'], event.get(rid, 'none'), *cells,
@@ -286,7 +309,7 @@ def reading(s, demonstrated):
         for d in c['dependsOn']:
             if place[d] > place[c['id']]:
                 raise SystemExit(f"{c['id']} needs {d} of a later page")
-    shown = {c['id'] for c in s['claims'] if c['id'] in demonstrated and bucket(c) != 'blocked'}
+    shown = {c['id'] for c in s['claims'] if c['id'] in demonstrated and usable(c)}
     first, later = sorted(FIRST), sorted(shown - FIRST)
     base = sorted({d for c in s['claims'] if c['id'] in later for d in c['dependsOn']} & FIRST)
     lines = ['# Claims to read', '', 'Generated by [build_release_report.py](../../scripts/build_release_report.py). '
@@ -304,12 +327,13 @@ def reading(s, demonstrated):
         mine = of[page]
         head = (ROOT / f'docs/review/{page}.md').read_text(encoding='utf-8').split('\n', 1)[0].removeprefix('# ')
         count = Counter(bucket(c) for c in mine)
-        lines += [f'## {head}', '', f"[Read the page]({page}.md) · {', '.join(f'{count[b]} {b}' for b in ('accepted', 'proposed', 'blocked') if count[b])}", '']
+        lines += [f'## {head}', '', f"[Read the page]({page}.md) · {', '.join(f'{count[b]} {b}' for b in ('accepted', 'proposed', 'blocked', 'replaced') if count[b])}", '']
         rows = []
         for c in sorted(mine, key=lambda c: c['id']):
             scope = ', '.join(f"{'the ' * (k == 'example')}{re.sub(r'[A-Z]', lambda m: ' ' + m[0].lower(), k)} {v}" for k, v in (c.get('domain') or {}).items())
             text = f"{c['predicate'].replace('-', ' ')}: {c['value'].rstrip('.')}." + (f' For {scope}.' if scope else '')
-            state = {'accepted': f" **Accepted** by {(c.get('reviewer') or {}).get('name')}.", 'blocked': f" **Blocked**, {c['mathStatus']}. {c.get('reason')}"}.get(bucket(c), '')
+            state = {'accepted': f" **Accepted** by {(c.get('reviewer') or {}).get('name')}.", 'blocked': f" **Blocked**, {c['mathStatus']}. {c.get('reason')}",
+                     'replaced': f" **Replaced**. {c.get('reason')}"}.get(bucket(c), '')
             number = c['id'][4:]
             rows.append([f'<a id="clm-{number}"></a>{number}', plain(about(c['subject'], s['records'])), plain(text) + plain(state).replace(r'\*\*', '**'), plain(c['hypotheses']),
                          located(c['source']), ' '.join(f'[{d[4:]}](#clm-{d[4:]})' for d in c['dependsOn']) or 'none'])
@@ -317,16 +341,93 @@ def reading(s, demonstrated):
     return '\n'.join(lines)
 
 
+def ready(s):
+    """The principles for which each record has a claim that is not blocked."""
+    cells = {i: set() for i in s['records']}
+    for c in s['claims']:
+        if c['subject']['type'] == 'record' and c['predicate'] in PRINCIPLES and usable(c):
+            cells[c['subject']['ref']].add(c['predicate'])
+    return cells
+
+
+def asked():
+    """Each numbered section of the review queue: its title, its anchor and the number of rows in its table."""
+    found = {}
+    for part in re.split(r'(?m)^## (?=\d+\. )', QUEUE.read_text(encoding='utf-8'))[1:]:
+        head = part.split('\n', 1)[0].strip()
+        rows = max(0, sum(line.startswith('|') for line in part.split('\n')) - 2)
+        found[int(head.split('.', 1)[0])] = (head.split(' ', 1)[1], re.sub(r'[^\w\- ]', '', head.lower()).replace(' ', '-'), rows)
+    return found
+
+
 def headline(s):
     """The snapshot that stands in the coverage matrix."""
     status = Counter(bucket(c) for c in s['claims'])
-    total = intake(s)[-1]
-    named = dict(zip(RESOLUTIONS, total[3:-1]))
-    states = ', '.join(f"{n} {r.replace('-', ' ')}" for r, n in named.items() if n)
-    return (f"**[Component crosswalk](review/CROSSWALK.md)** · [{total[2]} components](../data/review/crosswalk.jsonl) for {total[1] - total[-1]} of {total[1]} rows. "
-            f"By row: {states}, {total[-1]} without a component. These are mapping counts, independent of acceptance.\n\n"
-            f"**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · [claims to read](review/RELEASE_CLAIMS.md) · {len(s['claims'])} claims: "
-            f"{status['accepted']} accepted, {status['proposed']} proposed, {status['blocked']} blocked.")
+    total, (relations, arrows) = intake(s)[-1], connections(s)[:2]
+    cells = ready(s)
+    full, bare = [i for i, c in cells.items() if len(c) == len(PRINCIPLES)], sorted(i for i, c in cells.items() if not c)
+    mine = {i: [bucket(c) for c in s['claims'] if c['subject']['type'] == 'record' and c['subject']['ref'] == i and bucket(c) != 'replaced'] for i in bare}
+    stuck = [i for i in bare if set(mine[i]) == {'blocked'}]
+    others = '' if not bare or not all(mine.values()) else (
+        f" These {len(bare)} have other claims" + (f", and for {' and '.join(stuck)} all of them are blocked." if stuck else '.'))
+    return '\n'.join(['', *names(s),
+                      f"**[Names](review/CROSSWALK.md)** · [{total[2]} components](../data/review/crosswalk.jsonl) for {total[1] - total[-1]} of {total[1]} rows. "
+                      'A row counts once, with its least settled component.', '',
+                      f"**[Records in the viewer](review/RELEASE_IDS.md)** · {len(cells)} records. {sum(map(len, cells.values()))} of their {len(cells) * len(PRINCIPLES)} principle cells have a claim that is not blocked. "
+                      f"{len(full)} records have all five cells and {len(bare)} have none.{others}", '',
+                      f"**[Connections](review/RELEASE_REPORT.md#connections)** · {arrows[1]} chart arrows, {arrows[6]} of them with an established claim that is not blocked. {relations[1]} relations between records, {relations[2]} of them typed.", '',
+                      f"**[Claims](review/RELEASE_CLAIMS.md)** · {len(s['claims'])} claims: {states(status)}. "
+                      'The [release report](review/RELEASE_REPORT.md) has more counts.'])
+
+
+def state(s):
+    """The snapshot that stands in the README."""
+    status = Counter(bucket(c) for c in s['claims'])
+    total, arrows = intake(s)[-1], connections(s)[1]
+    settled = ', '.join(f"{n} {r.replace('-', ' ')}" for r, n in zip(RESOLUTIONS, total[3:-1]) if n)
+    signed = {i for d in s['decisions'] if d['status'] == 'accepted' for i in d['successors']} & set(s['records'])
+    pages = len({page for page, _ in s['reviews'].values()})
+    named = {m['to'] for c in s['crosswalk'] for m in c['maps'] if m['rel'] == 'defines'}
+    defining = sum(f'{page}#{key.lower()}' in named for key, (page, _) in s['reviews'].items())
+    rows = {n: count for n, (_, _, count) in asked().items()}
+    return '\n'.join(['', *table(['In the atlas', 'Number', 'State'], [
+        ['[Names from the manuscript](docs/COVERAGE_MATRIX.md)', total[1], settled],
+        ['[Definitions and notes](docs/COVERAGE_MATRIX.md#45-master-families) behind these names', len(s['reviews']), f'drafts by language models on {pages} pages. {defining} of them define a name'],
+        ['[Records](docs/review/RELEASE_IDS.md) in the viewer', len(s['records']), f'{len(signed)} identities accepted'],
+        ['[Chart arrows](docs/review/CHART_INVENTORY.md)', arrows[1], f"in {len(s['charts'])} charts. {arrows[6]} have an established claim that is not blocked, {arrows[1] - arrows[6]} have none"],
+        ['[Claims](docs/review/RELEASE_CLAIMS.md)', len(s['claims']), states(status)],
+        ['[Questions for a person](docs/review/REVIEW_QUEUE.md)', sum(rows[n] for n in ASKED),
+         f'open, each with a recommendation. {rows[6]} drafts wait for a signature, and {rows[9]} more entries name texts to look up']])]).rstrip()
+
+
+def waiting(s):
+    """The snapshot that stands in the work plan."""
+    status, rows, total, cells = Counter(bucket(c) for c in s['claims']), asked(), intake(s)[-1], ready(s)
+    part = lambda n: f'[{rows[n][0]}](review/REVIEW_QUEUE.md#{rows[n][1]})'
+    return '\n'.join(['', *table(['What waits', 'Number', 'For whom'], [
+        *([f'Questions: {part(n)}', rows[n][2], 'the owner'] for n in ASKED if rows[n][2]),
+        [part(6), rows[6][2], 'a reader, then the owner'],
+        ['[Definitions and notes](COVERAGE_MATRIX.md#45-master-families) behind the names', len(s['reviews']), 'a reader, then the owner'],
+        ['[Proposed claims](review/RELEASE_CLAIMS.md)', status['proposed'], 'a reader, then the owner'],
+        ['[Blocked claims](#blocked-claims)', status['blocked'], 'a convention, a definition or a proof'],
+        ['[Names that are not settled](COVERAGE_MATRIX.md#rows-that-are-not-settled)', total[1] - total[3], 'the owner, a note outside of the repository, or a definition that is not settled yet'],
+        [part(9), rows[9][2], 'somebody with an open network or a library'],
+        [f'Cells in the [table of the {len(cells)} records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones', f"{len(cells) * len(PRINCIPLES) - sum(map(len, cells.values()))} of {len(cells) * len(PRINCIPLES)}", 'new packets']])]).rstrip()
+
+
+def outdated(s):
+    """The sentences of UNTIL that the data contradict by now, with the pages that still have them."""
+    over = [*(UNTIL['accepted'] if any(bucket(c) == 'accepted' for c in s['claims']) else []),
+            *(UNTIL['typed'] if any(e.get('etypes') for e in s['relations']) else [])]
+    return [f'{path.name}: {words}' for path in (README, MATRIX, PLAN, QUEUE) for words in over if words in path.read_text(encoding='utf-8')]
+
+
+def insert(path, text):
+    """The page with a new snapshot between its markers."""
+    old = path.read_text(encoding='utf-8')
+    if old.count(OPEN) != 1 or old.count(CLOSE) != 1:
+        raise SystemExit(f'Check snapshot markers in {path.name}')
+    return old[:old.index(OPEN)] + OPEN + '\n' + text + '\n' + old[old.index(CLOSE):]
 
 
 def main():
@@ -339,16 +440,15 @@ def main():
         START.write_text(json.dumps(snapshot(load(Source(sha=sha)), sha), ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     s = load(Source())
     start = json.loads(START.read_text(encoding='utf-8'))
-    old = MATRIX.read_text(encoding='utf-8')
-    if old.count(OPEN) != 1 or old.count(CLOSE) != 1:
-        raise SystemExit('Check snapshot markers in the coverage matrix')
-    block = old[:old.index(OPEN)] + OPEN + '\n' + headline(s) + '\n' + old[old.index(CLOSE):]
     demonstrated = set(Source().json('data/views/evidence.json')['claims'])
-    for path, text in ((REPORT, report(s, start)), (IDS, matrix(s)), (CLAIMS, reading(s, demonstrated)), (MATRIX, block)):
+    for path, text in ((REPORT, report(s, start)), (IDS, matrix(s)), (CLAIMS, reading(s, demonstrated)),
+                       (MATRIX, insert(MATRIX, headline(s))), (PLAN, insert(PLAN, waiting(s))), (README, insert(README, state(s)))):
         if args.write:
             path.write_text(text, encoding='utf-8')
         elif not path.exists() or path.read_text(encoding='utf-8') != text:
             raise SystemExit(f'Stale {path.name}. Run build_release_report.py --write')
+    if outdated(s):
+        raise SystemExit('Rewrite these sentences, they are no longer true:\n' + '\n'.join(outdated(s)))
     print(f"Release report: {len(s['records'])} records, {len(s['claims'])} claims, {len(s['crosswalk'])} components, {len(s['reviews'])} reviews")
 
 

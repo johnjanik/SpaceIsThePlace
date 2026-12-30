@@ -1,24 +1,81 @@
-# Mathematical taxonomy coverage matrix — families, pilots and object reviews
+# Mathematical taxonomy coverage matrix
 
-**Baseline:** 19 December 2026. Source: [SpaceIsThePlace.tex](SpaceIsThePlace.tex); process: [WORK_PLAN.md](WORK_PLAN.md).
+[State](#state-on-30-december-2026) · [Open rows](#rows-that-are-not-settled) · [Packets](#packets) · [Pilots](#pilots) · [Key](#review-key) · [First table](#45-master-families) · [Release rule](#review-and-release-rule)
 
-This is a progress ledger, not a list of proved statements. Each row is an intake record; aliases and compound labels intentionally remain until disambiguated. T-IDs are stable family identifiers. Other row IDs index source mentions. A row may have several named components (particularly floor bundles) and must be split before acceptance. The manuscript gives mathematical context, but no row has been individually accepted by the user or formally verified.
+Every name in the [manuscript](SpaceIsThePlace.tex) has a row here, 45 families and 750 further names. A row links the definition that this repository gives. Such an entry is called a review here, although it is only a draft. It has MSC2020 codes and notes on the five principles, structure, symmetry, dimension, classification and realization, and on the four languages, those of Grothendieck, Tannaka, Connes and Scholze. IDs that begin with T stand for families. The other IDs count places in the manuscript, so several rows can name one object. A row that names several things has one component for each of them.
 
-**Snapshot:** 45 family rows + 750 further intake rows = 795 review tasks (not unique canonical objects); **0 finalized**, 795 rows linked to draft records, 0 still at intake.
+A row proves nothing. Language models wrote the drafts, no person has accepted a row, and no row is checked in Lean. The [work plan](POST_PILOT_WORK_PLAN.md) lists what is left to do, and the [review queue](review/REVIEW_QUEUE.md) has every question that waits for a person.
 
-**Canonicalization · 21 December 2026** · [WP0 baseline](review/BASELINE.md). Reproduced all four validation runs. [DEC-0000](../data/decisions/log.jsonl) accepts the original 34-ID baseline. [Content wave 1](DESIGN_FREEZE.md) adds ten registered IDs. The accepted §2 amendment governs functor properties. [DEC-0001](../data/decisions/log.jsonl) registers those ten IDs. [R01](review/charts/r-01.md) verifies replay from 34 to 44. Identity acceptance does not approve mathematical claims.
+## State on 30 December 2026
+
+Every row now links a definition or gives the reason why it is still open.
 
 <!-- snapshot -->
-**[Component crosswalk](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. By row: 759 resolved, 21 partial, 14 ambiguous, 1 out of scope, 0 without a component. These are mapping counts, independent of acceptance.
 
-**[Release report](review/RELEASE_REPORT.md)** · [matrix per ID](review/RELEASE_IDS.md) · [claims to read](review/RELEASE_CLAIMS.md) · 354 claims: 0 accepted, 325 proposed, 29 blocked.
+| Family | Rows | Components | Resolved | Partial | Ambiguous | Missing | Out of scope | Without a component |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Objects | 334 | 383 | 326 | 2 | 6 | 0 | 0 | 0 |
+| Classifiers and comparisons | 152 | 428 | 138 | 9 | 4 | 0 | 1 | 0 |
+| Families | 45 | 45 | 45 | 0 | 0 | 0 | 0 | 0 |
+| Further names | 264 | 273 | 250 | 10 | 4 | 0 | 0 | 0 |
+| All | 795 | 1129 | 759 | 21 | 14 | 0 | 1 | 0 |
+
+**[Names](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. A row counts once, with its least settled component.
+
+**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 128 of their 220 principle cells have a claim that is not blocked. 15 records have all five cells and 10 have none. These 10 have other claims, and for A12 and MA10 all of them are blocked.
+
+**[Connections](review/RELEASE_REPORT.md#connections)** · 40 chart arrows, 33 of them with an established claim that is not blocked. 6 relations between records, 0 of them typed.
+
+**[Claims](review/RELEASE_CLAIMS.md)** · 354 claims: 0 accepted, 325 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
 <!-- /snapshot -->
 
-**Wave 1 · 21 December 2026** · All ten registered additions have five evidence cells across Pilots 4–7. CLM-0189–0250 add 60 reviewer-ready and two blocked claims. H03's moduli dimension and world count remain unverified. E05, M06 and M09 stay thin manifestations. The existing E01 and M04 breadth claims still require a reviewed world registry.
+<!-- chart-inventory -->
+**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 arrows (40 with claims, 0 for navigation only, 0 without evidence) · 13/13 overlay links with identity-specific evidence.
+<!-- /chart-inventory -->
 
-[Post-pilot work plan](POST_PILOT_WORK_PLAN.md) · 13 chart packets and 10 consistency packets.
+| State | Meaning |
+|---|---|
+| Resolved | The linked review defines the name as generally as the manuscript uses it. |
+| Partial | A part of the definition is missing, and the reason in the [crosswalk](../data/review/crosswalk.jsonl) names it. |
+| Ambiguous | Several meanings are defined here, and the words of the manuscript fit more than one of them. |
+| Out of scope | The manuscript names no object. |
 
-**[Review queue](review/REVIEW_QUEUE.md)** · every question of the packets that waits for a person, each with a recommendation and the rows that an answer resolves.
+These are the rules of [R06](review/charts/r-06.md#what-a-status-means). The page [Names](review/CROSSWALK.md) of 20 December has an older and weaker meaning of resolved. A resolved row is not accepted. The columns Missing and Without a component are empty now.
+
+## Rows that are not settled
+
+The owner can settle the 14 ambiguous rows with eleven answers, and the queue recommends one for each. The 21 partial rows stay open after that. For 18 of them a construction or a theory has no settled definition. The other three depend on notes outside of this repository. One of these notes, by Ulam.ai, is online, and a person who opens it can settle the weights of X10-035 and the global bound of X10-040.
+
+| State | Rows | What is missing | Next step |
+|---|---|---|---|
+| Ambiguous | O04-009 | Which of three definitions of a differentiable space, all in [L09](OBJECTS_04_SMOOTH.md#l09) | [differentiable-spaces](review/REVIEW_QUEUE.md#differentiable-spaces) |
+| Ambiguous | O05-008 | Which of four uses of the word fractal, all in [G21](OBJECTS_05_METRICS.md#g21) | [fractals](review/REVIEW_QUEUE.md#fractals) |
+| Ambiguous | O06-010 | Which of four kinds of entropy space, all in [I10](OBJECTS_06_INFORMATION.md#i10) | [entropy](review/REVIEW_QUEUE.md#entropy) |
+| Ambiguous | O14-011 | Which of six definitions of a scheme over 𝔽₁, side by side in [DG19](OBJECTS_14_ABSOLUTE.md#dg19) | [f1-schemes](review/REVIEW_QUEUE.md#f1-schemes) |
+| Ambiguous | O19-001 | Which of five kinds of noncommutative scheme, all in [NQ01](OBJECTS_19_CATEGORIES.md#nq01) | [noncommutative-schemes](review/REVIEW_QUEUE.md#noncommutative-schemes) |
+| Ambiguous | O19-020 | Which of five kinds of quantum group, all in [NQ27](OBJECTS_19_QUANTUM.md#nq27) | [quantum-groups](review/REVIEW_QUEUE.md#quantum-groups) |
+| Ambiguous | Q04-007 | Which of three meanings of higher moduli, all in [FL07](CLASSIFIERS_04_MIDDLE.md#fl07) | [higher-moduli](review/REVIEW_QUEUE.md#higher-moduli) |
+| Ambiguous | Q04-008 | Which of three kinds of noncommutative threefold, all in [FL08](CLASSIFIERS_04_MIDDLE.md#fl08) | [nc-threefolds](review/REVIEW_QUEUE.md#nc-threefolds) |
+| Ambiguous | Q04-017 | Which of three moduli problems of the Niemeier lattices, all in [SX36](SUPPLEMENTAL_08_COMPLEX.md#sx36) | [niemeier-moduli](review/REVIEW_QUEUE.md#niemeier-moduli) |
+| Ambiguous | Q08-012 | Whether a configuration space holds points of a manifold ([PH36](CLASSIFIERS_08_QUANTUM.md#ph36)) or fields ([DY14](OBJECTS_21_MAPPINGS.md#dy14)) | [configuration-spaces](review/REVIEW_QUEUE.md#configuration-spaces) |
+| Ambiguous | X05-009 X05-024 X05-025 X05-026 | Which readings of duality ([SX41](SUPPLEMENTAL_05_MEANINGS.md#sx41)), fibration ([SX42](SUPPLEMENTAL_05_MEANINGS.md#sx42)), boundary ([SX73](SUPPLEMENTAL_05_RELATIONS.md#sx73)) and compactification ([P19](OBJECTS_02_COMPACT.md#p19), [SX74](SUPPLEMENTAL_05_RELATIONS.md#sx74)) are meant | [relation-words](review/REVIEW_QUEUE.md#relation-words) |
+| Partial | O22-007 Q06-021 Q07-010 X10-030 | Absolute shtukas and their geometry. The tests, the space with its action, the zeros and poles and the condition at infinity are not chosen. [MA07](OBJECTS_22_SHTUKAS.md#ma07) has the shape that Scholze proposed, and [MA18](OBJECTS_22_SHTUKAS.md#ma18) the axioms of a text from December 2026. Q07-010 also names absolute arithmetic geometry as a whole, and there the tests below ℤ, the covers and the comparison with Spec ℤ are not chosen either | A new reading when a definition is published, see [src-autumn](review/REVIEW_QUEUE.md#src-autumn). For the second part of Q07-010 a choice of the base, as in the next line |
+| Partial | O22-010 X10-031 Q11-001 Q11-002 Q11-003 Q11-004 Q11-005 X10-041 X10-042 X10-043 | The motivic dynamical Gestalt and its parts. The base, its tests, the monoid that acts and the category of motives are not chosen. [MA10](OBJECTS_22_ABSOLUTE.md#ma10) lists the requirements, and [AC01](CLASSIFIERS_11_BASE.md#ac01) and the reviews after it the benchmarks | A choice by the owner, or a construction |
+| Partial | X10-015 | A base below ℤ with all properties that Spec ℤ over 𝔽₁ is asked to have. No such base is established, and [DG17](OBJECTS_14_ABSOLUTE.md#dg17) lists the properties | [f1](review/REVIEW_QUEUE.md#f1) confirms the reading. The row stays open |
+| Partial | Q08-018 X09-032 | A definition of M-theory. [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) defines the limit at low energy | Open physics |
+| Partial | Q08-019 | A definition of quantum gravity. [PH19](CLASSIFIERS_08_GRAVITY.md#ph19), [PH39](CLASSIFIERS_08_GRAVITY.md#ph39) and [PH40](CLASSIFIERS_08_GRAVITY.md#ph40) define models without a proved limit | Open physics |
+| Partial | X10-032 X10-035 X10-040 | The full extent of arithmetic Gaussian geometry, the weights of the chains of partitions, and the product inequality beyond the finite split case. These parts stand only in notes outside of this repository. [MA19](OBJECTS_22_GAUSSIAN.md#ma19) to [MA23](OBJECTS_22_GAUSSIAN.md#ma23) define the finite constructions | [notes-online](review/REVIEW_QUEUE.md#notes-online) and [gaussian-note](review/REVIEW_QUEUE.md#gaussian-note) |
+| Out of scope | Q04-020 | Floor 196, which the manuscript calls a placeholder | [floor-196](review/REVIEW_QUEUE.md#floor-196) recommends to drop the row |
+
+## Packets
+
+A packet is one round of work with a page of its own. The numbers in this section are those of the day on which it was published. Every packet waits for an independent reviewer.
+
+### Names and definitions
+
+**[R02 · Family index](review/charts/r-02.md)** · The index of the 45 families as navigation headings, 44 of them with a direct example. There T43 has a proposed comparison only. Since R09b the heading of [ST20](OBJECTS_15_TOPOI.md#st20) names T43, and the Range line of [T43](FAMILIES_31_45.md#t43) has a model with the axiom of Kock and Lawvere. A heading that resolves approves no object.
+
+**[R03 · Classifier foundations](review/charts/r-03.md)** · 73 rows and 99 specialist readings. 14 rows kept their components and 59 got scoped ones. No floor and no live identity changed.
 
 **[R06 · Foundations and geometry](review/charts/r-06.md)** · 185 rows, 157 reviews read twice. 185 new components, 72 corrections, 11 code changes. Rows at publication: 104 resolved, 79 partial and 2 ambiguous. No claims, relations or decisions. Independent review pending.
 
@@ -26,53 +83,70 @@ This is a progress ledger, not a list of proved statements. Each row is an intak
 
 **[R08 · Operators, absolute families and motives](review/charts/r-08.md)** · 172 rows, 129 reviews read twice. 176 new components, 65 corrections, 10 code changes. Rows at publication: 67 resolved, 102 partial and 3 ambiguous. No claims, relations or decisions. Independent review pending.
 
-**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 470 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
-
 **[R09 · Cross-family sweep](review/charts/r-09.md)** · 140 rows, 95 reviews read twice. 180 new components, 246 corrections, 11 code changes. Rows at publication: 121 resolved, 14 partial and 5 ambiguous. Three claims are more precise and none is new. No relations or decisions. Independent review pending.
 
 **[R03b · Classifiers, second reading](review/charts/r-03b.md)** · 73 rows, 99 reviews read twice. 122 new components, 60 corrections, 15 code changes. Rows at publication: 38 resolved, 1 out of scope, 28 partial and 6 ambiguous. No claims, relations or decisions. Independent review pending.
 
 **[R02b · Families, second reading](review/charts/r-02b.md)** · 45 rows, 45 reviews read twice. 0 new components, 18 corrections, 5 code changes. Rows at publication: 14 resolved and 31 partial. No claims, relations or decisions. Independent review pending.
 
-**[C03 · Automorphic forms](review/charts/chart-03.md)** · One new parent, three partial components, three proposed claims and three newly supported edges. No new blocks. No decisions. Independent review pending.
+**[R09b · Names, second round](review/charts/r-09b.md)** · 406 names read again after R09: 369 resolved, 20 partial and 17 ambiguous. 88 new reviews and 547 changes, then 470 changes after all reviews were read side by side. No claims, relations or decisions. Independent review pending.
 
-**[C09 · Geometric Langlands](review/charts/chart-09.md)** · Three new parents, four partial components, two proposed claims and two newly supported edges. No new blocks. No decisions. Independent review pending.
+**[R11 · Open statements and the results of autumn 2026](review/charts/r-11.md)** · 113 sentences read twice against what was announced up to 29 December 2026. No refereed proof was found that settles one of them, and the searches are weak evidence for the last weeks of December. 18 corrections and 42 additions to choose from. No claims, relations or decisions. Independent review pending.
 
-**[C12 · Mathematical physics](review/charts/chart-12.md)** · Five new parents and five partial components. Three newly supported edges, all three claims blocked for theorem use. No decisions. Independent review pending.
+### Charts
 
-**[R04 · Measurement review](review/charts/r-04.md)** · 17 broad readings remain blocked. One new scoped proposal, 0315, supports F02 on its finite triple. No changes to parents, components, support or decisions. Independent review pending.
+All 40 arrows of the ten charts have claims. The last column names the arrows whose claims are all blocked, seven in total. The [chart inventory](review/CHART_INVENTORY.md) lists every arrow with its claims.
 
-**[C13 · Absolute comparisons](review/charts/chart-13.md)** · DG11 receives two proposed claims, bringing direct record coverage to 44/44. Six existing conjectures remain blocked. No changes to parents, components, chart support or decisions. Independent review pending.
+| Packet | Arrows | Claims of the packet | Arrows with blocked claims only |
+|---|---|---|---|
+| [C01 · Abelian class field theory](review/charts/chart-01.md) | reciprocity, real, heckeL, flow | 0251 to 0259 | none |
+| [C02 · Abelian comparisons](review/charts/chart-02.md) | motL, trace | 0283 to 0286 | none. The trace formula holds for a finite set of places, and alone it gives no global positivity, see 0286 |
+| [C03 · Automorphic forms](review/charts/chart-03.md) | converse, shimura, congruences. It also reads explicit, hasseweil, etale, modularity, flow and gestalt from the pilots again | 0302 to 0304 | gestalt, 0187 from [Pilot 8](review/PILOT_08.md) |
+| [C04 · Function fields](review/charts/chart-04.md) | gln, excursion, shtukacoh | 0260 to 0266 | none |
+| [C05 · Function-field factors](review/charts/chart-05.md) | grothL, stdL | 0287 to 0290 | none. Purity needs a further hypothesis, see 0288 |
+| [C06 · Local arithmetic](review/charts/chart-06.md) | llc, wdeps, smeps | 0267 to 0275 | none |
+| [C07 · Local parameters](review/charts/chart-07.md) | fsparam, geomize | 0291 to 0298, three of them on the record Z20 | none |
+| [C08 · Local geometric Langlands](review/charts/chart-08.md) | ffcenter, locprog | 0276 to 0282 | none. The conjecture 0282 is blocked |
+| [C09 · Global geometric Langlands](review/charts/chart-09.md) | gle, eigen | 0305, 0306 | none |
+| [C10 · Analytic geometric Langlands](review/charts/chart-10.md) | efk | 0310 to 0312 | none. The conjecture 0312 is blocked |
+| [C11 · Quantum geometric Langlands](review/charts/chart-11.md) | qgl, walg | 0299 to 0301 | none. The global equivalence 0300 is blocked, see [R11](review/charts/r-11.md) |
+| [C12 · Mathematical physics](review/charts/chart-12.md) | sdual, kwa, kwb | 0307 to 0309 | all three, as predictions of physics |
+| [C13 · Absolute comparisons](review/charts/chart-13.md) | gl1flow, toGestalt, gestaltSh, f1Sh and periods, read again | 0313, 0314 on the record DG11 | toGestalt, gestaltSh and f1Sh, 0183 to 0185 from Pilot 8. The claim 0186 on periods says only which data are missing and gives no comparison |
 
-**[C10 · Analytic geometric Langlands](review/charts/chart-10.md)** · One new parent, one partial component, two proposed claims and one blocked generalization. Final unsupported edge linked. No decisions. Independent review pending.
+### Records, measurements and relations
 
-**[R05 · classif prototype](review/PROPOSAL_R05_CLASSIF.md)** · CLM-0077 and CLM-0333 to 0336. Five proposed steps, each with a claim, and a computed pointed comparison on the Weierstrass cover. Review pending. No changes to components, parents, blocks, edges or decisions.
+**[R01 · Registration](review/charts/r-01.md)** · John Janik accepted the first 34 identities (DEC-0000) and the ten of content wave 1 (DEC-0001) on 21 December 2026. Both events stand in the [log](../data/decisions/log.jsonl), and a check script replays them. An accepted identity says that an ID names one object. It accepts no statement about the object. The ten later records have the claims 0189 to 0250, with an entry in each of the five columns of the tables under [Pilots](#pilots). Two of these claims are blocked, 0242 on the moduli dimension of H03 and 0243 on its number of worlds. Five of the ten have no floor. B01 and B02 are parked with a reason, and E05, M06 and M09 are manifestations that the scaffold does not place.
 
-**[R05 · Inference](review/charts/r-05.md)** · Twelve notions and six proposed decompositions tested. Independent review pending. No new parents, components, claims, support, blocks or decisions.
+**[R04 · Measurement review](review/charts/r-04.md)** · 17 broad readings are blocked. Eight of them need a convention or a definition, and nine need a reviewed list of realizations. A choice alone does not settle every one, see [Blocked claims](POST_PILOT_WORK_PLAN.md#blocked-claims). The narrower claim 0315 gives F02 a value on its finite triple.
 
-**[R03 · Classifier foundations](review/charts/r-03.md)** · 73 intake rows, 99 specialist readings. Preserve 14 existing parents and add scoped mappings for 59. Review pending. No floor or live identity changed.
+**[R05 · Inference](review/charts/r-05.md)** · Twelve notions of sameness and a proposed decomposition for each of the six relations. The first one is worked out for [classif](review/PROPOSAL_R05_CLASSIF.md) in five steps with claims of their own, 0077 and 0333 to 0336. No relation is typed yet.
 
-**[C02 · Abelian comparisons](review/charts/chart-02.md)** · Claims 0283–0286. motL and trace scoped separately. No global positivity inference.
+### Views
 
-**[C05 · Function-field factors](review/charts/chart-05.md)** · Claims 0287–0290. grothL and stdL use geometric Frobenius on a common open. Purity remains conditional.
+A visualization packet adds no row. It shows claims of the records in the viewer and marks them as proposed. The [checklist](review/visualization/CHECKLIST.md) has the tests, the measurements and what each packet still needs.
 
-**[C07 · Local parameters](review/charts/chart-07.md)** · Claims 0291–0298. Z20 now has direct claims. 43/44 IDs have direct evidence. DG11 remains for C13.
+| Packet | What the viewer shows | Claims behind it |
+|---|---|---|
+| VI00 | One selected object in all four views, a card with the evidence, links that lead back to the same place | [Manifest of E01](review/visualization/E01_MANIFEST.md) |
+| VI03 and VI04, [signatures](review/visualization/VI03_SIGNATURES.md) | From E01 to E02, E03, E05 and E06 and back, with real and complex dimension | Pilot 5, 0054 to 0071, 0075 to 0077, 0082 to 0092 and 0220 to 0224 |
+| VI05 | Two elliptic curves over ℚ that some observations separate and others do not | 0316 to 0327, with 0068, 0071, 0086 and 0091 |
+| VI06, [signatures](review/visualization/VI06_SIGNATURES.md) | An elliptic curve in the Langlands chart, with its L-function reached in two ways | 0078 to 0081, with 0070, 0072 to 0074, 0086, 0092, 0320 to 0323 and 0328 to 0332. 0302 and 0303 are cited only for the reverse directions |
+| VI01, [signatures](review/visualization/VI01_SIGNATURES.md) | The classes to which E01 belongs, and what changes when its origin is forgotten | 0337 to 0351, with 0054 |
+| VI02, [signatures](review/visualization/VI02_SIGNATURES.md) | The pullback square that says what a point of the classifier E04 is | 0077, 0333 to 0336 and 0352 to 0354, with 0054, 0066 to 0068, 0090, 0091, 0316 to 0319, 0346 and 0347 |
 
-**[C11 · Quantum geometric Langlands](review/charts/chart-11.md)** · Claims 0299–0301. Global equivalence 0300 blocked. Principal W comparison uses its own endpoints. Independent review pending.
+### Release and drafts to sign
 
-[R02 family index](review/charts/r-02.md) · 45 navigation headings, 44 direct consumer examples. There T43 has a proposed comparison only. Since R09b the heading of [ST20](OBJECTS_15_TOPOI.md#st20) names T43, and the Range line of [T43](FAMILIES_31_45.md#t43) has a model with the axiom of Kock and Lawvere. Heading resolution carries no object approval.
+**[R10 · Bounded release](review/charts/r-10.md)** · The release report, a matrix per ID, every claim in words and a rehearsal on a copy. It proposes 62 claims as the first accepted subset. No claim is accepted yet.
 
-**[C01 · Abelian / class field (GL₁)](review/charts/chart-01.md)** · real, reciprocity, heckeL, flow. Claims 0251–0259 await independent review.
+**[Typed applications](review/AMENDMENT_DRAFT_R05_APPLICATIONS.md)** · A format in which a relation names its terms, maps and witnesses, tried on all six relations. Eight decisions for the owner.
 
-**[C04 · Global function-field](review/charts/chart-04.md)** · gln, excursion, shtukacoh. Claims 0260–0266 await independent review.
+**[Realizations that count](review/PROPOSAL_R04_MANIFESTATIONS.md)** · A rule and a first list for the lane of realization breadth, which shows demo numbers today. Eleven decisions for the owner.
 
-**[C06 · Local arithmetic (p-adic)](review/charts/chart-06.md)** · llc, wdeps, smeps. Claims 0267–0275 await independent review.
+**[Nodal and cuspidal cubic](review/PROPOSAL_R07_CUBICS.md)** · Two new records with 14 claims and three degenerations, the first relations of type ET05. The owner decides on the registration.
 
-**[C08 · Local geometric Langlands](review/charts/chart-08.md)** · ffcenter and locprog. Claims 0276–0281 await review. General fiber transport 0282 is conjectural and blocked. The two new components are scoped comparisons.
+## Pilots
 
-<!-- chart-inventory -->
-**[Chart inventory](review/CHART_INVENTORY.md)** · 10 charts · 36 worlds · 4 operations · 40 edges (40 with claims, 0 navigation, 0 unreviewed) · 13/13 overlay links with identity-specific evidence.
-<!-- /chart-inventory -->
+The pilots worked eight groups of records in depth before the packets began. Their tables come from the claims, and a cell with several numbers has several claims.
 
 <!-- pilot-08 -->
 ### [Pilot 8 · The adelic crown](review/PILOT_08.md)
@@ -244,6 +318,8 @@ Each cell lists [claim numbers](../data/claims/claims.jsonl) and their editorial
 Pilot cells · 1 blocked · 27 reviewer-ready. Presentation review remains open.
 
 <!-- /first-pilots -->
+
+## Register
 
 [Ontology rules](ONTOLOGY.md) · [Foundations and quotients](FOUNDATIONS.md) · [Classifiers and dimensions](DIMENSIONS.md) · [Arithmetic](ARITHMETIC.md)
 

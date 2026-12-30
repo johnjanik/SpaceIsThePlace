@@ -33,7 +33,7 @@ Then browse `https://<server-ip>:8082` in the Quest Browser and accept the self-
 
 ## Integration suite
 
-After `npm run build`: `npm run test:integration` (Chromium). For the WebKit pass on macOS: `npx playwright install webkit`, then `node test/integration.mjs --browser=webkit`. The suite serves `dist/` itself, checks the frozen validation counts, all four views against the accepted contract, search, and a bundle budget guard on the eager chunk.
+Install the browser once with `npx playwright install chromium`. After `npm run build`: `npm run test:integration` (Chromium). For the WebKit pass on macOS: `npx playwright install webkit`, then `node test/integration.mjs --browser=webkit`. The suite serves `dist/` itself, checks the frozen validation counts, all four views against the accepted contract, search, and a bundle budget guard on the eager chunk.
 
 ## Following a crossing
 

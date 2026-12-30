@@ -108,6 +108,18 @@ check(f'and {len(accepted)} claims: {release.ranges(accepted)}.' in page and f'{
 check(words.count('**Accepted** by Test Person.') == len(subset), 'the reading list does not show the acceptance')
 shutil.rmtree(signed.parent)
 
+# The sentences beside the snapshots: true now, and named as soon as a claim is accepted or a relation has a type.
+check(not release.outdated(live), 'a sentence beside a snapshot is out of date')
+if not any(release.bucket(c) == 'accepted' for c in live['claims']):
+    check({line.split(':')[0] for line in release.outdated(after)} == {'README.md', 'COVERAGE_MATRIX.md', 'POST_PILOT_WORK_PLAN.md', 'REVIEW_QUEUE.md'}, 'an acceptance leaves a wrong sentence behind')
+
+# A replaced claim fills no cell and is counted apart.
+old = next(c for c in live['claims'] if c['id'] == 'CLM-0054')
+swapped = dict(live, claims=[dict(c, editStatus='superseded', reason='Replaced in a test.') if c is old else c for c in live['claims']])
+check(old['predicate'] in release.ready(live)['E01'] and old['predicate'] not in release.ready(swapped)['E01'], 'a replaced claim still fills a cell')
+check(release.states(release.Counter(release.bucket(c) for c in swapped['claims'])).endswith(', 1 replaced') and 'Replaced in a test.' in release.reading(swapped, demonstrated),
+      'the pages do not name a replaced claim')
+
 check(release.ranges(['CLM-0001', 'CLM-0002', 'CLM-0004', 'CLM-0005', 'CLM-0006']) == '0001, 0002, 0004 to 0006', 'ranges')
 
 # A claim that needs a later page would break the reading order.

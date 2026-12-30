@@ -91,9 +91,8 @@ readers(text, pages)
 first = entries(text)[0][0]
 settled = next(row for row, parts in sorted(crosswalk().items()) if worst(parts) == 'resolved')
 line = next(line for line in text.splitlines() if line.startswith(f'| <a id="{first}">'))
-cells = line.split(' | ')
 must_fail(first, queue, text.replace(line, line + '\n' + line))
-must_fail(settled, queue, text.replace(line, ' | '.join([*cells[:3], settled, *cells[4:]])))
+must_fail(settled, queue, f'{text}\n| <a id="probe"></a>probe | Question | Answer | {settled} | [R06](charts/r-06.md) |\n')
 must_fail('charts/r-99.md', queue, text + '\n[lost](charts/r-99.md)\n')
 packet = packets['r-06.md']
 question = questions(packet)[0]
@@ -105,7 +104,7 @@ must_fail('charts/chart-02.md', readers, text.replace('[C01](charts/chart-01.md)
 ledger = (root / 'docs/COVERAGE_MATRIX.md').read_text(encoding='utf-8')
 rows = unsettled(ledger)
 if rows:  # the first open row, whichever it is by now: under a wrong state, then in place of another one
-    state, row = re.search(r'(?m)^\| (Partial|Ambiguous) \| ([OQTX]\d\d\S*)', ledger).groups()
-    must_fail(row, unsettled, ledger.replace(f'| {state} | {row}', f'| Missing | {row}', 1))
+    state, row = re.search(r'(?m)^\| (Partial|Ambiguous|Missing|Out of scope) \| ([OQTX]\d\d\S*)', ledger).groups()
+    must_fail(row, unsettled, ledger.replace(f'| {state} | {row}', f"| {'Partial' if state == 'Missing' else 'Missing'} | {row}", 1))
     must_fail(row, unsettled, ledger.replace(f'| {state} | {row}', f'| {state} | {settled}', 1))
 print(f'Review queue: {len(ids)} entries answer {asked} open questions of {len(PACKETS)} packets, {len(pages)} pages have a reader, the matrix lists {rows} open rows, {8 + 2 * bool(rows)} broken copies caught')

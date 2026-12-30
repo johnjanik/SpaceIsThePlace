@@ -13,6 +13,7 @@ DATA = ROOT / "data"
 def build(data_dir=None):
     data_dir = pathlib.Path(data_dir) if data_dir else DATA
     claims = [json.loads(l) for l in open(data_dir / "claims/claims.jsonl", encoding="utf-8") if l.strip()]
+    claims = [c for c in claims if c.get("editStatus") not in ("superseded", "na")]  # these support nothing, so no card counts them
     records = {}
     totals = {"claims": len(claims), "accepted": 0, "proposed": 0, "blocked": 0}
     for c in claims:

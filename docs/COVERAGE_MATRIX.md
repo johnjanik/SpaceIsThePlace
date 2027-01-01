@@ -22,11 +22,11 @@ Every row now links a definition or gives the reason why it is still open.
 
 **[Names](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. A row counts once, with its least settled component.
 
-**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 167 of their 220 principle cells have a claim that is not blocked. 23 records have all five cells and 3 have none. These 3 have other claims, and for A12 and MA10 all of them are blocked.
+**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 183 of their 220 principle cells have a claim that is not blocked. 30 records have all five cells and 3 have none. These 3 have other claims, and for A12 and MA10 all of them are blocked.
 
 **[Connections](review/RELEASE_REPORT.md#connections)** · 40 chart arrows, 33 of them with an established claim that is not blocked. 6 relations between records, 0 of them typed.
 
-**[Claims](review/RELEASE_CLAIMS.md)** · 393 claims: 0 accepted, 364 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
+**[Claims](review/RELEASE_CLAIMS.md)** · 409 claims: 0 accepted, 380 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
 <!-- /snapshot -->
 
 <!-- chart-inventory -->
@@ -72,6 +72,8 @@ The owner can settle the 14 ambiguous rows with eleven answers, and the queue re
 A packet is one round of work with a page of its own. The numbers in this section are those of the day on which it was published. Every packet waits for an independent reviewer.
 
 ### Names and definitions
+
+**[R13 · From two embeddings to one sign](review/charts/r-13.md)** · 16 proposed claims fill seven cards, M03 through M09. The source floor stays at zero. Pilot 6 checks the projectors, local factors and reciprocity. No change to parents, components, supported arrows, blocks or decisions. Independent review pending.
 
 **[R12 · A prime through eight records](review/charts/r-12.md)** · 39 proposed claims and one reused dimension claim on eight cards. No change to source parents, components, supported chart occurrences, blocked claims or human decisions. The [checks](../scripts/check_adelic_cards.py) cover both stabilizer witnesses and the odd prime restriction. The repository checks and core tests passed on 1 January 2027. Chromium integration verified all eight cards. Independent review pending.
 

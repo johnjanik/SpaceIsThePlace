@@ -152,7 +152,7 @@ for (const id of ['B01','B02']) {
 }
 for (const id of ['E05','M06','M09']) {
   const card = wave[id];
-  ok(!card.tile && !card.chips.length && card.name?.startsWith(id + ' · ') &&
+  ok(!card.tile && card.chips.length === (id === "E05" ? 0 : 5) && card.name?.startsWith(id + ' · ') &&
      card.name !== id + ' · ' + id, id + ' named manifestation without a floor', JSON.stringify(card));
 }
 

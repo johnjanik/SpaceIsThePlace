@@ -666,7 +666,7 @@
    "status": "registered",
    "panel": "cls",
    "text": "Sign summand of the Artin motive of Spec ℚ(i), rank 1 and weight 0. Five chart dots illustrate the comparison.",
-   "src": "docs/ARITHMETIC.md",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m04",
    "measurements": {
     "LN-D03": 0,
     "LN-SY01": 0,
@@ -684,7 +684,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "0 · LN-D03 of source; rank 1 labelled",
+     "text": "The source has Krull dimension 0. The image of the sign projector has dimension 1 over ℚ.",
      "rank": "theorem"
     },
     "C": {
@@ -702,27 +702,93 @@
   },
   {
    "id": "M05",
-   "name": "M05",
+   "name": "Quadratic Galois character of ℚ(i)",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Quadratic Galois character; Frobenius at odd p acts by χ₋₄(p).",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m05",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The quadratic character factors through the two automorphisms of ℚ(i)."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "The image is finite. Its ℓ-adic Lie dimension is 0."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The coefficient line has dimension 1 over ℚ_ℓ. At 2 its inertia invariants have dimension 0."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The kernel fixes ℚ(i). Its quotient has just one nontrivial character into {±1}."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "At odd p, Frobenius sends i to iᵖ in the residue field. The sign is +1 at 5 and −1 at 3."
+    }
+   }
   },
   {
    "id": "M07",
-   "name": "M07",
+   "name": "Quadratic Hecke character of ℚ(i)",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Hecke character corresponding to M05 by class field reciprocity.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m07",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "A quadratic Hecke character of A04 with finite conductor 4 and odd parity at infinity."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Multiplying by a diagonal nonzero rational leaves the character unchanged."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The complex representation has dimension 1. Its image has order 2."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "On the normalized representative of A04, the unit at 2 modulo 4 determines the sign."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Odd uniformizers give χ₋₄(p). At 2 the local character takes 2 to +1 and the unit 3 to −1."
+    }
+   }
   },
   {
    "id": "M08",
-   "name": "M08",
+   "name": "Dirichlet beta function",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Dirichlet beta function; local factors M09, trivial at the ramified prime 2.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m08",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The beta series starts 1 − 3⁻ˢ + 5⁻ˢ − 7⁻ˢ and continues over odd integers."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Conjugating s conjugates β(s), since every coefficient is real."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The domain is an open half-plane of complex dimension 1. This measures the variable s."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The coefficients identify the sign series. The full permutation series also has a zeta factor."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Multiply the local factors M09. At 2 the factor is 1, so even indices contribute nothing."
+    }
+   }
   },
   {
    "id": "MA10",
@@ -888,7 +954,7 @@
    "status": "registered",
    "panel": "cls",
    "text": "Rational permutation motive of M01: rank 2; the projectors (1±c)/2 split it as trivial ⊕ sign, with sign summand M04.",
-   "src": "docs/ARITHMETIC.md",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m03",
    "measurements": {
     "LN-D03": 0,
     "LN-SY01": 2,
@@ -905,7 +971,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "0 · LN-D03 of source; rank 2 labelled",
+     "text": "The source has Krull dimension 0. The two embeddings span a rational plane of dimension 2.",
      "rank": "theorem"
     },
     "C": {
@@ -928,7 +994,29 @@
    "kind": "manifestation record",
    "status": "registered",
    "text": "Primitive Dirichlet character χ₋₄ of conductor 4: 1 on 1 and −1 on 3 modulo 4; extended by zero on even integers.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m06",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The primitive Dirichlet character χ₋₄ has conductor 4."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "On the units modulo 4 the character respects multiplication."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The units act on a one-dimensional rational vector space. The 4 measures conductor."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The nontrivial character takes 1 to +1 and 3 to −1 modulo 4."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Extend by zero on even integers. On odd primes read the Frobenius sign of M05."
+    }
+   }
   },
   {
    "id": "M09",
@@ -936,7 +1024,29 @@
    "kind": "manifestation record",
    "status": "registered",
    "text": "Local Artin factor for M05: inverse determinant of 1 − p^{−s}·arithmetic Frobenius on inertia invariants; invariant rank 1 at odd p, 0 at 2; the Euler product gives M08 for Re s > 1.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m09",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Take the reciprocal of the determinant of 1 − T·Frobenius on inertia invariants."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "At odd primes Frobenius acts on the invariant line by the quadratic sign."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The invariant space has dimension 1 at odd primes and 0 at 2. The original line survives as a representation."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At 2, 3 and 5 the denominators are 1, 1 + T and 1 − T. These distinguish ramified, inert and split primes here."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The product over finite primes gives the beta function for Re(s) > 1."
+    }
+   }
   },
   {
    "id": "E05",

@@ -3,9 +3,9 @@
  "generatedBy": "scripts/build_review_view.py",
  "note": "Derived display data. The claim stream (data/claims/claims.jsonl) is authoritative for status and scope; never edit this file by hand.",
  "totals": {
-  "claims": 393,
+  "claims": 409,
   "accepted": 0,
-  "proposed": 364,
+  "proposed": 380,
   "blocked": 29
  },
  "records": {
@@ -171,37 +171,37 @@
   },
   "M03": {
    "accepted": 0,
-   "proposed": 7,
+   "proposed": 8,
    "blocked": 0
   },
   "M04": {
    "accepted": 0,
-   "proposed": 6,
+   "proposed": 7,
    "blocked": 2
   },
   "M05": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 8,
    "blocked": 0
   },
   "M06": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "M07": {
    "accepted": 0,
-   "proposed": 2,
+   "proposed": 6,
    "blocked": 0
   },
   "M08": {
    "accepted": 0,
-   "proposed": 4,
+   "proposed": 8,
    "blocked": 0
   },
   "M09": {
    "accepted": 0,
-   "proposed": 7,
+   "proposed": 9,
    "blocked": 0
   },
   "MA10": {

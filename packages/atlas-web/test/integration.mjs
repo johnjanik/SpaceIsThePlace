@@ -133,6 +133,21 @@ ok(comparisons.M06[4].includes('zero') && comparisons.M07[4].includes('2 to +1')
 ok(comparisons.E06[1].includes('non-CM') && comparisons.fE[3].includes('−2 and +2') &&
    comparisons.LEs[3].includes('different coefficients at 5'), 'CM boundary and fifth coefficients');
 
+const scoped = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['B01', 'H02', 'Z20', 'DG11']) {
+    ATLAS_APP.select(id);
+    rows[id] = Array.from(document.querySelectorAll('#insp .chip5'), el => el.textContent);
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(scoped.B01[2].includes('parked') && scoped.B01[2].includes('even degree') &&
+   scoped.H02[3].includes('parked') && scoped.H02[3].includes('isotopic'), 'CW and metric moduli scopes');
+ok(scoped.Z20[2].includes('C-fiber') && scoped.Z20[4].includes('colength 0 and 1') &&
+   scoped.DG11[2].includes('Prime chains') && scoped.DG11[4].includes('ℤ[t]'),
+   'untilt fiber, order and monoid base change');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};

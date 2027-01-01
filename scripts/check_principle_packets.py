@@ -44,3 +44,24 @@ for p, ids in [(3, ('0320', '0322')), (5, ('0321', '0323'))]:
 check({'CLM-0321', 'CLM-0323'} <= set(claims['CLM-0421']['dependsOn'])
       and claims['CLM-0421']['domain']['prime'] == 5
       and '−2 and +2' in claims['CLM-0421']['value'], 'CLM-0421 ordered fifth coefficients')
+
+verify(15, 'B01 H02 Z20 DG11')
+check(records['B01']['principleParks']['D'] and 'defaultDimLane' not in records['B01'],
+      'B01 has no family CW floor')
+check(records['H02']['principleParks']['C'] and claims['CLM-0428']['domain'] ==
+      dict(quotient='Diff₀', holonomy='full G₂'), 'H02 quotient and scope')
+for i in range(429, 432):
+    c = claims[f'CLM-{i:04}']
+    check(c['domain']['legs'] == 1 and c['domain']['convention'] == 'untwisted', c['id'])
+check('CLM-0297' in claims['CLM-0431']['dependsOn'], 'Z20 order witness')
+for i in range(432, 437):
+    check(claims[f'CLM-{i:04}']['domain']['model'] == 'pointed monoid', 'DG11 model')
+
+
+# In the free pointed line a generator maps to zero or to a single monomial.
+# Coefficients are in increasing degree. Test an endomorphism and a translation.
+def lifts(coefficients):
+    return not any(coefficients) or (coefficients.count(1) == 1 and all(a in (0, 1) for a in coefficients))
+
+
+check(lifts([0]) and lifts([0, 0, 1]) and not lifts([1, 1]) and not lifts([0, 2]), 'DG11 lifts')

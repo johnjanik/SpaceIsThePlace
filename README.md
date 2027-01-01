@@ -39,7 +39,7 @@ The atlas started from a [manuscript](docs/SpaceIsThePlace.tex) that lists mathe
 | [Definitions and notes](docs/COVERAGE_MATRIX.md#45-master-families) behind these names | 798 | drafts by language models on 157 pages. 722 of them define a name |
 | [Records](docs/review/RELEASE_IDS.md) in the viewer | 44 | 44 identities accepted |
 | [Chart arrows](docs/review/CHART_INVENTORY.md) | 40 | in 10 charts. 33 have an established claim that is not blocked, 7 have none |
-| [Claims](docs/review/RELEASE_CLAIMS.md) | 426 | 0 accepted, 397 proposed, 29 blocked |
+| [Claims](docs/review/RELEASE_CLAIMS.md) | 436 | 0 accepted, 407 proposed, 29 blocked |
 | [Questions for a person](docs/review/REVIEW_QUEUE.md) | 72 | open, each with a recommendation. 7 drafts wait for a signature, and 12 more entries name texts to look up |
 <!-- /snapshot -->
 

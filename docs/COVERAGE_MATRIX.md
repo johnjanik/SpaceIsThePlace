@@ -22,11 +22,11 @@ Every row now links a definition or gives the reason why it is still open.
 
 **[Names](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. A row counts once, with its least settled component.
 
-**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 200 of their 220 principle cells have a claim that is not blocked. 38 records have all five cells and 3 have none. These 3 have other claims, and for A12 and MA10 all of them are blocked.
+**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 210 of their 220 principle cells have a claim that is not blocked. 42 records have all five cells and 2 have none. These 2 have other claims, and for A12 and MA10 all of them are blocked.
 
 **[Connections](review/RELEASE_REPORT.md#connections)** · 40 chart arrows, 33 of them with an established claim that is not blocked. 6 relations between records, 0 of them typed.
 
-**[Claims](review/RELEASE_CLAIMS.md)** · 426 claims: 0 accepted, 397 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
+**[Claims](review/RELEASE_CLAIMS.md)** · 436 claims: 0 accepted, 407 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
 <!-- /snapshot -->
 
 <!-- chart-inventory -->
@@ -72,6 +72,8 @@ The owner can settle the 14 ambiguous rows with eleven answers, and the queue re
 A packet is one round of work with a page of its own. The numbers in this section are those of the day on which it was published. Every packet waits for an independent reviewer.
 
 ### Names and definitions
+
+**[R15 · Which object does the number measure?](review/charts/r-15.md)** · Ten proposed claims complete B01, H02, Z20 and DG11. The CW and metric moduli measurements remain parked. The checks distinguish fiber rank from modification order and monoid maps from ring maps. No change to source parents, components, supported arrows, blocks or decisions. Independent review pending.
 
 **[R14 · One curve through eight records](review/charts/r-14.md)** · 17 proposed claims fill the remaining cells for E02–E06, h1E, fE and LEs. The point counts at 3 and 5 agree with Pilot 5. No change to source parents, components, supported arrows, blocks or decisions. Independent review pending.
 

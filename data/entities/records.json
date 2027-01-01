@@ -411,8 +411,30 @@
    "name": "𝔽₁ models",
    "kind": "objects · absolute",
    "text": "DG11 uses pointed monoid schemes. Compare DG17, Borger’s Λ-geometry in the torsion-free affine case. The two models have distinct base-change data.",
-   "src": "docs/OBJECTS_14_ABSOLUTE.md",
-   "status": "registered"
+   "src": "docs/OBJECTS_14_ABSOLUTE.md · docs/review/charts/r-15.md#dg11",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Glue spectra of pointed monoids along open sets. Every such scheme maps uniquely to the spectrum of {0,1}."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "The free pointed line has only the identity automorphism. Translation by 1 after extension to ℤ has no monoid lift."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Prime chains give the monoid base dimension 0 and the free line dimension 1. The integral base Spec ℤ has dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Affine models are classified by pointed monoids up to isomorphism. Maps of spectra reverse the monoid maps."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Kill the zero basis element in the integral monoid ring. The base gives ℤ and the free line gives ℤ[t]."
+    }
+   }
   },
   {
    "id": "E01",
@@ -704,7 +726,7 @@
    "status": "registered",
    "panel": "base",
    "text": "Compact 7-manifold with full holonomy G₂; no continuous isometries; moduli of dimension b³(M) (Joyce).",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-15.md#h02",
    "measurements": {
     "LN-D01": 7,
     "LN-SY01": 0
@@ -712,7 +734,7 @@
    "defaultDimLane": "LN-D01",
    "principles": {
     "S": {
-     "text": "parked: derive at release (LN-S01)",
+     "text": "A parallel positive three-form induces the metric and orientation.",
      "rank": "derived"
     },
     "Sy": {
@@ -724,11 +746,11 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "parked: instance-dependent, b³(M) (Joyce moduli theorem)",
+     "text": "Identify full G₂ metrics by pullback along diffeomorphisms isotopic to the identity. With scale free, the smooth moduli space has dimension b³(M).",
      "rank": "theorem, symbolic"
     },
     "R": {
-     "text": "parked: pending registry",
+     "text": "The induced metric is Ricci-flat. The number of realization worlds remains open.",
      "rank": "derived"
     }
    },
@@ -956,8 +978,30 @@
    "name": "one-leg local shtuka",
    "kind": "object · p-adic geometry",
    "text": "Marked untilt, integral bundle and meromorphic Frobenius on the Fargues–Fontaine side; the comparison that exposes what a period cannot supply.",
-   "src": "docs/OBJECTS_13_CURVES.md",
-   "status": "registered"
+   "src": "docs/OBJECTS_13_CURVES.md · docs/review/charts/r-15.md#z20",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "An integral bundle carries a Frobenius comparison invertible off the marked leg and meromorphic there."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Fix the leg. An integral automorphism g satisfies gΦ = Φ φ*(g). For the unit line the automorphism group is ℤₚ×."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "A free module of rank n has an n-dimensional C-fiber at the untilt. Two lines can have different modification orders."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At this geometric point finite free Breuil–Kisin–Fargues modules describe the one-leg integral objects."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Complete at the leg. On a line the maps 1 and ξ give image lattices of colength 0 and 1 in the target lattice."
+    }
+   }
   },
   {
    "id": "fE",
@@ -1239,11 +1283,11 @@
    "status": "registered",
    "panel": "cls",
    "text": "Topological classifying space of a Lie group G: for CW bases Y, [Y, BG] classifies principal G-bundles up to isomorphism; based loops recover G up to homotopy.",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-15.md#b01",
    "dimPark": "No uniform finite CW dimension. B{1} can be a point, while BS¹ requires arbitrarily high cells.",
    "principles": {
     "S": {
-     "text": "parked: derive at release (LN-S01)",
+     "text": "A universal principal bundle EG → BG has contractible total space.",
      "rank": "derived"
     },
     "Sy": {
@@ -1251,7 +1295,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "Parked · CW dimension depends on G and the model. BS¹ ≃ ℂP∞.",
+     "text": "The trivial group admits a point. For the circle, BS¹ has nonzero cohomology in every even degree, so no finite-dimensional CW model exists.",
      "rank": "theorem"
     },
     "C": {

@@ -39,7 +39,7 @@ The atlas started from a [manuscript](docs/SpaceIsThePlace.tex) that lists mathe
 | [Definitions and notes](docs/COVERAGE_MATRIX.md#45-master-families) behind these names | 798 | drafts by language models on 157 pages. 722 of them define a name |
 | [Records](docs/review/RELEASE_IDS.md) in the viewer | 44 | 44 identities accepted |
 | [Chart arrows](docs/review/CHART_INVENTORY.md) | 40 | in 10 charts. 33 have an established claim that is not blocked, 7 have none |
-| [Claims](docs/review/RELEASE_CLAIMS.md) | 393 | 0 accepted, 364 proposed, 29 blocked |
+| [Claims](docs/review/RELEASE_CLAIMS.md) | 446 | 0 accepted, 407 proposed, 39 blocked |
 | [Questions for a person](docs/review/REVIEW_QUEUE.md) | 72 | open, each with a recommendation. 7 drafts wait for a signature, and 12 more entries name texts to look up |
 <!-- /snapshot -->
 
@@ -49,7 +49,9 @@ A record is one object in the viewer, such as the elliptic curve E01. A name is 
 
 On the [adèle route](docs/review/charts/r-12.md), compare A05 with A07 to see when a prime orbit closes. Then compare A09 with A10 to see why a period alone cannot tell you how a coefficient returns.
 
-**What is tested.** On 1 January 2027 all 69 tests of the core, all 49 check scripts and all nine browser suites passed. The suites ran in Chromium with software rendering, and one of them enters an emulated Quest 3. For everything built since 22 December the tests in WebKit and on a physical iPad are still to be done. No session in a physical headset is recorded at all.
+For the proposed geometry over Spec ℤ, compare [Z20](docs/review/charts/r-15.md#z20), the local shtuka, with [A12 and MA10](docs/review/charts/r-16.md), the proposed global coefficient and its base. Their parked questions explain what a global construction would still have to supply. Blocked claims do not count toward principle coverage.
+
+**What is tested.** On 1 January 2027 all 69 tests of the core, all 50 check scripts and all nine browser suites passed. The suites ran in Chromium with software rendering, and one of them enters an emulated Quest 3. For everything built since 22 December the tests in WebKit and on a physical iPad are still to be done. No session in a physical headset is recorded at all.
 
 **What comes next.**
 

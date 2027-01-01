@@ -12,6 +12,8 @@ MA-IDs distinguish models of O22 entries. The first MSC2020 code is primary. G d
 
 Conjectural motivic dynamical Gestalt · [T27](FAMILIES_16_30.md#t27) · [T44](FAMILIES_31_45.md#t44) · [T45](FAMILIES_31_45.md#t45)
 
+**Scope, 1 January 2027.** [R16](review/charts/r-16.md#ma10) separates this proposed common theory from Scholze’s language of Gestalten, the proposed Weil object and the coefficient E_M. Compare the three tests on the unit and sign lines before inferring any identification.
+
 | Principle | Model under review |
 |---|---|
 | Structure | Seek a base X, integral and period structure sheaves, rescaling Θ, a motivic coefficient category, lattice and norm data, and a cotangent theory |

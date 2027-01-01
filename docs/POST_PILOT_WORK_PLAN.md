@@ -19,11 +19,11 @@ All packets of this plan are written: C01 to C13 on the charts, R01 to R11 with 
 | Questions: [Open decisions of the packet plan](review/REVIEW_QUEUE.md#8-open-decisions-of-the-packet-plan) | 15 | the owner |
 | [Drafts to sign](review/REVIEW_QUEUE.md#6-drafts-to-sign) | 7 | a reader, then the owner |
 | [Definitions and notes](COVERAGE_MATRIX.md#45-master-families) behind the names | 798 | a reader, then the owner |
-| [Proposed claims](review/RELEASE_CLAIMS.md) | 364 | a reader, then the owner |
-| [Blocked claims](#blocked-claims) | 29 | a convention, a definition or a proof |
+| [Proposed claims](review/RELEASE_CLAIMS.md) | 407 | a reader, then the owner |
+| [Blocked claims](#blocked-claims) | 39 | a convention, a definition or a proof |
 | [Names that are not settled](COVERAGE_MATRIX.md#rows-that-are-not-settled) | 36 | the owner, a note outside of the repository, or a definition that is not settled yet |
 | [Papers and links to open once](review/REVIEW_QUEUE.md#9-papers-and-links-to-open-once) | 12 | somebody with an open network or a library |
-| Cells in the [table of the 44 records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones | 53 of 220 | new packets |
+| Cells in the [table of the 44 records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones | 10 of 220 | research and review |
 <!-- /snapshot -->
 
 ### Decisions for the owner
@@ -35,7 +35,7 @@ The [review queue](review/REVIEW_QUEUE.md) has every question of the packets onc
 3. **Sign, change or refuse the seven drafts** in [section 6](review/REVIEW_QUEUE.md#6-drafts-to-sign). The format for typed applications comes first, because the six live relations, the two cubics and the signatures of VI02 and VI03 refer to it.
 4. **Answer the rest of the queue.** One answer replaces CLM-0036, which is false as it stands, see [claim-words](review/REVIEW_QUEUE.md#claim-words). Five questions are new on 30 December: [four-panels](review/REVIEW_QUEUE.md#four-panels), [blocked-arrows](review/REVIEW_QUEUE.md#blocked-arrows), [physics-lines](review/REVIEW_QUEUE.md#physics-lines), [relative-lane](review/REVIEW_QUEUE.md#relative-lane) and [intake-records](review/REVIEW_QUEUE.md#intake-records).
 5. **Choose additions.** [R11](review/charts/r-11-additions.md) offers 42 sentences on results that the atlas does not mention yet. The queue recommends 18 of them, see [autumn-additions](review/REVIEW_QUEUE.md#autumn-additions).
-6. **Supply the notes.** The names X10-032, X10-035 and X10-040 depend on three notes that are not in the repository, and 17 reviews cite passages of these notes. One of the notes is online, and a person only has to open it. The queue names the notes and the reviews, see [notes-online](review/REVIEW_QUEUE.md#notes-online) and [gaussian-note](review/REVIEW_QUEUE.md#gaussian-note). The open questions of [R08](review/charts/r-08.md#open-questions-for-a-person) and [R09](review/charts/r-09.md#open-questions-for-a-person) say what to compare.
+6. **Decide how to share the project notes.** The names X10-032, X10-035 and X10-040 depend on three notes that are not in the repository, and 17 reviews cite passages of these notes. [R16](review/charts/r-16.md#source-checks) checked all three supplied copies. Ulam.ai is online. The two project manuscripts still need a public source if they can be shared. The queue names the notes and the reviews, see [notes-online](review/REVIEW_QUEUE.md#notes-online) and [gaussian-note](review/REVIEW_QUEUE.md#gaussian-note). The open questions of [R08](review/charts/r-08.md#open-questions-for-a-person) and [R09](review/charts/r-09.md#open-questions-for-a-person) say what to compare.
 7. **Say whether the content stage S3 begins.** It was put off until the data of the matrix are in. Every row of the matrix has a component now.
 
 ### Reading
@@ -53,7 +53,7 @@ No review by a mathematician is recorded yet. [Section 7 of the queue](review/RE
 ### Work that needs no decision
 
 1. **Last reading of R11.** An independent reading of the three finished pages began on 29 December 2026 and stopped without a result.
-2. **Records without claims on the five principles.** A12, DG11 and MA10 have claims of other kinds only. A12 and MA10 stand for constructions without a settled definition, so their claims would be blocked. LEs, M07, M08, fE and h1E have one principle each. The [matrix per ID](review/RELEASE_IDS.md) shows every cell.
+2. **Blocked principles.** [R16](review/charts/r-16.md) lists the ten requirements for A12 and MA10. First construct a comparison for the unit and sign lines with descent at 3 and inertia at 2. The three intake records now have five proposed principles each. The [matrix per ID](review/RELEASE_IDS.md) shows every cell.
 3. **What analytification loses.** Two review notes say it, and a claim on the relation `analytify` should.
 4. **Evidence for the lanes.** The seven rules LN-I01 to LN-I07 in [LANES.md](LANES.md#identifications-intra-principle-glue) wait for a source with its place, and then for a reader. E01 needs LN-I02 first. The [manifest of E01](review/visualization/E01_MANIFEST.md#missing-evidence) also asks for a reason for the empty complex lane of E01. The file of the row `analytify` proposes one, and a reader has to judge it.
 5. **A page to sign for the twist.** The comparison of the two curves has claims and no page with rows to sign, and neither have the table of dimensions and the questions of the wheel. The viewer keeps the preview mark on the comparison until its file names a reviewer. On the table and the questions it shows no mark, although nobody has reviewed them.
@@ -110,7 +110,9 @@ The [parent plan](WORK_PLAN.md#34-milestones-and-tests) defines the stages.
 | Moduli dimension | 0034, 0098, 0141, 0242 | A moduli problem and a convention for its quotient. For 0098 the queue recommends a classifier, see [sign-motive](review/REVIEW_QUEUE.md#sign-motive). |
 | Dimension of the automorphisms | 0036, 0188 | For 0036 the new words of [claim-words](review/REVIEW_QUEUE.md#claim-words). For 0188 a definition of the full automorphism object of the adèle class space. |
 | Breadth of realization and number of worlds | 0035, 0042, 0051, 0059, 0099, 0142, 0167, 0168, 0243 | The draft on [realizations that count](review/PROPOSAL_R04_MANIFESTATIONS.md). It replaces 0059, 0099, 0142 and 0243 and leaves the others blocked. |
-| Absolute constructions | 0173, 0174, 0183, 0184, 0185, 0187 | A settled definition of the constructions, with tests, maps and descent, and functors between them. [R11](review/charts/r-11.md#what-was-announced) found no published text that gives these. One notion was announced without its definition, and [MA18](OBJECTS_22_SHTUKAS.md#ma18) describes a text that gives axioms. |
+| Absolute constructions | 0173, 0174, 0183, 0184, 0185, 0187 | A global construction and compatible functors. [MA18](OBJECTS_22_SHTUKAS.md#ma18) has numerical axioms. [R16](review/charts/r-16.md) distinguishes them from the geometric requirements. |
+| A12 · global coefficients | 0437, 0438, 0439, 0440, 0441 | Specify global modifications, tensor operations, rank comparisons, families and localization with descent. |
+| MA10 · common base | 0442, 0443, 0444, 0445, 0446 | Construct the base, lift rescaling, define dimension and equivalence, and compare all three realizations. |
 | General correspondences | 0282, 0312 | For 0282 a proof of the transport between arbitrary fibers that Frenkel and Gaitsgory predict. For 0312 first a precise statement, with the group, the marked curve, the measure and the domains, and then a proof. |
 | Quantum geometric equivalence | 0300 | A proof was announced in October 2026 and is not refereed, see [R11](review/charts/r-11.md#what-was-announced). |
 | Predictions of physics | 0307, 0308, 0309 | A mathematical definition of the four-dimensional theories and of their boundary conditions, then a proof. They stay outside of every theorem path. |
@@ -118,6 +120,14 @@ The [parent plan](WORK_PLAN.md#34-milestones-and-tests) defines the stages.
 **Demo numbers.** Some records stand on the wheel by numbers that only illustrate it. The [matrix per ID](review/RELEASE_IDS.md) lists all twelve. The inspector calls ten of them demo only, and prints the breadth of C01 and of F01 without this label. The draft on realizations replaces or removes the nine for realization breadth. The three for moduli dimension, on H01, M04 and R04, stay until the claims 0141, 0098 and 0034 are settled or the owner takes them out.
 
 ## What is finished
+
+[R16](review/charts/r-16.md) documents the requirements for the two proposals. This completes the review of the six remaining cards. Every unresolved principle still counts as blocked.
+
+[R15](review/charts/r-15.md) completes B01, H02, Z20 and DG11 within the existing scopes. The broader holonomy and 𝔽₁ questions remain open.
+
+[R14](review/charts/r-14.md) completes the elliptic comparison. The claims await review and the intake records still await registration.
+
+[R13](review/charts/r-13.md) completes the five principles for M03 through M09. The new claims await review.
 
 [R12](review/charts/r-12.md) adds the five principles to eight records on the adèle route. The two stabilizers and the coefficient convention await independent review.
 

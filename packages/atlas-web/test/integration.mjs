@@ -118,6 +118,59 @@ ok(primeCards.A05.some(t => t.includes('stabilizer is trivial') && t.includes('p
 ok(primeCards.A09.some(t => t.includes('no dimension floor')) &&
    primeCards.A10.some(t => t.includes('−1') && t.includes('+1')), 'duration and coefficient return stay separate');
 
+const comparisons = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['M03','M04','M05','M06','M07','M08','M09','E02','E03','E04','E05','E06','h1E','fE','LEs']) {
+    ATLAS_APP.select(id);
+    rows[id] = Array.from(document.querySelectorAll('#insp .chip5'), el => el.textContent);
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(Object.values(comparisons).every(row => row.length === 5), 'sign and elliptic comparisons have five principles');
+ok(comparisons.M06[4].includes('zero') && comparisons.M07[4].includes('2 to +1') &&
+   comparisons.M09[2].includes('0 at 2'), 'Dirichlet extension, local value and inertia at 2');
+ok(comparisons.E06[1].includes('non-CM') && comparisons.fE[3].includes('−2 and +2') &&
+   comparisons.LEs[3].includes('different coefficients at 5'), 'CM boundary and fifth coefficients');
+
+const scoped = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['B01', 'H02', 'Z20', 'DG11']) {
+    ATLAS_APP.select(id);
+    rows[id] = Array.from(document.querySelectorAll('#insp .chip5'), el => el.textContent);
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(scoped.B01[2].includes('parked') && scoped.B01[2].includes('even degree') &&
+   scoped.H02[3].includes('parked') && scoped.H02[3].includes('isotopic'), 'CW and metric moduli scopes');
+ok(scoped.Z20[2].includes('C-fiber') && scoped.Z20[4].includes('colength 0 and 1') &&
+   scoped.DG11[2].includes('Prime chains') && scoped.DG11[4].includes('ℤ[t]'),
+   'untilt fiber, order and monoid base change');
+
+const proposals = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['A12', 'MA10']) {
+    ATLAS_APP.select(id);
+    const inspector = document.querySelector('#insp');
+    rows[id] = {
+      parked: [...inspector.querySelectorAll('.chip5 .st')].filter(e => e.textContent === 'parked').length,
+      review: inspector.querySelector('.chiprev')?.textContent,
+      text: inspector.textContent,
+      gutter: ATLAS_APP.parked().includes(id),
+      tile: Boolean(ATLAS_APP.tilePos(id)),
+    };
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(Object.values(proposals).every(r => r.parked === 5 && r.review.includes('6 blocked') &&
+   !r.review.includes('proposed')), 'ten parked principles and two existing blockers', JSON.stringify(proposals));
+ok(!proposals.A12.tile && proposals.MA10.tile && proposals.MA10.gutter,
+   'A12 stays off the scaffold and MA10 stays in the gutter', JSON.stringify(proposals));
+ok(proposals.A12.text.includes('coefficient E_M') && proposals.MA10.text.includes('one base'),
+   'global coefficient and common base are distinct proposals');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};
@@ -152,7 +205,7 @@ for (const id of ['B01','B02']) {
 }
 for (const id of ['E05','M06','M09']) {
   const card = wave[id];
-  ok(!card.tile && !card.chips.length && card.name?.startsWith(id + ' · ') &&
+  ok(!card.tile && card.chips.length === 5 && card.name?.startsWith(id + ' · ') &&
      card.name !== id + ' · ' + id, id + ' named manifestation without a floor', JSON.stringify(card));
 }
 

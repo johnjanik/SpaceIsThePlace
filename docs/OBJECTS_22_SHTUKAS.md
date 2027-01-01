@@ -86,6 +86,8 @@ Proposed absolute coefficient object over an unknown base · [T27](FAMILIES_16_3
 
 Arithmetic object with Frobenius-invariant reduction ranks, source-specific usage · [T27](FAMILIES_16_30.md#t27) · [T39](FAMILIES_31_45.md#t39) · [T40](FAMILIES_31_45.md#t40)
 
+**Source check, 1 January 2027.** [R16](review/charts/r-16.md#numerical-definition) checks the supplied definitions. In Definition 5.2, A1–A6 are requirements on arithmetic objects. Definition 5.3 adds the rank condition below. Definition 16.4 gives a separate categorical datum. These definitions supply no comparison with [A12](review/charts/r-16.md#a12).
+
 | Principle | Model under review |
 |---|---|
 | Structure | Use the Ulam.ai reconstruction, Definitions 4.1 and 5.1–5.3. Retain its linear structures, group action, weighted paths, equivariant Gaussian filtrations and scaled lattices |

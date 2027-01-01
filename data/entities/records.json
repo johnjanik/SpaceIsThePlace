@@ -266,9 +266,38 @@
    "id": "A12",
    "name": "shtukas over Spec ℤ (proposal)",
    "kind": "proposal · absolute",
-   "text": "No accepted moduli problem here; comparison with A05 and with local shtukas remains conjectural.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "ghost"
+   "text": "Proposed coefficient E_M for a motive M. The numerical definition in MA18 is precise, but its comparison with geometric shtukas remains open.",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-16.md#a12",
+   "status": "ghost",
+   "principleParks": {
+    "S": "No global pullback, allowed modifications and gluing law have been supplied together.",
+    "Sy": "The coefficient category and its compatible tensor functors are missing.",
+    "D": "A rank comparison for a constructed global coefficient is missing.",
+    "C": "No test site and effective descent theorem for these families are given.",
+    "R": "No comparison from the global coefficient to the local modifications with descent has been constructed."
+   },
+   "principles": {
+    "S": {
+     "rank": "state",
+     "text": "Seek a coefficient E_M for each motive M, with a Frobenius comparison away from specified legs."
+    },
+    "Sy": {
+     "rank": "state",
+     "text": "Require maps of coefficients to intertwine transport. Tensor products and duals must respect localization."
+    },
+    "D": {
+     "rank": "state",
+     "text": "Compare ranks of the same coefficient across realizations. Normalized mass one gives no moduli dimension."
+    },
+    "C": {
+     "rank": "state",
+     "text": "Specify families, morphisms, isomorphisms and descent before claiming a moduli problem."
+    },
+    "R": {
+     "rank": "state",
+     "text": "At each prime recover local data with descent. At 3, forgetting descent can identify two distinct returns."
+    }
+   }
   },
   {
    "id": "B03",
@@ -411,8 +440,30 @@
    "name": "𝔽₁ models",
    "kind": "objects · absolute",
    "text": "DG11 uses pointed monoid schemes. Compare DG17, Borger’s Λ-geometry in the torsion-free affine case. The two models have distinct base-change data.",
-   "src": "docs/OBJECTS_14_ABSOLUTE.md",
-   "status": "registered"
+   "src": "docs/OBJECTS_14_ABSOLUTE.md · docs/review/charts/r-15.md#dg11",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Glue spectra of pointed monoids along open sets. Every such scheme maps uniquely to the spectrum of {0,1}."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "The free pointed line has only the identity automorphism. Translation by 1 after extension to ℤ has no monoid lift."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Prime chains give the monoid base dimension 0 and the free line dimension 1. The integral base Spec ℤ has dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Affine models are classified by pointed monoids up to isomorphism. Maps of spectra reverse the monoid maps."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Kill the zero basis element in the integral monoid ring. The base gives ℤ and the free line gives ℤ[t]."
+    }
+   }
   },
   {
    "id": "E01",
@@ -461,12 +512,34 @@
    "status": "registered",
    "panel": "base",
    "text": "Complex 1, real 2: switch between the complex and real lanes and watch the same identity change floors by the LN-I02 identification.",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#e02",
    "measurements": {
     "LN-D02": 1,
     "LN-D01": 2
    },
-   "defaultDimLane": "LN-D01"
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "A complex line modulo a rank-two lattice, with origin the class of zero."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Pointed automorphisms are complex scalars carrying the lattice onto itself."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Complex dimension 1 becomes real dimension 2 on the underlying manifold."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Two such pointed tori are isomorphic exactly when their lattices are complex scalar multiples."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Lift a loop at zero to a path starting at zero in ℂ. Its endpoint identifies integral first homology with Λ."
+    }
+   }
   },
   {
    "id": "E03",
@@ -475,11 +548,33 @@
    "status": "registered",
    "panel": "base",
    "text": "Regular proper flat model over Spec ℤ: Krull 2 = 1 relative + 1 base; the generic fiber forgets the special fibers.",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#e03",
    "measurements": {
     "LN-D03": 2
    },
-   "defaultDimLane": "LN-D03"
+   "defaultDimLane": "LN-D03",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "An arithmetic surface with a chosen identification of its generic fiber."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "An automorphism inducing the identity on the generic fiber is the identity."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Krull dimension 2 combines base dimension 1 and relative dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Compare models by isomorphisms over ℤ respecting the chosen generic identification."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Base change to ℚ recovers E01 and drops the special fibers. Recovering the chosen model requires more data."
+    }
+   }
   },
   {
    "id": "E04",
@@ -488,19 +583,63 @@
    "status": "registered",
    "panel": "cls",
    "text": "Moduli stack of elliptic curves, stack dimension 1; classifies E01 and its kin; the coarse j-line forgets inertia.",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#e04",
    "measurements": {
     "LN-D05": 1
    },
-   "defaultDimLane": "LN-D05"
+   "defaultDimLane": "LN-D05",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Families are smooth proper curves of genus one with a section and geometrically connected fibers."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Pointed automorphism groups have dimension 0. Inversion still acts nontrivially."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Stack dimension 1 measures the moduli problem."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "An object of the groupoid over ℚ is a pointed elliptic curve over ℚ. Arrows preserve the origin. Equal j can hide distinct twists."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The coarse map remembers j and drops the automorphism group."
+    }
+   }
   },
   {
    "id": "E06",
-   "name": "E06",
+   "name": "Étale H¹ of E01",
    "kind": "manifestation record",
    "status": "registered",
    "text": "First ℓ-adic cohomology of geometric E01; rank 2; image open for non-CM E (Serre).",
-   "src": "docs/DIMENSIONS.md"
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#e06",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The dual of the rational Tate module, with its contragredient Galois action."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "For a non-CM curve the Galois image has ℓ-adic Lie dimension 4. This rule excludes the two CM examples."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The vector space has dimension 2 over ℚ_ℓ, including for curves with complex multiplication."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At fixed ℓ the full Galois representation determines the ℚ-isogeny class among elliptic curves over ℚ."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "At a good prime p different from ℓ, geometric Frobenius gives the polynomial 1 − aₚT + pT²."
+    }
+   }
   },
   {
    "id": "F01",
@@ -616,7 +755,7 @@
    "status": "registered",
    "panel": "base",
    "text": "Compact 7-manifold with full holonomy G₂; no continuous isometries; moduli of dimension b³(M) (Joyce).",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-15.md#h02",
    "measurements": {
     "LN-D01": 7,
     "LN-SY01": 0
@@ -624,7 +763,7 @@
    "defaultDimLane": "LN-D01",
    "principles": {
     "S": {
-     "text": "parked: derive at release (LN-S01)",
+     "text": "A parallel positive three-form induces the metric and orientation.",
      "rank": "derived"
     },
     "Sy": {
@@ -636,11 +775,11 @@
      "rank": "theorem"
     },
     "C": {
-     "text": "parked: instance-dependent, b³(M) (Joyce moduli theorem)",
+     "text": "Identify full G₂ metrics by pullback along diffeomorphisms isotopic to the identity. With scale free, the smooth moduli space has dimension b³(M).",
      "rank": "theorem, symbolic"
     },
     "R": {
-     "text": "parked: pending registry",
+     "text": "The induced metric is Ricci-flat. The number of realization worlds remains open.",
      "rank": "derived"
     }
    },
@@ -656,8 +795,30 @@
    "kind": "manifestation record",
    "status": "intake",
    "text": "The Hasse–Weil L-function, equal to L(f_E, s) by modularity (intake pending).",
-   "src": "docs/WORK_PLAN.md",
-   "label": "L(E,s)"
+   "src": "docs/WORK_PLAN.md · docs/review/charts/r-14.md#les",
+   "label": "L(E,s)",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Multiply the finite local factors, including those at bad primes."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Real coefficients imply that conjugating s conjugates the value of the series."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The analytic continuation is defined on the complex plane, a domain of complex dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The two worked curves have the same coefficient at 3 and different coefficients at 5. Their Dirichlet series are distinct."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Modularity gives the same finite L-function from the newform and from the curve, including the bad factors."
+    }
+   }
   },
   {
    "id": "M04",
@@ -666,7 +827,7 @@
    "status": "registered",
    "panel": "cls",
    "text": "Sign summand of the Artin motive of Spec ℚ(i), rank 1 and weight 0. Five chart dots illustrate the comparison.",
-   "src": "docs/ARITHMETIC.md",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m04",
    "measurements": {
     "LN-D03": 0,
     "LN-SY01": 0,
@@ -684,7 +845,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "0 · LN-D03 of source; rank 1 labelled",
+     "text": "The source has Krull dimension 0. The image of the sign projector has dimension 1 over ℚ.",
      "rank": "theorem"
     },
     "C": {
@@ -702,27 +863,93 @@
   },
   {
    "id": "M05",
-   "name": "M05",
+   "name": "Quadratic Galois character of ℚ(i)",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Quadratic Galois character; Frobenius at odd p acts by χ₋₄(p).",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m05",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The quadratic character factors through the two automorphisms of ℚ(i)."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "The image is finite. Its ℓ-adic Lie dimension is 0."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The coefficient line has dimension 1 over ℚ_ℓ. At 2 its inertia invariants have dimension 0."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The kernel fixes ℚ(i). Its quotient has just one nontrivial character into {±1}."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "At odd p, Frobenius sends i to iᵖ in the residue field. The sign is +1 at 5 and −1 at 3."
+    }
+   }
   },
   {
    "id": "M07",
-   "name": "M07",
+   "name": "Quadratic Hecke character of ℚ(i)",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Hecke character corresponding to M05 by class field reciprocity.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m07",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "A quadratic Hecke character of A04 with finite conductor 4 and odd parity at infinity."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Multiplying by a diagonal nonzero rational leaves the character unchanged."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The complex representation has dimension 1. Its image has order 2."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "On the normalized representative of A04, the unit at 2 modulo 4 determines the sign."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Odd uniformizers give χ₋₄(p). At 2 the local character takes 2 to +1 and the unit 3 to −1."
+    }
+   }
   },
   {
    "id": "M08",
-   "name": "M08",
+   "name": "Dirichlet beta function",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Dirichlet beta function; local factors M09, trivial at the ramified prime 2.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m08",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The beta series starts 1 − 3⁻ˢ + 5⁻ˢ − 7⁻ˢ and continues over odd integers."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Conjugating s conjugates β(s), since every coefficient is real."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The domain is an open half-plane of complex dimension 1. This measures the variable s."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The coefficients identify the sign series. The full permutation series also has a zeta factor."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Multiply the local factors M09. At 2 the factor is 1, so even indices contribute nothing."
+    }
+   }
   },
   {
    "id": "MA10",
@@ -730,9 +957,38 @@
    "kind": "ghost · research proposal",
    "status": "ghost",
    "panel": "cls",
-   "text": "The conjectural motivic dynamical Gestalt: no assigned dimension by design; period, weight, rank and normalized rank belong to different constructions. Six requirement slots Q11-001 to Q11-006.",
-   "src": "docs/OBJECTS_22_ABSOLUTE.md MA10",
-   "dimPark": "ghost: the proposed base has no assigned dimension"
+   "text": "Proposed common arithmetic base and coefficient theory. The six requirements Q11-001 to Q11-006 do not construct the base or give it a dimension.",
+   "src": "docs/OBJECTS_22_ABSOLUTE.md MA10 · docs/review/charts/r-16.md#ma10",
+   "dimPark": "ghost: the proposed base has no assigned dimension",
+   "principleParks": {
+    "S": "The six requirements lack a common construction.",
+    "Sy": "A compatible lift of rescaling to all local and integral data is missing.",
+    "D": "There is no constructed base with a specified dimension theory.",
+    "C": "A category of candidates and a comparison criterion are missing.",
+    "R": "The three compatible realization functors have not been given."
+   },
+   "principles": {
+    "S": {
+     "rank": "state",
+     "text": "Seek one base with period sheaves, rescaling, motivic coefficients, lattices and a cotangent theory."
+    },
+    "Sy": {
+     "rank": "state",
+     "text": "Make rescaling compatible with localization and coefficient transport. Specify where an action is reversible."
+    },
+    "D": {
+     "rank": "state",
+     "text": "No dimension is assigned to the base. Orbit dimension, coefficient rank and normalized mass measure different things."
+    },
+    "C": {
+     "rank": "state",
+     "text": "Specify comparisons between candidates and when they count as equivalent. Existence alone would leave uniqueness open."
+    },
+    "R": {
+     "rank": "state",
+     "text": "Compare the prime dynamics, local shtukas and Gaussian data by explicit maps. Test the unit and sign at 2 and 3."
+    }
+   }
   },
   {
    "id": "R04",
@@ -780,8 +1036,30 @@
    "name": "one-leg local shtuka",
    "kind": "object · p-adic geometry",
    "text": "Marked untilt, integral bundle and meromorphic Frobenius on the Fargues–Fontaine side; the comparison that exposes what a period cannot supply.",
-   "src": "docs/OBJECTS_13_CURVES.md",
-   "status": "registered"
+   "src": "docs/OBJECTS_13_CURVES.md · docs/review/charts/r-15.md#z20",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "An integral bundle carries a Frobenius comparison invertible off the marked leg and meromorphic there."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Fix the leg. An integral automorphism g satisfies gΦ = Φ φ*(g). For the unit line the automorphism group is ℤₚ×."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "A free module of rank n has an n-dimensional C-fiber at the untilt. Two lines can have different modification orders."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At this geometric point finite free Breuil–Kisin–Fargues modules describe the one-leg integral objects."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Complete at the leg. On a line the maps 1 and ξ give image lattices of colength 0 and 1 in the target lattice."
+    }
+   }
   },
   {
    "id": "fE",
@@ -789,8 +1067,30 @@
    "kind": "manifestation record",
    "status": "intake",
    "text": "The weight-2 newform attached to E by modularity (intake pending).",
-   "src": "docs/WORK_PLAN.md",
-   "label": "f_E"
+   "src": "docs/WORK_PLAN.md · docs/review/charts/r-14.md#fe",
+   "label": "f_E",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The weight-two cuspidal newform of level N attached to E has first coefficient 1."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "At a good prime p the Hecke operator Tₚ acts on the newform by its coefficient aₚ."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The complex span of the normalized newform is a line. The full space of cusp forms may be larger."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At 5 the curves y² = x³ − x and y² = x³ − 4x give different newforms. Their fifth coefficients are −2 and +2."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Read the Fourier coefficients as coefficients of the Dirichlet series in its half-plane of absolute convergence."
+    }
+   }
   },
   {
    "id": "h1E",
@@ -798,8 +1098,30 @@
    "kind": "manifestation record",
    "status": "intake",
    "text": "The weight-one Chow motive of E (intake pending; the curve is E01).",
-   "src": "docs/DIMENSIONS.md",
-   "label": "h¹(E)"
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#h1e",
+   "label": "h¹(E)",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Subtract the two origin projectors from the diagonal to isolate degree one."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Inversion preserves the origin and acts as −1 on first Betti cohomology."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The Betti realization has rational dimension 2. Its source curve has dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Isomorphic degree-one motives of elliptic curves over ℚ force the curves to be ℚ-isogenous."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Étale realization gives E06. Pulling back along a curve map reverses its direction."
+    }
+   }
   },
   {
    "id": "M01",
@@ -888,7 +1210,7 @@
    "status": "registered",
    "panel": "cls",
    "text": "Rational permutation motive of M01: rank 2; the projectors (1±c)/2 split it as trivial ⊕ sign, with sign summand M04.",
-   "src": "docs/ARITHMETIC.md",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m03",
    "measurements": {
     "LN-D03": 0,
     "LN-SY01": 2,
@@ -905,7 +1227,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "0 · LN-D03 of source; rank 2 labelled",
+     "text": "The source has Krull dimension 0. The two embeddings span a rational plane of dimension 2.",
      "rank": "theorem"
     },
     "C": {
@@ -928,7 +1250,29 @@
    "kind": "manifestation record",
    "status": "registered",
    "text": "Primitive Dirichlet character χ₋₄ of conductor 4: 1 on 1 and −1 on 3 modulo 4; extended by zero on even integers.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m06",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The primitive Dirichlet character χ₋₄ has conductor 4."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "On the units modulo 4 the character respects multiplication."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The units act on a one-dimensional rational vector space. The 4 measures conductor."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The nontrivial character takes 1 to +1 and 3 to −1 modulo 4."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Extend by zero on even integers. On odd primes read the Frobenius sign of M05."
+    }
+   }
   },
   {
    "id": "M09",
@@ -936,7 +1280,29 @@
    "kind": "manifestation record",
    "status": "registered",
    "text": "Local Artin factor for M05: inverse determinant of 1 − p^{−s}·arithmetic Frobenius on inertia invariants; invariant rank 1 at odd p, 0 at 2; the Euler product gives M08 for Re s > 1.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-13.md#m09",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Take the reciprocal of the determinant of 1 − T·Frobenius on inertia invariants."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "At odd primes Frobenius acts on the invariant line by the quadratic sign."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The invariant space has dimension 1 at odd primes and 0 at 2. The original line survives as a representation."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "At 2, 3 and 5 the denominators are 1, 1 + T and 1 − T. These distinguish ramified, inert and split primes here."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The product over finite primes gives the beta function for Re(s) > 1."
+    }
+   }
   },
   {
    "id": "E05",
@@ -944,7 +1310,29 @@
    "kind": "manifestation record",
    "status": "registered",
    "text": "First algebraic de Rham cohomology of E01: ℚ-dimension 2, filtered by regular differentials of dimension 1; compares over ℂ with singular cohomology.",
-   "src": "docs/DIMENSIONS.md"
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-14.md#e05",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "A filtered rational vector space built from functions and differential forms."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Automorphisms act by pullback and preserve the filtration."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The space has dimension 2 over ℚ. The line of regular differentials and the quotient each have dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "The first filtration step consists of regular differentials."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "After extension to ℂ, integration compares de Rham classes with singular cohomology."
+    }
+   }
   },
   {
    "id": "B01",
@@ -953,11 +1341,11 @@
    "status": "registered",
    "panel": "cls",
    "text": "Topological classifying space of a Lie group G: for CW bases Y, [Y, BG] classifies principal G-bundles up to isomorphism; based loops recover G up to homotopy.",
-   "src": "docs/DIMENSIONS.md",
+   "src": "docs/DIMENSIONS.md · docs/review/charts/r-15.md#b01",
    "dimPark": "No uniform finite CW dimension. B{1} can be a point, while BS¹ requires arbitrarily high cells.",
    "principles": {
     "S": {
-     "text": "parked: derive at release (LN-S01)",
+     "text": "A universal principal bundle EG → BG has contractible total space.",
      "rank": "derived"
     },
     "Sy": {
@@ -965,7 +1353,7 @@
      "rank": "theorem"
     },
     "D": {
-     "text": "Parked · CW dimension depends on G and the model. BS¹ ≃ ℂP∞.",
+     "text": "The trivial group admits a point. For the circle, BS¹ has nonzero cohomology in every even degree, so no finite-dimensional CW model exists.",
      "rank": "theorem"
     },
     "C": {

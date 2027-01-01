@@ -22,11 +22,11 @@ Every row now links a definition or gives the reason why it is still open.
 
 **[Names](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. A row counts once, with its least settled component.
 
-**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 167 of their 220 principle cells have a claim that is not blocked. 23 records have all five cells and 3 have none. These 3 have other claims, and for A12 and MA10 all of them are blocked.
+**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 210 of their 220 principle cells have a claim that is not blocked. 42 records have unblocked claims for all five principles. Blocked only · 10 cells. No current claim · 0 cells. Records with no unblocked principle claims include A12, MA10.
 
 **[Connections](review/RELEASE_REPORT.md#connections)** · 40 chart arrows, 33 of them with an established claim that is not blocked. 6 relations between records, 0 of them typed.
 
-**[Claims](review/RELEASE_CLAIMS.md)** · 393 claims: 0 accepted, 364 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
+**[Claims](review/RELEASE_CLAIMS.md)** · 446 claims: 0 accepted, 407 proposed, 39 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
 <!-- /snapshot -->
 
 <!-- chart-inventory -->
@@ -44,7 +44,7 @@ These are the rules of [R06](review/charts/r-06.md#what-a-status-means). The pag
 
 ## Rows that are not settled
 
-The owner can settle the 14 ambiguous rows with eleven answers, and the queue recommends one for each. The 21 partial rows stay open after that. For 18 of them a construction or a theory has no settled definition. The other three depend on notes outside of this repository. One of these notes, by Ulam.ai, is online, and a person who opens it can settle the weights of X10-035 and the global bound of X10-040.
+The owner can settle the 14 ambiguous rows with eleven answers, and the queue recommends one for each. The 21 partial rows stay open after that. For 18 of them a construction or a theory has no settled definition. The other three depend on notes outside of this repository. [R16](review/charts/r-16.md#numerical-definition) checked the three supplied copies. The entropy weights are specified, and the general product bound is an axiom. The scope of the names and public access to the two project notes still await decisions.
 
 | State | Rows | What is missing | Next step |
 |---|---|---|---|
@@ -64,7 +64,7 @@ The owner can settle the 14 ambiguous rows with eleven answers, and the queue re
 | Partial | X10-015 | A base below ℤ with all properties that Spec ℤ over 𝔽₁ is asked to have. No such base is established, and [DG17](OBJECTS_14_ABSOLUTE.md#dg17) lists the properties | [f1](review/REVIEW_QUEUE.md#f1) confirms the reading. The row stays open |
 | Partial | Q08-018 X09-032 | A definition of M-theory. [PH18](CLASSIFIERS_08_GRAVITY.md#ph18) defines the limit at low energy | Open physics |
 | Partial | Q08-019 | A definition of quantum gravity. [PH19](CLASSIFIERS_08_GRAVITY.md#ph19), [PH39](CLASSIFIERS_08_GRAVITY.md#ph39) and [PH40](CLASSIFIERS_08_GRAVITY.md#ph40) define models without a proved limit | Open physics |
-| Partial | X10-032 X10-035 X10-040 | The full extent of arithmetic Gaussian geometry, the weights of the chains of partitions, and the product inequality beyond the finite split case. These parts stand only in notes outside of this repository. [MA19](OBJECTS_22_GAUSSIAN.md#ma19) to [MA23](OBJECTS_22_GAUSSIAN.md#ma23) define the finite constructions | [notes-online](review/REVIEW_QUEUE.md#notes-online) and [gaussian-note](review/REVIEW_QUEUE.md#gaussian-note) |
+| Partial | X10-032 X10-035 X10-040 | The full extent of arithmetic Gaussian geometry, the weights of the chains of partitions, and the product inequality beyond the finite split case. See the [source check](review/charts/r-16.md#source-checks) for the exact scope of the finite theorem and the general axiom. [MA19](OBJECTS_22_GAUSSIAN.md#ma19) to [MA23](OBJECTS_22_GAUSSIAN.md#ma23) define the finite constructions | [notes-online](review/REVIEW_QUEUE.md#notes-online) and [gaussian-note](review/REVIEW_QUEUE.md#gaussian-note) |
 | Out of scope | Q04-020 | Floor 196, which the manuscript calls a placeholder | [floor-196](review/REVIEW_QUEUE.md#floor-196) recommends to drop the row |
 
 ## Packets
@@ -72,6 +72,14 @@ The owner can settle the 14 ambiguous rows with eleven answers, and the queue re
 A packet is one round of work with a page of its own. The numbers in this section are those of the day on which it was published. Every packet waits for an independent reviewer.
 
 ### Names and definitions
+
+**[R16 · A base, a coefficient and a numerical test](review/charts/r-16.md)** · Ten blocked requirements for A12 and MA10. No change to supported cells, parents, components, supported chart arrows or decisions. The finite tests check descent over 𝔽₄, loss of descent at 3 and the order of tensoring and taking inertia invariants at 2. Both records remain conjectural. Independent review pending.
+
+**[R15 · Which object does the number measure?](review/charts/r-15.md)** · Ten proposed claims complete B01, H02, Z20 and DG11. The CW and metric moduli measurements remain parked. The checks distinguish fiber rank from modification order and monoid maps from ring maps. No change to source parents, components, supported arrows, blocks or decisions. Independent review pending.
+
+**[R14 · One curve through eight records](review/charts/r-14.md)** · 17 proposed claims fill the remaining cells for E02–E06, h1E, fE and LEs. The point counts at 3 and 5 agree with Pilot 5. No change to source parents, components, supported arrows, blocks or decisions. Independent review pending.
+
+**[R13 · From two embeddings to one sign](review/charts/r-13.md)** · 16 proposed claims fill seven cards, M03 through M09. The source floor stays at zero. Pilot 6 checks the projectors, local factors and reciprocity. No change to parents, components, supported arrows, blocks or decisions. Independent review pending.
 
 **[R12 · A prime through eight records](review/charts/r-12.md)** · 39 proposed claims and one reused dimension claim on eight cards. No change to source parents, components, supported chart occurrences, blocked claims or human decisions. The [checks](../scripts/check_adelic_cards.py) cover both stabilizer witnesses and the odd prime restriction. The repository checks and core tests passed on 1 January 2027. Chromium integration verified all eight cards. Independent review pending.
 
@@ -168,7 +176,7 @@ MSC2020 follows [Arithmetic](ARITHMETIC.md#8-which-quotient-carries-the-period).
 | A09 | 37C27 11M55 | 0113, 0172, 0384, 0385, 0386, 0387, 0388 | — |
 | A10 | 11R37 11R32 | 0114, 0389, 0390, 0391, 0392, 0393 | — |
 | A11 | 22E55 11R56 | Review only | — |
-| A12 | 14G25 14C15 | — | 0174 |
+| A12 | 14G25 14C15 | — | 0174, 0437, 0438, 0439, 0440, 0441 |
 
 Route steps 0–8 in order · 0175, 0176, 0177, 0178, 0179, 0121, 0122, 0123, 0180. MA10 common refinement 0173 remains blocked.
 

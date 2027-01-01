@@ -3,10 +3,10 @@
  "generatedBy": "scripts/build_review_view.py",
  "note": "Derived display data. The claim stream (data/claims/claims.jsonl) is authoritative for status and scope; never edit this file by hand.",
  "totals": {
-  "claims": 393,
+  "claims": 446,
   "accepted": 0,
-  "proposed": 364,
-  "blocked": 29
+  "proposed": 407,
+  "blocked": 39
  },
  "records": {
   "A02": {
@@ -52,11 +52,11 @@
   "A12": {
    "accepted": 0,
    "proposed": 0,
-   "blocked": 1
+   "blocked": 6
   },
   "B01": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "B02": {
@@ -86,7 +86,7 @@
   },
   "DG11": {
    "accepted": 0,
-   "proposed": 2,
+   "proposed": 7,
    "blocked": 0
   },
   "E01": {
@@ -96,27 +96,27 @@
   },
   "E02": {
    "accepted": 0,
-   "proposed": 6,
+   "proposed": 7,
    "blocked": 0
   },
   "E03": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "E04": {
    "accepted": 0,
-   "proposed": 11,
+   "proposed": 12,
    "blocked": 0
   },
   "E05": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "E06": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "F01": {
@@ -141,7 +141,7 @@
   },
   "H02": {
    "accepted": 0,
-   "proposed": 6,
+   "proposed": 7,
    "blocked": 0
   },
   "H03": {
@@ -156,7 +156,7 @@
   },
   "LEs": {
    "accepted": 0,
-   "proposed": 2,
+   "proposed": 6,
    "blocked": 0
   },
   "M01": {
@@ -171,43 +171,43 @@
   },
   "M03": {
    "accepted": 0,
-   "proposed": 7,
+   "proposed": 8,
    "blocked": 0
   },
   "M04": {
    "accepted": 0,
-   "proposed": 6,
+   "proposed": 7,
    "blocked": 2
   },
   "M05": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 8,
    "blocked": 0
   },
   "M06": {
    "accepted": 0,
-   "proposed": 5,
+   "proposed": 6,
    "blocked": 0
   },
   "M07": {
    "accepted": 0,
-   "proposed": 2,
+   "proposed": 6,
    "blocked": 0
   },
   "M08": {
    "accepted": 0,
-   "proposed": 4,
+   "proposed": 8,
    "blocked": 0
   },
   "M09": {
    "accepted": 0,
-   "proposed": 7,
+   "proposed": 9,
    "blocked": 0
   },
   "MA10": {
    "accepted": 0,
    "proposed": 0,
-   "blocked": 1
+   "blocked": 6
   },
   "R04": {
    "accepted": 0,
@@ -216,17 +216,17 @@
   },
   "Z20": {
    "accepted": 0,
-   "proposed": 3,
+   "proposed": 6,
    "blocked": 0
   },
   "fE": {
    "accepted": 0,
-   "proposed": 3,
+   "proposed": 7,
    "blocked": 0
   },
   "h1E": {
    "accepted": 0,
-   "proposed": 1,
+   "proposed": 5,
    "blocked": 0
   }
  }

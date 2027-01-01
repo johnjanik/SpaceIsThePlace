@@ -27,7 +27,7 @@ A ✓ with a number counts the claims behind an arrow and tells you that there i
 
 **Space Is The Place is an independent project. We are not affiliated with or endorsed by the [Stacks Project](https://stacks.math.columbia.edu/).** We aim to support its work by directing readers to the original mathematics, checking references and sharing useful corrections with its authors. We welcome [collaboration and contributions](#how-to-contribute).
 
-## Status on 30 December 2026
+## Status on 1 January 2027
 
 The atlas started from a [manuscript](docs/SpaceIsThePlace.tex) that lists mathematical spaces, what classifies them and how they compare. Every name in it has an entry now, the viewer runs, and the review by people comes next. Language models drafted the definitions and the claims. The owner of the project, John A. Janik, has accepted the identities of the 44 records, which fixes what each ID stands for. Two of them, A12 and MA10, stand for constructions without a settled definition. No review by a mathematician is recorded yet, and no mathematical statement is accepted.
 
@@ -39,7 +39,7 @@ The atlas started from a [manuscript](docs/SpaceIsThePlace.tex) that lists mathe
 | [Definitions and notes](docs/COVERAGE_MATRIX.md#45-master-families) behind these names | 798 | drafts by language models on 157 pages. 722 of them define a name |
 | [Records](docs/review/RELEASE_IDS.md) in the viewer | 44 | 44 identities accepted |
 | [Chart arrows](docs/review/CHART_INVENTORY.md) | 40 | in 10 charts. 33 have an established claim that is not blocked, 7 have none |
-| [Claims](docs/review/RELEASE_CLAIMS.md) | 354 | 0 accepted, 325 proposed, 29 blocked |
+| [Claims](docs/review/RELEASE_CLAIMS.md) | 393 | 0 accepted, 364 proposed, 29 blocked |
 | [Questions for a person](docs/review/REVIEW_QUEUE.md) | 72 | open, each with a recommendation. 7 drafts wait for a signature, and 12 more entries name texts to look up |
 <!-- /snapshot -->
 
@@ -47,7 +47,9 @@ A record is one object in the viewer, such as the elliptic curve E01. A name is 
 
 **What works.** You can find each of the 44 records with the search, explore most of them in the four views, see the numbers of the claims behind an arrow, and take [five guided walks](#five-guided-walks) around one elliptic curve. The walks show each claim with its hypotheses, its source and its state, and they carry the word preview until a reader signs them. For every other claim look up its number on the page with [every claim in words](docs/review/RELEASE_CLAIMS.md).
 
-**What is tested.** On 30 December 2026 all 69 tests of the core, all 48 check scripts and all nine browser suites passed. The suites ran in Chromium with software rendering, and one of them enters an emulated Quest 3. For everything built since 22 December the tests in WebKit and on a physical iPad are still to be done. No session in a physical headset is recorded at all.
+On the [adèle route](docs/review/charts/r-12.md), compare A05 with A07 to see when a prime orbit closes. Then compare A09 with A10 to see why a period alone cannot tell you how a coefficient returns.
+
+**What is tested.** On 1 January 2027 all 69 tests of the core, all 49 check scripts and all nine browser suites passed. The suites ran in Chromium with software rendering, and one of them enters an emulated Quest 3. For everything built since 22 December the tests in WebKit and on a physical iPad are still to be done. No session in a physical headset is recorded at all.
 
 **What comes next.**
 

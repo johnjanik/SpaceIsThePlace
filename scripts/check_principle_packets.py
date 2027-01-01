@@ -35,3 +35,12 @@ def verify(packet, roster):
 verify(13, 'M03 M04 M05 M06 M07 M08 M09')
 check(set(claims['CLM-0408']['dependsOn']) == {'CLM-0215', 'CLM-0216'}, 'both inertia cases')
 check(claims['CLM-0398']['domain'] == dict(primeClass='odd', orientation='arithmetic'), 'M05 Frobenius scope')
+
+verify(14, 'E02 E03 E04 E05 E06 h1E fE LEs')
+for p, ids in [(3, ('0320', '0322')), (5, ('0321', '0323'))]:
+    for a, suffix in zip((1, 4), ids):
+        points = 1 + sum((y*y - x**3 + a*x) % p == 0 for x in range(p) for y in range(p))
+        check(p + 1 - points == int(claims['CLM-'+suffix]['value']), 'CLM-'+suffix+' trace')
+check({'CLM-0321', 'CLM-0323'} <= set(claims['CLM-0421']['dependsOn'])
+      and claims['CLM-0421']['domain']['prime'] == 5
+      and '−2 and +2' in claims['CLM-0421']['value'], 'CLM-0421 ordered fifth coefficients')

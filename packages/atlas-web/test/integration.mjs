@@ -118,6 +118,21 @@ ok(primeCards.A05.some(t => t.includes('stabilizer is trivial') && t.includes('p
 ok(primeCards.A09.some(t => t.includes('no dimension floor')) &&
    primeCards.A10.some(t => t.includes('−1') && t.includes('+1')), 'duration and coefficient return stay separate');
 
+const comparisons = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['M03','M04','M05','M06','M07','M08','M09','E02','E03','E04','E05','E06','h1E','fE','LEs']) {
+    ATLAS_APP.select(id);
+    rows[id] = Array.from(document.querySelectorAll('#insp .chip5'), el => el.textContent);
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(Object.values(comparisons).every(row => row.length === 5), 'sign and elliptic comparisons have five principles');
+ok(comparisons.M06[4].includes('zero') && comparisons.M07[4].includes('2 to +1') &&
+   comparisons.M09[2].includes('0 at 2'), 'Dirichlet extension, local value and inertia at 2');
+ok(comparisons.E06[1].includes('non-CM') && comparisons.fE[3].includes('−2 and +2') &&
+   comparisons.LEs[3].includes('different coefficients at 5'), 'CM boundary and fifth coefficients');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};
@@ -152,7 +167,7 @@ for (const id of ['B01','B02']) {
 }
 for (const id of ['E05','M06','M09']) {
   const card = wave[id];
-  ok(!card.tile && card.chips.length === (id === "E05" ? 0 : 5) && card.name?.startsWith(id + ' · ') &&
+  ok(!card.tile && card.chips.length === 5 && card.name?.startsWith(id + ' · ') &&
      card.name !== id + ' · ' + id, id + ' named manifestation without a floor', JSON.stringify(card));
 }
 

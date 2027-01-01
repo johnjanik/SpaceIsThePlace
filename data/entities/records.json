@@ -6,24 +6,90 @@
    "name": "adèle ring",
    "kind": "object · adelic",
    "text": "The restricted product ℝ × ∏′ ℚ_p relative to ℤ_p: all completions in one ring, components integral almost everywhere.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "registered"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a02",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "An adèle has one real entry and one entry in each ℚ_q. Only finitely many may fail to lie in ℤ_q."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Each idèle multiplies adèles by an invertible additive map."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The component of zero is a real line. Every finite coordinate stays zero on it."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Equality requires agreement at every place. Diagonal rational scaling first identifies points in A05."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The diagonal embeds ℚ as a discrete subring. A reduced fraction is integral away from primes dividing its denominator."
+    }
+   }
   },
   {
    "id": "A03",
    "name": "idèle group",
    "kind": "object · adelic",
    "text": "Invertible adèles with the restricted product topology, which uses inversion as well as multiplication.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "registered"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a03",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The idèle topology controls both a unit and its inverse. It is finer than the topology inherited from A02."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Left multiplication acts freely and transitively on idèles."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The identity component is one real half-line, with every finite entry equal to 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "An adèle is a unit exactly when every entry is nonzero and almost every finite entry is a local unit."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The valuations give a finitely supported integer vector. They forget the real entry and all local unit factors."
+    }
+   }
   },
   {
    "id": "A04",
    "name": "idèle class group",
    "kind": "object · adelic",
    "text": "Idèles modulo diagonal rational rescaling; carries the Hecke character M07 and acts on A05.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "registered"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a04",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Each idèle class has a unique representative with positive real entry and finite unit entries."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Multiplication acts on A05. Changing the multiplying idèle by a rational leaves the resulting class unchanged."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "Only the positive real factor varies in the one-dimensional identity component."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Two idèles give the same class exactly when their ratio is one diagonal rational."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The idèle norm reads the normalized real entry. Its kernel is the group A06 of finite unit idèles."
+    }
+   }
   },
   {
    "id": "A05",
@@ -32,28 +98,28 @@
    "status": "registered",
    "panel": "obs",
    "text": "ℚ× ∖ A02 includes all nonunit orbits. The quotient is non-Hausdorff. The period log p belongs to the marked orbit in A07.",
-   "src": "docs/ARITHMETIC.md · LANES.md fixture",
+   "src": "docs/ARITHMETIC.md · LANES.md fixture · docs/review/charts/r-12.md#a05",
    "dimPark": "undefined: non-Hausdorff quotient; operator lanes not selected (register)",
    "principles": {
     "S": {
-     "text": "parked: derive at release (LN-S01)",
+     "text": "Rational scaling identifies adèles, including nonunits. The orbit of zero is a single point.",
      "rank": "derived"
     },
     "Sy": {
-     "text": "1 for the scaling subgroup only. Full automorphism dimension unresolved.",
+     "text": "Idèle classes act by multiplication. The 1 measures only real scaling. The full automorphism dimension is unresolved.",
      "rank": "subgroup"
     },
     "D": {
-     "text": "Covering dimension parked under the atlas separation convention.",
+     "text": "At x_p the scaling stabilizer is trivial. The orbit parameter is a real line. Ambient covering dimension stays parked.",
      "rank": "state"
     },
     "C": {
-     "text": "parked: unknown (crown; distinct from N/A)",
+     "text": "Equality means that one rational multiplier works at all places. Classifier dimension remains unknown.",
      "rank": "state"
     },
     "R": {
      "rank": "provisional",
-     "text": "Demo only. The evidence toggle illustrates two filters. Registry count pending."
+     "text": "Passing to A07 forgets finite unit factors. Demo only. The registry count is pending."
     }
    },
    "principleParks": {
@@ -74,8 +140,30 @@
    "name": "Riemann sector",
    "kind": "object · dynamical",
    "text": "A05 divided by the finite unit idèles A06; the sector where the positive real scaling flow lives.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "registered"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a07",
+   "status": "registered",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The second quotient lets finite units change the representative independently at each prime."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "At x_p the scaling stabilizer is p^ℤ. A factor p can now be cancelled by rational and finite unit factors."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The orbit of zero has dimension 0. The marked prime orbit has dimension 1. Neither measures the whole quotient."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Two representatives agree here exactly up to a diagonal rational and finite units. Their sets of zero places must agree."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "Take logarithms of the stabilizer at x_p. Its generator log p gives the period of A08."
+    }
+   }
   },
   {
    "id": "A08",
@@ -84,11 +172,33 @@
    "status": "registered",
    "panel": "obs",
    "text": "The marked orbit in A07 with p-coordinate zero: real orbit parameter modulo log p; the route view walks to it.",
-   "src": "docs/ARITHMETIC.md",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a08",
    "measurements": {
     "LN-D01": 1
    },
-   "defaultDimLane": "LN-D01"
+   "defaultDimLane": "LN-D01",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The orbit parameter is the circle ℝ / (log p)ℤ."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Time translation is transitive. The times fixing one point fix the whole circle."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The homogeneous circle has real dimension 1 for every prime."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "Two times give the same point exactly when their difference is an integer multiple of log p."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "The map t ↦ exp(2πit / log p) identifies the time quotient with the unit circle. The clock retains the period."
+    }
+   }
   },
   {
    "id": "A09",
@@ -97,16 +207,60 @@
    "status": "registered",
    "panel": "obs",
    "text": "The least positive return time of the marked orbit. The register keeps rank, degree, cardinality and period as separately labelled data; placing this on a dimension floor would be a category error.",
-   "src": "docs/ARITHMETIC.md · ONTOLOGY.md",
-   "dimPark": "a period is labelled data, not a dimension (register)"
+   "src": "docs/ARITHMETIC.md · ONTOLOGY.md · docs/review/charts/r-12.md#a09",
+   "dimPark": "a period is labelled data, not a dimension (register)",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "The return times form (log p)ℤ. Its least positive element is log p."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "Changing the starting point leaves the period fixed. Multiplying the speed by c divides the period by c."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The return group has free rank 1. Its generator is a duration and has no dimension floor."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "With this clock the period determines p by exponentiation. It cannot distinguish coefficient lines on that orbit."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "At 3 both the trivial line and the sign line travel for log 3. One returns by +1 and the other by −1."
+    }
+   }
   },
   {
    "id": "A10",
-   "name": "A10",
+   "name": "Sign line on the prime orbit",
    "kind": "manifestation record",
    "status": "registered",
    "text": "Frobenius monodromy with M05 coefficients on the orbit of period log p; at p = 3 the sign line returns by −1.",
-   "src": "docs/ARITHMETIC.md"
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-12.md#a10",
+   "principles": {
+    "S": {
+     "rank": "theorem, draft",
+     "text": "Attach a line to the time circle by transporting once around it by χ₋₄(p)."
+    },
+    "Sy": {
+     "rank": "theorem, draft",
+     "text": "The n-turn return is χ₋₄(p)ⁿ. Reversing the loop inverts the scalar, which here equals its inverse."
+    },
+    "D": {
+     "rank": "theorem, draft",
+     "text": "The fiber has rank 1 over ℚ_ℓ. The circle independently has real dimension 1."
+    },
+    "C": {
+     "rank": "theorem, draft",
+     "text": "On this oriented circle a rank-one local system up to isomorphism is determined by its one-turn scalar."
+    },
+    "R": {
+     "rank": "theorem, draft",
+     "text": "At 3 the sign line returns by −1 and at 5 by +1. The extension ramifies at 2, outside this rule."
+    }
+   }
   },
   {
    "id": "A12",

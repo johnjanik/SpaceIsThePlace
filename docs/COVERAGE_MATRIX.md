@@ -1,12 +1,12 @@
 # Mathematical taxonomy coverage matrix
 
-[State](#state-on-30-december-2026) · [Open rows](#rows-that-are-not-settled) · [Packets](#packets) · [Pilots](#pilots) · [Key](#review-key) · [First table](#45-master-families) · [Release rule](#review-and-release-rule)
+[State](#state-on-1-january-2027) · [Open rows](#rows-that-are-not-settled) · [Packets](#packets) · [Pilots](#pilots) · [Key](#review-key) · [First table](#45-master-families) · [Release rule](#review-and-release-rule)
 
 Every name in the [manuscript](SpaceIsThePlace.tex) has a row here, 45 families and 750 further names. A row links the definition that this repository gives. Such an entry is called a review here, although it is only a draft. It has MSC2020 codes and notes on the five principles, structure, symmetry, dimension, classification and realization, and on the four languages, those of Grothendieck, Tannaka, Connes and Scholze. IDs that begin with T stand for families. The other IDs count places in the manuscript, so several rows can name one object. A row that names several things has one component for each of them.
 
 A row proves nothing. Language models wrote the drafts, no person has accepted a row, and no row is checked in Lean. The [work plan](POST_PILOT_WORK_PLAN.md) lists what is left to do, and the [review queue](review/REVIEW_QUEUE.md) has every question that waits for a person.
 
-## State on 30 December 2026
+## State on 1 January 2027
 
 Every row now links a definition or gives the reason why it is still open.
 
@@ -22,11 +22,11 @@ Every row now links a definition or gives the reason why it is still open.
 
 **[Names](review/CROSSWALK.md)** · [1129 components](../data/review/crosswalk.jsonl) for 795 of 795 rows. A row counts once, with its least settled component.
 
-**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 128 of their 220 principle cells have a claim that is not blocked. 15 records have all five cells and 10 have none. These 10 have other claims, and for A12 and MA10 all of them are blocked.
+**[Records in the viewer](review/RELEASE_IDS.md)** · 44 records. 167 of their 220 principle cells have a claim that is not blocked. 23 records have all five cells and 3 have none. These 3 have other claims, and for A12 and MA10 all of them are blocked.
 
 **[Connections](review/RELEASE_REPORT.md#connections)** · 40 chart arrows, 33 of them with an established claim that is not blocked. 6 relations between records, 0 of them typed.
 
-**[Claims](review/RELEASE_CLAIMS.md)** · 354 claims: 0 accepted, 325 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
+**[Claims](review/RELEASE_CLAIMS.md)** · 393 claims: 0 accepted, 364 proposed, 29 blocked. The [release report](review/RELEASE_REPORT.md) has more counts.
 <!-- /snapshot -->
 
 <!-- chart-inventory -->
@@ -72,6 +72,8 @@ The owner can settle the 14 ambiguous rows with eleven answers, and the queue re
 A packet is one round of work with a page of its own. The numbers in this section are those of the day on which it was published. Every packet waits for an independent reviewer.
 
 ### Names and definitions
+
+**[R12 · A prime through eight records](review/charts/r-12.md)** · 39 proposed claims and one reused dimension claim on eight cards. No change to source parents, components, supported chart occurrences, blocked claims or human decisions. The [checks](../scripts/check_adelic_cards.py) cover both stabilizer witnesses and the odd prime restriction. The repository checks and core tests passed on 1 January 2027. Chromium integration verified all eight cards. Independent review pending.
 
 **[R02 · Family index](review/charts/r-02.md)** · The index of the 45 families as navigation headings, 44 of them with a direct example. There T43 has a proposed comparison only. Since R09b the heading of [ST20](OBJECTS_15_TOPOI.md#st20) names T43, and the Range line of [T43](FAMILIES_31_45.md#t43) has a model with the axiom of Kock and Lawvere. A heading that resolves approves no object.
 
@@ -156,15 +158,15 @@ MSC2020 follows [Arithmetic](ARITHMETIC.md#8-which-quotient-carries-the-period).
 | Record | MSC2020 | Reviewer-ready | Blocked |
 |---|---|---|---|
 | A01 | 11R56 | Review only | — |
-| A02 | 11R56 | 0159 | — |
-| A03 | 11R56 | 0160, 0161 | — |
-| A04 | 11R56 11R37 | 0162 | — |
-| A05 | 11R56 58B34 | 0163, 0164, 0165, 0170 | 0166, 0167, 0168, 0188 |
+| A02 | 11R56 | 0159, 0355, 0356, 0357, 0358, 0359 | — |
+| A03 | 11R56 | 0160, 0161, 0360, 0361, 0362, 0363, 0364 | — |
+| A04 | 11R56 11R37 | 0162, 0365, 0366, 0367, 0368, 0369 | — |
+| A05 | 11R56 58B34 | 0163, 0164, 0165, 0170, 0370, 0371, 0372, 0373, 0374 | 0166, 0167, 0168, 0188 |
 | A06 | 11R56 22C05 | Review only | — |
-| A07 | 11R56 11M55 | 0169, 0171 | — |
-| A08 | 37C27 11R56 | 0112 | — |
-| A09 | 37C27 11M55 | 0113, 0172 | — |
-| A10 | 11R37 11R32 | 0114 | — |
+| A07 | 11R56 11M55 | 0169, 0171, 0375, 0376, 0377, 0378, 0379 | — |
+| A08 | 37C27 11R56 | 0112, 0380, 0381, 0382, 0383 | — |
+| A09 | 37C27 11M55 | 0113, 0172, 0384, 0385, 0386, 0387, 0388 | — |
+| A10 | 11R37 11R32 | 0114, 0389, 0390, 0391, 0392, 0393 | — |
 | A11 | 22E55 11R56 | Review only | — |
 | A12 | 14G25 14C15 | — | 0174 |
 

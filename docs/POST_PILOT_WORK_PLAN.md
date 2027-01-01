@@ -1,6 +1,6 @@
 # Work plan after the eight pilots
 
-State of 30 December 2026 · [What is left to do](#what-is-left-to-do) · [Blocked claims](#blocked-claims) · [What is finished](#what-is-finished) · [R05 migration sequence](#r05-migration-sequence) · [Rules for a packet](#rules-for-a-packet) · [Publication checklist](#publication-checklist) · [History](POST_PILOT_HISTORY.md)
+State of 1 January 2027 · [What is left to do](#what-is-left-to-do) · [Blocked claims](#blocked-claims) · [What is finished](#what-is-finished) · [R05 migration sequence](#r05-migration-sequence) · [Rules for a packet](#rules-for-a-packet) · [Publication checklist](#publication-checklist) · [History](POST_PILOT_HISTORY.md)
 
 [Coverage matrix](COVERAGE_MATRIX.md) · [Review queue](review/REVIEW_QUEUE.md) · [Release report](review/RELEASE_REPORT.md) · [Stages of the project](WORK_PLAN.md) · [Visualization plan](VISUALIZATION_INTEGRATION_WORK_PLAN.md) · [Canonicalization plan](CANONICALIZATION_AND_CONSISTENCY_PLAN.md) · [Schema](../data/schema/SCHEMA.md)
 
@@ -19,11 +19,11 @@ All packets of this plan are written: C01 to C13 on the charts, R01 to R11 with 
 | Questions: [Open decisions of the packet plan](review/REVIEW_QUEUE.md#8-open-decisions-of-the-packet-plan) | 15 | the owner |
 | [Drafts to sign](review/REVIEW_QUEUE.md#6-drafts-to-sign) | 7 | a reader, then the owner |
 | [Definitions and notes](COVERAGE_MATRIX.md#45-master-families) behind the names | 798 | a reader, then the owner |
-| [Proposed claims](review/RELEASE_CLAIMS.md) | 325 | a reader, then the owner |
+| [Proposed claims](review/RELEASE_CLAIMS.md) | 364 | a reader, then the owner |
 | [Blocked claims](#blocked-claims) | 29 | a convention, a definition or a proof |
 | [Names that are not settled](COVERAGE_MATRIX.md#rows-that-are-not-settled) | 36 | the owner, a note outside of the repository, or a definition that is not settled yet |
 | [Papers and links to open once](review/REVIEW_QUEUE.md#9-papers-and-links-to-open-once) | 12 | somebody with an open network or a library |
-| Cells in the [table of the 44 records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones | 92 of 220 | new packets |
+| Cells in the [table of the 44 records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones | 53 of 220 | new packets |
 <!-- /snapshot -->
 
 ### Decisions for the owner
@@ -53,7 +53,7 @@ No review by a mathematician is recorded yet. [Section 7 of the queue](review/RE
 ### Work that needs no decision
 
 1. **Last reading of R11.** An independent reading of the three finished pages began on 29 December 2026 and stopped without a result.
-2. **Records without claims on the five principles.** A02, A03, A04, A05, A07, A09, A10, A12, DG11 and MA10 have claims of other kinds only. A12 and MA10 stand for constructions without a settled definition, so their claims would be blocked. A08, LEs, M07, M08, fE and h1E have one principle each. The [matrix per ID](review/RELEASE_IDS.md) shows every cell.
+2. **Records without claims on the five principles.** A12, DG11 and MA10 have claims of other kinds only. A12 and MA10 stand for constructions without a settled definition, so their claims would be blocked. LEs, M07, M08, fE and h1E have one principle each. The [matrix per ID](review/RELEASE_IDS.md) shows every cell.
 3. **What analytification loses.** Two review notes say it, and a claim on the relation `analytify` should.
 4. **Evidence for the lanes.** The seven rules LN-I01 to LN-I07 in [LANES.md](LANES.md#identifications-intra-principle-glue) wait for a source with its place, and then for a reader. E01 needs LN-I02 first. The [manifest of E01](review/visualization/E01_MANIFEST.md#missing-evidence) also asks for a reason for the empty complex lane of E01. The file of the row `analytify` proposes one, and a reader has to judge it.
 5. **A page to sign for the twist.** The comparison of the two curves has claims and no page with rows to sign, and neither have the table of dimensions and the questions of the wheel. The viewer keeps the preview mark on the comparison until its file names a reviewer. On the table and the questions it shows no mark, although nobody has reviewed them.
@@ -64,7 +64,7 @@ No review by a mathematician is recorded yet. [Section 7 of the queue](review/RE
 
 ### Devices
 
-All nine browser suites passed in Chromium on 30 December 2026, with software rendering. For everything that was built since 22 December no test in WebKit or on a physical iPad is recorded. No session in a physical headset is recorded at all, only that the flat page loads in the browser of a Quest. The commands stand in the [guide of the viewer](../packages/atlas-web/README.md).
+All nine browser suites passed in Chromium on 1 January 2027, with software rendering. For everything that was built since 22 December no test in WebKit or on a physical iPad is recorded. No session in a physical headset is recorded at all, only that the flat page loads in the browser of a Quest. The commands stand in the [guide of the viewer](../packages/atlas-web/README.md).
 
 1. The suites in WebKit. Eight of the nine accept `--browser=webkit`, and the ninth needs the emulated headset in Chromium.
 2. An iPad in both orientations, with touch, long texts, links and the Back button.
@@ -118,6 +118,8 @@ The [parent plan](WORK_PLAN.md#34-milestones-and-tests) defines the stages.
 **Demo numbers.** Some records stand on the wheel by numbers that only illustrate it. The [matrix per ID](review/RELEASE_IDS.md) lists all twelve. The inspector calls ten of them demo only, and prints the breadth of C01 and of F01 without this label. The draft on realizations replaces or removes the nine for realization breadth. The three for moduli dimension, on H01, M04 and R04, stay until the claims 0141, 0098 and 0034 are settled or the owner takes them out.
 
 ## What is finished
+
+[R12](review/charts/r-12.md) adds the five principles to eight records on the adèle route. The two stabilizers and the coefficient convention await independent review.
 
 The [matrix](COVERAGE_MATRIX.md#packets) lists every packet with its result. All 795 rows have components, all 40 chart arrows and all 44 records have claims, and all 13 identity paths have evidence of their own. The [checklist](review/visualization/CHECKLIST.md) has the seven visualization packets, which make the units A to F of the visualization plan. The table shows the last round, from 23 to 29 December 2026. Its numbers are those of the day on which a packet was published.
 

@@ -103,6 +103,21 @@ ok(['M04', 'H01'].every(id => readings[id].includes('demo only (0)') &&
 ok(readings.R04.includes('subgroup only (2)') && readings.A05.includes('subgroup only (1)') &&
   readings.E01.includes('demo only (3)'), 'subgroup and breadth qualifications');
 
+const primeCards = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['A02', 'A03', 'A04', 'A05', 'A07', 'A08', 'A09', 'A10']) {
+    ATLAS_APP.select(id);
+    rows[id] = Array.from(document.querySelectorAll('#insp .chip5'), el => el.textContent);
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(Object.values(primeCards).every(rows => rows.length === 5), 'five principles on each adèle route card');
+ok(primeCards.A05.some(t => t.includes('stabilizer is trivial') && t.includes('parked')) &&
+   primeCards.A07.some(t => t.includes('p^ℤ')), 'finite unit quotient changes the stabilizer');
+ok(primeCards.A09.some(t => t.includes('no dimension floor')) &&
+   primeCards.A10.some(t => t.includes('−1') && t.includes('+1')), 'duration and coefficient return stay separate');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};

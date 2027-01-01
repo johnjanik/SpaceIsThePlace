@@ -266,9 +266,38 @@
    "id": "A12",
    "name": "shtukas over Spec ℤ (proposal)",
    "kind": "proposal · absolute",
-   "text": "No accepted moduli problem here; comparison with A05 and with local shtukas remains conjectural.",
-   "src": "docs/ARITHMETIC.md",
-   "status": "ghost"
+   "text": "Proposed coefficient E_M for a motive M. The numerical definition in MA18 is precise, but its comparison with geometric shtukas remains open.",
+   "src": "docs/ARITHMETIC.md · docs/review/charts/r-16.md#a12",
+   "status": "ghost",
+   "principleParks": {
+    "S": "No global pullback, allowed modifications and gluing law have been supplied together.",
+    "Sy": "The coefficient category and its compatible tensor functors are missing.",
+    "D": "A rank comparison for a constructed global coefficient is missing.",
+    "C": "No test site and effective descent theorem for these families are given.",
+    "R": "No comparison from the global coefficient to the local modifications with descent has been constructed."
+   },
+   "principles": {
+    "S": {
+     "rank": "state",
+     "text": "Seek a coefficient E_M for each motive M, with a Frobenius comparison away from specified legs."
+    },
+    "Sy": {
+     "rank": "state",
+     "text": "Require maps of coefficients to intertwine transport. Tensor products and duals must respect localization."
+    },
+    "D": {
+     "rank": "state",
+     "text": "Compare ranks of the same coefficient across realizations. Normalized mass one gives no moduli dimension."
+    },
+    "C": {
+     "rank": "state",
+     "text": "Specify families, morphisms, isomorphisms and descent before claiming a moduli problem."
+    },
+    "R": {
+     "rank": "state",
+     "text": "At each prime recover local data with descent. At 3, forgetting descent can identify two distinct returns."
+    }
+   }
   },
   {
    "id": "B03",
@@ -928,9 +957,38 @@
    "kind": "ghost · research proposal",
    "status": "ghost",
    "panel": "cls",
-   "text": "The conjectural motivic dynamical Gestalt: no assigned dimension by design; period, weight, rank and normalized rank belong to different constructions. Six requirement slots Q11-001 to Q11-006.",
-   "src": "docs/OBJECTS_22_ABSOLUTE.md MA10",
-   "dimPark": "ghost: the proposed base has no assigned dimension"
+   "text": "Proposed common arithmetic base and coefficient theory. The six requirements Q11-001 to Q11-006 do not construct the base or give it a dimension.",
+   "src": "docs/OBJECTS_22_ABSOLUTE.md MA10 · docs/review/charts/r-16.md#ma10",
+   "dimPark": "ghost: the proposed base has no assigned dimension",
+   "principleParks": {
+    "S": "The six requirements lack a common construction.",
+    "Sy": "A compatible lift of rescaling to all local and integral data is missing.",
+    "D": "There is no constructed base with a specified dimension theory.",
+    "C": "A category of candidates and a comparison criterion are missing.",
+    "R": "The three compatible realization functors have not been given."
+   },
+   "principles": {
+    "S": {
+     "rank": "state",
+     "text": "Seek one base with period sheaves, rescaling, motivic coefficients, lattices and a cotangent theory."
+    },
+    "Sy": {
+     "rank": "state",
+     "text": "Make rescaling compatible with localization and coefficient transport. Specify where an action is reversible."
+    },
+    "D": {
+     "rank": "state",
+     "text": "No dimension is assigned to the base. Orbit dimension, coefficient rank and normalized mass measure different things."
+    },
+    "C": {
+     "rank": "state",
+     "text": "Specify comparisons between candidates and when they count as equivalent. Existence alone would leave uniqueness open."
+    },
+    "R": {
+     "rank": "state",
+     "text": "Compare the prime dynamics, local shtukas and Gaussian data by explicit maps. Test the unit and sign at 2 and 3."
+    }
+   }
   },
   {
    "id": "R04",

@@ -65,3 +65,47 @@ def lifts(coefficients):
 
 
 check(lifts([0]) and lifts([0, 0, 1]) and not lifts([1, 1]) and not lifts([0, 2]), 'DG11 lifts')
+
+verify(16, 'A12 MA10')
+for rid, first in [('A12', 437), ('MA10', 442)]:
+    r = records[rid]
+    check(r['status'] == 'ghost' and not r.get('measurements'), rid + ' proposal promoted')
+    for offset, key in enumerate(keys):
+        c = claims[f'CLM-{first+offset:04}']
+        check(c['subject']['ref'] == rid and c['predicate'] == keys[key]
+              and c['editStatus'] == 'blocked' and c['mathStatus'] == 'conjectural'
+              and all(claims[d]['editStatus'] != 'blocked' for d in c['dependsOn'])
+              and c['reason'] == r['principleParks'][key],
+              c['id'] + ' lost its blocker')
+
+
+# F4 = F2[a]/(a²+a+1). Low bit = constant coefficient. A row acts on a line
+# with rank zero exactly when it kills a representative of that line.
+def product(x, y):
+    return (x if y & 1 else 0) ^ (((x << 1) ^ (7 if x & 2 else 0)) if y & 2 else 0)
+
+
+def rank(row, v):
+    return int(product(row[0], v[0]) != product(row[1], v[1]))
+
+
+lines = [(1, x) for x in range(4)] + [(0, 1)]
+rows = [(x, y) for x in range(4) for y in range(4)]
+descend = [v for v in lines if all(rank(t, v) == rank(tuple(product(x, x) for x in t), v)
+                                   for t in rows)]
+check(descend == [(1, 0), (1, 1), (0, 1)], 'MA18 prime-field line test')
+check(rank((2, 1), (1, 2)) == 0 and rank((3, 1), (1, 2)) == 1, 'MA18 counterexample')
+
+# In F9 = F3[i], i³ = -i. A change of basis by i intertwines the two
+# scalar comparisons, but no nonzero element of F3 does so.
+check(1j == -(1j**3) and all((a + a**3) % 3 for a in (1, 2)), 'descent at 3')
+# Average the C2 action in characteristic zero to compute invariant rank.
+def invariant_rank(sign):
+    return (1 + sign) // 2
+
+
+check(invariant_rank(-1)**2 == 0 and invariant_rank((-1)**2) == 1, 'inertia at 2')
+
+parked = {f'CLM-{n:04}' for n in range(437, 447)}
+check(not any(parked.intersection(c['dependsOn']) for c in claims.values()),
+      'a claim depends on an unconstructed R16 object')

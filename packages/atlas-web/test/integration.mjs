@@ -148,6 +148,29 @@ ok(scoped.Z20[2].includes('C-fiber') && scoped.Z20[4].includes('colength 0 and 1
    scoped.DG11[2].includes('Prime chains') && scoped.DG11[4].includes('ℤ[t]'),
    'untilt fiber, order and monoid base change');
 
+const proposals = await page.evaluate(() => {
+  const rows = {};
+  for (const id of ['A12', 'MA10']) {
+    ATLAS_APP.select(id);
+    const inspector = document.querySelector('#insp');
+    rows[id] = {
+      parked: [...inspector.querySelectorAll('.chip5 .st')].filter(e => e.textContent === 'parked').length,
+      review: inspector.querySelector('.chiprev')?.textContent,
+      text: inspector.textContent,
+      gutter: ATLAS_APP.parked().includes(id),
+      tile: Boolean(ATLAS_APP.tilePos(id)),
+    };
+  }
+  ATLAS_APP.select(null);
+  return rows;
+});
+ok(Object.values(proposals).every(r => r.parked === 5 && r.review.includes('6 blocked') &&
+   !r.review.includes('proposed')), 'ten parked principles and two existing blockers', JSON.stringify(proposals));
+ok(!proposals.A12.tile && proposals.MA10.tile && proposals.MA10.gutter,
+   'A12 stays off the scaffold and MA10 stays in the gutter', JSON.stringify(proposals));
+ok(proposals.A12.text.includes('coefficient E_M') && proposals.MA10.text.includes('one base'),
+   'global coefficient and common base are distinct proposals');
+
 // Wave 1: inspect the actual selected cards and the source-floor convention.
 const wave = await page.evaluate(() => {
   const result = {};

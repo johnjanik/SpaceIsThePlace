@@ -32,7 +32,7 @@ UNTIL = {'accepted': ['No review by a mathematician is recorded yet', 'No result
 # The pages that explain the claims, in an order in which each one needs only itself and earlier ones.
 PAGES = ['PILOTS_01_02', *(f'PILOT_0{n}' for n in range(3, 9)), 'charts/r-04', 'PROPOSAL_R05_CLASSIF',
          'visualization/VI01_SIGNATURES', 'visualization/VI02_SIGNATURES',
-         *(f'charts/chart-{n:02}' for n in range(1, 14)), 'charts/r-12', 'charts/r-13', 'charts/r-14', 'charts/r-15']
+         *(f'charts/chart-{n:02}' for n in range(1, 14)), 'charts/r-12', 'charts/r-13', 'charts/r-14', 'charts/r-15', 'charts/r-16']
 # Outside readers got this list on 24 December 2026, so it stays as it is. Claims of later demonstrations get a list of their own.
 FIRST = {f'CLM-{n:04}' for a, b in ((54, 58), (60, 92), (220, 224), (302, 303), (316, 332)) for n in range(a, b + 1)}
 
@@ -368,21 +368,29 @@ def asked():
     return found
 
 
+def gaps(s):
+    """Count blocked-only cells once, excluding any with a usable claim."""
+    cells = ready(s)
+    held = {(c['subject']['ref'], c['predicate']) for c in s['claims']
+            if c['subject']['type'] == 'record' and c['predicate'] in PRINCIPLES
+            and bucket(c) == 'blocked' and c['predicate'] not in cells[c['subject']['ref']]}
+    missing = len(cells) * len(PRINCIPLES) - sum(map(len, cells.values())) - len(held)
+    return len(held), missing
+
+
 def headline(s):
     """The snapshot that stands in the coverage matrix."""
     status = Counter(bucket(c) for c in s['claims'])
     total, (relations, arrows) = intake(s)[-1], connections(s)[:2]
     cells = ready(s)
     full, bare = [i for i, c in cells.items() if len(c) == len(PRINCIPLES)], sorted(i for i, c in cells.items() if not c)
-    mine = {i: [bucket(c) for c in s['claims'] if c['subject']['type'] == 'record' and c['subject']['ref'] == i and bucket(c) in STATES[:3]] for i in bare}
-    stuck = [i for i in bare if set(mine[i]) == {'blocked'}]
-    others = '' if not bare or not all(mine.values()) else (
-        f" These {len(bare)} have other claims" + (f", and for {' and '.join(stuck)} all of them are blocked." if stuck else '.'))
+    held, missing = gaps(s)
+    empty = f" Records with no unblocked principle claims include {', '.join(bare)}." if bare else ''
     return '\n'.join(['', *names(s),
                       f"**[Names](review/CROSSWALK.md)** · [{total[2]} components](../data/review/crosswalk.jsonl) for {total[1] - total[-1]} of {total[1]} rows. "
                       'A row counts once, with its least settled component.', '',
                       f"**[Records in the viewer](review/RELEASE_IDS.md)** · {len(cells)} records. {sum(map(len, cells.values()))} of their {len(cells) * len(PRINCIPLES)} principle cells have a claim that is not blocked. "
-                      f"{len(full)} records have all five cells and {len(bare)} have none.{others}", '',
+                      f"{len(full)} records have unblocked claims for all five principles. Blocked only · {held} cells. No current claim · {missing} cells.{empty}", '',
                       f"**[Connections](review/RELEASE_REPORT.md#connections)** · {arrows[1]} chart arrows, {arrows[6]} of them with an established claim that is not blocked. {relations[1]} relations between records, {relations[2]} of them typed.", '',
                       f"**[Claims](review/RELEASE_CLAIMS.md)** · {len(s['claims'])} claims: {states(status)}. "
                       'The [release report](review/RELEASE_REPORT.md) has more counts.'])
@@ -420,7 +428,7 @@ def waiting(s):
         ['[Blocked claims](#blocked-claims)', status['blocked'], 'a convention, a definition or a proof'],
         ['[Names that are not settled](COVERAGE_MATRIX.md#rows-that-are-not-settled)', total[1] - total[3], 'the owner, a note outside of the repository, or a definition that is not settled yet'],
         [part(9), rows[9][2], 'somebody with an open network or a library'],
-        [f'Cells in the [table of the {len(cells)} records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones', f"{len(cells) * len(PRINCIPLES) - sum(map(len, cells.values()))} of {len(cells) * len(PRINCIPLES)}", 'new packets']])]).rstrip()
+        [f'Cells in the [table of the {len(cells)} records and the five principles](review/RELEASE_IDS.md) that have no claim or only blocked ones', f"{len(cells) * len(PRINCIPLES) - sum(map(len, cells.values()))} of {len(cells) * len(PRINCIPLES)}", 'research and review']])]).rstrip()
 
 
 def misplaced(s):

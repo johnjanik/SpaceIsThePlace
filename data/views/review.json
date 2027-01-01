@@ -3,10 +3,10 @@
  "generatedBy": "scripts/build_review_view.py",
  "note": "Derived display data. The claim stream (data/claims/claims.jsonl) is authoritative for status and scope; never edit this file by hand.",
  "totals": {
-  "claims": 436,
+  "claims": 446,
   "accepted": 0,
   "proposed": 407,
-  "blocked": 29
+  "blocked": 39
  },
  "records": {
   "A02": {
@@ -52,7 +52,7 @@
   "A12": {
    "accepted": 0,
    "proposed": 0,
-   "blocked": 1
+   "blocked": 6
   },
   "B01": {
    "accepted": 0,
@@ -207,7 +207,7 @@
   "MA10": {
    "accepted": 0,
    "proposed": 0,
-   "blocked": 1
+   "blocked": 6
   },
   "R04": {
    "accepted": 0,

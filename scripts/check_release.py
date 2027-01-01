@@ -91,6 +91,15 @@ def restate(folder, ids, **fields):
     (folder / 'bundle.js').unlink()
 
 
+# A second blocker cannot fill the cell. An active claim in the same cell can.
+sample = dict(subject=dict(type='record', ref='sample'), predicate='dimension', editStatus='blocked')
+grid = dict(records=['sample'], claims=[sample, sample.copy()])
+check(release.gaps(grid) == (1, 4), 'duplicate blocked claims in one principle')
+grid['claims'].append(dict(sample, editStatus='reviewer-ready'))
+check(release.gaps(grid) == (0, 4), 'an active witness overrides a blocked alternative')
+grid['claims'] = [dict(sample, editStatus='superseded'), dict(sample, editStatus='na')]
+check(release.gaps(grid) == (0, 5), 'inactive claims leave a gap')
+
 live = release.load(release.Source())
 demonstrated = set(json.loads((data / 'views/evidence.json').read_text(encoding='utf-8'))['claims'])
 subset = release.FIRST

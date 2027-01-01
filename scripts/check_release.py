@@ -78,13 +78,13 @@ for ids, expected in cases:
         shutil.rmtree(folder.parent)
 
 
-def accept(folder, ids):
-    """What a signature changes: the status and the reviewer of the named claims, and the generated views."""
+def restate(folder, ids, **fields):
+    """What a decision changes: the named claims, and the generated views."""
     path = folder / 'claims/claims.jsonl'
     claims = [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines()]
     for c in claims:
         if c['id'] in ids:
-            c.update(editStatus='accepted', reviewer=dict(kind='human', name='Test Person', date='2027-01-02'))
+            c.update(fields)
     path.write_text(''.join(json.dumps(c, ensure_ascii=False) + '\n' for c in claims), encoding='utf-8')
     for view, build in (('review', build_review_view.build), ('evidence', build_evidence_view.build)):
         (folder / f'views/{view}.json').write_text(json.dumps(build(folder), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -94,11 +94,11 @@ def accept(folder, ids):
 live = release.load(release.Source())
 demonstrated = set(json.loads((data / 'views/evidence.json').read_text(encoding='utf-8'))['claims'])
 subset = release.FIRST
-shown = {c['id'] for c in live['claims'] if c['id'] in demonstrated and c['editStatus'] != 'blocked'}
-check(len(subset) == 62 and subset <= shown, 'the first release differs from the list that readers got')
+shown = subset | {c['id'] for c in live['claims'] if c['id'] in demonstrated and release.usable(c)}
+check(len(subset) == 62 and subset <= demonstrated, 'the first release differs from the list that readers got')
 for name, group in (('first release', subset), ('list of later claims', shown)):
     check(all(d in group for c in live['claims'] if c['id'] in group for d in c['dependsOn']), f'the {name} needs a claim outside itself')
-signed = scratch(lambda folder: accept(folder, subset))
+signed = scratch(lambda folder: restate(folder, subset, editStatus='accepted', reviewer=dict(kind='human', name='Test Person', date='2027-01-02')))
 check(not complaint(signed), complaint(signed))
 after = release.load(release.Source(signed))
 page, words = release.report(after, start), release.reading(after, demonstrated)
@@ -112,13 +112,32 @@ shutil.rmtree(signed.parent)
 check(not release.outdated(live), 'a sentence beside a snapshot is out of date')
 if not any(release.bucket(c) == 'accepted' for c in live['claims']):
     check({line.split(':')[0] for line in release.outdated(after)} == {'README.md', 'COVERAGE_MATRIX.md', 'POST_PILOT_WORK_PLAN.md', 'REVIEW_QUEUE.md'}, 'an acceptance leaves a wrong sentence behind')
+typed = dict(after, relations=[dict(e, etypes=[dict(family='ET10', subtype='classifying-map')]) for e in live['relations']])
+holds = [*(release.UNTIL['accepted'] if not any(release.bucket(c) == 'accepted' for c in live['claims']) else []),
+         *(release.UNTIL['typed'] if not any(e.get('etypes') for e in live['relations']) else [])]
+lost = set(holds) - {line.split(': ', 1)[1] for line in release.outdated(typed)}
+check(not lost, f'these sentences of UNTIL stand on no page: {sorted(lost)}')
 
-# A replaced claim fills no cell and is counted apart.
-old = next(c for c in live['claims'] if c['id'] == 'CLM-0054')
-swapped = dict(live, claims=[dict(c, editStatus='superseded', reason='Replaced in a test.') if c is old else c for c in live['claims']])
-check(old['predicate'] in release.ready(live)['E01'] and old['predicate'] not in release.ready(swapped)['E01'], 'a replaced claim still fills a cell')
-check(release.states(release.Counter(release.bucket(c) for c in swapped['claims'])).endswith(', 1 replaced') and 'Replaced in a test.' in release.reading(swapped, demonstrated),
-      'the pages do not name a replaced claim')
+# The work plan names every blocked claim and every arrow without other claims. Here all blocks go, and then every claim gets one.
+held = {c['id'][4:] for c in live['claims'] if release.bucket(c) == 'blocked'}
+for state, wrong in (('reviewer-ready', held), ('blocked', {c['id'][4:] for c in live['claims']} - held)):
+    named = release.misplaced(dict(live, claims=[dict(c, editStatus=state) for c in live['claims']]))
+    check({n for n in named if n.isdigit()} == wrong, f'with every claim {state} the list of blocked claims misses a change')
+    check(state != 'blocked' or any('/' in n for n in named), 'the list of blocked claims misses an arrow')
+
+# A claim that was replaced or does not apply fills no cell and is counted apart. The test takes the first claim that fills a cell alone.
+cell = lambda c: (c['subject']['ref'], c['predicate']) if c['subject']['type'] == 'record' and c['predicate'] in release.PRINCIPLES and release.usable(c) else None
+filled = release.Counter(map(cell, live['claims']))
+old = next(c for c in live['claims'] if cell(c) and filled[cell(c)] == 1)
+cards = build_review_view.build()['totals']
+for state, word in (('superseded', 'replaced'), ('na', 'not applicable')):
+    folder = scratch(lambda folder: restate(folder, {old['id']}, editStatus=state, reason='Set aside in a test.'))
+    swapped = release.load(release.Source(folder))
+    status = release.Counter(release.bucket(c) for c in swapped['claims'])
+    check(old['predicate'] not in release.ready(swapped)[old['subject']['ref']], f'a claim that is {word} still fills a cell')
+    check(f', {status[word]} {word}' in release.states(status) and 'Set aside in a test.' in release.reading(swapped, demonstrated), f'the pages do not name a claim that is {word}')
+    check(build_review_view.build(folder)['totals'] == {**cards, 'claims': cards['claims'] - 1, release.bucket(old): cards[release.bucket(old)] - 1}, f'the cards count a claim that is {word}')
+    shutil.rmtree(folder.parent)
 
 check(release.ranges(['CLM-0001', 'CLM-0002', 'CLM-0004', 'CLM-0005', 'CLM-0006']) == '0001, 0002, 0004 to 0006', 'ranges')
 

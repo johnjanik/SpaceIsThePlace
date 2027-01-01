@@ -21,7 +21,7 @@ Explore mathematical objects in a browser or a WebXR headset. Our immediate goal
 - **Route.** Follow a prime to the adèle class space. Inspect what each step preserves, what it forgets and what a return journey would require. Three more routes follow an elliptic curve.
 - **Lens wheel.** Rotate the display among Structure, Symmetry, Dimension, Classification and Realization. These five questions guide exploration. Visual distance carries no mathematical implication.
 
-On the world charts a solid arrow stands for established mathematics. A dashed one stands for a program that is open as a whole, also where a part of it is proved. The mark `[scope]` says that the card of the arrow names the limits within which the theorem holds, and the general statement can still be open. Two solid arrows of the physics chart are predictions without a proof, see [below](#how-the-atlas-represents-mathematics). In the guided walks a dashed line can also mark the second of two curves or of two ways.
+On the world charts a solid arrow stands for established mathematics. A dashed one stands for a program that is open as a whole, also where a part of it is proved. The mark `[scope]` says that the card of the arrow names the limits of its statement. The line Status on the card says whether the statement is proved within these limits, and a more general one can still be open. Two solid arrows of the physics chart carry this mark and are predictions without a proof, see [below](#how-the-atlas-represents-mathematics). In the guided walks a dashed line can also mark the second of two curves or of two ways.
 
 A ✓ with a number counts the claims behind an arrow and tells you that there is evidence to inspect. It is no sign of approval, which is tracked separately.
 
@@ -80,7 +80,7 @@ and browse `https://<server-ip>:8082` in the headset browser, accepting the self
 
 ### Five guided walks
 
-Each walk begins at the elliptic curve E01 or at E04, the moduli stack of elliptic curves, and every step names its claims or its source. Start the app and open a link, or use the buttons on the cards of E01 and E04. A link opens its walk at one telling step, often in the middle. In the last four walks the buttons on the card and the keys `[` and `]` lead to the other steps. The key `b` leads back to the start.
+Each walk begins at the elliptic curve E01 or at E04, the moduli stack of elliptic curves, and every step names its claims or its source. Start the app and open a link, or use the buttons on the cards of E01 and E04. A link opens its walk at one telling step, often in the middle. In the last four walks the buttons on the card and the keys `[` and `]` lead to the other steps. The key `b` closes the walk and leads back to the place where you opened it. After a link this is the card of E01.
 
 | Question | Walk |
 |---|---|
